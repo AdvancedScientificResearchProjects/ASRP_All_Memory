@@ -1,6 +1,6 @@
-# Research-хаб (3 потока) + верифицированный реестр публикаций
+# Research-хаб (3 потока) + реестр публикаций
 
-> Часть брифа ASRP Second Memory. Индекс: [context/README.md](README.md).
+> Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
 ---
 

@@ -1,6 +1,6 @@
 # План для Sonnet, открытые вопросы, задача для Fable
 
-> Часть брифа ASRP Second Memory. Индекс: [context/README.md](README.md).
+> Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
 ---
 

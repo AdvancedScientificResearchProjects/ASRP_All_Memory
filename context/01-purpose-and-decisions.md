@@ -1,6 +1,6 @@
 # Цель, идентичность ASRP, решения владельца
 
-> Часть брифа ASRP Second Memory. Индекс: [context/README.md](README.md).
+> Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
 ---
 
