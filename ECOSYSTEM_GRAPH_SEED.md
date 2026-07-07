@@ -1,0 +1,445 @@
+# ASRP Ecosystem Graph — онтология-seed для entity-страниц
+
+> Машинно-извлечено из `ASRP_ecosystem_marketing/graph/asrp_kumu.json` (2026-07-08).
+> 147 сущностей / 256 связей, билингвально. Это ИСХОДНИК для `maps/entities/` и модели связей (§2c).
+> Каждая сущность → своя entity-страница; каждая связь → типизированный `related:`-линк.
+
+## Сущности (по типам)
+
+### legal-entity (3)
+- **ASRP LLC (Florida)** · jurisdiction=USA · Florida · registry=https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC · filed=2017-10-10 — Advanced Scientific Research Projects LLC · Florida #L17000209665 · operational/commercial entity (Tesla Business Program, DARPA BAA, USD contracting)
+- **ASRP ТОО ПНИР (Kazakhstan)** · jurisdiction=Kazakhstan · Baikonur · registry=https://kyc.kz/search/bin/240140033296 — 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN 240140033296, Baikonur, 27 Jan 2024) holds the patent portfolio — 8 patents, 6 Kazpatent + PCT 412362 + biophotonic + ASRP.art. This mak…
+- **ASRP UK entity (reinstatement)** · jurisdiction=United Kingdom — Currently undergoing corporate-status reinstatement
+
+### person · team (10)
+- **Valeria A. Ovseannicova** · role=Co-Founder & CBE (Chief Biomedical Engineer) — plasma/agri/yeast protocol authorship + reproduction
+- **Mykhailo M. Kapustin** · role=Co-Founder & CTO — AI Dream Match Search Model · platform engineering
+- **Vlada Bilovodenko** · role=Co-Founder & CRO (Chief Risk Officer) — risk + compliance · whitepaper co-author
+- **Ivan V. Savelev** · role=CSO (Chief Scientific Officer) — Senior Researcher · DNA Resonance Research Foundation
+- **Alireza Sepehri** · role=CPO (Chief Physics Officer) — physics co-author · whitepaper
+- **Irina V. Grivtsova** · role=Founder & CEO of Stress Relief Center «Strategy» — Scientific European Society Hanover member · stress diagnostics
+- **Denis Y. Banchenko** · role=Founder & CEO of ASRP — Banchenko-Technology architect · UAP-adjacent oncology hypothesis
+- **Kyryl Zmiienko** · role=SAIE (Senior AI Engineer) — Research analysis · plasma-data analyst · repositories · AI pipelines
+- **Andrii Kryliuk** · role=LFED (Lead Front-End Developer)
+- **Aleksandr Gromyko** · role=LBED (Lead Back-End Developer)
+
+### person · external (11)
+- **Robert Cardillo** · role=Configuration Management (CCMP·CISCM) at NSWC IHD — Posted the 11-case scientist-cluster LinkedIn analysis · April 2026
+- **Dr. Garry Nolan** · role=Stanford · Life Sciences, Bioinformatics, Cancer Research — UAP-adjacent oncology · *The Phenomenon of Disclosure*
+- **Calendar admin (Stanford)** · role=Admin to Dr. Garry Nolan — Manages Dr. Nolan's calendar; contact provided on request under NDA
+- **NIH/NCI Contracting Specialist** · role=NIH/NCI Contracting Specialist — Contact via official NIH SBIR portal · NCI SBIR FY26 track
+- **Natasha (Cortical Labs contact)** · role=Cortical Labs · review lead — Communicated 2026-Q2 about active review of ASRP plasma research
+- **Alexander Ovsyannikov** · role=Principal Philanthropist (lead patron, $100k) — Lead patron of ASRP — likely family relation to V. Ovseannicova
+- **Tatyana Burilova** · role=Co-author on pub-5 + pub-6 · patron ($5k) — Whitepaper co-author (Banchenko-Technology + dream-sync) AND patron tier $5k
+- **Lev Shishkin** · role=Co-author on pub-6 · patron ($1k) — Dream-synchronisation paper co-author + patron
+- **Olena Mutsalkhanova-Yushchenko** · role=Co-author on pub-5 · patron ($1k) — Banchenko-Technology forecasting paper co-author + patron
+- **Vadim Chernobrov** · role=Kosmopoisk founder · field-data archive (post-landing measurements, quartz-resonator deviations) — Field-research lineage referenced inside the UAP study (chernobrov-archive)
+- **Bob Lazar** · role=UAP reverse-engineering historical anchor — Historical lineage anchor for UAP reverse-engineering claims (S-4, element-115)
+
+### project (26)
+- **Arcanum12th_BOT** — Dreams journal + biosensor data → GFS
+- **ASRP.media** — Official media + science-popularising content
+- **ASRP.science** — Peer-review scientific journal
+- **asrp.tech** — Projects & patents portfolio site
+- **Arcanum12th.education** — Educational platform · raw biological-data source (genetic, EEG, GSR, ANS)
+- **ASRP.art** — Neurophysiological art valuation (SPR)
+- **ASRP.drift (PlayOne)** — Neurointegration for team synchronisation
+- **GFS — Global Forecasting System** — Dream + biosensor analysis → forecasts (B2G/B2B)
+- **Global Mental System (GMS)** — Cognitive process synchronisation · meta-cluster
+- **Body Food System** — Genetics-based personalised nutrition
+- **Inspira-X** — Dual-channel pneumograph + ECG · DAAT Crystal stack
+- **ASRP.dance** — Movement neuroscience · cortical activation
+- **ASRP.fashion** — Living biocompatible textiles (plant/bacteria/fungi)
+- **DAAT Crystal** — Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface
+- **ASRP.exchange / ASRP Market** — Consciousness-state marketplace
+- **Kapusta.money** — Rating-system substrate (NOT just a currency) · GFS-patent mechanism
+- **ASRPshop** — B2C storefront for DAAT crystals + ASRP.fashion
+- **stock.asrp.* subdomain** — Mental Objects database, neurointerface ingest
+- **Inspira-X crowdfunding** — Kickstarter-class campaign
+- **UAP_Reverse_Engineering_Study** — Public reverse-engineering analysis (DoE first-reader)
+- **Hyperbolic_Field_BloodPlasma_Study** — Reproduced by V. Ovseannicova · drove Cortical Labs engagement
+- **Hyperbolic_Field_Yeast_Study** — Stat. group-2 superiority · April 2026 cohort
+- **Hyperbolic_Field_DAAT_Crystal_Study** — EEG / HRV / GSR / autonomic measurement protocol
+- **Hyperbolic Field Plants Study** — Germination + growth kinetics · pre-registration planned 2026-04-22
+- **Hyperbolic Field Fish Caviar Study** — Aquaculture embryonic kinetics · pre-registration planned 2026-04-22
+- **Hyperbolic_Field_Agricultural_Study** — Live agricultural field trials, Day-4+ measurements; double-blind activation
+
+### patent (9)
+- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — Kazpatent · scientific base for DAAT Crystal + ASRP.fashion + plasma study
+- **KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis** — Kazpatent · formal exam done · substantive pending
+- **KZ 413554 — ASRP.drift Neurointegration** — Kazpatent · ASRP.drift AI peer-reviewed publication
+- **GFS — Global Forecasting System (Kazpatent)** — Kazpatent · documents Kapusta rating-substrate mechanism
+- **GMS — Global Mental System (Kazpatent)** — Kazpatent · meta-cluster architecture
+- **Banchenko-Technology Set (Kazpatent)** — Kazpatent · combined methods (dream-sync, mnemonic sync, GFS, market)
+- **US Copyright TXu002116250 — Body Food System** — US Copyright Office · Body Food System personalised-nutrition methodology
+- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Kazpatent · Formal exam done → Substantive · public repo at github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
+- **KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)** — Kazpatent + PCT international · Substantive exam stage · scientific base for SPR (Sensing Platform of Reactions)
+
+### publication (8)
+- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback** — ResearchGate: https://www.researchgate.net/publication/404163473 · status: ✅ Article
+- **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — ResearchGate: https://www.researchgate.net/publication/396126506 · status: 🟡 Technical Report (journal article in preparation)
+- **Technological Transformations — GMS / GFS architectural whitepaper** — ResearchGate: https://www.researchgate.net/publication/388438082 · status: ✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.17605/OSF.IO/P9KHU
+- **Grivtsova stress diagnostics & management** — ResearchGate: https://www.researchgate.net/publication/394039715 · status: ✅ Article (American Journal of Medical and Clinical Research & Reviews, Jul-Aug 2024)
+- **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — ResearchGate: https://www.researchgate.net/publication/381995064 · status: ✅ Article · July 2024 · DOI 10.33425/2690-8077.1119 · 14 authors
+- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — ResearchGate: https://www.researchgate.net/publication/378492219 · status: ✅ Article (after preprint 377492383)
+- **Banchenko-Market — Funding for Fundamental Science via Blockchain** — ResearchGate: https://www.researchgate.net/publication/378492156 · status: ✅ Article (journal accepted nonstandard framing after KZ/UA/US/UK rejections)
+- **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — ResearchGate: https://www.researchgate.net/publication/370913525 · status: ✅ Article (2023)
+
+### institution (21)
+- **DARPA** — U.S. Defense Advanced Research Projects Agency
+- **Tesla Inc.** — Tesla Business Program · corporate enterprise accreditation
+- **NIH / NCI** — National Institutes of Health · National Cancer Institute
+- **U.S. Department of Energy / LANL** — Los Alamos National Laboratory · UAP-adjacent reverse-engineering history
+- **Stanford University** — Garry Nolan Lab — UAP-adjacent oncology research
+- **Cortical Labs** — Melbourne biocomputing pioneer (DishBrain · neuron-silicon)
+- **NSWC IHD / NAVSEA** — Naval Surface Warfare Center Indian Head Division · DoD RDT&E
+- **U.S. Department of Veterans Affairs** — Gulf War Syndrome veterans programmes
+- **Boeing** — DoD prime · congressional disclosures on reverse-engineering spend
+- **JINR Dubna** — Joint Institute for Nuclear Research · international (~31 member countries) · element-115 synthesis · institutional context
+- **Open Science Framework (OSF)** — Pre-registration platform for ASRP studies
+- **Kazpatent** — Kazakhstan patent office
+- **USPTO / U.S. Copyright Office** — U.S. patent and copyright registry
+- **Czech cellular-meat partner (name withheld)** — Czech cultured-meat partner (placeholder pending public confirmation)
+- **Top-tier auction house A (Phase-4)** — Top-tier international auction house · ASRP.art Phase-4 institutional partnership target · name withheld pre-contact
+- **Top-tier auction house B (Phase-4)** — Top-tier international auction house · ASRP.art Phase-4 target · name withheld pre-contact
+- **Saatchi (Gallery + Art)** — Saatchi Gallery (London brick-and-mortar) and Saatchi Art (online platform) · ASRP.art Phase-4 target · NOT the Saatchi & Saatchi advertising agency
+- **Koniku** — Biohybrid neural-silicon systems · Phase-4 ASRP.drift / DAAT cognitive-stack target
+- **Neurable** — Consumer-grade neurointerface vendor · Phase-4 target
+- **Paradromics** — High-bandwidth BCI implant vendor · Phase-4 target
+- **Michael J. Fox Foundation** — Neurodegenerative-disease research foundation
+
+### funding-source (7)
+- **Patrons (≈$165k cumulative)** — Recurring philanthropic contributions across 7 tiers on asrp.tech/ru/patrons (Principal Philanthropist → Individual Contributor); cumulative confirmed ≈$165k; lead patron Alexander…
+- **Investors (non-equity)** — Non-equity co-operation models — joint-activity agreements, advance-against-deliverable, structured loans — published on asrp.tech/ru/investors; deliberately preserves UBO control …
+- **Crowdfunding (Inspira-X)** — Kickstarter-class crowdfunding campaign in preparation for Inspira-X dual-channel pneumograph+ECG; pre-launch donate link already live at asrp.tech/ru/donate/asrp; pre-orders feed …
+- **Government contracts** — U.S. and partner-jurisdiction civilian and defense tenders — DoD primes (Boeing-class subcontracts), VA (Gulf War Syndrome programmes), DARPA-class R&D (BAA portal active), NCI SBI…
+- **Research grants** — Research grants pipeline — UA/MD post-conflict soil-restoration grants for the agricultural study, royalty-model pilots with agri-holdings, foundation outbound (MJFF for neurodegen…
+- **Affiliate / commission** — Realised affiliate / commission income via the cross-promotion pattern — ASRP.media + ASRP.science + Arcanum12th + YouTube banner placements; canonical worked example: neurointerfa…
+- **Direct sales (DAAT crystals)** — Realised direct B2C/B2B sales — DAAT crystals (premium tier) sold via asrp.tech + (forthcoming) ASRPshop + Arcanum12th community; pilot signals: bank top-management cohort acquired…
+
+### accreditation (2)
+- **DARPA BAA proposal-portal access** — Authenticated extranet account for BAA proposal submission · NOT a merit-based award — explicitly clarified
+- **Tesla Business Program accreditation** — Corporate-enterprise accreditation
+
+### theory-anchor (5)
+- **Temporal-desynchronization hypothesis** — Primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization of biological processes (NOT classical mutagenic damage); therapy = correction of process kinetics, …
+- **Three-Dimensional Time framework** — World Scientific · DOI 10.1142/S2424942425500045 · mathematical formalism extending physical time from one to three dimensions; provides theoretical backbone for ASRP's T₊/T₀/T₋ ki…
+- **Channel-19 / Channel-21 taxonomy** — Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external correspondence (e.g. Nolan)
+- **Hyperbolic Dispersion Materials for Cancer Detection** — External peer-reviewed paper supporting the hyperbolic-fields × oncology framing
+- **Quantum Resistant Ledger (QRL)** — Quantum-resistant blockchain for secure transmission and storage of Mental Objects · substrate for Kapusta.money settlement layer
+
+### cluster (5)
+- **Cultured-meat target cluster** — UPSIDE Foods · GOOD Meat · BlueNalu · Mosa Meat · Aleph Farms · Meatly · MIRAI Foods · Czech cellular-meat partner (name withheld) — pitch: biological-response modulation → shorter…
+- **Big-pharma / functional-foods cluster** — Nestlé Health Science · Danone · Abbott · DSM-Firmenich · Chr. Hansen · BASF · Glanbia — Phase-3 functional-drinks + Phase-5 pharma adjunct targets
+- **Bioreactor / algae-producers cluster** — AlgaTech · Cyanotech · Earthrise — bioreactor and algae-production partners for Phase-3 scale-up of FBHFS biological products
+- **Seeds & agri-inputs cluster** — Syngenta · Bayer · Corteva · Limagrain · AeroFarms · Monterey Bay Mushrooms · Promyc · MycoTech — Phase-3 large-scale agri pilots for FBHFS
+- **Sports-nutrition cluster** — Sports-nutrition brands as B2B targets for Inspira-X biofeedback + DAAT cognitive-stack adjunct positioning
+
+### event (4)
+- **Theta Network Hackathon — Berlin** — GFS presented at European conference and hackathon
+- **AstanaHub / Digital Bridge 2025 — Industry 4.0 Pitch Battle** — GFS submitted; did not pass selection stage
+- **ECP-2026-04-04 session** — Internal session producing the dataset later cited in plasma study
+- **Telegram broadcast 2026-04-20 — Forbes-list wearers** — Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed)
+
+### tooling-class (3)
+- **Vidrush — AI production class** — Text-prompt → full documentary video; reference example for ASRP content factory's AI production layer
+- **DOHOO — multi-platform publisher class** — Cross-platform auto-posting with Video-to-Text + ChatGPT per-platform adaptation
+- **Pinterest hourly-automation — SEO discovery class** — Hourly cron · 3 boards parallel · ≈15-day ramp-up to first US traffic
+
+### channel (24)
+- **TikTok @asrp.tech** — tiktok · 6014 followers · 51.4K likes
+- **TikTok @asrp.media** — tiktok · 325 followers · 2499 likes
+- **TikTok @asrp.science** — tiktok · 20 followers · 353 likes
+- **TikTok @asrp.art** — tiktok · 12 followers · 34 likes
+- **TikTok @arcanum12th** — tiktok · new
+- **TikTok @ovseannikova** — tiktok · personal (V. Ovseannicova)
+- **YouTube @ASRPtech** — youtube · 447 subs · 22 videos · 27K views (since Jan 2018)
+- **YouTube @ASRPart** — youtube · active
+- **YouTube @ASRPmedia** — youtube · 18 subs
+- **YouTube @ASRPfashion** — youtube · active
+- **YouTube @Arcanum12th** — youtube · active
+- **Telegram @ASRPtech** — telegram · main announcements channel
+- **Telegram @electronics_MD** — telegram · engineering updates
+- **LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC** — linkedin · company page · 50+ followers
+- **LinkedIn — ASRP (second company)** — linkedin · second company page
+- **LinkedIn group — ASRP.art** — linkedin · per-project group
+- **LinkedIn group — ASRP.science** — linkedin · per-project group
+- **Facebook /asrp.tech/** — facebook · ASRP. AI technologies
+- **X (Twitter) @ASRPtech** — x · news & announcements
+- **Instagram @asrp.media** — instagram · media content (login-gated)
+- **ResearchGate Lab** — researchgate · academic profile
+- **Pinterest boards (planned)** — Per-project Pinterest boards · SEO automation engine via Pinterest hourly cron
+- **Medium (planned per-project)** — Per-project long-form text publications
+- **VK (planned)** — VK Clips + VK Video + VK Notes — RU-speaking audience for all projects
+
+### outreach (8)
+- **Cortical Labs — active negotiations (2026-Q2)** — Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)
+- **NSWC IHD — Cardillo LinkedIn engagement** — April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · feedback received
+- **Stanford / Nolan Lab — admin handoff (Feb 2026)** — Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend
+- **NCI SBIR FY26 — submission then systemic cancellation** — Submitted 22 Aug 2025 (Notice 75N91025R00005) · NCI cancelled October 2025 due to SBIR/STTR statutory-authorization expiry · materials retained for re-submission
+- **DoE / Los Alamos — first-reader event** — U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal reader of the UAP_Reverse_Engineering_Study repo within hours of publication
+- **Investor outreach log — pending material** — Approximately ten interested investors / family offices in conversation; deck prevents close. Source list to be shared by founder.
+- **Cultured-meat outreach (private)** — Track to FDA/EU-accredited and scaling cultured-meat producers; entry pitch: biological response modulation → shorter doubling time → lower media cost per kg
+- **MJFF — neurodegenerative outreach (private)** — Feb 28 / Mar 2 2026 correspondence dates · no public signal yet
+
+### legal-disclosure (1)
+- **ASRP Group (UBO control)** — Beneficial-ownership and joint strategic control rest with V. Ovseannicova, M. Kapustin, D. Banchenko regardless of formal jurisdictional registration
+
+## Связи (from --[тип]--> to) — карта линков
+
+- Valeria A. Ovseannicova --[UBO of]--> ASRP Group (UBO control)
+- Mykhailo M. Kapustin --[UBO of]--> ASRP Group (UBO control)
+- Denis Y. Banchenko --[UBO of]--> ASRP Group (UBO control)
+- Denis Y. Banchenko --[founder & CEO]--> ASRP LLC (Florida)
+- Denis Y. Banchenko --[formal sole executive (legal-technical only)]--> ASRP ТОО ПНИР (Kazakhstan)
+- Valeria A. Ovseannicova --[co-founder]--> ASRP LLC (Florida)
+- Mykhailo M. Kapustin --[co-founder]--> ASRP LLC (Florida)
+- Vlada Bilovodenko --[co-founder]--> ASRP LLC (Florida)
+- Ivan V. Savelev --[officer]--> ASRP LLC (Florida)
+- Arcanum12th_BOT --[feeds biosensor data to]--> GFS — Global Forecasting System
+- Arcanum12th.education --[feeds raw biological data to (genetic / EEG / GSR / ANS)]--> GFS — Global Forecasting System
+- Arcanum12th.education --[courses + bot are dual data sources]--> Arcanum12th_BOT
+- Arcanum12th_BOT --[feeds dreams + biosensor → analytical layer]--> Global Mental System (GMS)
+- Arcanum12th.education --[feeds biological data → analytical layer]--> Global Mental System (GMS)
+- GFS — Global Forecasting System --[publishes forecasts on]--> ASRP.exchange / ASRP Market
+- GFS — Global Forecasting System --[rating substrate · accuracy ↑/↓ ↔ Kapusta credit]--> Kapusta.money
+- Kapusta.money --[motivates biological sensors]--> Arcanum12th_BOT
+- Kapusta.money --[promotes accurate contributors]--> Arcanum12th.education
+- DAAT Crystal --[bundle component (respiratory biosensor)]--> Inspira-X
+- DAAT Crystal --[AI interpretation layer]--> ASRP.drift (PlayOne)
+- DAAT Crystal --[sold via]--> ASRPshop
+- ASRP.fashion --[sold via]--> ASRPshop
+- ASRP.art --[objectifies SPR-certified states as Mental Objects]--> Global Mental System (GMS)
+- ASRP.exchange / ASRP Market --[uses subdomain for Mental Objects DB]--> stock.asrp.* subdomain
+- ASRP.exchange / ASRP Market --[settles transactions in]--> Kapusta.money
+- Inspira-X --[campaign target product]--> Inspira-X crowdfunding
+- Arcanum12th.education --[presented on the projects portfolio]--> asrp.tech
+- ASRP.media --[directs traffic to portfolio]--> asrp.tech
+- KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) --[covers]--> DAAT Crystal
+- KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) --[covers]--> ASRP.fashion
+- KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) --[scientific base]--> Hyperbolic_Field_BloodPlasma_Study
+- KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis --[covers]--> Inspira-X
+- KZ 413554 — ASRP.drift Neurointegration --[covers]--> ASRP.drift (PlayOne)
+- GFS — Global Forecasting System (Kazpatent) --[covers]--> GFS — Global Forecasting System
+- GMS — Global Mental System (Kazpatent) --[covers]--> Global Mental System (GMS)
+- US Copyright TXu002116250 — Body Food System --[covers]--> Body Food System
+- Banchenko-Technology Set (Kazpatent) --[covers]--> Arcanum12th_BOT
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 413554 — ASRP.drift Neurointegration
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> GFS — Global Forecasting System (Kazpatent)
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> GMS — Global Mental System (Kazpatent)
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> Banchenko-Technology Set (Kazpatent)
+- ASRP LLC (Florida) --[owns]--> US Copyright TXu002116250 — Body Food System
+- Denis Y. Banchenko --[co-author]--> Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback
+- Denis Y. Banchenko --[co-author]--> BCI Systems and Neural Interfaces — ASRP Research Group Technical Review
+- Denis Y. Banchenko --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Denis Y. Banchenko --[co-author]--> Grivtsova stress diagnostics & management
+- Denis Y. Banchenko --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+- Denis Y. Banchenko --[co-author]--> Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
+- Denis Y. Banchenko --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Denis Y. Banchenko --[co-author]--> Research on methods of inducing lucid dreaming (Banchenko Algorithm)
+- Valeria A. Ovseannicova --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Mykhailo M. Kapustin --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Vlada Bilovodenko --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Ivan V. Savelev --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Irina V. Grivtsova --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Valeria A. Ovseannicova --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Mykhailo M. Kapustin --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Vlada Bilovodenko --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Ivan V. Savelev --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Irina V. Grivtsova --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Alireza Sepehri --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Irina V. Grivtsova --[first author]--> Grivtsova stress diagnostics & management
+- Mykhailo M. Kapustin --[co-author]--> Grivtsova stress diagnostics & management
+- Mykhailo M. Kapustin --[co-author (Kapustin Dream Match Search AI Model)]--> Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
+- Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback --[validates]--> Inspira-X
+- BCI Systems and Neural Interfaces — ASRP Research Group Technical Review --[reviews]--> ASRP.drift (PlayOne)
+- Technological Transformations — GMS / GFS architectural whitepaper --[describes]--> Global Mental System (GMS)
+- Technological Transformations — GMS / GFS architectural whitepaper --[describes]--> GFS — Global Forecasting System
+- Grivtsova stress diagnostics & management --[method used in]--> Arcanum12th.education
+- Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology --[founding methodology]--> GFS — Global Forecasting System
+- Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) --[founding method (mnemonic dream sync)]--> Arcanum12th_BOT
+- Banchenko-Market — Funding for Fundamental Science via Blockchain --[economic model]--> ASRP.exchange / ASRP Market
+- Banchenko-Market — Funding for Fundamental Science via Blockchain --[blockchain-funding architecture]--> Kapusta.money
+- Research on methods of inducing lucid dreaming (Banchenko Algorithm) --[early lucid-dream methodology]--> Arcanum12th_BOT
+- asrp.tech --[publishes via]--> TikTok @asrp.tech
+- asrp.tech --[publishes via]--> YouTube @ASRPtech
+- asrp.tech --[publishes via]--> Telegram @ASRPtech
+- ASRP.media --[publishes via]--> TikTok @asrp.media
+- ASRP.media --[publishes via]--> YouTube @ASRPmedia
+- ASRP.media --[publishes via]--> Facebook /asrp.tech/
+- ASRP.media --[publishes via]--> Instagram @asrp.media
+- ASRP.science --[publishes via]--> TikTok @asrp.science
+- ASRP.art --[publishes via]--> TikTok @asrp.art
+- ASRP.art --[publishes via]--> YouTube @ASRPart
+- ASRP.art --[publishes via]--> LinkedIn group — ASRP.art
+- Arcanum12th.education --[publishes via]--> TikTok @arcanum12th
+- Arcanum12th.education --[publishes via]--> YouTube @Arcanum12th
+- ASRP.fashion --[publishes via]--> YouTube @ASRPfashion
+- Valeria A. Ovseannicova --[personal channel of]--> TikTok @ovseannikova
+- ASRP LLC (Florida) --[company page]--> LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC
+- ASRP LLC (Florida) --[second company page]--> LinkedIn — ASRP (second company)
+- ResearchGate Lab --[lab page hosted by]--> Denis Y. Banchenko
+- Cortical Labs — active negotiations (2026-Q2) --[primary contact]--> Natasha (Cortical Labs contact)
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[target]--> Dr. Garry Nolan
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[operational contact (admin)]--> Calendar admin (Stanford)
+- NCI SBIR FY26 — submission then systemic cancellation --[submission contact]--> NIH/NCI Contracting Specialist
+- NSWC IHD — Cardillo LinkedIn engagement --[engaged participant]--> Robert Cardillo
+- Cortical Labs — active negotiations (2026-Q2) --[subject of engagement]--> Hyperbolic_Field_BloodPlasma_Study
+- Cortical Labs — active negotiations (2026-Q2) --[secondary subject]--> UAP_Reverse_Engineering_Study
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[subject of letter (with T₊/T₀/T₋ photo)]--> Hyperbolic_Field_BloodPlasma_Study
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[scientific framing]--> UAP_Reverse_Engineering_Study
+- DoE / Los Alamos — first-reader event --[first-read event on the repo]--> UAP_Reverse_Engineering_Study
+- NCI SBIR FY26 — submission then systemic cancellation --[novel therapeutic technology submitted]--> DAAT Crystal
+- Cortical Labs — active negotiations (2026-Q2) --[engaged with]--> Cortical Labs
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[engaged with]--> Stanford University
+- NCI SBIR FY26 — submission then systemic cancellation --[submitted to]--> NIH / NCI
+- DoE / Los Alamos — first-reader event --[first-read by]--> U.S. Department of Energy / LANL
+- NSWC IHD — Cardillo LinkedIn engagement --[tracked at]--> NSWC IHD / NAVSEA
+- ASRP ТОО ПНИР (Kazakhstan) --[files at]--> Kazpatent
+- ASRP LLC (Florida) --[files at]--> USPTO / U.S. Copyright Office
+- UAP_Reverse_Engineering_Study --[institutional context (element-115 synthesis)]--> JINR Dubna
+- DARPA --[granted]--> DARPA BAA proposal-portal access
+- Tesla Inc. --[granted]--> Tesla Business Program accreditation
+- ASRP LLC (Florida) --[holds]--> DARPA BAA proposal-portal access
+- ASRP LLC (Florida) --[holds]--> Tesla Business Program accreditation
+- Direct sales (DAAT crystals) --[revenue from]--> DAAT Crystal
+- Affiliate / commission --[revenue from]--> ASRP.media
+- Crowdfunding (Inspira-X) --[campaign for]--> Inspira-X
+- Research grants --[potential funder]--> Hyperbolic Field Plants Study
+- Research grants --[potential funder]--> Hyperbolic Field Fish Caviar Study
+- Government contracts --[B2G target via DARPA/DoD]--> UAP_Reverse_Engineering_Study
+- Government contracts --[B2G target]--> GFS — Global Forecasting System
+- Theta Network Hackathon — Berlin --[presented]--> GFS — Global Forecasting System
+- AstanaHub / Digital Bridge 2025 — Industry 4.0 Pitch Battle --[submitted to]--> GFS — Global Forecasting System
+- ECP-2026-04-04 session --[produced data for]--> Hyperbolic_Field_BloodPlasma_Study
+- Temporal-desynchronization hypothesis --[underpins]--> Hyperbolic_Field_BloodPlasma_Study
+- Temporal-desynchronization hypothesis --[underpins (cancer therapeutic)]--> DAAT Crystal
+- Three-Dimensional Time framework --[formal backbone for]--> Temporal-desynchronization hypothesis
+- Three-Dimensional Time framework --[formal backbone for]--> Channel-19 / Channel-21 taxonomy
+- Channel-19 / Channel-21 taxonomy --[applied in]--> Hyperbolic_Field_BloodPlasma_Study
+- Hyperbolic Dispersion Materials for Cancer Detection --[external support for]--> Hyperbolic_Field_BloodPlasma_Study
+- Hyperbolic Dispersion Materials for Cancer Detection --[external support for]--> UAP_Reverse_Engineering_Study
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[communicated to Nolan as core hypothesis]--> Temporal-desynchronization hypothesis
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[communicated as plasma-fibrin T-notation]--> Channel-19 / Channel-21 taxonomy
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/1097.1 — Biophotonic Neurodiagnostic System
+- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)
+- KZ 2025/1097.1 — Biophotonic Neurodiagnostic System --[covers (neurodiagnostic complement)]--> Inspira-X
+- KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art) --[covers]--> ASRP.art
+- Alexander Ovsyannikov --[lead patron]--> Patrons (≈$165k cumulative)
+- Tatyana Burilova --[patron]--> Patrons (≈$165k cumulative)
+- Lev Shishkin --[patron]--> Patrons (≈$165k cumulative)
+- Olena Mutsalkhanova-Yushchenko --[patron]--> Patrons (≈$165k cumulative)
+- Vlada Bilovodenko --[patron]--> Patrons (≈$165k cumulative)
+- Irina V. Grivtsova --[patron]--> Patrons (≈$165k cumulative)
+- Kyryl Zmiienko --[officer]--> ASRP LLC (Florida)
+- Andrii Kryliuk --[officer]--> ASRP LLC (Florida)
+- Aleksandr Gromyko --[officer]--> ASRP LLC (Florida)
+- Kyryl Zmiienko --[data analysis (sole analyst on raw set)]--> Hyperbolic_Field_BloodPlasma_Study
+- Kyryl Zmiienko --[data analysis & repository]--> UAP_Reverse_Engineering_Study
+- Vidrush — AI production class --[AI production layer for]--> ASRP.media
+- DOHOO — multi-platform publisher class --[fan-out publisher for]--> ASRP.media
+- Pinterest hourly-automation — SEO discovery class --[SEO discovery for]--> ASRP.media
+- ASRP.art --[publishes via]--> Pinterest boards (planned)
+- ASRP.fashion --[publishes via]--> Pinterest boards (planned)
+- Pinterest hourly-automation — SEO discovery class --[operates]--> Pinterest boards (planned)
+- ASRP.science --[publishes via]--> Medium (planned per-project)
+- asrp.tech --[publishes via]--> Medium (planned per-project)
+- asrp.tech --[publishes via]--> VK (planned)
+- ASRP.media --[publishes via]--> VK (planned)
+- ASRP.art --[Phase-4 partnership target]--> Top-tier auction house A (Phase-4)
+- ASRP.art --[Phase-4 partnership target]--> Top-tier auction house B (Phase-4)
+- ASRP.art --[Phase-4 partnership target]--> Saatchi (Gallery + Art)
+- DAAT Crystal --[Phase-4 cognitive-stack partner target]--> Koniku
+- ASRP.drift (PlayOne) --[Phase-4 partner target]--> Neurable
+- ASRP.drift (PlayOne) --[Phase-4 partner target]--> Paradromics
+- Cultured-meat outreach (private) --[primary contact (Czech pizza-meat partner)]--> Czech cellular-meat partner (name withheld)
+- Cultured-meat outreach (private) --[supports BFS synergy]--> Body Food System
+- MJFF — neurodegenerative outreach (private) --[engaged with]--> Michael J. Fox Foundation
+- MJFF — neurodegenerative outreach (private) --[grant target]--> Research grants
+- Telegram broadcast 2026-04-20 — Forbes-list wearers --[publicised B2C wearers of]--> DAAT Crystal
+- Telegram broadcast 2026-04-20 — Forbes-list wearers --[broadcast via]--> Telegram @ASRPtech
+- Quantum Resistant Ledger (QRL) --[substrate for]--> Kapusta.money
+- Quantum Resistant Ledger (QRL) --[settlement substrate for]--> ASRP.exchange / ASRP Market
+- KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) --[scientific base]--> Hyperbolic_Field_Agricultural_Study
+- Channel-19 / Channel-21 taxonomy --[applied in]--> Hyperbolic_Field_Agricultural_Study
+- Research grants --[potential funder]--> Hyperbolic_Field_Agricultural_Study
+- Inspira-X --[module of]--> ASRP.drift (PlayOne)
+- Hyperbolic_Field_DAAT_Crystal_Study --[validates]--> DAAT Crystal
+- UAP_Reverse_Engineering_Study --[DoD prime engagement target (~$40M reverse-engineering benchmark)]--> Boeing
+- UAP_Reverse_Engineering_Study --[Gulf War Syndrome track target]--> U.S. Department of Veterans Affairs
+- UAP_Reverse_Engineering_Study --[engagement target (institutional)]--> U.S. Department of Energy / LANL
+- Stanford University --[Gulf War Syndrome programme adjacency]--> U.S. Department of Veterans Affairs
+- Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback --[validates respiratory biosensor in DAAT stack]--> DAAT Crystal
+- Irina V. Grivtsova --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+- Mykhailo M. Kapustin --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+- Ivan V. Savelev --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+- Vlada Bilovodenko --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+- Ivan V. Savelev --[co-author]--> Grivtsova stress diagnostics & management
+- Tatyana Burilova --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+- Tatyana Burilova --[co-author]--> Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
+- Lev Shishkin --[co-author]--> Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
+- Olena Mutsalkhanova-Yushchenko --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+- Affiliate / commission --[revenue routes via]--> ASRP LLC (Florida)
+- Direct sales (DAAT crystals) --[USD contracting through]--> ASRP LLC (Florida)
+- Government contracts --[B2G contracting through]--> ASRP LLC (Florida)
+- Research grants --[grant disbursements via]--> ASRP LLC (Florida)
+- Crowdfunding (Inspira-X) --[campaign proceeds to]--> ASRP LLC (Florida)
+- ASRP.media --[cross-promo affiliate banners → product]--> DAAT Crystal
+- ASRP.media --[cross-promo affiliate banners → storefront]--> ASRPshop
+- ASRP Group (UBO control) --[Group includes (UK reinstatement entity)]--> ASRP UK entity (reinstatement)
+- Denis Y. Banchenko --[executive (group level)]--> ASRP UK entity (reinstatement)
+- LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC --[channel of]--> Cortical Labs — active negotiations (2026-Q2)
+- LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC --[channel of]--> NSWC IHD — Cardillo LinkedIn engagement
+- LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC --[channel of]--> Stanford / Nolan Lab — admin handoff (Feb 2026)
+- Tesla Business Program accreditation --[B2B executive-wellness pitch context]--> DAAT Crystal
+- Three-Dimensional Time framework --[theoretical backbone cited in]--> Technological Transformations — GMS / GFS architectural whitepaper
+- Vadim Chernobrov --[archive cross-reference (chernobrov-archive)]--> UAP_Reverse_Engineering_Study
+- Bob Lazar --[research lineage anchor (S-4, element-115)]--> UAP_Reverse_Engineering_Study
+- Robert Cardillo --[employed at]--> NSWC IHD / NAVSEA
+- ASRP Group (UBO control) --[Group includes (US operational entity)]--> ASRP LLC (Florida)
+- ASRP Group (UBO control) --[Group includes (KZ patent-holding entity)]--> ASRP ТОО ПНИР (Kazakhstan)
+- NCI SBIR FY26 — submission then systemic cancellation --[submitted to programme]--> Research grants
+- NCI SBIR FY26 — submission then systemic cancellation --[submission to authority]--> NIH / NCI
+- Denis Y. Banchenko --[owner of pipeline]--> Investor outreach log — pending material
+- Cultured-meat target cluster --[Phase-3/4 BFS target cluster]--> Body Food System
+- Cultured-meat target cluster --[outreach pipeline]--> Cultured-meat outreach (private)
+- Cultured-meat target cluster --[includes (named contact)]--> Czech cellular-meat partner (name withheld)
+- Big-pharma / functional-foods cluster --[Phase-3/5 BFS / functional-foods target]--> Body Food System
+- Big-pharma / functional-foods cluster --[grant pipeline target]--> Research grants
+- Bioreactor / algae-producers cluster --[Phase-3 production scale-up]--> Hyperbolic_Field_Agricultural_Study
+- Bioreactor / algae-producers cluster --[applies under FBHFS protocols]--> KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
+- Seeds & agri-inputs cluster --[Phase-3 agri pilots]--> Hyperbolic_Field_Agricultural_Study
+- Seeds & agri-inputs cluster --[Phase-3 large-scale field partners]--> Hyperbolic Field Plants Study
+- Sports-nutrition cluster --[biofeedback adjunct B2B target]--> Inspira-X
+- Sports-nutrition cluster --[cognitive-stack adjunct positioning]--> DAAT Crystal
+- ASRP.dance --[taught at]--> Arcanum12th.education
+- ASRP.dance --[parallel cognitive-enhancement track (movement vs crystal)]--> DAAT Crystal
+- Hyperbolic_Field_Yeast_Study --[lab study by]--> Arcanum12th.education
+- Hyperbolic_Field_Yeast_Study --[same hyperbolic-field protocol family]--> Hyperbolic_Field_BloodPlasma_Study
+- Hyperbolic_Field_DAAT_Crystal_Study --[research backing the product]--> DAAT Crystal
+- Hyperbolic_Field_DAAT_Crystal_Study --[scientific basis under FBHFS patent]--> KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
+- Telegram @electronics_MD --[engineering channel for technical audience]--> asrp.tech
+- LinkedIn group — ASRP.science --[publishes via]--> ASRP.science
+- X (Twitter) @ASRPtech --[publishes via]--> asrp.tech
+- X (Twitter) @ASRPtech --[broadcasts via]--> ASRP.media
+- Investor outreach log — pending material --[feeds into]--> Investors (non-equity)
+- U.S. Department of Veterans Affairs --[Gulf War Syndrome programmes — cancer-treatment pathway target]--> Stanford / Nolan Lab — admin handoff (Feb 2026)
+- U.S. Department of Veterans Affairs --[VA veterans-care funnel for UAP-adjacent oncology]--> UAP_Reverse_Engineering_Study
+- Boeing --[DoD reverse-engineering benchmark (~$40M illustrative)]--> UAP_Reverse_Engineering_Study
+- Open Science Framework (OSF) --[preregistration platform]--> Hyperbolic Field Plants Study
+- Open Science Framework (OSF) --[preregistration platform]--> Hyperbolic Field Fish Caviar Study
+- Patrons (≈$165k cumulative) --[funds]--> ASRP LLC (Florida)
+- Investors (non-equity) --[investor inflows (when activated)]--> ASRP LLC (Florida)
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> DAAT Crystal
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> ASRP.fashion
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> Hyperbolic_Field_BloodPlasma_Study
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> Inspira-X
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> ASRP.drift (PlayOne)
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> GFS — Global Forecasting System
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> Global Mental System (GMS)
+- ASRP LLC (Florida) --[IP licensed via]--> Body Food System
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> Arcanum12th_BOT
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> ASRP.art
+- ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> Hyperbolic_Field_Agricultural_Study
