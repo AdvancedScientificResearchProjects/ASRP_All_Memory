@@ -39,12 +39,15 @@ Crossref-издатель (10.66082) + 9-я работа; внутренние D
 ## Оглавление (файлы)
 
 - [`01-purpose-and-decisions.md`](01-purpose-and-decisions.md) — Цель, идентичность ASRP, решения владельца
-- [`02-architecture.md`](02-architecture.md) — Архитектура: мозг≠материалы, связи, навигация ИИ, git, MCP
-- [`03-inventory.md`](03-inventory.md) — Инвентаризация репозиториев + находки (IP, граф)
-- [`04-research-hub.md`](04-research-hub.md) — Research-хаб (3 потока) + верифицированный реестр публикаций
-- [`05-external-surface.md`](05-external-surface.md) — Внешняя поверхность: сайты, пресса, соцсети, gap-анализ
-- [`06-build-plan.md`](06-build-plan.md) — План для Sonnet, открытые вопросы, задача для Fable
-- [`07-appendices.md`](07-appendices.md) — Приложения: верифицированные URL/ID, стартовый скелет мозга
+- [`02-architecture-principles.md`](02-architecture-principles.md) — Архитектура: «мозг» ≠ «материалы», layout, git
+- [`03-links-model.md`](03-links-model.md) — Модель связей — как материалы линкуются
+- [`04-navigation.md`](04-navigation.md) — Навигация ИИ: слои доступа, протокол, MCP, RU-поиск
+- [`05-submodule-layer.md`](05-submodule-layer.md) — Слой материалов — структура субмодулей (sources/)
+- [`06-inventory.md`](06-inventory.md) — Полная инвентаризация репозиториев + находки
+- [`07-research-hub.md`](07-research-hub.md) — Research-хаб (3 потока) + реестр публикаций
+- [`08-external-surface.md`](08-external-surface.md) — Внешняя поверхность: сайты, пресса, соцсети, gap
+- [`09-build-plan.md`](09-build-plan.md) — План для Sonnet, открытые вопросы, задача для Fable
+- [`10-appendices.md`](10-appendices.md) — Приложения: URL/ID, стартовый скелет мозга
 - [`../ECOSYSTEM_GRAPH_SEED.md`](../ECOSYSTEM_GRAPH_SEED.md) — онтология-seed (147 сущностей + 256 связей)
 
 > Собрать одним файлом: `cat context/*.md`.

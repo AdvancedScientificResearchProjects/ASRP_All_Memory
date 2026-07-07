@@ -1,6 +1,6 @@
-# Приложения: верифицированные URL/ID, стартовый скелет мозга
+# Приложения: URL/ID, стартовый скелет мозга
 
-> Часть брифа ASRP Second Memory. Индекс: [context/README.md](README.md).
+> Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
 ---
 
