@@ -4,9 +4,41 @@
 > чтобы она собрала из него **исполняемый промпт**. Этот промпт затем запускается на Sonnet,
 > которая физически соберёт репозиторий `asrp.memory` из git-субмодулей.
 >
-> Дата сбора контекста: 2026-07-07. Организация: `AdvancedScientificResearchProjects` (GitHub).
-> Целевой репозиторий: `AdvancedScientificResearchProjects/asrp.memory` (сейчас пустой, 0 KB).
+> Даты сбора контекста: 2026-07-07 → 2026-07-08. Организация: `AdvancedScientificResearchProjects` (GitHub).
+> Целевой репозиторий: `AdvancedScientificResearchProjects/asrp.memory` (сам этот бриф уже запушен в него).
 > `gh` CLI авторизован (аккаунт Kapustin2000, scope repo/read:org, протокол ssh).
+
+---
+
+## TL;DR (executive summary для Fable)
+
+**Что строим:** `asrp.memory` — двухслойный репозиторий. (1) **«Мозг»** — курируемый markdown в суперпроекте
+(index/maps/materials/decisions), всегда доступен агенту, ~2K токенов оверхеда. (2) **«Материалы»** — ~30-40
+git-субмодулей контента под `sources/`, большинство `update=none` (ленивая подгрузка). Мозг живёт в
+суперпроекте (правишь постоянно), материалы — в субмодулях (пиннятся по коммиту).
+
+**Навигация ИИ:** curated-index + Grep/Read на старте (без MCP, без эмбеддингов — подтверждено ресёрчем и
+позицией Claude Code). MCP/векторы — только фаза 2/3 по триггерам (RU-морфология, смысловой поиск по bulk).
+
+**Связи:** entity-страницы (генерятся из `asrp_kumu.json` — 147 сущностей/256 рёбер) + wikilinks + frontmatter +
+внешние ID (DOI/патент/UUID) как стабильные ключи.
+
+**7 классов памяти:** ecosystem-map (keystone) · knowledge (статьи/презентации/Obsidian) · courses ·
+research-hub (3 потока: study-репо + ResearchGate + журнал) · press+social · partnerships · restricted (IP/юр/дампы).
+
+**Ключевые находки ресёрча:** патентный портфель под личным аккаунтом (governance-риск); ASRP — свой
+Crossref-издатель (10.66082) + 9-я работа; внутренние DOI ошибочны (нужна верификация по Crossref);
+4 US Copyright (не 1); link rot уже съел 4/10 упоминаний (архив срочен); «слепота Grep к субмодулям» = миф.
+
+**Прецедент:** `wirebee-memory` — готовый шаблон (memory-policy, ADR, index, 6 бакетов).
+
+## Оглавление
+- §1-1a Цель, идентичность ASRP, 6 кластеров · §2 Решения владельца
+- §2b Архитектура (мозг≠материалы, layout, AI-конвенции, git) · §2c Модель связей · §2d Навигация ИИ (+MCP, RU-поиск)
+- §3 Дерево субмодулей · §4 Инвентаризация всех репо (вход/код/форки/legacy) + находки (§4b IP, §4c граф)
+- §5 Research-хаб (3 потока, верифиц. реестр публикаций) · §6 Website/press/social · §6c Gap-анализ (новые репо+сбор)
+- §7 План для Sonnet (фазы) · §8 Открытые вопросы владельцу · §9 Задача для Fable
+- §П1 Верифицированные URL/ID · §П2 Стартовый скелет мозга (шаблоны файлов)
 
 ---
 
@@ -273,15 +305,23 @@ sync_index()   # опц.: инкрементальный реиндекс на g
 Бэкенд RU/гибрид: LanceDB (встроенный Snowball `ru_stem` + BM25+dense) ИЛИ SQLite FTS5 + `fts5-snowball`;
 эмбеддеры FRIDA(MIT)/USER-bge-m3/BGE-M3. Server-instructions ≤2KB (ToolSearch читает их для маршрутизации).
 
-### ⚠️ КРИТИЧЕСКОЕ ПРОТИВОРЕЧИЕ между агентами — ПРОВЕРИТЬ ЛОКАЛЬНО перед решением об MCP
-Два независимых ресёрч-потока разошлись в главном факте:
-- Поток «MCP/KB»: **встроенные Grep/Glob/LS Claude Code НАМЕРЕННО пропускают git-субмодули** (issue #7852,
-  closed as not-planned) → отсюда submodule-blindness как ОБЯЗАТЕЛЬНЫЙ триггер MCP уже на фазе 2.
-- Поток «git-serving»: этот тезис #7852 **НЕ подтверждён**; standalone ripgrep рекурсит в субмодули по
-  умолчанию → возможно, MCP для поиска не нужен, хватит `rg` + init.
-- **Разрешение:** до постройки MCP ЭМПИРИЧЕСКИ проверить в текущей версии Claude Code: инициализировать
-  тестовый субмодуль и выполнить Grep/Glob по его содержимому. Если пропускает — MCP (или обёртка над `rg`)
-  обязателен; если нет — фаза 2 откладывается, хватает curated-index+grep. Это развилка №1 для реализации.
+### ✅ РАЗРЕШЕНО ЭМПИРИЧЕСКИ (2026-07-08): «слепота к субмодулям» — миф
+Два ресёрч-потока разошлись (поток «MCP/KB» ссылался на #7852 «Grep пропускает субмодули» как обязательный
+триггер MCP; поток «git-serving» называл это неподтверждённым). Проверено прямым тестом (parent-репо +
+инициализированный субмодуль с маркером):
+| Инструмент | Видит содержимое инициализированного субмодуля? |
+|---|---|
+| `git grep` (git-native) | ❌ пропускает — ИСТОЧНИК МИФА (его спутали с поведением инструментов) |
+| `rg` (движок Grep-инструмента Claude Code) | ✅ находит |
+| `grep -r`, `find`, `rg --files` (аналог Glob) | ✅ находят |
+| неинициализированный субмодуль (`deinit`) | пустая папка → ничего (ожидаемо) |
+- **Вывод:** ripgrep (на котором построен Grep) рекурсит в инициализированные субмодули нормально.
+  Единственная реальная проблема — ПУСТЫЕ неинициализированные папки, что закрыто lazy-init воркфлоу (§2d выше).
+- **Следствие для архитектуры:** MCP НЕ обязателен из-за субмодулей. Триггеры MCP остаются только: RU-морфология
+  и смысловой поиск по bulk-корпусу (фаза 2/3). На старте — чистый curated-index + Grep/Glob, без MCP.
+- ⚠️ Оговорка: тест выполнен через raw `rg`/`grep` (в этой сессии сам Grep-инструмент был отключён харнессом),
+  но движок — ripgrep, поведение однозначно. Рекомендуется 30-секундное подтверждение самим Grep-инструментом
+  в целевой среде Claude Code перед финальным решением.
 
 ### Внешние подтверждения «grep достаточно на старте» (не строить лишнего)
 - Amazon «Keyword search is all you need» (AAAI 2026): agentic keyword-search достигает **94.5% faithfulness
@@ -900,24 +940,29 @@ asrp.shop (TLS error), asrp.market (NXDOMAIN), asrp.exchange (NXDOMAIN). `asrp.t
 
 ---
 
-## 8. Открытые вопросы, которые Sonnet должна подтвердить у владельца перед действием
+## 8. Открытые вопросы владельцу перед действием
 
-- `course-kit`, `asrp-courses`, `kazpatent`, `HiperbolicGenerator` — контент или тулинг? (влияет на включение)
-- `ASRP_WebAR_MiniScene` — включать ли пустой прототип; и нужен ли вообще слой `prototypes/`.
-- Authorship форков — РЕШЕНО через `isFork`: `JOR_PYMC_V3_1`/`PLFM_RADAR`/`Sensorized-Soft-Skin`/`Elephant-choruses`
-  это форки → исключены. Дополнительной проверки не требуют.
-- research-хаб: отдельный репо (текущее решение) vs слой внутри `asrp.memory`. Хаб = агрегатор 3 потоков
-  (собственные study-репо + ResearchGate + статьи журнала asrp.science), см. §5.
-- `asrp.science-documents`: подтвердить создание нового контент-репо для статей журнала + способ извлечения
-  (API / GraphQL / дамп БД). Переиспользовать пайплайн из `asrp.science-llm`?
-- Нужны ли `*-backup` репо в `restricted/data-dumps/`. ⚠️ ПРОВЕРЕНО: `asrp.media-backup` пустой
-  (только `.gitattributes`) — не источник. `asrp.tech-backup` (117 MB) / `asrp.shop-backup-` (50 MB) —
-  проверить содержимое перед решением (может быть БД/контент сайта, полезно для press/website-content).
-- Имена новых репо (`asrp.research-hub`, `asrp.press`, `*-website-content`) — утвердить неймспейс/точки.
-- `asrp.press`: извлекать упоминания из живого сайта `asrp.tech/about` vs из `asrp.tech-backup` vs вручную.
-- Держать press-mentions и outreach-log в одном репо `asrp.press` (текущее решение) vs два разных репо.
-- `moldova`, `capsule-public-v1.3.0` — партнёрские/клиентские репо (→ partnerships/) или иное?
-- Будущие партнёрства: закрепить конвенцию `partnerships/<company>/{memory,contract-docs}` для новых компаний.
+### Уже РЕШЕНО ресёрчем (не спрашивать, справочно):
+- Классификация репо: `course-kit`/`asrp-courses`/`kazpatent`/`moldova`/`capsule`/`woolf` = КОД/тулинг → исключены.
+  `HiperbolicGenerator` = бинарные .3mf, не текст → исключён из текст-агрегатора.
+- Authorship форков (`JOR_PYMC_V3_1`/`PLFM_RADAR`/`Sensorized-Soft-Skin`/`Elephant-choruses`) = `isFork` → исключены.
+- `asrp.media-backup` пустой (не источник); контент/пресса живут в `asrp.tech-backup` (`documents_content_*.json`).
+- «Слепота Grep к субмодулям» = миф (проверено эмпирически, §2d) → MCP не обязателен из-за субмодулей.
+
+### НАСТОЯЩИЕ развилки для владельца (нужно решение):
+1. **Тяжёлые study-репо** (2.4 GB Saccharomyces, 948 MB BloodPlasma): стаб-репо «abstract+pointer» vs
+   `update=none`-субмодуль? (влияет на клон-профиль всей памяти).
+2. **Патентные репо** под личным `denisbanchenko` (7 шт) — переносить/зеркалировать в org? (governance).
+3. **Личная копия** `Kapustin2000/arcanum12th-documents` (213 MB, 2024) vs org (37 MB, 2026) — сверить, какая канон.
+4. **Приоритет 1-й итерации:** какие из НОВЫХ репо (research-hub, press, science-documents, av-archive, books,
+   grants, corporate-records, website-content) делаем сразу, а какие во 2-ю волну?
+5. **research-хаб** — отдельный репо (текущее решение) vs слой внутри `asrp.memory`.
+6. **PII студентов** (EEG/генетика/сны) и неопубликованные онко-наблюдения — подтвердить полный запрет в git.
+7. **Имена/неймспейс** новых репо (точки в именах: `asrp.research-hub` vs `asrp-research-hub`).
+8. **`asrp.science-documents`**: строить ли пайплайн извлечения журнала (БД тонкая — проверить наполнение сначала).
+
+> 💡 Шаблон структуры: `wirebee-memory` — готовая per-partner «вторая память» (ADR + investigations +
+> materials + work-log + memory-policy). Sonnet берёт её как ОБРАЗЕЦ (ADR-0001 = «second-memory-repository»).
 
 > 💡 Шаблон структуры: `wirebee-memory` — уже готовая per-partner «вторая память» (ADR + investigations +
 > materials + work-log + memory-policy.md). Sonnet должна взять её как ОБРАЗЕЦ при генерации README/структуры
@@ -974,6 +1019,94 @@ asrp.shop (TLS error), asrp.market (NXDOMAIN), asrp.exchange (NXDOMAIN). `asrp.t
 - Kazpatent: 2025/1095.1 (FBHFS) · 2025/0914.1/№399693 (Inspira-X) · 2025/1096.1 (GFS) · 2025/1097.1
   (Biophotonic) · 2025/0592.1+PCT 412362 (Axionetic) · 413554 (drift) — внешне не верифицируются до гранта
 - Crossref-префикс ASRP: 10.66082 · Грант-заявка: NCI 75N91025R00005
+
+## П2. СТАРТОВЫЙ СКЕЛЕТ «МОЗГА» — готовые шаблоны (фаза 1, copy-paste для Sonnet)
+
+### Начальное дерево суперпроекта
+```
+asrp.memory/
+├── CLAUDE.md                     # = @AGENTS.md + навигационный протокол (шаблон ниже)
+├── AGENTS.md                     # кросс-инструментальная версия (канон)
+├── llms.txt                      # генерится из index
+├── index.md                      # генерится из frontmatter
+├── memory-policy.md              # лифт из wirebee-memory (шаблон ниже)
+├── _taxonomy.md                  # типы сущностей (= 16 типов графа) + namespaced-теги
+├── SECOND_MEMORY_CONTEXT.md      # этот бриф (уже запушен)
+├── maps/                         # MOC + entity-страницы (генерятся из asrp_kumu.json)
+│   ├── home.md                   # MOC-of-MOCs
+│   ├── clusters/{education,science,media,rnd,consciousness,commerce}.md
+│   └── entities/<slug>.md
+├── materials/
+│   ├── identifiers.md            # seed = Приложение П1
+│   ├── chronology.md             # спарсить asrp.tech/chronology
+│   ├── glossary.md               # seed = §5.2
+│   ├── channels.md               # §6b
+│   └── partnerships-registry.md  # 7 партнёров §4a
+├── decisions/ADR-0001-second-memory-repository.md
+├── log.md                        # append-only журнал ingest/изменений
+├── scripts/{gen-index,gen-llms,lint,submodule-walk}.*
+├── .claude/
+│   ├── skills/memory-nav/SKILL.md
+│   ├── agents/kb-researcher.md
+│   ├── hooks/ (SessionStart: git submodule status)
+│   └── settings.json (allow: git submodule status/update --init sources/*)
+└── sources/                      # субмодули (фаза 2), большинство update=none
+```
+
+### Шаблон `CLAUDE.md` (≤100 строк, карта а не территория)
+```markdown
+@AGENTS.md
+
+# asrp.memory — вторая память ASRP
+Это агрегатор знания холдинга: курируемый «мозг» (этот суперпроект) + субмодули контента в sources/.
+
+## Навигация (протокол)
+1. Любой вопрос о знании → СНАЧАЛА читай index.md (не грепай вслепую по дереву).
+2. index.md → maps/clusters/<кластер>.md (MOC) → maps/entities/<сущность>.md.
+3. Нужен bulk-контент → читай стаб источника в index; папка sources/<x> может быть ПУСТА.
+   Пустая папка ≠ нет контента: `git submodule status`, затем
+   `git submodule update --init --depth 1 sources/<x>` (предразрешено).
+4. Внутри источника: Grep/Glob (для RU — стем-усечённые паттерны + EN-варианты).
+5. Широкий/кросс-доменный вопрос → спавни kb-researcher субагентов, по одному на домен.
+
+## Правила (Conflict Rule)
+- Память НЕ канонична. Конфликт памяти с кодом/контрактами/сайтом → сначала проверь канон, потом обнови память.
+- Trust order: живой источник (репо/сайт/реестр) > active docs > ADR > work-log/investigations > архив.
+- Долговременные выводы → коммить в log.md/decisions/. Секреты/PII студентов — НИКОГДА (см. memory-policy).
+- Реестры ключуй по внешним ID (DOI/патент/UUID), не по внутренним README — они сами ошибаются.
+```
+
+### Шаблон frontmatter (строгая малая схема; тип — из закрытого словаря)
+```yaml
+---
+title: "..."            # человекочитаемый
+title_ru: "..."         # билингвальная пара
+type: publication|patent|project|person|partner|course|press|channel|event|
+      legal-entity|funding-source|theory-anchor|concept|moc   # = типы графа §4c
+lang: en|ru
+source: "sources/.../file"  # ПРОВЕНАНС — обязателен для press/contracts/publications
+ids: {doi: "", rg: "", patent: "", uuid: ""}   # стабильные foreign keys
+cluster: education|science|media|rnd|consciousness|commerce
+related: ["[[slug-a]]", "[[slug-b]]"]
+status: verified|draft|external-unverified
+updated: 2026-07-08
+---
+```
+
+### Пример entity-страницы (генерится из графа + сшивает 3 поверхности)
+```markdown
+---
+title: "Hyperbolic Field Blood Plasma Study"; type: project; cluster: rnd
+ids: {patent: "KZ 2025/1095.1"}; related: ["[[fbhfs-patent]]","[[daat-crystal]]","[[cortical-labs]]"]
+status: verified; updated: 2026-07-08
+---
+# Hyperbolic Field Blood Plasma Study
+**Что:** исследование коагуляции плазмы под гиперболическим полем. Воспроизведено V. Ovseannicova.
+**3 поверхности:** репо `sources/research-hub/studies/hyperbolic-blood-plasma/` (948 MB, update=none) ·
+RG: в составе hyperbolic-кластера · дек `presentations/05_Blood_Plasma`.
+**Связи:** научная база — [[fbhfs-patent]] (KZ 2025/1095.1) · продукты [[daat-crystal]] · аутрич [[cortical-labs]].
+**Провенанс:** patent KZ 2025/1095.1 (репо denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent).
+```
 
 ## 9. Задача для Fable
 
