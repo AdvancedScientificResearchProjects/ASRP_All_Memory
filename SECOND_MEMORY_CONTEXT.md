@@ -336,6 +336,9 @@ sync_index()   # опц.: инкрементальный реиндекс на g
    публикацию/партнёра. Всё, что касается сущности, сходится на её странице. **Генерируются из
    `asrp_kumu.json`** (147 сущностей / 256 типизированных рёбер — граф УЖЕ является машиночитаемым
    хранилищем связей; не рисовать связи заново, а импортировать).
+   → **ГОТОВЫЙ SEED УЖЕ ИЗВЛЕЧЁН:** `ECOSYSTEM_GRAPH_SEED.md` (в этом же репо, рядом с брифом) — все 147
+   сущностей по типам + все 256 связей в формате `from --[тип]--> to`. Это буквальный исходник для
+   генерации `maps/entities/*` и `related:`-линков. Sonnet: читать его, не парсить JSON заново.
 2. **Wikilinks `[[slug]]`** в теле курируемых заметок — граф для Obsidian/агента.
 3. **Frontmatter-связи:** `related: ["[[…]]"]`, `source:` (провенанс), `translation_of:` (EN↔RU),
    `part_of:` (кластер).
@@ -515,6 +518,21 @@ asrp.memory/
 
 **Приватное исследование ASRP (fork:false, private) — входит:**
 - `Hyperbolic_Field_Emitter_Programs` — аудио-программы/сигналы/протоколы для эмиттеров поля
+
+**⭐ НОВОЕ из графа (2026-07-08) — исследования, которых НЕТ среди GitHub-репо (только в графе/на сайте):**
+- `Hyperbolic Field Plants Study`, `Hyperbolic Field Fish Caviar Study` — заявлены как проекты, но
+  отдельных репо в org не найдено. → В реестр research-хаба внести как «планируется/нет репо» (TODO-строки).
+- **Theory-anchors (5)** — научный каркас, кандидаты в `maps/entities/` и глоссарий: Temporal-desynchronization
+  hypothesis · Three-Dimensional Time framework · Channel-19/21 taxonomy · Hyperbolic Dispersion Materials
+  for Cancer Detection · Quantum Resistant Ledger. Связаны рёбрами `underpins`/`formal backbone for`.
+- **Research-lineage фигуры (external):** Vadim Chernobrov (уфология), Bob Lazar (element-115/S-4) —
+  контекстные якоря UAP-линии, НЕ члены команды. В entity-страницах пометить как external context.
+- **Outreach-таргеты (institution):** Boeing, Koniku, Neurable, Paradromics, Michael J. Fox Foundation,
+  Saatchi, JINR Dubna, LANL/DoE, Cortical Labs, Stanford, NSWC IHD, VA. → слой `outreach-log/` (§6a).
+- **Patrons ≈$165k совокупно** (граф уточняет сумму) — 6 именованных: Alexander Ovsyannikov (lead),
+  Burilova, Shishkin, Mutsalkhanova-Yushchenko, Bilovodenko, Grivtsova. → `materials/patrons.md`.
+- **Юрлицо-владелец IP:** ASRP ТОО ПНИР (KZ, BIN ***REMOVED***) держит ВЕСЬ патентный портфель
+  (8 патентов); ASRP LLC Florida держит US Copyright. Рёбра `owns`/`files at` в seed.
 
 **⚠️ Прототип, не исследование:** `ASRP_WebAR_MiniScene` (public, fork:false, но 0KB, пустой testbed
 для визуализации DAAT-кристаллов). По умолчанию НЕ в research-хаб; можно в отдельный prototypes-слой.
