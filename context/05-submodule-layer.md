@@ -20,27 +20,18 @@ asrp.memory/
 │   ├── banchenko-workspace/      → DENIS_BANCHENKO_WORKSPACE   (Obsidian vault)
 │   └── presentations/            → presentations               (.pptx деки + брендбук)
 │
-├── courses/                      # образовательные материалы (школа 12thArcanum + ASRP education)
-│   ├── ai-agents/                → ai-agents-course
-│   ├── artifacts/                → artifacts-course
-│   ├── body-building/            → body-building-course
-│   ├── breathing-practices/      → breathing-practices-course
-│   ├── communication-protocols/  → communication-protocols-telemetry-course
-│   ├── embedded-systems/         → embedded-systems-programming-course
-│   ├── extrasensory/             → extrasensory-course
-│   ├── finsler-geometry/         → finsler-geometry-course
-│   ├── lucid-dreams/             → lucid-dreams-course
-│   ├── microelectronics/         → microelectronics-course
-│   ├── robotics/                 → robotics-course
-│   ├── rtos-embedded-os/         → rtos-embedded-os-course
-│   ├── security-ssh-debugging/   → security-ssh-debugging-course
-│   ├── tarot/                    → tarot-course
-│   ├── uap-reverse-engineering/  → uap-reverse-engineering-course
+├── courses-hub/                  → asrp.courses-hub             # ХАБ: 15 course-репо как submodules
+│                                 #   ВНУТРИ хаба (ai-agents, artifacts, body-building, breathing-practices,
+│                                 #   communication-protocols, embedded-systems, extrasensory, finsler-geometry,
+│                                 #   lucid-dreams, microelectronics, robotics, rtos-embedded-os,
+│                                 #   security-ssh-debugging, tarot, uap-reverse-engineering) — по образцу
+│                                 #   research-hub, один субмодуль вместо 15 записей в asrp.memory
+├── courses/                      # НЕ курсы в узком смысле — остаются отдельными записями
 │   ├── tarot-reference/          → TARO                         (справочник по картам таро)
 │   └── _catalog/                 → asrp-courses                 (агрегатор курсов; ПРОВЕРИТЬ: контент vs тулинг)
 │
-├── research/                     # ИССЛЕДОВАНИЯ — подключается отдельный хаб
-│   └── hub/                      → asrp.research-hub            (НОВЫЙ репо, см. §5)
+├── research-hub/                 → asrp.research-hub            # ХАБ: 8 study-репо как submodules внутри
+│                                 #   (без вложенности research/hub/ — путь сокращён)
 │
 ├── website-content/              # извлечённый контент сайтов (НОВЫЕ репо, см. §6)
 │   ├── tech/                     → asrp.tech-website-content    (создать)
