@@ -29,66 +29,6 @@
 	path = sources/knowledge/brand
 	url = ../asrp.brand.git
 	update = none
-[submodule "sources/courses/ai-agents"]
-	path = sources/courses/ai-agents
-	url = ../ai-agents-course.git
-	update = none
-[submodule "sources/courses/artifacts"]
-	path = sources/courses/artifacts
-	url = ../artifacts-course.git
-	update = none
-[submodule "sources/courses/body-building"]
-	path = sources/courses/body-building
-	url = ../body-building-course.git
-	update = none
-[submodule "sources/courses/breathing-practices"]
-	path = sources/courses/breathing-practices
-	url = ../breathing-practices-course.git
-	update = none
-[submodule "sources/courses/communication-protocols"]
-	path = sources/courses/communication-protocols
-	url = ../communication-protocols-telemetry-course.git
-	update = none
-[submodule "sources/courses/embedded-systems"]
-	path = sources/courses/embedded-systems
-	url = ../embedded-systems-programming-course.git
-	update = none
-[submodule "sources/courses/extrasensory"]
-	path = sources/courses/extrasensory
-	url = ../extrasensory-course.git
-	update = none
-[submodule "sources/courses/finsler-geometry"]
-	path = sources/courses/finsler-geometry
-	url = ../finsler-geometry-course.git
-	update = none
-[submodule "sources/courses/lucid-dreams"]
-	path = sources/courses/lucid-dreams
-	url = ../lucid-dreams-course.git
-	update = none
-[submodule "sources/courses/microelectronics"]
-	path = sources/courses/microelectronics
-	url = ../microelectronics-course.git
-	update = none
-[submodule "sources/courses/robotics"]
-	path = sources/courses/robotics
-	url = ../robotics-course.git
-	update = none
-[submodule "sources/courses/rtos-embedded-os"]
-	path = sources/courses/rtos-embedded-os
-	url = ../rtos-embedded-os-course.git
-	update = none
-[submodule "sources/courses/security-ssh-debugging"]
-	path = sources/courses/security-ssh-debugging
-	url = ../security-ssh-debugging-course.git
-	update = none
-[submodule "sources/courses/tarot"]
-	path = sources/courses/tarot
-	url = ../tarot-course.git
-	update = none
-[submodule "sources/courses/uap-reverse-engineering"]
-	path = sources/courses/uap-reverse-engineering
-	url = ../uap-reverse-engineering-course.git
-	update = none
 [submodule "sources/courses/tarot-reference"]
 	path = sources/courses/tarot-reference
 	url = ../TARO.git
@@ -96,10 +36,6 @@
 [submodule "sources/courses/_catalog"]
 	path = sources/courses/_catalog
 	url = ../asrp-courses.git
-	update = none
-[submodule "sources/research/hub"]
-	path = sources/research/hub
-	url = ../asrp.research-hub.git
 	update = none
 [submodule "sources/website-content/tech"]
 	path = sources/website-content/tech
@@ -156,4 +92,12 @@
 [submodule "sources/legal/data-dumps/education-backup"]
 	path = sources/legal/data-dumps/education-backup
 	url = ../arcanum12th.education-backup.git
+	update = none
+[submodule "sources/research-hub"]
+	path = sources/research-hub
+	url = ../asrp.research-hub.git
+	update = none
+[submodule "sources/courses-hub"]
+	path = sources/courses-hub
+	url = ../asrp.courses-hub.git
 	update = none
