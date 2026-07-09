@@ -23,3 +23,7 @@ updated: 2026-07-09
 - Внешняя платформа: Udemy `denis-banchenko` (2 курса) — см. [[channels]].
 
 > Тулинг `asrp-courses` / `course-kit` — код, вне памяти (см. §4.2 `context/06`).
+
+## Автодополнено линтом (сироты, привязанные к кластеру)
+- [[tiktok-arcanum12th]]
+- [[youtube-arcanum12th]]

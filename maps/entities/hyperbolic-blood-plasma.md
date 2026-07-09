@@ -1,0 +1,32 @@
+---
+title: "Hyperbolic_Field_BloodPlasma_Study"
+type: project
+lang: en
+cluster: rnd
+related: ["[[fbhfs-patent]]", "[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[ecp-2026-04-04-session]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[hyperbolic-saccharomyces]]", "[[asrp-too-pnir-kazakhstan]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# Hyperbolic_Field_BloodPlasma_Study
+
+**Что:** Reproduced by V. Ovseannicova · drove Cortical Labs engagement
+
+**Тип:** `project` (см. `_taxonomy.md`)
+
+## Связи
+
+**Входящие:**
+- [[fbhfs-patent]] --[scientific base]-->
+- [[cortical-labs-outreach]] --[subject of engagement]-->
+- [[stanford-nolan]] --[subject of letter (with T₊/T₀/T₋ photo)]-->
+- [[ecp-2026-04-04-session]] --[produced data for]-->
+- [[temporal-desynchronization]] --[underpins]-->
+- [[channel-19-21-taxonomy]] --[applied in]-->
+- [[hyperbolic-dispersion-cancer]] --[external support for]-->
+- [[kyryl-zmiienko]] --[data analysis (sole analyst on raw set)]-->
+- [[hyperbolic-saccharomyces]] --[same hyperbolic-field protocol family]-->
+- [[asrp-too-pnir-kazakhstan]] --[IP licensed via]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

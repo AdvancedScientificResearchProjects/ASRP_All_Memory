@@ -32,3 +32,23 @@ updated: 2026-07-09
 
 > ⚠️ Ноль независимого EN-покрытия; ноль критического покрытия (кроме скептических голосов в АиФ 2021).
 > Мёртвые домены (контент только как страницы asrp.tech): asrp.art, asrp.shop, asrp.market, asrp.exchange.
+
+## Автодополнено линтом (сироты, привязанные к кластеру)
+- [[dohoo]]
+- [[facebook-asrp-tech]]
+- [[instagram-asrp-media]]
+- [[linkedin-asrp-llc]]
+- [[linkedin-asrp-second-company]]
+- [[medium-planned]]
+- [[pinterest-boards-planned]]
+- [[pinterest-hourly-automation]]
+- [[telegram-asrptech]]
+- [[telegram-electronics-md]]
+- [[tiktok-asrp-media]]
+- [[tiktok-asrp-tech]]
+- [[tiktok-ovseannikova]]
+- [[vidrush]]
+- [[vk-planned]]
+- [[x-asrptech]]
+- [[youtube-asrpmedia]]
+- [[youtube-asrptech]]

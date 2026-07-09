@@ -1,0 +1,28 @@
+---
+title: "Global Mental System (GMS)"
+type: project
+lang: en
+cluster: consciousness
+related: ["[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-art]]", "[[gms-patent]]", "[[pub-gms-gfs-whitepaper]]", "[[asrp-too-pnir-kazakhstan]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# Global Mental System (GMS)
+
+**Что:** Cognitive process synchronisation · meta-cluster
+
+**Тип:** `project` (см. `_taxonomy.md`)
+
+## Связи
+
+**Входящие:**
+- [[arcanum12th-bot]] --[feeds dreams + biosensor → analytical layer]-->
+- [[arcanum12th-education]] --[feeds biological data → analytical layer]-->
+- [[asrp-art]] --[objectifies SPR-certified states as Mental Objects]-->
+- [[gms-patent]] --[covers]-->
+- [[pub-gms-gfs-whitepaper]] --[describes]-->
+- [[asrp-too-pnir-kazakhstan]] --[IP licensed via]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

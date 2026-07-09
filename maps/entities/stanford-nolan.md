@@ -1,0 +1,33 @@
+---
+title: "Stanford / Nolan Lab — admin handoff (Feb 2026)"
+type: outreach
+lang: en
+cluster: rnd
+related: ["[[garry-nolan]]", "[[calendar-admin-stanford]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]", "[[stanford-university]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[linkedin-asrp-llc]]", "[[va]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# Stanford / Nolan Lab — admin handoff (Feb 2026)
+
+**Что:** Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend
+
+**Тип:** `outreach` (см. `_taxonomy.md`)
+
+## Связи
+
+**Исходящие:**
+- --[target]--> [[garry-nolan]]
+- --[operational contact (admin)]--> [[calendar-admin-stanford]]
+- --[subject of letter (with T₊/T₀/T₋ photo)]--> [[hyperbolic-blood-plasma]]
+- --[scientific framing]--> [[uap-reverse-engineering]]
+- --[engaged with]--> [[stanford-university]]
+- --[communicated to Nolan as core hypothesis]--> [[temporal-desynchronization]]
+- --[communicated as plasma-fibrin T-notation]--> [[channel-19-21-taxonomy]]
+
+**Входящие:**
+- [[linkedin-asrp-llc]] --[channel of]-->
+- [[va]] --[Gulf War Syndrome programmes — cancer-treatment pathway target]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

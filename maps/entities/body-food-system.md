@@ -1,0 +1,27 @@
+---
+title: "Body Food System"
+type: project
+lang: en
+cluster: commerce
+related: ["[[body-food-patent]]", "[[cultured-meat-outreach]]", "[[cultured-meat-cluster]]", "[[big-pharma-functional-foods-cluster]]", "[[asrp-llc-florida]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# Body Food System
+
+**Что:** Genetics-based personalised nutrition
+
+**Тип:** `project` (см. `_taxonomy.md`)
+
+## Связи
+
+**Входящие:**
+- [[body-food-patent]] --[covers]-->
+- [[cultured-meat-outreach]] --[supports BFS synergy]-->
+- [[cultured-meat-cluster]] --[Phase-3/4 BFS target cluster]-->
+- [[big-pharma-functional-foods-cluster]] --[Phase-3/5 BFS / functional-foods target]-->
+- [[asrp-llc-florida]] --[IP licensed via]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -28,3 +28,10 @@ updated: 2026-07-09
 
 ## Аутрич-таргеты (Phase-4)
 - [[koniku]] · [[neurable]] · [[paradromics]] · [[saatchi]] · auction houses A/B (name withheld).
+
+## Автодополнено линтом (сироты, привязанные к кластеру)
+- [[auction-house-a]]
+- [[auction-house-b]]
+- [[linkedin-group-asrp-art]]
+- [[tiktok-asrp-art]]
+- [[youtube-asrpart]]
