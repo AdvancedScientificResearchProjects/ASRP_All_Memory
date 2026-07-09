@@ -49,10 +49,6 @@
 	path = sources/legal/contracts/asrp
 	url = ../asrp.contracts.git
 	update = none
-[submodule "sources/legal/patents/atlant"]
-	path = sources/legal/patents/atlant
-	url = ../Atlant_Patents.git
-	update = none
 [submodule "sources/legal/corporate"]
 	path = sources/legal/corporate
 	url = ../asrp.corporate-records.git
@@ -80,4 +76,8 @@
 [submodule "sources/partnerships-hub"]
 	path = sources/partnerships-hub
 	url = ../asrp.partnerships-hub.git
+	update = none
+[submodule "sources/legal/patents-hub"]
+	path = sources/legal/patents-hub
+	url = ../asrp.patents-hub.git
 	update = none
