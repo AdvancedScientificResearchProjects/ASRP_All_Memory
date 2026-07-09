@@ -1,0 +1,55 @@
+name: Lint curated layer
+
+# Прогоняет scripts/lint.py (битые wikilinks, сироты, отсутствующие ids, EN/RU-пробелы) на
+# каждый PR и push в main. scripts/lint.py — отчётный линт (exit code всегда 0), поэтому сам
+# по себе он job не завалит; сверху добавлен continue-on-error: true как явная,
+# самодокументирующая страховка на случай будущих изменений скрипта.
+#
+# НЕБЛОКИРУЮЩИЙ РЕЖИМ (сознательно): на момент настройки известно 27 битых wikilinks
+# (заглушки на будущий контент вне графа-seed — курсы/пресса/глоссарий) и 31 "сирота"
+# (cross-cutting сущности без единого навигационного кластера) — см. log.md и вывод lint.py.
+# Это осознанные, задокументированные пробелы текущей фазы, не баги.
+#
+# Как сделать блокирующим позже (когда пробелы закрыты или список ожидаемых исключений
+# зафиксирован): убрать `continue-on-error: true` у шага "Run lint.py", и/или заменить вызов
+# на обёртку, которая парсит вывод и возвращает ненулевой exit code при превышении baseline.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (без рекурсивных субмодулей)
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Run lint.py
+        continue-on-error: true
+        run: python3 scripts/lint.py | tee lint-output.txt
+
+      - name: Append report to job summary
+        if: always()
+        run: |
+          {
+            echo "## lint.py report"
+            echo ""
+            echo '```'
+            cat lint-output.txt
+            echo '```'
+            echo ""
+            echo "_Неблокирующий этап: известные пробелы (битые wikilinks на будущий контент,_"
+            echo "_сироты-cross-cutting сущности) задокументированы в log.md. См. комментарий_"
+            echo "_в .github/workflows/lint.yml о том, как сделать проверку блокирующей позже._"
+          } >> "$GITHUB_STEP_SUMMARY"

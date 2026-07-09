@@ -30,3 +30,16 @@ updated: 2026-07-09
   `decisions/ADR-0001`, реестры `materials/` (identifiers, chronology, glossary, channels,
   partnerships-registry), карты `maps/home.md` + 6 кластеров. Источник истины — `context/*` +
   `ECOSYSTEM_GRAPH_SEED.md`. Субмодули (`sources/`) и entity-страницы (`maps/entities/`) — следующие фазы.
+
+- **2026-07-09 — CI-автоматизация настроена (Фаза 5).** Три GitHub Actions workflow в
+  `.github/workflows/` (описание — `.github/workflows/README.md`): `regen.yml` (регенерация
+  `index.md`/`llms.txt` через `scripts/gen-index.py`+`scripts/gen-llms.py` при push в `main` по
+  путям курируемого слоя, защита от петли двойная — path-фильтр без index.md/llms.txt + `[skip
+  ci]` в коммите бота), `lint.yml` (запуск `scripts/lint.py` на PR+push, неблокирующий
+  `continue-on-error: true` из-за известных 27 битых wikilinks/31 сироты — задокументировано в
+  workflow, как сделать блокирующим позже — тоже), `bump-submodules.yml` (ручной+еженедельный
+  bump gitlink-указателей `sources/*` без клонирования байт через новый `scripts/bump-
+  submodules.py` + `gh api .../commits/HEAD`; требует секрет `SUBMODULE_PAT` — org-scoped
+  fine-grained PAT с read-доступом к приватным репо; guard-шаг делает workflow no-op, если
+  секрет не настроен, вместо падения). Ни `context/`, ни entity-страницы, ни записи
+  `.gitmodules` не тронуты — только новый `scripts/bump-submodules.py` и `.github/workflows/*`.

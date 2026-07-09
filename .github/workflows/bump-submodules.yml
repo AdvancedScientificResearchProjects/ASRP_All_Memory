@@ -1,0 +1,106 @@
+name: Bump submodule pointers
+
+# Обновляет gitlink-указатели sources/* на свежий HEAD-SHA их default-веток, БЕЗ клонирования
+# байт (совместимо с политикой `update = none` для приватных субмодулей — см. .gitmodules).
+#
+# ⚠️ ТРЕБУЕТ СЕКРЕТ `SUBMODULE_PAT` (может быть НЕ настроен):
+#   Почти все 39 из 40 субмодулей в sources/ — приватные репозитории организации
+#   AdvancedScientificResearchProjects с `update = none` (см. .gitmodules, README.md).
+#   Штатный ${{ github.token }} (GITHUB_TOKEN) виден ТОЛЬКО этому репозиторию и не даёт
+#   read-доступа к другим приватным репо организации — им нужен отдельный токен.
+#
+#   Владельцу репозитория: чтобы включить bump, создайте fine-grained PAT
+#   (https://github.com/settings/personal-access-tokens) с:
+#     - Resource owner: AdvancedScientificResearchProjects (организация)
+#     - Repository access: All repositories (или явный список 39 приватных sources/* репо)
+#     - Permissions: Repository → Contents: Read-only, Metadata: Read-only
+#   и сохраните его как Actions secret `SUBMODULE_PAT` в этом репозитории
+#   (Settings → Secrets and variables → Actions → New repository secret).
+#
+#   Без этого секрета workflow ниже безопасно завершится на шаге-guard с понятным сообщением
+#   и НЕ упадёт (exit 0) — остальные джобы регенерации (regen.yml/lint.yml) не зависят от него.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "0 6 * * 1" # еженедельно, понедельник 06:00 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (без рекурсивных субмодулей)
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+          fetch-depth: 0
+
+      - name: Guard — check SUBMODULE_PAT secret is configured
+        id: guard
+        env:
+          HAS_PAT: ${{ secrets.SUBMODULE_PAT != '' }}
+        run: |
+          if [ "$HAS_PAT" != "true" ]; then
+            echo "::warning::secrets.SUBMODULE_PAT не настроен — почти все sources/* приватны," \
+                 "штатный GITHUB_TOKEN не даёт read-доступа к другим приватным репо организации." \
+                 "См. комментарий в начале .github/workflows/bump-submodules.yml для инструкции." \
+                 "Пропускаю bump, workflow завершается успешно (no-op)."
+            echo "has_pat=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_pat=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Python
+        if: steps.guard.outputs.has_pat == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        if: steps.guard.outputs.has_pat == 'true'
+        run: pip install pyyaml
+
+      - name: Authenticate gh CLI with SUBMODULE_PAT
+        if: steps.guard.outputs.has_pat == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.SUBMODULE_PAT }}
+        run: gh auth status || true
+
+      - name: Bump submodule gitlinks (no byte clone)
+        if: steps.guard.outputs.has_pat == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.SUBMODULE_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/bump-submodules.py
+
+      - name: Regenerate index.md + llms.txt after bump
+        if: steps.guard.outputs.has_pat == 'true'
+        run: |
+          python3 scripts/gen-index.py
+          python3 scripts/gen-llms.py
+
+      - name: Check for changes
+        if: steps.guard.outputs.has_pat == 'true'
+        id: diff
+        run: |
+          if git diff --quiet && git diff --quiet --cached; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit & push bumped pointers
+        if: steps.guard.outputs.has_pat == 'true' && steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # Gitlink-обновления субмодулей уже застейджены в индексе через
+          # `git update-index --cacheinfo` (bump-submodules.py) — не трогаем их через `git add`,
+          # т.к. соответствующие каталоги sources/* не checked out (submodules: false) и `git add`
+          # на несуществующий в worktree путь ничего не сделает / упадёт. Добавляем только
+          # реально изменённые в worktree файлы (index.md/llms.txt).
+          git add index.md llms.txt
+          git commit -m "chore: bump submodule pointers [skip ci]"
+          git push origin HEAD:main
