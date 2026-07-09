@@ -356,11 +356,11 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/knowledge/books` | `none` | `e742f7d027` | private — not fetched (update=none) |
 | `sources/knowledge/brand` | `none` | `9389b0a44f` | private — not fetched (update=none) |
 | `sources/legal/contracts/asrp` | `none` | `3537d1993b` | private — not fetched (update=none) |
-| `sources/legal/patents/atlant` | `none` | `74dabaa879` | private — not fetched (update=none) |
 | `sources/legal/corporate` | `none` | `6090ff59b7` | private — not fetched (update=none) |
 | `sources/legal/grants` | `none` | `d11c312bab` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/documents` | `none` | `93053ddecb` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | private — not fetched (update=none) |
+| `sources/legal/patents-hub` | `none` | `72e9e1ca34` | private — not fetched (update=none) |
 | `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
 | `sources/press` | `none` | `37e8f24a35` | private — not fetched (update=none) |
 | `sources/research-hub` | `none` | `4d01903aa9` | private — not fetched (update=none) |
