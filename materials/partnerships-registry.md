@@ -3,7 +3,7 @@ title: "Partnerships Registry"
 title_ru: "Реестр партнёрств"
 type: moc
 lang: en
-source: "asrp.tech/collaborations (7 позиций) + context/06 §4a"
+source: "asrp.tech/collaborations (7 позиций) + docs/06 §4a"
 status: verified
 updated: 2026-07-09
 ---

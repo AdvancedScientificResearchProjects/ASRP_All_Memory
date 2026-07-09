@@ -1,52 +1,82 @@
 # asrp.memory
 
-Вторая память ASRP — агрегатор знания холдинга: двухслойный репозиторий (курируемый «мозг» +
-субмодули контента в `sources/`). Курируемый слой (Фаза 1) и слой материалов (Фаза 2, субмодули)
-собраны. Репозиторий также содержит **контекст-бриф**, из которого обе фазы построены.
+Вторая память холдинга **ASRP** (Advanced Scientific Research Projects) — единый агрегатор знания
+организации: исследований, курсов, публикаций, патентов, юридических документов, контента сайтов,
+партнёрств и медиа-упоминаний. Одно дерево, из которого человек или AI-агент читает всё накопленное
+знание холдинга, при этом каждый источник сохраняет собственную приватность (материалы — отдельные
+git-репозитории со своими правами доступа).
 
-## Что здесь
+## Архитектура: «мозг» ≠ «материалы»
+
+Репозиторий двухслойный:
+
+1. **«Мозг»** (этот суперпроект, редактируется постоянно) — курируемый навигационный слой, который
+   целиком влезает в контекст AI-агента: карты по кластерам, реестры идентификаторов, глоссарий,
+   политика памяти, 147 entity-страниц, сгенерированных из графа онтологии.
+2. **«Материалы»** (`sources/`, «холодное хранилище») — 26 git-субмодулей: study-репозитории, курсы,
+   контент сайтов, юридические документы, пресса. Большинство подключены с `update = none` —
+   регистрируются в `.gitmodules`, но не клонируются по умолчанию; агент подгружает конкретный источник
+   по запросу.
+
+## Как навигировать
+
+**AI-агент** — точка входа [`llms.txt`](llms.txt) → [`index.md`](index.md) (мастер-каталог) →
+[`maps/home.md`](maps/home.md) (MOC-of-MOCs) → кластерный MOC в [`maps/clusters/`](maps/clusters/) →
+конкретная entity-страница в [`maps/entities/`](maps/entities/). Протокол навигации и правила
+конфликтов — в [`CLAUDE.md`](CLAUDE.md) / [`AGENTS.md`](AGENTS.md) и [`memory-policy.md`](memory-policy.md).
+
+**Человек** — тот же путь: [`index.md`](index.md) для обзора, либо прямо в интересующий кластер.
+
+## Структура
 
 | Путь | Что это |
 |---|---|
-| [`context/`](context/) | Контекст-бриф (разбит на файлы). Точка входа — [`context/README.md`](context/README.md): TL;DR + оглавление. |
-| [`ECOSYSTEM_GRAPH_SEED.md`](ECOSYSTEM_GRAPH_SEED.md) | Онтология-seed из `asrp_kumu.json`: 147 сущностей + 256 связей — исходник для `maps/entities/`. |
-| **Курируемый слой (Фаза 1)** | Добавлен «мозг»: [`AGENTS.md`](AGENTS.md)/[`CLAUDE.md`](CLAUDE.md), [`memory-policy.md`](memory-policy.md), [`_taxonomy.md`](_taxonomy.md), [`decisions/`](decisions/), [`materials/`](materials/), [`maps/`](maps/) (точка входа — [`maps/home.md`](maps/home.md)), [`log.md`](log.md). |
-| [`sources/`](sources/) | **Слой материалов (Фаза 2)** — субмодули, «холодное хранилище». См. секцию ниже. `maps/entities/` — следующая фаза. |
+| [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Схема frontmatter + процессы Ingest/Query/Lint (минимальные, кросс-инструментальные). |
+| [`memory-policy.md`](memory-policy.md) | Что входит / что запрещено (секреты, PII студентов, онко-наблюдения) / Conflict Rule / Trust Order. |
+| [`_taxonomy.md`](_taxonomy.md) | Закрытый словарь из 16 типов сущностей + namespaced-теги. |
+| [`decisions/`](decisions/) | ADR — архитектурные решения (ADR-0001 — зачем вторая память). |
+| [`materials/`](materials/) | Реестры: `identifiers.md` (юрлица/DOI/патенты + governance-флаги), `chronology.md`, `glossary.md`, `channels.md`, `partnerships-registry.md`. |
+| [`maps/`](maps/) | `home.md` (MOC-of-MOCs) + 6 кластерных MOC + 147 `entities/*.md`, сгенерированных из графа. |
+| [`index.md`](index.md) / [`llms.txt`](llms.txt) | Генерируемые точки входа (из frontmatter + `.gitmodules`). |
+| [`scripts/`](scripts/) | Генерация индекса/llms/entity-страниц, обход субмодулей, линт целостности. |
+| [`.github/workflows/`](.github/workflows/) | CI: регенерация индекса, линт, bump указателей субмодулей. |
+| [`sources/`](sources/) | Слой материалов — 26 субмодулей, см. `.gitmodules`. |
+| [`ECOSYSTEM_GRAPH_SEED.md`](ECOSYSTEM_GRAPH_SEED.md) | Онтология-seed (147 сущностей / 256 связей) — исходник `maps/entities/`. |
+| [`docs/`](docs/) | Исторический проектный бриф (архитектурные обоснования, инвентаризация, verified-данные ресёрча). Не канон текущего состояния — см. пометку в `docs/README.md`. |
+| [`log.md`](log.md) | Append-only журнал изменений памяти. |
 
-## Субмодули Фазы 2 подключены (2026-07-09)
+## Слой материалов (`sources/`)
 
-Дерево `sources/` из `context/05-submodule-layer.md` подключено как git submodules. Итог: **40 записей**
-в `.gitmodules`.
+26 записей в `.gitmodules`, сгруппированных по темам (не по чувствительности — приватность — атрибут
+конкретного репозитория, не папки):
 
-- **1 обычный субмодуль** (публичный, лёгкий): `sources/ecosystem-map` → `ASRP_ecosystem_marketing`
-  (2.3 MB, public) — клонирован полностью, обновляется штатно (`git submodule update`).
-- **39 gitlink-записей с `update = none`** (без клонирования байт — только `.gitmodules` + gitlink
-  в индексе на HEAD-коммит репо на момент подключения): все они оказались **приватными** репозиториями
-  организации (`isPrivate: true`), что по правилу подключения автоматически требует gitlink-техники
-  независимо от размера. Среди них по размеру выделяются: `sources/legal/data-dumps/education-backup`
-  (`arcanum12th.education-backup`, ~556 MB), `sources/courses/_catalog` (`asrp-courses`, ~270 MB),
-  `sources/courses/extrasensory` (`extrasensory-course`, ~284 MB), `sources/partnerships/osnova/contract-docs`
-  (`osnova-contract-docs`, ~137 MB) — остальные 35 записей заметно легче (килобайты–десятки МБ), но
-  подключены тем же способом из-за приватности. Полный список — в `.gitmodules`.
-- **Пропущено, не подключено:**
-  - `sources/legal/contracts/sub` (`sub-contracts`) — репо существует, но пусто (нет `defaultBranchRef`,
-    0 коммитов). Каталог не создан.
-  - `sources/legal/patents/reverse-engineering` (`patents-reverse-engineering`) — тоже пусто (0 коммитов).
-    Каталог не создан. (Не путать с `sources/legal/patents/atlant` → `Atlant_Patents`, который подключён.)
-  - `sources/legal/patents/kazpatent/` — **намеренно не субмодуль.** Вместо gitlink — только
-    `sources/legal/patents/kazpatent/README.md` с пометкой: 7 патентных репо (Kazpatent-портфель)
-    находятся под личным аккаунтом `denisbanchenko`, вне организации; относительный URL `../repo.git`
-    не резолвится на чужого владельца, а кросс-аккаунтный субмодуль на критичный IP-портфель хрупок.
-    Ждут переноса/зеркалирования в организацию (governance-решение владельца, см.
-    `context/06-inventory.md` §4b и caveat (b) в `materials/identifiers.md`); после переноса — подключить
-    штатно.
-- Все URL в `.gitmodules` — относительные (`../<repo>.git`), наследуют auth от родителя.
+- **`ecosystem-map/`** — карта экосистемы, портфель ИС, граф связей (единственный публичный, полностью клонированный субмодуль).
+- **`knowledge/`** — редакционный контент, Obsidian-хранилище, презентации, бренд, книги, аудио/видео-архив.
+- **`courses-hub/`** — хаб из 15 курсов школы 12thArcanum (submodules внутри хаба, один указатель здесь).
+- **`research-hub/`** — хаб из 8 study-репозиториев (гиперболические поля, UAP reverse engineering и др.) + реестр публикаций по DOI.
+- **`website-content/`** — извлечённый контент 4 сайтов (tech/science/media/arcanum12th).
+- **`press/`** — внешние упоминания в СМИ + лог аутрича.
+- **`partnerships/`** — B2B-сотрудничество (wirebee, osnova).
+- **`legal/`** — договоры, патенты, корпоративные записи, гранты, архивные дампы.
 
-## Как читать
+Полный список путей/URL — в `.gitmodules`. Два репо в организации пусты и не подключены
+(`sub-contracts`, `patents-reverse-engineering`); Kazpatent-портфель (7 репо) — governance-заглушка,
+см. ниже.
 
-- **Быстро понять замысел** → [`context/README.md`](context/README.md) (TL;DR).
-- **Целиком одним файлом** → `cat context/*.md`.
-- **Следующий шаг** → бриф передаётся модели Fable, которая генерирует исполняемый промпт для Sonnet;
-  та физически собирает память из git-субмодулей (см. `context/09-build-plan.md`).
+## Известные открытые вопросы (governance)
 
-> Статус: проектирование. Открытые решения владельца — в `context/09-build-plan.md` §8.
+Зафиксированы как caveat-флаги в [`materials/identifiers.md`](materials/identifiers.md), не блокируют
+работу памяти, но требуют решения владельца:
+
+1. **UK-юрлицо** (`Companies House 11022831`) — числится DISSOLVED (2019), расходится с внутренними
+   данными о reinstatement.
+2. **IP под личными аккаунтами** — 7 патентных репозиториев (`denisbanchenko`) и 3 из 4 регистраций
+   US Copyright оформлены не на организацию — единая точка отказа для ключевого портфеля.
+3. **`SUBMODULE_PAT`** — секрет не настроен; без него `bump-submodules.yml` не может обновлять указатели
+   приватных субмодулей (workflow безопасно завершается no-op, инструкция в `.github/workflows/README.md`).
+
+## Как обновлять
+
+Preflight: прочитай `index.md` и нужный раздел. После значимой работы — обнови наименьший релевантный
+файл (entity / реестр / `log.md`), не пиши память для транзиентных изменений. Полный процесс — в
+`memory-policy.md`.

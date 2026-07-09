@@ -22,7 +22,7 @@ updated: 2026-07-09
 - [[taro]] — справочник таро (репо `TARO`; связан с US Copyright TXu002122428).
 - Внешняя платформа: Udemy `denis-banchenko` (2 курса) — см. [[channels]].
 
-> Тулинг `asrp-courses` / `course-kit` — код, вне памяти (см. §4.2 `context/06`).
+> Тулинг `asrp-courses` / `course-kit` — код, вне памяти (см. §4.2 `docs/06`).
 
 ## Автодополнено линтом (сироты, привязанные к кластеру)
 - [[tiktok-arcanum12th]]

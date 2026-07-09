@@ -3,7 +3,7 @@
 gen-entities.py — генерирует maps/entities/<slug>.md из ECOSYSTEM_GRAPH_SEED.md
 
 Источник: ECOSYSTEM_GRAPH_SEED.md (147 сущностей по 16 типам + 256 типизированных связей).
-Схема frontmatter — context/10-appendices.md §П2. Типы — _taxonomy.md (16 типов).
+Схема frontmatter — docs/10-appendices.md §П2. Типы — _taxonomy.md (16 типов).
 
 Слаги для сущностей, уже упомянутых как [[wikilink]]-заглушки в maps/home.md и
 maps/clusters/*.md, ЗАФИКСИРОВАНЫ вручную (SLUGS ниже) — они должны совпасть с

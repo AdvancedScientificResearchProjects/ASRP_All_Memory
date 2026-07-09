@@ -3,14 +3,14 @@ title: "Glossary"
 title_ru: "Глоссарий"
 type: moc
 lang: en
-source: "context/07-research-hub.md §5.2 / §4d"
+source: "docs/07-research-hub.md §5.2 / §4d"
 status: verified
 updated: 2026-07-09
 ---
 
 # materials/glossary.md — концепции и методы
 
-Ключевые концепции и фундаментальные методы ASRP (глоссарий research-хаба, §5.2 `context/07`).
+Ключевые концепции и фундаментальные методы ASRP (глоссарий research-хаба, §5.2 `docs/07`).
 Термины — стабильные якоря для entity-страниц и `related:`-линков.
 
 ## Концепции
