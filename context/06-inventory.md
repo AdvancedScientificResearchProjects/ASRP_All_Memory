@@ -108,8 +108,7 @@
 | `Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent` | KZ 413554 — ASRP.drift | 32 MB |
 | `Kazpatent_Body_Food_System_Patent` | (KZ заявка; связан с US Copyright TXu002116250) | 735 KB |
 
-- Подключить все 7 субмодулями в `sources/restricted/patents/kazpatent/` (или в отдельный `ip/`-слой —
-  репо публичные, так что `restricted/` не обязателен; решить с владельцем).
+- Подключить все 7 субмодулями в `sources/legal/patents/kazpatent/`.
 - ⚠️ Губернанс-вопрос владельцу: перенести/зеркалировать эти репо в организацию? Личный аккаунт —
   единая точка отказа для ключевого IP-портфеля.
 - **US Copyright — КОРРЕКЦИЯ (верифицировано через официальный API publicrecords.copyright.gov):
@@ -146,7 +145,7 @@
   в `maps/` (MOC по кластерам/проектам/людям/патентам) и кросс-линки. Это готовая онтология —
   не изобретать таксономию заново, а переиспользовать типы сущностей графа в frontmatter `type:`.
 
-### 4.4 ВХОДИТ — restricted/ (приватные субмодули, изолировано)
+### 4.4 ВХОДИТ — legal/ (юр./ИС/архивный кластер; приватность — атрибут репо, см. §2)
 - Договоры (собственные ASRP): `asrp.contracts`, `sub-contracts`
   (партнёрские `*-contract-docs` перенесены в partnerships/ — они шире, чем юр. документы)
 - Патенты: `Atlant_Patents`, `patents-reverse-engineering`
@@ -187,6 +186,6 @@ UAP/hardware-смежные форки (адаптированы под R&D, н�
 `monitor_for_simicon`, `the_engine_of_sites_on_the_clojur`, `gos_tech_nadzor`, `restaurants`,
 `Smart_city_of_St_Petersburg`, `asrpukatlant`, `photo_video_fixation`, `photo_video_fixation_new`,
 `EISLO_ANDROID_APP`, `leaflet_color_markers`.
-(⚠️ `Atlant_Patents` — исключение: патенты могут быть ценны, вынесены в restricted/patents/.)
+(⚠️ `Atlant_Patents` — исключение: патенты могут быть ценны, вынесены в legal/patents/.)
 
 ---

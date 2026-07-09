@@ -14,11 +14,12 @@
 2. `maps/` — MOC по 6 кластерам экосистемы (§1a) + `materials/`: `chronology.md` (спарсить с
    asrp.tech/chronology), `glossary.md` (seed §5.2), `channels.md` (§6b), `partnerships-registry.md` (7 партнёров §4a).
 3. `scripts/` — генератор index/llms.txt из frontmatter + `.gitmodules`-walker (graceful degradation
-   для restricted: «restricted / not fetched», не битые ссылки).
+   для приватных субмодулей: «private / not fetched», не битые ссылки).
 
 **Фаза 2 — Субмодули (`sources/`):**
 4. Добавить субмодули из §3 через `git submodule add` с **относительными URL** (`../<repo>.git`).
-   `update = none` для: приватных (restricted/, partnerships/) и тяжёлых (>100 MB, список §2b-git).
+   `update = none` для: репо с приватным доступом (типично в `legal/`, `partnerships/`) и тяжёлых
+   (>100 MB, список §2b-git).
    Для 2.4 GB/948 MB study-репо — решение владельца (§8): стаб-репо vs `update=none`.
 5. Создать новые репо (`asrp.research-hub`, `asrp.press`, `asrp.science-documents`, `*-website-content`)
    через `gh repo create` (private), подключить. README research-хаба = реестр §5.1 (ключ — DOI, не RG-ID).

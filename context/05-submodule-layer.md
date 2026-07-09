@@ -59,17 +59,20 @@ asrp.memory/
 │   └── osnova/
 │       └── contract-docs/        → osnova-contract-docs        # contracts/governance/records/reference
 │
-└── restricted/                   # ЧУВСТВИТЕЛЬНОЕ — приватные субмодули, изолированный слой
-    ├── contracts/                # собственные договоры ASRP (партнёрские — в partnerships/)
+└── legal/                         # юридический/ИС/корп.-архивный кластер (по ТЕМЕ, не по чувствительности —
+                                   #   приватность = атрибут репо: права доступа + update=none, см. §2)
+    ├── contracts/                 # собственные договоры ASRP (партнёрские — в partnerships/)
     │   ├── asrp/                 → asrp.contracts
     │   └── sub/                  → sub-contracts
-    ├── patents/                  # см. §4b — основной IP-портфель живёт ВНЕ организации!
-    │   ├── atlant/               → Atlant_Patents
-    │   ├── reverse-engineering/  → patents-reverse-engineering
-    │   └── kazpatent/            → 7 репо под ЛИЧНЫМ аккаунтом denisbanchenko (§4b)
-    └── data-dumps/               # сырые дампы БД / бэкапы
-        ├── documents/            → documents
-        └── education-backup/     → arcanum12th.education-backup
+    ├── patents/                   # см. §4b — основной IP-портфель живёт ВНЕ организации!
+    │   ├── atlant/                → Atlant_Patents
+    │   ├── reverse-engineering/   → patents-reverse-engineering
+    │   └── kazpatent/             → 7 репо под ЛИЧНЫМ аккаунтом denisbanchenko (§4b)
+    ├── corporate/                 → asrp.corporate-records      (НОВЫЙ репо, см. §6c: юрлица, копирайты, ROR)
+    ├── grants/                    → asrp.grants                 (НОВЫЙ репо, см. §6c: заявки NCI/DARPA/AstanaHub/Tesla)
+    └── data-dumps/                # сырые дампы БД / бэкапы
+        ├── documents/             → documents
+        └── education-backup/      → arcanum12th.education-backup
 ```
 
 ---

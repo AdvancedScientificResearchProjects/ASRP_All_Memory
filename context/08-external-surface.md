@@ -148,11 +148,11 @@ asrp.shop (TLS error), asrp.market (NXDOMAIN), asrp.exchange (NXDOMAIN). `asrp.t
 
 | Репо | Слой | Что внутри | Источник данных |
 |---|---|---|---|
-| `asrp.grants` | restricted/ | Заявки на гранты/программы: **NCI 75N91025R00005**, DARPA BAA (регистрация+заявки), AstanaHub pitch, Tesla Business Program (аккредитация). Тексты заявок = переиспользуемое знание для будущих подач | головы команды + почта + порталы |
-| `asrp.corporate-records` | restricted/ | Юрлица: Sunbiz FL (L17000209665, reinstatement 2025), KZ ТОО (BIN ***REMOVED***, налоговые/декларации с /transparency), UK reinstatement, медиа-лицензия KZ20VPY00087939, **4 US Copyright сертификата** (§4b), ROR 03v7hjb52 | asrp.tech/transparency + реестры + почта |
+| `asrp.grants` | legal/grants/ | Заявки на гранты/программы: **NCI 75N91025R00005**, DARPA BAA (регистрация+заявки), AstanaHub pitch, Tesla Business Program (аккредитация). Тексты заявок = переиспользуемое знание для будущих подач | головы команды + почта + порталы |
+| `asrp.corporate-records` | legal/corporate/ | Юрлица: Sunbiz FL (L17000209665, reinstatement 2025), KZ ТОО (BIN ***REMOVED***, налоговые/декларации с /transparency), UK reinstatement, медиа-лицензия KZ20VPY00087939, **4 US Copyright сертификата** (§4b), ROR 03v7hjb52 | asrp.tech/transparency + реестры + почта |
 | `asrp.av-archive` | knowledge/ | Аудио/видео-первоисточники: **7 подкастов .wav** (about_ASRP/gms/gfs/arcanum12th/media/science — найдены в tech-backup!), интервью-видео (`gritsenko-banchenko.mp4`+), 22 YouTube-мастера (с 2018), видео событий (GFS hackathon). Байты → внешнее хранилище/`update=none`, в репо — манифест+метаданные | `asrp.tech-backup/media/` + YouTube + личные архивы |
 | `asrp.books` | knowledge/ | Полка изданных книг: Litres/Knigogid (таро/эзотерика Банченко), таро-курс TXu002122428 (2018). Метаданные+обложки+тексты по правам | Litres + личные архивы |
-| зеркала 7 Kazpatent-репо | restricted/patents/ | губернанс-перенос из `denisbanchenko` в org (§4b) | fork/transfer |
+| зеркала 7 Kazpatent-репо | legal/patents/kazpatent/ | губернанс-перенос из `denisbanchenko` в org (§4b) | fork/transfer |
 | (опц.) `asrp.brand` | knowledge/ | Брендбук (есть в `presentations/brand/`), логотипы, диаграммы. Альтернатива: оставить в мозге `materials/brand.md` | presentations + marketing repo |
 
 ### B. Действия по сбору (extraction, не репо) — приоритизировано
@@ -174,5 +174,5 @@ asrp.shop (TLS error), asrp.market (NXDOMAIN), asrp.exchange (NXDOMAIN). `asrp.t
 - **Персональные данные студентов** (EEG, генетика, КГР, дневники снов из бота/платформы) — GDPR/этика:
   в git НЕ класть; в memory-policy прописать явный запрет; хранение — только защищённые БД с указателем-манифестом.
 - **Неопубликованные онкологические наблюдения** (pending IP, из marketing README) — только по явному
-  решению владельца, только restricted.
+  решению владельца, только в приватном репо (`update=none`, доступ ограничен на уровне GitHub).
 - Секреты/токены/креды — стандартный запрет (уже в memory-policy шаблоне wirebee).

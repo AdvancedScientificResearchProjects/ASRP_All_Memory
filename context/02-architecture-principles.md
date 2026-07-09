@@ -32,7 +32,7 @@ asrp.memory/                    # SUPERPROJECT = «мозг»
 ├── materials/                  # glossary.md, links.md, canonical-docs-map.md (ЛИФТ из wirebee)
 ├── stubs/                      # markdown-саммари бинарников (PDF/PPTX/контракты) — см. ниже, КРИТИЧНО
 ├── sources/                    # ← ЗДЕСЬ субмодули (весь контент из §3–§6a):
-│   ├── ecosystem-map/  knowledge/  courses/  research-hub/  website-content/  press/  partnerships/  restricted/
+│   ├── ecosystem-map/  knowledge/  courses/  research-hub/  website-content/  press/  partnerships/  legal/
 └── scripts/                    # генерация index.md + llms.txt, lint схемы, обход субмодулей
 ```
 (Дерево субмодулей `sources/*` — детально в §3 ниже; §3 = слой материалов внутри этого «мозга».)
@@ -78,17 +78,17 @@ asrp.memory/                    # SUPERPROJECT = «мозг»
   Тяжёлые репо в составе памяти:
   - `Hyperbolic_Field_SaccharomycesCerevisiae_Study` — **2.4 GB**
   - `Hyperbolic_Field_BloodPlasma_Study` — **948 MB**
-  - `arcanum12th.education-backup` — 555 MB (restricted/data-dumps — вообще пересмотреть нужность)
+  - `arcanum12th.education-backup` — 555 MB (legal/data-dumps — вообще пересмотреть нужность)
   - `extrasensory-course` — 284 MB · `osnova-contract-docs` — 137 MB · `UAP_Reverse_Engineering_Study` — 83 MB
   - **Политика:** для >~100 MB — либо (a) субмодулить лёгкий стаб-репо «abstract + pointer/manifest»,
     а сами байты (датасеты/видео/notebooks) держать вне clone-пути (S3/HF/отдельный remote), либо
     (b) подключать субмодуль с `update = none` (регистрируется, но не клонируется без явного opt-in).
   - LFS+субмодули — ловушка (отдельная метрируемая квота, cap 2 GB/файл, `--filter` не покрывает LFS).
 - **Clone-политика (mixed public/private):** `--recurse-submodules` ПАДАЕТ на первом недоступном приватном
-  субмодуле. Поэтому: клон НЕ рекурсивный по умолчанию; `update = none` на приватных (`restricted/`,
-  `partnerships/`) и тяжёлых; **относительные URL** субмодулей (`../repo.git`) — наследуют auth и чинят
-  SSH/HTTPS-mismatch; индекс должен **деградировать грациозно** — показывать «restricted / not fetched»,
-  а не битые ссылки.
+  субмодуле. Поэтому: клон НЕ рекурсивный по умолчанию; `update = none` на репо с приватным доступом
+  (независимо от папки — типично `legal/`, `partnerships/`) и тяжёлых; **относительные URL** субмодулей
+  (`../repo.git`) — наследуют auth и чинят SSH/HTTPS-mismatch; индекс должен **деградировать грациозно** —
+  показывать «private / not fetched», а не битые ссылки.
 - **Тулинг индекса:** парсить `.gitmodules` + `git submodule foreach` (тянуть title/abstract/SHA) →
   генерить `index.json`/`llms.txt` (для агента) + человекочитаемый сайт (MkDocs/Docusaurus). Регенерация в CI.
   Именно метаданные-слой делает ленивый/частичный fetch пригодным: агент по индексу решает, что тянуть, до байт.

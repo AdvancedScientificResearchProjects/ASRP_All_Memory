@@ -26,7 +26,7 @@ git-субмодулей контента под `sources/`, большинст�
 внешние ID (DOI/патент/UUID) как стабильные ключи.
 
 **7 классов памяти:** ecosystem-map (keystone) · knowledge (статьи/презентации/Obsidian) · courses ·
-research-hub (3 потока: study-репо + ResearchGate + журнал) · press+social · partnerships · restricted (IP/юр/дампы).
+research-hub (3 потока: study-репо + ResearchGate + журнал) · press+social · partnerships · legal (IP/юр/дампы).
 
 **Ключевые находки ресёрча:** патентный портфель под личным аккаунтом (governance-риск); ASRP — свой
 Crossref-издатель (10.66082) + 9-я работа; внутренние DOI ошибочны (нужна верификация по Crossref);
