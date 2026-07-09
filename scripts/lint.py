@@ -148,7 +148,7 @@ def main():
               f"{', '.join(remaining_orphans)}")
     if report["broken_links"]:
         print(f"  - {len(report['broken_links'])} битых wikilinks в maps/clusters/*.md указывают "
-              "на будущий контент ВНЕ 147-сущностного графа-seed (курсы sources/courses/*, внешняя "
+              "на будущий контент ВНЕ 147-сущностного графа-seed (курсы sources/courses-hub/courses/*, внешняя "
               "пресса, глоссарий-концепты типа mental-object/neurointerface, study-репо без записи "
               "в графе типа qtdsa/hiperbolic-generator/axionetic-art/pub-reincarnation/crossref/"
               "asrp-books/taro) — эти заглушки из Фазы 1 предназначены для будущих фаз (материалы/"

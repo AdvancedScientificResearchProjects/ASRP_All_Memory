@@ -16,7 +16,7 @@ updated: 2026-07-09
 ## Ключевые сущности
 - [[arcanum12th-education]] — платформа (каталог 14 курсов; ⚠️ маркетинговые цифры ≠ каталог).
 - [[arcanum12th-bot]] — Telegram-бот: дневник снов + биосенсоры → GMS/GFS (OpenAI-интерпретация).
-- Курсы (course-репо, вход в `sources/courses/`): [[lucid-dreams-course]], [[breathing-practices-course]],
+- Курсы (course-репо, вход в `sources/courses-hub/courses/`): [[lucid-dreams-course]], [[breathing-practices-course]],
   [[tarot-course]], [[artifacts-course]], [[extrasensory-course]], [[uap-reverse-engineering-course]],
   [[ai-agents-course]], [[robotics-course]], [[embedded-systems-programming-course]] и др. (16 всего).
 - [[taro]] — справочник таро (репо `TARO`; связан с US Copyright TXu002122428).
