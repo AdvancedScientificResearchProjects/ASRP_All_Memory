@@ -1,0 +1,50 @@
+---
+title: "Chronology"
+title_ru: "Летопись"
+type: moc
+lang: ru
+source: "asrp.tech/chronology → sources/website-content/asrp.tech-website-content"
+status: verified
+updated: 2026-07-09
+---
+
+# materials/chronology.md — датированная летопись ASRP 2017 → 2026
+
+**Канон-источник:** `asrp.tech/chronology`. Уже извлечён в субмодуль `asrp.tech-website-content`
+(Фаза 2 подключит под `sources/website-content/`). Здесь — курируемый таймлайн вех с ID.
+
+## 2017
+- **2017-10-10** — регистрация **ASRP LLC** во Флориде (Sunbiz `L17000209665`), операционное юрлицо.
+
+## 2018
+- **2018-08-27** — US Copyright **TXu002114560** «Global Foresight System» (GFS запротоколирован за 7 лет до продукта).
+- **2018-09-08** — US Copyright **TXu002116250** «Body Food System».
+- **2018-10-23** — US Copyright **TXu002122428** «tarot course» (связан с книгами / репо `TARO`).
+
+## 2023
+- **2023** — публикация #8 «Lucid dreaming induction (Banchenko Algorithm)», DOI `10.15761/JBN.1000134`.
+- **2023-08** — публикация #7 «Banchenko-Market», DOI `10.55186/2413046X_2023_8_8_414` (Moscow Econ. J.).
+
+## 2024
+- **2024-01-27** — регистрация **ASRP ТОО ПНИР** в Казахстане (Байконур, BIN `***REMOVED***`) — держит патентный портфель.
+- **2024-02-21** — медиа-лицензия KZ `KZ20VPY00087939`.
+- **2024** — публикации #4 (Grivtsova, `10.58372/2835-6276.1206`), #5 (Forecasting, `10.33425/2690-8077.1119`),
+  #6 (dream-sync, OSF `mgpxn`), #10 (OSF `3k7tn`).
+
+## 2025
+- **2025** — подача 5+ заявок в **Kazpatent** (FBHFS, Inspira-X, GFS, Biophotonic, Axionetic+PCT, drift).
+- **2025-01** — публикация #3 GMS/GFS whitepaper, DOI `10.33140/JIBF.03.01.03`.
+- **2025-08-22** — аккредитация **Tesla Business Program**; подача заявки **NCI SBIR 75N91025R00005**.
+- **2025-09-11** — **GFS @ Theta Network Hackathon (Berlin)** (Habr 947040 · Medium @kapustinomm).
+- **2025-09-16** — регистрация **DARPA BAA** (proposal-portal access, НЕ merit-award).
+- **2025-10** — NCI SBIR отменена (истечение SBIR/STTR statutory authorization); материалы сохранены для повторной подачи.
+- **2025** — переговоры с **Cortical Labs** (вход через BloodPlasma-репо).
+- **2025-10-2019?** — ⚠️ UK-юрлицо: см. caveat в `identifiers.md` (Companies House DISSOLVED 2019 vs «reinstatement»).
+
+## 2026
+- **2026-02** — Stanford / **Nolan Lab** (LinkedIn DM → admin handoff); NSWC IHD / Cardillo engagement (04.2026).
+- **2026** — OSF pre-registration `osf.io/Jgt3h`; BCI report; Inspira-X validation (DOI `10.66082/asrp-2026-001`);
+  публикация #9 «Reincarnation» (DOI `10.66082/asrp-2026-002`); ASRP.art картина VAu001586295 (рег. 2026-01-04).
+- **2026** — UK reinstatement (заявлено; статус см. caveat).
+
+> Полная сверка регистрационных номеров/DOI/RG-ID — в `materials/identifiers.md`.

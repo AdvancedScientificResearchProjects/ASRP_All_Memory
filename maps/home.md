@@ -1,0 +1,35 @@
+---
+title: "Home — Map of Maps"
+title_ru: "Дом — карта карт"
+type: moc
+lang: en
+status: verified
+updated: 2026-07-09
+---
+
+# maps/home.md — MOC-of-MOCs (точка входа графа)
+
+Точка входа навигационного слоя. Отсюда — в кластерные MOC, затем в entity-страницы (Фаза 3).
+
+## 6 кластеров экосистемы
+- 🎓 [[clusters/education]] — Arcanum12th, Telegram-бот, курсы, сертификация.
+- 🔬 [[clusters/science]] — журнал asrp.science, публикации, исследования, патентный портфель.
+- 📰 [[clusters/media]] — asrp.media, asrp.tech, пресса, соц-каналы.
+- ⚙️ [[clusters/rnd]] — UAP, hyperbolic field, GFS, нейроинтерфейсы, биомед, AI.
+- 🎨 [[clusters/consciousness]] — ASRP.art, ASRP.drift, GMS, ASRP.dance.
+- 💱 [[clusters/commerce]] — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.
+
+## Ключевые реестры (materials/)
+- [identifiers](../materials/identifiers.md) — внешние ID (юрлица, DOI, патенты, copyright) + caveat-флаги.
+- [chronology](../materials/chronology.md) — летопись 2017→2026 (канон: asrp.tech/chronology).
+- [glossary](../materials/glossary.md) — концепции и методы.
+- [channels](../materials/channels.md) — ⭐ канонический реестр соц-каналов.
+- [partnerships-registry](../materials/partnerships-registry.md) — 7 публичных партнёров.
+
+## Канон и правила
+- [memory-policy](../memory-policy.md) — что входит / Conflict Rule / Trust Order.
+- [_taxonomy](../_taxonomy.md) — 16 типов сущностей + namespaced-теги.
+- [ADR-0001](../decisions/ADR-0001-second-memory-repository.md) — зачем вторая память.
+- [AGENTS.md](../AGENTS.md) — схема frontmatter + процессы Ingest/Query/Lint.
+
+> Онтология-seed: `ECOSYSTEM_GRAPH_SEED.md` (147 сущностей / 256 рёбер) — исходник entity-страниц (Фаза 3).
