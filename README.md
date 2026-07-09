@@ -10,6 +10,7 @@
 |---|---|
 | [`context/`](context/) | Контекст-бриф (разбит на файлы). Точка входа — [`context/README.md`](context/README.md): TL;DR + оглавление. |
 | [`ECOSYSTEM_GRAPH_SEED.md`](ECOSYSTEM_GRAPH_SEED.md) | Онтология-seed из `asrp_kumu.json`: 147 сущностей + 256 связей — исходник для `maps/entities/`. |
+| **Курируемый слой (Фаза 1)** | Добавлен «мозг»: [`AGENTS.md`](AGENTS.md)/[`CLAUDE.md`](CLAUDE.md), [`memory-policy.md`](memory-policy.md), [`_taxonomy.md`](_taxonomy.md), [`decisions/`](decisions/), [`materials/`](materials/), [`maps/`](maps/) (точка входа — [`maps/home.md`](maps/home.md)), [`log.md`](log.md). Субмодули `sources/` и `maps/entities/` — следующие фазы. |
 
 ## Как читать
 

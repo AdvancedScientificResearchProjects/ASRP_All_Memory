@@ -1,0 +1,49 @@
+# AGENTS.md — канон для любого AI-инструмента
+
+Кросс-инструментальный контракт `asrp.memory`. Минимален намеренно: раздувание инструкций
+раздувает reasoning-токены без прироста точности. Только схема + 3 процесса + именование.
+`CLAUDE.md` наследует этот файл строкой `@AGENTS.md`.
+
+## Frontmatter (закрытая схема)
+
+Каждый курируемый `.md` начинается YAML-блоком. Метаключи и теги — только на английском.
+
+```yaml
+---
+title: "..."            # человекочитаемый (EN канон)
+title_ru: "..."         # билингвальная пара, если уместно
+type: <из словаря ниже>
+lang: en|ru
+source: "sources/.../file"   # ПРОВЕНАНС — обязателен для press/contracts/publications
+ids: {doi: "", rg: "", patent: "", uuid: "", bin: ""}   # стабильные foreign keys
+cluster: education|science|media|rnd|consciousness|commerce
+related: ["[[slug-a]]", "[[slug-b]]"]
+status: verified|draft|external-unverified
+updated: 2026-07-09
+---
+```
+
+**`type` — закрытый словарь (16 типов графа, см. `_taxonomy.md` / §4c):**
+`project` · `channel` · `institution` · `person·external` · `person·team` · `patent` ·
+`publication` · `outreach` · `funding-source` · `theory-anchor` · `cluster` · `event` ·
+`legal-entity` · `tooling-class` · `accreditation` · `legal-disclosure`.
+Навигационные MOC/индекс-файлы используют `type: moc`.
+
+## 3 процесса
+
+- **Ingest.** Новое знание → определи `type` и `cluster` → напиши/обнови наименьший релевантный
+  файл (entity-страница или реестр `materials/`) → ключуй по внешнему ID → добавь ≥1 wikilink в MOC
+  (нет сирот) → допиши строку в `log.md`. PII студентов / секреты — НИКОГДА (см. `memory-policy.md`).
+- **Query.** Вопрос → `maps/home.md` → `maps/clusters/<кластер>.md` → `maps/entities/<slug>.md`.
+  Bulk-контент → стаб + `sources/<x>` (папка может быть пуста: `git submodule status`, затем init).
+  RU-поиск: стем-усечённые Grep-паттерны + EN-варианты.
+- **Lint.** Проверь: frontmatter валиден по схеме · `type` из словаря · нет битых wikilinks/сирот ·
+  реестры ключуются по внешним ID · EN/RU-пары не разошлись по `updated`.
+
+## Именование файлов
+
+- entity-страницы: `maps/entities/<slug>.md`, slug = kebab-case (`hyperbolic-blood-plasma`,
+  `denis-banchenko`, `fbhfs-patent`).
+- реестры и карты: короткое смысловое имя (`identifiers.md`, `clusters/science.md`).
+- ADR: `decisions/ADR-NNNN-<kebab-title>.md`, номер монотонный.
+- английские basename; тело/`title_ru` — билингвально.
