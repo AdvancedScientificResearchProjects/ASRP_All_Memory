@@ -347,23 +347,9 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
 | путь | update | SHA | статус |
 |---|---|---|---|
-| `sources/courses/ai-agents` | `none` | `59eda143e9` | private — not fetched (update=none) |
-| `sources/courses/artifacts` | `none` | `3eb3f82edf` | private — not fetched (update=none) |
-| `sources/courses/body-building` | `none` | `4f02cc6c76` | private — not fetched (update=none) |
-| `sources/courses/breathing-practices` | `none` | `0b59ecef56` | private — not fetched (update=none) |
-| `sources/courses/communication-protocols` | `none` | `3db4280160` | private — not fetched (update=none) |
-| `sources/courses/embedded-systems` | `none` | `ea300e5285` | private — not fetched (update=none) |
-| `sources/courses/extrasensory` | `none` | `e98faa7d0f` | private — not fetched (update=none) |
-| `sources/courses/finsler-geometry` | `none` | `37a5d96ed6` | private — not fetched (update=none) |
-| `sources/courses/lucid-dreams` | `none` | `d057d82c90` | private — not fetched (update=none) |
-| `sources/courses/microelectronics` | `none` | `f9299794d6` | private — not fetched (update=none) |
-| `sources/courses/robotics` | `none` | `66c8d4cc48` | private — not fetched (update=none) |
-| `sources/courses/rtos-embedded-os` | `none` | `e81cea0b1d` | private — not fetched (update=none) |
-| `sources/courses/security-ssh-debugging` | `none` | `990ee30edb` | private — not fetched (update=none) |
-| `sources/courses/tarot` | `none` | `9fd5554732` | private — not fetched (update=none) |
-| `sources/courses/uap-reverse-engineering` | `none` | `bca034d4fd` | private — not fetched (update=none) |
 | `sources/courses/tarot-reference` | `none` | `1c45aba506` | private — not fetched (update=none) |
 | `sources/courses/_catalog` | `none` | `5b472dbc79` | private — not fetched (update=none) |
+| `sources/courses-hub` | `none` | `7e75fc444e` | private — not fetched (update=none) |
 | `sources/ecosystem-map` | `checkout` | `cfd19407c1` | registered — not initialized |
 | `sources/knowledge/media-documents` | `none` | `e8fd2ce313` | private — not fetched (update=none) |
 | `sources/knowledge/arcanum12th-documents` | `none` | `e947188daf` | private — not fetched (update=none) |
@@ -382,11 +368,11 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/partnerships/wirebee/contract-docs` | `none` | `d64eaeb59d` | private — not fetched (update=none) |
 | `sources/partnerships/osnova/contract-docs` | `none` | `ea765b0032` | private — not fetched (update=none) |
 | `sources/press` | `none` | `37e8f24a35` | private — not fetched (update=none) |
-| `sources/research/hub` | `none` | `72962b1d0c` | private — not fetched (update=none) |
+| `sources/research-hub` | `none` | `85a7b5d26c` | private — not fetched (update=none) |
 | `sources/website-content/tech` | `none` | `f6c1058beb` | private — not fetched (update=none) |
 | `sources/website-content/science` | `none` | `249de3a835` | private — not fetched (update=none) |
 | `sources/website-content/media` | `none` | `60452aed02` | private — not fetched (update=none) |
 | `sources/website-content/arcanum12th` | `none` | `f0c7e8b305` | private — not fetched (update=none) |
 
-_Всего субмодулей: 40. Инициализация: `git submodule update --init --depth 1 sources/<x>` (предразрешено, см. AGENTS.md)._
+_Всего субмодулей: 26. Инициализация: `git submodule update --init --depth 1 sources/<x>` (предразрешено, см. AGENTS.md)._
 
