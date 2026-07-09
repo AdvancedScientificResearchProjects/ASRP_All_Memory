@@ -9,10 +9,6 @@
 	path = sources/knowledge/arcanum12th-documents
 	url = ../arcanum12th-documents.git
 	update = none
-[submodule "sources/knowledge/banchenko-workspace"]
-	path = sources/knowledge/banchenko-workspace
-	url = ../DENIS_BANCHENKO_WORKSPACE.git
-	update = none
 [submodule "sources/knowledge/presentations"]
 	path = sources/knowledge/presentations
 	url = ../presentations.git
@@ -28,14 +24,6 @@
 [submodule "sources/knowledge/brand"]
 	path = sources/knowledge/brand
 	url = ../asrp.brand.git
-	update = none
-[submodule "sources/courses/tarot-reference"]
-	path = sources/courses/tarot-reference
-	url = ../TARO.git
-	update = none
-[submodule "sources/courses/_catalog"]
-	path = sources/courses/_catalog
-	url = ../asrp-courses.git
 	update = none
 [submodule "sources/website-content/tech"]
 	path = sources/website-content/tech
@@ -56,18 +44,6 @@
 [submodule "sources/press"]
 	path = sources/press
 	url = ../asrp.press.git
-	update = none
-[submodule "sources/partnerships/wirebee/memory"]
-	path = sources/partnerships/wirebee/memory
-	url = ../wirebee-memory.git
-	update = none
-[submodule "sources/partnerships/wirebee/contract-docs"]
-	path = sources/partnerships/wirebee/contract-docs
-	url = ../wirebee-contract-docs.git
-	update = none
-[submodule "sources/partnerships/osnova/contract-docs"]
-	path = sources/partnerships/osnova/contract-docs
-	url = ../osnova-contract-docs.git
 	update = none
 [submodule "sources/legal/contracts/asrp"]
 	path = sources/legal/contracts/asrp
@@ -100,4 +76,8 @@
 [submodule "sources/courses-hub"]
 	path = sources/courses-hub
 	url = ../asrp.courses-hub.git
+	update = none
+[submodule "sources/partnerships-hub"]
+	path = sources/partnerships-hub
+	url = ../asrp.partnerships-hub.git
 	update = none
