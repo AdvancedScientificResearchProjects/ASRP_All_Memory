@@ -10,7 +10,7 @@ updated: 2026-07-09
 # _taxonomy.md — закрытый словарь типов + namespaced-теги
 
 Типы переиспользуют онтологию графа экосистемы (`asrp_kumu.json`, 147 сущностей / 256 рёбер,
-§4c `context/06`). Не изобретать новые типы — только эти 16. Числа в скобках = количество сущностей
+§4c `docs/06`). Не изобретать новые типы — только эти 16. Числа в скобках = количество сущностей
 этого типа в графе-seed.
 
 ## `type` — 16 типов сущностей графа
@@ -34,7 +34,7 @@ updated: 2026-07-09
 | `accreditation` | 2 | аккредитация/доступ (DARPA BAA portal, Tesla Business Program) |
 | `legal-disclosure` | 1 | раскрытие (UBO control / ASRP Group) |
 
-> Примечание: `context/01` §1a вводит 6 **экосистемных кластеров** (education/science/media/rnd/
+> Примечание: `docs/01` §1a вводит 6 **экосистемных кластеров** (education/science/media/rnd/
 > consciousness/commerce) — это навигационный срез (frontmatter-ключ `cluster:`, файлы `maps/clusters/`),
 > НЕ путать с `type: cluster` (рыночные target-кластеры из графа). Навигационные MOC используют `type: moc`.
 
