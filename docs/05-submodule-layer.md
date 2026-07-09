@@ -17,7 +17,8 @@ asrp.memory/
 ├── knowledge/                    # редакционный контент платформ (public/private per repo)
 │   ├── media-documents/          → asrp.media-documents
 │   ├── arcanum12th-documents/    → arcanum12th-documents
-│   ├── banchenko-workspace/      → DENIS_BANCHENKO_WORKSPACE   (Obsidian vault)
+│   │                             # (banchenko-workspace/ → DENIS_BANCHENKO_WORKSPACE — УДАЛЁН
+│   │                             #   из sources/ по решению владельца, 2026-07-09)
 │   └── presentations/            → presentations               (.pptx деки + брендбук)
 │
 ├── courses-hub/                  → asrp.courses-hub             # ХАБ: 15 course-репо как submodules
@@ -26,9 +27,8 @@ asrp.memory/
 │                                 #   lucid-dreams, microelectronics, robotics, rtos-embedded-os,
 │                                 #   security-ssh-debugging, tarot, uap-reverse-engineering) — по образцу
 │                                 #   research-hub, один субмодуль вместо 15 записей в asrp.memory
-├── courses/                      # НЕ курсы в узком смысле — остаются отдельными записями
-│   ├── tarot-reference/          → TARO                         (справочник по картам таро)
-│   └── _catalog/                 → asrp-courses                 (агрегатор курсов; ПРОВЕРИТЬ: контент vs тулинг)
+│                                 # (courses/tarot-reference → TARO и courses/_catalog → asrp-courses —
+│                                 #   вся папка courses/ УДАЛЕНА из sources/ по решению владельца, 2026-07-09)
 │
 ├── research-hub/                 → asrp.research-hub            # ХАБ: 8 study-репо как submodules внутри
 │                                 #   (без вложенности research/hub/ — путь сокращён)
@@ -43,16 +43,13 @@ asrp.memory/
 │                                 #   press-mentions/ (сторонние публикации о ASRP)
 │                                 #   outreach-log/   (собственный аутрич: LinkedIn, кейсы контактов)
 │
-├── partnerships/                 # B2B-сотрудничество с компаниями (private submodules, §4a)
-│   ├── wirebee/
-│   │   ├── memory/               → wirebee-memory              # per-partner "вторая память" (ADR, investigations)
-│   │   └── contract-docs/        → wirebee-contract-docs       # вклад ASRP, инженерия, контракты
-│   └── osnova/
-│       └── contract-docs/        → osnova-contract-docs        # contracts/governance/records/reference
+├── partnerships-hub/              → asrp.partnerships-hub        # ХАБ: wirebee×2 + osnova как submodules
+│                                 #   внутри хаба (по образцу research-hub/courses-hub; папка
+│                                 #   partnerships/ с отдельными записями УДАЛЕНА, 2026-07-09)
 │
 └── legal/                         # юридический/ИС/корп.-архивный кластер (по ТЕМЕ, не по чувствительности —
                                    #   приватность = атрибут репо: права доступа + update=none, см. §2)
-    ├── contracts/                 # собственные договоры ASRP (партнёрские — в partnerships/)
+    ├── contracts/                 # собственные договоры ASRP (партнёрские — в partnerships-hub/)
     │   ├── asrp/                 → asrp.contracts
     │   └── sub/                  → sub-contracts
     ├── patents/                   # см. §4b — основной IP-портфель живёт ВНЕ организации!

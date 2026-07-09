@@ -347,13 +347,10 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
 | путь | update | SHA | статус |
 |---|---|---|---|
-| `sources/courses/tarot-reference` | `none` | `1c45aba506` | private — not fetched (update=none) |
-| `sources/courses/_catalog` | `none` | `5b472dbc79` | private — not fetched (update=none) |
 | `sources/courses-hub` | `none` | `7e75fc444e` | private — not fetched (update=none) |
 | `sources/ecosystem-map` | `checkout` | `cfd19407c1` | registered — not initialized |
 | `sources/knowledge/media-documents` | `none` | `e8fd2ce313` | private — not fetched (update=none) |
 | `sources/knowledge/arcanum12th-documents` | `none` | `e947188daf` | private — not fetched (update=none) |
-| `sources/knowledge/banchenko-workspace` | `none` | `86983dd3b5` | private — not fetched (update=none) |
 | `sources/knowledge/presentations` | `none` | `8cc4e636c4` | private — not fetched (update=none) |
 | `sources/knowledge/av-archive` | `none` | `96e42c57ff` | private — not fetched (update=none) |
 | `sources/knowledge/books` | `none` | `e742f7d027` | private — not fetched (update=none) |
@@ -364,9 +361,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/legal/grants` | `none` | `d11c312bab` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/documents` | `none` | `93053ddecb` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | private — not fetched (update=none) |
-| `sources/partnerships/wirebee/memory` | `none` | `682dbdd632` | private — not fetched (update=none) |
-| `sources/partnerships/wirebee/contract-docs` | `none` | `d64eaeb59d` | private — not fetched (update=none) |
-| `sources/partnerships/osnova/contract-docs` | `none` | `ea765b0032` | private — not fetched (update=none) |
+| `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
 | `sources/press` | `none` | `37e8f24a35` | private — not fetched (update=none) |
 | `sources/research-hub` | `none` | `85a7b5d26c` | private — not fetched (update=none) |
 | `sources/website-content/tech` | `none` | `f6c1058beb` | private — not fetched (update=none) |
@@ -374,5 +369,5 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/website-content/media` | `none` | `60452aed02` | private — not fetched (update=none) |
 | `sources/website-content/arcanum12th` | `none` | `f0c7e8b305` | private — not fetched (update=none) |
 
-_Всего субмодулей: 26. Инициализация: `git submodule update --init --depth 1 sources/<x>` (предразрешено, см. AGENTS.md)._
+_Всего субмодулей: 21. Инициализация: `git submodule update --init --depth 1 sources/<x>` (предразрешено, см. AGENTS.md)._
 
