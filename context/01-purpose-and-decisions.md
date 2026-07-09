@@ -39,7 +39,7 @@ Engineering; Cybersecurity.
 5. 🎨 **Consciousness Technology** — ASRP.art, ASRP.drift, Global Mental System (GMS), ASRP.dance.
 6. 💱 **Commerce & Lifestyle** — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.
 
-> Существует интерактивный граф экосистемы (147 сущностей, 245 связей): `asrp-graph.surge.sh/preview.html`,
+> Существует интерактивный граф экосистемы (147 сущностей, 256 связей): `asrp-graph.surge.sh/preview.html`,
 > исходники в `ASRP_ecosystem_marketing/graph/` (`asrp_kumu.json`). Это готовая карта связей —
 > кандидат на «оглавление» второй памяти.
 
