@@ -1,0 +1,159 @@
+[submodule "sources/ecosystem-map"]
+	path = sources/ecosystem-map
+	url = ../ASRP_ecosystem_marketing.git
+[submodule "sources/knowledge/media-documents"]
+	path = sources/knowledge/media-documents
+	url = ../asrp.media-documents.git
+	update = none
+[submodule "sources/knowledge/arcanum12th-documents"]
+	path = sources/knowledge/arcanum12th-documents
+	url = ../arcanum12th-documents.git
+	update = none
+[submodule "sources/knowledge/banchenko-workspace"]
+	path = sources/knowledge/banchenko-workspace
+	url = ../DENIS_BANCHENKO_WORKSPACE.git
+	update = none
+[submodule "sources/knowledge/presentations"]
+	path = sources/knowledge/presentations
+	url = ../presentations.git
+	update = none
+[submodule "sources/knowledge/av-archive"]
+	path = sources/knowledge/av-archive
+	url = ../asrp.av-archive.git
+	update = none
+[submodule "sources/knowledge/books"]
+	path = sources/knowledge/books
+	url = ../asrp.books.git
+	update = none
+[submodule "sources/knowledge/brand"]
+	path = sources/knowledge/brand
+	url = ../asrp.brand.git
+	update = none
+[submodule "sources/courses/ai-agents"]
+	path = sources/courses/ai-agents
+	url = ../ai-agents-course.git
+	update = none
+[submodule "sources/courses/artifacts"]
+	path = sources/courses/artifacts
+	url = ../artifacts-course.git
+	update = none
+[submodule "sources/courses/body-building"]
+	path = sources/courses/body-building
+	url = ../body-building-course.git
+	update = none
+[submodule "sources/courses/breathing-practices"]
+	path = sources/courses/breathing-practices
+	url = ../breathing-practices-course.git
+	update = none
+[submodule "sources/courses/communication-protocols"]
+	path = sources/courses/communication-protocols
+	url = ../communication-protocols-telemetry-course.git
+	update = none
+[submodule "sources/courses/embedded-systems"]
+	path = sources/courses/embedded-systems
+	url = ../embedded-systems-programming-course.git
+	update = none
+[submodule "sources/courses/extrasensory"]
+	path = sources/courses/extrasensory
+	url = ../extrasensory-course.git
+	update = none
+[submodule "sources/courses/finsler-geometry"]
+	path = sources/courses/finsler-geometry
+	url = ../finsler-geometry-course.git
+	update = none
+[submodule "sources/courses/lucid-dreams"]
+	path = sources/courses/lucid-dreams
+	url = ../lucid-dreams-course.git
+	update = none
+[submodule "sources/courses/microelectronics"]
+	path = sources/courses/microelectronics
+	url = ../microelectronics-course.git
+	update = none
+[submodule "sources/courses/robotics"]
+	path = sources/courses/robotics
+	url = ../robotics-course.git
+	update = none
+[submodule "sources/courses/rtos-embedded-os"]
+	path = sources/courses/rtos-embedded-os
+	url = ../rtos-embedded-os-course.git
+	update = none
+[submodule "sources/courses/security-ssh-debugging"]
+	path = sources/courses/security-ssh-debugging
+	url = ../security-ssh-debugging-course.git
+	update = none
+[submodule "sources/courses/tarot"]
+	path = sources/courses/tarot
+	url = ../tarot-course.git
+	update = none
+[submodule "sources/courses/uap-reverse-engineering"]
+	path = sources/courses/uap-reverse-engineering
+	url = ../uap-reverse-engineering-course.git
+	update = none
+[submodule "sources/courses/tarot-reference"]
+	path = sources/courses/tarot-reference
+	url = ../TARO.git
+	update = none
+[submodule "sources/courses/_catalog"]
+	path = sources/courses/_catalog
+	url = ../asrp-courses.git
+	update = none
+[submodule "sources/research/hub"]
+	path = sources/research/hub
+	url = ../asrp.research-hub.git
+	update = none
+[submodule "sources/website-content/tech"]
+	path = sources/website-content/tech
+	url = ../asrp.tech-website-content.git
+	update = none
+[submodule "sources/website-content/science"]
+	path = sources/website-content/science
+	url = ../asrp.science-website-content.git
+	update = none
+[submodule "sources/website-content/media"]
+	path = sources/website-content/media
+	url = ../asrp.media-website-content.git
+	update = none
+[submodule "sources/website-content/arcanum12th"]
+	path = sources/website-content/arcanum12th
+	url = ../arcanum12th-website-content.git
+	update = none
+[submodule "sources/press"]
+	path = sources/press
+	url = ../asrp.press.git
+	update = none
+[submodule "sources/partnerships/wirebee/memory"]
+	path = sources/partnerships/wirebee/memory
+	url = ../wirebee-memory.git
+	update = none
+[submodule "sources/partnerships/wirebee/contract-docs"]
+	path = sources/partnerships/wirebee/contract-docs
+	url = ../wirebee-contract-docs.git
+	update = none
+[submodule "sources/partnerships/osnova/contract-docs"]
+	path = sources/partnerships/osnova/contract-docs
+	url = ../osnova-contract-docs.git
+	update = none
+[submodule "sources/legal/contracts/asrp"]
+	path = sources/legal/contracts/asrp
+	url = ../asrp.contracts.git
+	update = none
+[submodule "sources/legal/patents/atlant"]
+	path = sources/legal/patents/atlant
+	url = ../Atlant_Patents.git
+	update = none
+[submodule "sources/legal/corporate"]
+	path = sources/legal/corporate
+	url = ../asrp.corporate-records.git
+	update = none
+[submodule "sources/legal/grants"]
+	path = sources/legal/grants
+	url = ../asrp.grants.git
+	update = none
+[submodule "sources/legal/data-dumps/documents"]
+	path = sources/legal/data-dumps/documents
+	url = ../documents.git
+	update = none
+[submodule "sources/legal/data-dumps/education-backup"]
+	path = sources/legal/data-dumps/education-backup
+	url = ../arcanum12th.education-backup.git
+	update = none
