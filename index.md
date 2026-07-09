@@ -357,7 +357,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/knowledge/brand` | `none` | `9389b0a44f` | private — not fetched (update=none) |
 | `sources/legal/contracts/asrp` | `none` | `3537d1993b` | private — not fetched (update=none) |
 | `sources/legal/patents/atlant` | `none` | `74dabaa879` | private — not fetched (update=none) |
-| `sources/legal/corporate` | `none` | `6d59047ede` | private — not fetched (update=none) |
+| `sources/legal/corporate` | `none` | `6090ff59b7` | private — not fetched (update=none) |
 | `sources/legal/grants` | `none` | `d11c312bab` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/documents` | `none` | `93053ddecb` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | private — not fetched (update=none) |
@@ -365,7 +365,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/press` | `none` | `37e8f24a35` | private — not fetched (update=none) |
 | `sources/research-hub` | `none` | `4d01903aa9` | private — not fetched (update=none) |
 | `sources/website-content/tech` | `none` | `f6c1058beb` | private — not fetched (update=none) |
-| `sources/website-content/science` | `none` | `249de3a835` | private — not fetched (update=none) |
+| `sources/website-content/science` | `none` | `991da1ab22` | private — not fetched (update=none) |
 | `sources/website-content/media` | `none` | `60452aed02` | private — not fetched (update=none) |
 | `sources/website-content/arcanum12th` | `none` | `f0c7e8b305` | private — not fetched (update=none) |
 
