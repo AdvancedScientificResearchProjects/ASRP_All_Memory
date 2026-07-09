@@ -1,0 +1,28 @@
+---
+title: "Hyperbolic_Field_Agricultural_Study"
+type: project
+lang: en
+cluster: rnd
+related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]", "[[research-grants]]", "[[bioreactor-algae-cluster]]", "[[seeds-agri-inputs-cluster]]", "[[asrp-too-pnir-kazakhstan]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# Hyperbolic_Field_Agricultural_Study
+
+**Что:** Live agricultural field trials, Day-4+ measurements; double-blind activation
+
+**Тип:** `project` (см. `_taxonomy.md`)
+
+## Связи
+
+**Входящие:**
+- [[fbhfs-patent]] --[scientific base]-->
+- [[channel-19-21-taxonomy]] --[applied in]-->
+- [[research-grants]] --[potential funder]-->
+- [[bioreactor-algae-cluster]] --[Phase-3 production scale-up]-->
+- [[seeds-agri-inputs-cluster]] --[Phase-3 agri pilots]-->
+- [[asrp-too-pnir-kazakhstan]] --[IP licensed via]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

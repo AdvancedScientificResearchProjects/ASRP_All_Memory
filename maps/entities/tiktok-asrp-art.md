@@ -1,0 +1,23 @@
+---
+title: "TikTok @asrp.art"
+type: channel
+lang: en
+cluster: consciousness
+related: ["[[asrp-art]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# TikTok @asrp.art
+
+**Что:** tiktok · 12 followers · 34 likes
+
+**Тип:** `channel` (см. `_taxonomy.md`)
+
+## Связи
+
+**Входящие:**
+- [[asrp-art]] --[publishes via]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

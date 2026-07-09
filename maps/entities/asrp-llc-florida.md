@@ -1,0 +1,49 @@
+---
+title: "ASRP LLC (Florida)"
+type: legal-entity
+lang: en
+ids: {registry_url: "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC"}
+related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[body-food-patent]]", "[[linkedin-asrp-llc]]", "[[linkedin-asrp-second-company]]", "[[uspto-copyright-office]]", "[[darpa-baa-access]]", "[[tesla-business-program]]", "[[kyryl-zmiienko]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# ASRP LLC (Florida)
+
+**Метаданные:** jurisdiction=USA · Florida · registry=https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC · filed=2017-10-10
+
+**Что:** Advanced Scientific Research Projects LLC · Florida #L17000209665 · operational/commercial entity (Tesla Business Program, DARPA BAA, USD contracting)
+
+**Тип:** `legal-entity` (см. `_taxonomy.md`)
+
+## Связи
+
+**Исходящие:**
+- --[owns]--> [[body-food-patent]]
+- --[company page]--> [[linkedin-asrp-llc]]
+- --[second company page]--> [[linkedin-asrp-second-company]]
+- --[files at]--> [[uspto-copyright-office]]
+- --[holds]--> [[darpa-baa-access]]
+- --[holds]--> [[tesla-business-program]]
+- --[IP licensed via]--> [[body-food-system]]
+
+**Входящие:**
+- [[denis-banchenko]] --[founder & CEO]-->
+- [[valeria-ovseannicova]] --[co-founder]-->
+- [[mykhailo-kapustin]] --[co-founder]-->
+- [[vlada-bilovodenko]] --[co-founder]-->
+- [[ivan-savelev]] --[officer]-->
+- [[kyryl-zmiienko]] --[officer]-->
+- [[andrii-kryliuk]] --[officer]-->
+- [[aleksandr-gromyko]] --[officer]-->
+- [[affiliate-commission]] --[revenue routes via]-->
+- [[direct-sales-daat]] --[USD contracting through]-->
+- [[government-contracts]] --[B2G contracting through]-->
+- [[research-grants]] --[grant disbursements via]-->
+- [[crowdfunding-inspira-x]] --[campaign proceeds to]-->
+- [[asrp-group-ubo]] --[Group includes (US operational entity)]-->
+- [[patrons]] --[funds]-->
+- [[investors-non-equity]] --[investor inflows (when activated)]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

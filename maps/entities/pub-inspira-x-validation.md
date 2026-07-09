@@ -1,0 +1,27 @@
+---
+title: "Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback"
+type: publication
+lang: en
+ids: {registry_url: "https://www.researchgate.net/publication/404163473"}
+related: ["[[denis-banchenko]]", "[[inspira-x]]", "[[daat-crystal]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback
+
+**Что:** ResearchGate: https://www.researchgate.net/publication/404163473 · status: ✅ Article
+
+**Тип:** `publication` (см. `_taxonomy.md`)
+
+## Связи
+
+**Исходящие:**
+- --[validates]--> [[inspira-x]]
+- --[validates respiratory biosensor in DAAT stack]--> [[daat-crystal]]
+
+**Входящие:**
+- [[denis-banchenko]] --[co-author]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

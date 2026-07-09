@@ -40,3 +40,14 @@ hardware, AI. Самый связанный слой графа (хаб FBHFS/Hy
   [[hyperbolic-dispersion-cancer]].
 
 > ⚠️ Внешние форки (`JOR_PYMC_V3_1`, `PLFM_RADAR`, биоакустика…) — не собственная память ASRP (§4.6).
+
+## Автодополнено линтом (сироты, привязанные к кластеру)
+- [[astanahub-digital-bridge-2025]]
+- [[cortical-labs-outreach]]
+- [[ecp-2026-04-04-session]]
+- [[gms-patent]]
+- [[mjff-outreach]]
+- [[nci-sbir-fy26]]
+- [[nswc-ihd-outreach]]
+- [[stanford-university]]
+- [[us-doe-lanl]]

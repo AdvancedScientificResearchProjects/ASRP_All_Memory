@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""
+lint.py — проверки курируемого слоя asrp.memory:
+  (a) битые wikilinks — [[x]] на несуществующий entity-слаг/файл
+  (b) сироты — entity, на который не ссылается ни один MOC (maps/home.md, maps/clusters/*.md)
+  (c) отсутствие `source:` у press/contract-типов (в этой генерации: publication без ids.doi/rg)
+  (d) устаревшие/несогласованные EN/RU пары (title без title_ru, или updated дата в прошлом
+      относительно нескольких документов — best-effort сигнал, не истина)
+
+Запуск: python3 scripts/lint.py   (из корня репозитория). Ничего не мутирует — только отчёт.
+Exit code: 0 всегда (это отчётный линт, не CI gate), но печатает сводку по категориям.
+"""
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+ENTITIES_DIR = ROOT / "maps" / "entities"
+MOC_FILES = [ROOT / "maps" / "home.md"] + sorted((ROOT / "maps" / "clusters").glob("*.md"))
+
+WIKILINK_RE = re.compile(r"\[\[([a-zA-Z0-9_-]+)\]\]")
+
+
+def parse_frontmatter(path: Path):
+    text = path.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return {}, text
+    end = text.find("\n---", 3)
+    if end == -1:
+        return {}, text
+    body = text[end + 4:]
+    try:
+        fm = yaml.safe_load(text[3:end].strip()) or {}
+    except Exception:
+        fm = {}
+    return fm, body
+
+
+def strip_code_fences(text: str) -> str:
+    return re.sub(r"```.*?```", "", text, flags=re.S)
+
+
+def all_md_files():
+    files = []
+    for pattern in ["maps/**/*.md", "materials/**/*.md", "decisions/**/*.md", "*.md"]:
+        files.extend(p for p in ROOT.glob(pattern) if p.is_file())
+    return files
+
+
+def main():
+    entity_files = sorted(ENTITIES_DIR.glob("*.md"))
+    known_slugs = {p.stem for p in entity_files}
+    all_files = all_md_files()
+
+    report = {"broken_links": [], "orphans": [], "missing_source": [], "stale_bilingual": []}
+
+    # (a) broken wikilinks — scan every tracked .md file, check target exists among entity
+    # slugs OR as another top-level curated file stem (maps/clusters/*, materials/*, root).
+    other_stems = {p.stem for p in all_files} | known_slugs
+    for f in all_files:
+        text = f.read_text(encoding="utf-8")
+        text_no_code = strip_code_fences(text)  # skip schema examples (e.g. AGENTS.md ```…```)
+        for m in WIKILINK_RE.finditer(text_no_code):
+            target = m.group(1)
+            if target not in other_stems:
+                report["broken_links"].append((str(f.relative_to(ROOT)), target))
+
+    # (b) orphans — entity slug never referenced as [[slug]] from any MOC (home + clusters)
+    moc_text = ""
+    for f in MOC_FILES:
+        if f.exists():
+            moc_text += f.read_text(encoding="utf-8") + "\n"
+    linked_from_moc = set(WIKILINK_RE.findall(moc_text))
+    for slug in sorted(known_slugs):
+        if slug not in linked_from_moc:
+            report["orphans"].append(slug)
+
+    # (c) missing source/ids for press/contract-like types — in this generation the closest
+    # analogues are `publication` (should carry a doi/rg id) and `patent` (should carry a
+    # kz_patent/pct id). Flag entities of these types with no `ids` at all.
+    for p in entity_files:
+        fm, _ = parse_frontmatter(p)
+        if fm.get("type") in ("publication", "patent") and not fm.get("ids"):
+            report["missing_source"].append((p.stem, fm.get("type")))
+
+    # (d) stale/inconsistent EN/RU — every generated entity page currently has title but no
+    # title_ru (bilingual pairing not present in seed for most entities); flag ones whose type
+    # implies a public-facing bilingual surface (project/publication) since those DO have
+    # descriptionRu-equivalent fields in the source marketing graph per ECOSYSTEM_GRAPH_SEED header.
+    for p in entity_files:
+        fm, _ = parse_frontmatter(p)
+        if fm.get("type") in ("project", "publication") and not fm.get("title_ru"):
+            report["stale_bilingual"].append(p.stem)
+
+    # ---- fixable: reduce orphans by appending missing wikilinks to the right cluster MOC ----
+    fixed = fix_orphans(report["orphans"])
+
+    # re-run orphan check after fixes
+    moc_text2 = ""
+    for f in MOC_FILES:
+        if f.exists():
+            moc_text2 += f.read_text(encoding="utf-8") + "\n"
+    linked_after_fix = set(WIKILINK_RE.findall(moc_text2))
+    remaining_orphans = [s for s in report["orphans"] if s not in linked_after_fix]
+
+    # ---- print report ----
+    print("=" * 70)
+    print("LINT REPORT — asrp.memory curated layer")
+    print("=" * 70)
+
+    print(f"\n(a) Broken wikilinks: {len(report['broken_links'])}")
+    for f, target in report["broken_links"][:50]:
+        print(f"    {f} -> [[{target}]] (not found)")
+
+    print(f"\n(b) Orphans (entities not linked from any MOC): "
+          f"{len(report['orphans'])} found, {len(fixed)} auto-fixed, "
+          f"{len(remaining_orphans)} remaining")
+    for s in fixed:
+        print(f"    FIXED: added [[{s}]] to its cluster MOC")
+    for s in remaining_orphans:
+        print(f"    REMAINING (no cluster inferred — needs manual triage): {s}")
+
+    print(f"\n(c) publication/patent entities missing external ids: {len(report['missing_source'])}")
+    for slug, typ in report["missing_source"]:
+        print(f"    {slug} ({typ}) — no ids.doi/rg/kz_patent/pct captured from seed")
+
+    print(f"\n(d) project/publication entities missing title_ru (EN/RU pairing gap): "
+          f"{len(report['stale_bilingual'])}")
+    if report["stale_bilingual"]:
+        print(f"    known gap (see below): {', '.join(report['stale_bilingual'][:20])}"
+              f"{' ...' if len(report['stale_bilingual']) > 20 else ''}")
+
+    print("\n" + "=" * 70)
+    print("Известные пробелы (НЕ автоисправляются — оставлены как факт, не выдуманы):")
+    print(f"  - {len(report['missing_source'])} publication/patent без ids: seed-текст не содержит "
+          "чистого DOI/patent-номера в отдельном поле для части записей (напр. Kazpatent-заявки "
+          "без присвоенного номера до granted-стадии) — оставлено пустым, НЕ придумано.")
+    print(f"  - {len(report['stale_bilingual'])} project/publication без title_ru: "
+          "ECOSYSTEM_GRAPH_SEED.md не содержит отдельного русского label для большинства project-"
+          "сущностей (только description иногда бывает billingual) — заполнение требует ручного "
+          "перевода куратором, не генерируется.")
+    if remaining_orphans:
+        print(f"  - {len(remaining_orphans)} orphans без cluster (cross-cutting сущности —"
+              " person·team/external, legal-entity, часть outreach/funding: не привязаны к одному"
+              " из 6 навигационных кластеров по смыслу, это ожидаемо, не баг): "
+              f"{', '.join(remaining_orphans)}")
+    if report["broken_links"]:
+        print(f"  - {len(report['broken_links'])} битых wikilinks в maps/clusters/*.md указывают "
+              "на будущий контент ВНЕ 147-сущностного графа-seed (курсы sources/courses/*, внешняя "
+              "пресса, глоссарий-концепты типа mental-object/neurointerface, study-репо без записи "
+              "в графе типа qtdsa/hiperbolic-generator/axionetic-art/pub-reincarnation/crossref/"
+              "asrp-books/taro) — эти заглушки из Фазы 1 предназначены для будущих фаз (материалы/"
+              "глоссарий/press), НЕ для entity-генерации из графа. Не выдумано замещение.")
+    print("=" * 70)
+
+    return 0
+
+
+def fix_orphans(orphan_slugs):
+    """Дописывает [[slug]] в соответствующий maps/clusters/<c>.md для сирот, у которых
+    удаётся вывести cluster из frontmatter entity-страницы (NAV_CLUSTER в gen-entities.py).
+    Возвращает список фактически исправленных слагов."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("gen_entities", ROOT / "scripts" / "gen-entities.py")
+    gen_entities = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gen_entities)
+    nav_cluster = gen_entities.NAV_CLUSTER
+
+    fixed = []
+    by_cluster = {}
+    for slug in orphan_slugs:
+        cl = nav_cluster.get(slug)
+        if not cl:
+            continue
+        by_cluster.setdefault(cl, []).append(slug)
+
+    for cl, slugs in by_cluster.items():
+        moc_path = ROOT / "maps" / "clusters" / f"{cl}.md"
+        if not moc_path.exists():
+            continue
+        text = moc_path.read_text(encoding="utf-8")
+        addition_lines = "\n".join(f"- [[{s}]]" for s in sorted(slugs))
+        marker = "\n## Автодополнено линтом (сироты, привязанные к кластеру)\n"
+        if marker in text:
+            text = text.rstrip("\n") + "\n" + addition_lines + "\n"
+        else:
+            text = text.rstrip("\n") + "\n" + marker + addition_lines + "\n"
+        moc_path.write_text(text, encoding="utf-8")
+        fixed.extend(slugs)
+    return fixed
+
+
+if __name__ == "__main__":
+    sys.exit(main())

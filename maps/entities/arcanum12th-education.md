@@ -1,0 +1,34 @@
+---
+title: "Arcanum12th.education"
+type: project
+lang: en
+cluster: education
+related: ["[[gfs]]", "[[arcanum12th-bot]]", "[[gms]]", "[[kapusta-money]]", "[[asrp-tech]]", "[[pub-grivtsova-stress]]", "[[tiktok-arcanum12th]]", "[[youtube-arcanum12th]]", "[[asrp-dance]]", "[[hyperbolic-saccharomyces]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# Arcanum12th.education
+
+**Что:** Educational platform · raw biological-data source (genetic, EEG, GSR, ANS)
+
+**Тип:** `project` (см. `_taxonomy.md`)
+
+## Связи
+
+**Исходящие:**
+- --[feeds raw biological data to (genetic / EEG / GSR / ANS)]--> [[gfs]]
+- --[courses + bot are dual data sources]--> [[arcanum12th-bot]]
+- --[feeds biological data → analytical layer]--> [[gms]]
+- --[presented on the projects portfolio]--> [[asrp-tech]]
+- --[publishes via]--> [[tiktok-arcanum12th]]
+- --[publishes via]--> [[youtube-arcanum12th]]
+
+**Входящие:**
+- [[kapusta-money]] --[promotes accurate contributors]-->
+- [[pub-grivtsova-stress]] --[method used in]-->
+- [[asrp-dance]] --[taught at]-->
+- [[hyperbolic-saccharomyces]] --[lab study by]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -34,3 +34,6 @@ updated: 2026-07-09
 
 > ⚠️ Мёртвые домены: asrp.exchange (NXDOMAIN), asrp.market (NXDOMAIN), asrp.shop (TLS error) —
 > контент существует только как project-страницы asrp.tech.
+
+## Автодополнено линтом (сироты, привязанные к кластеру)
+- [[youtube-asrpfashion]]

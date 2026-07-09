@@ -1,0 +1,47 @@
+---
+title: "ASRP ТОО ПНИР (Kazakhstan)"
+type: legal-entity
+lang: en
+ids: {pct: "PCT 412362", registry_url: "https://kyc.kz/search/bin/***REMOVED***"}
+related: ["[[denis-banchenko]]", "[[fbhfs-patent]]", "[[inspira-x-patent]]", "[[drift-patent]]", "[[gfs-patent]]", "[[gms-patent]]", "[[banchenko-technology-patent]]", "[[kazpatent]]", "[[biophotonic-patent]]", "[[axionetic-patent]]", "[[asrp-group-ubo]]", "[[daat-crystal]]"]
+status: verified
+updated: 2026-07-09
+---
+
+# ASRP ТОО ПНИР (Kazakhstan)
+
+**Метаданные:** jurisdiction=Kazakhstan · Baikonur · registry=https://kyc.kz/search/bin/***REMOVED***
+
+**Что:** 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN ***REMOVED***, Baikonur, 27 Jan 2024) holds the patent portfolio — 8 patents, 6 Kazpatent + PCT 412362 + biophotonic + ASRP.art. This mak…
+
+**Тип:** `legal-entity` (см. `_taxonomy.md`)
+
+## Связи
+
+**Исходящие:**
+- --[owns]--> [[fbhfs-patent]]
+- --[owns]--> [[inspira-x-patent]]
+- --[owns]--> [[drift-patent]]
+- --[owns]--> [[gfs-patent]]
+- --[owns]--> [[gms-patent]]
+- --[owns]--> [[banchenko-technology-patent]]
+- --[files at]--> [[kazpatent]]
+- --[owns]--> [[biophotonic-patent]]
+- --[owns]--> [[axionetic-patent]]
+- --[IP licensed via]--> [[daat-crystal]]
+- --[IP licensed via]--> [[asrp-fashion]]
+- --[IP licensed via]--> [[hyperbolic-blood-plasma]]
+- --[IP licensed via]--> [[inspira-x]]
+- --[IP licensed via]--> [[asrp-drift]]
+- --[IP licensed via]--> [[gfs]]
+- --[IP licensed via]--> [[gms]]
+- --[IP licensed via]--> [[arcanum12th-bot]]
+- --[IP licensed via]--> [[asrp-art]]
+- --[IP licensed via]--> [[hyperbolic-agricultural]]
+
+**Входящие:**
+- [[denis-banchenko]] --[formal sole executive (legal-technical only)]-->
+- [[asrp-group-ubo]] --[Group includes (KZ patent-holding entity)]-->
+
+---
+_Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

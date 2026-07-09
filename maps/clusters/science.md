@@ -39,3 +39,9 @@ research-хаб (3 потока: study-репо ↔ ResearchGate ↔ журна�
 
 > ⚠️ Тип издания фиксировать в метаданных: OAText/Opast/Science Excel числятся в pay-to-publish списках;
 > мейнстрим портфеля — Moscow Economic Journal (ВАК). Честная внутренняя картина.
+
+## Автодополнено линтом (сироты, привязанные к кластеру)
+- [[asrp-science]]
+- [[uspto-copyright-office]]
+- [[linkedin-group-asrp-science]]
+- [[tiktok-asrp-science]]
