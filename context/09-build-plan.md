@@ -41,18 +41,19 @@
 - Authorship форков (`JOR_PYMC_V3_1`/`PLFM_RADAR`/`Sensorized-Soft-Skin`/`Elephant-choruses`) = `isFork` → исключены.
 - `asrp.media-backup` пустой (не источник); контент/пресса живут в `asrp.tech-backup` (`documents_content_*.json`).
 - «Слепота Grep к субмодулям» = миф (проверено эмпирически, §2d) → MCP не обязателен из-за субмодулей.
+- **Личная копия** `Kapustin2000/arcanum12th-documents` (213 MB, 2024) vs org (37 MB, 2026) — из личного
+  аккаунта **ничего не брать**; канон = org-версия, даже несмотря на 6× размер личной копии.
 
 ### НАСТОЯЩИЕ развилки для владельца (нужно решение):
 1. **Тяжёлые study-репо** (2.4 GB Saccharomyces, 948 MB BloodPlasma): стаб-репо «abstract+pointer» vs
    `update=none`-субмодуль? (влияет на клон-профиль всей памяти).
 2. **Патентные репо** под личным `denisbanchenko` (7 шт) — переносить/зеркалировать в org? (governance).
-3. **Личная копия** `Kapustin2000/arcanum12th-documents` (213 MB, 2024) vs org (37 MB, 2026) — сверить, какая канон.
-4. **Приоритет 1-й итерации:** какие из НОВЫХ репо (research-hub, press, science-documents, av-archive, books,
+3. **Приоритет 1-й итерации:** какие из НОВЫХ репо (research-hub, press, science-documents, av-archive, books,
    grants, corporate-records, website-content) делаем сразу, а какие во 2-ю волну?
-5. **research-хаб** — отдельный репо (текущее решение) vs слой внутри `asrp.memory`.
-6. **PII студентов** (EEG/генетика/сны) и неопубликованные онко-наблюдения — подтвердить полный запрет в git.
-7. **Имена/неймспейс** новых репо (точки в именах: `asrp.research-hub` vs `asrp-research-hub`).
-8. **`asrp.science-documents`**: строить ли пайплайн извлечения журнала (БД тонкая — проверить наполнение сначала).
+4. **research-хаб** — отдельный репо (текущее решение) vs слой внутри `asrp.memory`.
+5. **PII студентов** (EEG/генетика/сны) и неопубликованные онко-наблюдения — подтвердить полный запрет в git.
+6. **Имена/неймспейс** новых репо (точки в именах: `asrp.research-hub` vs `asrp-research-hub`).
+7. **`asrp.science-documents`**: строить ли пайплайн извлечения журнала (БД тонкая — проверить наполнение сначала).
 
 > 💡 Шаблон структуры: `wirebee-memory` — готовая per-partner «вторая память» (ADR + investigations +
 > materials + work-log + memory-policy). Sonnet берёт её как ОБРАЗЕЦ (ADR-0001 = «second-memory-repository»).
