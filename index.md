@@ -348,7 +348,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | путь | update | SHA | статус |
 |---|---|---|---|
 | `sources/courses-hub` | `none` | `7e75fc444e` | private — not fetched (update=none) |
-| `sources/ecosystem-map` | `checkout` | `cfd19407c1` | registered — not initialized |
+| `sources/ecosystem-map` | `checkout` | `cfd19407c1` | initialized |
 | `sources/knowledge/media-documents` | `none` | `e8fd2ce313` | private — not fetched (update=none) |
 | `sources/knowledge/arcanum12th-documents` | `none` | `e947188daf` | private — not fetched (update=none) |
 | `sources/knowledge/presentations` | `none` | `8cc4e636c4` | private — not fetched (update=none) |
@@ -363,7 +363,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/legal/patents-hub` | `none` | `72e9e1ca34` | private — not fetched (update=none) |
 | `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
 | `sources/press` | `none` | `37e8f24a35` | private — not fetched (update=none) |
-| `sources/research-hub` | `none` | `013482ddf3` | private — not fetched (update=none) |
+| `sources/research-hub` | `none` | `90bdd514ce` | private — not fetched (update=none) |
 | `sources/website-content/tech` | `none` | `f6c1058beb` | private — not fetched (update=none) |
 | `sources/website-content/science` | `none` | `991da1ab22` | private — not fetched (update=none) |
 | `sources/website-content/media` | `none` | `60452aed02` | private — not fetched (update=none) |
