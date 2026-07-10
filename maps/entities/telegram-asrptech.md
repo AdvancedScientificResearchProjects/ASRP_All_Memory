@@ -5,7 +5,7 @@ lang: en
 cluster: media
 related: ["[[asrp-tech]]", "[[telegram-broadcast-2026-04-20]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Telegram @ASRPtech

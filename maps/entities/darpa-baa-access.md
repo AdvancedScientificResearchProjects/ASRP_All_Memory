@@ -4,7 +4,7 @@ type: accreditation
 lang: en
 related: ["[[darpa]]", "[[asrp-llc-florida]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # DARPA BAA proposal-portal access

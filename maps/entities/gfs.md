@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-exchange]]", "[[kapusta-money]]", "[[gfs-patent]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-forecasting-banchenko-technology]]", "[[government-contracts]]", "[[theta-hackathon-berlin]]", "[[astanahub-digital-bridge-2025]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # GFS — Global Forecasting System

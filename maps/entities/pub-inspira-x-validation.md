@@ -5,7 +5,7 @@ lang: en
 ids: {registry_url: "https://www.researchgate.net/publication/404163473"}
 related: ["[[denis-banchenko]]", "[[inspira-x]]", "[[daat-crystal]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback

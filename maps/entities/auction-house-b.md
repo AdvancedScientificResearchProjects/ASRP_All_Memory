@@ -5,7 +5,7 @@ lang: en
 cluster: consciousness
 related: ["[[asrp-art]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Top-tier auction house B (Phase-4)

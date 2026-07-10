@@ -4,7 +4,7 @@ type: person·team
 lang: en
 related: ["[[asrp-llc-florida]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Kyryl Zmiienko

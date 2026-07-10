@@ -38,7 +38,8 @@ def parse_frontmatter(path: Path):
 
 def collect_docs():
     docs = []
-    for pattern in ["maps/**/*.md", "materials/**/*.md", "decisions/**/*.md", "*.md"]:
+    for pattern in ["maps/**/*.md", "materials/**/*.md", "decisions/**/*.md",
+                    "investigations/**/*.md", "*.md"]:
         for p in ROOT.glob(pattern):
             if p.name == "index.md" or p.is_dir():
                 continue
@@ -49,6 +50,19 @@ def collect_docs():
     return docs
 
 
+def count_edges():
+    """Число рёбер в графе-seed = строки с `--[тип]-->` минус легенда. Считаем, не хардкодим."""
+    seed = ROOT / "ECOSYSTEM_GRAPH_SEED.md"
+    if not seed.exists():
+        return None
+    n = 0
+    for line in seed.read_text(encoding="utf-8").splitlines():
+        s = line.strip()
+        if s.startswith("- ") and "--[" in s and "]-->" in s and "(from" not in s:
+            n += 1
+    return n
+
+
 def main():
     docs = collect_docs()
     entities = [d for d in docs if str(d["path"]).startswith("maps/entities/")]
@@ -57,9 +71,11 @@ def main():
     lines = []
     lines.append("# asrp.memory")
     lines.append("")
+    n_edges = count_edges()
+    edges_txt = f" / {n_edges} связей" if n_edges else ""
     lines.append("> Вторая память экосистемы Advanced Scientific Research Projects (ASRP): "
                  f"курируемый навигационный слой («мозг») + {len(entities)} entity-страниц, "
-                 "сгенерированных из графа онтологии (147 сущностей / 256 связей), поверх "
+                 f"сгенерированных из графа онтологии ({len(entities)} сущностей{edges_txt}), поверх "
                  "субмодулей sources/ (материалы, холодное хранилище). Начни с index.md, затем "
                  "иди по кластерным MOC в maps/clusters/, затем в maps/entities/<slug>.md.")
     lines.append("")

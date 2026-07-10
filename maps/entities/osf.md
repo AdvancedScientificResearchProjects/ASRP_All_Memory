@@ -5,7 +5,7 @@ lang: en
 cluster: science
 related: ["[[hyperbolic-plants]]", "[[hyperbolic-fish-caviar]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Open Science Framework (OSF)

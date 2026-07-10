@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[gfs]]", "[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-exchange]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Kapusta.money

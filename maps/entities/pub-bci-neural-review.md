@@ -5,7 +5,7 @@ lang: en
 ids: {registry_url: "https://www.researchgate.net/publication/396126506"}
 related: ["[[denis-banchenko]]", "[[asrp-drift]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # BCI Systems and Neural Interfaces — ASRP Research Group Technical Review

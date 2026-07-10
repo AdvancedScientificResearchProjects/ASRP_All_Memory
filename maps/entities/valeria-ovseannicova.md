@@ -4,7 +4,7 @@ type: person·team
 lang: en
 related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-banchenko-market]]", "[[tiktok-ovseannikova]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Valeria A. Ovseannicova

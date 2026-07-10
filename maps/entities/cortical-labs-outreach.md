@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[natasha-cortical-labs-contact]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]", "[[cortical-labs]]", "[[linkedin-asrp-llc]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Cortical Labs — active negotiations (2026-Q2)

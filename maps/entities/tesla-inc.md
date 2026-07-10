@@ -4,7 +4,7 @@ type: institution
 lang: en
 related: ["[[tesla-business-program]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Tesla Inc.

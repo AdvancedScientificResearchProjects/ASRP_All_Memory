@@ -3,9 +3,9 @@ title: "ASRP ТОО ПНИР (Kazakhstan)"
 type: legal-entity
 lang: en
 ids: {pct: "PCT 412362", registry_url: "https://kyc.kz/search/bin/240140033296"}
-related: ["[[denis-banchenko]]", "[[fbhfs-patent]]", "[[inspira-x-patent]]", "[[drift-patent]]", "[[gfs-patent]]", "[[gms-patent]]", "[[banchenko-technology-patent]]", "[[kazpatent]]", "[[biophotonic-patent]]", "[[axionetic-patent]]", "[[asrp-group-ubo]]", "[[daat-crystal]]"]
+related: ["[[denis-banchenko]]", "[[fbhfs-patent]]", "[[inspira-x-patent]]", "[[drift-patent]]", "[[gfs-patent]]", "[[gms-patent]]", "[[banchenko-technology-patent]]", "[[kazpatent]]", "[[biophotonic-patent]]", "[[axionetic-patent]]", "[[asrp-group-ubo]]", "[[daat-crystal]]", "[[asrp-fashion]]", "[[hyperbolic-blood-plasma]]", "[[inspira-x]]", "[[asrp-drift]]", "[[gfs]]", "[[gms]]", "[[arcanum12th-bot]]", "[[asrp-art]]", "[[hyperbolic-agricultural]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP ТОО ПНИР (Kazakhstan)

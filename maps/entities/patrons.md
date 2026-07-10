@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[alexander-ovsyannikov]]", "[[tatyana-burilova]]", "[[lev-shishkin]]", "[[olena-mutsalkhanova-yushchenko]]", "[[vlada-bilovodenko]]", "[[irina-grivtsova]]", "[[asrp-llc-florida]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Patrons (≈$165k cumulative)

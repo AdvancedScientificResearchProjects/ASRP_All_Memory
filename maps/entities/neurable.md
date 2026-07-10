@@ -5,7 +5,7 @@ lang: en
 cluster: consciousness
 related: ["[[asrp-drift]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Neurable

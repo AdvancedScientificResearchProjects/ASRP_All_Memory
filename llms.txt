@@ -5,6 +5,9 @@
 ## Канон
 - [Taxonomy](./_taxonomy.md)
 - [ADR-0001 — Second Memory Repository](./decisions/ADR-0001-second-memory-repository.md)
+- [ADR-0002 — Canonical Writable Layer & Derived Graph](./decisions/ADR-0002-canonical-writable-layer.md)
+- [Fable Second-Opinion Review of the Liveness Audit (2026-07-10)](./investigations/2026-07-10-fable-review.md)
+- [Liveness Audit — asrp.memory (2026-07-10)](./investigations/2026-07-10-liveness-audit.md)
 - [Work Log](./log.md)
 - [Memory Policy](./memory-policy.md)
 - [index.md](./index.md) — мастер-каталог (генерируется)

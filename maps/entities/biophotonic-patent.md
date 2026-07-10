@@ -6,7 +6,7 @@ cluster: rnd
 ids: {kz_patent: "KZ 2025/1097.1"}
 related: ["[[asrp-too-pnir-kazakhstan]]", "[[inspira-x]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # KZ 2025/1097.1 — Biophotonic Neurodiagnostic System

@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[michael-j-fox-foundation]]", "[[research-grants]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # MJFF — neurodegenerative outreach (private)

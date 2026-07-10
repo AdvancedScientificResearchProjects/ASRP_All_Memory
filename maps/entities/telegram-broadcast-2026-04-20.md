@@ -4,7 +4,7 @@ type: event
 lang: en
 related: ["[[daat-crystal]]", "[[telegram-asrptech]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Telegram broadcast 2026-04-20 — Forbes-list wearers

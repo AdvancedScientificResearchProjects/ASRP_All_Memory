@@ -5,7 +5,7 @@ lang: en
 cluster: media
 related: ["[[asrp-llc-florida]]", "[[cortical-labs-outreach]]", "[[nswc-ihd-outreach]]", "[[stanford-nolan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC

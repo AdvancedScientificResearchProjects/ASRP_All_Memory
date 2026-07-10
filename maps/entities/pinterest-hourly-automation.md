@@ -5,7 +5,7 @@ lang: en
 cluster: media
 related: ["[[asrp-media]]", "[[pinterest-boards-planned]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Pinterest hourly-automation — SEO discovery class

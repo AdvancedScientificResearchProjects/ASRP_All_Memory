@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[research-grants]]", "[[seeds-agri-inputs-cluster]]", "[[osf]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Hyperbolic Field Plants Study

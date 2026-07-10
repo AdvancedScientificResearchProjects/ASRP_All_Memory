@@ -5,7 +5,7 @@ lang: en
 ids: {us_copyright: "TXu002116250"}
 related: ["[[body-food-system]]", "[[asrp-llc-florida]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # US Copyright TXu002116250 — Body Food System

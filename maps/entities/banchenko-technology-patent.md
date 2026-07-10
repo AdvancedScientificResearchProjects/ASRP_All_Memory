@@ -4,7 +4,7 @@ type: patent
 lang: en
 related: ["[[arcanum12th-bot]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Banchenko-Technology Set (Kazpatent)

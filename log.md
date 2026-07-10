@@ -4,13 +4,56 @@ title_ru: "Журнал работ"
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # log.md — append-only журнал
 
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
+
+- **2026-07-11 — исправления Phase 0 (ADR-0002) + регенерация.** Реализованы механические фиксы из
+  аудита/ревью, источник генерации НЕ менялся (kumu-миграция = Phase 1, ждёт владельца — см.
+  `decisions/ADR-0002-canonical-writable-layer.md`). Скрипты: снят cap `related[:12]` (T1/T2 —
+  asrp-llc-florida теперь 23 связи, не 12); даты не захардкожены в gen-entities/gen-index (B2);
+  regex kz_patent требует цифру → нет мусорного `ids:{kz_patent:"KZ/"}` (B3a); счётчики
+  сущностей/рёбер вычисляются в gen-llms (B9); `lint.py` мутирует только под `--fix`, добавлена
+  проверка (e) ключей `ids` вне словаря (T3, B3b); `submodule_walk` показывает реальный статус диска
+  (C3 — 4 субмодуля теперь «initialized»); убран dead-ref `asrp-books` (T5). Канон: init-команда с
+  `--checkout` в CLAUDE.md/AGENTS.md/index.md (C2); единая точка входа = index.md (C6); словарь ключей
+  `ids` расширен в схеме AGENTS.md (B3b); typo в chronology исправлен, перенесён в раздел 2019 (C7);
+  `investigations/**` подключён к index.md/llms.txt/lint (B7); добавлен `.gitignore` (pycache).
+  Контент через seed (переживает regen): UK-юрлицо помечено DISSOLVED/UNVERIFIED вместо ложного
+  «reinstatement, verified» (B4 — протокол больше не выдаёт уверенную ложь); GFS-патент получил
+  `KZ 2025/1096.1` (C1). Перегенерированы 147 entity + index.md + llms.txt (index.md заодно исправил
+  устаревший gitlink research-hub). lint (read-only): 27 broken (baseline-заглушки), 31 orphan
+  (cross-cutting), 2 patent без id (GMS/banchenko-technology — номера нет в реестре, не выдумано),
+  34 без title_ru (закроется Phase 1 из kumu), (e)=0. PII/секретов не добавлено.
+
+- **2026-07-10 — Fable second-opinion поверх аудита (investigations).** Независимая adversarial-проверка
+  (Claude Fable 5) → `investigations/2026-07-10-fable-review.md`. Все 7 load-bearing находок аудита
+  подтверждены до цифры. Ключевое, что аудит пропустил: **seed — не первоисточник**, а расплющенная
+  ручная копия живого `sources/ecosystem-map/graph/asrp_kumu.json` (совпадение ребро-в-ребро; JSON
+  богаче — `descriptionRu` 147/147, `labelRu` 144, `status` 52) → развилка ADR-0002 «seed vs entity»
+  неверна, канон = kumu JSON, `gen-entities.py` должен читать его напрямую + drift-check. Новые дефекты:
+  B2 даты захардкожены (`gen-entities.py:23`, `gen-index.py:105`) — свежесть мертва by construction;
+  B3 грязный `ids:{kz_patent:"KZ/"}` + ключи вне схемы; B4 протокол выдаёт уверенно-ложный ответ про
+  UK-юрлицо (entity «reinstatement/verified» vs identifiers «DISSOLVED 2019»); B8 regen затирает ручную
+  прозу; B6 токен-экономика инвертирована; B7 investigations/ вне глобов конвейера. Тезис: единственный
+  writable-слой = `materials/`, граф — производная read-only навигация из kumu. Addendum вписан в
+  `2026-07-10-liveness-audit.md`; исправлен frontmatter `updated` этого лога (был 2026-07-09).
+
+- **2026-07-10 — аудит живости (investigations).** Проведён глубокий аудит второй памяти →
+  `investigations/2026-07-10-liveness-audit.md`. Вердикт: память «родилась, но не живёт» — 0 событий
+  ingest с момента генерации 8–9 июля, все 164 файла заморожены на `updated: 2026-07-09`, 147/147
+  entity-страниц — скелет без тела. Подтверждены дефекты: T1 `related[:12]` режет рёбра у 5 хаб-узлов
+  (`scripts/gen-entities.py:334`; asrp-llc-florida −11, asrp-too-pnir −9) → T2 27 асимметричных рёбер
+  во frontmatter; T3 `lint.py` мутирует MOC вопреки докстрингу (`## Автодополнено линтом` во всех 6
+  кластерах); C1 seed↔`identifiers.md` дрейф (GFS-патент `KZ 2025/1096.1` есть в реестре, нет в entity);
+  C2 команда init субмодулей сломана (нужен `--checkout` для `update=none`); C4/C5 docs/README устарели
+  после консолидации хабов. PII/секретов в git НЕТ (policy соблюдена). Роадмап оживления — 3 горизонта,
+  предложенный старт: Горизонт 1 + ADR-0002. Файлы контента/скриптов НЕ менялись — только зафиксирован
+  аудит (investigations + этот лог).
 
 - **2026-07-09 — машинный слой сгенерирован (Фаза 3).** `scripts/gen-entities.py` спарсил
   `ECOSYSTEM_GRAPH_SEED.md` → 147 entity-страниц `maps/entities/<slug>.md` (256 типизированных

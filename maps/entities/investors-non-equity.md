@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[investor-outreach-log]]", "[[asrp-llc-florida]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Investors (non-equity)

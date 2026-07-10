@@ -6,7 +6,7 @@ cluster: rnd
 ids: {kz_patent: "KZ 413554"}
 related: ["[[asrp-drift]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # KZ 413554 — ASRP.drift Neurointegration

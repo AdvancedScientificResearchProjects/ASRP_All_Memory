@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[nswc-ihd-outreach]]", "[[robert-cardillo]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # NSWC IHD / NAVSEA

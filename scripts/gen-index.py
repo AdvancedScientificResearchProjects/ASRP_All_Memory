@@ -8,6 +8,7 @@ gen-index.py — генерирует index.md (курируемый масте�
 """
 import sys
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 
 import yaml  # PyYAML — если недоступен, см. fallback ниже
@@ -57,7 +58,8 @@ def parse_frontmatter(path: Path):
 
 def collect_docs():
     docs = []
-    for pattern in ["maps/**/*.md", "materials/**/*.md", "decisions/**/*.md", "*.md"]:
+    for pattern in ["maps/**/*.md", "materials/**/*.md", "decisions/**/*.md",
+                    "investigations/**/*.md", "*.md"]:
         for p in ROOT.glob(pattern):
             if p.name == "index.md" or p.is_dir():
                 continue
@@ -86,7 +88,9 @@ def render_sources_section():
             lines.append(f"| `{e['path']}` | `{e['update']}` | `{sha}` | {e['status']} |")
     lines.append("")
     lines.append(f"_Всего субмодулей: {len(entries)}. "
-                 "Инициализация: `git submodule update --init --depth 1 sources/<x>` (предразрешено, см. AGENTS.md)._")
+                 "Инициализация: `git submodule update --init --checkout --depth 1 sources/<x>` "
+                 "(флаг `--checkout` обязателен: без него субмодули с `update=none` тихо "
+                 "пропускаются с exit 0; предразрешено, см. AGENTS.md)._")
     return "\n".join(lines)
 
 
@@ -102,7 +106,7 @@ def main():
     lines.append("type: moc")
     lines.append("lang: en")
     lines.append("status: verified")
-    lines.append("updated: 2026-07-09")
+    lines.append(f"updated: {date.today().isoformat()}")
     lines.append("---")
     lines.append("")
     lines.append("# index.md — курируемый мастер-каталог")

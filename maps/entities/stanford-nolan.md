@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[garry-nolan]]", "[[calendar-admin-stanford]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]", "[[stanford-university]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[linkedin-asrp-llc]]", "[[va]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Stanford / Nolan Lab — admin handoff (Feb 2026)

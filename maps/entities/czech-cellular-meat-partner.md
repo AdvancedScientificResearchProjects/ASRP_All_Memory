@@ -4,7 +4,7 @@ type: institution
 lang: en
 related: ["[[cultured-meat-outreach]]", "[[cultured-meat-cluster]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Czech cellular-meat partner (name withheld)

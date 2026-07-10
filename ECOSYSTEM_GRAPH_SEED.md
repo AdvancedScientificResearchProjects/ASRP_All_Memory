@@ -9,7 +9,7 @@
 ### legal-entity (3)
 - **ASRP LLC (Florida)** · jurisdiction=USA · Florida · registry=https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC · filed=2017-10-10 — Advanced Scientific Research Projects LLC · Florida #L17000209665 · operational/commercial entity (Tesla Business Program, DARPA BAA, USD contracting)
 - **ASRP ТОО ПНИР (Kazakhstan)** · jurisdiction=Kazakhstan · Baikonur · registry=https://kyc.kz/search/bin/240140033296 — 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN 240140033296, Baikonur, 27 Jan 2024) holds the patent portfolio — 8 patents, 6 Kazpatent + PCT 412362 + biophotonic + ASRP.art. This mak…
-- **ASRP UK entity (reinstatement)** · jurisdiction=United Kingdom — Currently undergoing corporate-status reinstatement
+- **ASRP UK entity (reinstatement)** · jurisdiction=United Kingdom · Companies House 11022831 — ⚠ per registry DISSOLVED 2019-03-26; reinstatement claimed but UNVERIFIED — see materials/identifiers.md caveat (a)
 
 ### person · team (10)
 - **Valeria A. Ovseannicova** · role=Co-Founder & CBE (Chief Biomedical Engineer) — plasma/agri/yeast protocol authorship + reproduction
@@ -68,7 +68,7 @@
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — Kazpatent · scientific base for DAAT Crystal + ASRP.fashion + plasma study
 - **KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis** — Kazpatent · formal exam done · substantive pending
 - **KZ 413554 — ASRP.drift Neurointegration** — Kazpatent · ASRP.drift AI peer-reviewed publication
-- **GFS — Global Forecasting System (Kazpatent)** — Kazpatent · documents Kapusta rating-substrate mechanism
+- **GFS — Global Forecasting System (Kazpatent)** — Kazpatent KZ 2025/1096.1 · documents Kapusta rating-substrate mechanism
 - **GMS — Global Mental System (Kazpatent)** — Kazpatent · meta-cluster architecture
 - **Banchenko-Technology Set (Kazpatent)** — Kazpatent · combined methods (dream-sync, mnemonic sync, GFS, market)
 - **US Copyright TXu002116250 — Body Food System** — US Copyright Office · Body Food System personalised-nutrition methodology

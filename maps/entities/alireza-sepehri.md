@@ -4,7 +4,7 @@ type: person·team
 lang: en
 related: ["[[pub-gms-gfs-whitepaper]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Alireza Sepehri

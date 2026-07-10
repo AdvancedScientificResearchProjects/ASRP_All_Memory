@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]", "[[research-grants]]", "[[bioreactor-algae-cluster]]", "[[seeds-agri-inputs-cluster]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Hyperbolic_Field_Agricultural_Study

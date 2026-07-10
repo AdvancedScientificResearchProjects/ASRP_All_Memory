@@ -4,14 +4,14 @@ type: legal-entity
 lang: en
 related: ["[[asrp-group-ubo]]", "[[denis-banchenko]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP UK entity (reinstatement)
 
-**Метаданные:** jurisdiction=United Kingdom
+**Метаданные:** jurisdiction=United Kingdom · Companies House 11022831
 
-**Что:** Currently undergoing corporate-status reinstatement
+**Что:** ⚠ per registry DISSOLVED 2019-03-26; reinstatement claimed but UNVERIFIED — see materials/identifiers.md caveat (a)
 
 **Тип:** `legal-entity` (см. `_taxonomy.md`)
 

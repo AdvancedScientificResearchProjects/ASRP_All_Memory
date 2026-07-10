@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[doe-los-alamos]]", "[[jinr-dubna]]", "[[government-contracts]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[boeing]]", "[[va]]", "[[us-doe-lanl]]", "[[vadim-chernobrov]]", "[[bob-lazar]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # UAP_Reverse_Engineering_Study

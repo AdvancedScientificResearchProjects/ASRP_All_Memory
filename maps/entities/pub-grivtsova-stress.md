@@ -5,7 +5,7 @@ lang: en
 ids: {registry_url: "https://www.researchgate.net/publication/394039715"}
 related: ["[[denis-banchenko]]", "[[irina-grivtsova]]", "[[mykhailo-kapustin]]", "[[arcanum12th-education]]", "[[ivan-savelev]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Grivtsova stress diagnostics & management

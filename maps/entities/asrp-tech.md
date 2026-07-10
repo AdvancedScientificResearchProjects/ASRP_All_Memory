@@ -5,7 +5,7 @@ lang: en
 cluster: media
 related: ["[[arcanum12th-education]]", "[[asrp-media]]", "[[tiktok-asrp-tech]]", "[[youtube-asrptech]]", "[[telegram-asrptech]]", "[[medium-planned]]", "[[vk-planned]]", "[[telegram-electronics-md]]", "[[x-asrptech]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # asrp.tech

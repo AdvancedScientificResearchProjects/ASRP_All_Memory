@@ -5,7 +5,7 @@ lang: en
 cluster: education
 related: ["[[arcanum12th-education]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # YouTube @Arcanum12th

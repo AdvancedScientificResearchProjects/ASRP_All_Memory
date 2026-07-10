@@ -2,10 +2,10 @@
 title: "Banchenko-Market — Funding for Fundamental Science via Blockchain"
 type: publication
 lang: en
-ids: {kz_patent: "KZ/", registry_url: "https://www.researchgate.net/publication/378492156"}
+ids: {registry_url: "https://www.researchgate.net/publication/378492156"}
 related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[irina-grivtsova]]", "[[asrp-exchange]]", "[[kapusta-money]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Banchenko-Market — Funding for Fundamental Science via Blockchain

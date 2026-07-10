@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[three-dimensional-time]]", "[[hyperbolic-blood-plasma]]", "[[stanford-nolan]]", "[[hyperbolic-agricultural]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Channel-19 / Channel-21 taxonomy

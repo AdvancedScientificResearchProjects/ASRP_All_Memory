@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[gfs]]", "[[stock-asrp]]", "[[kapusta-money]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP.exchange / ASRP Market
