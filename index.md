@@ -365,7 +365,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | initialized (update=none) |
 | `sources/legal/patents-hub` | `none` | `72e9e1ca34` | private — not fetched (update=none) |
 | `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
-| `sources/press` | `none` | `37e8f24a35` | initialized (update=none) |
+| `sources/press` | `none` | `18875b72e3` | initialized (update=none) |
 | `sources/research-hub` | `none` | `a637205cd2` | initialized (update=none) |
 | `sources/website-content/tech` | `none` | `f6c1058beb` | initialized (update=none) |
 | `sources/website-content/science` | `none` | `991da1ab22` | private — not fetched (update=none) |
