@@ -4,7 +4,7 @@ title_ru: "Индекс — мастер-каталог"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-11
+updated: 2026-07-10
 ---
 
 # index.md — курируемый мастер-каталог
@@ -351,11 +351,11 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | путь | update | SHA | статус |
 |---|---|---|---|
 | `sources/courses-hub` | `none` | `7e75fc444e` | private — not fetched (update=none) |
-| `sources/ecosystem-map` | `checkout` | `cfd19407c1` | initialized |
+| `sources/ecosystem-map` | `checkout` | `cfd19407c1` | registered — not initialized |
 | `sources/knowledge/media-documents` | `none` | `e8fd2ce313` | private — not fetched (update=none) |
 | `sources/knowledge/arcanum12th-documents` | `none` | `e947188daf` | private — not fetched (update=none) |
-| `sources/knowledge/presentations` | `none` | `8cc4e636c4` | initialized (update=none) |
-| `sources/knowledge/av-archive` | `none` | `96e42c57ff` | initialized (update=none) |
+| `sources/knowledge/presentations` | `none` | `8cc4e636c4` | private — not fetched (update=none) |
+| `sources/knowledge/av-archive` | `none` | `96e42c57ff` | private — not fetched (update=none) |
 | `sources/knowledge/books` | `none` | `e742f7d027` | private — not fetched (update=none) |
 | `sources/knowledge/brand` | `none` | `9389b0a44f` | private — not fetched (update=none) |
 | `sources/legal/contracts/asrp` | `none` | `3537d1993b` | private — not fetched (update=none) |
@@ -365,9 +365,9 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | private — not fetched (update=none) |
 | `sources/legal/patents-hub` | `none` | `72e9e1ca34` | private — not fetched (update=none) |
 | `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
-| `sources/press` | `none` | `37e8f24a35` | initialized (update=none) |
-| `sources/research-hub` | `none` | `90bdd514ce` | initialized (update=none) |
-| `sources/website-content/tech` | `none` | `f6c1058beb` | initialized (update=none) |
+| `sources/press` | `none` | `37e8f24a35` | private — not fetched (update=none) |
+| `sources/research-hub` | `none` | `90bdd514ce` | private — not fetched (update=none) |
+| `sources/website-content/tech` | `none` | `f6c1058beb` | private — not fetched (update=none) |
 | `sources/website-content/science` | `none` | `991da1ab22` | private — not fetched (update=none) |
 | `sources/website-content/media` | `none` | `60452aed02` | private — not fetched (update=none) |
 | `sources/website-content/arcanum12th` | `none` | `f0c7e8b305` | private — not fetched (update=none) |
