@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[kapusta-money]]", "[[asrp-exchange]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Quantum Resistant Ledger (QRL)

@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[hyperbolic-blood-plasma]]", "[[daat-crystal]]", "[[three-dimensional-time]]", "[[stanford-nolan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Temporal-desynchronization hypothesis

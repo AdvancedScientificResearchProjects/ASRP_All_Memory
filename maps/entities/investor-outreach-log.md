@@ -4,7 +4,7 @@ type: outreach
 lang: en
 related: ["[[denis-banchenko]]", "[[investors-non-equity]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Investor outreach log — pending material

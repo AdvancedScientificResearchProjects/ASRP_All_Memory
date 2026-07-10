@@ -3,9 +3,9 @@ title: "ASRP.media"
 type: project
 lang: en
 cluster: media
-related: ["[[asrp-tech]]", "[[tiktok-asrp-media]]", "[[youtube-asrpmedia]]", "[[facebook-asrp-tech]]", "[[instagram-asrp-media]]", "[[affiliate-commission]]", "[[vidrush]]", "[[dohoo]]", "[[pinterest-hourly-automation]]", "[[vk-planned]]", "[[daat-crystal]]", "[[asrp-shop]]"]
+related: ["[[asrp-tech]]", "[[tiktok-asrp-media]]", "[[youtube-asrpmedia]]", "[[facebook-asrp-tech]]", "[[instagram-asrp-media]]", "[[affiliate-commission]]", "[[vidrush]]", "[[dohoo]]", "[[pinterest-hourly-automation]]", "[[vk-planned]]", "[[daat-crystal]]", "[[asrp-shop]]", "[[x-asrptech]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP.media

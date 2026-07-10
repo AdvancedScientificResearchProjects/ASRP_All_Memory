@@ -4,7 +4,7 @@ type: outreach
 lang: en
 related: ["[[czech-cellular-meat-partner]]", "[[body-food-system]]", "[[cultured-meat-cluster]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Cultured-meat outreach (private)

@@ -6,7 +6,7 @@ cluster: rnd
 ids: {kz_patent: "KZ 2025/1095.1"}
 related: ["[[daat-crystal]]", "[[asrp-fashion]]", "[[hyperbolic-blood-plasma]]", "[[asrp-too-pnir-kazakhstan]]", "[[hyperbolic-agricultural]]", "[[bioreactor-algae-cluster]]", "[[hyperbolic-daat-crystal]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)

@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[fbhfs-patent]]", "[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[ecp-2026-04-04-session]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[hyperbolic-saccharomyces]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Hyperbolic_Field_BloodPlasma_Study

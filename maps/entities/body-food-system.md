@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[body-food-patent]]", "[[cultured-meat-outreach]]", "[[cultured-meat-cluster]]", "[[big-pharma-functional-foods-cluster]]", "[[asrp-llc-florida]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Body Food System

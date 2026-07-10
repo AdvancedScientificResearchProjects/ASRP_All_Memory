@@ -6,9 +6,13 @@ lint.py — проверки курируемого слоя asrp.memory:
   (c) отсутствие `source:` у press/contract-типов (в этой генерации: publication без ids.doi/rg)
   (d) устаревшие/несогласованные EN/RU пары (title без title_ru, или updated дата в прошлом
       относительно нескольких документов — best-effort сигнал, не истина)
+  (e) ключи `ids` вне закрытого словаря схемы (AGENTS.md)
 
-Запуск: python3 scripts/lint.py   (из корня репозитория). Ничего не мутирует — только отчёт.
-Exit code: 0 всегда (это отчётный линт, не CI gate), но печатает сводку по категориям.
+Запуск: python3 scripts/lint.py          — только отчёт, НИЧЕГО не мутирует (по умолчанию).
+        python3 scripts/lint.py --fix    — дополнительно дописывает сирот в кластерные MOC
+                                           (единственный мутирующий режим, включается явно).
+Раньше автопривязка сирот вызывалась безусловно, из-за чего «отчётный» линт молча правил MOC
+(в т.ч. на CI) — теперь мутация только под флагом. Exit code: 0 всегда (отчётный линт, не gate).
 """
 import re
 import sys
@@ -21,6 +25,10 @@ ENTITIES_DIR = ROOT / "maps" / "entities"
 MOC_FILES = [ROOT / "maps" / "home.md"] + sorted((ROOT / "maps" / "clusters").glob("*.md"))
 
 WIKILINK_RE = re.compile(r"\[\[([a-zA-Z0-9_-]+)\]\]")
+
+# Закрытый словарь ключей ids (согласован с AGENTS.md §Frontmatter и генератором gen-entities.py).
+ALLOWED_ID_KEYS = {"doi", "rg", "patent", "kz_patent", "pct", "us_copyright",
+                   "uuid", "bin", "registry_url", "orcid", "ror"}
 
 
 def parse_frontmatter(path: Path):
@@ -44,7 +52,8 @@ def strip_code_fences(text: str) -> str:
 
 def all_md_files():
     files = []
-    for pattern in ["maps/**/*.md", "materials/**/*.md", "decisions/**/*.md", "*.md"]:
+    for pattern in ["maps/**/*.md", "materials/**/*.md", "decisions/**/*.md",
+                    "investigations/**/*.md", "*.md"]:
         files.extend(p for p in ROOT.glob(pattern) if p.is_file())
     return files
 
@@ -54,7 +63,8 @@ def main():
     known_slugs = {p.stem for p in entity_files}
     all_files = all_md_files()
 
-    report = {"broken_links": [], "orphans": [], "missing_source": [], "stale_bilingual": []}
+    report = {"broken_links": [], "orphans": [], "missing_source": [],
+              "stale_bilingual": [], "bad_id_keys": []}
 
     # (a) broken wikilinks — scan every tracked .md file, check target exists among entity
     # slugs OR as another top-level curated file stem (maps/clusters/*, materials/*, root).
@@ -94,8 +104,18 @@ def main():
         if fm.get("type") in ("project", "publication") and not fm.get("title_ru"):
             report["stale_bilingual"].append(p.stem)
 
-    # ---- fixable: reduce orphans by appending missing wikilinks to the right cluster MOC ----
-    fixed = fix_orphans(report["orphans"])
+    # (e) ids-ключи вне закрытого словаря схемы (AGENTS.md)
+    for p in entity_files:
+        fm, _ = parse_frontmatter(p)
+        ids = fm.get("ids") or {}
+        if isinstance(ids, dict):
+            for k in ids:
+                if k not in ALLOWED_ID_KEYS:
+                    report["bad_id_keys"].append((p.stem, k))
+
+    # ---- fixable (ТОЛЬКО под --fix): дописать сирот в кластерные MOC. По умолчанию read-only. ----
+    do_fix = "--fix" in sys.argv
+    fixed = fix_orphans(report["orphans"]) if do_fix else []
 
     # re-run orphan check after fixes
     moc_text2 = ""
@@ -114,8 +134,9 @@ def main():
     for f, target in report["broken_links"][:50]:
         print(f"    {f} -> [[{target}]] (not found)")
 
+    mode = "auto-fixed" if do_fix else "auto-fix OFF (run --fix to append)"
     print(f"\n(b) Orphans (entities not linked from any MOC): "
-          f"{len(report['orphans'])} found, {len(fixed)} auto-fixed, "
+          f"{len(report['orphans'])} found, {len(fixed)} {mode}, "
           f"{len(remaining_orphans)} remaining")
     for s in fixed:
         print(f"    FIXED: added [[{s}]] to its cluster MOC")
@@ -131,6 +152,10 @@ def main():
     if report["stale_bilingual"]:
         print(f"    known gap (see below): {', '.join(report['stale_bilingual'][:20])}"
               f"{' ...' if len(report['stale_bilingual']) > 20 else ''}")
+
+    print(f"\n(e) ids keys outside schema vocabulary: {len(report['bad_id_keys'])}")
+    for slug, k in report["bad_id_keys"][:50]:
+        print(f"    {slug} -> ids.{k} (not in ALLOWED_ID_KEYS)")
 
     print("\n" + "=" * 70)
     print("Известные пробелы (НЕ автоисправляются — оставлены как факт, не выдуманы):")

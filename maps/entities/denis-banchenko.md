@@ -2,9 +2,9 @@
 title: "Denis Y. Banchenko"
 type: person·team
 lang: en
-related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]", "[[pub-inspira-x-validation]]", "[[pub-bci-neural-review]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-grivtsova-stress]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]", "[[researchgate-lab]]"]
+related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]", "[[pub-inspira-x-validation]]", "[[pub-bci-neural-review]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-grivtsova-stress]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]", "[[researchgate-lab]]", "[[asrp-uk-entity]]", "[[investor-outreach-log]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Denis Y. Banchenko

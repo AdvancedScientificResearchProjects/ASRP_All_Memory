@@ -5,7 +5,7 @@ lang: en
 cluster: consciousness
 related: ["[[arcanum12th-education]]", "[[daat-crystal]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP.dance

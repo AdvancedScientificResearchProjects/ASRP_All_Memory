@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[hyperbolic-agricultural]]", "[[hyperbolic-plants]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Seeds & agri-inputs cluster

@@ -5,7 +5,7 @@ lang: en
 cluster: education
 related: ["[[gfs]]", "[[arcanum12th-bot]]", "[[gms]]", "[[kapusta-money]]", "[[asrp-tech]]", "[[pub-grivtsova-stress]]", "[[tiktok-arcanum12th]]", "[[youtube-arcanum12th]]", "[[asrp-dance]]", "[[hyperbolic-saccharomyces]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Arcanum12th.education

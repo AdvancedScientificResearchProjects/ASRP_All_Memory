@@ -6,7 +6,7 @@ cluster: rnd
 ids: {doi: "10.1142/S2424942425500045"}
 related: ["[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[pub-gms-gfs-whitepaper]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Three-Dimensional Time framework

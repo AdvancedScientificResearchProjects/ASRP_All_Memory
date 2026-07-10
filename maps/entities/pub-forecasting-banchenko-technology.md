@@ -5,7 +5,7 @@ lang: en
 ids: {doi: "10.33425/2690-8077.1119", registry_url: "https://www.researchgate.net/publication/381995064"}
 related: ["[[denis-banchenko]]", "[[gfs]]", "[[irina-grivtsova]]", "[[mykhailo-kapustin]]", "[[ivan-savelev]]", "[[vlada-bilovodenko]]", "[[tatyana-burilova]]", "[[olena-mutsalkhanova-yushchenko]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology

@@ -5,7 +5,7 @@ lang: en
 cluster: consciousness
 related: ["[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-art]]", "[[gms-patent]]", "[[pub-gms-gfs-whitepaper]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Global Mental System (GMS)

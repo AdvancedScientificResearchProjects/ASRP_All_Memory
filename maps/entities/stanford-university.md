@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[stanford-nolan]]", "[[va]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Stanford University

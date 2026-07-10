@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[asrp-shop]]", "[[fbhfs-patent]]", "[[youtube-asrpfashion]]", "[[pinterest-boards-planned]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP.fashion

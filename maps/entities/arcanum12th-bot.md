@@ -5,7 +5,7 @@ lang: en
 cluster: education
 related: ["[[gfs]]", "[[arcanum12th-education]]", "[[gms]]", "[[kapusta-money]]", "[[banchenko-technology-patent]]", "[[pub-dream-synchronisation]]", "[[pub-lucid-dreaming-induction]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Arcanum12th_BOT

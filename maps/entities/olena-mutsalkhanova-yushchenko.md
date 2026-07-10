@@ -4,7 +4,7 @@ type: person·external
 lang: en
 related: ["[[patrons]]", "[[pub-forecasting-banchenko-technology]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Olena Mutsalkhanova-Yushchenko

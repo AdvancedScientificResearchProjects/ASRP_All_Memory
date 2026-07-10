@@ -5,7 +5,7 @@ lang: en
 cluster: consciousness
 related: ["[[daat-crystal]]", "[[drift-patent]]", "[[pub-bci-neural-review]]", "[[neurable]]", "[[paradromics]]", "[[inspira-x]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP.drift (PlayOne)

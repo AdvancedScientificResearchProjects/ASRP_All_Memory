@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[gms]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # GMS — Global Mental System (Kazpatent)

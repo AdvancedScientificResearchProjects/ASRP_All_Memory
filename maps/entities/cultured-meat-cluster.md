@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[body-food-system]]", "[[cultured-meat-outreach]]", "[[czech-cellular-meat-partner]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Cultured-meat target cluster

@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[inspira-x]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Inspira-X crowdfunding

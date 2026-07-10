@@ -21,6 +21,10 @@ updated: 2026-07-09
 - **2018-09-08** — US Copyright **TXu002116250** «Body Food System».
 - **2018-10-23** — US Copyright **TXu002122428** «tarot course» (связан с книгами / репо `TARO`).
 
+## 2019
+- **2019-03-26** — ⚠️ UK-юрлицо `11022831`: по Companies House **DISSOLVED**. «Reinstatement» заявлен
+  позднее (2026, год не подтверждён), статус НЕ верифицирован — см. caveat (a) в `identifiers.md`.
+
 ## 2023
 - **2023** — публикация #8 «Lucid dreaming induction (Banchenko Algorithm)», DOI `10.15761/JBN.1000134`.
 - **2023-08** — публикация #7 «Banchenko-Market», DOI `10.55186/2413046X_2023_8_8_414` (Moscow Econ. J.).
@@ -39,7 +43,6 @@ updated: 2026-07-09
 - **2025-09-16** — регистрация **DARPA BAA** (proposal-portal access, НЕ merit-award).
 - **2025-10** — NCI SBIR отменена (истечение SBIR/STTR statutory authorization); материалы сохранены для повторной подачи.
 - **2025** — переговоры с **Cortical Labs** (вход через BloodPlasma-репо).
-- **2025-10-2019?** — ⚠️ UK-юрлицо: см. caveat в `identifiers.md` (Companies House DISSOLVED 2019 vs «reinstatement»).
 
 ## 2026
 - **2026-02** — Stanford / **Nolan Lab** (LinkedIn DM → admin handoff); NSWC IHD / Cardillo engagement (04.2026).

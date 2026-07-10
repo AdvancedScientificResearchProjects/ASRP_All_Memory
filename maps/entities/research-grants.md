@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[hyperbolic-plants]]", "[[hyperbolic-fish-caviar]]", "[[mjff-outreach]]", "[[hyperbolic-agricultural]]", "[[asrp-llc-florida]]", "[[nci-sbir-fy26]]", "[[big-pharma-functional-foods-cluster]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Research grants

@@ -6,7 +6,7 @@ cluster: rnd
 ids: {kz_patent: "KZ 2025/0914.1 (No. 399693)"}
 related: ["[[inspira-x]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis

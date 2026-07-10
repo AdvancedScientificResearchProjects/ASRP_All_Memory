@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[hyperbolic-blood-plasma]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ECP-2026-04-04 session

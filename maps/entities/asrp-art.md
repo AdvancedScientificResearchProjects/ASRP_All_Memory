@@ -5,7 +5,7 @@ lang: en
 cluster: consciousness
 related: ["[[gms]]", "[[tiktok-asrp-art]]", "[[youtube-asrpart]]", "[[linkedin-group-asrp-art]]", "[[axionetic-patent]]", "[[pinterest-boards-planned]]", "[[auction-house-a]]", "[[auction-house-b]]", "[[saatchi]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP.art

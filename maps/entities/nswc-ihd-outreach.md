@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[robert-cardillo]]", "[[nswc-ihd]]", "[[linkedin-asrp-llc]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # NSWC IHD — Cardillo LinkedIn engagement

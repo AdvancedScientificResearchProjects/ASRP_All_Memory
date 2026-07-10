@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[arcanum12th-education]]", "[[hyperbolic-blood-plasma]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Hyperbolic_Field_Yeast_Study

@@ -4,7 +4,7 @@ type: person·team
 lang: en
 related: ["[[asrp-llc-florida]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Aleksandr Gromyko

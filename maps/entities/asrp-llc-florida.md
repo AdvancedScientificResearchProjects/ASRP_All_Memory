@@ -3,9 +3,9 @@ title: "ASRP LLC (Florida)"
 type: legal-entity
 lang: en
 ids: {registry_url: "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC"}
-related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[body-food-patent]]", "[[linkedin-asrp-llc]]", "[[linkedin-asrp-second-company]]", "[[uspto-copyright-office]]", "[[darpa-baa-access]]", "[[tesla-business-program]]", "[[kyryl-zmiienko]]"]
+related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[body-food-patent]]", "[[linkedin-asrp-llc]]", "[[linkedin-asrp-second-company]]", "[[uspto-copyright-office]]", "[[darpa-baa-access]]", "[[tesla-business-program]]", "[[kyryl-zmiienko]]", "[[andrii-kryliuk]]", "[[aleksandr-gromyko]]", "[[affiliate-commission]]", "[[direct-sales-daat]]", "[[government-contracts]]", "[[research-grants]]", "[[crowdfunding-inspira-x]]", "[[asrp-group-ubo]]", "[[patrons]]", "[[investors-non-equity]]", "[[body-food-system]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRP LLC (Florida)

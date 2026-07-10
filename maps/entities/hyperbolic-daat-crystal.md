@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[daat-crystal]]", "[[fbhfs-patent]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Hyperbolic_Field_DAAT_Crystal_Study

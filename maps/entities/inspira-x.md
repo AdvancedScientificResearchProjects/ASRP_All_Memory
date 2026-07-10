@@ -5,7 +5,7 @@ lang: en
 cluster: rnd
 related: ["[[daat-crystal]]", "[[inspira-x-crowdfunding]]", "[[inspira-x-patent]]", "[[pub-inspira-x-validation]]", "[[crowdfunding-inspira-x]]", "[[biophotonic-patent]]", "[[asrp-drift]]", "[[sports-nutrition-cluster]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Inspira-X

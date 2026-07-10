@@ -5,7 +5,7 @@ lang: en
 ids: {registry_url: "https://www.researchgate.net/publication/370913525"}
 related: ["[[denis-banchenko]]", "[[arcanum12th-bot]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # Research on methods of inducing lucid dreaming (Banchenko Algorithm)

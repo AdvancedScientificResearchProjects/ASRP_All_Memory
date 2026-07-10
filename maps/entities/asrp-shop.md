@@ -5,7 +5,7 @@ lang: en
 cluster: commerce
 related: ["[[daat-crystal]]", "[[asrp-fashion]]", "[[asrp-media]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # ASRPshop

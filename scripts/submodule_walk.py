@@ -74,12 +74,16 @@ def walk():
     for e in entries:
         e["sha"] = gitlink_sha(e["path"]) if e["path"] else None
         e["initialized"] = is_initialized(e["path"]) if e["path"] else False
-        if e["update"] == "none":
+        # Реальное состояние диска имеет приоритет над конфигом: раньше `update=none`
+        # затирал факт инициализации, и уже склонированные субмодули показывались как
+        # "not fetched" (C3). Теперь initialized-статус проверяется первым.
+        if e["initialized"]:
+            suffix = " (update=none)" if e["update"] == "none" else ""
+            e["status"] = f"initialized{suffix}"
+        elif e["update"] == "none":
             e["status"] = "private — not fetched (update=none)"
-        elif not e["initialized"]:
-            e["status"] = "registered — not initialized"
         else:
-            e["status"] = "initialized"
+            e["status"] = "registered — not initialized"
     return entries
 
 

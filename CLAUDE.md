@@ -8,7 +8,9 @@
 2. index.md → maps/clusters/<кластер>.md (MOC) → maps/entities/<сущность>.md.
 3. Нужен bulk-контент → читай стаб источника в index; папка sources/<x> может быть ПУСТА.
    Пустая папка ≠ нет контента: `git submodule status`, затем
-   `git submodule update --init --depth 1 sources/<x>` (предразрешено).
+   `git submodule update --init --checkout --depth 1 sources/<x>` (предразрешено).
+   Флаг `--checkout` ОБЯЗАТЕЛЕН: без него субмодули с `update=none` (почти все в sources/)
+   тихо пропускаются с exit 0 — ты не получишь ни контента, ни ошибки.
 4. Внутри источника: Grep/Glob (для RU — стем-усечённые паттерны + EN-варианты).
 5. Широкий/кросс-доменный вопрос → спавни kb-researcher субагентов, по одному на домен.
 

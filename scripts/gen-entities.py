@@ -20,7 +20,11 @@ from datetime import date
 ROOT = Path(__file__).resolve().parent.parent
 SEED = ROOT / "ECOSYSTEM_GRAPH_SEED.md"
 OUT_DIR = ROOT / "maps" / "entities"
-TODAY = "2026-07-09"
+# Дата регенерации, НЕ захардкожена: раньше стояла "2026-07-09", из-за чего любой
+# повторный прогон проштамповывал дату рождения (freshness мертва by construction).
+# `updated` в генерируемых файлах = «когда файл перегенерирован»; истинную свежесть
+# знания (last_verified) даёт git-история / верификатор, не этот штамп. См. ADR-0002.
+TODAY = date.today().isoformat()
 
 # taxonomy type header (as it appears in the seed "### <type> (<n>)") -> _taxonomy.md type key
 TYPE_MAP = {
@@ -117,7 +121,7 @@ NAV_CLUSTER = {
     "asrp-science": "science", "osf": "science", "kazpatent": "science",
     "researchgate-lab": "science", "uspto-copyright-office": "science",
     # media
-    "asrp-media": "media", "asrp-tech": "media", "asrp-books": "media",
+    "asrp-media": "media", "asrp-tech": "media",
     # consciousness
     "asrp-art": "consciousness", "asrp-drift": "consciousness", "gms": "consciousness",
     "asrp-dance": "consciousness", "daat-crystal": "consciousness",
@@ -229,7 +233,8 @@ def parse_edges(edge_part: str, label2slug: dict):
 
 ID_PATTERNS = [
     ("doi", re.compile(r"\b(10\.\d{4,9}/\S+)")),
-    ("kz_patent", re.compile(r"\bKZ\s?[\d/.]+(?:\s?\(No\.\s?\d+\))?")),
+    # требуем цифру сразу после KZ, иначе regex ловил мусор вроде "KZ/UA/US/UK rejections" → "KZ/"
+    ("kz_patent", re.compile(r"\bKZ\s?\d[\d/.]*(?:\s?\(No\.\s?\d+\))?")),
     ("pct", re.compile(r"\bPCT\s?\d+")),
     ("us_copyright", re.compile(r"\bTXu\d+|\bVAu\d+")),
     ("registry_url", re.compile(r"https?://\S+")),
@@ -331,7 +336,10 @@ def main():
     written = 0
     for e in entities:
         slug = e["slug"]
-        related = list(dict.fromkeys(related_by_slug.get(slug, [])))[:12]
+        # без cap: раньше стоял [:12] и молча резал рёбра у хаб-узлов (asrp-llc-florida −11,
+        # asrp-too-pnir −9), создавая асимметрию frontmatter.related ↔ рёбра тела. related теперь
+        # полон и совпадает с телом.
+        related = list(dict.fromkeys(related_by_slug.get(slug, [])))
         fm = render_frontmatter(e, related)
         body = render_body(e, e["meta"], out_by_slug.get(slug, []), in_by_slug.get(slug, []))
         content = fm + "\n\n" + body + "\n"

@@ -5,7 +5,7 @@ lang: en
 ids: {kz_patent: "KZ 2025/0592.1", pct: "PCT 412362"}
 related: ["[[asrp-too-pnir-kazakhstan]]", "[[asrp-art]]"]
 status: verified
-updated: 2026-07-09
+updated: 2026-07-11
 ---
 
 # KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)
