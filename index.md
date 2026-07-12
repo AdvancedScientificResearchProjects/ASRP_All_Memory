@@ -342,6 +342,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Fable Second-Opinion Review of the Liveness Audit (2026-07-10)](./investigations/2026-07-10-fable-review.md)
 - [Liveness Audit — asrp.memory (2026-07-10)](./investigations/2026-07-10-liveness-audit.md)
 - [Ecosystem Relations Mapping — 5 Private Study Hubs (2026-07-11)](./investigations/2026-07-11-ecosystem-relations-mapping.md)
+- [Ecosystem Relations Mapping — Hyperbolic Field Platform (2026-07-11)](./investigations/2026-07-11-hyperbolic-platform-ecosystem-relations.md)
 - [Work Log](./log.md)
 - [Memory Policy](./memory-policy.md)
 
