@@ -26,7 +26,7 @@ hub-level каждого приватного study-репо — этот фай
 
 Статус хабов: все 6 study-репо (GFS, GMS, Inspira-X, Banchenko Dream Research, ASRP.drift,
 Hyperbolic Field Platform) сейчас **PRIVATE** — насыщаем пока приватны. 5 из 6 выверены здесь;
-**Hyperbolic Field Platform verify выполняется отдельно** (не входит в этот снимок).
+**Hyperbolic Field Platform выверен отдельно** — см. [[2026-07-11-hyperbolic-platform-ecosystem-relations]].
 
 ---
 
@@ -194,7 +194,6 @@ Rebis/бирёзка/NeuroSputnik — 0 хитов в корпусе drift (пр
    реально «private». Рекомендуется отдельная сверка всех 6 разом.
 
 ## Следующие шаги (не выполнено, на решение владельца)
-- Hyperbolic Field Platform — verify выполняется отдельно, не входит в этот снимок.
 - Перенос выверенного контента в `analysis/ecosystem-relations.md` каждого приватного study-репо —
   отдельное решение владельца о заливке.
 - Разрешение 2 canon-флагов (OSF DOI, ASRP.art patent number) — нужна сверка с внешним источником.
