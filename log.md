@@ -4,13 +4,33 @@ title_ru: "Журнал работ"
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-11
+updated: 2026-07-13
 ---
 
 # log.md — append-only журнал
 
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
+
+- **2026-07-13 — harvest ecosystem-relations map→verify для UAP + hyperbolic-agricultural (7-й прогон,
+  coverage 6/13→8/13).** Применён тот же метод, что в серии 2026-07-11: map (два explore-агента собрали
+  verbatim-цитаты) → adversarial-verify (перепроверка нагрузочных находок напрямую против первоисточника
+  с задачей опровергнуть). Снимок: `investigations/2026-07-13-uap-agricultural-ecosystem-relations.md`.
+  UAP-хаб (1518 файлов, 11 треков): element-115/Moscovium — модельный кросс-архивный мост (Lazar-lore
+  vs Dubna-синтез, явно разделено); ECP-2026-04-04 = Track 1, compromised-blinding честно флагуется.
+  Главный precision-дефект серии: **UAP graph-слой (`build_blueprint.py`) опережает аналитический
+  корпус** — FBHFS=«scientific base», Nolan=«core-hypothesis via Dalton», Cortical=«active negotiations
+  2026-Q2» объявлены в графе, но 0 backing'а в `analysis/` (grep Nolan/Dalton по analysis/reports = 0
+  хитов) → маркировать как declared-undeveloped. Pavlov-теоретик (H-field/Finsler) — 0 хитов в UAP
+  (50 «Pavlov» = физиолог + топонимы), теория локальна для platform-study. Agricultural (146 файлов):
+  FBHFS-конфликт **подтверждён 3-й раз** (`README.md:33` безоговорочно «Substantive Exam» vs platform
+  «TO VERIFY») → приоритет 1 для Kazpatent-сверки; новая canon-находка — README/data говорят «0
+  quantitative», но `reports/2026-07-03_pattern-embedding-analysis/` уже имеет preliminary non-confirmatory
+  числа (92.1%/p=0.001, +55%, δ=0.52), не влитые в README-резюме. Канон: `maps/clusters/rnd.md`
+  обогащён (UAP: element-115-мост + graph-vs-corpus caveat; agricultural: двухслойный статус quantitative +
+  Chirkova cross-study мост к blood-plasma + space-agriculture distinctive scope; TO-VERIFY сводка
+  расширена). PII/секретов не добавлено. 6 пустых submodule'й (blood-plasma/saccharomyces/daat-crystal/
+  emitter/qtdsa/axionetic) всё ещё не заимплечены — coverage 8/13, их cross-связи пока односторонние.
 
 - **2026-07-11 — исправления Phase 0 (ADR-0002) + регенерация.** Реализованы механические фиксы из
   аудита/ревью, источник генерации НЕ менялся (kumu-миграция = Phase 1, ждёт владельца — см.

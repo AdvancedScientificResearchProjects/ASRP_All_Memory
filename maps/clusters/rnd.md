@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: rnd
 status: verified
-updated: 2026-07-11
+updated: 2026-07-13
 ---
 
 # ⚙️ R&D / Deep Tech
@@ -33,8 +33,13 @@ UAP reverse engineering, hyperbolic field studies, forecasting (GFS/GMS), ней
   источников: platform-study = «TO VERIFY», agricultural README = «экспертиза по существу»
   (не подтверждено в Kazpatent, неканонично до сверки). (prov: analysis/fbhfs-patent.md)
 - Исследования (активные): [[hyperbolic-agricultural]] (RCT протокол v8.3: 13 групп × 6 культур ×
-  8 субстратов вкл. Mars/Moon-реголит, 15 600 семян, каналы 17/19/21 + ch14 мутагенный; пока
-  протокол-complete/наблюдательно, **количественных измерений нет**) · [[hyperbolic-blood-plasma]]
+  8 субстратов вкл. Mars/Moon-реголит JSC Mars-1/LMS-1, 15 600 семян, каналы 17/19/21 + ch14 мутагенный;
+  **двухслойный статус**: README/data — protocol-complete, наблюдательно, «0 quantitative»; но
+  `reports/2026-07-03_pattern-embedding-analysis/` уже содержит preliminary non-confirmatory числа
+  (LogReg 92.1% / permutation-p=0.001, nuclear area fraction +55%, coherence δ=0.52), не влитые в
+  README-резюме; cross-study мост — консультант Olesya Chirkova «Blood plasma methodology» в росте;
+  space-agriculture — distinctive scope, historical-context NASA Veggie/Chang'e-4/Lunar Palace 1/BIOS-3) ·
+  [[hyperbolic-blood-plasma]]
   (воспроизв. Ovseannicova single-operator → драйвер входа к Cortical Labs; анализ Zmiienko;
   T₊/T₀/T₋ фото → Nolan; ECP-2026-04-04) · [[hyperbolic-saccharomyces]] («stat. group-2 superiority»,
   когорта April 2026, лаб arcanum12th.education) · [[hyperbolic-daat-crystal]] (протокол
@@ -99,6 +104,17 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
   [[jinr-dubna]] (Track 4; с LLNL синтез E-115 2003, Moscovium 2016; интервью ASRP.media с
   анонимизированным представителем) · [[doe-los-alamos]] / [[us-doe-lanl]] (LANL: PURSUE R02 DOE-
   records; ⚠️ источник НЕ различает два лос-аламосских юр.лица — разбиение слуга = кураторское решение).
+- **Element-115 = центральный кросс-архивный мост** (Tracks 1↔2↔4↔7): Lazar-lore «stable-115 fuel»
+  (failed-validation) ↔ Dubna реальный синтез Moscovium (positive-control). Хаб самоконтролируемо их
+  разделяет (`analysis/cross-archive-synthesis.md:15-17`) — референс-модель «navigational, not
+  evidentiary»-дисциплины для всей экосистемы.
+- ⚠️ **Graph-слой опережает аналитический корпус** (harvest 2026-07-13): `graph/build_blueprint.py`
+  объявляет три нагрузочные связи — FBHFS = «scientific base» для UAP, Nolan = получатель core-hypothesis
+  via Dalton (Feb 2026), Cortical Labs = «active negotiations 2026-Q2». Все три **существуют только в
+  graph-метаданных** — grep по `analysis/`/`reports/`/`experiments/` = 0 хитов. → маркировать как
+  *declared, undeveloped*; сверять backing в репо перед повышением глубины. Теория Pavlov (H-field/Finsler)
+  в UAP **отсутствует** (50 «Pavlov»-хитов — всё физиолог Иван Павлов + топонимы); она локальна для
+  platform-study, не распространяется в UAP. См. [[2026-07-13-uap-agricultural-ecosystem-relations]].
 
 ## Аутрич-таргеты (institution)
 - [[cortical-labs]] · [[stanford-nolan]] · [[nci-nih]] · [[darpa]] · [[boeing]] · [[koniku]] ·
@@ -117,15 +133,29 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 
 > ⚠️ Внешние форки (`JOR_PYMC_V3_1`, `PLFM_RADAR`, биоакустика…) — не собственная память ASRP (§4.6).
 
-## TO VERIFY (сводка harvest 2026-07-11)
-- **FBHFS KZ 2025/1095.1** — стадия экспертизы (конфликт platform ↔ agricultural), сверить в Kazpatent.
-- **GMS Kazpatent** — номера нет (`connected:false`), не выдумывать.
+## TO VERIFY (сводка harvest 2026-07-11 + расширение 2026-07-13)
+- **FBHFS KZ 2025/1095.1** — стадия экспертизы. ⚠️ **Конфликт подтверждён 3-й независимой сверкой**
+  (map → verify-platform → verify-agricultural): agricultural `README.md:33` безоговорочно
+  «Substantive Exam / Экспертиза по существу» (единственное нагрузочное место в 146 файлах) vs platform
+  «TO VERIFY». **Приоритет 1** — сверка с Kazpatent напрямую.
+- **Agricultural quantitative (новое 2026-07-13)** — README/data говорят «0 quantitative», но
+  `reports/2026-07-03_pattern-embedding-analysis/` уже имеет preliminary non-confirmatory числа
+  (92.1%/p=0.001, +55% nuclear area, δ=0.52). Локальная правка канона выполнена (см. выше); репо-зазор
+  между README и reports — investigate-later.
+- **UAP graph-vs-corpus (новое 2026-07-13)** — 3 нагрузочные связи в `build_blueprint.py`
+  (FBHFS=base, Nolan-handoff via Dalton, Cortical active-negotiations) без backing'а в `analysis/`.
+  Не фабрикация (graph — легитимный слой), но declared-vs-developed gap; сверять перед повышением глубины.
+- **GMS Kazpatent** — номера нет (`connected:false`), не выдумлять.
 - **DOI**: hyperbolic-dispersion-cancer (не на учёте) · three-dimensional-time 10.1142/S2424942425500045
   (не сверен) · точные заголовки статей JIBF / Japan Journal (10.33425/2690-8077.1119) — плейсхолдеры.
 - **OSF pre-registration** plants/fish-caviar (окно 2026-04-22 прошло) — факт регистрации не подтверждён.
 - **Видимость** hyperbolic-platform: metadata «public # TO VERIFY» ↔ research-hub реестр «private».
 - **Slug-варианты**: `hyperbolic-blood-plasma` (wikilink) ↔ `hyperbolic-field-blood-plasma` (metadata) — свести.
 - **Emitter Programs** repo URL (private) · Inspira-X: список 22 методик + метрики статьи (только с DOI-страницы).
+- **Agricultural crystal-arm** (новое 2026-07-13) — репо не утверждает, что treatment-кристалл = DAAT
+  Crystal device (ambiguity); уточнить у владельца.
+- **Coverage**: 8/13 study-хабов выверены map→verify; 6 пустых submodule'й (blood-plasma/saccharomyces/
+  daat-crystal/emitter/qtdsa/axionetic) не заимплечены — их cross-связи пока только односторонние.
 
 ## Автодополнено линтом (сироты, привязанные к кластеру)
 - [[astanahub-digital-bridge-2025]]
