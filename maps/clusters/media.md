@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: media
 status: verified
-updated: 2026-07-11
+updated: 2026-07-13
 ---
 
 # 📰 Media
@@ -16,7 +16,15 @@ updated: 2026-07-11
 > **Роль карты.** Навигация + провенанс. Канон внешней прессы живёт в `sources/press`, медиа-контент
 > — в `sources/website-content/media` и `sources/knowledge/media-documents`; здесь дайджест + ссылки,
 > не re-house. Внешняя пресса = third-party → всё `external-unverified` с атрибуцией издания.
-> Синтез harvest 2026-07-11.
+> Синтез harvest 2026-07-11 + расширение 2026-07-13 (media-documents).
+
+> 🔴 **Harvest 2026-07-13 — ключевой тезис:** внешняя пресса (29 записей) и собственное медиа ASRP
+> (29 документов) **делят deep-tech coverage по слоям**: пресса = одноосный Banchенко/LD-нарратив
+> (ZERO GFS/GMS/hyperbolic/UAP/патентов), media-documents = теоретический deep-tech (Pavlov
+> hyperbolic-interview, JINR Dubna Element-115, GFS/GMS naming, ASRP.art/exchange, EG&G-triad).
+> НО experimental/material R&D (DAAT Crystal, Inspira-X, FBHFS-acronym, Cortical/Nolan, патенты)
+> **невидим в обоих публичных корпусах** — только в приватных study-хабах. См.
+> [[2026-07-13-media-documents-relations]] + [[2026-07-13-press-knowledge-drift-bilateral]] §A.
 
 ## Ключевые сущности
 - [[asrp-media]] — независимое билингвальное (EN/RU) научпоп-медиа `asrp.media`; тематика: осознанные
@@ -46,12 +54,27 @@ Notable (издание · дата · тема · [external-unverified]):
 региона, НЕ упоминание ASRP.
 
 ## База знаний медиа (`sources/knowledge/media-documents`) — интервью-корпус как связанный материал
-Публикации/интервью, связанные с сущностями других кластеров (кросс-ссылки):
-- «Hyperbolic Fields and the Pyramids of Giza» → hyperbolic-field studies ([[hyperbolic-blood-plasma]] / science)
-- «Dubna · Area S-4 · Element-115 · superheavy factory» → [[jinr-dubna]], [[uap-reverse-engineering]] (rnd)
-- «The Banchenko Algorithm (стимуляция осознанных снов)» + «Banchenko Market (blockchain/NFT/science)» → [[denis-banchenko]] (+ патент/метод TO VERIFY)
+29 документов (18 интервью, 9 статей, 2 research) по 9 топикам. **Содержит канонические source-документы
+для zero-press deep-tech entities** (harvest 2026-07-13, см. [[2026-07-13-media-documents-relations]]):
+- **«Hyperbolic Fields and the Pyramids of Giza»** → полный interview с **Dmitry Pavlov** (физик,
+  Finsler/Berwald-Moor metrics, hyperbolic-field theory = теоретическая база FBHFS, акроним не используется).
+  ⚠️ `:139` — экстраординарный claim без citation: *«new matter appears with a new set of atoms... energy
+  can be obtained in unlimited quantities»*. → hyperbolic-field theory (rnd).
+- **«Dubna · Area S-4 · Element-115»** → [[jinr-dubna]] interview, Moscovium synthesis, Bob Lazar.
+  ⚠️ `:99-109` — self-commissioned «psycholinguistic examination» как «indirect evidence» reverse-engineering
+  (ASRP-framing device, не evidence). → [[uap-reverse-engineering]] (rnd).
+- **«From the Dark Side of the Force»** (Banchenko hub-document, самый плотный deep-tech doc) →
+  связывает hyperbolic fields, UAP (David Grusch + Galileo Project + EG&G/AECOM/Amentum triad),
+  gravitoelectromagnetism, ASRP.art как interstellar-financial-bridge. ⚠️ `:139-181` — races/Third-Reich
+  topic (политически чувствительный, отсутствует в каноническом `denis-banchenko.md`).
+- **ASRP.product-docs:** `asrpart` (ASRP.art, GMS/GFS whitepaper title, £1M NFT canvases, ASRP.exchange,
+  trademark №94456) · `you-have-match` (GFS+GMS named, Alexandra Bernadotte/NeuroSputnik) ·
+  `blockchain-nfts-and-science` (Banchenko Market, DOI 10.55186/2413046X_2023_8_8_414).
+- **canon-fix (M1):** ASRP.art patent №327274 (18.11.2024) — **НЕ 9-й патент**, а priority-claim-предшественник
+  KZ 2025/0592.1 (рег. № 2024/0998.1 → 2025/0592.1). См. [[axionetic-patent]].
 - Интервью-корпус (внешние исследователи): Stephen LaBerge · Michael Schredl · Daniel Erlacher ·
-  Mikhail Raduga · V. B. Dorokhov (РАН) — кандидаты в `person·external` (science). BlockJam 2025 — событие (media/commerce).
+  Mikhail Raduga · V. B. Dorokhov (РАН) · **Alexandra Bernadotte** (NeuroSputnik/Rebis) · **Ilya Blokhin**
+  (Sleep Cube) · **Ivan Saveliev** (DNA) — кандидаты в `person·external` (science). BlockJam 2025 — событие.
 
 ## Каналы и внешняя поверхность
 - ⭐ [[channels]] — канонический реестр соц-каналов (дедуп + приоритет архивации + roadmap). ⚠️ Футер

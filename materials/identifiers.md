@@ -42,6 +42,7 @@ updated: 2026-07-09
 | KZ **2025/1096.1** | GFS (Global Forecasting System) | `Kazpatent_Global_Forecasting_System_Patent` |
 | KZ **2025/1097.1** | Biophotonic Neurodiagnostic System | `Kazpatent_Biophotonic_Neurodiagnostic_System_Patent` |
 | KZ **2025/0592.1** + **PCT 412362** | Axionetic Sensing Reactions Platform in Art | `Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent` |
+| (priority-claim №327274 от 18.11.2024) | = эволюция в KZ 2025/0592.1 (см. harvest media-documents 2026-07-13) | — |
 | KZ **413554** | ASRP.drift (deep resonant sync) | `Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent` |
 | KZ-заявка (Body Food) | связан с US Copyright TXu002116250 | `Kazpatent_Body_Food_System_Patent` |
 
