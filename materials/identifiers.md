@@ -16,7 +16,7 @@ updated: 2026-07-09
 | Entity | ID | Юрисдикция | Примечание |
 |---|---|---|---|
 | ASRP LLC | Sunbiz **L17000209665** | Florida, USA | filed 2017-10-10; операц./коммерческая; держит US Copyright; members: Banchenko (Playa del Carmen MX), Kapustin (Berlin), Ovseannicova (Chișinău); агент сменён 06.2025 |
-| ASRP ТОО ПНИР | BIN *****REMOVED***** | Kazakhstan (Baikonur) | рег. 2024-01-27; ДЕРЖИТ весь патентный портфель (8 патентов) |
+| ASRP ТОО ПНИР | BIN *****REMOVED***** | Kazakhstan (Baikonur) | рег. 2024-01-27; ДЕРЖИТ весь патентный портфель: **7 KZ-заявок + 1 PCT** (⚠️ ранее значилось «8 патентов» — двойной счёт: biophotonic уже в 6 Kazpatent, ASRP.art = Axionetic с PCT; canon-fix 2026-07-13) |
 | ASRP UK entity | Companies House **11022831** | United Kingdom | ⚠️ см. caveat (a) |
 
 ## Реестровые/лицензионные
@@ -78,3 +78,38 @@ GMS/GFS — это OSF-project-DOI, НЕ Crossref-статья; реальный
   сохранность критична вдвойне.
 - Рекомендация (§4b `docs/06`): перенести/зеркалировать в org; закрепить канонический источник
   по каждому пересечению. Решение — за владельцем. Статус: `status/caveat`.
+
+**(c) 2 «патента» без номера — GMS + Banchenko-Technology (canon-fix 2026-07-13).**
+`maps/entities/gms-patent.md` и `banchenko-technology-patent.md` имеют `type: patent`, но **без
+ids** и отсутствуют в 7-repo kazpatent-таблице. Вероятно — либо реальные заявки на ранней стадии
+(номер ещё не присвоен), либо неправильная типизация (`project`/`tooling-class`). Не выдумывать
+номер. Статус: investigate-later, требует подтверждения у владельца.
+
+**(d) 2 публикации реестра без entity-page (canon-fix 2026-07-13).**
+#9 «Reincarnation» (DOI `10.66082/asrp-2026-002`, self-published) и #10 «Banchenko Business Model
+(NFT-funding)» (OSF `10.31219/osf.io/3k7tn`) присутствуют в этом реестре + `chronology.md:50`
+ссылается на #9, но **не имеют соответствующих `maps/entities/pub-*.md`**. Создание entity
+признано целесообразным, но отложено (требует hand-curation заголовков/авторов — в `sources/`
+упоминаются только в `sources/research-hub/README.md`).
+
+**(e) Regen-protection — 3 hand-edits, не отражённые в upstream (kumu/seed).**
+Следующие научные правки сделаны вручную в entity-файлах, но **НЕ** в `ECOSYSTEM_GRAPH_SEED.md` →
+`sources/ecosystem-map/graph/build_blueprint.py` (upstream source-of-truth). При любой регенерации
+из seed/kumu они будут **перезаписаны**, если upstream не починен. Зафиксировано здесь как
+regen-safety layer:
+- `hyperbolic-saccharomyces`: «stat. group-2 superiority» → **«CH17 +83% cell count superiority
+  (cycles 2–3, preliminary)»** (group-2 был провальным spilled-сэмплом, bilateral-verify 2026-07-13).
+  ⚠️ seed ИСПРАВЛЕН, но kumu/build_blueprint.py — нет.
+- `pub-gms-gfs-whitepaper`: deprecated `10.17605/OSF.IO/P9KHU` → **`10.33140/JIBF.03.01.03`**
+  (Conflict Rule выше). ⚠️ entity исправлен, но seed:81 и kumu `status`-field — нет.
+- `pub-lucid-dreaming-induction`: RG `370913525` флагован как **сфабрикованный** (0 вхождений в
+  sources/, пойман adversarial-verify 2026-07-11); реальный id = DOI `10.15761/JBN.1000134`.
+  ⚠️ entity помечен, seed/kumu — нет.
+
+**(f) Kumu-migration (ADR-0002 Phase-1) — НЕ выполнять до prerequisites.** Investigation
+2026-07-13 установило: kumu богаче (descriptionRu 147/147, labelRu 144, status 52, structured
+registry/filed/jurisdiction), НО несёт **те же upstream-ошибки** в более богатой форме
+(saccharomyces group-2, OSF-DOI, патент-count «8»). Миграция gen-entities.py на чтение kumu.json
+**без предварительного исправления build_blueprint.py** ревертирует все 3 научные правки (e).
+Последовательность: (1) port правок в этот реестр ✅ (этот пункт), (2) исправить upstream
+build_blueprint.py, (3) разблокировать CI submodule-access для ecosystem-map, (4) затем миграция.

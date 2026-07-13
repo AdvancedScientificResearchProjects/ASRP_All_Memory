@@ -12,6 +12,24 @@ updated: 2026-07-13
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-13 (3) — structural fixes: canon-flags + MONEY_FLOW integration + kumu-migration assessment.**
+  (a) **Patent-count «8 vs 7» canon-fix:** `identifiers.md:19` + `asrp-too-pnir-kazakhstan.md` — «8 патентов
+  (6 Kazpatent + PCT + biophotonic + ASRP.art)» внутренне ошибочно (biophotonic уже в 6, ASRP.art =
+  Axionetic с PCT). Корректный счёт: **7 KZ-заявок + 1 PCT**. Upstream `MONEY_FLOW.md` + seed + kumu
+  остаются ошибочными — pending fix в `build_blueprint.py`.
+  (b) **MONEY_FLOW.md → commerce.md integration:** 8 income streams + per-project revenue route +
+  UBO-triad (Ovsyannicova/Kapustin/Banchenko) перенесены formal-структурой. Cortical Labs Q2 2026
+  engagement помечен graph-only caveat (bilateral-verify подтвердил 0 backing в blood-plasma hub).
+  (c) **Identifiers.md caveats expansion:** добавлены (c) 2 numberless patents (gms + banchenko-
+  technology — type:patent без ids, investigate-later), (d) 2 registry-pubs без entity (Reincarnation
+  10.66082/asrp-2026-002, Banchenko Business Model NFT OSF 3k7tn), (e) **regen-protection layer для
+  3 hand-edits** (saccharomyces/OSF-DOI/fabricated-RG), (f) kumu-migration blocker note.
+  (d) **Kumu-migration assessment** (`investigations/2026-07-13-kumu-migration-assessment.md`):
+  технический план готов, НО миграция НЕ должна выполняться до upstream-fix в `build_blueprint.py`
+  (4 правки: saccharomyces, OSF-DOI, fabricated-RG, patent-count) — иначе kumu реимпортирует ошибки
+  в более богатой форме. Prerequisites 1-2 (regen-protection + patent-count) выполнены в этой сессии.
+  PII/секретов не добавлено.
+
 - **2026-07-13 (2) — quad-pass harvest: press + arcanum12th-knowledge + canon-drift + 6-hub bilateral.**
   Восьмой прогон серии map→adversarial-verify, 4 параллельных прохода одной лентой (3 explore-агента +
   bilateral-verify 6 поднятых submodule'й). Снимок: `investigations/2026-07-13-press-knowledge-drift-
