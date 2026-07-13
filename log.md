@@ -12,6 +12,28 @@ updated: 2026-07-13
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-13 (4) — media-documents harvest (9-й прогон серии) + axionetic patent canon-fix.**
+  Ecosystem-relations map собственного медиа-корпуса ASRP (`sources/knowledge/media-documents/`,
+  29 документов). Снимок: `investigations/2026-07-13-media-documents-relations.md`. Главный тезис:
+  media-documents **заполняет deep-tech-gap прессы на теоретическом уровне** — содержит канонические
+  source-документы для zero-press entities (Pavlov hyperbolic-interview, JINR Dubna Element-115, GFS/GMS
+  naming, ASRP.art/exchange, EG&G-triad). НО experimental/material R&D (DAAT Crystal, Inspira-X,
+  FBHFS-acronym, Cortical/Nolan, патенты) **невидим в обоих публичных корпусах** — только в приватных
+  study-хабах. Bilateral gap сужается до experimental-layer.
+
+  **Canon-fix M1 (axionetic patent №327274):** `asrpart/content.ru.md:53` документирует эволюцию заявки —
+  первичная (сохранение приоритета) №327274 от 18.11.2024 (рег. № 2024/0998.1) → текущая №380648
+  (рег. № **2025/0592.1**, полная экспертиза). №327274 — **НЕ отдельный 9-й патент**, а priority-claim-
+  предшественник KZ 2025/0592.1. Правка в `axionetic-patent.md` + provenance-row в `identifiers.md`.
+  Авторы: Banchenko, Ovsyannikova, Kapustin.
+
+  **Заметные находки (investigate-later):** Pavlov «new matter/isotopes/unlimited energy» — экстраординарный
+  claim без citation (`hyperbolic-fields:139`); Dubna-interview «psycholinguistic examination» — ASRP-framing
+  device, не evidence (`dubna:99-109`); Banchenko hub-document races/Third-Reich topic (политически
+  чувствительный, отсутствует в `denis-banchenko.md`); £1M NFT canvases (rarible token-links, on-chain
+  verify pending); Kapusta-gap (canonical `media.md` называет Kapusta внутренней валютой asrp.media, но
+  media-documents её не упоминают — 0 хитов). media.md обогащён deep-tech-narративом + bilateral-gap-caveat.
+
 - **2026-07-13 (3) — structural fixes: canon-flags + MONEY_FLOW integration + kumu-migration assessment.**
   (a) **Patent-count «8 vs 7» canon-fix:** `identifiers.md:19` + `asrp-too-pnir-kazakhstan.md` — «8 патентов
   (6 Kazpatent + PCT + biophotonic + ASRP.art)» внутренне ошибочно (biophotonic уже в 6, ASRP.art =
