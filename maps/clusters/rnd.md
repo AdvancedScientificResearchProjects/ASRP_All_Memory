@@ -39,19 +39,33 @@ UAP reverse engineering, hyperbolic field studies, forecasting (GFS/GMS), ней
   (LogReg 92.1% / permutation-p=0.001, nuclear area fraction +55%, coherence δ=0.52), не влитые в
   README-резюме; cross-study мост — консультант Olesya Chirkova «Blood plasma methodology» в росте;
   space-agriculture — distinctive scope, historical-context NASA Veggie/Chang'e-4/Lunar Palace 1/BIOS-3) ·
-  [[hyperbolic-blood-plasma]]
-  (воспроизв. Ovseannicova single-operator → драйвер входа к Cortical Labs; анализ Zmiienko;
-  T₊/T₀/T₋ фото → Nolan; ECP-2026-04-04) · [[hyperbolic-saccharomyces]] («stat. group-2 superiority»,
-  когорта April 2026, лаб arcanum12th.education) · [[hyperbolic-daat-crystal]] (протокол
-  EEG/HRV/GSR/autonomic, валидирует DAAT Crystal) · [[hyperbolic-emitter-programs]] (private, URL TO VERIFY).
+  [[hyperbolic-blood-plasma]] (воспроизв. Ovseannicova single-operator → драйвер входа к Cortical Labs;
+  анализ Zmiienko; T₊/T₀/T₋ фото → Nolan; ECP-2026-04-04; ⚠️ Cortical/Nolan/ECP — **graph-only,
+  0 хитов в 554 файлах хаба** (bilateral-verify 2026-07-13); OSF `osf.io/8q42f`, DOI 10.17605/OSF.IO/GWA9E;
+  README quantitative-forward: p=0.027, −37%/−42%/+28%/+113% effects) · [[hyperbolic-saccharomyces]]
+  (**CH17 +83% cell count** superiority, cycles 2–3, preliminary non-confirmatory; ⚠️ ранее в каноне
+  значилось «group-2 superiority» — group-2 был провальным spilled-сэмплом, не headline; canonical
+  claim «lab arcanum12th.education» — **0 хитов в 2051 файле**, memory-only) · [[hyperbolic-daat-crystal]]
+  (протокол EEG/HRV/GSR/autonomic, валидирует DAAT Crystal; bilateral-confirmed Inspira-X bundle
+  §"InspirA-X Connection"; Cyprus Research Institute collab pending; статус: recruitment, данных нет) ·
+  [[hyperbolic-emitter-programs]] (⚠️ **reclassified 2026-07-13**: содержит **эзотерические аудио-терапевтические
+  MP3** — Adam Kadmon «human egregore» calibration, Muladhara chakra healing, kidney «G-channel» — **НЕ
+  emitter control software**, как значилось в sibling-таблицах; visibility: **public**, не «private TO VERIFY»)
 - Планируемые (репо нет): [[hyperbolic-plants]] · [[hyperbolic-fish-caviar]] — OSF-preregistration
   заявлена 2026-04-22, факт регистрации TO VERIFY (окно прошло).
-- Hardware: [[hiperbolic-generator]] (.3mf эмиттеры) · [[qtdsa]] (биохрональная сенсорная линия).
+- Hardware: [[hiperbolic-generator]] (.3mf эмиттеры) · [[qtdsa]] (биохрональная сенсорная линия;
+  ⚠️ submodule пуст — 1 файл `.git`, 0 контента; «biochronal sensor line» unverifiable без репо-контента).
 
 ## GFS / GMS (экономика сознания)
 Слоёный стек, один общий whitepaper. **GMS = субстрат/маркетплейс** (токенизация «Mental Objects»,
 биржа, реестр прав); **GFS = форкаст-слой поверх**. Пайплайн: [[arcanum12th-education]] (сырая
 биодата) + [[arcanum12th-bot]] (дневник снов + биосенсоры) → GFS 5-pass пайплайн → форкасты на
+  ASRP.exchange, расчёт в Kapusta.money поверх QRL. ⚠️ **Provenance-caveat (harvest 2026-07-13):**
+  этот операционный claim подтверждён только концептуально (Banchenko-Technology paper DOI
+  10.33425/2690-8077.1119 + app-store sentiment pipeline в arcanum12th-documents), **не** в архиве —
+  zero biosensor/biodata/Pinecone хитов across 65 docs. Роль arcanum12th-bot dream-diary→GFS —
+  seed-memory-derived, TO VERIFY (см. education.md:54-58). Pinecone-стек озвучен в прессе (tproger
+  2023-06-16, Kapustin), но пресса **не называет его GFS**.
 ASRP.exchange, расчёт в Kapusta.money поверх QRL (quantum-resistant ledger).
 
 - [[gfs]] — Global Forecasting System: сны + биосенсоры → прогноз социо/гео/эконом-событий (B2G/B2B),
@@ -134,10 +148,12 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 > ⚠️ Внешние форки (`JOR_PYMC_V3_1`, `PLFM_RADAR`, биоакустика…) — не собственная память ASRP (§4.6).
 
 ## TO VERIFY (сводка harvest 2026-07-11 + расширение 2026-07-13)
-- **FBHFS KZ 2025/1095.1** — стадия экспертизы. ⚠️ **Конфликт подтверждён 3-й независимой сверкой**
-  (map → verify-platform → verify-agricultural): agricultural `README.md:33` безоговорочно
-  «Substantive Exam / Экспертиза по существу» (единственное нагрузочное место в 146 файлах) vs platform
-  «TO VERIFY». **Приоритет 1** — сверка с Kazpatent напрямую.
+- **FBHFS KZ 2025/1095.1** — стадия экспертизы. ⚠️ **Конфликт углублён 4-м прогоном (bilateral-verify
+  2026-07-13):** «Substantive Exam / Экспертиза по существу» теперь заявляют **3 хаба** (agricultural
+  `README.md:33`, saccharomyces `README.md:38,542`, daat-crystal `README.md:31,196,249`) vs blood-plasma
+  `README.md:297` *«Filed / Подан»* vs platform «TO VERIFY». Axionetic-art даёт application-# без status.
+  ⚠️ **Ни один хаб не цитирует Kazpatent-первоисточник** — все ссылаются только на self-published GitHub
+  `denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent`. **Приоритет 1** — прямая Kazpatent-сверка.
 - **Agricultural quantitative (новое 2026-07-13)** — README/data говорят «0 quantitative», но
   `reports/2026-07-03_pattern-embedding-analysis/` уже имеет preliminary non-confirmatory числа
   (92.1%/p=0.001, +55% nuclear area, δ=0.52). Локальная правка канона выполнена (см. выше); репо-зазор
@@ -154,8 +170,19 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 - **Emitter Programs** repo URL (private) · Inspira-X: список 22 методик + метрики статьи (только с DOI-страницы).
 - **Agricultural crystal-arm** (новое 2026-07-13) — репо не утверждает, что treatment-кристалл = DAAT
   Crystal device (ambiguity); уточнить у владельца.
-- **Coverage**: 8/13 study-хабов выверены map→verify; 6 пустых submodule'й (blood-plasma/saccharomyces/
-  daat-crystal/emitter/qtdsa/axionetic) не заимплечены — их cross-связи пока только односторонние.
+- **Coverage**: 14/14 study-хабов выверены map→verify (6 submodule'й подняты 2026-07-13: blood-plasma/
+  saccharomyces/daat-crystal/emitter-programs/qtdsa/axionetic-art; qtdsa — пустой stub). Пресса 29/29,
+  arcanum12th-documents 65/65 картографированы. См. [[2026-07-13-press-knowledge-drift-bilateral]].
+- **NEW edge (bilateral 2026-07-13):** [[axionetic-art]] ↔ [[uap-reverse-engineering]] —
+  `TECHNICAL_SPECIFICATION.md:48-53`: *«Create a bridge for technology-art exchange with other
+  civilizations (including UAP/extraterrestrial representatives)»*. Нагрузочная стратегическая цель ASRP.art,
+  ранее отсутствовала в UAP-кластере.
+- **Press coverage asymmetry:** весь R&D/deep-tech слой (GFS/GMS/hyperbolic/DAAT/Inspira-X/UAP/патенты)
+  имеет **ZERO** verbatim-прессового подкрепления. Пресса = одноосный Banchenko/lucid-dreaming нарратив
+  (Banchenko во всех 29 записях, Kapustin в 6). См. [[2026-07-13-press-knowledge-drift-bilateral]] §A.
+- **Arcanum12th → GFS:** операциональный claim *«raw biodata + dream diary + biosensors → 5-pass
+  pipeline»* (rnd.md выше) **живёт только в памяти** — архив даёт **zero** biosensor/biodata/Pinecone
+  хитов across 65 docs; только концептуальная связь (Banchenko-Technology paper + app-store pipeline).
 
 ## Автодополнено линтом (сироты, привязанные к кластеру)
 - [[astanahub-digital-bridge-2025]]

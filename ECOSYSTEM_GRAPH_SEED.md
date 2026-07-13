@@ -58,7 +58,7 @@
 - **Inspira-X crowdfunding** — Kickstarter-class campaign
 - **UAP_Reverse_Engineering_Study** — Public reverse-engineering analysis (DoE first-reader)
 - **Hyperbolic_Field_BloodPlasma_Study** — Reproduced by V. Ovseannicova · drove Cortical Labs engagement
-- **Hyperbolic_Field_Yeast_Study** — Stat. group-2 superiority · April 2026 cohort
+- **Hyperbolic_Field_Yeast_Study** — CH17 +83% cell count superiority (cycles 2–3, preliminary, non-confirmatory) · April 2026 cohort
 - **Hyperbolic_Field_DAAT_Crystal_Study** — EEG / HRV / GSR / autonomic measurement protocol
 - **Hyperbolic Field Plants Study** — Germination + growth kinetics · pre-registration planned 2026-04-22
 - **Hyperbolic Field Fish Caviar Study** — Aquaculture embryonic kinetics · pre-registration planned 2026-04-22

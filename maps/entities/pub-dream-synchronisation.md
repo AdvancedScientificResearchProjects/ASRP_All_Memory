@@ -2,10 +2,10 @@
 title: "Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)"
 type: publication
 lang: en
-ids: {registry_url: "https://www.researchgate.net/publication/378492219"}
+ids: {doi: "10.31219/osf.io/mgpxn", registry_url: "https://www.researchgate.net/publication/378492219"}
 related: ["[[denis-banchenko]]", "[[mykhailo-kapustin]]", "[[arcanum12th-bot]]", "[[tatyana-burilova]]", "[[lev-shishkin]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-07-13
 ---
 
 # Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
