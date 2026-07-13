@@ -12,6 +12,29 @@ updated: 2026-07-13
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-13 (5) — audit + hub-drafts: canonical ecosystem-relations черновики для 4 хабов.**
+  Audit (explore-агент) 6 существующих `analysis/ecosystem-relations.md` (gms, hyperbolic-platform,
+  asrp-drift, inspira-x, banchenko-dream-research, global-forecasting-system) vs memory-investigations.
+  Вердикт: **0 фактических противоречий**, хаб-файлы — строгое надмножество (расширены ~3-5× с file:line
+  цитатами). 2 материала дропнуты при заливке в хабы: OSF companion-DOI для GMS whitepaper + АиФ
+  «Экономика сновидений» для GFS (надо восстановить). Template-spec задокументирован (hyperbolic-platform
+  378 строк = exemplar).
+
+  Создан `maps/hub-drafts/` — canonical-черновики ecosystem-relations для 8 хабов БЕЗ существующих
+  (по решению владельца: только в памяти, не коммитить в submodule-репо). 4 готово:
+  - `uap-reverse-engineering` (1518 файлов) — graph-vs-corpus gap (FBHFS/Nolan/Cortical declared-
+    undeveloped), Element-115 как модельный cross-archive bridge, ECP честно самофлагован.
+  - `hyperbolic-agricultural` (146 файлов) — FBHFS 4-pass conflict (3rd confirmation), quantitative
+    two-layer gap (README/reports), Chirkova → blood-plasma cross-study bridge, space-agriculture scope.
+  - `hyperbolic-blood-plasma` (554 файла) — Cortical/Nolan/ECP все bilateral-unbacked (0 хитов в 554
+    файлах), FBHFS "Filed" = 3rd dissenting voice, saccharomyces bilateral companion, quantitative-forward.
+  - `hyperbolic-saccharomyces` (2051 файл) — canon-correction group-2→CH17 (крупнейшая правка серии),
+    FBHFS 2nd consensus voice, blood-plasma bilateral, exemplary-transparency, arcanum12th-lab memory-only.
+
+  Все 4 по шаблону 6 существующих хаб-файлов: билингвальный EN/RU, numbered relations с Depth/What
+  establishes/What NOT establishes/Verification note/Investigate-later, headline 🔴/🟠, Considered-and-
+  rejected, Summary, closing footer. home.md обновлён указателем на hub-drafts. PII/секретов не добавлено.
+
 - **2026-07-13 (4) — media-documents harvest (9-й прогон серии) + axionetic patent canon-fix.**
   Ecosystem-relations map собственного медиа-корпуса ASRP (`sources/knowledge/media-documents/`,
   29 документов). Снимок: `investigations/2026-07-13-media-documents-relations.md`. Главный тезис:

@@ -26,6 +26,11 @@ updated: 2026-07-09
 - [channels](../materials/channels.md) — ⭐ канонический реестр соц-каналов.
 - [partnerships-registry](../materials/partnerships-registry.md) — 7 публичных партнёров.
 
+## Hub-Drafts (канонические черновики ecosystem-relations)
+- [hub-drafts/README](hub-drafts/README.md) — готовые к переносу в study-хабы `analysis/ecosystem-relations.md`
+  черновики (4 готово: UAP, agricultural, blood-plasma, saccharomyces). Только в памяти; заливка в
+  submodule-репозитории — отдельное решение владельца. Шаблон идентичен 6 существующим хаб-файлам.
+
 ## Канон и правила
 - [memory-policy](../memory-policy.md) — что входит / Conflict Rule / Trust Order.
 - [_taxonomy](../_taxonomy.md) — 16 типов сущностей + namespaced-теги.
