@@ -2,10 +2,10 @@
 title: "Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback"
 type: publication
 lang: en
-ids: {registry_url: "https://www.researchgate.net/publication/404163473"}
+ids: {doi: "10.66082/asrp-2026-001", registry_url: "https://www.researchgate.net/publication/404163473"}
 related: ["[[denis-banchenko]]", "[[inspira-x]]", "[[daat-crystal]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-07-13
 ---
 
 # Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback

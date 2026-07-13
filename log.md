@@ -12,6 +12,44 @@ updated: 2026-07-13
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-13 (2) — quad-pass harvest: press + arcanum12th-knowledge + canon-drift + 6-hub bilateral.**
+  Восьмой прогон серии map→adversarial-verify, 4 параллельных прохода одной лентой (3 explore-агента +
+  bilateral-verify 6 поднятых submodule'й). Снимок: `investigations/2026-07-13-press-knowledge-drift-
+  bilateral.md`. Coverage: study-хабы **14/14** (подняты blood-plasma/saccharomyces/daat-crystal/
+  emitter-programs/qtdsa/axionetic-art), пресса **29/29**, arcanum12th-documents **65/65**, commerce/
+  education first-pass.
+
+  **Канон-правки (приоритет 1, все локальные):** (1) `hyperbolic-saccharomyces.md` + seed + `rnd.md` —
+  «stat. group-2 superiority» заменено на «CH17 +83% cell count superiority (cycles 2–3, preliminary)»;
+  group-2 был провальным spilled-сэмплом, не headline (bilateral-verify). (2) `rnd.md` — emitter-programs
+  reclassified: содержит эзотерические аудио-терапевтические MP3 (Adam Kadmon/chakra healing), **НЕ**
+  control software; visibility: public, не «private TO VERIFY». (3) 5 pub-entities получили недостающий
+  `doi:` key из identifiers.md (pub-inspira-x-validation 10.66082/asrp-2026-001, pub-grivtsova-stress
+  10.58372/2835-6276.1206, pub-dream-synchronisation 10.31219/osf.io/mgpxn, pub-banchenko-market
+  10.55186/2413046X_2023_8_8_414, pub-lucid-dreaming-induction 10.15761/JBN.1000134 + RG-фабрикация-flag).
+  (4) `pub-gms-gfs-whitepaper.md` — deprecated `10.17605/OSF.IO/P9KHU` заменён на канонический
+  `10.33140/JIBF.03.01.03` (Conflict Rule identifiers.md:62-63).
+
+  **Главные находки:** FBHFS-конфликт углублён 4-м прогоном — «Substantive Exam» теперь заявляют **3
+  хаба** (agricultural/saccharomyces/daat-crystal) vs blood-plasma «Filed/Подан» vs platform «TO VERIFY»,
+  но ни один не цитирует Kazpatent-первоисточник (только self-published GitHub). Пресса = одноосный
+  Banchenko/lucid-dreaming нарратив (Banchenko во всех 29, Kapustin в 6), весь R&D/deep-tech слой имеет
+  ZERO verbatim-прессового подкрепления. Arcanum12th→GFS операционный claim (*raw biodata + dream diary
+  + biosensors → 5-pass pipeline*) **живёт только в памяти** — архив даёт zero biosensor/biodata/Pinecone
+  хитов, только концептуальная связь (Banchenko-Technology paper + app-store pipeline). Bilateral-verify
+  подтвердил graph-layer vs corpus gap (blood-plasma → Cortical/Nolan/ECP — 0 хитов в 554 файлах, graph-only).
+  NEW edge: axionetic-art ↔ uap-reverse-engineering (inter-civilization bridge, TECHNICAL_SPECIFICATION.md:48-53).
+
+  **Adversarial-verify поймал 1 ложную находку canon-drift-агента:** заявленная «TXu-typo в education.md:42»
+  (якобы TXu002116250 вместо TXu002122428 для tarot) — **не подтвердилась**, education.md:42 содержит
+  правильный TXu002122428. Map-агент галлюцинировал drift на ровном месте — та же природа дефекта, что
+  RG 370913525 в 1-м прогоне. PII/секретов не добавлено. qtdsa — пустой stub (1 файл), unverifiable.
+
+# log.md — append-only журнал
+
+Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
+Не писать сюда транзиентное — только durable-вехи.
+
 - **2026-07-13 — harvest ecosystem-relations map→verify для UAP + hyperbolic-agricultural (7-й прогон,
   coverage 6/13→8/13).** Применён тот же метод, что в серии 2026-07-11: map (два explore-агента собрали
   verbatim-цитаты) → adversarial-verify (перепроверка нагрузочных находок напрямую против первоисточника
