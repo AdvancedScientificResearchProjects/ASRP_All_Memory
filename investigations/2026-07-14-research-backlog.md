@@ -389,6 +389,23 @@ Entity-агент честно разделил direct-fetch / cache / unverifia
 Haiku ошибся в «новизне» ID — поймано канон-чеком. Дисциплина «verifier ≠ harvester» (collision-rule 8)
 доказала ценность на всех трёх типах агента. Держать её жёстко и на GLM-волне.
 
+### 10.7 T5 Kazpatent — два пути, сходятся на authenticated cabinet
+- **Web-путь (T5-агент, live SPA-драйв gosreestr.kazpatent.kz):** ВСЕ 7 canon-cited 2025-номеров
+  (FBHFS 2025/1095.1, GFS 2025/1096.1, Inspira-X 2025/0914.1/№399693, ASRP.art 2025/0592.1/№380648,
+  №327274, KZ 413554) → **«Нет данных» в публичном реестре изобретений**. Реестр queryable (историч.
+  substring-матчи находятся) → не broken-form. **PLAUSIBLE, не confirmed** (я SPA-скрейп сам не
+  воспроизводил). Benign-объяснение: KZ-заявки публикуются ~через 18 мес → 2025-заявки могут быть ещё
+  не проиндексированы. Не проверены sub-реестры (Utility Models/Ind.Designs/PCT).
+- **Cabinet-путь (репо `github.com/AdvancedScientificResearchProjects/kazpatent`):** Python-CLI, логин
+  в `newcab.kazpatent.kz` через ЭЦП/NCALayer (.p12), синк в SQLite; уже трекает `2025/1095.1 —
+  ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА` (=FBHFS) со `stages:{name:status}`. **Это disambiguates lag vs
+  non-existence** (кабинет показывает свои заявки независимо от публикации). Владелец запускает `sync`
+  (ЭЦП — его действие), я читаю `data/tracker/applications.json` **только non-PII** (номер/title/stages/
+  даты/платёж-статус; НЕ ИИН/контакты). Клон настроен в scratchpad (venv, deps).
+- **Bug найден в репо (clean-install):** `src/kazpatent/cli/` без `__init__.py` + легаси `cli.py`
+  шэдоует пакет → entry-point `kazpatent.cli.main:main` падает. Fix: убрать/переименовать `cli.py` +
+  добавить `cli/__init__.py`, `cli/commands/__init__.py`. Кандидат на PR (интеграция репо — отложена).
+
 ### 10.6 Новые под-задачи в бэклог (из Wave-0)
 - **M2a:** реализовать copyright-verifier на найденном PDF-endpoint (FlateDecode-парс) — самый неочевидный источник, теперь решён.
 - **M5a:** coverage-manifest на content-file count; пересчитать arcanum «1340» → сколько реально документов.
