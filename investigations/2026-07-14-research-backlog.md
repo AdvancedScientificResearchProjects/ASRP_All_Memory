@@ -176,3 +176,127 @@ handoff: saccharomyces group-2, OSF-DOI, fabricated-RG, patent-count «8» — �
 ```
 Каждый отчёт → я adversarial-verify (file:line/web) → investigation-snapshot → канон-кандидаты владельцу.
 ```
+
+---
+
+## 6. TRACK B — системные улучшения памяти (не контент, а «оседлать» инфраструктуру)
+
+За сессию 2026-07-14 вскрылись 6 структурных дефектов самой памяти (evidence — в этой сессии, не общие советы).
+Это то, без чего research-волны оседают мёртвым грузом.
+
+- **M1 · Дешёвый ingest (THE bottleneck).** Проблема: 6 investigation-снапшотов с верифицированными фактами →
+  0 фактов в каноне. Стоимость ingest структурно высока → цикл кровообращения разорван. Задача: одна
+  операция «применить находку X → нужный реестр `materials/` + строка в `log.md`». = ADR-0002 Phase 2.
+  Движок: Opus/я + skill. **Блокер ценности всего остального.**
+- **M2 · Свежесть верификации.** Проблема: copyrights помечены «НЕ ПРОВЕРЕНО (2026-07-09)» и не тронуты;
+  DOI `trbq5` тихо умер; claims протухают. Задача: поле `last_verified` + еженедельный cron-верификатор
+  (Crossref/Sunbiz/Kazpatent/copyright.gov) на `bump-submodules.yml` + авто-issue «просрочено N / мёртвых M».
+  Движок: Sonnet-верификатор + cron. = ADR-0002 Phase 2.
+- **M3 · Политика sensitive-verified.** Проблема: `memory-policy.md` покрывает PII/секреты, но не
+  собственные чувствительные бизнес-факты ASRP (seeded-метрики, unbacked revenue, реальные контракты).
+  Задача: раздел «sensitive-verified» — фиксировать нейтрально (сырые поля+цитата), тег, факт≠интерпретация.
+  Движок: я + владелец.
+- **M4 · Claims-ledger.** Проблема: ASRP звучит по-разному на поверхностях (деки/платформа/сайт/контракты);
+  расхождения (сайт «2025» vs commerce «Q2 2026») не отслеживаются. Задача: `materials/claims-ledger.md` —
+  claim → поверхности → verify-статус → противоречия. Структурирует Wave-4 (T10/T11). Движок: Sonnet+я.
+- **M5 · Навигация без дрейфа.** Проблема: index/llms не регенерятся (6 investigations вне каталога);
+  ручной coverage врёт («arcanum 65/65» vs 1340 файлов). Задача: (а) регенерить index/llms;
+  (б) машинный harvest-coverage manifest (пул→файлов→дата harvest→%). Движок: Haiku/скрипты.
+- **M6 · Зафиксировать research-workflow.** Проблема: паттерн map→adversarial-verify + model-routing живёт
+  устно, переизобретается каждую сессию. Задача: ADR-0003 / skill «research-harvest» (метод, роутинг,
+  PII-граница, GLM-inline-возврат, критерии приёмки verify). Движок: я.
+
+**Приоритет Track B:** M1 (кровообращение) → M5 (навигация, дёшево) → M6 (закрепить процесс) → M2 (свежесть)
+→ M4 (ledger) → M3 (политика). M1 — блокер; остальное усиление.
+
+---
+
+## 7. Master-plan «оседлать память» (стратегическое фазирование)
+
+_Синтез: 2× Fable-планировщика (independently сошлись на «ingest-first») + мой разбор. Все cited файлы/
+workflow'ы проверены на существование (не галлюцинация)._
+
+### Концептуальная опора: память смешивает 3 типа истины — их надо разделить
+1. **Факт** (внешний ID: DOI/патент/copyright/BIN/сумма) — проверяем против живого реестра → дом `materials/`, ключ по ID, `last_verified`.
+2. **Нарратив** (связывающая история) — производное от фактов → `maps/clusters`.
+3. **Claim ASRP** (самопубликуемое на деках/сайте/платформе) — это ДАННЫЕ о том, что заявлено, ≠ истина → `materials/claims-ledger.md` (surface-tracking + verify).
+«Оседлать» = чисто развести эти слои + построить цикл кровообращения между ними.
+
+### Узкое место (обе Fable + ADR-0002 verbatim): стоимость ingest
+Система умеет ПРОИЗВОДИТЬ знание (map→adversarial-verify доказан), но путь записи в `materials/` так
+дорог, что рациональное поведение — не писать (ADR-0002: «ноль событий ingest… рациональный ответ на
+цену записи»). Freshness/ledger/policy — все ПИШУТ в реестры → строить их до дешёвого write-path =
+добавлять производителей в очередь с мёртвым потребителем. **Чинить ingest первым.**
+Мост через bottleneck: агенты готовят **canon-ready patch** (точный, ID-keyed, cited, verify-stamped diff);
+владелец аппрувит пачкой. Ingest = «approve на готовом диффе», не «владелец пишет прозу».
+
+### Фазы (critical path: Ф1 → Ф2 → Ф4 → Ф5; Ф3 параллельно после Ф1)
+
+- **Ф1 · Открыть write-path** (закрывает M1/M6/M3). (1) ingest-skill «add fact X → нужный реестр + строка
+  log.md + provenance file:line», инвариант ADR-0002 enforced в `lint.py`; схему строки расширить сразу
+  `last_verified:null` + `sensitivity:` (чтобы Ф2/Ф4 не требовали второй миграции). (2) вынести метод+роутинг
+  в `docs/11-research-method.md` (конвенция docs/01-10 уже есть) + ссылка из CLAUDE/AGENTS. (3) правка
+  `memory-policy.md`: 3-я категория «sensitive-verified» (`sensitivity: internal`). (4) **pilot drain**:
+  залить 6 снапшотов сессии 2026-07-14 в канон. _Done:_ ≥1 ingest на снапшот в git; ingest = 1 команда;
+  свежая сессия исполняет метод из docs; policy отвечает «куда идёт seeded-метрика». Движок: Opus+владелец, Haiku (извлечь ingestible-факты).
+- **Ф2 · Машинная свежесть + честная навигация** (M2/M5). `last_verified` ставит ТОЛЬКО verifier-скрипт
+  (Crossref/copyright.gov/Sunbiz/kazpatent) в CI; `freshness.yml` (или extend `bump-submodules.yml`)
+  еженедельно → issue «просрочено/мёртвое» (dead-DOI ловится тут); computed coverage-manifest в `gen-index.py`
+  (1340 vs 65 становится видно); baseline-lint. Движок: Haiku/GLM-4.7 (скрипты), Sonnet (judgment), cron.
+- **Ф3 · Миграция derived-слоя** (ADR-0002 Phase 1, параллельно). Починить 4 kumu-бага; `gen-entities.py`
+  читает `asrp_kumu.json` напрямую (убивает regex-баги, бесплатно title_ru/status); CI drift-check; seed→архив.
+  Zero новых circulating-фактов → это structural-debt payoff, режется первым при нехватке ёмкости. Движок: GLM-5/Haiku + Opus.
+- **Ф4 · Claims-ledger** (M4, потребляет Ф1-policy). `materials/claims-ledger.md`: claim→surfaces→agreement
+  (consistent/divergent/unbacked)→sensitivity→`last_verified`→provenance. Наполнение флотом (см. §8);
+  divergent-claims → в Ф2 freshness-issue как «contradictions». Сюда сливаются untapped-пулы В КАНОН, а не в investigations.
+- **Ф5 · Замкнуть цикл** (steady state, на еженедельном cron): bump→coverage→harvest-queue(issue) → GLM harvest
+  → Sonnet verify → Opus+владелец ingest → verifier stamps freshness → regen index/llms/entities. _Done:_ 2 цикла
+  подряд, где каждый verified-снапшот дал ingest, 0 freshness-флагов старше цикла, метод не переобъяснялся.
+
+---
+
+## 8. Agent-division (work-packages, волны, collision-rules)
+
+_Из Fable-P2. Интерфейс-стандарт делает пакеты компонуемыми без переч тения сырых пулов._
+
+**Interface standard — Harvest Report (каждый пакет отдаёт):** HEADER (pkg-id, engine, pools, files-scanned/total)
+· FINDINGS TABLE (claim | file:line + <15-слов цитата | confidence | verify-route) · **ID BLOCK** (каждый
+DOI/patent/TXu/VAu/BIN/ROR/NFT: `TYPE|VALUE|SOURCE-FILE|STATUS`, машиночитаемо) · GAP BLOCK (skipped + PII-not-extracted)
+· HANDOFF (10 строк). **ID BLOCK — жёсткий контракт:** T11 потребляет только его, не сырые пулы.
+
+| Pkg | Задачи | Движок | Зависит | Отдаёт → |
+|---|---|---|---|---|
+| WP-A | T1 contracts | GLM-5 | — | H, I, Opus |
+| WP-B | T2 website | GLM-4.7#1 | — | H, I, D(verify) |
+| WP-C | T3 courses+partnerships | GLM-4.7#2 | — | H, I |
+| WP-D | T4+T5+T6 web-verify | Sonnet ×3 | — (pass1); ID BLOCKs (pass2) | I, Opus, M2-seed |
+| WP-E | T7 arcanum deep (1340) | GLM-4.7 (free slot) | слот после B/C | I, M5 |
+| WP-F | T8 media recheck | Haiku | — | Opus, M5 |
+| WP-G | T9 kumu diff + 4 бага | GLM-5 (после A) / Sonnet | GLM-5 свободен | Opus, I |
+| WP-H | T10 commerce-синтез | Sonnet→Opus | A,B,C (только HANDOFF) | Opus→commerce.md |
+| WP-I | T11 ID-reconciliation | Haiku merge→Sonnet→Opus | A,B,D (мин); E,G | Opus→identifiers.md; M4-seed |
+| WP-J | T12 4 биографии | GLM-4.7→Sonnet→Opus | свободный слот | Opus→entity |
+| WP-M1 | M1 cheap-ingest | Opus design + владелец | — (ДЕЛАТЬ ПЕРВЫМ) | все канон-записи |
+| WP-M2..M6 | M2-M6 | см. §6/§7 | Ф-порядок | канон |
+
+### Волны (throughput; GLM ≤3 параллельно; Sonnet вне GLM-лимита)
+- **Wave 0 (сейчас):** WP-M1 (ingest, Opus+владелец) ‖ WP-D pass1 (Sonnet web) ‖ WP-F (Haiku). _GLM в лимите — простаивает._
+- **Wave 1 (после 21:14, GLM saturation):** GLM-5=WP-A · GLM-4.7#1=WP-B · GLM-4.7#2=WP-C ‖ Sonnet=WP-D cont + WP-H prep ‖ Haiku=WP-M2 schema.
+- **Wave 2 (слоты рециклятся):** GLM-5=WP-G · GLM-4.7=WP-E · GLM-4.7=WP-J-draft ‖ Sonnet=WP-D pass2 + WP-H draft ‖ Haiku=WP-I merge ‖ Opus+владелец=WP-M3 policy + ingest Wave0/1 через M1.
+- **Wave 3 (синтез):** Sonnet→Opus: H/I/J finish ‖ Haiku→Sonnet: WP-M4 ledger ‖ Opus: kumu-баги fix (из G) + adversarial-verify T10/T11.
+- **Wave 4 (serialized, Opus+владелец):** канон-записи в порядке identifiers(I)→commerce(H)→entities(J/G) → M2 cron → M5 regen index/llms+manifest → M6 ADR.
+
+### Collision-rules (жёсткие)
+1. **Канон = single-writer** (Opus+владелец): `materials/* maps/* decisions/* index.md llms.txt log.md` — только Wave 4, только в порядке выше. GLM sandbox это уже enforce'ит; Sonnet/Haiku отдают отчёты, не правки.
+2. **Один пакет на пул** (граница = директория). WP-E владеет `arcanum12th-documents`; WP-B — `website-content/arcanum12th` (это разные пулы — прописать в промпте).
+3. **T10 vs T11 не адъюдицируют один ID параллельно:** T11 владеет identifiers; T10 цитирует его кандидат-лист, сам ID не валидирует.
+4. **WP-A канонизация gated на WP-M3** (sensitive-policy): harvest можно, запись — нет, пока нет политики.
+5. **WP-G (read-only diff) ≠ kumu-bug-fix (write):** не гнать re-diff, пока фиксы in-flight.
+6. **M5 (regen) и M2-cron — строго последними:** иначе гонка со всеми канон-записями / stale-issues против in-flight.
+7. **GLM-slot-ledger:** оркестратор явно считает 3-слот-бюджет; E/J/G стартуют только по confirmed slot-free (finished report), не спекулятивно.
+8. **Verifier ≠ harvester на каждый факт:** GLM-harvest → Sonnet/Opus verify; Sonnet-harvest → Opus verify. Само-верификации нет.
+
+### Что делить между агентами прямо сейчас (actionable)
+- **Не ждёт GLM:** WP-M1 (я+ты, ingest-механизм) · WP-D (Sonnet: copyright/Kazpatent/entity) · WP-F (Haiku: media recheck).
+- **Ждёт сброс GLM 21:14:** WP-A/B/C пачкой (промпты §4 готовы).
+- **Твоё решение-блокеры:** M3 sensitivity-policy (gate контрактов) · формат canon-ready-patch для M1 · порядок Wave-4 канонизации.
