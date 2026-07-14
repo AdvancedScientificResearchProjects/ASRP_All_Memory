@@ -12,6 +12,13 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-14 (4) — INGEST: 🟢 tail drain — HFAS glossary + 4 классик-DOI + 2 team-ORCID.** Sonnet web-verify,
+  все нагрузочные перепроверены мной (independent curl Crossref / pub.orcid.org). `glossary.md`: **HFAS**
+  (Hyperbolic Field Agricultural Systems, product-brand поверх FBHFS-патента). `identifiers.md`: 2 team-ORCID
+  (Kapustin `0009-0004-6680-7349`, Gromyko `0009-0004-1664-5927` — имена совпали, аффилиаций нет) + новая секция
+  **«Внешние референс-DOI»** (LaBerge 2000 / Voss 2009 / Hameroff-Penrose 2014 / Tononi 2008 — все Crossref-verified;
+  Kaplan 2024 честно НЕ найден, не выдуман). Провенанс: `investigations/2026-07-14-wave2-arcanum-axionetic`,
+  `-contracts-commerce-groundtruth`. Person-entities T20-22 НЕ тронуты (нет writable-дома до kumu-миграции Ф3).
 - **2026-07-14 (3) — INGEST: claims-ledger СОЗДАН (M4) + MONEY_FLOW claim-audit + Молдова 2-й источник.**
   GLM-флот (GLM-5 T14/T24 ‖ GLM-4.7 T16), findings verified мной (file:line). Создан **`materials/claims-ledger.md`**
   — третий тип истины (claim ASRP ≠ факт): C1 patent-divergence, C2 Cortical, C3 seeded-метрики, **C4-C7

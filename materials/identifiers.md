@@ -25,6 +25,8 @@ updated: 2026-07-14
 - **Crossref DOI-префикс:** `10.66082` (registrant: Advanced Scientific Research Projects LLC — ASRP как собственный издатель)
 - **Грант-заявка:** NCI SBIR `75N91025R00005` (см. `chronology.md`, отменена 10.2025)
 - **ORCID (Banchenko):** `0000-0002-1286-2981`
+- **ORCID (Kapustin, CTO):** `0009-0004-6680-7349` (name-on-record «Mykhailo Kapustin» ✅ verify pub.orcid.org 2026-07-14; публичной аффилиации нет)
+- **ORCID (Gromyko):** `0009-0004-1664-5927` (name-on-record «Aleksandr Gromyko» ✅ verify 2026-07-14; ⚠️ контакт-email на записи `gromyko.s.n@…` инициалы S.N. — sanity-check против нужного лица; аффилиации нет)
 
 ## US Copyright (4 регистрации — LIVE-верифицировано 2026-07-14 через `api.publicrecords.copyright.gov/.../pdf?copyright_number=`, сертификат-PDF; ранее SPA не рендерился)
 | Рег. номер | Произведение | Дата | Claimant |
@@ -62,6 +64,20 @@ updated: 2026-07-14
 
 **Коррекция (Conflict Rule):** внутренние README заявляли DOI `10.17605/OSF.IO/P9KHU` как DOI статьи
 GMS/GFS — это OSF-project-DOI, НЕ Crossref-статья; реальный журнальный DOI — `10.33140/JIBF.03.01.03`.
+
+## Внешние референс-DOI (классики, цитируемые в reference-DB ASRP — НЕ работы ASRP)
+Из axionetic-art `SCIENTIFIC_REFERENCES_DATABASE` (см. `investigations/2026-07-14-wave2-arcanum-axionetic`).
+DOI подтверждены independent-curl Crossref 2026-07-14 (тайтл/автор/год совпали; ключ — DOI).
+| Работа | DOI | verify |
+|---|---|---|
+| LaBerge, «Lucid dreaming: Evidence and methodology», Behav. Brain Sci. 23(6), 2000 | `10.1017/S0140525X00574020` | ✅ Crossref 2026-07-14 |
+| Voss et al., «Lucid Dreaming: a State of Consciousness…», Sleep 32(9), 2009 | `10.1093/sleep/32.9.1191` | ✅ Crossref 2026-07-14 |
+| Hameroff & Penrose, «Consciousness in the universe» (Orch OR review), Phys. Life Rev. 11(1), 2014 | `10.1016/j.plrev.2013.08.002` | ✅ Crossref 2026-07-14 (⚠️ не путать с decoy 2013.11.013 «Reply» / 2016 book-chapter) |
+| Tononi, «Consciousness as Integrated Information: a Provisional Manifesto», Biol. Bull., 2008 | `10.2307/25470707` | ✅ Crossref 2026-07-14 |
+
+⚠️ **Kaplan 2024 — НЕ найден** (5-й в очереди). Единственный 2024-Kaplan рядом с темой — про social play у птиц
+(`10.1016/j.neubiorev.2024.105621`), контексту сознания/снов НЕ соответствует. Нужна точная цитата (инициалы+тайтл)
+из reference-DB до присвоения DOI. НЕ выдуман.
 
 ---
 

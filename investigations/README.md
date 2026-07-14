@@ -29,7 +29,7 @@ updated: 2026-07-14
 | [presentations-docdump-harvest](2026-07-14-presentations-docdump-harvest.md) | деки + doc-dump + боты | 🟡 partial | GWA9E/BIN/patent-lineage ⏳, боты-негатив ✅ |
 | [wave1-website-courses-doi](2026-07-14-wave1-website-courses-doi.md) | сайт + курсы + DOI | 🟡 partial | DOI ✅, patent-divergence ✅(caveat h), site-claims ⏳ |
 | [contracts-commerce-groundtruth](2026-07-14-contracts-commerce-groundtruth.md) | реальные B2B-сделки | ✅ ingested | HFAS + 4 deals → commerce.md (sensitivity:internal) |
-| [wave2-arcanum-axionetic](2026-07-14-wave2-arcanum-axionetic.md) | arcanum-deep + refs | ⏳ pending | 5 внешних-классик DOI добить (мелкое) |
+| [wave2-arcanum-axionetic](2026-07-14-wave2-arcanum-axionetic.md) | arcanum-deep + refs | 🟡 partial | 4/5 классик-DOI → identifiers.md ✅ (Crossref); Kaplan 2024 НЕ найден (⏳) |
 | [moneyflow-geography](2026-07-14-moneyflow-geography.md) | MONEY_FLOW claim-audit + whitepaper geo | ✅ ingested | **claims-ledger СОЗДАН** (C4-C7); commerce evidence-caveat; Молдова 2-й источник (caveat g) |
 | _(patents-hub)_ cabinet-status-2026-07-14 | Kazpatent кабинет | ✅ ingested | статусы+номера → identifiers.md caveat (h) |
 
