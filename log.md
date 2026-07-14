@@ -12,6 +12,16 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-14 (7) — INFRA (Track B M5+M6+M2-cron): coverage-manifest + research-ADR + freshness-CI.**
+  (1) **M5 `scripts/coverage-manifest.py`** — content-file coverage по 21 субмодулю (не raw). Находки:
+  arcanum12th-documents = **118 content, НЕ 1340** (алярм §10.3 снят); courses-hub (15) + partnerships-hub (3)
+  держат **тёмный nested-контент** (не вычекучен) = видимый coverage-gap. (2) **M6 `decisions/ADR-0003`** —
+  research-method (map→adversarial-verify + model-routing + PII-граница) канонизирован (перестаёт
+  переизобретаться). (3) **M2-cron `.github/workflows/freshness.yml`** — еженедельно гоняет verify-freshness.py,
+  auto-issue на НОВЫЙ dead (read-only, без секретов, KNOWN_DEAD не роняет). (4) **owner-decisions doc**
+  (`investigations/2026-07-14-owner-decisions`) — #1 patent-account + #2 PII-authors вынесены с рекомендациями.
+  Track B ПОЛНЫЙ: ✅ M1·M2(seed+cron)·M3·M4·M5·M6. Applier-скрипт + hard-gate lint(f) отложены (YAGNI —
+  формат ещё не в ходу). Pilot-drain: де-факто сделан (8 ingest'ов сессии тем же методом).
 - **2026-07-14 (6) — INFRA (Track B M1): ingest write-path построен + patent owner-ruling.**
   По аппруву владельца (дизайн — GLM judge-panel, `investigations/2026-07-14-m1-cheap-ingest-design`):
   (1) **skill `.claude/skills/ingest/SKILL.md`** — finding-record → type→registry routing → IN_CANON? →

@@ -1,0 +1,55 @@
+name: Freshness verify
+
+# M2 — еженедельная машинная сверка внешних ID канона против живых реестров
+# (doi.org / Crossref / DataCite / ORCID / ROR / copyright.gov). READ-ONLY: ничего не мутирует,
+# только репортит и — при НОВОМ мёртвом ID — открывает issue. Ловит «тихую смерть» DOI (как trbq5).
+#
+# Секреты НЕ требуются: verify-freshness.py читает materials/*.md (в этом репо, субмодули не нужны)
+# и дёргает публичные API через curl (есть на ubuntu-latest). KNOWN_DEAD-allowlist в скрипте не даёт
+# уже-помеченным мёртвым (trbq5) ронять job — падаем только на НОВОМ dead.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "0 7 * * 1" # еженедельно, понедельник 07:00 UTC (через час после bump-submodules)
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (без субмодулей — verify читает materials/ основного репо)
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+
+      - name: Run freshness verifier
+        id: verify
+        run: |
+          set +e
+          python3 scripts/verify-freshness.py | tee freshness-report.txt
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          set -e
+
+      - name: Open issue on NEW dead ID
+        if: steps.verify.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BODY=$(cat freshness-report.txt)
+          gh issue create \
+            --title "🔴 Freshness: новый мёртвый ID в каноне ($(date -u +%Y-%m-%d))" \
+            --body "Автоматическая еженедельная сверка (M2) нашла НОВЫЙ мёртвый/недоступный внешний ID
+          (не в KNOWN_DEAD allowlist). Проверь и заведи update-patch через skill \`ingest\`
+          (verify_state:dead + живая замена, если есть).
+
+          \`\`\`
+          ${BODY}
+          \`\`\`" \
+            --label "freshness" 2>&1 || echo "issue-create failed (label/permission?) — отчёт в логе job выше"
+
+      - name: Fail job to surface the signal
+        if: steps.verify.outputs.code != '0'
+        run: exit 1
