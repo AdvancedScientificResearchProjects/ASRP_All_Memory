@@ -188,6 +188,10 @@ handoff: saccharomyces group-2, OSF-DOI, fabricated-RG, patent-count «8» — �
   0 фактов в каноне. Стоимость ingest структурно высока → цикл кровообращения разорван. Задача: одна
   операция «применить находку X → нужный реестр `materials/` + строка в `log.md`». = ADR-0002 Phase 2.
   Движок: Opus/я + skill. **Блокер ценности всего остального.**
+  📋 **ДИЗАЙН ГОТОВ 2026-07-14** (GLM judge-panel синтез): `investigations/2026-07-14-m1-cheap-ingest-design.md`
+  — finding-record схема + type→registry routing + canon-ready-patch + lint(f) «один дом». Ждёт 5 owner-решений
+  (аппрув схемы, режим lint-f advisory/gate, где хранить патчи, пилот-drain, мисклассификация «2 заявки»).
+  Реализацию НЕ начинал (write-path = standing-механизм, решение владельца).
 - **M2 · Свежесть верификации.** Проблема: copyrights помечены «НЕ ПРОВЕРЕНО (2026-07-09)» и не тронуты;
   DOI `trbq5` тихо умер; claims протухают. Задача: поле `last_verified` + еженедельный cron-верификатор
   (Crossref/Sunbiz/Kazpatent/copyright.gov) на `bump-submodules.yml` + авто-issue «просрочено N / мёртвых M».
