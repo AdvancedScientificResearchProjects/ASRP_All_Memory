@@ -12,6 +12,15 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-14 (5) — INFRA (Track B M2-seed): `scripts/verify-freshness.py`.** Read-only машинный
+  freshness-верификатор канона (реализует verifier-feasibility matrix §10.2): извлекает DOI/ORCID/ROR/
+  copyright/Companies-House из `materials/*.md`, проверяет против живых реестров, репортит ALIVE/DEAD/
+  UNVERIFIABLE-OFFLINE. **НЕ мутирует канон** (уважает «M1 раньше M2»); stdlib+curl (CI-ready, exit-1 на
+  НОВЫЙ dead; KNOWN_DEAD allowlist для уже-помеченного trbq5). Прогон end-to-end 2026-07-14: 21 ID live,
+  1 known-dead. 🆕 при отладке пойман баг доверия к источнику: **DataCite JSON-API даёт false-dead на
+  OSF-preprint-DOI** (3 живых DOI звал мёртвыми) → все DOI-проверки переведены на авторитетный doi.org-
+  резолвер. CI-cron НЕ подключён (standing-config = решение владельца). Ловит именно тот класс дефекта
+  (`trbq5`), из-за которого рефлексия сессии била тревогу о протухании.
 - **2026-07-14 (4) — INGEST: 🟢 tail drain — HFAS glossary + 4 классик-DOI + 2 team-ORCID.** Sonnet web-verify,
   все нагрузочные перепроверены мной (independent curl Crossref / pub.orcid.org). `glossary.md`: **HFAS**
   (Hyperbolic Field Agricultural Systems, product-brand поверх FBHFS-патента). `identifiers.md`: 2 team-ORCID

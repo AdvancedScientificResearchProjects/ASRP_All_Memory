@@ -192,6 +192,14 @@ handoff: saccharomyces group-2, OSF-DOI, fabricated-RG, patent-count «8» — �
   DOI `trbq5` тихо умер; claims протухают. Задача: поле `last_verified` + еженедельный cron-верификатор
   (Crossref/Sunbiz/Kazpatent/copyright.gov) на `bump-submodules.yml` + авто-issue «просрочено N / мёртвых M».
   Движок: Sonnet-верификатор + cron. = ADR-0002 Phase 2.
+  ✅ **M2-SEED ПОСТРОЕН 2026-07-14:** `scripts/verify-freshness.py` — read-only (НЕ мутирует канон,
+  уважает «M1 раньше M2»), stdlib+curl (CI-ready, exit-1 на НОВЫЙ dead). Прогон 2026-07-14: 21 ID live
+  (copyrights via PDF-endpoint / ORCID / ROR / DOI), `trbq5` → KNOWN-DEAD allowlist. 🆕 **Находка о самом
+  верификаторе:** DataCite JSON-API даёт **false-dead на OSF-preprint-DOI** (`10.31219/*`) — 3 живых DOI
+  (yq5wt/mgpxn/3k7tn) он звал мёртвыми; авторитетен **doi.org-резолвер** (302=жив/404=мёртв), на него и
+  переведены все DOI-проверки. ⏳ ОСТАЛОСЬ (opt-in владельца): cron-обвязка (`freshness.yml` или extend
+  `bump-submodules.yml`) + `last_verified`-запись (нужен write-path M1). CI-обвязку САМ не добавляю —
+  standing-config, решение владельца.
 - **M3 · Политика sensitive-verified.** Проблема: `memory-policy.md` покрывает PII/секреты, но не
   собственные чувствительные бизнес-факты ASRP (seeded-метрики, unbacked revenue, реальные контракты).
   Задача: раздел «sensitive-verified» — фиксировать нейтрально (сырые поля+цитата), тег, факт≠интерпретация.
