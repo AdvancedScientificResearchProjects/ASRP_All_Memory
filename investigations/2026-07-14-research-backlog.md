@@ -316,9 +316,12 @@ DOI/patent/TXu/VAu/BIN/ROR/NFT: `TYPE|VALUE|SOURCE-FILE|STATUS`, машиноч�
 
 ### Канон НЕ тронут — очередь canon-кандидатов ждёт владельца
 - 🔴 `identifiers.md`: мёртвый DOI `10.31219/osf.io/trbq5` (verified 404) → JGUBD + AJMCRR.
-- `identifiers.md`: новые ключи GWA9E/8q42f/vxkum · BIN 240140033296 · patent lineage №327274→380648 · пометить researches #8 как data-entry error.
+- `identifiers.md`: новые ключи GWA9E/8q42f/vxkum · BIN 240140033296 · patent lineage №327274→380648 · trademark KZ №94456 · пометить researches #8 как data-entry error.
 - `commerce.md #8`: Cortical Labs → downgrade (self-asserted, 0 third-party; reconcile дата 2025 vs Q2 2026).
 - PII-ruling: ~7 possibly-private authors (education-backup + docdump).
+- **[Wave-0 T4 copyright, verified мной]** `corporate/copyrights/*` + `identifiers.md`: (1) все 4 copyrights LIVE-verified 2026-07-14 (`api.publicrecords.copyright.gov/.../pdf?copyright_number=`) → снять флаг «НЕ ПРОВЕРЕНО», проставить `last_verified`. (2) 🆕 GFS официальный title = «Global **Foresight** System» (канон/деки пишут «Forecasting») — naming-fix. (3) 🆕 VAu001586295 «Bearer of Souls» → claimant ASRP LLC с адресом **Молдова, Кишинёв** (work-for-hire) — новая юр-география (в каноне FL/KZ/UK, Молдовы нет). (4) TXu002122428 официальный title содержит опечатку «couse» — хранить verbatim + пометка. (5) 3 TXu на Banchenko лично (Baikonur) — SPOF подтверждён.
+- **[Wave-0 T6 entities, verified мной]** UK `11022831` DISSOLVED 2019-03-26 (direct Companies House, resolves reinstatement-вопрос) · ROR `03v7hjb52` подтверждён (KZ, 2024) · FL `L17000209665` ACTIVE reinstatement 2025-06-10 (cache-only, Sunbiz 403) · KZ BIN status — unverifiable offline.
+- **[Wave-0 T8, false-alarm]** media-documents покрыт адекватно (29 docs; 166 файлов = metadata/topics/пустые image-dirs, НЕ 137 пропущенных). Coverage-alarm был ложным.
 
 ### 3 owner-decision, разблокирующие конвейер (нужны ДО Wave-1 канонизации)
 1. **M3 sensitivity-policy** — как фиксировать sensitive-verified факты ASRP (gate на контракты WP-A).
@@ -342,3 +345,53 @@ GLM ≤3 параллельно; E/J/G — только по confirmed slot-free
 
 **Можно НЕ ждать GLM (если захочешь параллельно):** WP-D (Sonnet: copyright/Kazpatent/entity verify) ·
 WP-F (Haiku: media recheck) · WP-M1 (ingest-механизм, я+ты).
+
+---
+
+## 10. Эмерджентная структура памяти (рефлексия по evidence Wave-0)
+
+Wave-0 не только дал факты — он выявил, КАК память должна быть устроена. Ниже — уточнения дизайна
+(становятся под-задачами M2/M5 и правкой интерфейса §8), с доказательством из прогона.
+
+### 10.1 Verify-state — это машина состояний, не булев флаг (уточняет M2)
+Evidence: copyright = `verified(date,method)`; UK-dissolved = `verified`; FL = `corroborated-cache`;
+KZ BIN status = `unverifiable-offline`; DOI trbq5 = `dead`. Один булев «verified» это не выражает.
+**Задача (schema):** ввести per-fact поля `verify_state ∈ {seeded, verified, corroborated, stale, dead, unverifiable-offline}`
++ `verify_method ∈ {auto-api, cache, interactive-only, manual}` + `last_verified`. M2-верификатор двигает состояние.
+
+### 10.2 Verifier-feasibility matrix (ядро M2 — что вообще машинно-проверяемо)
+Evidence Wave-0, по источникам:
+| Реестр | Endpoint | Машинно? |
+|---|---|---|
+| DOI (Crossref) | api.crossref.org/works/<doi> | ✅ auto |
+| DOI/OSF (DataCite) | api.datacite.org/dois/<doi> | ✅ auto |
+| US Copyright | **api.publicrecords.copyright.gov/search_service_external/copyrights/pdf?copyright_number=** (PDF, FlateDecode) | ✅ auto (новое открытие!) |
+| ROR | api.ror.org/organizations?query= | ✅ auto |
+| UK Companies House | find-and-update.company-information.service.gov.uk/company/<n> | ✅ auto (direct 200) |
+| FL Sunbiz | search.sunbiz.org | ⚠️ 403 к ботам → interactive-only/cache |
+| KZ BIN / Kazpatent | kgd/gosreestr/kyc.kz | ⚠️ SPA/410/404/CAPTCHA → interactive-only |
+**Задача:** M2-cron покрывает ✅-строки автоматически; ⚠️-строки → issue «нужна ручная/интерактивная сверка»
+(НЕ помечать как verified). Это делает freshness реалистичным, а не тотальным.
+
+### 10.3 Coverage-метрика = content-files, не raw-files (уточняет M5)
+Evidence: media «166 vs 29» — ложная тревога (raw включает metadata.yaml + пустые image-dirs + topics).
+**Задача:** M5 coverage-manifest считает КОНТЕНТ-файлы (напр. `content.*.md`/документы), а не `git ls-files`.
+Иначе манифест генерит фантомные gap'ы. То же и с arcanum «1340» — надо посчитать content, потом судить о недо-harvest.
+
+### 10.4 ID BLOCK нуждается в колонке `already-in-canon?` (уточняет §8 interface + T11/WP-I)
+Evidence: Haiku (T8) пометил trademark №94456 «новым», а он уже в `media.md:71` — механический harvester
+не кросс-чекает канон. **Задача:** ID BLOCK формат `TYPE|VALUE|SOURCE|STATUS|IN_CANON?` — дешёвый
+post-step (Haiku/grep) заполняет `IN_CANON?` до того, как T11 сводит. Убирает ложные «новые ID».
+
+### 10.5 Мета-урок: adversarial-verify ловит и веб-агентов
+Копирайт-агент нашёл рабочий API — я перепроверил своим curl+zlib и подтвердил (Foresight/Moldova).
+Entity-агент честно разделил direct-fetch / cache / unverifiable — не выдал cache за first-party.
+Haiku ошибся в «новизне» ID — поймано канон-чеком. Дисциплина «verifier ≠ harvester» (collision-rule 8)
+доказала ценность на всех трёх типах агента. Держать её жёстко и на GLM-волне.
+
+### 10.6 Новые под-задачи в бэклог (из Wave-0)
+- **M2a:** реализовать copyright-verifier на найденном PDF-endpoint (FlateDecode-парс) — самый неочевидный источник, теперь решён.
+- **M5a:** coverage-manifest на content-file count; пересчитать arcanum «1340» → сколько реально документов.
+- **§8a:** добавить `IN_CANON?` в ID BLOCK-интерфейс; T11 потребляет с этой колонкой.
+- **Schema:** verify-state-машина + verify_method (10.1) — согласовать при дизайне M1 (одна миграция, не две).
+- **Канон:** Молдова-адрес ASRP LLC (VAu) — решить, заводить ли `legal-entity`/address-аннотацию (4-я юрисдикция).
