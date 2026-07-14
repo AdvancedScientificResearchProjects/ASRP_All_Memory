@@ -12,6 +12,14 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-14 (2) — INGEST: M3 sensitivity-policy + HFAS commerce.** Ратифицирована 3-я категория
+  `sensitivity: internal` в `memory-policy.md` (собственные верифицированные чувствительные бизнес-факты:
+  draft-сделки/pipeline/seeded-метрики — нейтрально, факт≠интерпретация, без контрагентского PII). Залито в
+  `commerce.md`: **HFAS** (Hyperbolic Field Agricultural Systems, продуктизация FBHFS) + 4 draft B2B-сделки
+  (3 MD агро + 1 UA hair, корп-IDNO, без PII), pipeline €120k→7M/год (projected/draft). Cortical Labs
+  понижен до `external-unverified`. Провенанс: `investigations/2026-07-14-contracts-commerce-groundtruth`,
+  `-cortical-labs-verification`.
+
 - **2026-07-14 — INGEST: канонизация верифицированных находок (GLM+Sonnet research round).** Первый
   реальный ingest после большой research-волны (12 investigation-снапшотов 2026-07-14). Правки в
   `materials/identifiers.md` (writable-канон): (1) US Copyright LIVE-верифицированы через

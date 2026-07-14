@@ -54,6 +54,31 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 - 📰 [[asrp-media]] — advertisers + Amazon affiliates; neurointerface sale realised · ✅ realised
 - 🎓 [[arcanum12th-education]] — B2C learners $9–499 courses + $5–50/mo subs + $29–99 certs; 30–70% rev-share · 🟡 active-dev
 
+## HFAS — реальные B2B-сделки (⚠️ `sensitivity: internal`; harvest контрактов 2026-07-14)
+
+_Провенанс: `investigations/2026-07-14-contracts-commerce-groundtruth` (GLM-5, verify мной). Non-PII:
+корп-IDNO, тарифы, структура; имена подписантов/банк/контакты — НЕ фиксируются (memory-policy §sensitive-verified)._
+
+**Продукт:** **HFAS** (Hyperbolic Field Agricultural Systems) — неинвазивная, неионизирующая полевая
+обработка биоматериала; продуктизация патента [[fbhfs-patent]] (KZ 2025/1095.1). Переприменяется по
+вертикалям (агро → косметология).
+**Модель:** гарантированный базовый сервисный сбор (€/кг·т·сессия) **+** переменное вознаграждение за
+подтверждённый результат Δ (порог Δ≥5%, t-тест p<0.05; при Δ<5% возврат 50%). Контрактует [[asrp-llc-florida]]
+(право Флорида, арбитраж ICDR/AAA). IP всегда у ASRP — клиент лицензии НЕ получает.
+
+**4 сделки (⚠️ все = «Проект»/DRAFT, НЕ закрытая выручка):**
+| Контрагент (юрлицо) | Вертикаль | Тариф | Юрисдикция |
+|---|---|---|---|
+| PAPA'S GROUP SRL (IDNO 1018600037808) | микрозелень, +25–35% биомассы | 3.00–4.20 €/кг | MD |
+| Organic Protect SRL (IDNO 1016600041685; ≈AST-MEDICAL) ⚓ якорь | агро-входы/дистрибуция | 220–350 €/т | MD |
+| ECO WALNUTS S.R.L. | ореховый сад (цикл 25–50 лет) | база €/партия + 20% Δ-урожая | MD |
+| ФОП (имя=PII, не фиксируется) | трихология/hair (пилот), +30–39% | ~50–150 €/сессия | UA |
+
+**Pipeline (⚠️ projected/draft, НЕ realised):** Пол ≈120–140 тыс → База ≈430 тыс → Оптимист ≈1,5–2,5 млн
+→ Потолок до ≈7 млн €/год (3 агро-сделки; сам прогноз самопомечен «не гарантия»). Материализует
+income-route [[hyperbolic-agricultural]]. **Это B2B-клиенты, НЕ партнёрства** (не в partnerships-registry);
+hair-сделка расширяет HFAS в новую вертикаль (косметология) на том же патенте.
+
 ## Целевые рыночные кластеры (type: cluster)
 - [[cultured-meat-cluster]] · [[big-pharma-functional-foods-cluster]] · [[bioreactor-algae-cluster]] ·
   [[seeds-agri-inputs-cluster]] · [[sports-nutrition-cluster]].
