@@ -15,7 +15,7 @@ updated: 2026-07-14
 ## Юридические лица
 | Entity | ID | Юрисдикция | Примечание |
 |---|---|---|---|
-| ASRP LLC | Sunbiz **L17000209665** | Florida, USA | filed 2017-10-10; операц./коммерческая; держит US Copyright; members: Banchenko (Playa del Carmen MX), Kapustin (Berlin), Ovseannicova (Chișinău); агент сменён 06.2025 |
+| ASRP LLC | Sunbiz **L17000209665** | Florida, USA | filed 2017-10-10; **reinstated 2025-06-10** (после админ-растворения, ACTIVE); операц./коммерческая; держит US Copyright; members: Banchenko (Playa del Carmen MX), Kapustin (Berlin), Ovseannicova (Chișinău); агент сменён 06.2025 |
 | ASRP ТОО ПНИР | BIN *****REMOVED***** | Kazakhstan (Baikonur) | рег. 2024-01-27; ДЕРЖИТ весь патентный портфель: **7 KZ-заявок + 1 PCT** (⚠️ ранее значилось «8 патентов» — двойной счёт: biophotonic уже в 6 Kazpatent, ASRP.art = Axionetic с PCT; canon-fix 2026-07-13) |
 | ASRP UK entity | Companies House **11022831** | United Kingdom | ⚠️ см. caveat (a) |
 

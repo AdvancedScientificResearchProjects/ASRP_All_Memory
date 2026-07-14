@@ -21,7 +21,7 @@ updated: 2026-07-14
 - **Neurointerface** (намеренно НЕ «BCI») — перенос состояний сознания между биологическими субъектами.
 - **GMS — Global Mental System** — синхронизация когнитивных процессов; аналитический мета-кластер
   экономики сознания (входные данные: сны + биосенсоры из arcanum12th).
-- **GFS — Global Forecasting System** — анализ снов + биосенсорных данных → прогнозы (B2G/B2B);
+- **GFS — Global Forecasting System** (⚠️ офиц. US-Copyright title = «Fore**sight**», не «Forecasting» — TXu002114560) — анализ снов + биосенсорных данных → прогнозы (B2G/B2B);
   US Copyright TXu002114560 (2018), Kazpatent KZ 2025/1096.1, публикация #3. Рейтинг-субстрат — Kapusta.money.
 - **HFAS — Hyperbolic Field Agricultural Systems** — неинвазивная, неионизирующая полевая обработка
   биоматериала; продуктизация патента [[fbhfs-patent]] (KZ 2025/1095.1), переприменяется по вертикалям
