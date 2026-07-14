@@ -138,12 +138,16 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 - [[temporal-desynchronization]] — центральная патогенная гипотеза платформы: рак = десинхронизация
   кинетики биопроцессов (не классическое мутагенное повреждение), терапия = ре-синхронизация;
   коммуницирована Nolan/Stanford. Одиночный внутренний источник, confidence: medium.
-- [[three-dimensional-time]] — формализм T₊/T₀/T₋, темпоральный бэкбон. **Внешняя** публикация
-  (World Scientific), DOI **10.1142/S2424942425500045** — НЕ статья ASRP; DOI не сверен с журналом (TO VERIFY).
+- [[three-dimensional-time]] — формализм T₊/T₀/T₋, темпоральный бэкбон. **Внешняя** публикация:
+  «Three-Dimensional Time: A Mathematical Framework for Fundamental Physics», Gunther Kletetschka,
+  *Reports in Advances of Physical Sciences* (World Scientific, 2025), DOI **10.1142/S2424942425500045**
+  — ✅ верифицировано через Crossref 2026-07-14; НЕ статья ASRP.
 - [[channel-19-21-taxonomy]] — таксономия каналов H-field (17/19/21 + ch14 мутагенный); применяется
   в blood-plasma, биннится в agricultural RCT (direct/water/crystal/combined).
-- [[hyperbolic-dispersion-cancer]] — внешняя рецензируемая статья hyperbolic-fields × онкология;
-  **DOI не на учёте (TODO — найти + сверить)**; не результат ASRP.
+- [[hyperbolic-dispersion-cancer]] — внешняя рецензируемая статья hyperbolic-fields × онкология:
+  «Evaluating Hyperbolic Dispersion Materials for Cancer Detection», Zafar & Iatsunskyi, *Biosensors*
+  (MDPI, 2023), DOI **10.3390/bios13060595** — ✅ верифицировано через Crossref 2026-07-14 (near-verbatim
+  title-match); не результат ASRP.
 
 > ⚠️ Внешние форки (`JOR_PYMC_V3_1`, `PLFM_RADAR`, биоакустика…) — не собственная память ASRP (§4.6).
 
@@ -162,8 +166,9 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
   (FBHFS=base, Nolan-handoff via Dalton, Cortical active-negotiations) без backing'а в `analysis/`.
   Не фабрикация (graph — легитимный слой), но declared-vs-developed gap; сверять перед повышением глубины.
 - **GMS Kazpatent** — номера нет (`connected:false`), не выдумлять.
-- **DOI**: hyperbolic-dispersion-cancer (не на учёте) · three-dimensional-time 10.1142/S2424942425500045
-  (не сверен) · точные заголовки статей JIBF / Japan Journal (10.33425/2690-8077.1119) — плейсхолдеры.
+- **DOI** ✅ (оба сверены 2026-07-14): hyperbolic-dispersion-cancer `10.3390/bios13060595` ·
+  three-dimensional-time `10.1142/S2424942425500045` (Kletetschka, World Scientific). Остаются плейсхолдеры:
+  точные заголовки статей JIBF / Japan Journal (10.33425/2690-8077.1119).
 - **OSF pre-registration** plants/fish-caviar (окно 2026-04-22 прошло) — факт регистрации не подтверждён.
 - **Видимость** hyperbolic-platform: metadata «public # TO VERIFY» ↔ research-hub реестр «private».
 - **Slug-варианты**: `hyperbolic-blood-plasma` (wikilink) ↔ `hyperbolic-field-blood-plasma` (metadata) — свести.

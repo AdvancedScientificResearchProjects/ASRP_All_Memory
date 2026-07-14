@@ -4,7 +4,7 @@ title_ru: "Реестр идентификаторов"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-09
+updated: 2026-07-14
 ---
 
 # materials/identifiers.md — сводный реестр внешних ID
@@ -26,25 +26,25 @@ updated: 2026-07-09
 - **Грант-заявка:** NCI SBIR `75N91025R00005` (см. `chronology.md`, отменена 10.2025)
 - **ORCID (Banchenko):** `0000-0002-1286-2981`
 
-## US Copyright (4 регистрации — верифицировано через publicrecords.copyright.gov)
+## US Copyright (4 регистрации — LIVE-верифицировано 2026-07-14 через `api.publicrecords.copyright.gov/.../pdf?copyright_number=`, сертификат-PDF; ранее SPA не рендерился)
 | Рег. номер | Произведение | Дата | Claimant |
 |---|---|---|---|
-| **TXu002114560** | Global Foresight System (GFS) | 2018-08-27 | Banchenko ⚠️(b) |
+| **TXu002114560** | Global **Foresight** System (GFS) — ⚠️ офиц. title «Foresight», не «Forecasting» | 2018-08-27 | Banchenko (Baikonur) ⚠️(b) |
 | **TXu002116250** | Body Food System (BFS) | 2018-09-08 | Banchenko ⚠️(b) |
-| **TXu002122428** | The short divination tarot course for beginners | 2018-10-23 | Banchenko ⚠️(b) |
-| **VAu001586295** | картина «Bearer of Souls» | рег. 2026-01-04 (2024) | **ASRP LLC** (info@asrp.art) |
+| **TXu002122428** | «The short divination tarot **couse** for beginners» (офиц. опечатка «couse») | 2018-10-23 | Banchenko ⚠️(b) |
+| **VAu001586295** | картина «Bearer of Souls» (work-for-hire) | рег. 2026-01-04, decision 2026-05-05 | **ASRP LLC** — адрес **Кишинёв, Молдова** ⚠️(g) |
 
-## Kazpatent / PCT (внешне НЕ верифицируются до гранта; ед. источник документации — 7 репо `denisbanchenko` ⚠️(b))
+## Kazpatent / PCT (номера ниже — из 7 репо `denisbanchenko` ⚠️(b); **статус LIVE-верифицирован 2026-07-14** через аутентифицированный кабинет `newcab.kazpatent.kz`, см. patents-hub `patents/kazpatent/cabinet-status-2026-07-14.md` ⚠️(h))
 | Патент | Продукт | Репо |
 |---|---|---|
-| KZ **2025/1095.1** | FBHFS (база DAAT Crystal + fashion + plasma) | `Kazpatent_Fractal_Biomedical_System_Patent` |
-| KZ **2025/0914.1** (№ 399693) | Inspira-X respiratory analysis | `Kazpatent_Inspira-X_Respiratory_Analysis_Patent` |
-| KZ **2025/1096.1** | GFS (Global Forecasting System) | `Kazpatent_Global_Forecasting_System_Patent` |
-| KZ **2025/1097.1** | Biophotonic Neurodiagnostic System | `Kazpatent_Biophotonic_Neurodiagnostic_System_Patent` |
-| KZ **2025/0592.1** + **PCT 412362** | Axionetic Sensing Reactions Platform in Art | `Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent` |
+| KZ **2025/1095.1** | FBHFS (база DAAT Crystal + fashion + plasma) · **кабинет: Экспертиза по существу** ✅ | `Kazpatent_Fractal_Biomedical_System_Patent` |
+| KZ **2025/0914.1** (№ 399693) | Inspira-X respiratory analysis · ⚠️ **НЕ в кабинете** (иной аккаунт?) | `Kazpatent_Inspira-X_Respiratory_Analysis_Patent` |
+| KZ **2025/1096.1** | GFS (Global Forecasting System) · **кабинет: Экспертиза по существу** ✅ | `Kazpatent_Global_Forecasting_System_Patent` |
+| KZ **2025/1097.1** | Biophotonic Neurodiagnostic System · **кабинет: Экспертиза по существу** ✅ | `Kazpatent_Biophotonic_Neurodiagnostic_System_Patent` |
+| KZ **2025/0592.1** + **PCT 412362** | Axionetic Sensing Reactions Platform in Art · ⚠️ **кабинет: заявка = 2026/000010** (Регистрация) — номер разошёлся ⚠️(h) | `Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent` |
 | (priority-claim №327274 от 18.11.2024) | = эволюция в KZ 2025/0592.1 (см. harvest media-documents 2026-07-13) | — |
-| KZ **413554** | ASRP.drift (deep resonant sync) | `Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent` |
-| KZ-заявка (Body Food) | связан с US Copyright TXu002116250 | `Kazpatent_Body_Food_System_Patent` |
+| KZ **413554** | ASRP.drift (deep resonant sync) · ⚠️ **кабинет: заявка = 2026/0347.1** (Формальная экспертиза) — номер разошёлся ⚠️(h) | `Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent` |
+| KZ-заявка (Body Food) | связан с US Copyright TXu002116250 · ⚠️ **НЕ в кабинете** (иной аккаунт?) | `Kazpatent_Body_Food_System_Patent` |
 
 ## DOI публикаций (верифицировано через Crossref/Wayback; ключ реестра — DOI, НЕ RG-ID)
 | # | Работа | DOI | RG ID |
@@ -52,7 +52,7 @@ updated: 2026-07-09
 | 1 | Inspira-X clinical validation | `10.66082/asrp-2026-001` (self-published) | 404163473 |
 | 2 | BCI / Neural Interfaces review | — (technical report) | 396126506 |
 | 3 | GMS/GFS whitepaper | `10.33140/JIBF.03.01.03` (Opast) · OSF `10.31219/osf.io/yq5wt` | 388438082 |
-| 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` (AJMCRR) · OSF `10.31219/osf.io/trbq5` | 394039715 |
+| 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` (AJMCRR, live ✅) · ⚠️ OSF `10.31219/osf.io/trbq5` **МЁРТВ (404 на doi.org+DataCite, verify 2026-07-14)** → живая OSF-регистрация `10.17605/OSF.IO/JGUBD` | 394039715 |
 | 5 | Forecasting (Banchenko-Technology) | `10.33425/2690-8077.1119` (Japan J. of Research) | 381995064 |
 | 6 | Dream-synchronisation | OSF `10.31219/osf.io/mgpxn` | 378492219 |
 | 7 | Banchenko-Market (funding) | `10.55186/2413046X_2023_8_8_414` (Moscow Econ. J., ВАК) | 378492156 |
@@ -67,9 +67,10 @@ GMS/GFS — это OSF-project-DOI, НЕ Crossref-статья; реальный
 
 ## ⚠️ CAVEAT-ФЛАГИ (требуют проверки/решения владельца)
 
-**(a) UK-юрлицо `11022831` — расхождение статуса.** По Companies House значится **DISSOLVED
-(2019-03-26)**. Внутренние доки и граф говорят «reinstatement в процессе». Расхождение НЕ разрешено —
-требует верификации владельцем по официальному реестру Companies House. Статус: `status/caveat`.
+**(a) UK-юрлицо `11022831` — ✅ РАЗРЕШЕНО 2026-07-14.** Прямой запрос к Companies House
+(`find-and-update.company-information.service.gov.uk/company/11022831`, HTTP 200) подтвердил
+**DISSOLVED 2019-03-26**, без признаков восстановления. Прежнее «reinstatement в процессе» —
+опровергнуто. Каноничный статус: **DISSOLVED**.
 
 **(b) Governance-риск: IP под личными аккаунтами (единая точка отказа).**
 - 3 из 4 US Copyright (TXu002114560, TXu002116250, TXu002122428) оформлены на **Banchenko лично**,
@@ -106,6 +107,21 @@ regen-safety layer:
 - `pub-lucid-dreaming-induction`: RG `370913525` флагован как **сфабрикованный** (0 вхождений в
   sources/, пойман adversarial-verify 2026-07-11); реальный id = DOI `10.15761/JBN.1000134`.
   ⚠️ entity помечен, seed/kumu — нет.
+
+**(g) 4-я юрисдикция — Молдова (Кишинёв).** US Copyright VAu001586295 указывает claimant ASRP LLC
+с адресом **Кишинёв, Молдова** (LIVE-verify 2026-07-14). Независимо подтверждается geo-таблицей авторов
+whitepaper (Ovseannicova — Кишинёв). Канон знал FL/KZ/UK — Молдова НЕ зафиксирована. Решение владельца:
+заводить ли `legal-entity`/address-аннотацию (реальная 4-я точка присутствия vs просто адрес claimant).
+Статус: investigate-later. (prov: `investigations/2026-07-14-wave1-website-courses-doi`, `-doi-resolution`)
+
+**(h) Kazpatent: канон-номера ≠ кабинет (LIVE 2026-07-14).** Аутентифицированный кабинет
+`newcab.kazpatent.kz` (org-tool + ЭЦП) дал ground-truth статусы 5 заявок. Сверка с таблицей выше:
+3 совпали (FBHFS 1095.1 / GFS 1096.1 / Biophotonic 1097.1 — все «Экспертиза по существу»); у 2 номера
+разошлись — **Axionetic-art 2025/0592.1 → кабинет 2026/000010**, **ASRP.drift KZ 413554 → кабинет
+2026/0347.1** (титулы совпадают, номера нет); 2 отсутствуют в кабинете (**Inspira-X 0914.1**, **Body Food**)
+— вероятно иной ЭЦП-аккаунт (открытый вопрос владельцу). Публичный сайт показывает СТАРЫЕ номера
+(0592.1/413554) — divergence сайт↔кабинет для claims-ledger. Снимок: patents-hub
+`patents/kazpatent/cabinet-status-2026-07-14.md`. Публичный реестр «не найдено» = publication lag (заявки ноя 2025).
 
 **(f) Kumu-migration (ADR-0002 Phase-1) — НЕ выполнять до prerequisites.** Investigation
 2026-07-13 установило: kumu богаче (descriptionRu 147/147, labelRu 144, status 52, structured
