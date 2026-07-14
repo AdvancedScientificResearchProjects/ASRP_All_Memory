@@ -12,6 +12,22 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-14 (8) — RESEARCH: капитализация ASRP — asset-based синтез.** По запросу владельца
+  (asset-based, canon-only, без догрузки приватных субмодулей). Собрал существующий verified-канон
+  (identifiers.md, claims-ledger.md, commerce.md HFAS-раздел) в одну valuation-рамку с explicit
+  confidence per компонент — новых фактов не верифицировал, только синтез. Ключевой вывод: единой
+  денежной цифры канон честно не поддерживает (MONEY_FLOW-цифры — founder-disclosed, 0 realised);
+  единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
+  контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
+  none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-14 (8) — INGEST: chronology enrichment (N2, GLM-4.7 → verified, pilot-drain M1).** Обогащение
+  `materials/chronology.md` через метод ingest-skill. Добавлено (verified file:line): точные даты подачи 5
+  Kazpatent-заявок (2025-11-07 FBHFS+GFS · 11-08 Biophotonic+art · 11-12 drift) вместо расплывчатого «2025 —
+  подача 5+»; FL reinstatement 2025-06-10; CEO-directive 2026-04-21; нейтральная HFAS-агрегат-строка (без
+  контрагентов, sensitivity:internal → commerce). **Исправлено:** ложная строка «2026 UK reinstatement»
+  УДАЛЕНА (противоречила 2019 DISSOLVED — уже в секции 2019); восстановлен хронопорядок 2025. Adversarial-drop:
+  whitepaper «Journal January 2025» = дубль строки 2025-01; VAu-дата уже была. Провенанс: cabinet-status,
+  corporate/README, whitepaper. Движок: GLM-4.7, verified мной (curl/grep file:line).
 - **2026-07-14 (7) — INFRA (Track B M5+M6+M2-cron): coverage-manifest + research-ADR + freshness-CI.**
   (1) **M5 `scripts/coverage-manifest.py`** — content-file coverage по 21 субмодулю (не raw). Находки:
   arcanum12th-documents = **118 content, НЕ 1340** (алярм §10.3 снят); courses-hub (15) + partnerships-hub (3)
