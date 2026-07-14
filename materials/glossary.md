@@ -5,7 +5,7 @@ type: moc
 lang: en
 source: "docs/07-research-hub.md §5.2 / §4d"
 status: verified
-updated: 2026-07-09
+updated: 2026-07-14
 ---
 
 # materials/glossary.md — концепции и методы
@@ -23,6 +23,10 @@ updated: 2026-07-09
   экономики сознания (входные данные: сны + биосенсоры из arcanum12th).
 - **GFS — Global Forecasting System** — анализ снов + биосенсорных данных → прогнозы (B2G/B2B);
   US Copyright TXu002114560 (2018), Kazpatent KZ 2025/1096.1, публикация #3. Рейтинг-субстрат — Kapusta.money.
+- **HFAS — Hyperbolic Field Agricultural Systems** — неинвазивная, неионизирующая полевая обработка
+  биоматериала; продуктизация патента [[fbhfs-patent]] (KZ 2025/1095.1), переприменяется по вертикалям
+  (агро → косметология). Коммерческая модель (базовый сбор + переменное вознаграждение за Δ-результат) и
+  реальные draft-сделки — в [[commerce]] (`sensitivity: internal`). Первый product-brand поверх FBHFS.
 
 ## Фундаментальные методы (именные)
 - **Banchenko Dream Synchronization Mnemonics** — мнемонический метод синхронизации снов
