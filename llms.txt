@@ -21,6 +21,7 @@
 - [DOI/research anomaly resolution — web verification (verified snapshot)](./investigations/2026-07-14-doi-resolution.md)
 - [Education-backup harvest — Arcanum 12 Academy DB (verified snapshot)](./investigations/2026-07-14-education-backup-harvest.md)
 - [Handoff — research round + first canonization + hub-distribution (2026-07-14)](./investigations/2026-07-14-handoff.md)
+- [M1 cheap-ingest — design (GLM judge-panel synthesis, owner-approval pending)](./investigations/2026-07-14-m1-cheap-ingest-design.md)
 - [MONEY_FLOW claim-audit + whitepaper geography (T14/T24 + T16)](./investigations/2026-07-14-moneyflow-geography.md)
 - [Presentations + doc-dump harvest (verified snapshot)](./investigations/2026-07-14-presentations-docdump-harvest.md)
 - [Research backlog + model-routing + ready-to-run prompts](./investigations/2026-07-14-research-backlog.md)
