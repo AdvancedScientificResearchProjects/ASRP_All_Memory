@@ -36,11 +36,11 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 | # | Stream | Status | Mechanism |
 |---|---|---|---|
 | 1 | 💝 [[patrons]] | ✅ active | 7 tiers · lead $100k (Alexander Ovsyannikov) · cumulative **≈$165k** confirmed |
-| 2 | 📰 [[affiliate-commission]] | ✅ realised | ASRP.media CPM/CPC + Amazon affiliate; **proof-of-mechanism: neurointerface sale already realised** via banner |
-| 3 | 💎 [[direct-sales-daat]] | ✅ realised | DAAT crystals premium tier → bank top-management + Forbes-list wearers (founder-disclosed; names withheld) |
+| 2 | 📰 [[affiliate-commission]] | 🟡 founder-disclosed | ASRP.media CPM/CPC + Amazon affiliate; «neurointerface sale realised» via banner — БЕЗ суммы/чека → claims-ledger C7 |
+| 3 | 💎 [[direct-sales-daat]] | 🟡 founder-disclosed | DAAT crystals → bank top-management + Forbes-list wearers (0 third-party → claims-ledger C6; names withheld) |
 | 4 | 💼 [[investors-non-equity]] | ✅ open | Co-operation models without share transfer — `asrp.tech/ru/investors` |
 | 5 | 🚀 [[crowdfunding-inspira-x]] | 🟡 planned | Kickstarter-class on Inspira-X; donate live at `asrp.tech/ru/donate/asrp` |
-| 6 | 🏛️ [[government-contracts]] | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA BAA active, NCI SBIR FY26 ready |
+| 6 | 🏛️ [[government-contracts]] | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA BAA **portal-access (НЕ merit-award)**, NCI SBIR FY26 ready |
 | 7 | 📜 [[research-grants]] | 🔄 pipeline | UA/MD post-conflict soil-restoration; MJFF (neurodegenerative), cultured-meat foundations |
 | 8 | 💼 B2B licensing | 🔄 outreach-intent | **Cortical Labs (blood plasma)** ⚠️ `external-unverified` — self-asserted (outreach), 0 third-party corroboration (verify 2026-07-14); long-tail neurointerface/fashion/agri vendors |
 

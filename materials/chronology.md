@@ -22,8 +22,8 @@ updated: 2026-07-14
 - **2018-10-23** — US Copyright **TXu002122428** «tarot course» (связан с книгами / репо `TARO`).
 
 ## 2019
-- **2019-03-26** — ⚠️ UK-юрлицо `11022831`: по Companies House **DISSOLVED**. «Reinstatement» заявлен
-  позднее (2026, год не подтверждён), статус НЕ верифицирован — см. caveat (a) в `identifiers.md`.
+- **2019-03-26** — ⚠️ UK-юрлицо `11022831`: по Companies House **DISSOLVED**. Внутренне заявленный
+  «reinstatement» **опровергнут** (direct-verify 2026-07-14) — см. caveat (a) в `identifiers.md`.
 
 ## 2023
 - **2023** — публикация #8 «Lucid dreaming induction (Banchenko Algorithm)», DOI `10.15761/JBN.1000134`.

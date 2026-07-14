@@ -76,7 +76,7 @@ ASRP.exchange, расчёт в Kapusta.money поверх QRL (quantum-resistant
 - [[gms]] — Global Mental System: мета-кластер/субстрат + маркетплейс, объединяет 5 проектов
   (GFS, Arcanum12th, ASRP.science, ASRP.dance/art, ASRP.exchange) токенизацией состояний сознания.
   Своей публикации/кода/API нет — координирующая роль. (prov: studies/gms/…/MASTER_gms-ecosystem.md)
-- [[gfs-patent]] — заявка **KZ 2025/1096.1**, держатель ASRP LLP; защищает incentive-механизм
+- [[gfs-patent]] — заявка **KZ 2025/1096.1**, держатель ASRP ТОО ПНИР; защищает incentive-механизм
   (точность прогноза ↔ кредит Kapusta). (prov: GFS study catalog/identifiers.md)
 - [[gms-patent]] — ⚠️ **номер НЕ подтверждён** (`patent.connected: false`, TODO owner) — не выдумывать.
 - [[kapusta-money]] — рейтинг-субстрат (не просто валюта): точность прогноза поставщика двигает его
@@ -91,7 +91,8 @@ ASRP.exchange, расчёт в Kapusta.money поверх QRL (quantum-resistant
   пневмограф + ЭКГ-синхронизация + AI-анализ паттернов дыхания (медицина/спорт/реабилитация);
   также «респираторный биосенсор» в стеке DAAT Crystal и нейромодуль в ASRP.drift. (prov: studies/inspira-x)
 - [[inspira-x-patent]] — «Inspira-X Respiratory Analysis», заявка **KZ 2025/0914.1 (№ 399693)**;
-  формальная экспертиза пройдена, по существу — pending; держатель ASRP ТОО ПНИР.
+  держатель ASRP ТОО ПНИР. ⚠️ Статус экспертизы НЕ подтверждён кабинетом — заявка **НЕ в
+  аутентифицированном кабинете** (owner-decision #1, иной ЭЦП-аккаунт? см. identifiers caveat h).
 - [[inspira-x-crowdfunding]] — кампания в подготовке, **дата запуска не зафиксирована**; pre-launch
   donate asrp.tech/ru/donate/asrp, преордеры → ASRP LLC (Florida).
 - [[biophotonic-patent]] — «Biophotonic Neurodiagnostic System», заявка **KZ 2025/1097.1**

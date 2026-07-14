@@ -20,6 +20,14 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-14 (9) — FIX: canon self-consistency (N1, GLM-5 audit → verified).** GLM-5 прошёлся по всем 6
+  реестрам + 6 кластерам + log; 0 🔴 (худшее — UK reinstatement — уже снято сессией), 5 🟠 + 6 🟡. Применены
+  (verified мной file:line): identifiers.md ASRP LLC + «reinstated 2025-06-10»; chronology UK «reinstatement
+  опровергнут»; rnd.md gfs-patent держатель «ASRP LLP»→«ТОО ПНИР» (ошибка); rnd.md inspira-x ⚠️ «не в кабинете»
+  (owner-decision #1); glossary GFS +«офиц. title Foresight» caveat; commerce streams #2/#3 «✅ realised»→«🟡
+  founder-disclosed» (→claims-ledger C6/C7); commerce DARPA «active»→«portal-access (НЕ award)». Adversarial-skip:
+  `[[asrp-books]]` (media) — принятая Phase-1 заглушка, не баг; entity-транслитерации — генерируются. Движок:
+  GLM-5, verified мной. lint (f): 0 ⚠️ review (инвариант «один дом» здоров).
 - **2026-07-14 (8) — INGEST: chronology enrichment (N2, GLM-4.7 → verified, pilot-drain M1).** Обогащение
   `materials/chronology.md` через метод ingest-skill. Добавлено (verified file:line): точные даты подачи 5
   Kazpatent-заявок (2025-11-07 FBHFS+GFS · 11-08 Biophotonic+art · 11-12 drift) вместо расплывчатого «2025 —
