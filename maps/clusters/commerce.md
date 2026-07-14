@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: commerce
 status: verified
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 # 💱 Commerce & Lifestyle
@@ -42,11 +42,11 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 | 5 | 🚀 [[crowdfunding-inspira-x]] | 🟡 planned | Kickstarter-class on Inspira-X; donate live at `asrp.tech/ru/donate/asrp` |
 | 6 | 🏛️ [[government-contracts]] | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA BAA active, NCI SBIR FY26 ready |
 | 7 | 📜 [[research-grants]] | 🔄 pipeline | UA/MD post-conflict soil-restoration; MJFF (neurodegenerative), cultured-meat foundations |
-| 8 | 💼 B2B licensing | 🔄 pipeline | Active talks: **Cortical Labs (blood plasma) Q2 2026** ⚠️ graph-only, 0 backing в blood-plasma hub; long-tail neurointerface/fashion/agri vendors |
+| 8 | 💼 B2B licensing | 🔄 outreach-intent | **Cortical Labs (blood plasma)** ⚠️ `external-unverified` — self-asserted (outreach), 0 third-party corroboration (verify 2026-07-14); long-tail neurointerface/fashion/agri vendors |
 
 ## Per-project revenue route
 - 🛸 [[uap-reverse-engineering]] — DoD primes + DARPA + DoE + VA · target ~$2M/yr entry R&D · 🎯 target
-- 🩸 [[hyperbolic-blood-plasma]] — biocomputing (Cortical Labs Q2 2026 ⚠️ graph-only) + medcentres + pharma license · 🔄 active talks
+- 🩸 [[hyperbolic-blood-plasma]] — biocomputing (Cortical Labs ⚠️ `external-unverified`, outreach-intent) + medcentres + pharma license · 🔄 pipeline
 - 🌱 [[hyperbolic-agricultural]] — UA/MD post-conflict soil-restoration grants + agri-holdings royalty · 🔄 pipeline
 - 🌐 [[gfs]] — governments + private desks + B2C bettors via B2G direct + B2B API + ASRP.exchange UI · 🟡 active-dev
 - 🎨 [[asrp-art]] — artists → galleries → collectors → auction houses (Phase-4 targets withheld pre-contact) · 🟡 active-dev
@@ -60,8 +60,12 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 
 > ⚠️ Мёртвые домены: asrp.exchange (NXDOMAIN), asrp.market (NXDOMAIN), asrp.shop (TLS error) —
 > контент существует только как project-страницы asrp.tech.
-> ⚠️ Cortical Labs Q2 2026 engagement (income stream #8, blood-plasma revenue route) — **graph-only**,
-> 0 backing в blood-plasma hub (bilateral-verify 2026-07-13, см. [[2026-07-13-press-knowledge-drift-bilateral]] §D).
+> ⚠️ Cortical Labs (income stream #8, blood-plasma route) — **`external-unverified`, downgrade 2026-07-14.**
+> Присутствует в 5 ASRP-авторских слоях (entities + ecosystem-map + research-hub + **публичный сайт**
+> chronology «переговоры 2025») — но **0 third-party/counterparty corroboration** (web) и **0 следов в
+> subject-корпусе blood-plasma (554 файла)**. Механизм (cold-outreach) правдоподобен, факт engagement НЕ
+> подтверждён. Формулировка «Q2 2026 active talks» переоценивала — понижено до outreach-intent. ⚠️ date drift:
+> сайт «2025» vs граф «Q2 2026». (prov: `investigations/2026-07-14-cortical-labs-verification`)
 
 ## Автодополнено линтом (сироты, привязанные к кластеру)
 - [[youtube-asrpfashion]]
