@@ -212,12 +212,12 @@ handoff: saccharomyces group-2, OSF-DOI, fabricated-RG, patent-count «8» — �
 - **M4 · Claims-ledger.** Проблема: ASRP звучит по-разному на поверхностях (деки/платформа/сайт/контракты);
   расхождения (сайт «2025» vs commerce «Q2 2026») не отслеживаются. Задача: `materials/claims-ledger.md` —
   claim → поверхности → verify-статус → противоречия. Структурирует Wave-4 (T10/T11). Движок: Sonnet+я.
-- **M5 · Навигация без дрейфа.** Проблема: index/llms не регенерятся (6 investigations вне каталога);
-  ручной coverage врёт («arcanum 65/65» vs 1340 файлов). Задача: (а) регенерить index/llms;
-  (б) машинный harvest-coverage manifest (пул→файлов→дата harvest→%). Движок: Haiku/скрипты.
-- **M6 · Зафиксировать research-workflow.** Проблема: паттерн map→adversarial-verify + model-routing живёт
-  устно, переизобретается каждую сессию. Задача: ADR-0003 / skill «research-harvest» (метод, роутинг,
-  PII-граница, GLM-inline-возврат, критерии приёмки verify). Движок: я.
+- **M5 · Навигация без дрейфа.** Проблема: ручной coverage врёт («arcanum 65/65» vs raw). ✅ **ПОСТРОЕН
+  2026-07-14:** `scripts/coverage-manifest.py` (content-file count по 21 субмодулю; arcanum = 118 не 1340;
+  courses-hub/partnerships-hub = тёмный nested-контент). ⏳ остаток: (а) регенерить index/llms при ingest.
+- **M6 · Зафиксировать research-workflow.** ✅ **СДЕЛАНО 2026-07-14:** `decisions/ADR-0003-research-method.md`
+  (map→adversarial-verify + model-routing + PII-граница + GLM-inline + verify-state машина). Перестаёт
+  переизобретаться.
 
 **Приоритет Track B:** M1 (кровообращение) → M5 (навигация, дёшево) → M6 (закрепить процесс) → M2 (свежесть)
 → M4 (ledger) → M3 (политика). M1 — блокер; остальное усиление.
