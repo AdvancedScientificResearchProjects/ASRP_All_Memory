@@ -330,6 +330,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
 - [Social Channels Registry](./materials/channels.md)
 - [Chronology](./materials/chronology.md)
+- [Claims Ledger](./materials/claims-ledger.md)
 - [Glossary](./materials/glossary.md)
 - [Identifiers Registry](./materials/identifiers.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
@@ -353,10 +354,15 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Cortical Labs engagement — bilateral verification (verified snapshot)](./investigations/2026-07-14-cortical-labs-verification.md)
 - [DOI/research anomaly resolution — web verification (verified snapshot)](./investigations/2026-07-14-doi-resolution.md)
 - [Education-backup harvest — Arcanum 12 Academy DB (verified snapshot)](./investigations/2026-07-14-education-backup-harvest.md)
+- [Handoff — research round + first canonization + hub-distribution (2026-07-14)](./investigations/2026-07-14-handoff.md)
+- [MONEY_FLOW claim-audit + whitepaper geography (T14/T24 + T16)](./investigations/2026-07-14-moneyflow-geography.md)
 - [Presentations + doc-dump harvest (verified snapshot)](./investigations/2026-07-14-presentations-docdump-harvest.md)
 - [Research backlog + model-routing + ready-to-run prompts](./investigations/2026-07-14-research-backlog.md)
+- [Session reflection (orchestrator) — method, model-routing, and what I'd change](./investigations/2026-07-14-session-reflection-orchestrator.md)
+- [Session report (Fable) — research round + first canonization + hub-distribution](./investigations/2026-07-14-session-report-fable.md)
 - [Wave-1 harvest — website + courses/partnerships + DOI-verify (verified)](./investigations/2026-07-14-wave1-website-courses-doi.md)
 - [Wave-2 harvest — arcanum-deep + axionetic-refs (verified, low-yield)](./investigations/2026-07-14-wave2-arcanum-axionetic.md)
+- [Investigations — index & circulation status](./investigations/README.md)
 - [Work Log](./log.md)
 - [Memory Policy](./memory-policy.md)
 
@@ -382,7 +388,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/legal/patents-hub` | `none` | `23c2cb672c` | private — not fetched (update=none) |
 | `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
 | `sources/press` | `none` | `18875b72e3` | private — not fetched (update=none) |
-| `sources/research-hub` | `none` | `a637205cd2` | private — not fetched (update=none) |
+| `sources/research-hub` | `none` | `3f5a20257c` | private — not fetched (update=none) |
 | `sources/website-content/tech` | `none` | `f6c1058beb` | private — not fetched (update=none) |
 | `sources/website-content/science` | `none` | `991da1ab22` | private — not fetched (update=none) |
 | `sources/website-content/media` | `none` | `60452aed02` | private — not fetched (update=none) |
