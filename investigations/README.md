@@ -18,6 +18,7 @@ updated: 2026-07-14
 ## 2026-07-14 — GLM+Sonnet research round + первая канонизация
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
+| [handoff](2026-07-14-handoff.md) | **точка передачи** (заменяет 07-13) | 📋 active | **START HERE** — состояние, decisions, resume |
 | [research-backlog](2026-07-14-research-backlog.md) | мастер-план (T1-T24, M1-M6, роутинг, промпты) | 📋 active | единая точка входа research + memory-plan |
 | [banchenko-biography](2026-07-14-banchenko-biography.md) | биография из прессы | ⏳ pending | placement отложен (entity regen-protected) |
 | [education-backup-harvest](2026-07-14-education-backup-harvest.md) | Arcanum 12 Academy DB | 🟡 partial | seeded-метрики/fake-feedbacks (⏳ commerce), DOI-cross-check ✅ |
