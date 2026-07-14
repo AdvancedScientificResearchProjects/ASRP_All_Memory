@@ -4,13 +4,28 @@ title_ru: "Журнал работ"
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 # log.md — append-only журнал
 
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
+
+- **2026-07-14 — INGEST: канонизация верифицированных находок (GLM+Sonnet research round).** Первый
+  реальный ingest после большой research-волны (12 investigation-снапшотов 2026-07-14). Правки в
+  `materials/identifiers.md` (writable-канон): (1) US Copyright LIVE-верифицированы через
+  `api.publicrecords.copyright.gov` PDF-endpoint — GFS = «Foresight» (не Forecasting), TXu002122428
+  офиц. опечатка «couse», VAu → адрес Кишинёв/Молдова; (2) мёртвый OSF DOI `trbq5` помечен (404 verify),
+  → живой JGUBD; (3) Kazpatent статусы LIVE из аутентифицированного кабинета — FBHFS/GFS/Biophotonic =
+  Экспертиза по существу; art 0592.1→кабинет 2026/000010, drift 413554→2026/0347.1 (номера разошлись);
+  Inspira-X/Body Food отсутствуют в кабинете; (4) caveat (a) UK DISSOLVED — РАЗРЕШЕНО прямым Companies
+  House; (5) новые caveat (g) Молдова-юрисдикция, (h) кабинет↔канон patent-divergence. В `maps/clusters/rnd.md`:
+  DOI 3DT `10.1142/S2424942425500045` (Kletetschka) + hyperbolic-dispersion-cancer `10.3390/bios13060595`
+  сверены через Crossref → сняты TO-VERIFY. Patents-hub: сохранён cabinet-status снимок + 19 non-PII тех-док
+  (submodule asrp.patents-hub@23c2cb6). Все находки перепроверены вручную (adversarial-verify).
+  Провенанс: `investigations/2026-07-14-*`. Ещё в очереди (owner-decisions): commerce.md HFAS/deals +
+  Cortical downgrade, M3 sensitivity-policy, PII-author ruling, patent-account вопрос (Inspira-X/BodyFood).
 
 - **2026-07-13 (5) — audit + hub-drafts: canonical ecosystem-relations черновики для 4 хабов.**
   Audit (explore-агент) 6 существующих `analysis/ecosystem-relations.md` (gms, hyperbolic-platform,
