@@ -12,6 +12,15 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-14 (6) — INFRA (Track B M1): ingest write-path построен + patent owner-ruling.**
+  По аппруву владельца (дизайн — GLM judge-panel, `investigations/2026-07-14-m1-cheap-ingest-design`):
+  (1) **skill `.claude/skills/ingest/SKILL.md`** — finding-record → type→registry routing → IN_CANON? →
+  canon-ready patch (аппрув пачкой) → ритуал; границы owner-judgment. (2) **`scripts/lint.py` проверка (f)**
+  — advisory «один дом» (ADR-0002): fact-key (patent/DOI/copyright/ORCID/ROR/BIN) в >1 writable-реестре,
+  identifiers=канон-дом → 0 ⚠️ review на текущем каноне (инвариант здоров), не gate (exit 0). (3) AGENTS.md
+  Ingest-процесс ссылается на skill+lint(f). **OWNER-RULING:** `2026/000010`+`2026/0347.1` = ПЕРЕНУМЕРАЦИЯ
+  существующих (0592.1/413554), НЕ новые патенты → identifiers.md caveat (h) закрыт, «2 новые entity» из
+  очереди снято. Track B: ✅ M2-seed · ✅ M3 · ✅ M4 · ✅ M1-write-path (skill+lint, applier-скрипт опционален позже).
 - **2026-07-14 (5) — INFRA (Track B M2-seed): `scripts/verify-freshness.py`.** Read-only машинный
   freshness-верификатор канона (реализует verifier-feasibility matrix §10.2): извлекает DOI/ORCID/ROR/
   copyright/Companies-House из `materials/*.md`, проверяет против живых реестров, репортит ALIVE/DEAD/

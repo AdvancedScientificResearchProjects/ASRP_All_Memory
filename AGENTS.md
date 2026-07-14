@@ -34,6 +34,8 @@ updated: 2026-07-09
 - **Ingest.** Новое знание → определи `type` и `cluster` → напиши/обнови наименьший релевантный
   файл (entity-страница или реестр `materials/`) → ключуй по внешнему ID → добавь ≥1 wikilink в MOC
   (нет сирот) → допиши строку в `log.md`. PII студентов / секреты — НИКОГДА (см. `memory-policy.md`).
+  Механика (M1 write-path): skill `ingest` (`.claude/skills/ingest/SKILL.md`) — finding-record →
+  дом → canon-ready patch (аппрув владельцем); `scripts/lint.py` (f) advisory сторожит ADR-0002 «один дом».
 - **Query.** Вопрос → `index.md` (единая точка входа: покрывает и кластеры, и разрез «по типу» —
   юрлица/команда достижимы только отсюда, home→clusters их не содержит) → `maps/clusters/<кластер>.md`
   → `maps/entities/<slug>.md`. `maps/home.md` — вторичный обзорный MOC-of-MOCs.

@@ -30,6 +30,23 @@ WIKILINK_RE = re.compile(r"\[\[([a-zA-Z0-9_-]+)\]\]")
 ALLOWED_ID_KEYS = {"doi", "rg", "patent", "kz_patent", "pct", "us_copyright",
                    "uuid", "bin", "registry_url", "orcid", "ror"}
 
+# (f) one-writable-home (ADR-0002) — advisory: внешний fact-key в >1 writable-реестре.
+# 6 writable-домов materials/ (ADR-0002:38 + claims-ledger). Извлекаем стабильные fact-key
+# (patent/DOI/copyright/ORCID/ROR/BIN) и репортим кросс-реестровые совпадения ГЛАЗУ куратора.
+# ADVISORY (не gate, exit 0): факт↔claim cross-ref легален (напр. 2026/000010 в identifiers-caveat
+# И в claims-ledger C1 — разные типы истины). Жёсткий gate потребовал бы owned-id-разметки (см.
+# investigations/2026-07-14-m1-cheap-ingest-design §3-поправка). Здесь — сигнал, не запрет.
+WRITABLE_REGISTRIES = ["identifiers", "chronology", "glossary", "channels",
+                       "partnerships-registry", "claims-ledger"]
+FACT_KEY_PATTERNS = [
+    ("kz_patent",   re.compile(r"\b(20\d{2}/0*\d{3,4}(?:\.\d+)?)\b")),
+    ("doi",         re.compile(r"\b(10\.\d{4,5}/[^\s\"'<>`)\]} ]+?)(?=[\s\"'<>`)\]}*,;]|$)")),
+    ("us_copyright", re.compile(r"\b([TV]Xu\d{9})\b")),
+    ("orcid",       re.compile(r"\b(000[09]-\d{4}-\d{4}-\d{3}[0-9X])\b")),
+    ("ror",         re.compile(r"\b(0[0-9a-hj-km-np-tv-z]{6}\d{2})\b")),
+    ("bin",         re.compile(r"\bBIN\s+\**(\d{12})\b")),
+]
+
 
 def parse_frontmatter(path: Path):
     text = path.read_text(encoding="utf-8")
@@ -64,7 +81,7 @@ def main():
     all_files = all_md_files()
 
     report = {"broken_links": [], "orphans": [], "missing_source": [],
-              "stale_bilingual": [], "bad_id_keys": []}
+              "stale_bilingual": [], "bad_id_keys": [], "cross_home": []}
 
     # (a) broken wikilinks — scan every tracked .md file, check target exists among entity
     # slugs OR as another top-level curated file stem (maps/clusters/*, materials/*, root).
@@ -113,6 +130,25 @@ def main():
                 if k not in ALLOWED_ID_KEYS:
                     report["bad_id_keys"].append((p.stem, k))
 
+    # (f) one-writable-home (ADR-0002) — advisory: fact-key в >1 writable-реестре materials/
+    id_homes = {}   # (id_type, value) -> set(registry_stem)
+    for stem in WRITABLE_REGISTRIES:
+        reg = ROOT / "materials" / f"{stem}.md"
+        if not reg.exists():
+            continue
+        text = strip_code_fences(reg.read_text(encoding="utf-8"))
+        for id_type, rx in FACT_KEY_PATTERNS:
+            for m in rx.finditer(text):
+                val = m.group(1).rstrip(".,;:)]}`*")
+                id_homes.setdefault((id_type, val), set()).add(stem)
+    # identifiers.md — канонический дом внешних ID (ADR-0002:38). Совпадение «identifiers + другой»
+    # = ожидаемо (дом+ссылка). Настоящий сигнал (⚠️) = fact-key в ≥2 реестрах, среди которых НЕТ
+    # identifiers — тогда неясно, кто владелец. Помечаем приоритет для куратора.
+    for (id_type, val), homes in sorted(id_homes.items()):
+        if len(homes) > 1:
+            priority = "expected" if "identifiers" in homes else "review"
+            report["cross_home"].append((id_type, val, sorted(homes), priority))
+
     # ---- fixable (ТОЛЬКО под --fix): дописать сирот в кластерные MOC. По умолчанию read-only. ----
     do_fix = "--fix" in sys.argv
     fixed = fix_orphans(report["orphans"]) if do_fix else []
@@ -156,6 +192,17 @@ def main():
     print(f"\n(e) ids keys outside schema vocabulary: {len(report['bad_id_keys'])}")
     for slug, k in report["bad_id_keys"][:50]:
         print(f"    {slug} -> ids.{k} (not in ALLOWED_ID_KEYS)")
+
+    review = [c for c in report["cross_home"] if c[3] == "review"]
+    expected = [c for c in report["cross_home"] if c[3] == "expected"]
+    print(f"\n(f) ADVISORY — fact-key в >1 writable-реестре (ADR-0002 «один дом», не gate): "
+          f"{len(review)} ⚠️ review + {len(expected)} expected (identifiers=дом)")
+    for id_type, val, homes, _ in review[:50]:
+        print(f"    ⚠️ {id_type}:{val} → {', '.join(homes)} (НЕТ identifiers — кто владелец?)")
+    if expected:
+        print(f"    (expected, identifiers=канон-дом + ссылки: "
+              f"{', '.join(f'{t}:{v}' for t, v, _h, _p in expected[:12])}"
+              f"{' …' if len(expected) > 12 else ''})")
 
     print("\n" + "=" * 70)
     print("Известные пробелы (НЕ автоисправляются — оставлены как факт, не выдуманы):")

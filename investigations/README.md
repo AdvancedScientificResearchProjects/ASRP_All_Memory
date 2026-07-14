@@ -58,7 +58,8 @@ updated: 2026-07-14
 - 🆕 MONEY_FLOW upstream stale (сообщить владельцу): source-файл несёт 3 уже-исправленных в каноне ошибки
   (8-patents / UK-reinstatement / «Forecasting»). Правка — на стороне ecosystem-map репо.
 - identifiers.md: team-ORCID (Kapustin/Gromyko), 5 внешних-классик DOI (LaBerge/Voss/Penrose-Hameroff/Tononi/Kaplan).
-- entity/новое: 2026/000010 + 2026/0347.1 patent-entities; HFAS glossary; Banchenko bio placement.
+- ✅ 2026/000010 + 2026/0347.1 = ПЕРЕНУМЕРАЦИЯ (owner-ruling 2026-07-14, caveat h) — НЕ новые entity, закрыто.
+- entity/новое: Banchenko bio placement (HFAS glossary ✅ сделан).
 - ✅ claims-ledger (M4) **СОЗДАН 2026-07-14**: C1 patent-divergence, C2 Cortical, C3 seeded-метрики, C4-C7 MONEY_FLOW founder-disclosed.
 
 ## Структура (предложение — см. research-backlog §13)
