@@ -300,3 +300,45 @@ DOI/patent/TXu/VAu/BIN/ROR/NFT: `TYPE|VALUE|SOURCE-FILE|STATUS`, машиноч�
 - **Не ждёт GLM:** WP-M1 (я+ты, ingest-механизм) · WP-D (Sonnet: copyright/Kazpatent/entity) · WP-F (Haiku: media recheck).
 - **Ждёт сброс GLM 21:14:** WP-A/B/C пачкой (промпты §4 готовы).
 - **Твоё решение-блокеры:** M3 sensitivity-policy (gate контрактов) · формат canon-ready-patch для M1 · порядок Wave-4 канонизации.
+
+---
+
+## 9. Session state + resume point (для продолжения после сброса GLM)
+
+**Статус на 2026-07-14 (пауза — ждём сброса GLM-лимита, reset 21:14).**
+
+### Сделано за сессию (всё запушено в main)
+- 7 investigation-снапшотов (verified): banchenko-biography · education-backup-harvest · doi-resolution ·
+  cortical-labs-verification · presentations-docdump-harvest · **этот backlog** (research + Track B + master-plan + agent-division).
+- Coverage-прирост: education-backup (5776) · press-Banchenko · presentations · data-dumps/documents — harvested.
+- Установлен model-routing + interface-стандарт (ID BLOCK) + method (map→adversarial-verify).
+- GLM отработал 3 задачи, затем 429 (usage-cap); 6 задач сделаны Sonnet-fallback'ом.
+
+### Канон НЕ тронут — очередь canon-кандидатов ждёт владельца
+- 🔴 `identifiers.md`: мёртвый DOI `10.31219/osf.io/trbq5` (verified 404) → JGUBD + AJMCRR.
+- `identifiers.md`: новые ключи GWA9E/8q42f/vxkum · BIN ***REMOVED*** · patent lineage №327274→380648 · пометить researches #8 как data-entry error.
+- `commerce.md #8`: Cortical Labs → downgrade (self-asserted, 0 third-party; reconcile дата 2025 vs Q2 2026).
+- PII-ruling: ~7 possibly-private authors (education-backup + docdump).
+
+### 3 owner-decision, разблокирующие конвейер (нужны ДО Wave-1 канонизации)
+1. **M3 sensitivity-policy** — как фиксировать sensitive-verified факты ASRP (gate на контракты WP-A).
+2. **canon-ready-patch формат** для M1 (что именно аппрувишь пачкой).
+3. **Wave-4 порядок канонизации** (предложен: identifiers→commerce→entities→nav).
+
+### Resume: что запускать когда GLM заработает
+**Wave 1 пачка (3 GLM параллельно), промпты в §4:**
+```
+# GLM-5 (contracts, WP-A): дефолт-маппинг
+ANTHROPIC_BASE_URL="https://api.z.ai/api/anthropic" ANTHROPIC_AUTH_TOKEN="$(cat ~/.config/glm-task/token)" \
+ANTHROPIC_DEFAULT_SONNET_MODEL="glm-5.2" ANTHROPIC_DEFAULT_OPUS_MODEL="glm-5.2" ANTHROPIC_DEFAULT_HAIKU_MODEL="glm-4.7" \
+API_TIMEOUT_MS="3000000" claude -p --output-format json < <scratch/glm-task-contracts.txt>
+
+# GLM-4.7 (website WP-B / courses WP-C): override SONNET→glm-4.7
+ANTHROPIC_DEFAULT_SONNET_MODEL="glm-4.7"  (остальное как выше)
+```
+**Правила при запуске:** GLM возвращает отчёт INLINE в result-JSON (sandbox блокирует запись файла — парсить
+`.result` и сохранять самому). Каждый отчёт → я adversarial-verify (file:line) → investigation-snapshot.
+GLM ≤3 параллельно; E/J/G — только по confirmed slot-free.
+
+**Можно НЕ ждать GLM (если захочешь параллельно):** WP-D (Sonnet: copyright/Kazpatent/entity verify) ·
+WP-F (Haiku: media recheck) · WP-M1 (ingest-механизм, я+ты).
