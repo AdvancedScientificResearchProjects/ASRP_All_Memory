@@ -4,7 +4,7 @@ title_ru: "Индекс — мастер-каталог"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 # index.md — курируемый мастер-каталог
@@ -343,10 +343,20 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Liveness Audit — asrp.memory (2026-07-10)](./investigations/2026-07-10-liveness-audit.md)
 - [Ecosystem Relations Mapping — 5 Private Study Hubs (2026-07-11)](./investigations/2026-07-11-ecosystem-relations-mapping.md)
 - [Ecosystem Relations Mapping — Hyperbolic Field Platform (2026-07-11)](./investigations/2026-07-11-hyperbolic-platform-ecosystem-relations.md)
+- [Handoff — ecosystem-relations harvest & насыщение (2026-07-13)](./investigations/2026-07-13-handoff.md)
 - [Kumu-Migration Assessment — seed vs kumu.json source-of-truth (2026-07-13)](./investigations/2026-07-13-kumu-migration-assessment.md)
 - [Ecosystem Relations — media-documents corpus (2026-07-13)](./investigations/2026-07-13-media-documents-relations.md)
 - [Ecosystem Relations — Press + Arcanum12th Knowledge + Canon-Drift + 6-Hub Bilateral (2026-07-13)](./investigations/2026-07-13-press-knowledge-drift-bilateral.md)
 - [Ecosystem Relations Mapping — UAP Hub + Hyperbolic Agricultural (2026-07-13)](./investigations/2026-07-13-uap-agricultural-ecosystem-relations.md)
+- [Banchenko biography — press harvest (verified snapshot)](./investigations/2026-07-14-banchenko-biography.md)
+- [Contracts harvest — commerce ground-truth (verified snapshot)](./investigations/2026-07-14-contracts-commerce-groundtruth.md)
+- [Cortical Labs engagement — bilateral verification (verified snapshot)](./investigations/2026-07-14-cortical-labs-verification.md)
+- [DOI/research anomaly resolution — web verification (verified snapshot)](./investigations/2026-07-14-doi-resolution.md)
+- [Education-backup harvest — Arcanum 12 Academy DB (verified snapshot)](./investigations/2026-07-14-education-backup-harvest.md)
+- [Presentations + doc-dump harvest (verified snapshot)](./investigations/2026-07-14-presentations-docdump-harvest.md)
+- [Research backlog + model-routing + ready-to-run prompts](./investigations/2026-07-14-research-backlog.md)
+- [Wave-1 harvest — website + courses/partnerships + DOI-verify (verified)](./investigations/2026-07-14-wave1-website-courses-doi.md)
+- [Wave-2 harvest — arcanum-deep + axionetic-refs (verified, low-yield)](./investigations/2026-07-14-wave2-arcanum-axionetic.md)
 - [Work Log](./log.md)
 - [Memory Policy](./memory-policy.md)
 
@@ -369,7 +379,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/legal/grants` | `none` | `d11c312bab` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/documents` | `none` | `93053ddecb` | private — not fetched (update=none) |
 | `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | private — not fetched (update=none) |
-| `sources/legal/patents-hub` | `none` | `72e9e1ca34` | private — not fetched (update=none) |
+| `sources/legal/patents-hub` | `none` | `23c2cb672c` | private — not fetched (update=none) |
 | `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
 | `sources/press` | `none` | `18875b72e3` | private — not fetched (update=none) |
 | `sources/research-hub` | `none` | `a637205cd2` | private — not fetched (update=none) |
