@@ -1,0 +1,57 @@
+---
+title: "Investigations — index & circulation status"
+title_ru: "Investigations — индекс и статус кровообращения"
+type: moc
+lang: ru
+status: verified
+updated: 2026-07-14
+---
+
+# investigations/ — индекс + статус ingest
+
+Процессные снимки (map→adversarial-verify), **НЕ канон** (Trust Order: investigations > архив).
+Колонка **Ingest** = дошли ли находки до канона. Это делает circulation-gap видимым (M1).
+
+**Легенда:** ✅ ingested (в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
+📋 active (живой рабочий док) · 🗄️ superseded (ценность снята/заменён).
+
+## 2026-07-14 — GLM+Sonnet research round + первая канонизация
+| Файл | Тема | Ingest | Ключевое |
+|---|---|---|---|
+| [research-backlog](2026-07-14-research-backlog.md) | мастер-план (T1-T24, M1-M6, роутинг, промпты) | 📋 active | единая точка входа research + memory-plan |
+| [banchenko-biography](2026-07-14-banchenko-biography.md) | биография из прессы | ⏳ pending | placement отложен (entity regen-protected) |
+| [education-backup-harvest](2026-07-14-education-backup-harvest.md) | Arcanum 12 Academy DB | 🟡 partial | seeded-метрики/fake-feedbacks (⏳ commerce), DOI-cross-check ✅ |
+| [doi-resolution](2026-07-14-doi-resolution.md) | web-верификация 7 DOI | ✅ ingested | dead trbq5 + OSF-split → identifiers.md/rnd.md |
+| [cortical-labs-verification](2026-07-14-cortical-labs-verification.md) | bilateral-проверка | ✅ ingested | commerce.md downgrade external-unverified |
+| [presentations-docdump-harvest](2026-07-14-presentations-docdump-harvest.md) | деки + doc-dump + боты | 🟡 partial | GWA9E/BIN/patent-lineage ⏳, боты-негатив ✅ |
+| [wave1-website-courses-doi](2026-07-14-wave1-website-courses-doi.md) | сайт + курсы + DOI | 🟡 partial | DOI ✅, patent-divergence ✅(caveat h), site-claims ⏳ |
+| [contracts-commerce-groundtruth](2026-07-14-contracts-commerce-groundtruth.md) | реальные B2B-сделки | ✅ ingested | HFAS + 4 deals → commerce.md (sensitivity:internal) |
+| [wave2-arcanum-axionetic](2026-07-14-wave2-arcanum-axionetic.md) | arcanum-deep + refs | ⏳ pending | 5 внешних-классик DOI добить (мелкое) |
+| _(patents-hub)_ cabinet-status-2026-07-14 | Kazpatent кабинет | ✅ ingested | статусы+номера → identifiers.md caveat (h) |
+
+## 2026-07-13 — ecosystem-relations harvest (waves 7-9) + handoff
+| Файл | Ingest | Заметка |
+|---|---|---|
+| [handoff](2026-07-13-handoff.md) | 🗄️ superseded | заменён этой сессией + research-backlog |
+| [kumu-migration-assessment](2026-07-13-kumu-migration-assessment.md) | 📋 active | блокирует ADR-0002 Phase-1 (4 upstream-бага) |
+| [press-knowledge-drift-bilateral](2026-07-13-press-knowledge-drift-bilateral.md) | 🟡 partial | quad-pass; Cortical §D → ingested 07-14 |
+| [uap-agricultural-ecosystem-relations](2026-07-13-uap-agricultural-ecosystem-relations.md) | 🟡 partial | harvest 7-й прогон |
+| [media-documents-relations](2026-07-13-media-documents-relations.md) | 🟡 partial | harvest 9-й прогон |
+
+## 2026-07-10..11 — фундамент (аудит + первый ingest)
+| Файл | Ingest | Заметка |
+|---|---|---|
+| [liveness-audit](2026-07-10-liveness-audit.md) | 🗄️ superseded | → ADR-0002 (действие принято) |
+| [fable-review](2026-07-10-fable-review.md) | 🗄️ superseded | second-opinion → ADR-0002 |
+| [ecosystem-relations-mapping](2026-07-11-ecosystem-relations-mapping.md) | 🟡 partial | 5-hub серия |
+| [hyperbolic-platform-ecosystem-relations](2026-07-11-hyperbolic-platform-ecosystem-relations.md) | 🟡 partial | platform harvest |
+
+## Открытая ingest-очередь (⏳/🟡 → канон)
+- 🔴 owner-decisions: patent-account (Inspira-X/BodyFood), PII-author ruling, Молдова 4-я юрисдикция.
+- identifiers.md: team-ORCID (Kapustin/Gromyko), 5 внешних-классик DOI (LaBerge/Voss/Penrose-Hameroff/Tononi/Kaplan).
+- entity/новое: 2026/000010 + 2026/0347.1 patent-entities; HFAS glossary; Banchenko bio placement.
+- claims-ledger (M4): сайт↔кабинет patent-divergence, seeded-метрики.
+
+## Структура (предложение — см. research-backlog §13)
+Пока flat + этот индекс. При росте >~30: подпапки по дате-сессии или `archive/` для 🗄️-superseded
+(после подтверждения, что вся ценность снята). Не архивировать вслепую (Trust Order).

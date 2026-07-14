@@ -468,3 +468,35 @@ NCI/DARPA/Tesla/AstanaHub уже в каноне как entity). 12 новых �
 - ⏳ **patents-hub commit — ждёт решения владельца** (submodule write): файл cabinet-status готов в рабочем дереве.
 - 📌 Канон-кандидаты (+к §9): resolve rnd.md FBHFS-статус; завести 2 новые заявки (entity+identifiers);
   сверить пропавшие Inspira-X/Axionetic/drift; GFS «Прогнозирования»(patent) vs «Foresight»(copyright).
+
+---
+
+## 13. Структуризация разросшихся данных (2026-07-14)
+
+Проблема (владелец): maps/анализы/investigations сильно разрослись (investigations 18 файлов, entities 147).
+Организующий принцип — **3 типа истины разведены по слоям** (см. §7):
+
+| Слой | Тип истины | Где | Статус структуры |
+|---|---|---|---|
+| `materials/*` | **факт** (внешний ID) | 5 реестров | ✅ структурирован (ключ по ID) |
+| `maps/clusters/*` | **нарратив** | 6 кластеров | ✅ структурирован |
+| `maps/entities/*` | граф (derived) | 147 (generated) | ◐ 34 без title_ru, 26 orphans → Ф3 kumu-migration |
+| `materials/claims-ledger.md` | **claim ASRP** (≠истина) | НЕТ (M4) | ⛔ создать — surface-tracking + verify |
+| `investigations/*` | процесс (не канон) | 18 + README-индекс | ✅ индекс+ingest-статус создан 07-14 |
+
+**Сделано сейчас:** `investigations/README.md` — индекс с колонкой **Ingest** (✅/🟡/⏳/📋/🗄️) → circulation-gap
+виден, открытая ingest-очередь консолидирована в одном месте.
+
+**Предлагаемые шаги структуризации (по приоритету):**
+- **S1 (сделано):** investigations-индекс + ingest-статус. Далее — держать его свежим при каждом снимке.
+- **S2:** создать `materials/claims-ledger.md` (M4) — единый дом для «что ASRP заявляет» (сайт↔кабинет
+  patent-divergence, seeded-метрики, Cortical) → снимает смешение claim/факт по кластерам.
+- **S3:** при investigations >~30 → `investigations/archive/` для 🗄️-superseded (liveness-audit, fable-review,
+  handoff, старые harvest-прогоны) — ПОСЛЕ подтверждения, что ценность снята в канон/ADR. Не вслепую.
+- **S4:** M5a coverage-manifest (content-file count) в `index.md` — какие пулы harvested и на сколько.
+- **S5:** entity-слой (147) — чистка 34×title_ru + 26 orphans через Ф3 kumu-migration (после фикса upstream).
+- **S6:** «canon-candidate queue» больше НЕ дублировать по файлам — единый источник = investigations/README
+  «Открытая ingest-очередь» + log.md записи. Backlog §9/§12 → указывают на README.
+
+**Инвариант:** новый снимок → строка в investigations/README (с ingest-статусом); ingest в канон →
+обновить статус ✅ + log.md. Это встроенный circulation-tracker (частичный M1 без полного skill).
