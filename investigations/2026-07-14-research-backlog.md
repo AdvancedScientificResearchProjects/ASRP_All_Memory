@@ -412,3 +412,59 @@ Haiku ошибся в «новизне» ID — поймано канон-чек
 - **§8a:** добавить `IN_CANON?` в ID BLOCK-интерфейс; T11 потребляет с этой колонкой.
 - **Schema:** verify-state-машина + verify_method (10.1) — согласовать при дизайне M1 (одна миграция, не две).
 - **Канон:** Молдова-адрес ASRP LLC (VAu) — решить, заводить ли `legal-entity`/address-аннотацию (4-я юрисдикция).
+
+---
+
+## 11. Дополнительные research-темы (scout-агент, 2026-07-14) — T13-T24
+
+Sonnet-scout прошёлся по репо, сверил с текущим бэклогом + каноном (отбросил дубли — напр. grant-seed
+NCI/DARPA/Tesla/AstanaHub уже в каноне как entity). 12 новых непересекающихся тем:
+
+- **T13 · atlant patents harvest** (GLM-4.7). Пул `legal/patents-hub/patents/atlant` (~28MB, org-owned) —
+  в §1 помечен 🟠, но T-номер не назначен; субмодуль не вычекучен. Init → harvest claims/номера/assignee,
+  связь с 9 KZ/PCT в identifiers.md. PII: нет (org IP). 🔴 High.
+- **T14 · MONEY_FLOW.md реконсиляция** (Sonnet). `ecosystem-map/graph/MONEY_FLOW.md` несёт patent→product→
+  revenue таблицу (9 pat-ID) — **0 хитов в commerce.md/materials**. Diff против канона. (T9 покрывает только
+  kumu.json, не этот md.) 🔴 High.
+- **T15 · whitepaper civilizational-vision** (Opus+владелец, **blocked on M3**). `ecosystem-map/whitepaper/
+  README.md` — намеренно-непубличный «inter-species art-as-currency» нарратив, помечен источником как
+  вне коммерч-доков. Сначала M3 sensitivity-policy, потом решать, входит ли в память (`sensitivity: internal`).
+- **T16 · RG-authorship geography** (Sonnet). whitepaper author-table даёт локации (Ovseannicova—Кишинёв/
+  Молдова; Kapustin/Bilovodenko—Берлин; Grivtsova—Томск; Banchenko—Байконур). Нет в entity-страницах.
+  **Независимо подтверждает Молдова-юрисдикцию** (2-й источник после VAu-copyright). 🟠.
+- **T17 · DOI verify `10.1142/S2424942425500045`** (Sonnet). «Three-Dimensional Time» (World Scientific),
+  цитируется rnd.md:142/science.md:34 с «DOI не сверен (TO VERIFY)». Закрывает канон-TODO. 🔴 (дёшево).
+- **T18 · DOI find+verify hyperbolic-dispersion-cancer** (Sonnet). rnd.md:145/165 «DOI не на учёте (TODO)».
+  Бандл с T17. 🔴 (дёшево).
+- **T19 · «Institute of Noethics» naming-check** (Sonnet, мелкое). media `you-have-match:91` линкует noetic.org
+  = «Institute of Noetic Sciences» (IONS). «Noethics» — вероятно искажение в контенте ASRP. Data-integrity. 🟡.
+- **T20 · media interview-subjects → person·external** (Haiku→Sonnet→Opus). media.md:75-77 уже флагает 8 имён
+  (LaBerge, Schredl, Erlacher, Raduga, Dorokhov, Bernadotte/NeuroSputnik, Blokhin/Sleep Cube, Saveliev/DNA)
+  как кандидатов — entity-страниц нет. ≠ T12 (4 ASRP-internal). **Разъединить двух Blokhin** (Sleep-Cube ≠
+  Dream-Network co-author). 🔴.
+- **T21 · BlockJam 2025 event + Chang Cao/Siamon Piazolo** (Haiku→Sonnet). Есть source-файлы в media; event-
+  entity нет. Outreach-case link. 🔴.
+- **T22 · Gorelik + Karkotis entity** (Haiku→Sonnet). Ещё 2 interview-subject (кибернетика/сна; антропология
+  снов, Ngäbe). 0 канон-присутствия. Бандл с T20/T21. 🟠.
+- **T23 · axionetic-art SCIENTIFIC_REFERENCES_DATABASE harvest** (GLM-4.7→Haiku→Sonnet). Структурная
+  библиография в axionetic-art пуле — источник внешних lit-ID (feeds T11). 🟡.
+- **T24 · MONEY_FLOW «realised vs founder-disclosed» claim-audit** (Sonnet). Узкий срез T10: аудит тегов
+  «✅ realised» на founder-say-so vs third-party (та же дисциплина, что понизила Cortical). Напр. «DAAT
+  crystals → Forbes-list wearers (founder-disclosed)», «≈$165k patrons». 🟠.
+
+## 12. Session-2 статус (T5 РЕШЁН через authenticated cabinet)
+
+- ✅ **T5 РЕШЁН.** org-tool `AdvancedScientificResearchProjects/kazpatent` + ЭЦП/NCALayer (логин владельца) →
+  вытянут кабинет `newcab.kazpatent.kz`: **5 заявок, 17 стадий, 5 докум.** (снимок:
+  `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`, non-PII).
+  - **FBHFS 2025/1095.1 = Экспертиза по существу** (in progress) → разрешает конфликт rnd.md:151 +
+    снимает «не подтверждено в Kazpatent» rnd.md:34. GFS 1096.1, Biophotonic 1097.1 — тоже substantive.
+  - **Публичный реестр «не найдено» = publication lag** (все поданы ноя 2025), НЕ отсутствие. T5-web ✅.
+  - 🆕 2 заявки НЕ в каноне: `2026/000010` (ноогенетич. измерение реакций на искусство ≈ ASRP.art),
+    `2026/0347.1` (нейроинтеграц. изоморфный резонанс). ⚠️ канонные Inspira-X 0914.1/Axionetic 0592.1/drift
+    НЕ в этом кабинете — сверить.
+- ✅ **kazpatent-tool починен + запушен** (branch `fix/clean-install-and-sync`, PR готов): packaging (cli
+  пакет), stale-API sync.py, FK-ordering + stages, table-load race. Верифицировано end-to-end.
+- ⏳ **patents-hub commit — ждёт решения владельца** (submodule write): файл cabinet-status готов в рабочем дереве.
+- 📌 Канон-кандидаты (+к §9): resolve rnd.md FBHFS-статус; завести 2 новые заявки (entity+identifiers);
+  сверить пропавшие Inspira-X/Axionetic/drift; GFS «Прогнозирования»(patent) vs «Foresight»(copyright).
