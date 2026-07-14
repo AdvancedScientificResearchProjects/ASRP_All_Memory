@@ -12,6 +12,15 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-14 (3) — INGEST: claims-ledger СОЗДАН (M4) + MONEY_FLOW claim-audit + Молдова 2-й источник.**
+  GLM-флот (GLM-5 T14/T24 ‖ GLM-4.7 T16), findings verified мной (file:line). Создан **`materials/claims-ledger.md`**
+  — третий тип истины (claim ASRP ≠ факт): C1 patent-divergence, C2 Cortical, C3 seeded-метрики, **C4-C7
+  MONEY_FLOW founder-disclosed** (≈$165k «confirmed», $100k lead, DAAT-Forbes, affiliate — строгих `realised`
+  с внешней привязкой: 0). Ключевая находка (GLM-5 поймал ошибку моей посылки): `commerce.md:38` **унаследовал**
+  цифры из `MONEY_FLOW:22` без независимой верификации → добавлен evidence-caveat в `commerce.md`.
+  `identifiers.md` caveat (g): Молдова подтверждена 2-м независимым источником (`whitepaper/README.md:73`,
+  Ovseannicova Co-Founder&CBE), но evidence склоняет к «адрес claimant/локация участника, НЕ юрисдикция»
+  (молд. реестрового entity нет). Провенанс: `investigations/2026-07-14-moneyflow-geography`.
 - **2026-07-14 (2) — INGEST: M3 sensitivity-policy + HFAS commerce.** Ратифицирована 3-я категория
   `sensitivity: internal` в `memory-policy.md` (собственные верифицированные чувствительные бизнес-факты:
   draft-сделки/pipeline/seeded-метрики — нейтрально, факт≠интерпретация, без контрагентского PII). Залито в

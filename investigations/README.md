@@ -30,6 +30,7 @@ updated: 2026-07-14
 | [wave1-website-courses-doi](2026-07-14-wave1-website-courses-doi.md) | сайт + курсы + DOI | 🟡 partial | DOI ✅, patent-divergence ✅(caveat h), site-claims ⏳ |
 | [contracts-commerce-groundtruth](2026-07-14-contracts-commerce-groundtruth.md) | реальные B2B-сделки | ✅ ingested | HFAS + 4 deals → commerce.md (sensitivity:internal) |
 | [wave2-arcanum-axionetic](2026-07-14-wave2-arcanum-axionetic.md) | arcanum-deep + refs | ⏳ pending | 5 внешних-классик DOI добить (мелкое) |
+| [moneyflow-geography](2026-07-14-moneyflow-geography.md) | MONEY_FLOW claim-audit + whitepaper geo | ✅ ingested | **claims-ledger СОЗДАН** (C4-C7); commerce evidence-caveat; Молдова 2-й источник (caveat g) |
 | _(patents-hub)_ cabinet-status-2026-07-14 | Kazpatent кабинет | ✅ ingested | статусы+номера → identifiers.md caveat (h) |
 
 ## 2026-07-13 — ecosystem-relations harvest (waves 7-9) + handoff
@@ -50,10 +51,14 @@ updated: 2026-07-14
 | [hyperbolic-platform-ecosystem-relations](2026-07-11-hyperbolic-platform-ecosystem-relations.md) | 🟡 partial | platform harvest |
 
 ## Открытая ingest-очередь (⏳/🟡 → канон)
-- 🔴 owner-decisions: patent-account (Inspira-X/BodyFood), PII-author ruling, Молдова 4-я юрисдикция.
+- 🔴 owner-decisions: patent-account (Inspira-X/BodyFood), PII-author ruling; **Молдова → evidence склоняет к
+  «адрес, не юрисдикция»** (2 источника — copyright VAu + whitepaper:73 — но оба про человека/claimant; молд.
+  реестрового entity нет). Для закрытия — web-проверка молд. бизнес-реестра.
+- 🆕 MONEY_FLOW upstream stale (сообщить владельцу): source-файл несёт 3 уже-исправленных в каноне ошибки
+  (8-patents / UK-reinstatement / «Forecasting»). Правка — на стороне ecosystem-map репо.
 - identifiers.md: team-ORCID (Kapustin/Gromyko), 5 внешних-классик DOI (LaBerge/Voss/Penrose-Hameroff/Tononi/Kaplan).
 - entity/новое: 2026/000010 + 2026/0347.1 patent-entities; HFAS glossary; Banchenko bio placement.
-- claims-ledger (M4): сайт↔кабинет patent-divergence, seeded-метрики.
+- ✅ claims-ledger (M4) **СОЗДАН 2026-07-14**: C1 patent-divergence, C2 Cortical, C3 seeded-метрики, C4-C7 MONEY_FLOW founder-disclosed.
 
 ## Структура (предложение — см. research-backlog §13)
 Пока flat + этот индекс. При росте >~30: подпапки по дате-сессии или `archive/` для 🗄️-superseded

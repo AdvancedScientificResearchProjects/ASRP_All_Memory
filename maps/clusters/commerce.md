@@ -44,6 +44,13 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 | 7 | 📜 [[research-grants]] | 🔄 pipeline | UA/MD post-conflict soil-restoration; MJFF (neurodegenerative), cultured-meat foundations |
 | 8 | 💼 B2B licensing | 🔄 outreach-intent | **Cortical Labs (blood plasma)** ⚠️ `external-unverified` — self-asserted (outreach), 0 third-party corroboration (verify 2026-07-14); long-tail neurointerface/fashion/agri vendors |
 
+> ⚠️ **Evidence-caveat (T14/T24, 2026-07-14).** Эта таблица унаследована из `MONEY_FLOW.md` (upstream marketing
+> one-pager, само-признание `MF:82` «numbers … deliberately omitted»). Денежные цифры стримов 1–3 —
+> **founder-disclosed, НЕ подтверждены third-party** и вынесены в [[claims-ledger]] (C4 ≈$165k «confirmed»,
+> C5 $100k lead, C6 DAAT «realised», C7 affiliate «proof-of-mechanism» без суммы/чека). Метки «✅ realised»
+> здесь = самоаттестация источника, не верифицированная выручка. Реальная (но тоже DRAFT) выручка — ниже в
+> секции HFAS-сделок. Строгих `realised` с внешней привязкой в MONEY_FLOW: **0**.
+
 ## Per-project revenue route
 - 🛸 [[uap-reverse-engineering]] — DoD primes + DARPA + DoE + VA · target ~$2M/yr entry R&D · 🎯 target
 - 🩸 [[hyperbolic-blood-plasma]] — biocomputing (Cortical Labs ⚠️ `external-unverified`, outreach-intent) + medcentres + pharma license · 🔄 pipeline

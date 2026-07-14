@@ -108,11 +108,16 @@ regen-safety layer:
   sources/, пойман adversarial-verify 2026-07-11); реальный id = DOI `10.15761/JBN.1000134`.
   ⚠️ entity помечен, seed/kumu — нет.
 
-**(g) 4-я юрисдикция — Молдова (Кишинёв).** US Copyright VAu001586295 указывает claimant ASRP LLC
-с адресом **Кишинёв, Молдова** (LIVE-verify 2026-07-14). Независимо подтверждается geo-таблицей авторов
-whitepaper (Ovseannicova — Кишинёв). Канон знал FL/KZ/UK — Молдова НЕ зафиксирована. Решение владельца:
-заводить ли `legal-entity`/address-аннотацию (реальная 4-я точка присутствия vs просто адрес claimant).
-Статус: investigate-later. (prov: `investigations/2026-07-14-wave1-website-courses-doi`, `-doi-resolution`)
+**(g) Молдова (Кишинёв) — локация участника, НЕ подтверждённое юрлицо.** Два независимых источника
+привязывают ASRP к Кишинёву: (1) US Copyright VAu001586295 — claimant ASRP LLC с адресом **Кишинёв,
+Молдова** (LIVE-verify 2026-07-14); (2) geo-таблица авторов whitepaper — **Ovseannicova (Co-Founder & CBE)
+→ «Kishenev, Moldova»** (`sources/ecosystem-map/whitepaper/README.md:73`, direct-verify 2026-07-14).
+⚠️ **Оба источника — про ЧЕЛОВЕКА/claimant-адрес, не про зарегистрированное молдавское entity**: молдавского
+реестрового ID (аналог Sunbiz/BIN) НЕ найдено. Т.е. это 4-я точка *присутствия людей*, а не 4-я юрисдикция
+регистрации. Канон знал FL/KZ/UK. Решение владельца: заводить ли address-аннотацию к ASRP LLC (уже есть в
+строке ASRP LLC: «Ovseannicova (Chișinău)») vs отдельный `legal-entity`. Рекомендация по evidence: **адрес,
+не юрисдикция** — пока не найден молд. реестровый ID. Статус: owner-decision (leaning «address»).
+(prov: `investigations/2026-07-14-moneyflow-geography` §T16, `-doi-resolution`)
 
 **(h) Kazpatent: канон-номера ≠ кабинет (LIVE 2026-07-14).** Аутентифицированный кабинет
 `newcab.kazpatent.kz` (org-tool + ЭЦП) дал ground-truth статусы 5 заявок. Сверка с таблицей выше:
