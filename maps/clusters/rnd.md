@@ -54,7 +54,8 @@ UAP reverse engineering, hyperbolic field studies, forecasting (GFS/GMS), ней
   MP3** — Adam Kadmon «human egregore» calibration, Muladhara chakra healing, kidney «G-channel» — **НЕ
   emitter control software**, как значилось в sibling-таблицах; visibility: **public**, не «private TO VERIFY»)
 - Планируемые (репо нет): [[hyperbolic-plants]] · [[hyperbolic-fish-caviar]] — OSF-preregistration
-  заявлена 2026-04-22, факт регистрации TO VERIFY (окно прошло).
+  заявлена 2026-04-22, ✅ **факт регистрации ПОДТВЕРЖДЁН** (`osf.io/Jgt3h` = `10.17605/OSF.IO/JGT3H`
+  резолвится 200, direct-verify 2026-07-14; → [[identifiers]]).
 - Hardware: [[hiperbolic-generator]] (.3mf эмиттеры) · [[qtdsa]] (биохрональная сенсорная линия;
   ⚠️ submodule пуст — 1 файл `.git`, 0 контента; «biochronal sensor line» unverifiable без репо-контента).
 

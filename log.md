@@ -20,6 +20,14 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-14 (14) — FIX: Q2 science/consciousness + Q3 ID-sweep (GLM → verified/selective).** Q3 (ID-sweep,
+  GLM-4.7): **реестр подтверждён полным** — 65+ внешних ID уже в identifiers, 0 критических пробелов (валидирует
+  N-раунды + фикс №94456). Найдено: OSF `osf.io/Jgt3h` (chronology) — я проверил живьём (резолвится 200 +
+  `10.17605/OSF.IO/JGT3H` 200) → **снят TO-VERIFY** hyperbolic-plants/fish-caviar (rnd.md), добавлен в identifiers
+  как verified pre-registration. 2 IDNO контрагентов (PAPA'S/Organic Protect) — ОТКЛОНЕНЫ (это ID контрагентов,
+  дом = commerce HFAS `sensitivity:internal`, не реестр ASRP). Q2 (science/consciousness, GLM-4.7): в основном
+  **подтвердил консистентность** (валидирует N1/N3); «5 отсутствующих entity» = галлюцинация (все 4 существуют,
+  verified); +2 минорных cabinet-divergence caveat в consciousness.md (axionetic/drift патенты). Движок: GLM, verified мной.
 - **2026-07-14 (13) — INGEST: media consistency + person·external (P1, GLM-5 → verified).** (1) **D1 (HIGH):**
   trademark **KZ №94456** (логотип ASRP, NIIP Минюст РК 30.09.2024) был в media.md, но НЕ в реестре → добавлен
   в `identifiers.md` §Реестровые + квалифицирован в media.md (логотип, не продукт). Verify: media-documents/asrpart
