@@ -20,6 +20,14 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-15 (21) — MILESTONE: фаза постройки ЗАКРЫТА (оба owner-decisions решены + Ф3 отложена).**
+  **Owner-rulings 2026-07-15:** #1 ✅ Inspira-X/Body Food = другие патентные аккаунты (материалы pending);
+  #2 ✅ все 6 PII-имён = PUBLIC (публичные контрибьюторы, не студенты; 4 без entity → при Ф3); **Ф3 ⏸️ ОТЛОЖЕНА**
+  (план готов `2026-07-15-f3-prep`, ADR-0002 Phase-1 помечена deferred). **Определение done выполнено:**
+  (1) оба owner-decisions вынесены ✅; (2) Ф3 = явное решение (отложить) ✅; (3) freshness-cron wired ✅
+  (первый плановый прогон — пн 07:00 UTC). Остаточные пункты — исполнение, НЕ решения: Inspira-материалы (когда
+  дашь) + Ф3 (когда взять) + 4 PII-entity (при Ф3). Дальше память в steady-state: новое знание → skill ingest →
+  канон; еженедельный freshness. За 07-14/15: 21 log-запись · Track B полный (M1-M6) · 6 GLM-пачек (N/P/Q/R + M1-judge + PII/Ф3).
 - **2026-07-15 (20) — RESEARCH: PII-author досье для owner-decision #2 (GLM-4.7 → verified).** PII-safe harvest
   (снимки + docdump-метаданные, НЕ student-DB). Результат: **6 уникальных имён** (не 7 — Gonta дублировался),
   **все 6 = публичные research-контрибьюторы/staff/патроны** (Zmiienko/A.Ovseannicov/Chirkova/G.Ovseannicova/
