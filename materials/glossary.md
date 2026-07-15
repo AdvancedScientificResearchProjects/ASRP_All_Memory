@@ -27,6 +27,15 @@ updated: 2026-07-14
   биоматериала; продуктизация патента [[fbhfs-patent]] (KZ 2025/1095.1), переприменяется по вертикалям
   (агро → косметология). Коммерческая модель (базовый сбор + переменное вознаграждение за Δ-результат) и
   реальные draft-сделки — в [[commerce]] (`sensitivity: internal`). Первый product-brand поверх FBHFS.
+- **Temporal Desynchronization** — центральная патогенная гипотеза hyperbolic-платформы: рак = десинхронизация
+  кинетики биопроцессов (НЕ классическое мутагенное повреждение), терапия = ре-синхронизация. См.
+  [[temporal-desynchronization]] (одиночный внутр. источник, confidence medium).
+- **3DT — Three-Dimensional Time** — формализм T₊/T₀/T₋, темпоральный бэкбон платформы. **Внешняя** публикация
+  (Kletetschka, World Scientific 2025, DOI `10.1142/S2424942425500045` ✅ Crossref) — НЕ работа ASRP. См. [[three-dimensional-time]].
+- **Channel Taxonomy (H-field 17/19/21)** — таксономия каналов гиперболического поля (17/19/21 + ch14 «мутагенный»);
+  применяется в blood-plasma, биннится в agri-RCT (direct/water/crystal/combined). См. [[channel-19-21-taxonomy]].
+- **QRL — Quantum-Resistant Ledger** — квантово-устойчивый реестр; расчётный субстрат **Mental Object** (см. выше) /
+  Kapusta.money / ASRP.exchange. Основа объективизации SPR-сертифицированных состояний. См. [[quantum-resistant-ledger]].
 
 ## Фундаментальные методы (именные)
 - **Banchenko Dream Synchronization Mnemonics** — мнемонический метод синхронизации снов
