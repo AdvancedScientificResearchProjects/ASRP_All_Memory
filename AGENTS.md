@@ -36,6 +36,7 @@ updated: 2026-07-09
   (нет сирот) → допиши строку в `log.md`. PII студентов / секреты — НИКОГДА (см. `memory-policy.md`).
   Механика (M1 write-path): skill `ingest` (`.claude/skills/ingest/SKILL.md`) — finding-record →
   дом → canon-ready patch (аппрув владельцем); `scripts/lint.py` (f) advisory сторожит ADR-0002 «один дом».
+  Метод харвеста (map→adversarial-verify + model-routing + PII-граница): `decisions/ADR-0003`.
 - **Query.** Вопрос → `index.md` (единая точка входа: покрывает и кластеры, и разрез «по типу» —
   юрлица/команда достижимы только отсюда, home→clusters их не содержит) → `maps/clusters/<кластер>.md`
   → `maps/entities/<slug>.md`. `maps/home.md` — вторичный обзорный MOC-of-MOCs.
@@ -43,7 +44,8 @@ updated: 2026-07-09
   `git submodule update --init --checkout --depth 1 sources/<x>` — `--checkout` обязателен для `update=none`).
   RU-поиск: стем-усечённые Grep-паттерны + EN-варианты.
 - **Lint.** Проверь: frontmatter валиден по схеме · `type` из словаря · нет битых wikilinks/сирот ·
-  реестры ключуются по внешним ID · EN/RU-пары не разошлись по `updated`.
+  реестры ключуются по внешним ID · EN/RU-пары не разошлись по `updated`. Свежесть внешних ID (M2):
+  `scripts/verify-freshness.py` (CI `freshness.yml`, weekly, read-only; dead → update-patch через `ingest`).
 
 ## Именование файлов
 
