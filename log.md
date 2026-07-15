@@ -20,6 +20,12 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-15 (19) — PREP: Ф3 execution-план (`investigations/2026-07-15-f3-prep.md`).** Ordered-план исполнения
+  Ф3 kumu-migration: Шаг0 gate (аппрув ADR-0002 Phase-1) → Шаг1 upstream-фикс 4 багов в build_blueprint.py
+  (точные diff'ы: d:66 patent-8, a:168 saccharomyces, b:304 OSF-DOI, c:318 fab-RG) → Шаг2 gen-entities kumu-reader
+  (title_ru×34 + status + url; bug-c url-guard; regen-protection) → Шаг3 CI drift-check (нужен SUBMODULE_PAT).
+  ⚠️ НЕ исполнено намеренно (до upstream-фикса миграция реимпортирует баги = регресс, R1-warning). Шаги 0/1/3 —
+  владелец (чужой репо + аппрув + PAT); Шаг2-код готов написать по команде. Канон не тронут (prep-док).
 - **2026-07-15 (18) — OWNER-RULING #1: Inspira-X/Body Food в других патентных местах.** Владелец: заявки
   `2025/0914.1` (Inspira-X) + Body Food **существуют в других патентных аккаунтах/местах** (не в этом кабинете —
   не пробел/отзыв); материалы предоставит позже. Статус `⏳ pending-materials` (ingest номеров/стадий при
