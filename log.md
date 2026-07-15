@@ -20,6 +20,13 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-15 (17) — DIAGNOSTIC: R1 kumu-migration readiness (GLM-5 → verified).** Ф3-готовность (ADR-0002
+  Phase-1). Снимок `investigations/2026-07-15-kumu-migration-readiness.md`. **Локализованы 4 upstream-бага**
+  (verified file:line в `build_blueprint.py`): a=saccharomyces group-2 (:168), b=OSF-DOI-как-статья (:304),
+  c=сфабрикованный RG 370913525 (:318), d=patent-count «8» (:66). Выигрыш миграции (verified grep): title_ru×34
+  (сейчас 0/147), status×52, url×29 structured. ⚠️ Порядок: upstream-fix ПЕРЕД Ф3 (иначе 4 бага реимпортируются
+  richer); блокеры = CI submodules:false (4 workflow) + upstream-PR + owner-аппрув + bug-c утечёт через url.
+  Канон НЕ трогал (диагностика). Движок: GLM-5, verified мной.
 - **2026-07-15 (16) — INGEST: R2 arcanum + R3 presentations deep-harvest (GLM-4.7 → verified/selective).**
   Оба пула: **coverage подтверждён** (канон дозрел), минимум genuinely-нового. R2 (arcanum, 66 доков):
   +**Yulia Khimyak** (межд. психолог/гипнолог, интервью «Касты» ч.IX-X) → person-candidates #14; +**C8**
