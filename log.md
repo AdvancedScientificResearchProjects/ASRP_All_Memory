@@ -20,6 +20,11 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-15 (18) — OWNER-RULING #1: Inspira-X/Body Food в других патентных местах.** Владелец: заявки
+  `2025/0914.1` (Inspira-X) + Body Food **существуют в других патентных аккаунтах/местах** (не в этом кабинете —
+  не пробел/отзыв); материалы предоставит позже. Статус `⏳ pending-materials` (ingest номеров/стадий при
+  получении через skill `ingest`). Правки: `identifiers.md` caveat (h), `rnd.md` inspira-x-patent,
+  `investigations/2026-07-14-owner-decisions` #1 → РЕШЕНО. Остаётся open только owner-decision #2 (PII-authors).
 - **2026-07-15 (17) — DIAGNOSTIC: R1 kumu-migration readiness (GLM-5 → verified).** Ф3-готовность (ADR-0002
   Phase-1). Снимок `investigations/2026-07-15-kumu-migration-readiness.md`. **Локализованы 4 upstream-бага**
   (verified file:line в `build_blueprint.py`): a=saccharomyces group-2 (:168), b=OSF-DOI-как-статья (:304),

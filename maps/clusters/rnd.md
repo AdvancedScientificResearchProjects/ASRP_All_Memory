@@ -94,8 +94,8 @@ ASRP.exchange, расчёт в Kapusta.money поверх QRL (quantum-resistant
   пневмограф + ЭКГ-синхронизация + AI-анализ паттернов дыхания (медицина/спорт/реабилитация);
   также «респираторный биосенсор» в стеке DAAT Crystal и нейромодуль в ASRP.drift. (prov: studies/inspira-x)
 - [[inspira-x-patent]] — «Inspira-X Respiratory Analysis», заявка **KZ 2025/0914.1 (№ 399693)**;
-  держатель ASRP ТОО ПНИР. ⚠️ Статус экспертизы НЕ подтверждён кабинетом — заявка **НЕ в
-  аутентифицированном кабинете** (owner-decision #1, иной ЭЦП-аккаунт? см. identifiers caveat h).
+  держатель ASRP ТОО ПНИР. ⚠️ Не в этом кабинете — ✅ owner-ruling 2026-07-15: **в другом патентном
+  месте/аккаунте** (существует, материалы pending; см. identifiers caveat h).
 - [[inspira-x-crowdfunding]] — кампания в подготовке, **дата запуска не зафиксирована**; pre-launch
   donate asrp.tech/ru/donate/asrp, преордеры → ASRP LLC (Florida).
 - [[biophotonic-patent]] — «Biophotonic Neurodiagnostic System», заявка **KZ 2025/1097.1**
