@@ -34,6 +34,7 @@ updated: 2026-07-14
 | 11 | **Samuel Gorelik** | профессор; физиология сна матмоделями | `media-documents/documents/README.md:10` |
 | 12 | **Chang Cao** | co-founder Theta Network Conf + BlockJam 2025 | `innovating-at-blockjam-2025-…chang-cao/content.en.md:3` |
 | 13 | **Siamon Piazolo** | co-founder/организатор Theta EuroCon + BlockJam 2025 | `…siamon-piazolo/content.en.md:3` |
+| 14 | **Yulia Khimyak** | международный психолог/гипнолог; интервью с Банченко «Касты» (ч. IX-X) | `secret-spell-known-to-all-ussr-citizens…/content.en.md:49,51` (R2 harvest 2026-07-15) |
 
 ## ⚠️ Дизамбигуация Blokhin (ключевое — гипотеза бэклога опровергнута)
 Бэклог (T20) предполагал «Sleep-Cube ≠ Dream-Network co-author» — **неверно**. Sleep Cube +

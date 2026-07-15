@@ -41,6 +41,7 @@ updated: 2026-07-14
 | C5 | «lead-tier $100k (Alexander Ovsyannikov)» | `MONEY_FLOW.md:22` → commerce.md:38 | **unbacked** | internal | founder-disclosed | Имя раскрыто, поступление не задокументировано. Тот же inherited-путь, что C4. |
 | C6 | DAAT-кристаллы → bank top-management + Forbes-list wearers, стрим помечен «✅ realised» | `MONEY_FLOW.md:24` | **unbacked** | internal | founder-disclosed | Файл САМ помечает `(founder-disclosed; names not disclosed)` — но стрим при этом «✅ realised». Внутреннее противоречие; 0 third-party. |
 | C7 | Affiliate-продажа нейроинтерфейса = «proof-of-mechanism» единственной realised-сделки | `MONEY_FLOW.md:68` | **unbacked** | internal | founder-disclosed | Нарратив «already operational», но **без суммы и без commission-statement** → не проходит строгий bar `realised`. |
+| C8 | «temporal medicine»: «pilot tests striking — tissue synchronization даёт эффекты, недостижимые химией» | thought-leadership статья `sources/knowledge/arcanum12th-documents/…/time-as-medicine…/content.en.md:36` | **unbacked** | public | seeded | Медицинская efficacy-claim без trials/third-party. Сам док хеджирует (:74 «requires verification in controlled trials») → не подавать как результат. Связано с [[temporal-desynchronization]] (гипотеза). Ingest R2 2026-07-15. |
 
 ## MONEY_FLOW.md — диагноз (T14/T24, ingested 2026-07-14)
 

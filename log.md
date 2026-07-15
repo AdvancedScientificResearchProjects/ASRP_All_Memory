@@ -20,6 +20,14 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-15 (16) — INGEST: R2 arcanum + R3 presentations deep-harvest (GLM-4.7 → verified/selective).**
+  Оба пула: **coverage подтверждён** (канон дозрел), минимум genuinely-нового. R2 (arcanum, 66 доков):
+  +**Yulia Khimyak** (межд. психолог/гипнолог, интервью «Касты» ч.IX-X) → person-candidates #14; +**C8**
+  claims-ledger («temporal medicine: pilot tests striking» — unbacked medical efficacy-claim, сам док хеджирует
+  «requires controlled trials»). Отклонено: 8 внешних научных DOI (Popp/Ahn/Reimann/Luke… = контекст-цитаты в
+  блог-доках, НЕ ASRP-канон — иначе identifiers = библиография всего), Miraglia (внешний автор). R3 (presentations
+  + docdump): 0 genuinely-нового, но +chronology 2024 «**Русская галерея XXI»** №6/2024 (первое печатное упоминание
+  ASRP.art, panor.ru). Движок: GLM-4.7, verified мной (file:line).
 - **2026-07-14 (15) — FIX: docs/process-канон дрейф (Q1, GLM-5 audit → verified) + log dedup.** Q1 верно
   выделил: docs/01-10 = self-declared архив (docs/README:5), его незнание 07-14-тулинга by-design (НЕ дрейф).
   Реальный дрейф — в живых канонах, исправлено: (1) `README.md` — +claims-ledger в реестры (было 5/6),
