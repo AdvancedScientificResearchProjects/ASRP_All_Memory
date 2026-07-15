@@ -20,6 +20,12 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-14 (10) — INGEST: glossary completeness (N4, GLM-4.7 → selective).** GLM-4.7 нашёл 27 кандидатов;
+  adversarial-селекция: добавлены **4 концепт-якоря** (Temporal Desynchronization, 3DT `10.1142/S2424942425500045`,
+  Channel Taxonomy H-field 17/19/21, QRL) — все истинно концептуальные, уже entity-страницы, но без glossary-опр.
+  Отвергнуто 23: платформы/продукты (Inspira-X/DAAT/ASRP.drift·art·exchange/Kapusta/hyperbolic-*) = дублировали
+  бы entity-страницы (против «одного дома»); UAP-субъекты (Lazar/Chernobrov/Dubna) = entity, не концепты (GLM сам
+  флагнул); Blokhin/Biophotonic = уже в glossary. Движок: GLM-4.7, verified мной (все 4 wikilink резолвятся).
 - **2026-07-14 (9) — FIX: canon self-consistency (N1, GLM-5 audit → verified).** GLM-5 прошёлся по всем 6
   реестрам + 6 кластерам + log; 0 🔴 (худшее — UK reinstatement — уже снято сессией), 5 🟠 + 6 🟡. Применены
   (verified мной file:line): identifiers.md ASRP LLC + «reinstated 2025-06-10»; chronology UK «reinstatement
