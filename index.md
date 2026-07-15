@@ -4,7 +4,7 @@ title_ru: "Индекс — мастер-каталог"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-14
+updated: 2026-07-15
 ---
 
 # index.md — курируемый мастер-каталог
