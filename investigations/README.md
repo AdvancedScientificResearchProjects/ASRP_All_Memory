@@ -37,6 +37,7 @@ updated: 2026-07-14
 | [capitalization-asset-based](2026-07-14-capitalization-asset-based.md) | капитализация — asset-based синтез | 📋 report | сводка по IP/HFAS-pipeline/founder-cash-in с confidence-разметкой; нет ingest-целей (синтез существующего) |
 | [person-candidates](2026-07-14-person-candidates.md) | person·external консолидация (P1) | ⏳ pending | 14 кандидатов (+Khimyak) + Blokhin-дизамбигуация; entity ждут Ф3 kumu-migration |
 | [kumu-migration-readiness](2026-07-15-kumu-migration-readiness.md) | Ф3 diagnostic (R1, GLM-5) | 📋 active | 4 бага localized (upstream build_blueprint.py); title_ru×34 payoff; blockers = upstream-PR + CI selective-init + owner-аппрув |
+| [f3-prep](2026-07-15-f3-prep.md) | Ф3 execution-план + upstream-diff'ы | 📋 active | ordered: Gate→upstream-fix(4 diff)→миграция→CI; НЕ исполнено (гейт upstream+аппрув) |
 
 _Audit-раунды без снимков (applied-to-canon, записи в `log.md`): N1 self-consistency (9), N2 chronology (8),
 N3 cross-link (11), N4 glossary (10), P1 media (13), P2 channels/P3 partnerships (12), Q1 docs-drift (15),
