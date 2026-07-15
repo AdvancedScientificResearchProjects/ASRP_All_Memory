@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: rnd
 status: verified
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 # ⚙️ R&D / Deep Tech
@@ -29,9 +29,11 @@ UAP reverse engineering, hyperbolic field studies, forecasting (GFS/GMS), ней
 - **Патент [[fbhfs-patent]]** — Fractal Biomedical Hyperbolic Field System, заявка **KZ 2025/1095.1**,
   держатель [[asrp-too-pnir-kazakhstan]] (BIN ***REMOVED***); научная база под [[daat-crystal]],
   [[asrp-fashion]], blood-plasma, agricultural. Это несущая связка семейства (у платформы своей
-  публикации нет — она теоретико-синтетическая). ⚠️ **Статус экспертизы НЕ сверён** — конфликт
-  источников: platform-study = «TO VERIFY», agricultural README = «экспертиза по существу»
-  (не подтверждено в Kazpatent, неканонично до сверки). (prov: analysis/fbhfs-patent.md)
+  публикации нет — она теоретико-синтетическая). ✅ **Статус СВЕРЁН (cabinet 2026-07-14):** FBHFS
+  `2025/1095.1` = **Экспертиза по существу** (аутентифицированный кабинет `newcab.kazpatent.kz`) — см.
+  [[identifiers]] caveat (h). Прежний конфликт источников (platform «TO VERIFY» vs README «по существу»)
+  разрешён в пользу cabinet-ground-truth. Коммерческая продуктизация → **HFAS** ([[commerce]], 4 draft-сделки).
+  (prov: analysis/fbhfs-patent.md + patents-hub cabinet-status)
 - Исследования (активные): [[hyperbolic-agricultural]] (RCT протокол v8.3: 13 групп × 6 культур ×
   8 субстратов вкл. Mars/Moon-реголит JSC Mars-1/LMS-1, 15 600 семян, каналы 17/19/21 + ch14 мутагенный;
   **двухслойный статус**: README/data — protocol-complete, наблюдательно, «0 quantitative»; но
@@ -153,12 +155,10 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 > ⚠️ Внешние форки (`JOR_PYMC_V3_1`, `PLFM_RADAR`, биоакустика…) — не собственная память ASRP (§4.6).
 
 ## TO VERIFY (сводка harvest 2026-07-11 + расширение 2026-07-13)
-- **FBHFS KZ 2025/1095.1** — стадия экспертизы. ⚠️ **Конфликт углублён 4-м прогоном (bilateral-verify
-  2026-07-13):** «Substantive Exam / Экспертиза по существу» теперь заявляют **3 хаба** (agricultural
-  `README.md:33`, saccharomyces `README.md:38,542`, daat-crystal `README.md:31,196,249`) vs blood-plasma
-  `README.md:297` *«Filed / Подан»* vs platform «TO VERIFY». Axionetic-art даёт application-# без status.
-  ⚠️ **Ни один хаб не цитирует Kazpatent-первоисточник** — все ссылаются только на self-published GitHub
-  `denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent`. **Приоритет 1** — прямая Kazpatent-сверка.
+- ✅ **FBHFS KZ 2025/1095.1 — РАЗРЕШЕНО 2026-07-14** (было приоритет-1). Аутентифицированный кабинет
+  `newcab.kazpatent.kz` (org-tool + ЭЦП): **Экспертиза по существу** (в работе). Прежний конфликт
+  (3 хаба «по существу» vs blood-plasma «Подан» vs platform «TO VERIFY»; ни один не цитировал Kazpatent-
+  первоисточник, только self-published GitHub) — снят cabinet-ground-truth. Подача 2025-11-07. → [[identifiers]] caveat (h).
 - **Agricultural quantitative (новое 2026-07-13)** — README/data говорят «0 quantitative», но
   `reports/2026-07-03_pattern-embedding-analysis/` уже имеет preliminary non-confirmatory числа
   (92.1%/p=0.001, +55% nuclear area, δ=0.52). Локальная правка канона выполнена (см. выше); репо-зазор

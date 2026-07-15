@@ -21,6 +21,8 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 - [[asrp-too-pnir-kazakhstan]] (BIN ***REMOVED***, Baikonur, 2024-01-27) — патентодержатель:
   **7 KZ-заявок + 1 PCT** (canon-fix 2026-07-13, ранее значилось «8» — двойной счёт).
 - [[asrp-uk-entity]] (11022831) — ⚠️ DISSOLVED 2019-03-26, reinstatement заявлено (см. identifiers.md caveat a).
+- ⚠️ **4-я гео-точка присутствия: Кишинёв/Молдова** (V. Ovsyannicova; claimant US Copyright VAu001586295) —
+  **адрес/локация участника, НЕ юрисдикция** (молд. реестрового entity не найдено) → identifiers caveat (g).
 
 ## Ключевые сущности
 - [[asrp-exchange]] (ASRP Market) — маркетплейс состояний сознания; публикует прогнозы GFS;
