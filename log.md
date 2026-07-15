@@ -20,6 +20,14 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-14 (11) — FIX: cross-link/nav completeness (N3, GLM-5 audit → verified).** GLM-5 нашёл 7 сирот +
+  9 missing-link среди фактов сессии. Применено (verified мной): (1) **home.md** — добавлен `claims-ledger` в
+  реестры (был недостижим из точки входа); (2) **rnd.md STALE-fix** — FBHFS `2025/1095.1` статус «НЕ сверён»/
+  «Приоритет-1» → «✅ Экспертиза по существу (cabinet 2026-07-14)» + снят TO-VERIFY + линк [[identifiers]] +
+  HFAS-продуктизация (rnd не линковал identifiers вообще); (3) **consciousness.md** — новая секция Theory-anchors
+  (4 классик-DOI LaBerge/Voss/Hameroff-Penrose/Tononi были осиротевшими в identifiers-таблице); (4) **commerce.md**
+  — Молдова 4-я гео-точка (address не юрисдикция); (5) **education.md** — C3 seeded-метрики → claims-ledger.
+  Сирота-остаток: Gromyko-ORCID (нет кластера без owner-роли — оставлен). Движок: GLM-5, verified мной.
 - **2026-07-14 (10) — INGEST: glossary completeness (N4, GLM-4.7 → selective).** GLM-4.7 нашёл 27 кандидатов;
   adversarial-селекция: добавлены **4 концепт-якоря** (Temporal Desynchronization, 3DT `10.1142/S2424942425500045`,
   Channel Taxonomy H-field 17/19/21, QRL) — все истинно концептуальные, уже entity-страницы, но без glossary-опр.

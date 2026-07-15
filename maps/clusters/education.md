@@ -22,7 +22,8 @@ updated: 2026-07-11
   методология по About: генетический анализ, микробиом, биометрия, нейроинтерфейсы, biofeedback —
   первоисточник подтверждает роль «источника сырых биоданных». ⚠️ Реальный каталог = **14 карточек
   курсов**; маркетинговые «250 000 студентов / 1 800 курсов / 1.2M» — `unverified-marketing-claim`,
-  НЕ ингестить как факт. (prov: website-content/arcanum12th/pages/{about,landing})
+  НЕ ингестить как факт. ⚠️ Часть метрик/feedbacks платформы = **seeded** (не органические) →
+  [[claims-ledger]] C3 (`sensitivity:internal`). (prov: website-content/arcanum12th/pages/{about,landing})
 - [[arcanum12th-bot]] — **Arcanum12thBot** (Telegram): на сайте позиционируется как доставка курсов +
   инструменты платформы. ⚠️ Роль «дневник снов + биосенсоры → GFS/GMS» идёт из seed памяти, на
   публичном сайте НЕ подтверждена (есть отдельный uncrawled-роут `/en/dream-diary`) — TO VERIFY.

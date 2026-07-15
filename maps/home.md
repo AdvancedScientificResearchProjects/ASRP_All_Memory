@@ -25,6 +25,7 @@ updated: 2026-07-09
 - [glossary](../materials/glossary.md) — концепции и методы.
 - [channels](../materials/channels.md) — ⭐ канонический реестр соц-каналов.
 - [partnerships-registry](../materials/partnerships-registry.md) — 7 публичных партнёров.
+- [claims-ledger](../materials/claims-ledger.md) — заявления ASRP (claim ≠ факт): patent-divergence, Cortical, MONEY_FLOW founder-disclosed.
 
 ## Hub-Drafts (канонические черновики ecosystem-relations)
 - [hub-drafts/README](hub-drafts/README.md) — готовые к переносу в study-хабы `analysis/ecosystem-relations.md`

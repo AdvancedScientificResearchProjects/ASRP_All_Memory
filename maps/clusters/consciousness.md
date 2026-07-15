@@ -26,6 +26,12 @@ updated: 2026-07-09
 ## Концепции (см. `materials/glossary.md`)
 - [[mental-object]] · [[neurointerface]] · [[quantum-resistant-ledger]] (субстрат Mental Objects).
 
+## Theory-anchors (внешние классики; DOI — в [[identifiers]] §внешние референс-DOI, ✅ Crossref 2026-07-14)
+- **LaBerge 2000** — «Lucid dreaming: Evidence and methodology» — `10.1017/S0140525X00574020`.
+- **Voss 2009** — «Lucid Dreaming: a State of Consciousness…» — `10.1093/sleep/32.9.1191`.
+- **Hameroff & Penrose 2014** — «Consciousness in the universe» (Orch OR) — `10.1016/j.plrev.2013.08.002`.
+- **Tononi 2008** — «Consciousness as Integrated Information» (IIT) — `10.2307/25470707`.
+
 ## Аутрич-таргеты (Phase-4)
 - [[koniku]] · [[neurable]] · [[paradromics]] · [[saatchi]] · auction houses A/B (name withheld).
 
