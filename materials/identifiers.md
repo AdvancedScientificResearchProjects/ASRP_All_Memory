@@ -4,7 +4,7 @@ title_ru: "Реестр идентификаторов"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-14
+updated: 2026-07-15
 ---
 
 # materials/identifiers.md — сводный реестр внешних ID
@@ -57,9 +57,9 @@ updated: 2026-07-14
 | 3 | GMS/GFS whitepaper | `10.33140/JIBF.03.01.03` (Opast) · OSF `10.31219/osf.io/yq5wt` | 388438082 |
 | 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` (AJMCRR, live ✅) · ⚠️ OSF `10.31219/osf.io/trbq5` **МЁРТВ (404 на doi.org+DataCite, verify 2026-07-14)** → живая OSF-регистрация `10.17605/OSF.IO/JGUBD` | 394039715 |
 | 5 | Forecasting (Banchenko-Technology) | `10.33425/2690-8077.1119` (Japan J. of Research) | 381995064 |
-| 6 | Dream-synchronisation | OSF `10.31219/osf.io/mgpxn` | 378492219 |
+| 6 | Dream-synchronisation | `10.33140/IIMJ.02.01.06` (Opast, Intl Internal Medicine J, Crossref ✅ 2024) · OSF `10.31219/osf.io/mgpxn` | 378492219 |
 | 7 | Banchenko-Market (funding) | `10.55186/2413046X_2023_8_8_414` (Moscow Econ. J., ВАК) | 378492156 |
-| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` (OAText) | 370913525 |
+| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` (OAText) | — (RG `370913525` removed: fabricated — see caveat below) |
 | 9 | Reincarnation as object of interdisciplinary research | `10.66082/asrp-2026-002` (self-published) | — |
 | 10 | Banchenko Business Model (NFT-funding вариант) | OSF `10.31219/osf.io/3k7tn` | — |
 
