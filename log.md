@@ -20,6 +20,16 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-14 (13) — INGEST: media consistency + person·external (P1, GLM-5 → verified).** (1) **D1 (HIGH):**
+  trademark **KZ №94456** (логотип ASRP, NIIP Минюст РК 30.09.2024) был в media.md, но НЕ в реестре → добавлен
+  в `identifiers.md` §Реестровые + квалифицирован в media.md (логотип, не продукт). Verify: media-documents/asrpart
+  content.en.md:43,45. (2) **Blokhin-дизамбигуация:** гипотеза бэклога (T20) опровергнута — Sleep-Cube/Dreaming-Cell/
+  Dream-Network = ОДНО лицо (Ilya S. Blokhin, соавтор Dorokhov); реальный 2-й = Tatyana Blokhina (ИВНД РАН), media
+  её опускала → glossary квалифицирован, оба добавлены. (3) **person·external консолидация:** 13 кандидатов (+5
+  упущенных: T.Blokhina, Pavlov, Gorelik, Cao, Piazolo) → снимок `investigations/2026-07-14-person-candidates.md`
+  (entity НЕ создаём — генерируются, ждут Ф3); media.md:75-77 расширен + ссылка. (4) media.md stale «TO VERIFY
+  handles» снят (P2: хэндлы в channels.md). Skip: `[[asrp-books]]` (принятая заглушка), press meta↔README status-
+  drift (source-owned, нужен web), транслитерации (D6, ждут entity). Движок: GLM-5, verified мной.
 - **2026-07-14 (12) — INGEST: partnerships completeness (P3, GLM-4.7 → verified) + channels confirmed (P2).**
   P3: сверка `partnerships-registry.md` против `website-content/tech/pages/collaborations` — **+2 партнёра**,
   значившихся на публичной странице, но отсутствовавших в реестре: **Waverox** (нейроинтерфейс/когнитивная

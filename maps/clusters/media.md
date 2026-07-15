@@ -68,18 +68,21 @@ Notable (издание · дата · тема · [external-unverified]):
   gravitoelectromagnetism, ASRP.art как interstellar-financial-bridge. ⚠️ `:139-181` — races/Third-Reich
   topic (политически чувствительный, отсутствует в каноническом `denis-banchenko.md`).
 - **ASRP.product-docs:** `asrpart` (ASRP.art, GMS/GFS whitepaper title, £1M NFT canvases, ASRP.exchange,
-  trademark №94456) · `you-have-match` (GFS+GMS named, Alexandra Bernadotte/NeuroSputnik) ·
+  trademark №94456 = **логотип ASRP**, KZ NIIP 30.09.2024 → [[identifiers]]) · `you-have-match` (GFS+GMS named, Alexandra Bernadotte/NeuroSputnik) ·
   `blockchain-nfts-and-science` (Banchenko Market, DOI 10.55186/2413046X_2023_8_8_414).
 - **canon-fix (M1):** ASRP.art patent №327274 (18.11.2024) — **НЕ 9-й патент**, а priority-claim-предшественник
   KZ 2025/0592.1 (рег. № 2024/0998.1 → 2025/0592.1). См. [[axionetic-patent]].
 - Интервью-корпус (внешние исследователи): Stephen LaBerge · Michael Schredl · Daniel Erlacher ·
-  Mikhail Raduga · V. B. Dorokhov (РАН) · **Alexandra Bernadotte** (NeuroSputnik/Rebis) · **Ilya Blokhin**
-  (Sleep Cube) · **Ivan Saveliev** (DNA) — кандидаты в `person·external` (science). BlockJam 2025 — событие.
+  Mikhail Raduga · V. B. Dorokhov (РАН) · **Alexandra Bernadotte** (NeuroSputnik/Rebis) · **Ilya S. Blokhin**
+  (Sleep Cube / Dreaming-Cell / Dream-Network — ОДНО лицо, соавтор Dorokhov) · **Ivan Saveliev** (DNA) ·
+  **Tatyana Blokhina** (ИВНД РАН — ОТДЕЛЬНОЕ лицо от Ильи) · **Dmitry Pavlov** (физик, Finsler/Berwald-Moor) ·
+  **Samuel Gorelik** · **Chang Cao** + **Siamon Piazolo** (Theta/BlockJam 2025) — кандидаты в `person·external`
+  (полный список + дизамбигуация → [[2026-07-14-person-candidates]]). BlockJam 2025 — событие.
 
 ## Каналы и внешняя поверхность
-- ⭐ [[channels]] — канонический реестр соц-каналов (дедуп + приоритет архивации + roadmap). ⚠️ Футер
-  asrp.media перечисляет только НАЗВАНИЯ каналов (Facebook/LinkedIn/Twitter/Medium/YouTube/Telegram/
-  TikTok/VK/Instagram) без хэндлов/URL — конкретные хэндлы не подтверждены источником (TO VERIFY).
+- ⭐ [[channels]] — канонический реестр соц-каналов (дедуп + приоритет архивации + roadmap). Футер asrp.media
+  даёт только НАЗВАНИЯ платформ, но **конкретные хэндлы/URL уже в [[channels]]** (подтверждены website-content
+  2026-07-14); VK — в roadmap (planned). Прежний «TO VERIFY handles» снят. Остаётся web-подтверждение живости хэндлов.
 - [[asrp-books]] — изданные книги Банченко (Litres/Knigogid/LitPortal; таро/эзотерика).
 - Планируемые репо: `asrp.av-archive` (7 подкастов .wav, 22 YouTube-мастера, интервью-видео).
 
