@@ -20,6 +20,13 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-15 (20) — RESEARCH: PII-author досье для owner-decision #2 (GLM-4.7 → verified).** PII-safe harvest
+  (снимки + docdump-метаданные, НЕ student-DB). Результат: **6 уникальных имён** (не 7 — Gonta дублировался),
+  **все 6 = публичные research-контрибьюторы/staff/патроны** (Zmiienko/A.Ovseannicov/Chirkova/G.Ovseannicova/
+  Raud/Gonta) — НЕ студенты; подтверждено OSF-авторством/study-ролями/patron-list/LinkedIn (verified мной:
+  Zmiienko GFS:154, Chirkova OSF-prereg+$20k patron). 2 уже канонические entity. Досье:
+  `investigations/2026-07-15-pii-author-dossier.md`. **Рекомендация: все 6 → PUBLIC; ждёт owner-confirm**
+  (governance-решение — не канонизирую bulk сам). owner-decisions #2 → рекомендация готова.
 - **2026-07-15 (19) — PREP: Ф3 execution-план (`investigations/2026-07-15-f3-prep.md`).** Ordered-план исполнения
   Ф3 kumu-migration: Шаг0 gate (аппрув ADR-0002 Phase-1) → Шаг1 upstream-фикс 4 багов в build_blueprint.py
   (точные diff'ы: d:66 patent-8, a:168 saccharomyces, b:304 OSF-DOI, c:318 fab-RG) → Шаг2 gen-entities kumu-reader
