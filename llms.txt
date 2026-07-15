@@ -25,6 +25,7 @@
 - [M1 cheap-ingest — design (GLM judge-panel synthesis, owner-approval pending)](./investigations/2026-07-14-m1-cheap-ingest-design.md)
 - [MONEY_FLOW claim-audit + whitepaper geography (T14/T24 + T16)](./investigations/2026-07-14-moneyflow-geography.md)
 - [Open owner-decisions — evidence + recommendation (for ruling)](./investigations/2026-07-14-owner-decisions.md)
+- [person·external candidates — interview corpus consolidation (P1)](./investigations/2026-07-14-person-candidates.md)
 - [Presentations + doc-dump harvest (verified snapshot)](./investigations/2026-07-14-presentations-docdump-harvest.md)
 - [Research backlog + model-routing + ready-to-run prompts](./investigations/2026-07-14-research-backlog.md)
 - [Session reflection (orchestrator) — method, model-routing, and what I'd change](./investigations/2026-07-14-session-reflection-orchestrator.md)
