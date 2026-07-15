@@ -41,6 +41,8 @@ updated: 2026-07-14
 - **Banchenko Dream Synchronization Mnemonics** — мнемонический метод синхронизации снов
   (публикация #6, dream-sync; OSF `mgpxn`).
 - **Blokhin Dream Network Concept** — концепция «клетки Блохина» / сетевой модели снов (в составе публикации #6).
+  Автор — **Ilya S. Blokhin** (Sleep Cube / Dreaming-Cell / Dream-Network = одно лицо, соавтор Dorokhov);
+  ⚠️ НЕ путать с Tatyana Blokhina (ИВНД РАН, отдельное лицо).
 - **Kapustin Dream Match Search AI Model** — AI-модель сопоставления/поиска совпадений снов (авторство M. Kapustin, CTO).
 - **Grivtsova stress diagnostics** — методика диагностики и управления стрессом (публикация #4,
   `10.58372/2835-6276.1206`; центр «Стратегия»).
