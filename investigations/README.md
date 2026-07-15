@@ -15,6 +15,16 @@ updated: 2026-07-14
 **Легенда:** ✅ ingested (в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
 📋 active (живой рабочий док) · 🗄️ superseded (ценность снята/заменён).
 
+## 2026-07-15 — hub pre-publication audit + full handoff
+| Файл | Тема | Ingest | Ключевое |
+|---|---|---|---|
+| [2026-07-15-handoff](2026-07-15-handoff.md) | **START HERE** — полный ввод в контекст для нового dev/agent | 📋 active | заменяет 07-14 как точка входа; архитектура, метод, состояние, backlog, resume |
+
+6 study-хабов проаудичены (PII/sensitivity/claim-verify) → по PR каждому → merged → история flatten'ута
+в 1 коммит → gitlink-каскад (research-hub `283303e` → asrp.memory `55c48a1`); все репо PRIVATE, ждут
+owner-flip. 1 blocker (group-2), студенческая биодата + fabricated-RG + seeded-метрики вырезаны из
+истории. Детали — в handoff §9 + owner-checklist артефакт.
+
 ## 2026-07-14 — GLM+Sonnet research round + первая канонизация
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
