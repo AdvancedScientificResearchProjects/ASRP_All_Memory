@@ -34,6 +34,11 @@ updated: 2026-07-14
 | [m1-cheap-ingest-design](2026-07-14-m1-cheap-ingest-design.md) | M1 write-path дизайн (GLM judge-panel) | ✅ built | реализован (skill+lint f); панель поймала мисклассификацию «2 заявки» |
 | [owner-decisions](2026-07-14-owner-decisions.md) | 2 оставшихся owner-decision + evidence | 📋 active | #1 patent-account · #2 PII-authors — вынесены на ruling с рекомендациями |
 | _(patents-hub)_ cabinet-status-2026-07-14 | Kazpatent кабинет | ✅ ingested | статусы+номера → identifiers.md caveat (h) |
+| [capitalization-asset-based](2026-07-14-capitalization-asset-based.md) | капитализация — asset-based синтез | 📋 report | сводка по IP/HFAS-pipeline/founder-cash-in с confidence-разметкой; нет ingest-целей (синтез существующего) |
+| [person-candidates](2026-07-14-person-candidates.md) | person·external консолидация (P1) | ⏳ pending | 13 кандидатов + Blokhin-дизамбигуация; entity ждут Ф3 kumu-migration |
+
+_Audit-раунды без снимков (applied-to-canon, записи в `log.md`): N1 self-consistency (9), N2 chronology (8),
+N3 cross-link (11), N4 glossary (10), P1 media (13), P2 channels/P3 partnerships (12), + Track B M1-M6 (6-7)._
 
 ## 2026-07-13 — ecosystem-relations harvest (waves 7-9) + handoff
 | Файл | Ingest | Заметка |
