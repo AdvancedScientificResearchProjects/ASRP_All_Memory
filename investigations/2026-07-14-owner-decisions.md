@@ -39,7 +39,15 @@ ingest номеров/стадий через skill `ingest`. Разблокир
 **Рекомендация:** пока НЕ трогать канон (обе заявки остаются с пометкой «⚠️ не в кабинете (иной аккаунт?)»,
 уже стоит в identifiers.md caveat h). Гипотеза (А) наиболее вероятна (портфель дробится по заявителям).
 
-## Decision #2 — PII-author ruling: ~7 ФИО+отчество из education-backup/docdump
+## Decision #2 — PII-author ruling: ~7 ФИО+отчество из education-backup/docdump — ⏳ РЕКОМЕНДАЦИЯ ГОТОВА
+
+**Per-name досье собрано 2026-07-15** (`investigations/2026-07-15-pii-author-dossier.md`, verified): реально
+**6 уникальных имён** (не 7), **все 6 = публичные research-контрибьюторы/staff/патроны** (Zmiienko, Alexandr
+Ovseannicov, Olesia Chirkova, Galina Ovseannicova, Alexander Raud, Gonta V.A.) — НЕ студенты. Подтверждено
+OSF-авторством / study-ролями / patron-list / LinkedIn; 2 уже канонические entity. **Рекомендация: все 6 →
+PUBLIC.** Ждёт owner-confirm (governance). При confirm — 4 без entity заводятся при Ф3, не вручную.
+
+
 
 **Факты:**
 - В education-backup DB + doc-dump встречаются ~7 строк «Фамилия Имя Отчество» (education-backup-harvest,
