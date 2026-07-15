@@ -4,7 +4,7 @@ title_ru: "Журнал работ"
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-14
+updated: 2026-07-15
 ---
 
 # log.md — append-only журнал
@@ -12,6 +12,13 @@ updated: 2026-07-14
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-15 (22) — INGEST: dream-sync журнальный DOI + чистка фабрикованного RG в каноне.**
+  Пре-публикационный аудит study-хабов вскрыл canon-gap: verified журнальный DOI
+  `10.33140/IIMJ.02.01.06` (Opast, Intl Internal Medicine J, Crossref ✅ 2024) статьи о синхронизации
+  снов не был заингещен — `identifiers.md` #6 нёс только OSF-препринт `mgpxn`; добавлен (рекоменд.
+  `2026-07-14-doi-resolution` §B). Плюс устранена self-inconsistency: `identifiers.md` #8 всё ещё нёс
+  `RG 370913525` в колонке, хотя caveat (строки 128-129) уже флагует его фабрикованным — убран. Оба —
+  из adversarial-verify. → `materials/identifiers.md`.
 - **2026-07-14 (8) — RESEARCH: капитализация ASRP — asset-based синтез.** По запросу владельца
   (asset-based, canon-only, без догрузки приватных субмодулей). Собрал существующий verified-канон
   (identifiers.md, claims-ledger.md, commerce.md HFAS-раздел) в одну valuation-рамку с explicit
