@@ -39,13 +39,13 @@ ingest номеров/стадий через skill `ingest`. Разблокир
 **Рекомендация:** пока НЕ трогать канон (обе заявки остаются с пометкой «⚠️ не в кабинете (иной аккаунт?)»,
 уже стоит в identifiers.md caveat h). Гипотеза (А) наиболее вероятна (портфель дробится по заявителям).
 
-## Decision #2 — PII-author ruling: ~7 ФИО+отчество из education-backup/docdump — ⏳ РЕКОМЕНДАЦИЯ ГОТОВА
+## Decision #2 — PII-author ruling — ✅ РЕШЕНО 2026-07-15
 
-**Per-name досье собрано 2026-07-15** (`investigations/2026-07-15-pii-author-dossier.md`, verified): реально
-**6 уникальных имён** (не 7), **все 6 = публичные research-контрибьюторы/staff/патроны** (Zmiienko, Alexandr
-Ovseannicov, Olesia Chirkova, Galina Ovseannicova, Alexander Raud, Gonta V.A.) — НЕ студенты. Подтверждено
-OSF-авторством / study-ролями / patron-list / LinkedIn; 2 уже канонические entity. **Рекомендация: все 6 →
-PUBLIC.** Ждёт owner-confirm (governance). При confirm — 4 без entity заводятся при Ф3, не вручную.
+**OWNER-RULING 2026-07-15: все 6 → PUBLIC.** Досье (`investigations/2026-07-15-pii-author-dossier.md`, verified):
+6 уникальных имён (не 7), все = публичные research-контрибьюторы/staff/патроны (Zmiienko, Alexandr Ovseannicov,
+Olesia Chirkova, Galina Ovseannicova, Alexander Raud, Gonta V.A.) — НЕ студенты, PII-alarm был ложным.
+2 уже канонические entity (zmiienko, ovsyannikov); 4 без entity (Chirkova, G.Ovseannicova, Raud, Gonta) →
+approved-PUBLIC, заводятся при Ф3 kumu-migration (entity-слой генерируется, не вручную). PII-хвост закрыт.
 
 
 
@@ -70,7 +70,7 @@ PUBLIC.** Ждёт owner-confirm (governance). При confirm — 4 без entit
 **Что требуется от владельца:** ruling — кто из ~7 education-backup/docdump имён является публичным лицом
 (соавтор/публичный представитель), а кто частное (студент/staff). До ruling — дефолт private.
 
-## Статус
-- **#1 ✅ РЕШЕНО 2026-07-15** — Inspira-X/Body Food в других патентных местах/аккаунтах (материалы pending → ingest при получении).
-- **#2 ⏳ ждёт** per-name ruling (дефолт: education-backup ФИО = private).
-Ни один не блокирует инфраструктуру (Track B закрыт независимо).
+## Статус — ОБА РЕШЕНЫ 2026-07-15
+- **#1 ✅ РЕШЕНО** — Inspira-X/Body Food в других патентных местах/аккаунтах (материалы pending → ingest при получении).
+- **#2 ✅ РЕШЕНО** — все 6 имён = PUBLIC (публичные контрибьюторы, не студенты); 4 без entity → при Ф3.
+Оба owner-decisions закрыты. Остаточные действия — не решения, а исполнение (Inspira-материалы + Ф3, оба отложены).

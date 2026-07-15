@@ -60,7 +60,9 @@ entity). При такой топологии стоимость записи (i
 - Контент-провенанс через seed (переживает regen): UK-юрлицо помечено DISSOLVED/UNVERIFIED вместо
   ложного «reinstatement, verified» (B4); GFS-патент получил номер `KZ 2025/1096.1` (C1).
 
-**Phase 1 — миграция генерации на kumu (предложено, ждёт владельца).**
+**Phase 1 — миграция генерации на kumu (⏸️ OWNER-DECISION 2026-07-15: ОТЛОЖЕНА).**
+_Диагностика + готовый план исполнения: `investigations/2026-07-15-kumu-migration-readiness.md` +
+`-f3-prep.md` (4 upstream-бага localized, порядок Шаг0-3). Взять когда будет ёмкость на upstream-PR._
 - `gen-entities.py` читает `sources/ecosystem-map/graph/asrp_kumu.json` напрямую (богаче seed:
   закрывает D4 «нет title_ru» и часть D3 «мёртвый status» бесплатно; убирает regex-парсинг и класс
   багов B3).
