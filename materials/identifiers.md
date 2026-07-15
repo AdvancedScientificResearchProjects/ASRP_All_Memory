@@ -66,6 +66,10 @@ updated: 2026-07-14
 **Коррекция (Conflict Rule):** внутренние README заявляли DOI `10.17605/OSF.IO/P9KHU` как DOI статьи
 GMS/GFS — это OSF-project-DOI, НЕ Crossref-статья; реальный журнальный DOI — `10.33140/JIBF.03.01.03`.
 
+**OSF pre-registration (НЕ публикация):** `osf.io/Jgt3h` = `10.17605/OSF.IO/JGT3H` — предрегистрация
+исследований [[hyperbolic-plants]]/[[hyperbolic-fish-caviar]] (заявл. 2026-04-22). ✅ **факт регистрации
+ПОДТВЕРЖДЁН** (резолвится 200, direct-verify 2026-07-14 — снят прежний TO-VERIFY rnd.md).
+
 ## Внешние референс-DOI (классики, цитируемые в reference-DB ASRP — НЕ работы ASRP)
 Из axionetic-art `SCIENTIFIC_REFERENCES_DATABASE` (см. `investigations/2026-07-14-wave2-arcanum-axionetic`).
 DOI подтверждены independent-curl Crossref 2026-07-14 (тайтл/автор/год совпали; ключ — DOI).
