@@ -1,7 +1,7 @@
 # CI workflows — asrp.memory
 
-Три GitHub Actions workflow, все переиспользуют существующие `scripts/*.py` (не дублируют логику
-генерации/линта).
+Четыре GitHub Actions workflow, все переиспользуют существующие `scripts/*.py` (не дублируют логику
+генерации/линта/верификации).
 
 ## `regen.yml` — регенерация `index.md` + `llms.txt`
 
@@ -58,3 +58,13 @@
   `git update-index --cacheinfo 160000,<sha>,<path>` (только запись в git-дереве, не тянет
   содержимое). После bump перегенерирует `index.md`/`llms.txt` (`scripts/gen-index.py` +
   `scripts/gen-llms.py`) и коммитит изменения (с `[skip ci]`), если указатели/файлы сдвинулись.
+
+## `freshness.yml` — еженедельная сверка внешних ID (M2)
+
+- **Триггер:** `workflow_dispatch` (ручной) + `schedule` (еженедельно, пн 07:00 UTC, через час после bump).
+- **Шаги:** checkout без субмодулей (verify читает `materials/*.md` основного репо) →
+  `python3 scripts/verify-freshness.py` (проверяет DOI/ORCID/ROR/copyright/Companies-House против живых
+  реестров через doi.org/Crossref/copyright.gov, read-only) → при НОВОМ мёртвом ID (exit≠0, вне
+  `KNOWN_DEAD`-allowlist) открывает issue с меткой `freshness` и роняет job для видимости сигнала.
+- **Секреты НЕ требуются** (публичные API через curl). READ-ONLY: канон не мутируется; на смерть ID →
+  человек заводит update-patch через skill `ingest` (ADR-0002 «M1 раньше M2»). Реализует M2 (freshness).

@@ -34,12 +34,12 @@ git-репозитории со своими правами доступа).
 | [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Схема frontmatter + процессы Ingest/Query/Lint (минимальные, кросс-инструментальные). |
 | [`memory-policy.md`](memory-policy.md) | Что входит / что запрещено (секреты, PII студентов, онко-наблюдения) / Conflict Rule / Trust Order. |
 | [`_taxonomy.md`](_taxonomy.md) | Закрытый словарь из 16 типов сущностей + namespaced-теги. |
-| [`decisions/`](decisions/) | ADR — архитектурные решения (ADR-0001 — зачем вторая память). |
-| [`materials/`](materials/) | Реестры: `identifiers.md` (юрлица/DOI/патенты + governance-флаги), `chronology.md`, `glossary.md`, `channels.md`, `partnerships-registry.md`. |
+| [`decisions/`](decisions/) | ADR — архитектурные решения (ADR-0001 зачем вторая память · ADR-0002 writable-канон · ADR-0003 research-метод). |
+| [`materials/`](materials/) | Реестры: `identifiers.md` (юрлица/DOI/патенты + governance-флаги), `chronology.md`, `glossary.md`, `channels.md`, `partnerships-registry.md`, `claims-ledger.md` (заявления ASRP ≠ факт). |
 | [`maps/`](maps/) | `home.md` (MOC-of-MOCs) + 6 кластерных MOC + 147 `entities/*.md`, сгенерированных из графа. |
 | [`index.md`](index.md) / [`llms.txt`](llms.txt) | Генерируемые точки входа (из frontmatter + `.gitmodules`). |
 | [`scripts/`](scripts/) | Генерация индекса/llms/entity-страниц, обход субмодулей, линт целостности. |
-| [`.github/workflows/`](.github/workflows/) | CI: регенерация индекса, линт, bump указателей субмодулей. |
+| [`.github/workflows/`](.github/workflows/) | CI: регенерация индекса, линт, bump указателей субмодулей, еженедельный freshness-аудит внешних ID (`freshness.yml`). |
 | [`sources/`](sources/) | Слой материалов — 21 субмодуль, см. `.gitmodules`. |
 | [`ECOSYSTEM_GRAPH_SEED.md`](ECOSYSTEM_GRAPH_SEED.md) | Онтология-seed (147 сущностей / 256 связей) — исходник `maps/entities/`. |
 | [`docs/`](docs/) | Исторический проектный бриф (архитектурные обоснования, инвентаризация, verified-данные ресёрча). Не канон текущего состояния — см. пометку в `docs/README.md`. |

@@ -20,6 +20,14 @@ updated: 2026-07-14
   единственный medium-confidence числовой якорь — HFAS revenue-pipeline (€120k–7M/год diapазон,
   контрактно оформлен, 0 подтверждённых платежей). IP-портфель high-confidence по наличию/статусу,
   none по денежной оценке (pending-заявки, нет роялти-истории). → `investigations/2026-07-14-capitalization-asset-based.md`.
+- **2026-07-14 (15) — FIX: docs/process-канон дрейф (Q1, GLM-5 audit → verified) + log dedup.** Q1 верно
+  выделил: docs/01-10 = self-declared архив (docs/README:5), его незнание 07-14-тулинга by-design (НЕ дрейф).
+  Реальный дрейф — в живых канонах, исправлено: (1) `README.md` — +claims-ledger в реестры (было 5/6),
+  +ADR-0002/0003 в decisions (был только 0001), +freshness.yml в CI-строку; (2) `.github/workflows/README.md`
+  — «Три»→«Четыре» workflow + новая секция `freshness.yml` (M2); (3) `AGENTS.md` — Lint +M2-freshness строка,
+  Ingest +указатель на ADR-0003 (research-метод перестаёт быть устным). CLAUDE.md чист (наследует AGENTS).
+  Бонус (Q1 side-finding): убран **дубликат H1** в log.md (был `# log.md` дважды — артефакт append). Движок:
+  GLM-5, verified мной (все file:line сверены). docs/ архив НЕ трогал (верное решение — не churn'ить).
 - **2026-07-14 (14) — FIX: Q2 science/consciousness + Q3 ID-sweep (GLM → verified/selective).** Q3 (ID-sweep,
   GLM-4.7): **реестр подтверждён полным** — 65+ внешних ID уже в identifiers, 0 критических пробелов (валидирует
   N-раунды + фикс №94456). Найдено: OSF `osf.io/Jgt3h` (chronology) — я проверил живьём (резолвится 200 +
@@ -237,11 +245,6 @@ updated: 2026-07-14
   (якобы TXu002116250 вместо TXu002122428 для tarot) — **не подтвердилась**, education.md:42 содержит
   правильный TXu002122428. Map-агент галлюцинировал drift на ровном месте — та же природа дефекта, что
   RG 370913525 в 1-м прогоне. PII/секретов не добавлено. qtdsa — пустой stub (1 файл), unverifiable.
-
-# log.md — append-only журнал
-
-Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
-Не писать сюда транзиентное — только durable-вехи.
 
 - **2026-07-13 — harvest ecosystem-relations map→verify для UAP + hyperbolic-agricultural (7-й прогон,
   coverage 6/13→8/13).** Применён тот же метод, что в серии 2026-07-11: map (два explore-агента собрали
