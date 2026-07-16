@@ -15,9 +15,10 @@ updated: 2026-07-14
 **Легенда:** ✅ ingested (в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
 📋 active (живой рабочий док) · 🗄️ superseded (ценность снята/заменён).
 
-## 2026-07-16 — BFS document analysis
+## 2026-07-16 — Arcanum Landing Engine + BFS document analysis
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
+| [arcanum-landing-engine](2026-07-16-arcanum-landing-engine.md) | full-stack AI-система лендингов Arcanum (кейс-стади источник) | 📋 report | agent (FastAPI+OpenAI gpt-4o-mini) planner→composer→validator→repair; контракт `{sections:[{id,type,props}]}` реплицируется в 3 местах; **Arcanum ПРЕДШЕСТВУЕТ Osnova ~на месяц** (06-06 vs 07-07); ⚠️ AI LandingBuilder только в asrp-core-копии api |
 | [bfs-document-analysis](2026-07-16-bfs-document-analysis.md) | анализ 3 PDF `sources/commerce-hub` (v1.6/v1.8/Vision) | ⏳ pending | 5-модульная архитектура + именованные конкуренты (QuickResto/PosterPOS/iiko/mcstatus.ru/treegene.kz/XBODYBUILD) — новое, ждёт owner-confirm на `commerce.md`; бюджет/SLA — шаблонные примеры, НЕ канонизировать |
 
 ## 2026-07-15 — hub pre-publication audit + full handoff
