@@ -15,6 +15,11 @@ updated: 2026-07-14
 **Легенда:** ✅ ingested (в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
 📋 active (живой рабочий док) · 🗄️ superseded (ценность снята/заменён).
 
+## 2026-07-16 — BFS document analysis
+| Файл | Тема | Ingest | Ключевое |
+|---|---|---|---|
+| [bfs-document-analysis](2026-07-16-bfs-document-analysis.md) | анализ 3 PDF `sources/commerce-hub` (v1.6/v1.8/Vision) | ⏳ pending | 5-модульная архитектура + именованные конкуренты (QuickResto/PosterPOS/iiko/mcstatus.ru/treegene.kz/XBODYBUILD) — новое, ждёт owner-confirm на `commerce.md`; бюджет/SLA — шаблонные примеры, НЕ канонизировать |
+
 ## 2026-07-15 — hub pre-publication audit + full handoff
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
