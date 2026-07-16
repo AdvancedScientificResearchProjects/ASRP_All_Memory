@@ -81,3 +81,7 @@
 	path = sources/legal/patents-hub
 	url = ../asrp.patents-hub.git
 	update = none
+[submodule "sources/commerce-hub"]
+	path = sources/commerce-hub
+	url = ../asrp.commerce-hub.git
+	update = none
