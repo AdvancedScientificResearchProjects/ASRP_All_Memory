@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: education
 status: verified
-updated: 2026-07-11
+updated: 2026-07-16
 ---
 
 # 🎓 Education
@@ -24,6 +24,10 @@ updated: 2026-07-11
   курсов**; маркетинговые «250 000 студентов / 1 800 курсов / 1.2M» — `unverified-marketing-claim`,
   НЕ ингестить как факт. ⚠️ Часть метрик/feedbacks платформы = **seeded** (не органические) →
   [[claims-ledger]] C3 (`sensitivity:internal`). (prov: website-content/arcanum12th/pages/{about,landing})
+  - **Arcanum Landing Engine** — full-stack AI-система генерации лендингов курсов (agent FastAPI+OpenAI
+    planner→composer→validator→repair → API → author-web editor → website renderer). Process-snapshot +
+    кейс-стади источник: [investigations/2026-07-16-arcanum-landing-engine](../../investigations/2026-07-16-arcanum-landing-engine.md).
+    Подтверждает «14 карточек курсов» и предшествование Osnova-ребилду (~месяц). NOT canon (snapshot).
 - [[arcanum12th-bot]] — **Arcanum12thBot** (Telegram): на сайте позиционируется как доставка курсов +
   инструменты платформы. ⚠️ Роль «дневник снов + биосенсоры → GFS/GMS» идёт из seed памяти, на
   публичном сайте НЕ подтверждена (есть отдельный uncrawled-роут `/en/dream-diary`) — TO VERIFY.
