@@ -381,28 +381,28 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
 | путь | update | SHA | статус |
 |---|---|---|---|
-| `sources/commerce-hub` | `none` | `—` | initialized (update=none) |
-| `sources/courses-hub` | `none` | `7e75fc444e` | initialized (update=none) |
-| `sources/ecosystem-map` | `checkout` | `cfd19407c1` | initialized |
-| `sources/knowledge/media-documents` | `none` | `e8fd2ce313` | initialized (update=none) |
-| `sources/knowledge/arcanum12th-documents` | `none` | `e947188daf` | initialized (update=none) |
-| `sources/knowledge/presentations` | `none` | `8cc4e636c4` | initialized (update=none) |
-| `sources/knowledge/av-archive` | `none` | `96e42c57ff` | initialized (update=none) |
-| `sources/knowledge/books` | `none` | `e742f7d027` | initialized (update=none) |
-| `sources/knowledge/brand` | `none` | `9389b0a44f` | initialized (update=none) |
-| `sources/legal/contracts/asrp` | `none` | `3537d1993b` | initialized (update=none) |
-| `sources/legal/corporate` | `none` | `6090ff59b7` | initialized (update=none) |
-| `sources/legal/grants` | `none` | `d11c312bab` | initialized (update=none) |
-| `sources/legal/data-dumps/documents` | `none` | `93053ddecb` | initialized (update=none) |
-| `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | initialized (update=none) |
-| `sources/legal/patents-hub` | `none` | `23c2cb672c` | initialized (update=none) |
-| `sources/partnerships-hub` | `none` | `eabc99beed` | initialized (update=none) |
-| `sources/press` | `none` | `18875b72e3` | initialized (update=none) |
-| `sources/research-hub` | `none` | `283303eaee` | initialized (update=none) |
-| `sources/website-content/tech` | `none` | `f6c1058beb` | initialized (update=none) |
-| `sources/website-content/science` | `none` | `991da1ab22` | initialized (update=none) |
-| `sources/website-content/media` | `none` | `60452aed02` | initialized (update=none) |
-| `sources/website-content/arcanum12th` | `none` | `f0c7e8b305` | initialized (update=none) |
+| `sources/commerce-hub` | `none` | `6b134e4a5a` | private — not fetched (update=none) |
+| `sources/courses-hub` | `none` | `7e75fc444e` | private — not fetched (update=none) |
+| `sources/ecosystem-map` | `checkout` | `cfd19407c1` | registered — not initialized |
+| `sources/knowledge/media-documents` | `none` | `e8fd2ce313` | private — not fetched (update=none) |
+| `sources/knowledge/arcanum12th-documents` | `none` | `e947188daf` | private — not fetched (update=none) |
+| `sources/knowledge/presentations` | `none` | `8cc4e636c4` | private — not fetched (update=none) |
+| `sources/knowledge/av-archive` | `none` | `96e42c57ff` | private — not fetched (update=none) |
+| `sources/knowledge/books` | `none` | `e742f7d027` | private — not fetched (update=none) |
+| `sources/knowledge/brand` | `none` | `9389b0a44f` | private — not fetched (update=none) |
+| `sources/legal/contracts/asrp` | `none` | `3537d1993b` | private — not fetched (update=none) |
+| `sources/legal/corporate` | `none` | `6090ff59b7` | private — not fetched (update=none) |
+| `sources/legal/grants` | `none` | `d11c312bab` | private — not fetched (update=none) |
+| `sources/legal/data-dumps/documents` | `none` | `93053ddecb` | private — not fetched (update=none) |
+| `sources/legal/data-dumps/education-backup` | `none` | `e6755f0c6b` | private — not fetched (update=none) |
+| `sources/legal/patents-hub` | `none` | `23c2cb672c` | private — not fetched (update=none) |
+| `sources/partnerships-hub` | `none` | `eabc99beed` | private — not fetched (update=none) |
+| `sources/press` | `none` | `18875b72e3` | private — not fetched (update=none) |
+| `sources/research-hub` | `none` | `283303eaee` | private — not fetched (update=none) |
+| `sources/website-content/tech` | `none` | `f6c1058beb` | private — not fetched (update=none) |
+| `sources/website-content/science` | `none` | `991da1ab22` | private — not fetched (update=none) |
+| `sources/website-content/media` | `none` | `60452aed02` | private — not fetched (update=none) |
+| `sources/website-content/arcanum12th` | `none` | `f0c7e8b305` | private — not fetched (update=none) |
 
 _Всего субмодулей: 22. Инициализация: `git submodule update --init --checkout --depth 1 sources/<x>` (флаг `--checkout` обязателен: без него субмодули с `update=none` тихо пропускаются с exit 0; предразрешено, см. AGENTS.md)._
 
