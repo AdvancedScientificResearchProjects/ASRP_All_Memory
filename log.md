@@ -12,6 +12,20 @@ updated: 2026-07-16
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-16 (3) — Investigation: Arcanum Landing Engine (`investigations/2026-07-16-arcanum-landing-engine.md`).**
+  Read-only обзор 4 репо ASRP full-stack AI-системы лендингов для кейс-стади портфолио. Findings:
+  agent `agent-landing-builder` (FastAPI + OpenAI `gpt-4o-mini`, headless JSON) — пайплайн
+  planner→composer→validator→repair с deterministic-fallback; контракт `{sections:[{id,type,props}],
+  themeStyles}` реплицируется по конвенции в 3 местах (agent-каталог / author-web editor-map /
+  website `SectionRenderer.vue`), wire-тип opaque `GraphQLJSON`. Бэкенд — Node Apollo Server 4 +
+  Sequelize/Postgres (не Python). **Timeline подтверждён: Arcanum-агент (первый коммит 2026-06-06)
+  ПРЕДШЕСТВУЕТ Osnova-ребилду `osnova-gmbh/agent-landing-builder` "Landing Architect" (2026-07-07)
+  ~на месяц** — Arcanum оригинал, Osnova позднейший форк. ⚠️ 2 замечания: (a) AI `LandingBuilderService`
+  есть только в `asrp-core/arcanum12th-core/api` (клон `arcanum12th/arcanum12th-api` на 85 коммитов
+  позади, без AI-фичи); (b) telegram-bot — отдельная линейка (dream-diary), не часть landing-пайплайна.
+  Дословный dossier — вне репо (`ARCANUM_INVESTIGATION.md`). PII/секретов нет (собственный публичный
+  прод-стек ASRP). Канон не менялся — process snapshot.
+
 - **2026-07-16 (1) — Новый хаб `sources/commerce-hub` + BFS проектные документы.** Владелец
   прислал скриншот US Copyright-сертификата TXu002116250 (Body Food System, подтверждает уже
   канонизированную запись `identifiers.md`/`body-food-patent.md`, ничего нового по внешнему ID)
