@@ -4,13 +4,28 @@ title_ru: "Журнал работ"
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-15
+updated: 2026-07-16
 ---
 
 # log.md — append-only журнал
 
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
+
+- **2026-07-16 (1) — Новый хаб `sources/commerce-hub` + BFS проектные документы.** Владелец
+  прислал скриншот US Copyright-сертификата TXu002116250 (Body Food System, подтверждает уже
+  канонизированную запись `identifiers.md`/`body-food-patent.md`, ничего нового по внешнему ID)
+  + 3 PDF (`Body Food System v1.6.pdf`, `v1.8.pdf`, `BFS Vision Document.pdf`, 2018) + майндмэп
+  архитектуры BFS. Под commerce-кластер не было sources-хаба (в отличие от research-hub/courses-hub/
+  partnerships-hub/patents-hub) — создан новый приватный репо `asrp.commerce-hub` (owner-confirm
+  получен), подключён субмодулем `sources/commerce-hub` (`update = none`, по образцу остальных
+  хабов), структура `documents/<project-slug>/` копирует паттерн `research-hub/reports/`. 3 PDF
+  запушены в `documents/body-food-system/`. Wikilink добавлен в `maps/clusters/commerce.md` (не
+  сирота). **PII-флаг:** сертификат содержит контакт Rights-and-Permissions третьего лица (Anna
+  Kornilova — личный email/телефон/домашний адрес) — не публичный research-контрибьютор/staff
+  (в отличие от 6 имён `2026-07-15-pii-author-dossier.md`), поэтому НЕ канонизирован и нигде не
+  закоммичен, включая сам скан сертификата. Майндмэп-картинка получена только как inline-вложение
+  в чате (нет файлового пути) — не заингещена, ждёт файла от владельца.
 
 - **2026-07-15 (22) — INGEST: dream-sync журнальный DOI + чистка фабрикованного RG в каноне.**
   Пре-публикационный аудит study-хабов вскрыл canon-gap: verified журнальный DOI

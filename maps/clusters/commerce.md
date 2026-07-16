@@ -31,6 +31,7 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
   биосенсоры (arcanum12th-bot) и точных контрибьюторов.
 - [[asrp-fashion]] — живой биосовместимый текстиль (растения/бактерии/грибы); научная база — [[fbhfs-patent]].
 - [[body-food-system]] — персонализированное питание на основе генетики; US Copyright TXu002116250 + KZ-заявка.
+  Проектные документы (Vision Document, v1.6, v1.8, 2018) — `sources/commerce-hub/documents/body-food-system/`.
 - [[asrp-shop]] — B2C-витрина: DAAT Crystal + ASRP.fashion.
 - [[inspira-x-crowdfunding]] — Kickstarter-класс кампания для Inspira-X.
 
