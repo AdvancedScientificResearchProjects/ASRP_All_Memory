@@ -1,83 +1,292 @@
 # asrp.memory
 
+**Вторая память холдинга ASRP — курируемый навигационный слой + агрегатор материалов**
+**ASRP's second memory — curated navigation layer + materials aggregator**
+
+---
+
+<div align="center">
+
+| Repository / Репозиторий | Status / Статус |
+|---|---|
+| `asrp.memory` | ACTIVE / АКТИВЕН |
+
+**Organization / Организация:** Advanced Scientific Research Projects (ASRP)
+
+[![ASRP](https://img.shields.io/badge/ASRP-Research-blue)](https://github.com/AdvancedScientificResearchProjects)
+[![Language](https://img.shields.io/badge/Language-EN%2F%2FRU-brightgreen)]()
+[![Mode](https://img.shields.io/badge/Mode-Private%20Brain-lightgrey)]()
+[![Status](https://img.shields.io/badge/Status-Living%20Canon-success)]()
+
+</div>
+
+---
+
+Part of Advanced Scientific Research Projects (ASRP) Ecosystem / Часть Экосистемы ASRP
+
+> **EN:** This repository is the organization's private curated knowledge canon. **It never goes
+> public** — a future public-facing surface would be a separate, purpose-built repository over
+> already-public sibling repos, never a clone or mirror of this one.
+> **RU:** Этот репозиторий — приватный курируемый канон знания организации. **Он никогда не
+> публикуется** — будущая публичная поверхность (если появится) будет отдельным, специально
+> построенным репозиторием поверх уже публичных сиблинг-репо, а не клоном/зеркалом этого.
+
+---
+
+## QUICK NAVIGATION / БЫСТРАЯ НАВИГАЦИЯ
+
+| Section / Раздел | Description / Описание | Status / Статус |
+|---|---|---|
+| [Overview / Обзор](#overview--обзор) | What this repo is and why it's two-layered / Что это за репо и почему он двухслойный | Available / Доступно |
+| [Architecture / Архитектура](#architecture--архитектура-мозг--материалы) | «Мозг» vs «материалы» / "Brain" vs "materials" | Available / Доступно |
+| [Navigation / Навигация](#navigation--как-навигировать) | Entry points for AI agents and humans / Точки входа для ИИ-агентов и людей | Available / Доступно |
+| [Materials Layer / Слой материалов](#materials-layer-sources--слой-материалов-sources) | 22 submodules by topic / 22 субмодуля по темам | Available / Доступно |
+| [Governance / Управление](#governance--open-questions--управление--открытые-вопросы) | Open caveat-flags requiring owner decision / Открытые caveat-флаги, требующие решения владельца | 4 open items / 4 открытых пункта |
+| [Structure / Структура](#structure--структура) | Folder layout / Структура папок | In sync / Синхронно |
+| [Security / Безопасность](#security--sensitivity--безопасность--чувствительность) | Data-sensitivity policy / Политика чувствительности данных | Standard / Стандарт |
+| [Maintenance / Обслуживание](#maintenance--обслуживание) | Preflight/postflight write ritual / Ритуал preflight/postflight | Standard / Стандарт |
+| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos / Связанные репозитории | Available / Доступно |
+| [Contact / Контакты](#contact--контакты) | Org contact details / Контакты организации | Standard / Стандарт |
+
+---
+
+## OVERVIEW / ОБЗОР
+
+### ENGLISH
+
+The second memory of the ASRP holding (Advanced Scientific Research Projects) — a unified knowledge
+aggregator for the organization: research, courses, publications, patents, legal documents, website
+content, partnerships, and media mentions. One tree from which a human or an AI agent reads the
+holding's accumulated knowledge, while every source keeps its own privacy (materials are separate
+git repositories with their own access rights).
+
+As of 2026-07-19: 147 entity pages across 6 clusters, 6 `materials/` registries, 22 source
+submodules, ~222 curated files (~90k words). Canon health, freshness, and open backlog are tracked
+in [`investigations/`](investigations/) — see the latest [readiness audit](investigations/2026-07-19-readiness-audit.md).
+
+### РУССКИЙ
+
 Вторая память холдинга **ASRP** (Advanced Scientific Research Projects) — единый агрегатор знания
 организации: исследований, курсов, публикаций, патентов, юридических документов, контента сайтов,
 партнёрств и медиа-упоминаний. Одно дерево, из которого человек или AI-агент читает всё накопленное
 знание холдинга, при этом каждый источник сохраняет собственную приватность (материалы — отдельные
 git-репозитории со своими правами доступа).
 
-## Архитектура: «мозг» ≠ «материалы»
+По состоянию на 2026-07-19: 147 entity-страниц в 6 кластерах, 6 реестров `materials/`, 22
+source-субмодуля, ~222 курируемых файла (~90 тыс. слов). Здоровье канона, свежесть и открытый
+backlog отслеживаются в [`investigations/`](investigations/) — см. последний
+[аудит готовности](investigations/2026-07-19-readiness-audit.md).
 
-Репозиторий двухслойный:
+---
+
+## ARCHITECTURE / АРХИТЕКТУРА: «МОЗГ» ≠ «МАТЕРИАЛЫ»
+
+**EN:** The repository is two-layered:
+
+1. **"Brain"** (this superproject, edited continuously) — a curated navigation layer that fits
+   entirely in an AI agent's context: cluster maps, identifier registries, glossary, memory policy,
+   147 entity pages generated from the ontology graph.
+2. **"Materials"** (`sources/`, "cold storage") — 22 git submodules: study repos, courses, website
+   content, legal documents, press. Most are registered `update = none` — listed in `.gitmodules`
+   but not cloned by default; an agent fetches a specific source on demand.
+
+**RU:** Репозиторий двухслойный:
 
 1. **«Мозг»** (этот суперпроект, редактируется постоянно) — курируемый навигационный слой, который
    целиком влезает в контекст AI-агента: карты по кластерам, реестры идентификаторов, глоссарий,
    политика памяти, 147 entity-страниц, сгенерированных из графа онтологии.
-2. **«Материалы»** (`sources/`, «холодное хранилище») — 21 git-субмодуль: study-репозитории, курсы,
+2. **«Материалы»** (`sources/`, «холодное хранилище») — 22 git-субмодуля: study-репозитории, курсы,
    контент сайтов, юридические документы, пресса. Большинство подключены с `update = none` —
-   регистрируются в `.gitmodules`, но не клонируются по умолчанию; агент подгружает конкретный источник
-   по запросу.
+   регистрируются в `.gitmodules`, но не клонируются по умолчанию; агент подгружает конкретный
+   источник по запросу.
 
-## Как навигировать
+---
 
-**AI-агент** — точка входа [`llms.txt`](llms.txt) → [`index.md`](index.md) (мастер-каталог) →
+## NAVIGATION / КАК НАВИГИРОВАТЬ
+
+**EN — AI agent:** entry point [`llms.txt`](llms.txt) → [`index.md`](index.md) (master catalog) →
+[`maps/home.md`](maps/home.md) (MOC-of-MOCs) → cluster MOC in [`maps/clusters/`](maps/clusters/) →
+a specific entity page in [`maps/entities/`](maps/entities/). Navigation protocol and conflict rules
+— in [`CLAUDE.md`](CLAUDE.md) / [`AGENTS.md`](AGENTS.md) and [`memory-policy.md`](memory-policy.md).
+
+**EN — Human:** same path — [`index.md`](index.md) for an overview, or straight into the cluster
+of interest.
+
+**RU — AI-агент:** точка входа [`llms.txt`](llms.txt) → [`index.md`](index.md) (мастер-каталог) →
 [`maps/home.md`](maps/home.md) (MOC-of-MOCs) → кластерный MOC в [`maps/clusters/`](maps/clusters/) →
 конкретная entity-страница в [`maps/entities/`](maps/entities/). Протокол навигации и правила
 конфликтов — в [`CLAUDE.md`](CLAUDE.md) / [`AGENTS.md`](AGENTS.md) и [`memory-policy.md`](memory-policy.md).
 
-**Человек** — тот же путь: [`index.md`](index.md) для обзора, либо прямо в интересующий кластер.
+**RU — Человек:** тот же путь: [`index.md`](index.md) для обзора, либо прямо в интересующий кластер.
 
-## Структура
+---
 
-| Путь | Что это |
+## MATERIALS LAYER (`sources/`) / СЛОЙ МАТЕРИАЛОВ (`sources/`)
+
+**EN:** 22 entries in `.gitmodules`, grouped by topic (not by sensitivity — privacy is an attribute
+of the specific repository, not the folder):
+
+**RU:** 22 записи в `.gitmodules`, сгруппированные по темам (не по чувствительности — приватность —
+атрибут конкретного репозитория, не папки):
+
+| Submodule / Субмодуль | Content / Содержание |
 |---|---|
-| [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Схема frontmatter + процессы Ingest/Query/Lint (минимальные, кросс-инструментальные). |
-| [`memory-policy.md`](memory-policy.md) | Что входит / что запрещено (секреты, PII студентов, онко-наблюдения) / Conflict Rule / Trust Order. |
-| [`_taxonomy.md`](_taxonomy.md) | Закрытый словарь из 16 типов сущностей + namespaced-теги. |
-| [`decisions/`](decisions/) | ADR — архитектурные решения (ADR-0001 зачем вторая память · ADR-0002 writable-канон · ADR-0003 research-метод). |
-| [`materials/`](materials/) | Реестры: `identifiers.md` (юрлица/DOI/патенты + governance-флаги), `chronology.md`, `glossary.md`, `channels.md`, `partnerships-registry.md`, `claims-ledger.md` (заявления ASRP ≠ факт). |
-| [`maps/`](maps/) | `home.md` (MOC-of-MOCs) + 6 кластерных MOC + 147 `entities/*.md`, сгенерированных из графа. |
-| [`index.md`](index.md) / [`llms.txt`](llms.txt) | Генерируемые точки входа (из frontmatter + `.gitmodules`). |
-| [`scripts/`](scripts/) | Генерация индекса/llms/entity-страниц, обход субмодулей, линт целостности. |
-| [`.github/workflows/`](.github/workflows/) | CI: регенерация индекса, линт, bump указателей субмодулей, еженедельный freshness-аудит внешних ID (`freshness.yml`). |
-| [`sources/`](sources/) | Слой материалов — 21 субмодуль, см. `.gitmodules`. |
-| [`ECOSYSTEM_GRAPH_SEED.md`](ECOSYSTEM_GRAPH_SEED.md) | Онтология-seed (147 сущностей / 256 связей) — исходник `maps/entities/`. |
-| [`docs/`](docs/) | Исторический проектный бриф (архитектурные обоснования, инвентаризация, verified-данные ресёрча). Не канон текущего состояния — см. пометку в `docs/README.md`. |
-| [`log.md`](log.md) | Append-only журнал изменений памяти. |
+| [`ecosystem-map/`](sources/ecosystem-map) | Ecosystem graph, IP portfolio, connection graph — the only public, fully-cloned submodule / Карта экосистемы, портфель ИС, граф связей — единственный публичный, полностью клонированный субмодуль |
+| [`knowledge/`](sources/knowledge) | Editorial content, presentations, **brand** ([`brand/`](sources/knowledge/brand) → `asrp.brand`), books, audio/video archive / Редакционный контент, презентации, **бренд**, книги, аудио/видео-архив |
+| [`courses-hub/`](sources/courses-hub) | Hub of 15 Arcanum12th school courses (nested submodules, one pointer here) / Хаб из 15 курсов школы Arcanum12th |
+| [`research-hub/`](sources/research-hub) | Hub of study repos (hyperbolic fields, UAP reverse engineering, etc.) + DOI publication registry / Хаб study-репозиториев + реестр публикаций по DOI |
+| [`website-content/`](sources/website-content) | Extracted content of 4 sites (tech/science/media/arcanum12th) / Извлечённый контент 4 сайтов |
+| [`press/`](sources/press) | External media mentions + outreach log / Внешние упоминания в СМИ + лог аутрича |
+| [`partnerships-hub/`](sources/partnerships-hub) | B2B partnerships hub (Wirebee×2, Osnova) / Хаб B2B-партнёрств |
+| [`commerce-hub/`](sources/commerce-hub) | Product/commerce documents (Body Food System, BFS) / Коммерческие продуктовые документы |
+| [`legal/`](sources/legal) | Contracts, patents (`patents-hub/`), corporate records, grants, archival data dumps / Договоры, патенты, корпоративные записи, гранты, архивные дампы |
 
-## Слой материалов (`sources/`)
-
-21 запись в `.gitmodules`, сгруппированная по темам (не по чувствительности — приватность — атрибут
-конкретного репозитория, не папки):
-
-- **`ecosystem-map/`** — карта экосистемы, портфель ИС, граф связей (единственный публичный, полностью клонированный субмодуль).
-- **`knowledge/`** — редакционный контент, презентации, бренд, книги, аудио/видео-архив.
-- **`courses-hub/`** — хаб из 15 курсов школы 12thArcanum (submodules внутри хаба, один указатель здесь).
-- **`research-hub/`** — хаб из 8 study-репозиториев (гиперболические поля, UAP reverse engineering и др.) + реестр публикаций по DOI.
-- **`website-content/`** — извлечённый контент 4 сайтов (tech/science/media/arcanum12th).
-- **`press/`** — внешние упоминания в СМИ + лог аутрича.
-- **`partnerships-hub/`** — хаб B2B-партнёрств (wirebee×2, osnova) как submodules внутри хаба.
-- **`legal/`** — договоры, патенты, корпоративные записи, гранты, архивные дампы.
+Full list of paths/URLs — in `.gitmodules`. Two org repos are empty and not connected
+(`sub-contracts`, `patents-reverse-engineering`); the Kazpatent portfolio (7 repos) is a governance
+stub, see below. `banchenko-workspace` (Obsidian vault), `courses/tarot-reference`+`_catalog` — removed
+from `sources/` by owner decision (2026-07-09).
 
 Полный список путей/URL — в `.gitmodules`. Два репо в организации пусты и не подключены
 (`sub-contracts`, `patents-reverse-engineering`); Kazpatent-портфель (7 репо) — governance-заглушка,
 см. ниже. `banchenko-workspace` (Obsidian vault), `courses/tarot-reference`+`_catalog` — удалены из
 `sources/` по решению владельца (2026-07-09).
 
-## Известные открытые вопросы (governance)
+---
 
-Зафиксированы как caveat-флаги в [`materials/identifiers.md`](materials/identifiers.md), не блокируют
-работу памяти, но требуют решения владельца:
+## GOVERNANCE & OPEN QUESTIONS / УПРАВЛЕНИЕ И ОТКРЫТЫЕ ВОПРОСЫ
 
-1. **UK-юрлицо** (`Companies House 11022831`) — числится DISSOLVED (2019), расходится с внутренними
-   данными о reinstatement.
-2. **IP под личными аккаунтами** — 7 патентных репозиториев (`denisbanchenko`) и 3 из 4 регистраций
-   US Copyright оформлены не на организацию — единая точка отказа для ключевого портфеля.
-3. **`SUBMODULE_PAT`** — секрет не настроен; без него `bump-submodules.yml` не может обновлять указатели
-   приватных субмодулей (workflow безопасно завершается no-op, инструкция в `.github/workflows/README.md`).
+**EN:** Recorded as caveat-flags in [`materials/identifiers.md`](materials/identifiers.md) — they
+don't block the memory's operation, but need an owner decision:
 
-## Как обновлять
+**RU:** Зафиксированы как caveat-флаги в [`materials/identifiers.md`](materials/identifiers.md), не
+блокируют работу памяти, но требуют решения владельца:
 
-Preflight: прочитай `index.md` и нужный раздел. После значимой работы — обнови наименьший релевантный
-файл (entity / реестр / `log.md`), не пиши память для транзиентных изменений. Полный процесс — в
-`memory-policy.md`.
+| # | Item / Вопрос | Detail / Детали |
+|---|---|---|
+| 1 | **UK entity DISSOLVED** / **UK-юрлицо РАСТВОРЕНО** | `Companies House 11022831` shows DISSOLVED (2019), diverges from internal reinstatement data / числится DISSOLVED (2019), расходится с внутренними данными о reinstatement |
+| 2 | **IP under personal accounts** / **IP под личными аккаунтами** | 7 patent repos (`denisbanchenko`) + 3 of 4 US Copyright registrations are not on the org — single point of failure for the core IP portfolio / 7 патентных репозиториев и 3 из 4 регистраций US Copyright оформлены не на организацию |
+| 3 | **`SUBMODULE_PAT` not configured** / **`SUBMODULE_PAT` не настроен** | Without it `bump-submodules.yml` can't update private-submodule pointers (workflow no-ops safely) / Без него workflow не может обновлять указатели приватных субмодулей (завершается no-op) |
+| 4 | **Inspira-X + Body Food patents pending** / **Патенты Inspira-X + Body Food в ожидании** | Flagged `⚠️ not in cabinet` — owner-ruling: exist in another patent account, materials pending / Owner-ruling: находятся в другом патентном аккаунте, материалы ожидаются |
+
+---
+
+## STRUCTURE / СТРУКТУРА
+
+```
+asrp.memory/
+│
+├── README.md                  # this file / этот файл
+├── AGENTS.md / CLAUDE.md       # frontmatter schema + Ingest/Query/Lint processes
+├── memory-policy.md            # what belongs / is forbidden, sensitivity, Conflict Rule, Trust Order
+├── _taxonomy.md                 # closed vocabulary — 16 entity types
+├── log.md                       # append-only change journal
+│
+├── decisions/                   # ADR — architectural decisions (ADR-0001..0003)
+├── materials/                   # registries: identifiers, chronology, glossary, channels,
+│                                 #   partnerships-registry, claims-ledger
+├── maps/
+│   ├── home.md                  # MOC-of-MOCs
+│   ├── clusters/                # 6 cluster maps (rnd/media/commerce/consciousness/science/education)
+│   └── entities/                # 147 generated entity pages
+│
+├── investigations/              # process snapshots — map→adversarial-verify, NOT canon
+│
+├── index.md / llms.txt          # generated entry points (from frontmatter + .gitmodules)
+├── scripts/                      # gen-index / gen-llms / gen-entities / lint / verify-freshness
+├── .github/workflows/            # CI: regen, lint, submodule bump, weekly freshness audit
+│
+├── ECOSYSTEM_GRAPH_SEED.md       # ontology seed (147 entities / 256 edges) — source for entities/
+├── docs/                         # historical project brief — NOT current-state canon, see docs/README.md
+└── sources/                      # materials layer — 22 submodules, see .gitmodules
+```
+
+---
+
+## SECURITY & SENSITIVITY / БЕЗОПАСНОСТЬ И ЧУВСТВИТЕЛЬНОСТЬ
+
+**EN:** This repo uses its own 3-tier sensitivity model (`memory-policy.md`), not a generic
+public/internal split:
+
+**RU:** Этот репозиторий использует собственную 3-уровневую модель чувствительности
+(`memory-policy.md`), не типовое деление public/internal:
+
+| Level / Уровень | Meaning / Значение |
+|---|---|
+| 🟢 **Public fact / Публичный факт** | Verified fact from a live source, external ID, or public site — no PII / Верифицированный факт из живого источника, внешний ID или публичный сайт — без PII |
+| 🟡 **`sensitivity: internal`** | Own verified-but-sensitive business facts — draft deal terms, pipeline forecasts, unconfirmed revenue claims. Never counterparty/personal PII (names, IIN, bank details) even when the deal fact itself is recorded / Собственные верифицированные, но чувствительные бизнес-факты — черновые условия сделок, pipeline-прогнозы, неподтверждённые revenue-claim'ы. Никогда — персональные PII контрагента |
+| ⛔ **Forbidden / Запрещено** | Secrets/tokens/credentials, student PII (EEG/genetics/GSR/dream diaries), unpublished pending-IP oncology observations — never in git, ever / Секреты/токены/креды, PII студентов, неопубликованные онко-наблюдения (pending IP) — никогда в git |
+
+**EN:** Repository visibility is **Private** at the GitHub level, and — per standing decision — **this
+brain never publishes**, regardless of GitHub visibility settings.
+**RU:** Видимость репозитория на уровне GitHub — **Private**, и по устоявшемуся решению — **этот
+мозг никогда не публикуется**, вне зависимости от настроек видимости GitHub.
+
+---
+
+## MAINTENANCE / ОБСЛУЖИВАНИЕ
+
+**EN:** Preflight — read `index.md` and the relevant section. After meaningful work, update the
+smallest relevant file (entity / registry / `log.md`); don't write memory for transient changes.
+Full process — in `memory-policy.md` (Write Pattern, After-Work Update Prompt).
+
+**RU:** Preflight — прочитай `index.md` и нужный раздел. После значимой работы — обнови наименьший
+релевантный файл (entity / реестр / `log.md`), не пиши память для транзиентных изменений. Полный
+процесс — в `memory-policy.md` (Write Pattern, After-Work Update Prompt).
+
+---
+
+## ASRP ECOSYSTEM / ЭКОСИСТЕМА ASRP
+
+| Repository / Репозиторий | Role / Роль |
+|---|---|
+| [AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects) | ASRP GitHub organization / Организация ASRP на GitHub |
+| [`asrp.tech`](https://asrp.tech) | Public site — portfolio, patrons, transparency / Публичный сайт — портфолио, меценаты, прозрачность |
+| [`asrp.brand`](https://github.com/AdvancedScientificResearchProjects/asrp.brand) | Brand system — logo, colors, tokens (accent `#7B6AE0`) / Брендбук — логотип, цвета, токены |
+| [`asrp.docs-templates`](https://github.com/AdvancedScientificResearchProjects/asrp.docs-templates) | Document letterhead (LaTeX) + CV pipeline / Фирменный бланк (LaTeX) + конвейер CV |
+| [`ASRP_Track_Hub_Template`](https://github.com/AdvancedScientificResearchProjects/ASRP_Track_Hub_Template) / [`ASRP_Single_Study_Template`](https://github.com/AdvancedScientificResearchProjects/ASRP_Single_Study_Template) / [`ASRP_Portfolio_Template`](https://github.com/AdvancedScientificResearchProjects/ASRP_Portfolio_Template) | House README/repo standard this file follows / Стандарт README/репо, которому следует этот файл |
+| `asrp.press` · `asrp.media-documents` · `arcanum12th-documents` · `asrp.corporate-records` · `asrp.research-hub` | Sibling repos standardized under the same house style (Phase-1, 2026-07-17) / Сиблинг-репо, стандартизированные в том же стиле |
+| [`denisbanchenko/Kazpatent_*`](https://github.com/denisbanchenko?tab=repositories&q=Kazpatent) | Patent repositories (IP basis) / Репозитории патентов (основа IP) |
+
+---
+
+## CONTACT / КОНТАКТЫ
+
+| Field / Поле | Value / Значение |
+|---|---|
+| **Organization / Организация** | ТОО «Перспективные Научно-Исследовательские Разработки» / Advanced Scientific Research Projects LLP |
+| **Country / Страна** | Republic of Kazakhstan / Республика Казахстан |
+| **Website / Сайт** | [asrp.tech](https://asrp.tech) |
+| **Email / Почта** | [info@asrp.tech](mailto:info@asrp.tech) |
+| **Registered legal address (KZ entity) / Юридический адрес (юрлицо КАЗ)** | Kyzylorda Oblast, Baikonur, Republic of Kazakhstan / Кызылординская область, г. Байконур, Республика Казахстан |
+
+---
+
+## DISCLAIMER / ОТКАЗ ОТ ОТВЕТСТВЕННОСТИ
+
+**EN:** This repository is an internal working canon, not a finished publication. It carries
+explicit caveat-flags, unverified claims marked as such (`external-unverified`, `founder-disclosed`),
+and open governance questions by design — the goal is an honest, self-correcting memory, not a
+polished façade. Content is provisional and subject to change as the underlying sources change
+(Conflict Rule: canon defers to the live source, then updates itself).
+
+**RU:** Этот репозиторий — внутренний рабочий канон, а не готовая публикация. Он намеренно несёт
+явные caveat-флаги, отмеченные как таковые неподтверждённые заявления
+(`external-unverified`, `founder-disclosed`) и открытые вопросы управления — цель честная,
+самокорректирующаяся память, а не отполированный фасад. Содержимое предварительно и подлежит
+изменению по мере изменения исходных источников (Conflict Rule: канон уступает живому источнику,
+затем обновляется по его результату).
+
+---
+
+Last Updated / Последнее обновление: 2026-07-19
+Status / Статус: Living canon, steady-state maintenance (harvest exhausted 2026-07-15; MVP pass 2026-07-19) / Живой канон, режим устойчивого сопровождения
+
+---
+
+**ASRP RESEARCH STANDARD v2.1**
+
+---
+
+## NAVIGATION INDEX / НАВИГАЦИОННЫЙ ИНДЕКС
+
+[Overview / Обзор](#overview--обзор) · [Architecture / Архитектура](#architecture--архитектура-мозг--материалы) · [Navigation / Навигация](#navigation--как-навигировать) · [Materials Layer / Слой материалов](#materials-layer-sources--слой-материалов-sources) · [Governance / Управление](#governance--open-questions--управление--открытые-вопросы) · [Structure / Структура](#structure--структура) · [Security / Безопасность](#security--sensitivity--безопасность--чувствительность) · [Maintenance / Обслуживание](#maintenance--обслуживание) · [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) · [Contact / Контакты](#contact--контакты)
