@@ -1,5 +1,6 @@
 ---
 title: "Banchenko-Market — Funding for Fundamental Science via Blockchain"
+title_ru: "Banchenko-Market — финансирование фундаментальной науки на блокчейне"
 type: publication
 lang: en
 ids: {doi: "10.55186/2413046X_2023_8_8_414", registry_url: "https://www.researchgate.net/publication/378492156"}

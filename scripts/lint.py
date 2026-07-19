@@ -22,7 +22,10 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES_DIR = ROOT / "maps" / "entities"
-MOC_FILES = [ROOT / "maps" / "home.md"] + sorted((ROOT / "maps" / "clusters").glob("*.md"))
+# index.md carries the "by type" cut (legal-entity/team/accreditation/…) that home→clusters
+# deliberately doesn't (AGENTS.md query protocol: "юрлица/команда достижимы только отсюда") —
+# it's generated straight from entity frontmatter, so counting it here can't drift/duplicate.
+MOC_FILES = [ROOT / "maps" / "home.md", ROOT / "index.md"] + sorted((ROOT / "maps" / "clusters").glob("*.md"))
 
 WIKILINK_RE = re.compile(r"\[\[([a-zA-Z0-9_-]+)\]\]")
 
@@ -219,12 +222,12 @@ def main():
               " из 6 навигационных кластеров по смыслу, это ожидаемо, не баг): "
               f"{', '.join(remaining_orphans)}")
     if report["broken_links"]:
-        print(f"  - {len(report['broken_links'])} битых wikilinks в maps/clusters/*.md указывают "
-              "на будущий контент ВНЕ 147-сущностного графа-seed (курсы sources/courses-hub/courses/*, внешняя "
-              "пресса, глоссарий-концепты типа mental-object/neurointerface, study-репо без записи "
-              "в графе типа qtdsa/hiperbolic-generator/axionetic-art/pub-reincarnation/crossref/"
-              "asrp-books/taro) — эти заглушки из Фазы 1 предназначены для будущих фаз (материалы/"
-              "глоссарий/press), НЕ для entity-генерации из графа. Не выдумано замещение.")
+        print(f"  - {len(report['broken_links'])} битых wikilinks в дневниковых снимках "
+              "(investigations/*.md, log.md) — исторические записи, ссылающиеся на контент ВНЕ "
+              "147-сущностного графа-seed. (2026-07-19: те же слаги в maps/clusters/*.md переведены "
+              "в обычный текст без wikilink-синтаксиса, т.к. страниц для них нет и не выдумываются; "
+              "записи в investigations/log.md намеренно оставлены как есть — задним числом историю "
+              "не переписываем.)")
     print("=" * 70)
 
     return 0

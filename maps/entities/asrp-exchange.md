@@ -1,5 +1,6 @@
 ---
 title: "ASRP.exchange / ASRP Market"
+title_ru: "ASRP.exchange / ASRP Market — биржа состояний сознания"
 type: project
 lang: en
 cluster: commerce

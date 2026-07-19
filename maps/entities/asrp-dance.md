@@ -1,5 +1,6 @@
 ---
 title: "ASRP.dance"
+title_ru: "ASRP.dance — нейронаука движений"
 type: project
 lang: en
 cluster: consciousness

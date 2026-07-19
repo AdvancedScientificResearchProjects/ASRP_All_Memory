@@ -1,5 +1,6 @@
 ---
 title: "Inspira-X crowdfunding"
+title_ru: "Inspira-X — краудфандинг"
 type: project
 lang: en
 cluster: commerce

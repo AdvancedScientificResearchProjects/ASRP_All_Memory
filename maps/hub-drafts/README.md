@@ -47,7 +47,7 @@ Investigate-later.
 ## Процесс переноса в хаб (когда владелец разрешит)
 
 1. Скопировать `maps/hub-drafts/<hub>-ecosystem-relations.md` → `sources/research-hub/studies/<hub>/analysis/ecosystem-relations.md`.
-2. Проверить wikilinks/пути: в хабе относительные ссылки (`../<sibling>`), не `[[entity]]` из памяти.
+2. Проверить wikilinks/пути: в хабе относительные ссылки (`../<sibling>`), не `[[...]]`-синтаксис из памяти.
 3. Согласовать с существующим STYLE_GUIDE/SPEC.md хаба (precedent: «hub-level synthesis, not a track»).
 4. Закоммитить в submodule-репо (отдельное решение о visibility/publicness).
 5. После заливки — обновить этот README + удалить черновик из `hub-drafts/` (или пометить «ported»).

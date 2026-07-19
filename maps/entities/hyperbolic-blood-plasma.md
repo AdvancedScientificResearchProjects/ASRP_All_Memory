@@ -1,5 +1,6 @@
 ---
 title: "Hyperbolic_Field_BloodPlasma_Study"
+title_ru: "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)"
 type: project
 lang: en
 cluster: rnd

@@ -1,5 +1,6 @@
 ---
 title: "ASRP.media"
+title_ru: "ASRP.media — официальное СМИ"
 type: project
 lang: en
 cluster: media

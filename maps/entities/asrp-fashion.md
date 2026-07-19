@@ -1,5 +1,6 @@
 ---
 title: "ASRP.fashion"
+title_ru: "ASRP.fashion — живые биосовместимые ткани"
 type: project
 lang: en
 cluster: commerce

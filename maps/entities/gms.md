@@ -1,5 +1,6 @@
 ---
 title: "Global Mental System (GMS)"
+title_ru: "Global Mental System (GMS) — мета-кластер"
 type: project
 lang: en
 cluster: consciousness

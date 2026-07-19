@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: consciousness
 status: verified
-updated: 2026-07-09
+updated: 2026-07-19
 ---
 
 # 🎨 Consciousness Technology
@@ -24,7 +24,7 @@ updated: 2026-07-09
 - [[daat-crystal]] — premium-устройство когнитивного усиления (crystal + Inspira-X + neurointerface).
 
 ## Концепции (см. `materials/glossary.md`)
-- [[mental-object]] · [[neurointerface]] · [[quantum-resistant-ledger]] (субстрат Mental Objects).
+- mental-object · neurointerface (future glossary entities) · [[quantum-resistant-ledger]] (субстрат Mental Objects).
 
 ## Theory-anchors (внешние классики; DOI — в [[identifiers]] §внешние референс-DOI, ✅ Crossref 2026-07-14)
 - **LaBerge 2000** — «Lucid dreaming: Evidence and methodology» — `10.1017/S0140525X00574020`.

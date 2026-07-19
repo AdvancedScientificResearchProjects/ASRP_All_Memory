@@ -18,14 +18,14 @@ updated: 2026-07-19
 ## 2026-07-19 — Readiness audit (workflow) + Fable work-plan
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
-| [readiness-audit](2026-07-19-readiness-audit.md) | 3-параллельных-агента аудит (canon health / backlog / Phase-1 сиблинги) + Fable second-opinion | 📋 report | канон УЛУЧШИЛСЯ с 07-15 (broken links 27→19, orphans 31→26); подтверждён backlog всё ещё open (Inspira-X, Ф3, PII×4, BFS-ingest); Phase-1: git-history scrub НЕ выполнен на 2 репо (блокер) |
-| [fable-workplan](2026-07-19-fable-workplan.md) | Секвенированный план работ от Fable | 📋 active | §1 agent-executable сейчас · §2 owner-батч из 4 решений · §3 owner-only · §4 навигация без ожидания Ф3 (orphan-MOC + related-обогащение) · §5 секвенирование параллельных дорожек |
+| [readiness-audit](2026-07-19-readiness-audit.md) | 3-параллельных-агента аудит (canon health / backlog / Phase-1 сиблинги) + Fable second-opinion | ✅ ingested | канон УЛУЧШИЛСЯ с 07-15 (broken links 27→19, orphans 31→26); подтверждён backlog всё ещё open (Inspira-X, Ф3, PII×4, BFS-ingest); Phase-1: git-history scrub НЕ выполнен на 2 репо (блокер) |
+| [fable-workplan](2026-07-19-fable-workplan.md) | Секвенированный план работ от Fable | 🟡 partial | §1 agent-executable: title_ru×34 ✅, orphans 26→0 ✅ (lint-фикс — index.md уже покрывал, не понадобились новые MOC-файлы), BFS→commerce.md ✅ · §2 owner-батч из 4 решений — ждёт · §3 owner-only · §5 секвенирование |
 
 ## 2026-07-16 — Arcanum Landing Engine + BFS document analysis
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
-| [arcanum-landing-engine](2026-07-16-arcanum-landing-engine.md) | full-stack AI-система лендингов Arcanum (кейс-стади источник) | 📋 report | agent (FastAPI+OpenAI gpt-4o-mini) planner→composer→validator→repair; контракт `{sections:[{id,type,props}]}` реплицируется в 3 местах; **Arcanum ПРЕДШЕСТВУЕТ Osnova ~на месяц** (06-06 vs 07-07); ⚠️ AI LandingBuilder только в asrp-core-копии api |
-| [bfs-document-analysis](2026-07-16-bfs-document-analysis.md) | анализ 3 PDF `sources/commerce-hub` (v1.6/v1.8/Vision) | ⏳ pending | 5-модульная архитектура + именованные конкуренты (QuickResto/PosterPOS/iiko/mcstatus.ru/treegene.kz/XBODYBUILD) — новое, ждёт owner-confirm на `commerce.md`; бюджет/SLA — шаблонные примеры, НЕ канонизировать |
+| [arcanum-landing-engine](2026-07-16-arcanum-landing-engine.md) | full-stack AI-система лендингов Arcanum (кейс-стади источник) | 🟡 partial | agent (FastAPI+OpenAI gpt-4o-mini) planner→composer→validator→repair; контракт `{sections:[{id,type,props}]}` реплицируется в 3 местах; **Arcanum ПРЕДШЕСТВУЕТ Osnova ~на месяц** (06-06 vs 07-07); ⚠️ AI LandingBuilder только в asrp-core-копии api; канонизирован в `education.md:27-30` (commit 06fd039) |
+| [bfs-document-analysis](2026-07-16-bfs-document-analysis.md) | анализ 3 PDF `sources/commerce-hub` (v1.6/v1.8/Vision) | ✅ ingested | 5-модульная архитектура + именованные конкуренты (QuickResto/PosterPOS/iiko/mcstatus.ru/treegene.kz/XBODYBUILD) → `commerce.md` (2026-07-19); бюджет/SLA — шаблонные примеры, НЕ канонизированы |
 
 ## 2026-07-15 — hub pre-publication audit + full handoff
 | Файл | Тема | Ingest | Ключевое |

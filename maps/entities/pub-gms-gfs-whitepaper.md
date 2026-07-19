@@ -1,5 +1,6 @@
 ---
 title: "Technological Transformations — GMS / GFS architectural whitepaper"
+title_ru: "Архитектурная статья GMS / GFS"
 type: publication
 lang: en
 ids: {doi: "10.33140/JIBF.03.01.03", registry_url: "https://www.researchgate.net/publication/388438082"}

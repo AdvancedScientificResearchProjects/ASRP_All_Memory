@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: media
 status: verified
-updated: 2026-07-13
+updated: 2026-07-19
 ---
 
 # 📰 Media
@@ -83,7 +83,7 @@ Notable (издание · дата · тема · [external-unverified]):
 - ⭐ [[channels]] — канонический реестр соц-каналов (дедуп + приоритет архивации + roadmap). Футер asrp.media
   даёт только НАЗВАНИЯ платформ, но **конкретные хэндлы/URL уже в [[channels]]** (подтверждены website-content
   2026-07-14); VK — в roadmap (planned). Прежний «TO VERIFY handles» снят. Остаётся web-подтверждение живости хэндлов.
-- [[asrp-books]] — изданные книги Банченко (Litres/Knigogid/LitPortal; таро/эзотерика).
+- asrp-books (future entity) — изданные книги Банченко (Litres/Knigogid/LitPortal; таро/эзотерика).
 - Планируемые репо: `asrp.av-archive` (7 подкастов .wav, 22 YouTube-мастера, интервью-видео).
 
 > ⚠️ Ноль независимого EN-покрытия; ноль критического покрытия (кроме скептических голосов в АиФ 2021).

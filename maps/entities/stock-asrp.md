@@ -1,5 +1,6 @@
 ---
 title: "stock.asrp.* subdomain"
+title_ru: "stock.asrp.* — БД ментальных объектов"
 type: project
 lang: en
 cluster: commerce

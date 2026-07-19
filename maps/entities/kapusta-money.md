@@ -1,5 +1,6 @@
 ---
 title: "Kapusta.money"
+title_ru: "Kapusta.money — субстрат рейтинговой системы"
 type: project
 lang: en
 cluster: commerce

@@ -1,5 +1,6 @@
 ---
 title: "GFS — Global Forecasting System"
+title_ru: "GFS — Глобальная система прогнозирования"
 type: project
 lang: en
 cluster: rnd

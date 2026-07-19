@@ -1,5 +1,6 @@
 ---
 title: "DAAT Crystal"
+title_ru: "DAAT Crystal — премиум-устройство когнитивного усиления"
 type: project
 lang: en
 cluster: consciousness

@@ -12,6 +12,36 @@ updated: 2026-07-19
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-19 (2) — MVP-проход: agent-executable пункты плана Fable исполнены.** По итогам
+  [[2026-07-19-readiness-audit]] + [[2026-07-19-fable-workplan]] §1, владелец подтвердил старт.
+  Пять изменений: (1) **title_ru × 34** — весь оставшийся пробел закрыт сверкой `title` каждой
+  project/publication-сущности против живого `sources/ecosystem-map/graph/asrp_kumu.json`
+  (labelRu 34/34 совпали 1:1, ничего не придумано); lint (d) 34→0. (2) **orphans 26→0 —
+  НЕ через 3 новых MOC-файла** (как предлагал план): проверка показала, что все 26
+  cross-cutting сущностей (team/external/legal/outreach/accreditation) уже полностью
+  перечислены в auto-generated `index.md` («по типу»: Команда/Внешние лица/Юрлица/
+  Аккредитации/Раскрытия) — просто `lint.py`'s orphan-check (b) сканировал только
+  `home.md`+`clusters/*.md`, не `index.md`. Фикс — `scripts/lint.py` MOC_FILES += `index.md`
+  (одна строка) вместо трёх новых ручных файлов, которые дублировали бы уже-производный
+  index.md и нарушали бы «один writable дом» (ADR-0002). (3) **BFS→commerce.md ingest**
+  (владелец подтвердил владение материалом) — 5-модульная архитектура, именованные
+  конкуренты (QuickResto/PosterPOS/iiko/mcstatus.ru/treegene.kz/XBODYBUILD), «BFS-генетический
+  паспорт», тех-стек-caveat (2018 draft) добавлены в `maps/clusters/commerce.md` под
+  `[[body-food-system]]`; бюджет/цена/SLA сознательно НЕ канонизированы (шаблонные примеры).
+  (4) **19→5 битых wikilinks**: 14 инстансов в `maps/clusters/*.md` (hyperbolic-emitter-programs,
+  qtdsa, axionetic-art, hiperbolic-generator, pub-reincarnation, crossref, asrp-books, taro,
+  mental-object, neurointerface — все указывали на будущий контент вне 147-сущностного графа)
+  переведены в обычный текст с пометкой «future entity», убраны wikilink-скобки — страниц для
+  них по-прежнему нет, ничего не выдумано, просто перестали ложно матчиться линтом как «битая
+  ссылка на существующий слаг». 1 инстанс в `maps/hub-drafts/README.md` (иллюстративный
+  wikilink-пример синтаксиса, не реальная ссылка) → placeholder-многоточие. Оставшиеся 5 — в датированных
+  `investigations/*.md`/`log.md` (историческая запись, задним числом не переписываем). (5)
+  `investigations/README.md` статусы обновлены: Arcanum Landing Engine 📋→🟡, BFS-analysis ⏳→✅.
+  Канон-health после прохода: lint (a) 5 (все historical) · (b) 0 · (c) 2 (неизменно, patent
+  без ID — не пробел) · (d) 0 · (e) 0. `index.md`/`llms.txt` перегенерены.
+  **Остаётся из плана Fable:** §2 owner-батч (PII-ruling×4, Ф3 да/нет, Zelle) · §3 owner-only
+  (git-history scrub, Inspira-X патент-материалы — ссылка ожидается отдельно).
+
 - **2026-07-19 — Readiness audit (Workflow, 3 агента параллельно) + Fable work-plan**
   (`investigations/2026-07-19-readiness-audit.md`, `investigations/2026-07-19-fable-workplan.md`).
   По запросу владельца ("привести asrp.memory в порядок" + параллельно Phase-1 + Fable в процесс):

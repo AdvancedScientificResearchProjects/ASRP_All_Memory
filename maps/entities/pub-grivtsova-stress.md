@@ -1,5 +1,6 @@
 ---
 title: "Grivtsova stress diagnostics & management"
+title_ru: "Гривцова — диагностика и управление стрессом"
 type: publication
 lang: en
 ids: {doi: "10.58372/2835-6276.1206", registry_url: "https://www.researchgate.net/publication/394039715"}
