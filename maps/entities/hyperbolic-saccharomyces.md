@@ -1,5 +1,6 @@
 ---
 title: "Hyperbolic_Field_Yeast_Study"
+title_ru: "Hyperbolic_Field_Yeast_Study — дрожжи"
 type: project
 lang: en
 cluster: rnd

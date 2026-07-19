@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: education
 status: verified
-updated: 2026-07-16
+updated: 2026-07-19
 ---
 
 # 🎓 Education
@@ -44,7 +44,7 @@ updated: 2026-07-16
 - Нулевая витрина (0/0): Security-SSH-Debugging · RTOS/Embedded OS · Embedded Systems · Communication
   Protocols/Telemetry · Robotics · Bodybuilding for Women · AI Agents · Финслерова геометрия (RU-only).
 - ⚠️ UAP Reverse Engineering — 15-й репо, **карточки на публичном сайте НЕТ** (TO VERIFY).
-- [[taro]] — справочник таро (репо `TARO`; US Copyright TXu002122428). Внешняя платформа: Udemy
+- taro (future entity) — справочник таро (репо `TARO`; US Copyright TXu002122428). Внешняя платформа: Udemy
   `denis-banchenko` (2 курса) — см. [[channels]].
 
 ## Кросс-связи (школа как input-узел экосистемы — подтверждено первоисточником)

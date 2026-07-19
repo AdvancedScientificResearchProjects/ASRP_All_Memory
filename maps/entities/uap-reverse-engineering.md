@@ -1,5 +1,6 @@
 ---
 title: "UAP_Reverse_Engineering_Study"
+title_ru: "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом"
 type: project
 lang: en
 cluster: rnd

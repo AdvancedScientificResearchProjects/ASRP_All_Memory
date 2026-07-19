@@ -1,5 +1,6 @@
 ---
 title: "Hyperbolic_Field_DAAT_Crystal_Study"
+title_ru: "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла"
 type: project
 lang: en
 cluster: rnd

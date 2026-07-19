@@ -1,5 +1,6 @@
 ---
 title: "ASRP.art"
+title_ru: "ASRP.art — нейрофизиологическая оценка искусства"
 type: project
 lang: en
 cluster: consciousness

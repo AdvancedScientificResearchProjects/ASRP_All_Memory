@@ -1,5 +1,6 @@
 ---
 title: "Arcanum12th.education"
+title_ru: "Arcanum12th.education — образовательная платформа"
 type: project
 lang: en
 cluster: education

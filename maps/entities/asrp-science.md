@@ -1,5 +1,6 @@
 ---
 title: "ASRP.science"
+title_ru: "ASRP.science — рецензируемый журнал"
 type: project
 lang: en
 cluster: science

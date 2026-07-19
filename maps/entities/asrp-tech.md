@@ -1,5 +1,6 @@
 ---
 title: "asrp.tech"
+title_ru: "asrp.tech — портфолио проектов и патентов"
 type: project
 lang: en
 cluster: media

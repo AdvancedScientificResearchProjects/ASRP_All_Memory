@@ -1,5 +1,6 @@
 ---
 title: "Inspira-X"
+title_ru: "Inspira-X — двухканальный пневмограф + ЭКГ"
 type: project
 lang: en
 cluster: rnd

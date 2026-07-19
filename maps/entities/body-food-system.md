@@ -1,5 +1,6 @@
 ---
 title: "Body Food System"
+title_ru: "Body Food System — персональное питание по генетике"
 type: project
 lang: en
 cluster: commerce

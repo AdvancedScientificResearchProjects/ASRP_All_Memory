@@ -1,5 +1,6 @@
 ---
 title: "ASRPshop"
+title_ru: "ASRPshop — B2C-витрина"
 type: project
 lang: en
 cluster: commerce

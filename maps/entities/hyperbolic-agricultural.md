@@ -1,5 +1,6 @@
 ---
 title: "Hyperbolic_Field_Agricultural_Study"
+title_ru: "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)"
 type: project
 lang: en
 cluster: rnd

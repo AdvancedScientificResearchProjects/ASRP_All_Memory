@@ -1,5 +1,6 @@
 ---
 title: "Arcanum12th_BOT"
+title_ru: "Arcanum12th_BOT — дневник снов"
 type: project
 lang: en
 cluster: education

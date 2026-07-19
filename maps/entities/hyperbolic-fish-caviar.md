@@ -1,5 +1,6 @@
 ---
 title: "Hyperbolic Field Fish Caviar Study"
+title_ru: "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)"
 type: project
 lang: en
 cluster: rnd

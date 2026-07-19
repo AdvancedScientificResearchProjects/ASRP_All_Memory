@@ -1,5 +1,6 @@
 ---
 title: "Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)"
+title_ru: "Метод мнемонической синхронизации сновидений Банченко"
 type: publication
 lang: en
 ids: {doi: "10.31219/osf.io/mgpxn", registry_url: "https://www.researchgate.net/publication/378492219"}

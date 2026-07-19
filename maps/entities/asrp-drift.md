@@ -1,5 +1,6 @@
 ---
 title: "ASRP.drift (PlayOne)"
+title_ru: "ASRP.drift (PlayOne) — нейроинтеграция"
 type: project
 lang: en
 cluster: consciousness

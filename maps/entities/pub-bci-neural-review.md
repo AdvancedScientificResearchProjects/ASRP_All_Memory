@@ -1,5 +1,6 @@
 ---
 title: "BCI Systems and Neural Interfaces — ASRP Research Group Technical Review"
+title_ru: "Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)"
 type: publication
 lang: en
 ids: {registry_url: "https://www.researchgate.net/publication/396126506"}

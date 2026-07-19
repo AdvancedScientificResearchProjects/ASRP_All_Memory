@@ -1,5 +1,6 @@
 ---
 title: "Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology"
+title_ru: "Прогнозирование социально-геополитических событий — Banchenko-Technology"
 type: publication
 lang: en
 ids: {doi: "10.33425/2690-8077.1119", registry_url: "https://www.researchgate.net/publication/381995064"}

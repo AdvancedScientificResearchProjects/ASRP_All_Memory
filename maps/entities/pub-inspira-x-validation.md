@@ -1,5 +1,6 @@
 ---
 title: "Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback"
+title_ru: "Inspira-X — клиническая валидация (статья)"
 type: publication
 lang: en
 ids: {doi: "10.66082/asrp-2026-001", registry_url: "https://www.researchgate.net/publication/404163473"}

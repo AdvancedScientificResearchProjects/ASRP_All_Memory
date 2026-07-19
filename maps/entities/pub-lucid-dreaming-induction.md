@@ -1,5 +1,6 @@
 ---
 title: "Research on methods of inducing lucid dreaming (Banchenko Algorithm)"
+title_ru: "Методы инициации осознанных сновидений (алгоритм Банченко)"
 type: publication
 lang: en
 ids: {doi: "10.15761/JBN.1000134", registry_url: "https://www.researchgate.net/publication/370913525"}

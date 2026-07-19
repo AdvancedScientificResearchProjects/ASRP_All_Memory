@@ -1,5 +1,6 @@
 ---
 title: "Hyperbolic Field Plants Study"
+title_ru: "Hyperbolic Field Plants Study — растения (OSF)"
 type: project
 lang: en
 cluster: rnd

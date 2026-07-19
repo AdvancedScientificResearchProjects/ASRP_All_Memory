@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: rnd
 status: verified
-updated: 2026-07-14
+updated: 2026-07-19
 ---
 
 # ⚙️ R&D / Deep Tech
@@ -50,13 +50,13 @@ UAP reverse engineering, hyperbolic field studies, forecasting (GFS/GMS), ней
   claim «lab arcanum12th.education» — **0 хитов в 2051 файле**, memory-only) · [[hyperbolic-daat-crystal]]
   (протокол EEG/HRV/GSR/autonomic, валидирует DAAT Crystal; bilateral-confirmed Inspira-X bundle
   §"InspirA-X Connection"; Cyprus Research Institute collab pending; статус: recruitment, данных нет) ·
-  [[hyperbolic-emitter-programs]] (⚠️ **reclassified 2026-07-13**: содержит **эзотерические аудио-терапевтические
+  hyperbolic-emitter-programs (future entity; ⚠️ **reclassified 2026-07-13**: содержит **эзотерические аудио-терапевтические
   MP3** — Adam Kadmon «human egregore» calibration, Muladhara chakra healing, kidney «G-channel» — **НЕ
   emitter control software**, как значилось в sibling-таблицах; visibility: **public**, не «private TO VERIFY»)
 - Планируемые (репо нет): [[hyperbolic-plants]] · [[hyperbolic-fish-caviar]] — OSF-preregistration
   заявлена 2026-04-22, ✅ **факт регистрации ПОДТВЕРЖДЁН** (`osf.io/Jgt3h` = `10.17605/OSF.IO/JGT3H`
   резолвится 200, direct-verify 2026-07-14; → [[identifiers]]).
-- Hardware: [[hiperbolic-generator]] (.3mf эмиттеры) · [[qtdsa]] (биохрональная сенсорная линия;
+- Hardware: hiperbolic-generator (future entity; .3mf эмиттеры) · qtdsa (future entity; биохрональная сенсорная линия;
   ⚠️ submodule пуст — 1 файл `.git`, 0 контента; «biochronal sensor line» unverifiable без репо-контента).
 
 ## GFS / GMS (экономика сознания)
@@ -180,7 +180,7 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 - **Coverage**: 14/14 study-хабов выверены map→verify (6 submodule'й подняты 2026-07-13: blood-plasma/
   saccharomyces/daat-crystal/emitter-programs/qtdsa/axionetic-art; qtdsa — пустой stub). Пресса 29/29,
   arcanum12th-documents 65/65 картографированы. См. [[2026-07-13-press-knowledge-drift-bilateral]].
-- **NEW edge (bilateral 2026-07-13):** [[axionetic-art]] ↔ [[uap-reverse-engineering]] —
+- **NEW edge (bilateral 2026-07-13):** axionetic-art (future entity) ↔ [[uap-reverse-engineering]] —
   `TECHNICAL_SPECIFICATION.md:48-53`: *«Create a bridge for technology-art exchange with other
   civilizations (including UAP/extraterrestrial representatives)»*. Нагрузочная стратегическая цель ASRP.art,
   ранее отсутствовала в UAP-кластере.
