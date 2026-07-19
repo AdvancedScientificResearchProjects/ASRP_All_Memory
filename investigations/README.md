@@ -4,7 +4,7 @@ title_ru: "Investigations — индекс и статус кровообращ�
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-14
+updated: 2026-07-19
 ---
 
 # investigations/ — индекс + статус ingest
@@ -14,6 +14,12 @@ updated: 2026-07-14
 
 **Легенда:** ✅ ingested (в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
 📋 active (живой рабочий док) · 🗄️ superseded (ценность снята/заменён).
+
+## 2026-07-19 — Readiness audit (workflow) + Fable work-plan
+| Файл | Тема | Ingest | Ключевое |
+|---|---|---|---|
+| [readiness-audit](2026-07-19-readiness-audit.md) | 3-параллельных-агента аудит (canon health / backlog / Phase-1 сиблинги) + Fable second-opinion | 📋 report | канон УЛУЧШИЛСЯ с 07-15 (broken links 27→19, orphans 31→26); подтверждён backlog всё ещё open (Inspira-X, Ф3, PII×4, BFS-ingest); Phase-1: git-history scrub НЕ выполнен на 2 репо (блокер) |
+| [fable-workplan](2026-07-19-fable-workplan.md) | Секвенированный план работ от Fable | 📋 active | §1 agent-executable сейчас · §2 owner-батч из 4 решений · §3 owner-only · §4 навигация без ожидания Ф3 (orphan-MOC + related-обогащение) · §5 секвенирование параллельных дорожек |
 
 ## 2026-07-16 — Arcanum Landing Engine + BFS document analysis
 | Файл | Тема | Ingest | Ключевое |

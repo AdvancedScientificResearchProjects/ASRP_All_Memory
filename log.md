@@ -4,13 +4,32 @@ title_ru: "Журнал работ"
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-16
+updated: 2026-07-19
 ---
 
 # log.md — append-only журнал
 
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
+
+- **2026-07-19 — Readiness audit (Workflow, 3 агента параллельно) + Fable work-plan**
+  (`investigations/2026-07-19-readiness-audit.md`, `investigations/2026-07-19-fable-workplan.md`).
+  По запросу владельца ("привести asrp.memory в порядок" + параллельно Phase-1 + Fable в процесс):
+  запущен `Workflow` — 3 параллельных Sonnet-аудитора (canon health / backlog status / Phase-1
+  сиблинг-репо через `gh`) → 1 Fable-агент (`claude-fable-5`) independent second-opinion synthesis
+  (прецедент [[2026-07-10-fable-review]], метод — [[ADR-0003-research-method]]). **Находки:** канон
+  улучшился с 07-15 (broken links 27→19, orphans 31→26, 0 новых мёртвых ID); 5 backlog-пунктов
+  перепроверены живьём — все всё ещё open (Inspira-X/Body Food, Ф3, PII-ruling×4, BFS→commerce.md
+  ingest), кроме Arcanum README-статуса (stale-бухгалтерия, канонизация уже случилась); Phase-1: все
+  5 PR смержены, все репо всё ещё PRIVATE, git-history scrub НЕ выполнен на 2 репо
+  (`asrp.corporate-records` home-cities, `arcanum12th-documents` data/raw) — жёсткий блокер для
+  паблика. Отдельным вызовом Fable сформировал секвенированный план работ (agent-executable /
+  owner-batch / owner-only / навигация-без-Ф3 / параллельные дорожки) — рекомендация: НЕ ждать Ф3
+  kumu-migration для навигации, а закрыть 26 orphan-сущностей type-MOC'ами
+  (`maps/people.md`/`legal.md`/`outreach.md`) + точечно долить `related:` из уже живого
+  `asrp_kumu.json`. Канон не тронут — только 2 investigation-снимка + этот лог + строка в
+  `investigations/README.md`. Метод зафиксирован как повторяемый (владелец планирует такие
+  ресёрчи регулярно).
 
 - **2026-07-16 (3) — Investigation: Arcanum Landing Engine (`investigations/2026-07-16-arcanum-landing-engine.md`).**
   Read-only обзор 4 репо ASRP full-stack AI-системы лендингов для кейс-стади портфолио. Findings:
