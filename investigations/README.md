@@ -15,6 +15,11 @@ updated: 2026-07-19
 **Легенда:** ✅ ingested (в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
 📋 active (живой рабочий док) · 🗄️ superseded (ценность снята/заменён).
 
+## 2026-07-19 — CourseKit SDK concept
+| Файл | Тема | Ingest | Ключевое |
+|---|---|---|---|
+| [course-kit-sdk-concept](2026-07-19-course-kit-sdk-concept.md) | Мысль owner'а: course-kit → SDK | ⏳ pending | не факт, не investigation в полном смысле — фиксация продуктовой мысли; открытые вопросы (внутренний vs публичный SDK, что становится API, naming/versioning) ждут owner-ruling |
+
 ## 2026-07-19 — Readiness audit (workflow) + Fable work-plan
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
