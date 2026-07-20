@@ -12,6 +12,15 @@ updated: 2026-07-19
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
 
+- **2026-07-20 — GFS Techstars Founder Catalyst 2026 deck сохранён.** Пользователь передал
+  EN+RU PDF (заявочная презентация в Techstars Founder Catalyst 2026) → сохранены verbatim в
+  `materials/presentations/gfs-founder-catalyst-2026/` (README.md с frontmatter + summary).
+  Контент сверен с каноном: команда/патент/copyright/DOI GMS-GFS whitepaper — все совпадают с
+  `identifiers.md`. **Новое, не в каноне (флаг для `ingest`):** DOI `10.66082/asrp-2026-003`
+  (Article, Jul 2026, следующий в self-published серии после `-001`/`-002`) и упоминание IONS
+  submission (Jul 2026) рядом с уже известной NCI SBIR (см. [[nci-sbir-fy26]]). Требует
+  owner-верификации перед канонизацией.
+
 - **2026-07-19 (2) — MVP-проход: agent-executable пункты плана Fable исполнены.** По итогам
   [[2026-07-19-readiness-audit]] + [[2026-07-19-fable-workplan]] §1, владелец подтвердил старт.
   Пять изменений: (1) **title_ru × 34** — весь оставшийся пробел закрыт сверкой `title` каждой
