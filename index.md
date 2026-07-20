@@ -4,7 +4,7 @@ title_ru: "Индекс — мастер-каталог"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-19
+updated: 2026-07-20
 ---
 
 # index.md — курируемый мастер-каталог
@@ -334,6 +334,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Glossary](./materials/glossary.md)
 - [Identifiers Registry](./materials/identifiers.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
+- [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
 
 ## Канон (корень + decisions/)
 
@@ -373,6 +374,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [PII-author dossier — owner-decision #2 (per-name classification)](./investigations/2026-07-15-pii-author-dossier.md)
 - [Arcanum Landing Engine — full-stack AI landing system (case-study source)](./investigations/2026-07-16-arcanum-landing-engine.md)
 - [Body Food System — document analysis (v1.6, v1.8, Vision Document)](./investigations/2026-07-16-bfs-document-analysis.md)
+- [CourseKit → SDK: a direction to capture (2026-07-19)](./investigations/2026-07-19-course-kit-sdk-concept.md)
 - [Fable work-plan for asrp.memory (2026-07-19)](./investigations/2026-07-19-fable-workplan.md)
 - [Readiness audit — canon health, backlog status, Phase-1 sibling repos (2026-07-19)](./investigations/2026-07-19-readiness-audit.md)
 - [Investigations — index & circulation status](./investigations/README.md)
