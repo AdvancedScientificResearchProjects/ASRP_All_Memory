@@ -54,6 +54,13 @@ updated: 2026-07-19
 - Фрагменты knowledge-hub («The Art of Dreaming / Lucid Dreaming»: what-are-dreams, cocoon,
   eleven-or-twelve-dimensions…) → курс Lucid Dreams + [[pub-lucid-dreaming-induction]], [[pub-dream-synchronisation]] (consciousness).
 
+## Агентные команды курсов (tooling-class)
+- [[uap-course-agent-team]] — 14-агентная opencode-команда для `uap-reverse-engineering-course`
+  (флагманского капстона ASRP). Создана CEO Денисом Банченко 2026-08-04. Live-агенты:
+  `courses/uap-reverse-engineering-course/.opencode/agent/`; каталог: `agents/README.md`;
+  план: `docs/uap-course-build/CURRICULUM-MASTER-PLAN.md`; open-data crawler: `tools/ingest/`.
+  Наследует паттерн `prp-happiness-formula-course` и `Oncology_Treatment_Practical_Research`.
+
 > Тулинг `asrp-courses` / `course-kit` — код, вне памяти (см. §4.2 `docs/06`).
 
 ## TO VERIFY (harvest 2026-07-11)
