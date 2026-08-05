@@ -4,7 +4,7 @@ title_ru: "Индекс — мастер-каталог"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-20
+updated: 2026-08-05
 ---
 
 # index.md — курируемый мастер-каталог
@@ -21,6 +21,7 @@ MOC: [Cluster — Education](./maps/clusters/education.md)
 - [[arcanum12th-education]] — Arcanum12th.education
 - [[arcanum12th-bot]] — Arcanum12th_BOT
 - [[tiktok-arcanum12th]] — TikTok @arcanum12th
+- [[uap-course-agent-team]] — UAP Course Agent Team
 - [[youtube-arcanum12th]] — YouTube @Arcanum12th
 
 ### 🔬 Science
@@ -309,9 +310,10 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[youtube-asrptech]] — YouTube @ASRPtech
 - [[youtube-arcanum12th]] — YouTube @Arcanum12th
 
-### Контент-тулинг (3)
+### Контент-тулинг (4)
 - [[dohoo]] — DOHOO — multi-platform publisher class
 - [[pinterest-hourly-automation]] — Pinterest hourly-automation — SEO discovery class
+- [[uap-course-agent-team]] — UAP Course Agent Team
 - [[vidrush]] — Vidrush — AI production class
 
 ### Юрлица (3)
