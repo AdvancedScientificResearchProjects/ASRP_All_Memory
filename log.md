@@ -491,3 +491,6 @@ updated: 2026-07-19
   fine-grained PAT с read-доступом к приватным репо; guard-шаг делает workflow no-op, если
   секрет не настроен, вместо падения). Ни `docs/`, ни entity-страницы, ни записи
   `.gitmodules` не тронуты — только новый `scripts/bump-submodules.py` и `.github/workflows/*`.
+
+## 2026-08-04 — ingest: uap-course-agent-team (tooling-class)
+Добавлена entity-страница `maps/entities/uap-course-agent-team.md` + wikilink в MOC `maps/clusters/education.md`. Сущность описывает 14-агентную opencode-команду для флагманского курса `uap-reverse-engineering-course` (создана CEO Денисом Банченко): live-агенты в `courses/uap-reverse-engineering-course/.opencode/agent/`, каталог `agents/README.md`, репо-контракт `AGENTS.md`, Wave-2 план `docs/uap-course-build/CURRICULUM-MASTER-PLAN.md`, open-data crawler `tools/ingest/harvest_sources.py`. Наследует паттерны prp-happiness-formula-course и Oncology. Related: [[arcanum12th-education]] [[denis-banchenko]] [[asrp-llc-florida]] [[asrp-too-pnir-kazakhstan]].
