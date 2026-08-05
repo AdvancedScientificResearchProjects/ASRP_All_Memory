@@ -11,7 +11,7 @@ updated: 2026-08-04
 
 # UAP Course Agent Team / Команда агентов курса UAP
 
-**Метаданные:** kind=opencode subagent team (14 agents) · created for `uap-reverse-engineering-course`
+**Метаданные:** kind=opencode subagent team (**24 agents**) · created for `uap-reverse-engineering-course`
 **Что:** Multi-agent team that builds ASRP's flagship capstone course on UAP reverse engineering.
 **Кто создал:** Founder & CEO **Denis Y. Banchenko** (по инициативе и под руководством).
 
@@ -22,11 +22,14 @@ prerequisite ladder. Inherits the proven quality loop from `prp-happiness-formul
 (teacher→scientist→educator→critic→translator) and `Oncology_Treatment_Practical_Research`
 (16-agent medical team + `agent-improver`).
 
-## Состав (14)
-- **Core/meta:** `uap-orchestrator` · `critic` (≥8/10 to ship) · `agent-improver` · `repo-analyst`
-- **Pedagogy:** `education-expert` · `mit-specialist` · `student-psychologist`
-- **Domain experts:** `aerospace-engineer` · `physicist` · `materials-scientist` · `energy-electronics-engineer` · `darpa-defense-analyst`
-- **Research/history:** `web-researcher` (open-data crawler, `tools/ingest/`) · `fringe-science-historian` (Searl/Lazar/Chernobrov/Masters, open-record only)
+## Состав (24)
+- **Core/meta (4):** `uap-orchestrator` · `critic` (≥8/10 to ship) · `agent-improver` · `repo-analyst`
+- **Pedagogy & integration (4):** `education-expert` · `mit-specialist` · `student-psychologist` · `prerequisite-bridge-architect`
+- **Engineering/instrumentation (4):** `aerospace-engineer` · `physicist` · `materials-scientist` · `energy-electronics-engineer`
+- **Defence/intelligence (2):** `darpa-defense-analyst` · `black-programs-analyst`
+- **Frontier physics (3):** `interstellar-astrodynamicist` · `chrono-physicist` · `multiverse-physicist`
+- **Patents — global + by country (4):** `global-patent-analyst` · `iran-research-analyst` · `china-research-analyst` · `russia-eurasia-research-analyst`
+- **Research & history (3):** `web-researcher` (open-data crawler, 24 families/69 seeds) · `fringe-science-historian` · `embedded-firmware-reverser`
 
 ## Где живёт
 - **Live agents:** `$ROOT/courses/uap-reverse-engineering-course/.opencode/agent/`
