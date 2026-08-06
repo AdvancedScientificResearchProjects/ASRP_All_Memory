@@ -11,7 +11,7 @@ updated: 2026-08-04
 
 # UAP Course Agent Team / Команда агентов курса UAP
 
-**Метаданные:** kind=opencode subagent team (**31 agents**) · created for `uap-reverse-engineering-course`
+**Метаданные:** kind=opencode subagent team (**52 agents**) · created for `uap-reverse-engineering-course`
 **Что:** Multi-agent team that builds ASRP's flagship capstone course on UAP reverse engineering.
 **Кто создал:** Founder & CEO **Denis Y. Banchenko** (по инициативе и под руководством).
 
