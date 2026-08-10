@@ -36,7 +36,11 @@
 
 > «To the extent Works contain any knowledge, processes, methodologies, formats, or other types of intellectual property that were **possessed and owned by Consultant at the time it began to provide services** to the Company ("Consultant's Knowledge"), Consultant will retain ownership…»
 
-Первая статья серии опубликована публично в октябре 2025, до Effective Date. Покрывает ли оговорка производные материалы, опирающиеся на неё? Достаточна ли публикация до найма как доказательство «possessed and owned».
+Первая статья серии — «Voice AI Systems Powered by Jambonz: From Telephony to Human–Machine Dialogue» — опубликована на Medium **21 октября 2025**, за 14 дней до Effective Date. Дата видна на странице.
+
+Вопросы: покрывает ли оговорка производные материалы, опирающиеся на неё; достаточна ли публикация до найма как доказательство «possessed and owned»; и — существенно — **не подрывает ли аргумент узость окна в две недели**, если между сторонами были переговоры, пробные работы или переписка до 21 октября. Если контакт начался раньше публикации, они смогут утверждать, что услуги фактически уже оказывались. Нужно проверить переписку за октябрь 2025 и, если контакт был раньше, оценить, насколько это ослабляет позицию.
+
+Отмечаем отдельно: §6(a) охватывает созданное «during the Term», поэтому на эту статью он не распространяется — в отличие от трёх остальных.
 
 ### 4. Применимое право — противоречие внутри договора
 
