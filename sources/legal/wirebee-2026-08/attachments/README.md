@@ -3,6 +3,7 @@
 | # | File | Notes |
 |---|---|---|
 | 1 | `ASRP-1-article-corrected-EN-RU.pdf` | The article with the identified names removed |
+| 1 | `ASRP-1-article-corrected-EN.md` / `-RU.md` | The same text as markdown, easier to mark up |
 | 2 | `ASRP-2-portfolio-anonymised-EN-RU.pdf` | Client not named, industry not identified |
 | 3 | `ASRP-3-portfolio-wirebee-named-EN-RU.pdf` | The same text with WireBee named |
 | 4 | `ASRP-4-consent-to-publication-EN-RU.pdf` | For signature, English and Russian in one document |
