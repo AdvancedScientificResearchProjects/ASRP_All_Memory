@@ -24,10 +24,11 @@ studies were withdrawn from the public repository pending that consent
 rather than left up while the question is open.
 
 They were replaced by a single consolidated, fully anonymised case
-(`cloud-telephony-platform`), which was published to the public repository
-on 9 August 2026. Written consent for it under clause 8.8 is being sought,
-and the letter of 10 August states plainly that it is already published and
-offers to change or withdraw it on request.
+(`cloud-telephony-platform`). It was merged to the main branch of the
+public repository on 9 August 2026 and was reachable for some hours; the
+repository was then made private, and the entry is not publicly accessible.
+Written consent for it under clause 8.8 is being sought, and the repository
+is to stay private until that consent is given.
 
 ## What is not here
 
