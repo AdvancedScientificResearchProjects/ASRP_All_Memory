@@ -2,12 +2,25 @@
 
 | # | File | Notes |
 |---|---|---|
-| 2 | `2-portfolio-anonymised-EN-RU.pdf` | The entry as published: client not named, industry not identified |
-| 3 | `3-portfolio-wirebee-named-EN-RU.pdf` | The same text with WireBee named |
-| 4 | `4-consent-to-publication-EN-RU.pdf` | For signature, English and Russian in one document |
+| 2 | `ASRP-2-portfolio-anonymised-EN-RU.pdf` | Client not named, industry not identified |
+| 3 | `ASRP-3-portfolio-wirebee-named-EN-RU.pdf` | The same text with WireBee named |
+| 4 | `ASRP-4-consent-to-publication-EN-RU.pdf` | For signature, English and Russian in one document |
+| 5 | `ASRP-5-reference-Temnorod.pdf` | One page, for signature |
+| 6 | `ASRP-6-reference-Vatamanuk.pdf` | One page, for signature |
+| 7 | `ASRP-7-reference-Boruz.pdf` | One page, for signature |
 
 Attachment 1 — the article, for marking under section 3 of the letter — is
 not here; export it from the platform where it was published.
+
+Files carry an `ASRP-` prefix and the attachment number from the letter, so
+they stay identifiable and in order once saved on the recipient's side.
+
+## The reference letters
+
+One file per signatory, each a reference for ASRP as a firm rather than for an
+individual, each on a single page with a signature line. Separate files so a
+signer reads only their own text, and so a refusal by one does not carry the
+others with it. Nothing in them is marked as a draft.
 
 ## How variant 3 differs from variant 2
 
@@ -33,15 +46,17 @@ English.
 Source: `../consent-to-publication-bilingual.md`. The single-language
 version it replaces stays in `../consent-to-publication.md`.
 
-All three attachments are bilingual: one file each, English and Russian
-together, so the signer reads in their own language and there is one
-document to sign rather than a pair.
+The portfolio entries and the consent are bilingual: one file each, English and
+Russian together, so the reader takes whichever language they prefer and there is
+one document rather than a pair. Navigation and section headings are bilingual in
+a single table, not repeated once per language. The reference letters are English,
+since they are written to be shown to third parties.
 
 ## Rebuilding
 
 Sources are `projects/cloud-telephony-platform/` on `main` of
 `asrp-portfolio-public` for the anonymised variant, and
-`3-portfolio-wirebee-named-source.md` here for the named one. Both are
+`ASRP-3-portfolio-wirebee-named-source.md` here for the named one. Both are
 already interleaved English and Russian, so render them directly with
 `scripts/build_pdf.py` — do not run `split_lang.py`, which would produce
 single-language versions. Build from a directory containing a `meta.yaml`
