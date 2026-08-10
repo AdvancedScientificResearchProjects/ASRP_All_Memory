@@ -4,7 +4,7 @@
 |---|---|---|
 | 2 | `2-portfolio-anonymised-EN.pdf` / `-RU.pdf` | The entry as published: client not named, industry not identified |
 | 3 | `3-portfolio-wirebee-named-EN.pdf` / `-RU.pdf` | The same text with WireBee named |
-| 4 | `4-consent-to-publication.pdf` | For signature |
+| 4 | `4-consent-to-publication-EN-RU.pdf` | For signature, English and Russian in one document |
 
 Attachment 1 — the article, for marking under section 3 of the letter — is
 not here; export it from the platform where it was published.
@@ -21,6 +21,17 @@ the footer attributes the work to WireBee.
 The industry is not restored, and no vendor, table, tool, or
 configuration name is reintroduced. Both variants were checked against
 the five items identified in WireBee's notice — none appears in either.
+
+## The consent document
+
+Bilingual, clause by clause: each provision in English then in Russian.
+Clause 8 states that the English text prevails on any discrepancy, which a
+bilingual instrument needs — without it a translation difference becomes a
+dispute of its own. English prevails because the Agreement itself is in
+English.
+
+Source: `../consent-to-publication-bilingual.md`. The single-language
+version it replaces stays in `../consent-to-publication.md`.
 
 ## Rebuilding
 
