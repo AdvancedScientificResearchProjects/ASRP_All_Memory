@@ -1,0 +1,32 @@
+# Attachments to the letter of 10 August 2026
+
+| # | File | Notes |
+|---|---|---|
+| 2 | `2-portfolio-anonymised-EN.pdf` / `-RU.pdf` | The entry as published: client not named, industry not identified |
+| 3 | `3-portfolio-wirebee-named-EN.pdf` / `-RU.pdf` | The same text with WireBee named |
+| 4 | `4-consent-to-publication.pdf` | For signature |
+
+Attachment 1 — the article, for marking under section 3 of the letter — is
+not here; export it from the platform where it was published.
+
+## How variant 3 differs from variant 2
+
+By naming the client, and by nothing else. The engineering text is
+identical line for line. Four passages change: the byline gains
+**Client: WireBee Inc.**; the notice at the top reads "published with the
+client's consent" instead of "anonymized"; the FAQ question "why is the
+client not named" becomes "what is deliberately not published here"; and
+the footer attributes the work to WireBee.
+
+The industry is not restored, and no vendor, table, tool, or
+configuration name is reintroduced. Both variants were checked against
+the five items identified in WireBee's notice — none appears in either.
+
+## Rebuilding
+
+Sources are `projects/cloud-telephony-platform/` on `main` of
+`asrp-portfolio-public` for the anonymised variant, and
+`3-portfolio-wirebee-named-source.md` here for the named one. Render with
+`scripts/split_lang.py` followed by `scripts/build_pdf.py`, from a
+directory containing a `meta.yaml` with `org: asrp` so the letterhead
+resolves.
