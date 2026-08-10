@@ -4,7 +4,9 @@
 
 ## Что изменено против июльской редакции и почему
 
-**Boruz исключён.** Он подписант ICA № 113 со стороны WireBee и автор претензии. Июльское письмо 2a просило его засвидетельствовать подписью ровно тот технический материал, который он объявил производным от их закрытого кода. Он откажет — и это лучший исход; худший в том, что просьба прочитается как попытка получить письменное признание обходным путём.
+**Boruz включён по вашему решению, но в отдельной редакции.** Он подписант ICA № 113 со стороны WireBee и автор претензии. Июльское письмо просило его засвидетельствовать подписью ровно тот технический материал, который он объявил производным от их закрытого кода — этого в новой редакции нет вовсе.
+
+Его письма намеренно короче остальных и не содержат ни одной технической детали, ни описания подсистем, ни оценок архитектуры: только характер работы и отношение к сотрудничеству. Подписать такой текст можно, не входя в противоречие с собственной претензией, — и в этом весь смысл правки. Если он откажет, отказ не тянет за собой остальные два подписанта.
 
 **Техническая конкретика убрана.** До претензии она делала письма правдоподобными. Сейчас каждая деталь — повод вычеркнуть, поспорить или отказать целиком. Ушли: Redis и распределённая блокировка, четыре канала, reaper, ring-all, корреляция звонков, история «выпустили — откатили — перестроили». Осталось то, что письмо и должно свидетельствовать: качество, надёжность, самостоятельность, характер сотрудничества.
 
@@ -24,8 +26,9 @@
 |---|---|---|
 | Andre Temnorod | Co-founder & CEO | B2B-референс + персональное |
 | Evgeniy Vatamanuk | Product Owner | B2B-референс + персональное |
+| Alexandru Boruz | Co-founder & CTO | B2B-референс + персональное, сокращённая редакция |
 
-Голоса намеренно разные — бизнес и продукт, — чтобы набор читался как две независимые точки зрения, а не как один шаблон. В сопроводительном письме сказано, что черновики написаны для правки, а не для принятия как есть: это снижает сопротивление подписи.
+Голоса намеренно разные — бизнес, продукт и техника, — чтобы набор читался как независимые точки зрения, а не как один шаблон. Каждое письмо самостоятельно: отказ одного подписанта не обесценивает остальные. В сопроводительном письме сказано, что черновики написаны для правки, а не для принятия как есть: это снижает сопротивление подписи.
 
 ---
 
@@ -108,3 +111,41 @@ I recommend Mykhailo highly for roles at the intersection of product and enginee
 Sincerely,
 Evgeniy Vatamanuk
 Product Owner, WireBee Inc.
+
+---
+
+# 3. Alexandru Boruz — Co-founder & CTO
+
+Сокращённая редакция. Ни одной технической детали: он автор претензии по техническому содержанию, и любое описание систем в письме за его подписью создаёт противоречие с его собственной позицией. Здесь только то, что он может подтвердить, не отступая от неё.
+
+## 3a. B2B cooperation reference
+
+To whom it may concern,
+
+I am Alexandru Boruz, Co-founder and CTO of WireBee Inc., which operates a cloud telephony platform. Kapustin Mykhailo dba Advanced Scientific Research Projects Ltd. ("ASRP") worked with WireBee as an external engineering partner from November 2025 until the cooperation concluded on 10 July 2026. I was the technical counterpart on our side, and my contact throughout was Mykhailo Kapustin, ASRP's technical lead.
+
+ASRP took on work that was technically demanding and, at the outset, not fully specified. They operated with real autonomy, needed little direction, and were disciplined about reliability in a domain where reliability is what the customer actually buys. Where they judged an approach to be wrong, they said so and changed it rather than defending it — which I value more in an engineering partner than being right the first time. They documented how systems behaved more thoroughly than most teams do.
+
+This letter may be shown to third parties, including prospective clients, partners, and investors.
+
+I recommend ASRP for technically demanding engineering work.
+
+Sincerely,
+Alexandru Boruz
+Co-founder & CTO, WireBee Inc.
+
+## 3b. Letter of recommendation — Mykhailo Kapustin
+
+To whom it may concern,
+
+I am Alexandru Boruz, Co-founder and CTO of WireBee Inc. I was the technical counterpart to Mykhailo Kapustin from November 2025 until July 2026, and I reviewed the work delivered for our platform.
+
+Mykhailo is a strong systems thinker. He took on ambiguous, high-stakes problems, made sound tradeoffs, and owned them end to end. He had the discipline to discard an implementation he judged unsound and rebuild it properly rather than defend it. He communicated clearly, required minimal supervision, and documented his work unusually well.
+
+This letter may be shown to third parties.
+
+I recommend Mykhailo for senior, staff, or technical-lead engineering roles.
+
+Sincerely,
+Alexandru Boruz
+Co-founder & CTO, WireBee Inc.
