@@ -2,15 +2,13 @@
 
 | # | File | Notes |
 |---|---|---|
+| 1 | `ASRP-1-article-corrected-EN-RU.pdf` | The article with the identified names removed |
 | 2 | `ASRP-2-portfolio-anonymised-EN-RU.pdf` | Client not named, industry not identified |
 | 3 | `ASRP-3-portfolio-wirebee-named-EN-RU.pdf` | The same text with WireBee named |
 | 4 | `ASRP-4-consent-to-publication-EN-RU.pdf` | For signature, English and Russian in one document |
 | 5 | `ASRP-5-reference-Temnorod.pdf` | One page, for signature |
 | 6 | `ASRP-6-reference-Vatamanuk.pdf` | One page, for signature |
 | 7 | `ASRP-7-reference-Boruz.pdf` | One page, for signature |
-
-Attachment 1 — the article, for marking under section 3 of the letter — is
-not here; export it from the platform where it was published.
 
 Files carry an `ASRP-` prefix and the attachment number from the letter, so
 they stay identifiable and in order once saved on the recipient's side.
