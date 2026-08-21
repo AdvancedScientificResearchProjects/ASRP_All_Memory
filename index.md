@@ -4,7 +4,7 @@ title_ru: "Индекс — мастер-каталог"
 type: moc
 lang: en
 status: verified
-updated: 2026-08-06
+updated: 2026-08-21
 ---
 
 # index.md — курируемый мастер-каталог
@@ -344,6 +344,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [ADR-0001 — Second Memory Repository](./decisions/ADR-0001-second-memory-repository.md)
 - [ADR-0002 — Canonical Writable Layer & Derived Graph](./decisions/ADR-0002-canonical-writable-layer.md)
 - [ADR-0003 — Research method: map→adversarial-verify + model-routing](./decisions/ADR-0003-research-method.md)
+- [ADR-0004 — Ecosystem access model: one Person, product-local Grants, permissions in code](./decisions/ADR-0004-ecosystem-access-model.md)
 - [Fable Second-Opinion Review of the Liveness Audit (2026-07-10)](./investigations/2026-07-10-fable-review.md)
 - [Liveness Audit — asrp.memory (2026-07-10)](./investigations/2026-07-10-liveness-audit.md)
 - [Ecosystem Relations Mapping — 5 Private Study Hubs (2026-07-11)](./investigations/2026-07-11-ecosystem-relations-mapping.md)
