@@ -4,7 +4,7 @@ title_ru: "Индекс — мастер-каталог"
 type: moc
 lang: en
 status: verified
-updated: 2026-08-21
+updated: 2026-09-07
 ---
 
 # index.md — курируемый мастер-каталог
@@ -380,6 +380,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [CourseKit → SDK: a direction to capture (2026-07-19)](./investigations/2026-07-19-course-kit-sdk-concept.md)
 - [Fable work-plan for asrp.memory (2026-07-19)](./investigations/2026-07-19-fable-workplan.md)
 - [Readiness audit — canon health, backlog status, Phase-1 sibling repos (2026-07-19)](./investigations/2026-07-19-readiness-audit.md)
+- [Ecosystem access model — grounded research (2026-08-21)](./investigations/2026-08-21-access-model-research.md)
 - [Investigations — index & circulation status](./investigations/README.md)
 - [Work Log](./log.md)
 - [Memory Policy](./memory-policy.md)
@@ -394,7 +395,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 | `sources/courses-hub` | `none` | `7e75fc444e` | private — not fetched (update=none) |
 | `sources/ecosystem-map` | `checkout` | `cfd19407c1` | registered — not initialized |
 | `sources/knowledge/media-documents` | `none` | `e8fd2ce313` | private — not fetched (update=none) |
-| `sources/knowledge/arcanum12th-documents` | `none` | `e947188daf` | private — not fetched (update=none) |
+| `sources/knowledge/arcanum12th-documents` | `none` | `37c490ab12` | private — not fetched (update=none) |
 | `sources/knowledge/presentations` | `none` | `8cc4e636c4` | private — not fetched (update=none) |
 | `sources/knowledge/av-archive` | `none` | `96e42c57ff` | private — not fetched (update=none) |
 | `sources/knowledge/books` | `none` | `e742f7d027` | private — not fetched (update=none) |
