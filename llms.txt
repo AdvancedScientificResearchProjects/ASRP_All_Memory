@@ -43,6 +43,7 @@
 - [CourseKit → SDK: a direction to capture (2026-07-19)](./investigations/2026-07-19-course-kit-sdk-concept.md)
 - [Fable work-plan for asrp.memory (2026-07-19)](./investigations/2026-07-19-fable-workplan.md)
 - [Readiness audit — canon health, backlog status, Phase-1 sibling repos (2026-07-19)](./investigations/2026-07-19-readiness-audit.md)
+- [Ecosystem access model — grounded research (2026-08-21)](./investigations/2026-08-21-access-model-research.md)
 - [Investigations — index & circulation status](./investigations/README.md)
 - [Work Log](./log.md)
 - [Memory Policy](./memory-policy.md)
