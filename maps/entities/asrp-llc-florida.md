@@ -5,7 +5,7 @@ lang: en
 ids: {registry_url: "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC"}
 related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[body-food-patent]]", "[[linkedin-asrp-llc]]", "[[linkedin-asrp-second-company]]", "[[uspto-copyright-office]]", "[[darpa-baa-access]]", "[[tesla-business-program]]", "[[kyryl-zmiienko]]", "[[andrii-kryliuk]]", "[[aleksandr-gromyko]]", "[[affiliate-commission]]", "[[direct-sales-daat]]", "[[government-contracts]]", "[[research-grants]]", "[[crowdfunding-inspira-x]]", "[[asrp-group-ubo]]", "[[patrons]]", "[[investors-non-equity]]", "[[body-food-system]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-07-23
 ---
 
 # ASRP LLC (Florida)
@@ -13,6 +13,11 @@ updated: 2026-07-11
 **Метаданные:** jurisdiction=USA · Florida · registry=https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC · filed=2017-10-10
 
 **Что:** Advanced Scientific Research Projects LLC · Florida #L17000209665 · operational/commercial entity (Tesla Business Program, DARPA BAA, USD contracting)
+
+**Адрес (LIVE-verify Sunbiz 2026-07-23):** Principal/Mailing Address = 7901 4th St N, Ste 300, St. Petersburg, FL 33702, USA
+(changed 2026-02-28). ⚠️ Это адрес registered agent (**Registered Agents Inc**), НЕ офис ASRP —
+на этот же адрес указаны все 3 Authorized Members (Banchenko/Kapustin/Ovseannicova) и FEI/EIN
+**82-3065295**. Статус: ACTIVE (reinstated 2025-06-10).
 
 **Тип:** `legal-entity` (см. `_taxonomy.md`)
 

@@ -23,7 +23,7 @@ updated: 2026-07-19
 ## 2026-07-19 — Readiness audit (workflow) + Fable work-plan
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
-| [readiness-audit](2026-07-19-readiness-audit.md) | 3-параллельных-агента аудит (canon health / backlog / Phase-1 сиблинги) + Fable second-opinion | ✅ ingested | канон УЛУЧШИЛСЯ с 07-15 (broken links 27→19, orphans 31→26); подтверждён backlog всё ещё open (Inspira-X, Ф3, PII×4, BFS-ingest); Phase-1: git-history scrub НЕ выполнен на 2 репо (блокер) |
+| [readiness-audit](2026-07-19-readiness-audit.md) | 3-параллельных-агента аудит (canon health / backlog / Phase-1 сиблинги) + Fable second-opinion | ✅ ingested | канон УЛУЧШИЛСЯ с 07-15 (broken links 27→19, orphans 31→26); подтверждён backlog всё ещё open (Inspira-X, Ф3, PII×4, BFS-ingest); Phase-1: git-history scrub НЕ выполнен на 2 репо (блокер). ⚠️ Stale по `arcanum12th-documents`: scrub выполнен + repo ушёл PUBLIC 2026-07-24, см. [[log.md]]; `asrp.corporate-records` всё ещё блокирован |
 | [fable-workplan](2026-07-19-fable-workplan.md) | Секвенированный план работ от Fable | 🟡 partial | §1 agent-executable: title_ru×34 ✅, orphans 26→0 ✅ (lint-фикс — index.md уже покрывал, не понадобились новые MOC-файлы), BFS→commerce.md ✅ · §2 owner-батч из 4 решений — ждёт · §3 owner-only · §5 секвенирование |
 
 ## 2026-07-16 — Arcanum Landing Engine + BFS document analysis
