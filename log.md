@@ -4,13 +4,60 @@ title_ru: "Журнал работ"
 type: moc
 lang: ru
 status: verified
-updated: 2026-07-19
+updated: 2026-08-11
 ---
 
 # log.md — append-only журнал
 
 Датированный журнал ingest/изменений курируемого слоя. Только append, новые записи сверху.
 Не писать сюда транзиентное — только durable-вехи.
+
+- **2026-08-11 — сплошная реконсиляция GFS/GMS по всей организации; канон догнал cutover 2026-08-06.**
+  Журнал молчал с 2026-07-24 — 18 дней, полностью перекрывающих окно cutover; канон о нём ничего не знал.
+  Проведён обзор **220 репозиториев** + живых доменов + внешних реестров (Crossref ×5, Kazpatent,
+  US Copyright, Devpost, org-профиль): 10 параллельных кластеров + **4 адверсариальных прохода**.
+  Результат оформлен как **Трек 4 «Ecosystem Reconciliation»** в `Global_Forecasting_System_Study`
+  (артефакт для владельца: `analysis/gfs-gms-ecosystem-map.md`; копия в
+  `asrp.gfs-core/docs/research/2026-08-11-gfs-gms-ecosystem-map.md`).
+  **Что изменилось в каноне:** [[claims-ledger]] — новые строки **C9–C14**; `rnd.md` — дата-каветы к
+  [[gfs]], [[gms]], [[gfs-patent]] (Conflict Rule сработал: живой источник победил три утверждения
+  канона); `commerce.md` — перепроверка мёртвых доменов на 2026-08-11 (+3 новых NXDOMAIN, 2 парковки).
+  **Ключевое:** живой API GFS **не отдаёт ни одного analyze/forecast-маршрута** — `/gfs-api` выключен
+  в 410 как security-fix (неаутентифицированный прокси, ~77 маршрутов, приватный ключ в env), а
+  заменяющий модуль описан спекой и не построен → биллинг-плоскость без продуктовой. «5-pass» — не
+  число из кода: сосуществуют **пять** схем нумерации, «Pass 5» имеет пять референтов. Дизайн GMS кодом
+  не реализован (подтверждено адверсариально, охват измерим), **но** формулировку пришлось сузить:
+  реальный код подписи кошелька и расчёта против Polymarket есть — в betting-подсистеме `gfs-model`,
+  как фича GFS, без связи с Kapusta/GMS.
+  **Методологическая веха:** все четыре адверсариальных прохода вернули «частично опровергнуто» или
+  «сужено». Ни одна ключевая находка не пережила контакт без правки, и при этом ни одна не была ложной
+  по существу — все были **переоценены по охвату**. Аргумент за адверсариальный второй проход как норму.
+  ⚠️ Открыто: продовое значение `SELF_API_URL`/`GFS_MODEL_API_URL` в `asrp.tech-api` (решает, жива ли
+  вторая дверь к `/analyze`) — нужен доступ к серверу. Не закрыт также вопрос NCI SBIR / IONS.
+
+- **2026-07-24 — `arcanum12th-documents` ушёл в публичный доступ.** По итогам
+  [[2026-07-19-readiness-audit]] владелец закрыл оба блокера: (1) git-history scrub выполнен
+  (`git-filter-repo`, удалены `data/raw/documents_202606231336.json` +
+  `data/raw/documents_content_202606231336.json` из всех коммитов, force-push в `origin/main`,
+  подтверждено независимым bare-клоном с GitHub — старые SHA `1cb0718`/`8810a33`/`677ac2e`/`07eba1d`
+  более не существуют, новый tip `52709d9`); (2) Zelle-донат-email
+  (`zelle.notrhamerica.usa@gmail.com`) в `documents/philosophy-and-the-secret-meaning-donation/` —
+  owner-решение: оставить как есть (намеренно публичный реквизит, не PII-риск по мнению владельца).
+  Visibility flip `PRIVATE → PUBLIC` выполнен ([gh api](https://github.com/AdvancedScientificResearchProjects/arcanum12th-documents)).
+  **Очередь публикации сиблинг-репо уточнена:** `arcanum12th-documents` не значился в
+  исходной последовательности `Drift → Banchenko → GFS → Hyperbolic → Inspira-X → GMS` (это
+  project-очередь, не repo-очередь) — владелец решил выпустить его вне этой очереди, немедленно.
+  Остаются PRIVATE и всё ещё блокированы (см. [[2026-07-19-readiness-audit]] §3): `asrp.corporate-records`
+  (history scrub не выполнен), `asrp.press` (copyright-политика не решена); `asrp.research-hub`
+  ранее оценён как не-блокированный (частично public 7/7).
+
+- **2026-07-23 — ASRP LLC (Florida) почтовый адрес добавлен в канон (LIVE Sunbiz).** Пользователь
+  запросил адрес US-компании; прямой live-запрос к `search.sunbiz.org` по Document Number
+  L17000209665 дал Principal/Mailing/Registered-Agent address = 7901 4th St N Ste 300,
+  St. Petersburg, FL 33702, USA (changed 2026-02-28), FEI/EIN 82-3065295. Ранее в каноне был
+  только registry_url без физического адреса. ⚠️ Это адрес registered agent (Registered Agents
+  Inc), не операционный офис ASRP. Обновлено: `maps/entities/asrp-llc-florida.md`,
+  `materials/identifiers.md`.
 
 - **2026-07-20 — GFS Techstars Founder Catalyst 2026 deck сохранён.** Пользователь передал
   EN+RU PDF (заявочная презентация в Techstars Founder Catalyst 2026) → сохранены verbatim в

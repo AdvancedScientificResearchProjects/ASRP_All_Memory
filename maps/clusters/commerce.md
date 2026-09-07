@@ -104,6 +104,13 @@ hair-сделка расширяет HFAS в новую вертикаль (ко
 
 > ⚠️ Мёртвые домены: asrp.exchange (NXDOMAIN), asrp.market (NXDOMAIN), asrp.shop (TLS error) —
 > контент существует только как project-страницы asrp.tech.
+> **Re-checked 2026-08-11** (`dig`, два независимых резолвера; GFS study Трек 4): всё ещё мертвы, плюс
+> **NXDOMAIN также** `stock.asrp.tech`, `asrp.dance`, `asrp.fashion` (последние два перечислены как
+> «свойства ASRP» в футере-карте самой страницы `/projects/gms`). `kapusta.money` и `asrp.art` —
+> **парковочные страницы регистратора** (TLS на apex падает; `http://` → Namecheap URL-forward → `www`
+> → шаблон «has been recently registered»), т.е. зарегистрированы, но ни на что не указывают.
+> Живы и отвечают 200: `asrp.tech`, `asrp.science`, `asrp.media`, `arcanum12th.education`,
+> `globalforecastingsystem.store`.
 > ⚠️ Cortical Labs (income stream #8, blood-plasma route) — **`external-unverified`, downgrade 2026-07-14.**
 > Присутствует в 5 ASRP-авторских слоях (entities + ecosystem-map + research-hub + **публичный сайт**
 > chronology «переговоры 2025») — но **0 third-party/counterparty corroboration** (web) и **0 следов в
