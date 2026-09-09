@@ -5,7 +5,7 @@ type: moc
 lang: ru
 status: accepted
 related: ["[[ADR-0002-canonical-writable-layer]]", "[[ADR-0003-research-method]]"]
-updated: 2026-08-21
+updated: 2026-09-07
 ---
 
 # ADR-0004 — Модель доступа экосистемы
@@ -147,15 +147,42 @@ nullable-полями) не обобщается на курсы, платежи
 Пишет тот же код, что проверяет право. Отдельным заходом «добавить аудит ко всем мутациям» аудит не
 приезжает никогда — один вызов из 57 это доказал.
 
-### Инвариант 7: подпись асимметричная
+### Инвариант 7: подпись асимметричная с зафиксированными временами жизни
 
 RS256 + JWKS на asrp.tech. Подписывает только asrp.tech, остальные проверяют по публичному ключу.
 Общий `JWT_SECRET` уходит; переходный период — приём двух алгоритмов.
 
-### Инвариант 8: общего кода нет
+**Access token:** 15 минут, RS256, `alg` зафиксирован в заголовке, `iss=https://asrp.tech`, `aud=<product segment>`, `sub=asrpId`.
 
-Подход интегрируется в каждый репозиторий, отдельных «kit»-репозиториев и общих пакетов не
-создаётся. Держится инвариантом 5 (механика), а не документом.
+**Refresh token:** 30 дней, непрозрачный или JWT, ротируется при каждом использовании; обнаружение переиспользования отзывает сессию целиком.
+
+**Revocation:** проверка Employment/account-статуса при обновлении; сессионный kill при немедленном отзыве.
+
+**Легасные токены:** HS256-токены с общим секретом принимаются только внутри документированного окна dual-verify per сервис (report 08); окно закрывается per-сервис с гейтом.
+
+### Инвариант 8: общий механический слой `@asrp/panel-kit` (с ограничениями)
+
+**Исключение (гранулярно):** допускается единый **механический слой** `@asrp/panel-kit` для всех панелей экосистемы, со следующими ограничениями:
+
+**Разрешено в kit:**
+1. Design system primitives (`app/components/ui` parity layer — сегодня byte-identical форки через 3 панели).
+2. BFF seam: Nitro server-route contract, сессионные cookie-хелперы, token-vault-клиент.
+3. Access primitives: `useMe`/`can`, permission-driven nav-резолвер (static + codegen + runtime), default-deny маршрут middleware.
+4. Cross-cutting infra: i18n конфиг, адаптеры (pagination/media/content-sources), REST-клиент с единой точкой auth-хедера.
+5. **Panel generator/blueprint:** scaffold CLI + template (`create-panel <name> --segment <s> --host <h>`) поднимает рабочий скелет панели — config-driven wiring (навигация из permission-реестра, маршрут→право-карта, BFF-прокси, i18n-скелет) плюс **screen archetypes** (list, wizard-edit, preview, dashboard, moderation-queue) как параметризованные шаблоны. Новые панели **поднимаются из blueprint, не пишутся с нуля**; сгенерированный код становится product-owned в момент генерации; domain-виджеты остаются product-local.
+
+**Запрещено в kit:**
+- Любые domain entities/workflows (документы, states модерации, курсы, commerce).
+- Product permission-реестры и их seeds.
+- Product navigation-данные (kit предоставляет resolver, products предоставляют nav-модель).
+
+**Hard constraints:**
+- Consumers **зафиксировывают exact версии** (`@asrp/panel-kit@X.Y.Z`); без floating ranges, без `latest`.
+- Kit не знает о продуктах в рантайме; product-идентичность входит только как данные.
+- Kit-релизы additive-first; breaking changes требуют migration-note и scheduled consumer-bump PR.
+- Остальные инварианты ADR-0004 (default-deny, product-local Grants, BFF-токены server-side only) не затрагиваются и bind kit сам.
+
+Подход интегрируется в каждый репозиторий; отдельных монолитных kit-пакетов кроме `@asrp/panel-kit` не создаётся. Держится инвариантом 5 (механика) и версионированием пакета.
 
 ## Порядок внедрения
 
@@ -190,3 +217,30 @@ RS256 + JWKS на asrp.tech. Подписывает только asrp.tech, ос
 инвариант 2 (гранты в продуктах) начнёт стоить дороже центрального реестра — тогда пересматривать
 надо его, а не остальные. Если ролей в одном продукте станет больше ~15 и они начнут меняться чаще
 раза в месяц, инвариант 3 (роли как константы) стоит переоткрыть — переход дешёвый по построению.
+
+## Поправка 2026-09 (D3, D4, D5 — Unified Staff Panel program)
+
+**Статус:** добавлено 2026-09-07 в рамках Lane D3 (W0-G), реализация ADR-0004 amendment-draft.
+**Решение log:** `docs/plans/unified-staff-panel/00-decision-log.md` (D3 panel-kit exception, D4 token values, D5 partner track).
+
+### Инвариант 7 — дополнение: конкретные временные значения
+
+- **Access token:** 15 минут, RS256 (JWKS), `alg` зафиксирован в хедере, `iss=https://asrp.tech`, `aud=<product segment>`, `sub=asrpId`.
+- **Refresh token:** 30 дней, опаквая или JWT, ротируется при каждом использовании; обнаружение переиспользования отзывает сессию целиком.
+- **Revocation:** проверка Employment/account-статуса при обновлении; session kill при немедленном отзыве.
+- **Legacy tokens:** HS256-токены с общим секретом принимаются только в документированном окне dual-verify per сервис (report 08); окно закрывается per-сервис с гейтом.
+
+### Инвариант 8 — исключение: общий механический слой
+
+Исключение к исходному инварианту 8 («общего кода нет»): допускается единственный общий пакет **`@asrp/panel-kit`** как механический слой (design system, BFF seam, access primitives, infra), с жёсткими ограничениями:
+- **Разрешено:** design system primitives, BFF-контракт + token helpers, access primitives (`useMe`/`can`, nav-resolver, default-deny middleware), i18n и адаптеры, panel generator/blueprint (scaffold CLI + screen archetypes).
+- **Запрещено:** domain logic, product-specific entities/workflows, product permission-реестры, product navigation-данные.
+- **Constraints:** exact version-пиннинг у потребителей, kit без runtime-знания о продуктах, additive-first релизы, другие инварианты ADR-0004 не трогаются.
+
+### Partner JWT track (`PARTNER_JWT_SECRET`) — статус
+
+Объявлено legacy inbound trust для отставки: frozen (нет новых интеграций), обёрнуто в asrp.tech exchange во время миграции, удалено при cutover-complete. Нет отдельного ADR (решение D5).
+
+### asrp.tech feature flow: api-nest целевая точка
+
+Все ADR-0004 identity/token features для asrp.tech (Person read API, Employment, service tokens, JWKS, RS256) приземляются в `asrp-tech-core/api-nest`, не в legacy `api`. api-nest **не в продакшене** сегодня; его production-cutover управляется preserved shadow-and-cutover runbook, не этой программой. Пока api-nest pre-production, lanes, таргетирующие его, могут быть **merged автоматически координатором** после полного цикла (PR → critic review → post-fix verify, CI green). Production-deployment, production-DDL, и сам api-nest → production cutover остаются human-operated owner gates.
