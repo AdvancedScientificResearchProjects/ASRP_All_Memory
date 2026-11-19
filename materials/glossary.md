@@ -59,6 +59,19 @@ updated: 2026-11-19
 - **вх. № (входящий номер заявки Kazpatent)** — допрегистрационный номер (напр. 399693, 412106, 413554, 380648, «PCT 412362»); **не номер патента**
   и не регистрационный номер заявки вида `ГГГГ/NNNN.1`. См. [identifiers.md](identifiers.md) § Kazpatent.
 
+## Термины историй и нитей (добавлено 2026-11-19; одна строка + дом)
+Слова, которые `maps/stories/*`, `maps/threads/*` и `maps/company-overview.md` используют без определения. Определение здесь краткое; факты и статусы — на странице-доме.
+- **FBHFS — Fractal Biomedical Hyperbolic Field System** — название заявки Kazpatent KZ 2025/1095.1 (заявка, не выданный патент); зонтик гиперболической линии. Дом: [[fbhfs-patent]], [[hyperbolic-field-platform]], `maps/threads/fbhfs-hub.md`.
+- **гиперболическое поле (hyperbolic field, H-field)** — неионизирующее поле, чьё действие изучают малые эксперименты ASRP (плазма, дрожжи, растения); эффект не доказан и независимо не воспроизведён, параметры поля не раскрыты. Дом: [[hyperbolic-field-theory]], `maps/threads/hyperbolic-family.md`.
+- **каналы 17/19/21** — номера режимов H-поля в study-репо; набор и смысл каналов в репо разные (в статье — «software identifiers»). Дом: [[channel-19-21-taxonomy]], [[channel-17]]; см. также § Концепции выше.
+- **DAAT Crystal** — продуктовое имя «кристалла» на базе FBHFS; стек crystal+Inspira-X+neurointerface — **[заявлено]** сайтом, расшифровка названия DAAT в корпусе не найдена. Дом: [[daat-crystal]], [[hyperbolic-daat-crystal]], `maps/threads/inspira-drift-daat-stack.md`.
+- **перципиент** — человек, который по протоколу ECP «воспринимает» (описывает) цель/артефакт; в UAP-исследовании их 3, ослепление нарушено у 2 из 3. Дом: [[ecp-2026-04-04-session]], `maps/stories/uap-reverse-engineering.md`.
+- **ECP** — протокол сессий восприятия в UAP-репо (метка ECP-2026-04-04); результат (7 точных / 2 частичных / 1 промах из 10 параметров) без случайного baseline. Дом: [[ecp-2026-04-04-session]]; см. также § Концепции.
+- **SigLIP-скор кропа** — оценка модели SigLIP2 для обрезки (кропа) фото артефакта UAP-FRAG-001 («биологический/коралловый» 0,98); на полном фото классификатор не отличает окаменелость от небиологического двойника. Дом: `maps/studies/uap-reverse-engineering.md`, `maps/stories/uap-reverse-engineering.md`.
+- **Kapusta** — внутренний счётчик активности в сервисах ASRP (код: целочисленный баланс, +1 за опубликованный сон); «рейтинговый субстрат на QRL» — **[дизайн]**, не реализован. Дом: [[kapusta-money]], `maps/threads/kapusta-qrl.md`.
+- **Mental Object / QRL / DAAT-стек** — см. § Концепции (Mental Object, QRL) и строки выше. Дом: [[mental-object]], [[quantum-resistant-ledger]].
+- **самоопубликованный журнал (ASRP.science, ASRP Journal of Ontology & Complex Systems)** — собственное издание ASRP под Crossref-префиксом `10.66082`; рецензирование заявлено, но рецензентов, дат и ISSN в репо журнала нет — **не** писать «рецензируемый». Дом: [[asrp-science]], `maps/studies/asrp-science-journal.md`, [identifiers.md](identifiers.md) § DOI.
+
 ## Фундаментальные методы (именные)
 - **Banchenko Dream Synchronization Mnemonics** — мнемонический метод синхронизации снов
   (публикация #6 [[pub-dream-synchronisation]], dream-sync; OSF `mgpxn`).
