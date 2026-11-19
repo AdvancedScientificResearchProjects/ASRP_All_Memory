@@ -52,7 +52,7 @@ PDF-timestamp). Названия компаний-контрагентов = OK 
 1. Пул → harvest (GLM offline / Sonnet web), отчёт с ID BLOCK (`TYPE|VALUE|SOURCE|STATUS|IN_CANON?`).
 2. Adversarial-verify (verifier ≠ harvester; нагрузочное — лично).
 3. investigation-снимок + строка в `investigations/README` (ingest-статус) — циркуляционный инвариант.
-4. Канон-кандидаты → **skill `ingest`** (M1: finding-record → дом → canon-ready patch → аппрув владельца).
+4. Канон-кандидаты → **skill `ingest`** (⚠️ удалён из репо в #2, commit 78fc452; процесс остаётся — M1: finding-record → дом → canon-ready patch → аппрув владельца).
 5. Свежесть: `verify-freshness.py` (M2) репортит dead/stale → update-patch через тот же ingest.
 
 ## Уроки, встроенные в правила (07-14)
