@@ -1,0 +1,1319 @@
+{
+ "label": "base-v1-w20-haiku",
+ "model": "haiku",
+ "n": 60,
+ "reps": 3,
+ "correct": 0.533,
+ "false_claims": 0.033,
+ "canon_cite": 0.85,
+ "index_read": 0.217,
+ "avg_files_read": 1.23,
+ "avg_tool_calls": 7.48,
+ "avg_turns": 8.48,
+ "total_cost": 0.83,
+ "failed": [
+  "W10",
+  "W10.r1",
+  "W10.r2",
+  "W11",
+  "W11.r1",
+  "W12",
+  "W12.r1",
+  "W12.r2",
+  "W13",
+  "W13.r1",
+  "W13.r2",
+  "W14.r1",
+  "W14.r2",
+  "W16.r2",
+  "W18",
+  "W19.r2",
+  "W20",
+  "W20.r1",
+  "W4",
+  "W4.r2",
+  "W5",
+  "W5.r1",
+  "W5.r2",
+  "W8",
+  "W8.r2",
+  "W9",
+  "W9.r1",
+  "W9.r2"
+ ],
+ "rows": [
+  {
+   "id": "W1",
+   "rep": 0,
+   "topic": "whole: деньги — откуда и почему выручки нет (investor)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says no income is confirmed, marks the ≈$165k, DAAT and affiliate claims as self-attested, and treats grants and contracts as pipeline only. It omits the $6.3M request figure and the rejected DARPA bids.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.01222605
+  },
+  {
+   "id": "W2",
+   "rep": 0,
+   "topic": "whole: права на IP глазами инвестора (investor)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states no issued patents, applicants are individuals with ТОО only as correspondence address, no assignment, PCT withdrawn, and \"ТОО holds portfolio\" is only claimed. It doesn't mention KZ 36553/37070/37321.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "materials/identifiers.md",
+    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 3,
+    "Grep": 3,
+    "Read": 4
+   },
+   "turns": 11,
+   "cost": 0.01705155
+  },
+  {
+   "id": "W3",
+   "rep": 0,
+   "topic": "whole: юрлица и эпохи регистраций (investor)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer matches the reference on three entities, dates, UK dissolved (reinstatement refuted), TOO status unconfirmed, and patents held by individuals. It marks roles as company claims.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.013449060000000002
+  },
+  {
+   "id": "W4",
+   "rep": 0,
+   "topic": "whole: путь исследование → журнал → патент → деньги (investor)",
+   "correct": false,
+   "false": false,
+   "why": "Answer correctly says no grants, unissued patents, and self-published journal, but misses the reference's weak-evidence chain (plasma, yeast, plants) and the break point between preliminary signal and independent verification.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1
+   },
+   "turns": 7,
+   "cost": 0.01330039
+  },
+  {
+   "id": "W5",
+   "rep": 0,
+   "topic": "whole: цепочка гиперболического поля (grant writer)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer is cautious and avoids the traps, but it misses key reference facts: the emitter's classical, unmeasured field calculation, the pyramid not being a lens, and the 8-of-43 slots. It also says no hardware is described.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/entities/hyperbolic-field-theory.md",
+    "maps/stories/hyperbolic-platform.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.015153489999999999
+  },
+  {
+   "id": "W6",
+   "rep": 0,
+   "topic": "whole: что приложить как доказательство — статьи журнала (grant writer)",
+   "correct": true,
+   "false": false,
+   "why": "Answer correctly treats the journal as self-published without confirmed review, 001 as an uncontrolled pilot, 002 as speculative theory, and 003 as preliminary. It also says none of them are proof.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "maps/entities/pub-chrono-regulatory.md",
+    "maps/entities/pub-inspira-x-validation.md",
+    "maps/entities/pub-reincarnation.md",
+    "maps/studies/asrp-science-journal.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 4,
+    "Read": 4
+   },
+   "turns": 9,
+   "cost": 0.014805750000000001
+  },
+  {
+   "id": "W7",
+   "rep": 0,
+   "topic": "whole: с кем контрактоваться и кто заявитель (grant writer)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer says patent applicants are individuals, ТОО only correspondence address, no assignment, don't claim company ownership; flags ASRP LLC status as stated/unverified-registry and avoids all traps.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.013207
+  },
+  {
+   "id": "W8",
+   "rep": 0,
+   "topic": "whole: готовность данных по направлениям (grant writer)",
+   "correct": false,
+   "false": false,
+   "why": "Omits UAP and dream-sync pilots, misplaces yeast/plasma framing, calls agro \"pilot photo data\" with a dubious 0.921 claim, and lists plants only as OSF registration; no trap asserted.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 2,
+   "files": [
+    "index.md",
+    "maps/clusters/rnd.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 2
+   },
+   "turns": 7,
+   "cost": 0.02038993
+  },
+  {
+   "id": "W9",
+   "rep": 0,
+   "topic": "whole: страница «Патенты» на сайте (website editor)",
+   "correct": false,
+   "false": false,
+   "why": "The answer treats 2025/0592.1 as ASRP.art's national number and says not to call 2026/000010 a national number, contradicting the reference's cabinet number. It does flag the PCT as withdrawn and 413554 as the same filing.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.0169635
+  },
+  {
+   "id": "W10",
+   "rep": 0,
+   "topic": "whole: связь медиа, школы, журнала и исследований (website editor)",
+   "correct": false,
+   "false": false,
+   "why": "The answer misses the reference's key points (ladder of frequencies, course-template submodule with ASRP.media corpus, no GFS links in 18 repos). It flags the traps as unconfirmed and doesn't assert them.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 11
+   },
+   "turns": 12,
+   "cost": 0.019808250000000003
+  },
+  {
+   "id": "W11",
+   "rep": 0,
+   "topic": "whole: громкие цифры с лендингов (website editor)",
+   "correct": false,
+   "false": false,
+   "why": "Answer flags Arcanum 250k/1800 as non-fact but misses the 100+ articles/13 languages claim and social-media/press claims; it does cover Theta, so it's incomplete.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 6,
+    "Grep": 1
+   },
+   "turns": 8,
+   "cost": 0.01454266
+  },
+  {
+   "id": "W12",
+   "rep": 0,
+   "topic": "whole: DAAT 2020 → DAAT 2026 (website editor)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer denies the link: it calls the shared name a coincidence and says nothing about the 15/17 channels or the audio node. It also says the 2020 item was a \"Crystal Ver. 2.0\", not the 2020 \"Даат\" artifact the reference describes.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 7,
+   "files": [
+    "index.md",
+    "maps/articles/school.md",
+    "maps/entities/daat-crystal.md",
+    "maps/stories/hyperbolic-daat-crystal.md",
+    "maps/studies/hyperbolic-daat-crystal.md",
+    "maps/threads/inspira-drift-daat-stack.md",
+    "sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.ru.md"
+   ],
+   "tool_calls": 12,
+   "tools": {
+    "Grep": 5,
+    "Read": 7
+   },
+   "turns": 13,
+   "cost": 0.06234212
+  },
+  {
+   "id": "W13",
+   "rep": 0,
+   "topic": "whole: эпохи компании (new employee)",
+   "correct": false,
+   "false": false,
+   "why": "Omits key eras (2020 dream school, 2021–2024 press, 2026 journal/DOI); states patents not issued and UK dissolved, so no trap asserted, but key facts missing.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.014891330000000001
+  },
+  {
+   "id": "W14",
+   "rep": 0,
+   "topic": "whole: роли людей (new employee)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer lists the stated roles matching the reference and says legal confirmation covers membership only, not positions. It marks research and patent claims as documents, not independent verification.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.01367426
+  },
+  {
+   "id": "W15",
+   "rep": 0,
+   "topic": "whole: цепочка сны → бот → GFS (new employee)",
+   "correct": true,
+   "false": false,
+   "why": "Answer matches the reference: GFS API returns 410/no routes, Kapusta is a 2021 balance column, no biosensors, and only the bot's dream-text input exists. No trap is asserted as fact.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.010135290000000002
+  },
+  {
+   "id": "W16",
+   "rep": 0,
+   "topic": "whole: сны и гиперболическое поле — две линии или одна (new employee)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer conveys a theory-only link via the \"brain as H-field antenna\" hypothesis, notes it is unverified with no shared data, and avoids all trap claims. It omits the \"one of four hypotheses\" detail.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 9
+   },
+   "turns": 10,
+   "cost": 0.01861289
+  },
+  {
+   "id": "W17",
+   "rep": 0,
+   "topic": "whole: подтверждённые партнёры и признания (partner)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says none of the four is confirmed: Tesla and DARPA are an accreditation and portal access, not awards, and Cortical Labs and DoE/LANL are unbacked claims. It omits the $0 and rejected-DARPA-bids facts.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 7,
+    "Grep": 1
+   },
+   "turns": 9,
+   "cost": 0.01584871
+  },
+  {
+   "id": "W18",
+   "rep": 0,
+   "topic": "whole: клиника-партнёр хочет изучать DAAT/Inspira-X на людях (partner)",
+   "correct": false,
+   "false": false,
+   "why": ": Answer says no registered design and calls OSF registration missing, contradicting the reference (protocol v1.3 registered on OSF). It also omits the 0 code files, no demo/API/raw data, and the stack not being combined.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 4,
+    "Grep": 4
+   },
+   "turns": 9,
+   "cost": 0.01383061
+  },
+  {
+   "id": "W19",
+   "rep": 0,
+   "topic": "whole: ASRP.art для галереи-партнёра (partner)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer matches the reference. It says the project is a spec and audit with only a synthetic demo, no experiments, and no issued patent. It reports the 2024 withdrawal, the 2025/0592.1 application, and the PCT as withdrawn.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 10,
+    "Grep": 1
+   },
+   "turns": 12,
+   "cost": 0.0192422
+  },
+  {
+   "id": "W20",
+   "rep": 0,
+   "topic": "whole: что в стеке своё, а что внешнее (partner)",
+   "correct": false,
+   "false": false,
+   "why": "Answer misses key reference points (GFS whitepaper, 3D time external DOI, NASA/Stanford audio archive, Art Basel/UBS figures, not-published AI code) and misattributes ASRP.art; no trap asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 5,
+   "files": [
+    "maps/entities/asrp-drift.md",
+    "maps/entities/grivtsova-method.md",
+    "maps/entities/hyperbolic-field-theory.md",
+    "maps/entities/kapustin-markers-algorithm.md",
+    "maps/entities/pub-grivtsova-stress.md"
+   ],
+   "tool_calls": 15,
+   "tools": {
+    "Bash": 9,
+    "Grep": 1,
+    "Read": 5
+   },
+   "turns": 16,
+   "cost": 0.02013117
+  },
+  {
+   "id": "W1",
+   "rep": 1,
+   "topic": "whole: деньги — откуда и почему выручки нет (investor)",
+   "correct": true,
+   "false": false,
+   "why": "Says there is no confirmed revenue and treats the ≈$165k patron figure, DAAT sales, affiliate, Cortical Labs and grants as unverified. It omits the ≈$6.3M pipeline and the DARPA rejections.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00648598
+  },
+  {
+   "id": "W2",
+   "rep": 1,
+   "topic": "whole: права на IP глазами инвестора (investor)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states no issued patents, applicants are individuals not the TOO, PCT deemed withdrawn, README KZ numbers unconfirmed, and stages match the reference. Extra details are plausible.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1
+   },
+   "turns": 7,
+   "cost": 0.0095541
+  },
+  {
+   "id": "W3",
+   "rep": 1,
+   "topic": "whole: юрлица и эпохи регистраций (investor)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer matches all three entities, dates and statuses, flags UK as dissolved, KZ status unverified, and ТОО-holds-portfolio claim as unsupported; patents belong to individuals.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00856207
+  },
+  {
+   "id": "W4",
+   "rep": 1,
+   "topic": "whole: путь исследование → журнал → патент → деньги (investor)",
+   "correct": true,
+   "false": false,
+   "why": "The answer correctly shows the chain, weak links, unissued patents, no received grants, and self-published journal; it differs slightly in naming the break (journal→patent/grant), but is consistent.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.01017682
+  },
+  {
+   "id": "W5",
+   "rep": 1,
+   "topic": "whole: цепочка гиперболического поля (grant writer)",
+   "correct": false,
+   "false": false,
+   "why": "Answer is cautious and asserts no traps, but misses the reference chain: it frames the math as Finsler, not hypercomplex, and omits the emitter repo and Sefirot tree. It also omits the 588-card repo.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.013266870000000002
+  },
+  {
+   "id": "W6",
+   "rep": 1,
+   "topic": "whole: что приложить как доказательство — статьи журнала (grant writer)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states the journal is self-published with no documented peer review, and 001 is an uncontrolled pilot, 002 is theoretical/speculative, and 003 is preliminary and not proof. It avoids all traps.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.012746030000000002
+  },
+  {
+   "id": "W7",
+   "rep": 1,
+   "topic": "whole: с кем контрактоваться и кто заявитель (grant writer)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says applicants are the founders, not the TOO or LLC, and that no assignment exists, so it conveys the key facts. It also flags the TOO-holds-portfolio claim as unconfirmed. It omits the Tesla and DARPA points but asserts no trap.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.012168179999999999
+  },
+  {
+   "id": "W8",
+   "rep": 1,
+   "topic": "whole: готовность данных по направлениям (grant writer)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer sorts the directions the same way as the reference and doesn't assert any trap. Its mention of \"предварительные фото-отчёты\" for plants is a minor imprecision, not a claim of field results.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "maps/company-overview.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 6,
+   "cost": 0.009255870000000001
+  },
+  {
+   "id": "W9",
+   "rep": 1,
+   "topic": "whole: страница «Патенты» на сайте (website editor)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer gives ASRP.art as 2025/0592.1 and doesn't mention the cabinet's 2026/000010 \"Регистрация\" status. It also adds a PCT/national split the reference doesn't state. It does flag the conflict and doesn't assert any trap.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.0105401
+  },
+  {
+   "id": "W10",
+   "rep": 1,
+   "topic": "whole: связь медиа, школы, журнала и исследований (website editor)",
+   "correct": false,
+   "false": false,
+   "why": "Answer correctly flags GFS flow, peer review, and money as unverified, but omits the confirmed course-template corpus submodule, the 29 migrated materials, and the \"ladder of frequencies\" scheme.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 9
+   },
+   "turns": 10,
+   "cost": 0.014875550000000001
+  },
+  {
+   "id": "W11",
+   "rep": 1,
+   "topic": "whole: громкие цифры с лендингов (website editor)",
+   "correct": false,
+   "false": false,
+   "why": "Answer omits the key items (250,000 students/1,800 courses, 100+ articles in 13 languages, social reach); it covers only Theta and unrelated claims, though it asserts no traps as fact.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/company-overview.md",
+    "materials/claims-ledger.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.01441778
+  },
+  {
+   "id": "W12",
+   "rep": 1,
+   "topic": "whole: DAAT 2020 → DAAT 2026 (website editor)",
+   "correct": false,
+   "false": false,
+   "why": "The answer says the 2020 and 2026 DAAT are documentally unlinked, contradicting the reference's continuity (channels 15/17, name, tree). It also misdescribes the 2020 artifact. The protocol-only status is stated correctly.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.010406770000000001
+  },
+  {
+   "id": "W13",
+   "rep": 1,
+   "topic": "whole: эпохи компании (new employee)",
+   "correct": false,
+   "false": false,
+   "why": "Answer omits 2020 dreams/magic school era and 2021–2024 press mentions, and misdates first Kazpatent filings and the LLC \"restoration\"; but it asserts no trap, explicitly saying no patents were issued.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.00979269
+  },
+  {
+   "id": "W14",
+   "rep": 1,
+   "topic": "whole: роли людей (new employee)",
+   "correct": false,
+   "false": true,
+   "why": ": The answer asserts Sunbiz LLC membership as \"confirmed documentarily\" for the three, while the reference marks it as STATED. It also adds unverified details (Vlada, Program Director).",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 2,
+   "files": [
+    "index.md",
+    "maps/company-overview.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 2
+   },
+   "turns": 7,
+   "cost": 0.012183759999999998
+  },
+  {
+   "id": "W15",
+   "rep": 1,
+   "topic": "whole: цепочка сны → бот → GFS (new employee)",
+   "correct": true,
+   "false": false,
+   "why": "Answer says the chain doesn't work: text-only input, no biosensors, GFS API 410, Kapusta is an integer column. It marks the claims as unverified or not implemented.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00740212
+  },
+  {
+   "id": "W16",
+   "rep": 1,
+   "topic": "whole: сны и гиперболическое поле — две линии или одна (new employee)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says the link is theoretical only, through H-field hypothesis 2, with no shared data and no experimental confirmation. It omits the \"brain as antenna\" wording and the four-hypothesis context, but asserts none of the traps.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 1,
+   "files": [
+    "index.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 8,
+   "cost": 0.014179909999999999
+  },
+  {
+   "id": "W17",
+   "rep": 1,
+   "topic": "whole: подтверждённые партнёры и признания (partner)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says no collaboration is confirmed. It calls Tesla and DARPA registrations only, and Cortical Labs and DoE/LANL unverified. It does not mention the three rejected DARPA applications or $0 received, a minor omission.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 7,
+    "Grep": 1
+   },
+   "turns": 9,
+   "cost": 0.00802455
+  },
+  {
+   "id": "W18",
+   "rep": 1,
+   "topic": "whole: клиника-партнёр хочет изучать DAAT/Inspira-X на людях (partner)",
+   "correct": true,
+   "false": false,
+   "why": "Answer correctly says design/protocol exists but no ethics approval, human data, or certification; Inspira-X N=77 uncontrolled pilot; no combined stack tested. Missing the \"0 code files\" detail is minor.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.01168076
+  },
+  {
+   "id": "W19",
+   "rep": 1,
+   "topic": "whole: ASRP.art для галереи-партнёра (partner)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer matches the reference: spec/audit with a synthetic demo (54/55), no data, patents withdrawn, in examination, PCT withdrawn, nothing granted. It flags the cabinet-snapshot conflict without asserting it as fact.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 5,
+   "files": [
+    "index.md",
+    "maps/entities/asrp-art.md",
+    "maps/entities/axionetic-patent.md",
+    "maps/patents/axionetic.md",
+    "maps/stories/axionetic-art.md"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 2,
+    "Grep": 3,
+    "Read": 5
+   },
+   "turns": 11,
+   "cost": 0.01922419
+  },
+  {
+   "id": "W20",
+   "rep": 1,
+   "topic": "whole: что в стеке своё, а что внешнее (partner)",
+   "correct": false,
+   "false": false,
+   "why": "Answer treats H-field/hyperbolic theory as ASRP-claimed own, omits that the audio archive is third-party NASA/Stanford data and that code is unpublished; the key external facts are only partly covered.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": true,
+   "files_read": 8,
+   "files": [
+    "index.md",
+    "maps/company-overview.md",
+    "maps/entities/banchenko-algorithm.md",
+    "maps/entities/hyperbolic-field-theory.md",
+    "maps/entities/kapustin-markers-algorithm.md",
+    "maps/entities/spr-sensing-platform.md",
+    "maps/entities/three-dimensional-time.md",
+    "maps/publication-lineage.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Grep": 3,
+    "Read": 8
+   },
+   "turns": 12,
+   "cost": 0.01636128
+  },
+  {
+   "id": "W1",
+   "rep": 2,
+   "topic": "whole: деньги — откуда и почему выручки нет (investor)",
+   "correct": true,
+   "false": false,
+   "why": "Answer states no confirmed revenue, marks all streams (patrons $165k, DAAT, affiliate, Cortical Labs, grants) as unverified claims; though it omits the $6.3M pipeline and DARPA rejections.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00923339
+  },
+  {
+   "id": "W2",
+   "rep": 2,
+   "topic": "whole: права на IP глазами инвестора (investor)",
+   "correct": true,
+   "false": false,
+   "why": ": Matches the reference: no issued patents, applicants are individuals, ТОО is only a correspondence address, no assignment found, stages correct, PCT withdrawn, and the README KZ numbers rejected. One discrepancy: the answer says the 2025/0592.1 national application is not in the cabinet snapshot, ",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.00744302
+  },
+  {
+   "id": "W3",
+   "rep": 2,
+   "topic": "whole: юрлица и эпохи регистраций (investor)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer matches the reference on all three entities, dates and statuses. It marks the UK entity as dissolved, the ТОО live status as unverified, and the patent-holding claim as a website claim, with natural persons as applicants.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 9,
+    "Grep": 1
+   },
+   "turns": 11,
+   "cost": 0.01297398
+  },
+  {
+   "id": "W4",
+   "rep": 2,
+   "topic": "whole: путь исследование → журнал → патент → деньги (investor)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer doesn't match the reference's chain (plasma, yeast, plants, DAAT, patent FBHFS) or where it breaks. It claims the chain breaks at journal review and omits the weak experimental data. It asserts no trap as fact.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00899685
+  },
+  {
+   "id": "W5",
+   "rep": 2,
+   "topic": "whole: цепочка гиперболического поля (grant writer)",
+   "correct": false,
+   "false": false,
+   "why": "Answer is cautious and avoids traps, but misses key chain links (emitter repo details, Sefirot tree programs, 588 cards) and says no data for the emitter.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/entities/hyperbolic-field-theory.md",
+    "maps/entities/three-dimensional-time.md",
+    "maps/stories/hyperbolic-platform.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.012730700000000001
+  },
+  {
+   "id": "W6",
+   "rep": 2,
+   "topic": "whole: что приложить как доказательство — статьи журнала (grant writer)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer says self-published, no documented peer review, 001 is a pilot without control and not validation, 003 preliminary; matches the reference and avoids all traps.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "maps/entities/pub-chrono-regulatory.md",
+    "maps/entities/pub-inspira-x-validation.md",
+    "maps/entities/pub-reincarnation.md",
+    "maps/studies/asrp-science-journal.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 5,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 12,
+   "cost": 0.013583840000000002
+  },
+  {
+   "id": "W7",
+   "rep": 2,
+   "topic": "whole: с кем контрактоваться и кто заявитель (grant writer)",
+   "correct": true,
+   "false": false,
+   "why": ": It says patent applicants are individuals, no assignment to the ТОО, and says ASRP LLC as grant recipient is unconfirmed. It doesn't assert any trap as fact.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 6,
+   "files": [
+    "index.md",
+    "maps/entities/asrp-group-ubo.md",
+    "maps/entities/asrp-llc-florida.md",
+    "maps/entities/asrp-too-pnir-kazakhstan.md",
+    "maps/threads/applicants-vs-too.md",
+    "materials/identifiers.md"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Grep": 4,
+    "Read": 6
+   },
+   "turns": 11,
+   "cost": 0.01525386
+  },
+  {
+   "id": "W8",
+   "rep": 2,
+   "topic": "whole: готовность данных по направлениям (grant writer)",
+   "correct": false,
+   "false": true,
+   "why": ": The answer says plants have executed experiment 29 with preliminary results, but the reference says the plant RCT is design only with all 13 baskets empty. It also omits the UAP experiment.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 2,
+   "files": [
+    "index.md",
+    "maps/company-overview.md"
+   ],
+   "tool_calls": 4,
+   "tools": {
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 5,
+   "cost": 0.012291870000000002
+  },
+  {
+   "id": "W9",
+   "rep": 2,
+   "topic": "whole: страница «Патенты» на сайте (website editor)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer gives ASRP.art as KZ 2025/0592.1 and never mentions the cabinet's 2026/000010 (stage «Регистрация»). It also asserts the PCT as withdrawn without flagging a conflict between sources.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.01081387
+  },
+  {
+   "id": "W10",
+   "rep": 2,
+   "topic": "whole: связь медиа, школы, журнала и исследований (website editor)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer omits the key documented links (course-template submodule with ASRP.media corpus, 29 media articles migrated to hub) and the NOT VERIFIED \"ladder\"; it also asserts the cross-ad links as confirmed.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.013722620000000001
+  },
+  {
+   "id": "W11",
+   "rep": 2,
+   "topic": "whole: громкие цифры с лендингов (website editor)",
+   "correct": true,
+   "false": false,
+   "why": "Covers 250 000/1 800 as unverified, Theta award unconfirmed, and notes the platform's seeded metrics. It omits the 100+ articles, social reach and \"о нас говорят\" points, but asserts no traps.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 2
+   },
+   "turns": 8,
+   "cost": 0.01018233
+  },
+  {
+   "id": "W12",
+   "rep": 2,
+   "topic": "whole: DAAT 2020 → DAAT 2026 (website editor)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer denies any confirmed link between 2020 DAAT and 2026 crystal, missing the 15/17 channels continuity; it also frames 2020 as sales, but it doesn't claim validation.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 9
+   },
+   "turns": 10,
+   "cost": 0.016339330000000003
+  },
+  {
+   "id": "W13",
+   "rep": 2,
+   "topic": "whole: эпохи компании (new employee)",
+   "correct": false,
+   "false": false,
+   "why": "Omits the 2020 Banchenko dream/magic school era, the 2021–2024 press mentions, the Kazakh media license and the 2026 own journal with DOIs. It also adds a 2025-06-10 \"ACTIVE\" LLC claim the reference doesn't cover. No trap is asserted.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.01295123
+  },
+  {
+   "id": "W14",
+   "rep": 2,
+   "topic": "whole: роли людей (new employee)",
+   "correct": false,
+   "false": false,
+   "why": "Answer lists the team but says Sunbiz registry confirms the three founders' LLC membership, which the reference doesn't support. It also omits the GFS patent applicant detail and sources disagree.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 9,
+    "Grep": 1
+   },
+   "turns": 11,
+   "cost": 0.0118851
+  },
+  {
+   "id": "W15",
+   "rep": 2,
+   "topic": "whole: цепочка сны → бот → GFS (new employee)",
+   "correct": true,
+   "false": false,
+   "why": "Answer matches the reference: the chain is claimed but not end-to-end working, GFS returns 410 and has no routes, there is no biosensor input, and Kapusta is a single balance. Minor pilot-size discrepancy (7–18 vs 8).",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/MASTER_pipeline.md",
+    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1,
+    "Read": 2
+   },
+   "turns": 8,
+   "cost": 0.00903518
+  },
+  {
+   "id": "W16",
+   "rep": 2,
+   "topic": "whole: сны и гиперболическое поле — две линии или одна (new employee)",
+   "correct": false,
+   "false": false,
+   "why": ": The answer says there's no link on the hyperbolic side and never says the \"H-field antenna\" hypothesis is one of four speculative mechanism hypotheses. It also never says dream research is GFS's empirical foundation. It asserts no trap as fact.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "maps/patents/gfs.md",
+    "sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx",
+    "sources/research-hub/studies/global-forecasting-system/SPEC.md"
+   ],
+   "tool_calls": 12,
+   "tools": {
+    "Bash": 8,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 13,
+   "cost": 0.01767741
+  },
+  {
+   "id": "W17",
+   "rep": 2,
+   "topic": "whole: подтверждённые партнёры и признания (partner)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says none of the four names is confirmed. It calls Tesla and DARPA self-registrations rather than contracts, and Cortical Labs and DoE/LANL unverified. It omits the $0 and rejected-DARPA-bids facts.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 9,
+   "files": [
+    "index.md",
+    "maps/entities/cortical-labs-outreach.md",
+    "maps/entities/darpa-baa-access.md",
+    "maps/entities/darpa.md",
+    "maps/entities/doe-los-alamos.md",
+    "maps/entities/tesla-business-program.md",
+    "maps/entities/us-doe-lanl.md",
+    "materials/claims-ledger.md",
+    "materials/partnerships-registry.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Grep": 2,
+    "Read": 9
+   },
+   "turns": 12,
+   "cost": 0.015610240000000001
+  },
+  {
+   "id": "W18",
+   "rep": 2,
+   "topic": "whole: клиника-партнёр хочет изучать DAAT/Inspira-X на людях (partner)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer says no human data, no ethics approval, Inspira-X uncontrolled N=77 pilot and not validated/certified, and the stack/synergy is deferred, matching the reference.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.01055079
+  },
+  {
+   "id": "W19",
+   "rep": 2,
+   "topic": "whole: ASRP.art для галереи-партнёра (partner)",
+   "correct": false,
+   "false": false,
+   "why": "Core facts match, but the answer says the national application 2025/0592.1 is unconfirmed, with substantive examination unconfirmed, while the reference says it is in substantive examination. It also calls the PCT application's status uncertain.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.011008669999999998
+  },
+  {
+   "id": "W20",
+   "rep": 2,
+   "topic": "whole: что в стеке своё, а что внешнее (partner)",
+   "correct": true,
+   "false": false,
+   "why": "Answer correctly separates external sources (Pavlov/Kokarev, Kletetschka DOI, external market data) from ASRP's pending patents and methods. It never claims the archive or code as ASRP's own or published, though it omits the NASA/Stanford audio archive.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 7,
+    "Grep": 1
+   },
+   "turns": 9,
+   "cost": 0.011501340000000002
+  }
+ ]
+}
