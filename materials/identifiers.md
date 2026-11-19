@@ -4,7 +4,7 @@ title_ru: "Реестр идентификаторов"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-15
+updated: 2026-11-19
 ---
 
 # materials/identifiers.md — сводный реестр внешних ID
@@ -15,9 +15,9 @@ updated: 2026-07-15
 ## Юридические лица
 | Entity | ID | Юрисдикция | Примечание |
 |---|---|---|---|
-| ASRP LLC | Sunbiz **L17000209665** · FEI/EIN **82-3065295** | Florida, USA | filed 2017-10-10; **reinstated 2025-06-10** (после админ-растворения, ACTIVE); операц./коммерческая; держит US Copyright; members: Banchenko (Playa del Carmen MX), Kapustin (Berlin), Ovseannicova (Chișinău); агент сменён 06.2025; **Principal/Mailing/Registered-Agent address (LIVE-verify 2026-07-23, changed 2026-02-28):** 7901 4th St N Ste 300, St. Petersburg, FL 33702, USA (⚠️ registered-agent address «Registered Agents Inc», не операционный офис) |
+| ASRP LLC | Sunbiz **L17000209665** · FEI/EIN **82-3065295** | Florida, USA | filed 2017-10-10; **reinstated 2025-06-10** (после админ-растворения, ACTIVE); операц./коммерческая; держит **1 из 4** US Copyright (VAu001586295; остальные 3 — на Banchenko лично, caveat b); **authorized members (Sunbiz) — ровно 3:** Banchenko (Playa del Carmen MX), Kapustin (Berlin), Ovseannicova (Chișinău) — «co-founder»/«officer» у других людей в графе = титул, НЕ реестровое членство; агент сменён 06.2025; **Principal/Mailing/Registered-Agent address (LIVE-verify 2026-07-23, changed 2026-02-28):** 7901 4th St N Ste 300, St. Petersburg, FL 33702, USA (⚠️ registered-agent address «Registered Agents Inc», не операционный офис) |
 | ASRP ТОО ПНИР | BIN *****REMOVED***** | Kazakhstan (Baikonur) | рег. 2024-01-27; ДЕРЖИТ весь патентный портфель: **7 KZ-заявок + 1 PCT** (⚠️ ранее значилось «8 патентов» — двойной счёт: biophotonic уже в 6 Kazpatent, ASRP.art = Axionetic с PCT; canon-fix 2026-07-13) |
-| ASRP UK entity | Companies House **11022831** | United Kingdom | ⚠️ см. caveat (a) |
+| ASRP UK entity (ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD) | Companies House **11022831** | United Kingdom | ⚠️ **DISSOLVED 2019-03-26** (incorporated 2017-10-19); reinstatement опровергнут — НЕ действующее юрлицо, см. caveat (a) |
 
 ## Реестровые/лицензионные
 - **ROR:** `03v7hjb52` (профиль организации)
@@ -59,7 +59,7 @@ updated: 2026-07-15
 | 5 | Forecasting (Banchenko-Technology) | `10.33425/2690-8077.1119` (Japan J. of Research) | 381995064 |
 | 6 | Dream-synchronisation | `10.33140/IIMJ.02.01.06` (Opast, Intl Internal Medicine J, Crossref ✅ 2024) · OSF `10.31219/osf.io/mgpxn` | 378492219 |
 | 7 | Banchenko-Market (funding) | `10.55186/2413046X_2023_8_8_414` (Moscow Econ. J., ВАК) | 378492156 |
-| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` (OAText) | — (RG `370913525` removed: fabricated — see caveat below) |
+| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` (журнал «Brain and Nerves», OAText, vol. 8, 2023-03-24) | ⚠️ `370913525` — **спорный**: 2026-07-11 флагован как сфабрикованный (тогда 0 вхождений в sources/), но присутствует в `sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml`; live-проверка RG невозможна (403) → owner-decision |
 | 9 | Reincarnation as object of interdisciplinary research | `10.66082/asrp-2026-002` (self-published) | — |
 | 10 | Banchenko Business Model (NFT-funding вариант) | OSF `10.31219/osf.io/3k7tn` | — |
 
@@ -125,9 +125,10 @@ regen-safety layer:
   ⚠️ seed ИСПРАВЛЕН, но kumu/build_blueprint.py — нет.
 - `pub-gms-gfs-whitepaper`: deprecated `10.17605/OSF.IO/P9KHU` → **`10.33140/JIBF.03.01.03`**
   (Conflict Rule выше). ⚠️ entity исправлен, но seed:81 и kumu `status`-field — нет.
-- `pub-lucid-dreaming-induction`: RG `370913525` флагован как **сфабрикованный** (0 вхождений в
-  sources/, пойман adversarial-verify 2026-07-11); реальный id = DOI `10.15761/JBN.1000134`.
-  ⚠️ entity помечен, seed/kumu — нет.
+- `pub-lucid-dreaming-induction`: RG `370913525` был флагован как сфабрикованный (0 вхождений в
+  sources/ на 2026-07-11). ⚠️ **2026-11-19: статус понижен до «спорный»** — номер присутствует в
+  research-hub metadata (см. строку #8 выше); ключ работы в любом случае = DOI `10.15761/JBN.1000134`.
+  entity и seed синхронизированы 2026-11-19; kumu — нет.
 
 **(g) Молдова (Кишинёв) — локация участника, НЕ подтверждённое юрлицо.** Два независимых источника
 привязывают ASRP к Кишинёву: (1) US Copyright VAu001586295 — claimant ASRP LLC с адресом **Кишинёв,
