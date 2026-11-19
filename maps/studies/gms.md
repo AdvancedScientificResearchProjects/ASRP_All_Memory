@@ -4,7 +4,7 @@ title_ru: "Досье исследования — GLOBAL MENTAL SYSTEM STUDY / 
 type: moc
 lang: ru
 source: "sources/research-hub/studies/gms/README.md"
-related: ["[[gms]]", "[[asrp-exchange]]"]
+related: ["[[gms]]", "[[asrp-exchange]]", "[[mental-object]]"]
 status: draft
 updated: 2026-11-19
 ---

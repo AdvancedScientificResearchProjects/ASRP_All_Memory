@@ -121,6 +121,12 @@ hair-сделка расширяет HFAS в новую вертикаль (ко
 > Живы и отвечают 200: `asrp.tech`, `asrp.science`, `asrp.media`, `arcanum12th.education`,
 > `globalforecastingsystem.store`.
 
+## Сущности из харвеста источников (2026-11, draft)
+
+Добавлены из кандидатов харвеста публикаций и study-репозиториев; не из граф-seed, владельцем не утверждены.
+
+- [[osnova-gmbh]] — Публичный партнёр на asrp.tech/collaborations (контрактное сотрудничество)
+
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
 - [claims-ledger](../../materials/claims-ledger.md) — C4–C7 (деньги: founder-disclosed ≠ факт), C2 (Cortical Labs).

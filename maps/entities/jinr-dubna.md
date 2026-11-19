@@ -33,7 +33,7 @@ updated: 2026-07-11
 - [[jinr-dubna]] → *contradicts Lazar stability claim* → [[bob-lazar]] — `sources/research-hub/studies/uap-reverse-engineering/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:126`
 - [[jinr-dubna]] → *institutional context for* → [[uap-reverse-engineering]] — `sources/ecosystem-map/graph/README.md:98`
 - [[jinr-dubna]] → *source of interview for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13`
-- [[jinr-dubna]] → *synthesised element 115 (Moscovium) per article* → Bob Lazar — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9`
+- [[jinr-dubna]] → *synthesised element 115 (Moscovium) per article* → [[bob-lazar]] — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

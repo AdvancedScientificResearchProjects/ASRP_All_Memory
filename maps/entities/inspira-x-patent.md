@@ -33,7 +33,7 @@ updated: 2026-11-19
 
 Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- [[inspira-x-patent]] → *family context only for* → Hyperbolic_Field_Platform_Study — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48`
+- [[inspira-x-patent]] → *family context only for* → [[hyperbolic-field-platform]] — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48`
 - [[inspira-x-patent]] → *is primary patent application of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:280`
 - [[inspira-x-patent]] → *covers (provisional status)* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:23`
 - [[asrp-too-pnir-kazakhstan]] → *holds* → [[inspira-x-patent]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20`

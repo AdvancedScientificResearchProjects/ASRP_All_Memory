@@ -42,7 +42,7 @@ updated: 2026-07-11
 - [[inspira-x]] → *module of (architectural only, no data-flow)* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37`
 - [[asrp-drift]] → *borrows alpha-rhythm stress method from* → [[pub-grivtsova-stress]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:49`
 - [[asrp-drift]] → *borrows dream-sync method from* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:50`
-- [[asrp-drift]] → *uses as AI Prediction layer* → Kapustin Markers Algorithm — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:51`
+- [[asrp-drift]] → *uses as AI Prediction layer* → [[kapustin-markers-algorithm]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:51`
 - [[inspira-x]] → *module of (respiratory module)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:117`
 - [[asrp-drift]] → *claims to feed subsystem* → [[fbhfs-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:122`
 - [[asrp-drift]] → *claims to feed subsystem* → [[biophotonic-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:123`

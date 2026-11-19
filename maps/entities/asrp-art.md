@@ -41,7 +41,7 @@ updated: 2026-07-11
 
 Связи, заявленные в документах (показано 16 из 51; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- QTDSA → *lists as related repository* → [[asrp-art]] — `sources/research-hub/studies/qtdsa/README.md:359`
+- [[qtdsa]] → *lists as related repository* → [[asrp-art]] — `sources/research-hub/studies/qtdsa/README.md:359`
 - [[asrp-art]] → *objectifies SPR-certified states as Mental Objects into* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:77`
 - [[pub-gms-gfs-whitepaper]] → *PDF is stored in repo of* → [[asrp-art]] — `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:25`
 - [[asrp-art]] → *certifies ASC art objects for* → [[asrp-exchange]] — `sources/research-hub/studies/gms/analysis/asrp-exchange-product.md:57`

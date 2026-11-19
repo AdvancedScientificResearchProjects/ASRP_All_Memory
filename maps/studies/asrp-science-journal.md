@@ -4,7 +4,7 @@ title_ru: "Досье исследования — ASRP.science Documents / До
 type: moc
 lang: ru
 source: "sources/research-hub/journal/documents/README.md"
-related: ["[[asrp-science]]", "[[pub-inspira-x-validation]]"]
+related: ["[[asrp-science]]", "[[pub-inspira-x-validation]]", "[[pub-reincarnation]]", "[[pub-chrono-regulatory]]"]
 status: draft
 updated: 2026-11-19
 ---

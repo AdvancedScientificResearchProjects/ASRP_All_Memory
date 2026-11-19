@@ -30,7 +30,7 @@ updated: 2026-07-11
 Связи, заявленные в документах (показано 5 из 5; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[ecp-2026-04-04-session]] → *named as dataset of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42`
-- [[ecp-2026-04-04-session]] → *is identifier of plasma dataset in* → Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41`
+- [[ecp-2026-04-04-session]] → *is identifier of plasma dataset in* → [[pub-chrono-regulatory]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41`
 - [[ecp-2026-04-04-session]] → *validated against reference from* → [[denis-banchenko]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:27`
 - [[kyryl-zmiienko]] → *moderated* → [[ecp-2026-04-04-session]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:40`
 - [[ecp-2026-04-04-session]] → *reference places artifact in* → Tian Shan, Taraz (Kazakhstan) — `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:56`

@@ -35,13 +35,29 @@ def clean(s):
 
 def main():
     slugs = {f.stem for f in ENT.glob("*.md")}
+    # Имя из документа → slug через materials/aliases.md (точное совпадение алиаса или алиас — начало имени).
+    alias = []
+    for line in (ROOT / "materials" / "aliases.md").read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\|\s*([a-z0-9-]+)\s*\|\s*(.+?)\s*\|$", line)
+        if m and m.group(1) in slugs:
+            alias += [(a.strip().lower(), m.group(1)) for a in m.group(2).split(";") if len(a.strip()) >= 4]
+    alias.sort(key=lambda x: -len(x[0]))
+
+    def resolve(name):
+        if name in slugs:
+            return name
+        low = name.lower()
+        for a, sl in alias:
+            if low == a or low.startswith(a + " ") or low.startswith(a + " (") or low.startswith(a + "/"):
+                return sl
+        return name
     rels, cands, gaps, seen = [], [], [], set()
     files = sorted(HARV.glob("*.json"), key=lambda f: ORDER.index(f.stem) if f.stem in ORDER else 99)
     for rank, f in enumerate(files):
         d = json.loads(f.read_text(encoding="utf-8"))
         for doc in d.get("docs", []):
             for r in doc.get("relations", []):
-                a, b, rel, ev = clean(r.get("src", "")), clean(r.get("dst", "")), clean(r.get("rel", "")), clean(r.get("evidence", ""))
+                a, b, rel, ev = resolve(clean(r.get("src", ""))), resolve(clean(r.get("dst", ""))), clean(r.get("rel", "")), clean(r.get("evidence", ""))
                 if not (a and b and rel and ev) or (a not in slugs and b not in slugs):
                     continue
                 key = (a, rel.lower(), b)

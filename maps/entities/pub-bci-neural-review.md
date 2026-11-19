@@ -43,9 +43,9 @@ updated: 2026-07-11
 - [[denis-banchenko]] → *is project leader (CEO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
 - [[valeria-ovseannicova]] → *is project leader (CBO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
 - [[ivan-savelev]] → *is project leader (CSO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
-- [[pub-bci-neural-review]] → *is issued by* → Association Sleep Research Projects — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2`
-- [[pub-bci-neural-review]] → *surveys devices of* → Neiry — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p30`
-- [[pub-bci-neural-review]] → *surveys device* → Hermes (Rebis) 16-channel EEG neurointerface — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p71`
+- [[pub-bci-neural-review]] → *is issued by* → [[association-of-sleep-research-projects]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2`
+- [[pub-bci-neural-review]] → *surveys devices of* → [[neiry]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p30`
+- [[pub-bci-neural-review]] → *surveys device* → [[rebis]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p71`
 - [[pub-bci-neural-review]] → *links neurointerfaces to* → dream recording — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p16`
 <!-- harvest:end -->
 

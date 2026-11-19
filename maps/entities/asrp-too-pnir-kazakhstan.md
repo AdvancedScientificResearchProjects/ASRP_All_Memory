@@ -53,8 +53,8 @@ updated: 2026-11-19
 
 - [[asrp-too-pnir-kazakhstan]] → *holder of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`
 - [[asrp-too-pnir-kazakhstan]] → *organization behind* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:350`
-- [[asrp-too-pnir-kazakhstan]] → *copyright holder of* → Hyperbolic Field Emitter Programs — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4`
-- QTDSA → *concept/design-stage project of* → [[asrp-too-pnir-kazakhstan]] — `sources/research-hub/studies/qtdsa/README.md:387`
+- [[asrp-too-pnir-kazakhstan]] → *copyright holder of* → [[hyperbolic-emitter-programs]] — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4`
+- [[qtdsa]] → *concept/design-stage project of* → [[asrp-too-pnir-kazakhstan]] — `sources/research-hub/studies/qtdsa/README.md:387`
 - [[asrp-too-pnir-kazakhstan]] → *appears only as correspondence address on* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32`
 - [[asrp-too-pnir-kazakhstan]] → *licenses* → [[arcanum12th-bot]] — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:48`
 - [[asrp-too-pnir-kazakhstan]] → *licenses IP of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:251`

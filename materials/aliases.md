@@ -70,7 +70,7 @@ updated: 2026-11-19
 | pub-gms-gfs-whitepaper | 10.33140/JIBF.03.01.03; Technological Transformations; gms-gfs-architectural-whitepaper |
 | pub-grivtsova-stress | 10.58372/2835-6276.1206; stress diagnostics; grivtsova-stress-diagnostics; Диагностика стресса по методу Гривцовой |
 | pub-inspira-x-validation | 10.66082/asrp-2026-001; Clinical Validation of Inspira-X |
-| pub-lucid-dreaming-induction | Banchenko Algorithm; алгоритм Банченко; Алгоритм Банченко; 10.15761/JBN.1000134; Lucid dreaming induction; Индукция осознанных сновидений; banchenko-lucid-dreaming-induction |
+| pub-lucid-dreaming-induction | 10.15761/JBN.1000134; Lucid dreaming induction; Индукция осознанных сновидений; banchenko-lucid-dreaming-induction |
 | denis-banchenko | Banchenko; Банченко |
 | mykhailo-kapustin | Kapustin; Капустин |
 | valeria-ovseannicova | Ovseannicova; Ovsyannikova; Ovsyannicova; Ovseannikova; Овсянникова; Овсянниковой |
@@ -115,3 +115,27 @@ updated: 2026-11-19
 | astanahub-digital-bridge-2025 | AstanaHub; Digital Bridge |
 | researchgate-lab | researchgate.net/lab |
 | uap-course-agent-team | uap-reverse-engineering-course |
+| banchenko-algorithm | Banchenko Algorithm; алгоритм Банченко; Алгоритм Банченко; Banchenko Extended Algorithm |
+| mnemonic-dream-synchronization | Mnemonic Dream Synchronization Method; Mnemonic Dream Synchronization; Mnemonic Synchronization; мнемонической синхронизации |
+| kapustin-markers-algorithm | Kapustin Markers Algorithm; AI Dream Matching Model; Kapustin's AI Dream Matching Model; Dream Match Search; Kapustin Dream Match Search AI Model |
+| blokhin-dreaming-cell | Blokhin's Dreaming Cell Concept; Dreaming Cell; Dream Honeycombs; Blokhin Dream Network; Blokhin Cell; ячейк Блохина; клетки Блохина |
+| ilya-blokhin | Ilya Blokhin; Ilya S. Blokhin; Ilya Sergeevich Blokhin; Илья Блохин; Блохин |
+| mental-object | Mental Object; Mental Objects; ментальный объект; ментальных объектов |
+| spr-sensing-platform | Sensing Platform of Reactions; SPR — Sensing Platform of Reactions; SPR |
+| hyperbolic-field-theory | Hyperbolic field (H-field; H-field theory; H-field; H-поле; гиперболического поля; гиперболических полей; hyperbolic fields |
+| hyperbolic-field-platform | Hyperbolic_Field_Platform_Study; Hyperbolic Field Platform Study; Hyperbolic Field Platform |
+| hyperbolic-emitter-programs | Hyperbolic_Field_Emitter_Programs; Hyperbolic Field Emitter Programs; Emitter Programs |
+| qtdsa | QTDSA; Quantum-Grade Time Deviation Sensor Array |
+| banchenko-dream-research | Banchenko_Dream_Research_Study; Banchenko Dream Research Study; Banchenko Dream Research |
+| grivtsova-method | Grivtsova stress diagnosis and correction method; Grivtsova method; alpha neurotraining; Grivtsova stress diagnostics; методик Гривцовой; метод Гривцовой |
+| strategy-medical-center | Stress Relief Center "Strategy"; Stress Relief Center «Strategy»; Medical Center "Strategy"; Medical Center «Strategy»; Strategy International Research Center; центр «Стратегия»; Центр «Стратегия» |
+| association-of-sleep-research-projects | Association of Sleep Research Projects; Association Sleep Research Projects; Association of Research Projects in Consciousness and Sleep |
+| neiry | Neiry |
+| rebis | Rebis; Hermes interface; Hermes (Rebis) |
+| ihna-ras | IHNA RAS; Institute of Higher Nervous Activity; ИВНД РАН |
+| dna-resonance-research-foundation | DNA Resonance Research Foundation |
+| woolf-university | Woolf University |
+| osnova-gmbh | OSNOVA GmbH; OSNOVA |
+| pub-reincarnation | Reincarnation as an Object of Interdisciplinary Research; 10.66082/asrp-2026-002 |
+| pub-chrono-regulatory | Chrono-regulatory effects of the hyperbolic field; 10.66082/asrp-2026-003; Chrono-Regulatory |
+| pub-banchenko-business-model | Banchenko Business Model; osf.io/3k7tn |

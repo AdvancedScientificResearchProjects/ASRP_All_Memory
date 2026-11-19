@@ -4,6 +4,7 @@ title_ru: "Досье исследования — QTDSA — Quantum-Grade Time 
 type: moc
 lang: ru
 source: "sources/research-hub/studies/qtdsa/README.md"
+related: ["[[qtdsa]]"]
 status: draft
 updated: 2026-11-19
 ---

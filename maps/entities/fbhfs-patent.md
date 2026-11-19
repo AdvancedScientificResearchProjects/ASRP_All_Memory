@@ -53,15 +53,15 @@ updated: 2026-07-11
 - [[fbhfs-patent]] → *covers* → [[asrp-fashion]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
 - [[fbhfs-patent]] → *covers* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
 - [[fbhfs-patent]] → *covers* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
-- [[fbhfs-patent]] → *scientific spine of* → Hyperbolic_Field_Platform_Study — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3`
+- [[fbhfs-patent]] → *scientific spine of* → [[hyperbolic-field-platform]] — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3`
 - [[bioreactor-algae-cluster]] → *applies under protocols of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:50`
 - [[hyperbolic-agricultural]] → *contradicts platform on exam status of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:38`
 - [[hyperbolic-saccharomyces]] → *cites patent* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:283`
 - [[hyperbolic-agricultural]] → *uses emitter/channel technology that is IP basis of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
 - [[hyperbolic-agricultural]] → *asserts no separate IP claim; exploratory* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
 - Blind LLM photo analysis (2026-06-16) → *cites patent* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:169`
-- Hyperbolic Field Emitter Programs → *programs are played on emitter device covered by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108`
-- Hyperbolic Field Emitter Programs → *audio intended for emitters protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:32`
+- [[hyperbolic-emitter-programs]] → *programs are played on emitter device covered by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108`
+- [[hyperbolic-emitter-programs]] → *audio intended for emitters protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:32`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

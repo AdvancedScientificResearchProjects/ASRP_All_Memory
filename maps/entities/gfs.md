@@ -40,12 +40,12 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../studies/global-forecasting-system.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 55; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 56; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- Hyperbolic_Field_Platform_Study → *rests on H-field theory developed in* → [[gfs]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15`
+- [[hyperbolic-field-platform]] → *rests on H-field theory developed in* → [[gfs]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15`
 - [[gfs]] → *is described as forecasting from* → dreams and biosensor data — `sources/research-hub/studies/global-forecasting-system/README.md:62`
 - [[denis-banchenko]] → *is personal claimant of US Copyright TXu002114560 for* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:50`
-- Kapustin Markers Algorithm → *is claimed to be core of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:25`
+- [[kapustin-markers-algorithm]] → *is claimed to be core of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:25`
 - [[gfs]] → *is forecasting superstructure on top of* → [[gms]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16`
 - [[mykhailo-kapustin]] → *authored 2023 tproger article describing precursor stack of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:97`
 - [[gfs]] → *was submitted to and not selected at* → [[astanahub-digital-bridge-2025]] — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:32`
@@ -55,9 +55,9 @@ updated: 2026-07-11
 - [[gfs]] → *takes as only input* → free-text dream narrative — `sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:78`
 - [[gms]] → *is substrate / marketplace layer beneath* → [[gfs]] — `sources/research-hub/studies/gms/README.md:64`
 - [[gms]] → *shares whitepaper, team and stated patent-holder with* → [[gfs]] — `sources/research-hub/studies/gms/README.md:61`
+- [[pub-gms-gfs-whitepaper]] → *is shared with* → [[gfs]] — `sources/research-hub/studies/gms/metadata.yaml:36`
 - [[gfs]] → *consumes as substrate* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:78`
-- Kapustin Markers Algorithm → *is reused upstream in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113`
-- Kapustin's AI Dream Matching Model → *is reused in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:34`
+- [[kapustin-markers-algorithm]] → *is reused upstream in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

@@ -45,8 +45,8 @@ updated: 2026-07-11
 
 Связи, заявленные в документах (показано 16 из 27; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- QTDSA → *lists as related repository* → [[uap-reverse-engineering]] — `sources/research-hub/studies/qtdsa/README.md:360`
-- Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) → *incorporates academic UAP literature relevant to* → [[uap-reverse-engineering]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`
+- [[qtdsa]] → *lists as related repository* → [[uap-reverse-engineering]] — `sources/research-hub/studies/qtdsa/README.md:360`
+- [[pub-reincarnation]] → *incorporates academic UAP literature relevant to* → [[uap-reverse-engineering]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`
 - [[asrp-art]] → *strategic purpose: exchange bridge with UAP/extraterrestrial representatives (legacy)* → [[uap-reverse-engineering]] — `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:50`
 - [[uap-reverse-engineering]] → *has track* → [[bob-lazar]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:95`
 - [[uap-reverse-engineering]] → *has track* → [[vadim-chernobrov]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:96`

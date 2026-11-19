@@ -42,7 +42,7 @@ updated: 2026-07-11
 - [[body-food-system]] → *target users* → individuals, catering venues, producers-suppliers, research institutes/genetic labs — `sources/commerce-hub/documents/body-food-system/README.md:11`
 - [[body-food-system]] → *monetised by* → subscription — `sources/commerce-hub/documents/body-food-system/README.md:11`
 - [[arcanum12th-education]] → *personalises programs with data also used by* → [[body-food-system]] — `sources/website-content/arcanum12th/pages/about/content.en.md:59`
-- Advanced Scientific Research Projects ltd → *developed concept in 2018* → [[body-food-system]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
+- [[asrp-uk-entity]] → *developed concept in 2018* → [[body-food-system]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
 - Advanced Scientific Research Projects (international holding) → *originated concept* → [[body-food-system]] — `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:24`
 - [[body-food-system]] → *registered in* → [[body-food-patent]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
 <!-- harvest:end -->

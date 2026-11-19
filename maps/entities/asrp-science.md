@@ -36,8 +36,8 @@ updated: 2026-07-11
 
 - [[asrp-science]] → *self-publishes* → [[pub-inspira-x-validation]] — `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:17`
 - [[asrp-science]] → *published (Issue 1, Article 1)* → [[pub-inspira-x-validation]] — `sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6`
-- [[asrp-science]] → *published* → Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2`
-- [[asrp-science]] → *published as Issue No. 3* → Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141`
+- [[asrp-science]] → *published* → [[pub-reincarnation]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2`
+- [[asrp-science]] → *published as Issue No. 3* → [[pub-chrono-regulatory]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141`
 - [[asrp-science]] → *has published catalog of 3 DOI articles incl.* → [[pub-inspira-x-validation]] — `sources/research-hub/journal/documents/documents/README.md:30`
 - [[asrp-science]] → *mirror mounted as submodule in* → asrp.research-hub — `sources/research-hub/journal/documents/metadata.yaml:81`
 - [[asrp-science]] → *is ASRP's own Crossref publisher with DOI prefix* → 10.66082 — `sources/research-hub/README.md:68`
@@ -45,7 +45,7 @@ updated: 2026-07-11
 - [[ivan-savelev]] → *is Science Director and Editor-in-Chief of* → [[asrp-science]] — `sources/research-hub/README.md:288`
 - [[asrp-science]] → *publishes Stream 3 articles under DOI prefix* → 10.66082 — `sources/research-hub/CLAUDE.md:12`
 - [[pub-inspira-x-validation]] → *is self-published via* → [[asrp-science]] — `sources/research-hub/metadata.yaml:216`
-- Reincarnation as an Object of Interdisciplinary Research → *is self-published via* → [[asrp-science]] — `sources/research-hub/metadata.yaml:218`
+- [[pub-reincarnation]] → *is self-published via* → [[asrp-science]] — `sources/research-hub/metadata.yaml:218`
 - [[asrp-science]] → *has journal mirror repo* → asrp.science-documents — `sources/research-hub/.gitmodules:47`
 - [[pub-gms-gfs-whitepaper]] → *announces launch of* → [[asrp-science]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
 - [[asrp-science]] → *cross-promo banner sells* → [[inspira-x]] — `sources/ecosystem-map/README.md:432`

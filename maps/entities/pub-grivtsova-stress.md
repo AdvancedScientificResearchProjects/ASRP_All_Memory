@@ -44,11 +44,11 @@ updated: 2026-07-13
 - [[pub-grivtsova-stress]] → *builds on* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
 - [[pub-grivtsova-stress]] → *cites* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p14`
 - [[pub-grivtsova-stress]] → *cites* → [[pub-banchenko-market]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p14`
-- [[pub-grivtsova-stress]] → *draws its sample from* → Stress Relief Center "Strategy" — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6`
+- [[pub-grivtsova-stress]] → *draws its sample from* → [[strategy-medical-center]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6`
 - [[pub-grivtsova-stress]] → *describes method* → EEG-to-audio conversion — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
 - [[pub-grivtsova-stress]] → *is deposited at* → [[osf]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:9`
 - [[irina-grivtsova]] → *is named co-author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:52`
-- [[pub-grivtsova-stress]] → *has DOI* → 10.58372/2835-6276.1206 — `sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:18`
+- [[pub-grivtsova-stress]] → *has DOI* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:18`
 - [[pub-gms-gfs-whitepaper]] → *cites* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
 <!-- harvest:end -->
 

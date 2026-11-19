@@ -28,7 +28,7 @@ updated: 2026-07-11
 
 Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- [[hyperbolic-dispersion-cancer]] → *external supporting reference for* → Hyperbolic_Field_Platform_Study — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:76`
+- [[hyperbolic-dispersion-cancer]] → *external supporting reference for* → [[hyperbolic-field-platform]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:76`
 - [[hyperbolic-dispersion-cancer]] → *external literature cited for* → [[fbhfs-patent]] — `sources/ecosystem-map/whitepaper/README.md:189`
 <!-- harvest:end -->
 

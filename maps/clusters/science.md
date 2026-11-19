@@ -54,6 +54,21 @@ research-хаб (3 потока: study-репо ↔ ResearchGate ↔ журна�
 - [[osf]] · [[kazpatent]] · crossref (future entity) · [[researchgate-lab]].
 - [[uspto-copyright-office]] — U.S. patent and copyright registry
 
+## Сущности из харвеста источников (2026-11, draft)
+
+Добавлены из кандидатов харвеста публикаций и study-репозиториев; не из граф-seed, владельцем не утверждены.
+
+- [[banchenko-algorithm]] — Именной метод индукции осознанных сновидений (12 гипотез, дневник снов, проверки реальности)
+- [[mnemonic-dream-synchronization]] — Метод групповой синхронизации сновидений: совместный просмотр сериала + обсуждение в Telegram, поиск общих «тег-мемов» в дневниках снов
+- [[kapustin-markers-algorithm]] — ИИ-модель М
+- [[blokhin-dreaming-cell]] — Сетевая модель снов И
+- [[ilya-blokhin]] — Соавтор публикации о синхронизации сновидений (2024)
+- [[banchenko-dream-research]] — Study-репозиторий линии сновидений: три трека — индукция осознанных снов (Banchenko Algorithm), синхронизация сновидений (n=8, 366 снов), Banchenko-Market
+- [[association-of-sleep-research-projects]] — Второе название в аффилиации авторов всех журнальных работ («Advanced Scientific Research Projects & Association of Sleep Research Projects») — показывает происхождение а
+- [[ihna-ras]] — Институт РАН, с которым по публикациям в прессе проводился совместный эксперимент по осознанным сновидениям (2022)
+- [[pub-reincarnation]] — Статья журнала ASRP Science, DOI 10.66082/asrp-2026-002 (собственный Crossref-префикс ASRP — не независимая валидация), опубликована 2026-05-17, 7 авторов
+- [[pub-banchenko-business-model]] — Препринт OSF 10.31219/osf.io/3k7tn (2024-06) — NFT-вариант модели финансирования исследований
+
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
 - [maps/publication-lineage.md](../publication-lineage.md) — линия публикаций: что на чём стоит.

@@ -4,7 +4,7 @@ title_ru: "Досье исследования — Hyperbolic Field Emitter Prog
 type: moc
 lang: ru
 source: "sources/research-hub/studies/hyperbolic-emitter-programs/README.md"
-related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]"]
+related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]", "[[hyperbolic-emitter-programs]]"]
 status: draft
 updated: 2026-11-19
 ---

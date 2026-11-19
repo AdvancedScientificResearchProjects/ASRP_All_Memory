@@ -4,7 +4,7 @@ title_ru: "Досье исследования — Hyperbolic Field Platform Stu
 type: moc
 lang: ru
 source: "sources/research-hub/studies/hyperbolic-platform/README.md"
-related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]"]
+related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]", "[[hyperbolic-field-platform]]", "[[hyperbolic-field-theory]]"]
 status: draft
 updated: 2026-11-19
 ---

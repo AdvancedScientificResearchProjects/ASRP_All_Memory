@@ -49,7 +49,7 @@ updated: 2026-07-11
 - [[gfs]] → *consumes as substrate* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:78`
 - [[asrp-exchange]] → *is product layer of* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:60`
 - [[gms]] → *database stores* → mental structure with generated unique identifier — `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:52`
-- Rebis → *is credited as partner of* → [[gms]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:252`
+- [[rebis]] → *is credited as partner of* → [[gms]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:252`
 - [[gfs-patent]] → *is not established to cover* → [[gms]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:41`
 <!-- harvest:end -->
 

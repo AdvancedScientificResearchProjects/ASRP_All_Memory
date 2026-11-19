@@ -14,7 +14,7 @@ updated: 2026-11-19
 
 Каждая строка = «документ-источник утверждает связь A → B». Это **заявленное в документе**, не подтверждённый факт: маркетинговые тексты и пресса говорят о планах как о сделанном. Проверяемые факты — `materials/identifiers.md`; статус заявлений — `materials/claims-ledger.md`. `status: draft` — связи не прошли аппрув владельца как канон.
 
-Всего связей: 845 · корпусов: 13 · кандидатов в новые сущности: 124.
+Всего связей: 871 · корпусов: 13 · кандидатов в новые сущности: 124.
 
 ## Связи
 
@@ -45,6 +45,7 @@ updated: 2026-11-19
 | [[arcanum12th-education]] | hosted yeast lab study cohort for | [[hyperbolic-saccharomyces]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67` | studies-inspira-drift-journal |
 | [[arcanum12th-education]] | Breathing Practices course NOT related to | [[inspira-x]] | `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:190` | studies-inspira-drift-journal |
 | [[arcanum12th-education]] | candidate training partner for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/integrations/ARCANUM12TH_EXPERT_TRAINING.md:7` | studies-axionetic-art |
+| [[arcanum12th-education]] | was developed by | [[mykhailo-kapustin]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3` | research-hub |
 | [[arcanum12th-education]] | offers course | Course: ai-agents | `sources/website-content/arcanum12th/catalog/ai-agents/card.en.md:1` | ecosystem-web |
 | [[arcanum12th-education]] | offers course | Course: artifacts | `sources/website-content/arcanum12th/catalog/artifacts/card.en.md:1` | ecosystem-web |
 | [[arcanum12th-education]] | offers course | Course: body-building | `sources/website-content/arcanum12th/catalog/body-building/card.en.md:1` | ecosystem-web |
@@ -73,40 +74,40 @@ updated: 2026-11-19
 | [[arcanum12th-education]] | hosts course on | Google ADK LLM agents | `sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83` | arcanum-docs-2 |
 | [[asrp-art]] | certifies ASC art objects for | [[asrp-exchange]] | `sources/research-hub/studies/gms/analysis/asrp-exchange-product.md:57` | studies-gfs-gms-dreams |
 | [[asrp-art]] | objectifies SPR-certified states as Mental Objects into | [[gms]] | `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:77` | studies-gfs-gms-dreams |
-| [[asrp-art]] | lists Neiry Headband/Headphones Pro as 'Native' devices | Neiry | `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:191` | studies-axionetic-art |
-| [[asrp-art]] | listing-integration target (plan) | Saatchi Art | `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:224` | studies-axionetic-art |
 | [[asrp-art]] | uses KAPUSTA as optional anchoring (not live) | [[kapusta-money]] | `sources/research-hub/studies/axionetic-art/README.md:59` | studies-axionetic-art |
+| [[asrp-art]] | lists Neiry Headband/Headphones Pro as 'Native' devices | [[neiry]] | `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:191` | studies-axionetic-art |
 | [[asrp-art]] | must cite as economic foundation | [[pub-banchenko-market]] | `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:317` | studies-axionetic-art |
 | [[asrp-art]] | must cite as device standards | [[pub-bci-neural-review]] | `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:319` | studies-axionetic-art |
 | [[asrp-art]] | must cite as technical architecture | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:318` | studies-axionetic-art |
 | [[asrp-art]] | must cite as induction methodology | [[pub-lucid-dreaming-induction]] | `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:320` | studies-axionetic-art |
+| [[asrp-art]] | listing-integration target (plan) | [[saatchi]] | `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:224` | studies-axionetic-art |
 | [[asrp-art]] | strategic purpose: exchange bridge with UAP/extraterrestrial representatives (legacy) | [[uap-reverse-engineering]] | `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:50` | studies-axionetic-art |
 | [[asrp-art]] | has study repo | Axionetic_Sensing_Reactions_Platform_in_Art | `sources/research-hub/.gitmodules:18` | research-hub |
 | [[asrp-art]] | own domain dead; lives as project page on | [[asrp-tech]] | `sources/website-content/tech/README.md:82` | ecosystem-web |
 | [[asrp-art]] | cites as proof patent | [[axionetic-patent]] | `sources/ecosystem-map/README.md:380` | ecosystem-web |
 | [[asrp-art]] | SPR works tokenised as Mental Objects in | [[gms]] | `sources/ecosystem-map/whitepaper/README.md:174` | ecosystem-web |
-| [[asrp-art]] | aims to create market for dream-born artworks | Banchenko Algorithm | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17` | media-documents |
-| [[asrp-art]] | measures viewer impact with | Neiry portable neurointerfaces | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35` | media-documents |
-| [[asrp-art]] | claimed to become financial foundation via | hyperbolic fields | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:284` | media-documents |
+| [[asrp-art]] | aims to create market for dream-born artworks | [[banchenko-algorithm]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17` | media-documents |
+| [[asrp-art]] | claimed to become financial foundation via | [[hyperbolic-field-theory]] | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:284` | media-documents |
 | [[asrp-art]] | claimed to underpin | interstellar economy integration | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:280` | media-documents |
 | [[asrp-art]] | positions artwork as carrier of | mental states | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:5` | media-documents |
+| [[asrp-art]] | measures viewer impact with | [[neiry]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35` | media-documents |
 | [[asrp-art]] | linked to publication | [[pub-gms-gfs-whitepaper]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:19` | media-documents |
 | [[asrp-art]] | plans release of quantum-resistant blockchain currency before NFT platform | [[quantum-resistant-ledger]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:121` | media-documents |
 | [[asrp-art]] | team recruited painter-dreamer | [[valeria-ovseannicova]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7` | media-documents |
 | [[asrp-dance]] | connected to | [[asrp-drift]] | `sources/ecosystem-map/README.md:450` | ecosystem-web |
-| [[asrp-drift]] | uses as AI Prediction layer | Kapustin Markers Algorithm | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:51` | studies-inspira-drift-journal |
 | [[asrp-drift]] | claims to feed subsystem | [[asrp-art]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:125` | studies-inspira-drift-journal |
 | [[asrp-drift]] | claims to feed subsystem | [[biophotonic-patent]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:123` | studies-inspira-drift-journal |
 | [[asrp-drift]] | claims to feed subsystem | [[fbhfs-patent]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:122` | studies-inspira-drift-journal |
 | [[asrp-drift]] | claims to feed subsystem | [[gfs]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:124` | studies-inspira-drift-journal |
 | [[asrp-drift]] | claims three-way shared layer with (uncorroborated) | [[gfs]] | `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:85` | studies-inspira-drift-journal |
 | [[asrp-drift]] | feeds (asserted one-directionally) | [[gfs]] | `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:194` | studies-inspira-drift-journal |
+| [[asrp-drift]] | uses as AI Prediction layer | [[kapustin-markers-algorithm]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:51` | studies-inspira-drift-journal |
 | [[asrp-drift]] | targets as Phase-4 partner | [[neurable]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:133` | studies-inspira-drift-journal |
 | [[asrp-drift]] | targets as Phase-4 partner | [[paradromics]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:135` | studies-inspira-drift-journal |
 | [[asrp-drift]] | borrows dream-sync method from | [[pub-dream-synchronisation]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:50` | studies-inspira-drift-journal |
 | [[asrp-drift]] | borrows alpha-rhythm stress method from | [[pub-grivtsova-stress]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:49` | studies-inspira-drift-journal |
 | [[asrp-drift]] | planned cohort layer for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/integrations/ASRP_DRIFT_INTEGRATION.md:9` | studies-axionetic-art |
-| [[asrp-drift]] | has study repo | ASRP_Drift_Study | `sources/research-hub/.gitmodules:41` | research-hub |
+| [[asrp-drift]] | has study repo | [[asrp-drift]] | `sources/research-hub/.gitmodules:41` | research-hub |
 | [[asrp-drift]] | status | Development | `sources/website-content/tech/pages/researches/content.en.md:12` | ecosystem-web |
 | [[asrp-drift]] | cites as proof patent | [[drift-patent]] | `sources/ecosystem-map/README.md:409` | ecosystem-web |
 | [[asrp-exchange]] | has no published | API or code | `sources/research-hub/studies/gms/analysis/asrp-exchange-product.md:70` | studies-gfs-gms-dreams |
@@ -134,18 +135,18 @@ updated: 2026-11-19
 | [[asrp-media]] | rewards supporters with | [[kapusta-money]] | `sources/website-content/media/pages/landing/content.en.md:41` | ecosystem-web |
 | [[asrp-media]] | covers topic | lucid dreaming | `sources/website-content/media/pages/landing/content.en.md:24` | ecosystem-web |
 | [[asrp-media]] | covers topic | lucid dreaming, parallel worlds, extraterrestrial civilizations, time travel | `sources/website-content/media/pages/about/content.en.md:22` | ecosystem-web |
-| [[asrp-media]] | frames its interest in dream research as | Association of Sleep Research Projects | `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:31` | media-documents |
 | [[asrp-media]] | interviews | Dmitry Pavlov | `sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3` | media-documents |
 | [[asrp-media]] | promotes | [[arcanum12th-education]] | `sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:25` | media-documents |
+| [[asrp-media]] | frames its interest in dream research as | [[association-of-sleep-research-projects]] | `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:31` | media-documents |
 | [[asrp-media]] | investigates | [[bob-lazar]] | `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5` | media-documents |
 | [[asrp-media]] | asks about combining with | lucid dream induction | `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:194` | media-documents |
 | [[asrp-media]] | covers | [[theta-hackathon-berlin]] | `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3` | media-documents |
-| [[asrp-science]] | published as Issue No. 3 | Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141` | studies-inspira-drift-journal |
-| [[asrp-science]] | published | Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2` | studies-inspira-drift-journal |
 | [[asrp-science]] | mirror mounted as submodule in | asrp.research-hub | `sources/research-hub/journal/documents/metadata.yaml:81` | studies-inspira-drift-journal |
+| [[asrp-science]] | published as Issue No. 3 | [[pub-chrono-regulatory]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141` | studies-inspira-drift-journal |
 | [[asrp-science]] | self-publishes | [[pub-inspira-x-validation]] | `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:17` | studies-inspira-drift-journal |
 | [[asrp-science]] | published (Issue 1, Article 1) | [[pub-inspira-x-validation]] | `sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6` | studies-inspira-drift-journal |
 | [[asrp-science]] | has published catalog of 3 DOI articles incl. | [[pub-inspira-x-validation]] | `sources/research-hub/journal/documents/documents/README.md:30` | studies-inspira-drift-journal |
+| [[asrp-science]] | published | [[pub-reincarnation]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2` | studies-inspira-drift-journal |
 | [[asrp-science]] | is ASRP's own Crossref publisher with DOI prefix | 10.66082 | `sources/research-hub/README.md:68` | research-hub |
 | [[asrp-science]] | publishes Stream 3 articles under DOI prefix | 10.66082 | `sources/research-hub/CLAUDE.md:12` | research-hub |
 | [[asrp-science]] | has journal mirror repo | asrp.science-documents | `sources/research-hub/.gitmodules:47` | research-hub |
@@ -162,8 +163,8 @@ updated: 2026-11-19
 | [[asrp-tech]] | lists project | [[kapusta-money]] | `sources/website-content/tech/pages/projects/content.en.md:16` | ecosystem-web |
 | [[asrp-tech]] | lists project | [[uap-reverse-engineering]] | `sources/website-content/tech/pages/projects/content.en.md:24` | ecosystem-web |
 | [[asrp-too-pnir-kazakhstan]] | holder of | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41` | studies-hyperbolic-core |
-| [[asrp-too-pnir-kazakhstan]] | copyright holder of | Hyperbolic Field Emitter Programs | `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4` | studies-hyperbolic-applied |
 | [[asrp-too-pnir-kazakhstan]] | organization behind | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:350` | studies-hyperbolic-applied |
+| [[asrp-too-pnir-kazakhstan]] | copyright holder of | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4` | studies-hyperbolic-applied |
 | [[asrp-too-pnir-kazakhstan]] | licenses | [[arcanum12th-bot]] | `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:48` | studies-gfs-gms-dreams |
 | [[asrp-too-pnir-kazakhstan]] | appears only as correspondence address on | [[gfs-patent]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32` | studies-gfs-gms-dreams |
 | [[asrp-too-pnir-kazakhstan]] | holds | [[drift-patent]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:146` | studies-inspira-drift-journal |
@@ -181,15 +182,28 @@ updated: 2026-11-19
 | [[asrp-uk-entity]] | described as part of group, status | [[asrp-group-ubo]] | `sources/ecosystem-map/README.md:250` | ecosystem-web |
 | [[asrp-uk-entity]] | status per document | reinstatement | `sources/ecosystem-map/graph/MONEY_FLOW.md:15` | ecosystem-web |
 | [[asrp-uk-entity]] | status per site | reinstating | `sources/website-content/tech/pages/chronology/content.ru.md:134` | ecosystem-web |
-| [[axionetic-patent]] | has unresolved number discrepancy with | Kazpatent No. 327274 (2024-11-18) | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:141` | studies-gfs-gms-dreams |
+| [[asrp-uk-entity]] | developed concept in 2018 | [[body-food-system]] | `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21` | press |
+| [[axionetic-patent]] | has unresolved number discrepancy with | [[kazpatent]] | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:141` | studies-gfs-gms-dreams |
 | [[axionetic-patent]] | covers (as application, per repo: KZ 380648 in substantive exam) | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/README.md:83` | studies-axionetic-art |
 | [[axionetic-patent]] | is KZ 2025/0592.1 = KZ 380648, substantive exam in progress | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:14` | studies-axionetic-art |
 | [[axionetic-patent]] | grounds study | [[asrp-art]] | `sources/research-hub/README.md:391` | research-hub |
 | [[axionetic-patent]] | is attached to study | [[asrp-art]] | `sources/research-hub/metadata.yaml:113` | research-hub |
 | [[axionetic-patent]] | underpins product | [[asrp-art]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:63` | ecosystem-web |
 | [[axionetic-patent]] | covers | [[asrp-art]] | `sources/website-content/tech/pages/patents/content.en.md:32` | ecosystem-web |
+| [[banchenko-algorithm]] | is registered as early methodology of | [[arcanum12th-bot]] | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:90` | studies-gfs-gms-dreams |
+| [[banchenko-algorithm]] | is positioned as subject-preparation tool for | equipment-based lucid-dream research | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p8` | research-hub |
+| [[banchenko-algorithm]] | includes group synchronization practice later developed as | [[mnemonic-dream-synchronization]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3` | research-hub |
+| [[banchenko-algorithm]] | key step | 10 reality-check actions | `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:9` | media-documents |
+| [[banchenko-algorithm]] | led by | [[denis-banchenko]] | `sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23` | media-documents |
+| [[banchenko-algorithm]] | includes | dream diary (Arcanum12th) | `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8` | media-documents |
+| [[banchenko-algorithm]] | trained participants in | lucid dream stimulation practices | `sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23` | media-documents |
+| [[banchenko-dream-research]] | is the empirical foundation of | [[gfs]] | `sources/research-hub/README.md:225` | research-hub |
+| [[banchenko-dream-research]] | is family foundation of | [[gfs]] | `sources/research-hub/metadata.yaml:152` | research-hub |
+| [[banchenko-dream-research]] | is the empirical foundation of | [[gms]] | `sources/research-hub/README.md:158` | research-hub |
 | [[banchenko-technology-patent]] | has patent connection flag | false (KZ number unconfirmed) | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:21` | studies-gfs-gms-dreams |
+| [[banchenko-technology-patent]] | includes EEG-based audio for | Transfer of transcendental states | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | research-hub |
 | [[banchenko-technology-patent]] | underpins product | [[arcanum12th-bot]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:61` | ecosystem-web |
+| [[banchenko-technology-patent]] | combines methods of | [[pub-dream-synchronisation]] | `sources/ecosystem-map/whitepaper/README.md:127` | ecosystem-web |
 | [[biophotonic-patent]] | is complementary patent to | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:281` | studies-inspira-drift-journal |
 | [[biophotonic-patent]] | neurodiagnostic complement to | [[inspira-x]] | `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:40` | studies-inspira-drift-journal |
 | [[biophotonic-patent]] | cabinet-corroborated at | [[kazpatent]] | `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:124` | studies-inspira-drift-journal |
@@ -216,8 +230,13 @@ updated: 2026-11-19
 | [[channel-19-21-taxonomy]] | defines sample groups of | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:393` | studies-hyperbolic-core |
 | [[channel-19-21-taxonomy]] | assigns time acceleration to channel 19 in | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:15` | studies-hyperbolic-core |
 | [[channel-19-21-taxonomy]] | assigns time deceleration to channel 21 in | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:16` | studies-hyperbolic-core |
+| [[channel-19-21-taxonomy]] | not tested in | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:27` | studies-hyperbolic-core |
 | [[channel-19-21-taxonomy]] | applied in | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:88` | studies-hyperbolic-core |
 | [[channel-19-21-taxonomy]] | extended with CH17 in | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:681` | studies-hyperbolic-core |
+| [[channel-19-21-taxonomy]] | pre-registered prediction is kinetic/morphological in | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:127` | studies-hyperbolic-core |
+| [[channel-19-21-taxonomy]] | interpreted by researcher as accelerating division in | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-note.txt:9` | studies-hyperbolic-core |
+| [[channel-19-21-taxonomy]] | active program slot in | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md:38` | studies-hyperbolic-applied |
+| [[channel-19-21-taxonomy]] | reserved slot without audio in | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md:40` | studies-hyperbolic-applied |
 | [[channel-19-21-taxonomy]] | internal equivalent of public T-notation used with | [[stanford-nolan]] | `sources/ecosystem-map/README.md:346` | ecosystem-web |
 | [[cortical-labs]] | graph walk-through path to | [[hyperbolic-blood-plasma]] | `sources/ecosystem-map/graph/README.md:91` | ecosystem-web |
 | [[cortical-labs-outreach]] | area of interest | [[cortical-labs]] | `sources/website-content/tech/pages/chronology/content.ru.md:99` | ecosystem-web |
@@ -237,19 +256,19 @@ updated: 2026-11-19
 | [[denis-banchenko]] | contributor to OSF registration of | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16` | studies-hyperbolic-core |
 | [[denis-banchenko]] | program director and OSF registrant of | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:480` | studies-hyperbolic-core |
 | [[denis-banchenko]] | program director and methodology author of | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:266` | studies-hyperbolic-applied |
-| [[denis-banchenko]] | developed | Banchenko Algorithm | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17` | studies-gfs-gms-dreams |
+| [[denis-banchenko]] | developed | [[banchenko-algorithm]] | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17` | studies-gfs-gms-dreams |
 | [[denis-banchenko]] | is personal claimant of US Copyright TXu002114560 for | [[gfs]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:50` | studies-gfs-gms-dreams |
-| [[denis-banchenko]] | first author of | Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3` | studies-inspira-drift-journal |
 | [[denis-banchenko]] | CEO, program director of | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:167` | studies-inspira-drift-journal |
 | [[denis-banchenko]] | co-author of | [[pub-bci-neural-review]] | `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27` | studies-inspira-drift-journal |
 | [[denis-banchenko]] | co-author of | [[pub-inspira-x-validation]] | `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:21` | studies-inspira-drift-journal |
+| [[denis-banchenko]] | first author of | [[pub-reincarnation]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3` | studies-inspira-drift-journal |
 | [[denis-banchenko]] | programme director, author of methodology and technology | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:773` | studies-daat-crystal |
 | [[denis-banchenko]] | hypothesizes pictograms use | UAP propulsion technology (hyperbolic/temporal field) | `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/16_krugi_topical.md:335` | studies-uap |
 | [[denis-banchenko]] | may have coined term | hyperbolic lens (Lobachevsky lens) | `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/catalog/deep_research.md:100` | studies-uap |
 | [[denis-banchenko]] | is program director of | [[uap-reverse-engineering]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:423` | studies-uap |
 | [[denis-banchenko]] | proposed taxonomy for | [[uap-reverse-engineering]] | `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:3` | studies-uap |
 | [[denis-banchenko]] | is Program Director and methodology author of | ASRP Research Hub | `sources/research-hub/README.md:287` | research-hub |
-| [[denis-banchenko]] | developed over twenty years | Banchenko Algorithm | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
+| [[denis-banchenko]] | developed over twenty years | [[banchenko-algorithm]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
 | [[denis-banchenko]] | authored | [[pub-banchenko-market]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:7` | research-hub |
 | [[denis-banchenko]] | is project leader (CEO) of | [[pub-bci-neural-review]] | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1` | research-hub |
 | [[denis-banchenko]] | is corresponding author of | [[pub-dream-synchronisation]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
@@ -270,10 +289,10 @@ updated: 2026-11-19
 | [[denis-banchenko]] | founder and interviewee of | [[asrp-art]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7` | media-documents |
 | [[denis-banchenko]] | co-authored interview with Blokhin | [[asrp-media]] | `sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89` | media-documents |
 | [[denis-banchenko]] | founder of | [[asrp-science]] | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3` | media-documents |
-| [[denis-banchenko]] | research on | dream synchronization | `sources/knowledge/media-documents/documents/you-have-match/content.en.md:97` | media-documents |
 | [[denis-banchenko]] | links dream data to | [[gfs]] | `sources/knowledge/media-documents/documents/you-have-match/content.en.md:7` | media-documents |
-| [[denis-banchenko]] | cites theory of | hyperbolic fields | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:111` | media-documents |
+| [[denis-banchenko]] | cites theory of | [[hyperbolic-field-theory]] | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:111` | media-documents |
 | [[denis-banchenko]] | plans next article on | market for states of consciousness | `sources/knowledge/media-documents/documents/you-have-match/content.en.md:99` | media-documents |
+| [[denis-banchenko]] | research on | [[pub-dream-synchronisation]] | `sources/knowledge/media-documents/documents/you-have-match/content.en.md:97` | media-documents |
 | [[denis-banchenko]] | predicts capitalisation of | states of consciousness | `sources/knowledge/media-documents/documents/you-have-match/content.en.md:5` | media-documents |
 | [[denis-banchenko]] | authored as founder of | ASRP | `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:3` | press |
 | [[denis-banchenko]] | quoted as head of | ASRP (international research group) | `sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md:67` | press |
@@ -286,8 +305,6 @@ updated: 2026-11-19
 | [[denis-banchenko]] | co-authored | AiF Samara dreams article | `sources/press/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/README.md:8` | press |
 | [[denis-banchenko]] | quoted as researcher/psychokinetician/course author | Argumenty Nedeli | `sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:19` | press |
 | [[denis-banchenko]] | authored | Havana Syndrome article (Digital Report) | `sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/README.md:12` | press |
-| [[denis-banchenko]] | joint project with | IHNA RAS | `sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:3` | press |
-| [[denis-banchenko]] | agreed joint experiment with | IHNA RAS (Institute of Higher Nervous Activity) | `sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:5` | press |
 | [[denis-banchenko]] | led market overview in | Lucid Dream Market | `sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:3` | press |
 | [[denis-banchenko]] | interviewed as author of sleep harmonization system | Moskovskaya Pravda | `sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:5` | press |
 | [[denis-banchenko]] | quoted as writer, inventor, entrepreneur | Moskovskaya Pravda | `sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md:21` | press |
@@ -297,6 +314,8 @@ updated: 2026-11-19
 | [[denis-banchenko]] | introduced as head of European office of | SMP Robotics Systems Corp | `sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:7` | press |
 | [[denis-banchenko]] | works jointly with | Tatyana Blokhina (IHNA RAS) | `sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:15` | press |
 | [[denis-banchenko]] | authored | alimentation-based-on-genetic-code | `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:39` | press |
+| [[denis-banchenko]] | agreed joint experiment with | [[ihna-ras]] | `sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:5` | press |
+| [[denis-banchenko]] | joint project with | [[ihna-ras]] | `sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:3` | press |
 | [[denis-banchenko]] | authored | insomnia article | `sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.en.md:74` | press |
 | [[denis-banchenko]] | quoted as mystic/psychokinetic in sidebar | kp.ru article | `sources/press/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/README.md:8` | press |
 | [[denis-banchenko]] | self-funds research | lucid dreaming study | `sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:7` | press |
@@ -310,26 +329,26 @@ updated: 2026-11-19
 | [[dohoo]] | fans one asset out to channels | [[tiktok-asrp-tech]] | `sources/ecosystem-map/README.md:716` | ecosystem-web |
 | [[drift-patent]] | is IP anchor of | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:66` | studies-inspira-drift-journal |
 | [[drift-patent]] | appears only as patent-table row (KZ 413554) | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:810` | studies-daat-crystal |
+| [[drift-patent]] | ASRP.drift application listed in same registry | [[drift-patent]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:17` | studies-axionetic-art |
 | [[drift-patent]] | grounds study | [[asrp-drift]] | `sources/research-hub/README.md:389` | research-hub |
 | [[drift-patent]] | grounds | [[asrp-drift]] | `sources/research-hub/metadata.yaml:227` | research-hub |
 | [[drift-patent]] | underpins product | [[asrp-drift]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:58` | ecosystem-web |
 | [[drift-patent]] | covers | [[asrp-drift]] | `sources/website-content/tech/pages/patents/content.en.md:24` | ecosystem-web |
 | [[ecp-2026-04-04-session]] | named as dataset of | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42` | studies-hyperbolic-core |
-| [[ecp-2026-04-04-session]] | is identifier of plasma dataset in | Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41` | studies-inspira-drift-journal |
+| [[ecp-2026-04-04-session]] | is identifier of plasma dataset in | [[pub-chrono-regulatory]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41` | studies-inspira-drift-journal |
 | [[ecp-2026-04-04-session]] | reference places artifact in | Tian Shan, Taraz (Kazakhstan) | `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:56` | studies-uap |
 | [[ecp-2026-04-04-session]] | validated against reference from | [[denis-banchenko]] | `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:27` | studies-uap |
-| [[fbhfs-patent]] | scientific spine of | Hyperbolic_Field_Platform_Study | `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3` | studies-hyperbolic-core |
 | [[fbhfs-patent]] | covers | [[asrp-fashion]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42` | studies-hyperbolic-core |
 | [[fbhfs-patent]] | covers | [[daat-crystal]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42` | studies-hyperbolic-core |
 | [[fbhfs-patent]] | covers | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42` | studies-hyperbolic-core |
 | [[fbhfs-patent]] | covers | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42` | studies-hyperbolic-core |
+| [[fbhfs-patent]] | scientific spine of | [[hyperbolic-field-platform]] | `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3` | studies-hyperbolic-core |
 | [[fbhfs-patent]] | covers emitter used to grow crystals | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:218` | studies-daat-crystal |
 | [[fbhfs-patent]] | listed with status substantive examination | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:807` | studies-daat-crystal |
 | [[fbhfs-patent]] | underpins product | [[asrp-fashion]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:56` | ecosystem-web |
 | [[fbhfs-patent]] | underpins product | [[daat-crystal]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:56` | ecosystem-web |
 | [[fbhfs-patent]] | device used in | [[hyperbolic-blood-plasma]] | `sources/website-content/tech/pages/patents/content.en.md:28` | ecosystem-web |
 | [[garry-nolan]] | authored | PiAS 2022 isotopic aerospace forensics | `sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/README.md:97` | studies-uap |
-| [[gfs]] | is built on | Kapustin Markers Algorithm and dream-sync methodology | `sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md:67` | studies-gfs-gms-dreams |
 | [[gfs]] | contains real trading subsystem settling against | Polymarket | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:107` | studies-gfs-gms-dreams |
 | [[gfs]] | is described as publishing forecasts on | [[asrp-exchange]] | `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/MASTER_pipeline.md:18` | studies-gfs-gms-dreams |
 | [[gfs]] | was submitted to and not selected at | [[astanahub-digital-bridge-2025]] | `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:32` | studies-gfs-gms-dreams |
@@ -337,9 +356,10 @@ updated: 2026-11-19
 | [[gfs]] | takes as only input | free-text dream narrative | `sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:78` | studies-gfs-gms-dreams |
 | [[gfs]] | is forecasting superstructure on top of | [[gms]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16` | studies-gfs-gms-dreams |
 | [[gfs]] | consumes as substrate | [[gms]] | `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:78` | studies-gfs-gms-dreams |
+| [[gfs]] | is built on | [[kapustin-markers-algorithm]] | `sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md:67` | studies-gfs-gms-dreams |
 | [[gfs]] | is positioned as competitor to | BlackRock Aladdin | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13` | research-hub |
-| [[gfs]] | has study repo | Global_Forecasting_System_Study | `sources/research-hub/.gitmodules:29` | research-hub |
 | [[gfs]] | is based on | biological data including dream analysis and EEG biofeedback | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13` | research-hub |
+| [[gfs]] | has study repo | [[gfs]] | `sources/research-hub/.gitmodules:29` | research-hub |
 | [[gfs]] | is a subproject of | [[gms]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13` | research-hub |
 | [[gfs]] | cannot function without data stream of | [[arcanum12th-bot]] | `sources/ecosystem-map/README.md:369` | ecosystem-web |
 | [[gfs]] | publishes validated forecasts to | [[asrp-exchange]] | `sources/ecosystem-map/README.md:370` | ecosystem-web |
@@ -364,7 +384,7 @@ updated: 2026-11-19
 | [[gms]] | database stores | mental structure with generated unique identifier | `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:52` | studies-gfs-gms-dreams |
 | [[gms]] | is downstream of | [[pub-banchenko-market]] | `sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md:70` | studies-gfs-gms-dreams |
 | [[gms]] | is backed by publication | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/studies/gms/metadata.yaml:28` | studies-gfs-gms-dreams |
-| [[gms]] | has study repo | Global_Mental_System_Study | `sources/research-hub/.gitmodules:32` | research-hub |
+| [[gms]] | has study repo | [[gms]] | `sources/research-hub/.gitmodules:32` | research-hub |
 | [[gms]] | status | Development | `sources/website-content/tech/pages/researches/content.en.md:14` | ecosystem-web |
 | [[gms]] | umbrella binding (certification of consciousness specialists) | [[arcanum12th-education]] | `sources/ecosystem-map/README.md:165` | ecosystem-web |
 | [[gms]] | umbrella binding (art certification) | [[asrp-art]] | `sources/ecosystem-map/README.md:167` | ecosystem-web |
@@ -373,6 +393,8 @@ updated: 2026-11-19
 | [[gms-patent]] | application number is | absent from ASRP identifier registry | `sources/research-hub/studies/gms/analysis/QA_REVIEW.md:39` | studies-gfs-gms-dreams |
 | [[gms-patent]] | underpins product | [[asrp-exchange]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:60` | ecosystem-web |
 | [[government-contracts]] | target counterparty | [[va]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:27` | ecosystem-web |
+| [[grivtsova-method]] | is a subsystem of | [[banchenko-algorithm]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | research-hub |
+| [[grivtsova-method]] | prepares participants as biological sensors for | [[gfs]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | research-hub |
 | [[hyperbolic-agricultural]] | contradicts platform on exam status of | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:38` | studies-hyperbolic-core |
 | [[hyperbolic-agricultural]] | holds only observational photo set, no attributed RCT data | Agricultural Data Hub | `sources/research-hub/studies/hyperbolic-agricultural/data/README.md:25` | studies-hyperbolic-applied |
 | [[hyperbolic-agricultural]] | bins treatment groups by | [[channel-19-21-taxonomy]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:80` | studies-hyperbolic-applied |
@@ -384,8 +406,7 @@ updated: 2026-11-19
 | [[hyperbolic-agricultural]] | sibling study of | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:326` | studies-hyperbolic-applied |
 | [[hyperbolic-agricultural]] | solicits support via | [[patrons]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:25` | studies-hyperbolic-applied |
 | [[hyperbolic-agricultural]] | sister study motivating hypothesis | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:646` | studies-daat-crystal |
-| [[hyperbolic-agricultural]] | has study repo | Hyperbolic_Field_Agricultural_Study | `sources/research-hub/.gitmodules:3` | research-hub |
-| [[hyperbolic-blood-plasma]] | registered under framework title | Chrono-Regulatory and Biochronal Therapeutics | `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15` | studies-hyperbolic-core |
+| [[hyperbolic-agricultural]] | has study repo | [[hyperbolic-agricultural]] | `sources/research-hub/.gitmodules:3` | research-hub |
 | [[hyperbolic-blood-plasma]] | reportedly drove engagement talks with | [[cortical-labs]] | `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42` | studies-hyperbolic-core |
 | [[hyperbolic-blood-plasma]] | uses technology protected by | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:90` | studies-hyperbolic-core |
 | [[hyperbolic-blood-plasma]] | T₊/T₀/T₋ photo sent to | [[garry-nolan]] | `sources/research-hub/studies/hyperbolic-platform/SPEC.md:362` | studies-hyperbolic-core |
@@ -393,6 +414,7 @@ updated: 2026-11-19
 | [[hyperbolic-blood-plasma]] | sibling repository of | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:342` | studies-hyperbolic-core |
 | [[hyperbolic-blood-plasma]] | links related OSF study | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45` | studies-hyperbolic-core |
 | [[hyperbolic-blood-plasma]] | preregistered on | [[osf]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:104` | studies-hyperbolic-core |
+| [[hyperbolic-blood-plasma]] | registered under framework title | [[pub-chrono-regulatory]] | `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15` | studies-hyperbolic-core |
 | [[hyperbolic-blood-plasma]] | sister study motivating Stage A/B (CH19 78% vs CH21 41%) | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:644` | studies-daat-crystal |
 | [[hyperbolic-blood-plasma]] | preliminary ecosystem evidence (7 donors) for | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:74` | studies-daat-crystal |
 | [[hyperbolic-blood-plasma]] | has DOI | DOI 10.17605/OSF.IO/GWA9E | `sources/knowledge/presentations/sources/source-map.md:32` | ecosystem-web |
@@ -413,15 +435,25 @@ updated: 2026-11-19
 | [[hyperbolic-daat-crystal]] | preregistered on | [[osf]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:813` | studies-daat-crystal |
 | [[hyperbolic-daat-crystal]] | registered baseline v1.3 on | [[osf]] | `sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:23` | studies-daat-crystal |
 | [[hyperbolic-daat-crystal]] | states conflict of interest risk HIGH | patent holders on team | `sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:515` | studies-daat-crystal |
-| [[hyperbolic-daat-crystal]] | has study repo | Hyperbolic_Field_DAAT_Crystal_Study | `sources/research-hub/.gitmodules:6` | research-hub |
+| [[hyperbolic-daat-crystal]] | has study repo | [[hyperbolic-daat-crystal]] | `sources/research-hub/.gitmodules:6` | research-hub |
 | [[hyperbolic-daat-crystal]] | is the research study behind | [[daat-crystal]] | `sources/ecosystem-map/README.md:178` | ecosystem-web |
 | [[hyperbolic-daat-crystal]] | tests interaction with | [[daat-crystal]] | `sources/website-content/tech/pages/projects/content.en.md:20` | ecosystem-web |
 | [[hyperbolic-daat-crystal]] | status Active; tests | [[daat-crystal]] | `sources/website-content/tech/pages/researches/content.en.md:7` | ecosystem-web |
 | [[hyperbolic-daat-crystal]] | part of research portfolio with | [[gfs]] | `sources/knowledge/presentations/plans/presentation-roadmap.md:37` | ecosystem-web |
-| [[hyperbolic-dispersion-cancer]] | external supporting reference for | Hyperbolic_Field_Platform_Study | `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:76` | studies-hyperbolic-core |
+| [[hyperbolic-dispersion-cancer]] | external supporting reference for | [[hyperbolic-field-platform]] | `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:76` | studies-hyperbolic-core |
 | [[hyperbolic-dispersion-cancer]] | external literature cited for | [[fbhfs-patent]] | `sources/ecosystem-map/whitepaper/README.md:189` | ecosystem-web |
+| [[hyperbolic-emitter-programs]] | organises channels as 22 Tree paths (channel = tarot arcanum number) | [[channel-19-21-taxonomy]] | `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:38` | studies-hyperbolic-applied |
+| [[hyperbolic-emitter-programs]] | programs are played on emitter device covered by | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108` | studies-hyperbolic-applied |
+| [[hyperbolic-emitter-programs]] | audio intended for emitters protected by | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:32` | studies-hyperbolic-applied |
+| [[hyperbolic-field-platform]] | theoretical umbrella for | Hyperbolic Field (FBHFS) family | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:30` | studies-hyperbolic-core |
+| [[hyperbolic-field-platform]] | rests on H-field theory developed in | [[gfs]] | `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15` | studies-hyperbolic-core |
+| [[hyperbolic-field-platform]] | adopts as formal language | [[three-dimensional-time]] | `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:39` | studies-hyperbolic-core |
+| [[hyperbolic-field-platform]] | shared platform behind | [[hyperbolic-agricultural]] | `sources/knowledge/presentations/plans/presentation-roadmap.md:59` | ecosystem-web |
+| [[hyperbolic-field-platform]] | shared platform behind | [[hyperbolic-blood-plasma]] | `sources/knowledge/presentations/plans/presentation-roadmap.md:59` | ecosystem-web |
+| [[hyperbolic-field-platform]] | shared narrative for | [[hyperbolic-blood-plasma]] | `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md:27` | ecosystem-web |
+| [[hyperbolic-field-platform]] | shared platform behind | [[hyperbolic-saccharomyces]] | `sources/knowledge/presentations/plans/presentation-roadmap.md:59` | ecosystem-web |
 | [[hyperbolic-fish-caviar]] | is planned with OSF pre-registration at | [[osf]] | `sources/research-hub/README.md:256` | research-hub |
-| [[hyperbolic-plants]] | planned sub-study of | Hyperbolic_Field_Platform_Study | `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:28` | studies-hyperbolic-core |
+| [[hyperbolic-plants]] | planned sub-study of | [[hyperbolic-field-platform]] | `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:28` | studies-hyperbolic-core |
 | [[hyperbolic-plants]] | is planned with OSF pre-registration at | [[osf]] | `sources/research-hub/README.md:255` | research-hub |
 | [[hyperbolic-saccharomyces]] | described as lab study by | [[arcanum12th-education]] | `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43` | studies-hyperbolic-core |
 | [[hyperbolic-saccharomyces]] | grounded in patent filing | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:465` | studies-hyperbolic-core |
@@ -439,6 +471,8 @@ updated: 2026-11-19
 | [[hyperbolic-saccharomyces]] | investigates | fermentation kinetics | `sources/website-content/tech/pages/researches/content.en.md:9` | ecosystem-web |
 | [[hyperbolic-saccharomyces]] | preregistered at | [[osf]] | `sources/website-content/tech/pages/chronology/content.ru.md:103` | ecosystem-web |
 | [[hyperbolic-saccharomyces]] | OSF reference | [[osf]] | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:44` | ecosystem-web |
+| [[ilya-blokhin]] | authored | [[blokhin-dreaming-cell]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:26` | studies-gfs-gms-dreams |
+| [[ilya-blokhin]] | is Founder & CEO of | Center for Neurotechnology of Sleep and Wakefulness | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
 | [[inspira-x]] | is neuro-integration module of | [[asrp-drift]] | `sources/research-hub/studies/inspira-x/README.md:247` | studies-inspira-drift-journal |
 | [[inspira-x]] | module of (architectural only, no data-flow) | [[asrp-drift]] | `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37` | studies-inspira-drift-journal |
 | [[inspira-x]] | module of (respiratory module) | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:117` | studies-inspira-drift-journal |
@@ -451,11 +485,11 @@ updated: 2026-11-19
 | [[inspira-x]] | synergy with crystal deferred to separate 2x2 amendment | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:125` | studies-daat-crystal |
 | [[inspira-x]] | may serve as respiration sensor only after validation vs belts | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:289` | studies-daat-crystal |
 | [[inspira-x]] | planned respiration covariate for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/integrations/INSPIRA_X_INTEGRATION.md:9` | studies-axionetic-art |
-| [[inspira-x]] | has study repo | Inspira-X_Study | `sources/research-hub/.gitmodules:35` | research-hub |
+| [[inspira-x]] | has study repo | [[inspira-x]] | `sources/research-hub/.gitmodules:35` | research-hub |
 | [[inspira-x]] | module of | [[asrp-drift]] | `sources/ecosystem-map/README.md:141` | ecosystem-web |
 | [[inspira-x]] | respiratory biosensor component of | [[daat-crystal]] | `sources/ecosystem-map/README.md:141` | ecosystem-web |
 | [[inspira-x-crowdfunding]] | planned to fund | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:253` | studies-inspira-drift-journal |
-| [[inspira-x-patent]] | family context only for | Hyperbolic_Field_Platform_Study | `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48` | studies-hyperbolic-core |
+| [[inspira-x-patent]] | family context only for | [[hyperbolic-field-platform]] | `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48` | studies-hyperbolic-core |
 | [[inspira-x-patent]] | is primary patent application of | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:280` | studies-inspira-drift-journal |
 | [[inspira-x-patent]] | covers (provisional status) | [[inspira-x]] | `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:23` | studies-inspira-drift-journal |
 | [[inspira-x-patent]] | absent from authenticated cabinet of | [[kazpatent]] | `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:122` | studies-inspira-drift-journal |
@@ -468,12 +502,12 @@ updated: 2026-11-19
 | [[investors-non-equity]] | scheme | Revenue-Based Financing | `sources/website-content/tech/pages/investors/content.en.md:12` | ecosystem-web |
 | [[investors-non-equity]] | scheme | Royalty Financing | `sources/website-content/tech/pages/investors/content.en.md:18` | ecosystem-web |
 | [[investors-non-equity]] | offered via page on | [[asrp-tech]] | `sources/website-content/tech/pages/investors/content.en.md:7` | ecosystem-web |
-| [[irina-grivtsova]] | developed | Grivtsova stress diagnosis and correction method | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3` | research-hub |
-| [[irina-grivtsova]] | is Founder & CEO of | Stress Relief Center "Strategy" | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
+| [[irina-grivtsova]] | developed | [[grivtsova-method]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3` | research-hub |
 | [[irina-grivtsova]] | co-authored | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
 | [[irina-grivtsova]] | co-authored | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1` | research-hub |
 | [[irina-grivtsova]] | co-authored | [[pub-grivtsova-stress]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1` | research-hub |
 | [[irina-grivtsova]] | is named co-author of | [[pub-grivtsova-stress]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:52` | research-hub |
+| [[irina-grivtsova]] | is Founder & CEO of | [[strategy-medical-center]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
 | [[irina-grivtsova]] | role | Founder & CEO of Stress Relief Center "Strategy" | `sources/ecosystem-map/whitepaper/README.md:78` | ecosystem-web |
 | [[irina-grivtsova]] | Individual Contributor in | [[patrons]] | `sources/website-content/tech/pages/patrons/content.en.md:46` | ecosystem-web |
 | [[irina-grivtsova]] | claims method addresses | addiction, depression, anxiety, burnout | `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:19` | media-documents |
@@ -482,9 +516,9 @@ updated: 2026-11-19
 | [[ivan-savelev]] | collaborator; assigned peer-review publication prep for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:307` | studies-hyperbolic-core |
 | [[ivan-savelev]] | methodology review for | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:484` | studies-hyperbolic-core |
 | [[ivan-savelev]] | science director for | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:262` | studies-hyperbolic-applied |
-| [[ivan-savelev]] | co-author of | Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3` | studies-inspira-drift-journal |
 | [[ivan-savelev]] | co-author of | [[pub-bci-neural-review]] | `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27` | studies-inspira-drift-journal |
 | [[ivan-savelev]] | co-author of | [[pub-inspira-x-validation]] | `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3` | studies-inspira-drift-journal |
+| [[ivan-savelev]] | co-author of | [[pub-reincarnation]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3` | studies-inspira-drift-journal |
 | [[ivan-savelev]] | is Science Director and Editor-in-Chief of | [[asrp-science]] | `sources/research-hub/README.md:288` | research-hub |
 | [[ivan-savelev]] | is project leader (CSO) of | [[pub-bci-neural-review]] | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1` | research-hub |
 | [[ivan-savelev]] | co-authored | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
@@ -499,8 +533,8 @@ updated: 2026-11-19
 | [[jinr-dubna]] | contradicts Lazar stability claim | [[bob-lazar]] | `sources/research-hub/studies/uap-reverse-engineering/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:126` | studies-uap |
 | [[jinr-dubna]] | serves as positive control for | element 115 | `sources/research-hub/studies/uap-reverse-engineering/osint-intelligence-analysis/analysis/uap-application.md:21` | studies-uap |
 | [[jinr-dubna]] | institutional context for | [[uap-reverse-engineering]] | `sources/ecosystem-map/graph/README.md:98` | ecosystem-web |
-| [[jinr-dubna]] | synthesised element 115 (Moscovium) per article | Bob Lazar | `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9` | media-documents |
 | [[jinr-dubna]] | source of interview for | [[asrp-media]] | `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13` | media-documents |
+| [[jinr-dubna]] | synthesised element 115 (Moscovium) per article | [[bob-lazar]] | `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9` | media-documents |
 | [[kapusta-money]] | is described as rating substrate under | [[gfs-patent]] | `sources/research-hub/studies/global-forecasting-system/README.md:142` | studies-gfs-gms-dreams |
 | [[kapusta-money]] | is implemented only as | integer users.balance gamification points | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53` | studies-gfs-gms-dreams |
 | [[kapusta-money]] | is not stated to run on | [[quantum-resistant-ledger]] | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198` | studies-gfs-gms-dreams |
@@ -514,21 +548,24 @@ updated: 2026-11-19
 | [[kapusta-money]] | settlement layer pegging SPR works for | [[asrp-art]] | `sources/ecosystem-map/whitepaper/README.md:176` | ecosystem-web |
 | [[kapusta-money]] | mechanism documented in | [[gfs-patent]] | `sources/ecosystem-map/README.md:106` | ecosystem-web |
 | [[kapusta-money]] | rating-system substrate of | [[gms]] | `sources/ecosystem-map/README.md:168` | ecosystem-web |
+| [[kapustin-markers-algorithm]] | is claimed to be core of | [[gfs]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:25` | studies-gfs-gms-dreams |
+| [[kapustin-markers-algorithm]] | is reused upstream in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113` | studies-gfs-gms-dreams |
+| [[kapustin-markers-algorithm]] | is reused in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:34` | studies-gfs-gms-dreams |
 | [[kazpatent]] | assigned new working number to | [[drift-patent]] | `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:28` | studies-inspira-drift-journal |
 | [[kyryl-zmiienko]] | runs neural-network and multi-LLM analysis for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:290` | studies-hyperbolic-core |
 | [[kyryl-zmiienko]] | analysed | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-platform/SPEC.md:362` | studies-hyperbolic-core |
 | [[kyryl-zmiienko]] | hypothesis formulation and scientific analysis for | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:483` | studies-hyperbolic-core |
 | [[kyryl-zmiienko]] | AI/ML analysis for | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:264` | studies-hyperbolic-applied |
-| [[kyryl-zmiienko]] | co-author of | Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7` | studies-inspira-drift-journal |
-| [[kyryl-zmiienko]] | co-author of | Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3` | studies-inspira-drift-journal |
+| [[kyryl-zmiienko]] | co-author of | [[pub-chrono-regulatory]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7` | studies-inspira-drift-journal |
+| [[kyryl-zmiienko]] | co-author of | [[pub-reincarnation]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3` | studies-inspira-drift-journal |
 | [[kyryl-zmiienko]] | moderated | [[ecp-2026-04-04-session]] | `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:40` | studies-uap |
 | [[kyryl-zmiienko]] | designs ECP protocol for | [[uap-reverse-engineering]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:421` | studies-uap |
 | [[kyryl-zmiienko]] | role | Senior AI Engineer | `sources/website-content/tech/pages/team/content.en.md:37` | ecosystem-web |
 | [[kyryl-zmiienko]] | analysed raw data of | [[hyperbolic-blood-plasma]] | `sources/ecosystem-map/README.md:330` | ecosystem-web |
 | [[kyryl-zmiienko]] | participated in | [[theta-hackathon-berlin]] | `sources/website-content/tech/pages/events/content.en.md:17` | ecosystem-web |
 | [[kyryl-zmiienko]] | is AI/ML engineer at | ASRP | `sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1` | arcanum-docs-2 |
-| [[lev-shishkin]] | contributed duration/depth methods to | Banchenko Algorithm | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
-| [[lev-shishkin]] | techniques applied in | Banchenko Algorithm | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:27` | research-hub |
+| [[lev-shishkin]] | contributed duration/depth methods to | [[banchenko-algorithm]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
+| [[lev-shishkin]] | techniques applied in | [[banchenko-algorithm]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:27` | research-hub |
 | [[lev-shishkin]] | co-authored | [[pub-banchenko-market]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8` | research-hub |
 | [[lev-shishkin]] | co-authored | [[pub-dream-synchronisation]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
 | [[lev-shishkin]] | co-authored | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
@@ -536,14 +573,15 @@ updated: 2026-11-19
 | [[lev-shishkin]] | Contributing Member in | [[patrons]] | `sources/website-content/tech/pages/patrons/content.en.md:40` | ecosystem-web |
 | [[linkedin-asrp-llc]] | highest-yield channel that opened | [[cortical-labs-outreach]] | `sources/ecosystem-map/README.md:737` | ecosystem-web |
 | [[linkedin-asrp-second-company]] | status | skeleton (URLs unconfirmed) | `sources/ecosystem-map/graph/README.md:99` | ecosystem-web |
+| [[mnemonic-dream-synchronization]] | is operationalised as | synchronous series viewing plus Telegram discussion | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p7` | research-hub |
 | [[mykhailo-kapustin]] | provides IT/AI infrastructure for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:289` | studies-hyperbolic-core |
 | [[mykhailo-kapustin]] | data infrastructure for | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:482` | studies-hyperbolic-core |
 | [[mykhailo-kapustin]] | authored 2023 tproger article describing precursor stack of | [[gfs]] | `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:97` | studies-gfs-gms-dreams |
-| [[mykhailo-kapustin]] | author of | Kapustin Markers Algorithm | `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:62` | studies-inspira-drift-journal |
 | [[mykhailo-kapustin]] | CTO of | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:168` | studies-inspira-drift-journal |
+| [[mykhailo-kapustin]] | author of | [[kapustin-markers-algorithm]] | `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:62` | studies-inspira-drift-journal |
 | [[mykhailo-kapustin]] | co-author of | [[pub-inspira-x-validation]] | `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3` | studies-inspira-drift-journal |
 | [[mykhailo-kapustin]] | is CTO and Director of AI and IT of | ASRP Research Hub | `sources/research-hub/README.md:289` | research-hub |
-| [[mykhailo-kapustin]] | built and trained | Kapustin's AI Dream Matching Model | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
+| [[mykhailo-kapustin]] | built and trained | [[kapustin-markers-algorithm]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
 | [[mykhailo-kapustin]] | co-authored | [[pub-dream-synchronisation]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
 | [[mykhailo-kapustin]] | co-authored | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
 | [[mykhailo-kapustin]] | co-authored | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1` | research-hub |
@@ -558,7 +596,7 @@ updated: 2026-11-19
 | [[mykhailo-kapustin]] | CTO representing | ASRP | `sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:5` | press |
 | [[mykhailo-kapustin]] | author, CTO representing | ASRP | `sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:5` | press |
 | [[mykhailo-kapustin]] | CTO ASRP | ASRP | `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:9` | press |
-| [[mykhailo-kapustin]] | translated/edited | Banchenko sleep interview | `sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:128` | press |
+| [[mykhailo-kapustin]] | translated/edited | [[denis-banchenko]] | `sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:128` | press |
 | [[mykhailo-kapustin]] | translated/edited | insomnia article | `sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.en.md:76` | press |
 | [[mykhailo-kapustin]] | technical director; built AI model with Banchenko | [[pub-dream-synchronisation]] | `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:109` | press |
 | [[mykhailo-kapustin]] | is CTO of | Advanced Scientific Research Projects | `sources/knowledge/arcanum12th-documents/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:2` | arcanum-docs-1 |
@@ -568,6 +606,7 @@ updated: 2026-11-19
 | [[mykhailo-kapustin]] | is CTO and co-founder of | ASRP holding | `sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9` | arcanum-docs-2 |
 | [[mykhailo-kapustin]] | publishes course on | [[arcanum12th-education]] | `sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83` | arcanum-docs-2 |
 | [[nci-sbir-fy26]] | cancelled system-wide by | [[nci-nih]] | `sources/ecosystem-map/README.md:535` | ecosystem-web |
+| [[neiry]] | EEG/neurointerface supplier integrated into | [[arcanum12th-education]] | `sources/website-content/tech/pages/collaborations/content.en.md:16` | ecosystem-web |
 | [[nswc-ihd-outreach]] | triggered by analysis of | [[robert-cardillo]] | `sources/website-content/tech/pages/chronology/content.ru.md:121` | ecosystem-web |
 | [[nswc-ihd-outreach]] | ASRP supplied repo references | [[uap-reverse-engineering]] | `sources/ecosystem-map/README.md:563` | ecosystem-web |
 | [[olena-mutsalkhanova-yushchenko]] | co-authored | [[pub-banchenko-market]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:7` | research-hub |
@@ -576,20 +615,23 @@ updated: 2026-11-19
 | [[olena-mutsalkhanova-yushchenko]] | Contributing Member in | [[patrons]] | `sources/website-content/tech/pages/patrons/content.en.md:36` | ecosystem-web |
 | [[osf]] | hosts framework preregistration for | [[hyperbolic-blood-plasma]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153` | studies-inspira-drift-journal |
 | [[osf]] | hosts non-public preregistration for | [[hyperbolic-saccharomyces]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:155` | studies-inspira-drift-journal |
+| [[osnova-gmbh]] | listed partner of | [[asrp-tech]] | `sources/website-content/tech/pages/collaborations/content.en.md:34` | ecosystem-web |
 | [[patrons]] | support link on study README (7 tiers) | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:114` | studies-daat-crystal |
 | [[patrons]] | fund | [[researchgate-lab]] | `sources/ecosystem-map/whitepaper/README.md:7` | ecosystem-web |
-| [[pub-banchenko-market]] | has DOI | 10.55186/2413046X_2023_8_8_414 | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:43` | studies-gfs-gms-dreams |
+| [[pub-banchenko-market]] | also names unrelated mechanism in | [[gms]] | `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:18` | studies-gfs-gms-dreams |
+| [[pub-banchenko-market]] | is | marketplace of tokenized consciousness states | `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:51` | studies-gfs-gms-dreams |
 | [[pub-banchenko-market]] | uses NFT model | marketplace with author tokens | `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:67` | studies-gfs-gms-dreams |
+| [[pub-banchenko-market]] | has DOI | [[pub-banchenko-market]] | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:43` | studies-gfs-gms-dreams |
 | [[pub-banchenko-market]] | is funding layer for | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:123` | studies-gfs-gms-dreams |
 | [[pub-banchenko-market]] | earlier publication (2023) in project history | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:42` | studies-axionetic-art |
-| [[pub-banchenko-market]] | belongs to study | Banchenko Dream Research Study | `sources/research-hub/README.md:186` | research-hub |
-| [[pub-banchenko-market]] | proposes | Banchenko-Market | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:24` | research-hub |
 | [[pub-banchenko-market]] | was published in | Moscow Economic Journal | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:4` | research-hub |
 | [[pub-banchenko-market]] | uses funding model | NFT marketplace with author tokens | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:32` | research-hub |
+| [[pub-banchenko-market]] | belongs to study | [[banchenko-dream-research]] | `sources/research-hub/README.md:186` | research-hub |
+| [[pub-banchenko-market]] | proposes | [[pub-banchenko-market]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:24` | research-hub |
 | [[pub-banchenko-market]] | is the economic layer extended by | [[pub-gms-gfs-whitepaper]] | `sources/ecosystem-map/whitepaper/README.md:28` | ecosystem-web |
-| [[pub-banchenko-market]] | discusses | Banchenko Algorithm | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:23` | media-documents |
 | [[pub-banchenko-market]] | published in | Moscow Economic Journal | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:53` | media-documents |
 | [[pub-banchenko-market]] | proposes four NFT business models | NFT marketplace | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:47` | media-documents |
+| [[pub-banchenko-market]] | discusses | [[banchenko-algorithm]] | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:23` | media-documents |
 | [[pub-banchenko-market]] | analyses market for | lucid-dream goods (herbal teas, cocoa, pillows, devices) | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:27` | media-documents |
 | [[pub-banchenko-market]] | presents | Lucid Dreams Market | `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:65` | press |
 | [[pub-banchenko-market]] | describes | Lucid Dreams Market | `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:25` | press |
@@ -599,37 +641,42 @@ updated: 2026-11-19
 | [[pub-bci-neural-review]] | publication, year unresolved (2025 vs 2026) | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:58` | studies-axionetic-art |
 | [[pub-bci-neural-review]] | has ResearchGate id | 396126506 | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:12` | research-hub |
 | [[pub-bci-neural-review]] | is | ASRP research group report #1 (October 2025) | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md:4` | research-hub |
-| [[pub-bci-neural-review]] | is issued by | Association Sleep Research Projects | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2` | research-hub |
-| [[pub-bci-neural-review]] | surveys device | Hermes (Rebis) 16-channel EEG neurointerface | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p71` | research-hub |
-| [[pub-bci-neural-review]] | surveys devices of | Neiry | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p30` | research-hub |
 | [[pub-bci-neural-review]] | is written around | [[asrp-drift]] | `sources/research-hub/README.md:243` | research-hub |
 | [[pub-bci-neural-review]] | points to site | [[asrp-tech]] | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1` | research-hub |
+| [[pub-bci-neural-review]] | is issued by | [[association-of-sleep-research-projects]] | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2` | research-hub |
 | [[pub-bci-neural-review]] | links neurointerfaces to | dream recording | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p16` | research-hub |
+| [[pub-bci-neural-review]] | surveys devices of | [[neiry]] | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p30` | research-hub |
+| [[pub-bci-neural-review]] | surveys device | [[rebis]] | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p71` | research-hub |
 | [[pub-bci-neural-review]] | status | Technical Report | `sources/ecosystem-map/whitepaper/README.md:52` | ecosystem-web |
-| [[pub-dream-synchronisation]] | has DOI | 10.33140/iimj.02.01.06 | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34` | studies-gfs-gms-dreams |
-| [[pub-dream-synchronisation]] | analysed dreams with | Kapustin AI model (Kapustin Markers Algorithm) | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:42` | studies-gfs-gms-dreams |
-| [[pub-dream-synchronisation]] | has OSF preprint | osf.io/mgpxn | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:10` | studies-gfs-gms-dreams |
-| [[pub-dream-synchronisation]] | was analysed with | Arcanum12th / Kapustin Markers Algorithm | `sources/research-hub/reports/banchenko-dream-synchronization/README.md:30` | research-hub |
-| [[pub-dream-synchronisation]] | belongs to study | Banchenko Dream Research Study | `sources/research-hub/README.md:185` | research-hub |
-| [[pub-dream-synchronisation]] | applies | Blokhin's Dreaming Cell Concept | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16` | research-hub |
+| [[pub-chrono-regulatory]] | tests directionality of | [[channel-19-21-taxonomy]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:19` | studies-inspira-drift-journal |
+| [[pub-chrono-regulatory]] | uses as exposure source | [[fbhfs-patent]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:27` | studies-inspira-drift-journal |
+| [[pub-chrono-regulatory]] | reports results of | [[hyperbolic-blood-plasma]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:31` | studies-inspira-drift-journal |
+| [[pub-chrono-regulatory]] | reports preliminary observations of | [[hyperbolic-plants]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:79` | studies-inspira-drift-journal |
+| [[pub-chrono-regulatory]] | reports results of | [[hyperbolic-saccharomyces]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:57` | studies-inspira-drift-journal |
+| [[pub-dream-synchronisation]] | analysed dreams with | [[mykhailo-kapustin]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:42` | studies-gfs-gms-dreams |
+| [[pub-dream-synchronisation]] | has DOI | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34` | studies-gfs-gms-dreams |
+| [[pub-dream-synchronisation]] | has OSF preprint | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:10` | studies-gfs-gms-dreams |
 | [[pub-dream-synchronisation]] | hypothesizes | Hive collective consciousness (min. 7 individuals) | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6` | research-hub |
 | [[pub-dream-synchronisation]] | was published in | International Internal Medicine Journal (Opast) | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
-| [[pub-dream-synchronisation]] | defines | Kapustin Markers Algorithm | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8` | research-hub |
 | [[pub-dream-synchronisation]] | was published by | Opast Group LLC | `sources/research-hub/reports/banchenko-dream-synchronization/README.md:6` | research-hub |
 | [[pub-dream-synchronisation]] | defines | Tag-Meme | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6` | research-hub |
+| [[pub-dream-synchronisation]] | was analysed with | [[arcanum12th-education]] | `sources/research-hub/reports/banchenko-dream-synchronization/README.md:30` | research-hub |
+| [[pub-dream-synchronisation]] | belongs to study | [[banchenko-dream-research]] | `sources/research-hub/README.md:185` | research-hub |
+| [[pub-dream-synchronisation]] | applies | [[blokhin-dreaming-cell]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16` | research-hub |
+| [[pub-dream-synchronisation]] | defines | [[kapustin-markers-algorithm]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8` | research-hub |
 | [[pub-dream-synchronisation]] | is deposited at | [[osf]] | `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:18` | research-hub |
 | [[pub-dream-synchronisation]] | builds on | [[pub-lucid-dreaming-induction]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2` | research-hub |
 | [[pub-dream-synchronisation]] | methodology later formalised in | [[pub-gms-gfs-whitepaper]] | `sources/ecosystem-map/whitepaper/README.md:38` | ecosystem-web |
 | [[pub-dream-synchronisation]] | authored by | [[tatyana-burilova]] | `sources/ecosystem-map/whitepaper/README.md:33` | ecosystem-web |
-| [[pub-dream-synchronisation]] | conceptual source (cell concept) discussed in | Ilya Blokhin interview | `sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:29` | media-documents |
+| [[pub-dream-synchronisation]] | conceptual source (cell concept) discussed in | [[ilya-blokhin]] | `sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:29` | media-documents |
 | [[pub-dream-synchronisation]] | synchronized dream elements in group of | 7 people | `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:109` | press |
-| [[pub-dream-synchronisation]] | uses | Kapustin Dream Match Search AI Model | `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:21` | press |
+| [[pub-dream-synchronisation]] | uses | [[kapustin-markers-algorithm]] | `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:21` | press |
 | [[pub-dream-synchronisation]] | preprinted on | [[osf]] | `sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:13` | press |
 | [[pub-dream-synchronisation]] | has conceptual precursor in | What Are Dreams course fragment | `sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:7` | arcanum-docs-2 |
 | [[pub-forecasting-banchenko-technology]] | has DOI / venue | Japan Journal of Research | `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:16` | studies-gfs-gms-dreams |
-| [[pub-forecasting-banchenko-technology]] | specifies | Kapustin Markers Algorithm | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:17` | studies-gfs-gms-dreams |
+| [[pub-forecasting-banchenko-technology]] | means dream bundle here but forecasting methodology in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md:74` | studies-gfs-gms-dreams |
+| [[pub-forecasting-banchenko-technology]] | specifies | [[kapustin-markers-algorithm]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:17` | studies-gfs-gms-dreams |
 | [[pub-forecasting-banchenko-technology]] | DOI 10.33425/2690-8077.1119 historically misattributed to | [[pub-inspira-x-validation]] | `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:25` | studies-inspira-drift-journal |
-| [[pub-forecasting-banchenko-technology]] | has DOI | 10.33425/2690-8077.1119 | `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:7` | research-hub |
 | [[pub-forecasting-banchenko-technology]] | defines | Beacons of Time | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p8` | research-hub |
 | [[pub-forecasting-banchenko-technology]] | hypothesizes brain interaction with | Hyperbolic field (H-field) | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12` | research-hub |
 | [[pub-forecasting-banchenko-technology]] | was published in | Japan Journal of Research | `sources/research-hub/reports/forecasting-banchenko-technology/README.md:3` | research-hub |
@@ -639,21 +686,19 @@ updated: 2026-11-19
 | [[pub-forecasting-banchenko-technology]] | introduces | [[gfs]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11` | research-hub |
 | [[pub-forecasting-banchenko-technology]] | builds on | [[pub-banchenko-market]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14` | research-hub |
 | [[pub-forecasting-banchenko-technology]] | builds on | [[pub-dream-synchronisation]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2` | research-hub |
+| [[pub-forecasting-banchenko-technology]] | has DOI | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:7` | research-hub |
 | [[pub-forecasting-banchenko-technology]] | builds on | [[pub-lucid-dreaming-induction]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2` | research-hub |
 | [[pub-forecasting-banchenko-technology]] | has DOI | DOI 10.33425/2690-8077.1119 | `sources/ecosystem-map/whitepaper/README.md:55` | ecosystem-web |
 | [[pub-forecasting-banchenko-technology]] | has authors | [[denis-banchenko]] | `sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:85` | arcanum-docs-1 |
 | [[pub-forecasting-banchenko-technology]] | has authors | [[mykhailo-kapustin]] | `sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:86` | arcanum-docs-1 |
 | [[pub-gms-gfs-whitepaper]] | has authors | Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova | `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:27` | studies-gfs-gms-dreams |
-| [[pub-gms-gfs-whitepaper]] | is shared with | Global_Forecasting_System_Study | `sources/research-hub/studies/gms/metadata.yaml:36` | studies-gfs-gms-dreams |
 | [[pub-gms-gfs-whitepaper]] | has DOI / venue | Journal of Investment Banking and Finance | `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:15` | studies-gfs-gms-dreams |
 | [[pub-gms-gfs-whitepaper]] | PDF is stored in repo of | [[asrp-art]] | `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:25` | studies-gfs-gms-dreams |
+| [[pub-gms-gfs-whitepaper]] | is shared with | [[gfs]] | `sources/research-hub/studies/gms/metadata.yaml:36` | studies-gfs-gms-dreams |
 | [[pub-gms-gfs-whitepaper]] | describes | [[gms]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16` | studies-gfs-gms-dreams |
 | [[pub-gms-gfs-whitepaper]] | introduces | [[kapusta-money]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:32` | studies-gfs-gms-dreams |
 | [[pub-gms-gfs-whitepaper]] | 2025 publication in project history | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:48` | studies-axionetic-art |
-| [[pub-gms-gfs-whitepaper]] | has DOI | 10.33140/JIBF.03.01.03 | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml:13` | research-hub |
-| [[pub-gms-gfs-whitepaper]] | introduces concept | Banchenko-Market | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:28` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | was published in | Journal of Investment, Banking and Finance (Opast) | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1` | research-hub |
-| [[pub-gms-gfs-whitepaper]] | defines | Mental Object | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p10` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | proposes hypothesis | Quantum intelligence | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p15` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | reports operational dream-collecting Telegram bot | [[arcanum12th-bot]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | reports lucid-dreaming school | [[arcanum12th-education]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13` | research-hub |
@@ -663,9 +708,12 @@ updated: 2026-11-19
 | [[pub-gms-gfs-whitepaper]] | describes architecture of | [[gfs]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:27` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | is the paper of studies | [[gms]] | `sources/research-hub/README.md:182` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | describes architecture of | [[gms]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:26` | research-hub |
+| [[pub-gms-gfs-whitepaper]] | defines | [[mental-object]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p10` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | is a continuation of | [[pub-banchenko-market]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1` | research-hub |
+| [[pub-gms-gfs-whitepaper]] | introduces concept | [[pub-banchenko-market]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:28` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | builds on | [[pub-dream-synchronisation]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | builds on | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p4` | research-hub |
+| [[pub-gms-gfs-whitepaper]] | has DOI | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml:13` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | cites | [[pub-grivtsova-stress]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | builds on | [[pub-lucid-dreaming-induction]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9` | research-hub |
 | [[pub-gms-gfs-whitepaper]] | published in | Journal of Investment Banking and Finance | `sources/ecosystem-map/whitepaper/README.md:17` | ecosystem-web |
@@ -676,15 +724,15 @@ updated: 2026-11-19
 | [[pub-gms-gfs-whitepaper]] | section mapped to product | [[kapusta-money]] | `sources/ecosystem-map/whitepaper/README.md:142` | ecosystem-web |
 | [[pub-gms-gfs-whitepaper]] | has DOI registered at | [[osf]] | `sources/ecosystem-map/whitepaper/README.md:18` | ecosystem-web |
 | [[pub-gms-gfs-whitepaper]] | proposes | [[quantum-resistant-ledger]] | `sources/ecosystem-map/whitepaper/README.md:87` | ecosystem-web |
-| [[pub-grivtsova-stress]] | has DOI | 10.58372/2835-6276.1206 | `sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:18` | research-hub |
 | [[pub-grivtsova-stress]] | was published in | American Journal of Medical and Clinical Research & Reviews | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1` | research-hub |
 | [[pub-grivtsova-stress]] | describes method | EEG-to-audio conversion | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3` | research-hub |
-| [[pub-grivtsova-stress]] | draws its sample from | Stress Relief Center "Strategy" | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6` | research-hub |
 | [[pub-grivtsova-stress]] | is deposited at | [[osf]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:9` | research-hub |
 | [[pub-grivtsova-stress]] | cites | [[pub-banchenko-market]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p14` | research-hub |
 | [[pub-grivtsova-stress]] | builds on | [[pub-dream-synchronisation]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3` | research-hub |
 | [[pub-grivtsova-stress]] | cites | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p14` | research-hub |
+| [[pub-grivtsova-stress]] | has DOI | [[pub-grivtsova-stress]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:18` | research-hub |
 | [[pub-grivtsova-stress]] | builds on | [[pub-lucid-dreaming-induction]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3` | research-hub |
+| [[pub-grivtsova-stress]] | draws its sample from | [[strategy-medical-center]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6` | research-hub |
 | [[pub-grivtsova-stress]] | applied in | [[gfs]] | `sources/ecosystem-map/whitepaper/README.md:54` | ecosystem-web |
 | [[pub-inspira-x-validation]] | compares Inspira-X mode against | Buteyko / VEDB breathing | `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:115` | studies-inspira-drift-journal |
 | [[pub-inspira-x-validation]] | said to validate respiratory biosensor within | [[daat-crystal]] | `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:37` | studies-inspira-drift-journal |
@@ -696,24 +744,46 @@ updated: 2026-11-19
 | [[pub-inspira-x-validation]] | is the paper of study | [[inspira-x]] | `sources/research-hub/README.md:180` | research-hub |
 | [[pub-inspira-x-validation]] | is mirrored at | journal/documents/inspira-x | `sources/research-hub/metadata.yaml:217` | research-hub |
 | [[pub-inspira-x-validation]] | published (2025–2026) for | [[inspira-x]] | `sources/website-content/tech/pages/chronology/content.ru.md:129` | ecosystem-web |
-| [[pub-lucid-dreaming-induction]] | has DOI | 10.15761/JBN.1000134 | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:25` | studies-gfs-gms-dreams |
 | [[pub-lucid-dreaming-induction]] | uses for verification | 7 Tholey / Klartraum criteria, no EEG | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:19` | studies-gfs-gms-dreams |
 | [[pub-lucid-dreaming-induction]] | is induction precondition for | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:88` | studies-gfs-gms-dreams |
-| [[pub-lucid-dreaming-induction]] | affiliates all authors with | Association of Sleep Research Projects | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
-| [[pub-lucid-dreaming-induction]] | defines | Banchenko Algorithm | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4` | research-hub |
-| [[pub-lucid-dreaming-induction]] | belongs to study | Banchenko Dream Research Study | `sources/research-hub/README.md:187` | research-hub |
+| [[pub-lucid-dreaming-induction]] | has DOI | [[pub-lucid-dreaming-induction]] | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:25` | studies-gfs-gms-dreams |
 | [[pub-lucid-dreaming-induction]] | was published in | Brain and Nerves (ISSN 2515-012X) | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
+| [[pub-lucid-dreaming-induction]] | affiliates all authors with | [[association-of-sleep-research-projects]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
+| [[pub-lucid-dreaming-induction]] | defines | [[banchenko-algorithm]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4` | research-hub |
+| [[pub-lucid-dreaming-induction]] | belongs to study | [[banchenko-dream-research]] | `sources/research-hub/README.md:187` | research-hub |
 | [[pub-lucid-dreaming-induction]] | has Stream-1 counterpart | lucid-dreams-course | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:10` | research-hub |
-| [[pub-lucid-dreaming-induction]] | defines framework | Banchenko Algorithm | `sources/ecosystem-map/whitepaper/README.md:58` | ecosystem-web |
+| [[pub-lucid-dreaming-induction]] | defines framework | [[banchenko-algorithm]] | `sources/ecosystem-map/whitepaper/README.md:58` | ecosystem-web |
 | [[pub-lucid-dreaming-induction]] | first canonical study, scientific basis for | [[gfs]] | `sources/website-content/tech/pages/chronology/content.ru.md:22` | ecosystem-web |
 | [[pub-lucid-dreaming-induction]] | published in | journal "Brain and Nerves" | `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1` | media-documents |
 | [[pub-lucid-dreaming-induction]] | developed with | [[lev-shishkin]] | `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1` | media-documents |
-| [[pub-lucid-dreaming-induction]] | cited as proof of neuroplasticity | Banchenko algorithm | `sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:29` | press |
+| [[pub-lucid-dreaming-induction]] | cited as proof of neuroplasticity | [[banchenko-algorithm]] | `sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:29` | press |
 | [[pub-lucid-dreaming-induction]] | finds programmers among leaders in lucid dream induction | programmers | `sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:15` | press |
-| [[quantum-resistant-ledger]] | is tokenization ledger for | Mental Objects | `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:64` | studies-gfs-gms-dreams |
+| [[pub-reincarnation]] | invokes inter-brain circuit hypothesis of | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15` | studies-inspira-drift-journal |
+| [[pub-reincarnation]] | incorporates academic UAP literature relevant to | [[uap-reverse-engineering]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15` | studies-inspira-drift-journal |
+| [[pub-reincarnation]] | is self-published via | [[asrp-science]] | `sources/research-hub/metadata.yaml:218` | research-hub |
+| [[pub-reincarnation]] | is mirrored at | journal/documents/reincarnation-interdisciplinary-research | `sources/research-hub/metadata.yaml:222` | research-hub |
+| [[qtdsa]] | measurement core specified as | FPGA + TDC | `sources/research-hub/studies/qtdsa/README.md:132` | studies-hyperbolic-applied |
+| [[qtdsa]] | reference system specified as | GPSDO / rubidium standard | `sources/research-hub/studies/qtdsa/README.md:140` | studies-hyperbolic-applied |
+| [[qtdsa]] | lists as related repository | PLFM RADAR | `sources/research-hub/studies/qtdsa/README.md:361` | studies-hyperbolic-applied |
+| [[qtdsa]] | lists as related repository | [[asrp-art]] | `sources/research-hub/studies/qtdsa/README.md:359` | studies-hyperbolic-applied |
+| [[qtdsa]] | concept/design-stage project of | [[asrp-too-pnir-kazakhstan]] | `sources/research-hub/studies/qtdsa/README.md:387` | studies-hyperbolic-applied |
+| [[qtdsa]] | has no IP basis in | [[fbhfs-patent]] | `sources/research-hub/studies/qtdsa/README.md:369` | studies-hyperbolic-applied |
+| [[qtdsa]] | lists as related repository | [[hyperbolic-agricultural]] | `sources/research-hub/studies/qtdsa/README.md:356` | studies-hyperbolic-applied |
+| [[qtdsa]] | lists as related repository | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/qtdsa/README.md:357` | studies-hyperbolic-applied |
+| [[qtdsa]] | explicitly contrasted with Hyperbolic Field / consciousness-cluster studies | [[hyperbolic-field-platform]] | `sources/research-hub/studies/qtdsa/README.md:334` | studies-hyperbolic-applied |
+| [[qtdsa]] | lists as related repository | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/qtdsa/README.md:358` | studies-hyperbolic-applied |
+| [[qtdsa]] | not tied to any filing at | [[kazpatent]] | `sources/research-hub/studies/qtdsa/README.md:334` | studies-hyperbolic-applied |
+| [[qtdsa]] | solicits support via | [[patrons]] | `sources/research-hub/studies/qtdsa/README.md:25` | studies-hyperbolic-applied |
+| [[qtdsa]] | lists as related repository | [[uap-reverse-engineering]] | `sources/research-hub/studies/qtdsa/README.md:360` | studies-hyperbolic-applied |
+| [[quantum-resistant-ledger]] | is tokenization ledger for | [[mental-object]] | `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:64` | studies-gfs-gms-dreams |
+| [[rebis]] | is credited as partner of | [[gms]] | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:252` | studies-gfs-gms-dreams |
+| [[rebis]] | partner on project | [[asrp-art]] | `sources/website-content/tech/pages/collaborations/content.en.md:27` | ecosystem-web |
+| [[rebis]] | partner on project | [[gms]] | `sources/website-content/tech/pages/collaborations/content.en.md:27` | ecosystem-web |
 | [[research-grants]] | outbound targets | [[michael-j-fox-foundation]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:28` | ecosystem-web |
 | [[robert-cardillo]] | is NOT same person as NSWCIHD author | [[nswc-ihd]] | `sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/sources/cardillo-2026-langley-investigation.md:3` | studies-uap |
 | [[stanford-university]] | third-party source of archived data in | RAW_DATA archive | `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:46` | studies-hyperbolic-applied |
+| [[strategy-medical-center]] | partner on project | [[arcanum12th-education]] | `sources/website-content/tech/pages/collaborations/content.en.md:22` | ecosystem-web |
+| [[strategy-medical-center]] | led by | [[irina-grivtsova]] | `sources/website-content/tech/pages/collaborations/content.en.md:21` | ecosystem-web |
 | [[tatyana-burilova]] | co-authored | [[pub-banchenko-market]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8` | research-hub |
 | [[tatyana-burilova]] | co-authored | [[pub-dream-synchronisation]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
 | [[tatyana-burilova]] | co-authored | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
@@ -729,6 +799,7 @@ updated: 2026-11-19
 | [[theta-hackathon-berlin]] | win claim is contradicted by | Devpost page | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:81` | studies-gfs-gms-dreams |
 | [[theta-hackathon-berlin]] | produced | gfs v0.1.0 MVP | `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:49` | studies-gfs-gms-dreams |
 | [[three-dimensional-time]] | external theoretical support for | [[temporal-desynchronization]] | `sources/ecosystem-map/whitepaper/README.md:191` | ecosystem-web |
+| [[uap-course-agent-team]] | has no public catalog card on | [[arcanum12th-education]] | `sources/website-content/arcanum12th/README.md:99` | ecosystem-web |
 | [[uap-reverse-engineering]] | has track | [[bob-lazar]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:95` | studies-uap |
 | [[uap-reverse-engineering]] | declares outreach node | [[doe-los-alamos]] | `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109` | studies-uap |
 | [[uap-reverse-engineering]] | states no patent basis | [[fbhfs-patent]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:554` | studies-uap |
@@ -741,7 +812,7 @@ updated: 2026-11-19
 | [[uap-reverse-engineering]] | declares theory anchors | [[three-dimensional-time]] | `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:113` | studies-uap |
 | [[uap-reverse-engineering]] | pairs with course on | [[uap-course-agent-team]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:390` | studies-uap |
 | [[uap-reverse-engineering]] | has track | [[vadim-chernobrov]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:96` | studies-uap |
-| [[uap-reverse-engineering]] | has study repo | UAP_Reverse_Engineering_Study | `sources/research-hub/.gitmodules:12` | research-hub |
+| [[uap-reverse-engineering]] | has study repo | [[uap-reverse-engineering]] | `sources/research-hub/.gitmodules:12` | research-hub |
 | [[uap-reverse-engineering]] | framed in decks as | archival/research methodology | `sources/knowledge/presentations/notes/generation-summary-2026-06-29.md:77` | ecosystem-web |
 | [[uap-reverse-engineering]] | to be presented as | cautious research and archival methodology | `sources/knowledge/presentations/plans/presentation-roadmap.md:113` | ecosystem-web |
 | [[uap-reverse-engineering]] | positioned with | explicit disclaimers | `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md:55` | ecosystem-web |
@@ -778,31 +849,18 @@ updated: 2026-11-19
 | [[vlada-bilovodenko]] | co-authored | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1` | research-hub |
 | [[vlada-bilovodenko]] | role | Co-Founder & CRO | `sources/ecosystem-map/whitepaper/README.md:75` | ecosystem-web |
 | [[vlada-bilovodenko]] | Major Benefactor in | [[patrons]] | `sources/website-content/tech/pages/patrons/content.en.md:26` | ecosystem-web |
+| [[woolf-university]] | listed partner of | [[asrp-tech]] | `sources/website-content/tech/pages/collaborations/content.en.md:31` | ecosystem-web |
+| ADAM_KADMON reference field | baseline calibration used to normalise | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/REFERENCE_FIELDS/ADAM_KADMON/README.md:13` | studies-hyperbolic-applied |
 | ASRP | developed AI dream-research model based on | [[pub-lucid-dreaming-induction]] | `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:9` | press |
+| ASRP Agents Hierarchy | agent roles executed design audit of | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/docs/UX_REVIEW.md:13` | studies-hyperbolic-applied |
+| ASRP Board of Directors | also board of | [[association-of-sleep-research-projects]] | `sources/website-content/tech/pages/about/content.en.md:25` | ecosystem-web |
 | ASRP Science-LLM v0.5 | analytical system for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:4` | studies-hyperbolic-core |
 | ASRPART-EXP-001 | is draft protocol for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:7` | studies-axionetic-art |
 | Advanced Scientific Research Projects (international holding) | originated concept | [[body-food-system]] | `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:24` | press |
-| Advanced Scientific Research Projects ltd | developed concept in 2018 | [[body-food-system]] | `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21` | press |
 | Alexandr Ovseannicov | co-author of | [[pub-inspira-x-validation]] | `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3` | studies-inspira-drift-journal |
-| Arcanum12th (AI dream model) | was developed by | [[mykhailo-kapustin]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3` | research-hub |
-| Banchenko Algorithm | is registered as early methodology of | [[arcanum12th-bot]] | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:90` | studies-gfs-gms-dreams |
-| Banchenko Algorithm study | led by | [[denis-banchenko]] | `sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23` | media-documents |
-| Banchenko Dream Research Study | is the empirical foundation of | [[gfs]] | `sources/research-hub/README.md:225` | research-hub |
-| Banchenko Dream Research Study | is family foundation of | [[gfs]] | `sources/research-hub/metadata.yaml:152` | research-hub |
-| Banchenko Dream Research Study | is the empirical foundation of | [[gms]] | `sources/research-hub/README.md:158` | research-hub |
-| Banchenko-Market label | also names unrelated mechanism in | [[gms]] | `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:18` | studies-gfs-gms-dreams |
-| Banchenko-Technology | means dream bundle here but forecasting methodology in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md:74` | studies-gfs-gms-dreams |
-| Banchenko-Technology Set | combines methods of | [[pub-dream-synchronisation]] | `sources/ecosystem-map/whitepaper/README.md:127` | ecosystem-web |
+| Anna Budanova | participated in | [[banchenko-algorithm]] | `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7` | media-documents |
 | Blind LLM photo analysis (2026-06-16) | cites patent | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:169` | studies-hyperbolic-applied |
 | Blind LLM photo analysis (2026-06-16) | pilot report within | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:13` | studies-hyperbolic-applied |
-| CH17 | not tested in | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:27` | studies-hyperbolic-core |
-| CH19 | pre-registered prediction is kinetic/morphological in | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:127` | studies-hyperbolic-core |
-| CH19 | interpreted by researcher as accelerating division in | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-note.txt:9` | studies-hyperbolic-core |
-| Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | tests directionality of | [[channel-19-21-taxonomy]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:19` | studies-inspira-drift-journal |
-| Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | uses as exposure source | [[fbhfs-patent]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:27` | studies-inspira-drift-journal |
-| Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | reports results of | [[hyperbolic-blood-plasma]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:31` | studies-inspira-drift-journal |
-| Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | reports preliminary observations of | [[hyperbolic-plants]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:79` | studies-inspira-drift-journal |
-| Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) | reports results of | [[hyperbolic-saccharomyces]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:57` | studies-inspira-drift-journal |
 | Claude Opus 4.6 | validator model for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:4` | studies-hyperbolic-core |
 | Claude Opus 4.8 | blind density scorer for | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:435` | studies-hyperbolic-core |
 | Claude Opus 4.8 | blind per-field vision scorer for | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:11` | studies-hyperbolic-core |
@@ -813,58 +871,26 @@ updated: 2026-11-19
 | Experiment 29 | sub-experiment of | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:6` | studies-hyperbolic-applied |
 | GMS & GFS paper | presented with DOI 'Pending' | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:332` | studies-axionetic-art |
 | Gemini 2.5 Flash | blinded comparative rater for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114` | studies-hyperbolic-core |
-| Grivtsova stress diagnosis and correction method | prepares participants as biological sensors for | [[gfs]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | research-hub |
-| Hyperbolic Field Emitter Programs | organises channels as 22 Tree paths (channel = tarot arcanum number) | [[channel-19-21-taxonomy]] | `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:38` | studies-hyperbolic-applied |
-| Hyperbolic Field Emitter Programs | programs are played on emitter device covered by | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108` | studies-hyperbolic-applied |
-| Hyperbolic Field Emitter Programs | audio intended for emitters protected by | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:32` | studies-hyperbolic-applied |
-| Hyperbolic Field Platform | shared platform behind | [[hyperbolic-agricultural]] | `sources/knowledge/presentations/plans/presentation-roadmap.md:59` | ecosystem-web |
-| Hyperbolic Field Platform | shared platform behind | [[hyperbolic-blood-plasma]] | `sources/knowledge/presentations/plans/presentation-roadmap.md:59` | ecosystem-web |
-| Hyperbolic Field Platform | shared narrative for | [[hyperbolic-blood-plasma]] | `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md:27` | ecosystem-web |
-| Hyperbolic Field Platform | shared platform behind | [[hyperbolic-saccharomyces]] | `sources/knowledge/presentations/plans/presentation-roadmap.md:59` | ecosystem-web |
-| Hyperbolic_Field_Platform_Study | rests on H-field theory developed in | [[gfs]] | `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15` | studies-hyperbolic-core |
-| Hyperbolic_Field_Platform_Study | adopts as formal language | [[three-dimensional-time]] | `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:39` | studies-hyperbolic-core |
 | KZ 2024/0998.1 (KZ 327274) | deemed withdrawn 2025-03-14; priority source for | [[axionetic-patent]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:13` | studies-axionetic-art |
-| KZ 413554 | ASRP.drift application listed in same registry | [[drift-patent]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:17` | studies-axionetic-art |
-| Kapustin Markers Algorithm | is claimed to be core of | [[gfs]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:25` | studies-gfs-gms-dreams |
-| Kapustin Markers Algorithm | is reused upstream in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113` | studies-gfs-gms-dreams |
-| Kapustin's AI Dream Matching Model | is reused in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:34` | studies-gfs-gms-dreams |
-| Medical Center "Strategy" | partner on project | [[arcanum12th-education]] | `sources/website-content/tech/pages/collaborations/content.en.md:22` | ecosystem-web |
-| Medical Center "Strategy" | led by | [[irina-grivtsova]] | `sources/website-content/tech/pages/collaborations/content.en.md:21` | ecosystem-web |
 | Microscopy cell-structure report (2026-07-02) | pilot report within | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:68` | studies-hyperbolic-applied |
-| Neiry | EEG/neurointerface supplier integrated into | [[arcanum12th-education]] | `sources/website-content/tech/pages/collaborations/content.en.md:16` | ecosystem-web |
-| OSNOVA GmbH | listed partner of | [[asrp-tech]] | `sources/website-content/tech/pages/collaborations/content.en.md:34` | ecosystem-web |
 | Olesya Chirkova | independent blood-plasma specialist collaborating on | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298` | studies-hyperbolic-core |
 | Olesya Chirkova | consultant (blood plasma methodology) to | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:267` | studies-hyperbolic-applied |
 | PCT/KZ2026/000010 (PCT 412362) | filed 2026-03-07, deemed withdrawn 2026-05-12 | [[axionetic-patent]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:15` | studies-axionetic-art |
 | Pattern-embedding analysis (2026-07-03) | pilot report within | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:8` | studies-hyperbolic-applied |
-| QTDSA | lists as related repository | [[asrp-art]] | `sources/research-hub/studies/qtdsa/README.md:359` | studies-hyperbolic-applied |
-| QTDSA | concept/design-stage project of | [[asrp-too-pnir-kazakhstan]] | `sources/research-hub/studies/qtdsa/README.md:387` | studies-hyperbolic-applied |
-| QTDSA | has no IP basis in | [[fbhfs-patent]] | `sources/research-hub/studies/qtdsa/README.md:369` | studies-hyperbolic-applied |
-| QTDSA | lists as related repository | [[hyperbolic-agricultural]] | `sources/research-hub/studies/qtdsa/README.md:356` | studies-hyperbolic-applied |
-| QTDSA | lists as related repository | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/qtdsa/README.md:357` | studies-hyperbolic-applied |
-| QTDSA | lists as related repository | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/qtdsa/README.md:358` | studies-hyperbolic-applied |
-| QTDSA | not tied to any filing at | [[kazpatent]] | `sources/research-hub/studies/qtdsa/README.md:334` | studies-hyperbolic-applied |
-| QTDSA | solicits support via | [[patrons]] | `sources/research-hub/studies/qtdsa/README.md:25` | studies-hyperbolic-applied |
-| QTDSA | lists as related repository | [[uap-reverse-engineering]] | `sources/research-hub/studies/qtdsa/README.md:360` | studies-hyperbolic-applied |
 | RAW_DATA archive | source material for forming channels of emitters under | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:21` | studies-hyperbolic-applied |
+| RAW_DATA archive | input to planned mathematical transform producing | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:116` | studies-hyperbolic-applied |
 | RU 2848137 C1 | candidate core technology dependency for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/patents/PARTNER_PATENT_ANALYSIS.md:114` | studies-axionetic-art |
 | RU 2848137 C1 (Neurosputnik LLC) | third-party method, rights to ASRP.art undocumented | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:16` | studies-axionetic-art |
-| Rebis | is credited as partner of | [[gms]] | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:252` | studies-gfs-gms-dreams |
-| Rebis | partner on project | [[asrp-art]] | `sources/website-content/tech/pages/collaborations/content.en.md:27` | ecosystem-web |
-| Rebis | partner on project | [[gms]] | `sources/website-content/tech/pages/collaborations/content.en.md:27` | ecosystem-web |
-| Reincarnation as an Object of Interdisciplinary Research | is self-published via | [[asrp-science]] | `sources/research-hub/metadata.yaml:218` | research-hub |
-| Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) | invokes inter-brain circuit hypothesis of | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15` | studies-inspira-drift-journal |
-| Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) | incorporates academic UAP literature relevant to | [[uap-reverse-engineering]] | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15` | studies-inspira-drift-journal |
 | Research Institute of Sleep and Dreams (Moscow) | did joint lucid-dream induction research with | [[denis-banchenko]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:27` | research-hub |
 | SASU Point Rouge | collaborator of | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:269` | studies-hyperbolic-applied |
 | SEPHIROT/DAAT program (DAAT-1) | co-located on Tree with | [[daat-crystal]] | `sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23` | studies-hyperbolic-applied |
-| Woolf University | listed partner of | [[asrp-tech]] | `sources/website-content/tech/pages/collaborations/content.en.md:31` | ecosystem-web |
+| asrp.research-hub | canonical registry and submodule host for | [[hyperbolic-field-platform]] | `sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17` | studies-hyperbolic-core |
 | building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization | feeds as signal source | [[gfs]] | `sources/knowledge/arcanum12th-documents/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:1` | arcanum-docs-1 |
+| crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif | says unsupported claim of | [[hyperbolic-field-theory]] | `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:105` | arcanum-docs-1 |
 | how-i-found-my-way-home-or-events-that-change-us-forever-part-five | compares sighting to craft of | [[bob-lazar]] | `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3` | arcanum-docs-1 |
 | how-i-found-my-way-home-or-events-that-change-us-forever-part-seven | retells interview of | [[bob-lazar]] | `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11` | arcanum-docs-1 |
 | how-i-found-my-way-home-or-events-that-change-us-forever-part-six | narrates claims of | [[bob-lazar]] | `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3` | arcanum-docs-1 |
 | press item 2024-01-18 | reports results of | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:92` | studies-gfs-gms-dreams |
-| uap-reverse-engineering-course | has no public catalog card on | [[arcanum12th-education]] | `sources/website-content/arcanum12th/README.md:99` | ecosystem-web |
 
 ## Кандидаты в новые сущности (очередь обучения)
 
