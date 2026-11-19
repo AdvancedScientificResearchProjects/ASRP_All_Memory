@@ -55,7 +55,22 @@ def load():
     return ents, facts, edges
 
 
+LEX = None
+
+
+def expand(q):
+    """RU stems → EN words (rules/lexicon.yaml) so RU questions reach the EN canon."""
+    global LEX
+    if LEX is None:
+        p = ROOT / "rules/lexicon.yaml"
+        LEX = yaml.safe_load(p.read_text()) if p.exists() else {}
+    words = [w.lower() for w in WORD.findall(q)]
+    extra = [e for w in words for k, v in LEX.items() if w.startswith(k) for e in v]
+    return q + " " + " ".join(extra)
+
+
 def seeds(q, ents, facts):
+    q = expand(q)
     ql, qt = q.lower(), set(toks(q))
     s = defaultdict(float)
     for i, e in ents.items():
@@ -76,6 +91,10 @@ def seeds(q, ents, facts):
     # tf-idf-lite over fact claims
     docs = {i: toks(" ".join(str(x.get("claim", "")) + " " + str(x.get("say_en", "")) for x in fs))
             for i, fs in facts.items()}
+    for i, e in ents.items():   # story pages carry the meaning — index them too (weighted x2 via repetition)
+        if e.get("home") and (ROOT / e["home"]).exists():
+            pt = toks((ROOT / e["home"]).read_text(errors="ignore"))
+            docs[i] = docs.get(i, []) + pt
     df = defaultdict(int)
     for t in docs.values():
         for w in set(t):
@@ -118,7 +137,7 @@ def main():
         edges = {k: [e for e in v if e[3] == "strong"] for k, v in edges.items()}
     act, via = spread(seeds(a.q, ents, facts), edges, a.hops)
     top = sorted(act.items(), key=lambda x: -x[1])[: a.n]
-    qt = set(toks(a.q))
+    qt = set(toks(expand(a.q)))
     res = []
     for i, sc in top:
         e = ents.get(i, {})
