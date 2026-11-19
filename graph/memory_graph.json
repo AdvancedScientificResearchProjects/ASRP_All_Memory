@@ -2070,10 +2070,11 @@
    "label": "ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграцион…",
    "label_ru": "ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграцион…",
    "type": "study",
-   "cluster": "",
+   "cluster": "consciousness",
    "status": "draft",
    "path": "maps/studies/asrp-drift.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 22
   },
   {
@@ -2082,10 +2083,11 @@
    "label": "ASRP.science Documents / Документы ASRP.science",
    "label_ru": "ASRP.science Documents / Документы ASRP.science",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/asrp-science-journal.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 27
   },
   {
@@ -2094,10 +2096,11 @@
    "label": "ASRP.art — Axionetic Sensing Reactions Platform in Art",
    "label_ru": "ASRP.art — Axionetic Sensing Reactions Platform in Art",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/axionetic-art.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 19
   },
   {
@@ -2106,10 +2109,11 @@
    "label": "BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО",
    "label_ru": "BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО",
    "type": "study",
-   "cluster": "",
+   "cluster": "science",
    "status": "draft",
    "path": "maps/studies/banchenko-dream-research.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 24
   },
   {
@@ -2118,10 +2122,11 @@
    "label": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "label_ru": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/global-forecasting-system.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 25
   },
   {
@@ -2130,10 +2135,11 @@
    "label": "GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ",
    "label_ru": "GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ",
    "type": "study",
-   "cluster": "",
+   "cluster": "consciousness",
    "status": "draft",
    "path": "maps/studies/gms.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 24
   },
   {
@@ -2142,10 +2148,11 @@
    "label": "Hyperbolic Field Agricultural Study / Исследование Влияния Гиперболических Полей на Сельс…",
    "label_ru": "Hyperbolic Field Agricultural Study / Исследование Влияния Гиперболических Полей на Сельс…",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/hyperbolic-agricultural.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 19
   },
   {
@@ -2154,10 +2161,11 @@
    "label": "Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гипербо…",
    "label_ru": "Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гипербо…",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/hyperbolic-blood-plasma.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 20
   },
   {
@@ -2166,10 +2174,11 @@
    "label": "Hyperbolic Field DAAT Crystal Study",
    "label_ru": "Hyperbolic Field DAAT Crystal Study",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/hyperbolic-daat-crystal.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 24
   },
   {
@@ -2178,10 +2187,11 @@
    "label": "Hyperbolic Field Emitter Programs",
    "label_ru": "Hyperbolic Field Emitter Programs",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/hyperbolic-emitter-programs.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 11
   },
   {
@@ -2190,10 +2200,11 @@
    "label": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
    "label_ru": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/hyperbolic-platform.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 35
   },
   {
@@ -2202,10 +2213,11 @@
    "label": "Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических По…",
    "label_ru": "Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических По…",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/hyperbolic-saccharomyces.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 22
   },
   {
@@ -2214,10 +2226,11 @@
    "label": "INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X",
    "label_ru": "INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/inspira-x.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 22
   },
   {
@@ -2226,10 +2239,11 @@
    "label": "QTDSA — Quantum-Grade Time Deviation Sensor Array / Массив сенсоров отклонения времени кв…",
    "label_ru": "QTDSA — Quantum-Grade Time Deviation Sensor Array / Массив сенсоров отклонения времени кв…",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/qtdsa.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 16
   },
   {
@@ -2238,10 +2252,11 @@
    "label": "UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineeri…",
    "label_ru": "UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineeri…",
    "type": "study",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/uap-reverse-engineering.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 28
   },
   {
@@ -2250,10 +2265,11 @@
    "label": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО",
    "label_ru": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО",
    "type": "patent-dossier",
-   "cluster": "",
+   "cluster": "consciousness",
    "status": "draft",
    "path": "maps/patents/axionetic.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 10
   },
   {
@@ -2262,10 +2278,11 @@
    "label": "БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА",
    "label_ru": "БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА",
    "type": "patent-dossier",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/patents/biophotonic.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 11
   },
   {
@@ -2274,10 +2291,11 @@
    "label": "Body Food System (BFS) / Система Питания Человеческого Тела",
    "label_ru": "Body Food System (BFS) / Система Питания Человеческого Тела",
    "type": "patent-dossier",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/patents/body-food.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 10
   },
   {
@@ -2286,10 +2304,11 @@
    "label": "ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИ…",
    "label_ru": "ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИ…",
    "type": "patent-dossier",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/patents/drift.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 12
   },
   {
@@ -2298,10 +2317,11 @@
    "label": "ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)",
    "label_ru": "ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)",
    "type": "patent-dossier",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/patents/fbhfs.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 17
   },
   {
@@ -2310,10 +2330,11 @@
    "label": "ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)",
    "label_ru": "ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)",
    "type": "patent-dossier",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/patents/gfs.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 12
   },
   {
@@ -2322,10 +2343,11 @@
    "label": "ИНТЕЛЛЕКТУАЛЬНЫЙ НЕЙРОСЕТЕВОЙ СПЕЦИАЛИЗИРОВАННЫЙ ПРОГРАММНЫЙ ИНСТРУМЕНТ РЕСПИРАТОРНОГО АН…",
    "label_ru": "ИНТЕЛЛЕКТУАЛЬНЫЙ НЕЙРОСЕТЕВОЙ СПЕЦИАЛИЗИРОВАННЫЙ ПРОГРАММНЫЙ ИНСТРУМЕНТ РЕСПИРАТОРНОГО АН…",
    "type": "patent-dossier",
-   "cluster": "",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/patents/inspira-x.md",
    "updated": "2026-11-19",
+   "cluster_derived": true,
    "degree": 10
   },
   {
@@ -2587,12 +2609,14 @@
    "label_ru": "A chance shared dream led to a unique study of lucid dreaming. The personal story of Prof…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Interview with sleep psychophysiologist Vladimir Dorokhov about a witnessed shared dream and his experiments on two-way communication with a lucid dreamer.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -2602,12 +2626,14 @@
    "label_ru": "Anthropology of Dreams: Alexis Karkotis' scientific research on the mystical world of luc…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Interview with social anthropologist Alexis Karkotis on dreams and lucid dreaming in the culture of the Ngobe-Bugle people of Panama.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -2617,12 +2643,14 @@
    "label_ru": "ASRP.art: Awakening art or how a dream becomes the soul of the canvas",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-asrp-team",
+   "corpus": "media",
    "summary": "Interview with Denis Banchenko and Valeria Ovsyannikova presenting ASRP.art: neurointerface-based valuation of dream-inspired art, the patent filing, tokenised works and ASRP.exchange.",
+   "cluster_derived": true,
    "degree": 12
   },
   {
@@ -2632,12 +2660,14 @@
    "label_ru": "Blockchain, NFTs, and Science. The growing interest in the topic of lucid dreaming and th…",
    "type": "article",
    "kind": "research",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "banchenko-dream-research",
+   "corpus": "media",
    "summary": "Digest of the Moscow Economic Journal paper on funding fundamental science through blockchain/IP-NFTs and the lucid-dreaming \"Banchenko Market\".",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -2647,12 +2677,14 @@
    "label_ru": "Connect the world of dreams and reality. Mikhail Raduga talked about his private research…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Short interview with Mikhail Raduga about his private phase-state and lucid dreaming research and the state of the field.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2662,12 +2694,14 @@
    "label_ru": "Cybernetics, space, and microflora. Professor Samuel Gorelik on studying sleep physiology…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Interview with Professor Samuil Gorelik on studying sleep physiology, biorhythms and ageing with cybernetic and mathematical models.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2677,12 +2711,14 @@
    "label_ru": "Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. H…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "dream-tech-arcanum12th-bot",
+   "corpus": "media",
    "summary": "Promotional article about the Arcanum12th AI dream-interpretation model and Telegram bot as a new kind of dream diary.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -2692,12 +2728,14 @@
    "label_ru": "Dreams in Ancient Greek Philosophy: Aristotle's Perspective",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "lucid-dreaming-history",
+   "corpus": "media",
    "summary": "Overview of Aristotle's views on sleep physiology, types of dreams and their meaning.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2707,12 +2745,14 @@
    "label_ru": "Dubna against or together with Area S4 (EG & G and its successors), as one of the element…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-uap-physics",
+   "corpus": "media",
    "summary": "2021 interview with an unnamed JINR Dubna representative on synthesis of superheavy elements 114-118, framed by Bob Lazar's element-115 claims and UAP reverse engineering.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -2722,12 +2762,14 @@
    "label_ru": "Exiting the \"sandbox.\" Secrets of the world of dreams revealed by the renowned author of…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Interview with lucid-dreaming author Dmitry Nelin about the dream \"sandbox\", archetypal locations and deep sleep levels.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -2737,12 +2779,14 @@
    "label_ru": "Gadgets for Lucid Dreaming: New Horizons of Consciousness",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "dream-tech-arcanum12th-bot",
+   "corpus": "media",
    "summary": "Survey of lucid-dreaming gadgets from masks and EEG headbands to the Arcanum12th Telegram dream bot.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -2752,12 +2796,14 @@
    "label_ru": "Hyperbolic Fields and the Pyramids of Giza: How Ancient Civilizations Influenced Time and…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-uap-physics",
+   "corpus": "media",
    "summary": "Long interview with Dmitry Pavlov on Finsler geometry and the hyperbolic field theory, the pyramids as hyperbolic lenses, dark matter, UFOs and travel in directions of time.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -2767,12 +2813,14 @@
    "label_ru": "Ibn al-Haytham and His \"Book of Experiments\": Lucid Dreams in Arabic Science",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "lucid-dreaming-history",
+   "corpus": "media",
    "summary": "Sketch of Ibn al-Haytham (Alhazen), his Book of Experiments and an early description of lucid dreaming.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2782,12 +2830,14 @@
    "label_ru": "In the future, dreams will be prescribed as medicine. Chinese scientists on the impact of…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Interview with Chinese professors Fan and Tan on their lucid-dreaming work, personal experience and clinical prospects of lucid dreams.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -2797,12 +2847,14 @@
    "label_ru": "Innovating at BlockJam 2025: An Interview with Chang Cao",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "blockjam-2025",
+   "corpus": "media",
    "summary": "Interview with THETA EuroCon co-founder Chang Cao at the BlockJam 2025 hackathon in Berlin about the event format, benefits and plans.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -2812,12 +2864,14 @@
    "label_ru": "Innovating at BlockJam 2025: An Interview with Siamon Piazolo",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "blockjam-2025",
+   "corpus": "media",
    "summary": "Interview with THETA EuroCon co-founder Siamon Piazolo at BlockJam 2025 in Berlin about the hackathon, incubator and Theta EdgeCloud plans.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -2827,12 +2881,14 @@
    "label_ru": "\"It's as if you become a superhuman with super vision and a sense of the world.\" An unusu…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "banchenko-dream-research",
+   "corpus": "media",
    "summary": "Interview with study participant Anna Budanova about the two-month Banchenko Algorithm lucid-dreaming research and her most unusual dream.",
+   "cluster_derived": true,
    "degree": 5
   },
   {
@@ -2842,12 +2898,14 @@
    "label_ru": "Lucid Dreams: Neurophysiological Research Methods.",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "lucid-dreaming-methods",
+   "corpus": "media",
    "summary": "Brief overview of neurophysiological methods (MRI, fNIRS, EMG, fMRI, EEG) used to study lucid dreaming.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2857,12 +2915,14 @@
    "label_ru": "From the 'dark side of the force' to the light of knowledge of the new era: interview wit…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-asrp-team",
+   "corpus": "media",
    "summary": "Long interview with Denis Banchenko on short-video attention capture, suppressed science, ancient civilizations, UAP reverse engineering, ASRP.art and hyperbolic fields.",
+   "cluster_derived": true,
    "degree": 6
   },
   {
@@ -2872,12 +2932,14 @@
    "label_ru": "The Path of Knowledge: from the Biophysics of Neurons to the Mysteries of DNA and Dreams",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-asrp-team",
+   "corpus": "media",
    "summary": "Interview with Ivan Saveliev about his path from neuron biophysics to DNA resonance research, his work with Banchenko and ASRP, and the link between DNA and dreams.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -2887,12 +2949,14 @@
    "label_ru": "Stephen LaBerge: Leading Researcher in the World of Lucid Dreams",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "lucid-dreaming-history",
+   "corpus": "media",
    "summary": "Profile of Stephen LaBerge, his lucid-dream induction techniques (MILD, reality checks) and research results.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2902,12 +2966,14 @@
    "label_ru": "Stress Kills: How to Bring the Brain Back to Normal Life",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-asrp-team",
+   "corpus": "media",
    "summary": "Interview with Irina Grivtsova about EEG-based alpha-rhythm neurotraining for stress recovery at her centre and its link to lucid-dream induction.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -2917,12 +2983,14 @@
    "label_ru": "The Banchenko Algorithm: A method for stimulating lucid dreaming that has a positive impa…",
    "type": "article",
    "kind": "research",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "banchenko-dream-research",
+   "corpus": "media",
    "summary": "Popular description of the Banchenko Algorithm: components, application and health effects of the lucid-dream stimulation method.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -2932,12 +3000,14 @@
    "label_ru": "The History of Lucid Dreaming Research: From Ancient Cultures to Modern Science.",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "lucid-dreaming-history",
+   "corpus": "media",
    "summary": "Short history of lucid dreaming research from ancient cultures through Freud and LaBerge to modern neuroscience.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2947,12 +3017,14 @@
    "label_ru": "This is a real experience. Professor Michael Schredl talked about the areas in which stud…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Short interview with dream researcher Michael Schredl on the nature of dreams and applications of lucid dreaming.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2962,12 +3034,14 @@
    "label_ru": "\"This is augmented reality.\" Ilya Sergeyevich Blokhin talks about the incredible possibil…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Interview with Ilya Blokhin on academic lucid-dream research, dream cells, weak electromagnetic field effects on sleep and the future of dream studies.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -2977,12 +3051,14 @@
    "label_ru": "Training Athletes in Their Sleep, Lucid Dream Induction, VR, and New Research in an Inter…",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-dream-researchers",
+   "corpus": "media",
    "summary": "Interview with Professor Daniel Erlacher on motor learning in lucid dreams, induction methods, VR and new research.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -2992,12 +3068,14 @@
    "label_ru": "Want to Control Your Dreams? Here are 6 Life Hacks for Achieving Lucid Dreaming!",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "lucid-dreaming-methods",
+   "corpus": "media",
    "summary": "List of six practical techniques for achieving lucid dreams (reality checks, MILD, meditation and others).",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3007,12 +3085,14 @@
    "label_ru": "You have - match!",
    "type": "article",
    "kind": "interview",
-   "cluster": "",
+   "cluster": "media",
    "status": "",
    "path": "materials/harvest/material-links-media.json",
    "updated": "",
    "theme": "interviews-asrp-team",
+   "corpus": "media",
    "summary": "Feature built on comments by Denis Banchenko and Alexandra Bernadotte (Rebis) on HR of the future: brain-rhythm synchronisation, transferable states of consciousness, GFS/GMS.",
+   "cluster_derived": true,
    "degree": 7
   },
   {
@@ -3022,12 +3102,14 @@
    "label_ru": "Adrenochrome, or how to become a superhuman—fragment of the course \"The Art of Dreaming—T…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "art-of-dreaming-course",
+   "corpus": "school",
    "summary": "Lecture fragment of the \"Art of Dreaming — First Gate\" course on the pineal gland, the blood-brain barrier and endogenous adrenochrome as a consciousness-training topic.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3037,12 +3119,14 @@
    "label_ru": "Artifacts | Amulets—manufacturing and usage technologies—course fragment",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "artifacts-course",
+   "corpus": "school",
    "summary": "First lecture of the \"Artifacts\" course: defines artifacts and amulets as \"high-tech devices\", the noosphere and Gaia background, and gives the course schedule and price.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3052,12 +3136,14 @@
    "label_ru": "Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "",
+   "corpus": "school",
    "summary": "Review-style article on the limits of invasive neurointerfaces (Utah array, Neuropixels, Neuralink) and the prospect of autologous organoid / biohybrid interfaces.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3067,12 +3153,14 @@
    "label_ru": "Bits and Bytes Demystified: Understanding How Digital Information Forms",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "electronics-basics",
+   "corpus": "school",
    "summary": "Beginner lesson on bits, bytes, binary number representation and text encodings (ASCII, UTF-8), written from a video lesson.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3082,12 +3170,14 @@
    "label_ru": "Building a Resume Matcher with tRPC, NLP, and Vertex AI",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "nlp-llm-pipelines",
+   "corpus": "school",
    "summary": "Developer walkthrough of a TypeScript resume-vs-job matcher built with tRPC, PDF parsing and Vertex AI (Gemini 1.5 Flash).",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3097,12 +3187,14 @@
    "label_ru": "Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "nlp-llm-pipelines",
+   "corpus": "school",
    "summary": "Walkthrough of a Python pipeline (TF-IDF, VADER, FastAPI, charts) that turns App Store reviews into sentiment and topic insights, framed as a social-signal experiment for GFS.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3112,12 +3204,14 @@
    "label_ru": "Communication Protocols: The Language of Electronic Devices",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "electronics-basics",
+   "corpus": "school",
    "summary": "Introductory lesson on communication protocols as the \"language\" of electronic devices, with a focus on serial protocols and where they are used.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3127,12 +3221,14 @@
    "label_ru": "“Consciousness access to the subconscious and direct control of the body”—“Autonomous ner…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "art-of-dreaming-course",
+   "corpus": "school",
    "summary": "Course fragment arguing, via the PNAS Wim Hof study, that the autonomic nervous and immune systems can be voluntarily influenced; ends with the course schedule and price.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3142,12 +3238,14 @@
    "label_ru": "Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras)…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "crystals-and-biological-systems",
+   "corpus": "school",
    "summary": "Literature review trying to ground \"chakras\", \"aura\" and crystal effects in biofield physiology, piezoelectricity and EEG studies of quartz contact.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3157,12 +3255,14 @@
    "label_ru": "Docling in Working with Texts, Languages, and Knowledge",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "nlp-llm-pipelines",
+   "corpus": "school",
    "summary": "Report on evaluating the Docling document-parsing platform for the ASRP.science journal submission pipeline, with examples of structured JSON export for LLM workflows.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -3172,12 +3272,14 @@
    "label_ru": "Does Magic Exist",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "does-magic-exist",
+   "corpus": "school",
    "summary": "Essay arguing that magic is as real as electricity, with examples from Castaneda and a numbered list of the author's posts, ending with a Tarot book and course offer.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3187,12 +3289,14 @@
    "label_ru": "Electronics and Microelectronics",
    "type": "article",
    "kind": "",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "electronics-basics",
+   "corpus": "school",
    "summary": "Course text on breadboards and basic components, measurement tools, digital logic and prototyping with logic analysers.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3202,12 +3306,14 @@
    "label_ru": "Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "art-of-dreaming-course",
+   "corpus": "school",
    "summary": "Final lecture of the fourth cycle of the \"Art of Lucid Dreaming — First Gates\" course: Blue Brain multidimensional neuron cliques, the pineal gland, DMT and \"epiphysis reanimation\".",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3217,12 +3323,14 @@
    "label_ru": "“For the Chosen Ones” or does “Magic” really exist — Part One",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "does-magic-exist",
+   "corpus": "school",
    "summary": "First part: what the author actually does — studying occultism, magic and Tarot \"from a scientific point of view\" — with pointers to his articles on artifacts, castes and totems and to course videos.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -3232,12 +3340,14 @@
    "label_ru": "“For the chosen ones” or does “Magic” really exist — part two",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "does-magic-exist",
+   "corpus": "school",
    "summary": "Second part: answers \"does magic really exist\" with the electricity analogy, a long list of dated Tarot readings, Castaneda quotes and an offer of the Tarot book and course.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3247,12 +3357,14 @@
    "label_ru": "Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI…",
    "type": "article",
    "kind": "",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "google-adk",
+   "corpus": "school",
    "summary": "Commentary on Google Cloud's \"Startup Technical Guide: AI Agents\": ADK, AgentOps, RAG/memory, evaluation and security practices for production LLM agents.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3262,12 +3374,14 @@
    "label_ru": "Hard in learning, easy in space",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "author-memoir",
+   "corpus": "school",
    "summary": "Autobiographical story of the author's move from Baikonur to military service and work at the cosmodrome, and how Castaneda's \"recapitulation\" practice carried him through.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3277,12 +3391,14 @@
    "label_ru": "How I found my way home or events that change us forever—part eight",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "uap-contact-memoir",
+   "corpus": "school",
    "summary": "Part eight: the author's 1998 daytime sighting of a large object over Taraz, and Soviet/German disc-shaped aircraft projects (Epp) as a possible earthly explanation.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3292,12 +3408,14 @@
    "label_ru": "How I found my way home or events that change us forever—part five",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "uap-contact-memoir",
+   "corpus": "school",
    "summary": "Part five: the author's childhood close encounter with a disc-shaped object, compared with the craft Bob Lazar described at S-4.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3307,12 +3425,14 @@
    "label_ru": "How I found my way home or events that change us forever—part four",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "uap-contact-memoir",
+   "corpus": "school",
    "summary": "Part four: declassified UK intelligence files on UFOs from the 1950s and the Pentagon's release of US Navy UAP videos.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3322,12 +3442,14 @@
    "label_ru": "How I found my way home or events that change us forever—part nine",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "uap-contact-memoir",
+   "corpus": "school",
    "summary": "Part nine: vimanas, \"progressive aerospace transport\", Lazar's claims of archaeological origin of the discs, genetic access to alien technology and a closed market trading it.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3337,12 +3459,14 @@
    "label_ru": "How I found my way home or events that change us forever—part one",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "uap-contact-memoir",
+   "corpus": "school",
    "summary": "Part one: the 1974 Arecibo message and the 2001 Chilbolton crop pictogram read as a reply from another civilisation.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3352,12 +3476,14 @@
    "label_ru": "How I found my way home or events that change us forever—part seven",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-aa.json",
    "updated": "",
    "theme": "uap-contact-memoir",
+   "corpus": "school",
    "summary": "Part seven: George Knapp's interviews with Bob Lazar about S-4, element 115 and its later synthesis at JINR Dubna.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -3367,12 +3493,14 @@
    "label_ru": "How I found my way home or events that change us forever—part six",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "uap-extraterrestrial-civilizations",
+   "corpus": "school",
    "summary": "History of Area 51, the U-2/A-12/Aurora secret aircraft and Bob Lazar's 1989 S-4 disclosures as background to the author's UFO narrative.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3382,12 +3510,14 @@
    "label_ru": "How I found my way home or events that change us forever—part ten",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "uap-extraterrestrial-civilizations",
+   "corpus": "school",
    "summary": "Silicon-based life hypotheses (Volcani, Scripps) tied to the Chilbolton 'Arecibo reply' and Soviet-era popular science about life on Mars.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3397,12 +3527,14 @@
    "label_ru": "How I found my way home or events that change us forever—Part ten Part II",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "uap-extraterrestrial-civilizations",
+   "corpus": "school",
    "summary": "CIA UFO files, the Soviet 'Znanie' publishing house and the Kosmopoisk association (Chernobrov) as organised research into anomalous phenomena and crop circles.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3412,12 +3544,14 @@
    "label_ru": "How I found my way home or events that change us forever—part three",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "uap-extraterrestrial-civilizations",
+   "corpus": "school",
    "summary": "The 2001-2002 Chilbolton and Crabwood crop formations read as replies to the Arecibo message, and the decoding of the ASCII disc.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3427,12 +3561,14 @@
    "label_ru": "How I found my way home or events that change us forever—part two",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "uap-extraterrestrial-civilizations",
+   "corpus": "school",
    "summary": "The 1962 'Peace, Lenin, USSR' transmission from Evpatoria and the Arecibo message as the first deliberate interstellar radio messages.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3442,12 +3578,14 @@
    "label_ru": "How to become a successful person or what am I doing wrong",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "castes",
+   "corpus": "school",
    "summary": "Success means different things for the three human 'Castes' (Workers, Merchants, Warriors); explains each caste's evolutionary task and advertises caste-determination courses.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -3457,12 +3595,14 @@
    "label_ru": "How to Call the “Other Side”, or About the Phenomenon of Electronic Voice",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "magical-technologies",
+   "corpus": "school",
    "summary": "History of Electronic Voice Phenomenon and instrumental transcommunication (Jürgenson, Raudive, Bacci, Spiricom) presented as a 'magical technology' for contact with the dead.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3472,12 +3612,14 @@
    "label_ru": "How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "google-adk",
+   "corpus": "school",
    "summary": "Step-by-step guide to wiring a Google ADK agent into a custom UI: sessions, runner, events and streaming, with code.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3487,12 +3629,14 @@
    "label_ru": "How to Run LLMs Locally with LM Studio: Complete Guide 2026",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "local-llm",
+   "corpus": "school",
    "summary": "Complete guide to LM Studio for running LLMs locally: installation, models, CLI, OpenAI-compatible API, comparison with Ollama and licensing.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3502,12 +3646,14 @@
    "label_ru": "“I See You” is an ancient greeting among one of the African peoples, namely the Zulus",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "castes",
+   "corpus": "school",
    "summary": "The '4th Caste' and the Assemblage Point reaching Anahata: how 'seeing' (extrasensory perception, the Third Eye) works, with adverts for the dreaming, extrasensory and artifacts courses.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -3517,12 +3663,14 @@
    "label_ru": "Как запускать LLM локально с LM Studio: Полное руководство 2026",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "local-llm",
+   "corpus": "school",
    "summary": "Complete guide to LM Studio for running LLMs locally: installation, models, CLI, OpenAI-compatible API, comparison with Ollama and licensing. (RU edition; folder also carries the EN text.)",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3532,12 +3680,14 @@
    "label_ru": "Знай свою “Касту” (Know Your “Caste”)",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "castes",
+   "corpus": "school",
    "summary": "Description of the paid 'Know your Caste' service: why caste must be determined before Tarot 'Career'/'Purpose' layouts and artifact making, and which courses teach it.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -3547,12 +3697,14 @@
    "label_ru": "Liberate Yourself",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "magical-services",
+   "corpus": "school",
    "summary": "Description of the paid 'Liberate Yourself' service for breaking parasitic emotional/intimate attachments to another person.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3562,12 +3714,14 @@
    "label_ru": "Магические технологии—часть первая (Magical technologies—part one)",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "magical-technologies",
+   "corpus": "school",
    "summary": "Opens a series demystifying 'magical technologies': childhood memories of Jambul, the Taraz TV tower and mass mind-influence broadcasting compared with the Strugatskys' 'Inhabited Island'.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3577,12 +3731,14 @@
    "label_ru": "Market of Magical forms, objects, and technologies",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "artifacts-course",
+   "corpus": "school",
    "summary": "Fragment of the Artifacts course: three levels of the closed 'Market of Magic' (esoteric shops, closed artifact trade incl. the DAAT Ver. 2.0 crystal, trade with higher civilizations).",
+   "cluster_derived": true,
    "degree": 6
   },
   {
@@ -3592,12 +3748,14 @@
    "label_ru": "Мотивация и шкала ценностей или продолжение истории с “Кастами” (Motivation and value sca…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "castes",
+   "corpus": "school",
    "summary": "Continuation of the Castes cycle: motivation and value scales of Workers, Merchants and Warriors, humans vs Magi, illustrated with film fragments and Tarot glyphs.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3607,12 +3765,14 @@
    "label_ru": "My Personal Exam: How I Built an MVP LLM Agent on Google ADK",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "google-adk",
+   "corpus": "school",
    "summary": "ASRP CTO's account of building an MVP knowledge-assessment LLM agent on Google ADK (LlmAgent, Sequential/ParallelAgent), with management lessons and an invite to his course.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3622,12 +3782,14 @@
    "label_ru": "Философия и тайный смысл - “Donation” (Philosophy and the secret meaning - 'Donation')",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "",
+   "corpus": "school",
    "summary": "Explains donation as a 'declaration of intent' and feedback to the author, with the widow's mite parable, Tarot-work examples and payment details.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3637,12 +3799,14 @@
    "label_ru": "Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "ai-agent-infrastructure",
+   "corpus": "school",
    "summary": "Case study: how ASRP helped a client turn one large AI-agent monorepo into scalable infrastructure, comparing three ways of packaging and exposing tools to agents.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -3652,12 +3816,14 @@
    "label_ru": "Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brillian…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "rtos",
+   "corpus": "school",
    "summary": "Using the IntelSEAPI instrumentation library to profile autopilot software on the QNX RTOS (NVIDIA DRIVE context), with strategic recommendations.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3667,12 +3833,14 @@
    "label_ru": "'Psychokinesis', 'Psionics' are myths and charlatan fabrications?",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "magic-scientific-evidence",
+   "corpus": "school",
    "summary": "Collects published evidence for psychokinesis (Kaznacheev's mitogenetic-radiation work, Soviet/Russian military 'metacommunication', Der Spiegel 1974, police psychics) to argue it is real.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3682,12 +3850,14 @@
    "label_ru": "RS Latch Explained: How the Simplest Memory Element Works",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "digital-electronics",
+   "corpus": "school",
    "summary": "Short lesson on the RS latch: inputs, feedback loop, truth table and why it stores one bit.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3697,12 +3867,14 @@
    "label_ru": "Secret spell known to all USSR citizens from TV screens",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ab.json",
    "updated": "",
    "theme": "",
+   "corpus": "school",
    "summary": "Argues that music, books and films can act as 'spells' shifting the Assemblage Point, analysing the Soviet 'Good night, kids' lullaby and films about parallel worlds.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -3712,12 +3884,14 @@
    "label_ru": "The Path to the Spirit or the Warrior's Way",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "castaneda",
+   "corpus": "school",
    "summary": "Banchenko's manifesto on the 'right side' of reality (Castaneda's nagual), criticism of academic science and an announcement of a comic about his group's path.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3727,12 +3901,14 @@
    "label_ru": "The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and t…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "tarot-system",
+   "corpus": "school",
    "summary": "Tarot-course lesson linking gravity, the Gaia hypothesis, subtle bodies and the 6th Major Arcanum, ending with a relationship-analysis card layout.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3742,12 +3918,14 @@
    "label_ru": "The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "crystals-biological-systems",
+   "corpus": "school",
    "summary": "Introduction and Chapter I of the hypothesis: limits of anatomy-centred models and the need for multi-level models of weak, nonlinear regulation and prepared subjects.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3757,12 +3935,14 @@
    "label_ru": "The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "crystals-biological-systems",
+   "corpus": "school",
    "summary": "Chapter II: crystals as geometric/fractal mediators ('shape effect', morphogenetic fields, resonance) aligning states in the organism–environment system.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3772,12 +3952,14 @@
    "label_ru": "The seductive mummy, or there would be no happiness, if not for happiness helped",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "magical-technologies",
+   "corpus": "school",
    "summary": "Essay on 'consciousness preservation' through mummification, the retracted Sudakov rat study on information transfer, secret societies and Lenin's mummy.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3787,12 +3969,14 @@
    "label_ru": "The Society of 'Magi'—a fragment of the 'Artifacts' course",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "artifacts-course",
+   "corpus": "school",
    "summary": "Artifacts-course fragment on the 'society of Magi': Satori, out-of-body work, castes 4.2/4.3 and Samadhi as conservation of the physical body.",
+   "cluster_derived": true,
    "degree": 4
   },
   {
@@ -3802,12 +3986,14 @@
    "label_ru": "The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, an…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "voice-ai-telephony",
+   "corpus": "school",
    "summary": "Part 4 of Production Telephony Systems: a four-channel architecture for a voice AI agent inside a freight-logistics call center, agent decomposition and self-testing.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3817,12 +4003,14 @@
    "label_ru": "Time as Medicine: Prospective ASRP Research in Biomedicine",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "hyperbolic-field-biomedicine",
+   "corpus": "school",
    "summary": "Popular account of ASRP's 'temporal medicine': carriers (cells, blood plasma) treated in hyperbolically modulated fields to shift the local rate of biological processes.",
+   "cluster_derived": true,
    "degree": 6
   },
   {
@@ -3832,12 +4020,14 @@
    "label_ru": "Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция втор…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "art-of-dreaming-course",
+   "corpus": "school",
    "summary": "Art of Dreaming course fragment explaining Castaneda's assemblage point through the camera obscura, multidimensional physics and string theory.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3847,12 +4037,14 @@
    "label_ru": "Totem or “Magical Animal of Power”",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "artifacts-course",
+   "corpus": "school",
    "summary": "Lesson on the 'Totem' as the collective consciousness (species egregore) of animals, biogenic vs technogenic civilization and a mage's link to animals.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3862,12 +4054,14 @@
    "label_ru": "TRON - Япония, 1980‑е: рождение ОС, опередившей своё время",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "rtos-embedded-os",
+   "corpus": "school",
    "summary": "History of the Japanese TRON project (ITRON, BTRON, T-Kernel): an open real-time OS architecture from 1984 and its use in consumer devices, cars and space missions.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3877,12 +4071,14 @@
    "label_ru": "Understanding the I²C Bus: Principles, Wiring, and Communication Basics",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "electronics-basics",
+   "corpus": "school",
    "summary": "Introductory lesson on the I2C bus: SDA/SCL lines, master-slave model, pull-up resistors, speed, addressing and capacitance limits.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3892,12 +4088,14 @@
    "label_ru": "Voice AI systems based on Jambonz: from telephony to human-machine dialogue",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "voice-ai-telephony",
+   "corpus": "school",
    "summary": "Primer on telephony building blocks (PSTN, SIP, trunks) and on building an LLM voice agent with Jambonz, by ASRP's CTO.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3907,12 +4105,14 @@
    "label_ru": "“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lec…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "art-of-dreaming-course",
+   "corpus": "school",
    "summary": "Art of Dreaming course fragment on dreams as a biological communication network, built on Soviet and Western telepathy experiments (rabbits, Kaznacheev, Ebon).",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -3922,12 +4122,14 @@
    "label_ru": "What Covid-19 taught me or how Magic and creating courses helped me survive at the height…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "",
+   "corpus": "school",
    "summary": "Banchenko's personal account of two Covid-19 infections in 2020, premonitions, travel, and how his practices and course work helped him recover.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -3937,12 +4139,14 @@
    "label_ru": "What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second…",
    "type": "article",
    "kind": "lesson",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "art-of-dreaming-course",
+   "corpus": "school",
    "summary": "Art of Dreaming course fragment on the 'energy cocoon' around living beings, its shape by caste, and its relation to the assemblage point.",
+   "cluster_derived": true,
    "degree": 3
   },
   {
@@ -3952,12 +4156,14 @@
    "label_ru": "When everything fell into place",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "castaneda",
+   "corpus": "school",
    "summary": "Autobiographical story of how a CD with a translation of Castaneda's 'The Art of Dreaming' shifted the author's perception, and of his later visit to UCLA.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3967,12 +4173,14 @@
    "label_ru": "Why am I so complicated",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "",
+   "corpus": "school",
    "summary": "Essay citing studies of declining IQ (Lynn, Woodley, Bratsberg-Rogeberg) to explain why the author refuses to write shorter or simpler texts.",
+   "cluster_derived": true,
    "degree": 0
   },
   {
@@ -3982,12 +4190,14 @@
    "label_ru": "Why Production Telephony Breaks Not on the API, But on State Reconciliation",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "voice-ai-telephony",
+   "corpus": "school",
    "summary": "Part 3 of Production Telephony Systems: keeping a cloud PBX and the product backend in agreement — source-of-truth model, convergence paths, races and a reverted ring-all design.",
+   "cluster_derived": true,
    "degree": 1
   },
   {
@@ -3997,12 +4207,14 @@
    "label_ru": "Why would an eagle need binoculars if it won't even look at a hummingbird, or how officia…",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "castes",
+   "corpus": "school",
    "summary": "Article on relationships between people of different 'castes' and how mainstream science (brain variability research) approaches the caste idea.",
+   "cluster_derived": true,
    "degree": 2
   },
   {
@@ -4012,12 +4224,14 @@
    "label_ru": "You Have the Right",
    "type": "article",
    "kind": "article",
-   "cluster": "",
+   "cluster": "education",
    "status": "",
    "path": "materials/harvest/material-links-school-ac.json",
    "updated": "",
    "theme": "tarot-system",
+   "corpus": "school",
    "summary": "Announcement that Banchenko's Tarot book and course are copyright-registered in Russia (KOPIRUS, 2019) and at the U.S. Copyright Office (TXu 2-122-428, 2018).",
+   "cluster_derived": true,
    "degree": 4
   }
  ],
@@ -33810,6 +34024,248 @@
      "label": "describes",
      "src": "materials/harvest/material-links-school-ac.json (content.ru.md)",
      "quote": "о регистрации прав за Банченко Денисом на текст и информацию в курсе и книге"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "cluster:consciousness",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/asrp-drift.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-science-journal",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/asrp-science-journal.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:axionetic-art",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/axionetic-art.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "cluster:science",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/banchenko-dream-research.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:global-forecasting-system",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/global-forecasting-system.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "cluster:consciousness",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/gms.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-agricultural",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/hyperbolic-agricultural.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-blood-plasma",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/hyperbolic-blood-plasma.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-daat-crystal",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/hyperbolic-daat-crystal.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-emitter-programs",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/hyperbolic-emitter-programs.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/hyperbolic-platform.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-saccharomyces",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/hyperbolic-saccharomyces.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:inspira-x",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/inspira-x.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:qtdsa",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/qtdsa.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/studies/uap-reverse-engineering.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "patent:axionetic",
+   "target": "cluster:consciousness",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/patents/axionetic.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "patent:biophotonic",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/patents/biophotonic.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "patent:body-food",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/patents/body-food.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "patent:drift",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/patents/drift.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "patent:fbhfs",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/patents/fbhfs.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "patent:gfs",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/patents/gfs.md (derived from linked entities)"
+    }
+   ]
+  },
+  {
+   "source": "patent:inspira-x",
+   "target": "cluster:rnd",
+   "kind": "cluster",
+   "items": [
+    {
+     "label": "in cluster (derived)",
+     "src": "maps/patents/inspira-x.md (derived from linked entities)"
     }
    ]
   }
