@@ -3,6 +3,7 @@
 
 Stdlib only, read-only over the repo. Everything is derived from files:
   nodes  maps/entities/*.md, dossiers maps/{studies,patents,courses}/*.md, clusters maps/clusters/*.md,
+         threads maps/threads/*.md + maps/company-overview.md,
          articles from materials/harvest/material-links-*.json (separate layer)
   edges  frontmatter `related`, body [[wikilinks]], materials/relations-ledger.md "Связи" rows,
          material links (article -> target). Each edge keeps provenance (path[:line], quote) and kind
@@ -79,6 +80,11 @@ def main():
             nid = "%s:%s" % (grp[:-1] if grp != "courses" else "course", slug)
             slug_dossier.setdefault(slug, []).append(nid)
             add_page(nid, p, {"studies": "study", "patents": "patent-dossier", "courses": "course"}[grp], "moc")
+    # meaning layer: cross-project threads + the one-page company overview (curated links only, status draft)
+    for p in sorted(glob.glob(os.path.join(ROOT, "maps/threads/*.md"))) + [os.path.join(ROOT, "maps/company-overview.md")]:
+        if os.path.basename(p) == "README.md" or not os.path.exists(p):
+            continue
+        add_page("thread:" + os.path.basename(p)[:-3], p, "thread", "moc")
     clusters = sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(ROOT, "maps/clusters/*.md")))
     for c in clusters:
         nodes["cluster:" + c] = {"id": "cluster:" + c, "group": "cluster", "label": c, "label_ru": c, "type": "cluster-map",

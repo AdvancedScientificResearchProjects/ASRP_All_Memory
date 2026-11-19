@@ -247,6 +247,8 @@ asrp.memory/
 │   ├── entities/                 # 181 entity pages (147 seed-generated + 1 hand-curated + drafts from sources)
 │   ├── studies/                  # 15 study dossiers
 │   ├── stories/                  # meaning-layer stories (one per study) + README
+│   ├── threads/                  # cross-project meaning threads + README
+│   ├── company-overview.md       # company picture on one page
 │   ├── patents/                  # 7 patent-family dossiers
 │   ├── courses/                  # 15 course dossiers
 │   ├── articles/                 # material links: school and media articles

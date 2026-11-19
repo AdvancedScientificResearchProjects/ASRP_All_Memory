@@ -61,6 +61,8 @@ SPEC = [
         ("maps/entities/", "{entities} entity pages (147 seed-generated + 1 hand-curated + drafts from sources)", "{entities} entity-страниц (147 из seed + 1 ручная + черновики из источников)"),
         ("maps/studies/", "{studies} study dossiers", "{studies} досье исследований"),
         ("maps/stories/", "meaning-layer stories (one per study) + README", "истории-смысл (по одной на исследование) + README"),
+        ("maps/threads/", "cross-project meaning threads + README", "сквозные нити смысла между проектами + README"),
+        ("maps/company-overview.md", "company picture on one page", "картина компании на одной странице"),
         ("maps/patents/", "{patents} patent-family dossiers", "{patents} досье патентных семейств"),
         ("maps/courses/", "{courses} course dossiers", "{courses} досье курсов"),
         ("maps/articles/", "material links: school and media articles", "связи материалов: статьи школы и СМИ"),

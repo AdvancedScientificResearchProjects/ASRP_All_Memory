@@ -50,6 +50,12 @@ ROUTES = [
     ("Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула",
      "`maps/studies/<slug>.md` · `maps/patents/<slug>.md` · `maps/courses/<slug>.md` (досье по первоисточнику)",
      "`sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/`"),
+    ("Общая картина компании: что такое ASRP, что доказано vs заявлено, что работает сегодня, IP-статус, как говорить снаружи, риски (напр. подготовка краудфандинга)",
+     "`maps/company-overview.md` (одна страница; каждое утверждение со ссылкой на историю / нить / реестр; не канон)",
+     "`maps/stories/README.md` · `maps/threads/README.md` · `materials/identifiers.md` · `materials/claims-ledger.md`"),
+    ("Как связаны проекты между собой: цепочка «сон → прогноз», Kapusta/QRL, гиперболическое семейство и каналы, FBHFS как хаб, «ТОО держит» vs заявители, стек Inspira-X/drift/DAAT, журнал ↔ исследования, UAP-рёбра, «соседство ≠ зависимость»",
+     "`maps/threads/README.md` → `maps/threads/<нить>.md` (сквозные нити с отметками ✅/🟡/❌; не канон)",
+     "истории `maps/stories/<slug>.md` → `materials/relations-ledger.md` · `materials/claims-ledger.md`"),
     ("Смысл / зачем / как говорить о проекте снаружи: зачем исследование, что доказано vs заявлено, откуда и куда ведёт цепочка (✅/🟡/❌)",
      "`maps/stories/README.md` → `maps/stories/<slug>.md` (одна история на исследование; не канон)",
      "досье `maps/studies/<slug>.md` → `sources/research-hub/studies/<slug>/`"),
@@ -300,6 +306,19 @@ def main():
                      "Вход — [maps/stories/README.md](./maps/stories/README.md). `status: draft` — не канон.")
         lines.append("")
         for d in stories:
+            fm = d["fm"]
+            lines.append(f"- [{fm.get('title_ru') or fm.get('title', d['path'].stem)}](./{d['path']})")
+        lines.append("")
+
+    threads = sorted([d for d in docs if str(d["path"]).startswith("maps/threads/") and d["path"].name != "README.md"],
+                     key=lambda d: str(d["path"]))
+    if threads:
+        lines.append("## Нити и картина компании (`maps/threads/`, `maps/company-overview.md`)")
+        lines.append("")
+        lines.append("Сквозной слой смысла: [maps/company-overview.md](./maps/company-overview.md) — картина компании; "
+                     "вход в нити — [maps/threads/README.md](./maps/threads/README.md). `status: draft` — не канон.")
+        lines.append("")
+        for d in threads:
             fm = d["fm"]
             lines.append(f"- [{fm.get('title_ru') or fm.get('title', d['path'].stem)}](./{d['path']})")
         lines.append("")
