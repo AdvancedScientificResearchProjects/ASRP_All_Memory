@@ -1,0 +1,605 @@
+{
+ "study": "hyperbolic-daat-crystal",
+ "repo": "ASRP_Hyperbolic_Field_DAAT_Crystal_Study",
+ "commit": "3a9e75432c3d37d690f9f5ae988a6760fbd30e48",
+ "story": {
+  "what": "A private, RESTRICTED research-protocol package (no results) asking whether a CuSO4.5H2O crystal grown under the ASRP hyperbolic emitter and worn over the heart changes vagal tone (ln RMSSD) versus an identical sham, via a two-stage design: Stage A time-blocked crystal growth (tests emitter, H8) and Stage B double-blind AB/BA crossover (H1-H9). It sits at the end of a chain: hypercomplex mathematics -> emitter (patent application KZ 2025/1095.1) -> programmes (SEPHIROT/DAAT) -> crystal growth -> human; sister studies on plasma, yeast and plants are its stated motivation. It exists because the owner's observed effect of DAAT crystals needs a controlled test; the repo itself says the likely outcome of a null is 'inconclusive'. It depends on: ethics approval, OSF v2.0 amendment, the missing CH21 programme file, validated EEG, and the emitter being confirmed to emit anything beyond ordinary EM.",
+  "proven": [
+   {
+    "claim": "The repo is a protocol + literature package for a human study; no human-subject data exist yet",
+    "file": "README.md:39",
+    "quote": "no human-subject data has been collected yet"
+   },
+   {
+    "claim": "Protocols index independently confirms human data = none collected",
+    "file": "protocols/README.md:35",
+    "quote": "20+ (recruitment phase; no data collected)"
+   },
+   {
+    "claim": "v1.3 (March 2026) is registered on OSF m9h6g; v2.0 is only a draft amendment, not registered or approved",
+    "file": "protocols/README.md:24",
+    "quote": "**Draft amendment** — not yet registered or approved"
+   },
+   {
+    "claim": "All 7 pre-data-collection checklist items are Open (ethics approval, OSF amendment, Stage A runs, leach test, third party, EEG validation, TO CONFIRM fields)",
+    "file": "protocols/README.md:69",
+    "quote": "| 4 | Ethics committee approval of v2.0 | Open |"
+   },
+   {
+    "claim": "The flagship DAAT-1 is CuSO4.5H2O, centrosymmetric P1-bar, therefore not piezoelectric (crystallographic fact, L3)",
+    "file": "README.md:403",
+    "quote": "CuSO₄·5H₂O is centrosymmetric (P1̄), so **the DAAT"
+   },
+   {
+    "claim": "The internal specification's 'trigonal' is an error the repo corrected to triclinic",
+    "file": "docs/CRYSTAL_GROWTH_PROTOCOL.md:56",
+    "quote": "the internal specification states \"trigonal\"; this is incorrect"
+   },
+   {
+    "claim": "Power calculation (design arithmetic, not a result): N=34 analysable, enrol >=40, v1.3 N=20 has power 0.56",
+    "file": "README.md:564",
+    "quote": "crossover **34 analysable; enrol ≥ 40, recommended 48**; v1.3 with N = 20 has power 0.56"
+   },
+   {
+    "claim": "Field at the sample is a computed Biot-Savart value from CAD geometry, not a measurement of the real devices",
+    "file": "docs/MATHEMATICAL_BASIS.md:38",
+    "quote": "Biot–Savart from the CAD geometry: 1.158 µT per ampere-turn"
+   },
+   {
+    "claim": "A literature base of 719 sources / 713 verified (Crossref/OpenAlex/PMC) exists as machine-readable files",
+    "file": "references/README.md:25",
+    "quote": "Totals: 719 sources, 713 verified, 6 not verified, 268 legal OA PDFs"
+   },
+   {
+    "claim": "The repo audited its own internal specification: 9 of 32 references do not exist, 7 point to unrelated papers",
+    "file": "README.md:665",
+    "quote": "Of 32 references, 9 do not exist and 7 point"
+   },
+   {
+    "claim": "Literature review finding: no blinded test found a crystal-specific effect (expectancy explains the effect)",
+    "file": "README.md:485",
+    "quote": "**No blinded test has found a crystal-specific effect.**"
+   },
+   {
+    "claim": "The DAAT-specific ASRP sources form one citation origin (counts as 1 L1 source, not independent support)",
+    "file": "docs/LITERATURE.md:284",
+    "quote": "**Single origin.** The authors overlap."
+   },
+   {
+    "claim": "Photo/video intake of 2026-11 exists: 82 photos + 9 videos received 2026-11-13 (manifest); EXIF already stripped",
+    "file": "data/crystals/photos/2026-11_raw/MANIFEST.md:5",
+    "quote": "Owner drop of 82 photos + 9 videos"
+   },
+   {
+    "claim": "Four reference specimens exist as photographs; they are reference/pilot specimens outside the main comparison",
+    "file": "README.md:497",
+    "quote": "In v2.0 these 4 specimens are reference / pilot specimens"
+   },
+   {
+    "claim": "Operational code exists: power analysis, blocked stratified randomisation with opaque crystal codes, hyperbolic-zone field model",
+    "file": "scripts/analysis/randomize.py:3",
+    "quote": "DAAT Crystal Study -- blocked, stratified randomisation list"
+   },
+   {
+    "claim": "Hyperbolic-zone model is explicitly L1: existence of the hyperbolic field is not confirmed, amplitudes are free parameters",
+    "file": "data/model/hyperbolic_zone.json:1",
+    "quote": "The existence of the hyperbolic field is not confirmed"
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "Central hypothesis: a crystal grown under the emitter and worn at its centre 'feeds' that centre (L1, untested)",
+    "file": "README.md:79",
+    "quote": "\"feeds\" that centre. For the flagship crystal this is"
+   },
+   {
+    "claim": "Chain claim: the centre raises the assembly point and unlocks cognitive capacities (author's model; only proxies measured)",
+    "file": "README.md:83",
+    "quote": "unlocks extended cognitive capacities"
+   },
+   {
+    "claim": "Hyperbolic component of the emitter field: L1 model, amplitude unknown, never measured",
+    "file": "README.md:312",
+    "quote": "The amplitude of the hyperbolic component is unknown"
+   },
+   {
+    "claim": "Hypothesis H1: active crystal raises vagal tone (ln RMSSD) over sham - a prediction, no data",
+    "file": "README.md:572",
+    "quote": "| **H1** (primary) | an active crystal over the cardiac centre increases vagal tone"
+   },
+   {
+    "claim": "Hypothesis H8: the emitter changes crystal growth (Stage A) - protocol only, no growth run reported with results",
+    "file": "README.md:579",
+    "quote": "| H8 | the emitter changes crystal growth"
+   },
+   {
+    "claim": "Stage A needs a CH21 audio file that is missing; E4 (CH19 vs CH21) is blocked",
+    "file": "README.md:559",
+    "quote": "E4 = CH19 vs CH21 (exploratory, blocked: no CH21 audio)"
+   },
+   {
+    "claim": "Emitter configuration fields (channel, schedule, power) are still TO CONFIRM",
+    "file": "docs/CRYSTAL_GROWTH_PROTOCOL.md:29",
+    "quote": "Items marked TO CONFIRM / VERIFY are filled in by the team before registration"
+   },
+   {
+    "claim": "Prior ASRP cross-system 'signal' (plasma, yeast, plants) is preliminary and rated tier C by an audit in the generator repo",
+    "file": "README.md:649",
+    "quote": "rates these data as **tier C — exploratory observation**"
+   },
+   {
+    "claim": "Sister-study numbers cited as motivation (plasma 7 donors; yeast 2 of 3 cycles; plants pseudo-replicates) are preliminary",
+    "file": "README.md:644",
+    "quote": "| Blood plasma | coagulation: CH19 78 % > control 65 % > CH21 41 %"
+   },
+   {
+    "claim": "Author-model equivalence 'DAAT-1 sits at crossing of channels 15 and 17 of the Tree of Sephirot' is a naming convention",
+    "file": "README.md:81",
+    "quote": "crossing of channel 15 (Tiferet – Yesod) and channel 17 (Netzach – Hod)"
+   },
+   {
+    "claim": "Subjective-minute interpretation bands are not psychometrically validated (repo reproduces them from v1.3)",
+    "file": "README.md:623",
+    "quote": "| 65–70 s | calm, high self-control |"
+   },
+   {
+    "claim": "Null result is expected to be inconclusive, not falsifying (low power for equivalence)",
+    "file": "README.md:582",
+    "quote": "A null result is expected to be inconclusive, not falsifying."
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Status badge says 'recruitment' while no data collected and ethics/OSF-v2.0 steps Open (internal tension)",
+    "file": "README.md:12",
+    "quote": "Status-recruitment-ffa657"
+   },
+   {
+    "claim": "Protocol v2.0 must be ethics-approved and OSF-filed BEFORE first v2.0 participant",
+    "file": "protocols/README.md:17",
+    "quote": "**before** the first v2.0 enrolment"
+   },
+   {
+    "claim": "Proposed amendment v2.1 (Stage-A exploratory add-on tests) is itself unregistered",
+    "file": "docs/CRYSTAL_GROWTH_PROTOCOL.md:45",
+    "quote": "11. [Proposed amendment v2.1: Stage-A add-on tests"
+   },
+   {
+    "claim": "IP: FBHFS is patent APPLICATION KZ 2025/1095.1, status 'substantive examination' (not granted)",
+    "file": "README.md:807",
+    "quote": "| **Fractal Biomedical Hyperbolic Field System** | [KZ 2025/1095.1]"
+   },
+   {
+    "claim": "IP: LITERATURE calls it 'patent application ... (under substantive examination)'; applicant named is an individual author (Banchenko D.)",
+    "file": "docs/LITERATURE.md:86",
+    "quote": "patent application KZ 2025/1095.1. *Kazpatent, application KZ 2025/1095.1 (under substantive examination)*"
+   },
+   {
+    "claim": "IP: InspirA-X KZ 2025/0914.1 listed with status 'scientific publication pending' (an application number, not a granted patent)",
+    "file": "README.md:808",
+    "quote": "| InspirA-X | [KZ 2025/0914.1]"
+   },
+   {
+    "claim": "IP: 'KZ 413554' for ASRP.drift is shown as the 'Number' with status dash; memory registry: 413554 is a pre-registration incoming number, application is 2026/0347.1",
+    "file": "README.md:810",
+    "quote": "| ASRP.drift | [KZ 413554]"
+   },
+   {
+    "claim": "IP: ASRP.art row 'KZ 2025/0592.1 + PCT' has no status in this repo",
+    "file": "README.md:809",
+    "quote": "| ASRP.art | [KZ 2025/0592.1 + PCT]"
+   },
+   {
+    "claim": "Patent badge in the header is GREEN and reads Patent-KZ 2025/1095.1: visually implies a granted patent; underlying status is application under examination",
+    "file": "README.md:21",
+    "quote": "Patent-KZ_2025%2F1095.1-2ea043"
+   },
+   {
+    "claim": "Conflict of interest declared: team members hold patents/applications related to the technology",
+    "file": "docs/SAFETY_AND_ETHICS.md:178",
+    "quote": "Team members hold patents/applications related to the technology"
+   },
+   {
+    "claim": "Investigator COI rated HIGH, mitigated by third-party randomisation and blinded analysis",
+    "file": "docs/STUDY_DESIGN.md:515",
+    "quote": "Investigator conflict of interest (method author and patent holders on team) | HIGH"
+   },
+   {
+    "claim": "InspirA-X is NOT operated in any v2.0 session; synergy question deferred to separate amendment",
+    "file": "docs/MEASUREMENT_PROTOCOL.md:289",
+    "quote": "it is **not operated** during any v2.0 session"
+   },
+   {
+    "claim": "Ethics committee/jurisdiction open: Cyprus partner 'details pending'",
+    "file": "README.md:776",
+    "quote": "**International collaboration:** research institute, Cyprus — details pending."
+   },
+   {
+    "claim": "All human-study issues #3-#7 dated Q2-Q3 2026 remain open in a repo last updated 14 Nov 2026",
+    "file": "README.md:791",
+    "quote": "| [#3](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/issues/3) | Participant recruitment (≥ 40) | high · Q2 2026 | open |"
+   },
+   {
+    "claim": "Repo is RESTRICTED and must be private; contains the internal DSP specification (docx, 228 KB)",
+    "file": "README.md:833",
+    "quote": "**must be private**."
+   },
+   {
+    "claim": "Not a medical device; no medical claims",
+    "file": "README.md:850",
+    "quote": "crystals are **not** a medical device, do **not** diagnose"
+   },
+   {
+    "claim": "Last update 14 November 2026, standard UNIFIED_ASRP_STANDARD v6.1",
+    "file": "README.md:870",
+    "quote": "Last Updated: 14 November 2026"
+   }
+  ],
+  "public_safe_summary": "This is a protocol and literature package for a planned randomised, double-blind, sham-controlled study of whether a copper-sulfate crystal grown under an ASRP emitter changes heart-rate variability when worn. No human data have been collected and no growth experiments are reported; the emitter's hyperbolic field is a model, not a measurement. Related patent filings are applications under examination, not granted patents, and the crystals are not medical devices."
+ },
+ "links": [
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "describes",
+   "file": "README.md:226",
+   "quote": "| Patent | [Kazpatent_Fractal_Biomedical_System_Patent]",
+   "note": "emitter patent REPOSITORY; application KZ 2025/1095.1, substantive examination"
+  },
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "depends-on",
+   "file": "README.md:218",
+   "quote": "Emitter | [ASRP_Hiperbolic_Emitter_Generator]",
+   "note": "emitter described as covered by KZ 2025/1095.1 (application)"
+  },
+  {
+   "target_kind": "patent",
+   "target": "inspira-x-patent",
+   "rel": "mentions",
+   "file": "docs/MEASUREMENT_PROTOCOL.md:289",
+   "quote": "InspirA-X (KZ 2025/0914.1)",
+   "note": "COI-declared team device, not used in v2.0 sessions"
+  },
+  {
+   "target_kind": "patent",
+   "target": "drift-patent",
+   "rel": "mentions",
+   "file": "README.md:810",
+   "quote": "| ASRP.drift | [KZ 413554]",
+   "note": "patent-table row only; number is pre-registration incoming no."
+  },
+  {
+   "target_kind": "patent",
+   "target": "axionetic-patent",
+   "rel": "mentions",
+   "file": "README.md:809",
+   "quote": "| ASRP.art | [KZ 2025/0592.1 + PCT]",
+   "note": "patent-table row only"
+  },
+  {
+   "target_kind": "patent",
+   "target": "gfs-patent",
+   "rel": "mentions",
+   "file": "README.md:811",
+   "quote": "| GFS | [KZ 2025/1096.1]",
+   "note": "patent-table row only"
+  },
+  {
+   "target_kind": "patent",
+   "target": "biophotonic-patent",
+   "rel": "mentions",
+   "file": "README.md:812",
+   "quote": "| Biophotonic | [KZ 2025/1097.1]",
+   "note": "patent-table row only"
+  },
+  {
+   "target_kind": "product",
+   "target": "inspira-x",
+   "rel": "mentions",
+   "file": "README.md:628",
+   "quote": "v1.3 scheme: baseline tests → wearing a DAAT crystal processed by the InspirA-X device",
+   "note": "v1.3 processing by InspirA-X 'to be confirmed'"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-blood-plasma",
+   "rel": "uses-data-from",
+   "file": "README.md:222",
+   "quote": "| Blood plasma | [ASRP_Hyperbolic_Field_BloodPlasma_Study]",
+   "note": "sister study: coagulation CH19/CH21"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-saccharomyces",
+   "rel": "uses-data-from",
+   "file": "README.md:223",
+   "quote": "| Yeast | [ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study]",
+   "note": "sister study: cell density under CH17/19/21"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-agricultural",
+   "rel": "uses-data-from",
+   "file": "README.md:224",
+   "quote": "| Plants | [ASRP_Hyperbolic_Field_Agricultural_Study]",
+   "note": "sister study: RCT protocol v8.3"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-platform",
+   "rel": "mentions",
+   "file": "README.md:221",
+   "quote": "| Platform | [ASRP_Hyperbolic_Field_Platform_Study]",
+   "note": "platform study, role listed only"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-emitter-programs",
+   "rel": "depends-on",
+   "file": "README.md:219",
+   "quote": "| Programmes | [ASRP_Hyperbolic_Field_Emitter_Programs]",
+   "note": "SEPHIROT/DAAT programme, 22 channels + 11 sephirot"
+  },
+  {
+   "target_kind": "repo",
+   "target": "ASRP_Hiperbolic_Emitter_Generator",
+   "rel": "depends-on",
+   "file": "README.md:218",
+   "quote": "| Emitter | [ASRP_Hiperbolic_Emitter_Generator]",
+   "note": "CAD geometry, hypotheses G1-G5, EVIDENCE_AUDIT live there"
+  },
+  {
+   "target_kind": "repo",
+   "target": "ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields",
+   "rel": "depends-on",
+   "file": "README.md:217",
+   "quote": "| Mathematics | [ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields]",
+   "note": "math base: 588 cards, 817 formulas"
+  },
+  {
+   "target_kind": "repo",
+   "target": "ASRP_Agents_Hierarchy",
+   "rel": "mentions",
+   "file": "README.md:225",
+   "quote": "| Agents | [ASRP_Agents_Hierarchy]",
+   "note": "agent roles used to build the repository"
+  },
+  {
+   "target_kind": "repo",
+   "target": "UAP_Reverse_Engineering_Study",
+   "rel": "mentions",
+   "file": "README.md:229",
+   "quote": "[UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)",
+   "note": "ecosystem listing only"
+  },
+  {
+   "target_kind": "repo",
+   "target": "PLFM_RADAR",
+   "rel": "mentions",
+   "file": "README.md:230",
+   "quote": "[PLFM RADAR](https://github.com/AdvancedScientificResearchProjects/PLFM_RADAR)",
+   "note": "ecosystem listing only"
+  },
+  {
+   "target_kind": "repo",
+   "target": "Axionetic_Sensing_Reactions_Platform_in_Art",
+   "rel": "mentions",
+   "file": "README.md:228",
+   "quote": "[ASRP.art](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)",
+   "note": "ecosystem listing only"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-chrono-regulatory-hyperbolic-field",
+   "rel": "cites",
+   "file": "README.md:640",
+   "quote": "DOI 10.66082/asrp-2026-003 (19.07.2026)",
+   "note": "combined report on plasma/yeast/plants; ASRP's own DOI prefix, non-peer-reviewed"
+  },
+  {
+   "target_kind": "article",
+   "target": "arcanum-chakra-article-2025",
+   "rel": "cites",
+   "file": "README.md:689",
+   "quote": "[Crystals and centres (chakras)](https://arcanum12th.education",
+   "note": "ASRP course-site article 2025"
+  },
+  {
+   "target_kind": "article",
+   "target": "arcanum-hypothesis-part-1",
+   "rel": "cites",
+   "file": "README.md:690",
+   "quote": "[Ovsyannikova–Banchenko hypothesis, part I]",
+   "note": "ASRP article 2026"
+  },
+  {
+   "target_kind": "article",
+   "target": "arcanum-hypothesis-part-2",
+   "rel": "cites",
+   "file": "README.md:691",
+   "quote": "[part II](https://arcanum12th.education",
+   "note": "ASRP article 2026"
+  },
+  {
+   "target_kind": "article",
+   "target": "arcanum-assemblage-point",
+   "rel": "cites",
+   "file": "README.md:692",
+   "quote": "[Assemblage Point](https://arcanum12th.education",
+   "note": "course material by Banchenko 2020"
+  },
+  {
+   "target_kind": "course",
+   "target": "arcanum-dreaming-course",
+   "rel": "depends-on",
+   "file": "docs/LITERATURE.md:84",
+   "quote": "Arcanum 12 Academy course material (arcanum12th.education), 2020-11-07",
+   "note": "assembly point framing taken from course material"
+  },
+  {
+   "target_kind": "entity",
+   "target": "osf",
+   "rel": "depends-on",
+   "file": "README.md:22",
+   "quote": "![OSF](https://img.shields.io/badge/OSF-m9h6g",
+   "note": "preregistration of v1.3 (osf.io/m9h6g)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "patrons",
+   "rel": "promotes",
+   "file": "README.md:25",
+   "quote": "asrp.tech%2Fpatrons-FBBF24",
+   "note": "patron-tier fundraising link; investment URL 'pending'"
+  },
+  {
+   "target_kind": "entity",
+   "target": "denis-banchenko",
+   "rel": "describes",
+   "file": "README.md:774",
+   "quote": "| **Denis Banchenko** | Programme Director, author of the methodology and technology",
+   "note": "named team member"
+  },
+  {
+   "target_kind": "entity",
+   "target": "valeria-ovseannicova",
+   "rel": "describes",
+   "file": "README.md:769",
+   "quote": "| **Valeria Ovsyannikova** | Director of the Biomedical Research Department",
+   "note": "named team member"
+  },
+  {
+   "target_kind": "entity",
+   "target": "ivan-savelev",
+   "rel": "describes",
+   "file": "README.md:770",
+   "quote": "| **Ivan Savelyev** | Science Director",
+   "note": "named team member"
+  },
+  {
+   "target_kind": "entity",
+   "target": "mykhailo-kapustin",
+   "rel": "describes",
+   "file": "README.md:771",
+   "quote": "| **Mykhailo Kapustin** | CTO",
+   "note": "named team member"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kyryl-zmiienko",
+   "rel": "describes",
+   "file": "README.md:772",
+   "quote": "| **Kyryl Zmiienko** | Chief AI Engineer",
+   "note": "named team member"
+  },
+  {
+   "target_kind": "entity",
+   "target": "alexander-ovsyannikov",
+   "rel": "describes",
+   "file": "README.md:773",
+   "quote": "| **Alexandr Ovsyannikov** | Head Hardware Engineer",
+   "note": "EEG/GSR glove electronics"
+  },
+  {
+   "target_kind": "entity",
+   "target": "daat-crystal",
+   "rel": "describes",
+   "file": "README.md:34",
+   "quote": "Flagship: **DAAT-1**, CuSO₄·5H₂O at Anahata",
+   "note": "the research specimen; repo never calls it a product or mentions sales"
+  },
+  {
+   "target_kind": "entity",
+   "target": "three-dimensional-time",
+   "rel": "mentions",
+   "file": "README.md:345",
+   "quote": "no experiment in this study tests H4 directly",
+   "note": "H4 Berwald-Moor math shown, not tested"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kazpatent",
+   "rel": "mentions",
+   "file": "docs/LITERATURE.md:86",
+   "quote": "*Kazpatent, application KZ 2025/1095.1 (under substantive examination)*",
+   "note": "applications at Kazpatent"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-science-journal",
+   "rel": "mentions",
+   "file": "README.md:639",
+   "quote": "[asrp.science](https://asrp.science/en/articles/fc1c4fbd-045d-453b-8ed9-92f081d10884)",
+   "note": "hosts the combined report"
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "Single commit in the clone (2026-11-17, merge PR #18); no v1.3 text history in the clone",
+   "repo_says": "Full clone has 40 commits back to 2026-03-15 (initial) incl. 7597cf2 'Merge PR #12' (v1.3 era, April 2026); six feat/fix branches are all merged into main; only lang/en (1 line) and lang/ru (Russian README) are unmerged",
+   "file": "protocols/README.md:27",
+   "fix": "Dossier should cite the full history; v1.3 text is recoverable at 7597cf2"
+  },
+  {
+   "dossier_says": "DAAT_internal_specification_DSP.docx absent / not read",
+   "repo_says": "docx is in the repo (227,596 bytes, 283 paragraphs, 6 tables, in Russian); the repo calls it RESTRICTED and the source of the crystal catalog, with 9 of 32 refs nonexistent",
+   "file": "docs/internal/README.md:18",
+   "fix": "Record docx exists; keep contents out of public layers (RESTRICTED)"
+  },
+  {
+   "dossier_says": "README Fig.15 says '64 photos and 7 videos' vs manifest '82 photos + 9 videos' (flagged as discrepancy)",
+   "repo_says": "Both are true of different things: README text is stale; tree holds 65 jpg in 2026-11_raw (+13 older specimen jpg) and 8 mp4 in data/crystals/video (none match 64/7 or 82/9 exactly); manifest says 2 byte-identical duplicates deleted and 1 withheld for privacy",
+   "file": "README.md:513",
+   "fix": "Keep as an unresolved internal inconsistency; count from git ls-files, not README"
+  },
+  {
+   "dossier_says": "memory (rnd.md:72): study 'validates DAAT Crystal'",
+   "repo_says": "Study tests emitter-grown crystal vs identical sham; explicitly not a medical device; no results; nothing validated",
+   "file": "README.md:33",
+   "fix": "Replace 'validates' with 'will test (protocol, no data)'"
+  },
+  {
+   "dossier_says": "KZ 2025/1095.1 = FBHFS, substantive examination (matches memory); README shows it as green Patent badge",
+   "repo_says": "Header badge colour (green) and label 'Patent' suggest an issued patent; text says only 'substantive examination'. No granted patent anywhere in this repo; 'KZ 37070' does not occur in this repo at all",
+   "file": "README.md:21",
+   "fix": "Always write 'application KZ 2025/1095.1 (substantive examination), applicants are individuals'; never 'patent KZ 2025/1095.1 granted'. 37070 belongs to Body Food README numbers, unconfirmed, absent here"
+  },
+  {
+   "dossier_says": "InspirA-X 0914.1 'not in cabinet' (memory) vs repo 'scientific publication pending'",
+   "repo_says": "Repo lists it as 'scientific publication pending' in the same patents table; no number of a granted patent; memory log (ruling 07-15) says it sits in other accounts",
+   "file": "README.md:808",
+   "fix": "Keep both statements; status unverified from this repo"
+  },
+  {
+   "dossier_says": "KZ 413554 -> memory: cabinet 2026/0347.1 (formal examination)",
+   "repo_says": "Repo table gives '| ASRP.drift | KZ 413554 | — |' as if it were the application number; memory identifiers say 413554 is the pre-registration incoming number",
+   "file": "README.md:810",
+   "fix": "Cite 2026/0347.1 as application number, 413554 as incoming number"
+  },
+  {
+   "dossier_says": "Dossier scope excluded reading code, data, JSON, CIF",
+   "repo_says": "Code is substantial (~10k lines Python: stats power/randomisation, field model, 4 PyVista renderers, 7 SVG-figure generators, crystal_agent CLI+MCP server); 8 CIF files; 6 evidence JSON; sources.json 719; 3 vendored submodules (ase, spglib, mcp-atomictoolkit)",
+   "file": "scripts/analysis/power_analysis.py:2",
+   "fix": "Add 'Code and data' paragraph: all tooling is design/visual/model support, none processes participant data"
+  },
+  {
+   "dossier_says": "Stack 'crystal + Inspira-X + neurointerface + asrp-drift AI layer' (marketing)",
+   "repo_says": "Not combined in the study; v1.3 InspirA-X processing 'to be confirmed'; E-SYN deferred; EEG gloves 'in development'",
+   "file": "docs/MEASUREMENT_PROTOCOL.md:289",
+   "fix": "Keep separation: study tests crystal only"
+  }
+ ],
+ "notes": [
+  "Repo HEAD 3a9e754 (main, 2026-11-17 merge PR #18). 40 commits total; read-only inspection only.",
+  "BRANCHES (git, read-only): feat/daat-crystal-study-v2 (bc8e658, 11-13: real emitter geometry, classical-field control CF, evidence audit), feat/daat-v3-visual-depth (6c1348d, 11-13: hyperbolic component doc, real CIF structures, anatomy figure), feat/daat-v4-3d-realism (e69d521, 11-14: PyVista 3-D renders, sourced H4 mathematics, crystallography toolkit/crystal_agent, instruments), feat/daat-v5-ux (a3ef5d7, 11-17: UX/UI pass, SVG design system, figures for human/measurement), feat/daat-v6-evidence (6910e48, 11-17: 4 evidence bases, integrated model, assembly point, Penrose bridge), fix/daat-2-3-positions (43aaf6b: banner tree positions, citric-acid cell source). ALL SIX are fully merged into main (0 commits ahead). lang/en (8420497) differs from main by 1 line (language-switch link to GitHub URL); lang/ru (f4f9b15) = main plus a Russian README.md (552+/547-), 7 commits ahead, both are publishing branches, nothing unique in substance.",
+  "Pre-history: Initial commit 2026-03-15; 2026-04-04/05 standardisation of README to Blood Plasma format and crystal photos moved to data/crystals; 2026-04-13 template alignment (PR #12); then a gap until 2026-11-13 when v2.0 rebuild begins (PRs #13-#18 in 5 days). Everything with 'v2.0', evidence bases and figures is therefore 2026-11 work produced with AI agents (agents/ dir, ASRP_Agents_Hierarchy).",
+  "IP PRECISION: (1) KZ 2025/1095.1 = APPLICATION (substantive examination), FBHFS; applicant per memory = individuals (repo names 'Banchenko D.' as author in LITERATURE row 6). (2) KZ 2025/0914.1 InspirA-X, KZ 2025/0592.1 + PCT ASRP.art, KZ 413554 drift, KZ 2025/1096.1 GFS, KZ 2025/1097.1 Biophotonic = all listed only as table rows; none stated granted. (3) 'KZ 37070' does NOT appear in this repo (grep over all non-vendor text files: 0 hits). (4) The repo's own sentence: 'The number links to the patent repository.' Nowhere does it say 'granted' or 'patent issued'. (5) Header badge 'Patent KZ 2025/1095.1' is green - misleading styling.",
+  "Repo says 'Team members hold patents/applications related to the technology' (SAFETY_AND_ETHICS) - applicants are individuals in line with owner ruling; do not paraphrase as the company owning patents.",
+  "Stats: 305 tracked files; docs = 18 EN + 18 RU top-level pages (~2.49 MB md total in repo); 8 animated SVG pairs, 5 render sets (png+gif+mp4, en/ru), 65 jpg in 2026-11_raw + 13 older specimen photos, 8 mp4 videos, 8 CIF, 6 evidence JSON, sources.json 719.",
+  "No LFS (.gitattributes absent). Large media tracked directly (data/crystals/video 8 mp4 ~ 26 MB; renders mp4/gif).",
+  "Sparse points not read in full: the 6 EVIDENCE/ASSEMBLY/PENROSE/INTEGRATED pages (reviewed At-a-glance + first sections only), .ru mirrors, sources.json record bodies, vendor submodules (not checked out), crystal photos/videos (names + manifest only).",
+  "Contact block in README.md contains an organisation address and info@ email; not copied here."
+ ]
+}

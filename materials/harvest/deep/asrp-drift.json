@@ -1,0 +1,490 @@
+{
+ "study": "asrp-drift",
+ "repo": "ASRP_Drift_Study",
+ "commit": "b18e828443679bd6c364479365711008a2c99462",
+ "story": {
+  "what": "Flat single-study synthesis (no experiments, no data, no code) of ASRP.drift (also PlayOne), the central neurointegration platform of the ASRP ecosystem: EEG neurofeedback plus AI analytics. Its own corpus is two documents: patent application KZ 413554 and a 184-page BCI technical review (no DOI). Everything else is cross-referenced relations to sibling studies, a graph, and a team list.",
+  "proven": [
+   {
+    "claim": "Structure decision recorded: flat single study, no tracks (SPEC section 1)",
+    "file": "metadata.yaml:14",
+    "quote": "single flat study, no tracks"
+   },
+   {
+    "claim": "Own corpus is two primary documents: patent KZ 413554 and a 184-page BCI technical review",
+    "file": "analysis/MASTER_asrp-drift.md:22",
+    "quote": "patent and one large technical review); its breadth comes from"
+   },
+   {
+    "claim": "Purpose: drift's value is relational; a hub of relations feeding subsystems, borrowing methods, targeting partners",
+    "file": "README.md:239",
+    "quote": "a hub feeding 5 subsystems, borrowing 3 sibling methods, targeting 2 Phase-4 partners"
+   },
+   {
+    "claim": "Question the study works on: how each drift relation holds up when checked against the primary text on both sides",
+    "file": "analysis/ecosystem-relations.md:11",
+    "quote": "each relation was mapped, then adversarially re-verified against the"
+   },
+   {
+    "claim": "Three product layers are cross-references to sibling methods, not independent corpora of this study",
+    "file": "README.md:64",
+    "quote": "Its three product \"layers\" are not independent corpora"
+   },
+   {
+    "claim": "DEPENDS ON: Signal Acquisition layer = Grivtsova alpha-rhythm method (primary material elsewhere)",
+    "file": "analysis/MASTER_asrp-drift.md:49",
+    "quote": "EEG monitoring + alpha-rhythm analysis via the Grivtsova non-pharmacological stress-correction method"
+   },
+   {
+    "claim": "DEPENDS ON: Dream Synchronization layer = Banchenko method + Arcanum12th (sibling study)",
+    "file": "analysis/MASTER_asrp-drift.md:50",
+    "quote": "Banchenko's Mnemonic Dream Synchronization Method + Arcanum12th AI model"
+   },
+   {
+    "claim": "DEPENDS ON: AI Prediction layer = Kapustin Markers Algorithm (shared analytical layer)",
+    "file": "analysis/MASTER_asrp-drift.md:51",
+    "quote": "Kapustin Markers Algorithm / Arcanum12th — shared analytical layer"
+   },
+   {
+    "claim": "FEEDS: the KZ 413554 patent is the IP anchor of the platform",
+    "file": "analysis/patent-kz-413554.md:66",
+    "quote": "anchor of the central neurointegration platform; the platform's ecosystem role is synthesized"
+   },
+   {
+    "claim": "No drift code, API, roadmap or demo is published (repo's own statement)",
+    "file": "README.md:92",
+    "quote": "no drift code / API / roadmap / demo has been published"
+   },
+   {
+    "claim": "Patent examination status is not documented in intake; metadata marks it TO VERIFY",
+    "file": "metadata.yaml:37",
+    "quote": "formal/substantive examination status not documented in intake"
+   },
+   {
+    "claim": "BCI review content is not summarized; the 184-page PDF has not been read in this repo",
+    "file": "analysis/bci-technical-review.md:67",
+    "quote": "deliberately left unwritten here rather than fabricated"
+   },
+   {
+    "claim": "Graph invariant: every element needs at least one connection (measured in JSON: 19 elements, 20 connections, 0 orphans)",
+    "file": "graph/README.md:106",
+    "quote": "every element has at least one connection"
+   },
+   {
+    "claim": "Diagram source is a Mermaid file with a documented render command; PNG is committed",
+    "file": "diagrams/integration-map.mmd:3",
+    "quote": "Render: mmdc -i integration-map.mmd -o rendered/integration-map.png"
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "Drift feeds five subsystems (Inspira-X, FBHFS, Biophotonic, GFS, ASRP.art); repo itself calls this one-directional, asserted",
+    "file": "analysis/ecosystem-relations.md:196",
+    "quote": "drift's own marketing language claims to feed"
+   },
+   {
+    "claim": "GFS side: no narrative, data-flow or input statement naming drift (repo grep result, not re-run; GFS corpus not in repo)",
+    "file": "analysis/ecosystem-relations.md:187",
+    "quote": "no data-flow claim, nothing describing drift as an input"
+   },
+   {
+    "claim": "Inspira-X is a respiratory module of drift; both repos agree, but from one authoring pipeline (not independent)",
+    "file": "analysis/ecosystem-relations.md:45",
+    "quote": "authored by the same Fable/worker pipeline from data-packs ultimately sourced from the"
+   },
+   {
+    "claim": "Kapustin Markers shared layer with GFS and dream research: three-way claim by drift only, one-sided",
+    "file": "analysis/ecosystem-relations.md:85",
+    "quote": "Treat drift's three-way framing as"
+   },
+   {
+    "claim": "DAAT Crystal is the AI interpretation layer of drift; no mechanism described on either side",
+    "file": "analysis/ecosystem-relations.md:130",
+    "quote": "description of what DAAT Crystal's"
+   },
+   {
+    "claim": "Patent holder is ASRP ТОО ПНИР (BIN ***REMOVED***) and IP is licensed through it (conflicts with owner ruling that applicants are individuals)",
+    "file": "README.md:318",
+    "quote": "IP is licensed through ASRP ТОО ПНИР"
+   },
+   {
+    "claim": "Patent examination is ongoing (card) while metadata says exam status TO VERIFY",
+    "file": "analysis/patent-kz-413554.md:30",
+    "quote": "examination is ongoing. Reconcile the current number and status with the owner"
+   },
+   {
+    "claim": "BCI review 'reviews' drift (registry edge; review content has not been read)",
+    "file": "analysis/bci-technical-review.md:51",
+    "quote": "The review is one of drift's"
+   },
+   {
+    "claim": "Phase-4 partner targets: Neurable and Paradromics (no contact evidence in repo)",
+    "file": "analysis/MASTER_asrp-drift.md:133",
+    "quote": "Phase-4 partner targets (external) / партнёр-таргеты Phase-4"
+   },
+   {
+    "claim": "Product capability: multi-human neuro-coordination (from product page, not evidenced here)",
+    "file": "analysis/MASTER_asrp-drift.md:88",
+    "quote": "Multi-human neuro-coordination (neuro-synchronization across a group)"
+   },
+   {
+    "claim": "GFS publishes an API, used as contrast to drift (owner ruling: GFS forecast API currently down)",
+    "file": "analysis/MASTER_asrp-drift.md:101",
+    "quote": "unlike GFS) / **Статус / API / roadmap / код / демо: не опубликованы**"
+   },
+   {
+    "claim": "BCI review: 184 pages, 8.9 MB (file size 8,943,327 B matches 8.9 MB; page count not checked, PDF not opened)",
+    "file": "analysis/bci-technical-review.md:26",
+    "quote": "184 pages / страниц · 8.9 MB / МБ"
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Repo status: Active, preliminary synthesis (final status line)",
+    "file": "README.md:419",
+    "quote": "Active — preliminary synthesis of the drift platform"
+   },
+   {
+    "claim": "BCI review content summary: in progress (PDF not read)",
+    "file": "analysis/bci-technical-review.md:5",
+    "quote": "A content summary of the 184 pages requires reading the PDF"
+   },
+   {
+    "claim": "Patent stage per memory cabinet record (not in repo): formal examination as of 2026-07-14",
+    "file": "memory:maps/entities/drift-patent.md:15",
+    "quote": "стадия по кабинету 2026-07-14 – формальная экспертиза"
+   },
+   {
+    "claim": "Memory-only procedural risk: Kazpatent query, response due 2026-08-18 or application deemed withdrawn; outcome not visible in documents (legal decision owner-deferred)",
+    "file": "memory:maps/entities/drift-patent.md:15",
+    "quote": "без ответа заявка считается отозванной"
+   }
+  ],
+  "public_safe_summary": "ASRP.drift is presented as a central platform combining EEG neurofeedback with AI analytics for stress management and group neuro-synchronization. This repository is a preliminary, flat synthesis: it contains no published data, code, API or measured results. Its two own documents are a patent application and a 184-page technical review that has not yet been summarized; patent status, hardware and several ecosystem relations remain unverified."
+ },
+ "links": [
+  {
+   "target_kind": "study",
+   "target": "inspira-x",
+   "rel": "depends-on",
+   "file": "analysis/MASTER_asrp-drift.md:117",
+   "quote": "`[[inspira-x]] --module of--> ASRP.drift` (respiratory module / респираторный",
+   "note": "claimed module-of; cross-consistent, not independent"
+  },
+  {
+   "target_kind": "study",
+   "target": "global-forecasting-system",
+   "rel": "describes",
+   "file": "README.md:302",
+   "quote": "Subsystem fed by drift (shares Kapustin Markers)",
+   "note": "claimed feed; GFS side silent"
+  },
+  {
+   "target_kind": "study",
+   "target": "axionetic-art",
+   "rel": "describes",
+   "file": "analysis/MASTER_asrp-drift.md:125",
+   "quote": "ASRP.art — subsystem fed by drift",
+   "note": "ASRP.art study; claimed feed"
+  },
+  {
+   "target_kind": "product",
+   "target": "fbhfs",
+   "rel": "describes",
+   "file": "README.md:300",
+   "quote": "Fractal HFS (FBHFS) / Фрактальная HFS",
+   "note": "repo URL TODO; memory has patent page fbhfs-patent"
+  },
+  {
+   "target_kind": "product",
+   "target": "biophotonic",
+   "rel": "describes",
+   "file": "analysis/MASTER_asrp-drift.md:123",
+   "quote": "Biophotonic — subsystem fed by drift",
+   "note": "repo URL TODO; memory has patent page only"
+  },
+  {
+   "target_kind": "study",
+   "target": "banchenko-dream-research",
+   "rel": "depends-on",
+   "file": "analysis/MASTER_asrp-drift.md:50",
+   "quote": "Banchenko's Mnemonic Dream Synchronization Method + Arcanum12th AI model",
+   "note": "borrowed layer; not re-analyzed here"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-grivtsova-stress",
+   "rel": "depends-on",
+   "file": "catalog/sources.md:62",
+   "quote": "Grivtsova alpha-rhythm stress method / Метод коррекции стресса по альфа-ритму Grivtsova",
+   "note": "DOI 10.58372/2835-6276.1206; external"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-dream-synchronisation",
+   "rel": "depends-on",
+   "file": "catalog/sources.md:63",
+   "quote": "Banchenko Mnemonic Dream Synchronization / Мнемоническая синхронизация снов Banchenko",
+   "note": "DOI 10.33140/iimj.02.01.06; the IIMJ 2024 cite"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kapustin-markers-algorithm",
+   "rel": "depends-on",
+   "file": "analysis/MASTER_asrp-drift.md:51",
+   "quote": "Kapustin Markers Algorithm / Arcanum12th — shared analytical layer",
+   "note": "shared layer; three-way claim one-sided"
+  },
+  {
+   "target_kind": "entity",
+   "target": "arcanum12th-bot",
+   "rel": "depends-on",
+   "file": "analysis/MASTER_asrp-drift.md:99",
+   "quote": "Arcanum12th AI model, Kapustin Markers",
+   "note": "AI model; entity match is memory assumption"
+  },
+  {
+   "target_kind": "entity",
+   "target": "daat-crystal",
+   "rel": "describes",
+   "file": "analysis/ecosystem-relations.md:130",
+   "quote": "description of what DAAT Crystal's",
+   "note": "AI interpretation layer; no mechanism"
+  },
+  {
+   "target_kind": "patent",
+   "target": "drift-patent",
+   "rel": "describes",
+   "file": "analysis/patent-kz-413554.md:66",
+   "quote": "anchor of the central neurointegration platform; the platform's ecosystem role is synthesized",
+   "note": "KZ 413554; exam status TO VERIFY"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-too-pnir-kazakhstan",
+   "rel": "describes",
+   "file": "README.md:384",
+   "quote": "Advanced Scientific Research Projects LLP",
+   "note": "contact org; holder claim unreconciled"
+  },
+  {
+   "target_kind": "entity",
+   "target": "neurable",
+   "rel": "describes",
+   "file": "analysis/MASTER_asrp-drift.md:134",
+   "quote": "(consumer-grade neurointerface / потребительский нейроинтерфейс)",
+   "note": "Phase-4 partner target (external)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "paradromics",
+   "rel": "describes",
+   "file": "analysis/MASTER_asrp-drift.md:135",
+   "quote": "(high-bandwidth BCI implant / high-bandwidth BCI-имплант)",
+   "note": "Phase-4 partner target (external)"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-bci-neural-review",
+   "rel": "describes",
+   "file": "analysis/bci-technical-review.md:67",
+   "quote": "deliberately left unwritten here rather than fabricated",
+   "note": "no DOI; RG reference-only; content unread"
+  },
+  {
+   "target_kind": "entity",
+   "target": "denis-banchenko",
+   "rel": "describes",
+   "file": "metadata.yaml:102",
+   "quote": "CEO; Program Director, Author of Research Methodology & Technology",
+   "note": "team; co-author of BCI review"
+  },
+  {
+   "target_kind": "entity",
+   "target": "mykhailo-kapustin",
+   "rel": "describes",
+   "file": "metadata.yaml:108",
+   "quote": "CTO & Director of AI and IT Department (Kapustin Markers Algorithm)",
+   "note": "team; author of AI layer"
+  },
+  {
+   "target_kind": "entity",
+   "target": "valeria-ovseannicova",
+   "rel": "describes",
+   "file": "metadata.yaml:114",
+   "quote": "Chief Biomedical Engineer; co-author of the BCI review",
+   "note": "team; RU spelling TO VERIFY"
+  },
+  {
+   "target_kind": "entity",
+   "target": "ivan-savelev",
+   "rel": "describes",
+   "file": "metadata.yaml:120",
+   "quote": "Science Director & Editor-in-Chief of ASRP.science",
+   "note": "co-author of BCI review; repo spells Savelyev"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-science",
+   "rel": "describes",
+   "file": "catalog/sources.md:69",
+   "quote": "ASRP is its own Crossref publisher",
+   "note": "DOI prefix 10.66082; BCI review has no DOI"
+  },
+  {
+   "target_kind": "study",
+   "target": "gms",
+   "rel": "mentions",
+   "file": "README.md:82",
+   "quote": "`Global_Mental_System_Study`), organized as `analysis/` sections rather than tracks.",
+   "note": "flat-form precedent"
+  },
+  {
+   "target_kind": "study",
+   "target": "uap-reverse-engineering",
+   "rel": "mentions",
+   "file": "STYLE_GUIDE.md:4",
+   "quote": "Derived from the reference hub `UAP_Reverse_Engineering_Study`",
+   "note": "style and graph precedent"
+  },
+  {
+   "target_kind": "repo",
+   "target": "ASRP_Track_Hub_Template",
+   "rel": "depends-on",
+   "file": "STYLE_GUIDE.md:3",
+   "quote": "Conventions for a multi-track ASRP study built from `ASRP_Track_Hub_Template`",
+   "note": "template origin; STYLE_GUIDE not updated for flat form"
+  },
+  {
+   "target_kind": "repo",
+   "target": "asrp.research-hub",
+   "rel": "depends-on",
+   "file": "catalog/sources.md:38",
+   "quote": "PDF in `asrp.research-hub`: `reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf` — 184 pp, 8.9 MB",
+   "note": "holds BCI PDF and Grivtsova PDF"
+  },
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "mentions",
+   "file": "README.md:338",
+   "quote": "Fractal Biomedical System / Фрактальная биомедицинская система",
+   "note": "ecosystem portfolio row KZ 2025/1095.1"
+  },
+  {
+   "target_kind": "patent",
+   "target": "axionetic-patent",
+   "rel": "mentions",
+   "file": "README.md:339",
+   "quote": "ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT",
+   "note": "ecosystem portfolio row; PCT question deferred"
+  },
+  {
+   "target_kind": "patent",
+   "target": "gfs-patent",
+   "rel": "mentions",
+   "file": "README.md:341",
+   "quote": "GFS / ГСП** | KZ 2025/1096.1",
+   "note": "ecosystem portfolio row"
+  },
+  {
+   "target_kind": "patent",
+   "target": "kazpatent",
+   "rel": "depends-on",
+   "file": "analysis/patent-kz-413554.md:24",
+   "quote": "Documentation repo / Репо документации",
+   "note": "patent documentation repo (Kazpatent)"
+  },
+  {
+   "target_kind": "study",
+   "target": "asrp-drift",
+   "rel": "describes",
+   "file": "README.md:59",
+   "quote": "the core neurointegration platform of the",
+   "note": "self: memory study dossier"
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "держатель и лицензиар ИС (BIN ***REMOVED***) [memory:maps/studies/asrp-drift.md:91]",
+   "repo_says": "IP is licensed through ASRP ТОО ПНИР",
+   "file": "README.md:318",
+   "fix": "Owner ruling (memory log.md:26): applicants stay individuals, no assignment to the TOO yet. Re-label the dossier link; repo README, metadata and diagram 'holds & licenses IP' arrow need owner-approved wording."
+  },
+  {
+   "dossier_says": "includes forecasting subsystem* → [[gfs]] [memory:maps/entities/drift-patent.md:40]",
+   "repo_says": "no data-flow claim, nothing describing drift as an input",
+   "file": "analysis/ecosystem-relations.md:187",
+   "fix": "Claim para 4 of external FormulaSynchroV1.docx names 'серверную подсистему прогнозирования (GFS)'. Repo patent card holds no claim text. Add claim-level GFS link to ecosystem-relations section 5; GFS-side silence still stands."
+  },
+  {
+   "dossier_says": "names field of use* → military-operational and rescue structures [memory:maps/entities/drift-patent.md:44]",
+   "repo_says": "EEG neurofeedback combined with AI analytics for stress management, cognitive",
+   "file": "README.md:57",
+   "fix": "Description para 8 of external OpisanieSynchroV1.docx lists sports, military-operational and rescue fields. Repo public framing omits them. Owner decision on public wording; do not present as validated."
+  },
+  {
+   "dossier_says": "кабинетный номер 2026/0347.1 [memory:maps/studies/asrp-drift.md:116]",
+   "repo_says": "examination is ongoing. Reconcile the current number and status with the owner",
+   "file": "analysis/patent-kz-413554.md:30",
+   "fix": "Owner-confirmed renumbering (memory). Once owner confirms, card gives KZ 2026/0347.1 as working number. Memory is inconsistent on filing date: drift-patent.md says подана 2026-03-24, dossier says подача 12.11.2025."
+  },
+  {
+   "dossier_says": "срок ответа 2026-08-18 [memory:maps/entities/drift-patent.md:15]",
+   "repo_says": "Claim text and scope are",
+   "file": "analysis/patent-kz-413554.md:55",
+   "fix": "Repo has no Kazakh-attorney request or deadline. Owner has deferred the legal decision: report as fact only, unresolved. Per memory the deadline has passed (today 2026-11-19)."
+  },
+  {
+   "dossier_says": "GFS forecast API currently down [brief:BRIEF-deepread.md:11]",
+   "repo_says": "unlike GFS) / **Статус / API / roadmap / код / демо: не опубликованы**",
+   "file": "analysis/MASTER_asrp-drift.md:101",
+   "fix": "Write 'GFS publishes an API, currently down' rather than implying a working API. Owner ruling respected: no resolution."
+  },
+  {
+   "dossier_says": "is presented as nutrition module of [memory:maps/entities/asrp-drift.md:44]",
+   "repo_says": "(FBHFS), Biophotonic, GFS (Global Forecasting System), and ASRP.art",
+   "file": "README.md:63",
+   "fix": "Repo lists five fed subsystems; Body Food appears nowhere in the repo, and Biophotonic is 'subsystem fed by drift', not 'module'. Keep the Body Food edge unverified, not a drift subsystem (owner decision deferred)."
+  },
+  {
+   "dossier_says": "стадия drift «Development» [memory:maps/studies/asrp-drift.md:114]",
+   "repo_says": "Status / API / roadmap / code / demo: not published",
+   "file": "README.md:187",
+   "fix": "Study repo never says 'Development'. Keep stage as 'not published / not documented in study repo'."
+  },
+  {
+   "dossier_says": "в текстовом клоне .py/.json отсутствуют [memory:maps/studies/asrp-drift.md:46]",
+   "repo_says": "is the single source of truth:",
+   "file": "graph/README.md:71",
+   "fix": "Graph is in the repo: build_blueprint.py, fragments/asrp-drift.py, asrp-drift-study_kumu.json (19 elements, 20 connections). Refresh dossier data section and 'what was not read' list."
+  },
+  {
+   "dossier_says": "not yet rendered [memory:maps/studies/asrp-drift.md:47]",
+   "repo_says": "PNG exports / экспорт PNG (TODO: render)",
+   "file": "README.md:224",
+   "fix": "PNG is committed (diagrams/rendered/integration-map.png, 69,560 B, 784x444). diagrams/rendered/README.md and README:224 are stale; both still say not rendered. Update dossier and repo."
+  },
+  {
+   "dossier_says": "нейромодуль в ASRP.drift [memory:maps/studies/asrp-drift.md:119]",
+   "repo_says": "Inspira-X — `[[inspira-x]] --module of--> ASRP.drift` (respiratory module",
+   "file": "analysis/MASTER_asrp-drift.md:117",
+   "fix": "Repo says respiratory module of drift. Owner to confirm canonical label before memory uses 'нейромодуль'."
+  }
+ ],
+ "notes": [
+  "Repo HEAD b18e828 on main; only branch main (local and origin/main); no tags, no stashes, no LFS-tracked files. Read-only; no git writes.",
+  "Inventory: 25 tracked files = 12 .md, 1 .yaml, 1 .mmd, 2 .py, 1 .json, 1 .html, 5 vendored .js, 1 .png, 1 .gitignore.",
+  "Binary: diagrams/rendered/integration-map.png 69,560 B (784x444 PNG, Mermaid render). graph/libs/*.js vendored Cytoscape stack; not verified against the UAP reference (no checkout available).",
+  "Not in repo, not text-extracted: BCI review PDF, 8,943,327 B, at asrp.memory sources/research-hub/reports/bci-systems-and-neural-interfaces-review/. Over the 5 MB extraction limit; pdftotext not installed. 184-page count unverified.",
+  "External docx read for memory cross-check only (not in repo): FormulaSynchroV1.docx (claim, 11 paragraphs) and OpisanieSynchroV1.docx (description, 38 paragraphs); XML text extracted, not stored.",
+  "Graph JSON measured: 19 elements (7 project, 4 person·team, 3 tooling-class, 2 institution, 1 patent, 1 publication, 1 legal-entity), 20 connections, 0 duplicate ids, 0 orphans, 0 dangling. 0 'fact' nodes, so the honesty policy (confidence, source, challenge nodes) is not exercised; the GFS-feed edge has no challenge node.",
+  "Repo internal inconsistencies: (a) metadata.yaml exam_status TO VERIFY vs patent card 'examination is ongoing'; (b) metadata.yaml visibility 'public' while repo is private (self-flagged); (c) ecosystem-relations.md cites MASTER line numbers that no longer match; (d) STYLE_GUIDE.md still titled 'ASRP Track-Hub' with no flat-study note (SPEC section 1 asked for one); (e) graph/build_blueprint.py docstring still says 'track-hub' and 'TEMPLATE'; (f) README:224 and diagrams/rendered/README.md say PNG not rendered though it is committed.",
+  "Owner rulings respected: findings say applicants are individuals (memory); no 'company owns patents' wording; KZ 37070 not referenced in repo; Body Food absent from repo (memory-only edge, flagged); Kazpatent attorney and Axionetic PCT reported as facts, not resolved (repo gives only the 'KZ 2025/0592.1 + PCT' portfolio row).",
+  "Sensitive, keep out of public summary: team members' countries (metadata.yaml team block; README research-team table); company BIN ***REMOVED*** and Baikonur address (registry-type data, owner to decide). No student or participant PII found. Public contact <company-email> is already public in repo.",
+  "Identifiers cross-checked and consistent with memory: Grivtsova DOI 10.58372/2835-6276.1206 and dream-sync DOI 10.33140/IIMJ.02.01.06 match memory entity pages; BCI RG 396126506 matches pub-bci-neural-review registry_url. DOIs not checked against Crossref (no new claims made).",
+  "Memory-side inconsistency: asrp-drift dossier 'подача 12.11.2025' vs drift-patent entity 'подана 2026-03-24 ... кабинетная дата 12.11.2025'. Memory says the Kazpatent response deadline 2026-08-18 has passed; outcome not visible in documents read.",
+  "Memory dossier 'Расхождения' items (Development stage, Inspira-X label, DAAT caveat, number) re-checked against repo: confirmed. Savelyev (repo) vs ivan-savelev slug (memory): transliteration only, no conflict.",
+  "Not opened: memory overview.md, kazpatent cabinet files and linked registries (cited only as the dossier cites them); Grivtsova and dream-sync papers (out of scope; cross-reference only). SPEC.md and STYLE_GUIDE.md read in full."
+ ]
+}

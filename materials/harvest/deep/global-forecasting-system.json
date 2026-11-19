@@ -1,0 +1,514 @@
+{
+ "study": "global-forecasting-system",
+ "repo": "Global_Forecasting_System_Study",
+ "commit": "46b165a",
+ "story": {
+  "what": "A private multi-track research hub that documents the Global Forecasting System (GFS) as a research object. Tracks 1-3 describe the published record (two papers, a patent application, a 2018 copyright), the product and hackathon build, and the ecosystem data flow, from a secondary data pack. Track 4 (2026-08-11) reads the code of 220 organisation repositories and checks live servers, and narrows or refutes several claims of Tracks 1-3. It is not an experiment with participants; no participant data is held.",
+  "proven": [
+   {
+    "claim": "Dated live check 2026-08-11: the GFS product domain's own OpenAPI listed 24 paths / 33 operations and no route that can run an analysis.",
+    "file": "ecosystem-reconciliation/analysis/call-graph.md:74",
+    "quote": "containing **no analyze, forecast or predict route**"
+   },
+   {
+    "claim": "The retired public path returns 410 Gone since 2026-08-06 (a security fix); the replacement module was specified but never built.",
+    "file": "ecosystem-reconciliation/analysis/call-graph.md:76",
+    "quote": "The historical path was retired to `410 Gone` on 2026-08-06 as a security fix"
+   },
+   {
+    "claim": "The engine input is free text only; no biosensor/EEG/GSR/genetic ingestion path exists in the code (grep of the repo).",
+    "file": "ecosystem-reconciliation/analysis/QA_REVIEW.md:42",
+    "quote": "`/analyze` accepts free-text `dream_text` only"
+   },
+   {
+    "claim": "gfs-mcp implements exactly 71 tools, matching the site's '71 instruments' claim - the only headline number that checked out exactly.",
+    "file": "ecosystem-reconciliation/analysis/QA_REVIEW.md:48",
+    "quote": "the site's \"71 instruments\" claim is **accurate**"
+   },
+   {
+    "claim": "No code anywhere in the organisation implements the whitepaper's GMS design (Mental Object, QRL, rights layer); searched with stated scope.",
+    "file": "ecosystem-reconciliation/analysis/QA_REVIEW.md:92",
+    "quote": "No GMS implementation code in the org"
+   },
+   {
+    "claim": "'Kapusta' in code is one integer balance column from a 2021 migration, not linked to forecast accuracy.",
+    "file": "ecosystem-reconciliation/analysis/QA_REVIEW.md:53",
+    "quote": "\"Kapusta\" in code = one Postgres `INTEGER` column `users.balance`"
+   },
+   {
+    "claim": "Real order-signing betting code exists in the GFS model (Polymarket subsystem), off by default at two levels.",
+    "file": "ecosystem-reconciliation/analysis/QA_REVIEW.md:119",
+    "quote": "54 of the last 100 commits) signs orders with a **real private key**"
+   },
+   {
+    "claim": "Patent application KZ 2025/1096.1 names three individuals as applicants; the LLP is only the correspondence address.",
+    "file": "methodology-papers/catalog/identifiers.md:32",
+    "quote": "Applicants on the filing are three individuals"
+   },
+   {
+    "claim": "Both paper DOIs were verified against the journal pages on 2026-07-10.",
+    "file": "methodology-papers/catalog/identifiers.md:15",
+    "quote": "https://doi.org/10.33140/JIBF.03.01.03> — verified against journal page"
+   },
+   {
+    "claim": "The 2024 methodology paper's own regression tables show no significant predictor (document-level fact about the paper, not a finding about forecasting).",
+    "file": "ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:122",
+    "quote": "Every p-value in both tables is non-significant"
+   },
+   {
+    "claim": "The Devpost page cited as proof of a Theta EuroCon win carries a different hackathon tag and shows no award.",
+    "file": "ecosystem-reconciliation/analysis/QA_REVIEW.md:68",
+    "quote": "Devpost submission's actual hackathon tag is"
+   },
+   {
+    "claim": "Pass-count disorder is measured: five numbering schemes exist and no single honest number is available.",
+    "file": "ecosystem-reconciliation/README.md:209",
+    "quote": "Across attested sources **\"Pass 5\" carries five incompatible meanings**"
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "A 'versioned, working product with a live API' (Track 2 master); contradicted for the product plane by the 2026-08-11 live check.",
+    "file": "product-and-build/analysis/MASTER_product.md:13",
+    "quote": "not an idea but a versioned, working product with a live API"
+   },
+   {
+    "claim": "Dreams plus biosensor data feed the forecasts (README); no biosensor path exists in code.",
+    "file": "README.md:62",
+    "quote": "analyses dreams and biosensor data to forecast social, geopolitical and economic events"
+   },
+   {
+    "claim": "Positioning as a competitor to BlackRock's Aladdin: a positioning statement, no comparison evidence in the repo.",
+    "file": "README.md:62",
+    "quote": "positioned as a competitor to BlackRock's Aladdin"
+   },
+   {
+    "claim": "Accuracy-to-credit feedback loop (the patent mechanism): described, not implemented anywhere.",
+    "file": "ecosystem-reconciliation/analysis/MASTER_reconciliation.md:54",
+    "quote": "Forecast accuracy moves contributor credit"
+   },
+   {
+    "claim": "Paper 2 claims dream-to-event intervals cluster near Fibonacci numbers; published, not independently replicated.",
+    "file": "methodology-papers/analysis/paper-jjr-forecasting.md:35",
+    "quote": "intervals cluster near Fibonacci numbers"
+   },
+   {
+    "claim": "Paper 2 states that dream/market correlation 'has been demonstrated'; the study's own source note says the printed tables do not support it.",
+    "file": "ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:134",
+    "quote": "The presence of correlations between the subtle realm of dreams and the behavior of complex systems"
+   },
+   {
+    "claim": "Whitepaper mechanism (quantum intelligence during sleep): asserted in the paper, implemented or tested nowhere in gfs-model.",
+    "file": "ecosystem-reconciliation/BRIEFING.md:74",
+    "quote": "Hypothetical Role of Quantum Intelligence"
+   },
+   {
+    "claim": "API latency figures (Full Analysis 15-25 s etc.) come from the product page, not from a measurement in this repo.",
+    "file": "product-and-build/analysis/MASTER_product.md:42",
+    "quote": "| Full Analysis / Полный анализ | 15–25 s"
+   },
+   {
+    "claim": "Org profile claims a Theta EuroCon win; its own linked evidence shows no award.",
+    "file": "ecosystem-reconciliation/README.md:224",
+    "quote": "a hackathon win whose own cited evidence"
+   },
+   {
+    "claim": "v2.0.0 (causal reasoning, fact-checking, FrameNet) is a plan.",
+    "file": "product-and-build/analysis/version-history.md:41",
+    "quote": "v2.0.0 — Planned (Q4 2025 – Q3 2026)"
+   },
+   {
+    "claim": "Holder of the patent as 'ASRP LLP' survives in Track 1-3 pages although the filing names individuals.",
+    "file": "dream-biosensor-pipeline/catalog/ecosystem-links.md:55",
+    "quote": "Licenses GFS IP (incl. patent KZ 2025/1096.1)"
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Repository status is ACTIVE (README header table).",
+    "file": "README.md:13",
+    "quote": "| `Global_Forecasting_System_Study` | ACTIVE / АКТИВЕН |"
+   },
+   {
+    "claim": "Patent application KZ 2025/1096.1 is pending, not granted (Kazpatent cabinet 2026-07-14: examination on the merits).",
+    "file": "methodology-papers/catalog/identifiers.md:33",
+    "quote": "Status per the patent repo: \"Formal Exam Response Submitted 04.04.2026\""
+   },
+   {
+    "claim": "Owner decisions about the existing systems are queued, not made (8 forks).",
+    "file": "ecosystem-reconciliation/NEXT.md:22",
+    "quote": "| Owner decisions | ⏸ **Queued, not made** — 8 forks in"
+   },
+   {
+    "claim": "Design step (reproduction of the concept) started 2026-08-12; it records decisions to build, not results.",
+    "file": "ecosystem-reconciliation/NEXT.md:23",
+    "quote": "| Design / decomposition | 🚧 **Started 2026-08-12** — see"
+   },
+   {
+    "claim": "Primary-source dumps for the product track (habr, medium, product page) are still stubs.",
+    "file": "product-and-build/raw/habr-947040.md:3",
+    "quote": "This is a provenance stub. The article body has **not** been dumped yet"
+   },
+   {
+    "claim": "The graph viewer (preview.html + libs) is not present yet; the JSON exists.",
+    "file": "graph/README.md:3",
+    "quote": "VIEWER PENDING / VIEWER В ОЖИДАНИИ"
+   },
+   {
+    "claim": "Two videos were added on 17 Nov 2026 from the owner's copy; production date and author are TO VERIFY.",
+    "file": "product-and-build/media/README.md:3",
+    "quote": "Added 17 Nov 2026 from the owner's copy; production date and author: TO VERIFY"
+   },
+   {
+    "claim": "Last dated production check in the repo is 2026-08-11; later state of the API is not recorded here.",
+    "file": "ecosystem-reconciliation/analysis/call-graph.md:16",
+    "quote": "Date of live check / Дата живой проверки: **2026-08-11**"
+   }
+  ],
+  "public_safe_summary": "The Global Forecasting System Study is a private, multi-track research hub that documents an ASRP system which, by its own description, turns dream narratives into event forecasts checked against news. It records the published papers, a pending patent application and the product history, and separates what is claimed from what code and live servers showed on 2026-08-11: a real forecasting engine, but no reachable analysis route and no implementation of the wider economic design. No accuracy of forecasts is established, and the papers' mechanism hypotheses are unreplicated."
+ },
+ "links": [
+  {
+   "target_kind": "publication",
+   "target": "pub-gms-gfs-whitepaper",
+   "rel": "reports",
+   "file": "methodology-papers/catalog/identifiers.md:15",
+   "quote": "| 1 | `10.33140/JIBF.03.01.03` | DOI (Paper 1) | Journal of Investment Banking and Finance",
+   "note": "Paper 1, GMS/GFS whitepaper; DOI verified"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-forecasting-banchenko-technology",
+   "rel": "reports",
+   "file": "methodology-papers/catalog/identifiers.md:16",
+   "quote": "| 2 | `10.33425/2690-8077.1119` | DOI (Paper 2) | Japan Journal of Research",
+   "note": "Paper 2, forecasting methodology, July 2024"
+  },
+  {
+   "target_kind": "publication",
+   "target": "three-dimensional-time",
+   "rel": "cites",
+   "file": "methodology-papers/analysis/theoretical-hypotheses.md:39",
+   "quote": "a *theoretical support*, **not** a GFS paper in its own right",
+   "note": "theory support only, not a GFS paper"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-banchenko-market",
+   "rel": "cites",
+   "file": "dream-biosensor-pipeline/catalog/ecosystem-links.md:37",
+   "quote": "Banchenko-Market — NFT / blockchain financing model",
+   "note": "economic-model paper of Track 3; name collides with GMS usage"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-dream-synchronisation",
+   "rel": "mentions",
+   "file": "ecosystem-reconciliation/analysis/QA_REVIEW.md:63",
+   "quote": "DOI `10.33140/iimj.02.01.06` belongs to the **sibling** dream-research study, not GFS",
+   "note": "DOI belongs to the sibling dream study"
+  },
+  {
+   "target_kind": "patent",
+   "target": "gfs-patent",
+   "rel": "describes",
+   "file": "methodology-papers/catalog/identifiers.md:30",
+   "quote": "Global Forecasting System / Глобальная Система Прогнозирования",
+   "note": "KZ 2025/1096.1, pending; three individual applicants"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-too-pnir-kazakhstan",
+   "rel": "mentions",
+   "file": "methodology-papers/catalog/identifiers.md:32",
+   "quote": "appears as the **correspondence address**",
+   "note": "LLP is correspondence address, not applicant"
+  },
+  {
+   "target_kind": "entity",
+   "target": "gms",
+   "rel": "depends-on",
+   "file": "analysis/cross-track-synthesis.md:78",
+   "quote": "**GMS is the substrate/marketplace layer**",
+   "note": "sibling study; GFS is the forecasting layer on top"
+  },
+  {
+   "target_kind": "study",
+   "target": "gms",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:23",
+   "quote": "`Global_Mental_System_Study` (GMS) shares **the same whitepaper**",
+   "note": "same whitepaper as GMS study"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kapusta-money",
+   "rel": "describes",
+   "file": "dream-biosensor-pipeline/analysis/MASTER_pipeline.md:42",
+   "quote": "**Kapusta.money — рейтинг-субстрат, а не просто валюта.**",
+   "note": "narrative: rating substrate; code: integer points"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-exchange",
+   "rel": "mentions",
+   "file": "dream-biosensor-pipeline/catalog/ecosystem-links.md:16",
+   "quote": "Output — forecast/rights marketplace / выход — маркетплейс прогнозов/прав",
+   "note": "claimed output node; domains do not resolve"
+  },
+  {
+   "target_kind": "entity",
+   "target": "quantum-resistant-ledger",
+   "rel": "mentions",
+   "file": "dream-biosensor-pipeline/catalog/ecosystem-links.md:18",
+   "quote": "Settlement substrate (Quantum Resistant Ledger)",
+   "note": "claimed settlement layer; no implementation"
+  },
+  {
+   "target_kind": "entity",
+   "target": "arcanum12th-bot",
+   "rel": "uses-data-from",
+   "file": "dream-biosensor-pipeline/catalog/ecosystem-links.md:14",
+   "quote": "Input — dream diary + biosensors",
+   "note": "claimed input node"
+  },
+  {
+   "target_kind": "entity",
+   "target": "arcanum12th-education",
+   "rel": "uses-data-from",
+   "file": "dream-biosensor-pipeline/catalog/ecosystem-links.md:13",
+   "quote": "Input — raw biodata (genetics / EEG / GSR / ANS)",
+   "note": "claimed biodata input; none in code"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-tech",
+   "rel": "describes",
+   "file": "product-and-build/analysis/MASTER_product.md:7",
+   "quote": "**Product page / Страница продукта:** `asrp.tech/{ru,en}/projects/global_foresight_system`",
+   "note": "live product page, slug still 'foresight'"
+  },
+  {
+   "target_kind": "entity",
+   "target": "theta-hackathon-berlin",
+   "rel": "describes",
+   "file": "product-and-build/analysis/hackathon-theta-eurocon.md:3",
+   "quote": "the team built a working prototype that **coincides with the v0.1.0 MVP**",
+   "note": "5-day build 7-11 Sep 2025 = v0.1.0"
+  },
+  {
+   "target_kind": "entity",
+   "target": "astanahub-digital-bridge-2025",
+   "rel": "mentions",
+   "file": "product-and-build/analysis/hackathon-theta-eurocon.md:32",
+   "quote": "and **did not pass selection**",
+   "note": "submitted, not selected"
+  },
+  {
+   "target_kind": "article",
+   "target": "tproger.ru: How AI Helps to Study Lucid Dreaming (2023-06-16)",
+   "rel": "cites",
+   "file": "analysis/ecosystem-relations.md:15",
+   "quote": "the article contains **zero forecasting content**",
+   "note": "precedent of similar-dreams subsystem only; external-unverified"
+  },
+  {
+   "target_kind": "entity",
+   "target": "mykhailo-kapustin",
+   "rel": "mentions",
+   "file": "product-and-build/analysis/team-roles.md:14",
+   "quote": "author of \"Kapustin Markers Algorithm\"; presented at the hackathon",
+   "note": "study-team member; algorithm author"
+  },
+  {
+   "target_kind": "entity",
+   "target": "denis-banchenko",
+   "rel": "mentions",
+   "file": "README.md:197",
+   "quote": "Program Director, Author of Research Methodology & Technology",
+   "note": "program director of the study"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kyryl-zmiienko",
+   "rel": "mentions",
+   "file": "README.md:200",
+   "quote": "Industry-mapping logic (dreams → industries/tickers)",
+   "note": "builder of industry-mapping"
+  },
+  {
+   "target_kind": "entity",
+   "target": "aleksandr-gromyko",
+   "rel": "mentions",
+   "file": "README.md:201",
+   "quote": "Telegram bot backend / Backend Telegram-бота",
+   "note": "builder of the Telegram bot"
+  },
+  {
+   "target_kind": "entity",
+   "target": "andrii-kryliuk",
+   "rel": "mentions",
+   "file": "product-and-build/analysis/hackathon-theta-eurocon.md:19",
+   "quote": "Visualization of forecasts / tickers / events",
+   "note": "web interface at the hackathon"
+  },
+  {
+   "target_kind": "entity",
+   "target": "valeria-ovseannicova",
+   "rel": "mentions",
+   "file": "methodology-papers/catalog/identifiers.md:32",
+   "quote": "Ovseannicova V.A., Banchenko D.Y., Kapustin M.M.",
+   "note": "one of three patent applicants"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-blood-plasma",
+   "rel": "mentions",
+   "file": "README.md:298",
+   "quote": "Hyperbolic Field Blood Plasma Study / Исследование плазмы крови",
+   "note": "sibling hyperbolic-field study, linked in ecosystem table"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-agricultural",
+   "rel": "mentions",
+   "file": "README.md:299",
+   "quote": "Hyperbolic Field Agricultural Study / Сельскохозяйственное исследование",
+   "note": "sibling hyperbolic-field study, linked in ecosystem table"
+  },
+  {
+   "target_kind": "study",
+   "target": "axionetic-art",
+   "rel": "mentions",
+   "file": "README.md:300",
+   "quote": "Искусство и сознание | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)",
+   "note": "ASRP.art repo linked; holds the Kapusta Token spec per Track 4"
+  },
+  {
+   "target_kind": "patent",
+   "target": "asrp-drift",
+   "rel": "mentions",
+   "file": "README.md:315",
+   "quote": "| **ASRP.drift / ПНИР.дрифт** | KZ 413554 | [View / Просмотр]",
+   "note": "portfolio table row: ASRP.drift patent"
+  },
+  {
+   "target_kind": "patent",
+   "target": "fractal-biomedical-system-patent",
+   "rel": "mentions",
+   "file": "README.md:313",
+   "quote": "| **Fractal Biomedical System / Фрактальная биомедицинская система** | KZ 2025/1095.1",
+   "note": "portfolio table row; no memory slug checked"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-art",
+   "rel": "mentions",
+   "file": "README.md:314",
+   "quote": "| **ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT | [View",
+   "note": "portfolio table row: ASRP.art patent"
+  },
+  {
+   "target_kind": "repo",
+   "target": "gfs-model",
+   "rel": "describes",
+   "file": "ecosystem-reconciliation/analysis/MASTER_reconciliation.md:22",
+   "quote": "| **`gfs-model`** (Python/FastAPI) | \"The ML inference engine",
+   "note": "private engine repo; code read by Track 4"
+  },
+  {
+   "target_kind": "repo",
+   "target": "gfs-api",
+   "rel": "describes",
+   "file": "ecosystem-reconciliation/analysis/MASTER_reconciliation.md:23",
+   "quote": "| **`gfs-api`** (NestJS BFF) | Auth/quota/billing layer in front of the model",
+   "note": "private billing/auth BFF; forecast modules not built"
+  },
+  {
+   "target_kind": "repo",
+   "target": "gfs-mcp",
+   "rel": "describes",
+   "file": "ecosystem-reconciliation/analysis/MASTER_reconciliation.md:26",
+   "quote": "| **`gfs-mcp`** | asrp.tech advertises \"MCP Servers",
+   "note": "71-tool MCP server; not published"
+  },
+  {
+   "target_kind": "repo",
+   "target": "Kazpatent_Global_Forecasting_System_Patent",
+   "rel": "depends-on",
+   "file": "README.md:316",
+   "quote": "| **GFS / ГСП** ← **this study / это исследование** | **KZ 2025/1096.1** | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent)",
+   "note": "patent documentation repo outside the org"
+  },
+  {
+   "target_kind": "course",
+   "target": "Arcanum12th Lucid Dreams course",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:59",
+   "quote": "Lucid Dreams (33 lessons; displayed student count 65)",
+   "note": "displayed counts are seeded marketing figures per the repo"
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "R²=0.111 appears 'only as a site claim' (dossier, 'Расхождения с памятью'); memory's publication-lineage says '15 dreamers, 158 dreams, R²=0.111'.",
+   "repo_says": "The 2024 paper itself reports R² = 0.111 at N = 10 (Figure 7), all p-values non-significant; '15' appears nowhere in the repo.",
+   "file": "ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:95",
+   "fix": "Record R²=0.111 / N=10 as a figure reported by the 2024 paper, with its non-significant tables; drop '15 dreamers' unless sourced."
+  },
+  {
+   "dossier_says": "Diagrams, graph JSON and pitch video are 'declared but absent' (dossier was written from a sparse clone).",
+   "repo_says": "The full clone holds 8 .mmd diagrams, the graph JSON (44 elements) and both videos via Git LFS (added 2026-11-17).",
+   "file": "product-and-build/media/README.md:3",
+   "fix": "Update the dossier's 'Данные и артефакты' section against the full clone."
+  },
+  {
+   "dossier_says": "memory publication-lineage names only copyright TXu002114560.",
+   "repo_says": "Track 4 verified a second registration VAu 001-625-508, same date and claimant, same title.",
+   "file": "ecosystem-reconciliation/analysis/MASTER_reconciliation.md:80",
+   "fix": "Add VAu 001-625-508 to maps/publication-lineage.md (materials/identifiers.md already has it)."
+  },
+  {
+   "dossier_says": "Re-filing date of KZ 412106 is 2025-11-07 in memory's rnd.md (cabinet date).",
+   "repo_says": "Re-filed 2025-11-08 per the patent repo and identifiers registry.",
+   "file": "methodology-papers/catalog/identifiers.md:33",
+   "fix": "State both dates with their source (patent repo 2025-11-08, cabinet 2025-11-07) in one row."
+  },
+  {
+   "dossier_says": "Memory's maps/overview.md lists GFS as 'Active' without qualification.",
+   "repo_says": "Repo status is 'Active' but Track 4 found the product plane unreachable since 2026-08-06; the owner confirmed the API down on 2026-11-19 (memory log, not in this repo).",
+   "file": "analysis/gfs-gms-ecosystem-map.md:26",
+   "fix": "Qualify 'Active' in memory's overview: engine real, product endpoint down."
+  },
+  {
+   "dossier_says": "(Reverse gap) The study says canon 'has not absorbed' the 2026-08-06 cutover.",
+   "repo_says": "Track 4 text: canon has not absorbed either the cutover or the consumer breakage (state of 2026-08-11); memory's rnd.md and claims-ledger C9-C14 have since absorbed it.",
+   "file": "ecosystem-reconciliation/analysis/MASTER_reconciliation.md:68",
+   "fix": "Add a dated note in the repo's MASTER_reconciliation that this row is stale; do not edit raw/."
+  },
+  {
+   "dossier_says": "Dossier C11: memory writes '+N per dream publication' for the Kapusta balance.",
+   "repo_says": "Repo: '+1 per dream posted', minus N for AI interpretation/images.",
+   "file": "ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53",
+   "fix": "Align the claims-ledger wording with '+1 per dream posted'."
+  },
+  {
+   "dossier_says": "Dossier lists patent holder 'ASRP LLP' only as a leftover in a few repo files.",
+   "repo_says": "The Russian half of the root README still says 'Держатель — ASRP ТОО ПНИР' while its English half and identifiers.md say applicants are three individuals.",
+   "file": "README.md:319",
+   "fix": "Correct the RU sentence in the repo (showcase pages already state the individual applicants); keep the old README in archive/."
+  }
+ ],
+ "notes": [
+  "Read coverage: read in full - root README, metadata.yaml, STYLE_GUIDE, the four track READMEs and track masters, Track 1-3 registries/QA, Track 4 README/BRIEFING/NEXT/MASTER_reconciliation/QA_REVIEW/decision-queue, hub cross-track-synthesis; read in part - SPEC (headings), ecosystem-relations, gfs-gms-ecosystem-map and program-brief (first 70-120 lines), call-graph, pass-count, DECISIONS (R1-R12, section 4), SOURCE-NOTE (about 140 lines); headings only - the 15 raw/ dumps, theory-of-operation, capability-inventory, integration-map, engineering-standards, ai-agent-infrastructure, adjacent-ml-capability, gms-theory-of-operation, REASONING, walkthrough/big-picture (md and html), graph fragments, intake. Binaries listed, not read: 2 mp4 via LFS (README metadata only), 5 rendered PNG, 2 HTML.",
+  "metadata.yaml:20 sets repo visibility to private (single-token line, so it carries no verbatim 5-word quote).",
+  "Owner statement 2026-11-19 (given to the showcase editor, recorded in asrp.memory log, NOT in this repo): the GFS forecast API is currently down. The repo's last dated check is 2026-08-11.",
+  "Repo-internal inconsistencies found: root README Overview speaks of three directions while its tracks table lists four; root README says 14 raw dumps, Track 4 README says 15 and the folder holds 15 dump files plus README and brief.",
+  "Product-track README marks raw/ as 'Planned' while three stub files exist; they are provenance stubs, not content.",
+  "Patent holder: EN and metadata/identifiers say applicants are three individuals; several Track 1-3 pages and the RU root README still say ASRP LLP holds it (Track 4 counts ~10 places).",
+  "STYLE_GUIDE says no large binaries in the hub; two LFS videos (about 250 MB) were added on 2026-11-17. LFS media was not touched.",
+  "Only the main branch exists on the remote (git ls-remote); no fix/pre-publication-audit branch for this repo.",
+  "Memory slug fractal-biomedical-system-patent was not verified to exist; the target is the patent named in the README portfolio table.",
+  "No participant or student data was found; people named are those with memory entity pages. Track 4 raw files name three unmatched identities and two GitHub handles; they are not repeated on the showcase pages."
+ ]
+}

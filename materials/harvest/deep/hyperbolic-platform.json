@@ -1,0 +1,710 @@
+{
+ "study": "hyperbolic-platform",
+ "repo": "ASRP_Hyperbolic_Field_Platform_Study",
+ "commit": "075380c82f178562f19550cfaecfeb26e7b9f6bc",
+ "story": {
+  "what": "Flat theory-and-synthesis umbrella over the Hyperbolic_Field_* family. Holds shared H-field / three-dimensional-time theory, the FBHFS patent as the platform's 'scientific spine', a cross-study synthesis of sub-study headline conclusions, and a family roadmap and graph. It holds no raw experimental data and no study registry.",
+  "why_exists": [
+   {
+    "claim": "Exists to hold the one layer neither the registry nor the sub-studies hold: the cross-study synthesis",
+    "file": "README.md:70",
+    "quote": "What is genuinely original here is the **synthesis** wiring external theory → the FBHFS"
+   },
+   {
+    "claim": "Repo describes its own existence as earned only by the thin unique layer",
+    "file": "README.md:158",
+    "quote": "Link-out only — the canonical registry and provenance live in"
+   }
+  ],
+  "question": [
+   {
+    "claim": "Platform hypothesis: one H-field / temporal mechanism shifts biological process kinetics across unrelated substrates",
+    "file": "analysis/MASTER_platform-synthesis.md:22",
+    "quote": "The sub-studies are independent tests of that one mechanism"
+   },
+   {
+    "claim": "The synthesis asks whether the sub-studies, read together, show the same mechanism across substrates",
+    "file": "analysis/MASTER_platform-synthesis.md:51",
+    "quote": "the sub-studies attempt to show that the **same** H-field /"
+   }
+  ],
+  "feeds_into": [
+   {
+    "claim": "Patent: FBHFS is presented as the scientific base for the platform's applications",
+    "file": "analysis/fbhfs-patent.md:28",
+    "quote": "FBHFS is the scientific base covering four platform applications:"
+   },
+   {
+    "claim": "Product: DAAT Crystal is named as an FBHFS-covered device",
+    "file": "analysis/fbhfs-patent.md:32",
+    "quote": "**DAAT Crystal** — premium cognitive device / премиальное когнитивное устройство."
+   },
+   {
+    "claim": "Outreach: the temporal-desynchronization hypothesis was communicated to Nolan (Stanford)",
+    "file": "analysis/theory-foundations.md:60",
+    "quote": "hypothesis was **communicated to Nolan (Stanford)** as the platform's key idea."
+   },
+   {
+    "claim": "Publication: none of its own; the repo states it is empty by design",
+    "file": "metadata.yaml:48",
+    "quote": "This repo has NO paper of its own (it is theoretical/synthetic). Empty by design."
+   }
+  ],
+  "depends_on": [
+   {
+    "claim": "Sub-study repos: conclusions are referenced, not re-housed",
+    "file": "README.md:158",
+    "quote": "Link-out only — the canonical registry and provenance live in"
+   },
+   {
+    "claim": "GFS whitepaper §hypothesis-2 holds the H-field physics (externally owned)",
+    "file": "metadata.yaml:68",
+    "quote": "H-field physics points to GFS whitepaper §hypothesis-2"
+   },
+   {
+    "claim": "External 3D-time DOI as formal backbone (not verified against source by repo's own flag)",
+    "file": "metadata.yaml:55",
+    "quote": "# TO VERIFY the DOI on the journal page (STYLE_GUIDE §3)"
+   },
+   {
+    "claim": "Canonical study registry and submodule host is asrp.research-hub (external)",
+    "file": "README.md:158",
+    "quote": "Link-out only — the canonical registry and provenance live in"
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "Agricultural RCT design (13 groups / 6 crops / 8 substrates, protocol v8.3): design description only, no result; sub-study repo not in this clone",
+    "file": "analysis/MASTER_platform-synthesis.md:41",
+    "quote": "Germination / growth RCT — 13 groups / 6 crops / 8 substrates (incl. Mars/Moon regolith), protocol **v8.3**."
+   },
+   {
+    "claim": "Blood-plasma effect reproduced by one operator (V. Ovseannicova), confidence medium; repo itself calls it single-operator",
+    "file": "analysis/MASTER_platform-synthesis.md:42",
+    "quote": "Effect **reproduced by V. Ovseannicova**; reportedly drove engagement talks with **Cortical Labs**"
+   },
+   {
+    "claim": "Blood-plasma external claims (Cortical Labs talks, Nolan photo, dataset ECP-2026-04-04): repo labels them external-unverified / single-source",
+    "file": "analysis/MASTER_platform-synthesis.md:42",
+    "quote": "`T₊/T₀/T₋` photo sent to **Nolan** (single-source); dataset **ECP-2026-04-04**."
+   },
+   {
+    "claim": "Yeast CH17 +83% cell count (cycles 2–3): preliminary, non-confirmatory; sub-study repo not in clone",
+    "file": "analysis/MASTER_platform-synthesis.md:43",
+    "quote": "**CH17 +83% cell count** (cycles 2–3), **PRELIMINARY / non-confirmatory**"
+   },
+   {
+    "claim": "DAAT Crystal EEG / HRV / GSR / autonomic protocol validates the device: protocol description only, no result",
+    "file": "analysis/MASTER_platform-synthesis.md:44",
+    "quote": "**EEG / HRV / GSR / autonomic** protocol validating the DAAT Crystal device."
+   },
+   {
+    "claim": "Cross-substrate convergence is the platform's central argument; repo says it is a platform claim, not a meta-analysed result",
+    "file": "analysis/MASTER_platform-synthesis.md:68",
+    "quote": "not an independently meta-analysed result — this repo holds none of the raw"
+   },
+   {
+    "claim": "Temporal-desynchronization as the central pathogenic hypothesis (cancer = desynchronized process kinetics): hypothesis, single internal source",
+    "file": "analysis/theory-foundations.md:57",
+    "quote": "cancer (and UAP-adjacent oncology) is a *desynchronization of the kinetics of biological"
+   },
+   {
+    "claim": "Three-dimensional time (T+/T0/T-) DOI 10.1142/S2424942425500045 as external formal backbone: DOI not checked against journal page (verified_against_source: false)",
+    "file": "metadata.yaml:55",
+    "quote": "# TO VERIFY the DOI on the journal page (STYLE_GUIDE §3)"
+   },
+   {
+    "claim": "FBHFS application KZ 2025/1095.1 covers four applications (DAAT Crystal, ASRP.fashion, blood plasma, agricultural): repo claim, not checked against Kazpatent here",
+    "file": "analysis/fbhfs-patent.md:28",
+    "quote": "FBHFS is the scientific base covering four platform applications:"
+   },
+   {
+    "claim": "Patent holder is ASRP LLP (ТОО ПНИР), BIN ***REMOVED***. CONFLICTS with owner ruling 2026-11-19 (applicants are individuals; public text must not say the company owns the patent). Flagged, not resolved here",
+    "file": "metadata.yaml:41",
+    "quote": "holder: \"ASRP LLP (ТОО ПНИР), BIN ***REMOVED***\""
+   },
+   {
+    "claim": "OSF pre-registration of plants and fish-caviar was announced for 2026-04-22; registration unknown (repo TO VERIFY)",
+    "file": "analysis/family-roadmap.md:28",
+    "quote": "OSF pre-registration was **announced 2026-04-22**; today is"
+   },
+   {
+    "claim": "ASRP.drift 'feeds' FBHFS: claim made in the sibling asrp-drift repo (not in this clone); this repo neither confirms nor engages it",
+    "file": "analysis/ecosystem-relations.md:155",
+    "quote": "layer that FEEDS five subsystems — Inspira-X, Fractal HFS (FBHFS)..."
+   },
+   {
+    "claim": "Emitter Programs is an active sub-study but its repo is private with the link TO VERIFY",
+    "file": "analysis/family-roadmap.md:22",
+    "quote": "| Active / Активен | PRIVATE — link **TO VERIFY** |"
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Status Active; mode flat; visibility private (metadata, 'confirmed by repo assignment 2026-07-18')",
+    "file": "metadata.yaml:24",
+    "quote": "confirmed by repo assignment 2026-07-18 — keep private, never flip via README/metadata edits alone"
+   },
+   {
+    "claim": "Version 1.0 (flat study); latest commits: 075380c merge of PR #2 (template alignment, 2026-07-18); cfdd2da public-ready release (2026-07-15)",
+    "file": "README.md:342",
+    "quote": "**Version / Версия:** 1.0 (Flat study / Плоское исследование)"
+   },
+   {
+    "claim": "FBHFS exam status: TO VERIFY; repo's own conflict with hyperbolic-agricultural is UNRESOLVED",
+    "file": "analysis/fbhfs-patent.md:19",
+    "quote": "**TO VERIFY** — formal vs substantive stage not confirmed; do NOT invent"
+   },
+   {
+    "claim": "Planned plants / fish-caviar: no repos; OSF status TO VERIFY",
+    "file": "analysis/family-roadmap.md:59",
+    "quote": "**TO VERIFY** (announced 2026-04-22; not confirmed)"
+   },
+   {
+    "claim": "Emitter Programs repo URL (private) still TO VERIFY",
+    "file": "analysis/family-roadmap.md:60",
+    "quote": "Emitter Programs repo URL (private) / URL репо программ излучателя (приватный)"
+   }
+  ],
+  "public_safe_summary": "A flat, theory-and-synthesis umbrella over the Hyperbolic Field family. It links out to four active sub-study repositories plus one private one, and to two planned studies without repositories. It presents the FBHFS patent application KZ 2025/1095.1 as the platform's scientific spine, with exam status still marked TO VERIFY. It holds no raw experimental data; its headline claims (blood-plasma reproduction, a preliminary yeast result, cross-substrate convergence) are preliminary or single-source, as the repository itself states.",
+  "proven": [
+   {
+    "claim": "Repo holds theory and synthesis only: no per-study raw data, no PII (self-declared; tree listing confirms 26 files, no data/protocol/raw folders)",
+    "file": "README.md:237",
+    "quote": "This repo holds theory and synthesis only — no per-study raw data, no PII."
+   },
+   {
+    "claim": "No sub-study submodules: sub-studies are linked by URL, research-hub is the submodule host (no .gitmodules in tree)",
+    "file": "README.md:104",
+    "quote": "It does **not** nest the sub-studies as submodules —"
+   },
+   {
+    "claim": "Study is flat (single topic), not a multi-track hub; TRACK_TEMPLATE is dormant",
+    "file": "metadata.yaml:18",
+    "quote": "NOT a multi-track hub — see SPEC.md §2"
+   },
+   {
+    "claim": "Repo states it has no publication of its own; the only external theory entries are a DOI and an article with DOI TODO",
+    "file": "metadata.yaml:48",
+    "quote": "This repo has NO paper of its own (it is theoretical/synthetic). Empty by design."
+   },
+   {
+    "claim": "Family-map graph rebuilds from source: 43 elements, 54 connections, 0 orphans, 0 dangling, 100% RU labels; committed JSON content identical on rebuild (checked in work dir)",
+    "file": "graph/build_blueprint.py:206",
+    "quote": "# Fail loudly on broken invariants so CI / a pre-commit hook can catch them."
+   },
+   {
+    "claim": "Repo marks unconfirmed values TO VERIFY and says they are not established fact",
+    "file": "README.md:329",
+    "quote": "Items marked **TO VERIFY** are not confirmed against"
+   }
+  ]
+ },
+ "links": [
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-saccharomyces",
+   "rel": "reports",
+   "file": "analysis/MASTER_platform-synthesis.md:43",
+   "quote": "**CH17 +83% cell count** (cycles 2–3), **PRELIMINARY / non-confirmatory**",
+   "note": "yeast headline; preliminary; the group-2 framing is withdrawn"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-agricultural",
+   "rel": "reports",
+   "file": "analysis/MASTER_platform-synthesis.md:41",
+   "quote": "Germination / growth RCT — 13 groups / 6 crops / 8 substrates (incl. Mars/Moon regolith), protocol **v8.3**.",
+   "note": "RCT design; no result stated here"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-blood-plasma",
+   "rel": "reports",
+   "file": "analysis/MASTER_platform-synthesis.md:42",
+   "quote": "Effect **reproduced by V. Ovseannicova**; reportedly drove engagement talks with **Cortical Labs**",
+   "note": "single-operator reproduction; external claims unverified"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-daat-crystal",
+   "rel": "validates",
+   "file": "analysis/MASTER_platform-synthesis.md:44",
+   "quote": "**EEG / HRV / GSR / autonomic** protocol validating the DAAT Crystal device.",
+   "note": "protocol described, no result"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-emitter-programs",
+   "rel": "mentions",
+   "file": "README.md:172",
+   "quote": "**Hyperbolic Field Emitter Programs** (private) | Active / Активен",
+   "note": "private repo, link TO VERIFY"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-plants",
+   "rel": "mentions",
+   "file": "analysis/family-roadmap.md:38",
+   "quote": "**Hyperbolic Field Plants Study** / Исследование растений",
+   "note": "planned; no repo; OSF TO VERIFY"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-fish-caviar",
+   "rel": "mentions",
+   "file": "analysis/family-roadmap.md:39",
+   "quote": "**Hyperbolic Field Fish Caviar Study** / Исследование рыбной икры",
+   "note": "planned; no repo; pre-reg TO VERIFY"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-field-platform",
+   "rel": "describes",
+   "file": "metadata.yaml:30",
+   "quote": "Theoretical umbrella and cross-study synthesis for the Hyperbolic Field (FBHFS) family",
+   "note": "this repo's own memory entity"
+  },
+  {
+   "target_kind": "study",
+   "target": "global-forecasting-system",
+   "rel": "depends-on",
+   "file": "metadata.yaml:68",
+   "quote": "H-field physics points to GFS whitepaper §hypothesis-2",
+   "note": "H-field physics source; repo says do not re-derive"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-gms-gfs-whitepaper",
+   "rel": "depends-on",
+   "file": "metadata.yaml:68",
+   "quote": "H-field physics points to GFS whitepaper §hypothesis-2",
+   "note": "GFS whitepaper §hypothesis-2 is the physics home; not read here"
+  },
+  {
+   "target_kind": "study",
+   "target": "uap-reverse-engineering",
+   "rel": "depends-on",
+   "file": "graph/README.md:10",
+   "quote": "copy them verbatim from `UAP_Reverse_Engineering_Study/graph/` and",
+   "note": "viewer boilerplate (preview.html, libs/) is copied from this study; files absent from repo; build script also derived from it"
+  },
+  {
+   "target_kind": "study",
+   "target": "banchenko-dream-research",
+   "rel": "mentions",
+   "file": "intake/fable-brief.md:11",
+   "quote": "Прецедент: `UAP_Reverse_Engineering_Study`. Sibling-репо (ссылаться, не копировать):",
+   "note": "sibling list (Banchenko_Dream_Research_Study, ASRP_Drift_Study) continues on line 12; reference, not copy"
+  },
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "cites",
+   "file": "analysis/fbhfs-patent.md:28",
+   "quote": "FBHFS is the scientific base covering four platform applications:",
+   "note": "KZ 2025/1095.1; exam status TO VERIFY"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-too-pnir-kazakhstan",
+   "rel": "cites",
+   "file": "README.md:142",
+   "quote": "holder ASRP LLP (ТОО ПНИР, BIN ***REMOVED***)",
+   "note": "holder wording conflicts with owner ruling on applicants (see memory_gaps)"
+  },
+  {
+   "target_kind": "patent",
+   "target": "biophotonic-patent",
+   "rel": "mentions",
+   "file": "metadata.yaml:45",
+   "quote": "biophotonic KZ 2025/1097.1 · inspira-x KZ 2025/0914.1",
+   "note": "family context only; not owned or described by this repo"
+  },
+  {
+   "target_kind": "patent",
+   "target": "inspira-x-patent",
+   "rel": "mentions",
+   "file": "metadata.yaml:45",
+   "quote": "biophotonic KZ 2025/1097.1 · inspira-x KZ 2025/0914.1",
+   "note": "family context only; repo says it does not describe it"
+  },
+  {
+   "target_kind": "patent",
+   "target": "gfs-patent",
+   "rel": "mentions",
+   "file": "README.md:275",
+   "quote": "**GFS / ГСП** | KZ 2025/1096.1",
+   "note": "sibling patent in ecosystem table"
+  },
+  {
+   "target_kind": "patent",
+   "target": "Kazpatent_Fractal_Biomedical_System_Patent",
+   "rel": "cites",
+   "file": "analysis/fbhfs-patent.md:21",
+   "quote": "**Documentation repo / Репо документации** | [`denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent`]",
+   "note": "documentation repo for FBHFS; sits under a personal GitHub account; not verified here"
+  },
+  {
+   "target_kind": "product",
+   "target": "daat-crystal",
+   "rel": "covers",
+   "file": "analysis/fbhfs-patent.md:32",
+   "quote": "**DAAT Crystal** — premium cognitive device / премиальное когнитивное устройство.",
+   "note": "patent-covered device; repo does not use inspira-x bundle language"
+  },
+  {
+   "target_kind": "product",
+   "target": "asrp-fashion",
+   "rel": "covers",
+   "file": "analysis/fbhfs-patent.md:33",
+   "quote": "**ASRP.fashion** — fashion / wearable application / фэшн / носимое применение.",
+   "note": "patent-covered application"
+  },
+  {
+   "target_kind": "product",
+   "target": "bioreactor-algae-cluster",
+   "rel": "applies-under",
+   "file": "analysis/family-roadmap.md:50",
+   "quote": "**Bioreactor / algae-producers cluster** — \"applies under FBHFS protocols\"",
+   "note": "cluster applies under FBHFS protocols (repo claim)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "three-dimensional-time",
+   "rel": "describes",
+   "file": "metadata.yaml:52",
+   "quote": "title_en: \"Three-dimensional time (T₊ / T₀ / T₋ formalism)\"",
+   "note": "external formalism; DOI not verified against source"
+  },
+  {
+   "target_kind": "entity",
+   "target": "temporal-desynchronization",
+   "rel": "describes",
+   "file": "analysis/theory-foundations.md:57",
+   "quote": "cancer (and UAP-adjacent oncology) is a *desynchronization of the kinetics of biological",
+   "note": "central pathogenic hypothesis; single internal source"
+  },
+  {
+   "target_kind": "entity",
+   "target": "hyperbolic-dispersion-cancer",
+   "rel": "cites",
+   "file": "metadata.yaml:57",
+   "quote": "EXTERNAL peer-reviewed supporting article (hyperbolic-fields × oncology)",
+   "note": "DOI TODO in repo; not located"
+  },
+  {
+   "target_kind": "entity",
+   "target": "channel-19-21-taxonomy",
+   "rel": "describes",
+   "file": "analysis/theory-foundations.md:88",
+   "quote": "The **channel-19-21 taxonomy** is a classification of channels applied in the",
+   "note": "applied in blood-plasma sub-study; no channel values here"
+  },
+  {
+   "target_kind": "entity",
+   "target": "hyperbolic-field-theory",
+   "rel": "describes",
+   "file": "analysis/theory-foundations.md:15",
+   "quote": "The platform rests on the hyperbolic-field (H-field) theory of Pavlov and Kokarev",
+   "note": "H-field theory; externally owned physics"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kazakov-time-beacons",
+   "rel": "mentions",
+   "file": "analysis/theory-foundations.md:17",
+   "quote": "with constructs such as \"hyperbolic lenses\" and Kazakov's \"Time",
+   "note": "'Time Beacons' construct; no entity page"
+  },
+  {
+   "target_kind": "entity",
+   "target": "garry-nolan",
+   "rel": "mentions",
+   "file": "analysis/theory-foundations.md:60",
+   "quote": "hypothesis was **communicated to Nolan (Stanford)** as the platform's key idea.",
+   "note": "recipient of the communication; single-source"
+  },
+  {
+   "target_kind": "entity",
+   "target": "stanford-university",
+   "rel": "mentions",
+   "file": "analysis/theory-foundations.md:60",
+   "quote": "hypothesis was **communicated to Nolan (Stanford)** as the platform's key idea.",
+   "note": "affiliation as named in repo"
+  },
+  {
+   "target_kind": "entity",
+   "target": "cortical-labs",
+   "rel": "mentions",
+   "file": "analysis/MASTER_platform-synthesis.md:42",
+   "quote": "Effect **reproduced by V. Ovseannicova**; reportedly drove engagement talks with **Cortical Labs**",
+   "note": "external-unverified; no third-party confirmation"
+  },
+  {
+   "target_kind": "entity",
+   "target": "ecp-2026-04-04-session",
+   "rel": "mentions",
+   "file": "analysis/MASTER_platform-synthesis.md:42",
+   "quote": "`T₊/T₀/T₋` photo sent to **Nolan** (single-source); dataset **ECP-2026-04-04**.",
+   "note": "dataset label named in repo prose; not in sub-study text here"
+  },
+  {
+   "target_kind": "entity",
+   "target": "arcanum12th-education",
+   "rel": "reports",
+   "file": "analysis/MASTER_platform-synthesis.md:43",
+   "quote": "April 2026 cohort; lab study by **arcanum12th.education**.",
+   "note": "lab for the yeast sub-study"
+  },
+  {
+   "target_kind": "entity",
+   "target": "valeria-ovseannicova",
+   "rel": "reports",
+   "file": "analysis/MASTER_platform-synthesis.md:42",
+   "quote": "Effect **reproduced by V. Ovseannicova**; reportedly drove engagement talks",
+   "note": "single-operator reproduction of blood-plasma effect"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kyryl-zmiienko",
+   "rel": "reports",
+   "file": "analysis/MASTER_platform-synthesis.md:42",
+   "quote": "analysis by **Kyryl Zmiienko**; `T₊/T₀/T₋` photo sent to **Nolan** (single-source)",
+   "note": "analysis of blood-plasma data"
+  },
+  {
+   "target_kind": "entity",
+   "target": "denis-banchenko",
+   "rel": "mentions",
+   "file": "metadata.yaml:116",
+   "quote": "role_en: \"Program Director, Author of Research Methodology & Technology\"",
+   "note": "team; program director"
+  },
+  {
+   "target_kind": "entity",
+   "target": "ivan-savelev",
+   "rel": "mentions",
+   "file": "metadata.yaml:121",
+   "quote": "role_en: \"Science Director & Editor-in-Chief of ASRP.science\"",
+   "note": "team; repo spells the name Savelyev"
+  },
+  {
+   "target_kind": "entity",
+   "target": "mykhailo-kapustin",
+   "rel": "mentions",
+   "file": "metadata.yaml:126",
+   "quote": "role_en: \"CTO & Director of AI and IT Department\"",
+   "note": "team; CTO"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-science-journal",
+   "rel": "mentions",
+   "file": "metadata.yaml:121",
+   "quote": "role_en: \"Science Director & Editor-in-Chief of ASRP.science\"",
+   "note": "journal named in team role"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-drift",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:155",
+   "quote": "layer that FEEDS five subsystems — Inspira-X, Fractal HFS (FBHFS)...",
+   "note": "claim from drift's own README; sibling repo not in clone; not confirmed here"
+  },
+  {
+   "target_kind": "entity",
+   "target": "inspira-x",
+   "rel": "mentions",
+   "file": "README.md:277",
+   "quote": "**Inspira-X *(family context)* / Inspira-X (контекст семьи)**",
+   "note": "family context only; one-directional mention"
+  },
+  {
+   "target_kind": "entity",
+   "target": "patrons",
+   "rel": "mentions",
+   "file": "README.md:30",
+   "quote": "**If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.",
+   "note": "support link (asrp.tech/en/patrons)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "hyperbolic-agricultural",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:38",
+   "quote": "table states, verbatim: **\"Substantive Exam / Экспертиза по существу\"** for the same application number,",
+   "note": "sibling README states exam stage that conflicts with this repo; unresolved"
+  },
+  {
+   "target_kind": "repo",
+   "target": "asrp.research-hub",
+   "rel": "depends-on",
+   "file": "README.md:158",
+   "quote": "Link-out only — the canonical registry and provenance live in",
+   "note": "canonical study registry and submodule host; not in this clone"
+  },
+  {
+   "target_kind": "repo",
+   "target": "asrp.memory",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:257",
+   "quote": "the broader `asrp.memory` second-memory graph",
+   "note": "repo cites memory pages as context only (informational)"
+  },
+  {
+   "target_kind": "article",
+   "target": "Giza pyramids interview (Dmitry Pavlov, ASRP.media)",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:199",
+   "quote": "Giza pyramids interview (Dmitry Pavlov, ASRP.media, 2025-03-12)",
+   "note": "thematically adjacent; no citation relation; rejected as link"
+  },
+  {
+   "target_kind": "article",
+   "target": "Dubna element-115 interview",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:321",
+   "quote": "checked for textual overlap with hyperbolic-field content",
+   "note": "rejected as relation (zero overlap)"
+  },
+  {
+   "target_kind": "product",
+   "target": "seeds-agri-inputs-cluster",
+   "rel": "applies-under",
+   "file": "analysis/family-roadmap.md:38",
+   "quote": "Germination + growth kinetics / Кинетика прорастания и роста | seeds-agri-inputs-cluster",
+   "note": "target cluster of planned plants study"
+  },
+  {
+   "target_kind": "entity",
+   "target": "hyperbolic-field-platform",
+   "rel": "describes",
+   "file": "metadata.yaml:30",
+   "quote": "subtitle_en: \"Theoretical umbrella and cross-study synthesis for the Hyperbolic Field (FBHFS) family\"",
+   "note": "duplicate of study link above; kept for memory graph"
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "hyperbolic-platform dossier: 'правообладатель патента — [[asrp-too-pnir-kazakhstan]], BIN ***REMOVED***'; owner ruling in log.md:25-27 (2026-11-19) says applicants are individuals",
+   "repo_says": "metadata.yaml: holder ASRP LLP (ТОО ПНИР); README.md:142 same holder wording",
+   "file": "metadata.yaml:41",
+   "quote": "holder: \"ASRP LLP (ТОО ПНИР), BIN ***REMOVED***\"",
+   "fix": "Owner ruling 2026-11-19: applicants are individuals; do not write company ownership in public text. Repo wording needs owner-side edit; memory dossier should drop the 'правообладатель' line or mark it as conflicting."
+  },
+  {
+   "dossier_says": "rnd.md:328 'FBHFS KZ 2025/1095.1 — РАЗРЕШЕНО 2026-07-14'; rnd.md:90 '2025/1095.1 = Экспертиза по существу' via authenticated Kazpatent cabinet",
+   "repo_says": "fbhfs-patent.md:19 says exam status TO VERIFY and ecosystem-relations.md §1 keeps conflict UNRESOLVED",
+   "file": "analysis/fbhfs-patent.md:19",
+   "quote": "**TO VERIFY** — formal vs substantive stage not confirmed; do NOT invent",
+   "fix": "Repo lags memory, and memory cites an authenticated source. Repo should cite the Kazpatent check (date, source) in metadata and fbhfs-patent.md; the hyperbolic-agricultural conflict in ecosystem-relations §1 then closes. Owner edit."
+  },
+  {
+   "dossier_says": "rnd.md: 'three-dimensional-time DOI верифицировано через Crossref 2026-07-14'; hyperbolic-dispersion-cancer DOI 10.3390/bios13060595 (dossier cites rnd.md:223-224)",
+   "repo_says": "metadata.yaml:55 verified_against_source false; metadata.yaml:58 hyperbolic-dispersion-cancer DOI TODO",
+   "file": "metadata.yaml:55",
+   "quote": "# TO VERIFY the DOI on the journal page (STYLE_GUIDE §3)",
+   "fix": "If the Crossref check is real, record source and date in metadata and flip the flag. Otherwise keep memory's DOI marked unverified. The dispersion-cancer DOI exists only in memory and must not be copied to the repo unverified."
+  },
+  {
+   "dossier_says": "rnd.md 'OSF plants / fish-caviar: факт регистрации подтверждён 2026-07-14' (dossier cites rnd.md:226)",
+   "repo_says": "family-roadmap.md:59 TO VERIFY (announced 2026-04-22; not confirmed)",
+   "file": "analysis/family-roadmap.md:59",
+   "quote": "**TO VERIFY** (announced 2026-04-22; not confirmed)",
+   "fix": "Memory says confirmed; repo says TO VERIFY. Record the registry ID and date in memory with source; repo should follow once it has the ID."
+  },
+  {
+   "dossier_says": "rnd.md:227 'Видимость hyperbolic-platform: metadata public # TO VERIFY' (stale; memory resolved it at rnd.md:344-345 on 2026-11-19)",
+   "repo_says": "metadata.yaml:24 private since 2026-07-18; SPEC.md:208 still says public # TO VERIFY with owner",
+   "file": "metadata.yaml:24",
+   "quote": "confirmed by repo assignment 2026-07-18 — keep private, never flip via README/metadata edits alone",
+   "fix": "Memory is internally inconsistent (rnd.md:227 stale vs rnd.md:344). SPEC.md is an 2026-07-11 draft and is superseded; cite metadata.yaml:24, not SPEC.md:208."
+  },
+  {
+   "dossier_says": "rnd.md:190 'таксономия 17/19/21 + ch14 мутагенный'",
+   "repo_says": "theory-foundations.md:88 names only channel-19-21 (no values); CH14 and CH17 taxonomy not in this repo",
+   "file": "analysis/theory-foundations.md:88",
+   "quote": "The **channel-19-21 taxonomy** is a classification of channels applied in the",
+   "fix": "Keep the CH14 mutagenic claim sourced to the blood-plasma repo, not this one; add the channel-17 and channel-14 terms only with a source."
+  },
+  {
+   "dossier_says": "rnd.md:66-67 'plasma Cortical/Nolan/ECP — graph-only, 0 хитов'",
+   "repo_says": "Same claims appear in repo prose (MASTER:42, data-pack:26), labelled external-unverified / single-source",
+   "file": "analysis/MASTER_platform-synthesis.md:42",
+   "quote": "Effect **reproduced by V. Ovseannicova**; reportedly drove engagement talks with **Cortical Labs**",
+   "fix": "Memory understates: these claims are in repo prose, not only the graph. Update rnd.md to say 'in repo prose, labelled unverified'; the repo's own honesty labels should be kept."
+  },
+  {
+   "dossier_says": "dossier: Denis Banchenko — Program Director; team table in README:183 has no location or middle initial",
+   "repo_says": "graph/build_blueprint.py: 'Founder & CEO of ASRP', 'Denis Y. Banchenko', location 'Baikonur, Kazakhstan' for p-db; 'Mykhailo M. Kapustin' for p-mk",
+   "file": "graph/build_blueprint.py:95",
+   "quote": "Founder & CEO of ASRP · Program Director and methodology author for the study",
+   "fix": "These graph-only facts (Founder & CEO, middle initials, personal location) are not in README or metadata. Source them or strip them before any public release. Memory must not copy them."
+  },
+  {
+   "dossier_says": "dossier: Cortical Labs 'reportedly drove engagement talks', external-unverified",
+   "repo_says": "graph/fragments/platform-constellation.py:50 adds 'counterparty non-responsive', which no prose file says",
+   "file": "graph/fragments/platform-constellation.py:50",
+   "quote": "EXTERNAL-UNVERIFIED (no third-party confirmation; counterparty non-responsive)",
+   "fix": "'counterparty non-responsive' appears only in the graph. Source it in prose or remove it. Memory does not carry it and should not."
+  },
+  {
+   "dossier_says": "dossier: FBHFS patent 'covers' four applications (metadata.yaml:42), no yeast",
+   "repo_says": "analysis/MASTER_platform-synthesis.md:21 says the patent covers seeds, blood plasma, yeast and cognition",
+   "file": "analysis/MASTER_platform-synthesis.md:21",
+   "quote": "the FBHFS patent covers across otherwise unrelated domains (seeds,",
+   "fix": "Repo is internally inconsistent: MASTER §1 lists yeast and cognition as covered; fbhfs-patent §2 and metadata list four applications. The MASTER wording must match the patent scope."
+  },
+  {
+   "dossier_says": "dossier: yeast 'CH17 +83% cell count' (EN) vs 'клеточной массы' (RU, cell mass)",
+   "repo_says": "MASTER:43 RU says 'клеточной массы' (cell mass); the source measured cell count per dossier",
+   "file": "analysis/MASTER_platform-synthesis.md:43",
+   "quote": "**CH17 +83% клеточной массы** (циклы 2–3)",
+   "fix": "EN/RU mismatch inside the repo. Use cell count in the RU text as well (owner to confirm); do not state biomass."
+  },
+  {
+   "dossier_says": "ecosystem-relations §2 cites 'README.md:240' and 'analysis/fbhfs-patent.md:55' for Inspira-X and '§1 README.md:237' for the patent table",
+   "repo_says": "Actual README.md:240 is RU PII text; patent table is README:142 and :274; Inspira-X is README:146,151,277; fbhfs-patent Inspira row is :59 (:55 is blank)",
+   "file": "analysis/ecosystem-relations.md:96",
+   "quote": "`README.md:240` · `analysis/fbhfs-patent.md:55` · `metadata.yaml:45` · `SPEC.md:229` ·",
+   "fix": "Stale line references inside the repo. Fix the references in ecosystem-relations (§1, §2) before anything cites them."
+  },
+  {
+   "dossier_says": "ecosystem-relations §4: Pavlov 'cited 10+ times in theory-foundations §1'",
+   "repo_says": "theory-foundations.md mentions Pavlov on 2 lines in total",
+   "file": "analysis/ecosystem-relations.md:201",
+   "quote": "cited **10+ times** in this hub's",
+   "fix": "Repo overstates the count. Correct it to the actual count (2 lines)."
+  },
+  {
+   "dossier_says": "dossier: 'graph/fragments/*.py и *_kumu.json отсутствуют в sparse-клоне'",
+   "repo_says": "Full clone has them; committed JSON rebuilds identically (43/54, 0 orphans, 0 dangling)",
+   "file": "graph/fragments/platform-constellation.py:5",
+   "quote": "exec()'d inside build_blueprint.py's namespace — E() and C() are already defined.",
+   "fix": "Memory dossier is stale about the graph files. Graph is present and reproducible; update the 'не прочитано' section."
+  },
+  {
+   "dossier_says": "hyperbolic-platform dossier: 'Инспира-X / DAAT' and memory daat-crystal entity: bundle component and AI-layer edges",
+   "repo_says": "ecosystem-relations §5 says memory already has these edges; memory daat-crystal.md has inspira-x and asrp-drift edges (verified)",
+   "file": "analysis/ecosystem-relations.md:257",
+   "quote": "the broader `asrp.memory` second-memory graph",
+   "fix": "Consistent: memory's daat-crystal entity does carry the bundle and AI-layer edges. The repo's own text still lacks them; that is a repo gap, not a memory gap."
+  }
+ ],
+ "notes": [
+  "Repo: ASRP_Hyperbolic_Field_Platform_Study, branch main, commit 075380c82f178562f19550cfaecfeb26e7b9f6bc. No other local or remote branches (only origin/main). No edits, branches or commits made.",
+  "All file paths are repo-relative to the repo root. Line numbers are computed by exact search of the quote in the named file.",
+  "Read in full: README.md, metadata.yaml, SPEC.md, STYLE_GUIDE.md, all 4 analysis docs, ecosystem-relations.md, catalog/family-index.md, intake/* (both), graph/README.md, graph/build_blueprint.py, graph/fragments/platform-constellation.py, graph/fragments/_TEMPLATE_fragment.py (head), diagrams/* (mmd, README, rendered PNG viewed), TRACK_TEMPLATE/README.md, .gitignore (head). Kumu JSON checked by structural stats and a full rebuild diff (identical).",
+  "Binaries: diagrams/rendered/family-constellation.png (784x339 PNG, 33.7 KB, viewed; a Mermaid render of the same family map). graph/hyperbolic-field-platform_kumu.json is text JSON (30 KB). No docx/pdf/xlsx present; no LFS pointers (no .gitattributes, no git lfs ls-files output).",
+  "Not in this clone and not verified here: the 5 sub-study repos (agricultural, blood-plasma 948 MB, saccharomyces 2.4 GB, DAAT Crystal, emitter private), asrp.research-hub, sibling repos (asrp-drift, inspira-x, hyperbolic-agricultural, GFS), the Kazpatent repo, the World Scientific DOI and the external dispersion-cancer article. Claims about them are carried as claimed_not_proven or links only. No web checks were run for DOIs or the patent register.",
+  "Files named in the repo but absent: graph/preview.html and graph/libs/ (graph/README.md:9 and :52 say copy them from UAP_Reverse_Engineering_Study). The graph can be built and read as JSON without them.",
+  "SPEC.md is the 2026-07-11 architect draft marked DRAFT FOR OWNER REVIEW. Its values differ from the final metadata (visibility public vs private; Savelyev has no graph_id). Treat SPEC.md as superseded, not as approved plan.",
+  "Owner rulings respected: patent applicants are individuals (log 2026-11-19), so no 'company owns patent' wording is written in this file; KZ 37070 is not in this repo; GFS forecast API is not in this repo; legal decisions on Axionetic PCT, Body Food and Kazpatent attorney are not in this repo.",
+  "Sensitive items (not copied into findings): git author e-mail in commit metadata (personal); corporate e-mail <company-email> and Baikonur corporate address (README.md:307-310, corporate, not personal); personal GitHub namespace 'denisbanchenko' used for the patent documentation repo (kept only as a link target, already public in the repo). No student or participant PII found in this repo. Named participants (V. Ovseannicova, K. Zmiienko, G. Nolan) have memory entity pages.",
+  "Unnamed external theorists (Pavlov, Kokarev, Kazakov, Dmitry Pavlov interview) have no memory entity pages. Kept as public scientific authors named in the repo, flagged here for owner check against the 'no private persons beyond entity pages' rule.",
+  "Graph invariants (rebuilt in work dir, not in the repo): elements 43 (5 anchors + 38 fragment), connections 54, orphans 0, dangling 0, RU label and description coverage 43/43; fact confidences: medium 3, low 3, high 0.",
+  "Repo-internal stale or wrong references found: ecosystem-relations.md cites README.md:237/:240 and fbhfs-patent.md:55/:63 for content that sits on other lines; The repo's own TRACK_TEMPLATE is dormant and not study content."
+ ]
+}
