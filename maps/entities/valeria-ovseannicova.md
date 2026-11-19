@@ -2,9 +2,9 @@
 title: "Valeria A. Ovseannicova"
 type: person·team
 lang: en
-related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-banchenko-market]]", "[[tiktok-ovseannikova]]"]
+related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[tiktok-ovseannikova]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Valeria A. Ovseannicova
@@ -19,9 +19,8 @@ updated: 2026-07-11
 
 **Исходящие:**
 - --[UBO of]--> [[asrp-group-ubo]]
-- --[co-founder]--> [[asrp-llc-florida]]
+- --[co-founder · authorized member (Sunbiz)]--> [[asrp-llc-florida]]
 - --[co-author]--> [[pub-gms-gfs-whitepaper]]
-- --[co-author]--> [[pub-banchenko-market]]
 - --[personal channel of]--> [[tiktok-ovseannikova]]
 
 ---

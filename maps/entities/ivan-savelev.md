@@ -2,9 +2,9 @@
 title: "Ivan V. Savelev"
 type: person·team
 lang: en
-related: ["[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-banchenko-market]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-grivtsova-stress]]"]
+related: ["[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-grivtsova-stress]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Ivan V. Savelev
@@ -18,9 +18,8 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
-- --[officer]--> [[asrp-llc-florida]]
+- --[team member (not a Sunbiz member)]--> [[asrp-llc-florida]]
 - --[co-author]--> [[pub-gms-gfs-whitepaper]]
-- --[co-author]--> [[pub-banchenko-market]]
 - --[co-author]--> [[pub-forecasting-banchenko-technology]]
 - --[co-author]--> [[pub-grivtsova-stress]]
 

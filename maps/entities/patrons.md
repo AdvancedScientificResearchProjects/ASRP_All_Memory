@@ -5,12 +5,12 @@ lang: en
 cluster: commerce
 related: ["[[alexander-ovsyannikov]]", "[[tatyana-burilova]]", "[[lev-shishkin]]", "[[olena-mutsalkhanova-yushchenko]]", "[[vlada-bilovodenko]]", "[[irina-grivtsova]]", "[[asrp-llc-florida]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Patrons (≈$165k cumulative)
 
-**Что:** Recurring philanthropic contributions across 7 tiers on asrp.tech/ru/patrons (Principal Philanthropist → Individual Contributor); cumulative confirmed ≈$165k; lead patron Alexander…
+**Что:** Recurring philanthropic contributions across 7 tiers on asrp.tech/ru/patrons (Principal Philanthropist → Individual Contributor); cumulative ≈$165k — **founder-disclosed, независимо НЕ подтверждено** (claims-ledger C4/C5: нет bank-statement / third-party); lead patron Alexander…
 
 **Тип:** `funding-source` (см. `_taxonomy.md`)
 

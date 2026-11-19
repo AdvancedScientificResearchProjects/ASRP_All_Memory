@@ -4,7 +4,7 @@ type: person·team
 lang: en
 related: ["[[asrp-llc-florida]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Kyryl Zmiienko
@@ -18,7 +18,7 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
-- --[officer]--> [[asrp-llc-florida]]
+- --[team member (not a Sunbiz member)]--> [[asrp-llc-florida]]
 - --[data analysis (sole analyst on raw set)]--> [[hyperbolic-blood-plasma]]
 - --[data analysis & repository]--> [[uap-reverse-engineering]]
 

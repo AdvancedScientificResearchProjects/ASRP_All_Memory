@@ -2,16 +2,17 @@
 title: "KZ 413554 — ASRP.drift Neurointegration"
 type: patent
 lang: en
+source: "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
 cluster: rnd
 ids: {kz_patent: "KZ 413554"}
 related: ["[[asrp-drift]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # KZ 413554 — ASRP.drift Neurointegration
 
-**Что:** Kazpatent · ASRP.drift AI peer-reviewed publication
+**Что:** Kazpatent · neurointegration isomorphic-resonance platform (ASRP.drift) · публично (сайт) — KZ 413554; **в кабинете Kazpatent — 2026/0347.1, стадия «Формальная экспертиза»**, дата подачи 12.11.2025 (cabinet snapshot 2026-07-14) · owner-ruling: перенумерация той же заявки (identifiers.md caveat h). Источник: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

@@ -2,9 +2,9 @@
 title: "Vlada Bilovodenko"
 type: person·team
 lang: en
-related: ["[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-banchenko-market]]", "[[patrons]]", "[[pub-forecasting-banchenko-technology]]"]
+related: ["[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[patrons]]", "[[pub-forecasting-banchenko-technology]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Vlada Bilovodenko
@@ -18,9 +18,8 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
-- --[co-founder]--> [[asrp-llc-florida]]
+- --[co-founder (title; not a Sunbiz member)]--> [[asrp-llc-florida]]
 - --[co-author]--> [[pub-gms-gfs-whitepaper]]
-- --[co-author]--> [[pub-banchenko-market]]
 - --[patron]--> [[patrons]]
 - --[co-author]--> [[pub-forecasting-banchenko-technology]]
 

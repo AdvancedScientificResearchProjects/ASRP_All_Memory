@@ -8,8 +8,8 @@
 
 ### legal-entity (3)
 - **ASRP LLC (Florida)** · jurisdiction=USA · Florida · registry=https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC · filed=2017-10-10 — Advanced Scientific Research Projects LLC · Florida #L17000209665 · operational/commercial entity (Tesla Business Program, DARPA BAA, USD contracting)
-- **ASRP ТОО ПНИР (Kazakhstan)** · jurisdiction=Kazakhstan · Baikonur · registry=https://kyc.kz/search/bin/240140033296 — 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN 240140033296, Baikonur, 27 Jan 2024) holds the patent portfolio — 8 patents, 6 Kazpatent + PCT 412362 + biophotonic + ASRP.art. This mak…
-- **ASRP UK entity (reinstatement)** · jurisdiction=United Kingdom · Companies House 11022831 — ⚠ per registry DISSOLVED 2019-03-26; reinstatement claimed but UNVERIFIED — see materials/identifiers.md caveat (a)
+- **ASRP ТОО ПНИР (Kazakhstan)** · jurisdiction=Kazakhstan · Baikonur · registry=https://kyc.kz/search/bin/240140033296 — 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN 240140033296, Baikonur, 27 Jan 2024) holds the patent portfolio — 7 KZ applications + 1 PCT (canon-fix 2026-07-13; the earlier «8 patents» was a double count; 5 applications visible in the Kazpatent cabinet 2026-07-14). This mak…
+- **ASRP UK entity (dissolved 2019)** · jurisdiction=United Kingdom · Companies House 11022831 — ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD · Companies House 11022831 · incorporated 2017-10-19 · **DISSOLVED 2019-03-26** — reinstatement REFUTED (direct registry check 2026-07-09/14); not an active entity. See materials/identifiers.md caveat (a)
 
 ### person · team (10)
 - **Valeria A. Ovseannicova** · role=Co-Founder & CBE (Chief Biomedical Engineer) — plasma/agri/yeast protocol authorship + reproduction
@@ -66,14 +66,14 @@
 
 ### patent (9)
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — Kazpatent · scientific base for DAAT Crystal + ASRP.fashion + plasma study
-- **KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis** — Kazpatent · formal exam done · substantive pending
-- **KZ 413554 — ASRP.drift Neurointegration** — Kazpatent · ASRP.drift AI peer-reviewed publication
-- **GFS — Global Forecasting System (Kazpatent)** — Kazpatent KZ 2025/1096.1 · documents Kapusta rating-substrate mechanism
+- **KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis** — Kazpatent KZ 2025/0914.1 (No. 399693) · ⚠️ NOT in the authenticated Kazpatent cabinet (snapshot 2026-07-14); owner-ruling 2026-07-15: filed under a different patent account, materials pending → stage NOT verifiable («formal exam done · substantive pending» is founder-disclosed only)
+- **KZ 413554 — ASRP.drift Neurointegration** — Kazpatent · neurointegration isomorphic-resonance platform (ASRP.drift) · публично (сайт) — KZ 413554; **в кабинете Kazpatent — 2026/0347.1, стадия «Формальная экспертиза»**, дата подачи 12.11.2025 (cabinet snapshot 2026-07-14) · owner-ruling: перенумерация той же заявки (identifiers.md caveat h)
+- **GFS — Global Forecasting System (Kazpatent)** — Kazpatent KZ 2025/1096.1 (KZ 412106), filed 2025-11-07, stage «Экспертиза по существу» (cabinet snapshot 2026-07-14) · documents Kapusta rating-substrate mechanism · applicants are three natural persons (Ovseannicova, Banchenko, Kapustin) — ТОО is only the correspondence address, no assignment found (claims-ledger C13) · predecessor KZ 329742 (2024/1018.1) WITHDRAWN 2025-04-01
 - **GMS — Global Mental System (Kazpatent)** — Kazpatent · meta-cluster architecture
 - **Banchenko-Technology Set (Kazpatent)** — Kazpatent · combined methods (dream-sync, mnemonic sync, GFS, market)
-- **US Copyright TXu002116250 — Body Food System** — US Copyright Office · Body Food System personalised-nutrition methodology
+- **US Copyright TXu002116250 — Body Food System** — US Copyright Office registration TXu002116250 (2018-09-08) — a COPYRIGHT, not a patent · Body Food System personalised-nutrition methodology · claimant: Denis Banchenko personally, NOT ASRP LLC (identifiers.md caveat b) · a separate Kazpatent Body Food application has no number in any source (pending materials)
 - **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Kazpatent · Formal exam done → Substantive · public repo at github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
-- **KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)** — Kazpatent + PCT international · Substantive exam stage · scientific base for SPR (Sensing Platform of Reactions)
+- **KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)** — Kazpatent + PCT international · site number KZ 2025/0592.1 = cabinet 2026/000010, stage «Регистрация» (cabinet snapshot 2026-07-14) · scientific base for SPR (Sensing Platform of Reactions)
 
 ### publication (8)
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback** — ResearchGate: https://www.researchgate.net/publication/404163473 · status: ✅ Article
@@ -81,9 +81,9 @@
 - **Technological Transformations — GMS / GFS architectural whitepaper** — ResearchGate: https://www.researchgate.net/publication/388438082 · status: ✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.17605/OSF.IO/P9KHU
 - **Grivtsova stress diagnostics & management** — ResearchGate: https://www.researchgate.net/publication/394039715 · status: ✅ Article (American Journal of Medical and Clinical Research & Reviews, Jul-Aug 2024)
 - **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — ResearchGate: https://www.researchgate.net/publication/381995064 · status: ✅ Article · July 2024 · DOI 10.33425/2690-8077.1119 · 14 authors
-- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — ResearchGate: https://www.researchgate.net/publication/378492219 · status: ✅ Article (after preprint 377492383)
-- **Banchenko-Market — Funding for Fundamental Science via Blockchain** — ResearchGate: https://www.researchgate.net/publication/378492156 · status: ✅ Article (journal accepted nonstandard framing after KZ/UA/US/UK rejections)
-- **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — ResearchGate: https://www.researchgate.net/publication/370913525 · status: ✅ Article (2023)
+- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — International Internal Medicine Journal 2(1) (Opast), 2024-01 · journal DOI **10.33140/IIMJ.02.01.06** · OSF preprint 10.31219/osf.io/mgpxn · ResearchGate: https://www.researchgate.net/publication/378492219 (after preprint 377492383) · status: ✅ Article · authors (8): M. M. Kapustin, I. N. Bukach, A. S. Budanova, T. V. Burilova, O. Mutsalkhanova-Yushchenko, I. S. Blokhin, L. K. Shishkin, D. Banchenko
+- **Banchenko-Market — Funding for Fundamental Science via Blockchain** — Moscow Economic Journal 8(8), 2023-08 · DOI 10.55186/2413046X_2023_8_8_414 · ResearchGate: https://www.researchgate.net/publication/378492156 · status: ✅ Article (journal accepted nonstandard framing after KZ/UA/US/UK rejections) · authors (6): D. Banchenko, I. N. Nekhaev, O. Mutsalkhanova-Yushchenko, T. V. Burilova, L. K. Shishkin, O. V. Prokofieva
+- **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — journal «Brain and Nerves» (OAText, ISSN 2515-012X), vol. 8, pp. 1-8, published 2023-03-24 · DOI **10.15761/JBN.1000134** · authors (4): D. Y. Banchenko, T. V. Burilova, L. V. Saveliev, L. K. Shishkin · RG id 370913525 (disputed, see identifiers.md)
 
 ### institution (21)
 - **DARPA** — U.S. Defense Advanced Research Projects Agency
@@ -109,7 +109,7 @@
 - **Michael J. Fox Foundation** — Neurodegenerative-disease research foundation
 
 ### funding-source (7)
-- **Patrons (≈$165k cumulative)** — Recurring philanthropic contributions across 7 tiers on asrp.tech/ru/patrons (Principal Philanthropist → Individual Contributor); cumulative confirmed ≈$165k; lead patron Alexander…
+- **Patrons (≈$165k cumulative)** — Recurring philanthropic contributions across 7 tiers on asrp.tech/ru/patrons (Principal Philanthropist → Individual Contributor); cumulative ≈$165k (founder-disclosed, not independently confirmed — claims-ledger C4/C5); lead patron Alexander…
 - **Investors (non-equity)** — Non-equity co-operation models — joint-activity agreements, advance-against-deliverable, structured loans — published on asrp.tech/ru/investors; deliberately preserves UBO control …
 - **Crowdfunding (Inspira-X)** — Kickstarter-class crowdfunding campaign in preparation for Inspira-X dual-channel pneumograph+ECG; pre-launch donate link already live at asrp.tech/ru/donate/asrp; pre-orders feed …
 - **Government contracts** — U.S. and partner-jurisdiction civilian and defense tenders — DoD primes (Boeing-class subcontracts), VA (Gulf War Syndrome programmes), DARPA-class R&D (BAA portal active), NCI SBI…
@@ -173,7 +173,7 @@
 - **VK (planned)** — VK Clips + VK Video + VK Notes — RU-speaking audience for all projects
 
 ### outreach (8)
-- **Cortical Labs — active negotiations (2026-Q2)** — Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)
+- **Cortical Labs — active negotiations (2026-Q2)** — ⚠ self-asserted, external-unverified (claims-ledger C2) · Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)
 - **NSWC IHD — Cardillo LinkedIn engagement** — April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · feedback received
 - **Stanford / Nolan Lab — admin handoff (Feb 2026)** — Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend
 - **NCI SBIR FY26 — submission then systemic cancellation** — Submitted 22 Aug 2025 (Notice 75N91025R00005) · NCI cancelled October 2025 due to SBIR/STTR statutory-authorization expiry · materials retained for re-submission
@@ -190,12 +190,12 @@
 - Valeria A. Ovseannicova --[UBO of]--> ASRP Group (UBO control)
 - Mykhailo M. Kapustin --[UBO of]--> ASRP Group (UBO control)
 - Denis Y. Banchenko --[UBO of]--> ASRP Group (UBO control)
-- Denis Y. Banchenko --[founder & CEO]--> ASRP LLC (Florida)
+- Denis Y. Banchenko --[founder & CEO · authorized member (Sunbiz)]--> ASRP LLC (Florida)
 - Denis Y. Banchenko --[formal sole executive (legal-technical only)]--> ASRP ТОО ПНИР (Kazakhstan)
-- Valeria A. Ovseannicova --[co-founder]--> ASRP LLC (Florida)
-- Mykhailo M. Kapustin --[co-founder]--> ASRP LLC (Florida)
-- Vlada Bilovodenko --[co-founder]--> ASRP LLC (Florida)
-- Ivan V. Savelev --[officer]--> ASRP LLC (Florida)
+- Valeria A. Ovseannicova --[co-founder · authorized member (Sunbiz)]--> ASRP LLC (Florida)
+- Mykhailo M. Kapustin --[co-founder · authorized member (Sunbiz)]--> ASRP LLC (Florida)
+- Vlada Bilovodenko --[co-founder (title; not a Sunbiz member)]--> ASRP LLC (Florida)
+- Ivan V. Savelev --[team member (not a Sunbiz member)]--> ASRP LLC (Florida)
 - Arcanum12th_BOT --[feeds biosensor data to]--> GFS — Global Forecasting System
 - Arcanum12th.education --[feeds raw biological data to (genetic / EEG / GSR / ANS)]--> GFS — Global Forecasting System
 - Arcanum12th.education --[courses + bot are dual data sources]--> Arcanum12th_BOT
@@ -230,7 +230,6 @@
 - ASRP ТОО ПНИР (Kazakhstan) --[owns]--> GFS — Global Forecasting System (Kazpatent)
 - ASRP ТОО ПНИР (Kazakhstan) --[owns]--> GMS — Global Mental System (Kazpatent)
 - ASRP ТОО ПНИР (Kazakhstan) --[owns]--> Banchenko-Technology Set (Kazpatent)
-- ASRP LLC (Florida) --[owns]--> US Copyright TXu002116250 — Body Food System
 - Denis Y. Banchenko --[co-author]--> Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback
 - Denis Y. Banchenko --[co-author]--> BCI Systems and Neural Interfaces — ASRP Research Group Technical Review
 - Denis Y. Banchenko --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
@@ -244,11 +243,6 @@
 - Vlada Bilovodenko --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
 - Ivan V. Savelev --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
 - Irina V. Grivtsova --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
-- Valeria A. Ovseannicova --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
-- Mykhailo M. Kapustin --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
-- Vlada Bilovodenko --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
-- Ivan V. Savelev --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
-- Irina V. Grivtsova --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
 - Alireza Sepehri --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
 - Irina V. Grivtsova --[first author]--> Grivtsova stress diagnostics & management
 - Mykhailo M. Kapustin --[co-author]--> Grivtsova stress diagnostics & management
@@ -333,9 +327,9 @@
 - Olena Mutsalkhanova-Yushchenko --[patron]--> Patrons (≈$165k cumulative)
 - Vlada Bilovodenko --[patron]--> Patrons (≈$165k cumulative)
 - Irina V. Grivtsova --[patron]--> Patrons (≈$165k cumulative)
-- Kyryl Zmiienko --[officer]--> ASRP LLC (Florida)
-- Andrii Kryliuk --[officer]--> ASRP LLC (Florida)
-- Aleksandr Gromyko --[officer]--> ASRP LLC (Florida)
+- Kyryl Zmiienko --[team member (not a Sunbiz member)]--> ASRP LLC (Florida)
+- Andrii Kryliuk --[team member (not a Sunbiz member)]--> ASRP LLC (Florida)
+- Aleksandr Gromyko --[team member (not a Sunbiz member)]--> ASRP LLC (Florida)
 - Kyryl Zmiienko --[data analysis (sole analyst on raw set)]--> Hyperbolic_Field_BloodPlasma_Study
 - Kyryl Zmiienko --[data analysis & repository]--> UAP_Reverse_Engineering_Study
 - Vidrush — AI production class --[AI production layer for]--> ASRP.media
@@ -388,8 +382,8 @@
 - Crowdfunding (Inspira-X) --[campaign proceeds to]--> ASRP LLC (Florida)
 - ASRP.media --[cross-promo affiliate banners → product]--> DAAT Crystal
 - ASRP.media --[cross-promo affiliate banners → storefront]--> ASRPshop
-- ASRP Group (UBO control) --[Group includes (UK reinstatement entity)]--> ASRP UK entity (reinstatement)
-- Denis Y. Banchenko --[executive (group level)]--> ASRP UK entity (reinstatement)
+- ASRP Group (UBO control) --[Group included (UK entity — dissolved 2019-03-26)]--> ASRP UK entity (dissolved 2019)
+- Denis Y. Banchenko --[executive (group level; entity dissolved 2019)]--> ASRP UK entity (dissolved 2019)
 - LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC --[channel of]--> Cortical Labs — active negotiations (2026-Q2)
 - LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC --[channel of]--> NSWC IHD — Cardillo LinkedIn engagement
 - LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC --[channel of]--> Stanford / Nolan Lab — admin handoff (Feb 2026)
@@ -443,3 +437,10 @@
 - ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> Arcanum12th_BOT
 - ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> ASRP.art
 - ASRP ТОО ПНИР (Kazakhstan) --[IP licensed via]--> Hyperbolic_Field_Agricultural_Study
+- Olena Mutsalkhanova-Yushchenko --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Tatyana Burilova --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Lev Shishkin --[co-author]--> Banchenko-Market — Funding for Fundamental Science via Blockchain
+- Tatyana Burilova --[co-author]--> Research on methods of inducing lucid dreaming (Banchenko Algorithm)
+- Lev Shishkin --[co-author]--> Research on methods of inducing lucid dreaming (Banchenko Algorithm)
+- Olena Mutsalkhanova-Yushchenko --[co-author]--> Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
+- Denis Y. Banchenko --[claimant (personal, not ASRP LLC)]--> US Copyright TXu002116250 — Body Food System

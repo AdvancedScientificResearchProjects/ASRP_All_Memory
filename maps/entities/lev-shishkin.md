@@ -2,9 +2,9 @@
 title: "Lev Shishkin"
 type: person·external
 lang: en
-related: ["[[patrons]]", "[[pub-dream-synchronisation]]"]
+related: ["[[patrons]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Lev Shishkin
@@ -18,6 +18,8 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
+- --[co-author]--> [[pub-lucid-dreaming-induction]]
+- --[co-author]--> [[pub-banchenko-market]]
 - --[patron]--> [[patrons]]
 - --[co-author]--> [[pub-dream-synchronisation]]
 
