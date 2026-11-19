@@ -371,13 +371,6 @@
   status: unknown
   v1: maps/entities/auction-house-b.md
   v1_status: verified
-- id: axionetic
-  name: Patent dossier — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
-  name_ru: Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
-  kind: patent-application
-  status: unknown
-  v1: maps/patents/axionetic.md
-  v1_status: draft
 - id: axionetic-art
   name: Study dossier — ASRP.art — Axionetic Sensing Reactions Platform in Art
   name_ru: Досье исследования — ASRP.art — Axionetic Sensing Reactions Platform in Art
@@ -401,6 +394,8 @@
   - Axionetic
   - Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent
   - PCT 412362
+  - Patent dossier — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
+  - axionetic
   - Аксионетическ
   kind: patent-application
   v1_type: patent
@@ -410,6 +405,11 @@
     pct: PCT/KZ2026/000010
   v1: maps/entities/axionetic-patent.md
   v1_status: verified
+  folded:
+  - axionetic
+  v1_extra:
+  - maps/patents/axionetic.md
+  name_ru: Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
 - id: banchenko-algorithm
   name: Banchenko Algorithm
   name_ru: Алгоритм Банченко
@@ -485,19 +485,14 @@
   status: unknown
   v1: maps/entities/big-pharma-functional-foods-cluster.md
   v1_status: verified
-- id: biophotonic
-  name: Patent dossier — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
-  name_ru: Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
-  kind: patent-application
-  status: unknown
-  v1: maps/patents/biophotonic.md
-  v1_status: draft
 - id: biophotonic-patent
   name: KZ 2025/1097.1 — Biophotonic Neurodiagnostic System
   aliases:
   - 2025/1097.1
   - Biophotonic Neurodiagnostic
   - Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
+  - Patent dossier — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
+  - biophotonic
   - Биофотонная
   kind: patent-application
   v1_type: patent
@@ -507,6 +502,11 @@
     kz_patent: KZ 2025/1097.1
   v1: maps/entities/biophotonic-patent.md
   v1_status: verified
+  folded:
+  - biophotonic
+  v1_extra:
+  - maps/patents/biophotonic.md
+  name_ru: Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
 - id: bioreactor-algae-cluster
   name: Bioreactor / algae-producers cluster
   kind: direction
@@ -553,18 +553,13 @@
   status: unknown
   v1: maps/courses/body-building.md
   v1_status: draft
-- id: body-food
-  name: Patent dossier — Body Food System (BFS) / Система Питания Человеческого Тела
-  name_ru: Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела
-  kind: patent-application
-  status: unknown
-  v1: maps/patents/body-food.md
-  v1_status: draft
 - id: body-food-patent
   name: US Copyright TXu002116250 — Body Food System
   aliases:
   - Kazpatent_Body_Food_System_Patent
+  - Patent dossier — Body Food System (BFS) / Система Питания Человеческого Тела
   - TXu002116250
+  - body-food
   kind: patent-application
   v1_type: patent
   status: unknown
@@ -572,6 +567,11 @@
     us_copyright: TXu002116250
   v1: maps/entities/body-food-patent.md
   v1_status: verified
+  folded:
+  - body-food
+  v1_extra:
+  - maps/patents/body-food.md
+  name_ru: Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела
 - id: body-food-system
   name: Body Food System
   name_ru: Body Food System — персональное питание по генетике
@@ -808,15 +808,6 @@
   status: unknown
   v1: maps/entities/dohoo.md
   v1_status: verified
-- id: drift
-  name: Patent dossier — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ
-    ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)
-  name_ru: Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ
-    ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)
-  kind: patent-application
-  status: unknown
-  v1: maps/patents/drift.md
-  v1_status: draft
 - id: drift-filing-2026-03-24
   name: Drift application 2026/0347.1 filed
   name_ru: Подана заявка drift 2026/0347.1
@@ -831,6 +822,9 @@
   - 2026/0347.1
   - KZ 413554
   - Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
+  - Patent dossier — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ
+    (ПНИРдрифт)
+  - drift
   kind: patent-application
   v1_type: patent
   direction: rnd
@@ -839,6 +833,12 @@
     kz_patent: KZ 2026/0347.1
   v1: maps/entities/drift-patent.md
   v1_status: verified
+  folded:
+  - drift
+  v1_extra:
+  - maps/patents/drift.md
+  name_ru: Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ
+    ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)
 - id: ecp-2026-04-04-session
   name: ECP-2026-04-04 session
   kind: event
@@ -925,13 +925,6 @@
   status: unknown
   v1: maps/entities/facebook-asrp-tech.md
   v1_status: verified
-- id: fbhfs
-  name: Patent dossier — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)
-  name_ru: Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)
-  kind: patent-application
-  status: unknown
-  v1: maps/patents/fbhfs.md
-  v1_status: draft
 - id: fbhfs-patent
   name: KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
   aliases:
@@ -939,6 +932,8 @@
   - FBHFS
   - Fractal Biomedical Hyperbolic Field System
   - Kazpatent_Fractal_Biomedical_System_Patent
+  - Patent dossier — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)
+  - fbhfs
   - Фрактальная биомедицинская система гиперболических полей
   kind: patent-application
   v1_type: patent
@@ -948,6 +943,11 @@
     kz_patent: KZ 2025/1095.1
   v1: maps/entities/fbhfs-patent.md
   v1_status: verified
+  folded:
+  - fbhfs
+  v1_extra:
+  - maps/patents/fbhfs.md
+  name_ru: Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)
 - id: finsler-geometry
   name: Course dossier — Финслерова геометрия
   name_ru: Досье курса — Финслерова геометрия
