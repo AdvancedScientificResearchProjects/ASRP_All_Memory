@@ -3,15 +3,15 @@ title: "Chronology"
 title_ru: "Летопись"
 type: moc
 lang: ru
-source: "asrp.tech/chronology → sources/website-content/asrp.tech-website-content"
+source: "sources/website-content/tech/pages/chronology/content.ru.md"
 status: verified
-updated: 2026-07-14
+updated: 2026-11-19
 ---
 
 # materials/chronology.md — датированная летопись ASRP 2017 → 2026
 
-**Канон-источник:** `asrp.tech/chronology`. Уже извлечён в субмодуль `asrp.tech-website-content`
-(Фаза 2 подключит под `sources/website-content/`). Здесь — курируемый таймлайн вех с ID.
+**Канон-источник:** `asrp.tech/chronology`. Извлечён в субмодуль `asrp.tech-website-content`,
+подключён как `sources/website-content/tech` (страница `pages/chronology/`). Здесь — курируемый таймлайн вех с ID.
 
 ## 2017
 - **2017-10-10** — регистрация **ASRP LLC** во Флориде (Sunbiz `L17000209665`), операционное юрлицо.
