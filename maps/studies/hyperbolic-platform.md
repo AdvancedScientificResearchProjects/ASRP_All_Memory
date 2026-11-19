@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 Это не эксперимент, а «теоретический зонтик» над семейством репозиториев `Hyperbolic_Field_*`: общая теория, патент FBHFS как «научный хребет», кросс-исследовательский синтез и карта семейства. Платформенная гипотеза в одну строку: воздействие H-полем, описанное в формализме трёхмерного времени T₊/T₀/T₋, смещает кинетику биологических процессов, и под-исследования (семена, плазма, дрожжи, когниция) — независимые проверки одного механизма. Собственных данных, протоколов и публикаций у репо нет; почти вся физика — внешняя. Репо само оговаривает, что кросс-субстратная конвергенция — «заявление платформы», а не мета-анализ.
 
@@ -105,6 +107,78 @@ updated: 2026-11-19
 - [[inspira-x]] — фрейминг «DAAT Crystal bundle» не взаимный — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:105`–`:112`
 - asrp.research-hub (нет сущности) — канонический реестр + хост субмодулей — `sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17`
 - Hyperbolic_Field_Emitter_Programs (нет сущности) — пятое активное под-исследование, приватное — `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:22`
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`075380c8`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-platform/`. Входные данные: `materials/harvest/deep/hyperbolic-platform.json` (не канон).
+
+A flat, theory-and-synthesis umbrella over the Hyperbolic Field family. It links out to four active sub-study repositories plus one private one, and to two planned studies without repositories. It presents the FBHFS patent application KZ 2025/1095.1 as the platform's scientific spine, with exam status still marked TO VERIFY. It holds no raw experimental data; its headline claims (blood-plasma reproduction, a preliminary yeast result, cross-substrate convergence) are preliminary or single-source, as the repository itself states.
+
+### Доказано (есть в репозитории)
+
+- Repo holds theory and synthesis only: no per-study raw data, no PII (self-declared; tree listing confirms 26 files, no data/protocol/raw folders) (`S/README.md:237`)
+- No sub-study submodules: sub-studies are linked by URL, research-hub is the submodule host (no .gitmodules in tree) (`S/README.md:104`)
+- Study is flat (single topic), not a multi-track hub; TRACK_TEMPLATE is dormant (`S/metadata.yaml:18`)
+- Repo states it has no publication of its own; the only external theory entries are a DOI and an article with DOI TODO (`S/metadata.yaml:48`)
+- Family-map graph rebuilds from source: 43 elements, 54 connections, 0 orphans, 0 dangling, 100% RU labels; committed JSON content identical on rebuild (checked in work dir) (`S/graph/build_blueprint.py:206`)
+- Repo marks unconfirmed values TO VERIFY and says they are not established fact (`S/README.md:329`)
+
+### Заявлено, но не доказано
+
+- Agricultural RCT design (13 groups / 6 crops / 8 substrates, protocol v8.3): design description only, no result; sub-study repo not in this clone (`S/analysis/MASTER_platform-synthesis.md:41`)
+- Blood-plasma effect reproduced by one operator (V. Ovseannicova), confidence medium; repo itself calls it single-operator (`S/analysis/MASTER_platform-synthesis.md:42`)
+- Blood-plasma external claims (Cortical Labs talks, Nolan photo, dataset ECP-2026-04-04): repo labels them external-unverified / single-source (`S/analysis/MASTER_platform-synthesis.md:42`)
+- Yeast CH17 +83% cell count (cycles 2–3): preliminary, non-confirmatory; sub-study repo not in clone (`S/analysis/MASTER_platform-synthesis.md:43`)
+- DAAT Crystal EEG / HRV / GSR / autonomic protocol validates the device: protocol description only, no result (`S/analysis/MASTER_platform-synthesis.md:44`)
+- Cross-substrate convergence is the platform's central argument; repo says it is a platform claim, not a meta-analysed result (`S/analysis/MASTER_platform-synthesis.md:68`)
+- Temporal-desynchronization as the central pathogenic hypothesis (cancer = desynchronized process kinetics): hypothesis, single internal source (`S/analysis/theory-foundations.md:57`)
+- Three-dimensional time (T+/T0/T-) DOI 10.1142/S2424942425500045 as external formal backbone: DOI not checked against journal page (verified_against_source: false) (`S/metadata.yaml:55`)
+- FBHFS application KZ 2025/1095.1 covers four applications (DAAT Crystal, ASRP.fashion, blood plasma, agricultural): repo claim, not checked against Kazpatent here (`S/analysis/fbhfs-patent.md:28`)
+- Patent holder is ASRP LLP (ТОО ПНИР), BIN ***REMOVED***. CONFLICTS with owner ruling 2026-11-19 (applicants are individuals; public text must not say the company owns the patent). Flagged, not resolved here (`S/metadata.yaml:41`)
+- OSF pre-registration of plants and fish-caviar was announced for 2026-04-22; registration unknown (repo TO VERIFY) (`S/analysis/family-roadmap.md:28`)
+- ASRP.drift 'feeds' FBHFS: claim made in the sibling asrp-drift repo (not in this clone); this repo neither confirms nor engages it (`S/analysis/ecosystem-relations.md:155`)
+- Emitter Programs is an active sub-study but its repo is private with the link TO VERIFY (`S/analysis/family-roadmap.md:22`)
+
+### Статус сейчас
+
+- Status Active; mode flat; visibility private (metadata, 'confirmed by repo assignment 2026-07-18') (`S/metadata.yaml:24`)
+- Version 1.0 (flat study); latest commits: 075380c merge of PR #2 (template alignment, 2026-07-18); cfdd2da public-ready release (2026-07-15) (`S/README.md:342`)
+- FBHFS exam status: TO VERIFY; repo's own conflict with hyperbolic-agricultural is UNRESOLVED (`S/analysis/fbhfs-patent.md:19`)
+- Planned plants / fish-caviar: no repos; OSF status TO VERIFY (`S/analysis/family-roadmap.md:59`)
+- Emitter Programs repo URL (private) still TO VERIFY (`S/analysis/family-roadmap.md:60`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[hyperbolic-emitter-programs]] — упоминает: private repo, link TO VERIFY (`S/README.md:172`: «**Hyperbolic Field Emitter Programs** (private) | Active / Активен»)
+- [[global-forecasting-system]] — зависит от: H-field physics source; repo says do not re-derive (`S/metadata.yaml:68`: «H-field physics points to GFS whitepaper §hypothesis-2»)
+- [[uap-reverse-engineering]] — зависит от: viewer boilerplate (preview.html, libs/) is copied from this study; files absent from repo; build script also derived from it (`S/graph/README.md:10`: «copy them verbatim from `UAP_Reverse_Engineering_Study/graph/` and»)
+- [[banchenko-dream-research]] — упоминает: sibling list (Banchenko_Dream_Research_Study, ASRP_Drift_Study) continues on line 12; reference, not copy (`S/intake/fable-brief.md:11`: «Прецедент: `UAP_Reverse_Engineering_Study`. Sibling-репо (ссылаться, не копировать):»)
+- [[asrp-science-journal]] — упоминает: journal named in team role (`S/metadata.yaml:121`: «role_en: "Science Director & Editor-in-Chief of ASRP.science"»)
+- [[patrons]] — упоминает: support link (asrp.tech/en/patrons) (`S/README.md:30`: «**If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.»)
+- [[seeds-agri-inputs-cluster]] — applies-under: target cluster of planned plants study (`S/analysis/family-roadmap.md:38`: «Germination + growth kinetics / Кинетика прорастания и роста | seeds-agri-inputs-cluster»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** hyperbolic-platform dossier: 'правообладатель патента — [[asrp-too-pnir-kazakhstan]], BIN ***REMOVED***'; owner ruling in log.md:25-27 (2026-11-19) says applicants are individuals → **В репозитории:** metadata.yaml: holder ASRP LLP (ТОО ПНИР); README.md:142 same holder wording (`S/metadata.yaml:41`) → **Поправка:** Owner ruling 2026-11-19: applicants are individuals; do not write company ownership in public text. Repo wording needs owner-side edit; memory dossier should drop the 'правообладатель' line or mark it as conflicting.
+- **Было:** rnd.md:328 'FBHFS KZ 2025/1095.1 — РАЗРЕШЕНО 2026-07-14'; rnd.md:90 '2025/1095.1 = Экспертиза по существу' via authenticated Kazpatent cabinet → **В репозитории:** fbhfs-patent.md:19 says exam status TO VERIFY and ecosystem-relations.md §1 keeps conflict UNRESOLVED (`S/analysis/fbhfs-patent.md:19`) → **Поправка:** Repo lags memory, and memory cites an authenticated source. Repo should cite the Kazpatent check (date, source) in metadata and fbhfs-patent.md; the hyperbolic-agricultural conflict in ecosystem-relations §1 then closes. Owner edit.
+- **Было:** rnd.md: 'three-dimensional-time DOI верифицировано через Crossref 2026-07-14'; hyperbolic-dispersion-cancer DOI 10.3390/bios13060595 (dossier cites rnd.md:223-224) → **В репозитории:** metadata.yaml:55 verified_against_source false; metadata.yaml:58 hyperbolic-dispersion-cancer DOI TODO (`S/metadata.yaml:55`) → **Поправка:** If the Crossref check is real, record source and date in metadata and flip the flag. Otherwise keep memory's DOI marked unverified. The dispersion-cancer DOI exists only in memory and must not be copied to the repo unverified.
+- **Было:** rnd.md 'OSF plants / fish-caviar: факт регистрации подтверждён 2026-07-14' (dossier cites rnd.md:226) → **В репозитории:** family-roadmap.md:59 TO VERIFY (announced 2026-04-22; not confirmed) (`S/analysis/family-roadmap.md:59`) → **Поправка:** Memory says confirmed; repo says TO VERIFY. Record the registry ID and date in memory with source; repo should follow once it has the ID.
+- **Было:** rnd.md:227 'Видимость hyperbolic-platform: metadata public # TO VERIFY' (stale; memory resolved it at rnd.md:344-345 on 2026-11-19) → **В репозитории:** metadata.yaml:24 private since 2026-07-18; SPEC.md:208 still says public # TO VERIFY with owner (`S/metadata.yaml:24`) → **Поправка:** Memory is internally inconsistent (rnd.md:227 stale vs rnd.md:344). SPEC.md is an 2026-07-11 draft and is superseded; cite metadata.yaml:24, not SPEC.md:208.
+- **Было:** rnd.md:190 'таксономия 17/19/21 + ch14 мутагенный' → **В репозитории:** theory-foundations.md:88 names only channel-19-21 (no values); CH14 and CH17 taxonomy not in this repo (`S/analysis/theory-foundations.md:88`) → **Поправка:** Keep the CH14 mutagenic claim sourced to the blood-plasma repo, not this one; add the channel-17 and channel-14 terms only with a source.
+- **Было:** rnd.md:66-67 'plasma Cortical/Nolan/ECP — graph-only, 0 хитов' → **В репозитории:** Same claims appear in repo prose (MASTER:42, data-pack:26), labelled external-unverified / single-source (`S/analysis/MASTER_platform-synthesis.md:42`) → **Поправка:** Memory understates: these claims are in repo prose, not only the graph. Update rnd.md to say 'in repo prose, labelled unverified'; the repo's own honesty labels should be kept.
+- **Было:** dossier: Denis Banchenko — Program Director; team table in README:183 has no location or middle initial → **В репозитории:** graph/build_blueprint.py: 'Founder & CEO of ASRP', 'Denis Y. Banchenko', location 'Baikonur, Kazakhstan' for p-db; 'Mykhailo M. Kapustin' for p-mk (`S/graph/build_blueprint.py:95`) → **Поправка:** These graph-only facts (Founder & CEO, middle initials, personal location) are not in README or metadata. Source them or strip them before any public release. Memory must not copy them.
+- **Было:** dossier: Cortical Labs 'reportedly drove engagement talks', external-unverified → **В репозитории:** graph/fragments/platform-constellation.py:50 adds 'counterparty non-responsive', which no prose file says (`S/graph/fragments/platform-constellation.py:50`) → **Поправка:** 'counterparty non-responsive' appears only in the graph. Source it in prose or remove it. Memory does not carry it and should not.
+- **Было:** dossier: FBHFS patent 'covers' four applications (metadata.yaml:42), no yeast → **В репозитории:** analysis/MASTER_platform-synthesis.md:21 says the patent covers seeds, blood plasma, yeast and cognition (`S/analysis/MASTER_platform-synthesis.md:21`) → **Поправка:** Repo is internally inconsistent: MASTER §1 lists yeast and cognition as covered; fbhfs-patent §2 and metadata list four applications. The MASTER wording must match the patent scope.
+- **Было:** dossier: yeast 'CH17 +83% cell count' (EN) vs 'клеточной массы' (RU, cell mass) → **В репозитории:** MASTER:43 RU says 'клеточной массы' (cell mass); the source measured cell count per dossier (`S/analysis/MASTER_platform-synthesis.md:43`) → **Поправка:** EN/RU mismatch inside the repo. Use cell count in the RU text as well (owner to confirm); do not state biomass.
+- **Было:** ecosystem-relations §2 cites 'README.md:240' and 'analysis/fbhfs-patent.md:55' for Inspira-X and '§1 README.md:237' for the patent table → **В репозитории:** Actual README.md:240 is RU PII text; patent table is README:142 and :274; Inspira-X is README:146,151,277; fbhfs-patent Inspira row is :59 (:55 is blank) (`S/analysis/ecosystem-relations.md:96`) → **Поправка:** Stale line references inside the repo. Fix the references in ecosystem-relations (§1, §2) before anything cites them.
+- **Было:** ecosystem-relations §4: Pavlov 'cited 10+ times in theory-foundations §1' → **В репозитории:** theory-foundations.md mentions Pavlov on 2 lines in total (`S/analysis/ecosystem-relations.md:201`) → **Поправка:** Repo overstates the count. Correct it to the actual count (2 lines).
+- **Было:** dossier: 'graph/fragments/*.py и *_kumu.json отсутствуют в sparse-клоне' → **В репозитории:** Full clone has them; committed JSON rebuilds identically (43/54, 0 orphans, 0 dangling) (`S/graph/fragments/platform-constellation.py:5`) → **Поправка:** Memory dossier is stale about the graph files. Graph is present and reproducible; update the 'не прочитано' section.
+- **Было:** hyperbolic-platform dossier: 'Инспира-X / DAAT' and memory daat-crystal entity: bundle component and AI-layer edges → **В репозитории:** ecosystem-relations §5 says memory already has these edges; memory daat-crystal.md has inspira-x and asrp-drift edges (verified) (`S/analysis/ecosystem-relations.md:257`) → **Поправка:** Consistent: memory's daat-crystal entity does carry the bundle and AI-layer edges. The repo's own text still lacks them; that is a repo gap, not a memory gap.
+
 
 ## Расхождения с памятью
 - Память: FBHFS «РАЗРЕШЕНО 2026-07-14 … Экспертиза по существу» по кабинету Kazpatent (`maps/clusters/rnd.md:211`–`:212`). Репо: по-прежнему «TO VERIFY» и «UNRESOLVED» (`sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:19`, `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:25`) — репо отстаёт от памяти; память опирается на более сильный источник.

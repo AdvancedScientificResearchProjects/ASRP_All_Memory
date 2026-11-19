@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 Репозиторий — спецификация и аудит (не рабочая платформа) проекта ASRP.art: предложенной исследовательско-реестровой платформы, которая регистрирует произведения искусства и проверяет гипотезу: может ли произведение вызывать у независимых зрителей частичное воспроизведение измеримых параметров состояния сознания создателя (`sources/research-hub/studies/axionetic-art/README.md:14-28`). Проверка разделена на Вопрос A (воспроизводимый артефакт-специфичный ответ зрителя против контролей) и Вопрос B (ассоциация создатель—зритель, только после A) (`README.md:89-98`). Вокруг этого описаны паспорт произведения, слой доказательств, рыночная аналитика и опциональный маркетплейс/NFT. Репозиторий прямо называет гипотезу «unvalidated research hypothesis» и подчёркивает, что нулевые и неподтверждённые исходы — валидные результаты (`README.md:25,34`). Эмпирических данных, одобрения этики и пререгистрации нет.
 
@@ -95,6 +97,84 @@ updated: 2026-11-19
 - Rebis — в репозитории не упомянут (0 попаданий по EN/RU).
 - Цели (target, не партнёры): Saatchi Art, Artsy, Artnet как «Listing integration» (план) — `TECHNICAL_SPECIFICATION.md:224`; Christie's/Sotheby's — только как рыночные данные, не партнёры — `docs/executive/EXECUTIVE_SUMMARY.md:50-51`. M9 «Gallery pilot — Partner workflow trial» — не начат — `docs/roadmap/IMPLEMENTATION_ROADMAP.md:21`.
 - Партнёрский патент RU 2848137 C1 (Neurosputnik LLC; изобретатель Bernadott/Bernadotte) — кандидат «core technology dependency»; права неизвестны — `PARTNER_PATENT_ANALYSIS.md:27-28,114`.
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`a9c37f2e`; указатель `sources/research-hub` → `27761e51`. Префикс `S/` = `sources/research-hub/studies/axionetic-art/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @a9c37f2e»). Входные данные: `materials/harvest/deep/axionetic-art.json` (не канон).
+
+ASRP.art is a specification and audit repository for a proposed art-registry and research platform that would test, under preregistered controls, whether artworks evoke reproducible viewer responses and whether these relate to measurable creator-state features. The hypothesis is unvalidated: there is no experimental data, ethics approval or preregistration, and only a synthetic-only local registry demo exists as code. Related Kazakhstan patent applications (filed by individual applicants) are at mixed stages: one in substantive examination, two deemed withdrawn; none is a granted patent.
+
+### Доказано (есть в репозитории)
+
+- Repo itself calls the hypothesis unvalidated (`S/README.md:25`)
+- Repo states null/confounded outcomes are valid findings (`S/README.md:34`)
+- Independent skeptic review: no ASRP empirical data, ethics approval, preregistration or replication (`S/reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md:22`)
+- A bounded synthetic local registry demo exists (code, not a production platform) (`S/README.md:41`)
+- Registry code is synthetic-only (`S/src/asrp_art_app/service.py:1`)
+- Demo service runs as synthetic-only (`S/src/asrp_art_app/__main__.py:31`)
+- Passport examples are placeholders, not real artist data or results (`S/docs/product/PASSPORT_EXAMPLES.md:7`)
+- Patent chain KZ 327274 deemed withdrawn 2025-03-14 (not a granted patent) (`S/docs/patents/ASRP_ART_PATENT_FAMILY.md:13`)
+- KZ 380648: substantive examination in progress; formal exam passed 2025-09-17 (`S/docs/patents/ASRP_ART_PATENT_FAMILY.md:14`)
+- KZ 380648 accelerated examination denied 2025-09-24 (`S/docs/patents/ASRP_ART_PATENT_FAMILY.md:14`)
+- PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (Art. 14(3)) (`S/docs/patents/ASRP_ART_PATENT_FAMILY.md:15`)
+- Registry applicants of the KZ applications are individuals, not the company (`S/data/registries/PATENT_REGISTRY.csv:2`)
+- A filing is not evidence the claimed effect is true or granted (`S/docs/science/CLAIMS_EVIDENCE_MATRIX.md:7`)
+- 2025 market total $59.6B etc. are verified external facts (Art Basel & UBS 2026), not ASRP results (`S/README.md:177`)
+- Scientific registry has 21 Crossref-verified references (row count 21 confirmed) (`S/data/registries/PROJECT_STATUS.csv:8`)
+- Four publication PDFs are archived with SHA-256 (`S/data/registries/PUBLICATION_ARCHIVE.csv:3`)
+- Earliest located related record is an unattributed 2020 Telegra.ph text, metaphysical framing (`S/docs/patents/PATENT_TIMELINE.md:41`)
+
+### Заявлено, но не доказано
+
+- Viewer responses may relate to creator-state features (research hypothesis only) (`S/docs/science/CLAIMS_EVIDENCE_MATRIX.md:14`)
+- Artwork-specific viewer response beyond matched controls - unvalidated (`S/docs/science/CLAIMS_EVIDENCE_MATRIX.md:13`)
+- State-of-consciousness transfer/reproduction - not claimed as fact (`S/docs/executive/EXECUTIVE_SUMMARY.md:18`)
+- Neurodata determining artwork value - not supported, excluded from MVP (`S/docs/executive/EXECUTIVE_SUMMARY.md:19`)
+- That the patent covers the system - uncertain (`S/docs/executive/EXECUTIVE_SUMMARY.md:20`)
+- EXP-001 is a draft design, not a preregistration, not ethics-approved (`S/docs/experimental-design/ASRPART-EXP-001.md:7`)
+- EXP-001 deliberately sets no EEG metric or effect threshold (`S/docs/experimental-design/ASRPART-EXP-001.md:11`)
+- Certified Expert Evaluator: designed only, no certifications exist (`S/docs/product/CERTIFIED_EXPERT_EVALUATOR.md:7`)
+- Biophotonic channel: no prototype, no validation, not EEG-equivalent (`S/docs/integrations/BIOPHOTONIC_NEUROINTERFACE.md:9`)
+- KAPUSTA ledger integration is a contract, not live (`S/docs/integrations/KAPUSTA_INTEGRATION.md:14`)
+- Economic model is scenarios, not forecasts (`S/docs/business/ECONOMIC_MODEL.md:7`)
+- Usage rights of ASRP.art to RU 2848137 method undocumented (`S/docs/governance/OPEN_QUESTIONS.md:27`)
+- Legacy spec claims 'Consciousness States backed' currency and UAP bridge; canonical layer marks out of scope (`S/TECHNICAL_SPECIFICATION.md:43`)
+
+### Статус сейчас
+
+- Repo status badge: Specification + Audit (`S/README.md:7`)
+- Human research BLOCKED (ethics, protocol freeze, device feasibility) (`S/README.md:81`)
+- Human-research readiness: no ethics approval, no protocol freeze (`S/data/registries/PROJECT_STATUS.csv:25`)
+- Patent position partially verified; counsel review required (`S/README.md:83`)
+- Raw evidence corpus (8 files) kept out of Git pending rights/consent review (`S/README.md:216`)
+- Platform: 54 of 55 unit tests pass in clean snapshot on macOS (1 lock test fails: test_single_writer_lock_blocks_second_owner) (`S/tests/unit/test_codex_host_runner.py:133`)
+- Many founder/counsel decisions still open (OQ-023..OQ-053) (`S/docs/governance/OPEN_QUESTIONS.md:33`)
+- Presentation video is a concept illustration, not recordings of a working system (`S/assets/video/README.md:7`)
+- README says last reviewed October 2026; main HEAD adds video 2026-11-17 (`S/README.md:230`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[neiry]] — упоминает: legacy spec lists as native; integration task is Todo (`S/TECHNICAL_SPECIFICATION.md:191`: «| **Neiry Headband Pro** | EEG |»)
+- [[saatchi]] — упоминает: planned listing integration, not partnership (`S/TECHNICAL_SPECIFICATION.md:224`: «| **Online Art** | Artsy, Saatchi Art, Artnet | Listing integration |»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** Dossier: data/, schemas/, tools/, src/ are ABSENT (sparse clone); platform not implemented; 275 text files read. → **В репозитории:** Main has 412 tracked files incl. 17 data CSVs + 8 market CSVs, 2 JSON schemas + 12 examples, tools/ (27 scripts), automation/, src/asrp_art_app (stdlib HTTP+SQLite synthetic registry), 55 tests. Platform production NOT implemented, but a synthetic demo is code. (`S/README.md:41`) → **Поправка:** Rewrite 'Данные и артефакты' and 'Результаты': add synthetic demo + schemas validated (2 valid/12 invalid examples) + registries; keep 'no empirical data'.
+- **Было:** Dossier: raw_data/ absent; 'results: no data anywhere'. → **В репозитории:** Registries now readable: RAW_OBJECT_REGISTRY 9 rows (9 object ids incl. one byte-identical duplicate pair = 8 unique files, matches README), PUBLICATION_ARCHIVE 4 PDFs hashed, SCIENTIFIC_REFERENCES 21 rows, PATENT_REGISTRY 5 rows, MARKET_METRICS 33 rows, REQUIREMENTS_REGISTRY 50 rows. (`S/README.md:216`) → **Поправка:** Note 9 ids = 8 unique files (Fregat duplicate pair); cite registry counts.
+- **Было:** Dossier: Rebis mentioned 0 times in repo (EN/RU text). → **В репозитории:** Rebis appears once, inside the 2026 BCI review PDF (a device in the survey list), nowhere in text; Neiry appears 19x in that PDF and in NEUROINTERFACE_REGISTRY.csv. Still no partnership documented. (`S/data/registries/ECOSYSTEM_DEPENDENCIES.csv:8`) → **Поправка:** Say 'Rebis only as a surveyed device inside BCI review PDF; no partner role'; keep Neiry as vendor-only.
+- **Было:** Dossier: 'Платформа... Neiry measures viewer impact' (memory entity) → **В репозитории:** Repo: no measurements of any viewer exist; Neiry only 'Native' device row in legacy TECHNICAL_SPECIFICATION and INT-001 'Integrate Neiry SDK' Todo. (`S/TECHNICAL_SPECIFICATION.md:191`) → **Поправка:** Downgrade memory entity asrp-art Neiry statement to 'planned device, integration Todo'.
+- **Было:** Dossier: 'Фаза III идёт' / status as of Oct 2026 only. → **В репозитории:** Main HEAD a9c37f2 (2026-11-17) adds a 1920x1080 80s presentation video via Git LFS (pointer only locally, 44,312,270 bytes) with README EN/RU stating it is a concept illustration; origin/author 'TO VERIFY'. Dossier does not mention the video. 143 commits since 2026-03-23. (`S/assets/video/README.md:7`) → **Поправка:** Add video + 143-commit/Nov-2026 timeline to dossier.
+- **Было:** Dossier: first patent filing 'KZ 2024/0998.1' and PCT 'active' status were corrected; dossier lists PCT as withdrawn. → **В репозитории:** Repo is internally inconsistent: ECOSYSTEM_DEPENDENCIES.csv labels the axionetic patent repo 'KZ 2025/1097.1 core patent / SUBSTANTIVE EXAMINATION' while 1097.1 is the biophotonic application and the axionetic family is KZ 2025/0592.1 (380648). (`S/data/registries/ECOSYSTEM_DEPENDENCIES.csv:2`) → **Поправка:** Memory should key on PATENT_REGISTRY.csv, not ECOSYSTEM_DEPENDENCIES.csv, for KZ 380648; flag the registry error upstream.
+- **Было:** Dossier: applicant is the organisation (TOO PNIR, BIN as 'applicant and fee payer'). → **В репозитории:** PATENT_REGISTRY applicants are three individuals; TOO PNIR appears only as fee payer; PCT applicants 'not verified'. Consistent with owner ruling (individual applicants). (`S/data/registries/PATENT_REGISTRY.csv:4`) → **Поправка:** Change dossier 'организация-заявитель' to 'плательщик пошлин (TOO PNIR); заявители — физлица'.
+- **Было:** Dossier: Kaplan 2024 closed as YouTube podcast; 'DOI Pending' for GMS paper. → **В репозитории:** Same legacy DB; its own header says entries need independent verification. Registry PUBLICATION_ARCHIVE gives external_original 'NOT LOCATED' for 3 of 4 publications. (`S/data/registries/PUBLICATION_ARCHIVE.csv:2`) → **Поправка:** Add: only the BCI review has an external URL (ResearchGate); other three exist only as PDFs in docs/.
+- **Было:** Dossier: 'SPR' not found in repo (agree); memory entity calls ASRP.art 'Neurophysiological art valuation (SPR)'. → **В репозитории:** Repo: 0 hits for SPR; title is 'Axionetic Sensing Reactions Platform in Art'; value-from-neurodata explicitly excluded. (`S/docs/executive/EXECUTIVE_SUMMARY.md:19`) → **Поправка:** Already tracked as claims-ledger C17; keep.
+- **Было:** Dossier: patent number KZ 37070 not discussed. → **В репозитории:** Repo never mentions KZ 37070 (only KZ 327274, 380648, 412362 PCT, 413554, 2025/0914.1 (399693), 2025/1097.1). (`S/docs/integrations/INSPIRA_X_INTEGRATION.md:22`) → **Поправка:** No action; do not attach 37070 to ASRP.art.
+- **Было:** Dossier: ASRP.art 'closed Phase II, Phase III in progress'. → **В репозитории:** Branch origin/archive/ASRP.art-20261010-dirty is a snapshot of the OLD layout (255 files, merge-base bb8c297, 1 extra commit touching docs/README.md and docs/README.ru.md by +7 lines each); main is restructured (162 files deleted/206 modified relative to it). (`S/docs/governance/OPEN_QUESTIONS.md:63`) → **Поправка:** Record that the archive branch is pre-restructure; no unique content beyond 14 README lines.
+
 
 ## Расхождения с памятью
 - Память: «ASRP.art — Neurophysiological art valuation (SPR)» и «SPR (Sensing Platform of Reactions)» — `maps/entities/asrp-art.md:19`; `maps/overview.md:86`. Репо: расшифровка «Axionetic Sensing Reactions Platform in Art», аббревиатуры SPR нет (0 вхождений); «Neurodata → objective value» — «NOT SUPPORTED — excluded from MVP» (`docs/executive/EXECUTIVE_SUMMARY.md:19`). Оценка по нейроданным репозиторием не заявляется; «SPR-certified» состояния — это формулировка сайта/ecosystem-map, не репо.
