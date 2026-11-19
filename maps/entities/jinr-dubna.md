@@ -50,5 +50,14 @@ updated: 2026-07-11
 - `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/images/5xncpqpjrevieduzp-owk-1920x1080/metadata.yaml` (статьи ASRP.media) ×3
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Dubna against or together with Area S4 (EG & G and its successors), as one of the element…](../../sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/) — media, интервью
+- [How I found my way home or events that change us forever—part seven](../../sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/) — school, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

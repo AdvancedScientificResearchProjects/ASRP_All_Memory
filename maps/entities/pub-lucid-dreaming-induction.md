@@ -68,5 +68,13 @@ updated: 2026-11-19
 - `sources/research-hub/reports/banchenko-lucid-dreaming-induction/images/fig-01-testing-state-of-participants/metadata.yaml` (публикации и исследования) ×3
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. H…](../../sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/) — media, цитирует
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

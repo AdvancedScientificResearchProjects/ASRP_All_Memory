@@ -56,5 +56,16 @@ updated: 2026-11-19
 - `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/` (статьи ASRP.media) ×4
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [A chance shared dream led to a unique study of lucid dreaming. The personal story of Prof…](../../sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/) — media, упоминает
+- [Anthropology of Dreams: Alexis Karkotis' scientific research on the mystical world of luc…](../../sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/) — media, упоминает
+- [Exiting the "sandbox." Secrets of the world of dreams revealed by the renowned author of…](../../sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/) — media, упоминает
+- ["It's as if you become a superhuman with super vision and a sense of the world." An unusu…](../../sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/) — media, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -41,3 +41,13 @@ whenever one fits; otherwise a plain Name. Cover EVERY document in your corpus l
 relevant still gets a row with empty arrays). Write valid JSON (validate with `python3 -m json.tool`).
 Your final message: 10 lines max — counts (docs, relations, candidates) and the 5 most important
 cross-document patterns.
+
+## Material links (`material-links-<project>-*.json`)
+
+Отдельный вид записей — связи МАТЕРИАЛОВ (статей) двух уровней: 1) внутри проекта (серия, перевод, тема, взаимные
+ссылки статей); 2) между проектами (статья → курс / исследование / патент / сущность). Формат одной статьи:
+`{slug, title, langs, kind, index, summary, series: {id, title, part} | null, translation_of, theme,
+internal_refs: [{slug, quote, quote_file}], links: [{level: course|study|patent|entity, target, rel, quote, quote_file, note}]}`;
+верхний уровень — `{corpus, articles, notes, cross_corpus}`. Каждая связь несёт ДОСЛОВНУЮ цитату (5–25 слов) из
+файла статьи: `scripts/gen-material-links.py` ищет её точным поиском и не публикует связь без совпадения.
+Выход — `maps/articles/` и блок «Статьи школы и СМИ об этом» на страницах досье и сущностей.

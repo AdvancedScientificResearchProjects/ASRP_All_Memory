@@ -45,5 +45,13 @@ updated: 2026-07-11
 - `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×2
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [You Have the Right](../../sources/knowledge/arcanum12th-documents/documents/you-have-the-right/) — school, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

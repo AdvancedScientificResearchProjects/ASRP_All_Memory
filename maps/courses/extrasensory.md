@@ -80,3 +80,20 @@ updated: 2026-11-19
 ## Что не прочитано
 
 Уроки (40 × ru/en, ~178 файлов contents) — только структура и цитаты из ревью; транскрипты `knowledge/transcripts/`, `knowledge/research/` (160 источников), `reports/session55|63`, `docs/reviews/2026-10-26/01-13` (кроме SYNTHESIS), `knowledge/documents/denis-drafts/`, `.asrp/`. Папка весит больше (PDF в private-only/ и `Errors/` не клонированы).
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [“For the Chosen Ones” or does “Magic” really exist — Part One](../../sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/) — school, упоминает
+- [How to become a successful person or what am I doing wrong](../../sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/) — school, продвигает
+- [“I See You” is an ancient greeting among one of the African peoples, namely the Zulus](../../sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/) — school, продвигает
+- [Знай свою “Касту” (Know Your “Caste”)](../../sources/knowledge/arcanum12th-documents/documents/know-your-caste/) — school, продвигает
+- [Market of Magical forms, objects, and technologies](../../sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/) — school, упоминает
+- [Secret spell known to all USSR citizens from TV screens](../../sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/) — school, упоминает
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](../../sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/) — school, упоминает
+- [What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second…](../../sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/) — school, упоминает
+- [Why would an eagle need binoculars if it won't even look at a hummingbird, or how officia…](../../sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/) — school, продвигает
+- [You Have the Right](../../sources/knowledge/arcanum12th-documents/documents/you-have-the-right/) — school, продвигает
+<!-- materials:end -->

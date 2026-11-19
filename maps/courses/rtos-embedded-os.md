@@ -59,3 +59,12 @@ updated: 2026-11-19
 ## Что не прочитано
 - Читались course.yaml, структура, wc и .asrp-метаданные; тексты уроков — только по заголовкам и wc.
 - Submodules/CLI отсутствуют.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brillian…](../../sources/knowledge/arcanum12th-documents/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/) — school, фрагмент курса
+- [TRON - Япония, 1980‑е: рождение ОС, опередившей своё время](../../sources/knowledge/arcanum12th-documents/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/) — school, фрагмент курса
+<!-- materials:end -->

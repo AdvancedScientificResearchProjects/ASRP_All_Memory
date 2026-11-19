@@ -67,3 +67,22 @@ updated: 2026-11-19
 ## Что не прочитано
 
 Читались: README, course.yaml, safety, school-context (частично), open-questions, один урок M4 (начало); остальные 9 уроков — только заголовки и размер; `deep-research/sources.yaml`, `research/artifacts-course-references.md`, `.asrp/commands/*`; submodule arcanum12th-documents отсутствует в sparse-клоне.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Artifacts / Amulets—manufacturing and usage technologies—course fragment](../../sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/) — school, фрагмент курса
+- [“For the Chosen Ones” or does “Magic” really exist — Part One](../../sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/) — school, упоминает
+- [“I See You” is an ancient greeting among one of the African peoples, namely the Zulus](../../sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/) — school, продвигает
+- [Знай свою “Касту” (Know Your “Caste”)](../../sources/knowledge/arcanum12th-documents/documents/know-your-caste/) — school, упоминает
+- [Магические технологии—часть первая (Magical technologies—part one)](../../sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/) — school, фрагмент курса
+- [Market of Magical forms, objects, and technologies](../../sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/) — school, фрагмент курса
+- [Secret spell known to all USSR citizens from TV screens](../../sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/) — school, упоминает
+- [The seductive mummy, or there would be no happiness, if not for happiness helped](../../sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/) — school, продвигает
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](../../sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/) — school, фрагмент курса
+- [Totem or “Magical Animal of Power”](../../sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/) — school, фрагмент курса
+- [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lec…](../../sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/) — school, упоминает
+- [What Covid-19 taught me or how Magic and creating courses helped me survive at the height…](../../sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/) — school, продвигает
+<!-- materials:end -->

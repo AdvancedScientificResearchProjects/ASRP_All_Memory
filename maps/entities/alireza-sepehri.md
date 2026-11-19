@@ -45,5 +45,13 @@ updated: 2026-07-11
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [ASRP.art: Awakening art or how a dream becomes the soul of the canvas](../../sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/) — media, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

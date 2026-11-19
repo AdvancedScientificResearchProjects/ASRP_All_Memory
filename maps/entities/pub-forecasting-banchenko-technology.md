@@ -68,5 +68,13 @@ updated: 2026-07-11
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Docling in Working with Texts, Languages, and Knowledge](../../sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/) — school, цитирует
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

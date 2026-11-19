@@ -64,3 +64,14 @@ _Ручная entity-страница (не из граф-seed): создана 
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×3
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Hyperbolic Fields and the Pyramids of Giza: How Ancient Civilizations Influenced Time and…](../../sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/) — media, популярно излагает
+- [From the 'dark side of the force' to the light of knowledge of the new era: interview wit…](../../sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/) — media, упоминает
+- [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras)…](../../sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/) — school, упоминает
+- [Time as Medicine: Prospective ASRP Research in Biomedicine](../../sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/) — school, упоминает
+<!-- materials:end -->

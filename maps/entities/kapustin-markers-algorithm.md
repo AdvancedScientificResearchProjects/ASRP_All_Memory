@@ -64,3 +64,11 @@ _Ручная entity-страница (не из граф-seed): создана 
 - `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml` (публикации и исследования) ×2
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. H…](../../sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/) — media, упоминает
+<!-- materials:end -->

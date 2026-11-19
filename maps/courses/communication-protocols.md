@@ -59,3 +59,11 @@ updated: 2026-11-19
 ## Что не прочитано
 - Не читались: тексты уроков, knowledge/research, deep-research sources.
 - Submodules/CLI отсутствуют.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Communication Protocols: The Language of Electronic Devices](../../sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/) — school, фрагмент курса
+<!-- materials:end -->

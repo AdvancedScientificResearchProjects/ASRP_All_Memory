@@ -59,3 +59,11 @@ updated: 2026-11-19
 ## Что не прочитано
 - Не читались: knowledge/deep-research/sources.yaml (~560 строк), research-references, safety, большинство уроков (читан только урок 1).
 - Submodules и CLI отсутствуют в клоне.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../../sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/) — school, фрагмент курса
+<!-- materials:end -->

@@ -59,3 +59,11 @@ updated: 2026-11-19
 ## Что не прочитано
 - Тексты уроков не читались, только заголовки и wc; knowledge/safety и research не открывались.
 - Submodules/CLI отсутствуют.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [RS Latch Explained: How the Simplest Memory Element Works](../../sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/) — school, фрагмент курса
+<!-- materials:end -->
