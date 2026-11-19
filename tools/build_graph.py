@@ -150,7 +150,7 @@ def main():
                 nodes[aid] = {"id": aid, "group": "article", "label": short(a.get("title", a["slug"])),
                               "label_ru": short(a.get("title", a["slug"])), "type": "article", "kind": str(a.get("kind") or ""),
                               "cluster": "", "status": "", "path": rel(f), "updated": "",
-                              "theme": a.get("theme") or "", "summary": short(a.get("summary", ""), 240)}
+                              "theme": a.get("theme") or "", "corpus": "media" if "media" in os.path.basename(f) else "school", "summary": short(a.get("summary", ""), 240)}
             for l in a.get("links", []):
                 pref = {"study": "study", "patent": "patent", "course": "course"}.get(l.get("level"))
                 t = resolve(l["target"], pref)
@@ -159,6 +159,30 @@ def main():
                     continue
                 n_link += 1
                 add_edge(aid, t, "material", l.get("rel", ""), "%s (%s)" % (rel(f), l.get("quote_file", "")), l.get("quote", ""))
+
+    # derive a cluster where the page has none: dossier -> cluster of the entity it links to (most common);
+    # article -> its corpus (school = education, media = media); entities without a cluster stay empty
+    from collections import Counter
+    for nid, n in nodes.items():
+        if n["cluster"] or n["group"] not in ("study", "patent-dossier", "course"):
+            continue
+        votes = Counter()
+        for e in edges.values():
+            if e["kind"] == "cluster":
+                continue
+            other = e["target"] if e["source"] == nid else e["source"] if e["target"] == nid else None
+            if other and nodes[other]["group"] == "entity" and nodes[other]["cluster"]:
+                votes[nodes[other]["cluster"]] += 1
+        if votes:
+            n["cluster"] = votes.most_common(1)[0][0]
+            n["cluster_derived"] = True
+    for nid, n in nodes.items():
+        if n["group"] == "article" and n.get("corpus"):
+            n["cluster"] = {"media": "media"}.get(n["corpus"], "education")
+            n["cluster_derived"] = True
+    for nid, n in nodes.items():
+        if n["cluster"] and n["cluster"] in clusters and n.get("cluster_derived") and n["group"] != "article":
+            add_edge(nid, "cluster:" + n["cluster"], "cluster", "in cluster (derived)", n["path"] + " (derived from linked entities)")
 
     # drop edges to unresolved nodes already skipped; compute degree
     elist = list(edges.values())
