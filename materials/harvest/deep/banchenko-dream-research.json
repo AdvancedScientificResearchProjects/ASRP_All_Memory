@@ -1,0 +1,572 @@
+{
+ "study": "banchenko-dream-research",
+ "repo": "Banchenko_Dream_Research_Study",
+ "commit": "c2e0316fd0a8cebf44bf4015de79d009f0791efc",
+ "story": {
+  "what": "Banchenko_Dream_Research_Study is a private track-hub that serves as the 'methodological foundation' of ASRP's dream-research programme: Track 1 (Banchenko Algorithm, lucid-dream induction, JBN 2023) is the precondition for Track 2 (mnemonic dream synchronization, 8 people / 366 dreams, AI matching by the Kapustin model, IIMJ 2024), and Track 3 (Banchenko-Market NFT funding model, Moscow Economic Journal 2023, full text missing) is the proposed funding layer. It exists to answer: can waking-state group synchronization change dream content / lucid frequency, and can an AI model match dream elements; and to position Arcanum12th (bot + education) as the shared data spine under GFS/GMS. It feeds: the sibling GFS and GMS studies (by the repo's own claim), the unconfirmed 'Banchenko-Technology Set' Kazpatent bundle, and the Arcanum12th product/course funnel. It depends on: three external-venue papers, Telegram-kept diaries, an unpublished AI model, and an Arcanum12th pipeline for which no corpus/code is committed. Thread dream research -> Arcanum12th bot -> GMS/GFS -> forecasts: only the first hop (the papers and the AI-model description) is documented with primary material in this repo; the later hops are registry/README assertions, and the hub explicitly declines to analyse the forecasting paper.",
+  "proven": [
+   {
+    "claim": "Track 2 analysed 366 dreams between 2023-05-05 and 2023-07-30 (paper p.7-8, extracted text).",
+    "file": "pdf-text/sync.txt:598",
+    "quote": "Total number of analyzed dreams: 366"
+   },
+   {
+    "claim": "Paper reports 164 dreams before and 202 after synchronization (+23%).",
+    "file": "pdf-text/sync.txt:732",
+    "quote": "Total number of dreams for all participants is 164 in the period"
+   },
+   {
+    "claim": "Lucid-dream count fell 62 -> 48; the paper itself says synchronization does not increase LDs. Paper labels this -33%; arithmetic is about -23% (flag).",
+    "file": "pdf-text/sync.txt:735",
+    "quote": "2. Total number of lucid dreams (LDs) for all team members is"
+   },
+   {
+    "claim": "Only 4 of 8 kept journals regularly and 5 attended viewings regularly (Figure 1 of paper): thin, uneven data.",
+    "file": "pdf-text/sync.txt:533",
+    "quote": "Number of participants regularly keeping dream journals: 4."
+   },
+   {
+    "claim": "Authors themselves state the small-n limitation.",
+    "file": "pdf-text/sync.txt:1166",
+    "quote": "There is a limitation of the study due to the number of subjects."
+   },
+   {
+    "claim": "Paper declares no funding - Track 3 market is not a funder of Track 2.",
+    "file": "pdf-text/sync.txt:1168",
+    "quote": "No funding was received for this research."
+   },
+   {
+    "claim": "Track 1 empirical base is 18 volunteers (PDF p.4), not stated anywhere in the repo's own .md synthesis.",
+    "file": "pdf-text/ld.txt:359",
+    "quote": "For the study, a group of 18 volunteers (6 men and 12 women) of dif-"
+   },
+   {
+    "claim": "Attrition 18 -> 11 -> 7 completers; '90%' / '10%' are shares of a very small group.",
+    "file": "pdf-text/ld.txt:459",
+    "quote": "Of the remaining 11 participants, 7 completed the project with"
+   },
+   {
+    "claim": "90% improved sleep/vividness is self-report in the paper.",
+    "file": "pdf-text/ld.txt:586",
+    "quote": "Figure 4 shows the following trend: 90% of the participants experi-"
+   },
+   {
+    "claim": "All three DOIs were matched to title/journal in Crossref on 2026-07-11 (metadata.yaml:33/42/51).",
+    "file": "metadata.yaml:33",
+    "quote": "Verified via Crossref 2026-07-11: title/journal match"
+   },
+   {
+    "claim": "Repo itself proves the Arcanum12th pipeline has no committed corpus/dataset/code - only registry-level descriptions.",
+    "file": "analysis/data-pipeline-arcanum12th.md:5",
+    "quote": "**no own corpus, dataset, or code in git**"
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "Arcanum12th (bot+education) is the data input of all three tracks. Not shown by the papers: JBN paper never mentions Arcanum12th; Track 3 is a model paper without data; Track 2 says diaries were kept in Telegram.",
+    "file": "README.md:76",
+    "quote": "Data input for all three tracks is the **Arcanum12th pipeline** (dream-journal bot + education"
+   },
+   {
+    "claim": "arcanum12th-education supplies raw bio-data (genetics/EEG/GSR/ANS) feeding GFS/GMS - registry-level claim, no dataset or code in repo.",
+    "file": "analysis/data-pipeline-arcanum12th.md:36",
+    "quote": "ANS (autonomic nervous system) signals. It **feeds the sibling"
+   },
+   {
+    "claim": "The same Kapustin Markers algorithm is reused in GFS - asserted, code unpublished, GFS repo calls it conceptual (per memory dossier).",
+    "file": "analysis/data-pipeline-arcanum12th.md:61",
+    "quote": "layer. Within Track 2 it performs AI-assisted matching of dream elements; the **same** algorithm"
+   },
+   {
+    "claim": "GFS forecasting stands on dream-sync methodology + Kapustin Markers; the forecasting paper is deliberately not analysed here.",
+    "file": "analysis/cross-track-synthesis.md:67",
+    "quote": "forecasting built on the Kapustin Markers Algorithm and the"
+   },
+   {
+    "claim": "Kapustin model code is unpublished, so the AI-matching result (objects identified well) cannot be independently checked.",
+    "file": "dream-synchronization/analysis/MASTER_dream-synchronization.md:44",
+    "quote": "The Kapustin model **code is unpublished**"
+   },
+   {
+    "claim": "Paper claims the algorithm can 'artificially attract dreams with matching markers' - a capability claim with no evaluation in the paper.",
+    "file": "pdf-text/sync.txt:672",
+    "quote": "artificially attract dreams with"
+   },
+   {
+    "claim": "Paper concedes diary-keeping/recall training may explain the change in dream content - causal 'synchronization -> dreams' is not isolated (no control group).",
+    "file": "pdf-text/sync.txt:714",
+    "quote": "the potential impact of dream recall training and an increase in"
+   },
+   {
+    "claim": "Mechanism (electromagnetic fields, Schumann resonance, 'dreaming cells' of 7) is hypothesis, not tested.",
+    "file": "pdf-text/sync.txt:60",
+    "quote": "it's suggested that electromagnetic fields may serve as mediators in intercellular"
+   },
+   {
+    "claim": "Universal effectiveness of Banchenko Algorithm; paper itself calls results possibly subjective and EEG confirmation future work.",
+    "file": "lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:63",
+    "quote": "The method is **effective independent of geography, health, or predisposition**."
+   },
+   {
+    "claim": "Paper concedes results may be subjective (next line: 'also be considered subjective').",
+    "file": "pdf-text/ld.txt:676",
+    "quote": "showed high efficiency and produced positive results, but they can"
+   },
+   {
+    "claim": "Market funds the 'states' corpus of Tracks 1-2 - a model; no evidence in repo that any funding mechanism operates (paper text not preserved).",
+    "file": "banchenko-market-economics/analysis/MASTER_banchenko-market.md:123",
+    "quote": "Track 3 is the **funding layer**: it monetizes the outputs of Tracks 1"
+   },
+   {
+    "claim": "NFT model (2) 'used' - abstract-level only, full text missing.",
+    "file": "banchenko-market-economics/analysis/MASTER_banchenko-market.md:67",
+    "quote": "**Marketplace with author tokens.** ← the model **used** in the Banchenko Market."
+   },
+   {
+    "claim": "A Kazpatent bundle 'Banchenko-Technology Set' is only 'understood (internally)' to cover the dream bundle; no number in repo.",
+    "file": "README.md:340",
+    "quote": "Banchenko-Market funding model), but its KZ application number is **not recorded anywhere in this"
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Patent connection flagged false; KZ number unconfirmed (owner ruling: never present KZ 37070 as granted).",
+    "file": "metadata.yaml:21",
+    "quote": "connected: false"
+   },
+   {
+    "claim": "README states no dedicated patent covers this study.",
+    "file": "README.md:335",
+    "quote": "**No dedicated patent filing covers this study.**"
+   },
+   {
+    "claim": "CONFLICT with owner ruling: repo names the company as intended patent holder; applicants are individuals.",
+    "file": "README.md:341",
+    "quote": "Intended patent holder, once confirmed: ASRP ТОО ПНИР"
+   },
+   {
+    "claim": "Track 3 paper PDF missing; synthesis is abstract-level (status partial).",
+    "file": "banchenko-market-economics/catalog/sources.md:19",
+    "quote": "Full text never preserved anywhere; only 2 figures survive."
+   },
+   {
+    "claim": "Course repo lucid-dreams-course is referenced but explicitly NOT connected to this hub.",
+    "file": "lucid-dreaming-induction/catalog/sources.md:28",
+    "quote": "`lucid-dreams-course`"
+   },
+   {
+    "claim": "Wikipedia mention is external-unverified with COI/notability risk.",
+    "file": "lucid-dreaming-induction/catalog/sources.md:37",
+    "quote": "**Wikipedia section «Алгоритм Банченко»** cites this JBN paper (2023). Status:"
+   },
+   {
+    "claim": "Press item about Track 2 has status not-found: only a self-hosted copy survives.",
+    "file": "analysis/ecosystem-relations.md:16",
+    "quote": "the original outlet was never located"
+   },
+   {
+    "claim": "Hub 'active'; Tracks 1-2 analysed, Track 3 partial; all findings preliminary.",
+    "file": "README.md:440",
+    "quote": "**Status / Статус:** Hub is active"
+   },
+   {
+    "claim": "Repo is private (corrected 2026-07-18).",
+    "file": "metadata.yaml:7",
+    "quote": "visibility: \"private\""
+   }
+  ],
+  "public_safe_summary": "This hub collects three published papers on lucid-dream induction, group dream synchronization and a blockchain funding model, with a small pilot-scale synchronization study (8 participants, 366 dreams) in which waking-state synchronization was associated with more group-related dream content but no rise in lucid dreams. The AI dream-matching model behind it is unpublished and no data or code are committed. Links to the forecasting and states-market studies are stated by the authors as a methodological foundation, not demonstrated here. No patent is confirmed for this study; findings are preliminary."
+ },
+ "links": [
+  {
+   "target_kind": "study",
+   "target": "gfs",
+   "rel": "depends-on",
+   "file": "README.md:69",
+   "quote": "The sibling studies [`Global_Forecasting_System_Study`]",
+   "note": "Repo claims GFS stands on this foundation (forecasting)."
+  },
+  {
+   "target_kind": "study",
+   "target": "gms",
+   "rel": "depends-on",
+   "file": "README.md:70",
+   "quote": "(forecasting built on these methods) and [`Global_Mental_System_Study`]",
+   "note": "Repo claims GMS (states market) stands on it."
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-forecasting-banchenko-technology",
+   "rel": "mentions",
+   "file": "analysis/data-pipeline-arcanum12th.md:64",
+   "quote": "(DOI `10.33425/2690-8077.1119`) is **not analyzed here**",
+   "note": "GFS forecasting paper referenced by link only."
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-lucid-dreaming-induction",
+   "rel": "describes",
+   "file": "README.md:139",
+   "quote": "DOI `10.15761/JBN.1000134` (Brain and Nerves, ISSN 2515-012X)",
+   "note": "Track 1 paper; induction precondition."
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-dream-synchronisation",
+   "rel": "describes",
+   "file": "README.md:168",
+   "quote": "DOI `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn`",
+   "note": "Track 2 paper (primary track)."
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-banchenko-market",
+   "rel": "describes",
+   "file": "README.md:194",
+   "quote": "DOI `10.55186/2413046X_2023_8_8_414` (Moscow Economic Journal, VAK)",
+   "note": "Track 3 paper; full text missing."
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-lucid-dreaming-induction",
+   "rel": "cites",
+   "file": "pdf-text/sync.txt:1192",
+   "quote": "Banchenko D.Y ., Burilova T.V ., Saveliev L.V et al. “Research",
+   "note": "Track 2 paper cites Track 1 paper as ref [3]."
+  },
+  {
+   "target_kind": "project",
+   "target": "arcanum12th-bot",
+   "rel": "uses-data-from",
+   "file": "analysis/data-pipeline-arcanum12th.md:21",
+   "quote": "### `arcanum12th-bot` — \"Dreams journal + biosensor data\"",
+   "note": "Claimed diary+biosensor collector; Track 2 paper says Telegram diaries."
+  },
+  {
+   "target_kind": "project",
+   "target": "arcanum12th-education",
+   "rel": "uses-data-from",
+   "file": "analysis/data-pipeline-arcanum12th.md:33",
+   "quote": "### `arcanum12th-education` — educational platform + raw bio-data",
+   "note": "Claimed raw bio-data source for GFS/GMS."
+  },
+  {
+   "target_kind": "entity",
+   "target": "kapustin-markers-algorithm",
+   "rel": "implements",
+   "file": "pdf-text/sync.txt:189",
+   "quote": "\"Arcanum12th\" is a model developed by Mikhail Kapustin",
+   "note": "Paper: Arcanum12th = Kapustin AI model, under Banchenko's direction."
+  },
+  {
+   "target_kind": "entity",
+   "target": "kapustin-markers-algorithm",
+   "rel": "describes",
+   "file": "dream-synchronization/analysis/methods-glossary.md:33",
+   "quote": "analyze the 366-dream corpus (Publication B). Author: **Mykhailo Kapustin**. The **same** algorithm",
+   "note": "Same algorithm said to be reused in GFS; code unpublished."
+  },
+  {
+   "target_kind": "entity",
+   "target": "banchenko-algorithm",
+   "rel": "describes",
+   "file": "lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17",
+   "quote": "**Banchenko Algorithm** was developed by Denis Banchenko over roughly 20 years and augmented with",
+   "note": "Induction method of Track 1."
+  },
+  {
+   "target_kind": "entity",
+   "target": "mnemonic-dream-synchronization",
+   "rel": "describes",
+   "file": "dream-synchronization/analysis/methods-glossary.md:16",
+   "quote": "## Banchenko's Mnemonic Dream Synchronization Method",
+   "note": "Sync method of Track 2."
+  },
+  {
+   "target_kind": "entity",
+   "target": "blokhin-dreaming-cell",
+   "rel": "describes",
+   "file": "dream-synchronization/analysis/methods-glossary.md:23",
+   "quote": "## Blokhin's Dreaming Cell Concept",
+   "note": "Cell concept; paper says cell = 7 members, study had 8."
+  },
+  {
+   "target_kind": "patent",
+   "target": "banchenko-technology-patent",
+   "rel": "mentions",
+   "file": "README.md:338",
+   "quote": "Kazpatent bundle informally referred to as the **\"Banchenko-Technology Set\"**",
+   "note": "Unconfirmed bundle; no KZ number."
+  },
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "mentions",
+   "file": "README.md:369",
+   "quote": "| **Fractal Biomedical System / Фрактальная биомедицинская система** | KZ 2025/1095.1",
+   "note": "Standing portfolio table; not IP basis of this study."
+  },
+  {
+   "target_kind": "patent",
+   "target": "axionetic-patent",
+   "rel": "mentions",
+   "file": "README.md:370",
+   "quote": "| **ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT",
+   "note": "Portfolio table row; PCT status is a deferred legal matter."
+  },
+  {
+   "target_kind": "patent",
+   "target": "drift-patent",
+   "rel": "mentions",
+   "file": "README.md:371",
+   "quote": "| **ASRP.drift / ПНИР.дрифт** | KZ 413554",
+   "note": "Portfolio table row."
+  },
+  {
+   "target_kind": "patent",
+   "target": "gfs-patent",
+   "rel": "mentions",
+   "file": "README.md:372",
+   "quote": "| **GFS / ГСП** | KZ 2025/1096.1",
+   "note": "Portfolio table row; GFS patent application."
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-too-pnir-kazakhstan",
+   "rel": "mentions",
+   "file": "analysis/data-pipeline-arcanum12th.md:48",
+   "quote": "Both components are licensed via **ASRP ТОО ПНИР** (BIN 240140033296, Baikonur).",
+   "note": "Licensor of Arcanum12th components; not a patent applicant."
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-blood-plasma",
+   "rel": "mentions",
+   "file": "README.md:326",
+   "quote": "| **Hyperbolic Field Blood Plasma Study / Исследование плазмы крови**",
+   "note": "Ecosystem table sibling, no dependency stated."
+  },
+  {
+   "target_kind": "study",
+   "target": "axionetic-art",
+   "rel": "mentions",
+   "file": "README.md:327",
+   "quote": "| **ASRP.art** | Art & consciousness",
+   "note": "Ecosystem table sibling."
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-gms-gfs-whitepaper",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:95",
+   "quote": "| DOI | `10.55186/2413046X_2023_8_8_414` | `10.33140/JIBF.03.01.03` (shared GMS/GFS whitepaper) |",
+   "note": "Different mechanism also called Banchenko-Market (naming collision)."
+  },
+  {
+   "target_kind": "entity",
+   "target": "body-food-system",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:54",
+   "quote": "an initial claim that **\"Body Food System\"**",
+   "note": "Attribution to GFS downgraded to unsupported."
+  },
+  {
+   "target_kind": "course",
+   "target": "lucid-dreams-course",
+   "rel": "mentions",
+   "file": "lucid-dreaming-induction/catalog/sources.md:29",
+   "quote": "`study_repo: lucid-dreams-course`",
+   "note": "Referenced course repo, NOT connected to the hub."
+  },
+  {
+   "target_kind": "course",
+   "target": "arcanum12th-education",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:49",
+   "quote": "Course card on `arcanum12th.education` (\"Lucid Dreams,\" 33 lessons / 65 students)",
+   "note": "Course card is promo only; no protocol match to Track 1."
+  },
+  {
+   "target_kind": "article",
+   "target": "press: Will synchronizing brain biorhythms allow entering a shared dream?",
+   "rel": "reports",
+   "file": "analysis/ecosystem-relations.md:9",
+   "quote": "## 1. Press \"Will synchronizing brain biorhythms allow entering a shared dream?\"",
+   "note": "Press on Track 2; outlet unconfirmed."
+  },
+  {
+   "target_kind": "article",
+   "target": "media: Blockchain, NFTs, and Science...Banchenko Market",
+   "rel": "reports",
+   "file": "analysis/ecosystem-relations.md:21",
+   "quote": "## 2. Media doc \"Blockchain, NFTs, and Science...Banchenko Market\"",
+   "note": "Restates abstract facts + promo padding."
+  },
+  {
+   "target_kind": "article",
+   "target": "media: The Banchenko Algorithm (Anna Budanova, 2023-09-15)",
+   "rel": "reports",
+   "file": "analysis/ecosystem-relations.md:34",
+   "quote": "## 3. Media doc \"The Banchenko Algorithm\" (Anna Budanova, 2023-09-15)",
+   "note": "Partial overlap with Track 1 protocol."
+  },
+  {
+   "target_kind": "article",
+   "target": "interview: You have - match!",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:75",
+   "quote": "> *\"Our current research on dream synchronization",
+   "note": "One verbatim quote corroborates Track 2 method."
+  },
+  {
+   "target_kind": "article",
+   "target": "Wikipedia: Алгоритм Банченко",
+   "rel": "mentions",
+   "file": "lucid-dreaming-induction/catalog/sources.md:37",
+   "quote": "**Wikipedia section «Алгоритм Банченко»** cites this JBN paper (2023). Status:",
+   "note": "external-unverified; COI risk."
+  },
+  {
+   "target_kind": "entity",
+   "target": "osf",
+   "rel": "cites",
+   "file": "banchenko-market-economics/analysis/MASTER_banchenko-market.md:112",
+   "quote": "Related OSF work `osf.io/3k7tn` (Banchenko Business Model NFT-funding, June 2024)",
+   "note": "Separate registry row (pub-banchenko-business-model)."
+  },
+  {
+   "target_kind": "entity",
+   "target": "pub-banchenko-business-model",
+   "rel": "mentions",
+   "file": "banchenko-market-economics/catalog/sources.md:28",
+   "quote": "| OSF | `osf.io/3k7tn` |",
+   "note": "Related OSF work, not folded into the paper."
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-science",
+   "rel": "mentions",
+   "file": "README.md:242",
+   "quote": "| **Savelyev Ivan / Савельев Иван** | Science Director & Editor-in-Chief of ASRP.science",
+   "note": "Journal editor in team table."
+  },
+  {
+   "target_kind": "product",
+   "target": "patrons",
+   "rel": "promotes",
+   "file": "README.md:28",
+   "quote": "[![💛 Support our work / Поддержать]",
+   "note": "Patron funnel badge asrp.tech/en/patrons."
+  },
+  {
+   "target_kind": "article",
+   "target": "The OA (Netflix series)",
+   "rel": "mentions",
+   "file": "pdf-text/sync.txt:617",
+   "quote": "3.1. Synchronous viewing of the TV series \"The OA\" [36] over a period of 16 days",
+   "note": "Stimulus of the synchronization experiment."
+  },
+  {
+   "target_kind": "entity",
+   "target": "global-forecasting-system dream-biosensor-pipeline/catalog/ecosystem-links.md",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:60",
+   "quote": "## 5. GFS's own `dream-biosensor-pipeline/catalog/ecosystem-links.md` §3",
+   "note": "GFS file cites the same Track 3 DOI; mutual naming-collision flag."
+  },
+  {
+   "target_kind": "entity",
+   "target": "denis-banchenko",
+   "rel": "mentions",
+   "file": "README.md:241",
+   "quote": "| **Banchenko Denis / Банченко Денис** | Program Director",
+   "note": "Corresponding author of all three papers."
+  },
+  {
+   "target_kind": "entity",
+   "target": "mykhailo-kapustin",
+   "rel": "mentions",
+   "file": "README.md:243",
+   "quote": "| **Kapustin Mykhailo / Капустин Михайло** | CTO",
+   "note": "Author of AI Dream Matching Model."
+  },
+  {
+   "target_kind": "repo",
+   "target": "research-hub",
+   "rel": "mentions",
+   "file": "dream-synchronization/raw/README.md:11",
+   "quote": "`research-hub reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf`",
+   "note": "Provenance of PDF."
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "Dossier: study's 'dream diary' data flows via arcanum12th-bot (entity page: 'Dreams journal + biosensor data -> GFS'; relations ledger 'has founding method pub-dream-synchronisation').",
+   "repo_says": "Track 2 paper: diaries were kept via the Telegram messenger, Arcanum12th is the AI analysis model; no biosensors appear in the paper. Repo data-flow diagram (diagrams/data-flow.mmd) nonetheless routes diaries -> arcanum12th-bot -> Kapustin model.",
+   "file": "pdf-text/sync.txt:607",
+   "quote": "1. Dream diaries kept by the members of the research group using the Telegram messenger during the",
+   "fix": "Entity arcanum12th-bot: state that the 2023 experiment used Telegram diaries; bot as collector is a repo/registry claim, not shown in the paper. Keep the 'bot -> GFS data' edge as claimed."
+  },
+  {
+   "dossier_says": "Dossier (study page, Расхождения): Kapustin algorithm 'reused in GFS' is not confirmed by code; mentions only that code unpublished.",
+   "repo_says": "The only citation the paper gives for Arcanum12th is ref [4] 'Banchenko A. M., Petrov A. A. Neural networks and their training' (2020) - a generic neural-network paper, not an Arcanum12th/Kapustin description. Model was trained on Period-1 dreams and evaluated on same project with no hold-out described.",
+   "file": "pdf-text/sync.txt:1196",
+   "quote": "obucheniye.” [“Neural networks and their training.”]",
+   "fix": "Add to kapustin-markers-algorithm: no published spec/code; paper's sole reference is a generic 2020 NN paper; no validation metrics (only 'objects identified well')."
+  },
+  {
+   "dossier_says": "Dossier (study page): phases 30+16+30 days vs window 2023-05-05..07-30 flagged as internal inconsistency; Track 2 described as 'before/after'.",
+   "repo_says": "The PDF resolves part of it: Period No.2 is 'from the 1st to the 30th day after the start of Synchronization' (i.e. overlaps the 16 viewing days), whereas README/MASTER say '30 days after'. Abstract says 'after the start of synchronization'.",
+   "file": "pdf-text/sync.txt:610",
+   "quote": "1.2. Period No.2 — from the 1st to the 30th day after the start of Synchronization.",
+   "fix": "Correct dossier and MASTER wording: Period 2 = 30 days from sync start, not after it ends."
+  },
+  {
+   "dossier_says": "Dossier did not read PDFs ('данные, скрипты и PDF не читались'); Track 1 n is absent from repo text; memory publication-lineage says 18 volunteers, 7 completed.",
+   "repo_says": "Confirmed in the Track 1 PDF: 18 volunteers (6 M / 12 F), 11 remaining, 7 completed; the '90%' / '10%' figures are from this small group. Also: results 'can also be considered subjective', EEG confirmation deferred.",
+   "file": "pdf-text/ld.txt:459",
+   "quote": "Of the remaining 11 participants, 7 completed the project with",
+   "fix": "Memory is right and more detailed than repo .md; add attrition 18->11->7 and 'subjective' caveat to the dossier; note repo MASTER omits n."
+  },
+  {
+   "dossier_says": "Dossier lists group-dream rise 21 -> 55 (x2.5) as measured, without lucid share.",
+   "repo_says": "Paper table: group dreams 21 (20 LDs) in period 1 vs 55 (10 LDs) in period 2 - i.e. group-featuring lucid dreams halved; also 'Number of participants regularly keeping dream journals: 4' of 8 and 5 regular viewers; Blokhin cell is defined as 7 members but 8 took part.",
+   "file": "pdf-text/sync.txt:743",
+   "quote": "1. Dreams involving the studied group as a whole or its individual",
+   "fix": "Add LD sub-count (20 -> 10), adherence (4/8 journals, 5/8 viewings) and cell-size mismatch to Track 2 dossier."
+  },
+  {
+   "dossier_says": "Entity banchenko-technology-patent: 'asrp-too-pnir-kazakhstan --[owns]-->'; repo gives ASRP ТОО ПНИР as 'intended patent holder, once confirmed'.",
+   "repo_says": "README: 'Intended patent holder, once confirmed: ASRP ТОО ПНИР (BIN 240140033296, Baikonur)'; metadata.yaml patent.connected false; no KZ number. Owner ruling 2026-11-19: applicants are individuals.",
+   "file": "README.md:341",
+   "quote": "Intended patent holder, once confirmed: ASRP ТОО ПНИР",
+   "fix": "Memory: drop 'owns' for the company on this bundle; mark repo statement as superseded by owner ruling. Do not resolve legal questions."
+  },
+  {
+   "dossier_says": "Memory publication-lineage: work 2 (Banchenko-Market) feeds [[asrp-exchange]] and [[kapusta-money]]; dossier flags this as memory inference.",
+   "repo_says": "Repo says only that Track 3 is the 'funding layer' for the Tracks 1-2 corpus and names a second, unrelated 'Banchenko-Market' mechanism in GMS (DOI 10.33140/JIBF.03.01.03); the Track 2 paper declares 'No funding was received'.",
+   "file": "pdf-text/sync.txt:1168",
+   "quote": "No funding was received for this research.",
+   "fix": "Keep inference labelled; add that no repo evidence shows the market funding anything, and that the label names two mechanisms."
+  },
+  {
+   "dossier_says": "Thread 'dream research -> Arcanum12th bot -> GMS/GFS -> forecasts' presented as a pipeline in several entity/relations rows.",
+   "repo_says": "Hub explicitly refuses to analyse forecasting and holds no data/code for the chain: 'is **not analyzed here**' for the GFS paper; Arcanum12th 'no own corpus, dataset, or code in git'. So this repo proves only the first hop (papers + AI model description); hops bot->GFS->forecasts are registry claims. GFS forecast API currently down per owner log.",
+   "file": "analysis/data-pipeline-arcanum12th.md:5",
+   "quote": "**no own corpus, dataset, or code in git**",
+   "fix": "Mark edges bot->GFS and algorithm->GFS as 'claimed by hub README, unproven here'; point forecasts evidence to the GFS repo only."
+  }
+ ],
+ "notes": [
+  "Repo has a single branch (main) plus origin/main; no other branches to list. HEAD c2e0316.",
+  "PDF quotes are from pypdf text extraction saved in work dir pdf-text/ld.txt and pdf-text/sync.txt (file path in 'file' field points there; paper page given in claim/notes). Line wraps follow PDF layout.",
+  "Track 1 PDF contains named participants and one named person's lab-test data; deliberately NOT copied into findings (PII).",
+  "Sync PDF affiliations: authors describe themselves as Founder/CEO etc. of 'Advanced Scientific Research Projects & Association of Sleep Research Projects'; Blokhin as CEO of 'Center for Neurotechnology of Sleep and Wakefulness' (external institution, not in memory).",
+  "Sync PDF p.16: 'Cubbit Theory' (Blokhin, Tsesarsky): dreaming cell = 7 members, 6 asleep + 1 lucid; study had 8 participants - cell concept not literally tested.",
+  "Sync PDF ref [4] (Banchenko A. M., Petrov A. A., 'Neural networks and their training', 2020) is the only cited basis for Arcanum12th: shared surname with corresponding author not explained; do not infer relation.",
+  "README.md still says 'Last Updated July 2026'; metadata visibility corrected 2026-07-18 but README Overview/Contact unchanged.",
+  "Binaries (not read as text beyond PDFs): graph/preview.html 54 KB, graph/libs/*.js (cytoscape etc., vendored), graph/*.json 32 KB; PNG/JPG figures: dream-synchronization/diagrams/rendered fig-01 (545 KB), fig-02 (1.1 MB), data-flow.png, study-timeline.png, blokhin-cell-topology.png; lucid-dreaming-induction rendered fig-01/02 JPG + induction-protocol-flow.png, pwb-ld-correlation.png; banchenko-market-economics rendered fig-01/02 JPG + nft-business-model-2.png. Figures not OCRed.",
+  "Memory facts consistent with repo: 366 dreams / 8 participants / 6 countries, 164->202, 62->48, 21->55, 3 DOIs, KZ number unconfirmed. Memory dossier already catches the -33% vs ~-23% arithmetic and 76 vs 87 days issues.",
+  "Not verifiable from repo: whether GFS actually consumes Arcanum12th data; GFS forecast API status (owner log: down)."
+ ]
+}

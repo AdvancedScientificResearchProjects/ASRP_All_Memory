@@ -1,0 +1,360 @@
+{
+ "study": "hyperbolic-emitter-programs",
+ "repo": "ASRP_Hyperbolic_Field_Emitter_Programs",
+ "commit": "1f792b266086e3dfaa14d7faa979bcf0f048d1f9",
+ "story": {
+  "what": "A private catalogue of audio 'field programs' (MP3/M4A, 138 files, 7h16m, 302 MiB) organised on the Tree of Sephirot (22 channels = paths = tarot arcana, 11 nodes incl. hidden DAAT, plus chakra/reference/organ/system folders), meant to be played through a hyperbolic field emitter claimed under KZ 2025/1095.1, plus a RAW_DATA archive of third-party NASA/Stanford/Jodrell Bank space-signal copies kept as intended input for a pending math pipeline. It is a content inventory and style standard (EN/RU, v6.1), not an experiment: no protocol, emitter description, signal parameters, code, session logs or results.",
+  "proven": [
+   {
+    "claim": "The repo inventories 8 active program slots and 35 reserved (43 = 22 paths + 11 nodes + 7 chakras + 3 open-ended). Counted: 90+9+24+13+1+1=138 program audio files exist on disk.",
+    "file": "README.md:129",
+    "quote": "| Active programs | 8 |"
+   },
+   {
+    "claim": "Channel 17 has 88 mp3 on disk (ffprobe sum 1h08m08s); channels 14 and 19 one file each (1h12m18s / 1h12m59s).",
+    "file": "CHANNELS/README.md:36",
+    "quote": "| CHANNEL_17 | path 17 · The Star · NETZACH → HOD | **ACTIVE** | 88 | 1 h 8 m 9 s | [open folder →](CHANNEL_17/) |"
+   },
+   {
+    "claim": "Only 3 of 22 Tree paths carry audio; DAAT-1 (9 files, 1h15m14s) is the only active sephira.",
+    "file": "docs/TREE_OF_SEPHIROT.md:54",
+    "quote": "**Active: 3 of 22 — `██░░░░░░░░░░░░░░░░░░░░` 14 %**"
+   },
+   {
+    "claim": "Organising principle: 22 channels = 22 Tree paths = tarot arcana numbers; a naming/ordering scheme, not a physical parameter.",
+    "file": "docs/TREE_OF_SEPHIROT.md:14",
+    "quote": "Path number = tarot arcanum number = channel folder number.**"
+   },
+   {
+    "claim": "Flagship checksum reproduces: shasum -a 256 of sun_sonification.wav equals the catalog value.",
+    "file": "docs/CATALOG.md:63",
+    "quote": "c2299c81ef4132c314b5a13e44af9fa6f8a4c4e733a2658df038291749f95bf8  sun_sonification.wav"
+   },
+   {
+    "claim": "RAW_DATA is declared an input archive of third-party measured data, not programs; sources cited with NASA/PDS/Stanford licence status per dataset README.",
+    "file": "RAW_DATA/README.md:18",
+    "quote": "original, as-measured form. Nothing here is a playback program — every file is **source material**"
+   },
+   {
+    "claim": "The 2026-11-10 RAW_DATA session is documented with agent-role IDs; repo itself disclaims autonomous-agent runtime.",
+    "file": "RAW_DATA/WORK_LOG.md:45",
+    "quote": "those role assignments. No autonomous-agent runtime claim is made."
+   },
+   {
+    "claim": "Licence is proprietary all-rights-reserved and disclaims medical use/efficacy; no patent right is granted by it.",
+    "file": "LICENSE.md:40",
+    "quote": "No claim of therapeutic efficacy or safety is made"
+   },
+   {
+    "claim": "Muladhara has 24 files (01.mp3, a voice announcement, removed; gap intentional); ffprobe sum 1h12m00s confirms the program README, not the catalog row (25).",
+    "file": "CHAKRAS/MULADHARA/README.md:45",
+    "quote": "Total:** 24 files · 1 h 12 m 0 s"
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "Pipeline RAW_DATA -> mathematical transform -> solar/planetary-genius channels -> programs -> emitter is declared; no code, parameters or output of the transform exists in the repo.",
+    "file": "README.md:116",
+    "quote": "Raw measured data (solar oscillations, planetary plasma waves, pulsars) → mathematical"
+   },
+   {
+    "claim": "The transformation pipeline is explicitly pending, yet 8 programs already exist; their origin (e.g. audiotarot014.mp3, 19channel.mp3) is undocumented.",
+    "file": "RAW_DATA/WORK_LOG.md:39",
+    "quote": "| Next steps | mathematical transformation pipeline (spectral analysis → channel synthesis) — pending ASRP mathematics command |"
+   },
+   {
+    "claim": "Adam Kadmon is said to normalise all other programs; no normalisation procedure is described.",
+    "file": "REFERENCE_FIELDS/ADAM_KADMON/README.md:13",
+    "quote": "baseline calibration set of 13 segments used to normalise all other programs."
+   },
+   {
+    "claim": "Solar p-mode band as base reference of the 'solar-genius channel' is a stated intended use; no channel built from it is shown.",
+    "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/README.md:52",
+    "quote": "Input artefact for the solar-genius channel: the ≈3 mHz p-mode band (audible ≈105–140 Hz after"
+   },
+   {
+    "claim": "Claim of working use as spectral alphabet; no experiment or analysis in repo.",
+    "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/STANFORD_SINGING_SUN/README.md:135",
+    "quote": "The mode-decomposed set is the working spectral alphabet for the solar-genius channel"
+   },
+   {
+    "claim": "Signal chain to an emitter is asserted; the emitter is not described anywhere in the repo (no hardware, interface, firmware).",
+    "file": "docs/PLAYBACK_GUIDE.md:13",
+    "quote": "Program file (.mp3 / .m4a) → playback device → hyperbolic field emitter (KZ 2025/1095.1) → modulated field → operator."
+   },
+   {
+    "claim": "A research protocol/session log is referenced but is not in this repo.",
+    "file": "docs/PLAYBACK_GUIDE.md:13",
+    "quote": "Session observations are logged into the research protocol."
+   },
+   {
+    "claim": "Planet correspondences are flagged as to be cross-checked against 'Avvadon system'; unresolved.",
+    "file": "docs/TREE_OF_SEPHIROT.md:72",
+    "quote": "> **Planets** — classical planetary correspondences (Golden Dawn lineage), to be cross-checked"
+   },
+   {
+    "claim": "Programs are 'intended for use' with emitters protected by KZ 2025/1095.1: an application number (patent-pending status per memory), not a granted patent; licence grants no patent right.",
+    "file": "LICENSE.md:31",
+    "quote": "intended for use with hyperbolic"
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Self-declared status; last update 10 Nov 2026 in README, content commits to 2026-11-13.",
+    "file": "README.md:136",
+    "quote": "| Status | Active Research |"
+   },
+   {
+    "claim": "README footer date predates the Egypt additions of 2026-11-12.",
+    "file": "README.md:190",
+    "quote": "**Last Updated:** 10 November 2026 ·"
+   },
+   {
+    "claim": "Pyramid folder now holds 14 audio files (4 AUDIO + 4 FREQUENCIES + 1 ambience + 5 PURE_TONES) but parent counts still say 0 / PLANNED; its own counters say 8, 4 and 10.",
+    "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:3",
+    "quote": "# EGYPT_GREAT_PYRAMID — ARCHIVED / ЕГИПЕТ_ВЕЛИКАЯ_ПИРАМИДА — АРХИВ"
+   },
+   {
+    "claim": "The same README's search conclusion (no open recording) contradicts the 4+4+1 files added the next day; provenance of the files not recorded (names look like YouTube IDs).",
+    "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:46",
+    "quote": "**Conclusion:** the audio exists in private collections and research archives but has never been"
+   },
+   {
+    "claim": "Pure-tone files are synthetic, not measurements; ffprobe: each is 10 seconds (43-55 KB), not '10 min' as the table says.",
+    "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:90",
+    "quote": "*Pure sine waves generated with numpy — 100% clean, no noise, exact frequencies.*"
+   },
+   {
+    "claim": "Raw totals exclude pyramid; in git 89 non-md raw files (68 audio incl. 14 pyramid). Badges in same file say 54/42/46 MB (stale).",
+    "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:57",
+    "quote": "**TOTAL: 75 data files · 54 audio · 1 h 11 m 52 s · ≈174 MB** (populated objects)"
+   },
+   {
+    "claim": "Catalog says Muladhara 25 files; disk and program README say 24 (rows sum 139, total says 138).",
+    "file": "docs/CATALOG.md:19",
+    "quote": "| <img src=\"assets/icons/chakras.svg\" width=\"26\"> [Chakras](../CHAKRAS/README.md) | 1 active / 6 reserved | 25 | 1 h 12 m 17 s | 41.36 MB |"
+   },
+   {
+    "claim": "Verification section of the design audit is empty.",
+    "file": "docs/UX_REVIEW.md:28",
+    "quote": "## Verification"
+   },
+   {
+    "claim": "Branch docs/daat-1-2-3-geometry-note (6bc4813, 2026-11-13) is already merged into main as PR #1: DAAT-1/2/3 positions; no unmerged remote branches.",
+    "file": "docs/TREE_OF_SEPHIROT.md:23",
+    "quote": "> **Geometry note.** Node positions follow the reference diagram"
+   }
+  ],
+  "public_safe_summary": "This repository is a catalogue of audio programs organised along the Tree of Sephirot, together with an archive of publicly released space-signal recordings (NASA, Stanford, Jodrell Bank) held as source material. It records what files exist (138 program audio files) and how they are organised; it contains no experimental protocol, device documentation or results, and makes no medical claim. The programs are described as intended for emitters covered by patent application KZ 2025/1095.1, whose status is pending and not a granted patent.",
+  "meaning": {
+   "why_exists": {
+    "text": "Inventory and presentation layer for the audio payload that an emitter would play: a place that fixes the numbering scheme (channels by path number) that other ASRP studies reuse as channel IDs.",
+    "file": "docs/STRUCTURE.md:36",
+    "quote": "Never renumber files — numbers are stable identifiers."
+   },
+   "question_answered": {
+    "text": "'Which programs exist and where do they sit on the Tree' (answered: 8 of 43 slots filled). It does not answer any efficacy or physics question; the repo disclaims therapeutic efficacy.",
+    "file": "docs/CATALOG.md:23",
+    "quote": "| **TOTAL** | **8 active / 35 reserved** | **138** | **7 h 16 m 26 s** | **302.14 MB** |"
+   },
+   "feeds_into": {
+    "text": "Patent KZ 2025/1095.1 (as intended device), other hyperbolic studies via channel numbers 14/17/19/21 (cross-repo, not stated here), and the planned math pipeline for solar/planetary-genius channels.",
+    "file": "RAW_DATA/README.md:20",
+    "quote": "for the formation of **solar-genius and planetary-genius channels** of hyperbolic"
+   },
+   "depends_on": {
+    "text": "Third-party measured data (NASA/PDS, Stanford, Jodrell Bank) and ASRP_Agents_Hierarchy role registry for the work log; programs themselves have no documented source.",
+    "file": "RAW_DATA/WORK_LOG.md:15",
+    "quote": "[`ASRP_Agents_Hierarchy`](https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy)"
+   }
+  }
+ },
+ "links": [
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "implements",
+   "file": "README.md:134",
+   "quote": "| Patent | KZ 2025/1095.1 (Fractal FBHFS) |",
+   "note": "Programs declared for emitters under this application number"
+  },
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "mentions",
+   "file": "LICENSE.md:32",
+   "quote": "field emitters protected by patent KZ 2025/1095.1 (Fractal Biomedical",
+   "note": "Licence patent notice; grants no rights"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-too-pnir-kazakhstan",
+   "rel": "mentions",
+   "file": "LICENSE.md:5",
+   "quote": "Research Developments LLP), Baikonur, Republic of Kazakhstan.",
+   "note": "Copyright holder on licence (ASRP / TOO PNIR)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "daat-crystal",
+   "rel": "mentions",
+   "file": "docs/TREE_OF_SEPHIROT.md:23",
+   "quote": "the active programme and the DAAT crystal",
+   "note": "DAAT-1 node described as active programme and DAAT crystal; mechanism not stated"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-daat-crystal",
+   "rel": "mentions",
+   "file": "docs/TREE_OF_SEPHIROT.md:23",
+   "quote": "the active programme and the DAAT crystal",
+   "note": "Implied only via DAAT-1; no direct link"
+  },
+  {
+   "target_kind": "repo",
+   "target": "ASRP_Agents_Hierarchy",
+   "rel": "depends-on",
+   "file": "RAW_DATA/WORK_LOG.md:15",
+   "quote": "[`ASRP_Agents_Hierarchy`](https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy)",
+   "note": "Agent-role registry used for RAW_DATA work log and UX audit"
+  },
+  {
+   "target_kind": "entity",
+   "target": "channel-19-21-taxonomy",
+   "rel": "describes",
+   "file": "CHANNELS/README.md:38",
+   "quote": "| CHANNEL_19 | path 19 · The Sun · NETZACH → MALKUT | **ACTIVE** | 1 |",
+   "note": "Channel 19 active; channel 21 reserved here, no kinetics wording"
+  },
+  {
+   "target_kind": "entity",
+   "target": "channel-19-21-taxonomy",
+   "rel": "describes",
+   "file": "CHANNELS/README.md:40",
+   "quote": "| CHANNEL_21 | path 21 · The World · HOD → MALKUT | reserved | 0 | — |",
+   "note": "Channel 21: no audio in this repo"
+  },
+  {
+   "target_kind": "entity",
+   "target": "channel-17",
+   "rel": "describes",
+   "file": "CHANNELS/README.md:36",
+   "quote": "| CHANNEL_17 | path 17 · The Star · NETZACH → HOD | **ACTIVE** | 88 |",
+   "note": "88-segment channel 17 playlist"
+  },
+  {
+   "target_kind": "article",
+   "target": "NASA Sounds of the Sun (2018)",
+   "rel": "uses-data-from",
+   "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/SOHO_MDI_2018_NASA/README.md:49",
+   "quote": "| Direct URL | https://www.nasa.gov/wp-content/uploads/2018/07/sun_sonification.wav |",
+   "note": "Third-party data copy; public domain per NASA guidelines"
+  },
+  {
+   "target_kind": "entity",
+   "target": "stanford-university",
+   "rel": "uses-data-from",
+   "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/STANFORD_SINGING_SUN/README.md:130",
+   "quote": "| Licence status | academic/public-education material of Stanford University |",
+   "note": "Singing Sun set; open archive, not partnership"
+  },
+  {
+   "target_kind": "entity",
+   "target": "NASA Planetary Data System (Voyager PWS)",
+   "rel": "uses-data-from",
+   "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/VOYAGER/VOYAGER_1/README.md:34",
+   "quote": "| Licence status | NASA Planetary Data System — open scientific archive |",
+   "note": "Voyager 1/2 PWS audio and PDS raw sample"
+  },
+  {
+   "target_kind": "entity",
+   "target": "Jodrell Bank pulsar sounds",
+   "rel": "uses-data-from",
+   "file": "RAW_DATA/README.md:46",
+   "quote": "University of Manchester / Jodrell Bank Observatory",
+   "note": "Pulsar audio files"
+  },
+  {
+   "target_kind": "entity",
+   "target": "Juno Waves (U. Iowa)",
+   "rel": "uses-data-from",
+   "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:49",
+   "quote": "| <img src=\"../../docs/assets/icons/juno.svg\" width=\"30\"> | **[Juno](JUNO/README.md)** | Juno · Waves (U. Iowa, 2016–17) | 5 |",
+   "note": "Juno Waves recordings"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-agricultural",
+   "rel": "mentions",
+   "file": "CHANNELS/README.md:33",
+   "quote": "| CHANNEL_14 | path 14 · Temperance · NETZACH → TIFERET | **ACTIVE** | 1 |",
+   "note": "No direct link; channel numbers 14/17/19/21 overlap with other studies (memory)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "Cymascope / Tom Danley acoustic work",
+   "rel": "cites",
+   "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:29",
+   "quote": "| Tom Danley infrasound tests, Great Pyramid (King's Chamber) / инфразвуковые",
+   "note": "External scientific work listed; no audio located"
+  },
+  {
+   "target_kind": "entity",
+   "target": "Tarot / Golden Dawn / Avvadon system",
+   "rel": "mentions",
+   "file": "docs/TREE_OF_SEPHIROT.md:73",
+   "quote": "against the Avvadon system per project canon.",
+   "note": "Esoteric frameworks organising the Tree; Avvadon undefined in repo"
+  },
+  {
+   "target_kind": "entity",
+   "target": "hyperbolic-emitter (device)",
+   "rel": "depends-on",
+   "file": "docs/PLAYBACK_GUIDE.md:13",
+   "quote": "hyperbolic field emitter (KZ 2025/1095.1)",
+   "note": "Device referenced only through patent number"
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "Dossier (and memory) treat Muladhara/Adam Kadmon as lacking 'egregore' and 'healing' wording in current version; memory rnd.md describes Adam Kadmon as 'human egregore' calibration, Muladhara 'healing'.",
+   "repo_says": "Current files avoid these words, but git history holds them: Jan 2026 commits by Denis Banchenko (e0ca665 Adam Kadmon 'human egregore' calibration README; 96ec7f5 'Audio healing program for the Muladhara (Root) Chakra'; 8a75e75 'genitourinary system healing video'). Wording was scrubbed in the 2026-07/11 restructure; programs authored Jan 2026 (Banchenko), restructure by org account.",
+   "file": "LICENSE.md:40",
+   "fix": "Add history/authorship note: ADAM_KADMON, LEFT_KIDNEY, GENITOURINARY, MULADHARA were first committed 2026-01-18 by Denis Banchenko; later reframed 'research artifacts, no medical claim'."
+  },
+  {
+   "dossier_says": "Dossier: 'Pyramid folder: Catalog 0 files PLANNED; index ARCHIVED 0 files'; says dossier was built from sparse clone, audio absent.",
+   "repo_says": "With full tree: 14 audio files on disk in EGYPT_GREAT_PYRAMID (4 AUDIO + 4 FREQUENCIES + 1 chamber ambience + 5 PURE_TONES), ~182 MB; pure tones are 10 SECONDS (43-55 KB), README says 10 min; frequency/ambience file names are YouTube-style IDs (provenance unrecorded, possible third-party copyright), contradicting the folder's own authenticity rule.",
+   "file": "RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:90",
+   "fix": "Record: 14 files, pure tones synthetic 10 s, provenance/licence of pyr_/pyf_/chamber files unverified; raw totals exclude them."
+  },
+  {
+   "dossier_says": "Dossier: audio files and SVG not read; 'sparse clone'; Muladhara file count 24 vs 25 inconsistency; 'no code, no data'.",
+   "repo_says": "Verified with ffprobe on full clone: program audio = 138 files (90+9+24+13+1+1), runtimes match catalog except Muladhara row (25 files / 1h12m17 is stale vs 24 / 1h12m00); SHA-256 of sun_sonification.wav matches; channel 14 README lists file as '#3', systems file '#3' (numbering from removed siblings).",
+   "file": "docs/CATALOG.md:19",
+   "fix": "Mark counts as measured/verified; note stale Muladhara catalog row; checksum verified."
+  },
+  {
+   "dossier_says": "Dossier: branch status not covered; memory notes repo visibility unknown/private.",
+   "repo_says": "Only branches: main and origin/docs/daat-1-2-3-geometry-note (6bc4813, 2026-11-13), already merged (PR #1, 1f792b2). It adds DAAT-1/2/3 crossing positions (paths 15x17, 09, 04) to the geometry note; no unmerged work. Repo is under org AdvancedScientificResearchProjects, ~552 MiB pack, 138 program audio, no Git LFS.",
+   "file": "docs/TREE_OF_SEPHIROT.md:23",
+   "fix": "Add DAAT-1/2/3 geometry and branch merged note to dossier; keep the DAAT-crystal link marked implied-only."
+  },
+  {
+   "dossier_says": "Memory/dossier: 'repo has no research protocol or data'; 'patent KZ 2025/1095.1' repeated in README as badge 'Patent' (green).",
+   "repo_says": "README presents a green 'Patent KZ 2025/1095.1' badge and LICENSE says 'protected by patent'; per owner rulings this is an application (applicants individuals), not a granted patent; also Contact lists 'Komarova 37/56, Baikonur' as ASRP address.",
+   "file": "README.md:19",
+   "fix": "Public-facing wording should say 'patent application KZ 2025/1095.1'; do not claim company ownership."
+  }
+ ],
+ "notes": [
+  "Clone state: main @ 1f792b2 (merge of PR #1), working tree clean; docs/daat-1-2-3-geometry-note is merged, nothing unmerged. Audio is in plain git (no LFS; .gitattributes marks binaries).",
+  "Authorship by git only: first 10 commits (2026-01-18) by Denis Banchenko (Adam Kadmon, kidney, genitourinary, Muladhara), 39 commits by org account AdvancedScientificResearchProjects (Jul-Nov 2026); one commit 'Lord Denis Banchenko'. No personal names inside current files.",
+  "Verified by tools: ffprobe sums per program (14: 1h12m18s, 17: 1h08m08s, 19: 1h12m59s, DAAT: 1h15m14s, Muladhara: 1h12m00s, Adam Kadmon 1h13m41s, kidney 1m05s, genitourinary 58s, CHANNELS total 3h33m26s) all within 1 s of README figures; program audio count 138; SHA-256 of sun_sonification.wav matches CATALOG.",
+  "Pyramid pure tones: ffprobe 10.0 s each (43-55 KB), README says 10 min. Pyramid pyr_/pyf_ file names resemble YouTube IDs; README gives no source URLs. Sum '26 m 62 s' in that README is invalid time notation (true sum 133+1200+231+59 = 1623 s = 27m03s).",
+  "Contact block in README.md contains a postal address and generic info@ email (ASRP organisation, not private person) - kept out of findings.",
+  "Mermaid pipeline D->E labels the emitter device with KZ 2025/1095.1 (README.md:108); memory log: applicants are individuals, status unconfirmed beyond application; LICENSE says 'protected by patent' - wording stronger than an application warrants.",
+  "memory vs repo: memory slug channel-19-21-taxonomy 'acceleration/deceleration kinetics' is not supported by this repo (channels = Tree paths).",
+  "Not read in detail: RU mirrors (spot-checked via grep only), 19+ reserved-channel stub READMEs, per-dataset RAW_DATA READMEs beyond provenance/licence lines, SVG/PNG/JPG assets (listed only), audio content (not listened; metadata/ffprobe only)."
+ ]
+}

@@ -1,0 +1,494 @@
+{
+ "study": "gms",
+ "repo": "Global_Mental_System_Study",
+ "commit": "e2c4e463d8e82a7e16033ab245e9c88b4dcd5b9b",
+ "story": {
+  "what": "Flat (single-study, no tracks) EN/RU synthesis of the Global Mental System (GMS): an ASRP substrate/marketplace layer for tokenized consciousness states ('Mental Objects'), built from a live product page, a shared GMS/GFS whitepaper (read 2026-08-12) and an ecosystem memory graph. No measurements, no code, no API.",
+  "why_exists": [
+   {
+    "file": "README.md:5",
+    "quote": "The ASRP substrate/marketplace layer for tokenized consciousness states"
+   },
+   {
+    "file": "README.md:71",
+    "quote": "GMS has one shared paper, a single"
+   }
+  ],
+  "question": [
+   {
+    "file": "analysis/ecosystem-relations.md:5",
+    "quote": "This file maps how GMS relates to the rest of the ASRP ecosystem"
+   }
+  ],
+  "feeds_into": [
+   {
+    "file": "README.md:217",
+    "quote": "flip `patent.connected: true` in `metadata.yaml`"
+   },
+   {
+    "file": "analysis/whitepaper-figures.md:265",
+    "quote": "Originating study: `Global_Forecasting_System_Study`"
+   }
+  ],
+  "depends_on": [
+   {
+    "file": "metadata.yaml:36",
+    "quote": "full paper analysis lives in the sibling repo"
+   },
+   {
+    "file": "intake/gms-data-pack.md:1",
+    "quote": "# GMS Data-Pack"
+   },
+   {
+    "file": "catalog/sources.md:16",
+    "quote": "live site / registry > active docs > memory graph"
+   }
+  ],
+  "proven": [
+   {
+    "claim": "Whitepaper title recorded verbatim from p.1 of the article; the PDF p.1 title matches (re-checked by PyMuPDF).",
+    "file": "analysis/whitepaper-figures.md:29",
+    "quote": "Technological Transformations, Formation of GMS (Global Mental"
+   },
+   {
+    "claim": "Figure 4 store branch: if the user stores the structure the process ends; rights are assigned only on the sell path (PDF p.14 contains the same sentence).",
+    "file": "analysis/whitepaper-figures.md:130",
+    "quote": "If the user chooses to store the structure, the process is completed."
+   },
+   {
+    "claim": "Figure 5: ASRP.exchange initiates transfer of rights from the creator or owner to the buyer (PDF p.15 same wording, re-checked).",
+    "file": "analysis/whitepaper-figures.md:160",
+    "quote": "from the creator (or owner) are transferred to the buyer"
+   },
+   {
+    "claim": "The repo does not assert a GMS Kazpatent number: metadata sets patent.connected false and says the number is not confirmed.",
+    "file": "metadata.yaml:19",
+    "quote": "application number is NOT confirmed in ASRP's internal identifier registry"
+   },
+   {
+    "claim": "No GMS code or API is published in this repo (file listing confirms: markdown, mmd, png only).",
+    "file": "README.md:87",
+    "quote": "no GMS code / API has been published"
+   },
+   {
+    "claim": "The lifecycle chains in gms-whitepaper-elements were wrong and are corrected in whitepaper-figures (dated correction 2026-08-12).",
+    "file": "analysis/gms-whitepaper-elements.md:98",
+    "quote": "Correction, 2026-08-12 — both chains above are inaccurate."
+   },
+   {
+    "claim": "Primary-source check: the whitepaper p.13 says the Kapusta cryptocurrency is based on QRL. This contradicts the repo's ecosystem-relations claim that no source states it (see memory_gaps).",
+    "file": "ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/docs/2025-J-Invest-Bank-Finance_Vol3_GMS-GFS-Right-Brain-Technologies-Banchenko-Market-EN_RU.pdf:p13",
+    "quote": "Our cryptocurrency, based on the Quantum Resistant Ledger"
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "GMS and GFS share one patent-holder, ASRP TOO PNIR. Memory identifiers record that the TOO is address/fee payer and applicants are individuals (owner ruling: do not write that the company owns the patents).",
+    "file": "README.md:61",
+    "quote": "same patent-holder — ASRP ТОО ПНИР"
+   },
+   {
+    "claim": "GFS has a versioned live API (comparison claim, not checked in this read).",
+    "file": "README.md:88",
+    "quote": "which has a versioned live API"
+   },
+   {
+    "claim": "Product status Active 2023-2026 per live product page (not re-fetched). The repo's own metadata says Preliminary.",
+    "file": "analysis/MASTER_gms-ecosystem.md:115",
+    "quote": "Active, 2023–2026 (live product page)."
+   },
+   {
+    "claim": "Whitepaper DOI marked verified via Crossref on 2026-07-11, but the repo's other files say TO VERIFY on the journal page.",
+    "file": "metadata.yaml:35",
+    "quote": "Verified via Crossref 2026-07-11"
+   },
+   {
+    "claim": "Kapusta.money as the rating-system substrate: the source is an internal ecosystem-map not in this repo.",
+    "file": "analysis/ecosystem-relations.md:182",
+    "quote": "Kapusta.money is a real structural component of the GMS/GFS ecosystem"
+   },
+   {
+    "claim": "Child-project inbound flows (Arcanum12th, ASRP.art) come from the ASRP memory graph, not a primary document.",
+    "file": "analysis/MASTER_gms-ecosystem.md:69",
+    "quote": "From the ASRP memory graph (data-pack §5)"
+   },
+   {
+    "claim": "ASRP.art patent number 327274 (18.11.2024) cited by an external media document; not tied to KZ 2025/0592.1 + PCT 412362 in any source reviewed (TO VERIFY).",
+    "file": "analysis/ecosystem-relations.md:141",
+    "quote": "registered under number 327274 from 18.11.2024"
+   },
+   {
+    "claim": "Rebis is a GMS partner: credit on the ASRP collaborations page (external to this repo).",
+    "file": "analysis/ecosystem-relations.md:252",
+    "quote": "Projects: ASRP.art, Global Mental System"
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Repo status label: Preliminary (metadata; README badge). Product page label Active. The memory overview says Development: three labels, owner decision needed.",
+    "file": "metadata.yaml:9",
+    "quote": "status: \"Preliminary / Предварительный\""
+   },
+   {
+    "claim": "Whitepaper (PDF p.13) says the Kapusta emission 'has been prepared and will be launched soon' (not launched as of the article).",
+    "file": "ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/docs/2025-J-Invest-Bank-Finance_Vol3_GMS-GFS-Right-Brain-Technologies-Banchenko-Market-EN_RU.pdf:p13",
+    "quote": "has been prepared and will be launched soon"
+   },
+   {
+    "claim": "Patent connection: not connected; GMS Kazpatent number unconfirmed; owner TODO.",
+    "file": "metadata.yaml:24",
+    "quote": "connected: false"
+   }
+  ],
+  "public_safe_summary": "GMS is presented as a flat, single-topic study of the ASRP ecosystem layer for tokenized consciousness states. It reads a shared GMS/GFS whitepaper (Figures 4-5 re-read 2026-08-12) and a product page. The repo states that no GMS code, API, dataset or confirmed patent number exists, and that the marketplace is a conceptual proposal, not a deployed product or realised revenue.",
+  "public_safe_summary_ru": "GMS описан как плоское исследование экосистемного слоя ASRP для токенизированных состояний сознания: GMS — концептуальное предложение, не развёрнутый продукт; кода, API, датасетов и подтверждённого номера патента в репозитории нет."
+ },
+ "links": [
+  {
+   "target_kind": "study",
+   "target": "global-forecasting-system",
+   "rel": "depends-on",
+   "file": "README.md:64",
+   "quote": "GFS is the forecasting layer built on top of it.",
+   "note": "sibling; shares the whitepaper and team"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-gms-gfs-whitepaper",
+   "rel": "describes",
+   "file": "metadata.yaml:36",
+   "quote": "full paper analysis lives in the sibling repo",
+   "note": "shared whitepaper, DOI 10.33140/JIBF.03.01.03"
+  },
+  {
+   "target_kind": "patent",
+   "target": "gfs-patent",
+   "rel": "depends-on",
+   "file": "analysis/ecosystem-relations.md:40",
+   "quote": "it does not establish that the GFS patent",
+   "note": "KZ 2025/1096.1; coverage of GMS substrate unestablished"
+  },
+  {
+   "target_kind": "patent",
+   "target": "gms-patent",
+   "rel": "mentions",
+   "file": "metadata.yaml:19",
+   "quote": "application number is NOT confirmed in ASRP's internal identifier registry",
+   "note": "no number asserted"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kazpatent",
+   "rel": "mentions",
+   "file": "metadata.yaml:18",
+   "quote": "A denisbanchenko/Kazpatent_* GMS repo is referenced in ASRP memory",
+   "note": "unconfirmed GMS Kazpatent repo"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-too-pnir-kazakhstan",
+   "rel": "mentions",
+   "file": "README.md:61",
+   "quote": "same patent-holder — ASRP ТОО ПНИР",
+   "note": "disputed by memory identifiers (address/payer, not applicant)"
+  },
+  {
+   "target_kind": "product",
+   "target": "asrp-exchange",
+   "rel": "describes",
+   "file": "analysis/asrp-exchange-product.md:39",
+   "quote": "Registration → Content upload → Verification (uniqueness / value) → Exchange / Sale / Rental",
+   "note": "product layer of GMS; live page only"
+  },
+  {
+   "target_kind": "product",
+   "target": "kapusta-money",
+   "rel": "describes",
+   "file": "analysis/asrp-exchange-product.md:56",
+   "quote": "Settlement token:** the internal token **KAPUSTA.money**.",
+   "note": "settlement token; whitepaper p.13 says based on QRL"
+  },
+  {
+   "target_kind": "entity",
+   "target": "quantum-resistant-ledger",
+   "rel": "mentions",
+   "file": "ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/docs/2025-J-Invest-Bank-Finance_Vol3_GMS-GFS-Right-Brain-Technologies-Banchenko-Market-EN_RU.pdf:p13",
+   "quote": "Our cryptocurrency, based on the Quantum Resistant Ledger",
+   "note": "PDF p.13; repo says no source states this"
+  },
+  {
+   "target_kind": "repo",
+   "target": "axionetic-art",
+   "rel": "uses-data-from",
+   "file": "analysis/whitepaper-figures.md:25",
+   "quote": "`Axionetic_Sensing_Reactions_Platform_in_Art:docs/2025-J-Invest-Bank-Finance_Vol3_GMS-GFS-Right-Brain-Technologies-Banchenko-Market-EN_RU.pdf`",
+   "note": "holds the whitepaper PDF"
+  },
+  {
+   "target_kind": "product",
+   "target": "asrp-art",
+   "rel": "uses-data-from",
+   "file": "analysis/MASTER_gms-ecosystem.md:77",
+   "quote": "objectifies SPR-certified states as Mental Objects",
+   "note": "certifies ASC art into GMS (memory-graph claim)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "arcanum12th-bot",
+   "rel": "uses-data-from",
+   "file": "analysis/MASTER_gms-ecosystem.md:75",
+   "quote": "dreams + biosensor data → GMS analytic layer",
+   "note": "claimed data-in; no data documented here"
+  },
+  {
+   "target_kind": "entity",
+   "target": "arcanum12th-education",
+   "rel": "uses-data-from",
+   "file": "analysis/MASTER_gms-ecosystem.md:76",
+   "quote": "bio-data → GMS analytic layer",
+   "note": "claimed data-in"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-science",
+   "rel": "mentions",
+   "file": "analysis/MASTER_gms-ecosystem.md:56",
+   "quote": "The ASRP scientific journal",
+   "note": "child project, relation only"
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-dance",
+   "rel": "mentions",
+   "file": "analysis/MASTER_gms-ecosystem.md:57",
+   "quote": "Creative practices; ASRP.art objectifies",
+   "note": "child project, relation only"
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-banchenko-market",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:375",
+   "quote": "same-named paper in the sibling `Banchenko_Dream_Research_Study` repo",
+   "note": "name collision; different DOI and mechanism; TO VERIFY"
+  },
+  {
+   "target_kind": "study",
+   "target": "banchenko-dream-research",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:375",
+   "quote": "sibling `Banchenko_Dream_Research_Study` repo (DOI",
+   "note": "source of the other Banchenko-Market"
+  },
+  {
+   "target_kind": "entity",
+   "target": "osf",
+   "rel": "mentions",
+   "file": "analysis/gms-whitepaper-elements.md:36",
+   "quote": "with the OSF project DOI",
+   "note": "do-not-confuse DOI 10.17605/OSF.IO/P9KHU"
+  },
+  {
+   "target_kind": "entity",
+   "target": "rebis",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:252",
+   "quote": "Projects: ASRP.art, Global Mental System",
+   "note": "thematic partner credit, not architecture"
+  },
+  {
+   "target_kind": "entity",
+   "target": "mental-object",
+   "rel": "describes",
+   "file": "analysis/whitepaper-figures.md:65",
+   "quote": "The input of a mental structure (e.g., a dream) into the system",
+   "note": "Mental Object lifecycle input"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-blood-plasma",
+   "rel": "mentions",
+   "file": "README.md:260",
+   "quote": "Blood plasma coagulation / Свёртываемость плазмы",
+   "note": "ecosystem reference table, no link"
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-agricultural",
+   "rel": "mentions",
+   "file": "README.md:261",
+   "quote": "Plant & seed growth / Рост растений и семян",
+   "note": "ecosystem reference table, no link"
+  },
+  {
+   "target_kind": "patent",
+   "target": "axionetic-patent",
+   "rel": "mentions",
+   "file": "analysis/ecosystem-relations.md:132",
+   "quote": "KZ 2025/0592.1 + PCT 412362",
+   "note": "ASRP.art patent; number discrepancy TO VERIFY"
+  },
+  {
+   "target_kind": "entity",
+   "target": "denis-banchenko",
+   "rel": "cites",
+   "file": "analysis/gms-whitepaper-elements.md:27",
+   "quote": "Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova (7)",
+   "note": "whitepaper author (7 listed)"
+  },
+  {
+   "target_kind": "entity",
+   "target": "mykhailo-kapustin",
+   "rel": "cites",
+   "file": "analysis/gms-whitepaper-elements.md:27",
+   "quote": "Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova (7)",
+   "note": "whitepaper author"
+  },
+  {
+   "target_kind": "entity",
+   "target": "vlada-bilovodenko",
+   "rel": "cites",
+   "file": "analysis/gms-whitepaper-elements.md:27",
+   "quote": "Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova (7)",
+   "note": "whitepaper author"
+  },
+  {
+   "target_kind": "entity",
+   "target": "valeria-ovseannicova",
+   "rel": "cites",
+   "file": "analysis/gms-whitepaper-elements.md:27",
+   "quote": "Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova (7)",
+   "note": "whitepaper author"
+  },
+  {
+   "target_kind": "entity",
+   "target": "ivan-savelev",
+   "rel": "cites",
+   "file": "analysis/gms-whitepaper-elements.md:27",
+   "quote": "Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova (7)",
+   "note": "whitepaper author"
+  },
+  {
+   "target_kind": "entity",
+   "target": "alireza-sepehri",
+   "rel": "cites",
+   "file": "analysis/gms-whitepaper-elements.md:27",
+   "quote": "Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova (7)",
+   "note": "whitepaper author"
+  },
+  {
+   "target_kind": "entity",
+   "target": "irina-grivtsova",
+   "rel": "cites",
+   "file": "analysis/gms-whitepaper-elements.md:27",
+   "quote": "Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova (7)",
+   "note": "whitepaper author"
+  },
+  {
+   "target_kind": "entity",
+   "target": "kyryl-zmiienko",
+   "rel": "mentions",
+   "file": "README.md:157",
+   "quote": "Senior AI Engineer / Старший ИИ-инженер",
+   "note": "team; RU spelling TODO owner"
+  },
+  {
+   "target_kind": "entity",
+   "target": "aleksandr-gromyko",
+   "rel": "mentions",
+   "file": "README.md:158",
+   "quote": "Lead Backend Developer",
+   "note": "team; RU spelling TODO owner"
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "Patent-holder of GMS/GFS is ASRP ТОО ПНИР (dossier maps/studies/gms.md line 102 and asrp-too-pnir-kazakhstan owns gms-patent/gfs-patent edges)",
+   "repo_says": "same patent-holder — ASRP ТОО ПНИР (repo README, EN and RU)",
+   "file": "README.md:61",
+   "fix": "Owner ruling: applicants are individuals. Memory identifiers.md:25 already says TOO is address/fee payer. Drop the company-owns edges; repo wording should say applicants are individuals."
+  },
+  {
+   "dossier_says": "Kapusta.money is NOT stated to run on QRL (maps/entities/kapusta-money.md; repo ecosystem-relations Correction 2)",
+   "repo_says": "No source states that Kapusta.money itself runs on the QRL; whitepaper p.13 says 'Our cryptocurrency, based on the Quantum Resistant Ledger (QRL)'",
+   "file": "ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/docs/2025-J-Invest-Bank-Finance_Vol3_GMS-GFS-Right-Brain-Technologies-Banchenko-Market-EN_RU.pdf:p13; repo analysis/ecosystem-relations.md:198",
+   "fix": "Repo must retract the negative claim and cite PDF p.13 (primary source). Memory kapusta-money.md should carry 'based on QRL per whitepaper p.13 (narrative, not implemented)'. Also memory quantum-resistant-ledger edge 'substrate for' is consistent with p.13."
+  },
+  {
+   "dossier_says": "Banchenko-Market (whitepaper sense) is a EEG/MEG/fMRI/fNIRS marketplace; the repo's naming-collision section calls it 'settled on the QRL ledger'",
+   "repo_says": "gms-whitepaper-elements.md section 2 does not mention QRL; the QRL claim sits only in ecosystem-relations section 9. The same section says the label appears in 4 files; grep finds 8",
+   "file": "analysis/ecosystem-relations.md:373",
+   "fix": "Repo-internal fix: align section 9 with section 2 and correct the file count (8 files: metadata, QA_REVIEW, whitepaper-figures, SPEC, sources, gms-whitepaper-elements, ecosystem-relations, gms-data-pack)."
+  },
+  {
+   "dossier_says": "gms-patent entity status: verified; cluster rnd; covers gms",
+   "repo_says": "patent.connected: false; application number not confirmed",
+   "file": "metadata.yaml:24",
+   "fix": "Memory: set gms-patent status to unconfirmed/draft; no number; keep 'covers' only as a claim."
+  },
+  {
+   "dossier_says": "identifiers.md:63 treats the 327274 (18.11.2024) filing as a priority claim that evolved into KZ 2025/0592.1",
+   "repo_says": "The link between 327274 and KZ 2025/0592.1 + PCT 412362 was never tied together in any source reviewed (TO VERIFY)",
+   "file": "analysis/ecosystem-relations.md:144",
+   "fix": "Memory: downgrade to TO VERIFY until the owner checks Kazpatent/PCT registries. Not resolved here (owner decision)."
+  },
+  {
+   "dossier_says": "Diagrams (.mmd) and rendered PNGs are absent in the sparse clone (dossier line 48); the study's 'what is not read' lists diagrams as absent",
+   "repo_says": "diagrams/gms-ecosystem-map.mmd, diagrams/mental-object-lifecycle.mmd and diagrams/rendered/*.png (41.7 KB, 9.3 KB) are present in the working tree at e2c4e46",
+   "file": "diagrams/rendered/gms-ecosystem-map.png",
+   "fix": "Memory: update the study dossier clone-state note; diagrams are present in the full repo clone."
+  },
+  {
+   "dossier_says": "Dossier 'what is not read' (lines 129-137): whitepaper-figures Figure 5-6 unread; ecosystem-relations sections 2, 3, 7-9 headings only",
+   "repo_says": "whitepaper-figures.md (266 lines, Figures 4-6, section 15) and ecosystem-relations.md (461 lines, all 10 sections) are full, readable files; both dated 2026-08-12",
+   "file": "analysis/whitepaper-figures.md:45",
+   "fix": "Memory: re-harvest the study dossier from the full text; the Rebis, Banchenko-Market and ASRP.art sections are substantive."
+  },
+  {
+   "dossier_says": "Rebis: 'сущности в памяти нет' (no Rebis entity page)",
+   "repo_says": "ecosystem-relations section 6 names Rebis as partner; memory has maps/entities/rebis.md (now present)",
+   "file": "analysis/ecosystem-relations.md:252",
+   "fix": "Memory dossier: drop the 'no entity' note; the Rebis entity exists and cites the collaborations page."
+  },
+  {
+   "dossier_says": "GMS status: three labels (site Development in overview.md:84; repo Preliminary; product page Active)",
+   "repo_says": "metadata status Preliminary; MASTER states Active, 2023-2026 from the live page",
+   "file": "metadata.yaml:9",
+   "fix": "Owner decision on one canonical status label; not resolved here."
+  },
+  {
+   "dossier_says": "Whitepaper DOI: pub-gms-gfs-whitepaper marked verified; companion OSF DOI 10.31219/osf.io/yq5wt",
+   "repo_says": "metadata verified_against_source: true (Crossref), but the README, gms-whitepaper-elements section 1 and QA_REVIEW:40 still say TO VERIFY on the journal page (verified false)",
+   "file": "metadata.yaml:35",
+   "fix": "Repo: reconcile the flag. Memory: mark the DOI as Crossref-checked only, pending a journal-page check. The OSF companion DOI is not in this repo; memory-only."
+  },
+  {
+   "dossier_says": "Study map lists the analysis/ files as six; README structure and quick-nav list only four (MASTER, asrp-exchange, whitepaper-core, QA_REVIEW)",
+   "repo_says": "analysis/whitepaper-figures.md and analysis/ecosystem-relations.md exist but are not in README structure, study-documents table, or metadata sections; QA_REVIEW dated 2026-07-10 predates them",
+   "file": "README.md:174",
+   "fix": "Repo: index both files in README and metadata; refresh QA_REVIEW for the 2026-08-12 findings."
+  },
+  {
+   "dossier_says": "Whitepaper lifecycle: the corrected Figure 4 chain (dossier line 61)",
+   "repo_says": "gms-whitepaper-elements.md sections 4 still shows the old chains (a) and (b) above the correction note",
+   "file": "analysis/gms-whitepaper-elements.md:85",
+   "fix": "Repo: strike or relabel the old chains; the corrected version is in whitepaper-figures.md section 1-2 and diagrams/mental-object-lifecycle.mmd."
+  },
+  {
+   "dossier_says": "GFS has a versioned live API (implied by GMS-has-no-API contrast)",
+   "repo_says": "claim in repo README; memory GFS Track 4 found no analysis route on the product domain (dossier line 84)",
+   "file": "README.md:88",
+   "fix": "Unresolved conflict; check GFS API before the repo states it."
+  }
+ ],
+ "notes": [
+  "Brief scope: Part 1 deep read only; Part 2 (restructure) skipped as instructed. Repo is read-only for this pass; no git operations.",
+  "Git: single branch main (remote origin/main); no tags; no stash. HEAD e2c4e46 (2026-08-12). No other branches to note.",
+  "Binaries: diagrams/rendered/gms-ecosystem-map.png (41,707 B) and mental-object-lifecycle.png (9,340 B), rendered diagrams. Not viewed, only listed. No LFS, no docx/pdf inside the repo.",
+  "Whitepaper PDF lives outside this repo at ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/docs/ (727,575 B). Read with PyMuPDF: p.1 title, p.13 Kapusta/QRL, p.14 Figure 4 steps, p.15 creator-or-owner. Not a full read.",
+  "Repo lists owner TODOs: GMS Kazpatent number, DOI journal check, RU spellings (Ovseannicova, Zmiienko, Gromyko), investment-inquiries URL, intake retention. Not resolved here.",
+  "Owner rulings respected: applicants are individuals (no company-owns wording); KZ 37070 not in this repo; GFS API down/Axionetic PCT/Body Food/attorney items not in this repo, reported only where the repo mentions them.",
+  "Team and author names are published in the repo; no contacts or PII beyond the public team list and corporate contact were recorded.",
+  "Counts: proven 7, claimed_not_proven 8, status_now 3, links 32, memory_gaps 13. Extra story keys added: why_exists, question, feeds_into, depends_on (each item has file+quote)."
+ ]
+}

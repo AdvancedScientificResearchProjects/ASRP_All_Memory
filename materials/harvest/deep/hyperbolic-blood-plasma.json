@@ -1,0 +1,457 @@
+{
+ "study": "hyperbolic-blood-plasma",
+ "repo": "ASRP_Hyperbolic_Field_BloodPlasma_Study",
+ "commit": "64ab1a667c3447de7680c2b1ce26b6cef07f8376",
+ "story": {
+  "what": "A small, exploratory, photography-based pilot: plasma from 7 donors is split into untreated control, channel 19 ('time acceleration') and channel 21 ('time deceleration') hyperbolic-field emitter exposure (about an hour), photographed with a phone on an LED panel, and the 101 stills are scored by classical CV, zero-shot/probe vision models and several LLM-vision providers. No biochemical or clotting-time data exist in the repo.",
+  "why_it_exists": [
+   {
+    "claim": "Question: does hyperbolic-field 'temporal modulation' shift plasma coagulation dynamics (fast clot-then-lysis on ch19, delayed but dense clot on ch21)?",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:105",
+    "quote": "Hyperbolic field exposure affects blood plasma coagulation dynamics through temporal modulation"
+   },
+   {
+    "claim": "Role in the programme: first biological test of the patent-protected emitters, the plasma branch of the 2026-2027 hyperbolic-field programme.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md:49",
+    "quote": "| **1** |  **Blood Plasma Coagulation**"
+   }
+  ],
+  "feeds_into": [
+   {
+    "claim": "Feeds a planned ASRP.science peer-reviewed paper (issue #8).",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:11",
+    "quote": "This issue tracks the preparation of peer-reviewed scientific publication"
+   },
+   {
+    "claim": "Cited as research that 'uses technology protected by' the FBHFS patent application (supporting narrative, not evidence in the filing).",
+    "file": "README.md:335",
+    "quote": "**All repositories use hyperbolic field emitters protected by KZ 2025/1095.1 patent:**"
+   },
+   {
+    "claim": "Sister study: yeast study shares channel semantics and an OSF companion registration.",
+    "file": "OSF_PREREGISTRATION.md:45",
+    "quote": "Saccharomyces cerevisiae (companion study, CH17/19/21)"
+   }
+  ],
+  "depends_on": [
+   {
+    "claim": "Needs the proprietary channel 19/21 emitters (no specification published here).",
+    "file": "original_research/reports/experiment_protocol_en.md:7",
+    "quote": "- 1 sample in **channel 19**emitter (**time acceleration**)"
+   },
+   {
+    "claim": "Needs external LLM vision APIs and local GPU models (RTX 3060 Laptop) for all analysis.",
+    "file": "original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:5",
+    "quote": "**GPU**: NVIDIA RTX 3060 Laptop (6 GB VRAM)"
+   },
+   {
+    "claim": "Needs a partner independent laboratory for blood handling.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:133",
+    "quote": "ASRP Biomedical Research Laboratory (collaboration with independent laboratory)"
+   }
+  ],
+  "proven": [
+   {
+    "claim": "Dataset as built: 7 donors, 101 photographs, 11 PDF protocols; the 101 reconcile with per-donor analysis.json (13+25+16+4+10+3+30).",
+    "file": "original_research/README.md:77",
+    "quote": "**Total: 101 photographs, 11 PDF protocols, 7 patients**"
+   },
+   {
+    "claim": "Blinded Gemini comparative run: 11 of 19 triplets picked the sample that is channel 19 (re-counted from raw results.json: B=11, A=5, C=3).",
+    "file": "original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114",
+    "quote": "**Gemini 2.5** | 1 | 19 | 11 | 5 | 3 | **57.9%**"
+   },
+   {
+    "claim": "No computer-vision model reaches p<0.05 on the 19 triplets; zero-shot models sit at or below chance (26-37%).",
+    "file": "original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231",
+    "quote": "**No CV model reaches statistical significance** at p < 0.05"
+   },
+   {
+    "claim": "Cropping to the plasma removes the DINOv2 signal (47.8% full photo -> 34.3% SAM-2 crop): signal is tube context, not liquid.",
+    "file": "original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:277",
+    "quote": "| DINOv2-large **SAM-2 crop** | 34.3% | +1.0 pp |"
+   },
+   {
+    "claim": "Prompt-label priming is real in the data: same photos, blinded 53% ch19 vs unblinded 0% ch19 (Perplexity batch).",
+    "file": "original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:296",
+    "quote": "Perplexity is the most extreme case: **0% ch19 unblinded vs 53% ch19 blinded** on identical images."
+   },
+   {
+    "claim": "The repo itself rejects its CV clot detector (source of the -37%/-42% headline): 95%+ false positives, detects glass artefacts.",
+    "file": "original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228",
+    "quote": "| **CV segment analysis** (SAM-2 + HSV) | 95%+ false positive rate | Glass tube walls detected as plasma; IoU = 48% |"
+   },
+   {
+    "claim": "Exactly one photograph of 101 shows lysis (one donor, channel 19) - an n=1 observation.",
+    "file": "original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:150",
+    "quote": "is the only photograph out of 101 showing lysi"
+   },
+   {
+    "claim": "Earlier LLM report versions (1.0-3.0) were computed on images wrongly downscaled to 512x512; Mistral stayed at 512px.",
+    "file": "original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:9",
+    "quote": "Versions 1.0–3.0 used images **downscaled to 512×512 px** — a preprocessing bug."
+   },
+   {
+    "claim": "Blinding label order is fixed, not randomised (A=control, B=ch19, C=ch21); no shuffle/seed anywhere in llm_analysis, so letter-position bias is confounded with channel (Gemini picked B 11/19).",
+    "file": "original_research/scripts/llm_analysis/data.py:18",
+    "quote": "BLIND_MAP = {\"0\": \"A\", \"19\": \"B\", \"21\": \"C\"}"
+   },
+   {
+    "claim": "Authors' own verdict on the best CV result: suggestive but inconclusive (p=0.15 on 19 sets).",
+    "file": "original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253",
+    "quote": "The DINOv2 probe detects a **suggestive but inconclusive** signal."
+   }
+  ],
+  "claimed_not_proven": [
+   {
+    "claim": "Issue #1 declares the hypothesis supported although its analysis is unblinded CV/LLM descriptives with no inferential test.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:482",
+    "quote": "**Hypothesis Supported / Гипотеза Подтверждена:**"
+   },
+   {
+    "claim": "Root README lists p = 0.027 (Gemini) as 'Significant' in KEY METRICS: one run, 19 verdicts, one-sided, uncorrected; exact binomial for 11/19 vs 1/3 is 0.024, not 0.027.",
+    "file": "README.md:84",
+    "quote": "p = 0.027 (Gemini) | Significant"
+   },
+   {
+    "claim": "Issue #8 calls the CV-detector numbers 'statistically significant findings ready for publication' - no test behind -37%/-42%.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317",
+    "quote": "**Statistically significant findings ready for publication:**"
+   },
+   {
+    "claim": "Peer-reviewed publication timeline (April-May 2026) is a plan; repo contains no manuscript and no submission record.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50",
+    "quote": "**Expected Publication / Ожидаемая Публикация:** April-May 2026"
+   },
+   {
+    "claim": "OSF text says registered before data collection, but dated 25 Jan 2026 while donors session is 24 Jan 2026.",
+    "file": "OSF_PREREGISTRATION.md:3",
+    "quote": "THIS STUDY WAS PREREGISTERED BEFORE DATA COLLECTION"
+   },
+   {
+    "claim": "Biochemistry (fibrinogen r=0.72, D-dimer only in ch19) is reported as preliminary with no data, n or method; data folders are marked planned and absent.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:179",
+    "quote": "Correlation coefficient: r = 0.72"
+   },
+   {
+    "claim": "Time-lapse imaging 1 frame / 5 min for 24-48 h is documented as the system used, but the dataset is 101 stills; time-lapse is also listed as a future recommendation.",
+    "file": "README.md:159",
+    "quote": "| **Frame Rate / Частота Кадров** |1 frame per 5 minutes / 1 кадр в 5 минут |"
+   },
+   {
+    "claim": "'Time acceleration' / 'time deceleration' are channel labels only; no frequency, power or geometry of the emitters is given anywhere in the repo.",
+    "file": "original_research/reports/experiment_protocol_en.md:15",
+    "quote": "**ch19**— time acceleration (hyperbolic field, channel 19)"
+   },
+   {
+    "claim": "README presents multi-model agreement as 'reproducible signal' although most blinded runs are at/below chance (GPT-5 23.6%, Groq 33.3%).",
+    "file": "README.md:448",
+    "quote": "This is not proof of effect, but reproducible signal across different models"
+   },
+   {
+    "claim": "03-12 report concludes ch19 is consistently most coagulated; its own aggregate table shows GPT-5 23.6% and Groq 33.3% (only 'blinding-stable' providers are counted).",
+    "file": "original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:379",
+    "quote": "**CH19 (time acceleration) is consistently identified as the most coagulated sample**"
+   },
+   {
+    "claim": "Informed consent and donor screening (no antibiotics 14 d) are specified in the protocol issue; no consent artefact is in the repo and the protocol summary admits 2 donors on antibiotics.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:33",
+    "quote": "Signed informed consent / Подписанное информированное согласие"
+   },
+   {
+    "claim": "Root README: 'uses technology protected by patent' - KZ 2025/1095.1 is an application (applicants are individuals), not a granted patent; the repo itself says only Filed.",
+    "file": "README.md:90",
+    "quote": "**THIS RESEARCH USES TECHNOLOGY PROTECTED BY PATENT:**"
+   },
+   {
+    "claim": "Expansion to 30 donors (issue #4) is a plan, priority Low.",
+    "file": "README.md:311",
+    "quote": "EXPAND DONOR BASE TO 30 PARTICIPANTS"
+   }
+  ],
+  "status_now": [
+   {
+    "claim": "Repo self-declares Active Research, content last updated 26 March 2026 (last git commit 2026-07-18 is template/PII hygiene, not content).",
+    "file": "README.md:474",
+    "quote": "**Last Updated / Последнее обновление:** 26 March 2026"
+   },
+   {
+    "claim": "All listed GitHub issues, incl. #9 patent application (Critical), are Open; only #1 and #3 documents are marked Complete.",
+    "file": "README.md:306",
+    "quote": "Open / Открыто | Critical / Критический"
+   },
+   {
+    "claim": "Biochemical analysis is 'in progress / in production' (6th report).",
+    "file": "README.md:273",
+    "quote": "|In Progress | In Production |"
+   },
+   {
+    "claim": "Data hub is version 4.0 (2026-03-26).",
+    "file": "original_research/data/README.md:156",
+    "quote": "**Last Updated:** 2026-03-26 | **Version:** 4.0"
+   },
+   {
+    "claim": "Target venue is ASRP.science (own journal); manuscript status 'In Production'.",
+    "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:387",
+    "quote": "**Journal / Журнал:** ASRP.science"
+   }
+  ],
+  "public_safe_summary": "A pilot of seven plasma donors, photographed after exposure to two field settings and an untreated control, with 101 images scored by computer-vision and AI vision models. The authors' own CV report calls the best result suggestive but inconclusive, and blinded AI scorers agree only weakly (best 11 of 19 triplets, not robust to multiple testing). No clotting-time or biochemical measurements are in the repository; treat it as hypothesis-generating, not as evidence that the field affects coagulation."
+ },
+ "links": [
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "depends-on",
+   "file": "README.md:96",
+   "quote": "**Patent Repository / Патентный Репозиторий:**",
+   "note": "Claims research uses FBHFS technology; application, not grant."
+  },
+  {
+   "target_kind": "patent",
+   "target": "fbhfs-patent",
+   "rel": "mentions",
+   "file": "README.md:351",
+   "quote": "| 1 | **Fractal FBHFS Patent** |",
+   "note": "Listed with status 'Filed / Подан'."
+  },
+  {
+   "target_kind": "entity",
+   "target": "osf",
+   "rel": "cites",
+   "file": "OSF_PREREGISTRATION.md:13",
+   "quote": "| ** Registration DOI** | [10.17605/OSF.IO/GWA9E]",
+   "note": "OSF preregistration DOI 10.17605/OSF.IO/GWA9E."
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-saccharomyces",
+   "rel": "mentions",
+   "file": "OSF_PREREGISTRATION.md:45",
+   "quote": "**Related Study: Yeast / Связанное Исследование: Дрожжи**",
+   "note": "Companion yeast study, OSF osf.io/vxkum, shared channels."
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-saccharomyces",
+   "rel": "mentions",
+   "file": "README.md:345",
+   "quote": "| 5 | **Saccharomyces cerevisiae Study / Исследование Дрожжей** |",
+   "note": "Reciprocal cross-link added in git history."
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-daat-crystal",
+   "rel": "mentions",
+   "file": "README.md:342",
+   "quote": "| 2 | **DAAT Crystal Study** |",
+   "note": "Sibling hyperbolic-field repo; no data dependency."
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-agricultural",
+   "rel": "mentions",
+   "file": "README.md:343",
+   "quote": "| 3 | **Agricultural Study** |",
+   "note": "Sibling repo; no data dependency."
+  },
+  {
+   "target_kind": "study",
+   "target": "hyperbolic-emitter-programs",
+   "rel": "mentions",
+   "file": "README.md:344",
+   "quote": "| 4 | **Emitter Programs** |",
+   "note": "Emitter control software; no code or settings imported here."
+  },
+  {
+   "target_kind": "entity",
+   "target": "channel-19-21-taxonomy",
+   "rel": "implements",
+   "file": "README.md:393",
+   "quote": "| | 19 | Channel 19 / Канал 19 — time acceleration |",
+   "note": "Uses channels 0/19/21 only."
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-science",
+   "rel": "promotes",
+   "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:387",
+   "quote": "**Journal / Журнал:** ASRP.science",
+   "note": "Planned venue; repo never names the published DOI."
+  },
+  {
+   "target_kind": "entity",
+   "target": "asrp-too-pnir-kazakhstan",
+   "rel": "mentions",
+   "file": "README.md:361",
+   "quote": "| **Organization / Организация** |",
+   "note": "Organisation shown as repo owner / address."
+  },
+  {
+   "target_kind": "entity",
+   "target": "valeria-ovseannicova",
+   "rel": "describes",
+   "file": "README.md:287",
+   "quote": "Author of the experimental program and methodology",
+   "note": "Lead researcher; head of experimental work."
+  },
+  {
+   "target_kind": "entity",
+   "target": "denis-banchenko",
+   "rel": "describes",
+   "file": "README.md:288",
+   "quote": "| **2** | **BANCHENKO DENIS YURIEVICH",
+   "note": "CEO / Program Director, physics and excitation systems."
+  },
+  {
+   "target_kind": "entity",
+   "target": "mykhailo-kapustin",
+   "rel": "describes",
+   "file": "README.md:289",
+   "quote": "| **3** | **KAPUSTIN MYKHAILO MYKHALOVICH",
+   "note": "CTO; data/IT infrastructure."
+  },
+  {
+   "target_kind": "entity",
+   "target": "kyryl-zmiienko",
+   "rel": "describes",
+   "file": "README.md:290",
+   "quote": "Multi-LLM coordination / Координация мульти-LLM",
+   "note": "Chief AI Engineer; LLM/CV analysis."
+  },
+  {
+   "target_kind": "entity",
+   "target": "alexander-ovsyannikov",
+   "rel": "describes",
+   "file": "README.md:291",
+   "quote": "Hyperbolic emitter excitation / Системы возбуждения",
+   "note": "Head Hardware Engineer; emitters."
+  },
+  {
+   "target_kind": "entity",
+   "target": "ivan-savelev",
+   "rel": "describes",
+   "file": "README.md:297",
+   "quote": "| **SAVELYEV IVAN / САВЕЛЬЕВ ИВАН** |",
+   "note": "Science Director; paper author (issue #8)."
+  },
+  {
+   "target_kind": "repo",
+   "target": "HyperbolicField-BloodPlasma-Study",
+   "rel": "uses-data-from",
+   "file": "original_research/README.md:5",
+   "quote": "> Imported from the original working repository",
+   "note": "Data and code imported from earlier working repo."
+  },
+  {
+   "target_kind": "product",
+   "target": "ASRP Science-LLM v0.5",
+   "rel": "depends-on",
+   "file": "original_research/reports/2026-02-25_ai-analysis/report_en.md:4",
+   "quote": "**Analytical system:** ASRP Science-LLM v0.5",
+   "note": "Platform behind the first (CV/ML) report; no entity page."
+  },
+  {
+   "target_kind": "repo",
+   "target": "denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent#6",
+   "rel": "depends-on",
+   "file": "README.md:98",
+   "quote": "**Patent Issue #6 (Research Connection)",
+   "note": "Patent-research connection diagram issue."
+  },
+  {
+   "target_kind": "publication",
+   "target": "pub-chrono-regulatory",
+   "rel": "mentions",
+   "file": "OSF_PREREGISTRATION.md:15",
+   "quote": "Chrono-Regulatory and Biochronal Therapeutics",
+   "note": "Prereg title matches theme only; repo never cites the article DOI."
+  }
+ ],
+ "memory_gaps": [
+  {
+   "dossier_says": "Dossier: данные, скрипты и PDF не читались; в sparse-клоне нет фото/PDF/JSON/скриптов.",
+   "repo_says": "Full tree is present: 553 tracked files (104 jpg + 98 HEIC, 83 png, 11 PDF 19.7-93.5 MB, ~13.8k lines of Python, 102 per-photo ML JSON, 47 LLM result JSON, 871 API-log lines, a 42.9 MB notebook). README numbers (101 photos, 40 single-channel 13/14/13) reconcile with analysis.json.",
+   "file": "original_research/README.md:35",
+   "quote": "Per-photo ML model outputs (101 files)",
+   "fix": "Rewrite 'Данные и артефакты' from the real tree; claims about counts can now be marked measured."
+  },
+  {
+   "dossier_says": "Dossier §Дизайн: облучение ~1 ч 12 мин.",
+   "repo_says": "Per-donor logs give 68-94 min windows (4 donors with both stamps; 2 donors only an end time); issue #1 says 35-40 min per channel, issue #3 says 30 min.",
+   "file": "original_research/data/one donor/en/README.md:15",
+   "quote": "[redacted: per-donor timing]",
+   "fix": "State protocol drift: 1h12 (summary) vs 30 / 35-40 min (issues) vs 68-94 min (logs)."
+  },
+  {
+   "dossier_says": "Dossier: протокол 2000 RPM 5 мин; про состав пробирок и скрининг молчит.",
+   "repo_says": "Issue #3 (status Complete) prescribes EDTA tubes, 3000 rpm 10 min, 30 min exposure, no antibiotics; issue #1 says anticoagulant-free tubes; data logs say 2000 rpm 5 min; summary says 2 donors on antibiotics. EDTA plasma would not clot unaided.",
+   "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:36",
+   "quote": "20ml per donor, EDTA tubes",
+   "fix": "Add 'protocol documents disagree' bullet; mark tube/anticoagulant type NOT VERIFIED."
+  },
+  {
+   "dossier_says": "Memory entity page: 'один оператор (V. Ovseannicova)'.",
+   "repo_says": "Program hub lists an external plasma specialist for laboratory execution, blood collection, centrifugation and equipment provision; Ovseannicova is lead/experimental design.",
+   "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md:37",
+   "quote": "Blood collection and centrifugation / Забор крови и центрифугирование",
+   "fix": "Drop 'single-operator'; attribute lab execution to the external collaborator (no new facts needed)."
+  },
+  {
+   "dossier_says": "Dossier open question: время от облучения до фото не приведено.",
+   "repo_says": "Answerable from analysis.json: nearly all photos fall in one session (per-donor spans omitted). On the same clock, photos precede/overlap irradiation for donors (per-donor times omitted). A +3 h EXIF-vs-protocol clock offset would reconcile all, but none is documented.",
+   "file": "original_research/data/one donor/en/README.md:15",
+   "quote": "[redacted: per-donor timing]",
+   "fix": "Add 'clock reconciliation unverified' to open questions; do not claim a coagulation time axis."
+  },
+  {
+   "dossier_says": "Dossier: 24 vs 34 multi-channel photos is an unresolved inconsistency.",
+   "repo_says": "Reconciles: analysis.json gives 40 labelled single + 24 multi + 37 with no parsed sample; 37 = 15 EXIF-inferred + 12 unclassified + 10 multi-tube photos enriched from README (24+10=34).",
+   "file": "original_research/reports/experiment_protocol_en.md:33",
+   "quote": "- 24 multi-channel: 20 (all three channels) + 4 (ch19+ch21)",
+   "fix": "Replace 'несостыковка' with the reconciliation (arithmetic inference, marked)."
+  },
+  {
+   "dossier_says": "Dossier/entity: p=0.027 'один прогон... не выдерживает поправки'.",
+   "repo_says": "Raw results.json confirm gemini-2.5-flash-lite, 11 B / 5 A / 3 C; blind order is fixed A=ctrl B=ch19 C=ch21 (position-B preference is indistinguishable from ch19); exact one-sided binomial p=0.024 (report: 0.027).",
+   "file": "original_research/scripts/llm_analysis/data.py:18",
+   "quote": "BLIND_MAP = {\"0\": \"A\", \"19\": \"B\", \"21\": \"C\"}",
+   "fix": "Add position-confound as a named limitation next to the multiplicity caveat."
+  },
+  {
+   "dossier_says": "Dossier lists internal contradictions but not these.",
+   "repo_says": "(a) 02-25 text says ch19 has the highest lysis score but its table gives ch21 0.626 > ch19 0.595; (b) 03-12 section 7.2 claims CH19>CH21>Control while its Gemini row has control 26.3% > ch21 15.8%, and the 02-26 report orders Ch19>Control>Ch21; (c) issue #5 lists fibrinogen as 'In Progress' yet reports r=0.72, and PT/APTT 'Complete' with data folders '(planned)'.",
+   "file": "original_research/reports/2026-02-25_ai-analysis/report_en.md:99",
+   "quote": "Channel 19 has the highest lysis score relative to control (+20%)",
+   "fix": "Append as 'internal inconsistencies' (3 bullets) with the quoted lines."
+  },
+  {
+   "dossier_says": "Dossier: 'LLM-vision провайдеры', Claude Opus 4.6 как участник; '8 LLM + CV'.",
+   "repo_says": "Comparative/batch blinded runs use 5 providers (GPT-5, Groq Llama-4-Scout, Gemini flash-lite, Perplexity sonar-pro, Mistral Pixtral-2411); Claude was used only in the unblinded 02-26 pass; providers.py lists claude-sonnet-4-6, not Opus; Mistral is quoted as 44.4% (comparative) and 49.5% (combined).",
+   "file": "original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:5",
+   "quote": "**Providers**: GPT-5, Groq Llama 4 Scout, Gemini 2.5 Flash, Perplexity Sonar Pro, Mistral Pixtral Large",
+   "fix": "Split providers into blinded (5) vs unblinded; fix model names."
+  },
+  {
+   "dossier_says": "Memory pub-chrono-regulatory: статья онлайн с 2026-07-19 (DOI 10.66082/asrp-2026-003) с плазмой 7 доноров; dossier: 'плановый срок прошёл без следов'.",
+   "repo_says": "Repo never mentions the article, DOI, ASRP Science release or the memory-level claims (grep 0 hits); issue #8 still 'In Production' with April-May 2026 window; study docs frozen at 26 March 2026.",
+   "file": "ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:3",
+   "quote": "**Status / Статус:**  In Production / В Производстве",
+   "fix": "Link dossier -> pub-chrono-regulatory explicitly; note repo is stale vs publication, and check article's numbers against reports."
+  }
+ ],
+ "notes": [
+  "Repo inventory: 553 tracked files, ~1.8 GB working tree: 11 PDF protocols (19.7-93.5 MB, 667 MB decimal = ~636 MiB, LFS not used - plain git blobs), 104 JPG + 98 HEIC photos (3 JPG originals duplicate jpg/), 83 PNG (charts + mermaid), cv_analysis.ipynb 42.9 MB (not parsed: >5 MB), 3 api_log JSONL (1.5 MB largest).",
+  "Not read (size/PII): 11 PDF protocols (>5 MB each), the notebook, per-photo ml_results/*.json (counted, not read), patient photo READMEs beyond structure. Derived counts came from analysis.json programmatically (no per-donor details copied).",
+  "SENSITIVE: per-donor READMEs/analysis.json carry blood group, donor-day dates and minute-level times for 7 individuals; keep aggregates only in public text.",
+  "SENSITIVE: an external collaborator's personal email is still present in three mirror files (ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/.../ISSUE_1_UPDATED.md:95, ISSUE_2_UPDATED.md:37, README.md:224) although commit 9ecb688 removed it from the root README. Owner decision needed; not copied here.",
+  "Home address of the company is in README.md:363 (owner ruling: row restored per commit 1cdb331).",
+  "Commit authorship: 66 commits; one unlisted GitHub handle has 18 commits and is assignee of the time-lapse issue; not in memory.",
+  "Issues #4, #7, #9 exist only as table rows; ISSUE_*.md files exist for #1,2,3,5,6,8 only; the root-README 'Active issues' list therefore cannot be verified against GitHub (gh unavailable/unused).",
+  "Mirror dir ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/ (47 files) is a divergent copy of README + issues + patient READMEs (not byte-identical: README 423 vs 505 lines).",
+  "Statistics recomputed: exact one-sided binomial P(X>=11 | n=19, p=1/3)=0.0241; P(X>=9)=0.1462 (matches report). Reports' 0.027 not reproduced; method unstated. No stats script exists in repo (only the report text).",
+  "Sample-size unit mismatch: 7 donors / 101 photos / 40 single-channel photos / 33 'samples' (data/README.md:23) / 19 triplets from 5 donors / '41 unique comparison sets' (03-12 report:364). Independent units are donors (5-7), not photos.",
+  "NOT VERIFIED: that EXIF and protocol clocks agree; tube anticoagulant; donor consent; antibiotics (two donors per protocol summary, not identifiable in per-donor files); OSF registration contents (external); journal publication status (external, memory only).",
+  "Owner rulings respected: KZ 2025/1095.1 treated as an application by three individuals; KZ 37070 not mentioned in repo; no statement that the company owns patents."
+ ]
+}
