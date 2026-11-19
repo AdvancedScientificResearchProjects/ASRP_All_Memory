@@ -1,6 +1,6 @@
 ---
-title: "Hyperbolic_Field_Yeast_Study"
-title_ru: "Hyperbolic_Field_Yeast_Study — дрожжи"
+title: "Hyperbolic_Field_SaccharomycesCerevisiae_Study"
+title_ru: "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи"
 type: project
 lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
@@ -10,7 +10,7 @@ status: verified
 updated: 2026-11-19
 ---
 
-# Hyperbolic_Field_Yeast_Study
+# Hyperbolic_Field_SaccharomycesCerevisiae_Study
 
 **Что:** Исследование дрожжей под «гиперболическим полем» (репо `Hyperbolic_Field_SaccharomycesCerevisiae_Study`; каналы CH0/17/19/21): CH17 +83% по счёту клеток на статичных полях 100× в циклах 2–3 – preliminary, non-confirmatory. ⚠️ Это не кинетика ферментации (OD600/ферментация – pending); эффект держится на N=2 циклах, цикл 1 инвертирует порядок (CH21 +74%), гипотеза CH19 не подтверждена; провален один образец `2-0-P1`, а не «группа 2» (claims-ledger C20). Источник: `maps/studies/hyperbolic-saccharomyces.md`; `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111`.
 

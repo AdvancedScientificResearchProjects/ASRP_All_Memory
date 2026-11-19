@@ -21,8 +21,8 @@ updated: 2026-11-19
 ## Связи
 
 **Исходящие:**
-- --[validates]--> [[daat-crystal]]
-- --[research backing the product]--> [[daat-crystal]]
+- --[protocol to test]--> [[daat-crystal]]
+- --[protocol to test, no results yet]--> [[daat-crystal]]
 - --[scientific basis under FBHFS patent]--> [[fbhfs-patent]]
 
 <!-- harvest:start -->

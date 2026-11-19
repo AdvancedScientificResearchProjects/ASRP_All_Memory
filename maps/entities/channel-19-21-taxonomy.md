@@ -11,7 +11,7 @@ updated: 2026-11-19
 
 # Channel-19 / Channel-21 taxonomy
 
-**Что:** [заявлено] Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external correspondence. ⚠️ По репо: каналы – «software identifiers», не физические параметры; набор каналов разный в каждом исследовании (плазма 0/19/21; дрожжи 0/17/19/21, предсказание для CH19 не подтвердилось; агро – смысл 17/19/21 не раскрыт, 14 = «мутагенный»; emitter-programs – «пути Древа», для канала 21 «Reserved slot – audio pending»). Источник: `maps/studies/hyperbolic-emitter-programs.md`, `maps/studies/hyperbolic-saccharomyces.md`; `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_21/README.md:36`.
+**Что:** [заявлено] Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external correspondence. ⚠️ По репо: каналы – «software identifiers», не физические параметры; набор каналов разный в каждом исследовании (плазма: только 0/19/21 — CH17 в плазме не тестировался, CH14 в этих репо нет (`maps/studies/hyperbolic-platform.md:35`, `maps/studies/hyperbolic-saccharomyces.md:123`); дрожжи 0/17/19/21, предсказание для CH19 не подтвердилось; агро – смысл 17/19/21 не раскрыт, 14 = «мутагенный»; emitter-programs – «пути Древа», для канала 21 «Reserved slot – audio pending»). Источник: `maps/studies/hyperbolic-emitter-programs.md`, `maps/studies/hyperbolic-saccharomyces.md`; `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_21/README.md:36`.
 
 **Тип:** `theory-anchor` (см. `_taxonomy.md`)
 

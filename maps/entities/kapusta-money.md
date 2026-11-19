@@ -12,7 +12,7 @@ updated: 2026-11-19
 
 # Kapusta.money
 
-**Что:** [дизайн] Rating-system substrate (NOT just a currency) · механизм описан в заявке GFS. ⚠️ [факт] в коде Kapusta – целочисленный баланс `users.balance` за активность (+1 за опубликованный сон), а не рейтинг точности (claims-ledger C11); «работает на QRL» не утверждает ни один источник (C25). Источник: `maps/studies/global-forecasting-system.md`, `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198`.
+**Что:** [дизайн] Rating-system substrate (NOT just a currency) · механизм описан в заявке GFS. ⚠️ [факт] в коде Kapusta – целочисленный баланс `users.balance` за активность (+1 за опубликованный сон), а не рейтинг точности (claims-ledger C11); «работает на QRL» не утверждает ни один источник (C25). Статус: не развёрнуто / концептуально — по реконсиляции GFS эмиссия и биржа не реализованы (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:50-53`). Источник: `maps/studies/global-forecasting-system.md`, `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

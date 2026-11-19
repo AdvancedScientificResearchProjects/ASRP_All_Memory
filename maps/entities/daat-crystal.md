@@ -38,7 +38,7 @@ updated: 2026-11-19
 - [[tesla-business-program]] --[B2B executive-wellness pitch context]-->
 - [[sports-nutrition-cluster]] --[cognitive-stack adjunct positioning]-->
 - [[asrp-dance]] --[parallel cognitive-enhancement track (movement vs crystal)]-->
-- [[hyperbolic-daat-crystal]] --[research backing the product]-->
+- [[hyperbolic-daat-crystal]] --[protocol to test, no results yet]-->
 - [[asrp-too-pnir-kazakhstan]] --[IP licensed via]-->
 
 <!-- harvest:start -->
