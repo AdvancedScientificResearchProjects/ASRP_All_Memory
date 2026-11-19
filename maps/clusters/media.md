@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: media
 status: verified
-updated: 2026-07-19
+updated: 2026-11-19
 ---
 
 # 📰 Media
@@ -93,7 +93,7 @@ Notable (издание · дата · тема · [external-unverified]):
 - **saatchi / vidrush / dohoo** — не найдены ни в одном из 3 прочитанных источников (вероятно другой
   кластер/сабмодуль); не аннотировал, не выдумывал.
 - **Соц-хэндлы** (x-asrptech/facebook-asrp-tech/telegram-asrptech/youtube-asrpmedia) — по источнику только
-  названия, реальные URL не подтверждены; футер говорит «Twitter», не «X».
+  названия; ✅ URL внесены в `materials/channels.md` (TO VERIFY снят выше); футер говорит «Twitter», не «X».
 - **5 не найденных упоминаний** (только self-hosted): insomnia(AR) · alimentation-genetic-code · how-to-learn-lucid-dreaming · return-btc-nft · brainwave-synchronization-shared-dreaming.
 - postnews.ru — атрибуция «probable», не сверена диффом текста.
 

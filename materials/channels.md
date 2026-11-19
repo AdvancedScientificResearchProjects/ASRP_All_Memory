@@ -3,9 +3,9 @@ title: "Social Channels Registry"
 title_ru: "Реестр соц-каналов"
 type: moc
 lang: en
-source: "ASRP_ecosystem_marketing/README.md (Distribution Channels, 2026-Q2) + веб-ресёрч 2026-07-07"
+source: "sources/ecosystem-map/README.md"
 status: verified
-updated: 2026-07-09
+updated: 2026-11-19
 ---
 
 # materials/channels.md — ⭐ КАНОНИЧЕСКИЙ реестр соц-каналов
