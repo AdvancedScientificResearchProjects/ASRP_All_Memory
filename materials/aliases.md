@@ -117,12 +117,12 @@ updated: 2026-11-19
 | uap-course-agent-team | uap-reverse-engineering-course |
 | banchenko-algorithm | Banchenko Algorithm; алгоритм Банченко; Алгоритм Банченко; Banchenko Extended Algorithm |
 | mnemonic-dream-synchronization | Mnemonic Dream Synchronization Method; Mnemonic Dream Synchronization; Mnemonic Synchronization; мнемонической синхронизации |
-| kapustin-markers-algorithm | Kapustin Markers Algorithm; AI Dream Matching Model; Kapustin's AI Dream Matching Model; Dream Match Search; Kapustin Dream Match Search AI Model |
+| kapustin-markers-algorithm | Kapustin Markers Algorithm; AI Dream Matching Model; Kapustin's AI Dream Matching Model; Dream Match Search; Kapustin Dream Match Search AI Model; Kapustin-Banchenko algorithm |
 | blokhin-dreaming-cell | Blokhin's Dreaming Cell Concept; Dreaming Cell; Dream Honeycombs; Blokhin Dream Network; Blokhin Cell; ячейк Блохина; клетки Блохина |
 | ilya-blokhin | Ilya Blokhin; Ilya S. Blokhin; Ilya Sergeevich Blokhin; Илья Блохин; Блохин |
 | mental-object | Mental Object; Mental Objects; ментальный объект; ментальных объектов |
 | spr-sensing-platform | Sensing Platform of Reactions; SPR — Sensing Platform of Reactions; SPR |
-| hyperbolic-field-theory | Hyperbolic field (H-field; H-field theory; H-field; H-поле; гиперболического поля; гиперболических полей; hyperbolic fields |
+| hyperbolic-field-theory | Hyperbolic field (H-field; H-field theory; H-field; H-поле; гиперболического поля; гиперболических полей; hyperbolic fields; Pavlov–Kokarev |
 | hyperbolic-field-platform | Hyperbolic_Field_Platform_Study; Hyperbolic Field Platform Study; Hyperbolic Field Platform |
 | hyperbolic-emitter-programs | Hyperbolic_Field_Emitter_Programs; Hyperbolic Field Emitter Programs; Emitter Programs |
 | qtdsa | QTDSA; Quantum-Grade Time Deviation Sensor Array |
@@ -130,12 +130,21 @@ updated: 2026-11-19
 | grivtsova-method | Grivtsova stress diagnosis and correction method; Grivtsova method; alpha neurotraining; Grivtsova stress diagnostics; методик Гривцовой; метод Гривцовой |
 | strategy-medical-center | Stress Relief Center "Strategy"; Stress Relief Center «Strategy»; Medical Center "Strategy"; Medical Center «Strategy»; Strategy International Research Center; центр «Стратегия»; Центр «Стратегия» |
 | association-of-sleep-research-projects | Association of Sleep Research Projects; Association Sleep Research Projects; Association of Research Projects in Consciousness and Sleep |
-| neiry | Neiry |
+| neiry | Neiry; Neiry/Waverox |
 | rebis | Rebis; Hermes interface; Hermes (Rebis) |
-| ihna-ras | IHNA RAS; Institute of Higher Nervous Activity; ИВНД РАН |
+| ihna-ras | IHNA RAS; Institute of Higher Nervous Activity; ИВНД РАН; Institute of Higher Nervous Activity and Neurophysiology RAS |
 | dna-resonance-research-foundation | DNA Resonance Research Foundation |
 | woolf-university | Woolf University |
 | osnova-gmbh | OSNOVA GmbH; OSNOVA |
 | pub-reincarnation | Reincarnation as an Object of Interdisciplinary Research; 10.66082/asrp-2026-002 |
 | pub-chrono-regulatory | Chrono-regulatory effects of the hyperbolic field; 10.66082/asrp-2026-003; Chrono-Regulatory |
 | pub-banchenko-business-model | Banchenko Business Model; osf.io/3k7tn |
+| channel-17 | Channel 17 (The Star); Channel 17; CH17; CHANNEL_17; канал 17 |
+| gfs-code-repositories | gfs-model; gfs-api; gfs-website; gfs-mcp; gfs-infrastructure |
+| asrpart-exp-001 | ASRPART-EXP-001 |
+| kz-media-license | KZ20VPY00087939; Media License No. KZ20VPY00087939; медиа-лицензия |
+| traktor-camp-6 | Traktor CAMP 6; Traktor CAMP |
+| gitex-ai-central-asia-2026 | GITEX AI Central Asia & Caucasus; GITEX AI Central Asia |
+| uap-proof-of-concept-berlin-2026 | Proof of Concept for a New Class of Energy and Propulsion Technologies; UAP Proof of Concept |
+| asrp-trademark-kz-94456 | certificate No. 94456; свидетельство № 94456; товарный знак ASRP |
+| banchenko-tarot-copyright | TXu 2-122-428; TXu 2–122–428; TXu002122428 |
