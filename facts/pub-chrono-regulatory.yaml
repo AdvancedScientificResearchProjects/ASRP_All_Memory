@@ -5,7 +5,7 @@ facts:
     experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003;
     on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
   status: proven
-  source: sources/research-hub/studies/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2
   as_of: '2026-07-19'
   checked: '2026-11-20'
   external: caveat
@@ -14,13 +14,13 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:86
   also:
-  - sources/research-hub/studies/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:85
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:85
   verified_by: provenance-auditor
 - id: pub-chrono-regulatory.caveat-no-peer-review-sql
   claim: Own ASRP prefix; the record was added by direct SQL insert into the production DB, not via the author panel; no peer-review
     information.
   status: proven
-  source: sources/research-hub/studies/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:60
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:60
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -33,10 +33,10 @@ facts:
   claim: Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication
     is excluded by the authors' own words.
   status: proven
-  source: sources/research-hub/studies/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
   also:
-  - sources/research-hub/studies/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
-  - sources/research-hub/studies/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:29
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:29
   - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
   as_of: '2026-11-19'
   checked: '2026-11-20'

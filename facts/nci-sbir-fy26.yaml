@@ -3,7 +3,7 @@ facts:
 - id: nci-sbir-fy26.application-id
   claim: The NCI SBIR grant application number is 75N91025R00005; the application was cancelled in 10.2025.
   status: proven
-  source: sources/research-hub/studies/studies/global-forecasting-system/ecosystem-reconciliation/NEXT.md:36
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/NEXT.md:36
   as_of: 2025-10
   checked: '2026-11-20'
   external: caveat

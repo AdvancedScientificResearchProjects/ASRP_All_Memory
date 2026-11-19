@@ -484,3 +484,30 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
+- id: asrp-science.header-date-2025-09-13
+  claim: 'The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13),
+    although the journal record is dated 2026-04-11.'
+  status: proven
+  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5
+  as_of: '2025-09-13'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The article header carries the date 13 Sept 2025; the journal record was created in April 2026.
+  say_ru: В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.
+  supersedes: null
+  origin: fill:pagefix
+- id: asrp-science.three-doi-articles
+  claim: 'The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-001 (Inspira-X), -002 (reincarnation)
+    and -003 (chrono-regulatory hyperbolic field).'
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:2
+  - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The journal has three articles with DOIs under ASRP's own prefix.
+  say_ru: В журнале три статьи с DOI под собственным префиксом ASRP.
+  supersedes: null
+  origin: fill:pagefix

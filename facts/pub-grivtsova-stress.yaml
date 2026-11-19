@@ -4,7 +4,7 @@ facts:
   claim: Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD;
     ResearchGate 394039715.
   status: proven
-  source: sources/research-hub/studies/studies/asrp-drift/metadata.yaml:63
+  source: sources/research-hub/studies/asrp-drift/metadata.yaml:63
   as_of: '2026-07-14'
   checked: '2026-11-20'
   external: ok
@@ -13,7 +13,7 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:79
   also:
-  - sources/research-hub/studies/studies/asrp-drift/metadata.yaml:66
+  - sources/research-hub/studies/asrp-drift/metadata.yaml:66
   verified_by: provenance-auditor
 - id: pub-grivtsova-stress.osf-trbq5-dead
   claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returns 404 on doi.org and DataCite, verified
