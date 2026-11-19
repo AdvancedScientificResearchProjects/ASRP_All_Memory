@@ -1,0 +1,135 @@
+{
+ "corpus": "studies-daat-crystal",
+ "docs": [
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/README.md",
+   "title": "Hyperbolic Field DAAT Crystal Study", "kind": "study", "date": "2026-11",
+   "summary": "Overview of a planned two-stage study (emitter-grown crystal growth, then double-blind sham crossover); recruitment status, no human data, patents, team.",
+   "entities": ["hyperbolic-daat-crystal","daat-crystal","fbhfs-patent","inspira-x","inspira-x-patent","asrp-drift","drift-patent","hyperbolic-blood-plasma","hyperbolic-saccharomyces","hyperbolic-agricultural","osf","patrons","denis-banchenko","valeria-ovseannicova"],
+   "concepts": ["DAAT-1 CuSO4·5H2O","ON/CF/true-OFF time blocks","AB/BA crossover","ln RMSSD","assembly point","evidence levels L1-L3","sham crystal"],
+   "relations": [
+    {"src":"hyperbolic-daat-crystal","rel":"has status without human data","dst":"OSF m9h6g (v1.3 registered)","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39","quote":"no human-subject data has been collected yet","strength":"explicit"},
+    {"src":"hyperbolic-daat-crystal","rel":"preregistered on","dst":"osf","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:813","quote":"v1.3 registered; v2.0 — amendment before enrolment","strength":"explicit"},
+    {"src":"fbhfs-patent","rel":"covers emitter used to grow crystals","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:218","quote":"patent KZ 2025/1095.1","strength":"explicit"},
+    {"src":"fbhfs-patent","rel":"listed with status substantive examination","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:807","quote":"Fractal Biomedical Hyperbolic Field System | KZ 2025/1095.1 | substantive examination","strength":"explicit"},
+    {"src":"inspira-x","rel":"intervention device of team, not operated in v2.0 sessions","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:289","quote":"it is not operated during any v2.0 session","strength":"explicit"},
+    {"src":"inspira-x-patent","rel":"cited as KZ 2025/0914.1 in patent table","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:808","quote":"InspirA-X | KZ 2025/0914.1 | scientific publication pending","strength":"explicit"},
+    {"src":"drift-patent","rel":"appears only as patent-table row (KZ 413554)","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:810","quote":"ASRP.drift | KZ 413554","strength":"explicit"},
+    {"src":"hyperbolic-blood-plasma","rel":"sister study motivating Stage A/B (CH19 78% vs CH21 41%)","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:644","quote":"coagulation: CH19 78 % > control 65 % > CH21 41 %","strength":"explicit"},
+    {"src":"hyperbolic-saccharomyces","rel":"sister study motivating hypothesis","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:645","quote":"density: CH17 +83 %, CH21 −21 %","strength":"explicit"},
+    {"src":"hyperbolic-agricultural","rel":"sister study motivating hypothesis","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:646","quote":"broccoli epidermis: DINOv2 classifier, balanced accuracy 92 %","strength":"explicit"},
+    {"src":"hyperbolic-daat-crystal","rel":"continues process-pace hypothesis of","dst":"hyperbolic-blood-plasma","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:656","quote":"The crystal study continues the same process-pace hypothesis.","strength":"explicit"},
+    {"src":"denis-banchenko","rel":"programme director, author of methodology and technology","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:773","quote":"Programme Director, author of the methodology and technology","strength":"explicit"},
+    {"src":"valeria-ovseannicova","rel":"coordinates protocol design and EEG/GSR glove integration","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:769","quote":"coordination, protocol design, EEG/GSR glove design and integration","strength":"explicit"},
+    {"src":"patrons","rel":"support link on study README (7 tiers)","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:114","quote":"7 patron tiers, from Principal Philanthropist to Individual Contributor","strength":"explicit"}
+   ],
+   "claims": [
+    {"claim":"No human-subject data collected; every effect on the page is a hypothesis; status recruitment.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39"},
+    {"claim":"DAAT crystal CuSO4·5H2O is centrosymmetric P-1, so no piezoelectric effect.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:403"},
+    {"claim":"Primary endpoint ln RMSSD, N>=40 (48 recommended), AB/BA crossover, double-blind sham-controlled.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:37"},
+    {"claim":"Independent audit rates prior ASRP plasma/yeast/plant data tier C; plasma blinded analysis at chance (55/164, p=0.51).","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:648"},
+    {"claim":"DAAT crystals are not a medical device and do not diagnose or treat.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:850"},
+    {"claim":"Literature: no blinded test has found a crystal-specific effect; effects followed belief.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:485"}
+   ]},
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md",
+   "title": "DAAT Crystal Study — Protocol Index", "kind": "study", "date": "2026-11",
+   "summary": "Index of protocol versions v1.3 (registered) and v2.0 (draft); v1.3 summary, document list and an all-open pre-data checklist.",
+   "entities": ["hyperbolic-daat-crystal","inspira-x-patent"],
+   "concepts": ["OSF amendment","v1.3 single-group pre/post","ethics committee gate"],
+   "relations": [
+    {"src":"hyperbolic-daat-crystal","rel":"registered baseline v1.3 on","dst":"osf","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:23","quote":"Registered — osf.io/m9h6g","strength":"explicit"},
+    {"src":"hyperbolic-daat-crystal","rel":"v1.3 device is","dst":"inspira-x-patent","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:40","quote":"Device | InspirA-X (KZ 2025/0914.1)","strength":"explicit"},
+    {"src":"hyperbolic-daat-crystal","rel":"pre-data checklist all open","dst":"ethics approval and OSF amendment","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:62","quote":"Before data collection under v2.0 — checklist","strength":"explicit"}
+   ],
+   "claims": [
+    {"claim":"v1.3: 45 days, 20+ participants, 4 specimens, H1-H4; recruitment phase, no data collected.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:35"},
+    {"claim":"v2.0 draft amendment: Stage A growth blocks + Stage B crossover, >=40 enrolled, ln RMSSD.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:24"}
+   ]},
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md",
+   "title": "DAAT Crystal Study — Study Design (v2.0 draft)", "kind": "study", "date": "2026-11",
+   "summary": "Hypotheses H1-H9, two-stage architecture, randomisation, schedule, endpoints, power (34 analysable, enrol 40-48), participants, change log v1.3 to v2.0.",
+   "entities": ["hyperbolic-daat-crystal","inspira-x","hyperbolic-blood-plasma","hyperbolic-saccharomyces","hyperbolic-agricultural"],
+   "concepts": ["SESOI d=0.3","TOST equivalence","Bang blinding index","CEQ","E-SYN 2x2 factorial","H9 laterality"],
+   "relations": [
+    {"src":"inspira-x","rel":"synergy with crystal deferred to separate 2x2 amendment","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:125","quote":"needs a 2 × 2 factorial (crystal ACTIVE/SHAM × InspirA-X ON/OFF)","strength":"explicit"},
+    {"src":"hyperbolic-blood-plasma","rel":"preliminary ecosystem evidence (7 donors) for","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:74","quote":"Blood plasma (7 donors) | Clotting CH19 78% vs control 65% vs CH21 41%","strength":"explicit"},
+    {"src":"hyperbolic-daat-crystal","rel":"states conflict of interest risk HIGH","dst":"patent holders on team","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:515","quote":"method author and patent holders on team","strength":"explicit"}
+   ],
+   "claims": [
+    {"claim":"Crossover d_z=0.5 needs 34 analysable; v1.3 N=20 has power 0.56; null result most likely inconclusive.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:29"},
+    {"claim":"Primary endpoint: change in morning resting ln RMSSD (last 5 days vs baseline).","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:294"},
+    {"claim":"Prior ecosystem studies involve no humans or crystals and do not justify any expected effect size.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:79"}
+   ]},
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md",
+   "title": "DAAT Crystal Study — Measurement Protocol", "kind": "study", "date": "2026-11",
+   "summary": "Instruments on participants (EEG, EMG, ECG/HRV, EDA, respiration, temperature), donning sessions days 8/32, features F1-F13, APSI; devices in development incl. InspirA-X and gloves.",
+   "entities": ["hyperbolic-daat-crystal","inspira-x","inspira-x-patent"],
+   "concepts": ["donning session","alpha laterality index","APSI","LSL sync","BIDS-EEG","EEG/GSR gloves"],
+   "relations": [
+    {"src":"inspira-x","rel":"may serve as respiration sensor only after validation vs belts","dst":"hyperbolic-daat-crystal","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:289","quote":"it is not operated during any v2.0 session","strength":"explicit"},
+    {"src":"hyperbolic-daat-crystal","rel":"EEG/GSR gloves in development, cannot record cortical EEG","dst":"alexander-ovsyannikov","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:287","quote":"Hand electrodes cannot record cortical EEG","strength":"implied"},
+    {"src":"hyperbolic-daat-crystal","rel":"requires validated scalp EEG (>=19 ch) as reference","dst":"dry-electrode headset secondary","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:288","quote":"Secondary only","strength":"explicit"}
+   ],
+   "claims": [
+    {"claim":"No human data collected; instruments record physiological proxies, none measures a chakra or assembly point.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:22"},
+    {"claim":"Seven lab sessions; crystal put on during continuous recording on days 8 and 32 (~2 h incl. 35 min set-up).","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:27"}
+   ]},
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md",
+   "title": "DAAT Crystal Study — Crystal Growth Protocol (Stage A)", "kind": "study", "date": "2026-11",
+   "summary": "Stage A protocol: how DAAT-1 (CuSO4·5H2O) is grown under the emitter in ON/CF/true-OFF blocks; emitter configuration, controls, custody, encapsulation; open TO CONFIRM fields.",
+   "entities": ["hyperbolic-daat-crystal","daat-crystal","fbhfs-patent"],
+   "concepts": ["time-blocked design","estimands E1-E4","CF classical-field control","chain of custody","encapsulation"],
+   "relations": [
+    {"src":"daat-crystal","rel":"is grown under emitter programme","dst":"SEPHIROT/DAAT","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:125","quote":"SEPHIROT / DAAT programme (9 files, total 1 h 15 m 15 s)","strength":"explicit"},
+    {"src":"hyperbolic-daat-crystal","rel":"E4 blocked by missing CH21 audio","dst":"emitter programmes repo","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:88","quote":"BLOCKER: no CH21 audio file exists","strength":"explicit"}
+   ],
+   "claims": [
+    {"claim":"Emitter field and heating numbers are calculations; real coils have not been measured.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:117"},
+    {"claim":"Stage A: >=6 blocks per type x >=6 vessels, 80% power for d~0.90; ACTIVE only from ON blocks, SHAM only from true-OFF blocks.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:103"}
+   ]},
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/SAFETY_AND_ETHICS.md",
+   "title": "DAAT Crystal Study — Safety & Ethics", "kind": "study", "date": "2026-11",
+   "summary": "Pre-enrolment gates: ethics approval, consent, data protection, CuSO4 hazards, sealed encapsulation, field exposure limits, stopping rules; no medical claims.",
+   "entities": ["hyperbolic-daat-crystal"],
+   "concepts": ["sealed encapsulation","leach test","no medical claims","neural data purpose limitation"],
+   "relations": [
+    {"src":"hyperbolic-daat-crystal","rel":"cannot enrol before","dst":"ethics committee approval and OSF amendment","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/SAFETY_AND_ETHICS.md:25","quote":"No participant is enrolled before written ethics approval","strength":"explicit"}
+   ],
+   "claims": [
+    {"claim":"DAAT crystals are not medical devices and no statement is a therapeutic claim.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/SAFETY_AND_ETHICS.md:21"},
+    {"claim":"EEG data: no commercial use; only pre-registered features.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/docs/SAFETY_AND_ETHICS.md:99"}
+   ]},
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/data/crystals/photos/2026-11_raw/MANIFEST.md",
+   "title": "Raw media intake 2026-11 — DAAT crystals", "kind": "other", "date": "2026-11",
+   "summary": "Manifest of 82 photos and 9 videos of specimens, growth at emitter, encapsulation, in-use; EXIF stripped.",
+   "entities": ["hyperbolic-daat-crystal"],
+   "concepts": ["specimen catalog","encapsulation"],
+   "relations": [],
+   "claims": [{"claim":"Owner dropped 82 photos and 9 videos on 2026-11-13; counts specimen 32, growth 22, encapsulation 15, in-use 2.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/data/crystals/photos/2026-11_raw/MANIFEST.md:5"}]},
+  {"path": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/ (EVIDENCE_*, LITERATURE, ASSEMBLY_POINT, PENROSE, INTEGRATED_MODEL, THEORY, HYPERBOLIC_COMPONENT, MATHEMATICAL_BASIS, CRYSTAL_CATALOG, SAP)",
+   "title": "Evidence bases, theory and catalog documents (sampled)", "kind": "other", "date": "2026-11",
+   "summary": "Literature reviews and theory documents behind the protocol; reviewed only via README summaries and headers; no ASRP-measured results.",
+   "entities": ["hyperbolic-daat-crystal","three-dimensional-time"],
+   "concepts": ["Berwald-Moor","assembly point as PSLC","citation audit","evidence levels"],
+   "relations": [],
+   "claims": [{"claim":"Internal-specification citation audit: of 32 references 9 do not exist and 7 point to unrelated papers.","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:665"}]}
+ ],
+ "new_entity_candidates": [
+  {"name":"DAAT-1 specimen set ASRP-CRYSTAL-DAAT-SPF-HF-202602 (VORTEX, MOSEDEUS, MOZO, ZEURTEX)","type":"project","why":"four catalogued reference crystals, no sham twins","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:39","mentions":3},
+  {"name":"OSF m9h6g (DAAT Crystal Study v1.3 preregistration)","type":"publication","why":"registration ID to key in identifiers registry","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:813","mentions":6},
+  {"name":"Combined report DOI 10.66082/asrp-2026-003 (hyperbolic field in plasma, yeast, plants)","type":"publication","why":"external DOI cited as basis for prior data; verify in registry","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:640","mentions":2},
+  {"name":"Cyprus research institute (collaboration pending)","type":"institution","why":"named partner, details pending, relevant to ethics approval","evidence":"sources/research-hub/studies/hyperbolic-daat-crystal/README.md:776","mentions":2}
+ ],
+ "cross_document_patterns": [
+  "Study corpus is a protocol package: README, protocols index, design, measurement and growth protocols all repeat 'no human data', 'v2.0 draft, v1.3 registered at OSF m9h6g' and 'no medical claims'.",
+  "Hierarchy of evidence labels L1/L2/L3 separates author's hyperbolic-field/chakra model (L1) from established science (L3); results of sister studies are explicitly demoted to tier C by an independent audit.",
+  "InspirA-X, neurointerface and gloves are treated as unvalidated or non-operated devices in the protocol; ASRP.drift appears only in a patent table, so the marketing 'stack' is not tested here.",
+  "Sales, pricing and pilot wearers are absent from the repo; commercial context is limited to a patrons link and a 'not a medical device' disclaimer."
+ ],
+ "gaps_or_conflicts": [
+  "README badge/At a glance says status 'recruitment' while protocols checklist shows all 7 pre-data steps Open and ethics approval absent; issues #3-#7 due Q2-Q3 2026 are still open in Nov 2026.",
+  "Memory (rnd.md:72, overview.md:96) says the study 'validates DAAT Crystal' and 'results pending'; repo has a protocol only, Inspira-X not operated, no results to be pending.",
+  "Fig. 15 caption says 64 photos and 7 videos; MANIFEST says 82 photos and 9 videos.",
+  "Literature counts inconsistent: 719 sources (131 + six bases) vs six bases '653 entries, 620 unique'.",
+  "Patent statuses in README (0914.1 'scientific publication pending'; 413554 no status) differ from memory registry (0914.1 not in cabinet; 413554 = cabinet 2026/0347.1)."
+ ]
+}

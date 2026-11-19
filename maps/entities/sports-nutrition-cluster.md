@@ -23,5 +23,13 @@ updated: 2026-07-11
 - --[biofeedback adjunct B2B target]--> [[inspira-x]]
 - --[cognitive-stack adjunct positioning]--> [[daat-crystal]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[inspira-x]] → *positioned as adjunct product for* → [[sports-nutrition-cluster]] — `sources/research-hub/studies/inspira-x/README.md:249`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

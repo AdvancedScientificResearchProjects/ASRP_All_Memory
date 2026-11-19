@@ -25,8 +25,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[gfs]] → *was submitted to and not selected at* → [[astanahub-digital-bridge-2025]] — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:32`
 - [[gfs]] → *submitted to, not selected* → [[astanahub-digital-bridge-2025]] — `sources/ecosystem-map/README.md:522`
 - [[gfs]] → *applied to, not selected* → [[astanahub-digital-bridge-2025]] — `sources/website-content/tech/pages/events/content.en.md:22`
 <!-- harvest:end -->

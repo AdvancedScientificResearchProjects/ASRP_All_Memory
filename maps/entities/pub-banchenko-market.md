@@ -33,22 +33,26 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 19; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[pub-banchenko-market]] → *belongs to study* → Banchenko Dream Research Study — `sources/research-hub/README.md:186`
+Связи, заявленные в документах (показано 16 из 27; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-banchenko-market]] → *is* → marketplace of tokenized consciousness states — `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:51`
+- [[pub-banchenko-market]] → *has DOI* → [[pub-banchenko-market]] — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:43`
+- [[pub-banchenko-market]] → *uses NFT model* → marketplace with author tokens — `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:67`
+- [[pub-banchenko-market]] → *is funding layer for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:123`
+- [[pub-banchenko-market]] → *also names unrelated mechanism in* → [[gms]] — `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:18`
+- [[gms]] → *is downstream of* → [[pub-banchenko-market]] — `sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md:70`
+- [[pub-banchenko-market]] → *earlier publication (2023) in project history* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:42`
+- [[asrp-art]] → *must cite as economic foundation* → [[pub-banchenko-market]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:317`
+- [[pub-banchenko-market]] → *belongs to study* → [[banchenko-dream-research]] — `sources/research-hub/README.md:186`
 - [[denis-banchenko]] → *authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:7`
 - [[olena-mutsalkhanova-yushchenko]] → *co-authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:7`
 - [[tatyana-burilova]] → *co-authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8`
 - [[lev-shishkin]] → *co-authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8`
 - [[pub-banchenko-market]] → *was published in* → Moscow Economic Journal — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:4`
-- [[pub-banchenko-market]] → *proposes* → Banchenko-Market — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:24`
+- [[pub-banchenko-market]] → *proposes* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:24`
 - [[pub-banchenko-market]] → *uses funding model* → NFT marketplace with author tokens — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:32`
-- [[pub-banchenko-market]] → *has DOI* → 10.55186/2413046X_2023_8_8_414 — `sources/research-hub/reports/banchenko-market-nft-funding/metadata.yaml:10`
-- [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-banchenko-market]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14`
-- [[pub-grivtsova-stress]] → *cites* → [[pub-banchenko-market]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p14`
-- [[pub-gms-gfs-whitepaper]] → *is a continuation of* → [[pub-banchenko-market]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[pub-banchenko-market]] → *is the economic layer extended by* → [[pub-gms-gfs-whitepaper]] — `sources/ecosystem-map/whitepaper/README.md:28`
-- [[pub-banchenko-market]] → *published in* → Moscow Economic Journal — `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:53`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

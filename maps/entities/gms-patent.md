@@ -28,8 +28,10 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[gms]] → *has no confirmed* → [[gms-patent]] — `sources/research-hub/studies/gms/README.md:206`
+- [[gms-patent]] → *application number is* → absent from ASRP identifier registry — `sources/research-hub/studies/gms/analysis/QA_REVIEW.md:39`
 - [[gms-patent]] → *underpins product* → [[asrp-exchange]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:60`
 <!-- harvest:end -->
 

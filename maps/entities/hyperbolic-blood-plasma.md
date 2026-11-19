@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[fbhfs-patent]]", "[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[ecp-2026-04-04-session]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[hyperbolic-saccharomyces]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Hyperbolic_Field_BloodPlasma_Study
 
-**Что:** Reproduced by V. Ovseannicova · drove Cortical Labs engagement
+**Что:** Исследование свёртывания плазмы крови под «гиперболическим полем»: 7 доноров, 101 фото, каналы 0/19/21, один оператор (V. Ovseannicova), сбор 2026-01-24…02-07. ⚠️ Итог самих отчётов – «suggestive but inconclusive»: p=0.027 – один прогон на 19 триплетах, не выдерживает поправки на множественность; −37%/−42% получены детектором с «95%+ false positive rate»; «drove Cortical Labs engagement» – [заявлено], в репо следов нет (claims-ledger C2, C19). Источник: `maps/studies/hyperbolic-blood-plasma.md`; `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
@@ -35,20 +35,26 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гиперболических Полей](../studies/hyperbolic-blood-plasma.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[valeria-ovseannicova]] → *reproduced protocol of* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/README.md:504`
-- [[kyryl-zmiienko]] → *analysed raw data of* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/README.md:330`
-- [[hyperbolic-blood-plasma]] → *led to negotiations with* → [[cortical-labs]] — `sources/ecosystem-map/README.md:506`
-- [[fbhfs-patent]] → *device used in* → [[hyperbolic-blood-plasma]] — `sources/website-content/tech/pages/patents/content.en.md:28`
-- Hyperbolic Field Platform → *shared platform behind* → [[hyperbolic-blood-plasma]] — `sources/knowledge/presentations/plans/presentation-roadmap.md:59`
-- Hyperbolic Field Platform → *shared narrative for* → [[hyperbolic-blood-plasma]] — `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md:27`
-- [[hyperbolic-blood-plasma]] → *preregistered at* → [[osf]] — `sources/knowledge/presentations/sources/source-map.md:31`
-- [[hyperbolic-blood-plasma]] → *has DOI* → DOI 10.17605/OSF.IO/GWA9E — `sources/knowledge/presentations/sources/source-map.md:32`
-- [[cortical-labs]] → *graph walk-through path to* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/graph/README.md:91`
-- [[hyperbolic-blood-plasma]] → *OSF reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:42`
-- [[hyperbolic-blood-plasma]] → *DOI reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:43`
-- [[hyperbolic-blood-plasma]] → *applies fields to* → autologous blood concentrates — `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:23`
+Связи, заявленные в документах (показано 16 из 59; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-blood-plasma]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:51`
+- [[hyperbolic-blood-plasma]] → *uses emitters said to be protected by* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:42`
+- [[body-food-patent]] → *lists as related repository* → [[hyperbolic-blood-plasma]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:149`
+- [[hyperbolic-blood-plasma]] → *uses technology protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:90`
+- [[hyperbolic-blood-plasma]] → *preregistered on* → [[osf]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:104`
+- [[valeria-ovseannicova]] → *chief researcher and methodology author of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:287`
+- [[denis-banchenko]] → *program director of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:288`
+- [[mykhailo-kapustin]] → *provides IT/AI infrastructure for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:289`
+- [[kyryl-zmiienko]] → *runs neural-network and multi-LLM analysis for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:290`
+- [[alexander-ovsyannikov]] → *hardware engineer (emitter excitation) for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:291`
+- [[ivan-savelev]] → *collaborator; assigned peer-review publication prep for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:307`
+- Olesya Chirkova → *independent blood-plasma specialist collaborating on* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298`
+- [[hyperbolic-saccharomyces]] → *companion study of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:345`
+- [[channel-19-21-taxonomy]] → *defines sample groups of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:393`
+- [[denis-banchenko]] → *contributor to OSF registration of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16`
+- [[hyperbolic-blood-plasma]] → *registered under framework title* → [[pub-chrono-regulatory]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

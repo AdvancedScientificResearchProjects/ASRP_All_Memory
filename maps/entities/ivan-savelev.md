@@ -29,8 +29,14 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 16; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[ivan-savelev]] → *collaborator; assigned peer-review publication prep for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:307`
+- [[ivan-savelev]] → *methodology review for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:484`
+- [[ivan-savelev]] → *science director for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:262`
+- [[ivan-savelev]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
+- [[ivan-savelev]] → *co-author of* → [[pub-inspira-x-validation]] — `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3`
+- [[ivan-savelev]] → *co-author of* → [[pub-reincarnation]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3`
 - [[ivan-savelev]] → *is Science Director and Editor-in-Chief of* → [[asrp-science]] — `sources/research-hub/README.md:288`
 - [[ivan-savelev]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
 - [[ivan-savelev]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`

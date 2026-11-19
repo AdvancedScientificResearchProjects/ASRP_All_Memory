@@ -1,0 +1,1414 @@
+{
+ "corpus": "studies-hyperbolic-applied",
+ "docs": [
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/README.md",
+   "title": "Hyperbolic Field Agricultural Study",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "RCT protocol v8.3 overview: 13 groups, 6 crops, 8 substrates, channels 17/19/21 +14; states no quantitative results exist yet.",
+   "entities": [
+    "hyperbolic-agricultural",
+    "fbhfs-patent",
+    "channel-19-21-taxonomy",
+    "valeria-ovseannicova",
+    "denis-banchenko",
+    "asrp-too-pnir-kazakhstan",
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "hyperbolic field",
+    "RCT protocol v8.3",
+    "direct/water/crystal/combined modes",
+    "Channel 14 mutagenesis",
+    "regolith simulants",
+    "T50"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "uses emitter/channel technology that is IP basis of",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:241",
+     "quote": "uses the hyperbolic-field emitter/channel technology that is the IP basis of the",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "asserts no separate IP claim; exploratory",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:241",
+     "quote": "this agricultural study is exploratory and asserts no separate IP claim of its own",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "bins treatment groups by",
+     "dst": "channel-19-21-taxonomy",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:80",
+     "quote": "All 13 protocol-v8.3 RCT bins (`control` + `ch17/ch19/ch21 × direct/water/crystal/combined`) are empty placeholders",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "chief researcher and head of experimental work of",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:261",
+     "quote": "Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "program director and methodology author of",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:266",
+     "quote": "Program Director, Author of Research Methodology & Technology",
+     "strength": "explicit"
+    },
+    {
+     "src": "ivan-savelev",
+     "rel": "science director for",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:262",
+     "quote": "Science Director & Editor-in-Chief of ASRP.science",
+     "strength": "explicit"
+    },
+    {
+     "src": "kyryl-zmiienko",
+     "rel": "AI/ML analysis for",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:264",
+     "quote": "Chief AI Engineer",
+     "strength": "explicit"
+    },
+    {
+     "src": "alexander-ovsyannikov",
+     "rel": "head hardware engineer for",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:265",
+     "quote": "Head Hardware Engineer",
+     "strength": "explicit"
+    },
+    {
+     "src": "Olesya Chirkova",
+     "rel": "consultant (blood plasma methodology) to",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:267",
+     "quote": "Consultant / Консультант | Blood plasma methodology",
+     "strength": "explicit"
+    },
+    {
+     "src": "SASU Point Rouge",
+     "rel": "collaborator of",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:269",
+     "quote": "Collaborator / Коллаборант:** SASU Point Rouge, France",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "sibling study of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:324",
+     "quote": "Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "sibling study of",
+     "dst": "hyperbolic-daat-crystal",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:325",
+     "quote": "Hyperbolic Field DAAT Crystal Study** | Crystal-human interaction",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "sibling study of",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:326",
+     "quote": "Hyperbolic Field Saccharomyces Study** | Yeast fermentation",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "organization behind",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:350",
+     "quote": "Advanced Scientific Research Projects LLP",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "solicits support via",
+     "dst": "patrons",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:25",
+     "quote": "7 patron tiers from Principal Philanthropist to Individual Contributor",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Protocol v8.3 is complete but no quantitative results exist yet; README targets are hypotheses, not measured outcomes.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:60"
+    },
+    {
+     "claim": "Design: 13 groups (1 control + 12 treatment), 6 crops, 200 seeds per group, 15,600 seeds total.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:101"
+    },
+    {
+     "claim": "8 substrates include Mars (JSC Mars-1) and Moon (LMS-1) regolith simulants.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:149"
+    },
+    {
+     "claim": "Channel 14 hyperbolic radiation presumably induces plant mutagenesis analogous to gamma irradiation (hypothesis).",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:135"
+    },
+    {
+     "claim": "Water treatment: distilled, 5 L, 10 cm from emitter, 60 min, channels 17/19/21, use within 24 h.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:159"
+    },
+    {
+     "claim": "Status: Protocol Complete, Equipment Setup Pending (July 2026).",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:362"
+    },
+    {
+     "claim": "CH19 and CH21 have zero photographs; all 13 RCT bins are empty placeholders.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:80"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/data/README.md",
+   "title": "Agricultural Data Hub",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Index of the 23-photo observational set and 13 empty RCT bins; lists what the data does not claim.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "observational photo set",
+    "RCT bins",
+    "mould confound"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "holds only observational photo set, no attributed RCT data",
+     "dst": "Agricultural Data Hub",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/README.md:25",
+     "quote": "They are present as empty placeholders",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "23 photos (5 HEIC, 18 JPEG), 2026-05-02 to 2026-06-10; subjects plants 15, pea 4, chickpea 2, microgreens 2.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/README.md:48"
+    },
+    {
+     "claim": "The 2026-06-04 control frame shows heavy white mould, an uncontrolled confound; no comparison should be drawn.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/README.md:97"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/data/photos/README.md",
+   "title": "Photos",
+   "kind": "study",
+   "date": "2026-06",
+   "summary": "Per-image inventory of 23 tray photos with manifest schema and disclaimers.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "manifest",
+    "group_label"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Only in-frame treatment labels are handwritten irradiated/control notes on the 2026-06-04 pea pair (ids 20-21).",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/photos/README.md:79"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md",
+   "title": "Эксперимент 29 — облучение семян и воды, проращивание (2×2)",
+   "kind": "study",
+   "date": "2026-06",
+   "summary": "Protocol of experiment 29: 2x2 seeds x water irradiation germination test, four groups 29.1-29.4, set up 2026-06-29.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "2x2 factorial",
+    "irradiated seeds",
+    "irradiated frozen water",
+    "microgreens"
+   ],
+   "relations": [
+    {
+     "src": "Experiment 29",
+     "rel": "sub-experiment of",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:6",
+     "quote": "контролируемое проращивание, дизайн 2×2 (семена × вода), все группы заморожены",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Exp29 set up 2026-06-29; result expected in about 3 days (≈2026-07-02).",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:4"
+    },
+    {
+     "claim": "Seed irradiation lasts 12 h; coconut substrate identical for all groups.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:19"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md",
+   "title": "Blind LLM Photo Analysis — Radish Microgreens",
+   "kind": "study",
+   "date": "2026-06",
+   "summary": "Pilot: blind vision-LLM panel on one radish microgreen frame, CH17 vs control, with flip control; preliminary perceptual signal.",
+   "entities": [
+    "hyperbolic-agricultural",
+    "fbhfs-patent"
+   ],
+   "concepts": [
+    "blind LLM panel",
+    "orientation-flip control",
+    "CH17",
+    "pseudoreplication"
+   ],
+   "relations": [
+    {
+     "src": "Blind LLM photo analysis (2026-06-16)",
+     "rel": "pilot report within",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:13",
+     "quote": "It is a methodological pilot, not a quantitative growth measurement and not a confirmatory result",
+     "strength": "explicit"
+    },
+    {
+     "src": "Blind LLM photo analysis (2026-06-16)",
+     "rel": "cites patent",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:169",
+     "quote": "Patent: KZ 2025/1095.1",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "In 10/10 blind runs the model placed more vigorous growth on the CH17-treated side; mean confidence 67/100.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:82"
+    },
+    {
+     "claim": "Preliminary pixel metrics (canopy cover, leaf morphology) did not confirm the LLM preference.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:102"
+    },
+    {
+     "claim": "Single model family, n=1 frame; nominal binomial p≈0.001 is descriptive only.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:104"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md",
+   "title": "Эксперимент 29 — наблюдение по фото закладки",
+   "kind": "study",
+   "date": "2026-06",
+   "summary": "Three independent vision-LLM observers reviewed 16 exp29 setup photos; no visible irradiation effect at soak stage; labeling mismatch flagged.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "exp29",
+    "LLM observers",
+    "labeling mismatch"
+   ],
+   "relations": [
+    {
+     "src": "Experiment 29 setup observation",
+     "rel": "reports on",
+     "dst": "Experiment 29",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md:45",
+     "quote": "Фотодокументация подтверждает факт закладки exp29 (группы 29.1–29.4) и жизнеспособность семян",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "At soak stage no visible effect of seed/water irradiation exists; differences are within natural scatter.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md:10"
+    },
+    {
+     "claim": "Two different 2x2 factor grids appear on photos and cannot be mapped to each other.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md:34"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md",
+   "title": "Broccoli Microgreen after Irradiation: Color and Cell Structure",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Eight eyepiece microscopy frames of broccoli microgreen epidermis; treated appear greener, no cell-shape difference; preliminary.",
+   "entities": [
+    "hyperbolic-agricultural",
+    "fbhfs-patent"
+   ],
+   "concepts": [
+    "ExG greenness",
+    "Cellpose",
+    "LeafNet",
+    "circularity",
+    "channel 17+18+fractal"
+   ],
+   "relations": [
+    {
+     "src": "Microscopy cell-structure report (2026-07-02)",
+     "rel": "pilot report within",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:68",
+     "quote": "This is a **preliminary analysis, not a final measurement**",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "ExG 12.2 control vs 16.6 treated; green-pixel fraction 0.12 vs 0.20 (8 frames, 3 control / 5 treated).",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:25"
+    },
+    {
+     "claim": "Greenness partly depends on phone white balance; the single greenest frame is a control.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:45"
+    },
+    {
+     "claim": "No difference in cell circularity (Δ≈+1–3%); cell size not measurable on these frames.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:38"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md",
+   "title": "Control vs Treated Broccoli Microgreen Sets — Cell-Pattern Differences",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "52 microscopy frames (34 control, 18 treated): DINOv2 classifier separates sets at frame level; preliminary, non-confirmatory due to pseudoreplication.",
+   "entities": [
+    "hyperbolic-agricultural",
+    "fbhfs-patent"
+   ],
+   "concepts": [
+    "DINOv2 embeddings",
+    "permutation test",
+    "nuclear area fraction",
+    "structure-tensor coherence",
+    "pseudoreplication"
+   ],
+   "relations": [
+    {
+     "src": "Pattern-embedding analysis (2026-07-03)",
+     "rel": "pilot report within",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:8",
+     "quote": "Preliminary signal — non-confirmatory",
+     "strength": "explicit"
+    },
+    {
+     "src": "Pattern-embedding analysis (2026-07-03)",
+     "rel": "follows up",
+     "dst": "Microscopy cell-structure report (2026-07-02)",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:19",
+     "quote": "An earlier report (`2026-07-02_microscopy-cell-structure`, 8 eyepiece frames) found no difference in color or cell size",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "DINOv2 LogReg balanced accuracy 0.921, permutation p=0.001; both inflated by sample-level leakage.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42"
+    },
+    {
+     "claim": "Nuclear area fraction 0.094 vs 0.146 (+55%, p=0.028, Cliff δ=+0.38); fails Bonferroni.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:55"
+    },
+    {
+     "claim": "Structure-tensor coherence 0.569 vs 0.606 (+6.4%, p=0.003, δ=+0.52).",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:57"
+    },
+    {
+     "claim": "Blind LLM panel forced classification was 51% (chance).",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:68"
+    },
+    {
+     "claim": "Result is a reproducible pattern signal but not proof of a treatment effect.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:91"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md",
+   "title": "Что есть от цензоров на 2026-07-07 (сводка перед протоколом)",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Working summary of subjective percipient ('censor') impressions and stimulus materials before designing a blind plant protocol.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "ECP",
+    "percipient navigation",
+    "censor",
+    "author-model layer"
+   ],
+   "relations": [
+    {
+     "src": "ECP / percipient navigation",
+     "rel": "applied as subjective author-model layer in",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:4",
+     "quote": "авторская модель ASRP (ECP / перцепиентная навигация) — субъективные впечатления",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Only plant percipient data: one blind session 2026-06-30 on 3 trays; codes 17А/22А assigned post hoc by researcher.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:27"
+    },
+    {
+     "claim": "Earlier fractal 'censor' sessions were not blind and leading; data collected this way is suggestion with zero value.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:49"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/2026-06-30-<participant>/ECP-2026-06-30-<participant>.md",
+   "title": "Перцепиентный сеанс, образцы 1–3 (2026-06-30)",
+   "kind": "other",
+   "date": "2026-06",
+   "summary": "Record of one blind percipient session on three germination trays; subjective data only. Path redacted: contains participant first name.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "ECP",
+    "percipient session"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md",
+   "title": "Earlier sample photos — staged 2026-07-08",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Manifest of earlier macro and microscopy photos (June 29 – July 2) staged for analysis; documents label corrections and coding inconsistencies.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "2x2 factorial",
+    "blind channel prediction",
+    "label correction"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "methodologically modelled on plasma study (blind channel prediction)",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:47",
+     "quote": "let the analytics guess the channel from the cells, as",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Frames captioned '17+19+фрактал' were corrected by the researcher to channel 17 only.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:27"
+    },
+    {
+     "claim": "Macro ground truth exists in three inconsistent coding systems needing reconciliation before morphometry.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:37"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md",
+   "title": "Photo descriptions (vision pass, 2026-07-08)",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Neutral per-file descriptions of earlier photos by two vision agents; no eye-visible group differences.",
+   "entities": [
+    "hyperbolic-agricultural"
+   ],
+   "concepts": [
+    "vision pass",
+    "usability verdicts"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "No eye-visible group differences in macro frames; group membership comes only from tags/overlays.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md:40"
+    },
+    {
+     "claim": "Microscopy pigmentation does not track the treatment labels.",
+     "evidence": "sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md:68"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md",
+   "title": "Hyperbolic Field Emitter Programs",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Catalogue of audio 'field programs' for hyperbolic field emitters organised on the Tree of Sephirot, plus a raw measured-data archive.",
+   "entities": [
+    "fbhfs-patent",
+    "channel-19-21-taxonomy",
+    "asrp-too-pnir-kazakhstan"
+   ],
+   "concepts": [
+    "Tree of Sephirot",
+    "program channels",
+    "RAW_DATA",
+    "solar & planetary genius channels",
+    "hyperbolic field emitter"
+   ],
+   "relations": [
+    {
+     "src": "Hyperbolic Field Emitter Programs",
+     "rel": "programs are played on emitter device covered by",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108",
+     "quote": "Emitter device<br/>KZ 2025/1095.1",
+     "strength": "explicit"
+    },
+    {
+     "src": "Hyperbolic Field Emitter Programs",
+     "rel": "organises channels as 22 Tree paths (channel = tarot arcanum number)",
+     "dst": "channel-19-21-taxonomy",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:38",
+     "quote": "Path number = tarot arcanum number = channel folder number",
+     "strength": "explicit"
+    },
+    {
+     "src": "RAW_DATA archive",
+     "rel": "input to planned mathematical transform producing",
+     "dst": "Hyperbolic Field Emitter Programs",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:116",
+     "quote": "Raw measured data (solar oscillations, planetary plasma waves, pulsars) → mathematical",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "8 active programs, 35 reserved slots; 138 program audio files, 7 h 16 m 26 s, 302.14 MB.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:90"
+    },
+    {
+     "claim": "Materials are experimental research artifacts, not certified medical devices.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:170"
+    },
+    {
+     "claim": "Status Active Research; last updated 10 November 2026; standard UNIFIED_ASRP_STANDARD v6.1.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:190"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md",
+   "title": "Full Catalog",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Per-category and per-program inventory of files, runtimes and sizes; RAW_DATA object table.",
+   "entities": [],
+   "concepts": [
+    "populated programs",
+    "ffprobe durations"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Populated programs: CHANNEL_14, CHANNEL_17, CHANNEL_19, SEPHIROT/DAAT, MULADHARA, ADAM_KADMON, LEFT_KIDNEY_G_CHANNEL, GENITOURINARY_SYSTEM.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32"
+    },
+    {
+     "claim": "RAW_DATA total: 75 files, 54 audio, ≈175 MB; Mars and Earth Structures PLANNED with 0 files.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:58"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/STRUCTURE.md",
+   "title": "Structure Standard v6.1",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Layout, naming, language-branch and provenance/authenticity rules for the repository.",
+   "entities": [],
+   "concepts": [
+    "UNIFIED_ASRP_STANDARD v6.1",
+    "authenticity rule",
+    "provenance rule"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Authenticity rule: no fabricated, remixed or narrated material in RAW_DATA.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/STRUCTURE.md:54"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md",
+   "title": "Playback Guide",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Signal chain and session rules for playing program files through the emitter.",
+   "entities": [
+    "fbhfs-patent"
+   ],
+   "concepts": [
+    "signal chain",
+    "sequential playlist",
+    "protocol log"
+   ],
+   "relations": [
+    {
+     "src": "Program file (.mp3/.m4a)",
+     "rel": "played through playback device into",
+     "dst": "hyperbolic field emitter (KZ 2025/1095.1)",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md:13",
+     "quote": "Program file (.mp3 / .m4a) → playback device → hyperbolic field emitter (KZ 2025/1095.1) → modulated field → operator",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Session observations are logged into the research protocol (date, program, file numbers, observations).",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md:32"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/UX_REVIEW.md",
+   "title": "UX / UI Review — Design Audit",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Design and navigation audit attributed to agent roles from ASRP Agents Hierarchy; findings and fixes.",
+   "entities": [],
+   "concepts": [
+    "ASRP Agents Hierarchy",
+    "design audit"
+   ],
+   "relations": [
+    {
+     "src": "ASRP Agents Hierarchy",
+     "rel": "agent roles executed design audit of",
+     "dst": "Hyperbolic Field Emitter Programs",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/UX_REVIEW.md:13",
+     "quote": "executed by specialist critics from the ASRP Agents Hierarchy",
+     "strength": "explicit"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md",
+   "title": "Proprietary License — All Rights Reserved",
+   "kind": "other",
+   "date": "2026",
+   "summary": "Proprietary licence; patent notice for KZ 2025/1095.1; research use only, no medical claim.",
+   "entities": [
+    "fbhfs-patent",
+    "asrp-too-pnir-kazakhstan"
+   ],
+   "concepts": [
+    "proprietary licence",
+    "no medical claim"
+   ],
+   "relations": [
+    {
+     "src": "Hyperbolic Field Emitter Programs",
+     "rel": "audio intended for emitters protected by",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:32",
+     "quote": "field emitters protected by patent KZ 2025/1095.1 (Fractal Biomedical",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "copyright holder of",
+     "dst": "Hyperbolic Field Emitter Programs",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4",
+     "quote": "Too \"Perspektivnye Nauchno-Issledovatelskie Razrabotki\" (Advanced Scientific",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "No claim of therapeutic efficacy or safety is made or implied.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:40"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md",
+   "title": "Tree of Sephirot — Program Map",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Mapping of 22 paths and 11 sephirot to channel/program folders, with status of each.",
+   "entities": [
+    "daat-crystal",
+    "channel-19-21-taxonomy"
+   ],
+   "concepts": [
+    "DAAT-1",
+    "pillars",
+    "four worlds",
+    "Avvadon system"
+   ],
+   "relations": [
+    {
+     "src": "SEPHIROT/DAAT program (DAAT-1)",
+     "rel": "co-located on Tree with",
+     "dst": "daat-crystal",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23",
+     "quote": "the active programme and the DAAT crystal",
+     "strength": "explicit"
+    },
+    {
+     "src": "Tree of Sephirot planetary correspondences",
+     "rel": "to be cross-checked against",
+     "dst": "Avvadon system",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:73",
+     "quote": "against the Avvadon system per project canon",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Active: 3 of 22 paths (14, 17, 19) plus sephira DAAT-1.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:54"
+    },
+    {
+     "claim": "Source filenames audiotarot014.mp3 and 19channel.mp3 are cited as confirming path numbering.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:95"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md",
+   "title": "CHANNELS — 22 Paths of the Tree",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Index of 22 channel slots; channels 14, 17, 19 active, others reserved.",
+   "entities": [
+    "channel-19-21-taxonomy"
+   ],
+   "concepts": [
+    "closed set of 22 paths"
+   ],
+   "relations": [
+    {
+     "src": "Channel 19 (The Sun, Netzach → Malkut)",
+     "rel": "active program slot in",
+     "dst": "Hyperbolic Field Emitter Programs",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md:38",
+     "quote": "CHANNEL_19 | path 19 · The Sun · NETZACH → MALKUT | **ACTIVE**",
+     "strength": "explicit"
+    },
+    {
+     "src": "Channel 21 (The World, Hod → Malkut)",
+     "rel": "reserved slot without audio in",
+     "dst": "Hyperbolic Field Emitter Programs",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md:40",
+     "quote": "CHANNEL_21 | path 21 · The World · HOD → MALKUT | reserved | 0",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Channels 18, 21 and 22 are reserved with 0 files.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md:40"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_14/README.md",
+   "title": "CHANNEL 14 — Temperance",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Program page for channel 14: Tree position and audio content listing.",
+   "entities": [],
+   "concepts": [
+    "Channel 14"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Channel 14: A single continuous program of 1 h 12 m 19 s.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_14/README.md:13"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_17/README.md",
+   "title": "CHANNEL 17 — The Star",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Program page for channel 17: Tree position and audio content listing.",
+   "entities": [],
+   "concepts": [
+    "Channel 17"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Channel 17: A sequential playlist of 88 segments totalling 1 h 8 m 9 s.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_17/README.md:13"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_19/README.md",
+   "title": "CHANNEL 19 — The Sun",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Program page for channel 19: Tree position and audio content listing.",
+   "entities": [
+    "channel-19-21-taxonomy"
+   ],
+   "concepts": [
+    "Channel 19"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Channel 19: A single continuous program of 1 h 12 m 59 s.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_19/README.md:13"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_21/README.md",
+   "title": "CHANNEL 21 — The World",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Program page for channel 21: Tree position and audio content listing.",
+   "entities": [
+    "channel-19-21-taxonomy"
+   ],
+   "concepts": [
+    "Channel 21"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Channel 21: Awaiting audio.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_21/README.md:13"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/SEPHIROT/DAAT/README.md",
+   "title": "DAAT",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Program page for sephira DAAT-1: 9 segments, 1 h 15 m 15 s.",
+   "entities": [
+    "daat-crystal"
+   ],
+   "concepts": [
+    "DAAT-1"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "DAAT-1 field program: sequential playlist of 9 segments totalling 1 h 15 m 15 s.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/SEPHIROT/DAAT/README.md:13"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/CHAKRAS/MULADHARA/README.md",
+   "title": "MULADHARA — Root centre",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Program page for Muladhara: 24 segments; one voice-announcement file removed.",
+   "entities": [],
+   "concepts": [
+    "chakra programs"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Muladhara program: 24 segments, 1 h 12 m 0 s; 01.mp3 (voice announcement) removed.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHAKRAS/MULADHARA/README.md:49"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/REFERENCE_FIELDS/ADAM_KADMON/README.md",
+   "title": "ADAM KADMON",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Species-level reference field program of 13 segments used as baseline calibration.",
+   "entities": [],
+   "concepts": [
+    "Adam Kadmon",
+    "reference field"
+   ],
+   "relations": [
+    {
+     "src": "ADAM_KADMON reference field",
+     "rel": "baseline calibration used to normalise",
+     "dst": "Hyperbolic Field Emitter Programs",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/REFERENCE_FIELDS/ADAM_KADMON/README.md:13",
+     "quote": "baseline calibration set of 13 segments used to normalise all other programs",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Adam Kadmon: 13 files, 1 h 13 m 41 s.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/REFERENCE_FIELDS/ADAM_KADMON/README.md:34"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/ORGANS/LEFT_KIDNEY_G_CHANNEL/README.md",
+   "title": "LEFT KIDNEY G CHANNEL",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Organ-specific program for left kidney, single 1 m 6 s file.",
+   "entities": [],
+   "concepts": [
+    "G-channel"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "G-channel is a meridian-type designation unrelated to numbered Tree paths.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/ORGANS/LEFT_KIDNEY_G_CHANNEL/README.md:13"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/SYSTEMS/GENITOURINARY_SYSTEM/README.md",
+   "title": "GENITOURINARY SYSTEM",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Whole-system program, single 58 s .m4a segment.",
+   "entities": [],
+   "concepts": [
+    "system programs"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Genitourinary system program is a single .m4a file of 0 m 58 s named lechenie-mochepolovoi.m4a.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/SYSTEMS/GENITOURINARY_SYSTEM/README.md:20"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md",
+   "title": "RAW DATA — Input Archive",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Purpose and provenance policy of the raw measured-signal archive (NASA, Iowa, Stanford, Jodrell Bank).",
+   "entities": [
+    "fbhfs-patent",
+    "stanford-university"
+   ],
+   "concepts": [
+    "input archive",
+    "third-party provenance"
+   ],
+   "relations": [
+    {
+     "src": "RAW_DATA archive",
+     "rel": "source material for forming channels of emitters under",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:21",
+     "quote": "field emitters (patent KZ 2025/1095.1)",
+     "strength": "explicit"
+    },
+    {
+     "src": "stanford-university",
+     "rel": "third-party source of archived data in",
+     "dst": "RAW_DATA archive",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:46",
+     "quote": "of Iowa, Stanford University, University of Manchester / Jodrell Bank Observatory)",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Files are verbatim copies of publicly released scientific archive data; ASRP claims no authorship of measurements.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:48"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md",
+   "title": "Work Log — RAW_DATA",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Record of agent-role assignments for RAW_DATA work on 2026-11-10 and next steps.",
+   "entities": [],
+   "concepts": [
+    "ASRP Agents Hierarchy",
+    "evidence-first model"
+   ],
+   "relations": [
+    {
+     "src": "ASRP Agents Hierarchy",
+     "rel": "command architecture under which work was recorded for",
+     "dst": "RAW_DATA archive",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:15",
+     "quote": "[`ASRP_Agents_Hierarchy`](https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy)",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Mathematical transformation pipeline (spectral analysis → channel synthesis) is pending.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:39"
+    },
+    {
+     "claim": "No autonomous-agent runtime claim is made; agent IDs reference registered roles.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:45"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md",
+   "title": "RAW DATA — Cosmic & Planetary Sounds",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Index of archived space-mission audio by object (Sun, Voyager, Juno, Cassini, Earth, Kepler, pulsars).",
+   "entities": [
+    "fbhfs-patent"
+   ],
+   "concepts": [
+    "direct playback",
+    "scientific sonification",
+    "solar-genius channel"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Total 75 data files, 54 audio, 1 h 11 m 52 s, ≈174 MB (badges on same page say 54 files, ≈46 MB).",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:57"
+    },
+    {
+     "claim": "NASA narrated SUNMIX.wav and Stanford narrated Program_CD.mp3 are excluded.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:29"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/README.md",
+   "title": "SUN — Helioseismic Sound of the Sun",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Describes archived SOHO/MDI and Stanford Singing Sun datasets and their intended ASRP use.",
+   "entities": [
+    "stanford-university"
+   ],
+   "concepts": [
+    "p-modes",
+    "SOHO/MDI",
+    "solar-genius channel"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "The ≈3 mHz p-mode band is the intended base spectral reference for the solar-genius channel.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/README.md:52"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md",
+   "title": "EGYPT_GREAT_PYRAMID — ARCHIVED",
+   "kind": "other",
+   "date": "2026-11",
+   "summary": "Reservation for Great Pyramid acoustic data; states no scientific recording found yet lists audio, meditation tracks and generated tones.",
+   "entities": [],
+   "concepts": [
+    "authenticity rule",
+    "pure tones"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Archive searches on 2026-11-11 found 0 scientific recordings of Great Pyramid acoustics.",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:41"
+    },
+    {
+     "claim": "Folder lists pure sine tones generated with numpy (432, 117, 111, 33, 9 Hz).",
+     "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:90"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/qtdsa/README.md",
+   "title": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Concept-stage technical specification for a multi-channel oscillator-array instability detector; only file in repo; nothing built or measured.",
+   "entities": [
+    "asrp-too-pnir-kazakhstan",
+    "fbhfs-patent",
+    "kazpatent"
+   ],
+   "concepts": [
+    "time deviation",
+    "heterogeneous oscillator array",
+    "FPGA + TDC",
+    "GPSDO / rubidium reference",
+    "Allan deviation",
+    "delay compensation"
+   ],
+   "relations": [
+    {
+     "src": "QTDSA",
+     "rel": "concept/design-stage project of",
+     "dst": "asrp-too-pnir-kazakhstan",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:387",
+     "quote": "Advanced Scientific Research Projects LLP",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "has no IP basis in",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:369",
+     "quote": "none of these patents are the IP basis for",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "not tied to any filing at",
+     "dst": "kazpatent",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:334",
+     "quote": "does not tie to",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "explicitly contrasted with Hyperbolic Field / consciousness-cluster studies",
+     "dst": "Hyperbolic Field Platform",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:334",
+     "quote": "unlike the Hyperbolic Field / consciousness-cluster studies, does not tie to",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "lists as related repository",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:356",
+     "quote": "Hyperbolic Field Agricultural Study** | Agricultural yield under hyperbolic fields",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "lists as related repository",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:357",
+     "quote": "Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "lists as related repository",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:358",
+     "quote": "Hyperbolic Field Saccharomyces Study** | Yeast fermentation",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "lists as related repository",
+     "dst": "asrp-art",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:359",
+     "quote": "ASRP.art (Axionetic)** | Art & consciousness",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "lists as related repository",
+     "dst": "uap-reverse-engineering",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:360",
+     "quote": "UAP Reverse Engineering Study** | UAP analysis",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "lists as related repository",
+     "dst": "PLFM RADAR",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:361",
+     "quote": "PLFM RADAR** | Phased array radar",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "solicits support via",
+     "dst": "patrons",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:25",
+     "quote": "7 patron tiers from Principal Philanthropist to Individual Contributor",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "measurement core specified as",
+     "dst": "FPGA + TDC",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:132",
+     "quote": "FPGA (required / обязательно)",
+     "strength": "explicit"
+    },
+    {
+     "src": "QTDSA",
+     "rel": "reference system specified as",
+     "dst": "GPSDO / rubidium standard",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:140",
+     "quote": "Rubidium standard / Рубидиевый эталон",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "No hardware has been built, no firmware written, and no measurement data collected yet.",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:63"
+    },
+    {
+     "claim": "Repository contains only README.md; the listed directory tree is planned, not created.",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:230"
+    },
+    {
+     "claim": "Target resolution ≤ 10–50 ps with FPGA + TDC measurement core (specification, not measured).",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:134"
+    },
+    {
+     "claim": "Topology: minimum 8 channels, target 16–64 channels.",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:126"
+    },
+    {
+     "claim": "Roadmap has 4 phases; none have started.",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:223"
+    },
+    {
+     "claim": "No patent filing yet; QTDSA does not tie to any existing ASRP Kazpatent filing.",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:333"
+    },
+    {
+     "claim": "Team roster not yet published in the repository.",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:307"
+    },
+    {
+     "claim": "The system is not a clock; it is a detector of instability.",
+     "evidence": "sources/research-hub/studies/qtdsa/README.md:71"
+    }
+   ]
+  }
+ ],
+ "new_entity_candidates": [
+  {
+   "name": "Hyperbolic Field Emitter Programs",
+   "type": "project",
+   "why": "Study repo with no entity page; catalogue of audio programs (8 active/35 reserved) on Tree of Sephirot plus RAW_DATA archive.",
+   "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:5",
+   "mentions": 20
+  },
+  {
+   "name": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
+   "type": "project",
+   "why": "Study repo with no entity page; concept-stage metrology spec, single README, no patent.",
+   "evidence": "sources/research-hub/studies/qtdsa/README.md:1",
+   "mentions": 10
+  },
+  {
+   "name": "Experiment 29 (2×2 seeds × water germination)",
+   "type": "event",
+   "why": "Only actually executed designed experiment in the agricultural repo; set up 2026-06-29.",
+   "evidence": "sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:1",
+   "mentions": 6
+  },
+  {
+   "name": "Olesya Chirkova",
+   "type": "person·external",
+   "why": "Publicly credited consultant (blood plasma methodology) on the agricultural study.",
+   "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:267",
+   "mentions": 2
+  },
+  {
+   "name": "SASU Point Rouge (France)",
+   "type": "institution",
+   "why": "Named collaborator of the agricultural study.",
+   "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:269",
+   "mentions": 1
+  },
+  {
+   "name": "ASRP Agents Hierarchy",
+   "type": "tooling-class",
+   "why": "Registry of agent roles under which emitter-programs RAW_DATA work and UX audit are recorded.",
+   "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:15",
+   "mentions": 5
+  },
+  {
+   "name": "PLFM RADAR",
+   "type": "project",
+   "why": "Listed as related research repository in agricultural and QTDSA READMEs; no entity.",
+   "evidence": "sources/research-hub/studies/qtdsa/README.md:361",
+   "mentions": 2
+  },
+  {
+   "name": "Channel 14 (mutagenic / Temperance)",
+   "type": "theory-anchor",
+   "why": "Separate mutagenesis hypothesis in agricultural protocol; active audio program in emitter repo; not covered by channel-19-21 taxonomy.",
+   "evidence": "sources/research-hub/studies/hyperbolic-agricultural/README.md:135",
+   "mentions": 6
+  },
+  {
+   "name": "Channel 17 (The Star)",
+   "type": "theory-anchor",
+   "why": "Only channel actually used in agricultural pilots and largest emitter program (88 segments).",
+   "evidence": "sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_17/README.md:13",
+   "mentions": 15
+  }
+ ],
+ "cross_document_patterns": [
+  "All three repos cite the same patent table, but only agricultural and emitter-programs claim FBHFS KZ 2025/1095.1 as basis; QTDSA explicitly disclaims any patent basis and any tie to the hyperbolic-field family.",
+  "Channel numbers link agricultural and emitter repos: agricultural RCT uses 17/19/21 (+14), emitter repo has audio only for 14, 17, 19; channel 21 (and 18, 22 seen in pilot labels) is a reserved slot with no audio.",
+  "Every agricultural pilot actually performed used channel 17 (radish CH17, broccoli 17 / 17+18+fractal); CH19 and CH21 have zero data, though they are two thirds of the RCT design.",
+  "Agricultural analytic reports consistently self-label as preliminary/non-confirmatory and list pseudoreplication and uncontrolled capture; README summary still says no quantitative results and was not updated with report numbers.",
+  "None of the three repos mentions HFAS, commercial deals, field sites or customers; the HFAS link asserted in memory has no support inside these study repos.",
+  "Emitter repo declares a pipeline RAW_DATA → mathematical transform → channels, but the transform is pending while 8 programs already exist with undocumented origin (filenames audiotarot014.mp3, 19channel.mp3).",
+  "Agricultural and QTDSA READMEs share one template (patron block, 4-tier data classification, ecosystem and patent tables); emitter-programs follows a different standard (UNIFIED_ASRP_STANDARD v6.1, agent-role work log).",
+  "Subjective ECP/percipient layer appears in the agricultural repo as hypothesis-generation only, with the repo itself calling earlier non-blind sessions worthless as evidence."
+ ],
+ "gaps_or_conflicts": [
+  "Memory entity hyperbolic-agricultural says 'Live agricultural field trials, Day-4+ measurements; double-blind activation'; repo README:60 says no quantitative results exist; no field trials, Day-4 or double-blind wording anywhere in repo.",
+  "Memory overview.md:99 ties agricultural study to HFAS commerce; repo has zero mentions of HFAS and states the study is exploratory with no separate IP claim.",
+  "Memory rnd.md:80 calls qtdsa an empty submodule and 'biochronal sensor line'; repo now has a 409-line README describing an oscillator metrology concept; no 'biochronal' wording, no hyperbolic-field tie.",
+  "Memory channel-19-21-taxonomy defines ch19=acceleration, ch21=deceleration; emitter repo defines channels as Tree paths/tarot arcana (19 The Sun active, 21 The World reserved, no audio); agricultural repo defines none of them.",
+  "Memory conflicts with itself on emitter-programs visibility (rnd.md:76 public vs science.md:40 private); repo states only a proprietary licence, not visibility.",
+  "Agricultural report 2026-07-03 labels treatment 'channels 17+19 + fractal' while MANIFEST.md:27 and report 2026-07-02:60 record the researcher's correction to channel 17 only.",
+  "Agricultural README tree promises protocols/ (v8.3) but only the exp29 protocol file exists; protocol v8.3 text, the 6 crop names, randomization and blinding are not in the repo text.",
+  "Emitter repo counts disagree: RAW_DATA 54 vs 75 files and ≈46 MB vs ≈175 MB; Sun 14 vs 29 files; Muladhara 24 vs 25 files; Mars/Earth Structures PLANNED vs ARCHIVED.",
+  "Emitter EGYPT_GREAT_PYRAMID README lists meditation tracks and numpy-generated tones under RAW_DATA, contradicting the authenticity rule (STRUCTURE.md:54) and the catalog's '0 files PLANNED'.",
+  "PII note: agricultural repo path reports/percipient_reports/2026-06-30-*/ contains a session participant's first name; path redacted in this JSON.",
+  "Emitter corpus coverage: Russian mirrors (*.ru.md), 35 reserved-slot stubs and per-dataset third-party provenance READMEs are not given individual doc rows; they are templated duplicates."
+ ]
+}

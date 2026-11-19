@@ -23,8 +23,10 @@ ENT = ROOT / "maps" / "entities"
 HARV = ROOT / "materials" / "harvest"
 OUT = ROOT / "materials" / "relations-ledger.md"
 # Приоритет корпусов: первичные публикации выше маркетинга и прессы.
-ORDER = ["research-hub", "ecosystem-web", "media-documents", "press", "arcanum-docs-1", "arcanum-docs-2"]
-PER_ENTITY = 14
+ORDER = ["patents", "studies-hyperbolic-core", "studies-hyperbolic-applied", "studies-gfs-gms-dreams",
+         "studies-inspira-drift-journal", "studies-daat-crystal", "studies-axionetic-art", "studies-uap",
+         "research-hub", "ecosystem-web", "media-documents", "press", "arcanum-docs-1", "arcanum-docs-2"]
+PER_ENTITY = 16
 
 
 def clean(s):
@@ -33,13 +35,29 @@ def clean(s):
 
 def main():
     slugs = {f.stem for f in ENT.glob("*.md")}
+    # Имя из документа → slug через materials/aliases.md (точное совпадение алиаса или алиас — начало имени).
+    alias = []
+    for line in (ROOT / "materials" / "aliases.md").read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\|\s*([a-z0-9-]+)\s*\|\s*(.+?)\s*\|$", line)
+        if m and m.group(1) in slugs:
+            alias += [(a.strip().lower(), m.group(1)) for a in m.group(2).split(";") if len(a.strip()) >= 4]
+    alias.sort(key=lambda x: -len(x[0]))
+
+    def resolve(name):
+        if name in slugs:
+            return name
+        low = name.lower()
+        for a, sl in alias:
+            if low == a or low.startswith(a + " ") or low.startswith(a + " (") or low.startswith(a + "/"):
+                return sl
+        return name
     rels, cands, gaps, seen = [], [], [], set()
     files = sorted(HARV.glob("*.json"), key=lambda f: ORDER.index(f.stem) if f.stem in ORDER else 99)
     for rank, f in enumerate(files):
         d = json.loads(f.read_text(encoding="utf-8"))
         for doc in d.get("docs", []):
             for r in doc.get("relations", []):
-                a, b, rel, ev = clean(r.get("src", "")), clean(r.get("dst", "")), clean(r.get("rel", "")), clean(r.get("evidence", ""))
+                a, b, rel, ev = resolve(clean(r.get("src", ""))), resolve(clean(r.get("dst", ""))), clean(r.get("rel", "")), clean(r.get("evidence", ""))
                 if not (a and b and rel and ev) or (a not in slugs and b not in slugs):
                     continue
                 key = (a, rel.lower(), b)
@@ -78,6 +96,16 @@ def main():
     L.append("")
     OUT.write_text("\n".join(L), encoding="utf-8")
 
+    # Досье (maps/studies, maps/patents): frontmatter `related` → на какие сущности повесить ссылку.
+    dossiers = defaultdict(list)
+    for d in sorted((ROOT / "maps").glob("studies/*.md")) + sorted((ROOT / "maps").glob("patents/*.md")):
+        head = d.read_text(encoding="utf-8")[:1500]
+        t = re.search(r'^title_ru: "(.*)"$', head, re.M) or re.search(r'^title: "(.*)"$', head, re.M)
+        m = re.search(r"^related: \[(.*)\]$", head, re.M)
+        for e in re.findall(r"\[\[([a-z0-9-]+)\]\]", m.group(1) if m else ""):
+            if e in slugs:
+                dossiers[e].append((d.relative_to(ROOT).as_posix(), t.group(1) if t else d.stem))
+
     by_ent = defaultdict(list)
     for r in rels:
         for e in {r["a"], r["b"]} & slugs:
@@ -87,10 +115,12 @@ def main():
         s = f.read_text(encoding="utf-8")
         s = re.sub(r"<!-- harvest:start -->.*?<!-- harvest:end -->\n\n", "", s, flags=re.S)
         rs = sorted(by_ent.get(slug, []), key=lambda r: (r["rank"], not r["explicit"]))[:PER_ENTITY]
-        if rs:
+        if rs or dossiers.get(slug):
             rows = "\n".join(f"- {link(r['a'])} → *{r['rel']}* → {link(r['b'])} — `{r['ev']}`" for r in rs)
-            block = ("<!-- harvest:start -->\n## Что говорят источники\n\n"
-                     f"Связи, заявленные в документах (показано {len(rs)} из {len(by_ent[slug])}; все — "
+            dos = "".join(f"📄 **Досье по первоисточнику:** [{t}](../{p.removeprefix('maps/')}) — читай его первым: дизайн, выборка, "
+                          "результаты и оговорки с путями.\n\n" for p, t in dossiers.get(slug, []))
+            block = ("<!-- harvest:start -->\n## Что говорят источники\n\n" + dos +
+                     f"Связи, заявленные в документах (показано {len(rs)} из {len(by_ent.get(slug, []))}; все — "
                      "`materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.\n\n"
                      f"{rows}\n<!-- harvest:end -->\n\n")
             for marker in ("<!-- evidence:start -->", "\n---\n_Сгенерировано"):

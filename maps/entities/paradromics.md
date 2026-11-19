@@ -22,6 +22,14 @@ updated: 2026-07-11
 **Входящие:**
 - [[asrp-drift]] --[Phase-4 partner target]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-drift]] → *targets as Phase-4 partner* → [[paradromics]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:135`
+<!-- harvest:end -->
+
 <!-- evidence:start -->
 ## Упоминания в источниках
 

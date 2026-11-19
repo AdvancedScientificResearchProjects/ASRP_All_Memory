@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[gfs]]", "[[stock-asrp]]", "[[kapusta-money]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # ASRP.exchange / ASRP Market
 
-**Что:** Consciousness-state marketplace
+**Что:** [дизайн] Consciousness-state marketplace: описан в whitepaper GMS/GFS как отдельная БД и биржа токенизированных состояний. ⚠️ Кода биржи/токенов нет, домены asrp.exchange / asrp.market не резолвятся (claims-ledger C14). Источник: `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:65-83`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
@@ -32,8 +32,15 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 8 из 8; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ](../studies/gms.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 13 из 13; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[gfs]] → *is described as publishing forecasts on* → [[asrp-exchange]] — `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/MASTER_pipeline.md:18`
+- [[asrp-exchange]] → *is product layer of* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:60`
+- [[asrp-exchange]] → *settles in* → [[kapusta-money]] — `sources/research-hub/studies/gms/analysis/asrp-exchange-product.md:56`
+- [[asrp-art]] → *certifies ASC art objects for* → [[asrp-exchange]] — `sources/research-hub/studies/gms/analysis/asrp-exchange-product.md:57`
+- [[asrp-exchange]] → *has no published* → API or code — `sources/research-hub/studies/gms/analysis/asrp-exchange-product.md:70`
 - [[asrp-exchange]] → *requests filtering of mental structures from* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p15`
 - [[asrp-exchange]] → *is depicted transferring rights to mental structures with* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/images/figure-5-search-purchase-transfer-diagram/meta.yaml:4`
 - [[gms]] → *umbrella binding (mental-state exchange)* → [[asrp-exchange]] — `sources/ecosystem-map/README.md:166`

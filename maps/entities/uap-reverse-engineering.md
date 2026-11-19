@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[doe-los-alamos]]", "[[jinr-dubna]]", "[[government-contracts]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[boeing]]", "[[va]]", "[[us-doe-lanl]]", "[[vadim-chernobrov]]", "[[bob-lazar]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # UAP_Reverse_Engineering_Study
 
-**Что:** Public reverse-engineering analysis (DoE first-reader)
+**Что:** Мультитрековое (11 треков) исследование-свод архивов о UAP + ECP/AI-разбор одного артефакта UAP-FRAG-001 (7/10 совпадений, слепота нарушена у 2 из 3 перципиентов, chance-baseline не рассчитан) – гипотезное поле, не реверс-инжиниринг аппарата. ⚠️ «DoE first-reader» и аутрич NSWC/Stanford в репо не документированы – [заявлено] (claims-ledger C22). Источник: `maps/studies/uap-reverse-engineering.md`; `sources/research-hub/studies/uap-reverse-engineering/README.md:151`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
@@ -41,17 +41,26 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 9 из 9; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](../studies/uap-reverse-engineering.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[uap-reverse-engineering]] → *has study repo* → UAP_Reverse_Engineering_Study — `sources/research-hub/.gitmodules:12`
-- [[uap-reverse-engineering]] → *first federal reader (self-reported)* → [[us-doe-lanl]] — `sources/ecosystem-map/README.md:501`
-- [[nswc-ihd-outreach]] → *ASRP supplied repo references* → [[uap-reverse-engineering]] — `sources/ecosystem-map/README.md:563`
-- [[uap-reverse-engineering]] → *cross-references field data of* → [[vadim-chernobrov]] — `sources/ecosystem-map/README.md:517`
-- [[jinr-dubna]] → *institutional context for* → [[uap-reverse-engineering]] — `sources/ecosystem-map/graph/README.md:98`
-- [[asrp-tech]] → *lists project* → [[uap-reverse-engineering]] — `sources/website-content/tech/pages/projects/content.en.md:24`
-- [[uap-reverse-engineering]] → *to be presented as* → cautious research and archival methodology — `sources/knowledge/presentations/plans/presentation-roadmap.md:113`
-- [[uap-reverse-engineering]] → *framed in decks as* → archival/research methodology — `sources/knowledge/presentations/notes/generation-summary-2026-06-29.md:77`
-- [[uap-reverse-engineering]] → *positioned with* → explicit disclaimers — `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md:55`
+Связи, заявленные в документах (показано 16 из 27; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[qtdsa]] → *lists as related repository* → [[uap-reverse-engineering]] — `sources/research-hub/studies/qtdsa/README.md:360`
+- [[pub-reincarnation]] → *incorporates academic UAP literature relevant to* → [[uap-reverse-engineering]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`
+- [[asrp-art]] → *strategic purpose: exchange bridge with UAP/extraterrestrial representatives (legacy)* → [[uap-reverse-engineering]] — `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:50`
+- [[uap-reverse-engineering]] → *has track* → [[bob-lazar]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:95`
+- [[uap-reverse-engineering]] → *has track* → [[vadim-chernobrov]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:96`
+- [[uap-reverse-engineering]] → *has track* → [[jinr-dubna]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:97`
+- [[denis-banchenko]] → *is program director of* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:423`
+- [[kyryl-zmiienko]] → *designs ECP protocol for* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:421`
+- [[uap-reverse-engineering]] → *plans preregistration at* → [[osf]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:545`
+- [[uap-reverse-engineering]] → *links as sibling to* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:579`
+- [[uap-reverse-engineering]] → *states no patent basis* → [[fbhfs-patent]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:554`
+- [[denis-banchenko]] → *proposed taxonomy for* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:3`
+- [[uap-reverse-engineering]] → *places ECP artifact in* → temporal category — `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:70`
+- [[uap-reverse-engineering]] → *pairs with course on* → [[uap-course-agent-team]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:390`
+- [[uap-reverse-engineering]] → *declares outreach node* → [[doe-los-alamos]] — `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109`
+- [[uap-reverse-engineering]] → *declares person node* → [[garry-nolan]] — `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:108`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

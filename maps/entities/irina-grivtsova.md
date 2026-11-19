@@ -32,13 +32,13 @@ updated: 2026-11-19
 Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[irina-grivtsova]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
-- [[irina-grivtsova]] → *is Founder & CEO of* → Stress Relief Center "Strategy" — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[irina-grivtsova]] → *is Founder & CEO of* → [[strategy-medical-center]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
 - [[irina-grivtsova]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
-- [[irina-grivtsova]] → *developed* → Grivtsova stress diagnosis and correction method — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
+- [[irina-grivtsova]] → *developed* → [[grivtsova-method]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
 - [[irina-grivtsova]] → *is named co-author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:52`
 - [[irina-grivtsova]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
 - [[irina-grivtsova]] → *role* → Founder & CEO of Stress Relief Center "Strategy" — `sources/ecosystem-map/whitepaper/README.md:78`
-- Medical Center "Strategy" → *led by* → [[irina-grivtsova]] — `sources/website-content/tech/pages/collaborations/content.en.md:21`
+- [[strategy-medical-center]] → *led by* → [[irina-grivtsova]] — `sources/website-content/tech/pages/collaborations/content.en.md:21`
 - [[irina-grivtsova]] → *Individual Contributor in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:46`
 - [[irina-grivtsova]] → *proposes method for stress recovery* → binaural rhythms — `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:17`
 - [[irina-grivtsova]] → *claims method addresses* → addiction, depression, anxiety, burnout — `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:19`

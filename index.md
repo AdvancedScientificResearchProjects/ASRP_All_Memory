@@ -20,6 +20,7 @@ updated: 2026-11-19
 | Вопрос про… | Дом факта (читать) | Источник-подтверждение |
 |---|---|---|
 | Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X» | `maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md` | `sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/` |
+| Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула | `maps/studies/<slug>.md` · `maps/patents/<slug>.md` (досье по первоисточнику) | `sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/` |
 | Как связаны публикации, на чём основан продукт, какая эмпирическая база | `maps/publication-lineage.md` | `sources/research-hub/reports/<slug>/*.pdf` |
 | Как X связано с Y; где X упоминается в источниках; как X называется в текстах | `materials/relations-ledger.md` (связи A→B с path:line) · `materials/evidence-map.md` · `materials/aliases.md` | пути в самих реестрах |
 | Где лежит код/репозиторий проекта; какие репозитории есть у организации | `materials/repositories.md` (262 репо → сущность → путь в `sources/`) | `materials/repositories.json` (снимок GitHub API) |
@@ -45,12 +46,12 @@ updated: 2026-11-19
 ### 🎓 Education
 MOC: [Cluster — Education](./maps/clusters/education.md)
 
-Сущности: [[arcanum12th-education]], [[arcanum12th-bot]], [[tiktok-arcanum12th]], [[uap-course-agent-team]], [[youtube-arcanum12th]]
+Сущности: [[arcanum12th-education]], [[arcanum12th-bot]], [[tiktok-arcanum12th]], [[uap-course-agent-team]], [[woolf-university]], [[youtube-arcanum12th]]
 
 ### 🔬 Science
 MOC: [Cluster — Science](./maps/clusters/science.md)
 
-Сущности: [[asrp-science]], [[kazpatent]], [[linkedin-group-asrp-science]], [[osf]], [[researchgate-lab]], [[tiktok-asrp-science]], [[uspto-copyright-office]]
+Сущности: [[asrp-science]], [[association-of-sleep-research-projects]], [[banchenko-algorithm]], [[pub-banchenko-business-model]], [[banchenko-dream-research]], [[blokhin-dreaming-cell]], [[ilya-blokhin]], [[ihna-ras]], [[kapustin-markers-algorithm]], [[kazpatent]], [[linkedin-group-asrp-science]], [[mnemonic-dream-synchronization]], [[osf]], [[pub-reincarnation]], [[researchgate-lab]], [[tiktok-asrp-science]], [[uspto-copyright-office]]
 
 ### 📰 Media
 MOC: [Cluster — Media](./maps/clusters/media.md)
@@ -60,92 +61,114 @@ MOC: [Cluster — Media](./maps/clusters/media.md)
 ### ⚙️ R&D / Deep Tech
 MOC: [Cluster — R&D / Deep Tech](./maps/clusters/rnd.md)
 
-Сущности: [[astanahub-digital-bridge-2025]], [[bob-lazar]], [[boeing]], [[channel-19-21-taxonomy]], [[cortical-labs]], [[cortical-labs-outreach]], [[darpa]], [[doe-los-alamos]], [[ecp-2026-04-04-session]], [[gfs]], [[gfs-patent]], [[gms-patent]], [[hyperbolic-dispersion-cancer]], [[hyperbolic-fish-caviar]], [[hyperbolic-plants]], [[hyperbolic-agricultural]], [[hyperbolic-blood-plasma]], [[hyperbolic-daat-crystal]], [[hyperbolic-saccharomyces]], [[inspira-x]], [[jinr-dubna]], [[inspira-x-patent]], [[fbhfs-patent]], [[biophotonic-patent]], [[drift-patent]], [[mjff-outreach]], [[michael-j-fox-foundation]], [[nci-sbir-fy26]], [[nci-nih]], [[nswc-ihd]], [[nswc-ihd-outreach]], [[quantum-resistant-ledger]], [[stanford-nolan]], [[stanford-university]], [[temporal-desynchronization]], [[theta-hackathon-berlin]], [[three-dimensional-time]], [[us-doe-lanl]], [[va]], [[uap-reverse-engineering]], [[vadim-chernobrov]]
+Сущности: [[astanahub-digital-bridge-2025]], [[bob-lazar]], [[boeing]], [[channel-19-21-taxonomy]], [[pub-chrono-regulatory]], [[cortical-labs]], [[cortical-labs-outreach]], [[darpa]], [[dna-resonance-research-foundation]], [[doe-los-alamos]], [[ecp-2026-04-04-session]], [[gfs]], [[gfs-patent]], [[gms-patent]], [[grivtsova-method]], [[hyperbolic-dispersion-cancer]], [[hyperbolic-emitter-programs]], [[hyperbolic-fish-caviar]], [[hyperbolic-plants]], [[hyperbolic-field-platform]], [[hyperbolic-field-theory]], [[hyperbolic-agricultural]], [[hyperbolic-blood-plasma]], [[hyperbolic-daat-crystal]], [[hyperbolic-saccharomyces]], [[inspira-x]], [[jinr-dubna]], [[inspira-x-patent]], [[fbhfs-patent]], [[biophotonic-patent]], [[drift-patent]], [[mjff-outreach]], [[strategy-medical-center]], [[michael-j-fox-foundation]], [[nci-sbir-fy26]], [[nci-nih]], [[nswc-ihd]], [[nswc-ihd-outreach]], [[neiry]], [[qtdsa]], [[quantum-resistant-ledger]], [[rebis]], [[stanford-nolan]], [[stanford-university]], [[temporal-desynchronization]], [[theta-hackathon-berlin]], [[three-dimensional-time]], [[us-doe-lanl]], [[va]], [[uap-reverse-engineering]], [[vadim-chernobrov]]
 
 ### 🎨 Consciousness Technology
 MOC: [Cluster — Consciousness Technology](./maps/clusters/consciousness.md)
 
-Сущности: [[asrp-art]], [[asrp-dance]], [[asrp-drift]], [[daat-crystal]], [[gms]], [[koniku]], [[linkedin-group-asrp-art]], [[neurable]], [[paradromics]], [[saatchi]], [[tiktok-asrp-art]], [[auction-house-a]], [[auction-house-b]], [[youtube-asrpart]]
+Сущности: [[asrp-art]], [[asrp-dance]], [[asrp-drift]], [[daat-crystal]], [[gms]], [[koniku]], [[linkedin-group-asrp-art]], [[mental-object]], [[neurable]], [[paradromics]], [[spr-sensing-platform]], [[saatchi]], [[tiktok-asrp-art]], [[auction-house-a]], [[auction-house-b]], [[youtube-asrpart]]
 
 ### 💱 Commerce & Lifestyle
 MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
-Сущности: [[asrp-exchange]], [[asrp-fashion]], [[asrp-shop]], [[affiliate-commission]], [[big-pharma-functional-foods-cluster]], [[bioreactor-algae-cluster]], [[body-food-system]], [[crowdfunding-inspira-x]], [[cultured-meat-cluster]], [[direct-sales-daat]], [[government-contracts]], [[inspira-x-crowdfunding]], [[investors-non-equity]], [[kapusta-money]], [[patrons]], [[research-grants]], [[seeds-agri-inputs-cluster]], [[sports-nutrition-cluster]], [[youtube-asrpfashion]], [[stock-asrp]]
+Сущности: [[asrp-exchange]], [[asrp-fashion]], [[asrp-shop]], [[affiliate-commission]], [[big-pharma-functional-foods-cluster]], [[bioreactor-algae-cluster]], [[body-food-system]], [[crowdfunding-inspira-x]], [[cultured-meat-cluster]], [[direct-sales-daat]], [[government-contracts]], [[inspira-x-crowdfunding]], [[investors-non-equity]], [[kapusta-money]], [[osnova-gmbh]], [[patrons]], [[research-grants]], [[seeds-agri-inputs-cluster]], [[sports-nutrition-cluster]], [[youtube-asrpfashion]], [[stock-asrp]]
 
 ## Все сущности по типу (`maps/entities/`)
 
 Строка = wikilink на страницу — название · факт-однострочник (из entity-страницы). Счётчик в заголовке — число entity-СТРАНИЦ, а не объектов реального мира. Полные списки — в `materials/identifiers.md`: патентных заявок Kazpatent — 7 (по одной из них, Axionetic, есть ещё международная PCT; это НЕ «8 патентов», выданных патентов нет), публикаций — 10, US Copyright — 4.
 
-### Проекты (26)
-- [[asrp-art]] — ASRP.art · Neurophysiological art valuation (SPR)
+### Проекты (30)
+- [[asrp-art]] — ASRP.art · [дизайн] Платформа измерения реакций зрителей на произведения искусства («Neurophysiological art valuation (SPR)» – формулировка сайта). ⚠️ [факт]…
 - [[asrp-dance]] — ASRP.dance · Movement neuroscience · cortical activation
-- [[asrp-drift]] — ASRP.drift (PlayOne) · Neurointegration for team synchronisation
-- [[asrp-exchange]] — ASRP.exchange / ASRP Market · Consciousness-state marketplace
+- [[asrp-drift]] — ASRP.drift (PlayOne) · [дизайн] Neurointegration for team synchronisation (EEG-нейрофидбек + AI-аналитика – как описано). ⚠️ [факт] study-репо:…
+- [[asrp-exchange]] — ASRP.exchange / ASRP Market · [дизайн] Consciousness-state marketplace: описан в whitepaper GMS/GFS как отдельная БД и биржа токенизированных состояний. ⚠️ Кода биржи/токенов нет,…
 - [[asrp-fashion]] — ASRP.fashion · Living biocompatible textiles (plant/bacteria/fungi)
 - [[asrp-media]] — ASRP.media · Official media + science-popularising content
 - [[asrp-science]] — ASRP.science · Peer-review scientific journal
 - [[asrp-shop]] — ASRPshop · B2C storefront for DAAT crystals + ASRP.fashion
 - [[arcanum12th-education]] — Arcanum12th.education · Educational platform · raw biological-data source (genetic, EEG, GSR, ANS)
 - [[arcanum12th-bot]] — Arcanum12th_BOT · Dreams journal + biosensor data → GFS
+- [[banchenko-dream-research]] — Banchenko Dream Research Study · Study-репозиторий линии сновидений: три трека — индукция осознанных снов (Banchenko Algorithm), синхронизация сновидений (n=8, 366 снов),… · `draft`
 - [[body-food-system]] — Body Food System · Genetics-based personalised nutrition
-- [[daat-crystal]] — DAAT Crystal · Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface
-- [[gfs]] — GFS — Global Forecasting System · Dream + biosensor analysis → forecasts (B2G/B2B)
-- [[gms]] — Global Mental System (GMS) · Cognitive process synchronisation · meta-cluster
-- [[hyperbolic-fish-caviar]] — Hyperbolic Field Fish Caviar Study · Aquaculture embryonic kinetics · pre-registration planned 2026-04-22
-- [[hyperbolic-plants]] — Hyperbolic Field Plants Study · Germination + growth kinetics · pre-registration planned 2026-04-22
-- [[hyperbolic-agricultural]] — Hyperbolic_Field_Agricultural_Study · Live agricultural field trials, Day-4+ measurements; double-blind activation
-- [[hyperbolic-blood-plasma]] — Hyperbolic_Field_BloodPlasma_Study · Reproduced by V. Ovseannicova · drove Cortical Labs engagement
-- [[hyperbolic-daat-crystal]] — Hyperbolic_Field_DAAT_Crystal_Study · EEG / HRV / GSR / autonomic measurement protocol
-- [[hyperbolic-saccharomyces]] — Hyperbolic_Field_Yeast_Study · CH17 +83% cell count superiority (cycles 2–3, preliminary non-confirmatory) · April 2026 cohort. ⚠️ Ранее в каноне значилось «stat. group-2…
-- [[inspira-x]] — Inspira-X · Dual-channel pneumograph + ECG · DAAT Crystal stack
+- [[daat-crystal]] — DAAT Crystal · [заявлено] Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface – продуктовый стек существует только как заявление сайта/графа. ⚠️… · `external-unverified`
+- [[gfs]] — GFS — Global Forecasting System · Dream analysis → forecasts (B2G/B2B); биосенсорный вход – [дизайн]. ⚠️ [факт] код принимает только текст сна; с 2026-08-06 /gfs-api выключен (410), у…
+- [[gms]] — Global Mental System (GMS) · [дизайн] Cognitive process synchronisation · meta-cluster: архитектура по whitepaper 10.33140/JIBF.03.01.03. ⚠️ Кода и API нет («no GMS code / API…
+- [[hyperbolic-emitter-programs]] — Hyperbolic Field Emitter Programs · Каталог аудиопрограмм (MP3/M4A) для излучателей гиперболического поля, организованный по «древу сефирот»: 8 активных программ, 138 файлов; активные… · `draft`
+- [[hyperbolic-fish-caviar]] — Hyperbolic Field Fish Caviar Study · [дизайн] Планируемое исследование икры рыб (aquaculture embryonic kinetics): study-репо нет, данных нет; OSF-регистрация 10.17605/OSF.IO/JGT3H…
+- [[hyperbolic-plants]] — Hyperbolic Field Plants Study · [дизайн] Планируемое исследование растений (germination + growth kinetics): study-репо нет; OSF-регистрация 10.17605/OSF.IO/JGT3H (заявл. 2026-04-22)…
+- [[hyperbolic-field-platform]] — Hyperbolic Field Platform Study (FBHFS umbrella) · Зонтичный теоретико-синтетический репозиторий гиперболической платформы: общий механизм T₊/T₀/T₋ для семян, плазмы, дрожжей и когнитивных тестов;… · `draft`
+- [[hyperbolic-agricultural]] — Hyperbolic_Field_Agricultural_Study · [дизайн] Агро-исследование «гиперболического поля»: RCT-протокол v8.3 (13 групп × 6 культур) написан, но не исполнен – статус репо «Protocol…
+- [[hyperbolic-blood-plasma]] — Hyperbolic_Field_BloodPlasma_Study · Исследование свёртывания плазмы крови под «гиперболическим полем»: 7 доноров, 101 фото, каналы 0/19/21, один оператор (V. Ovseannicova), сбор…
+- [[hyperbolic-daat-crystal]] — Hyperbolic_Field_DAAT_Crystal_Study · [дизайн] Пакет протоколов (не отчёт о результатах): кристаллы, выращенные под эмиттером, vs идентичный sham, двойной слепой AB/BA-кроссовер,…
+- [[hyperbolic-saccharomyces]] — Hyperbolic_Field_Yeast_Study · Исследование дрожжей под «гиперболическим полем» (репо Hyperbolic_Field_SaccharomycesCerevisiae_Study; каналы CH0/17/19/21): CH17 +83% по счёту…
+- [[inspira-x]] — Inspira-X · Dual-channel pneumograph + ECG (как заявлено; статья описывает только двухканальный пневмограф) · «DAAT Crystal stack» – [заявлено]. ⚠️ Единственная…
 - [[inspira-x-crowdfunding]] — Inspira-X crowdfunding · Kickstarter-class campaign
-- [[kapusta-money]] — Kapusta.money · Rating-system substrate (NOT just a currency) · GFS-patent mechanism
-- [[uap-reverse-engineering]] — UAP_Reverse_Engineering_Study · Public reverse-engineering analysis (DoE first-reader)
+- [[kapusta-money]] — Kapusta.money · [дизайн] Rating-system substrate (NOT just a currency) · механизм описан в заявке GFS. ⚠️ [факт] в коде Kapusta – целочисленный баланс users.balance…
+- [[qtdsa]] — QTDSA — Quantum-Grade Time Deviation Sensor Array · Концепт-спецификация детектора нестабильности массива осцилляторов (FPGA + TDC, цель ≤10–50 пс, 8–64 каналов). Репозиторий состоит из одного README;… · `draft`
+- [[uap-reverse-engineering]] — UAP_Reverse_Engineering_Study · Мультитрековое (11 треков) исследование-свод архивов о UAP + ECP/AI-разбор одного артефакта UAP-FRAG-001 (7/10 совпадений, слепота нарушена у 2 из 3…
 - [[asrp-tech]] — asrp.tech · Projects & patents portfolio site
 - [[stock-asrp]] — stock.asrp.* subdomain · Mental Objects database, neurointerface ingest
 
-### Публикации (8)
+### Публикации (11)
 - [[pub-bci-neural-review]] — BCI Systems and Neural Interfaces — ASRP Research Group Technical Review · ResearchGate: https://www.researchgate.net/publication/396126506 · status: 🟡 Technical Report (journal article in preparation)
+- [[pub-banchenko-business-model]] — Banchenko Business Model (NFT-funding) · Препринт OSF 10.31219/osf.io/3k7tn (2024-06) — NFT-вариант модели финансирования исследований; строка #10 реестра публикаций; текст в подключённых… · `draft`
 - [[pub-dream-synchronisation]] — Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) · International Internal Medicine Journal 2(1) (Opast), 2024-01 · journal DOI 10.33140/IIMJ.02.01.06 · OSF preprint 10.31219/osf.io/mgpxn ·…
 - [[pub-banchenko-market]] — Banchenko-Market — Funding for Fundamental Science via Blockchain · Moscow Economic Journal 8(8), 2023-08 · DOI 10.55186/2413046X_2023_8_8_414 · ResearchGate: https://www.researchgate.net/publication/378492156 ·…
+- [[pub-chrono-regulatory]] — Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants · Статья журнала ASRP Science, DOI 10.66082/asrp-2026-003 (собственный префикс ASRP; Crossref-проверка в памяти не проводилась), онлайн с 2026-07-19, 4… · `draft`
 - [[pub-forecasting-banchenko-technology]] — Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology · ResearchGate: https://www.researchgate.net/publication/381995064 · status: ✅ Article · July 2024 · DOI 10.33425/2690-8077.1119 · 14 authors
 - [[pub-grivtsova-stress]] — Grivtsova stress diagnostics & management · ResearchGate: https://www.researchgate.net/publication/394039715 · status: ✅ Article (American Journal of Medical and Clinical Research & Reviews,…
-- [[pub-inspira-x-validation]] — Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback · ResearchGate: https://www.researchgate.net/publication/404163473 · status: ✅ Article
+- [[pub-inspira-x-validation]] — Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback · Статья «Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback», DOI 10.66082/asrp-2026-001…
+- [[pub-reincarnation]] — Reincarnation as an Object of Interdisciplinary Research · Статья журнала ASRP Science, DOI 10.66082/asrp-2026-002 (собственный Crossref-префикс ASRP — не независимая валидация), опубликована 2026-05-17, 7… · `draft`
 - [[pub-lucid-dreaming-induction]] — Research on methods of inducing lucid dreaming (Banchenko Algorithm) · journal «Brain and Nerves» (OAText, ISSN 2515-012X), vol. 8, pp. 1-8, published 2023-03-24 · DOI 10.15761/JBN.1000134 · authors (4): D. Y. Banchenko,…
 - [[pub-gms-gfs-whitepaper]] — Technological Transformations — GMS / GFS architectural whitepaper · ResearchGate: https://www.researchgate.net/publication/388438082 · status: ✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI…
 
 ### Патенты (9)
 - [[banchenko-technology-patent]] — Banchenko-Technology Set (Kazpatent) · Kazpatent · combined methods (dream-sync, mnemonic sync, GFS, market)
-- [[gfs-patent]] — GFS — Global Forecasting System (Kazpatent) · Kazpatent KZ 2025/1096.1 (KZ 412106), filed 2025-11-07, stage «Экспертиза по существу» (cabinet snapshot 2026-07-14) · documents Kapusta…
+- [[gfs-patent]] — GFS — Global Forecasting System (Kazpatent) · Заявка Kazpatent KZ 2025/1096.1 (вх. № KZ 412106; не выданный патент): подана 2025-11-08 по переписке (кабинет: 2025-11-07), стадия «Экспертиза по…
 - [[gms-patent]] — GMS — Global Mental System (Kazpatent) · Kazpatent · meta-cluster architecture
-- [[axionetic-patent]] — KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art) · Kazpatent + PCT international · scientific base for SPR (Sensing Platform of Reactions). Номер/стадия: публично (сайт) — KZ 2025/0592.1; в кабинете…
-- [[inspira-x-patent]] — KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis · Kazpatent KZ 2025/0914.1 (No. 399693) · ⚠️ NOT in the authenticated Kazpatent cabinet (snapshot 2026-07-14); owner-ruling 2026-07-15: filed under a… · `external-unverified`
-- [[fbhfs-patent]] — KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) · Kazpatent · scientific base for DAAT Crystal + ASRP.fashion + plasma study
-- [[biophotonic-patent]] — KZ 2025/1097.1 — Biophotonic Neurodiagnostic System · Kazpatent · Formal exam done → Substantive · public repo at github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
-- [[drift-patent]] — KZ 413554 — ASRP.drift Neurointegration · Kazpatent · neurointegration isomorphic-resonance platform (ASRP.drift) · публично (сайт) — KZ 413554; в кабинете Kazpatent — 2026/0347.1, стадия…
-- [[body-food-patent]] — US Copyright TXu002116250 — Body Food System · US Copyright Office registration TXu002116250 (2018-09-08) — a COPYRIGHT, not a patent · Body Food System personalised-nutrition methodology ·…
+- [[axionetic-patent]] — KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art) · Семейство из трёх заявок на «Платформу ноогенетического измерения реакций на искусство» (выданного патента нет): национальная KZ 2025/0592.1 (вх. №…
+- [[inspira-x-patent]] — KZ 2025/0914.1 — Inspira-X Respiratory Analysis · Заявка Kazpatent KZ 2025/0914.1 «ИНСПИРА-Х (INSPIRA-X)» (399693 – входящий «внутренний» номер заявки, НЕ номер патента): подана 2025-09-20,… · `external-unverified`
+- [[fbhfs-patent]] — KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) · Заявка Kazpatent KZ 2025/1095.1 (не выданный патент): подана 2025-11-08 по письму ведомства (кабинет: 2025-11-07), формальная экспертиза пройдена…
+- [[biophotonic-patent]] — KZ 2025/1097.1 — Biophotonic Neurodiagnostic System · Заявка Kazpatent KZ 2025/1097.1 (не выданный патент), офиц. название «Биофотонная оптическая нейродиагностическая система»: подана 2025-11-08, стадия…
+- [[drift-patent]] — KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration · Заявка Kazpatent KZ 2026/0347.1 (на сайте – входящий № KZ 413554; та же заявка, owner-ruling: перенумерация – identifiers.md caveat h), краткое…
+- [[body-food-patent]] — US Copyright TXu002116250 — Body Food System · US Copyright Office registration TXu002116250 (2018-09-08 по сертификату; README патент-репо пишет «2024» без источника) – a COPYRIGHT, not a patent…
 
-### Теоретический каркас (5)
-- [[channel-19-21-taxonomy]] — Channel-19 / Channel-21 taxonomy · Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external…
+### Теоретический каркас (13)
+- [[banchenko-algorithm]] — Banchenko Algorithm · Именной метод индукции осознанных сновидений (12 гипотез, дневник снов, проверки реальности); определён в публикации 2023 г. (DOI… · `draft`
+- [[blokhin-dreaming-cell]] — Blokhin's Dreaming Cell Concept · Сетевая модель снов И. С. Блохина (Dreaming Cell / Dream Honeycombs / Dream Network); применена в публикации о синхронизации сновидений (2024). Не… · `draft`
+- [[channel-19-21-taxonomy]] — Channel-19 / Channel-21 taxonomy · [заявлено] Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in…
+- [[grivtsova-method]] — Grivtsova stress diagnosis and correction method · ЭЭГ→аудио альфа-нейротренинг И. В. Гривцовой: запись ЭЭГ преобразуется в аудиофайл, который пациент слушает месяц; публикация 2024 г. (DOI… · `draft`
 - [[hyperbolic-dispersion-cancer]] — Hyperbolic Dispersion Materials for Cancer Detection · External peer-reviewed paper supporting the hyperbolic-fields × oncology framing
+- [[hyperbolic-field-theory]] — Hyperbolic field (H-field) theory · Теоретическая рамка всей линии FBHFS: гиперболическая (финслерова) геометрия поля, восходящая к работам Д. Павлова и С. Кокарева; в публикациях ASRP… · `draft`
+- [[kapustin-markers-algorithm]] — Kapustin Markers Algorithm / AI Dream Matching Model · ИИ-модель М. Капустина для сопоставления и поиска совпадений в текстах снов (она же «модель Arcanum12th»); введена в публикации о синхронизации… · `draft`
+- [[mental-object]] — Mental Object · Центральное понятие архитектуры GMS: устойчивое состояние сознания, классифицированное ИИ и токенизируемое на квантово-устойчивом реестре; определено… · `draft`
+- [[mnemonic-dream-synchronization]] — Mnemonic Dream Synchronization Method (Banchenko) · Метод групповой синхронизации сновидений: совместный просмотр сериала + обсуждение в Telegram, поиск общих «тег-мемов» в дневниках снов; описан в… · `draft`
 - [[quantum-resistant-ledger]] — Quantum Resistant Ledger (QRL) · Quantum-resistant blockchain for secure transmission and storage of Mental Objects · substrate for Kapusta.money settlement layer
+- [[spr-sensing-platform]] — SPR — Sensing Platform of Reactions · Название метода ASRP.art в маркетинговых текстах: оценка произведения по нейрофизиологической реакции зрителя. В самом репозитории исследования… · `draft`
 - [[temporal-desynchronization]] — Temporal-desynchronization hypothesis · Primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization of biological processes (NOT classical mutagenic damage); therapy =…
 - [[three-dimensional-time]] — Three-Dimensional Time framework · World Scientific · DOI 10.1142/S2424942425500045 · mathematical formalism extending physical time from one to three dimensions; provides theoretical…
 
-### Институции (21)
+### Институции (29)
+- [[association-of-sleep-research-projects]] — Association of Sleep Research Projects · Второе название в аффилиации авторов всех журнальных работ («Advanced Scientific Research Projects & Association of Sleep Research Projects») —… · `draft`
 - [[boeing]] — Boeing · DoD prime · congressional disclosures on reverse-engineering spend
 - [[cortical-labs]] — Cortical Labs · Melbourne biocomputing pioneer (DishBrain · neuron-silicon)
 - [[czech-cellular-meat-partner]] — Czech cellular-meat partner (name withheld) · Czech cultured-meat partner (placeholder pending public confirmation)
 - [[darpa]] — DARPA · U.S. Defense Advanced Research Projects Agency
+- [[dna-resonance-research-foundation]] — DNA Resonance Research Foundation · Внешняя аффилиация И. В. Савельева (CSO ASRP, Senior Researcher фонда) по таблице авторов whitepaper. Свидетельство:… · `draft`
+- [[ihna-ras]] — Institute of Higher Nervous Activity and Neurophysiology RAS (IHNA RAS) · Институт РАН, с которым по публикациям в прессе проводился совместный эксперимент по осознанным сновидениям (2022); упоминается в прессе об ASRP и в… · `draft`
 - [[jinr-dubna]] — JINR Dubna · Joint Institute for Nuclear Research · international (~31 member countries) · element-115 synthesis · institutional context
 - [[kazpatent]] — Kazpatent · Kazakhstan patent office
 - [[koniku]] — Koniku · Biohybrid neural-silicon systems · Phase-4 ASRP.drift / DAAT cognitive-stack target
+- [[strategy-medical-center]] — Medical Center / Stress Relief Center «Strategy» · Центр И. В. Гривцовой (стресс-диагностика, альфа-нейротренинг); источник выборки публикации 2024 г.; значится публичным партнёром на… · `draft`
 - [[michael-j-fox-foundation]] — Michael J. Fox Foundation · Neurodegenerative-disease research foundation
 - [[nci-nih]] — NIH / NCI · National Institutes of Health · National Cancer Institute
 - [[nswc-ihd]] — NSWC IHD / NAVSEA · Naval Surface Warfare Center Indian Head Division · DoD RDT&E
+- [[neiry]] — Neiry · Производитель ЭЭГ-нейроинтерфейсов (neiry.ru); публичный партнёр на asrp.tech/collaborations; устройства Neiry описаны в обзоре BCI и названы… · `draft`
 - [[neurable]] — Neurable · Consumer-grade neurointerface vendor · Phase-4 target
+- [[osnova-gmbh]] — OSNOVA GmbH · Публичный партнёр на asrp.tech/collaborations (контрактное сотрудничество); репо-доки osnova-contract-docs подключены в… · `draft`
 - [[osf]] — Open Science Framework (OSF) · Pre-registration platform for ASRP studies
 - [[paradromics]] — Paradromics · High-bandwidth BCI implant vendor · Phase-4 target
+- [[rebis]] — Rebis · Разработчик неинвазивных нейроинтерфейсов (rebis.site; интерфейс Hermes, 16-канальный ЭЭГ); публичный партнёр на asrp.tech/collaborations по проектам… · `draft`
 - [[saatchi]] — Saatchi (Gallery + Art) · Saatchi Gallery (London brick-and-mortar) and Saatchi Art (online platform) · ASRP.art Phase-4 target · NOT the Saatchi & Saatchi advertising agency
 - [[stanford-university]] — Stanford University · UAP-adjacent oncology research
 - [[tesla-inc]] — Tesla Inc. · Tesla Business Program · corporate enterprise accreditation
@@ -154,6 +177,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[us-doe-lanl]] — U.S. Department of Energy / LANL · Los Alamos National Laboratory · UAP-adjacent reverse-engineering history
 - [[va]] — U.S. Department of Veterans Affairs · Gulf War Syndrome veterans programmes
 - [[uspto-copyright-office]] — USPTO / U.S. Copyright Office · U.S. patent and copyright registry
+- [[woolf-university]] — Woolf University · Публичный партнёр на asrp.tech/collaborations (образование / аккредитация). Репозиторий woolf в организации — свалка вендоренного кода, в память не… · `draft`
 
 ### Команда (10)
 - [[aleksandr-gromyko]] — Aleksandr Gromyko
@@ -167,11 +191,12 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[valeria-ovseannicova]] — Valeria A. Ovseannicova · plasma/agri/yeast protocol authorship + reproduction
 - [[vlada-bilovodenko]] — Vlada Bilovodenko · risk + compliance · whitepaper co-author
 
-### Внешние лица (11)
+### Внешние лица (12)
 - [[alexander-ovsyannikov]] — Alexander Ovsyannikov · Lead patron of ASRP — likely family relation to V. Ovseannicova
 - [[bob-lazar]] — Bob Lazar · Historical lineage anchor for UAP reverse-engineering claims (S-4, element-115)
 - [[calendar-admin-stanford]] — Calendar admin (Stanford) · Manages Dr. Nolan's calendar; contact provided on request under NDA
 - [[garry-nolan]] — Dr. Garry Nolan · UAP-adjacent oncology · The Phenomenon of Disclosure
+- [[ilya-blokhin]] — Ilya S. Blokhin · Соавтор публикации о синхронизации сновидений (2024); автор концепции «ячейки сновидений»; в статье указан как Founder & CEO центра нейротехнологий… · `draft`
 - [[lev-shishkin]] — Lev Shishkin · Dream-synchronisation paper co-author + patron
 - [[nih-nci-contracting-specialist]] — NIH/NCI Contracting Specialist · Contact via official NIH SBIR portal · NCI SBIR FY26 track
 - [[natasha-cortical-labs-contact]] — Natasha (Cortical Labs contact) · Communicated 2026-Q2 about active review of ASRP plasma research
@@ -190,18 +215,18 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[research-grants]] — Research grants · UA/MD post-conflict soil-restoration grants for the agricultural study, royalty-model pilots with agri-holdings, foundation outbound (MJFF for…
 
 ### Аутрич (8)
-- [[cortical-labs-outreach]] — Cortical Labs — active negotiations (2026-Q2) · ⚠️ Self-asserted, external-unverified — 0 third-party подтверждений, контрагент не реагировал (claims-ledger C2;… · `external-unverified`
+- [[cortical-labs-outreach]] — Cortical Labs — active negotiations (2026-Q2) · ⚠️ Self-asserted, external-unverified – 0 third-party подтверждений, контрагент не реагировал (claims-ledger C2;… · `external-unverified`
 - [[cultured-meat-outreach]] — Cultured-meat outreach (private) · Track to FDA/EU-accredited and scaling cultured-meat producers; entry pitch: biological response modulation → shorter doubling time → lower media…
-- [[doe-los-alamos]] — DoE / Los Alamos — first-reader event · U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal reader of the UAP_Reverse_Engineering_Study repo within…
+- [[doe-los-alamos]] — DoE / Los Alamos — first-reader event · [заявлено] «U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal reader of the UAP_Reverse_Engineering_Study repo… · `external-unverified`
 - [[investor-outreach-log]] — Investor outreach log — pending material · Approximately ten interested investors / family offices in conversation; deck prevents close. Source list to be shared by founder.
 - [[mjff-outreach]] — MJFF — neurodegenerative outreach (private) · Feb 28 / Mar 2 2026 correspondence dates · no public signal yet
 - [[nci-sbir-fy26]] — NCI SBIR FY26 — submission then systemic cancellation · Submitted 22 Aug 2025 (Notice 75N91025R00005) · NCI cancelled October 2025 due to SBIR/STTR statutory-authorization expiry · materials retained for…
-- [[nswc-ihd-outreach]] — NSWC IHD — Cardillo LinkedIn engagement · April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · feedback received
-- [[stanford-nolan]] — Stanford / Nolan Lab — admin handoff (Feb 2026) · Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · detailed letter sent + plasma fibrin photo with…
+- [[nswc-ihd-outreach]] — NSWC IHD — Cardillo LinkedIn engagement · [заявлено] April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · «feedback received» –… · `external-unverified`
+- [[stanford-nolan]] — Stanford / Nolan Lab — admin handoff (Feb 2026) · [заявлено] Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋… · `external-unverified`
 
 ### События (4)
 - [[astanahub-digital-bridge-2025]] — AstanaHub / Digital Bridge 2025 — Industry 4.0 Pitch Battle · GFS submitted; did not pass selection stage
-- [[ecp-2026-04-04-session]] — ECP-2026-04-04 session · Internal session producing the dataset later cited in plasma study
+- [[ecp-2026-04-04-session]] — ECP-2026-04-04 session · ECP-сессия 2026-04-04: по UAP-репо – завершённая сессия по артефакту UAP-FRAG-001 (протокол ECP v2.0). ⚠️ «Producing the dataset later cited in… · `external-unverified`
 - [[telegram-broadcast-2026-04-20]] — Telegram broadcast 2026-04-20 — Forbes-list wearers · named DAAT Crystal individual wearers from Forbes list (names not disclosed)
 - [[theta-hackathon-berlin]] — Theta Network Hackathon — Berlin · GFS presented at European conference and hackathon
 
@@ -247,7 +272,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 ### Юрлица (3)
 - [[asrp-llc-florida]] — ASRP LLC (Florida) · Advanced Scientific Research Projects LLC · Florida #L17000209665 · operational/commercial entity (Tesla Business Program, DARPA BAA, USD contracting)
 - [[asrp-uk-entity]] — ASRP UK entity (dissolved 2019) · ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD · Companies House 11022831 · incorporated 2017-10-19 · DISSOLVED 2019-03-26 — reinstatement REFUTED (direct…
-- [[asrp-too-pnir-kazakhstan]] — ASRP ТОО ПНИР (Kazakhstan) · 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN ***REMOVED***, Baikonur, 27 Jan 2024) holds the patent portfolio. ⚠️ Canon-fix 2026-07-13: ранее значилось…
+- [[asrp-too-pnir-kazakhstan]] — ASRP ТОО ПНИР (Kazakhstan) · Kazakhstan ТОО (BIN ***REMOVED***, Baikonur, 27 Jan 2024). ⚠️ «Holds the patent portfolio: 7 KZ + 1 PCT» – [заявлено] (формулировка графа; счёт – по…
 
 ### Аккредитации (2)
 - [[darpa-baa-access]] — DARPA BAA proposal-portal access · explicitly clarified
@@ -255,6 +280,33 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
 ### Раскрытия (1)
 - [[asrp-group-ubo]] — ASRP Group (UBO control) · Beneficial-ownership and joint strategic control rest with V. Ovseannicova, M. Kapustin, D. Banchenko regardless of formal jurisdictional registration
+
+## Досье по первоисточникам (`maps/studies/`, `maps/patents/`)
+
+Что говорит сам репозиторий исследования / сама патентная заявка: дизайн, выборка, результаты «как заявлено», оговорки, расхождения с остальной памятью — всё с путями. `status: draft` — не утверждено владельцем.
+
+- [Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО](./maps/patents/axionetic.md)
+- [Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА](./maps/patents/biophotonic.md)
+- [Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела](./maps/patents/body-food.md)
+- [Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)](./maps/patents/drift.md)
+- [Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)](./maps/patents/fbhfs.md)
+- [Досье патентной заявки — ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)](./maps/patents/gfs.md)
+- [Досье патентной заявки — ИНТЕЛЛЕКТУАЛЬНЫЙ НЕЙРОСЕТЕВОЙ СПЕЦИАЛИЗИРОВАННЫЙ ПРОГРАММНЫЙ ИНСТРУМЕНТ РЕСПИРАТОРНОГО АНАЛИЗА ХАРАКТЕРИСТИК (ИНСПИРА-Х / INSPIRA-X)](./maps/patents/inspira-x.md)
+- [Досье исследования — ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграционной платформы](./maps/studies/asrp-drift.md)
+- [Досье исследования — ASRP.science Documents / Документы ASRP.science](./maps/studies/asrp-science-journal.md)
+- [Досье исследования — ASRP.art — Axionetic Sensing Reactions Platform in Art](./maps/studies/axionetic-art.md)
+- [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](./maps/studies/banchenko-dream-research.md)
+- [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](./maps/studies/global-forecasting-system.md)
+- [Досье исследования — GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ](./maps/studies/gms.md)
+- [Досье исследования — Hyperbolic Field Agricultural Study / Исследование Влияния Гиперболических Полей на Сельское Хозяйство](./maps/studies/hyperbolic-agricultural.md)
+- [Досье исследования — Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гиперболических Полей](./maps/studies/hyperbolic-blood-plasma.md)
+- [Досье исследования — Hyperbolic Field DAAT Crystal Study](./maps/studies/hyperbolic-daat-crystal.md)
+- [Досье исследования — Hyperbolic Field Emitter Programs](./maps/studies/hyperbolic-emitter-programs.md)
+- [Досье исследования — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](./maps/studies/hyperbolic-platform.md)
+- [Досье исследования — Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических Полей на Saccharomyces Cerevisiae](./maps/studies/hyperbolic-saccharomyces.md)
+- [Досье исследования — INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X](./maps/studies/inspira-x.md)
+- [Досье исследования — QTDSA — Quantum-Grade Time Deviation Sensor Array / Массив сенсоров отклонения времени квантового класса](./maps/studies/qtdsa.md)
+- [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](./maps/studies/uap-reverse-engineering.md)
 
 ## Реестры (`materials/`)
 

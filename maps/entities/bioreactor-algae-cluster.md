@@ -25,5 +25,13 @@ updated: 2026-07-11
 - --[Phase-3 production scale-up]--> [[hyperbolic-agricultural]]
 - --[applies under FBHFS protocols]--> [[fbhfs-patent]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[bioreactor-algae-cluster]] → *applies under protocols of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:50`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

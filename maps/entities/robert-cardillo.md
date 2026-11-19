@@ -29,8 +29,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[robert-cardillo]] → *is NOT same person as NSWCIHD author* → [[nswc-ihd]] — `sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/sources/cardillo-2026-langley-investigation.md:3`
 - [[nswc-ihd-outreach]] → *triggered by analysis of* → [[robert-cardillo]] — `sources/website-content/tech/pages/chronology/content.ru.md:121`
 <!-- harvest:end -->
 

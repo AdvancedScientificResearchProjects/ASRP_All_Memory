@@ -28,11 +28,12 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[asrp-uk-entity]] → *described as part of group, status* → [[asrp-group-ubo]] — `sources/ecosystem-map/README.md:250`
 - [[asrp-uk-entity]] → *status per document* → reinstatement — `sources/ecosystem-map/graph/MONEY_FLOW.md:15`
 - [[asrp-uk-entity]] → *status per site* → reinstating — `sources/website-content/tech/pages/chronology/content.ru.md:134`
+- [[asrp-uk-entity]] → *developed concept in 2018* → [[body-food-system]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

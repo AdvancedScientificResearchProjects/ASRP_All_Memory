@@ -36,15 +36,15 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 16; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 16; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[pub-bci-neural-review]] → *points to site* → [[asrp-tech]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
 - [[asrp-exchange]] → *exists only as project page on* → [[asrp-tech]] — `sources/website-content/tech/README.md:84`
 - [[asrp-art]] → *own domain dead; lives as project page on* → [[asrp-tech]] — `sources/website-content/tech/README.md:82`
 - [[asrp-shop]] → *own domain not serving (TLS error)* → [[asrp-tech]] — `sources/website-content/tech/README.md:83`
 - [[gfs]] → *project page slug on asrp.tech* → [[asrp-tech]] — `sources/website-content/tech/migration-skipped.md:21`
-- Woolf University → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:31`
-- OSNOVA GmbH → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:34`
+- [[woolf-university]] → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:31`
+- [[osnova-gmbh]] → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:34`
 - [[tesla-business-program]] → *accreditation presented as partnership on* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:37`
 - [[darpa-baa-access]] → *registration presented as collaboration on* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:40`
 - [[investors-non-equity]] → *offered via page on* → [[asrp-tech]] — `sources/website-content/tech/pages/investors/content.en.md:7`
@@ -52,6 +52,8 @@ updated: 2026-07-11
 - [[asrp-tech]] → *lists project* → [[gms]] — `sources/website-content/tech/pages/projects/content.en.md:8`
 - [[asrp-tech]] → *lists project* → [[kapusta-money]] — `sources/website-content/tech/pages/projects/content.en.md:16`
 - [[asrp-tech]] → *lists project* → [[asrp-science]] — `sources/website-content/tech/pages/projects/content.en.md:17`
+- [[asrp-tech]] → *lists project* → [[inspira-x]] — `sources/website-content/tech/pages/projects/content.en.md:19`
+- [[asrp-tech]] → *lists project* → [[uap-reverse-engineering]] — `sources/website-content/tech/pages/projects/content.en.md:24`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

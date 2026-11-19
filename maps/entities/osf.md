@@ -26,8 +26,15 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 18; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[hyperbolic-blood-plasma]] → *preregistered on* → [[osf]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:104`
+- [[hyperbolic-saccharomyces]] → *preregistered on* → [[osf]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:109`
+- [[osf]] → *hosts framework preregistration for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153`
+- [[osf]] → *hosts non-public preregistration for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:155`
+- [[hyperbolic-daat-crystal]] → *preregistered on* → [[osf]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:813`
+- [[hyperbolic-daat-crystal]] → *registered baseline v1.3 on* → [[osf]] — `sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:23`
+- [[uap-reverse-engineering]] → *plans preregistration at* → [[osf]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:545`
 - [[hyperbolic-plants]] → *is planned with OSF pre-registration at* → [[osf]] — `sources/research-hub/README.md:255`
 - [[hyperbolic-fish-caviar]] → *is planned with OSF pre-registration at* → [[osf]] — `sources/research-hub/README.md:256`
 - [[pub-dream-synchronisation]] → *is deposited at* → [[osf]] — `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:18`
@@ -37,8 +44,6 @@ updated: 2026-07-11
 - [[hyperbolic-blood-plasma]] → *preregistered at* → [[osf]] — `sources/knowledge/presentations/sources/source-map.md:31`
 - [[hyperbolic-blood-plasma]] → *OSF reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:42`
 - [[hyperbolic-blood-plasma]] → *DOI reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:43`
-- [[hyperbolic-saccharomyces]] → *OSF reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:44`
-- [[pub-dream-synchronisation]] → *preprinted on* → [[osf]] — `sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:13`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
