@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 
 Репозиторий `asrp.science-documents` — «content-mirror hub» журнала ASRP.science (в карточках статей — «ASRP Journal of Ontology & Complex Systems»): статическая копия опубликованных статей с метаданными провенанса и DOI, сверенными по Crossref. В нём ровно три статьи с DOI собственного префикса ASRP `10.66082`: (1) клиническая апробация Inspira-X, (2) теоретическая статья о реинкарнации, (3) объединённый экспериментальный отчёт о «хроно-регуляторных эффектах гиперболического поля» в плазме крови, дрожжах и растениях. Две статьи есть полным текстом (001, 003), одна — только аннотацией (002; полный текст — 34-страничный русский PDF). Репо подчёркивает, что не является независимой проверкой научных утверждений статей.
@@ -134,6 +136,63 @@ updated: 2026-11-19
 - [[uap-reverse-engineering]] — 002 включает академическую UAP-литературу и DIA DIRD #26 (тематическая связь) — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`
 - [[pub-forecasting-banchenko-technology]] / [[banchenko-technology-patent]] — 002 опирается на «Banchenko-Technology cycle» как межмозговой распределённый контур — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`
 - [[daat-crystal]] — НЕ упоминается ни в одной из трёх статей (в т.ч. в 001); черновик «Biophysical interactions of crystals with the human nervous system» не опубликован — `sources/research-hub/journal/documents/migration-skipped.md:27`
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`029ad605`. Префикс `J/` = `sources/research-hub/journal/`. Входные данные: `materials/harvest/deep/asrp-science-journal.json` (не канон).
+
+ASRP.science is ASRP's self-published journal; the repository mirrors its three DOI-registered articles (10.66082/asrp-2026-001 to -003): an uncontrolled pilot report on the Inspira-X breathing-biofeedback device (N=77), a theoretical and partly speculative article on reincarnation, and a combined report of preliminary experiments on a proprietary 'hyperbolic field' emitter in blood plasma, yeast and plants. Peer review is not documented, no raw data are included, and the authors themselves describe the experimental results as preliminary and not proof; the related Kazakh patent filing is an application, not a granted patent.
+
+### Доказано (есть в репозитории)
+
+- ASRP publishes under its own Crossref DOI prefix. (`J/README.md:142`)
+- All three DOIs were checked against the Crossref REST API by the repo owners. (`J/documents/README.md:34`)
+- The journal DB is thin: 9 rows, 3 real articles, 7 'todo' placeholders (measured by the repo owners from a DB export). (`J/migration-skipped.md:5`)
+- Live site and public GraphQL matched the DB export at check time (2 articles, 9 authors) before 003 was inserted. (`J/README.md:98`)
+- Article 003 itself documents its own negative/null results (CH19 morphology not confirmed; cycle 1 inverts; percipient at chance). (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:73`)
+- Article 003 reports that the one significant plasma detector does not survive multiplicity correction. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:53`)
+
+### Заявлено, но не доказано
+
+- Journal is described as peer-reviewed; no review record exists in the repo. (`J/README.md:55`)
+- 001 concludes statistically significant superiority over other breathing methods; no test, p-value or comparator protocol is given. (`J/documents/inspira-x/content.en.md:129`)
+- 001 claims the elderly effect is 'practically unattainable with other correction methods'; no comparison arm is described. (`J/documents/inspira-x/content.en.md:91`)
+- 002 explicitly concedes lack of empirical proof for reincarnation. (`J/documents/reincarnation-interdisciplinary-research/content.en.md:13`)
+- 002 aspect 5 is self-declared speculative, no empirical verification. (`J/documents/reincarnation-interdisciplinary-research/content.en.md:15`)
+- 003 calls plasma + yeast 'a confirmed, though preliminary, empirical line' although its own plasma p-value fails correction. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:121`)
+- 003 final statement: reproducible but preliminary signal, not proof. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:13`)
+- 003 states external replication from published data is impossible (proprietary emitter). (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:137`)
+
+### Статус сейчас
+
+- Repo status 'built', mode Content Hub, last updated July 2026. (`J/metadata.yaml:18`)
+- Disclaimer: repo is a mirror, not verification of the articles' scientific claims. (`J/README.md:208`)
+- 003 patent application is under examination; none granted. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:149`)
+- 003 plasma line: no ethics approval / consent / biosafety protocol on record. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:145`)
+- 002 issue number unresolved (PDF 'Issue No.2' vs site 'Issue 1 / Article 2'); pending editorial clarification. (`J/documents/reincarnation-interdisciplinary-research/metadata.yaml:14`)
+- 002 full text only as a 34-page Russian PDF; the markdown holds the abstract only; no English full text exists. (`J/documents/reincarnation-interdisciplinary-research/metadata.yaml:35`)
+- Yeast pre-registration osf.io/vxkum is not publicly accessible (HTTP 401). (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:155`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[channel-17]] — описывает: CH17 found a posteriori; exploratory (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:19`: «its effect a priori unknown and discovered a posteriori»)
+- [[hyperbolic-field-theory]] — упоминает: authors disclaim physical meaning of the name (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:131`: «The term "hyperbolic field" itself has a correct physical meaning only in hyperbolic metamaterials [30]»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** 001 table problems: only QoL 19.11% vs recomputed +27.6% is noted. → **В репозитории:** More inconsistencies: text 'RR by more than 25%' vs Table 1 -24.70%; Table 3 RR 32.00% vs recomputed -27.6%; Table 4 Inspira-X row does not match Table 1/2 absolute changes; comparator rows have no described arms. (`J/documents/inspira-x/content.en.md:72`) → **Поправка:** Add these to the dossier's internal-inconsistency list for 001.
+- **Было:** 002: 34-page RU PDF unread; role of 'Banchenko-Technology cycle' an open question; thin 'ties' only by theme. → **В репозитории:** PDF text read: 002 cites ASRP's own [44] lucid-dreaming (JBN.1000134), [45] dream sync (OSF BKFHX), [46] Forecasting (Hypothesis 2 = hyperbolic fields, 'inconclusive', R2~0.111), [47] OSF GWA9E preregistration (the origin of 003), [99] Arcanum12th, [100] Blokhin Cubbit Theory. §9 gives untested predictions P1-P4. (`J/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p10`) → **Поправка:** Link pub-reincarnation to pub-forecasting-banchenko-technology, pub-lucid-dreaming-induction, pub-dream-synchronisation, arcanum12th-education, ilya-blokhin and to osf GWA9E; resolve the open question.
+- **Было:** Dossier treats 002 as having no empirical results and 003 as the empirical paper; no cross-article consistency check. → **В репозитории:** 002 (May 2026) says ASRP experiments observe 'empirical correlates' (plant germination dynamics, plasma reaction rates) of hyperbolic-field time modulation; 003 (June 2026) says its plant photos 'carry no evidential weight' and the plasma p-value fails correction. 002 also tells readers the pre-registered results 'will be published' - 003 is that publication. (`J/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p17`) → **Поправка:** Record 002 as overclaiming relative to 003; add forward link 002 -> 003 via OSF GWA9E.
+- **Было:** Dossier summary of 003 §6: plasma + yeast 'confirmed' vs §3 p-value not retained (noted); FBHFS 'applicant' = rights holder LLP. → **В репозитории:** 003 §2 literally says FBHFS is 'protected by patent' while §11 says application only; and the article names ASRP LLP (ТОО ПИНР) as rights holder, which conflicts with the owner ruling that applicants are individuals. Facts only, not resolved. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:27`) → **Поправка:** Dossier: quote both §2 and §11 wording; mark LLP-as-rights-holder as 'per article, conflicts with owner ruling 2026-11-19'.
+- **Было:** Dossier: 003 headline plasma numbers 78/65/41% listed as 'unblinded'. → **В репозитории:** The abstract opens with these unblinded figures; the paper's own method says the unblinded pass is subject to label priming, so the abstract's headline numbers are the weakest-evidence ones. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:13`) → **Поправка:** Add to dossier that the abstract headline rests on the unblinded pass; blinded best = Gemini 57.9% p=0.027, uncorrected.
+- **Было:** Hub README says 3 articles, Crossref-verified. → **В репозитории:** Hub README table still marks 003 as '⚠ not yet registered' and the Overview/status lines still say '2 migrated / 2 active articles'; metadata.yaml says migrated_documents_count 2 and crossref_verified true for 003. (`J/README.md:152`) → **Поправка:** Note the repo README is stale on 003 registration; trust metadata.yaml (Crossref-verified 2026-07-19).
+- **Было:** Dossier: 'peer-reviewed' label is unsupported; open question who reviewed. → **В репозитории:** Confirmed: README calls the journal peer-reviewed; the repo seed table calls 001/002 'self-published, ASRP Science'; Reincarnation's own text says ASRP.science is 'собственным каналом' (the authors' own channel). No reviewer/editor/dates anywhere. (`J/README.md:341`) → **Поправка:** Upgrade dossier wording: 'self-published; peer review undocumented' (answer to its open question: nothing in repo).
+- **Было:** Dossier lists plants as [[hyperbolic-plants]]/[[hyperbolic-agricultural]] without noting the plant RCT status. → **В репозитории:** All 13 cells of the planned RCT (protocol v8.3, 6 crops, 8 substrates) are empty; the only dated comparison is a single replicate with mould on the control and unspecified channel. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:117`) → **Поправка:** State in hyperbolic-agricultural/plants pages that no randomized plant comparison exists (per 003).
+
 
 ## Расхождения с памятью
 
