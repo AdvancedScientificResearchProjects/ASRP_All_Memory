@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 Все пути даны в смонтированной форме `sources/research-hub/studies/<slug>/<file>:<line>`; сокращение `:N` после пути означает другую строку того же файла.
 
 ## Суть
@@ -115,6 +117,76 @@ updated: 2026-11-19
 - [[denis-banchenko]] — директор программы; личный клеймант copyright — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:50`.
 - [[pub-lucid-dreaming-induction]] — связь только тематическая, не вход пайплайна — `sources/research-hub/studies/global-forecasting-system/analysis/ecosystem-relations.md:49-51`.
 - [[asrp-art]] — в его репозитории лежит документ-спека «Kapusta Token»/QRL без кода — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:98`.
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`46b165a`; указатель `sources/research-hub` → `b7817f8f`. Префикс `S/` = `sources/research-hub/studies/global-forecasting-system/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @46b165a»). Входные данные: `materials/harvest/deep/global-forecasting-system.json` (не канон).
+
+The Global Forecasting System Study is a private, multi-track research hub that documents an ASRP system which, by its own description, turns dream narratives into event forecasts checked against news. It records the published papers, a pending patent application and the product history, and separates what is claimed from what code and live servers showed on 2026-08-11: a real forecasting engine, but no reachable analysis route and no implementation of the wider economic design. No accuracy of forecasts is established, and the papers' mechanism hypotheses are unreplicated.
+
+### Доказано (есть в репозитории)
+
+- Dated live check 2026-08-11: the GFS product domain's own OpenAPI listed 24 paths / 33 operations and no route that can run an analysis. (`S/ecosystem-reconciliation/analysis/call-graph.md:74`)
+- The retired public path returns 410 Gone since 2026-08-06 (a security fix); the replacement module was specified but never built. (`S/ecosystem-reconciliation/analysis/call-graph.md:76`)
+- The engine input is free text only; no biosensor/EEG/GSR/genetic ingestion path exists in the code (grep of the repo). (`S/ecosystem-reconciliation/analysis/QA_REVIEW.md:42`)
+- gfs-mcp implements exactly 71 tools, matching the site's '71 instruments' claim - the only headline number that checked out exactly. (`S/ecosystem-reconciliation/analysis/QA_REVIEW.md:48`)
+- No code anywhere in the organisation implements the whitepaper's GMS design (Mental Object, QRL, rights layer); searched with stated scope. (`S/ecosystem-reconciliation/analysis/QA_REVIEW.md:92`)
+- 'Kapusta' in code is one integer balance column from a 2021 migration, not linked to forecast accuracy. (`S/ecosystem-reconciliation/analysis/QA_REVIEW.md:53`)
+- Real order-signing betting code exists in the GFS model (Polymarket subsystem), off by default at two levels. (`S/ecosystem-reconciliation/analysis/QA_REVIEW.md:119`)
+- Patent application KZ 2025/1096.1 names three individuals as applicants; the LLP is only the correspondence address. (`S/methodology-papers/catalog/identifiers.md:32`)
+- Both paper DOIs were verified against the journal pages on 2026-07-10. (`S/methodology-papers/catalog/identifiers.md:15`)
+- The 2024 methodology paper's own regression tables show no significant predictor (document-level fact about the paper, not a finding about forecasting). (`S/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:122`)
+- The Devpost page cited as proof of a Theta EuroCon win carries a different hackathon tag and shows no award. (`S/ecosystem-reconciliation/analysis/QA_REVIEW.md:68`)
+- Pass-count disorder is measured: five numbering schemes exist and no single honest number is available. (`S/ecosystem-reconciliation/README.md:209`)
+
+### Заявлено, но не доказано
+
+- A 'versioned, working product with a live API' (Track 2 master); contradicted for the product plane by the 2026-08-11 live check. (`S/product-and-build/analysis/MASTER_product.md:13`)
+- Dreams plus biosensor data feed the forecasts (README); no biosensor path exists in code. (`S/README.md:62`)
+- Positioning as a competitor to BlackRock's Aladdin: a positioning statement, no comparison evidence in the repo. (`S/README.md:62`)
+- Accuracy-to-credit feedback loop (the patent mechanism): described, not implemented anywhere. (`S/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:54`)
+- Paper 2 claims dream-to-event intervals cluster near Fibonacci numbers; published, not independently replicated. (`S/methodology-papers/analysis/paper-jjr-forecasting.md:35`)
+- Paper 2 states that dream/market correlation 'has been demonstrated'; the study's own source note says the printed tables do not support it. (`S/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:134`)
+- Whitepaper mechanism (quantum intelligence during sleep): asserted in the paper, implemented or tested nowhere in gfs-model. (`S/ecosystem-reconciliation/BRIEFING.md:74`)
+- API latency figures (Full Analysis 15-25 s etc.) come from the product page, not from a measurement in this repo. (`S/product-and-build/analysis/MASTER_product.md:42`)
+- Org profile claims a Theta EuroCon win; its own linked evidence shows no award. (`S/ecosystem-reconciliation/README.md:224`)
+- v2.0.0 (causal reasoning, fact-checking, FrameNet) is a plan. (`S/product-and-build/analysis/version-history.md:41`)
+- Holder of the patent as 'ASRP LLP' survives in Track 1-3 pages although the filing names individuals. (`S/dream-biosensor-pipeline/catalog/ecosystem-links.md:55`)
+
+### Статус сейчас
+
+- Repository status is ACTIVE (README header table). (`S/README.md:13`)
+- Patent application KZ 2025/1096.1 is pending, not granted (Kazpatent cabinet 2026-07-14: examination on the merits). (`S/methodology-papers/catalog/identifiers.md:33`)
+- Owner decisions about the existing systems are queued, not made (8 forks). (`S/ecosystem-reconciliation/NEXT.md:22`)
+- Design step (reproduction of the concept) started 2026-08-12; it records decisions to build, not results. (`S/ecosystem-reconciliation/NEXT.md:23`)
+- Primary-source dumps for the product track (habr, medium, product page) are still stubs. (`S/product-and-build/raw/habr-947040.md:3`)
+- The graph viewer (preview.html + libs) is not present yet; the JSON exists. (`S/graph/README.md:3`)
+- Two videos were added on 17 Nov 2026 from the owner's copy; production date and author are TO VERIFY. (`S/product-and-build/media/README.md:3`)
+- Last dated production check in the repo is 2026-08-11; later state of the API is not recorded here. (`S/ecosystem-reconciliation/analysis/call-graph.md:16`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[valeria-ovseannicova]] — упоминает: one of three patent applicants (`S/methodology-papers/catalog/identifiers.md:32`: «Ovseannicova V.A., Banchenko D.Y., Kapustin M.M.»)
+- [[hyperbolic-blood-plasma]] — упоминает: sibling hyperbolic-field study, linked in ecosystem table (`S/README.md:298`: «Hyperbolic Field Blood Plasma Study / Исследование плазмы крови»)
+- [[hyperbolic-agricultural]] — упоминает: sibling hyperbolic-field study, linked in ecosystem table (`S/README.md:299`: «Hyperbolic Field Agricultural Study / Сельскохозяйственное исследование»)
+- [[axionetic-art]] — упоминает: ASRP.art repo linked; holds the Kapusta Token spec per Track 4 (`S/README.md:300`: «Искусство и сознание | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)»)
+- [[asrp-drift]] — упоминает: portfolio table row: ASRP.drift patent (`S/README.md:315`: «| **ASRP.drift / ПНИР.дрифт** | KZ 413554 | [View / Просмотр]»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** R²=0.111 appears 'only as a site claim' (dossier, 'Расхождения с памятью'); memory's publication-lineage says '15 dreamers, 158 dreams, R²=0.111'. → **В репозитории:** The 2024 paper itself reports R² = 0.111 at N = 10 (Figure 7), all p-values non-significant; '15' appears nowhere in the repo. (`S/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:95`) → **Поправка:** Record R²=0.111 / N=10 as a figure reported by the 2024 paper, with its non-significant tables; drop '15 dreamers' unless sourced.
+- **Было:** Diagrams, graph JSON and pitch video are 'declared but absent' (dossier was written from a sparse clone). → **В репозитории:** The full clone holds 8 .mmd diagrams, the graph JSON (44 elements) and both videos via Git LFS (added 2026-11-17). (`S/product-and-build/media/README.md:3`) → **Поправка:** Update the dossier's 'Данные и артефакты' section against the full clone.
+- **Было:** memory publication-lineage names only copyright TXu002114560. → **В репозитории:** Track 4 verified a second registration VAu 001-625-508, same date and claimant, same title. (`S/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:80`) → **Поправка:** Add VAu 001-625-508 to maps/publication-lineage.md (materials/identifiers.md already has it).
+- **Было:** Re-filing date of KZ 412106 is 2025-11-07 in memory's rnd.md (cabinet date). → **В репозитории:** Re-filed 2025-11-08 per the patent repo and identifiers registry. (`S/methodology-papers/catalog/identifiers.md:33`) → **Поправка:** State both dates with their source (patent repo 2025-11-08, cabinet 2025-11-07) in one row.
+- **Было:** Memory's maps/overview.md lists GFS as 'Active' without qualification. → **В репозитории:** Repo status is 'Active' but Track 4 found the product plane unreachable since 2026-08-06; the owner confirmed the API down on 2026-11-19 (memory log, not in this repo). (`S/analysis/gfs-gms-ecosystem-map.md:26`) → **Поправка:** Qualify 'Active' in memory's overview: engine real, product endpoint down.
+- **Было:** (Reverse gap) The study says canon 'has not absorbed' the 2026-08-06 cutover. → **В репозитории:** Track 4 text: canon has not absorbed either the cutover or the consumer breakage (state of 2026-08-11); memory's rnd.md and claims-ledger C9-C14 have since absorbed it. (`S/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:68`) → **Поправка:** Add a dated note in the repo's MASTER_reconciliation that this row is stale; do not edit raw/.
+- **Было:** Dossier C11: memory writes '+N per dream publication' for the Kapusta balance. → **В репозитории:** Repo: '+1 per dream posted', minus N for AI interpretation/images. (`S/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53`) → **Поправка:** Align the claims-ledger wording with '+1 per dream posted'.
+- **Было:** Dossier lists patent holder 'ASRP LLP' only as a leftover in a few repo files. → **В репозитории:** The Russian half of the root README still says 'Держатель — ASRP ТОО ПНИР' while its English half and identifiers.md say applicants are three individuals. (`S/README.md:319`) → **Поправка:** Correct the RU sentence in the repo (showcase pages already state the individual applicants); keep the old README in archive/.
+
 
 ## Расхождения с памятью
 

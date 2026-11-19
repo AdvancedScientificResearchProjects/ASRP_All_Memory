@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 
 Репозиторий `Inspira-X_Study` — «многотрековый хаб» из двух треков: «Product & Hardware» (устройство, внутренний софт, два патента, roadmap) и «Clinical Validation» (статья валидации, методология биофидбека, «22 дыхательные методики»). Inspira-X описан как программно-аппаратная платформа дыхательной диагностики: двухканальный пневмограф (грудное + брюшное дыхание) + ЭКГ-синхронизация + ИИ-анализ дыхательных паттернов для медицины, спорта и реабилитации. Сам репозиторий — вторичный синтез: все факты взяты из одного data-pack (сбор 2026-07-10) и продуктовой страницы `asrp.tech/en/projects/inspira-x`; собственных данных, протоколов и кода в нём нет. Содержание клинической статьи (выборка, результаты) в study-репо отсутствует и помечено как гэп; оно есть только в смонтированном журнале `sources/research-hub/journal/documents/` (см. раздел «Результаты»). Репозиторий сам объявляет продукт «research-stage» и не сертифицированным медицинским изделием.
@@ -123,6 +125,72 @@ Study-репо результатов не содержит («does not provide 
 - [[gfs]], [[gms]] — «сиблинг»-репо, заводимые параллельно; Inspira-X единственный без публичного API — `sources/research-hub/studies/inspira-x/README.md:67`
 - [[pub-forecasting-banchenko-technology]] — анти-коллизия: DOI 10.33425/2690-8077.1119 раньше ошибочно приписывался Inspira-X — `sources/research-hub/studies/inspira-x/README.md:303`
 - [[arcanum12th-education]] — курс Breathing Practices рассмотрен и отклонён как несвязанный — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:190`
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`fb569175`. Префикс `S/` = `sources/research-hub/studies/inspira-x/`. Входные данные: `materials/harvest/deep/inspira-x.json` (не канон).
+
+Inspira-X is a research-stage respiratory-biofeedback device documented in a two-track hub: product and hardware, and a clinical-validation paper (DOI 10.66082/asrp-2026-001). The hub is a secondary synthesis of one data-pack and a product page; it contains no code, raw data, protocol or results. Both patents are applications (provisional, not granted), and the device is not a certified medical device.
+
+### Доказано (есть в репозитории)
+
+- Two tracks exist with lead files and track READMEs in the tree (`S/README.md:107`)
+- No code, demo, API or raw tool dumps exist in the repo (`S/product-and-hardware/raw/PROVENANCE.md:3`)
+- Paper abstract, sample size and results are NOT in the repo (repo self-declares the gap) (`S/clinical-validation/analysis/MASTER_clinical-validation.md:59`)
+- Clinical-track facts are sourced only from the intake data-pack (`S/clinical-validation/analysis/MASTER_clinical-validation.md:4`)
+- The 22 breathing methodologies are count-only; the list is not in the source (`S/README.md:152`)
+- Biophotonic patent is labelled complementary, not primary (`S/product-and-hardware/analysis/patents.md:30`)
+- Patent numbers as recorded: KZ 2025/0914.1 (primary) and KZ 2025/1097.1 (complementary) (`S/README.md:119`)
+- Ecosystem relations are self-declared as architectural/identity-level only, with no engineered data-flow (`S/analysis/ecosystem-relations.md:37`)
+- Product page is the declared primary source for hardware/software/roadmap (`S/product-and-hardware/catalog/sources.md:12`)
+- Device is declared not a certified medical device; findings preliminary (`S/README.md:352`)
+
+### Заявлено, но не доказано
+
+- Track 2 (clinical validation) validates the device (paper not in repo) (`S/README.md:65`)
+- Same paper validates the respiratory biosensor within the DAAT Crystal stack (`S/clinical-validation/README.md:7`)
+- Primary patent KZ 2025/0914.1: formal examination passed, substantive pending (PROVISIONAL, not granted; not checked against Kazpatent cabinet) (`S/metadata.yaml:35`)
+- Publication verified_against_source: true (`S/clinical-validation/analysis/MASTER_clinical-validation.md:22`)
+- Inspira-X supports 22 breathing methodologies (`S/clinical-validation/analysis/breathing-methodologies.md:14`)
+- Real-time biofeedback and personalized breathing training are product capabilities (`S/intake/inspira-x-data-pack.md:18`)
+- DAAT Crystal bundle: Inspira-X is the respiratory biosensor component (declarative, no technical interface) (`S/README.md:244`)
+- ASRP.drift module-of relation (drift-side artifacts are in another repo, not checked here) (`S/analysis/ecosystem-relations.md:27`)
+- Pre-orders go to ASRP LLC (Florida) (plan, no date) (`S/README.md:255`)
+- Sports-nutrition B2B target (biofeedback as adjunct product) (`S/README.md:249`)
+- Paper validates the device itself (Track 1) as a claim of the synthesis (`S/clinical-validation/analysis/MASTER_clinical-validation.md:34`)
+
+### Статус сейчас
+
+- Repo status ACTIVE, hub mode; last updated July 2026; both tracks populated; primary patent provisional (`S/README.md:367`)
+- Repo visibility is private (metadata corrected 2026-07-18; SPEC.md still plans public) (`S/metadata.yaml:19`)
+- Crowdfunding (Kickstarter-class) in preparation; no launch date fixed (`S/README.md:368`)
+- Signal-flow diagram listed as in progress; .mmd and rendered PNG both present in tree (`S/product-and-hardware/README.md:38`)
+- No press coverage of Inspira-X in ASRP press corpus (data-pack) (`S/intake/inspira-x-data-pack.md:58`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[global-forecasting-system]] — упоминает: sibling study, no shared data (`S/README.md:228`: «Sibling study stood up in parallel with Inspira-X and GMS»)
+- [[asrp-tech]] — зависит от: product page asrp.tech/en/projects/inspira-x (`S/product-and-hardware/catalog/sources.md:12`: «Primary source for hardware/software/roadmap (data-pack §2)»)
+- [[patrons]] — упоминает: support link (`S/README.md:30`: «7 patron tiers from Principal Philanthropist to Individual Contributor.»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** Paper-level numbers (N=77, SpO2 +4.03%, FEV1 etc.) and 6 authors sourced from journal submodule; study repo has none → **В репозитории:** Study repo: paper abstract, sample size and results absent; metadata says verified_against_source: true (`S/clinical-validation/analysis/MASTER_clinical-validation.md:59`) → **Поправка:** Mark dossier paper numbers as journal-sourced (not checked out here); owner to reconcile 'verified_against_source: true' with missing text
+- **Было:** Track 2 'clinical validation' = pilot observational N=77, no control, no tests (claims-ledger C18) → **В репозитории:** Repo: Track 2 is 'Clinical Validation' and validates the device (`S/README.md:65`) → **Поправка:** Keep repo claim as claimed; in dossier call it pilot/observational until a controlled study exists
+- **Было:** Patent holder: applicants are individuals; ТОО is address and fee payer, not applicant (identifiers.md) → **В репозитории:** Repo: 'Holder: ASRP ТОО ПНИР' and IP licensed via ASRP ТОО ПНИР (`S/product-and-hardware/analysis/patents.md:20`) → **Поправка:** Do not write that the company owns the patents; flag repo for correction (owner ruling 2026-11-19)
+- **Было:** DAAT: Inspira-X 'not operated in v2.0 sessions'; stack not combined in hyperbolic-daat-crystal protocol → **В репозитории:** Repo: same paper validates the respiratory biosensor within the DAAT Crystal stack (`S/clinical-validation/README.md:7`) → **Поправка:** Mark DAAT link as declared-only; do not cite as validation until DAAT protocol confirms Inspira-X channels
+- **Было:** Article title: 'Clinical Validation of the Inspira-X System: A Methodology for Correcting...' (journal Crossref) → **В репозитории:** Repo: title 'Methodology for Correcting Breathing Patterns via Biofeedback' (`S/metadata.yaml:52`) → **Поправка:** Confirm canonical title on the DOI page; ask repo owner to align
+- **Было:** Venue: journal 'ASRP Journal of Ontology & Complex Systems'; registrant 'Advanced Scientific Research Projects LLC' → **В репозитории:** Repo: venue 'ASRP Science (self-published)' (`S/clinical-validation/catalog/publications.md:17`) → **Поправка:** Confirm journal name from Crossref; keep venue field consistent
+- **Было:** Publication date: journal header 'Sept. 13, 2025', DB date 2026-04-11 → **В репозитории:** Repo: date 2026 (`S/README.md:301`) → **Поправка:** Use Crossref publication date; keep header date as a separate field
+- **Было:** Co-author list: 6 authors incl. Ivan Savelev (first author Valeria Ovseannicova) → **В репозитории:** Repo: 'Co-author Denis Banchenko' only; Savelyev excluded from team (`S/clinical-validation/analysis/MASTER_clinical-validation.md:21`) → **Поправка:** Mirror the Crossref author list; separate team roster from author list
+- **Было:** Diagram: dossier says the signal-flow diagram is absent from the text clone → **В репозитории:** Repo: .mmd source and rendered PNG both present; README marks diagrams in progress (`S/product-and-hardware/README.md:38`) → **Поправка:** Update dossier: diagram exists; repo README status is stale
+- **Было:** ASRP.drift role: dossier says 'neuro-module' → **В репозитории:** Repo mixes 'respiratory module' (ecosystem) and 'neuro-integration modules' (README) (`S/analysis/ecosystem-relations.md:37`) → **Поправка:** Pick one wording after reading drift's own artifacts
+- **Было:** Patent account: dossier owner ruling 2026-07-15 says documents show the same Kazpatent; needs owner review → **В репозитории:** Repo: KZ 2025/0914.1 is filed under a separate patent account (`S/metadata.yaml:35`) → **Поправка:** Keep as open owner question; status stays provisional
+
 
 ## Расхождения с памятью
 
