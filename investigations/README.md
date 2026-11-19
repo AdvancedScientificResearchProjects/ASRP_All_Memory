@@ -99,6 +99,7 @@ Q2 sci/consc + Q3 ID-sweep (14), R2 arcanum + R3 presentations (16), + Track B M
 | [hyperbolic-platform-ecosystem-relations](2026-07-11-hyperbolic-platform-ecosystem-relations.md) | экосистемные связи — Hyperbolic Field Platform | 🟡 partial | platform harvest |
 | [agent-navigability](2026-11-19-agent-navigability.md) | навигируемость для нового агента: было → стало на 52 вопросах, изменения, решения владельца | 📄 report | Haiku ×3: верно 78.2% → 96.8%, ложные утверждения 3.8% → 0% |
 | [meaning-eval](2026-11-19-meaning-eval.md) | оценка слоя смысла (threads + company-overview): 12 вопросов, путь агента и ответ | 📄 report | 10 отвечено, 1 частично, 1 не отвечается (мысленный проход, не прогон агента) |
+| [meaning-eval-run](2026-11-19-meaning-eval-run.md) | прогон 70 вопросов (52 + M1–M18) чистым агентом: Haiku x3 + Sonnet, причины провалов, 5 правок памяти | 📄 report | Haiku: верно 97.1%, ложных 0%; M1–M18 100% (Sonnet 94.4%, 1 ложь) |
 
 ## Открытая ingest-очередь (⏳/🟡 → канон)
 - ⚖️ owner-decisions patent-account (Inspira-X/BodyFood) и PII-author — **вынесены 2026-07-15** (`log.md`;

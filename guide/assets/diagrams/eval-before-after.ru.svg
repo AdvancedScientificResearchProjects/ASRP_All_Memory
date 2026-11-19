@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
 <title id="t">Точность агента на эталонном наборе: было и стало</title>
-<desc id="d">Сгруппированные столбцы, доля верных ответов чистого агента Haiku, 3 прогона на вопрос, 52 вопроса. Факты (36): 91.7% было, 99.1% стало. Обзор и проекты (8): 70.8% было, 87.5% стало. Глубина (8): 25.0% было, 95.8% стало. Все 52: 78.2% было, 96.8% стало. Ложные утверждения 3.8% было, 0.0% стало; вызовов инструментов на вопрос 8.91 было, 6.70 стало.</desc>
+<desc id="d">Сгруппированные столбцы, доля верных ответов чистого агента Haiku, 3 прогона на вопрос, 70 вопроса. Факты (36): 91.7% было, 99.1% стало. Обзор и проекты (8): 70.8% было, 87.5% стало. Глубина (8): 25.0% было, 95.8% стало. Все 70: 78.2% было, 96.8% стало. Ложные утверждения 3.8% было, 0.0% стало; вызовов инструментов на вопрос 8.91 было, 6.70 стало.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='640' rx='18' fill='url(#bg)'/>
 
@@ -46,7 +46,7 @@
 <text x='790' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4.2% → 0.0%</text>
 <text x='985' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>12.75 → 7.42</text>
 <text x='24' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Все вопросы</text>
-<text x='24' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>52 вопросов</text>
+<text x='24' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>70 вопросов</text>
 <rect x='270' y='434' width='359.7' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
 <text x='278' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='800'>было</text>
 <text x='637.72' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>78.2%</text>
