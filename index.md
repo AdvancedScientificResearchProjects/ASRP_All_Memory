@@ -21,6 +21,7 @@ updated: 2026-11-19
 |---|---|---|
 | Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X» | `maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md` | `sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/` |
 | Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула | `maps/studies/<slug>.md` · `maps/patents/<slug>.md` · `maps/courses/<slug>.md` (досье по первоисточнику) | `sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/` |
+| Смысл / зачем / как говорить о проекте снаружи: зачем исследование, что доказано vs заявлено, откуда и куда ведёт цепочка (✅/🟡/❌) | `maps/stories/README.md` → `maps/stories/<slug>.md` (одна история на исследование; не канон) | досье `maps/studies/<slug>.md` → `sources/research-hub/studies/<slug>/` |
 | Статьи школы и СМИ: серии, темы, какая статья о каком курсе / исследовании / патенте | `maps/articles/README.md` → `maps/articles/school.md` · `maps/articles/media.md` (связи проверены цитатой) | `sources/knowledge/arcanum12th-documents/documents/` · `sources/knowledge/media-documents/documents/` |
 | Как связаны публикации, на чём основан продукт, какая эмпирическая база | `maps/publication-lineage.md` | `sources/research-hub/reports/<slug>/*.pdf` |
 | Как X связано с Y; где X упоминается в источниках; как X называется в текстах | `materials/relations-ledger.md` (связи A→B с path:line) · `materials/evidence-map.md` · `materials/aliases.md` | пути в самих реестрах |
@@ -332,6 +333,26 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Досье исследования — INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X](./maps/studies/inspira-x.md)
 - [Досье исследования — QTDSA — Quantum-Grade Time Deviation Sensor Array / Массив сенсоров отклонения времени квантового класса](./maps/studies/qtdsa.md)
 - [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](./maps/studies/uap-reverse-engineering.md)
+
+## Истории исследований (`maps/stories/`)
+
+Слой смысла: зачем проект, что доказано / заявлено, откуда и куда, как говорить снаружи. Вход — [maps/stories/README.md](./maps/stories/README.md). `status: draft` — не канон.
+
+- [История — ASRP.drift (PlayOne): платформа нейроинтеграции, концепция и заявка](./maps/stories/asrp-drift.md)
+- [История — ASRP.science: самоиздаваемый журнал, три статьи с DOI](./maps/stories/asrp-science-journal.md)
+- [История — ASRP.art (Axionetic): спецификация и аудит, не работающая платформа](./maps/stories/axionetic-art.md)
+- [История — исследование сновидений Банченко: метод ОС, пилот синхронизации, модель финансирования](./maps/stories/banchenko-dream-research.md)
+- [История — Global Forecasting System (GFS): прогнозы по снам, продуктовая плоскость выключена](./maps/stories/global-forecasting-system.md)
+- [История — GMS (Global Mental System): архитектура токенизации состояний сознания, реализации нет](./maps/stories/gms.md)
+- [История — гиперболическое поле и растения: запланированный RCT и пилотные анализы изображений](./maps/stories/hyperbolic-agricultural.md)
+- [История — гиперболическое поле и плазма крови: нешифрованные фото, слабые сигналы](./maps/stories/hyperbolic-blood-plasma.md)
+- [История — кристалл DAAT: пакет протоколов будущего исследования на людях, данных нет](./maps/stories/hyperbolic-daat-crystal.md)
+- [История — программы эмиттера гиперболического поля: каталог аудио по Древу Сефирот](./maps/stories/hyperbolic-emitter-programs.md)
+- [История — Hyperbolic Field Platform: теоретический зонтик над семейством Hyperbolic_Field_*](./maps/stories/hyperbolic-platform.md)
+- [История — гиперболическое поле и пекарские дрожжи: сигнал плотности, а не кинетики ферментации](./maps/stories/hyperbolic-saccharomyces.md)
+- [История — Inspira-X: дыхательный биофидбек-прибор, пилотная статья, патентные заявки](./maps/stories/inspira-x.md)
+- [История — QTDSA: массив осцилляторов для измерения отклонения времени, стадия концепции](./maps/stories/qtdsa.md)
+- [История — хаб UAP reverse engineering: один собственный эксперимент и десять компиляционных треков](./maps/stories/uap-reverse-engineering.md)
 
 ## Реестры (`materials/`)
 

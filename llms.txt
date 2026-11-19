@@ -5,6 +5,7 @@
 ## Start here
 - [index.md](./index.md) — ЕДИНАЯ точка входа: таблица «тип вопроса → дом факта → источник-подтверждение», все сущности с фактами-однострочниками, реестры, субмодули
 - [maps/overview.md](./maps/overview.md) — чем занимается ASRP, как работает экосистема, проекты · [maps/publication-lineage.md](./maps/publication-lineage.md) — что на чём стоит
+- [maps/stories/README.md](./maps/stories/README.md) — слой смысла: зачем исследование, доказано vs заявлено, откуда и куда, как говорить снаружи (15 историй, не канон)
 - Порядок доверия: sources/ (первичный документ) > materials/ (реестры) > maps/clusters/ > maps/entities/ > investigations/, docs/ (не канон). Заявления ASRP о себе сверяй с materials/claims-ledger.md
 - [AGENTS.md](./AGENTS.md) — контракт (схема, процессы) · [memory-policy.md](./memory-policy.md) — что можно/нельзя писать (PII, секреты)
 

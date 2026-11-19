@@ -48,6 +48,7 @@ asrp.memory/
 │   ├── clusters/                 # 6 карт кластеров (rnd/media/commerce/consciousness/science/education)
 │   ├── entities/                 # 181 entity-страниц (147 из seed + 1 ручная + черновики из источников)
 │   ├── studies/                  # 15 досье исследований
+│   ├── stories/                  # истории-смысл (по одной на исследование) + README
 │   ├── patents/                  # 7 досье патентных семейств
 │   ├── courses/                  # 15 досье курсов
 │   ├── articles/                 # связи материалов: статьи школы и СМИ
