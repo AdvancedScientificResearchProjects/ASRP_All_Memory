@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # ASRP.science: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/FIGURES.md)
+
 > Смысловой слой (draft, не канон). Досье: [studies/asrp-science-journal](../studies/asrp-science-journal.md). `J/` = `sources/research-hub/journal/documents/` (корень субмодуля; `J/documents/…` — это `sources/research-hub/journal/documents/documents/…`).
 
 ## Зачем
