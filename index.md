@@ -441,6 +441,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Readiness audit — canon health, backlog status, Phase-1 sibling repos (2026-07-19)](./investigations/2026-07-19-readiness-audit.md)
 - [Ecosystem access model — grounded research (2026-08-21)](./investigations/2026-08-21-access-model-research.md)
 - [Agent navigability of asrp.memory — before/after on the golden set](./investigations/2026-11-19-agent-navigability.md)
+- [Meaning-layer eval — 12 questions](./investigations/2026-11-19-meaning-eval.md)
 
 ## Источники (`sources/`, git submodules)
 
