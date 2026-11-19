@@ -170,7 +170,7 @@ updated: 2026-11-19
 - `sources/commerce-hub/README.md` (документы commerce) ×5
 - `sources/legal/corporate/README.md` (корпоративные записи) ×5
 
-### [[axionetic-patent]] — KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art) · документов: 17, упоминаний: 98
+### [[axionetic-patent]] — KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art) · документов: 17, упоминаний: 98
 - `sources/research-hub/README.md` (публикации и исследования) ×14
 - `sources/research-hub/metadata.yaml` (публикации и исследования) ×9
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×9
@@ -364,7 +364,7 @@ updated: 2026-11-19
 - `sources/website-content/tech/README.md` (сайт asrp.tech) ×2
 - `sources/partnerships-hub/README.md` (партнёрства) ×1
 
-### [[drift-patent]] — KZ 413554 — ASRP.drift Neurointegration · документов: 14, упоминаний: 42
+### [[drift-patent]] — KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration · документов: 14, упоминаний: 42
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×7
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 - `sources/research-hub/README.md` (публикации и исследования) ×4
@@ -440,7 +440,7 @@ updated: 2026-11-19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×1
 
-### [[inspira-x-patent]] — KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis · документов: 13, упоминаний: 31
+### [[inspira-x-patent]] — KZ 2025/0914.1 — Inspira-X Respiratory Analysis · документов: 13, упоминаний: 31
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
 - `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×3
