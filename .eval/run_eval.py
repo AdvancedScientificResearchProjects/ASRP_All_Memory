@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Navigability eval for asrp.memory: one clean headless agent per golden question.
 
-    python3 .eval/run_eval.py <label> [--model haiku] [--ids P1,L2] [-j 8] [--rescore]
+    python3 .eval/run_eval.py <label> [--model haiku] [--reps 3] [--ids P1,L2] [-j 8] [--rescore]
 
 Agent: fresh `claude -p`, cwd = repo root (so CLAUDE.md/AGENTS.md load as for any newcomer),
 auto-memory OFF, read-only tools, prompt = «иди в asrp.memory» + the question. Nothing else.
@@ -52,14 +52,21 @@ def env():
     return dict(os.environ, CLAUDE_CODE_DISABLE_AUTO_MEMORY="1")
 
 
+def tag(item):
+    return item["id"] + (f".r{item['rep']}" if item.get("rep") else "")
+
+
 def run_agent(item, model, outdir):
+    f = outdir / f"{tag(item)}.jsonl"
+    if f.exists() and '"type":"result"' in f.read_text():
+        return  # resume: keep finished traces
     cmd = ["claude", "-p", PROMPT.format(q=item["q"]), "--model", model,
            "--output-format", "stream-json", "--verbose", "--allowedTools", *TOOLS]
     try:
         raw = subprocess.run(cmd, cwd=REPO, env=env(), capture_output=True, text=True, timeout=900).stdout
     except subprocess.TimeoutExpired as e:
         raw = e.stdout.decode() if isinstance(e.stdout, bytes) else (e.stdout or "")
-    (outdir / f"{item['id']}.jsonl").write_text(raw)
+    f.write_text(raw)
 
 
 def parse_trace(raw):
@@ -81,7 +88,7 @@ def parse_trace(raw):
 
 
 def judge(item, answer, outdir):
-    cache = outdir / f"{item['id']}.judge.json"
+    cache = outdir / f"{tag(item)}.judge.json"
     if cache.exists():
         return json.loads(cache.read_text())
     if not answer.strip():
@@ -99,16 +106,17 @@ def judge(item, answer, outdir):
                 v = json.loads(m.group(0)); break
             except Exception:
                 continue
-    cache.write_text(json.dumps(v, ensure_ascii=False))
+    if v.get("why") != "judge failed":
+        cache.write_text(json.dumps(v, ensure_ascii=False))
     return v
 
 
 def score(item, outdir):
-    raw = (outdir / f"{item['id']}.jsonl").read_text()
+    raw = (outdir / f"{tag(item)}.jsonl").read_text()
     files, calls, answer, res = parse_trace(raw)
     v = judge(item, answer, outdir)
     distinct = sorted(set(files))
-    return {"id": item["id"], "topic": item["topic"], "correct": bool(v.get("correct")),
+    return {"id": item["id"], "rep": item.get("rep", 0), "topic": item["topic"], "correct": bool(v.get("correct")),
             "false": bool(v.get("false_claim")), "why": v.get("why", ""),
             "regex": all(re.search(rx, answer, re.I | re.S) for rx in item["must"]),
             "canon_cite": any(s in answer for s in item["sources"]),
@@ -122,11 +130,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("label"); ap.add_argument("--ids"); ap.add_argument("--model", default="haiku")
     ap.add_argument("-j", type=int, default=8); ap.add_argument("--rescore", action="store_true")
+    ap.add_argument("--reps", type=int, default=1)
     a = ap.parse_args()
     outdir = OUT / a.label; outdir.mkdir(parents=True, exist_ok=True)
     hidden = OUT / "golden.hidden.json"
     gold_all = json.loads((GOLD if GOLD.exists() else hidden).read_text())
-    gold = [g for g in gold_all if not a.ids or g["id"] in a.ids.split(",")]
+    gold = [dict(g, rep=k) for k in range(a.reps) for g in gold_all if not a.ids or g["id"] in a.ids.split(",")]
     with cf.ThreadPoolExecutor(a.j) as ex:
         if not a.rescore:
             if GOLD.exists():
@@ -139,11 +148,11 @@ def main():
     n = len(rows)
     avg = lambda k: round(sum((r[k] or 0) for r in rows) / n, 2)
     pct = lambda k: round(sum(bool(r[k]) for r in rows) / n, 3)
-    summary = {"label": a.label, "model": a.model, "n": n, "correct": pct("correct"), "false_claims": pct("false"),
+    summary = {"label": a.label, "model": a.model, "n": n, "reps": a.reps, "correct": pct("correct"), "false_claims": pct("false"),
                "canon_cite": pct("canon_cite"), "index_read": pct("index_read"),
                "avg_files_read": avg("files_read"), "avg_tool_calls": avg("tool_calls"),
                "avg_turns": avg("turns"), "total_cost": round(sum((r["cost"] or 0) for r in rows), 2),
-               "failed": [r["id"] for r in rows if not r["correct"]], "rows": rows}
+               "failed": sorted(r["id"] + (f".r{r['rep']}" if r["rep"] else "") for r in rows if not r["correct"]), "rows": rows}
     if not a.ids:
         (HERE / "results").mkdir(exist_ok=True)
         (HERE / "results" / f"{a.label}.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n")
