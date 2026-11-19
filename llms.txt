@@ -1,64 +1,13 @@
 # asrp.memory
 
-> Вторая память экосистемы Advanced Scientific Research Projects (ASRP): курируемый навигационный слой («мозг») + 148 entity-страниц, сгенерированных из графа онтологии (148 сущностей / 256 связей), поверх субмодулей sources/ (материалы, холодное хранилище). Начни с index.md, затем иди по кластерным MOC в maps/clusters/, затем в maps/entities/<slug>.md.
+> Вторая память экосистемы Advanced Scientific Research Projects (ASRP): курируемый навигационный слой + 148 entity-страниц графа онтологии / 257 связей поверх субмодулей sources/ (первичные документы).
 
-## Канон
-- [Taxonomy](./_taxonomy.md)
-- [ADR-0001 — Second Memory Repository](./decisions/ADR-0001-second-memory-repository.md)
-- [ADR-0002 — Canonical Writable Layer & Derived Graph](./decisions/ADR-0002-canonical-writable-layer.md)
-- [ADR-0003 — Research method: map→adversarial-verify + model-routing](./decisions/ADR-0003-research-method.md)
-- [ADR-0004 — Ecosystem access model: one Person, product-local Grants, permissions in code](./decisions/ADR-0004-ecosystem-access-model.md)
-- [Fable Second-Opinion Review of the Liveness Audit (2026-07-10)](./investigations/2026-07-10-fable-review.md)
-- [Liveness Audit — asrp.memory (2026-07-10)](./investigations/2026-07-10-liveness-audit.md)
-- [Ecosystem Relations Mapping — 5 Private Study Hubs (2026-07-11)](./investigations/2026-07-11-ecosystem-relations-mapping.md)
-- [Ecosystem Relations Mapping — Hyperbolic Field Platform (2026-07-11)](./investigations/2026-07-11-hyperbolic-platform-ecosystem-relations.md)
-- [Handoff — ecosystem-relations harvest & насыщение (2026-07-13)](./investigations/2026-07-13-handoff.md)
-- [Kumu-Migration Assessment — seed vs kumu.json source-of-truth (2026-07-13)](./investigations/2026-07-13-kumu-migration-assessment.md)
-- [Ecosystem Relations — media-documents corpus (2026-07-13)](./investigations/2026-07-13-media-documents-relations.md)
-- [Ecosystem Relations — Press + Arcanum12th Knowledge + Canon-Drift + 6-Hub Bilateral (2026-07-13)](./investigations/2026-07-13-press-knowledge-drift-bilateral.md)
-- [Ecosystem Relations Mapping — UAP Hub + Hyperbolic Agricultural (2026-07-13)](./investigations/2026-07-13-uap-agricultural-ecosystem-relations.md)
-- [Banchenko biography — press harvest (verified snapshot)](./investigations/2026-07-14-banchenko-biography.md)
-- [Capitalization — asset-based synthesis (canon-only)](./investigations/2026-07-14-capitalization-asset-based.md)
-- [Contracts harvest — commerce ground-truth (verified snapshot)](./investigations/2026-07-14-contracts-commerce-groundtruth.md)
-- [Cortical Labs engagement — bilateral verification (verified snapshot)](./investigations/2026-07-14-cortical-labs-verification.md)
-- [DOI/research anomaly resolution — web verification (verified snapshot)](./investigations/2026-07-14-doi-resolution.md)
-- [Education-backup harvest — Arcanum 12 Academy DB (verified snapshot)](./investigations/2026-07-14-education-backup-harvest.md)
-- [Handoff — research round + first canonization + hub-distribution (2026-07-14)](./investigations/2026-07-14-handoff.md)
-- [M1 cheap-ingest — design (GLM judge-panel synthesis, owner-approval pending)](./investigations/2026-07-14-m1-cheap-ingest-design.md)
-- [MONEY_FLOW claim-audit + whitepaper geography (T14/T24 + T16)](./investigations/2026-07-14-moneyflow-geography.md)
-- [Open owner-decisions — evidence + recommendation (for ruling)](./investigations/2026-07-14-owner-decisions.md)
-- [person·external candidates — interview corpus consolidation (P1)](./investigations/2026-07-14-person-candidates.md)
-- [Presentations + doc-dump harvest (verified snapshot)](./investigations/2026-07-14-presentations-docdump-harvest.md)
-- [Research backlog + model-routing + ready-to-run prompts](./investigations/2026-07-14-research-backlog.md)
-- [Session reflection (orchestrator) — method, model-routing, and what I'd change](./investigations/2026-07-14-session-reflection-orchestrator.md)
-- [Session report (Fable) — research round + first canonization + hub-distribution](./investigations/2026-07-14-session-report-fable.md)
-- [Wave-1 harvest — website + courses/partnerships + DOI-verify (verified)](./investigations/2026-07-14-wave1-website-courses-doi.md)
-- [Wave-2 harvest — arcanum-deep + axionetic-refs (verified, low-yield)](./investigations/2026-07-14-wave2-arcanum-axionetic.md)
-- [Ф3 kumu-migration — execution prep (ordered plan + upstream diffs)](./investigations/2026-07-15-f3-prep.md)
-- [Handoff & full onboarding — asrp.memory second-memory (2026-07-15)](./investigations/2026-07-15-handoff.md)
-- [Ф3 kumu-migration — readiness diagnostic (R1)](./investigations/2026-07-15-kumu-migration-readiness.md)
-- [PII-author dossier — owner-decision #2 (per-name classification)](./investigations/2026-07-15-pii-author-dossier.md)
-- [Arcanum Landing Engine — full-stack AI landing system (case-study source)](./investigations/2026-07-16-arcanum-landing-engine.md)
-- [Body Food System — document analysis (v1.6, v1.8, Vision Document)](./investigations/2026-07-16-bfs-document-analysis.md)
-- [CourseKit → SDK: a direction to capture (2026-07-19)](./investigations/2026-07-19-course-kit-sdk-concept.md)
-- [Fable work-plan for asrp.memory (2026-07-19)](./investigations/2026-07-19-fable-workplan.md)
-- [Readiness audit — canon health, backlog status, Phase-1 sibling repos (2026-07-19)](./investigations/2026-07-19-readiness-audit.md)
-- [Ecosystem access model — grounded research (2026-08-21)](./investigations/2026-08-21-access-model-research.md)
-- [Investigations — index & circulation status](./investigations/README.md)
-- [Work Log](./log.md)
-- [Memory Policy](./memory-policy.md)
-- [index.md](./index.md) — мастер-каталог (генерируется)
+## Start here
+- [index.md](./index.md) — ЕДИНАЯ точка входа: таблица «тип вопроса → дом факта → источник-подтверждение», все сущности с фактами-однострочниками, реестры, субмодули
+- Порядок доверия: sources/ (первичный документ) > materials/ (реестры) > maps/clusters/ > maps/entities/ > investigations/, docs/ (не канон). Заявления ASRP о себе сверяй с materials/claims-ledger.md
+- [AGENTS.md](./AGENTS.md) — контракт (схема, процессы) · [memory-policy.md](./memory-policy.md) — что можно/нельзя писать (PII, секреты)
 
-## Карты (MOC)
-- [maps/home.md](./maps/home.md) — точка входа графа (MOC-of-MOCs)
-- [Cluster — Education](./maps/clusters/education.md) — Education
-- [Cluster — Science](./maps/clusters/science.md) — Science
-- [Cluster — Media](./maps/clusters/media.md) — Media
-- [Cluster — R&D / Deep Tech](./maps/clusters/rnd.md) — R&D / Deep Tech
-- [Cluster — Consciousness Technology](./maps/clusters/consciousness.md) — Consciousness Technology
-- [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md) — Commerce & Lifestyle
-
-## Реестры (materials/)
+## Реестры (materials/) — дома фактов
 - [Social Channels Registry](./materials/channels.md)
 - [Chronology](./materials/chronology.md)
 - [Claims Ledger](./materials/claims-ledger.md)
@@ -66,6 +15,15 @@
 - [Identifiers Registry](./materials/identifiers.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
+
+## Карты (MOC)
+- [maps/home.md](./maps/home.md) — вторичный обзорный MOC-of-MOCs
+- [Cluster — Education](./maps/clusters/education.md) — Education
+- [Cluster — Science](./maps/clusters/science.md) — Science
+- [Cluster — Media](./maps/clusters/media.md) — Media
+- [Cluster — R&D / Deep Tech](./maps/clusters/rnd.md) — R&D / Deep Tech
+- [Cluster — Consciousness Technology](./maps/clusters/consciousness.md) — Consciousness Technology
+- [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md) — Commerce & Lifestyle
 
 ## Entity-страницы (148, `maps/entities/`)
 - **accreditation** (2): [DARPA BAA proposal-portal access](./maps/entities/darpa-baa-access.md), [Tesla Business Program accreditation](./maps/entities/tesla-business-program.md)
@@ -75,7 +33,7 @@
 - **funding-source** (7): [Affiliate / commission](./maps/entities/affiliate-commission.md), [Crowdfunding (Inspira-X)](./maps/entities/crowdfunding-inspira-x.md), [Direct sales (DAAT crystals)](./maps/entities/direct-sales-daat.md), [Government contracts](./maps/entities/government-contracts.md), [Investors (non-equity)](./maps/entities/investors-non-equity.md), [Patrons (≈$165k cumulative)](./maps/entities/patrons.md), [Research grants](./maps/entities/research-grants.md)
 - **institution** (21): [Boeing](./maps/entities/boeing.md), [Cortical Labs](./maps/entities/cortical-labs.md), [Czech cellular-meat partner (name withheld)](./maps/entities/czech-cellular-meat-partner.md), [DARPA](./maps/entities/darpa.md), [JINR Dubna](./maps/entities/jinr-dubna.md), [Kazpatent](./maps/entities/kazpatent.md), [Koniku](./maps/entities/koniku.md), [Michael J. Fox Foundation](./maps/entities/michael-j-fox-foundation.md), [NIH / NCI](./maps/entities/nci-nih.md), [NSWC IHD / NAVSEA](./maps/entities/nswc-ihd.md), [Neurable](./maps/entities/neurable.md), [Open Science Framework (OSF)](./maps/entities/osf.md), [Paradromics](./maps/entities/paradromics.md), [Saatchi (Gallery + Art)](./maps/entities/saatchi.md), [Stanford University](./maps/entities/stanford-university.md), [Tesla Inc.](./maps/entities/tesla-inc.md), [Top-tier auction house A (Phase-4)](./maps/entities/auction-house-a.md), [Top-tier auction house B (Phase-4)](./maps/entities/auction-house-b.md), [U.S. Department of Energy / LANL](./maps/entities/us-doe-lanl.md), [U.S. Department of Veterans Affairs](./maps/entities/va.md), [USPTO / U.S. Copyright Office](./maps/entities/uspto-copyright-office.md)
 - **legal-disclosure** (1): [ASRP Group (UBO control)](./maps/entities/asrp-group-ubo.md)
-- **legal-entity** (3): [ASRP LLC (Florida)](./maps/entities/asrp-llc-florida.md), [ASRP UK entity (reinstatement)](./maps/entities/asrp-uk-entity.md), [ASRP ТОО ПНИР (Kazakhstan)](./maps/entities/asrp-too-pnir-kazakhstan.md)
+- **legal-entity** (3): [ASRP LLC (Florida)](./maps/entities/asrp-llc-florida.md), [ASRP UK entity (dissolved 2019)](./maps/entities/asrp-uk-entity.md), [ASRP ТОО ПНИР (Kazakhstan)](./maps/entities/asrp-too-pnir-kazakhstan.md)
 - **outreach** (8): [Cortical Labs — active negotiations (2026-Q2)](./maps/entities/cortical-labs-outreach.md), [Cultured-meat outreach (private)](./maps/entities/cultured-meat-outreach.md), [DoE / Los Alamos — first-reader event](./maps/entities/doe-los-alamos.md), [Investor outreach log — pending material](./maps/entities/investor-outreach-log.md), [MJFF — neurodegenerative outreach (private)](./maps/entities/mjff-outreach.md), [NCI SBIR FY26 — submission then systemic cancellation](./maps/entities/nci-sbir-fy26.md), [NSWC IHD — Cardillo LinkedIn engagement](./maps/entities/nswc-ihd-outreach.md), [Stanford / Nolan Lab — admin handoff (Feb 2026)](./maps/entities/stanford-nolan.md)
 - **patent** (9): [Banchenko-Technology Set (Kazpatent)](./maps/entities/banchenko-technology-patent.md), [GFS — Global Forecasting System (Kazpatent)](./maps/entities/gfs-patent.md), [GMS — Global Mental System (Kazpatent)](./maps/entities/gms-patent.md), [KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)](./maps/entities/axionetic-patent.md), [KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis](./maps/entities/inspira-x-patent.md), [KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)](./maps/entities/fbhfs-patent.md), [KZ 2025/1097.1 — Biophotonic Neurodiagnostic System](./maps/entities/biophotonic-patent.md), [KZ 413554 — ASRP.drift Neurointegration](./maps/entities/drift-patent.md), [US Copyright TXu002116250 — Body Food System](./maps/entities/body-food-patent.md)
 - **person·external** (11): [Alexander Ovsyannikov](./maps/entities/alexander-ovsyannikov.md), [Bob Lazar](./maps/entities/bob-lazar.md), [Calendar admin (Stanford)](./maps/entities/calendar-admin-stanford.md), [Dr. Garry Nolan](./maps/entities/garry-nolan.md), [Lev Shishkin](./maps/entities/lev-shishkin.md), [NIH/NCI Contracting Specialist](./maps/entities/nih-nci-contracting-specialist.md), [Natasha (Cortical Labs contact)](./maps/entities/natasha-cortical-labs-contact.md), [Olena Mutsalkhanova-Yushchenko](./maps/entities/olena-mutsalkhanova-yushchenko.md), [Robert Cardillo](./maps/entities/robert-cardillo.md), [Tatyana Burilova](./maps/entities/tatyana-burilova.md), [Vadim Chernobrov](./maps/entities/vadim-chernobrov.md)
@@ -85,7 +43,17 @@
 - **theory-anchor** (5): [Channel-19 / Channel-21 taxonomy](./maps/entities/channel-19-21-taxonomy.md), [Hyperbolic Dispersion Materials for Cancer Detection](./maps/entities/hyperbolic-dispersion-cancer.md), [Quantum Resistant Ledger (QRL)](./maps/entities/quantum-resistant-ledger.md), [Temporal-desynchronization hypothesis](./maps/entities/temporal-desynchronization.md), [Three-Dimensional Time framework](./maps/entities/three-dimensional-time.md)
 - **tooling-class** (4): [DOHOO — multi-platform publisher class](./maps/entities/dohoo.md), [Pinterest hourly-automation — SEO discovery class](./maps/entities/pinterest-hourly-automation.md), [UAP Course Agent Team](./maps/entities/uap-course-agent-team.md), [Vidrush — AI production class](./maps/entities/vidrush.md)
 
+## Канон (корень + decisions/)
+- [Taxonomy](./_taxonomy.md)
+- [ADR-0001 — Second Memory Repository](./decisions/ADR-0001-second-memory-repository.md)
+- [ADR-0002 — Canonical Writable Layer & Derived Graph](./decisions/ADR-0002-canonical-writable-layer.md)
+- [ADR-0003 — Research method: map→adversarial-verify + model-routing](./decisions/ADR-0003-research-method.md)
+- [ADR-0004 — Ecosystem access model: one Person, product-local Grants, permissions in code](./decisions/ADR-0004-ecosystem-access-model.md)
+- [Work Log](./log.md)
+- [Memory Policy](./memory-policy.md)
+
 ## Optional
 - [ECOSYSTEM_GRAPH_SEED.md](./ECOSYSTEM_GRAPH_SEED.md) — сырой граф-онтология (источник entity-страниц)
 - [_taxonomy.md](./_taxonomy.md) — 16 типов сущностей + namespaced-теги
-- `sources/` — субмодули материалов (гигабайты контента; большинство `update=none`, см. index.md для статуса каждого)
+- `sources/` — субмодули материалов (большинство `update=none`, папка может быть пуста; что внутри каждого — таблица в конце index.md)
+- [investigations/README.md](./investigations/README.md) — снимки исследований (НЕ канон) со статусом циркуляции
