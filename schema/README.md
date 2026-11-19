@@ -108,3 +108,28 @@ personal data — never (memory-policy.md).
 One JSON line per finished agent task: `{"ts", "task", "nodes": [...ids], "files": [...], "helpful": [...ids]}`.
 `tools/learn.py` turns co-usefulness into weights on weak synapses (decay half-life 60 days); proposes
 weak → strong when a weak link was helpful ≥ 3 times (acceptance by verifier, owner for sensitive kinds).
+
+## 6. Story pages — `company.md`, `directions/`, `ideas/`, `projects/`, `flows/`, `people/`
+One page = one neuron that has a story (why it exists, what it is built on, where it leads). EN. Frontmatter:
+```yaml
+---
+id: hyperbolic-field          # = entities.yaml id (page path is that neuron's `home`)
+kind: direction               # company | direction | idea | project | flow | person | era
+title: "Hyperbolic field"
+status: draft                 # draft | verified
+updated: 2026-11-20
+---
+```
+Rules: pages explain and connect; **every number, date, status or ID in a page cites a fact id** in the form
+`[f:fbhfs-patent.applicants]` (check.py verifies the id exists and flags numbers without a nearby fact ref).
+Every page has a `## Built on` and `## Leads to` section (strong links, plus weak ones marked "(hypothesis)").
+Flows also have `## Evidence status`: `file` (a document shows the flow) / `self-report` / `claim only`.
+No placeholders, no TODO. Unknown → say "not documented" and add an open fact.
+
+## 7. Speech rules — `rules/speech.yaml`
+`{id, pattern, unless, say, source}`; `tools/check.py FILE` flags sentences that break them (sites, articles,
+decks before publishing). New rule = new row + source.
+
+## 8. Sensitive writes — `proposals/`
+New facts about patents, money, legal status, people, or anything set `external: ok` for the first time, are
+written with `external: no` and listed in `proposals/<topic>.md` (fact id + one line why) until the owner says yes.
