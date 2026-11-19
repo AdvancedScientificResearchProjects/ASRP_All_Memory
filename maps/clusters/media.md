@@ -121,6 +121,15 @@ Notable (издание · дата · тема · [external-unverified]):
 > ⚠️ Ноль независимого EN-покрытия; ноль критического покрытия (кроме скептических голосов в АиФ 2021).
 > Мёртвые домены (контент только как страницы asrp.tech): asrp.art, asrp.shop, asrp.market, asrp.exchange.
 
+## Сущности из харвеста источников (2026-11, draft)
+
+Добавлены из кандидатов реестра связей; не из граф-seed, владельцем не утверждены.
+
+- [[traktor-camp-6]] — Traktor CAMP 6, Молдова, 5–7 июня 2026 (страница событий asrp.tech)
+- [[gitex-ai-central-asia-2026]] — GITEX AI Central Asia & Caucasus, Алматы, 4–5 мая 2026
+- [[uap-proof-of-concept-berlin-2026]] — сессия UAP Proof of Concept, Берлин, 21 мая 2026
+- [[asrpart-exp-001]] — черновик дизайна эксперимента ASRP.art (не пререгистрация)
+
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
 - [channels](../../materials/channels.md) — ⭐ канонический реестр соц-каналов.
