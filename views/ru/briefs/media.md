@@ -15,6 +15,8 @@
 ## commerce
 
 - **Body Food System — персональное питание по генетике** — Body Food System зарегистрирована в US Copyright Office в 2018 г. (TXu002116250) на физлицо. ⚠️ `body-food-system.us-copyright-2018-09-08`
+- **Body Food System — персональное питание по генетике** — Body Food System датируется 2018 годом, публично описана в 2021. ⚠️ `body-food-system.first-appearance`
+- **Body Food System — персональное питание по генетике** — Body Food System - концепция питания ASRP 2018 года, отдельная от GFS. ⚠️ `body-food-system.origin-answers-open-question`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta - баланс очков в колонке БД 2021 года, начисляется за публикацию снов. `kapusta-money.c11-balance`
 - **Kapusta.money — субстрат рейтинговой системы** — Кода кошелька, токена или расчёта через QRL для Kapusta/GMS в организации нет. `kapusta-money.c14-narrow`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. ⚠️ `kapusta-money.definition`
@@ -92,6 +94,7 @@
 - **SPR — платформа считывания реакций** — SPR — название метода ASRP.art на сайте. ⚠️ `spr-sensing-platform.definition`
 - **Ментальный объект (Mental Object)** — Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована. ⚠️ `mental-object.definition`
 - **Ментальный объект (Mental Object)** — Идея Mental Object впервые встречается в интервью про ASRP.art в декабре 2024. ⚠️ `mental-object.first-appearance`
+- **Ментальный объект (Mental Object)** — Mental Object - понятие white paper 2025 года. ⚠️ `mental-object.first-in-papers`
 
 ## consciousness-dreams
 
@@ -113,6 +116,7 @@
 - **Arcanum12th_BOT — дневник снов** — Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP). ⚠️ `arcanum12th-bot.origin-2023-media`
 - **Arcanum12th_BOT — дневник снов** — Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th. `arcanum12th-bot.media-chain`
 - **Udemy instructor profile denis-banchenko** — У Банченко два курса на Udemy (самоотчёт). ⚠️ `udemy-denis-banchenko.profile`
+- **Досье курса — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)** — Курс об осознанных снах опирается на лекции школы 2020 года и статьи СМИ 2023 года. ⚠️ `lucid-dreams.lineage-sources`
 - **Основы современной веб-разработки (только описание)** — Описание курса по веб-разработке есть; запуск не задокументирован. ⚠️ `web-development-course.description-exists`
 
 ## hyperbolic-field
@@ -128,6 +132,7 @@
 - **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Аудиофайлы программ мало различаются между каналами, файла канала 21 в архиве нет. ⚠️ `hyperbolic-emitter-generator.programs-practically-identical`
 - **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Гипотезы по излучателю выведены из опубликованной книги по двумерным алгебрам; перенос на устройство - расширение команды. `hyperbolic-emitter-generator.built-on-kokarev-pavlov`
 - **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Излучатель - напечатанный пластиковый корпус с двумя перпендикулярными катушками и пирамидой, питается от аудиоусилителя. `hyperbolic-emitter-generator.as-built-plastic`
+- **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Конструкция излучателя восходит к чертежам 2022 года. ⚠️ `hyperbolic-emitter-generator.first-appearance`
 
 ## media
 
@@ -141,6 +146,8 @@
 - **ASRP.media — официальное СМИ** — Последний датированный материал в зеркале — 2025-12. ⚠️ `asrp-media.dubna-2025-12-09`
 - **ASRP.media — официальное СМИ** — Журнал — собственное самоиздаваемое издание ASRP. ⚠️ `asrp-media.journal-creator-line`
 - **ASRP.media — официальное СМИ** — ASRP.science — собственный журнал; рецензирование не задокументировано. ⚠️ `asrp-media.journal-listed-as-channel`
+- **ASRP.media — официальное СМИ** — ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах. ⚠️ `asrp-media.first-articles-2023-03-10`
+- **ASRP.media — официальное СМИ** — Некоторые работы ASRP цитируют интервью ASRP.media как источники. ⚠️ `asrp-media.journal-cites-media`
 - **Facebook /asrp.tech/** — У ASRP есть страница в Facebook для кросс-постинга. `facebook-asrp-tech.crosspost`
 - **Instagram @asrp.media** — ASRP кросс-постит в Instagram. `instagram-asrp-media.crosspost`
 - **LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC** — У ASRP есть страница компании в LinkedIn (50+ подписчиков). ⚠️ `linkedin-asrp-llc.company-page`
@@ -206,6 +213,7 @@
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Дизайн DAAT Crystal - план кроссовера с sham; Inspira-X и drift в сессиях не участвуют. `hyperbolic-daat-crystal.c16-design`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Идея точки сборки в исследовании взята из лекции курса 2020 года, которую исследование относит к авторской модели. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование проверяет гипотезу и не утверждает, что кристалл работает. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
+- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Регистрация исследования дрожжей на OSF существует, но не публична. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — +83% по дрожжам основано всего на двух циклах. `hyperbolic-saccharomyces.c20-n2`
@@ -267,6 +275,7 @@
 - **Программы излучателей гиперболического поля** — В каталоге программ DAAT-1 - позиция на карте на пересечении двух путей дерева, условность нумерации. `hyperbolic-emitter-programs.daat1-crossing-paths-15-17`
 - **Программы излучателей гиперболического поля** — Программы эмиттера разложены по символической схеме (пути Древа Сефирот с названиями таро); это схема каталога, а не физическое описание. ⚠️ `hyperbolic-emitter-programs.tree-naming`
 - **Теория гиперболического поля (H-поле)** — «Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён. ⚠️ `hyperbolic-field-theory.definition`
+- **Теория гиперболического поля (H-поле)** — ASRP впервые написал о гиперболических полях в июле 2024 года, в статье о прогнозировании. ⚠️ `hyperbolic-field-theory.first-appearance-asrp-text`
 - **Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях** — Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет. ⚠️ `pub-chrono-regulatory.doi-first-hyperbolic-pub`
 - **Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях** — Отчёт опубликован самостоятельно, без рецензирования. ⚠️ `pub-chrono-regulatory.caveat-no-peer-review-sql`
 - **Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях** — Авторы аффилированы с заявителями; независимое воспроизведение невозможно. ⚠️ `pub-chrono-regulatory.caveat-affiliation-proprietary`
@@ -299,6 +308,7 @@
 - **Banchenko Dream Research Study — исследование сновидений** — Корпус/код Arcanum12th; PDF Трека 3 (синтез на уровне аннотации); подключение курса lucid-dreams-course; Wikipedia-упоминание (внешнее, COI) - Нет / не подключён / не верифицировано ⚠️ `banchenko-dream-research.s-drm-6`
 - **Banchenko Dream Research Study — исследование сновидений** — В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. `banchenko-dream-research.dream-sync-experiment-2023`
 - **ResearchGate Lab** — У ASRP есть профиль лаборатории на ResearchGate. ⚠️ `researchgate-lab.profiles`
+- **Алгоритм Банченко** — Алгоритм Банченко опубликован в марте 2023 года. ⚠️ `banchenko-algorithm.first-appearance`
 - **Бизнес-модель Банченко (NFT-финансирование)** — Препринт на OSF (10.31219/osf.io/3k7tn). `pub-banchenko-business-model.osf-doi`
 - **Бизнес-модель Банченко (NFT-финансирование)** — Banchenko Business Model — препринт на OSF, не журнальная статья. ⚠️ `pub-banchenko-business-model.osf-2024`
 - **Концепция «ячейки сновидений» Блохина** — Концепция сети снов Блохина — модель Ильи С. Блохина; не путать с Татьяной Блохиной. ⚠️ `blokhin-dreaming-cell.definition`

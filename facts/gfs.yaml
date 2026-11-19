@@ -331,3 +331,35 @@ facts:
   supersedes: null
   origin: fill:G3
   verified_by: provenance-auditor
+- id: gfs.first-appearance
+  claim: Earliest dated record of the GFS idea is the US copyright TXu002114560 "Global Foresight System" registered 2018-08-27;
+    the earliest text of the forecasting system under the name GFS is the forecasting paper of 2024-07-04 (abstract and p11,
+    "Global Event Forecasting System (GFS)").
+  status: proven
+  source: sources/legal/corporate/metadata.yaml:56
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:7
+  as_of: '2018-08-27'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The name Global Foresight System was registered as a copyright in 2018; the forecasting paper of July 2024 is the
+    first article to describe GFS.
+  say_ru: Название Global Foresight System зарегистрировано как авторское право в 2018 году; статья о прогнозировании от июля
+    2024 года первой описывает GFS.
+  supersedes: null
+  origin: sleep:B1
+- id: gfs.media-precursor-2024-06-10
+  claim: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states"
+    and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match"
+    (2024-10-06) that the memory counts as the first predict-from-dreams statement.
+  status: stated
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5
+  as_of: '2024-06-10'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A June 2024 interview already tied dreams to global markets.
+  say_ru: Интервью июня 2024 года уже связывало сны с мировыми рынками.
+  supersedes: null
+  origin: sleep:B1

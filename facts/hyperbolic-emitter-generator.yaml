@@ -182,3 +182,17 @@ facts:
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.first-appearance
+  claim: The earliest dated trace of the emitter is a set of 2022 drawings (aluminium sheets, heavy coils) kept as raster
+    copies in the hardware archive; the as-built device is plastic.
+  status: stated
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:362
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/en/03_theory_of_operation.md:14
+  as_of: '2022'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The emitter design goes back to 2022 drawings.
+  say_ru: Конструкция излучателя восходит к чертежам 2022 года.
+  supersedes: null
+  origin: sleep:B1

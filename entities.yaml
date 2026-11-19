@@ -106,6 +106,13 @@
   v1: maps/entities/arcanum12th-education.md
   v1_status: verified
   home: projects/arcanum12th-education.md
+- id: art-of-dreaming-first-gates-2020
+  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture fragments
+  kind: work
+  direction: education
+  status: closed
+  since: '2020-06-27'
+  origin: sleep:B1
 - id: artifacts
   name: 'Course dossier — Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство
     и использование (репо artifacts, рабочее имя «Артефакты как устройства»)'
@@ -116,6 +123,13 @@
   status: unknown
   v1: maps/courses/artifacts.md
   v1_status: draft
+- id: artifacts-lecture-2020-03-22
+  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively verified)
+  kind: work
+  direction: education
+  status: unknown
+  since: '2020-03-22'
+  origin: sleep:B1
 - id: asrp
   name: ASRP - Advanced Scientific Research Projects (the company as a whole)
   name_ru: ASRP - Advanced Scientific Research Projects (компания целиком)
@@ -271,6 +285,13 @@
   v1: maps/entities/asrp-media.md
   v1_status: verified
   home: projects/asrp-media.md
+- id: asrp-media-2023-lucid-wave
+  name: ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: '2023-03-10'
+  origin: sleep:B1
 - id: asrp-science
   name: ASRP.science
   name_ru: ASRP.science — журнал (self-published; peer review не задокументирован)
@@ -515,6 +536,13 @@
   status: unknown
   since: null
   origin: v1:materials/glossary.md:25
+- id: banchenko-tarot-book-2018
+  name: Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN 978-5-532-08114-7, Litres)
+  kind: work
+  direction: education
+  status: active
+  since: 2018
+  origin: sleep:B1
 - id: banchenko-tarot-copyright
   name: Banchenko tarot book/course copyright TXu 2-122-428
   name_ru: Авторское право US на курс/книгу по Таро (TXu 2-122-428)
@@ -828,6 +856,14 @@
   status: unknown
   v1: maps/entities/crowdfunding-inspira-x.md
   v1_status: verified
+- id: crystals-chakras-article-2025
+  name: '"Crystals and their possible interaction with the so-called human energy centers (chakras): an attempt at scientific
+    justification" (arcanum12th.education, 2025-09-29)'
+  kind: work
+  direction: hyperbolic-field
+  status: active
+  since: '2025-09-29'
+  origin: sleep:B1
 - id: cultured-meat-cluster
   name: Cultured-meat target cluster
   kind: direction
@@ -1821,6 +1857,13 @@
   status: unknown
   v1: maps/courses/lucid-dreams.md
   v1_status: draft
+- id: market-of-magic-lecture-2020
+  name: '"Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21)'
+  kind: work
+  direction: education
+  status: active
+  since: '2020-10-21'
+  origin: sleep:B1
 - id: media
   name: ASRP.media articles — material links
   name_ru: Статьи ASRP.media — связи материалов
@@ -2098,6 +2141,14 @@
   status: unknown
   v1: maps/entities/osnova-gmbh.md
   v1_status: draft
+- id: ovsyannikova-banchenko-hypothesis-2026
+  name: '"The relationship between crystalline structures and biological systems: the Ovsyannikova-Banchenko hypothesis",
+    parts I and II (2026-01-11)'
+  kind: work
+  direction: hyperbolic-field
+  status: active
+  since: '2026-01-11'
+  origin: sleep:B1
 - id: paradromics
   name: Paradromics
   aliases:
@@ -2127,6 +2178,21 @@
   status: unknown
   v1: maps/entities/patrons.md
   v1_status: verified
+- id: pavlov-hyperbolic-fields-interview-2025
+  name: ASRP.media interview "Hyperbolic fields and the pyramids of Giza" (2025-03-12)
+  kind: work
+  direction: hyperbolic-field
+  status: active
+  since: '2025-03-12'
+  origin: sleep:B1
+- id: pavlov-kokarev-2012-h-field-article
+  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of spatio-temporal effects of
+    the so-called hyperbolic, or H-field", Space and Time 2012(4)
+  kind: work
+  direction: hyperbolic-field
+  status: unknown
+  since: 2012
+  origin: sleep:B1
 - id: pct-kz2026-000010-filed
   name: PCT/KZ2026/000010 filed for ASRP.art
   name_ru: Подана PCT/KZ2026/000010 на ASRP.art
@@ -2164,6 +2230,41 @@
   direction: commerce
   status: active
   since: '2026-09-26'
+- id: press-2021-10-07-genetic-nutrition
+  name: Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07)
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: '2021-10-07'
+  origin: sleep:B1
+- id: press-2022-01-25-fund-lucid-dream-research
+  name: Banchenko, "What motivates the wealthy and influential to fund research on lucid dreaming?", Digital Report, 2022-01-25
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2022-01-25'
+  origin: sleep:B1
+- id: press-2022-02-22-future-belongs-to-dreams
+  name: Kutsina, Blokhina, Banchenko, "The future belongs to dreams", AiF Samara, 2022-02-22
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2022-02-22'
+  origin: sleep:B1
+- id: press-2023-06-16-tproger-ai-lucid-dreams
+  name: Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2023-06-16'
+  origin: sleep:B1
+- id: press-2024-06-10-economy-of-dreams
+  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10'
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2024-06-10'
+  origin: sleep:B1
 - id: prp-happiness-formula-course
   name: PRP course (draft, internal)
   name_ru: Курс PRP (черновик, внутренний)
@@ -2833,6 +2934,14 @@
   status: unknown
   v1: maps/entities/tiktok-ovseannikova.md
   v1_status: verified
+- id: time-as-medicine-article-2026
+  name: '"Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education workspace, created 2026-01-26,
+    unpublished date)'
+  kind: work
+  direction: hyperbolic-field
+  status: unknown
+  since: '2026-01-26'
+  origin: sleep:B1
 - id: traktor-camp-6
   name: Traktor CAMP 6 (5–7 June 2026, Moldova)
   name_ru: Traktor CAMP 6 (5–7 июня 2026, Молдова)

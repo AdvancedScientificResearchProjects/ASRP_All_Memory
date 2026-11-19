@@ -65,6 +65,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **Banchenko tarot book/course copyright TXu 2-122-428** — TXu002122428 (2018-10-23) is a US copyright for a short tarot course, registered to the founder personally. ⚠️ `banchenko-tarot-copyright.registration`
 - **Banchenko tarot book/course copyright TXu 2-122-428** — A beginners' tarot course was copyright-registered in the US in 2018 (TXu002122428) by an individual author. ⚠️ `banchenko-tarot-copyright.us-copyright-2018-10-23`
+- **Banchenko tarot book/course copyright TXu 2-122-428** — Banchenko wrote a tarot beginners course in 2018. ⚠️ `banchenko-tarot-copyright.first-appearance`
 - **Woolf University** — Woolf University is listed as a collaboration partner on the ASRP site. ⚠️ `woolf-university.partner-collaborations-page`
 
 ## rnd

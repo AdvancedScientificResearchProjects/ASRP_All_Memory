@@ -559,3 +559,18 @@ facts:
   say_ru: ASRP.art планирует использовать три другие заявочные семьи; права на это не задокументированы.
   supersedes: null
   origin: sleep:B2
+- id: asrp-art.first-appearance
+  claim: The earliest located record of the ASRP.art concept is a Telegra.ph lecture dated 2020-03-22 on artworks as artifacts
+    with thought-forms (author not conclusively verified); first dated publication 2023 (Moscow Economic Journal); first filing
+    2024-11-18.
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:16
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:60
+  as_of: '2020-03-22'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The ASRP.art idea has a 2020 lecture precursor.
+  say_ru: У идеи ASRP.art есть предшественник - лекция 2020 года.
+  supersedes: null
+  origin: sleep:B1

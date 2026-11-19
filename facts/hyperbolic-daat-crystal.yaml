@@ -119,3 +119,19 @@ facts:
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
+- id: hyperbolic-daat-crystal.first-appearance-crystal-chakras
+  claim: 'The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29,
+    the Ovsyannikova-Banchenko hypothesis parts I and II on 2026-01-11; the DAAT study lists them as its ASRP articles; the
+    name DAAT is older (2020-10-09).'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:701
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:702
+  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
+  as_of: '2025-09-29'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text.
+  say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
+  supersedes: null
+  origin: sleep:B1

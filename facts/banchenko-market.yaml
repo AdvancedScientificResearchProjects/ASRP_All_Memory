@@ -14,3 +14,19 @@ facts:
     не работающий рынок).
   supersedes: null
   origin: v1:materials/glossary.md:25
+- id: banchenko-market.first-appearance
+  claim: The earliest dated text in the archive on the funding-of-lucid-dream-research theme is the Digital Report article
+    by Banchenko of 2022-01-25; the NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article "Banchenko-Market"
+    2023-08; the whitepaper of 2025-01-23 calls itself its continuation.
+  status: proven
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:5
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p26
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
+  as_of: '2022-01-25'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The market idea has a printed trail from January 2022.
+  say_ru: У идеи рынка есть печатный след с января 2022 года.
+  supersedes: null
+  origin: sleep:B1
