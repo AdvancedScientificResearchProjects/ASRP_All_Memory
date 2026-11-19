@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>asrp.memory graph</title>
+<!-- GENERATED page: template tools/graph_viewer.html, data inlined by tools/build_graph.py. Private; never published. -->
+<style>
+  :root { --bg:#f8fafc; --panel:#ffffff; --line:#cbd5e1; --text:#0f172a; --mute:#64748b; --chip:#e2e8f0; --link:#1d4ed8; --accent:#2563eb; --edge:#94a3b8; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0f172a; --panel:#1e293b; --line:#334155; --text:#e2e8f0; --mute:#94a3b8; --chip:#334155; --link:#60a5fa; --accent:#3b82f6; --edge:#64748b; } }
+  :root[data-theme="dark"] { --bg:#0f172a; --panel:#1e293b; --line:#334155; --text:#e2e8f0; --mute:#94a3b8; --chip:#334155; --link:#60a5fa; --accent:#3b82f6; --edge:#64748b; }
+  html, body { margin:0; height:100%; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  #cy { position:absolute; inset:0 360px 0 0; background:var(--bg); }
+  #panel { position:absolute; top:0; right:0; bottom:0; width:360px; background:var(--panel); border-left:1px solid var(--line); padding:14px 16px; overflow-y:auto; box-sizing:border-box; font-size:12px; }
+  h1 { font-size:16px; margin:0 0 4px; }
+  h2 { font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--mute); margin:14px 0 6px; font-weight:600; }
+  .row { display:flex; flex-wrap:wrap; gap:5px; }
+  .btn, .chip { border:1px solid var(--line); background:var(--chip); color:var(--text); border-radius:12px; padding:3px 9px; font-size:11px; cursor:pointer; user-select:none; }
+  .btn { border-radius:4px; padding:4px 10px; }
+  .btn:hover, .chip:hover { border-color:var(--accent); }
+  .chip.off { opacity:.35; }
+  .chip i { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:middle; }
+  .btn.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  input[type=text] { width:100%; box-sizing:border-box; padding:6px 10px; background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:4px; font-size:12px; margin-top:8px; }
+  .mute { color:var(--mute); }
+  #info .name { font-size:14px; font-weight:600; margin-bottom:2px; }
+  #info .meta { color:var(--mute); margin-bottom:6px; }
+  #info code { font-size:11px; word-break:break-all; }
+  .edge { border-top:1px solid var(--line); padding:5px 0; }
+  .edge a { color:var(--link); cursor:pointer; text-decoration:none; }
+  .edge a:hover { text-decoration:underline; }
+  .tag { font-size:10px; border-radius:3px; padding:0 4px; margin-right:4px; background:var(--chip); }
+  .prov { color:var(--mute); font-size:11px; word-break:break-all; }
+  .quote { font-style:italic; color:var(--mute); font-size:11px; }
+  @media (max-width:700px) { #cy { inset:0 0 50% 0; } #panel { top:50%; width:auto; left:0; border-left:0; border-top:1px solid var(--line); } }
+</style>
+</head>
+<body>
+<div id="cy"></div>
+<div id="panel">
+  <h1 id="t-title">asrp.memory graph</h1>
+  <div class="mute" id="counts"></div>
+  <div class="row" style="margin-top:8px">
+    <button class="btn" id="b-fit"></button><button class="btn" id="b-lay"></button><button class="btn" id="b-png"></button>
+    <button class="btn" id="b-lang"></button><button class="btn" id="b-theme"></button>
+  </div>
+  <div class="row" style="margin-top:6px">
+    <button class="btn" id="b-art"></button><button class="btn" id="b-lbl"></button>
+  </div>
+  <input type="text" id="q" autocomplete="off">
+  <h2 id="h-kind"></h2><div class="row" id="f-kind"></div>
+  <h2 id="h-type"></h2><div class="row" id="f-type"></div>
+  <h2 id="h-cluster"></h2><div class="row" id="f-cluster"></div>
+  <h2 id="h-status"></h2><div class="row" id="f-status"></div>
+  <h2 id="h-sel"></h2><div id="info"></div>
+  <div class="mute" style="margin-top:14px" id="t-priv"></div>
+</div>
+<script src="libs/cytoscape.min.js"></script>
+<script src="libs/layout-base.js"></script>
+<script src="libs/cose-base.js"></script>
+<script src="libs/cytoscape-fcose.js"></script>
+<script>
+const DATA = /*__GRAPH_DATA__*/null;
+const I18N = {
+  en: { title:"asrp.memory graph", fit:"Fit", lay:"Re-layout", png:"PNG", lang:"RU", themeDark:"Dark", themeLight:"Light",
+    art:"Articles", lbl:"Labels", q:"Search nodes (Esc clears)", kind:"Edge kind", type:"Node type", cluster:"Cluster", status:"Status", sel:"Selection",
+    none:"Click a node to see its page and edges.", page:"Memory page", edges:"edges", priv:"Private: local file only, this brain never publishes.",
+    nodes:"nodes", shown:"shown", curated:"curated (frontmatter, body links)", harvested:"harvested (relations ledger)", material:"material (article links)", cluster_k:"cluster membership",
+    open:"open", none_cl:"none", drafts:"draft = not yet approved by the owner", updated:"updated" },
+  ru: { title:"граф asrp.memory", fit:"Вписать", lay:"Пересчитать", png:"PNG", lang:"EN", themeDark:"Тёмная", themeLight:"Светлая",
+    art:"Статьи", lbl:"Подписи", q:"Поиск по узлам (Esc — сброс)", kind:"Вид связи", type:"Тип узла", cluster:"Кластер", status:"Статус", sel:"Выбранный узел",
+    none:"Нажмите на узел: страница памяти и связи.", page:"Страница памяти", edges:"связей", priv:"Приватно: только локальный файл, этот мозг не публикуется.",
+    nodes:"узлов", shown:"показано", curated:"курируемые (frontmatter, ссылки в тексте)", harvested:"собранные (relations-ledger)", material:"материалы (ссылки статей)", cluster_k:"принадлежность кластеру",
+    open:"открыть", none_cl:"нет", drafts:"draft = ещё не утверждено владельцем", updated:"обновлено" }
+};
+let lang = "en", showArt = false, labelsAll = false, theme = null;
+const KINDS = ["curated","harvested","material","cluster"];
+const kindOn = {curated:true, harvested:true, material:true, cluster:false};
+const off = {type:new Set(), cluster:new Set(), status:new Set()};
+const T = k => I18N[lang][k];
+const PALETTE = ["#2563eb","#dc2626","#16a34a","#d97706","#7c3aed","#0891b2","#db2777","#65a30d","#ea580c","#4f46e5","#0d9488","#be123c","#a16207","#9333ea","#0284c7","#475569","#84cc16","#f43f5e","#14b8a6","#8b5cf6","#f59e0b","#64748b"];
+const types = [...new Set(DATA.nodes.map(n => n.type))].sort();
+const typeColor = {}; types.forEach((t,i) => typeColor[t] = PALETTE[i % PALETTE.length]);
+const clusterList = [...DATA.clusters, ""];
+const statuses = [...new Set(DATA.nodes.map(n => n.status))].sort();
+const byId = {}; DATA.nodes.forEach(n => byId[n.id] = n);
+const kindStyle = { curated:"#64748b", harvested:"#d97706", material:"#16a34a", cluster:"#a78bfa" };
+
+const cy = cytoscape({
+  container: document.getElementById("cy"), minZoom: 0.05, maxZoom: 4,
+  elements: [
+    ...DATA.nodes.map(n => ({data: Object.assign({}, n, {lbl: n.label, color: typeColor[n.type], size: 8 + Math.min(22, Math.sqrt(n.degree) * 3), big: (n.degree >= 8 || n.group === "cluster") ? 1 : 0})})),
+    ...DATA.edges.map((e,i) => ({data: {id:"e"+i, source:e.source, target:e.target, kind:e.kind, n:e.items.length, ecolor:kindStyle[e.kind]}}))
+  ],
+  style: [
+    {selector:"node", style:{"background-color":"data(color)", width:"data(size)", height:"data(size)", label:"", "font-size":10, color:"#64748b",
+      "text-valign":"bottom", "text-margin-y":2, "text-wrap":"ellipsis", "text-max-width":90, "min-zoomed-font-size":11, "border-width":0}},
+    {selector:"node[showlbl = 1], node.hov", style:{label:"data(lbl)"}},
+    {selector:"node[status = 'draft']", style:{"border-width":2, "border-color":"#f59e0b", "border-style":"dashed"}},
+    {selector:"node[status = 'external-unverified']", style:{"border-width":2, "border-color":"#ef4444", "border-style":"dotted"}},
+    {selector:"node[group = 'article']", style:{shape:"round-rectangle"}},
+    {selector:"node[group = 'cluster']", style:{shape:"hexagon", "font-size":12, "font-weight":700}},
+    {selector:"node[group = 'study'], node[group = 'course'], node[group = 'patent-dossier']", style:{shape:"diamond"}},
+    {selector:"edge", style:{width:"mapData(n,1,6,0.6,2.4)", "line-color":"data(ecolor)", opacity:0.22, "curve-style":"bezier", "target-arrow-shape":"triangle", "target-arrow-color":"data(ecolor)", "arrow-scale":0.6}},
+    {selector:".dim", style:{opacity:0.08}},
+    {selector:"edge.hl", style:{opacity:1, width:2.2}},
+    {selector:"node.hl", style:{"border-width":3, "border-color":"#2563eb", "border-style":"solid"}},
+    {selector:"node:selected", style:{"border-width":4, "border-color":"#2563eb", "border-style":"solid"}},
+    {selector:".hide", style:{display:"none"}}
+  ]
+});
+
+function visibleNode(n) {
+  if (n.group === "article" && !showArt) return false;
+  if (n.group === "cluster" && !kindOn.cluster) return false;
+  if (off.type.has(n.type) && n.group !== "cluster") return false;
+  if (n.group !== "cluster" && n.group !== "article" && off.cluster.has(n.cluster)) return false;
+  if (n.group !== "cluster" && off.status.has(n.status)) return false;
+  return true;
+}
+function apply() {
+  cy.batch(() => {
+    cy.nodes().forEach(n => n.toggleClass("hide", !visibleNode(n.data())));
+    cy.edges().forEach(e => e.toggleClass("hide", !kindOn[e.data("kind")] || e.source().hasClass("hide") || e.target().hasClass("hide")));
+  });
+  const vis = cy.nodes().not(".hide").length, ve = cy.edges().not(".hide").length;
+  document.getElementById("counts").textContent =
+    DATA.nodes.length + " " + T("nodes") + " / " + DATA.edges.length + " " + T("edges") + " — " + T("shown") + ": " + vis + " / " + ve;
+}
+function layout(fitOnly) {
+  if (fitOnly) { cy.fit(cy.elements().not(".hide"), 30); return; }
+  cy.elements().not(".hide").layout({name:"fcose", animate:false, quality:"default", randomize:true, nodeRepulsion:45000, idealEdgeLength:110, gravity:0.2, packComponents:true, padding:30}).run();
+  cy.fit(cy.elements().not(".hide"), 30);
+}
+function chips(el, items, set, label, color) {
+  el.innerHTML = "";
+  items.forEach(v => {
+    const c = document.createElement("span");
+    c.className = "chip" + (set.has(v) ? " off" : "");
+    c.innerHTML = (color ? '<i style="background:' + color(v) + '"></i>' : "") + (label(v));
+    c.onclick = () => { set.has(v) ? set.delete(v) : set.add(v); c.classList.toggle("off"); apply(); };
+    el.appendChild(c);
+  });
+}
+function buildFilters() {
+  const kEl = document.getElementById("f-kind"); kEl.innerHTML = "";
+  KINDS.forEach(k => {
+    const c = document.createElement("span");
+    const lab = k === "cluster" ? T("cluster_k") : T(k);
+    c.className = "chip" + (kindOn[k] ? "" : " off");
+    c.innerHTML = '<i style="background:' + kindStyle[k] + '"></i>' + lab;
+    c.onclick = () => { kindOn[k] = !kindOn[k]; c.classList.toggle("off", !kindOn[k]);
+      if (k === "material" && kindOn[k] && !showArt) setArt(true); apply(); if (k === "cluster") layout(); };
+    kEl.appendChild(c);
+  });
+  chips(document.getElementById("f-type"), types.filter(t => t !== "cluster-map"), off.type, t => t + " (" + DATA.nodes.filter(n => n.type === t).length + ")", t => typeColor[t]);
+  chips(document.getElementById("f-cluster"), clusterList, off.cluster, c => (c || T("none_cl")) + " (" + DATA.nodes.filter(n => n.cluster === c && n.group !== "cluster").length + ")");
+  chips(document.getElementById("f-status"), statuses, off.status, s => (s || "—") + " (" + DATA.nodes.filter(n => n.status === s).length + ")");
+}
+function setArt(v) { showArt = v; document.getElementById("b-art").classList.toggle("on", v); if (v) kindOn.material = true; buildFilters(); apply(); layout(); }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function name(n) { return lang === "ru" ? n.label_ru : n.label; }
+
+function select(id) {
+  const n = byId[id]; if (!n) return;
+  const info = document.getElementById("info");
+  let h = '<div class="name">' + esc(lang === "ru" ? n.label_ru : n.label) + "</div>";
+  const alt = lang === "ru" ? n.label : n.label_ru;
+  if (alt && alt !== (lang === "ru" ? n.label_ru : n.label)) h += '<div class="mute">' + esc(alt) + "</div>";
+  h += '<div class="meta">' + esc(n.type) + (n.cluster ? " · " + esc(n.cluster) : "") + (n.status ? ' · <b>' + esc(n.status) + "</b>" : "") + (n.updated ? " · " + T("updated") + " " + esc(n.updated) : "") + "</div>";
+  h += '<div>' + T("page") + ": <code>" + esc(n.path) + "</code></div>";
+  if (n.summary) h += '<div class="quote">' + esc(n.summary) + "</div>";
+  const es = DATA.edges.filter(e => e.source === id || e.target === id);
+  h += "<h2>" + es.length + " " + T("edges") + "</h2>";
+  es.forEach(e => {
+    const out = e.source === id, other = byId[out ? e.target : e.source];
+    h += '<div class="edge"><span class="tag">' + esc(e.kind) + "</span>" + (out ? "→ " : "← ") + '<a data-id="' + esc(other.id) + '">' + esc(name(other)) + "</a>";
+    e.items.slice(0, 6).forEach(it => {
+      h += '<div class="prov">' + esc(it.label) + " · " + esc(it.src) + "</div>";
+      if (it.quote) h += '<div class="quote">“' + esc(it.quote) + "”</div>";
+    });
+    if (e.items.length > 6) h += '<div class="prov">+' + (e.items.length - 6) + " …</div>";
+    h += "</div>";
+  });
+  info.innerHTML = h;
+  info.querySelectorAll("a[data-id]").forEach(a => a.onclick = () => focusNode(a.dataset.id));
+}
+function focusNode(id) {
+  let el = cy.getElementById(id);
+  if (el.hasClass("hide")) {
+    if (byId[id].group === "article" && !showArt) setArt(true);
+    off.type.delete(byId[id].type); off.cluster.delete(byId[id].cluster); off.status.delete(byId[id].status); buildFilters(); apply();
+  }
+  cy.elements().unselect(); el.select(); select(id);
+  cy.animate({center:{eles:el}, zoom:Math.max(cy.zoom(), 0.9)}, {duration:250});
+}
+cy.on("tap", "node", ev => { const n = ev.target; cy.elements().removeClass("dim hl");
+  const nb = n.closedNeighborhood().not(".hide"); cy.elements().not(nb).addClass("dim"); nb.addClass("hl"); n.removeClass("hl"); select(n.id()); });
+cy.on("tap", ev => { if (ev.target === cy) { cy.elements().removeClass("dim hl"); document.getElementById("info").innerHTML = '<span class="mute">' + T("none") + "</span>"; } });
+cy.on("mouseover", "node", ev => ev.target.addClass("hov"));
+cy.on("mouseout", "node", ev => ev.target.removeClass("hov"));
+
+function setLabels() { cy.nodes().forEach(n => n.data("showlbl", labelsAll || n.data("big") ? 1 : 0)); document.getElementById("b-lbl").classList.toggle("on", labelsAll); }
+function setLang(l) {
+  lang = l; document.documentElement.lang = l;
+  cy.nodes().forEach(n => n.data("lbl", lang === "ru" ? n.data("label_ru") : n.data("label")));
+  const set = (id, k) => document.getElementById(id).textContent = T(k);
+  set("t-title","title"); set("b-fit","fit"); set("b-lay","lay"); set("b-png","png"); set("b-lang","lang"); set("b-art","art"); set("b-lbl","lbl");
+  set("h-kind","kind"); set("h-type","type"); set("h-cluster","cluster"); set("h-status","status"); set("h-sel","sel"); set("t-priv","priv");
+  document.getElementById("q").placeholder = T("q");
+  document.title = T("title");
+  setThemeLabel(); buildFilters(); apply();
+  const sel = cy.$("node:selected"); if (sel.length) select(sel.id()); else document.getElementById("info").innerHTML = '<span class="mute">' + T("none") + "</span>";
+}
+function curTheme() { return theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+function setThemeLabel() { document.getElementById("b-theme").textContent = curTheme() === "dark" ? T("themeLight") : T("themeDark"); }
+function toggleTheme() { theme = curTheme() === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", theme); styleLabels(); setThemeLabel(); }
+function styleLabels() { cy.style().selector("node").style("color", curTheme() === "dark" ? "#94a3b8" : "#475569").update(); }
+function search() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  cy.elements().removeClass("dim hl");
+  if (!q) return;
+  const m = cy.nodes().filter(n => !n.hasClass("hide") && (n.id() + " " + n.data("label") + " " + n.data("label_ru")).toLowerCase().includes(q));
+  cy.elements().not(m).addClass("dim"); m.addClass("hl");
+  if (m.length) cy.animate({fit:{eles:m, padding:80}}, {duration:250});
+}
+document.getElementById("q").oninput = search;
+document.addEventListener("keydown", e => { if (e.key === "Escape") { const q = document.getElementById("q"); q.value = ""; search(); } });
+document.getElementById("b-fit").onclick = () => layout(true);
+document.getElementById("b-lay").onclick = () => layout();
+document.getElementById("b-png").onclick = () => {
+  const a = document.createElement("a"); a.href = cy.png({full:true, scale:2, bg:curTheme() === "dark" ? "#0f172a" : "#f8fafc"}); a.download = "asrp-memory-graph.png"; a.click(); };
+document.getElementById("b-lang").onclick = () => setLang(lang === "en" ? "ru" : "en");
+document.getElementById("b-theme").onclick = toggleTheme;
+document.getElementById("b-art").onclick = () => { setArt(!showArt); };
+document.getElementById("b-lbl").onclick = () => { labelsAll = !labelsAll; setLabels(); };
+setLabels(); styleLabels(); setLang("en"); layout();
+</script>
+</body>
+</html>
