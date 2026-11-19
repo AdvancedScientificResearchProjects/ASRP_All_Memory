@@ -11,24 +11,21 @@
 ## Фазы
 | фаза | статус | итог |
 |---|---|---|
-| 0 подготовка + замер «до» | в работе | ветка, ADR accepted, run_eval `--gold/--repo`, golden-v2 (20 W-вопросов, проверка эталонов), baseline 70×3 Haiku идёт |
-| 1 опись | в работе | `tools/coverage.py` → `coverage/registry-dirs.tsv` (25 705 файлов, 541 каталог); классификация каталогов Haiku-агентами |
-| 2 схема | — | |
-| 3 миграция ядра | — | |
-| 4 смысл и дыры | — | |
-| 5 мозг | — | |
-| 6 виды и инструменты | — | |
-| 7 чистка | — | |
-| 8 замер «после» + ревью | — | |
+| 0 подготовка + замер «до» | ✅ | golden-v2 (W1–W20), baseline: 70 → 96.2% Haiku; W20 → 53.3% Haiku / 60% Sonnet (15% ложь) |
+| 1 опись | ✅ | 25 705 файлов / 541 каталог решены; `coverage/`; 35 внешних репо в `~/.cache/asrp-memory-v2/ext` |
+| 2 схема | ✅ | `schema/README.md` §1–8; закон AGENTS.md/CLAUDE.md переписан; START.md |
+| 3 миграция ядра | ✅ | 650/650 строк реестров v1 покрыты (losscheck); факты сверены provenance-аудитом |
+| 4 смысл и дыры | ✅ | 55 страниц (company, 4 направления, ideas, projects, 8 потоков, people); +181 факт, аудит, правка ссылок |
+| 5 мозг | ✅ (часть) | weave 468 + B1 lineage (44 strong/24 weak) + B2 cross (14/49); recall (RU→EN), learn. Не сделано: засеять usage-лог |
+| 6 виды и инструменты | ✅ | gen_views (EN+RU, 5 брифов), check --schema/--cites/текст, identifiers |
+| 7 чистка | ✅ | archive/v1 (git mv), REDIRECTS 453/453, CI переписан, README 1 экран |
+| 8 замер «после» + ревью | в работе | eval в основном checkout (detached на ветке!), 2 adversarial-ревьюера → `~/.cache/asrp-memory-v2/review/` |
 | 9 сон | — | |
 
-## Следующий шаг (обновлено 2026-11-20)
-- В работе: eval «до» (70×3 Haiku докачка r2 → W20×3 Haiku → W20 Sonnet; итоги в `.eval/results/base-v1-*.json`);
-  опись — 7 Haiku-агентов (A,B,C,D1,D2,E,F) → `~/.cache/asrp-memory-v2/inventory/<G>.tsv` + `<G>-gaps.md`;
-  миграция — 3 Sonnet-агента (M1 identifiers/partners/channels, M2 claims/open-questions, M3 chronology/glossary/repos)
-  → `~/.cache/asrp-memory-v2/migrate/<M>/` (бриф `migrate/BRIEF.md`).
-- Готово: `schema/README.md` (черновик), `entities.yaml` (206 из v1), `tools/recall.py`, `tools/learn.py`,
-  `tools/merge_staging.py`, `tools/losscheck.py` (698 строк реестров v1 к покрытию).
-- Дальше: слить staging (`merge_staging.py ... --write`) → verifier-агент по фактам (proven без первоисточника →
-  stated) → losscheck = 0 → миграция страниц maps/entities, studies, patents, courses (M4–M6, с дедупом против
-  facts/) → слить опись в registry-dirs.tsv → Фаза 4.
+## ВНИМАНИЕ
+Основной checkout `~/Projects/asrp/asrp.memory` во время замера «после» стоит в detached HEAD на ветке.
+После замера: `git -C ~/Projects/asrp/asrp.memory checkout main`.
+
+## Следующий шаг
+Итоги eval → MORNING-REPORT; исправить находки ревью (FIX → REVERIFY); засеять usage/log.jsonl из трасс eval → learn.py;
+вопросы B1/B2 → QUESTIONS-FOR-OWNER; push ветки + PR (без мержа).
