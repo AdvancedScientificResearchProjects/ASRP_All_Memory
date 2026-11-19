@@ -1,56 +1,32 @@
-# AGENTS.md — канон для любого AI-инструмента
+# AGENTS.md — канон для любого AI-инструмента (v2, ADR-0005)
 
-Кросс-инструментальный контракт `asrp.memory`. Минимален намеренно: раздувание инструкций
-раздувает reasoning-токены без прироста точности. Только схема + 3 процесса + именование.
-`CLAUDE.md` наследует этот файл строкой `@AGENTS.md`.
+Кросс-инструментальный контракт `asrp.memory`. Минимален намеренно. Вход — `START.md`; формат всего —
+`schema/README.md`. `CLAUDE.md` наследует этот файл строкой `@AGENTS.md`.
 
-## Frontmatter (закрытая схема)
-
-Каждый курируемый `.md` начинается YAML-блоком. Метаключи и теги — только на английском.
-
-```yaml
----
-title: "..."            # человекочитаемый (EN канон)
-title_ru: "..."         # билингвальная пара, если уместно
-type: <из словаря ниже>
-lang: en|ru
-source: "sources/.../file"   # ПРОВЕНАНС — обязателен для press/contracts/publications
-ids: {doi: "", rg: "", patent: "", kz_patent: "", pct: "", us_copyright: "", uuid: "", bin: "", registry_url: "", orcid: "", ror: ""}   # стабильные foreign keys (закрытый словарь ключей; enforced в scripts/lint.py)
-cluster: education|science|media|rnd|consciousness|commerce
-related: ["[[slug-a]]", "[[slug-b]]"]
-status: verified|draft|external-unverified
-updated: 2026-07-09
----
-```
-
-**`type` — закрытый словарь (16 типов графа, см. `_taxonomy.md` / §4c):**
-`project` · `channel` · `institution` · `person·external` · `person·team` · `patent` ·
-`publication` · `outreach` · `funding-source` · `theory-anchor` · `cluster` · `event` ·
-`legal-entity` · `tooling-class` · `accreditation` · `legal-disclosure`.
-Навигационные MOC/индекс-файлы используют `type: moc`.
+## Что где (один дом у каждого знания)
+- `entities.yaml` — нейроны: `id` (kebab-case, стабильный, = старый slug), `kind` из закрытого словаря schema §1.
+- `facts/<id>.yaml` — факты: `claim · status (proven|stated|open|refuted) · source (path:line) · as_of · checked ·
+  external (ok|caveat|no) · say_en · say_ru · supersedes · origin`. Ключ — внешний ID там, где он есть.
+- `links/strong.yaml` — курированные связи, тип из закрытого словаря (schema §3); `links/weak.yaml` — гипотезы
+  (вес меняет только `tools/learn.py`).
+- Страницы (`company.md`, `directions/`, `ideas/`, `projects/`, `flows/`, `people/`) — EN, frontmatter schema §6;
+  каждое число/дата/статус/ID — со ссылкой `[f:<fact-id>]`. Плейсхолдеров нет.
+- `rules/speech.yaml` — правила речи наружу; `rules/lexicon.yaml` — RU→EN мост для поиска.
+- RU-тексты для людей — `views/ru/` (генерируются, не править руками).
 
 ## 3 процесса
+- **Query.** `START.md` → `company.md`/`directions/` или `tools/recall.py` → `facts/` → первоисточник.
+- **Write (самодостраивание, ADR-0005 D3).** Новое нейтральное (работы, события, термины, связи) — сразу, `status`
+  по доказательству, `origin: agent:<дата>`, источник path:line. Изменение факта — новой версией (`supersedes`).
+  Патенты, деньги, юридическое, люди, первое `external: ok` → `proposals/` до «да» владельца. Проверка партии —
+  другим агентом (verifier ≠ writer). Строка в `log.md`.
+- **Check.** `python3 tools/check.py --schema` (схема, ссылки страниц, PII) · `python3 tools/check.py <файл>` (речь
+  наружу) · `python3 tools/losscheck.py` (ничего из v1 не потеряно) · `scripts/check-cites.py`.
 
-- **Ingest.** Новое знание → определи `type` и `cluster` → напиши/обнови наименьший релевантный
-  файл (entity-страница или реестр `materials/`) → ключуй по внешнему ID → добавь ≥1 wikilink в MOC
-  (нет сирот) → допиши строку в `log.md`. PII студентов / секреты — НИКОГДА (см. `memory-policy.md`).
-  Механика (M1 write-path): finding-record → дом → canon-ready patch (аппрув владельцем); skill `ingest`
-  удалён из репо в #2 — дизайн см. `investigations/2026-07-14-m1-cheap-ingest-design.md`; `scripts/lint.py` (f) advisory сторожит ADR-0002 «один дом».
-  Метод харвеста (map→adversarial-verify + model-routing + PII-граница): `decisions/ADR-0003`.
-- **Query.** Вопрос → `index.md` (единая точка входа: таблица «тип вопроса → дом факта → источник», кластеры и разрез «по типу» —
-  юрлица/команда достижимы только отсюда, home→clusters их не содержит) → `maps/clusters/<кластер>.md`
-  → `maps/entities/<slug>.md`. `maps/home.md` — вторичный обзорный MOC-of-MOCs.
-  Bulk-контент → стаб + `sources/<x>` (папка может быть пуста: `git submodule status`, затем
-  `git submodule update --init --checkout --depth 1 sources/<x>` — `--checkout` обязателен для `update=none`).
-  RU-поиск: стем-усечённые Grep-паттерны + EN-варианты.
-- **Lint.** Проверь: frontmatter валиден по схеме · `type` из словаря · нет битых wikilinks/сирот ·
-  реестры ключуются по внешним ID · EN/RU-пары не разошлись по `updated`. Свежесть внешних ID (M2):
-  `scripts/verify-freshness.py` (CI `freshness.yml`, weekly, read-only; dead → update-patch через `ingest`).
+## Законы
+- PII/секреты — никогда (`memory-policy.md`). Не читать `sources/legal/data-dumps`.
+- Патенты: заявка ≠ выданный; заявители — физлица; «патент компании» — запрещено.
+- Мерж в main — только владелец. Изменение этого файла/схемы — только через ADR.
 
-## Именование файлов
-
-- entity-страницы: `maps/entities/<slug>.md`, slug = kebab-case (`hyperbolic-blood-plasma`,
-  `denis-banchenko`, `fbhfs-patent`).
-- реестры и карты: короткое смысловое имя (`identifiers.md`, `clusters/science.md`).
-- ADR: `decisions/ADR-NNNN-<kebab-title>.md`, номер монотонный.
-- английские basename; тело/`title_ru` — билингвально.
+## Именование
+- id нейрона = имя файла фактов = kebab-case EN. ADR: `decisions/ADR-NNNN-<kebab-title>.md`.
