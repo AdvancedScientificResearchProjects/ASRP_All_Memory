@@ -50,6 +50,9 @@ ROUTES = [
     ("Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула",
      "`maps/studies/<slug>.md` · `maps/patents/<slug>.md` · `maps/courses/<slug>.md` (досье по первоисточнику)",
      "`sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/`"),
+    ("Смысл / зачем / как говорить о проекте снаружи: зачем исследование, что доказано vs заявлено, откуда и куда ведёт цепочка (✅/🟡/❌)",
+     "`maps/stories/README.md` → `maps/stories/<slug>.md` (одна история на исследование; не канон)",
+     "досье `maps/studies/<slug>.md` → `sources/research-hub/studies/<slug>/`"),
     ("Статьи школы и СМИ: серии, темы, какая статья о каком курсе / исследовании / патенте",
      "`maps/articles/README.md` → `maps/articles/school.md` · `maps/articles/media.md` (связи проверены цитатой)",
      "`sources/knowledge/arcanum12th-documents/documents/` · `sources/knowledge/media-documents/documents/`"),
@@ -284,6 +287,19 @@ def main():
                      "заявлено», оговорки, расхождения с остальной памятью — всё с путями. `status: draft` — не утверждено владельцем.")
         lines.append("")
         for d in dossiers:
+            fm = d["fm"]
+            lines.append(f"- [{fm.get('title_ru') or fm.get('title', d['path'].stem)}](./{d['path']})")
+        lines.append("")
+
+    stories = sorted([d for d in docs if str(d["path"]).startswith("maps/stories/") and d["path"].name != "README.md"],
+                     key=lambda d: str(d["path"]))
+    if stories:
+        lines.append("## Истории исследований (`maps/stories/`)")
+        lines.append("")
+        lines.append("Слой смысла: зачем проект, что доказано / заявлено, откуда и куда, как говорить снаружи. "
+                     "Вход — [maps/stories/README.md](./maps/stories/README.md). `status: draft` — не канон.")
+        lines.append("")
+        for d in stories:
             fm = d["fm"]
             lines.append(f"- [{fm.get('title_ru') or fm.get('title', d['path'].stem)}](./{d['path']})")
         lines.append("")
