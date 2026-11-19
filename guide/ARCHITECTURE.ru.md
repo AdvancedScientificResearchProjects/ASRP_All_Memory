@@ -16,7 +16,7 @@
 
 Вторая память холдинга **ASRP** (Advanced Scientific Research Projects) — единый агрегатор знания организации: исследований, курсов, публикаций, патентов, юридических документов, контента сайтов, партнёрств и медиа-упоминаний. Одно дерево, из которого человек или AI-агент читает всё накопленное знание холдинга, при этом каждый источник сохраняет собственную приватность (материалы — отдельные git-репозитории со своими правами доступа).
 
-По состоянию на 2026-11-19: <!--n:entities-->181<!--/n--> entity-страниц (<!--n:ent_verified-->138<!--/n--> verified, <!--n:ent_draft-->36<!--/n--> draft, <!--n:ent_unverified-->7<!--/n--> external-unverified) в <!--n:clusters-->6<!--/n--> кластерах, <!--n:dossiers-->37<!--/n--> досье, <!--n:registries-->10<!--/n--> реестров `materials/` (<!--n:reg_curated-->7<!--/n--> курируемых + <!--n:reg_generated-->3<!--/n--> генерируемых), <!--n:adrs-->4<!--/n--> ADR, <!--n:submodules-->21<!--/n--> source-субмодуль. Здоровье канона, свежесть и открытый backlog отслеживаются в [`investigations/README.md`](../investigations/README.md) — последний [аудит готовности](../investigations/2026-07-19-readiness-audit.md).
+По состоянию на 2026-11-19: <!--n:entities-->181<!--/n--> entity-страниц (<!--n:ent_verified-->138<!--/n--> verified, <!--n:ent_draft-->36<!--/n--> draft, <!--n:ent_unverified-->7<!--/n--> external-unverified) в <!--n:clusters-->6<!--/n--> кластерах, <!--n:dossiers-->37<!--/n--> досье, <!--n:registries-->11<!--/n--> реестров `materials/` (<!--n:reg_curated-->8<!--/n--> курируемых + <!--n:reg_generated-->3<!--/n--> генерируемых), <!--n:adrs-->4<!--/n--> ADR, <!--n:submodules-->21<!--/n--> source-субмодуль. Здоровье канона, свежесть и открытый backlog отслеживаются в [`investigations/README.md`](../investigations/README.md) — последний [аудит готовности](../investigations/2026-07-19-readiness-audit.md).
 
 Репозиторий двухслойный:
 
@@ -33,7 +33,7 @@
 | [`maps/clusters/`](../maps/clusters/) | по одной карте содержания (MOC) на кластер: education, science, media, rnd, consciousness, commerce | <!--n:clusters-->6<!--/n--> |
 | [`maps/entities/`](../maps/entities/) | по странице на сущность: проект, человек, патент, публикация, юрлицо и так далее (закрытый словарь из 16 типов, см. [`_taxonomy.md`](../_taxonomy.md)) | <!--n:entities-->181<!--/n--> |
 | `maps/studies/` · `maps/patents/` · `maps/courses/` | досье, написанные по первичным документам | <!--n:studies-->15<!--/n--> · <!--n:patents-->7<!--/n--> · <!--n:courses-->15<!--/n--> |
-| [`materials/`](../materials/) | реестры: дом фактов, ключуются по внешним ID (DOI, номер патента, регистрационный номер) | <!--n:registries-->10<!--/n--> |
+| [`materials/`](../materials/) | реестры: дом фактов, ключуются по внешним ID (DOI, номер патента, регистрационный номер) | <!--n:registries-->11<!--/n--> |
 | [`decisions/`](../decisions/) | записи об архитектурных решениях | <!--n:adrs-->4<!--/n--> ADR |
 
 В картах кластеров число entity-страниц: <!--n:ent_education-->7<!--/n--> (образование), <!--n:ent_science-->17<!--/n--> (наука), <!--n:ent_media-->24<!--/n--> (медиа), <!--n:ent_rnd-->53<!--/n--> (R&D / deep tech), <!--n:ent_consciousness-->16<!--/n--> (технологии сознания) и <!--n:ent_commerce-->23<!--/n--> (коммерция). Часть entity-страниц (люди, юрлица, аккредитации) не принадлежит ни одному кластеру и достижима из разреза «по типу» в `index.md`.

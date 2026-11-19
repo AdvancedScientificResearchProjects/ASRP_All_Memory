@@ -35,7 +35,7 @@
 
 | Где | Что там | Сколько |
 |---|---|---|
-| [`materials/identifiers.md`](../materials/identifiers.md) | юрлица, патенты, авторские права, DOI, caveat-флаги | 1 из <!--n:registries-->10<!--/n--> реестров |
+| [`materials/identifiers.md`](../materials/identifiers.md) | юрлица, патенты, авторские права, DOI, caveat-флаги | 1 из <!--n:registries-->11<!--/n--> реестров |
 | [`materials/claims-ledger.md`](../materials/claims-ledger.md) | что ASRP заявляет о себе и насколько каждое заявление подтверждено | реестр |
 | [`materials/relations-ledger.md`](../materials/relations-ledger.md) | связи A → B со строкой документа, где они заявлены | <!--n:relations-->1047<!--/n--> связей |
 | [`materials/repositories.md`](../materials/repositories.md) | репозиторий организации → сущность → путь в `sources/` | <!--n:repos-->262<!--/n--> репозиториев |

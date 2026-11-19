@@ -7,6 +7,7 @@
 - [maps/overview.md](./maps/overview.md) — чем занимается ASRP, как работает экосистема, проекты · [maps/publication-lineage.md](./maps/publication-lineage.md) — что на чём стоит
 - [maps/stories/README.md](./maps/stories/README.md) — слой смысла: зачем исследование, доказано vs заявлено, откуда и куда, как говорить снаружи (15 историй, не канон)
 - [maps/company-overview.md](./maps/company-overview.md) — картина компании на одной странице: что доказано vs заявлено, что работает, IP-статус, как говорить снаружи, риски · [maps/threads/README.md](./maps/threads/README.md) — 9 сквозных нитей между проектами (не канон)
+- [materials/open-questions.md](./materials/open-questions.md) — что не сходится внутри study-репо (по классам) и очередь решений владельца; граница доказанного — S-строки [materials/claims-ledger.md](./materials/claims-ledger.md)
 - Порядок доверия: sources/ (первичный документ) > materials/ (реестры) > maps/clusters/ > maps/entities/ > investigations/, docs/ (не канон). Заявления ASRP о себе сверяй с materials/claims-ledger.md
 - [AGENTS.md](./AGENTS.md) — контракт (схема, процессы) · [memory-policy.md](./memory-policy.md) — что можно/нельзя писать (PII, секреты)
 
@@ -19,6 +20,7 @@
 - [Glossary](./materials/glossary.md)
 - [Deep-read findings of study repositories (inputs)](./materials/harvest/deep/README.md)
 - [Identifiers Registry](./materials/identifiers.md)
+- [Open Questions Registry](./materials/open-questions.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
 - [Relations Ledger](./materials/relations-ledger.md)

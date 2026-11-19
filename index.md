@@ -32,6 +32,7 @@ updated: 2026-11-19
 | Патенты: номера, стадии, заявители | `materials/identifiers.md` § Kazpatent / PCT (+ caveat h) · `materials/claims-ledger.md` C1, C13 | `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` |
 | US Copyright, товарный знак, ROR, ORCID, лицензии | `materials/identifiers.md` § Реестровые / US Copyright | `sources/legal/corporate/copyrights/<номер>/metadata.yaml` |
 | Публикации: DOI, журнал, дата, авторы | `materials/identifiers.md` § DOI публикаций → `maps/entities/pub-*.md` | `sources/research-hub/reports/<slug>/metadata.yaml` · `sources/research-hub/README.md` |
+| Что не сходится / открытые вопросы: расхождения цифр и статусов внутри study-репо, устаревшая документация, неподтверждённые патентные статусы, очередь решений владельца | `materials/open-questions.md` (по исследованиям, с классом: data-inconsistency / documentation-stale / legal-status / needs-owner; раздел «Решения владельца — очередь») · граница доказанного — `materials/claims-ledger.md` S-строки | `guide/OPEN.md` и `guide/EVIDENCE.md` в репо `github.com/AdvancedScientificResearchProjects/<репо>` (ветка main) |
 | «Правда ли, что…»: партнёрство, доход, победа, работающий продукт | `materials/claims-ledger.md` (заявление ≠ факт) | см. колонку Provenance в реестре |
 | Деньги: доход, патроны, сделки, pipeline | `maps/clusters/commerce.md` + `materials/claims-ledger.md` C4–C7 | `sources/ecosystem-map` (MONEY_FLOW) · `sources/legal/contracts/asrp` (private) |
 | Даты и хронология | `materials/chronology.md` | `sources/website-content/tech/pages/chronology/` |
@@ -380,6 +381,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Glossary](./materials/glossary.md)
 - [Deep-read findings of study repositories (inputs)](./materials/harvest/deep/README.md)
 - [Identifiers Registry](./materials/identifiers.md)
+- [Open Questions Registry](./materials/open-questions.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
 - [Relations Ledger](./materials/relations-ledger.md)

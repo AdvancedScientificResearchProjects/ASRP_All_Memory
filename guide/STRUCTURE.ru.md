@@ -35,6 +35,7 @@ asrp.memory/
 │   ├── channels.md               # соцсети и каналы
 │   ├── partnerships-registry.md  # партнёры
 │   ├── claims-ledger.md          # заявления ASRP против проверенных фактов
+│   ├── open-questions.md         # открытые вопросы внутри study-репо + очередь решений владельца
 │   ├── aliases.md                # алиасы сущностей (вход link-harvest.py)
 │   ├── evidence-map.md           # ГЕНЕРИРУЕТСЯ: сущность → документы-источники (scripts/link-harvest.py)
 │   ├── relations-ledger.md       # ГЕНЕРИРУЕТСЯ: связи с источником (scripts/apply-harvest.py)
