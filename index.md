@@ -400,8 +400,8 @@ Bulk-контент и первичные документы. Папка мож�
 | путь | репозиторий | что внутри | update | SHA |
 |---|---|---|---|---|
 | `sources/commerce-hub` | `asrp.commerce-hub` | проектные документы commerce-кластера (Body Food System) | `none` | `da1a50a247` |
-| `sources/courses-hub` | `asrp.courses-hub` | 15 course-репо школы Arcanum12th (вложенные субмодули `courses/`) | `none` | `93be56c462` |
-| `sources/ecosystem-map` | `ASRP_ecosystem_marketing` | граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed | `checkout` | `9ee6438b3b` |
+| `sources/courses-hub` | `asrp.courses-hub` | 15 course-репо школы Arcanum12th (вложенные субмодули `courses/`) | `none` | `b6dc01a06a` |
+| `sources/ecosystem-map` | `ASRP_ecosystem_marketing` | граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed | `checkout` | `63d1f1c48b` |
 | `sources/knowledge/arcanum12th-documents` | `arcanum12th-documents` | статьи/документы Arcanum12th (EN/RU, по темам) | `none` | `9eb7a212e0` |
 | `sources/knowledge/av-archive` | `asrp.av-archive` | ⬜ стаб: только README-спецификация аудио/видео-архива | `none` | `19f641ac43` |
 | `sources/knowledge/books` | `asrp.books` | ⬜ стаб: только README-спецификация книг | `none` | `122fc72a34` |
