@@ -69,3 +69,26 @@ updated: 2026-11-19
 ## Что не прочитано
 
 Уроки читались выборочно (M1 оба урока и заголовки остальных 8); `knowledge/deep-research/sources.yaml` (список ссылок), `research-brief.md`; платформенный `backup-export/` и submodule `arcanum12th-documents` отсутствуют в sparse-клоне; `.asrp/commands/*` пропущены.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Does Magic Exist](../../sources/knowledge/arcanum12th-documents/documents/does-magic-exist/) — school, продвигает
+- [“For the Chosen Ones” or does “Magic” really exist — Part One](../../sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/) — school, упоминает
+- [“For the chosen ones” or does “Magic” really exist — part two](../../sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/) — school, продвигает
+- [How to become a successful person or what am I doing wrong](../../sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/) — school, продвигает
+- [Знай свою “Касту” (Know Your “Caste”)](../../sources/knowledge/arcanum12th-documents/documents/know-your-caste/) — school, продвигает
+- [Market of Magical forms, objects, and technologies](../../sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/) — school, упоминает
+- [Мотивация и шкала ценностей или продолжение истории с “Кастами” (Motivation and value sca…](../../sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/) — school, продвигает
+- [Философия и тайный смысл - “Donation” (Philosophy and the secret meaning - 'Donation')](../../sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/) — school, упоминает
+- [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and t…](../../sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/) — school, фрагмент курса
+- [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and t…](../../sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/) — school, продвигает
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](../../sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/) — school, упоминает
+- [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lec…](../../sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/) — school, упоминает
+- [What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second…](../../sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/) — school, упоминает
+- [Why would an eagle need binoculars if it won't even look at a hummingbird, or how officia…](../../sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/) — school, продвигает
+- [You Have the Right](../../sources/knowledge/arcanum12th-documents/documents/you-have-the-right/) — school, продвигает
+- [You Have the Right](../../sources/knowledge/arcanum12th-documents/documents/you-have-the-right/) — school, сообщает о результатах
+<!-- materials:end -->

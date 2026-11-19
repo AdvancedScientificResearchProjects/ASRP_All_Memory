@@ -80,3 +80,30 @@ updated: 2026-11-19
 ## Что не прочитано
 
 Транскрипты (28 файлов, ~125 тыс. слов) — только grep на «Банченко/алгоритм/синхрон»; тексты 7 уроков — только заголовки и ревью; `platform-snapshot/backup-export/` (в sparse-клоне нет, только README), `knowledge/deep-research/sources.yaml` (выборочно), `research-brief.md`, PDF корпуса.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [ASRP.art: Awakening art or how a dream becomes the soul of the canvas](../../sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/) — media, продвигает
+- ["It's as if you become a superhuman with super vision and a sense of the world." An unusu…](../../sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/) — media, упоминает
+- [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—T…](../../sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/) — school, фрагмент курса
+- [“Consciousness access to the subconscious and direct control of the body”—“Autonomous ner…](../../sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/) — school, фрагмент курса
+- [Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of…](../../sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/) — school, фрагмент курса
+- [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../../sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/) — school, продвигает
+- [“I See You” is an ancient greeting among one of the African peoples, namely the Zulus](../../sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/) — school, продвигает
+- [Market of Magical forms, objects, and technologies](../../sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/) — school, упоминает
+- ['Psychokinesis', 'Psionics' are myths and charlatan fabrications?](../../sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/) — school, упоминает
+- [Secret spell known to all USSR citizens from TV screens](../../sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/) — school, упоминает
+- [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and t…](../../sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/) — school, продвигает
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](../../sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/) — school, упоминает
+- [Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция втор…](../../sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/) — school, фрагмент курса
+- [Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция втор…](../../sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/) — school, продвигает
+- [Totem or “Magical Animal of Power”](../../sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/) — school, упоминает
+- [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lec…](../../sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/) — school, фрагмент курса
+- [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lec…](../../sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/) — school, продвигает
+- [What Covid-19 taught me or how Magic and creating courses helped me survive at the height…](../../sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/) — school, продвигает
+- [What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second…](../../sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/) — school, фрагмент курса
+- [What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second…](../../sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/) — school, продвигает
+<!-- materials:end -->

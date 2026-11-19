@@ -64,3 +64,13 @@ updated: 2026-11-19
 ## Что не прочитано
 - Тексты уроков прочитаны выборочно (структура, wc); knowledge/deep-research/sources.yaml и research/references не читались целиком.
 - Submodules knowledge/arcanum12th-documents, asrp.media-documents, clis/arcanum12th-cli отсутствуют в клоне — содержание ссылок не проверено.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Electronics and Microelectronics](../../sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/) — school, фрагмент курса
+- [TRON - Япония, 1980‑е: рождение ОС, опередившей своё время](../../sources/knowledge/arcanum12th-documents/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/) — school, упоминает
+- [Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../../sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/) — school, упоминает
+<!-- materials:end -->

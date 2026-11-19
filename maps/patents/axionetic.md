@@ -97,3 +97,11 @@ updated: 2026-11-19
 - Все PDF: три заявления, девять входящих и пять исходящих документов, ходатайство о восстановлении приоритета, квитанции, три чертежа, финальные редакции v2 (реферат, формула, описание).
 - Описание изобретения — выборочно.
 - `DOCUMENT_INDEX_EN_RU.md`, `FILE_INDEX_WITH_LINKS_EN_RU.md`, `MASTER_INDEX.md`, `DOCUMENT_UPLOAD_TRACKER.md`, `payment-receipts/receipts.md`, `archive/figures-documentation.md`, `correspondence/CORRESPONDENCE_FLOW_EN_RU.md` — только поиск по ключевым словам.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [ASRP.art: Awakening art or how a dream becomes the soul of the canvas](../../sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/) — media, упоминает
+<!-- materials:end -->

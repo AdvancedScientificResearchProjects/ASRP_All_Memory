@@ -120,3 +120,11 @@ updated: 2026-11-19
 - Целиком не читались (выборочно по заголовкам/grep): `docs/market/*` (≈15 файлов, внешние рыночные данные), `docs/art-marketplaces/GLOBAL_ART_MARKETPLACE_DATABASE.md`, `docs/security/*`, `docs/ux*`, `docs/design`, `docs/data-model`, `docs/api-specs`, `docs/blockchain-nft`, `docs/artwork-passport`, `docs/technical-specification/TECHNICAL_SPECIFICATION.md` (3374 слов), `MECHANISM_ARCHITECTURE.md`, `reports/qa/CROSS_DOCUMENT_FACT_CONSISTENCY.md` (5164 слов), `reports/audits/*` кроме skeptic review, `automation/*`, `docs/governance/MULTI_AGENT_ORCHESTRATION*`.
 - `*.ru.md` — RU-пары не читались (EN-версии приоритетны); `issues/cto/*` только grep.
 - Бинарные/данные (PDF публикаций, CSV-реестры, SVG, schemas, tools) отсутствуют в sparse-клоне.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [ASRP.art: Awakening art or how a dream becomes the soul of the canvas](../../sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/) — media, популярно излагает
+<!-- materials:end -->

@@ -55,3 +55,17 @@ updated: 2026-11-19
 
 ## Что не прочитано
 Тела уроков (прочитан один целиком, остальные — размеры); knowledge/deep-research/sources.yaml, research-brief; .asrp/commands; submodule arcanum12th-documents и asrp.media-documents (не в клоне); платформенный снимок отсутствует.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Building a Resume Matcher with tRPC, NLP, and Vertex AI](../../sources/knowledge/arcanum12th-documents/documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/) — school, фрагмент курса
+- [Docling in Working with Texts, Languages, and Knowledge](../../sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/) — school, фрагмент курса
+- [Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI…](../../sources/knowledge/arcanum12th-documents/documents/google-adk-and-startup-technical-guide-ai-agents/) — school, фрагмент курса
+- [How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../sources/knowledge/arcanum12th-documents/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/) — school, фрагмент курса
+- [My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../../sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/) — school, продвигает
+- [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/) — school, фрагмент курса
+- [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/) — school, фрагмент курса
+<!-- materials:end -->

@@ -52,3 +52,11 @@ _Ручная entity-страница (не из граф-seed): создана 
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×1
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [ASRP.art: Awakening art or how a dream becomes the soul of the canvas](../../sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/) — media, упоминает
+<!-- materials:end -->

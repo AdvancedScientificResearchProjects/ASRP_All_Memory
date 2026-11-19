@@ -63,3 +63,11 @@ updated: 2026-11-19
 ## Что не прочитано
 - Читались: README, SYLLABUS (начало), COURSE_CALENDAR, labs/README (начало), course.yaml, .asrp/project.yaml, docs/reviews (фрагменты), knowledge/research/asrp-ecosystem.md, INTEGRATION-PLAN (начало), uap-dod-refs (начало).
 - Не читались: тексты всех 52 уроков (только wc и 2-3 grep-попадания), contents/{ru,en}.md, homework/, knowledge/deep-research, rtos-comparative-matrix, остальные 13 research-файлов, SUMMARY, CONTRIBUTING/SECURITY/SUPPORT, templates/.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Bits and Bytes Demystified: Understanding How Digital Information Forms](../../sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/) — school, фрагмент курса
+<!-- materials:end -->

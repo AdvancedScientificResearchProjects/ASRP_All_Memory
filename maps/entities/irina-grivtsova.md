@@ -58,5 +58,13 @@ updated: 2026-11-19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Stress Kills: How to Bring the Brain Back to Normal Life](../../sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/) — media, интервью
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

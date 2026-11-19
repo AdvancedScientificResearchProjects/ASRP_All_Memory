@@ -56,3 +56,11 @@ _Ручная entity-страница (не из граф-seed): создана 
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [You have - match!](../../sources/knowledge/media-documents/documents/you-have-match/) — media, упоминает
+<!-- materials:end -->

@@ -62,5 +62,13 @@ updated: 2026-11-19
 - `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml` (публикации и исследования) ×1
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [The Path of Knowledge: from the Biophysics of Neurons to the Mysteries of DNA and Dreams](../../sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/) — media, интервью
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

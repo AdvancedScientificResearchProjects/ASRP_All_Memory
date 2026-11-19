@@ -54,5 +54,13 @@ updated: 2026-11-19
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×3
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [The Banchenko Algorithm: A method for stimulating lucid dreaming that has a positive impa…](../../sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/) — media, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

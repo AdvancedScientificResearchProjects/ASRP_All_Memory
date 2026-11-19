@@ -65,5 +65,16 @@ updated: 2026-07-11
 - `sources/knowledge/arcanum12th-documents/documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/` (статьи Arcanum12th) ×16
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [From the 'dark side of the force' to the light of knowledge of the new era: interview wit…](../../sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/) — media, упоминает
+- [Docling in Working with Texts, Languages, and Knowledge](../../sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/) — school, описывает
+- [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/) — school, упоминает
+- [Как запускать LLM локально с LM Studio: Полное руководство 2026](../../sources/knowledge/arcanum12th-documents/documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/) — school, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

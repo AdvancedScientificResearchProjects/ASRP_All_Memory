@@ -140,3 +140,11 @@ updated: 2026-11-19
 - Приложения A–D отчёта 2026-02-26 (пофотные описания) — пропущены.
 - `scripts/llm_analysis/requirements.txt` — не содержит фактов об исследовании.
 - Данные, скрипты, JSON, PDF, графики — отсутствуют в sparse-клоне.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Time as Medicine: Prospective ASRP Research in Biomedicine](../../sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/) — school, популярно излагает
+<!-- materials:end -->

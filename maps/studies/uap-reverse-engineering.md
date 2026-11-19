@@ -121,3 +121,11 @@ updated: 2026-11-19
 - corporate-economic-analysis (36): README и fuel-supply-chain; companies/people (в т.ч. HSP-сканы) не читались.
 - Percipient reports: прочитан только отчёт валидации; индивидуальные ответы не читались.
 - Бинарные данные, код pipeline/, build_blueprint.py, изображения — отсутствуют в sparse-клоне.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Dubna against or together with Area S4 (EG & G and its successors), as one of the element…](../../sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/) — media, сообщает о результатах
+<!-- materials:end -->
