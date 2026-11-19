@@ -17,7 +17,7 @@ updated: 2026-11-19
 📋 active (живой рабочий док) · 📄 report (отчёт/синтез без ingest-целей) ·
 ⚖️ ruled (owner-решение вынесено, зафиксировано в `log.md`) · 🗄️ superseded (ценность снята/заменён).
 
-Каждый файл `investigations/*.md` имеет строку ниже (сверено 2026-11-19: 36 файлов, пропусков нет).
+Каждый файл `investigations/*.md` имеет строку ниже (сверено 2026-11-19: 37 файлов, пропусков нет).
 Таблицы — в едином формате `Файл | Тема | Ingest | Ключевое`.
 
 ## 2026-08-21 — Ecosystem access model (staff/admin unification)
@@ -97,6 +97,7 @@ Q2 sci/consc + Q3 ID-sweep (14), R2 arcanum + R3 presentations (16), + Track B M
 | [fable-review](2026-07-10-fable-review.md) | Fable — независимая проверка аудита живости | 🗄️ superseded | second-opinion → ADR-0002 |
 | [ecosystem-relations-mapping](2026-07-11-ecosystem-relations-mapping.md) | экосистемные связи — 5 приватных study-хабов | 🟡 partial | 5-hub серия |
 | [hyperbolic-platform-ecosystem-relations](2026-07-11-hyperbolic-platform-ecosystem-relations.md) | экосистемные связи — Hyperbolic Field Platform | 🟡 partial | platform harvest |
+| [agent-navigability](2026-11-19-agent-navigability.md) | навигируемость для нового агента: было → стало на 52 вопросах, изменения, решения владельца | 📄 report | Haiku ×3: верно 78.2% → 96.8%, ложные утверждения 3.8% → 0% |
 
 ## Открытая ingest-очередь (⏳/🟡 → канон)
 - ⚖️ owner-decisions patent-account (Inspira-X/BodyFood) и PII-author — **вынесены 2026-07-15** (`log.md`;
