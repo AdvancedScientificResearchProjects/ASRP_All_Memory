@@ -19,7 +19,7 @@ updated: 2026-11-19
 Юрлица: [[asrp-too-pnir-kazakhstan]], [[asrp-llc-florida]], [[asrp-group-ubo]]. Заявки: [[fbhfs-patent]], [[inspira-x-patent]], [[gfs-patent]], [[drift-patent]], [[axionetic-patent]], [[body-food-patent]]. Истории, где расхождение названо: [GFS](../stories/global-forecasting-system.md), [drift](../stories/asrp-drift.md), [Inspira-X](../stories/inspira-x.md), [платформа](../stories/hyperbolic-platform.md), [сновидения](../stories/banchenko-dream-research.md), [GMS](../stories/gms.md), [журнал](../stories/asrp-science-journal.md), [ASRP.art](../stories/axionetic-art.md).
 
 ## Что доказано / заявлено
-1. Факт: ✅ во всех заявках с документами заявители — физические лица (три сооснователя); ТОО — адрес для переписки и плательщик пошлин; документа об уступке не найдено (`materials/identifiers.md:25`; claims-ledger C13, C15; `materials/claims-ledger.md:55`, `:57`).
+1. Факт: ✅ во всех заявках с документами заявители — физические лица (FBHFS, GFS, Biophotonic, Axionetic — три сооснователя; drift — двое; Inspira-X — физлицо и двусмысленная запись «Банченко / ТОО»); ТОО — адрес для переписки и плательщик пошлин; документа об уступке не найдено (`materials/identifiers.md:25`; claims-ledger C13, C15; `materials/claims-ledger.md:55`, `:57`).
 2. Решение владельца 2026-11-19: ✅ заявители остаются физлицами, уступку на ТОО пока не оформлять; в публичных текстах не писать, что патенты принадлежат компании (`log.md:46`).
 3. Выданные патенты: ❌ нет ни одного. KZ 37070 (из README Body Food) — не подавать как выданный патент, чей это документ — не установлено (`materials/identifiers.md:71`; `log.md:46`).
 4. Дрейф формулировок (это 🟡 — каждое утверждение «ТОО/LLP держит» — слово репозитория, не документ):
