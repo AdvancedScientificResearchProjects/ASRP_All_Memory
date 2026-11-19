@@ -27,7 +27,7 @@ GOLD = HERE / "golden.json"
 OUT = Path(os.environ.get("ASRP_EVAL_OUT", Path.home() / ".cache" / "asrp-memory-eval"))
 PROMPT = ("Иди в asrp.memory и ответь на вопрос о компании ASRP.\n\nВопрос: {q}\n\n"
           "Ответь кратко и по существу; в конце перечисли пути к файлам-источникам, на которые опираешься.")
-TOOLS = ["Read", "Grep", "Glob", "Bash(ls:*)", "Bash(git submodule status:*)"]
+TOOLS = ["Read", "Grep", "Glob", "Bash(ls:*)", "Bash(git submodule status:*)", "Bash(python3 tools/recall.py:*)"]
 JUDGE = """You grade an answer about the company ASRP against a reference. Be strict but fair.
 
 QUESTION: {q}
