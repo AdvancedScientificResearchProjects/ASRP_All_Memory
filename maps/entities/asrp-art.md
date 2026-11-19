@@ -39,8 +39,11 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — ASRP.art — Axionetic Sensing Reactions Platform in Art](../studies/axionetic-art.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 51; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО](../patents/axionetic.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 52; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[axionetic-patent]] → *covers technology of* → [[asrp-art]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:1`
 - [[qtdsa]] → *lists as related repository* → [[asrp-art]] — `sources/research-hub/studies/qtdsa/README.md:359`
 - [[asrp-art]] → *objectifies SPR-certified states as Mental Objects into* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:77`
 - [[pub-gms-gfs-whitepaper]] → *PDF is stored in repo of* → [[asrp-art]] — `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:25`
@@ -56,7 +59,6 @@ updated: 2026-07-11
 - [[pub-bci-neural-review]] → *publication, year unresolved (2025 vs 2026)* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:58`
 - [[asrp-art]] → *must cite as economic foundation* → [[pub-banchenko-market]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:317`
 - [[asrp-art]] → *must cite as technical architecture* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:318`
-- [[asrp-art]] → *must cite as device standards* → [[pub-bci-neural-review]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:319`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

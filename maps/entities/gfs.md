@@ -40,8 +40,14 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../studies/global-forecasting-system.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 56; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)](../patents/gfs.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 60; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[gfs-patent]] → *describes* → [[gfs]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:3`
+- [[uspto-copyright-office]] → *registered copyright for* → [[gfs]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:102`
+- [[drift-patent]] → *includes forecasting subsystem* → [[gfs]] — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5`
+- [[drift-patent]] → *names server subsystem* → [[gfs]] — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:26`
 - [[hyperbolic-field-platform]] → *rests on H-field theory developed in* → [[gfs]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15`
 - [[gfs]] → *is described as forecasting from* → dreams and biosensor data — `sources/research-hub/studies/global-forecasting-system/README.md:62`
 - [[denis-banchenko]] → *is personal claimant of US Copyright TXu002114560 for* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:50`
@@ -54,10 +60,6 @@ updated: 2026-07-11
 - [[gfs]] → *contains real trading subsystem settling against* → Polymarket — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:107`
 - [[gfs]] → *takes as only input* → free-text dream narrative — `sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:78`
 - [[gms]] → *is substrate / marketplace layer beneath* → [[gfs]] — `sources/research-hub/studies/gms/README.md:64`
-- [[gms]] → *shares whitepaper, team and stated patent-holder with* → [[gfs]] — `sources/research-hub/studies/gms/README.md:61`
-- [[pub-gms-gfs-whitepaper]] → *is shared with* → [[gfs]] — `sources/research-hub/studies/gms/metadata.yaml:36`
-- [[gfs]] → *consumes as substrate* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:78`
-- [[kapustin-markers-algorithm]] → *is reused upstream in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

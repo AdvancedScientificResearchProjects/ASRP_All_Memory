@@ -49,8 +49,16 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 20; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 28; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address (not applicant) for* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:98`
+- [[denis-banchenko]] → *is head of* → [[asrp-too-pnir-kazakhstan]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:85`
+- [[denis-banchenko]] → *asks Kazpatent whether applicant rights may be transferred to* → [[asrp-too-pnir-kazakhstan]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88`
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address (not applicant) for* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:59`
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address (not applicant) for* → [[biophotonic-patent]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:116`
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address for* → [[inspira-x-patent]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:66`
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address for* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:142`
+- [[asrp-too-pnir-kazakhstan]] → *paid examination fees for* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:219`
 - [[asrp-too-pnir-kazakhstan]] → *holder of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`
 - [[asrp-too-pnir-kazakhstan]] → *organization behind* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:350`
 - [[asrp-too-pnir-kazakhstan]] → *copyright holder of* → [[hyperbolic-emitter-programs]] — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4`
@@ -59,14 +67,6 @@ updated: 2026-11-19
 - [[asrp-too-pnir-kazakhstan]] → *licenses* → [[arcanum12th-bot]] — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:48`
 - [[asrp-too-pnir-kazakhstan]] → *licenses IP of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:251`
 - [[asrp-too-pnir-kazakhstan]] → *holds* → [[inspira-x-patent]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20`
-- [[asrp-too-pnir-kazakhstan]] → *holds* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:146`
-- [[asrp-too-pnir-kazakhstan]] → *holds and licenses* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:22`
-- [[asrp-too-pnir-kazakhstan]] → *rights holder of* → [[fbhfs-patent]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149`
-- [[asrp-too-pnir-kazakhstan]] → *organization behind the project* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/README.md:223`
-- [[asrp-too-pnir-kazakhstan]] → *payer of substantive fees 44,192.96 KZT* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:53`
-- [[asrp-too-pnir-kazakhstan]] → *holds patent portfolio filed at* → [[kazpatent]] — `sources/ecosystem-map/README.md:284`
-- [[denis-banchenko]] → *nominal founder/director of* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:292`
-- [[asrp-group-ubo]] → *applies to* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:288`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

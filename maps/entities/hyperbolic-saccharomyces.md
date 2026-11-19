@@ -29,8 +29,9 @@ updated: 2026-07-13
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических Полей на Saccharomyces Cerevisiae](../studies/hyperbolic-saccharomyces.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 35; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 36; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-saccharomyces]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:54`
 - [[hyperbolic-saccharomyces]] → *companion study of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:345`
 - [[hyperbolic-blood-plasma]] → *links related OSF study* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45`
 - [[hyperbolic-saccharomyces]] → *preregistered on* → [[osf]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:109`
@@ -46,7 +47,6 @@ updated: 2026-07-13
 - Claude Opus 4.8 → *blind density scorer for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:435`
 - [[hyperbolic-saccharomyces]] → *related OSF study* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:142`
 - [[channel-19-21-taxonomy]] → *pre-registered prediction is kinetic/morphological in* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:127`
-- [[hyperbolic-saccharomyces]] → *takes channel semantics precedent from* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:28`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

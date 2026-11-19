@@ -46,8 +46,11 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field DAAT Crystal Study](../studies/hyperbolic-daat-crystal.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 25; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)](../patents/fbhfs.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 26; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[daat-crystal]] → *is said to have Kazakhstan patent* → KZ patent 37070 (DAAT Crystal Production) — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:160`
 - [[fbhfs-patent]] → *covers* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
 - [[hyperbolic-daat-crystal]] → *validates* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:44`
 - SEPHIROT/DAAT program (DAAT-1) → *co-located on Tree with* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23`
@@ -63,7 +66,6 @@ updated: 2026-07-11
 - [[daat-crystal]] → *cites as proof patent* → [[fbhfs-patent]] — `sources/ecosystem-map/README.md:472`
 - [[daat-crystal]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:472`
 - [[hyperbolic-daat-crystal]] → *is the research study behind* → [[daat-crystal]] — `sources/ecosystem-map/README.md:178`
-- [[asrp-shop]] → *planned storefront for* → [[daat-crystal]] — `sources/ecosystem-map/README.md:153`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

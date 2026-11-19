@@ -35,8 +35,9 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 36; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 37; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[pub-dream-synchronisation]] → *is presented as foundational method of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:21`
 - [[pub-dream-synchronisation]] → *has DOI* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34`
 - [[pub-lucid-dreaming-induction]] → *is induction precondition for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:88`
 - [[pub-dream-synchronisation]] → *analysed dreams with* → [[mykhailo-kapustin]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:42`
@@ -52,7 +53,6 @@ updated: 2026-11-19
 - [[olena-mutsalkhanova-yushchenko]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[lev-shishkin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[pub-dream-synchronisation]] → *was published in* → International Internal Medicine Journal (Opast) — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
-- [[pub-dream-synchronisation]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

@@ -24,6 +24,12 @@ _Ручная entity-страница (не из граф-seed): создана 
 <!-- harvest:start -->
 ## Что говорят источники
 
+📄 **Досье по первоисточнику:** [Досье исследования — ASRP.science Documents / Документы ASRP.science](../studies/asrp-science-journal.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гиперболических Полей](../studies/hyperbolic-blood-plasma.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических Полей на Saccharomyces Cerevisiae](../studies/hyperbolic-saccharomyces.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
 Связи, заявленные в документах (показано 9 из 9; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[hyperbolic-blood-plasma]] → *registered under framework title* → [[pub-chrono-regulatory]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15`

@@ -30,19 +30,26 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — ASRP.art — Axionetic Sensing Reactions Platform in Art](../studies/axionetic-art.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО](../patents/axionetic.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[axionetic-patent]] → *has unresolved number discrepancy with* → [[kazpatent]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:141`
-- [[axionetic-patent]] → *covers (as application, per repo: KZ 380648 in substantive exam)* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/README.md:83`
-- KZ 2024/0998.1 (KZ 327274) → *deemed withdrawn 2025-03-14; priority source for* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:13`
-- [[axionetic-patent]] → *is KZ 2025/0592.1 = KZ 380648, substantive exam in progress* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:14`
-- PCT/KZ2026/000010 (PCT 412362) → *filed 2026-03-07, deemed withdrawn 2026-05-12* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:15`
-- [[asrp-too-pnir-kazakhstan]] → *payer of substantive fees 44,192.96 KZT* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:53`
-- [[axionetic-patent]] → *grounds study* → [[asrp-art]] — `sources/research-hub/README.md:391`
-- [[axionetic-patent]] → *is attached to study* → [[asrp-art]] — `sources/research-hub/metadata.yaml:113`
-- [[asrp-art]] → *cites as proof patent* → [[axionetic-patent]] — `sources/ecosystem-map/README.md:380`
-- [[axionetic-patent]] → *underpins product* → [[asrp-art]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:63`
-- [[axionetic-patent]] → *covers* → [[asrp-art]] — `sources/website-content/tech/pages/patents/content.en.md:32`
+Связи, заявленные в документах (показано 16 из 28; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[denis-banchenko]] → *corresponds with Kazpatent on* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61`
+- [[axionetic-patent]] → *claims (single independent claim)* → system for objective evaluation of artworks — `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:4`
+- [[axionetic-patent]] → *claims tokenisation of artworks as* → NFT with biometric metadata — `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:4`
+- [[axionetic-patent]] → *specifies token standards* → Ethereum and IPFS — `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:13`
+- [[axionetic-patent]] → *national application number is* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:54`
+- [[axionetic-patent]] → *has withdrawn predecessor* → 2024/0998.1 (internal No. 327274) — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:38`
+- [[axionetic-patent]] → *has international application* → PCT/KZ2026/000010 (internal No. 412362) — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:73`
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address for* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:142`
+- [[denis-banchenko]] → *is co-inventor of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130`
+- [[valeria-ovseannicova]] → *is co-inventor of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130`
+- [[mykhailo-kapustin]] → *is co-inventor of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130`
+- [[kazpatent]] → *rejected adding trade name to title of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:99`
+- [[axionetic-patent]] → *was retitled to* → Платформа ноогенетического измерения реакций на искусство — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:151`
+- [[asrp-too-pnir-kazakhstan]] → *paid examination fees for* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:219`
+- [[kazpatent]] → *rejected accelerated examination of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:254`
+- [[denis-banchenko]] → *is named applicant of first application of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/docs/APPLICATIONS_SUMMARY_EN_RU.md:20`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
