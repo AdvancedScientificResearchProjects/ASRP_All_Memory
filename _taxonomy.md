@@ -4,14 +4,15 @@ title_ru: "Таксономия"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-09
+updated: 2026-11-19
 ---
 
 # _taxonomy.md — закрытый словарь типов + namespaced-теги
 
 Типы переиспользуют онтологию графа экосистемы (`asrp_kumu.json`, 147 сущностей / 256 рёбер,
-§4c `docs/06`). Не изобретать новые типы — только эти 16. Числа в скобках = количество сущностей
-этого типа в графе-seed.
+§4c `docs/06`). Не изобретать новые типы — только эти 16. Колонка `n` = число entity-страниц этого
+типа в `maps/entities/` (счёт по frontmatter `type:`): всего **148 страниц = 147 из seed + 1 ручная
+(uap-course-agent-team)** — ручная страница [[uap-course-agent-team]] имеет тип `tooling-class`.
 
 ## `type` — 16 типов сущностей графа
 
@@ -30,9 +31,10 @@ updated: 2026-07-09
 | `cluster` | 5 | целевой рыночный кластер (cultured-meat, big-pharma, agri…) |
 | `event` | 4 | событие (Theta Hackathon Berlin, AstanaHub pitch…) |
 | `legal-entity` | 3 | юрлицо (ASRP LLC FL, ASRP ТОО ПНИР KZ, ASRP UK) |
-| `tooling-class` | 3 | класс контент-конвейера (Vidrush, DOHOO, Pinterest-automation) |
+| `tooling-class` | 4 | класс контент-конвейера (Vidrush, DOHOO, Pinterest-automation) |
 | `accreditation` | 2 | аккредитация/доступ (DARPA BAA portal, Tesla Business Program) |
 | `legal-disclosure` | 1 | раскрытие (UBO control / ASRP Group) |
+| **итого** | **148** | 147 из seed + 1 ручная (uap-course-agent-team) |
 
 > Примечание: `docs/01` §1a вводит 6 **экосистемных кластеров** (education/science/media/rnd/
 > consciousness/commerce) — это навигационный срез (frontmatter-ключ `cluster:`, файлы `maps/clusters/`),

@@ -5,10 +5,12 @@ type: moc
 lang: en
 status: draft
 related: ["[[hyperbolic-blood-plasma]]", "[[fbhfs-patent]]", "[[garry-nolan]]", "[[cortical-labs]]", "[[ecp-2026-04-04-session]]", "[[hyperbolic-saccharomyces]]", "[[hyperbolic-agricultural]]", "[[temporal-desynchronization]]"]
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # ⭐ Ecosystem Relations / Экосистемные связи — Hyperbolic Field Blood Plasma (hub-draft)
+
+> 📝 **Черновик relation-синтеза; целевой путь в study-репо — ещё не создан.** Не канон: факты сверять по `materials/` и первоисточникам в `sources/`. Список черновиков и статус — [README](README.md).
 
 > **Status:** Канонический черновик в `maps/hub-drafts/`. Материал из
 > `investigations/2026-07-13-press-knowledge-drift-bilateral.md` §D (bilateral-verify).
@@ -84,6 +86,7 @@ Issue #9 «Open / Critical». Blood-plasma — **третий голос** в 4-
 
 - **Depth / Глубина:** structural-direct, conflict-third-voice / структурная-прямая, третий голос
 - **Investigate-later / 🔴 Priority 1:** direct Kazpatent registry check.
+> ✅ **Resolved 2026-07-14:** статус FBHFS KZ 2025/1095.1 = «Экспертиза по существу» (аутентифицированный кабинет Kazpatent) — см. `materials/identifiers.md` caveat (h). Текст выше/ниже сохранён как снимок на 2026-07-13.
 
 ## 5. ✅ blood-plasma ↔ saccharomyces — companion studies, shared CH17/19/21 (BILATERALLY CONFIRMED) / BILATERALLY CONFIRMED
 
@@ -149,6 +152,7 @@ gains a **third dissenting voice** ("Filed" vs 3× "Substantive Exam" vs "TO VER
 
 **Owner-action items (open):**
 - 🔴 Priority 1: FBHFS Kazpatent direct check.
+> ✅ **Resolved 2026-07-14:** статус FBHFS KZ 2025/1095.1 = «Экспертиза по существу» (аутентифицированный кабинет Kazpatent) — см. `materials/identifiers.md` caveat (h). Текст выше/ниже сохранён как снимок на 2026-07-13.
 - 🔴 Priority 2: Cortical Labs engagement primary-source backing (or canonical downgrade).
 - Nolan/Dalton handoff corroboration.
 

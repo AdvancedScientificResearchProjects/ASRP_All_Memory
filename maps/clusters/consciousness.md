@@ -5,13 +5,21 @@ type: moc
 lang: en
 cluster: consciousness
 status: verified
-updated: 2026-07-19
+updated: 2026-11-19
 ---
 
 # 🎨 Consciousness Technology
 
 Технологии сознания: объективизация и передача состояний сознания, нейроинтеграция, синхронизация
 когнитивных процессов, движение/искусство как нейро-данные.
+
+## Источники кластера (sources/)
+Субмодули с первичными документами кластера (описания — из `index.md` § Источники). Папка может быть пуста → `git submodule update --init --checkout --depth 1 sources/<x>`. 🔒 = PII, не цитировать · ⬜ = стаб без контента.
+- `sources/research-hub` — реестр публикаций (DOI), 14 study-репо (`studies/`), PDF-отчёты (`reports/`), журнал. Здесь: study-репо `studies/` (asrp-drift, gms, axionetic-art, hyperbolic-daat-crystal).
+- `sources/knowledge/media-documents` — редакционные материалы ASRP.media (EN/RU, по темам). Здесь: product-doc `asrpart` (ASRP.art).
+- `sources/legal/patents-hub` — патентный портфель: снимок кабинета Kazpatent, Atlant (вложенный субмодуль). Здесь: ground-truth статусов заявок: `patents/kazpatent/cabinet-status-2026-07-14.md`.
+- `sources/legal/corporate` — корпоративные записи: 3 юрлица, 4 US Copyright, лицензии, ROR, снимки реестров. Здесь: US Copyright (`copyrights/<номер>/metadata.yaml`).
+- `sources/website-content/tech` — извлечённый контент asrp.tech: team, patents, collaborations, chronology, projects. Здесь: страницы проектов `pages/projects/`.
 
 ## Ключевые сущности
 - [[asrp-art]] — нейрофизиологическая оценка искусства (SPR — Sensing Platform of Reactions);
@@ -22,6 +30,10 @@ updated: 2026-07-19
 - [[gms]] — Global Mental System: синхронизация когнитивных процессов, аналитический мета-кластер.
 - [[asrp-dance]] — нейронаука движения, кортикальная активация.
 - [[daat-crystal]] — premium-устройство когнитивного усиления (crystal + Inspira-X + neurointerface).
+- Каналы кластера (канон — [[channels]]):
+  - [[linkedin-group-asrp-art]] — linkedin · per-project group
+  - [[tiktok-asrp-art]] — tiktok · 12 followers · 34 likes
+  - [[youtube-asrpart]] — youtube · active
 
 ## Концепции (см. `materials/glossary.md`)
 - mental-object · neurointerface (future glossary entities) · [[quantum-resistant-ledger]] (субстрат Mental Objects).
@@ -34,10 +46,18 @@ updated: 2026-07-19
 
 ## Аутрич-таргеты (Phase-4)
 - [[koniku]] · [[neurable]] · [[paradromics]] · [[saatchi]] · auction houses A/B (name withheld).
+- [[auction-house-a]] — Top-tier international auction house · ASRP.art Phase-4 institutional partnership target · name withheld pre-contact
+- [[auction-house-b]] — Top-tier international auction house · ASRP.art Phase-4 target · name withheld pre-contact
 
-## Автодополнено линтом (сироты, привязанные к кластеру)
-- [[auction-house-a]]
-- [[auction-house-b]]
-- [[linkedin-group-asrp-art]]
-- [[tiktok-asrp-art]]
-- [[youtube-asrpart]]
+## Связанные реестры и обзоры
+- [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
+- [maps/publication-lineage.md](../publication-lineage.md) — линия публикаций: что на чём стоит.
+- [identifiers](../../materials/identifiers.md) — Kazpatent / PCT (+ caveat h), US Copyright, внешние референс-DOI.
+- [glossary](../../materials/glossary.md) — концепции (Mental Object, neurointerface и др.).
+- [channels](../../materials/channels.md) — соц-каналы · [chronology](../../materials/chronology.md) — даты.
+- Связи и упоминания в источниках: [relations-ledger](../../materials/relations-ledger.md) (A→B с path:line) · [evidence-map](../../materials/evidence-map.md) (сущность → документы) · [aliases](../../materials/aliases.md) (написания в текстах).
+
+## Открытые вопросы / TO VERIFY
+- ⚠️ Номера заявок [[axionetic-patent]] и [[drift-patent]]: сайт ≠ кабинет Kazpatent (см. § Ключевые сущности) → `materials/identifiers.md` caveat (h).
+- mental-object · neurointerface — future glossary entities (см. § Концепции).
+- Auction houses A/B — name withheld (см. § Аутрич-таргеты).

@@ -3,6 +3,7 @@ title: "ASRP.exchange / ASRP Market"
 title_ru: "ASRP.exchange / ASRP Market — биржа состояний сознания"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[gfs]]", "[[stock-asrp]]", "[[kapusta-money]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
@@ -15,6 +16,8 @@ updated: 2026-07-11
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
+
 ## Связи
 
 **Исходящие:**
@@ -25,6 +28,34 @@ updated: 2026-07-11
 - [[gfs]] --[publishes forecasts on]-->
 - [[pub-banchenko-market]] --[economic model]-->
 - [[quantum-resistant-ledger]] --[settlement substrate for]-->
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 8 из 8; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-exchange]] → *requests filtering of mental structures from* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p15`
+- [[asrp-exchange]] → *is depicted transferring rights to mental structures with* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/images/figure-5-search-purchase-transfer-diagram/meta.yaml:4`
+- [[gms]] → *umbrella binding (mental-state exchange)* → [[asrp-exchange]] — `sources/ecosystem-map/README.md:166`
+- [[gfs]] → *publishes validated forecasts to* → [[asrp-exchange]] — `sources/ecosystem-map/README.md:370`
+- [[asrp-exchange]] → *is the same product as (alias)* → [[stock-asrp]] — `sources/ecosystem-map/README.md:484`
+- [[gms-patent]] → *underpins product* → [[asrp-exchange]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:60`
+- [[asrp-exchange]] → *settled in* → [[kapusta-money]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:45`
+- [[asrp-exchange]] → *exists only as project page on* → [[asrp-tech]] — `sources/website-content/tech/README.md:84`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 8; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×33
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×12
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×12
+- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×6
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+<!-- evidence:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

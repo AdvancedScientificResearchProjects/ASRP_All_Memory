@@ -2,6 +2,7 @@
 title: "U.S. Department of Veterans Affairs"
 type: institution
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[uap-reverse-engineering]]", "[[stanford-university]]", "[[stanford-nolan]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 
 **Тип:** `institution` (см. `_taxonomy.md`)
 
+**Канон и источник:** внешняя организация; характер связи с ASRP — в секции «Связи» и в `materials/claims-ledger.md` (партнёрство ≠ подтверждено); источник описания — граф-seed
+
 ## Связи
 
 **Исходящие:**
@@ -23,6 +26,14 @@ updated: 2026-07-11
 **Входящие:**
 - [[uap-reverse-engineering]] --[Gulf War Syndrome track target]-->
 - [[stanford-university]] --[Gulf War Syndrome programme adjacency]-->
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[government-contracts]] → *target counterparty* → [[va]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:27`
+<!-- harvest:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

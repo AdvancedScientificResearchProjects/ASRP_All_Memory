@@ -1,0 +1,840 @@
+{
+ "corpus": "arcanum12th-documents (second half, folders 35-68; 33 doc folders + documents/README.md index excluded)",
+ "docs": [
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md",
+   "title": "Know Your Caste",
+   "kind": "site-page",
+   "date": "2020-11",
+   "summary": "Service description by Banchenko: determining a person's 'Caste' as prerequisite for his Tarot spread systems (Career, Destiny). Esoteric services page with cross-links to his other articles.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Caste",
+    "Tarot spread system",
+    "Systemic channel"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md",
+   "title": "Liberate Yourself",
+   "kind": "site-page",
+   "date": "2021-01",
+   "summary": "Service page for releasing 'parasitic' emotional/physical attachments, framed in chakra/mental-body terms; links Banchenko's other articles and contact.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Anahata chakra",
+    "mental body",
+    "Caste"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Attachment at the heart chakra causes regular energy loss of the human 'mental body' (esoteric claim, not scientific).",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md:21"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md",
+   "title": "Magical Technologies, Part One",
+   "kind": "article",
+   "date": "2021-09",
+   "summary": "Opening of a series by Banchenko demystifying 'magical technologies'; childhood-story prologue and film references.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Magical technologies"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md",
+   "title": "Closed Market of Artifacts (Market of Magical Forms, Objects and Technologies)",
+   "kind": "article",
+   "date": "2020-10",
+   "summary": "Banchenko applies McConnell/Brue market economics to a purported 'closed market of magic' selling artifacts, amulets and talismans; mentions his Facebook artifact shop.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Closed Market of Magic",
+    "Artifacts course",
+    "Talisman of 12th Arcanum"
+   ],
+   "relations": [
+    {
+     "src": "denis-banchenko",
+     "rel": "sells amulets via",
+     "dst": "Facebook shop 'Artifact | Amulet with individual program'",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:88",
+     "quote": "ARTIFACT | AMULET WITH INDIVIDUAL PROGRAM - facebook social network store",
+     "strength": "explicit"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md",
+   "title": "Motivation and Value Scale, or Again on Castes",
+   "kind": "article",
+   "date": "2020-10",
+   "summary": "Banchenko's typology of human 'Castes' by motivation and value scale, linked to Tarot and his Udemy course.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Caste",
+    "Value scale",
+    "Tarot as Science"
+   ],
+   "relations": [
+    {
+     "src": "denis-banchenko",
+     "rel": "teaches course on Udemy",
+     "dst": "Tarot as Science",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:65",
+     "quote": "TAROT AS SCIENCE авторский курс в международной академии Udemy",
+     "strength": "explicit"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md",
+   "title": "My Personal Exam: How I Built an MVP LLM Agent on Google ADK",
+   "kind": "article",
+   "date": "2025-10",
+   "summary": "Kapustin (CTO of ASRP) describes an MVP knowledge-assessment LLM agent built with Google ADK for EdTech, and promotes his Arcanum12th.education course.",
+   "entities": [
+    "mykhailo-kapustin",
+    "arcanum12th-education"
+   ],
+   "concepts": [
+    "Google ADK",
+    "LLM agent",
+    "EdTech",
+    "SequentialAgent"
+   ],
+   "relations": [
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "is CTO of",
+     "dst": "ASRP",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1",
+     "quote": "I have been working as the CTO of ASRP, a company that develops educational projects",
+     "strength": "explicit"
+    },
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "publishes course on",
+     "dst": "arcanum12th-education",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83",
+     "quote": "join my author's course",
+     "strength": "explicit"
+    },
+    {
+     "src": "arcanum12th-education",
+     "rel": "hosts course on",
+     "dst": "Google ADK LLM agents",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83",
+     "quote": "arcanum12th.education/en/courses/",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "ASRP develops educational projects and tests Google ADK in educational scenarios, including an intelligent knowledge-assessment prototype.",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/content.ru.md",
+   "title": "Philosophy and the Secret Meaning of 'Donation'",
+   "kind": "article",
+   "date": "2021-01",
+   "summary": "Banchenko's esoteric interpretation of donations as a declaration of intent to 'Gaia', with Biblical illustration.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Donation",
+    "Gaia (system)"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md",
+   "title": "Building AI-Agent Infrastructure: Three Paths from Chaos to Scalable Systems",
+   "kind": "article",
+   "date": "2025-10",
+   "summary": "Kapustin and Zmiienko describe a client case: splitting an agent+tools monorepo into scalable AI-agent infrastructure; three architectural options.",
+   "entities": [
+    "mykhailo-kapustin",
+    "kyryl-zmiienko"
+   ],
+   "concepts": [
+    "AI agents",
+    "monorepo",
+    "SaaS agent platform"
+   ],
+   "relations": [
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "is Co-Founder and CTO of",
+     "dst": "ASRP",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1",
+     "quote": "Co-Founder & CTO трансатлантического холдинга компаний ASRP",
+     "strength": "explicit"
+    },
+    {
+     "src": "kyryl-zmiienko",
+     "rel": "is AI/ML engineer at",
+     "dst": "ASRP",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1",
+     "quote": "Senior Artificial Intelligence Engineer (AI/ML) ASRP",
+     "strength": "explicit"
+    },
+    {
+     "src": "ASRP",
+     "rel": "did contract work for",
+     "dst": "German-market client (name withheld)",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:3",
+     "quote": "К ASRP обратился клиент, который за годы работы на немецком рынке",
+     "strength": "explicit"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md",
+   "title": "Profiling Autopilot Systems on QNX with Intel SEAPI",
+   "kind": "article",
+   "date": "2025-09",
+   "summary": "Technical article on profiling autopilot software on QNX RTOS with Intel SEAPI; BlackBerry/NVIDIA context. No ASRP linkage.",
+   "entities": [],
+   "concepts": [
+    "QNX",
+    "Intel SEAPI",
+    "RTOS"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md",
+   "title": "Psychokinesis/Psionics: Myths and Charlatan Fabrications",
+   "kind": "article",
+   "date": "2021-10",
+   "summary": "Banchenko reviews Kaznacheev's ultraweak-radiation work and Cold-War parapsychology literature, arguing psychokinesis is real in his framework while most claims are fabricated.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Psychokinesis",
+    "Ultraweak radiation",
+    "Parapsychic war"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Kaznacheev and Mikhaylova's work on ultraweak intercellular radiation was registered as a scientific discovery and published in 1981.",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:15"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md",
+   "title": "RS Latch Explained",
+   "kind": "article",
+   "date": "2025-08",
+   "summary": "Educational electronics explainer on the RS latch as the simplest one-bit memory element. No ASRP linkage.",
+   "entities": [],
+   "concepts": [
+    "RS latch",
+    "digital electronics"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md",
+   "title": "Secret Spell Known to All USSR Citizens from TV Screens",
+   "kind": "article",
+   "date": "2021-04",
+   "summary": "Banchenko claims the Soviet children's show 'Good Night, Little Ones' hid a 'Spell System' entry; links to his Artifacts course.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Spell System",
+    "Artifacts course"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md",
+   "title": "The Path to the Spirit, or the Warrior's Way",
+   "kind": "article",
+   "date": "2022-08",
+   "summary": "Short reflective essay by Banchenko on exploring the subtle plane; prompted by writing a comic script.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Subtle plane"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md",
+   "title": "The Power of Attraction, or the 6th Systemic Channel of the Genius of Planet Earth",
+   "kind": "article",
+   "date": "2020-09",
+   "summary": "Banchenko's 'Genius of the Earth' channel model: gravity as attraction mapped to relationship Tarot spreads; defends mixing paradigms.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Systemic channel",
+    "Genius of the planet",
+    "Tarot spread"
+   ],
+   "relations": [
+    {
+     "src": "denis-banchenko",
+     "rel": "authored book",
+     "dst": "Short Course on Tarot Card Reading for Beginners",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:100",
+     "quote": "Short course on Tarot card reading for beginners",
+     "strength": "explicit"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md",
+   "title": "Crystalline Structures and Biological Systems: Ovsyannikova-Banchenko Hypothesis, Part I",
+   "kind": "study",
+   "date": "2026-01",
+   "summary": "Hypothesis paper: living systems as distributed field-biological conglomerates; weak nonlinear regulation; access to deep states requires preparation. Introduction and Chapter I; names no products.",
+   "entities": [
+    "denis-banchenko",
+    "valeria-ovseannicova"
+   ],
+   "concepts": [
+    "Ovsyannikova-Banchenko hypothesis",
+    "organism-environment-consciousness",
+    "distributed regulation"
+   ],
+   "relations": [
+    {
+     "src": "daat-crystal",
+     "rel": "conceptually precedes",
+     "dst": "Ovsyannikova-Banchenko hypothesis Part II",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:3",
+     "quote": "crystalline structures acquire particular significance",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Lack of large-scale reproducibility is not evidence against deep-state phenomena but reflects unpreparedness of subjects and research framework.",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:23"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md",
+   "title": "Crystalline Structures and Biological Systems: Ovsyannikova-Banchenko Hypothesis, Part II",
+   "kind": "study",
+   "date": "2026-01",
+   "summary": "Chapter II: crystals as geometrically and topologically defined structural mediators (shape effect, fractal organization, resonance, morphogenetic fields) in the organism-environment system.",
+   "entities": [
+    "denis-banchenko",
+    "valeria-ovseannicova",
+    "daat-crystal"
+   ],
+   "concepts": [
+    "shape effect",
+    "fractal organization",
+    "resonance and state alignment",
+    "morphogenetic fields"
+   ],
+   "relations": [
+    {
+     "src": "Ovsyannikova-Banchenko hypothesis",
+     "rel": "treats crystals as",
+     "dst": "structural mediators in organism-environment system",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:13",
+     "quote": "the crystal functions not as an agent, but as a structural mediator",
+     "strength": "explicit"
+    },
+    {
+     "src": "Ovsyannikova-Banchenko hypothesis",
+     "rel": "links",
+     "dst": "crystal geometry with fractal biological organization",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:9",
+     "quote": "Crystals, particularly those grown under conditions that generate complex morphology",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Crystals grown with complex morphology may resonate with self-similar biological structures as fractally and topologically active elements; authors say experimental confirmation is limited.",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:11"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md",
+   "title": "The Seductive Mummy",
+   "kind": "article",
+   "date": "2020-10",
+   "summary": "Banchenko narrative on 'consciousness preservation' by mummification and related magical-tradition mechanics.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Consciousness preservation",
+    "Tree of Life"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md",
+   "title": "The Society of Magi (Artifacts course fragment)",
+   "kind": "article",
+   "date": "2024-03",
+   "summary": "Fragment of Banchenko's Artifacts course: the Society of Magicians above the 17th channel, Tree of Life and astral body.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "17th Channel",
+    "9th Systemic Channel",
+    "Tree of Life"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md",
+   "title": "The Voice AI Agent That Doesn't Own the Call",
+   "kind": "article",
+   "date": "",
+   "summary": "Engineering story of embedding a voice AI agent into a freight-logistics call-centre telephony flow; first-minute handling. No ASRP naming.",
+   "entities": [],
+   "concepts": [
+    "voice AI agent",
+    "IVR",
+    "telephony integration"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md",
+   "title": "Time as Medicine: Prospective ASRP Research in Biomedicine",
+   "kind": "whitepaper",
+   "date": "2026-01",
+   "summary": "Popular article presenting ASRP biomedical concept: hyperbolically modulated fields shift biological time of carriers (plasma, cells); hypothetical, needs trials.",
+   "entities": [
+    "valeria-ovseannicova",
+    "temporal-desynchronization",
+    "hyperbolic-blood-plasma",
+    "vadim-chernobrov",
+    "three-dimensional-time"
+   ],
+   "concepts": [
+    "biological time modulation",
+    "hyperbolically modulated fields",
+    "temporal medicine",
+    "autologous concentrates"
+   ],
+   "relations": [
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "leads",
+     "dst": "ASRP Department of Biomedical Research",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:3",
+     "quote": "under the leadership of Valeria Alexandrovna Ovsyannikova",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-science",
+     "rel": "develops",
+     "dst": "biological time modulation via hyperbolic fields",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12",
+     "quote": "processed in a system of hyperbolically modulated fields",
+     "strength": "implied"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "applies fields to",
+     "dst": "autologous blood concentrates",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:23",
+     "quote": "hyperbolically modulated fields to autologous concentrates obtained from whole blood",
+     "strength": "implied"
+    },
+    {
+     "src": "temporal-desynchronization",
+     "rel": "draws on",
+     "dst": "Vladimir Chernobrov hypothesis",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57",
+     "quote": "diseases can be associated with a desynchronization of the body's internal time",
+     "strength": "explicit"
+    },
+    {
+     "src": "Time as Medicine",
+     "rel": "draws on",
+     "dst": "Nikolai Kozyrev",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55",
+     "quote": "ASRP's ideas cautiously rely on the work of Nikolai Kozyrev",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "ASRP describes its approach as extrapolating gravitational-relativistic effects, enhanced by hyperbolic fields, to biology; early-stage, requires controlled trials.",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57"
+    },
+    {
+     "claim": "Pilot tests allegedly show tissue synchronization effects unattainable by chemistry (unverified marketing claim).",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:36"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md",
+   "title": "Assembly Point (Art of Dreaming course fragment)",
+   "kind": "article",
+   "date": "2020-11",
+   "summary": "Banchenko explains the Castaneda-derived 'Assembly Point' via camera-obscura analogy, from his Art of Dreaming course.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Assembly Point",
+    "Art of Dreaming",
+    "camera obscura"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md",
+   "title": "Totem, or Magical Animal of Power",
+   "kind": "article",
+   "date": "2021-03",
+   "summary": "Banchenko contrasts technogenic, magical and biogenic civilizations and describes the 'Totem' at the Anahata-chakra level.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Totem",
+    "Biogenic civilization",
+    "Magical civilization"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md",
+   "title": "TRON, Japan 1980s: an OS ahead of its time",
+   "kind": "article",
+   "date": "2025-12",
+   "summary": "Historical overview of Japan's TRON/ITRON embedded OS project and Soviet-Japanese computing context. No ASRP linkage.",
+   "entities": [],
+   "concepts": [
+    "TRON",
+    "ITRON",
+    "RTOS"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md",
+   "title": "Understanding the I2C Bus",
+   "kind": "article",
+   "date": "2025-08",
+   "summary": "Electronics explainer on the two-wire I2C bus, wiring and communication basics. No ASRP linkage.",
+   "entities": [],
+   "concepts": [
+    "I2C"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md",
+   "title": "Voice AI Systems Based on Jambonz",
+   "kind": "article",
+   "date": "2025-10",
+   "summary": "Kapustin explains Jambonz-based telephony architecture and LLM integration into voice calls, framed by ASRP's BCI and dream-analysis interests.",
+   "entities": [
+    "mykhailo-kapustin",
+    "asrp-tech"
+   ],
+   "concepts": [
+    "Jambonz",
+    "voice AI",
+    "BCI",
+    "digital telepathy"
+   ],
+   "relations": [
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "is CTO and co-founder of",
+     "dst": "ASRP holding",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9",
+     "quote": "Chief Technical Officer (CTO) and co-founder of the transatlantic holding Advanced Scientific Research Projects",
+     "strength": "explicit"
+    },
+    {
+     "src": "ASRP",
+     "rel": "conducts research in",
+     "dst": "neurointerfaces (BCI) and dream analysis",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9",
+     "quote": "applied research in the field of artificial intelligence, neurointerfaces (BCI), and cognitive technologies, including dream analysis",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "ASRP states it does applied research in AI, BCI and cognitive technologies including dream analysis and modeling human perception.",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md",
+   "title": "What Are Dreams (Art of Dreaming course fragment)",
+   "kind": "article",
+   "date": "2020-11",
+   "summary": "Banchenko claims sleepers' right brain hemispheres link into a network in REM via 'biological communication systems', citing Wojciechowski and Soviet literature; precursor of dream-synchronisation idea.",
+   "entities": [
+    "denis-banchenko",
+    "pub-dream-synchronisation"
+   ],
+   "concepts": [
+    "biological communication systems",
+    "REM network",
+    "Art of Dreaming"
+   ],
+   "relations": [
+    {
+     "src": "pub-dream-synchronisation",
+     "rel": "has conceptual precursor in",
+     "dst": "What Are Dreams course fragment",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:7",
+     "quote": "объединяются по средствам систем биологической связи в единую сеть",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Active right hemispheres and subcortex of all sleepers in REM are united through biological communication systems into a single network (author's claim, unverified).",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:7"
+    }
+   ]
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md",
+   "title": "What Covid-19 Taught Me",
+   "kind": "article",
+   "date": "2020-10",
+   "summary": "Banchenko's personal account of the 2020 pandemic, home remedies and building online courses.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Covid-19",
+    "online courses"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md",
+   "title": "What Is the Cocoon (Art of Dreaming course fragment)",
+   "kind": "article",
+   "date": "2021-03",
+   "summary": "Banchenko explains the Cocoon concept in magic/occultism after Castaneda, from the Art of Dreaming first-gate course.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Cocoon",
+    "Art of Dreaming",
+    "Castaneda"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md",
+   "title": "When Everything Fell into Place",
+   "kind": "article",
+   "date": "2021-05",
+   "summary": "Banchenko's autobiographical story of finding a Russian translation of Castaneda's Art of Dreaming on a CD.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Castaneda",
+    "Art of Dreaming"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/content.en.md",
+   "title": "Why Am I So Complicated",
+   "kind": "article",
+   "date": "2020-09",
+   "summary": "Banchenko responds to critics that his writing is too complex, citing IQ decline research (Richard Lynn).",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Flynn effect reversal"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md",
+   "title": "Why Production Telephony Breaks Not on the API but on State Reconciliation",
+   "kind": "article",
+   "date": "",
+   "summary": "Engineering article on PBX/product state divergence in call-centre integrations; reapers and reconciliation. No ASRP naming.",
+   "entities": [],
+   "concepts": [
+    "PBX",
+    "state reconciliation",
+    "webhook"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md",
+   "title": "Why Would an Eagle Need Binoculars",
+   "kind": "article",
+   "date": "2020-11",
+   "summary": "Banchenko on relationships between 'People' and 'Mages' and how official science approached his Caste concept; interview cycle with a psychologist.",
+   "entities": [
+    "denis-banchenko"
+   ],
+   "concepts": [
+    "Caste",
+    "Family Union"
+   ],
+   "relations": [],
+   "claims": []
+  },
+  {
+   "path": "sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md",
+   "title": "You Have the Right",
+   "kind": "article",
+   "date": "2020-11",
+   "summary": "Banchenko recounts copyright registrations for his Tarot book and course (US Library of Congress TXu 2-122-428; Russian deposit 2019).",
+   "entities": [
+    "denis-banchenko",
+    "uspto-copyright-office"
+   ],
+   "concepts": [
+    "copyright registration",
+    "Tarot as Science"
+   ],
+   "relations": [
+    {
+     "src": "denis-banchenko",
+     "rel": "holds US copyright for",
+     "dst": "Short Course on Tarot Card Reading / Tarot as Science course",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:37",
+     "quote": "TXu 2–122–428 от 23 октября 2018 года",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "deposited copyright in Russia via",
+     "dst": "KOPIRUS",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:11",
+     "quote": "КОПИРУС за номером 019–007925 от 26 февраля 2019 года",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Banchenko registered text rights to his Tarot book/course in the US Library of Congress as TXu 2-122-428 on 23 Oct 2018.",
+     "evidence": "sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:37"
+    }
+   ]
+  }
+ ],
+ "new_entity_candidates": [
+  {
+   "name": "Nikolai Kozyrev",
+   "type": "theory-anchor",
+   "why": "Time-as-physical-medium work cited as theoretical root of ASRP temporal medicine",
+   "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55",
+   "mentions": 1
+  },
+  {
+   "name": "Ovsyannikova-Banchenko hypothesis (crystals/biological systems)",
+   "type": "publication",
+   "why": "Two-part 2026-01 hypothesis article, no existing pub slug",
+   "evidence": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:3",
+   "mentions": 2
+  },
+  {
+   "name": "Time as Medicine (ASRP biomedicine article)",
+   "type": "publication",
+   "why": "Public ASRP article tying hyperbolic fields to biological-time modulation",
+   "evidence": "sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:1",
+   "mentions": 1
+  },
+  {
+   "name": "Banchenko Tarot book/course copyright TXu 2-122-428",
+   "type": "patent",
+   "why": "Distinct US copyright registration of Banchenko, separate from Body Food TXu002116250",
+   "evidence": "sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:37",
+   "mentions": 1
+  },
+  {
+   "name": "Jambonz voice-AI article / Kapustin engineering articles",
+   "type": "publication",
+   "why": "CTO-authored 2025 technical articles (Jambonz, ADK, agent infrastructure) evidencing ASRP tech capability",
+   "evidence": "sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9",
+   "mentions": 3
+  }
+ ],
+ "cross_document_patterns": [
+  "Roughly 20 of 33 documents are Banchenko's esoteric/Tarot/Castaneda school articles that cross-link one another and promote his Udemy and Facebook/Medium offerings; none reference ASRP products.",
+  "Only the Time-as-Medicine article ties ASRP science to hyperbolic fields and Kozyrev/Chernobrov time hypotheses; the crystal hypothesis (Parts I-II) shares the Ovsyannikova team name but never mentions DAAT or products.",
+  "Kapustin-authored 2025 articles (ADK, agent infrastructure, Jambonz) show ASRP as AI-engineering/contract-capable and tie Arcanum12th.education to a course.",
+  "Jambonz article states ASRP does BCI and dream analysis, linking engineering CTO voice to dream-synchronisation research themes first sketched in Banchenko's Art of Dreaming fragments.",
+  "Electronics/RTOS/telephony explainers (I2C, RS latch, QNX, TRON, PBX) are generic technical content with no ASRP entity linkage."
+ ],
+ "gaps_or_conflicts": [
+  "Crystalline hypothesis docs are titled Ovsyannikova-Banchenko but body text names neither author nor DAAT/hyperbolic products; link to daat-crystal is only thematic.",
+  "Time-as-Medicine spells director as Valeria/Valeriya Ovsyannikova; entity slug uses Ovseannicova.",
+  "Several documents lack content.en.md (RU only), so EN-first pipelines miss about 13 docs of this half.",
+  "The Arcanum12th school articles claim magical efficacy; they conflict with the scientific framing of ASRP research documents."
+ ]
+}

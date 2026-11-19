@@ -1,4 +1,14 @@
+---
+title: "ASRP Second Memory — проектный бриф (исторический документ)"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # ASRP Second Memory — проектный бриф (исторический документ)
+
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md). Пути, счётчики и команды в `docs/` отражают состояние на момент проектирования: `.claude/skills/*` и `.claude/agents/*` удалены; команда инициализации субмодулей без `--checkout` не работает для `update=none`; реестры в [`07-research-hub.md`](07-research-hub.md), [`10-appendices.md`](10-appendices.md) заменены `materials/identifiers.md`.
 
 > ⚠️ **Статус: архив/rationale, не текущее состояние.** Память уже собрана (см. корневой
 > [`README.md`](../README.md)) — этот бриф зафиксирован на этапе проектирования (2026-07-07 → 2026-07-09)

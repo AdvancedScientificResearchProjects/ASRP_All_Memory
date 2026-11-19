@@ -57,10 +57,6 @@
 	path = sources/legal/grants
 	url = ../asrp.grants.git
 	update = none
-[submodule "sources/legal/data-dumps/documents"]
-	path = sources/legal/data-dumps/documents
-	url = ../documents.git
-	update = none
 [submodule "sources/legal/data-dumps/education-backup"]
 	path = sources/legal/data-dumps/education-backup
 	url = ../arcanum12th.education-backup.git

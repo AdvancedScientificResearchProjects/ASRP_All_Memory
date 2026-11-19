@@ -2,6 +2,7 @@
 title: "GMS — Global Mental System (Kazpatent)"
 type: patent
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[gms]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/identifiers.md` § Kazpatent / PCT и § US Copyright (номера, стадии, caveat h) · `materials/claims-ledger.md` (C1, C13) · первичка: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`
+
 ## Связи
 
 **Исходящие:**
@@ -21,6 +24,14 @@ updated: 2026-07-11
 
 **Входящие:**
 - [[asrp-too-pnir-kazakhstan]] --[owns]-->
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[gms-patent]] → *underpins product* → [[asrp-exchange]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:60`
+<!-- harvest:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

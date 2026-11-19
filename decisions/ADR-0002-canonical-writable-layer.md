@@ -5,7 +5,7 @@ type: moc
 lang: ru
 status: verified
 related: ["[[ADR-0001-second-memory-repository]]", "[[2026-07-10-liveness-audit]]", "[[2026-07-10-fable-review]]"]
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # ADR-0002 — Канонический writable-слой и производный граф
@@ -62,7 +62,7 @@ entity). При такой топологии стоимость записи (i
 
 **Phase 1 — миграция генерации на kumu (⏸️ OWNER-DECISION 2026-07-15: ОТЛОЖЕНА).**
 _Диагностика + готовый план исполнения: `investigations/2026-07-15-kumu-migration-readiness.md` +
-`-f3-prep.md` (4 upstream-бага localized, порядок Шаг0-3). Взять когда будет ёмкость на upstream-PR._
+`investigations/2026-07-15-f3-prep.md` (4 upstream-бага localized, порядок Шаг0-3). Взять когда будет ёмкость на upstream-PR._
 - `gen-entities.py` читает `sources/ecosystem-map/graph/asrp_kumu.json` напрямую (богаче seed:
   закрывает D4 «нет title_ru» и часть D3 «мёртвый status» бесплатно; убирает regex-парсинг и класс
   багов B3).

@@ -2,6 +2,7 @@
 title: "KZ 2025/1097.1 — Biophotonic Neurodiagnostic System"
 type: patent
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 ids: {kz_patent: "KZ 2025/1097.1"}
 related: ["[[asrp-too-pnir-kazakhstan]]", "[[inspira-x]]"]
@@ -15,6 +16,8 @@ updated: 2026-07-11
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/identifiers.md` § Kazpatent / PCT и § US Copyright (номера, стадии, caveat h) · `materials/claims-ledger.md` (C1, C13) · первичка: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`
+
 ## Связи
 
 **Исходящие:**
@@ -22,6 +25,30 @@ updated: 2026-07-11
 
 **Входящие:**
 - [[asrp-too-pnir-kazakhstan]] --[owns]-->
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[biophotonic-patent]] → *is connected to* → BCI / EEG diagnostics line — `sources/research-hub/README.md:393`
+- [[biophotonic-patent]] → *grounds* → BCI / neural-interface and EEG diagnostics line — `sources/research-hub/metadata.yaml:246`
+- [[biophotonic-patent]] → *complements* → [[inspira-x]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:62`
+- [[biophotonic-patent]] → *describes* → contactless neurodiagnostics — `sources/website-content/tech/pages/patents/content.en.md:40`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 14; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
+- `sources/press/README.md` (пресса) ×4
+- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+<!-- evidence:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

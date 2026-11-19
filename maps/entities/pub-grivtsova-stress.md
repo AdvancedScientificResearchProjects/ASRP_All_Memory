@@ -3,6 +3,7 @@ title: "Grivtsova stress diagnostics & management"
 title_ru: "Гривцова — диагностика и управление стрессом"
 type: publication
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 ids: {doi: "10.58372/2835-6276.1206", registry_url: "https://www.researchgate.net/publication/394039715"}
 related: ["[[denis-banchenko]]", "[[irina-grivtsova]]", "[[mykhailo-kapustin]]", "[[arcanum12th-education]]", "[[ivan-savelev]]"]
 status: verified
@@ -15,6 +16,8 @@ updated: 2026-07-13
 
 **Тип:** `publication` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/identifiers.md` § DOI публикаций · первичка: `sources/research-hub/README.md` (реестр) и `sources/research-hub/reports/<slug>/metadata.yaml` (авторы, журнал, даты)
+
 ## Связи
 
 **Исходящие:**
@@ -25,6 +28,40 @@ updated: 2026-07-13
 - [[irina-grivtsova]] --[first author]-->
 - [[mykhailo-kapustin]] --[co-author]-->
 - [[ivan-savelev]] --[co-author]-->
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 14 из 16; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[denis-banchenko]] → *is corresponding author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
+- [[irina-grivtsova]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
+- [[ivan-savelev]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
+- [[pub-grivtsova-stress]] → *was published in* → American Journal of Medical and Clinical Research & Reviews — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
+- [[pub-grivtsova-stress]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
+- [[pub-grivtsova-stress]] → *builds on* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
+- [[pub-grivtsova-stress]] → *cites* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p14`
+- [[pub-grivtsova-stress]] → *cites* → [[pub-banchenko-market]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p14`
+- [[pub-grivtsova-stress]] → *draws its sample from* → Stress Relief Center "Strategy" — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6`
+- [[pub-grivtsova-stress]] → *describes method* → EEG-to-audio conversion — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
+- [[pub-grivtsova-stress]] → *is deposited at* → [[osf]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:9`
+- [[irina-grivtsova]] → *is named co-author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:52`
+- [[pub-grivtsova-stress]] → *has DOI* → 10.58372/2835-6276.1206 — `sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:18`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 9; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×6
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-02-transcendental-state-transfer/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-07-alpha-range-indicators/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-08-brainwave-oscillation-frequency/metadata.yaml` (публикации и исследования) ×3
+<!-- evidence:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -5,7 +5,7 @@ type: moc
 lang: ru
 status: accepted
 related: ["[[ADR-0002-canonical-writable-layer]]", "[[ADR-0003-research-method]]"]
-updated: 2026-09-07
+updated: 2026-11-19
 ---
 
 # ADR-0004 — Модель доступа экосистемы
@@ -191,7 +191,7 @@ RS256 + JWKS на asrp.tech. Подписывает только asrp.tech, ос
    уже есть.
 
    Почему до, а не внутри: план Phase F предписывает своему кластеру 1 «ground FIRST» легаси-модель
-   `CmsRole`/`CmsDepartment` (`docs/production-readiness-plan.md` §Phase F) — ровно то, что этот ADR
+   `CmsRole`/`CmsDepartment` (`asrp-core/cores/arcanum12th-core/app/api/docs/production-readiness-plan.md` §Phase F) — ровно то, что этот ADR
    выбрасывает. Grounding-дисциплина, на которой держится весь порт, затащила бы `CmsRole` обратно.
    Сделав модель раньше, кластер 1 превращается из «grounding CmsRole» в «`cms_users` → grants».
 
@@ -221,7 +221,7 @@ RS256 + JWKS на asrp.tech. Подписывает только asrp.tech, ос
 ## Поправка 2026-09 (D3, D4, D5 — Unified Staff Panel program)
 
 **Статус:** добавлено 2026-09-07 в рамках Lane D3 (W0-G), реализация ADR-0004 amendment-draft.
-**Решение log:** `docs/plans/unified-staff-panel/00-decision-log.md` (D3 panel-kit exception, D4 token values, D5 partner track).
+**Решение log:** `asrp-core/docs/plans/unified-staff-panel/00-decision-log.md` (D3 panel-kit exception, D4 token values, D5 partner track).
 
 ### Инвариант 7 — дополнение: конкретные временные значения
 

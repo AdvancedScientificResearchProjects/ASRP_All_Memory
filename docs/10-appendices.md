@@ -1,4 +1,14 @@
+---
+title: "Приложения: URL/ID, стартовый скелет мозга"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # Приложения: URL/ID, стартовый скелет мозга
+
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md). Реестр идентификаторов здесь — до-коррекционный (UK «reinstatement», мёртвый OSF-DOI, старые номера патентов). Канон: `materials/identifiers.md`.
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
