@@ -58,7 +58,7 @@ asrp.memory/
 │   └── hub-drafts/               # 4 черновика связей экосистемы для study-хабов + README.md
 ├── investigations/               # процессные снимки — map→adversarial-verify, НЕ канон; статус каждого файла: investigations/README.md
 ├── docs/                         # исторический бриф проекта (README.md + 01..10), НЕ канон
-├── scripts/                      # 13 скриптов (все *.py): gen-index · gen-llms · gen-entities · gen-repositories · gen-material-links · lint · verify-freshness · link-harvest · apply-harvest · bump-submodules · coverage-manifest · submodule_walk
+├── scripts/                      # 14 скриптов (все *.py): gen-index · gen-llms · gen-entities · gen-repositories · gen-material-links · lint · verify-freshness · link-harvest · apply-harvest · bump-submodules · coverage-manifest · submodule_walk
 ├── .github/workflows/            # CI: regen, lint, bump-submodules, freshness (+ README.md)
 ├── .eval/                        # замер навигации: golden.json, run_eval.py, results/
 ├── graph/                        # ГЕНЕРИРУЕМЫЙ интерактивный граф памяти (index.html открывается с диска; README.md); приватный, не публикуется

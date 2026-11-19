@@ -25,9 +25,9 @@ updated: 2026-11-19
 ## Статус и хронология
 
 - Статус хаба: `status: built`, `mode: Content Hub`, last_updated 2026-07 — `sources/research-hub/journal/documents/metadata.yaml:16`–`:18`, `:89`.
-- Журнал назван «peer-reviewed» — `sources/research-hub/journal/documents/README.md:55`; независимых сведений о рецензировании (рецензенты, даты подачи/принятия) в репо нет; «ISSN не найден» — `sources/research-hub/journal/documents/README.md:261`.
+- Журнал назван «peer-reviewed» — `sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:55`; независимых сведений о рецензировании (рецензенты, даты подачи/принятия) в репо нет; «ISSN не найден» — `sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:261`.
 - Исходная БД: 9 строк, из них 2 опубликованные статьи и 7 черновиков-заглушек (`status: "todo"`, без DOI) — `sources/research-hub/journal/documents/metadata.yaml:22`–`:24`, `sources/research-hub/journal/documents/migration-skipped.md:5`.
-- Сверка с живым сайтом и public-graphql 2026-07-19: те же 2 статьи, 9 авторов — `sources/research-hub/journal/documents/README.md:92`–`:96`.
+- Сверка с живым сайтом и public-graphql 2026-07-19: те же 2 статьи, 9 авторов — `sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:92`–`:96`.
 - Статья 003 добавлена прямой SQL-вставкой в прод-БД 2026-07-19 (не через авторскую панель) — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:60`–`:63`.
 - Репо подключён к `asrp.research-hub` субмодулем `journal/documents` 2026-07-19 — `sources/research-hub/journal/documents/metadata.yaml:78`–`:82`.
 - 001: шапка «Clinical Study | Issue No. 1 | Sept. 13, 2025»; запись БД `publication_date: 2026-04-11` — `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5`, `sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:18`.
@@ -94,7 +94,7 @@ updated: 2026-11-19
 ## Ограничения и оговорки
 
 **Заявленные самим репо/статьями:**
-- Хаб — «not … an independent verification of its scientific claims» — `sources/research-hub/journal/documents/README.md:206`–`:208`.
+- Хаб — «not … an independent verification of its scientific claims» — `sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:206`–`:208`.
 - 003, этика: нет записей об одобрении этического комитета, информированном согласии доноров и протоколе биобезопасности — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:145`.
 - 003, конфликт интересов: авторы аффилированы с организацией, названной в статье правообладателем заявки KZ 2025/1095.1 (реестр: заявители — физлица); патент не выдан — `:149`.
 - 003: девять ограничений, включая малые выборки, псевдорепликацию, закрытость излучателя («independent reproduction by an external group … is precluded») и «scale gap» (наблюдаемые +83%/+55% на порядки выше допустимого радикально-парным механизмом ~10 ppm) — `:137`.
@@ -143,22 +143,22 @@ updated: 2026-11-19
 
 ## Доказано / заявлено
 
-> Глубокое чтение 2026-11-19, repo @`029ad605`. Префикс `J/` = `sources/research-hub/journal/`. Входные данные: `materials/harvest/deep/asrp-science-journal.json` (не канон).
+> Глубокое чтение 2026-11-19, repo @`029ad605`. Префикс `J/` = `sources/research-hub/journal/documents/`. Входные данные: `materials/harvest/deep/asrp-science-journal.json` (не канон).
 
 ASRP.science is ASRP's self-published journal; the repository mirrors its three DOI-registered articles (10.66082/asrp-2026-001 to -003): an uncontrolled pilot report on the Inspira-X breathing-biofeedback device (N=77), a theoretical and partly speculative article on reincarnation, and a combined report of preliminary experiments on a proprietary 'hyperbolic field' emitter in blood plasma, yeast and plants. Peer review is not documented, no raw data are included, and the authors themselves describe the experimental results as preliminary and not proof; the related Kazakh patent filing is an application, not a granted patent.
 
 ### Доказано (есть в репозитории)
 
-- ASRP publishes under its own Crossref DOI prefix. (`J/README.md:142`)
+- ASRP publishes under its own Crossref DOI prefix. (`J/archive/README_2026-11-19_pre-showcase.md:142`)
 - All three DOIs were checked against the Crossref REST API by the repo owners. (`J/documents/README.md:34`)
 - The journal DB is thin: 9 rows, 3 real articles, 7 'todo' placeholders (measured by the repo owners from a DB export). (`J/migration-skipped.md:5`)
-- Live site and public GraphQL matched the DB export at check time (2 articles, 9 authors) before 003 was inserted. (`J/README.md:98`)
+- Live site and public GraphQL matched the DB export at check time (2 articles, 9 authors) before 003 was inserted. (`J/archive/README_2026-11-19_pre-showcase.md:98`)
 - Article 003 itself documents its own negative/null results (CH19 morphology not confirmed; cycle 1 inverts; percipient at chance). (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:73`)
 - Article 003 reports that the one significant plasma detector does not survive multiplicity correction. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:53`)
 
 ### Заявлено, но не доказано
 
-- Journal is described as peer-reviewed; no review record exists in the repo. (`J/README.md:55`)
+- Journal is described as peer-reviewed; no review record exists in the repo. (`J/archive/README_2026-11-19_pre-showcase.md:55`)
 - 001 concludes statistically significant superiority over other breathing methods; no test, p-value or comparator protocol is given. (`J/documents/inspira-x/content.en.md:129`)
 - 001 claims the elderly effect is 'practically unattainable with other correction methods'; no comparison arm is described. (`J/documents/inspira-x/content.en.md:91`)
 - 002 explicitly concedes lack of empirical proof for reincarnation. (`J/documents/reincarnation-interdisciplinary-research/content.en.md:13`)
@@ -170,7 +170,7 @@ ASRP.science is ASRP's self-published journal; the repository mirrors its three 
 ### Статус сейчас
 
 - Repo status 'built', mode Content Hub, last updated July 2026. (`J/metadata.yaml:18`)
-- Disclaimer: repo is a mirror, not verification of the articles' scientific claims. (`J/README.md:208`)
+- Disclaimer: repo is a mirror, not verification of the articles' scientific claims. (`J/archive/README_2026-11-19_pre-showcase.md:208`)
 - 003 patent application is under examination; none granted. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:149`)
 - 003 plasma line: no ethics approval / consent / biosafety protocol on record. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:145`)
 - 002 issue number unresolved (PDF 'Issue No.2' vs site 'Issue 1 / Article 2'); pending editorial clarification. (`J/documents/reincarnation-interdisciplinary-research/metadata.yaml:14`)
@@ -193,8 +193,8 @@ ASRP.science is ASRP's self-published journal; the repository mirrors its three 
 - **Было:** Dossier treats 002 as having no empirical results and 003 as the empirical paper; no cross-article consistency check. → **В репозитории:** 002 (May 2026) says ASRP experiments observe 'empirical correlates' (plant germination dynamics, plasma reaction rates) of hyperbolic-field time modulation; 003 (June 2026) says its plant photos 'carry no evidential weight' and the plasma p-value fails correction. 002 also tells readers the pre-registered results 'will be published' - 003 is that publication. (`J/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p17`) → **Поправка:** Record 002 as overclaiming relative to 003; add forward link 002 -> 003 via OSF GWA9E.
 - **Было:** Dossier summary of 003 §6: plasma + yeast 'confirmed' vs §3 p-value not retained (noted); FBHFS 'applicant' = rights holder LLP. → **В репозитории:** 003 §2 literally says FBHFS is 'protected by patent' while §11 says application only; and the article names ASRP LLP (ТОО ПИНР) as rights holder, which conflicts with the owner ruling that applicants are individuals. Facts only, not resolved. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:27`) → **Поправка:** Dossier: quote both §2 and §11 wording; mark LLP-as-rights-holder as 'per article, conflicts with owner ruling 2026-11-19'.
 - **Было:** Dossier: 003 headline plasma numbers 78/65/41% listed as 'unblinded'. → **В репозитории:** The abstract opens with these unblinded figures; the paper's own method says the unblinded pass is subject to label priming, so the abstract's headline numbers are the weakest-evidence ones. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:13`) → **Поправка:** Add to dossier that the abstract headline rests on the unblinded pass; blinded best = Gemini 57.9% p=0.027, uncorrected.
-- **Было:** Hub README says 3 articles, Crossref-verified. → **В репозитории:** Hub README table still marks 003 as '⚠ not yet registered' and the Overview/status lines still say '2 migrated / 2 active articles'; metadata.yaml says migrated_documents_count 2 and crossref_verified true for 003. (`J/README.md:152`) → **Поправка:** Note the repo README is stale on 003 registration; trust metadata.yaml (Crossref-verified 2026-07-19).
-- **Было:** Dossier: 'peer-reviewed' label is unsupported; open question who reviewed. → **В репозитории:** Confirmed: README calls the journal peer-reviewed; the repo seed table calls 001/002 'self-published, ASRP Science'; Reincarnation's own text says ASRP.science is 'собственным каналом' (the authors' own channel). No reviewer/editor/dates anywhere. (`J/README.md:341`) → **Поправка:** Upgrade dossier wording: 'self-published; peer review undocumented' (answer to its open question: nothing in repo).
+- **Было:** Hub README says 3 articles, Crossref-verified. → **В репозитории:** Hub README table still marks 003 as '⚠ not yet registered' and the Overview/status lines still say '2 migrated / 2 active articles'; metadata.yaml says migrated_documents_count 2 and crossref_verified true for 003. (`J/archive/README_2026-11-19_pre-showcase.md:152`) → **Поправка:** Note the repo README is stale on 003 registration; trust metadata.yaml (Crossref-verified 2026-07-19).
+- **Было:** Dossier: 'peer-reviewed' label is unsupported; open question who reviewed. → **В репозитории:** Confirmed: README calls the journal peer-reviewed; the repo seed table calls 001/002 'self-published, ASRP Science'; Reincarnation's own text says ASRP.science is 'собственным каналом' (the authors' own channel). No reviewer/editor/dates anywhere. (`J/archive/README_2026-11-19_pre-showcase.md:341`) → **Поправка:** Upgrade dossier wording: 'self-published; peer review undocumented' (answer to its open question: nothing in repo).
 - **Было:** Dossier lists plants as [[hyperbolic-plants]]/[[hyperbolic-agricultural]] without noting the plant RCT status. → **В репозитории:** All 13 cells of the planned RCT (protocol v8.3, 6 crops, 8 substrates) are empty; the only dated comparison is a single replicate with mould on the control and unspecified channel. (`J/documents/chrono-regulatory-hyperbolic-field/content.en.md:117`) → **Поправка:** State in hyperbolic-agricultural/plants pages that no randomized plant comparison exists (per 003).
 
 
@@ -204,8 +204,8 @@ ASRP.science is ASRP's self-published journal; the repository mirrors its three 
 - Память: `maps/publication-lineage.md:32` — 002 «текст локально недоступен», «entity нет», обоснований «—». Репо: есть аннотация EN/RU, 7 авторов, дата 2026-05-17, тип «Theoretical Article» (`sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/README.md:18`–`:20`).
 - Память: `materials/identifiers.md:118` — 002 упоминается «только в `sources/research-hub/README.md`», отсюда отложенное создание entity. Репо даёт точное название и авторов — препятствие снято.
 - Память: `materials/identifiers.md` и `maps/publication-lineage.md` не знают статью 003 (DOI 10.66082/asrp-2026-003). Репо: «Active, published, DOI-bearing articles | 3» (`sources/research-hub/journal/documents/documents/README.md:21`).
-- Память: `maps/publication-lineage.md:61` — «Работы 8–9 изданы под собственным Crossref-префиксом … не независимая валидация». Репо: журнал назван «peer-reviewed» (`sources/research-hub/journal/documents/README.md:55`), но тут же — дисклеймер об отсутствии независимой верификации (`:206`); противоречия по существу нет, но ярлык «peer-reviewed» в репо ничем не подкреплён.
-- Память: `maps/overview.md:93` — ASRP.science «рецензируемый журнал». Репо добавляет полное название «ASRP Journal of Ontology & Complex Systems» и то, что БД журнала «genuinely thin»: 3 статьи + 7 заглушек (`sources/research-hub/journal/documents/README.md:62`).
+- Память: `maps/publication-lineage.md:61` — «Работы 8–9 изданы под собственным Crossref-префиксом … не независимая валидация». Репо: журнал назван «peer-reviewed» (`sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:55`), но тут же — дисклеймер об отсутствии независимой верификации (`:206`); противоречия по существу нет, но ярлык «peer-reviewed» в репо ничем не подкреплён.
+- Память: `maps/overview.md:93` — ASRP.science «рецензируемый журнал». Репо добавляет полное название «ASRP Journal of Ontology & Complex Systems» и то, что БД журнала «genuinely thin»: 3 статьи + 7 заглушек (`sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:62`).
 - Память: `maps/publication-lineage.md:31` — 001 датирована «2026». Репо: шапка «Sept. 13, 2025», БД 2026-04-11 (`sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5`).
 - Память: `materials/identifiers.md:61` — название 001 «Inspira-X clinical validation». Репо: Crossref-сверенное название «Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback» (`sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:1`, `:29`).
 

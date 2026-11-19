@@ -22,7 +22,7 @@ updated: 2026-11-19
 
 ## Суть
 
-Репозиторий — многотрековый хаб, документирующий Global Forecasting System (GFS): систему ASRP, которая, по описанию, анализирует сны и биосенсорные данные для прогноза социальных, геополитических и экономических событий (B2G/B2B) и позиционируется как конкурент BlackRock Aladdin (`sources/research-hub/studies/global-forecasting-system/README.md:62`). Это не эксперимент с участниками, а исследование «системы как объекта»: публикации и патент (Трек 1), продукт и хакатон-билд (Трек 2), нарративный пайплайн данных (Трек 3) и сплошная сверка «нарратив vs код vs прод» по всей организации (Трек 4, 2026-08-11). Треки 1–3 написаны по вторичному data-pack и графу памяти; только Трек 4 читает код и живые серверы, и он сужает или опровергает ряд утверждений первых трёх треков. Итог Трека 4 в одной фразе репозитория: «GFS is real, substantial, and currently unreachable» (`sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:26`).
+Репозиторий — многотрековый хаб, документирующий Global Forecasting System (GFS): систему ASRP, которая, по описанию, анализирует сны и биосенсорные данные для прогноза социальных, геополитических и экономических событий (B2G/B2B) и позиционируется как конкурент BlackRock Aladdin (`sources/research-hub/studies/global-forecasting-system/archive/README_2026-11-19_pre-showcase.md:62`). Это не эксперимент с участниками, а исследование «системы как объекта»: публикации и патент (Трек 1), продукт и хакатон-билд (Трек 2), нарративный пайплайн данных (Трек 3) и сплошная сверка «нарратив vs код vs прод» по всей организации (Трек 4, 2026-08-11). Треки 1–3 написаны по вторичному data-pack и графу памяти; только Трек 4 читает код и живые серверы, и он сужает или опровергает ряд утверждений первых трёх треков. Итог Трека 4 в одной фразе репозитория: «GFS is real, substantial, and currently unreachable» (`sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:26`).
 
 ## Статус и хронология
 
@@ -36,7 +36,7 @@ updated: 2026-11-19
 - 2025-10-14 — v1.0.0 «Production»; v2.0.0 — план Q4 2025 – Q3 2026 — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/version-history.md:25`, `:41`.
 - 2025-11-08 — переподача как KZ 412106 (2025/1096.1) с приоритетом от отозванной заявки; статус «pending, not granted», кабинет Kazpatent 2026-07-14: «Экспертиза по существу» — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33`.
 - 2026-07-10 — дата сбора data-pack и аудита Треков 1–3 — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/QA_REVIEW.md:57`.
-- 2026-08-06 — созданы приватные репозитории `gfs-*`; в тот же день публичный путь `/gfs-api` выключен в `410 Gone` как security-fix — `sources/research-hub/studies/global-forecasting-system/README.md:68`, `sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:264-267`.
+- 2026-08-06 — созданы приватные репозитории `gfs-*`; в тот же день публичный путь `/gfs-api` выключен в `410 Gone` как security-fix — `sources/research-hub/studies/global-forecasting-system/archive/README_2026-11-19_pre-showcase.md:68`, `sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:264-267`.
 - 2026-08-11 — дата живой проверки Трека 4 — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:16`.
 - 2026-11-17 — в репозиторий добавлена запись питча с хакатона — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:43`.
 - Команда исследования: Банченко (директор программы), Савельев, Капустин (CTO), Змиенко, Громыко — `sources/research-hub/studies/global-forecasting-system/metadata.yaml:128-153`. Продуктовая команда шире (Овсянникова, Биловоденко, Сепехри, Гривцова, Крылюк) — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/team-roles.md:13-22`.
@@ -44,8 +44,8 @@ updated: 2026-11-19
 
 ## Дизайн и протокол
 
-- Формат: track-hub из четырёх треков — `sources/research-hub/studies/global-forecasting-system/README.md:96-101`.
-- Трек 4 — «адверсариальная трёхслойная реконсиляция»: 220 репозиториев, 12 коллизий имён, 11 вызывающих, 8 развилок владельцу, 10 кластеров + 4 адверсариальных прохода; все четыре прохода вернули «partially refuted» или «narrowed» — `sources/research-hub/studies/global-forecasting-system/README.md:166`, `:180-184`.
+- Формат: track-hub из четырёх треков — `sources/research-hub/studies/global-forecasting-system/archive/README_2026-11-19_pre-showcase.md:96-101`.
+- Трек 4 — «адверсариальная трёхслойная реконсиляция»: 220 репозиториев, 12 коллизий имён, 11 вызывающих, 8 развилок владельцу, 10 кластеров + 4 адверсариальных прохода; все четыре прохода вернули «partially refuted» или «narrowed» — `sources/research-hub/studies/global-forecasting-system/archive/README_2026-11-19_pre-showcase.md:166`, `:180-184`.
 - Методология прогноза по Paper 2 (Stage 1–4): Dream Diary → внешний поток (новости + котировки) → Event Diary → Kapustin Markers Algorithm (сопоставление сущностей сна с событиями, similarity index) — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:14-17`.
 - Архитектура по нарративу (страница продукта): 5 проходов Event Extraction → Sphere Classification → NAICS Mapping → News Analysis → Prediction Verification, плюс FAISS-поиск похожих снов и окна GDELT — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:23-31`.
 - Архитектура по коду (Трек 4): `gfs-model` (Python/FastAPI) — движок; `gfs-api` (NestJS BFF) — пользователи, ключи, планы; `gfs-website` (Nuxt 3); `gfs-mcp`; `gfs-infrastructure` — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:22-26`.
@@ -60,7 +60,7 @@ updated: 2026-11-19
 - Заявлены, но в разреженном клоне отсутствуют: Mermaid-диаграммы `diagrams/*.mmd`, граф `graph/global-forecasting-system-study_kumu.json` (`sources/research-hub/studies/global-forecasting-system/metadata.yaml:159`), видео питча `product-and-build/media/gfs-hackathon-pitch-theta-eurocon.mp4` (`sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:43`).
 - PDF статей в репозитории нет: вместо `raw/` — указатели на страницы журналов — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:3`.
 - Сырые дампы habr/medium/страницы продукта помечены TODO — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:11`.
-- Кода GFS в репозитории нет; код лежит в приватных `gfs-*` (`sources/research-hub/studies/global-forecasting-system/README.md:68`).
+- Кода GFS в репозитории нет; код лежит в приватных `gfs-*` (`sources/research-hub/studies/global-forecasting-system/archive/README_2026-11-19_pre-showcase.md:68`).
 - Питч-дек (Techstars / Founder Catalyst 2026) в репозитории отсутствует; он лишь упомянут как несверенный черновик памяти — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:112`.
 - По проду: Postgres с 809 МБ живых данных — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:25`; прогнозы на asrp.tech — статический закоммиченный JSON без вызова GFS — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:29`.
 
@@ -92,7 +92,7 @@ updated: 2026-11-19
 - Отсутствие биосенсорного кода может объясняться запретом биоданных в git — оговорка самого репозитория — `sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:436-437`.
 - Внутренние несоответствия (найдено при чтении):
   - «working product with a live API» (`sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:13`) против «no route that can execute a GFS forecast» (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:70`).
-  - «5-pass» (`sources/research-hub/studies/global-forecasting-system/README.md:129`) против «no single honest number exists» (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:109`).
+  - «5-pass» (`sources/research-hub/studies/global-forecasting-system/archive/README_2026-11-19_pre-showcase.md:129`) против «no single honest number exists» (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:109`).
   - «до 3 событий» (`sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:23`) против дефолта 10 в коде (`sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:60`).
   - Держатель патента «ASRP LLP» остался в `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/kapusta-rating-mechanism.md:19`, `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/MASTER_pipeline.md:50`, `sources/research-hub/studies/global-forecasting-system/analysis/cross-track-synthesis.md:78`, хотя `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32` называет заявителями трёх физлиц.
   - Разбивка 158 снов (86 + 34 + 16) даёт 136 — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:36`.
@@ -124,7 +124,7 @@ updated: 2026-11-19
 
 ## Доказано / заявлено
 
-> Глубокое чтение 2026-11-19, repo @`46b165a`; указатель `sources/research-hub` → `b7817f8f`. Префикс `S/` = `sources/research-hub/studies/global-forecasting-system/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @46b165a»). Входные данные: `materials/harvest/deep/global-forecasting-system.json` (не канон).
+> Глубокое чтение 2026-11-19, repo @`46b165a`. Префикс `S/` = `sources/research-hub/studies/global-forecasting-system/`. Входные данные: `materials/harvest/deep/global-forecasting-system.json` (не канон).
 
 The Global Forecasting System Study is a private, multi-track research hub that documents an ASRP system which, by its own description, turns dream narratives into event forecasts checked against news. It records the published papers, a pending patent application and the product history, and separates what is claimed from what code and live servers showed on 2026-08-11: a real forecasting engine, but no reachable analysis route and no implementation of the wider economic design. No accuracy of forecasts is established, and the papers' mechanism hypotheses are unreplicated.
 
@@ -146,8 +146,8 @@ The Global Forecasting System Study is a private, multi-track research hub that 
 ### Заявлено, но не доказано
 
 - A 'versioned, working product with a live API' (Track 2 master); contradicted for the product plane by the 2026-08-11 live check. (`S/product-and-build/analysis/MASTER_product.md:13`)
-- Dreams plus biosensor data feed the forecasts (README); no biosensor path exists in code. (`S/README.md:62`)
-- Positioning as a competitor to BlackRock's Aladdin: a positioning statement, no comparison evidence in the repo. (`S/README.md:62`)
+- Dreams plus biosensor data feed the forecasts (README); no biosensor path exists in code. (`S/archive/README_2026-11-19_pre-showcase.md:62`)
+- Positioning as a competitor to BlackRock's Aladdin: a positioning statement, no comparison evidence in the repo. (`S/archive/README_2026-11-19_pre-showcase.md:62`)
 - Accuracy-to-credit feedback loop (the patent mechanism): described, not implemented anywhere. (`S/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:54`)
 - Paper 2 claims dream-to-event intervals cluster near Fibonacci numbers; published, not independently replicated. (`S/methodology-papers/analysis/paper-jjr-forecasting.md:35`)
 - Paper 2 states that dream/market correlation 'has been demonstrated'; the study's own source note says the printed tables do not support it. (`S/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:134`)
@@ -159,7 +159,7 @@ The Global Forecasting System Study is a private, multi-track research hub that 
 
 ### Статус сейчас
 
-- Repository status is ACTIVE (README header table). (`S/README.md:13`)
+- Repository status is ACTIVE (README header table). (`S/archive/README_2026-11-19_pre-showcase.md:13`)
 - Patent application KZ 2025/1096.1 is pending, not granted (Kazpatent cabinet 2026-07-14: examination on the merits). (`S/methodology-papers/catalog/identifiers.md:33`)
 - Owner decisions about the existing systems are queued, not made (8 forks). (`S/ecosystem-reconciliation/NEXT.md:22`)
 - Design step (reproduction of the concept) started 2026-08-12; it records decisions to build, not results. (`S/ecosystem-reconciliation/NEXT.md:23`)
@@ -173,10 +173,10 @@ The Global Forecasting System Study is a private, multi-track research hub that 
 Только связи с цитатой; цель существует в памяти.
 
 - [[valeria-ovseannicova]] — упоминает: one of three patent applicants (`S/methodology-papers/catalog/identifiers.md:32`: «Ovseannicova V.A., Banchenko D.Y., Kapustin M.M.»)
-- [[hyperbolic-blood-plasma]] — упоминает: sibling hyperbolic-field study, linked in ecosystem table (`S/README.md:298`: «Hyperbolic Field Blood Plasma Study / Исследование плазмы крови»)
-- [[hyperbolic-agricultural]] — упоминает: sibling hyperbolic-field study, linked in ecosystem table (`S/README.md:299`: «Hyperbolic Field Agricultural Study / Сельскохозяйственное исследование»)
-- [[axionetic-art]] — упоминает: ASRP.art repo linked; holds the Kapusta Token spec per Track 4 (`S/README.md:300`: «Искусство и сознание | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)»)
-- [[asrp-drift]] — упоминает: portfolio table row: ASRP.drift patent (`S/README.md:315`: «| **ASRP.drift / ПНИР.дрифт** | KZ 413554 | [View / Просмотр]»)
+- [[hyperbolic-blood-plasma]] — упоминает: sibling hyperbolic-field study, linked in ecosystem table (`S/archive/README_2026-11-19_pre-showcase.md:298`: «Hyperbolic Field Blood Plasma Study / Исследование плазмы крови»)
+- [[hyperbolic-agricultural]] — упоминает: sibling hyperbolic-field study, linked in ecosystem table (`S/archive/README_2026-11-19_pre-showcase.md:299`: «Hyperbolic Field Agricultural Study / Сельскохозяйственное исследование»)
+- [[axionetic-art]] — упоминает: ASRP.art repo linked; holds the Kapusta Token spec per Track 4 (`S/archive/README_2026-11-19_pre-showcase.md:300`: «Искусство и сознание | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)»)
+- [[asrp-drift]] — упоминает: portfolio table row: ASRP.drift patent (`S/archive/README_2026-11-19_pre-showcase.md:315`: «| **ASRP.drift / ПНИР.дрифт** | KZ 413554 | [View / Просмотр]»)
 
 ### Поправки глубокого чтения
 
@@ -189,7 +189,7 @@ The Global Forecasting System Study is a private, multi-track research hub that 
 - **Было:** Memory's maps/overview.md lists GFS as 'Active' without qualification. → **В репозитории:** Repo status is 'Active' but Track 4 found the product plane unreachable since 2026-08-06; the owner confirmed the API down on 2026-11-19 (memory log, not in this repo). (`S/analysis/gfs-gms-ecosystem-map.md:26`) → **Поправка:** Qualify 'Active' in memory's overview: engine real, product endpoint down.
 - **Было:** (Reverse gap) The study says canon 'has not absorbed' the 2026-08-06 cutover. → **В репозитории:** Track 4 text: canon has not absorbed either the cutover or the consumer breakage (state of 2026-08-11); memory's rnd.md and claims-ledger C9-C14 have since absorbed it. (`S/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:68`) → **Поправка:** Add a dated note in the repo's MASTER_reconciliation that this row is stale; do not edit raw/.
 - **Было:** Dossier C11: memory writes '+N per dream publication' for the Kapusta balance. → **В репозитории:** Repo: '+1 per dream posted', minus N for AI interpretation/images. (`S/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53`) → **Поправка:** Align the claims-ledger wording with '+1 per dream posted'.
-- **Было:** Dossier lists patent holder 'ASRP LLP' only as a leftover in a few repo files. → **В репозитории:** The Russian half of the root README still says 'Держатель — ASRP ТОО ПНИР' while its English half and identifiers.md say applicants are three individuals. (`S/README.md:319`) → **Поправка:** Correct the RU sentence in the repo (showcase pages already state the individual applicants); keep the old README in archive/.
+- **Было:** Dossier lists patent holder 'ASRP LLP' only as a leftover in a few repo files. → **В репозитории:** The Russian half of the root README still says 'Держатель — ASRP ТОО ПНИР' while its English half and identifiers.md say applicants are three individuals. (`S/archive/README_2026-11-19_pre-showcase.md:319`) → **Поправка:** Correct the RU sentence in the repo (showcase pages already state the individual applicants); keep the old README in archive/.
 
 
 ## Расхождения с памятью

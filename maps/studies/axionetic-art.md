@@ -19,12 +19,12 @@ updated: 2026-11-19
 > **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
 
 ## Суть
-Репозиторий — спецификация и аудит (не рабочая платформа) проекта ASRP.art: предложенной исследовательско-реестровой платформы, которая регистрирует произведения искусства и проверяет гипотезу: может ли произведение вызывать у независимых зрителей частичное воспроизведение измеримых параметров состояния сознания создателя (`sources/research-hub/studies/axionetic-art/README.md:14-28`). Проверка разделена на Вопрос A (воспроизводимый артефакт-специфичный ответ зрителя против контролей) и Вопрос B (ассоциация создатель—зритель, только после A) (`README.md:89-98`). Вокруг этого описаны паспорт произведения, слой доказательств, рыночная аналитика и опциональный маркетплейс/NFT. Репозиторий прямо называет гипотезу «unvalidated research hypothesis» и подчёркивает, что нулевые и неподтверждённые исходы — валидные результаты (`README.md:25,34`). Эмпирических данных, одобрения этики и пререгистрации нет.
+Репозиторий — спецификация и аудит (не рабочая платформа) проекта ASRP.art: предложенной исследовательско-реестровой платформы, которая регистрирует произведения искусства и проверяет гипотезу: может ли произведение вызывать у независимых зрителей частичное воспроизведение измеримых параметров состояния сознания создателя (`sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:14-28`). Проверка разделена на Вопрос A (воспроизводимый артефакт-специфичный ответ зрителя против контролей) и Вопрос B (ассоциация создатель—зритель, только после A) (`archive/README_2026-11-19_pre-showcase.md:89-98`). Вокруг этого описаны паспорт произведения, слой доказательств, рыночная аналитика и опциональный маркетплейс/NFT. Репозиторий прямо называет гипотезу «unvalidated research hypothesis» и подчёркивает, что нулевые и неподтверждённые исходы — валидные результаты (`archive/README_2026-11-19_pre-showcase.md:25,34`). Эмпирических данных, одобрения этики и пререгистрации нет.
 
 ## Статус и хронология
-- Статус README: «Specification + Audit»; версия ТЗ 0.1-spec, «SPECIFIED (production requirements are not implemented)» — `sources/research-hub/studies/axionetic-art/README.md:7,40-41`.
-- Зрелость: аппаратура/анализ биосигналов PLANNED, исследования людей BLOCKED (этика, заморозка протокола, пригодность устройств), паспорт/реестр SPECIFIED, NFT PLANNED (optional) — `README.md:77-85`.
-- Фаза II (документация/форензика) завершена, идёт Фаза III (канонизация, навигация, рынок); «Last reviewed: October 2026» — `README.md:208-212,230`.
+- Статус README: «Specification + Audit»; версия ТЗ 0.1-spec, «SPECIFIED (production requirements are not implemented)» — `sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:7,40-41`.
+- Зрелость: аппаратура/анализ биосигналов PLANNED, исследования людей BLOCKED (этика, заморозка протокола, пригодность устройств), паспорт/реестр SPECIFIED, NFT PLANNED (optional) — `archive/README_2026-11-19_pre-showcase.md:77-85`.
+- Фаза II (документация/форензика) завершена, идёт Фаза III (канонизация, навигация, рынок); «Last reviewed: October 2026» — `archive/README_2026-11-19_pre-showcase.md:208-212,230`.
 - Раннейшая найденная запись концепта: 2020-03-22, Telegra.ph «АРТЕФАКТЫ…», автор не подтверждён, «metaphysical framing; not scientific evidence» — `docs/patents/PATENT_TIMELINE.md:16,41`.
 - Публикации-основание: Moscow Economic Journal №8, 2023; «Russian Gallery XXI Century» 6/2024; J Invest Bank Finance Vol 3, 2025; ASRP Technological Review (BCI) — год не разрешён (PDF 2025-01-12 vs метка 2026, OQ-022) — `PATENT_TIMELINE.md:17-20,58`; `docs/governance/OPEN_QUESTIONS.md:32`.
 - Патентная цепочка (из первички репозитория патентов, клон проверен 2026-10-04): KZ 2024/0998.1 (KZ 327274) подана 2024-11-18 → deemed withdrawn 2025-03-14 (ст. 22(3)); KZ 2025/0592.1 (KZ 380648) подана 2025-06-20; PCT/KZ2026/000010 (PCT 412362) подана 2026-03-07 → deemed withdrawn 2026-05-12 (PCT ст. 14(3)) — `docs/patents/ASRP_ART_PATENT_FAMILY.md:7,13-15`.
@@ -50,18 +50,18 @@ updated: 2026-11-19
 - Слепота/контроли/остановка: без optional stopping; нулевые результаты публикуются — `ASRPART-EXP-001.md:44-46`; `EXPERT_PANEL_VALIDATION_PROTOCOL.md:52-54`.
 
 ## Данные и артефакты
-- В репо (текстовые): документация EN/RU, реестровые описания, аудиты. 275 текстовых файлов, ~215k слов; `data/`, `schemas/`, `tools/`, `raw_data/` в sparse-клоне ОТСУТСТВУЮТ (в README упоминаются `data/registries/PATENT_REGISTRY.csv`, `SCIENTIFIC_REFERENCES.csv` (21 запись, Crossref-verified 2026-10-04), `PROJECT_STATUS.csv`, `MARKET_METRICS.csv`) — `README.md:63,87,149,157`.
-- «Raw evidence corpus (8 files, SHA-256 recorded) is not published in Git pending rights/consent review» — `README.md:216-217`. Это не нейроданные, а материалы вроде PDF публикаций/кейноута/каталога — `docs/patents/PATENT_TIMELINE.md:42-43,57,64`.
+- В репо (текстовые): документация EN/RU, реестровые описания, аудиты. 275 текстовых файлов, ~215k слов; `data/`, `schemas/`, `tools/`, `raw_data/` в sparse-клоне ОТСУТСТВУЮТ (в README упоминаются `data/registries/PATENT_REGISTRY.csv`, `SCIENTIFIC_REFERENCES.csv` (21 запись, Crossref-verified 2026-10-04), `PROJECT_STATUS.csv`, `MARKET_METRICS.csv`) — `archive/README_2026-11-19_pre-showcase.md:63,87,149,157`.
+- «Raw evidence corpus (8 files, SHA-256 recorded) is not published in Git pending rights/consent review» — `archive/README_2026-11-19_pre-showcase.md:216-217`. Это не нейроданные, а материалы вроде PDF публикаций/кейноута/каталога — `docs/patents/PATENT_TIMELINE.md:42-43,57,64`.
 - Нейро/биосигнальных данных, результатов измерений, участников нет нигде: паспортные примеры синтетические — `docs/product/PASSPORT_EXAMPLES.md:7-9`.
 - База научных ссылок (`docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md`): помечена «[LEGACY DOCUMENT] … entries require independent bibliographic verification», версия 1.0.0 от 23.03.2026 — `:3,13`. Разделы: Banchenko Market (DOI 10.55186/2413046X_2023_8_8_414, :39), GMS&GFS (J Invest Bank Finance 3(1), 2025, DOI «Pending», :57-66,332), BCI-обзор (30+ устройств, :86-110), осознанные сновидения (LaBerge 2000, Voss 2009, Banchenko Algorithm DOI 10.15761/JBN.1000134 :149, Raduga 2022), сознание (Penrose–Hameroff 2014, Tononi 2008, «Kaplan 2024» = YouTube-подкаст, без DOI :206-212), блокчейн/NFT (IP-NFTs, Tonnissen 2020), арт-рынок (Art Market Report 2023, Hiscox). Правило: каждое произведение на ASRP.art «must reference» 4 источника — Banchenko Market, GMS&GFS, Neurointerface Review, Banchenko Algorithm — `:314-320`.
 - Приложения: ORCID пяти авторов (Banchenko и др.) — публичные авторские идентификаторы — `:334-342`.
-- Рыночный слой: Art Basel & UBS 2026: рынок 2025 $59.6B, дилеры $34.8B, аукционы $20.7B, online $9.2B, 41.5M сделок — `README.md:164-166`.
+- Рыночный слой: Art Basel & UBS 2026: рынок 2025 $59.6B, дилеры $34.8B, аукционы $20.7B, online $9.2B, 41.5M сделок — `archive/README_2026-11-19_pre-showcase.md:164-166`.
 
 ## Результаты — как заявлено в репозитории
 Экспериментальных результатов НЕТ. Перечень того, что заявлено, и в каком статусе:
-- Платформа не реализована; «bounded local synthetic registry/demo» существует для разработки — `README.md:41,63` — измерено: нет; статус кода (план/спецификация).
-- 50 канонических требований (22 группы, 17 legacy-отображений) — `README.md:43` — спецификация (план).
-- Слои науки L0–L6: L0–L1 «supported by literature»; L2–L3 «partial»; L4 «not established»; L5 «unvalidated» — `README.md:138-146` — интерпретация/оценка литературы, не ASRP-данные.
+- Платформа не реализована; «bounded local synthetic registry/demo» существует для разработки — `archive/README_2026-11-19_pre-showcase.md:41,63` — измерено: нет; статус кода (план/спецификация).
+- 50 канонических требований (22 группы, 17 legacy-отображений) — `archive/README_2026-11-19_pre-showcase.md:43` — спецификация (план).
+- Слои науки L0–L6: L0–L1 «supported by literature»; L2–L3 «partial»; L4 «not established»; L5 «unvalidated» — `archive/README_2026-11-19_pre-showcase.md:138-146` — интерпретация/оценка литературы, не ASRP-данные.
 - Чек претензий: «Neurodata → objective value» — «NOT SUPPORTED — excluded from MVP»; «State-of-consciousness transfer» — «NOT CLAIMED as fact»; «Patent covers the system» — «Uncertain» — `docs/executive/EXECUTIVE_SUMMARY.md:18-20` — оценка репозитория.
 - «Viewer responses may relate to creator-state features» — [RESEARCH HYPOTHESIS], «No study results verified» — `docs/science/CLAIMS_EVIDENCE_MATRIX.md:14`.
 - Skeptic review: «No ASRP empirical data, device-validation evidence, ethics approval, preregistration, independent replication» — `reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md:22` — измерено (аудит).
@@ -71,7 +71,7 @@ updated: 2026-11-19
 - Экономика — сценарии, «Nothing here is a forecast» — `docs/business/ECONOMIC_MODEL.md:7-9`. Рыночные цифры $59.6B и др. — верифицированные внешние факты (Art Basel/UBS), не ASRP-результат.
 
 ## Ограничения и оговорки
-- Репо само называет гипотезу unvalidated; «response similarity is not evidence of reproduction of a state of consciousness» — `README.md:30-34`.
+- Репо само называет гипотезу unvalidated; «response similarity is not evidence of reproduction of a state of consciousness» — `archive/README_2026-11-19_pre-showcase.md:30-34`.
 - Общий стимул сам порождает межсубъектное сходство; «transfer» литературой не поддерживается — `reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md:12`.
 - Один артворк/создатель не поддерживает широких выводов; артворки, а не участники, ограничивают вывод — `SCIENTIFIC_SKEPTIC_REVIEW.md:10`; `EXPERT_PANEL_VALIDATION_PROTOCOL.md:25-30`.
 - Биофотонный канал физически несогласован как заявлено: естественный свет лежит внутри полосы 450–650 нм (OQ-026) — `BIOPHOTONIC_NEUROINTERFACE.md:18-27`.
@@ -84,7 +84,7 @@ updated: 2026-11-19
 
 ## Связи с экосистемой ASRP
 - [[axionetic-patent]] — покрывает проект; цепочка 2024/0998.1 (KZ 327274, withdrawn) → 2025/0592.1 (KZ 380648, substantive exam) → PCT/KZ2026/000010 (PCT 412362, withdrawn) — `docs/patents/ASRP_ART_PATENT_FAMILY.md:13-15`.
-- [[asrp-too-pnir-kazakhstan]] — организация-заявитель и плательщик пошлин, BIN ***REMOVED*** — `docs/patents/PATENT_TIMELINE.md:53`; `README.md:223`.
+- [[asrp-too-pnir-kazakhstan]] — организация-заявитель и плательщик пошлин, BIN ***REMOVED*** — `docs/patents/PATENT_TIMELINE.md:53`; `archive/README_2026-11-19_pre-showcase.md:223`.
 - [[gms]] — GMS/GFS-статья 2025 как «technical architecture» и обязательная ссылка для каждого произведения — `docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:57,318`. Понятия «Mental Object» и «SPR» в репозитории не встречаются.
 - [[pub-gms-gfs-whitepaper]] — упомянута как публикация J Invest Bank Finance 3(1) 2025; DOI «Pending» — `SCIENTIFIC_REFERENCES_DATABASE.md:57-66,332`.
 - [[pub-lucid-dreaming-induction]] — «Banchenko Algorithm» 2023, DOI 10.15761/JBN.1000134, «Induction methodology», обязательная ссылка — `docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:141-149,320`.
@@ -104,16 +104,16 @@ updated: 2026-11-19
 
 ## Доказано / заявлено
 
-> Глубокое чтение 2026-11-19, repo @`a9c37f2e`; указатель `sources/research-hub` → `27761e51`. Префикс `S/` = `sources/research-hub/studies/axionetic-art/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @a9c37f2e»). Входные данные: `materials/harvest/deep/axionetic-art.json` (не канон).
+> Глубокое чтение 2026-11-19, repo @`a9c37f2e`. Префикс `S/` = `sources/research-hub/studies/axionetic-art/`. Входные данные: `materials/harvest/deep/axionetic-art.json` (не канон).
 
 ASRP.art is a specification and audit repository for a proposed art-registry and research platform that would test, under preregistered controls, whether artworks evoke reproducible viewer responses and whether these relate to measurable creator-state features. The hypothesis is unvalidated: there is no experimental data, ethics approval or preregistration, and only a synthetic-only local registry demo exists as code. Related Kazakhstan patent applications (filed by individual applicants) are at mixed stages: one in substantive examination, two deemed withdrawn; none is a granted patent.
 
 ### Доказано (есть в репозитории)
 
-- Repo itself calls the hypothesis unvalidated (`S/README.md:25`)
-- Repo states null/confounded outcomes are valid findings (`S/README.md:34`)
+- Repo itself calls the hypothesis unvalidated (`S/archive/README_2026-11-19_pre-showcase.md:25`)
+- Repo states null/confounded outcomes are valid findings (`S/archive/README_2026-11-19_pre-showcase.md:34`)
 - Independent skeptic review: no ASRP empirical data, ethics approval, preregistration or replication (`S/reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md:22`)
-- A bounded synthetic local registry demo exists (code, not a production platform) (`S/README.md:41`)
+- A bounded synthetic local registry demo exists (code, not a production platform) (`S/archive/README_2026-11-19_pre-showcase.md:41`)
 - Registry code is synthetic-only (`S/src/asrp_art_app/service.py:1`)
 - Demo service runs as synthetic-only (`S/src/asrp_art_app/__main__.py:31`)
 - Passport examples are placeholders, not real artist data or results (`S/docs/product/PASSPORT_EXAMPLES.md:7`)
@@ -123,7 +123,7 @@ ASRP.art is a specification and audit repository for a proposed art-registry and
 - PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (Art. 14(3)) (`S/docs/patents/ASRP_ART_PATENT_FAMILY.md:15`)
 - Registry applicants of the KZ applications are individuals, not the company (`S/data/registries/PATENT_REGISTRY.csv:2`)
 - A filing is not evidence the claimed effect is true or granted (`S/docs/science/CLAIMS_EVIDENCE_MATRIX.md:7`)
-- 2025 market total $59.6B etc. are verified external facts (Art Basel & UBS 2026), not ASRP results (`S/README.md:177`)
+- 2025 market total $59.6B etc. are verified external facts (Art Basel & UBS 2026), not ASRP results (`S/archive/README_2026-11-19_pre-showcase.md:177`)
 - Scientific registry has 21 Crossref-verified references (row count 21 confirmed) (`S/data/registries/PROJECT_STATUS.csv:8`)
 - Four publication PDFs are archived with SHA-256 (`S/data/registries/PUBLICATION_ARCHIVE.csv:3`)
 - Earliest located related record is an unattributed 2020 Telegra.ph text, metaphysical framing (`S/docs/patents/PATENT_TIMELINE.md:41`)
@@ -146,15 +146,15 @@ ASRP.art is a specification and audit repository for a proposed art-registry and
 
 ### Статус сейчас
 
-- Repo status badge: Specification + Audit (`S/README.md:7`)
-- Human research BLOCKED (ethics, protocol freeze, device feasibility) (`S/README.md:81`)
+- Repo status badge: Specification + Audit (`S/archive/README_2026-11-19_pre-showcase.md:7`)
+- Human research BLOCKED (ethics, protocol freeze, device feasibility) (`S/archive/README_2026-11-19_pre-showcase.md:81`)
 - Human-research readiness: no ethics approval, no protocol freeze (`S/data/registries/PROJECT_STATUS.csv:25`)
-- Patent position partially verified; counsel review required (`S/README.md:83`)
-- Raw evidence corpus (8 files) kept out of Git pending rights/consent review (`S/README.md:216`)
+- Patent position partially verified; counsel review required (`S/archive/README_2026-11-19_pre-showcase.md:83`)
+- Raw evidence corpus (8 files) kept out of Git pending rights/consent review (`S/archive/README_2026-11-19_pre-showcase.md:216`)
 - Platform: 54 of 55 unit tests pass in clean snapshot on macOS (1 lock test fails: test_single_writer_lock_blocks_second_owner) (`S/tests/unit/test_codex_host_runner.py:133`)
 - Many founder/counsel decisions still open (OQ-023..OQ-053) (`S/docs/governance/OPEN_QUESTIONS.md:33`)
 - Presentation video is a concept illustration, not recordings of a working system (`S/assets/video/README.md:7`)
-- README says last reviewed October 2026; main HEAD adds video 2026-11-17 (`S/README.md:230`)
+- README says last reviewed October 2026; main HEAD adds video 2026-11-17 (`S/archive/README_2026-11-19_pre-showcase.md:230`)
 
 ### Связи по глубокому чтению
 
@@ -167,8 +167,8 @@ ASRP.art is a specification and audit repository for a proposed art-registry and
 
 Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
 
-- **Было:** Dossier: data/, schemas/, tools/, src/ are ABSENT (sparse clone); platform not implemented; 275 text files read. → **В репозитории:** Main has 412 tracked files incl. 17 data CSVs + 8 market CSVs, 2 JSON schemas + 12 examples, tools/ (27 scripts), automation/, src/asrp_art_app (stdlib HTTP+SQLite synthetic registry), 55 tests. Platform production NOT implemented, but a synthetic demo is code. (`S/README.md:41`) → **Поправка:** Rewrite 'Данные и артефакты' and 'Результаты': add synthetic demo + schemas validated (2 valid/12 invalid examples) + registries; keep 'no empirical data'.
-- **Было:** Dossier: raw_data/ absent; 'results: no data anywhere'. → **В репозитории:** Registries now readable: RAW_OBJECT_REGISTRY 9 rows (9 object ids incl. one byte-identical duplicate pair = 8 unique files, matches README), PUBLICATION_ARCHIVE 4 PDFs hashed, SCIENTIFIC_REFERENCES 21 rows, PATENT_REGISTRY 5 rows, MARKET_METRICS 33 rows, REQUIREMENTS_REGISTRY 50 rows. (`S/README.md:216`) → **Поправка:** Note 9 ids = 8 unique files (Fregat duplicate pair); cite registry counts.
+- **Было:** Dossier: data/, schemas/, tools/, src/ are ABSENT (sparse clone); platform not implemented; 275 text files read. → **В репозитории:** Main has 412 tracked files incl. 17 data CSVs + 8 market CSVs, 2 JSON schemas + 12 examples, tools/ (27 scripts), automation/, src/asrp_art_app (stdlib HTTP+SQLite synthetic registry), 55 tests. Platform production NOT implemented, but a synthetic demo is code. (`S/archive/README_2026-11-19_pre-showcase.md:41`) → **Поправка:** Rewrite 'Данные и артефакты' and 'Результаты': add synthetic demo + schemas validated (2 valid/12 invalid examples) + registries; keep 'no empirical data'.
+- **Было:** Dossier: raw_data/ absent; 'results: no data anywhere'. → **В репозитории:** Registries now readable: RAW_OBJECT_REGISTRY 9 rows (9 object ids incl. one byte-identical duplicate pair = 8 unique files, matches README), PUBLICATION_ARCHIVE 4 PDFs hashed, SCIENTIFIC_REFERENCES 21 rows, PATENT_REGISTRY 5 rows, MARKET_METRICS 33 rows, REQUIREMENTS_REGISTRY 50 rows. (`S/archive/README_2026-11-19_pre-showcase.md:216`) → **Поправка:** Note 9 ids = 8 unique files (Fregat duplicate pair); cite registry counts.
 - **Было:** Dossier: Rebis mentioned 0 times in repo (EN/RU text). → **В репозитории:** Rebis appears once, inside the 2026 BCI review PDF (a device in the survey list), nowhere in text; Neiry appears 19x in that PDF and in NEUROINTERFACE_REGISTRY.csv. Still no partnership documented. (`S/data/registries/ECOSYSTEM_DEPENDENCIES.csv:8`) → **Поправка:** Say 'Rebis only as a surveyed device inside BCI review PDF; no partner role'; keep Neiry as vendor-only.
 - **Было:** Dossier: 'Платформа... Neiry measures viewer impact' (memory entity) → **В репозитории:** Repo: no measurements of any viewer exist; Neiry only 'Native' device row in legacy TECHNICAL_SPECIFICATION and INT-001 'Integrate Neiry SDK' Todo. (`S/TECHNICAL_SPECIFICATION.md:191`) → **Поправка:** Downgrade memory entity asrp-art Neiry statement to 'planned device, integration Todo'.
 - **Было:** Dossier: 'Фаза III идёт' / status as of Oct 2026 only. → **В репозитории:** Main HEAD a9c37f2 (2026-11-17) adds a 1920x1080 80s presentation video via Git LFS (pointer only locally, 44,312,270 bytes) with README EN/RU stating it is a concept illustration; origin/author 'TO VERIFY'. Dossier does not mention the video. 143 commits since 2026-03-23. (`S/assets/video/README.md:7`) → **Поправка:** Add video + 143-commit/Nov-2026 timeline to dossier.

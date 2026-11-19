@@ -12,13 +12,13 @@ updated: 2026-11-19
 
 **Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/FIGURES.md)
 
-> Смысловой слой (draft, не канон). Досье: [studies/hyperbolic-emitter-programs](../studies/hyperbolic-emitter-programs.md). `S/` = `sources/research-hub/studies/hyperbolic-emitter-programs/`. **Строки `S/…` проверены по origin/main `1f792b2`, не по закреплённому пину `dbfce0e`** (на пине нет `LICENSE.md` и `RAW_DATA/`); указатель субмодуля не менялся.
+> Смысловой слой (draft, не канон). Досье: [studies/hyperbolic-emitter-programs](../studies/hyperbolic-emitter-programs.md). `S/` = `sources/research-hub/studies/hyperbolic-emitter-programs/`. Строки `S/…` сверены с текущим `main`; цитаты README — по прежней редакции `S/archive/README_2026-11-19_pre-showcase.md`.
 
 ## Зачем
-Репо — каталог аудиофайлов-«программ» (MP3/M4A), которые проигрываются через «эмиттер гиперболического поля», плюс архив «сырых» измеренных космических сигналов как входной материал (`S/README.md:7`–`8`). Программы организованы по Древу Сефирот: 22 канала = 22 пути = номера арканов таро (`S/README.md:37`–`38`). Зачем в ASRP: номера каналов 17/19/21 из этого каталога названы в исследованиях плазмы, дрожжей и растений, а протокол DAAT опирается на программу эмиттера (стадия A требует файла CH21).
+Репо — каталог аудиофайлов-«программ» (MP3/M4A), которые проигрываются через «эмиттер гиперболического поля», плюс архив «сырых» измеренных космических сигналов как входной материал (`S/archive/README_2026-11-19_pre-showcase.md:7`–`8`). Программы организованы по Древу Сефирот: 22 канала = 22 пути = номера арканов таро (`S/archive/README_2026-11-19_pre-showcase.md:37`–`38`). Зачем в ASRP: номера каналов 17/19/21 из этого каталога названы в исследованиях плазмы, дрожжей и растений, а протокол DAAT опирается на программу эмиттера (стадия A требует файла CH21).
 
 ## Что доказано
-- По README: 8 активных слотов программ и 35 зарезервированных (43 = 22 пути + 11 узлов + 7 чакр + 3 открытых), 138 аудиофайлов — счёт каталога, самоотчёт, не пересчитывался (`S/README.md:125`–`130`).
+- По README: 8 активных слотов программ и 35 зарезервированных (43 = 22 пути + 11 узлов + 7 чакр + 3 открытых), 138 аудиофайлов — счёт каталога, самоотчёт, не пересчитывался (`S/archive/README_2026-11-19_pre-showcase.md:125`–`130`).
 - По README каталога: канал 17 — 88 mp3 (1 ч 08 мин); каналы 14 и 19 — по одному файлу (1 ч 12 мин / 1 ч 13 мин); только 3 из 22 путей имеют аудио; DAAT-1 (9 файлов) — единственная активная сефира (`S/CHANNELS/README.md:36`, `S/docs/TREE_OF_SEPHIROT.md:54`).
 - Принцип «22 канала = 22 пути = арканы», по тексту README, — схема именования и порядка, а не физический параметр (`S/docs/TREE_OF_SEPHIROT.md:14`).
 - Каталог приводит sha256 флагманского файла `sun_sonification.wav` (`S/docs/CATALOG.md:63`); сам файл в клоне отсутствует, воспроизводимость суммы здесь не проверялась.
@@ -26,7 +26,7 @@ updated: 2026-11-19
 - Лицензия проприетарная, отказывается от медицинского применения и эффективности и не даёт патентных прав (`S/LICENSE.md:40`).
 
 ## Что заявлено, но не доказано
-- Конвейер RAW_DATA → математическое преобразование → «солнечные/планетарные» каналы → программы → эмиттер заявлен; кода, параметров и результата преобразования в репо нет (диаграмма и описание конвейера: `S/README.md:101`–`117`).
+- Конвейер RAW_DATA → математическое преобразование → «солнечные/планетарные» каналы → программы → эмиттер заявлен; кода, параметров и результата преобразования в репо нет (диаграмма и описание конвейера: `S/archive/README_2026-11-19_pre-showcase.md:101`–`117`).
 - Преобразование явно «pending», но 8 программ уже есть; их происхождение (например, `audiotarot014.mp3`, `19channel.mp3`) не документировано (`S/RAW_DATA/WORK_LOG.md:39`).
 - Эмиттер нигде в репо не описан — ни железа, ни интерфейса, ни прошивки (`S/docs/PLAYBACK_GUIDE.md:13`); протокол сессий упомянут, но отсутствует.
 - Adam Kadmon «нормализует все программы» — процедуры нет (`S/REFERENCE_FIELDS/ADAM_KADMON/README.md:13`); применение p-мод Солнца как «спектрального алфавита» — без эксперимента (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/README.md:52`).

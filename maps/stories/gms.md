@@ -15,10 +15,10 @@ updated: 2026-11-19
 > Смысловой слой (draft, не канон). Досье: [studies/gms](../studies/gms.md). `S/` = `sources/research-hub/studies/gms/`.
 
 ## Зачем
-GMS описан как «мета-кластер для синхронизации когнитивных процессов»: слой экосистемы, который объединяет научные, образовательные и творческие проекты через токенизацию состояний сознания («Mental Objects») (`S/README.md:54`–`58`). Это идея-«крыша» whitepaper 2025 (`10.33140/JIBF.03.01.03`), в которой GFS назван подпроектом GMS, а ASRP.exchange — биржей прав на Mental Objects ([publication-lineage](../publication-lineage.md), строка 6). Репо — плоское чтение whitepaper и страницы продукта.
+GMS описан как «мета-кластер для синхронизации когнитивных процессов»: слой экосистемы, который объединяет научные, образовательные и творческие проекты через токенизацию состояний сознания («Mental Objects») (`S/archive/README_2026-11-19_pre-showcase.md:54`–`58`). Это идея-«крыша» whitepaper 2025 (`10.33140/JIBF.03.01.03`), в которой GFS назван подпроектом GMS, а ASRP.exchange — биржей прав на Mental Objects ([publication-lineage](../publication-lineage.md), строка 6). Репо — плоское чтение whitepaper и страницы продукта.
 
 ## Что доказано
-- Кода, API, датасета GMS в репо нет: markdown, mmd, png (`S/README.md:87`).
+- Кода, API, датасета GMS в репо нет: markdown, mmd, png (`S/archive/README_2026-11-19_pre-showcase.md:87`).
 - Заголовок whitepaper записан дословно и сверен с PDF p.1 (`S/analysis/whitepaper-figures.md:29`).
 - Fig. 4: при «хранении» процесс заканчивается, права передаются только на ветке «продажа» (PDF p.14); Fig. 5: ASRP.exchange инициирует передачу прав от создателя к покупателю (PDF p.15) (`S/analysis/whitepaper-figures.md:130`, `:160`).
 - Репо не заявляет номер заявки Kazpatent для GMS: `patent.connected: false`, номер не подтверждён (`S/metadata.yaml:19`).
@@ -26,8 +26,8 @@ GMS описан как «мета-кластер для синхронизац�
 - Кода GMS-дизайна (Mental Object, QRL, слой прав) не найдено поиском Трека 4 GFS по организации (абсентное утверждение, не доказательство отсутствия) (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/QA_REVIEW.md:92`).
 
 ## Что заявлено, но не доказано
-- Общий правообладатель GMS и GFS — ТОО (`S/README.md:61`): по реестру ТОО — адрес и плательщик, заявители — физлица; решение владельца — не писать, что патенты принадлежат компании.
-- У GFS «версионируемый живой API» (`S/README.md:88`) — сравнение, не проверено; живая проверка GFS говорит обратное ([GFS](global-forecasting-system.md); владелец: API не работает).
+- Общий правообладатель GMS и GFS — ТОО (`S/archive/README_2026-11-19_pre-showcase.md:61`): по реестру ТОО — адрес и плательщик, заявители — физлица; решение владельца — не писать, что патенты принадлежат компании.
+- У GFS «версионируемый живой API» (`S/archive/README_2026-11-19_pre-showcase.md:88`) — сравнение, не проверено; живая проверка GFS говорит обратное ([GFS](global-forecasting-system.md); владелец: API не работает).
 - Статус продукта «Active 2023–2026» (`S/analysis/MASTER_gms-ecosystem.md:115`) — по странице продукта; метаданные репо — «Preliminary», сайт — «Development» (три ярлыка, claims-ledger).
 - Что Kapusta.money работает на QRL — whitepaper говорит «основана на QRL» (p.13), но кода нет (C25: unbacked; C14).
 
