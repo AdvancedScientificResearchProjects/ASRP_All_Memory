@@ -9,7 +9,7 @@ updated: 2026-11-20
 # Banchenko dream research
 
 ## What it is
-A three-track study of lucid dreaming and dream synchronisation, published as three articles. Track 2 is the one real dataset;
+A three-track study of lucid dreaming and dream synchronisation, published as three articles [f:banchenko-dream-research.s-drm-3]. Track 2 is the one real dataset;
 the rest is method description and literature. The study repo is a showcase, not a data store.
 
 ## How it came to be

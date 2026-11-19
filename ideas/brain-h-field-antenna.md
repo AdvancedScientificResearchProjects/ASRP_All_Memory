@@ -16,7 +16,7 @@ line touches the hyperbolic-field direction in a document.
 ## How it came to be
 Listed with three other mechanism hypotheses (Gaia, simulation, multidimensional consciousness) in the GFS methodology
 papers; a plain-language source on hyperbolic fields is the 2025 Pavlov interview in ASRP media
-[f:era-2023-dream-publications.media-chronology].
+[f:asrp-media.hyperbolic-fields-2025-03-12].
 
 ## Built on
 - [[hyperbolic-field-theory]] (hypothesis) [f:hyperbolic-field-theory.definition].

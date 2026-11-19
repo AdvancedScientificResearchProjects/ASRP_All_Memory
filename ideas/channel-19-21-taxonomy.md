@@ -18,7 +18,7 @@ Defined as a classification inside the plasma study; the yeast study explicitly 
 - (hypothesis) [[hyperbolic-field-theory]]: T+/T0/T- <-> 19/0/21 is not written in any file.
 
 ## Leads to
-[[hyperbolic-saccharomyces]] (CH17 result), [[hyperbolic-agricultural]] (channels as treatment bins), [[hyperbolic-daat-crystal]] (DAAT-1 at the crossing of paths 15 and 17, a naming convention).
+[[hyperbolic-saccharomyces]] (CH17 result), [[hyperbolic-agricultural]] (channels as treatment bins), [[hyperbolic-daat-crystal]] (DAAT-1 at the crossing of paths 15 and 17, a naming convention [f:hyperbolic-emitter-programs.daat1-crossing-paths-15-17]).
 
 ## Honest status
 - **Proven:** the labels exist and are used; slots are mostly empty [f:hyperbolic-emitter-programs.s-emp-1].

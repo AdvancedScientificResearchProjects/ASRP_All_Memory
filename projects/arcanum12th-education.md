@@ -56,4 +56,4 @@ and course repositories prepared outside the platform. It is the education half 
 
 ## How to say it outside
 "The school's catalogue has 14 courses, several still in preparation" [f:arcanum12th-education.catalogue-14-courses]. Not:
-250K students, 1 800 courses, 1.2M students [f:arcanum12th-education.landing-counters-refuted].
+250K students, 1 800 courses [f:arcanum12th-education.landing-counters-refuted], 1.2M students [f:arcanum12th-education.instructor-block-counters-refuted].

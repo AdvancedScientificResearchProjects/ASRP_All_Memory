@@ -19,7 +19,7 @@ updated: 2026-11-20
 A KZ logo trademark and a KZ media licence also exist [f:asrp-trademark-kz-94456.logo-mark], [f:kz-media-license.number]. A Moldovan address is a presence location only [f:legal-entities.moldova-not-an-entity].
 
 ## How it came to be
-The LLC (2017) was the first vehicle [f:asrp-llc-florida.founded]; the UK entity followed within days and lapsed in 2019; the KZ LLP (2024) was set up in Baikonur and became the address for Kazpatent filings. The ecosystem map explains this as founder-residency and corporate-law constraints, naming the three co-founders as beneficial owners [f:legal-entities.ubo-disclaimer-stated]; this is the project's own statement.
+The LLC (2017) was the first vehicle [f:asrp-llc-florida.founded]; the UK entity followed within days and lapsed in 2019 [f:asrp-uk-entity.dissolved]; the KZ LLP (2024) [f:asrp-too-pnir-kazakhstan.registered-2024] was set up in Baikonur and became the address for Kazpatent filings. The ecosystem map explains this as founder-residency and corporate-law constraints, naming the three co-founders as beneficial owners [f:legal-entities.ubo-disclaimer-stated]; this is the project's own statement.
 
 ## Built on
 - [[asrp-llc-florida]], [[asrp-too-pnir-kazakhstan]], [[asrp-uk-entity]], founders [[denis-banchenko]], [[mykhailo-kapustin]], [[valeria-ovseannicova]].

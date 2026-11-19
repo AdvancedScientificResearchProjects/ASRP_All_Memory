@@ -19,7 +19,7 @@ Founder and CEO of ASRP [f:denis-banchenko.role-founder-ceo]; one title conflict
 - In the one paid contract in the registry he was the self-employed party [f:neiry-referral-contract-2024.executed-paid].
 
 ## Built on
-- The 2018 copyrights and 2020 course practice [f:copyright-txu002114560.registration].
+- The 2018 copyrights [f:copyright-txu002114560.registration] [f:body-food-system.us-copyright-2018-09-08] [f:banchenko-tarot-copyright.us-copyright-2018-10-23] and the 2020 course practice [f:era-2020-school.first-gates-course-2020].
 
 ## Leads to
 - Directions: `directions/consciousness-dreams.md`, `directions/school-media-journal.md`, `directions/business-ip.md`; company picture `company.md`.

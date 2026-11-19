@@ -25,7 +25,7 @@ Filed 2025-11-08 per the office letter [f:fbhfs-patent.filed-2025-11-08], ahead 
 - **Proven:** filing, formal examination, applicants as individuals.
 - **Not granted;** an expected grant date is the applicants' estimate, not an office decision.
 - **Open:** whether the stage moved after 2026-07-14 [f:fbhfs-patent.stage]; scope wording differs between repos [f:hyperbolic-platform.oq-plt-3]; "holder = company" wording in repos [f:hyperbolic-platform.oq-plt-2]; a green "Patent" badge on repos shows an application number [f:hyperbolic-emitter-generator.patent-badge].
-- Never write "company patent", never say "granted"; KZ 37070 is a different, unconfirmed record.
+- Never write "company patent", never say "granted"; KZ 37070 is a different, unconfirmed record [f:body-food-patent.readme-patent-numbers-unverified].
 
 ## How to say it outside
 "A patent application for a hyperbolic-field generation system is pending at Kazpatent (No. 2025/1095.1; examination on the merits). Applicants are the inventors as individuals. No patent has been granted, and the application does not itself support the research results."

@@ -54,3 +54,17 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
+- id: prp-happiness-formula-course.copyright-years-2025-2026
+  claim: 'The PRP course README carries the notice "(c) 2025-2026 ASRP" and describes an autonomous multi-agent pipeline that built
+    the course.'
+  status: stated
+  source: ext/prp-happiness-formula-course/README.md:5
+  also:
+  - ext/prp-happiness-formula-course/README.md:38
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal draft course; the README gives 2025-2026 as its years and says an agent pipeline built it.
+  say_ru: Внутренний черновик курса; в README указаны 2025-2026 годы и сборка конвейером агентов.
+  supersedes: null
+  origin: fill:pagefix

@@ -12,7 +12,7 @@ updated: 2026-11-20
 part of the public catalogue. This card gives identity and status only; no medical content is recorded here.
 
 ## How it came to be
-Built in 2025-26 with an agent pipeline, as its README says; the repo title ("Happiness Formula") and the course
+Built in 2025-26 with an agent pipeline, as its README says [f:prp-happiness-formula-course.copyright-years-2025-2026]; the repo title ("Happiness Formula") and the course
 title in `course.yaml` differ [f:prp-happiness-formula-course.course-card-status]. A third-party clinician is credited
 as methodological foundation [f:prp-happiness-formula-course.course-external-author].
 

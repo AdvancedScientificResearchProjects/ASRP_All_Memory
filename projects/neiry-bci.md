@@ -25,7 +25,7 @@ to feed Arcanum12 and ASRP.art; partner apps run only on other systems [f:neiry-
 ## Honest status
 - Proven: code version differs from what the agent instructions say [f:neiry-bci.version-mismatch].
 - Stated: BLE pairing still blocked at the last recorded state [f:neiry-bci.blocked-pairing].
-- Open: whether a stable live EEG session has since been reached; not documented after the 2026-08 snapshot.
+- Open: whether a stable live EEG session has since been reached; not documented after the 2026-08 snapshot [f:neiry-bci.blocked-pairing].
 
 ## How to say it outside
 "ASRP is developing its own Linux driver for a partner EEG headband; work in progress." Do not imply a working neurointerface; partner binaries are not public.

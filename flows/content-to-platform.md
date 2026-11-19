@@ -34,7 +34,7 @@ articles automatically [f:content-to-platform.editorial-agents-intent].
 - Course upload, blocked on the owner fork [f:arcanum12th-education.n10-fork-open].
 
 ## Honest status
-Proven: past sync of 110 articles. Open: tooling, live sync, production use of editorial agents.
+Proven: past sync of 110 articles [f:content-to-platform.api-sync-110]. Open: tooling, live sync, production use of editorial agents.
 
 ## How to say it outside
 "Articles are prepared in a workspace and published to the platform"; do not describe an automated publishing system

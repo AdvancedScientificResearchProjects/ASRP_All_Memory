@@ -11,7 +11,7 @@ updated: 2026-11-20
 **What it is.** A public-facing repository of 13 detail pages (funding, legal entities, research and IP, track record, outreach and others) plus a graph and a whitepaper. Every page carries the note "as of 2026-Q2, stated by the project" and ends with an evidence table [f:asrp-ecosystem-map.claims-vs-evidence-count]. Treat it as the company's pitch, not as a register.
 
 ## How it came to be
-Written in 2026 as the outward story for investors and partners, and checked by its own authors on 2026-11-17: 121 evidence rows are still marked NOT VERIFIED [f:asrp-ecosystem-map.claims-vs-evidence-count]. Its patent, entity and money statements come from the same seed as the investor overview (hypothesis, weak link to [[investor-package]]).
+Written as the outward story for investors and partners (dated as of 2026-Q2 by its own note): 121 evidence rows are still marked NOT VERIFIED [f:asrp-ecosystem-map.claims-vs-evidence-count]. Its patent, entity and money statements come from the same seed as the investor overview (hypothesis, weak link to [[investor-package]]).
 
 ## Claims against facts
 | Map says | Facts say |

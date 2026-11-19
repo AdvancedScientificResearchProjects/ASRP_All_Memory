@@ -11,7 +11,7 @@ updated: 2026-11-20
 **What it is.** A bilingual knowledge base on hypercomplex numbers, Finsler geometry (chiefly the Berwald-Moor metric) and the hypothesised H-field, with a machine-readable layer that ASRP mathematics agents use to analyse emitter drawings and photos [f:hypercomplex-hyperbolic-math.what-it-is]. It is the first link of the [[hyperbolic-field]] chain.
 
 ## How it came to be
-Three borrowed sources: the Kokarev-Pavlov book, a mirror of the hypercomplex-numbers journal site (conferences 2004-2019), and independent articles [f:hypercomplex-hyperbolic-math.sources]. ASRP's own work is the card layer on top: counts in the repo's self-report [f:hypercomplex-hyperbolic-math.size]. The repo is dated November 2026; the mathematics itself predates ASRP. Why this theory and not another is not documented.
+Three borrowed sources: the Kokarev-Pavlov book, a mirror of the hypercomplex-numbers journal site (conferences 2004-2019), and independent articles [f:hypercomplex-hyperbolic-math.sources] [f:hypercomplex-hyperbolic-math.conferences-2004-2019]. ASRP's own work is the card layer on top: counts in the repo's self-report [f:hypercomplex-hyperbolic-math.size]. The repo is dated November 2026; the mathematics itself predates ASRP. Why this theory and not another is not documented.
 
 ## Built on
 - [[kokarev-pavlov-book]] (strong); the journal mirror and articles (strong, same source line).

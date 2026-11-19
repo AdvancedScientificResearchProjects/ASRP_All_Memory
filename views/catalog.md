@@ -316,7 +316,7 @@
 | `gfs` | [GFS — Global Forecasting System](../projects/gfs.md) | 22 | unknown |
 | `gms` | [Global Mental System (GMS)](../projects/gms.md) | 13 | unknown |
 | `grants-and-programs` | [Grants, accelerators and investor screenings](../projects/grants-and-programs.md) | 4 | active |
-| `hyperbolic-emitter-programs` | [Hyperbolic Field Emitter Programs](../projects/hyperbolic-emitter-programs.md) | 12 | unknown |
+| `hyperbolic-emitter-programs` | [Hyperbolic Field Emitter Programs](../projects/hyperbolic-emitter-programs.md) | 13 | unknown |
 | `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study | 1 | unknown |
 | `hyperbolic-plants` | Hyperbolic Field Plants Study | 1 | unknown |
 | `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../projects/hyperbolic-agricultural.md) | 21 | unknown |
@@ -372,7 +372,7 @@
 | `investor-package` | [Investor package (asrp.investor-package)](../projects/investor-package.md) | 7 | active |
 | `kokarev-pavlov-book` | Kokarev S.S., Pavlov D.G. - Geometry and Physics of Two-Dimensional Algebras (2022-2024) | 0 | active |
 | `ref-laberge-2000-lucid-dreaming` | LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000 | 1 | active |
-| `prp-happiness-formula-course` | [PRP course (draft, internal)](../projects/prp-happiness-formula-course.md) | 4 | dormant |
+| `prp-happiness-formula-course` | [PRP course (draft, internal)](../projects/prp-happiness-formula-course.md) | 5 | dormant |
 | `pub-reincarnation` | Reincarnation as an Object of Interdisciplinary Research | 2 | unknown |
 | `pub-lucid-dreaming-induction` | Research on methods of inducing lucid dreaming (Banchenko Algorithm) | 5 | unknown |
 | `school` | School articles — material links | 0 | unknown |
