@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-exchange]]", "[[kapusta-money]]", "[[gfs-patent]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-forecasting-banchenko-technology]]", "[[government-contracts]]", "[[theta-hackathon-berlin]]", "[[astanahub-digital-bridge-2025]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # GFS — Global Forecasting System
 
-**Что:** Dream + biosensor analysis → forecasts (B2G/B2B)
+**Что:** Dream analysis → forecasts (B2G/B2B); биосенсорный вход – [дизайн]. ⚠️ [факт] код принимает только текст сна; с 2026-08-06 `/gfs-api` выключен (410), у живого API нет ни одного analyze/forecast-маршрута – работает биллинговая плоскость без продуктовой (claims-ledger C9, C10); победа на хакатоне не подтверждена (C12). Источник: `maps/studies/global-forecasting-system.md`; `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

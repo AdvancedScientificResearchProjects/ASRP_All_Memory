@@ -13,7 +13,7 @@ updated: 2026-11-19
 
 **Метаданные:** jurisdiction=Kazakhstan · Baikonur · registry=https://kyc.kz/search/bin/***REMOVED***
 
-**Что:** 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN ***REMOVED***, Baikonur, 27 Jan 2024) holds the patent portfolio. ⚠️ **Canon-fix 2026-07-13:** ранее значилось «8 patents (6 Kazpatent + PCT 412362 + biophotonic + ASRP.art)» — внутренне ошибочно: biophotonic УЖЕ одна из 6 Kazpatent-заявок, ASRP.art = Axionetic (уже с PCT). Корректный счёт: **7 KZ-заявок (FBHFS, Inspira-X, GFS, Biophotonic, Axionetic, ASRP.drift, Body Food) + 1 PCT (412362, к Axionetic)** = 7 KZ + 1 PCT. «8» появилось из двойного счёта. См. `materials/identifiers.md` (канон-дом) и `sources/legal/corporate/README.md`. ⚠️ В кабинете Kazpatent видны 5 заявок (`sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`); в заявке GFS заявители — физлица (claims-ledger C13).
+**Что:** Kazakhstan ТОО (BIN ***REMOVED***, Baikonur, 27 Jan 2024). ⚠️ «Holds the patent portfolio: 7 KZ + 1 PCT» – [заявлено] (формулировка графа; счёт – по решению владельца, identifiers.md caveat h). [факт] по документам заявок: заявители – физлица-сооснователи, ТОО – адрес для переписки и плательщик пошлин, документа об уступке или лицензии нет (в письме ~2026-06-06 заявитель сам спрашивает ведомство о возможности передачи прав ТОО); документировано 6 национальных заявок + 2 отозванных предшественника + 1 PCT, считающаяся изъятой с 2026-05-12 (claims-ledger C13, C15). Источник: `materials/identifiers.md` § Kazpatent; `maps/patents/fbhfs.md`; `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88`.
 
 **Тип:** `legal-entity` (см. `_taxonomy.md`)
 

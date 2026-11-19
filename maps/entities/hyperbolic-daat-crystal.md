@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[daat-crystal]]", "[[fbhfs-patent]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Hyperbolic_Field_DAAT_Crystal_Study
 
-**Что:** EEG / HRV / GSR / autonomic measurement protocol
+**Что:** [дизайн] Пакет протоколов (не отчёт о результатах): кристаллы, выращенные под эмиттером, vs идентичный sham, двойной слепой AB/BA-кроссовер, первичная точка ln RMSSD (HRV), N≥40; EEG / HRV / GSR – измерительный протокол. ⚠️ Продукт НЕ валидирует: «no human-subject data has been collected yet – every effect on this page is a hypothesis», статус «recruitment», этическое одобрение не получено, v2.0 не зарегистрирован (claims-ledger C16). Источник: `maps/studies/hyperbolic-daat-crystal.md`; `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39-40`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

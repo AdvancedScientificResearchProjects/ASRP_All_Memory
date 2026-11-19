@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 ids: {doi: "10.66082/asrp-2026-001", registry_url: "https://www.researchgate.net/publication/404163473"}
 related: ["[[denis-banchenko]]", "[[inspira-x]]", "[[daat-crystal]]"]
 status: verified
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback
 
-**Что:** ResearchGate: https://www.researchgate.net/publication/404163473 · status: ✅ Article
+**Что:** Статья «Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback», DOI 10.66082/asrp-2026-001 (собственный префикс ASRP), 6 авторов; шапка «Sept. 13, 2025», запись БД журнала 2026-04-11; ResearchGate: https://www.researchgate.net/publication/404163473. ⚠️ По тексту – пилотное наблюдение N=77 «до/после», 4 недели, без контроля, рандомизации, ослепления и статистических тестов; «clinical validation» – название, не установленный факт (claims-ledger C18). Источник: `maps/studies/asrp-science-journal.md`; `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27`.
 
 **Тип:** `publication` (см. `_taxonomy.md`)
 

@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[gfs]]", "[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-exchange]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Kapusta.money
 
-**Что:** Rating-system substrate (NOT just a currency) · GFS-patent mechanism
+**Что:** [дизайн] Rating-system substrate (NOT just a currency) · механизм описан в заявке GFS. ⚠️ [факт] в коде Kapusta – целочисленный баланс `users.balance` за активность (+1 за опубликованный сон), а не рейтинг точности (claims-ledger C11); «работает на QRL» не утверждает ни один источник (C25). Источник: `maps/studies/global-forecasting-system.md`, `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

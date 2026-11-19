@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]", "[[research-grants]]", "[[bioreactor-algae-cluster]]", "[[seeds-agri-inputs-cluster]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Hyperbolic_Field_Agricultural_Study
 
-**Что:** Live agricultural field trials, Day-4+ measurements; double-blind activation
+**Что:** [дизайн] Агро-исследование «гиперболического поля»: RCT-протокол v8.3 (13 групп × 6 культур) написан, но не исполнен – статус репо «Protocol Complete, Equipment Setup Pending», «no quantitative results exist yet». ⚠️ Прежнее «Live agricultural field trials, Day-4+ measurements; double-blind activation» – формулировка графа, в репо таких слов нет; есть только предварительные фото-отчёты по микрозелени («не доказательство эффекта обработки», слепая LLM-панель 51 %); HFAS репо не упоминает (claims-ledger C21). Источник: `maps/studies/hyperbolic-agricultural.md`; `sources/research-hub/studies/hyperbolic-agricultural/README.md:60`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

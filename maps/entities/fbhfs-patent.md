@@ -7,12 +7,12 @@ cluster: rnd
 ids: {kz_patent: "KZ 2025/1095.1"}
 related: ["[[daat-crystal]]", "[[asrp-fashion]]", "[[hyperbolic-blood-plasma]]", "[[asrp-too-pnir-kazakhstan]]", "[[hyperbolic-agricultural]]", "[[bioreactor-algae-cluster]]", "[[hyperbolic-daat-crystal]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
 
-**Что:** Kazpatent · scientific base for DAAT Crystal + ASRP.fashion + plasma study
+**Что:** Заявка Kazpatent KZ 2025/1095.1 (не выданный патент): подана 2025-11-08 по письму ведомства (кабинет: 2025-11-07), формальная экспертиза пройдена 2026-03-18, стадия – экспертиза по существу; заявители – три физлица (Ovseannicova, Banchenko, Kapustin), ТОО – только адрес переписки, уступки нет (claims-ledger C15). ⚠️ «Scientific base for DAAT Crystal + ASRP.fashion + plasma study» – [заявлено]: текст заявки их не упоминает; 2026-05-18 ведомство потребовало назначить патентного поверенного РК – исход неизвестен. Источник: `maps/patents/fbhfs.md`; `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:68`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

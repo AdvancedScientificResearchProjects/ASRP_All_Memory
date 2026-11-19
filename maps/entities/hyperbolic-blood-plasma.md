@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[fbhfs-patent]]", "[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[ecp-2026-04-04-session]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[hyperbolic-saccharomyces]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Hyperbolic_Field_BloodPlasma_Study
 
-**Что:** Reproduced by V. Ovseannicova · drove Cortical Labs engagement
+**Что:** Исследование свёртывания плазмы крови под «гиперболическим полем»: 7 доноров, 101 фото, каналы 0/19/21, один оператор (V. Ovseannicova), сбор 2026-01-24…02-07. ⚠️ Итог самих отчётов – «suggestive but inconclusive»: p=0.027 – один прогон на 19 триплетах, не выдерживает поправки на множественность; −37%/−42% получены детектором с «95%+ false positive rate»; «drove Cortical Labs engagement» – [заявлено], в репо следов нет (claims-ledger C2, C19). Источник: `maps/studies/hyperbolic-blood-plasma.md`; `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

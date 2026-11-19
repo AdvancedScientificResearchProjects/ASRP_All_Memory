@@ -1,18 +1,18 @@
 ---
-title: "KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis"
+title: "KZ 2025/0914.1 — Inspira-X Respiratory Analysis"
 type: patent
 lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
-ids: {kz_patent: "KZ 2025/0914.1 (No. 399693)"}
+ids: {kz_patent: "KZ 2025/0914.1"}
 related: ["[[inspira-x]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: external-unverified
 updated: 2026-11-19
 ---
 
-# KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis
+# KZ 2025/0914.1 — Inspira-X Respiratory Analysis
 
-**Что:** Kazpatent KZ 2025/0914.1 (No. 399693) · ⚠️ NOT in the authenticated Kazpatent cabinet (snapshot 2026-07-14); owner-ruling 2026-07-15: filed under a different patent account, materials pending → stage NOT verifiable («formal exam done · substantive pending» is founder-disclosed only). См. identifiers.md caveat (h); снимок кабинета: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`.
+**Что:** Заявка Kazpatent KZ 2025/0914.1 «ИНСПИРА-Х (INSPIRA-X)» (399693 – входящий «внутренний» номер заявки, НЕ номер патента): подана 2025-09-20, положительный результат формальной экспертизы 2025-12-11, экспертиза по существу оплачена 2025-12-17 (её начало не подтверждено). ⚠️ В снимке кабинета 2026-07-14 заявки нет; owner-ruling 2026-07-15 «в другом патентном месте/аккаунте» сохранён, но документы показывают тот же Kazpatent – требуется пересмотр владельцем (identifiers.md caveat h); состав заявителей в README двусмыслен («Банченко / ТОО»). Источник: `maps/patents/inspira-x.md`; `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/translations/2025-12-11_PositiveFormalResult_EN_RU.md:15`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

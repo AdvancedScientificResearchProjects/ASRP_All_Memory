@@ -1,17 +1,17 @@
 ---
-title: "KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)"
+title: "KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art)"
 type: patent
 lang: en
 source: "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
-ids: {kz_patent: "KZ 2025/0592.1", pct: "PCT 412362"}
+ids: {kz_patent: "KZ 2025/0592.1", pct: "PCT/KZ2026/000010"}
 related: ["[[asrp-too-pnir-kazakhstan]]", "[[asrp-art]]"]
 status: verified
 updated: 2026-11-19
 ---
 
-# KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)
+# KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art)
 
-**Что:** Kazpatent + PCT international · scientific base for SPR (Sensing Platform of Reactions). **Номер/стадия:** публично (сайт) — KZ 2025/0592.1; **в кабинете Kazpatent — 2026/000010, стадия «Регистрация»**, дата подачи 08.11.2025 (снимок 2026-07-14: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`). Owner-ruling 2026-07-14: перенумерация той же заявки (identifiers.md caveat h). Прежняя формулировка «Substantive exam stage» — устарела. ⚠️ **Provenance (harvest media-documents 2026-07-13):** в `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.ru.md:53` документирована эволюция заявки: **первичная заявка (сохранение приоритета) №327274 от 18.11.2024** (входящий 2024-61674, рег. № 2024/0998.1) → **текущая актуальная заявка №380648 от 20.06.2025** (входящий 2025-36962, рег. № **2025/0592.1**) на этапе полной экспертизы. №327274 — НЕ отдельный 9-й патент, а priority-claim-предшественник KZ 2025/0592.1. Авторы: Banchenko D.Y., Ovsyannikova V.A., Kapustin M.M. Название: *«Система оценки произведений искусства через нейрофизиологический анализ состояний сознания и биометрических данных как механизм передачи состояний через искусство»*.
+**Что:** Семейство из трёх заявок на «Платформу ноогенетического измерения реакций на искусство» (выданного патента нет): национальная KZ 2025/0592.1 (вх. № 380648, подана 2025-06-20, формальная экспертиза пройдена 2025-09-17) – действует; международная PCT/KZ2026/000010 (вх. «PCT 412362», подана 2026-03-07) – **считается изъятой с 2026-05-12** (ст. 14(3) PCT, не представлены документы об уплате пошлин); первая заявка 2024/0998.1 (вх. № 327274, 2024-11-18) – отозвана 2025-03-14. ⚠️ Owner-ruling 2026-07-14: «2026/000010 в кабинете – перенумерация 2025/0592.1» – сохранён, но документы показывают, что это номер PCT-заявки; требуется пересмотр владельцем (identifiers.md caveat h; claims-ledger C1). Источник: `maps/patents/axionetic.md`; `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:58`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

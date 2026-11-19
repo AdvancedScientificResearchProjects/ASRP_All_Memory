@@ -11,7 +11,7 @@ updated: 2026-11-19
 
 # US Copyright TXu002116250 — Body Food System
 
-**Что:** US Copyright Office registration TXu002116250 (2018-09-08) — a COPYRIGHT, not a patent · Body Food System personalised-nutrition methodology · claimant: Denis Banchenko personally, NOT ASRP LLC (identifiers.md caveat b) · a separate Kazpatent Body Food application has no number in any source (pending materials). Источник: `sources/legal/corporate/copyrights/TXu002116250/metadata.yaml`.
+**Что:** US Copyright Office registration TXu002116250 (2018-09-08 по сертификату; README патент-репо пишет «2024» без источника) – a COPYRIGHT, not a patent · Body Food System personalised-nutrition methodology · claimant: Denis Banchenko personally, NOT ASRP LLC (identifiers.md caveat b). ⚠️ Заявка Kazpatent на Body Food документами не подтверждена: в репо нет ни номера, ни заявителя, ни переписки; owner-ruling 2026-07-15 («существует в другом месте/аккаунте», материалы pending) не подтверждён и не опровергнут (claims-ledger C27). Источник: `maps/patents/body-food.md`; `sources/legal/corporate/copyrights/TXu002116250/metadata.yaml`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

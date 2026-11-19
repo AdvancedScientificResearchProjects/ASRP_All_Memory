@@ -6,12 +6,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[three-dimensional-time]]", "[[hyperbolic-blood-plasma]]", "[[stanford-nolan]]", "[[hyperbolic-agricultural]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Channel-19 / Channel-21 taxonomy
 
-**Что:** Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external correspondence (e.g. Nolan)
+**Что:** [заявлено] Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external correspondence. ⚠️ По репо: каналы – «software identifiers», не физические параметры; набор каналов разный в каждом исследовании (плазма 0/19/21; дрожжи 0/17/19/21, предсказание для CH19 не подтвердилось; агро – смысл 17/19/21 не раскрыт, 14 = «мутагенный»; emitter-programs – «пути Древа», для канала 21 «Reserved slot – audio pending»). Источник: `maps/studies/hyperbolic-emitter-programs.md`, `maps/studies/hyperbolic-saccharomyces.md`; `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_21/README.md:36`.
 
 **Тип:** `theory-anchor` (см. `_taxonomy.md`)
 

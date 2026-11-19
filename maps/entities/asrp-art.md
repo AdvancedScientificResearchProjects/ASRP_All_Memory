@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[gms]]", "[[tiktok-asrp-art]]", "[[youtube-asrpart]]", "[[linkedin-group-asrp-art]]", "[[axionetic-patent]]", "[[pinterest-boards-planned]]", "[[auction-house-a]]", "[[auction-house-b]]", "[[saatchi]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # ASRP.art
 
-**Что:** Neurophysiological art valuation (SPR)
+**Что:** [дизайн] Платформа измерения реакций зрителей на произведения искусства («Neurophysiological art valuation (SPR)» – формулировка сайта). ⚠️ [факт] study-репо – «Specification + Audit»: требования не реализованы, гипотеза не проверялась, претензия «нейроданные → объективная ценность» исключена из MVP как NOT SUPPORTED; аббревиатуры SPR в репо нет (claims-ledger C17); PCT-заявка считается изъятой с 2026-05-12 (C1). Источник: `maps/studies/axionetic-art.md`, `maps/patents/axionetic.md`; `sources/research-hub/studies/axionetic-art/README.md:7`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

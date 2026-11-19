@@ -5,13 +5,13 @@ lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[uap-reverse-engineering]]", "[[us-doe-lanl]]"]
-status: verified
-updated: 2026-07-11
+status: external-unverified
+updated: 2026-11-19
 ---
 
 # DoE / Los Alamos — first-reader event
 
-**Что:** U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal reader of the UAP_Reverse_Engineering_Study repo within hours of publication
+**Что:** [заявлено] «U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal reader of the UAP_Reverse_Engineering_Study repo within hours of publication» – формулировка графа. ⚠️ В study-репо UAP это не документировано: «first reader» в тексте не найден, DoE/LANL фигурируют только как записи архива PURSUE; чем подтверждено чтение – неизвестно (claims-ledger C22). Источник: `maps/studies/uap-reverse-engineering.md`; `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:87`.
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
 

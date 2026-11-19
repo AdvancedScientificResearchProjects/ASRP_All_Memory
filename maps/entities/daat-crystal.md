@@ -6,13 +6,13 @@ lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[inspira-x]]", "[[asrp-drift]]", "[[asrp-shop]]", "[[fbhfs-patent]]", "[[nci-sbir-fy26]]", "[[direct-sales-daat]]", "[[temporal-desynchronization]]", "[[koniku]]", "[[telegram-broadcast-2026-04-20]]", "[[hyperbolic-daat-crystal]]", "[[pub-inspira-x-validation]]", "[[asrp-media]]", "[[tesla-business-program]]", "[[sports-nutrition-cluster]]", "[[asrp-dance]]", "[[asrp-too-pnir-kazakhstan]]"]
-status: verified
-updated: 2026-07-11
+status: external-unverified
+updated: 2026-11-19
 ---
 
 # DAAT Crystal
 
-**Что:** Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface
+**Что:** [заявлено] Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface – продуктовый стек существует только как заявление сайта/графа. ⚠️ [факт] в исследовании [[hyperbolic-daat-crystal]] стек не комбинируется (Inspira-X «not operated during any v2.0 session»), данных по людям нет, «not a medical device»; есть 4 референсных образца кристаллов без sham-пар; продажи – только со слов основателя (claims-ledger C6, C16). Источник: `maps/studies/hyperbolic-daat-crystal.md`; `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39-40`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
