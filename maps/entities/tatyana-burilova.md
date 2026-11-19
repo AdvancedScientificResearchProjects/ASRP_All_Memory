@@ -30,8 +30,10 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 9 из 9; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[tatyana-burilova]] → *co-author of* → lucid-dreams-course — `sources/courses-hub/courses/lucid-dreams/knowledge/transcripts/README.md:9`
+- [[tatyana-burilova]] → *reviewed lesson M1-U2* → extrasensory-course — `sources/courses-hub/courses/extrasensory/docs/reviews/2026-09-07-verification.md:8`
 - [[tatyana-burilova]] → *co-authored* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[tatyana-burilova]] → *co-authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8`
 - [[tatyana-burilova]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`

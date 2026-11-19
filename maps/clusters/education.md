@@ -85,6 +85,26 @@ updated: 2026-11-19
 
 - [[woolf-university]] — Публичный партнёр на asrp.tech/collaborations (образование / аккредитация)
 
+## Досье курсов по первоисточнику (`maps/courses/`)
+
+Что говорит сам course-репозиторий: автор, структура, что написано и что запланировано, связи с экосистемой, расхождения с этой картой.
+
+- [Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)](../courses/lucid-dreams.md)
+- [UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction / Реверс-инжиниринг UAP: инженерный курс по наблюдению, форензике, движительным гипотезам и технической реконструкции](../courses/uap-reverse-engineering.md)
+- [Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ и герменевтика в исследовании сознания через архетипы (репо tarot, рабочее имя «Таро: семиотика и герменевтика»)](../courses/tarot.md)
+- [Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных областей головного мозга (репо extrasensory; EN: Neuroengineering: Metaphysical Activation of Extrasensory Perception)](../courses/extrasensory.md)
+- [Финслерова геометрия](../courses/finsler-geometry.md)
+- [Дыхательные практики (репо breathing-practices)](../courses/breathing-practices.md)
+- [ИИ-агенты — от теории к живым системам](../courses/ai-agents.md)
+- [Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование (репо artifacts, рабочее имя «Артефакты как устройства»)](../courses/artifacts.md)
+- [Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)](../courses/body-building.md)
+- [Программирование встроенных систем (Embedded Systems Programming)](../courses/embedded-systems.md)
+- [Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника и микроэлектроника)](../courses/microelectronics.md)
+- [Робототехника (системное проектирование роботов)](../courses/robotics.md)
+- [RTOS и встраиваемые операционные системы](../courses/rtos-embedded-os.md)
+- [Безопасность, SSH и отладка](../courses/security-ssh-debugging.md)
+- [Протоколы связи и телеметрия (Communication Protocols & Telemetry)](../courses/communication-protocols.md)
+
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
 - [maps/publication-lineage.md](../publication-lineage.md) — линия публикаций: что на чём стоит.

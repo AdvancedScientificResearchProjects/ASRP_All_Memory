@@ -36,8 +36,13 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 16; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 21; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- microelectronics → *uses orchestrator* → [[asrp-tech]] — `sources/courses-hub/courses/microelectronics/.asrp/project.yaml:25`
+- robotics → *uses orchestrator* → [[asrp-tech]] — `sources/courses-hub/courses/robotics/.asrp/project.yaml:25`
+- rtos-embedded-os → *uses orchestrator* → [[asrp-tech]] — `sources/courses-hub/courses/rtos-embedded-os/.asrp/project.yaml:25`
+- security-ssh-debugging → *uses orchestrator* → [[asrp-tech]] — `sources/courses-hub/courses/security-ssh-debugging/.asrp/project.yaml:25`
+- communication-protocols → *uses orchestrator* → [[asrp-tech]] — `sources/courses-hub/courses/communication-protocols/.asrp/project.yaml:25`
 - [[pub-bci-neural-review]] → *points to site* → [[asrp-tech]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
 - [[asrp-exchange]] → *exists only as project page on* → [[asrp-tech]] — `sources/website-content/tech/README.md:84`
 - [[asrp-art]] → *own domain dead; lives as project page on* → [[asrp-tech]] — `sources/website-content/tech/README.md:82`
@@ -49,11 +54,6 @@ updated: 2026-07-11
 - [[darpa-baa-access]] → *registration presented as collaboration on* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:40`
 - [[investors-non-equity]] → *offered via page on* → [[asrp-tech]] — `sources/website-content/tech/pages/investors/content.en.md:7`
 - [[asrp-tech]] → *lists project* → [[gfs]] — `sources/website-content/tech/pages/projects/content.en.md:7`
-- [[asrp-tech]] → *lists project* → [[gms]] — `sources/website-content/tech/pages/projects/content.en.md:8`
-- [[asrp-tech]] → *lists project* → [[kapusta-money]] — `sources/website-content/tech/pages/projects/content.en.md:16`
-- [[asrp-tech]] → *lists project* → [[asrp-science]] — `sources/website-content/tech/pages/projects/content.en.md:17`
-- [[asrp-tech]] → *lists project* → [[inspira-x]] — `sources/website-content/tech/pages/projects/content.en.md:19`
-- [[asrp-tech]] → *lists project* → [[uap-reverse-engineering]] — `sources/website-content/tech/pages/projects/content.en.md:24`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
