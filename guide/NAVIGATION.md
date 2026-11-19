@@ -35,7 +35,7 @@ The protocol is written in [`CLAUDE.md`](../CLAUDE.md), which inherits [`AGENTS.
 
 | Where | What you find | Count |
 |---|---|---|
-| [`materials/identifiers.md`](../materials/identifiers.md) | legal entities, patents, copyrights, DOIs, caveat flags | 1 of <!--n:registries-->10<!--/n--> registries |
+| [`materials/identifiers.md`](../materials/identifiers.md) | legal entities, patents, copyrights, DOIs, caveat flags | 1 of <!--n:registries-->11<!--/n--> registries |
 | [`materials/claims-ledger.md`](../materials/claims-ledger.md) | what ASRP claims about itself, and how far each claim is backed | registry |
 | [`materials/relations-ledger.md`](../materials/relations-ledger.md) | relations A → B with the document line that states them | <!--n:relations-->1047<!--/n--> relations |
 | [`materials/repositories.md`](../materials/repositories.md) | repository of the organisation → entity → path in `sources/` | <!--n:repos-->262<!--/n--> repositories |

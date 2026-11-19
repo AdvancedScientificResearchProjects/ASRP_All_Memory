@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # ASRP.art: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/guide/FIGURES.md)
+
 > Смысловой слой (draft, не канон). Досье: [studies/axionetic-art](../studies/axionetic-art.md). `S/` = `sources/research-hub/studies/axionetic-art/` (строки проверены на закреплённом пине `27761e5`; исключение — `S/assets/video/README.md`, он есть только на origin/main `a9c37f2`, пин не менялся).
 
 ## Зачем

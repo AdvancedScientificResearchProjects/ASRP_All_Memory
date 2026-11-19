@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # Программы эмиттера: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/FIGURES.md)
+
 > Смысловой слой (draft, не канон). Досье: [studies/hyperbolic-emitter-programs](../studies/hyperbolic-emitter-programs.md). `S/` = `sources/research-hub/studies/hyperbolic-emitter-programs/`. **Строки `S/…` проверены по origin/main `1f792b2`, не по закреплённому пину `dbfce0e`** (на пине нет `LICENSE.md` и `RAW_DATA/`); указатель субмодуля не менялся.
 
 ## Зачем

@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # QTDSA — Quantum-Grade Time Deviation Sensor Array / Массив сенсоров отклонения времени квантового класса
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/guide/EVIDENCE.md) (в репо есть только `guide/EVIDENCE.md`; OPEN и FIGURES пока нет)
+
 > История и смысл: [qtdsa](../stories/qtdsa.md) — зачем проект, что доказано/заявлено, откуда и куда, как говорить снаружи.
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).

@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # GFS: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/guide/FIGURES.md)
+
 > Смысловой слой (draft, не канон). Досье: [studies/global-forecasting-system](../studies/global-forecasting-system.md). `S/` = `sources/research-hub/studies/global-forecasting-system/`.
 
 ## Зачем

@@ -63,6 +63,7 @@ updated: 2026-11-19
 - [channels](../materials/channels.md) — ⭐ канонический реестр соц-каналов.
 - [partnerships-registry](../materials/partnerships-registry.md) — 9 публичных партнёров.
 - [claims-ledger](../materials/claims-ledger.md) — заявления ASRP (claim ≠ факт): patent-divergence, Cortical, MONEY_FLOW founder-disclosed.
+- [open-questions](../materials/open-questions.md) — что не сходится внутри study-репо (по классам) и очередь решений владельца; не канон решений.
 - [aliases](../materials/aliases.md) — как сущности называются в источниках (slug → написания EN/RU).
 - [evidence-map](../materials/evidence-map.md) — где в источниках говорится о сущности (генерируется `scripts/link-harvest.py`).
 - [relations-ledger](../materials/relations-ledger.md) — связи сущностей A→B из документов, с path:line (генерируется; `status: draft`).

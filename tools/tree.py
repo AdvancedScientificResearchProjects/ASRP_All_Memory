@@ -39,6 +39,8 @@ SPEC = [
         ("materials/channels.md", "social channels", "соцсети и каналы"),
         ("materials/partnerships-registry.md", "partners", "партнёры"),
         ("materials/claims-ledger.md", "what ASRP claims vs what is verified", "заявления ASRP против проверенных фактов"),
+        ("materials/open-questions.md", "open questions inside the study repos + owner decision queue",
+         "открытые вопросы внутри study-репо + очередь решений владельца"),
         ("materials/aliases.md", "entity aliases (input for link-harvest.py)", "алиасы сущностей (вход link-harvest.py)"),
         ("materials/evidence-map.md", "GENERATED: entity → source documents (scripts/link-harvest.py)",
          "ГЕНЕРИРУЕТСЯ: сущность → документы-источники (scripts/link-harvest.py)"),

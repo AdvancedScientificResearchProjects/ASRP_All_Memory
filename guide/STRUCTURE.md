@@ -35,6 +35,7 @@ asrp.memory/
 │   ├── channels.md               # social channels
 │   ├── partnerships-registry.md  # partners
 │   ├── claims-ledger.md          # what ASRP claims vs what is verified
+│   ├── open-questions.md         # open questions inside the study repos + owner decision queue
 │   ├── aliases.md                # entity aliases (input for link-harvest.py)
 │   ├── evidence-map.md           # GENERATED: entity → source documents (scripts/link-harvest.py)
 │   ├── relations-ledger.md       # GENERATED: sourced relations (scripts/apply-harvest.py)
