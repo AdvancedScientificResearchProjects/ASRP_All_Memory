@@ -41,6 +41,10 @@ Main model of the measurement: Haiku, <!--n:eval_reps-->3<!--/n--> runs per ques
 
 The CI workflow `lint.yml` runs it on every pull request and push to `main`, non-blocking (`continue-on-error`).
 
+## Cross-file consistency
+
+`python3 scripts/check-consistency.py` (stdlib, read-only) reads `materials/*.md` and `maps/**/*.md`. It exits 1 on hard conflicts: one application with filing dates more than a day apart across files; an application or KZ 37070 called granted without negation; a company that "owns/holds" a patent without negation or `[заявлено]`; the ASRP journal called peer-reviewed without negation. It prints soft warnings for IDs (patent, KZ number, DOI, OSF, BIN) used in maps but absent from `materials/identifiers.md`. Flags: `--quiet`, `--soft-only`, `--root DIR`. The registry is the truth, then the primary source. Test: `tests/test_check_consistency.py`.
+
 ## Freshness of external IDs
 
 [`scripts/verify-freshness.py`](../scripts/verify-freshness.py) extracts external IDs from the `materials/` registries and checks the machine-verifiable ones against live registries (doi.org, Crossref, copyright.gov, Companies House): ALIVE, DEAD or UNVERIFIABLE-OFFLINE. It is read-only and never writes `last_verified` back. The weekly workflow `freshness.yml` (Monday 07:00 UTC, no secrets) opens an issue labelled `freshness` when a new dead ID appears.
