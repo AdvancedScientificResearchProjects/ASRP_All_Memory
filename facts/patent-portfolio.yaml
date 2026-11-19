@@ -17,6 +17,7 @@ facts:
   say_ru: Две ранние заявки отозваны из-за пропущенных сроков и поданы заново; одна PCT-заявка прекращена из-за неуплаты сборов.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: patent-portfolio.atlant-no-patent-text
   claim: The Atlant_Patents repository holds two large STL 3D model files and no patent text; it is not evidence of a patent
     application.
@@ -29,6 +30,7 @@ facts:
   say_ru: Репозиторий Atlant содержит 3D-модели сумок, а не патентную заявку.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: patent-portfolio.individual-applicants-rule
   claim: 'Owner decision 2026-11-19: patent applicants stay individuals; no assignment to the KZ LLP; public texts must not
     say the applications belong to the company. Documents show no assignment or licence to any ASRP entity; in the summary
@@ -36,8 +38,7 @@ facts:
   status: stated
   source: owner:2026-11-19 (log.md:47; fact kazpatent.applicants-individuals-owner-decision-2026-11-19)
   also:
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:78
-  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:41
+  - ext/Kazpatent_Global_Forecasting_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:154
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
@@ -45,3 +46,6 @@ facts:
   say_ru: Заявки поданы изобретателями как физлицами; уступка компании не оформлена.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
+  note: Owner decision is cited by log reference, not a file line. Replaced a pointer to a line with applicant personal identifiers
+    by the 2026-06-06 applicants letter (line 154).

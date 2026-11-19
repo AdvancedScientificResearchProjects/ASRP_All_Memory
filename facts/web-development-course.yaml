@@ -12,3 +12,4 @@ facts:
   say_ru: Описание курса по веб-разработке есть; запуск не задокументирован.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor

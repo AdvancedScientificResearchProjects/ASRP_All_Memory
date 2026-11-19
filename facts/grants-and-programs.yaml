@@ -14,6 +14,7 @@ facts:
   say_ru: Поступлений от грантовых программ, премий и инвесторов в документах нет.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: grants-and-programs.paid-zero-to-apply
   claim: The funding summary states that ASRP paid 0 USD to apply to any of the programmes (no fee, retainer, success fee
     or equity).
@@ -26,6 +27,7 @@ facts:
   say_ru: По сводке, подача заявок в программы не требовала платежей.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: grants-and-programs.unmatched-grant-claims
   claim: The ecosystem map says research grants are 'in pipeline' (agri grants UA/MD, foundations) while naming no application
     or grantor; the registry documents DARPA, NCI, IONS, Forge, Techstars and Allosta cases and records MJFF, NORD and OpenGrant
@@ -44,6 +46,7 @@ facts:
   say_ru: Документированы заявки в DARPA, NCI, IONS, Forge, Techstars и Allosta; остальные фонды — только контакты.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: grants-and-programs.autumn-2026-cluster
   claim: 'Between 2026-08-07 and 2026-09-25 the documented funding outcomes all went against ASRP: IONS direct letter declined
     (2026-08-07), DARPA abstracts not invited (2026-08-11 and 2026-08-19), Allosta screening declined (2026-09-18), Techstars
@@ -64,3 +67,4 @@ facts:
   say_ru: Все документированные решения по финансированию августа-сентября 2026 отрицательные; денег не получено.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

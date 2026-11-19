@@ -12,3 +12,4 @@ facts:
   say_ru: Говорить, какие связи показаны, а какие — планы.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor

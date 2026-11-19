@@ -17,22 +17,24 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_FILES, MAX_PER_NODE = 3, 12
+MIN_FILES, MIN_SOURCES, MAX_PER_NODE = 3, 2, 8
+EXCLUDE = {"wirebee", "osnova-gmbh"}  # client work: out of scope (ADR-0005 D5)
 SKIP_FILE = re.compile(r"(^|/)(node_modules|vendor|dist|build|\.venv|__pycache__)/|\.(min\.js|lock)$|package-lock")
 
 
 def patterns(ents):
-    pats = []
+    """→ (caps: [(regex, id)], plain: [(lowercase name, id)])"""
+    caps, plain = [], []
     for e in ents:
         names = {e["id"].replace("-", " ")} if len(e["id"]) >= 6 else set()
         names |= {str(n) for n in [e.get("name"), e.get("name_ru")] + list(e.get("aliases") or []) if n}
         for n in names:
             n = n.strip()
             if re.fullmatch(r"[A-Z0-9][A-Z0-9\.\-]{1,6}", n):
-                pats.append((re.compile(rf"(?<![\w-]){re.escape(n)}(?![\w-])"), e["id"]))
+                caps.append((re.compile(rf"(?<![\w-]){re.escape(n)}(?![\w-])"), e["id"]))
             elif len(n) >= 6 and not re.match(r"^(Course dossier|Patent dossier)", n):
-                pats.append((re.compile(re.escape(n), re.I), e["id"]))
-    return pats
+                plain.append((n.lower(), e["id"]))
+    return caps, plain
 
 
 def main():
@@ -43,7 +45,7 @@ def main():
     a = ap.parse_args()
     ents = yaml.safe_load((ROOT / "entities.yaml").read_text())
     kind = {e["id"]: e.get("kind") for e in ents}
-    pats = patterns(ents)
+    caps, plain = patterns(ents)
     reg = Path.home() / ".cache/asrp-memory-v2/coverage-files.tsv"
     files_of = defaultdict(set); where = defaultdict(list); nfiles = 0
     for line in reg.read_text().splitlines()[1:]:
@@ -60,10 +62,17 @@ def main():
         nfiles += 1
         rel = f"{src}/{path}"
         found = {}
-        for rx, eid in pats:
-            m = rx.search(t)
-            if m and eid not in found:
-                found[eid] = t.count("\n", 0, m.start()) + 1
+        low = t.lower()
+        for n, eid in plain:
+            if eid not in found:
+                i = low.find(n)
+                if i >= 0:
+                    found[eid] = low.count("\n", 0, i) + 1
+        for rx, eid in caps:
+            if eid not in found:
+                m = rx.search(t)
+                if m:
+                    found[eid] = t.count("\n", 0, m.start()) + 1
         for eid, ln in found.items():
             files_of[eid].add(rel); where[(eid, rel)].append(ln)
     strong = yaml.safe_load((ROOT / "links/strong.yaml").read_text()) or []
@@ -80,17 +89,24 @@ def main():
             pair_files[(u, v)].append(f)
     cand = []
     for (u, v), fs in pair_files.items():
-        if len(fs) < MIN_FILES or frozenset((u, v)) in linked:
+        if len(fs) < MIN_FILES or frozenset((u, v)) in linked or u in EXCLUDE or v in EXCLUDE:
+            continue
+        srcs = {f.split("/")[1] if f.startswith("ext/") else "/".join(f.split("/")[:4]) for f in fs}
+        if len(srcs) < MIN_SOURCES:
             continue
         pu, pv, puv = len(files_of[u]) / nfiles, len(files_of[v]) / nfiles, len(fs) / nfiles
         npmi = math.log(puv / (pu * pv)) / -math.log(puv)
         if npmi <= 0.15:
             continue
         k = "shared-person" if "person" in (kind.get(u), kind.get(v)) else "co-mention"
-        ev = [f"{f}:{where[(u, f)][0]}" for f in sorted(fs)[:3]]
-        cand.append({"from": u, "to": v, "kind": k, "weight": round(min(0.6, 0.15 + 0.45 * npmi), 3),
-                     "confidence": "low" if len(fs) < 6 else "medium",
-                     "why": f"mentioned together in {len(fs)} source files (npmi {npmi:.2f})",
+        seen_src, ev = set(), []
+        for f in sorted(fs):
+            sk = f.split("/")[1] if f.startswith("ext/") else "/".join(f.split("/")[:4])
+            if sk not in seen_src and len(ev) < 3:
+                seen_src.add(sk); ev.append(f"{f}:{where[(u, f)][0]}")
+        cand.append({"from": u, "to": v, "kind": k, "weight": round(min(0.6, 0.1 + 0.3 * npmi + 0.05 * min(len(srcs), 4)), 3),
+                     "confidence": "low" if len(srcs) < 3 else "medium",
+                     "why": f"mentioned together in {len(fs)} files across {len(srcs)} sources (npmi {npmi:.2f})",
                      "evidence": ev, "found_by": "script:weave", "found_at": "2026-11-20"})
     deg = defaultdict(int); keep = []
     for l in sorted(cand, key=lambda l: -l["weight"]):

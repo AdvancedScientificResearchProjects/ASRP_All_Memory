@@ -13,6 +13,7 @@ facts:
   say_ru: ASRP не выиграла приз IONS 2026.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: ions-2026-uap-prize.referral-submitted-2026-09-22
   claim: On 2026-09-18 a prize winner team invited ASRP into a collaborative proposal; ASRP gave team information and a conditional
     letter of support on 2026-09-21; submission was confirmed 2026-09-22; the outcome is not established and a $11,600 line
@@ -28,3 +29,4 @@ facts:
   say_ru: ASRP вошла в совместную заявку партнёрской команды в IONS; награды нет.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

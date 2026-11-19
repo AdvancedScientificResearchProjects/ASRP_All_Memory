@@ -15,6 +15,7 @@ facts:
   say_ru: Для 14 проектов есть конфиденциальный инвесторский пакет; это не публичный документ.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: investor-package.non-control-model
   claim: 'The overview (page 1) offers a non-control model: no equity, control or board seats for the investor, only a contractual
     revenue share up to a cap, via six instruments (revenue-based financing, royalty, venture debt with warrants, convertible
@@ -28,6 +29,7 @@ facts:
   say_ru: Инвесторам предлагаются контракты с долей выручки без доли в капитале и контроля.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: investor-package.ask-not-set
   claim: 'The overview (page 3) does not state a round size: amount and per-project milestones are ''to be confirmed at closing'';
     project-level amounts and valuations are marked illustrative.'
@@ -40,6 +42,7 @@ facts:
   say_ru: Сумма раунда в пакете не названа; цифры подлежат подтверждению при закрытии.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: investor-package.ip-claims-vs-documents
   claim: The overview (pages 1-2) says the KZ LLP is 'holder of the patent portfolio' and lists 7 KZ applications plus 1 PCT
     plus 4 US copyrights, none granted; application documents show individuals as applicants, 6 numbered applications plus
@@ -48,7 +51,7 @@ facts:
   source: ext/asrp.investor-package/00-overview/overview.en.pdf:1
   also:
   - ext/asrp.investor-package/00-overview/overview.en.pdf:2
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:78
+  - sources/legal/corporate/README.md:89
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
@@ -56,6 +59,8 @@ facts:
   say_ru: 'Говорить: патентные заявки поданы изобретателями как физлицами, ни одна не выдана.'
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
+  note: Removed a pointer to a line holding applicant personal identifiers. PDF line numbers are page numbers.
 - id: investor-package.self-disclosed-ip-risk
   claim: The overview's own risk section (page 3) says several filings sit on a founder's personal account, the Kazakhstan
     holding structure is not formally executed, and the LLP-to-LLC chain of rights (licence of KZ applications to the US contracting
@@ -69,6 +74,7 @@ facts:
   say_ru: Сам инвесторский обзор раскрывает, что хранение IP и цепочка прав ещё не оформлены.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: investor-package.traction-statuses
   claim: 'The overview''s traction section (page 2) states precisely: DARPA BAA portal access is submission access, not an
     award; the NCI FY2026 solicitation was cancelled, not decided on merit; HFAS agro contracts are drafts with no payments
@@ -82,6 +88,7 @@ facts:
   say_ru: Пакет формулирует статус аккредитаций и контактов осторожно.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: investor-package.v1-2026-07-16
   claim: 'A private investor package v1 dated 2026-07-16 exists (repo asrp.investor-package): an article, a portfolio overview
     and 14 project bundles with memo, financial model and agreement in EN and RU; access by grant only; no investment is documented
@@ -97,3 +104,4 @@ facts:
   say_ru: Существует конфиденциальный инвесторский пакет по 14 проектам.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

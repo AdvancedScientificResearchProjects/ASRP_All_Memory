@@ -445,6 +445,7 @@ facts:
   origin: fill:G4
   also:
   - sources/research-hub/journal/documents/guide/BUILD-SPEC.md:17
+  verified_by: provenance-auditor
 - id: asrp-science.site-no-editorial-pages
   claim: The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial board, author instructions, issue
     archive or contacts page.
@@ -457,6 +458,7 @@ facts:
   say_ru: На сайте журнала нет редколлегии и архива выпусков.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-science.003-uses-school-cohort
   claim: Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12th.education, the April 2026 cohort'.
   status: stated
@@ -468,6 +470,7 @@ facts:
   say_ru: Данные по дрожжам собрала группа при школе; внешней лаборатории нет.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-science.003-patent-holder-wording
   claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1 with
     ''rights holder ASRP LLP''; applicants are individuals, so the wording contradicts the registry documents.'
@@ -480,3 +483,4 @@ facts:
   say_ru: «Заявка на патент подана изобретателями как физлицами».
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor

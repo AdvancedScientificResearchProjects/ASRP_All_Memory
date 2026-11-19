@@ -12,6 +12,7 @@ facts:
   say_ru: GFS не отобрана в когорту Techstars Founder Catalyst.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: techstars-founder-catalyst-2026.not-selected
   claim: 'Techstars Founder Catalyst Alabama Fall 2026: the official 20-company cohort announcement of 2026-09-17 does not
     list ASRP or GFS; no applicant-specific reason archived. Earlier applications to Techstars London and New York received
@@ -29,3 +30,4 @@ facts:
   say_ru: ASRP не отобрана в Techstars Founder Catalyst Alabama.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

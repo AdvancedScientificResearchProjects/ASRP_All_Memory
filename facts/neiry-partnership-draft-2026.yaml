@@ -14,3 +14,4 @@ facts:
   say_ru: Соглашение о партнёрстве с Neiry подготовлено, но не подписано.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

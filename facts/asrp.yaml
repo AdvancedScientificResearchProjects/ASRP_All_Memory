@@ -18,6 +18,7 @@ facts:
     о будущем; всё это исследовательские гипотезы.'
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: asrp.antenna-hypothesis-not-implemented
   claim: The mechanism hypothesis "the brain as an antenna of the H-field" is a stated hypothesis in the GFS publication guide;
     no code or data in the corpus implements or tests it.
@@ -30,6 +31,7 @@ facts:
   say_ru: Связь снов и гиперболического поля - гипотеза, не проверенный результат.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: asrp.team-roles-stated
   claim: 'The ecosystem map lists seven leaders: Ovseannicova (CBE, co-founder), Kapustin (CTO, co-founder), Savelyev (CSO),
     Zmiienko (Senior AI Engineer), Kryliuk (Lead Front-End Developer), Gromyko (Lead Backend Developer), Banchenko (CEO, founder);
@@ -45,6 +47,7 @@ facts:
   say_ru: Публичная страница команды называет основателей и пятерых ведущих специалистов.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: asrp.banchenko-title-conflict
   claim: Banchenko is titled "CEO, Founder" on the team table, "CEO" in the Florida registry listing (roles per asrp.tech/transparency),
     and "Program Director, Author of Research Methodology & Technology" in the hyperbolic-platform study metadata.
@@ -60,6 +63,7 @@ facts:
   say_ru: Использовать "основатель и CEO" по странице команды; в метаданных исследования другой титул.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: asrp.whitepaper-seven-coauthors
   claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per
     preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'
@@ -72,6 +76,7 @@ facts:
   say_ru: У флагманского whitepaper семь указанных авторов, не только основатели.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: asrp.founders-three-members
   claim: 'The Florida registry listing for ASRP LLC names three members with roles: Banchenko (CEO), Kapustin (CTO), Ovseannicova
     (CBE); roles are per asrp.tech/transparency.'
@@ -84,3 +89,4 @@ facts:
   say_ru: 'У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE).'
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

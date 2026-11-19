@@ -304,7 +304,7 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   as_of: 2024-10-06
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: caveat
   say_en: The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent
     filing; this is a statement of the idea, not a validated result.
@@ -312,6 +312,7 @@ facts:
     высказывание идеи, а не проверенный результат.
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor
 - id: gfs.antenna-hypothesis
   claim: GFS repo lists "The brain as an antenna of the H-field" as mechanism hypothesis 2 (hyperbolic fields of Pavlov/Kokarev,
     Kazakov "Time Beacons"), calling it "the direct link" to the ASRP Hyperbolic Field studies. It is a stated hypothesis;
@@ -321,7 +322,7 @@ facts:
   also:
   - sources/research-hub/studies/global-forecasting-system/guide/ECOSYSTEM.md:50
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: caveat
   say_en: One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested
     hypothesis.
@@ -329,3 +330,4 @@ facts:
     не проверена.
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor

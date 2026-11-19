@@ -14,6 +14,7 @@ facts:
   origin: fill:G4
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:149
+  verified_by: provenance-auditor
 - id: media-to-school-to-journal.reinforce-claim
   claim: 'Ecosystem map claims all sub-products reinforce each other: the bot feeds the forecasting system, the journal links
     to project repos, the media turns research into mass content.'
@@ -26,3 +27,4 @@ facts:
   say_ru: Описывать как собственную схему связей ASRP.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor

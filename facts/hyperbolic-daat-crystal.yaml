@@ -96,12 +96,13 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/references/sources.json:105
   as_of: 2026-11-17
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: caveat
   say_en: The study's assembly-point idea comes from a 2020 course lecture, which the study classes as an author's model.
   say_ru: Идея точки сборки в исследовании взята из лекции курса 2020 года, которую исследование относит к авторской модели.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: hyperbolic-daat-crystal.central-hypothesis
   claim: 'Central hypothesis (v1.3 wording, March 2026): a DAAT crystal grown under the hyperbolic emitter and worn at its
     neuroendocrine centre (flagship: Anahata) ''feeds'' the centre, which raises the assembly point; every link is turned
@@ -111,9 +112,10 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:90
   as_of: 2026-03-31
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: caveat
   say_en: The study tests a hypothesis; it does not assert that the crystal works.
   say_ru: Исследование проверяет гипотезу и не утверждает, что кристалл работает.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor

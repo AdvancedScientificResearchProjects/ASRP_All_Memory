@@ -15,6 +15,7 @@ facts:
   say_ru: ASRP не выиграла приз IONS 2026.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: ions-2026-prize.referral-proposal
   claim: After the decline, ASRP was referred to the preselected winning teams; a collaborating team submitted a joint proposal
     on 2026-09-22 with a total budget of 100,000 USD and a proposed ASRP-related line of 11,600 USD (equipment, software licence,
@@ -31,3 +32,4 @@ facts:
   say_ru: Реферал IONS — путь к коллаборации с предложенной долей бюджета, а не грант.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

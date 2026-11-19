@@ -19,3 +19,4 @@ facts:
     основателю как самозанятому.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

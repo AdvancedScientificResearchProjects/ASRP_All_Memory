@@ -150,6 +150,7 @@ facts:
   say_ru: На сайте asrp.tech 11 содержательных страниц (проекты, патенты, команда и др.).
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-tech.site-18-projects
   claim: The asrp.tech /projects page lists 18 projects (the brief expected 17).
   status: proven
@@ -161,3 +162,4 @@ facts:
   say_ru: На странице портфолио 18 проектов.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor

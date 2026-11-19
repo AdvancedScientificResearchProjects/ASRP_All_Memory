@@ -9,12 +9,13 @@ facts:
   also:
   - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:302
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: Results so far are preliminary, self-published, and not independently replicated.
   say_ru: Результаты предварительные, самоопубликованные и независимо не воспроизведены.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: hyperbolic-field.plasma-yeast-dependency
   claim: 'Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma
     README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import).'
@@ -23,12 +24,13 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-blood-plasma/README.md:363
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: caveat
   say_en: The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence.
   say_ru: Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: hyperbolic-field.plants-vs-agricultural
   claim: The platform family table lists a planned 'Hyperbolic Field Plants Study' (germination and growth kinetics, no repository)
     while the active agricultural repo covers seed germination and plant growth; whether Plants is a second trial or a renamed
@@ -38,12 +40,13 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-agricultural/README.md:9
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: caveat
   say_en: A separate plants study is planned; the running agricultural study already covers germination and growth.
   say_ru: Отдельное исследование растений запланировано; идущее агро-исследование уже охватывает прорастание и рост.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: hyperbolic-field.osf-jgt3h-attribution
   claim: osf.io/Jgt3h is labelled 'preregistration of the yeast study' in ecosystem-map README.ru.md, while the yeast repo
     itself gives osf.io/vxkum and v1 memory assigned Jgt3h to the plants and fish-caviar studies; the 2026-04-22 announcement
@@ -56,12 +59,13 @@ facts:
   - sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:32
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:20
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: 'no'
   say_en: Which OSF registration belongs to which study is being verified.
   say_ru: Какая регистрация OSF относится к какому исследованию - сверяется.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: hyperbolic-field.emitter-repo-visibility
   claim: 'Emitter-programs repo visibility is inconsistent: platform FAMILY.md says PRIVATE with link TO VERIFY; yeast README
     lists the same repo with a public View link.'
@@ -70,9 +74,10 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:246
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: 'no'
   say_en: The emitter programs are proprietary.
   say_ru: Программы излучателя проприетарны.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor

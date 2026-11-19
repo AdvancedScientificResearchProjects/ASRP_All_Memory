@@ -13,6 +13,7 @@ facts:
   origin: fill:G4
   also:
   - ext/DENIS_BANCHENKO_WORKSPACE/README.md:12-21
+  verified_by: provenance-auditor
 - id: content-to-platform.sync-tooling-absent
   claim: The workspace README names sync_russian_content.py and an orchestrator CLI for the sync; neither file is present
     in the repository.
@@ -25,6 +26,7 @@ facts:
   say_ru: Не утверждать, что автоматический конвейер публикации задокументирован.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: content-to-platform.launch-cursor-orchestrator
   claim: launch.sh starts a Cursor-CLI content orchestrator workflow.
   status: stated
@@ -36,6 +38,7 @@ facts:
   say_ru: Только намерение; рабочий статус неизвестен.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: content-to-platform.editorial-agents-intent
   claim: documents/README states the goal of an agent that auto-formats all future articles; agents/journalist-bot.md and
     agents/teacher-bot.md exist as prompt files.
@@ -48,3 +51,4 @@ facts:
   say_ru: Редакторский ИИ — намерение с файлами промптов; применение не задокументировано.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor

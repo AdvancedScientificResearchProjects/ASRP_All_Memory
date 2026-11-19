@@ -15,3 +15,4 @@ facts:
   say_ru: Инвестиционный фонд дважды проверил GFS и оба раза отказал.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

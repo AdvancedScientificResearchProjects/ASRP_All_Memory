@@ -96,6 +96,7 @@ facts:
   say_ru: Денис Банченко - основатель и CEO ASRP.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: denis-banchenko.school-author-2020
   claim: In 2020 Banchenko personally ran an online course "The Art of Dreaming - The First Gates" and a course "Artifacts
     | Amulets", announced on his personal Facebook and Medium profiles; this is his personal teaching activity before the
@@ -111,3 +112,4 @@ facts:
   say_ru: До платформы школы ASRP Банченко вёл собственные онлайн-курсы по сновидениям и артефактам в 2020 году.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

@@ -12,6 +12,7 @@ facts:
   say_ru: Не описывать треки с Boeing, Stanford, DoE, VA как существующие отношения.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: research-to-patents-to-grants.plasma-replication-stated
   claim: Plasma protocol reproduced by one operator is STATED and Cortical Labs engagement NOT VERIFIED on the ecosystem map.
   status: stated
@@ -23,3 +24,4 @@ facts:
   say_ru: Воспроизведение одним оператором; партнёр не подтвердил.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
