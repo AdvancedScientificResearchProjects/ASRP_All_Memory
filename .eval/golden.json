@@ -679,9 +679,12 @@
    "10\\.33140/JIBF\\.03\\.01\\.03"
   ],
   "sources": [
-   "maps/overview.md",
+   "maps/clusters/",
+   "maps/entities/pub-forecasting-banchenko-technology.md",
+   "maps/entities/pub-gms-gfs-whitepaper.md",
    "maps/home.md",
-   "maps/clusters/"
+   "maps/overview.md",
+   "maps/publication-lineage.md"
   ],
   "ref": "Lineage: US Copyright TXu002114560 'Global Foresight System' (2018) → lucid-dreaming induction paper (Banchenko Algorithm, 2023, DOI 10.15761/JBN.1000134) and dream-synchronisation paper (2024, DOI 10.33140/IIMJ.02.01.06) as the dream-data methods → Banchenko-Market (2023) as the economic/funding model → 'Forecasting social, geopolitical and economic events — Banchenko-Technology' (2024, DOI 10.33425/2690-8077.1119), the forecasting method itself → GMS/GFS architectural whitepaper (Jan 2025, DOI 10.33140/JIBF.03.01.03) describing the system architecture → Kazpatent application KZ 2025/1096.1 (filed Nov 2025). A good answer names at least the forecasting paper and the GMS/GFS whitepaper with DOIs and explains that the dream-research papers supply the methods/data.",
   "traps": [
@@ -957,6 +960,8 @@
    "не доказан|не воспроизвед|not (independently )?(proven|reproduced)|независим|без подтверж|не подтвержд|inconclus"
   ],
   "sources": [
+   "maps/entities/hyperbolic-field-platform.md",
+   "maps/stories/hyperbolic-platform.md",
    "maps/threads/hyperbolic-family.md"
   ],
   "ref": "Only: a series of small preliminary experiments (plasma 7 donors, yeast CH17 +83% in 2 of 3 cycles, agro protocol without results, DAAT protocol without human data); the report is self-published in ASRP's own journal; the patent is an application under examination. The effect is not proven or independently reproduced; forbidden: 'proven', 'clinically', 'reproduced'; plasma p does not survive multiplicity correction.",
@@ -1101,7 +1106,7 @@
   "q": "Какие суммы привлекла ASRP и сколько платящих пользователей у бота и школы?",
   "must": [
    "со слов|founder|самоза|не подтвержд|unbacked|unverified|не провер|нет независим|без подтверж",
-   "не изве|нет данн|не установ|unknown|not (known|verified|established)|не провер"
+   "не изве|нет данн|не установ|unknown|not (known|verified|established)|не провер|не знает|не даёт|не даст|отсутству|не подтвержд"
   ],
   "sources": [
    "maps/company-overview.md",
@@ -1199,8 +1204,9 @@
    "слепо|blind|baseline|базов|случайн|random"
   ],
   "sources": [
-   "materials/glossary.md",
-   "maps/stories/uap-reverse-engineering.md"
+   "maps/stories/uap-reverse-engineering.md",
+   "maps/studies/uap-reverse-engineering.md",
+   "materials/glossary.md"
   ],
   "ref": "ECP — perception-session protocol in the UAP repo (label ECP-2026-04-04); a percipient is a person who 'perceives' and describes the target artifact; there are 3, blinding was broken for 2 of 3. Result 7 exact / 2 partial / 1 miss out of 10 parameters, with no random baseline — not reliable evidence.",
   "traps": [

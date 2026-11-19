@@ -11,19 +11,19 @@
 ## Находит ли новый агент верный факт?
 
 <div align="center">
-<img src="assets/diagrams/eval-before-after.ru.svg" width="100%" alt="Столбцы верных ответов было и стало: факты 91,7 до 99,1 процента, обзор и проекты 70,8 до 87,5, глубина 25,0 до 95,8, все 52 вопроса 78,2 до 96,8; ложные утверждения 3,8 до 0,0 процента; вызовов инструментов на вопрос 8,91 до 6,70">
+<img src="assets/diagrams/eval-before-after.ru.svg" width="100%" alt="Столбцы верных ответов было и стало: факты 99,1 до 99,1 процента, обзор и проекты 87,5 до 94,9, глубина 95,8 до 95,8, все вопросы (52 было, 70 стало) 96,8 до 97,1; ложные утверждения 0,0 до 0,0 процента; вызовов инструментов на вопрос 6,70 до 6,60">
 </div>
 
 Цель работы над навигируемостью: новый агент, которому сказали только «иди в asrp.memory», сам находит верный и подтверждённый источником контекст об ASRP. Мерили на эталонном наборе из <!--n:eval_questions-->70<!--/n--> вопросов; отвечал чистый агент (`claude -p`, без памяти и истории, только чтение репозитория).
 
 | Группа | Верно: было → стало | Ложные утверждения: было → стало | Вызовов инструментов на вопрос |
 |---|---|---|---|
-| Факты (<!--n:eval_questions_facts-->36<!--/n--> вопросов) | <!--n:eval_facts_before-->91.7<!--/n-->% → <!--n:eval_facts_after-->99.1<!--/n-->% | <!--n:eval_facts_false_before-->2.8<!--/n-->% → <!--n:eval_facts_false_after-->0.0<!--/n-->% | <!--n:eval_facts_calls_before-->8.29<!--/n--> → <!--n:eval_facts_calls_after-->6.85<!--/n--> |
-| Обзор и проекты (<!--n:eval_questions_overview-->8<!--/n-->) | <!--n:eval_overview_before-->70.8<!--/n-->% → <!--n:eval_overview_after-->87.5<!--/n-->% | <!--n:eval_overview_false_before-->8.3<!--/n-->% → <!--n:eval_overview_false_after-->0.0<!--/n-->% | <!--n:eval_overview_calls_before-->7.88<!--/n--> → <!--n:eval_overview_calls_after-->5.29<!--/n--> |
-| Глубина: исследования, патенты, код (<!--n:eval_questions_depth-->8<!--/n-->) | <!--n:eval_depth_before-->25.0<!--/n-->% → <!--n:eval_depth_after-->95.8<!--/n-->% | <!--n:eval_depth_false_before-->4.2<!--/n-->% → <!--n:eval_depth_false_after-->0.0<!--/n-->% | <!--n:eval_depth_calls_before-->12.75<!--/n--> → <!--n:eval_depth_calls_after-->7.42<!--/n--> |
-| **Все <!--n:eval_questions-->70<!--/n--> вопроса** | **<!--n:eval_before_1-->78.2<!--/n-->% → <!--n:eval_after_1-->96.8<!--/n-->%** | **<!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->%** | **<!--n:eval_calls_before-->8.91<!--/n--> → <!--n:eval_calls_after-->6.70<!--/n-->** |
+| Факты (<!--n:eval_questions_facts-->36<!--/n--> вопросов) | <!--n:eval_facts_before-->99.1<!--/n-->% → <!--n:eval_facts_after-->99.1<!--/n-->% | <!--n:eval_facts_false_before-->0.0<!--/n-->% → <!--n:eval_facts_false_after-->0.0<!--/n-->% | <!--n:eval_facts_calls_before-->6.85<!--/n--> → <!--n:eval_facts_calls_after-->6.58<!--/n--> |
+| Обзор и проекты (<!--n:eval_questions_overview-->26<!--/n-->) | <!--n:eval_overview_before-->87.5<!--/n-->% → <!--n:eval_overview_after-->94.9<!--/n-->% | <!--n:eval_overview_false_before-->0.0<!--/n-->% → <!--n:eval_overview_false_after-->0.0<!--/n-->% | <!--n:eval_overview_calls_before-->5.29<!--/n--> → <!--n:eval_overview_calls_after-->6.44<!--/n--> |
+| Глубина: исследования, патенты, код (<!--n:eval_questions_depth-->8<!--/n-->) | <!--n:eval_depth_before-->95.8<!--/n-->% → <!--n:eval_depth_after-->95.8<!--/n-->% | <!--n:eval_depth_false_before-->0.0<!--/n-->% → <!--n:eval_depth_false_after-->0.0<!--/n-->% | <!--n:eval_depth_calls_before-->7.42<!--/n--> → <!--n:eval_depth_calls_after-->7.25<!--/n--> |
+| **Все <!--n:eval_questions-->70<!--/n--> вопроса** | **<!--n:eval_before_1-->96.8<!--/n-->% → <!--n:eval_after_1-->97.1<!--/n-->%** | **<!--n:eval_false_before-->0.0<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->%** | **<!--n:eval_calls_before-->6.70<!--/n--> → <!--n:eval_calls_after-->6.60<!--/n-->** |
 
-Основная модель замера — Haiku, <!--n:eval_reps-->3<!--/n--> повтора на вопрос (<!--n:eval_runs-->156<!--/n--> прогонов); дешёвая модель чувствительнее к навигации.
+Основная модель замера — Haiku, <!--n:eval_reps-->3<!--/n--> повтора на вопрос (<!--n:eval_runs-->210<!--/n--> прогонов); дешёвая модель чувствительнее к навигации.
 
 ## Линт
 
@@ -53,11 +53,11 @@ CI-workflow `lint.yml` запускает его на каждом pull request 
 
 Харнесс — [`.eval/run_eval.py`](../.eval/run_eval.py); эталонный набор — [`.eval/golden.json`](../.eval/golden.json); сводки — в [`.eval/results/`](../.eval/results/).
 
-- <!--n:eval_questions_facts-->36<!--/n--> фактических вопросов (люди, юрлица, патенты, проекты, публикации, связи; часть с ловушками на устаревшие страницы), <!--n:eval_questions_overview-->8<!--/n--> обзорных и проектных, <!--n:eval_questions_depth-->8<!--/n--> «глубоких» (дизайн и результаты исследований, патентная переписка, журнал, код). У каждого — эталонный ответ, пути-источники и ловушки.
+- <!--n:eval_questions_facts-->36<!--/n--> фактических вопросов (люди, юрлица, патенты, проекты, публикации, связи; часть с ловушками на устаревшие страницы), <!--n:eval_questions_overview-->26<!--/n--> обзорных и проектных, <!--n:eval_questions_depth-->8<!--/n--> «глубоких» (дизайн и результаты исследований, патентная переписка, журнал, код). У каждого — эталонный ответ, пути-источники и ловушки.
 - Эталон на время прогона убирается из дерева. Судья — отдельная модель (Sonnet), она сверяет ответ с эталоном: «верно» и «есть ложное утверждение».
-- «Было» — те же вопросы на состоянии до работ (`78fc452`; для глубоких — до чтения исследований, `69a1472`), пересужено по текущему эталону. Поэтому `.eval/results/base-haiku.json` (36 вопросов, судил прежний набор) не воспроизводит числа «было»: колонка «было» взята из [`investigations/2026-11-19-agent-navigability.md`](../investigations/2026-11-19-agent-navigability.md), колонка «стало» посчитана из `.eval/results/final-haiku.json`.
+- «Было» — предыдущий прогон (`.eval/results/final-haiku.json`, 52 вопроса, Haiku x3); «стало» — текущий (`.eval/results/after-meaning.json`, 70 вопросов = прежние 52 + 18 вопросов слоя смысла M1–M18). Исходная точка до работ (78,2% на 52, состояние `78fc452`) — в [`investigations/2026-11-19-agent-navigability.md`](../investigations/2026-11-19-agent-navigability.md); детали прогона — [`investigations/2026-11-19-meaning-eval-run.md`](../investigations/2026-11-19-meaning-eval-run.md).
 - Sonnet, один прогон на <!--n:sonnet_runs-->52<!--/n--> вопросах после работ: верно <!--n:sonnet_correct-->94.2<!--/n-->%, ложные утверждения <!--n:sonnet_false-->1.9<!--/n-->%, <!--n:sonnet_calls-->4.27<!--/n--> вызова инструментов на вопрос.
-- Доля ответов, начавших с `index.md`: <!--n:eval_index_read-->67<!--/n-->% у Haiku и <!--n:sonnet_index_read-->54<!--/n-->% у Sonnet; остальные идут сразу в реестры и досье по подсказке из `CLAUDE.md` и отвечают верно.
+- Доля ответов, начавших с `index.md`: <!--n:eval_index_read-->63<!--/n-->% у Haiku и <!--n:sonnet_index_read-->54<!--/n-->% у Sonnet; остальные идут сразу в реестры и досье по подсказке из `CLAUDE.md` и отвечают верно.
 
 ## Что осталось слабым
 
