@@ -53,6 +53,7 @@
 | <img src="guide/assets/icons/structure.svg" width="44" alt="иконка структуры"> | **[Структура](guide/STRUCTURE.ru.md)** | дерево папок, генерируемые файлы |
 | <img src="guide/assets/icons/maintenance.svg" width="44" alt="иконка обслуживания"> | **[Обслуживание](guide/MAINTENANCE.ru.md)** | ритуал записи preflight/postflight, три процесса, CI, пересборка этой страницы |
 | <img src="guide/assets/icons/ecosystem.svg" width="44" alt="иконка экосистемы"> | **[Экосистема ASRP](guide/ECOSYSTEM.ru.md)** | связанные репозитории, связь со study-хабами |
+| <img src="guide/assets/icons/navigation.svg" width="44" alt="иконка графа"> | **[Граф](graph/README.ru.md)** | интерактивный граф сущностей, досье и ссылок статей (локальный файл, приватный) |
 
 Полный список: [индекс руководства](guide/README.ru.md).
 
@@ -246,7 +247,8 @@ asrp.memory/
 ├── scripts/                      # 12 скриптов (все *.py): gen-index · gen-llms · gen-entities · gen-repositories · gen-material-links · lint · verify-freshness · link-harvest · apply-harvest · bump-submodules · coverage-manifest · submodule_walk
 ├── .github/workflows/            # CI: regen, lint, bump-submodules, freshness (+ README.md)
 ├── .eval/                        # замер навигации: golden.json, run_eval.py, results/
-├── tools/                        # инструменты витрины: факты, визуалы, выдержки, проверка без потерь; ci/verify.yml
+├── graph/                        # ГЕНЕРИРУЕМЫЙ интерактивный граф памяти (index.html открывается с диска; README.md); приватный, не публикуется
+├── tools/                        # инструменты витрины: факты, визуалы, выдержки, проверка без потерь, сборка графа; ci/verify.yml
 ├── tests/                        # регрессионный гейт витрины (python3 -m unittest discover -s tests)
 ├── archive/                      # прежний README, сохранён дословно
 └── sources/                      # слой материалов, 21 субмодуль, см. index.md § Источники

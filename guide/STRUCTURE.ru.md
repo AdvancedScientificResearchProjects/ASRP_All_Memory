@@ -57,7 +57,8 @@ asrp.memory/
 ├── scripts/                      # 12 скриптов (все *.py): gen-index · gen-llms · gen-entities · gen-repositories · gen-material-links · lint · verify-freshness · link-harvest · apply-harvest · bump-submodules · coverage-manifest · submodule_walk
 ├── .github/workflows/            # CI: regen, lint, bump-submodules, freshness (+ README.md)
 ├── .eval/                        # замер навигации: golden.json, run_eval.py, results/
-├── tools/                        # инструменты витрины: факты, визуалы, выдержки, проверка без потерь; ci/verify.yml
+├── graph/                        # ГЕНЕРИРУЕМЫЙ интерактивный граф памяти (index.html открывается с диска; README.md); приватный, не публикуется
+├── tools/                        # инструменты витрины: факты, визуалы, выдержки, проверка без потерь, сборка графа; ci/verify.yml
 ├── tests/                        # регрессионный гейт витрины (python3 -m unittest discover -s tests)
 ├── archive/                      # прежний README, сохранён дословно
 └── sources/                      # слой материалов, 21 субмодуль, см. index.md § Источники
