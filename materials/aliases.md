@@ -9,6 +9,11 @@ updated: 2026-11-19
 
 # materials/aliases.md — как сущности называются в источниках
 
+- **Что здесь:** словарь «сущность → все её написания в текстах источников» (EN/RU, транслитерации, аббревиатуры, имена репо, ID).
+- **Ключ:** slug entity-страницы (`maps/entities/<slug>.md`); одна строка = одна сущность.
+- **Первичный источник:** написания сверены grep-ом по корпусу харвеста: `sources/research-hub` · `sources/ecosystem-map` · `sources/website-content` · `sources/press` · `sources/knowledge/media-documents` · `sources/knowledge/arcanum12th-documents` (договоры и дампы БД не читаются — `memory-policy.md`).
+- **Связанные реестры:** [glossary.md](glossary.md) (значения терминов) · [identifiers.md](identifiers.md) (ID/DOI) · [evidence-map.md](evidence-map.md) и [relations-ledger.md](relations-ledger.md) (генерируются из этого файла — не редактировать) · [chronology.md](chronology.md) · [channels.md](channels.md) · [partnerships-registry.md](partnerships-registry.md) · [claims-ledger.md](claims-ledger.md).
+
 Словарь «slug → написания в текстах» (EN/RU, транслитерации, аббревиатуры). Две задачи:
 1. **Поиск:** прежде чем грепать источники по сущности — возьми отсюда все её написания.
 2. **Обучение связей:** вход для `scripts/link-harvest.py`, который по этим алиасам строит
@@ -22,78 +27,78 @@ updated: 2026-11-19
 | slug | aliases |
 |---|---|
 | arcanum12th-education | Arcanum12th.education; arcanum12th.education; Arcanum 12 Academy; 12thArcanum; Arcanum12th |
-| arcanum12th-bot | Arcanum12th_BOT; Arcanum12th bot; Telegram-бот Arcanum; dream journal bot; дневник снов |
+| arcanum12th-bot | Arcanum12th_BOT; Arcanum12th bot; Telegram-бот Arcanum; dream journal bot; Arcanum12thBot |
 | asrp-art | ASRP.art; ASRP Art; Axionetic Sensing Reactions Platform; SPR-сертифик |
 | asrp-dance | ASRP.dance |
-| asrp-drift | ASRP.drift; PlayOne; ASRP Drift |
+| asrp-drift | ASRP.drift; PlayOne; ASRP Drift; ASRP_Drift_Study |
 | asrp-exchange | ASRP.exchange; ASRP Market; ASRP Exchange |
 | asrp-fashion | ASRP.fashion; ASRP Fashion |
 | asrp-media | ASRP.media; asrp.media |
 | asrp-science | ASRP.science; asrp.science; ASRP Science |
 | asrp-shop | ASRPshop; ASRP shop |
 | asrp-tech | asrp.tech |
-| asrp-llc-florida | Advanced Scientific Research Projects LLC; ASRP LLC; L17000209665 |
+| asrp-llc-florida | Advanced Scientific Research Projects LLC; ASRP LLC; L17000209665; АСРП ООО |
 | asrp-too-pnir-kazakhstan | ТОО ПНИР; TOO PNIR; ASRP ТОО; ***REMOVED***; Передовые научно-исследовательские разработки |
 | asrp-uk-entity | ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD; 11022831 |
-| body-food-system | Body Food System; BFS; TXu002116250; питание по генетическому коду; alimentation based on genetic code |
+| body-food-system | Body Food System; BFS; TXu002116250; питание по генетическому коду; alimentation based on genetic code; Система Питания Тела |
 | daat-crystal | DAAT Crystal; DAAT crystal; DAAT-кристалл; кристалл DAAT; кристаллы DAAT; DAAT |
 | hyperbolic-daat-crystal | Hyperbolic_Field_DAAT_Crystal_Study; DAAT Crystal Study |
-| gfs | Global Forecasting System; Global Foresight System; Глобальная система прогнозирования; GFS |
-| gms | Global Mental System; Глобальная ментальная система; GMS |
-| inspira-x | Inspira-X; Inspira X; Инспира-Х; пневмограф |
+| gfs | Global Forecasting System; Global Foresight System; Глобальная система прогнозирования; GFS; Глобальной системы прогнозирования; Global_Forecasting_System_Study |
+| gms | Global Mental System; Глобальная ментальная система; GMS; Глобальной ментальной систем; Global_Mental_System_Study |
+| inspira-x | Inspira-X; Inspira X; Инспира-Х; пневмограф; Inspira-X_Study |
 | kapusta-money | Kapusta.money; Kapusta; Капуста |
 | stock-asrp | stock.asrp; Mental Objects database; база ментальных объектов |
 | uap-reverse-engineering | UAP_Reverse_Engineering_Study; UAP reverse engineering; UAP Reverse Engineering; реверс-инжиниринг UAP |
 | hyperbolic-agricultural | Hyperbolic_Field_Agricultural_Study; HFAS; Hyperbolic Field Agricultural |
 | hyperbolic-blood-plasma | Hyperbolic_Field_BloodPlasma_Study; blood plasma; плазма крови; плазмы крови |
-| hyperbolic-saccharomyces | Hyperbolic_Field_Yeast_Study; Saccharomyces; дрожж |
+| hyperbolic-saccharomyces | Hyperbolic_Field_Yeast_Study; Saccharomyces; дрожж; Hyperbolic_Field_SaccharomycesCerevisiae_Study |
 | hyperbolic-plants | Hyperbolic Field Plants Study |
 | hyperbolic-fish-caviar | Hyperbolic Field Fish Caviar Study; fish caviar |
-| fbhfs-patent | FBHFS; Fractal Biomedical Hyperbolic Field System; 2025/1095.1; Фрактальная биомедицинская система гиперболических полей |
-| gfs-patent | 2025/1096.1; KZ 412106 |
-| biophotonic-patent | Biophotonic Neurodiagnostic; 2025/1097.1; Биофотонная |
-| axionetic-patent | Axionetic; 2025/0592.1; 2026/000010; PCT 412362; Аксионетическ |
-| drift-patent | KZ 413554; 2026/0347.1 |
-| inspira-x-patent | 2025/0914.1; 399693 |
-| body-food-patent | TXu002116250 |
+| fbhfs-patent | FBHFS; Fractal Biomedical Hyperbolic Field System; 2025/1095.1; Фрактальная биомедицинская система гиперболических полей; Kazpatent_Fractal_Biomedical_System_Patent |
+| gfs-patent | 2025/1096.1; KZ 412106; Kazpatent_Global_Forecasting_System_Patent |
+| biophotonic-patent | Biophotonic Neurodiagnostic; 2025/1097.1; Биофотонная; Kazpatent_Biophotonic_Neurodiagnostic_System_Patent |
+| axionetic-patent | Axionetic; 2025/0592.1; 2026/000010; PCT 412362; Аксионетическ; Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent |
+| drift-patent | KZ 413554; 2026/0347.1; Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent |
+| inspira-x-patent | 2025/0914.1; 399693; Kazpatent_Inspira-X_Respiratory_Analysis_Patent |
+| body-food-patent | TXu002116250; Kazpatent_Body_Food_System_Patent |
 | gms-patent | GMS patent; патент GMS |
 | banchenko-technology-patent | Banchenko-Technology Set |
-| pub-banchenko-market | Banchenko-Market; Banchenko Market; 10.55186/2413046X_2023_8_8_414; рынок Банченко; Банченко-Маркет |
-| pub-bci-neural-review | BCI Systems and Neural Interfaces; Technological Review of BCI |
-| pub-dream-synchronisation | Dream Synchronization; dream-synchronisation; синхронизации сновидений; синхронизация сновидений; 10.33140/IIMJ.02.01.06; osf.io/mgpxn |
-| pub-forecasting-banchenko-technology | Banchenko-Technology; Banchenko Technology; 10.33425/2690-8077.1119; Банченко-технолог |
-| pub-gms-gfs-whitepaper | 10.33140/JIBF.03.01.03; Technological Transformations |
-| pub-grivtsova-stress | 10.58372/2835-6276.1206; stress diagnostics |
+| pub-banchenko-market | Banchenko-Market; Banchenko Market; 10.55186/2413046X_2023_8_8_414; рынок Банченко; Банченко-Маркет; banchenko-market-nft-funding |
+| pub-bci-neural-review | BCI Systems and Neural Interfaces; Technological Review of BCI; BCI Systems & Neural Interfaces; bci-systems-and-neural-interfaces-review |
+| pub-dream-synchronisation | Dream Synchronization; dream-synchronisation; синхронизации сновидений; синхронизация сновидений; 10.33140/IIMJ.02.01.06; osf.io/mgpxn; banchenko-dream-synchronization |
+| pub-forecasting-banchenko-technology | Banchenko-Technology; Banchenko Technology; 10.33425/2690-8077.1119; Банченко-технолог; forecasting-banchenko-technology |
+| pub-gms-gfs-whitepaper | 10.33140/JIBF.03.01.03; Technological Transformations; gms-gfs-architectural-whitepaper |
+| pub-grivtsova-stress | 10.58372/2835-6276.1206; stress diagnostics; grivtsova-stress-diagnostics; Диагностика стресса по методу Гривцовой |
 | pub-inspira-x-validation | 10.66082/asrp-2026-001; Clinical Validation of Inspira-X |
-| pub-lucid-dreaming-induction | Banchenko Algorithm; алгоритм Банченко; Алгоритм Банченко; 10.15761/JBN.1000134 |
+| pub-lucid-dreaming-induction | Banchenko Algorithm; алгоритм Банченко; Алгоритм Банченко; 10.15761/JBN.1000134; Lucid dreaming induction; Индукция осознанных сновидений; banchenko-lucid-dreaming-induction |
 | denis-banchenko | Banchenko; Банченко |
 | mykhailo-kapustin | Kapustin; Капустин |
-| valeria-ovseannicova | Ovseannicova; Ovsyannikova; Ovsyannicova; Ovseannikova; Овсянникова |
+| valeria-ovseannicova | Ovseannicova; Ovsyannikova; Ovsyannicova; Ovseannikova; Овсянникова; Овсянниковой |
 | vlada-bilovodenko | Bilovodenko; Биловоденко |
-| ivan-savelev | Ivan V. Savelev; Ivan Savelev; Иван Савельев; Савельев Иван |
+| ivan-savelev | Ivan V. Savelev; Ivan Savelev; Иван Савельев; Савельев Иван; Ivan Saveliev; Ivan Savelyev; Savelyev Ivan; Ivan Viktorovich Savelyev; Ивана Савельева |
 | alireza-sepehri | Sepehri; Сепехри |
-| irina-grivtsova | Grivtsova; Гривцова |
+| irina-grivtsova | Grivtsova; Гривцова; Гривцовой |
 | kyryl-zmiienko | Zmiienko; Змиенко |
-| andrii-kryliuk | Kryliuk |
+| andrii-kryliuk | Kryliuk; Крылюк |
 | aleksandr-gromyko | Gromyko; Громыко |
-| tatyana-burilova | Burilova; Бурилова |
+| tatyana-burilova | Burilova; Бурилова; Буриловой |
 | lev-shishkin | Shishkin; Шишкин |
 | olena-mutsalkhanova-yushchenko | Mutsalkhanova; Муцалханова |
 | alexander-ovsyannikov | Alexander Ovsyannikov; Александр Овсянников |
-| garry-nolan | Garry Nolan; Nolan Lab; Гарри Нолан |
-| bob-lazar | Bob Lazar; Боб Лазар |
+| garry-nolan | Garry Nolan; Nolan Lab; Гарри Нолан; Dr. Nolan |
+| bob-lazar | Bob Lazar; Боб Лазар; Боба Лазара; Бобом Лазаром |
 | vadim-chernobrov | Chernobrov; Чернобров; Kosmopoisk; Космопоиск |
-| robert-cardillo | Cardillo |
+| robert-cardillo | Cardillo; Кардилло |
 | cortical-labs | Cortical Labs; DishBrain |
 | darpa | DARPA |
 | nci-nih | NCI SBIR; National Cancer Institute; 75N91025R00005 |
 | michael-j-fox-foundation | Michael J. Fox Foundation; MJFF |
-| nswc-ihd | NSWC IHD; Indian Head; NAVSEA |
-| stanford-university | Stanford |
-| jinr-dubna | JINR; Дубна; ОИЯИ; Dubna |
-| us-doe-lanl | Los Alamos; LANL |
+| nswc-ihd | NSWC IHD; Indian Head; NAVSEA; Naval Surface Warfare Center |
+| stanford-university | Stanford; Стэнфорд |
+| jinr-dubna | JINR; Дубна; ОИЯИ; Dubna; Joint Institute for Nuclear Research |
+| us-doe-lanl | Los Alamos; LANL; Лос-Аламос |
 | kazpatent | Kazpatent; Казпатент |
-| uspto-copyright-office | U.S. Copyright Office; US Copyright |
+| uspto-copyright-office | U.S. Copyright Office; US Copyright; Бюро по авторским правам США |
 | osf | Open Science Framework; osf.io |
 | tesla-inc | Tesla Business Program; Tesla for Business |
 | boeing | Boeing |
@@ -102,9 +107,9 @@ updated: 2026-11-19
 | paradromics | Paradromics |
 | saatchi | Saatchi |
 | quantum-resistant-ledger | Quantum Resistant Ledger; quantum-resistant ledger; QRL; квантово-устойчив |
-| three-dimensional-time | Three-Dimensional Time; three-dimensional time; трёхмерное время; Kletetschka |
+| three-dimensional-time | Three-Dimensional Time; three-dimensional time; трёхмерное время; Kletetschka; 3D-Time |
 | temporal-desynchronization | temporal desynchronization; temporal desynchronisation; темпоральная десинхронизация; временная десинхронизация |
-| channel-19-21-taxonomy | Channel-19; Channel-21; CH17; CH19; CH21 |
+| channel-19-21-taxonomy | Channel-19; Channel-21; CH17; CH19; CH21; Channel 19; Channel 21 |
 | hyperbolic-dispersion-cancer | Hyperbolic Dispersion |
 | theta-hackathon-berlin | Theta EuroCon; Theta Network; Theta hackathon |
 | astanahub-digital-bridge-2025 | AstanaHub; Digital Bridge |

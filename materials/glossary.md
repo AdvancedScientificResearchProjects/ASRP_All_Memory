@@ -3,26 +3,34 @@ title: "Glossary"
 title_ru: "Глоссарий"
 type: moc
 lang: en
-source: "docs/07-research-hub.md §5.2 / §4d"
+source: "sources/ecosystem-map/whitepaper/README.md"
 status: verified
-updated: 2026-07-14
+updated: 2026-11-19
 ---
 
 # materials/glossary.md — концепции и методы
 
-Ключевые концепции и фундаментальные методы ASRP (глоссарий research-хаба, §5.2 `docs/07`).
+- **Что здесь:** определения ключевых концепций, именных методов и служебных терминов памяти (что каким словом называется).
+- **Ключ:** термин (EN-написание как якорь; аббревиатура — в начале строки).
+- **Первичный источник:** `sources/ecosystem-map/whitepaper/README.md` (концепции и именные методы) · `sources/research-hub/README.md` (реестр исследований и публикаций, на номера которых ссылаются термины).
+- **Связанные реестры:** [aliases.md](aliases.md) (написания имён и алиасы) · [identifiers.md](identifiers.md) (ID/DOI) · [chronology.md](chronology.md) · [claims-ledger.md](claims-ledger.md) · [partnerships-registry.md](partnerships-registry.md) · [channels.md](channels.md).
+
+**Канонические написания имён и алиасы** (EN/RU, транслитерации, аббревиатуры людей, проектов, публикаций) —
+в [materials/aliases.md](aliases.md): глоссарий отвечает «что это значит», aliases — «как это пишут в источниках».
+
+Ключевые концепции и фундаментальные методы ASRP (глоссарий research-хаба, §5.2 `docs/07-research-hub.md`).
 Термины — стабильные якоря для entity-страниц и `related:`-линков.
 
 ## Концепции
 - **Banchenko-Market** — глобальный рынок осознанных сновидений и трансцендентальных состояний
-  сознания. См. публикацию #7 (`10.55186/2413046X_2023_8_8_414`), Medium @lorddenisbanchenko.
+  сознания. См. публикацию #7 [[pub-banchenko-market]] (`10.55186/2413046X_2023_8_8_414`), Medium @lorddenisbanchenko.
 - **Mental Object** — устойчивый нейронный паттерн, извлечённый из состояния сознания,
-  классифицированный AI и токенизированный на quantum-resistant ledger (QRL). Субстрат ASRP.exchange / stock.asrp.*
+  классифицированный AI и токенизированный на quantum-resistant ledger (QRL). Субстрат ASRP.exchange / stock.asrp.* ([[asrp-exchange]], [[stock-asrp]]).
 - **Neurointerface** (намеренно НЕ «BCI») — перенос состояний сознания между биологическими субъектами.
-- **GMS — Global Mental System** — синхронизация когнитивных процессов; аналитический мета-кластер
+- **GMS — Global Mental System** ([[gms]]) — синхронизация когнитивных процессов; аналитический мета-кластер
   экономики сознания (входные данные: сны + биосенсоры из arcanum12th).
-- **GFS — Global Forecasting System** (⚠️ офиц. US-Copyright title = «Fore**sight**», не «Forecasting» — TXu002114560) — анализ снов + биосенсорных данных → прогнозы (B2G/B2B);
-  US Copyright TXu002114560 (2018), Kazpatent KZ 2025/1096.1, публикация #3. Рейтинг-субстрат — Kapusta.money.
+- **GFS — Global Forecasting System** ([[gfs]]; ⚠️ офиц. US-Copyright title = «Fore**sight**», не «Forecasting» — TXu002114560) — анализ снов + биосенсорных данных → прогнозы (B2G/B2B);
+  US Copyright TXu002114560 (2018), Kazpatent KZ 2025/1096.1 [[gfs-patent]], публикация #3 [[pub-gms-gfs-whitepaper]]. Рейтинг-субстрат — Kapusta.money ([[kapusta-money]]).
 - **HFAS — Hyperbolic Field Agricultural Systems** — неинвазивная, неионизирующая полевая обработка
   биоматериала; продуктизация патента [[fbhfs-patent]] (KZ 2025/1095.1), переприменяется по вертикалям
   (агро → косметология). Коммерческая модель (базовый сбор + переменное вознаграждение за Δ-результат) и
@@ -39,12 +47,26 @@ updated: 2026-07-14
 
 ## Фундаментальные методы (именные)
 - **Banchenko Dream Synchronization Mnemonics** — мнемонический метод синхронизации снов
-  (публикация #6, dream-sync; OSF `mgpxn`).
+  (публикация #6 [[pub-dream-synchronisation]], dream-sync; OSF `mgpxn`).
 - **Blokhin Dream Network Concept** — концепция «клетки Блохина» / сетевой модели снов (в составе публикации #6).
   Автор — **Ilya S. Blokhin** (Sleep Cube / Dreaming-Cell / Dream-Network = одно лицо, соавтор Dorokhov);
   ⚠️ НЕ путать с Tatyana Blokhina (ИВНД РАН, отдельное лицо).
-- **Kapustin Dream Match Search AI Model** — AI-модель сопоставления/поиска совпадений снов (авторство M. Kapustin, CTO).
-- **Grivtsova stress diagnostics** — методика диагностики и управления стрессом (публикация #4,
+- **Kapustin Dream Match Search AI Model** — AI-модель сопоставления/поиска совпадений снов (авторство M. Kapustin [[mykhailo-kapustin]], CTO).
+- **Grivtsova stress diagnostics** — методика диагностики и управления стрессом ([[irina-grivtsova]]; публикация #4 [[pub-grivtsova-stress]],
   `10.58372/2835-6276.1206`; центр «Стратегия»).
 - **Banchenko-Technology Set** — комбинированный набор методов (dream-sync + mnemonic sync + GFS +
-  Banchenko-Market); публикации #5, #7; Kazpatent-заявка.
+  Banchenko-Market); публикации #5 [[pub-forecasting-banchenko-technology]], #7 [[pub-banchenko-market]];
+  Kazpatent-заявка [[banchenko-technology-patent]] (номер не присвоен — [identifiers.md](identifiers.md) caveat c).
+
+## Служебные термины памяти (определены один раз — не смешивать)
+- **study-репо** (= «study-репозиторий»; в `maps/clusters/rnd.md` встречается и как «study-хаб») — один из **14 репозиториев
+  исследований** в `sources/research-hub/studies/<x>`: там живут данные и протоколы, память их НЕ дублирует
+  (см. `maps/clusters/rnd.md`, «Роль этой карты» и строка «Coverage: 14/14 study-хабов»).
+- **study hub** — тот же study-репо в роли **хаба-проекции**: репозиторий исследования, в который переносится
+  `analysis/ecosystem-relations.md`. Таких хаб-файлов **6 из 14** (hyperbolic-platform, asrp-drift, inspira-x, gms,
+  banchenko-dream-research, global-forecasting-system) + 4 черновика в памяти — см. `maps/hub-drafts/README.md`.
+  Число «6» относится к хабам с файлом ecosystem-relations, число «14» — ко всем study-репо.
+- **15 course-репо vs 14 карточек каталога** — это два разных счёта: **15** = репозиториев-сабмодулей курсов в
+  `sources/courses-hub/courses/` (все `update=none`, не тянуты); **14** = карточек курсов в реальном каталоге сайта
+  `arcanum12th.education` ([[arcanum12th-education]]). См. `maps/clusters/education.md` («Ключевые сущности» и
+  «Каталог курсов»).
