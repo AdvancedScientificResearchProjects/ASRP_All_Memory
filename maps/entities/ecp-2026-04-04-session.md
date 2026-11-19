@@ -5,13 +5,13 @@ lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[hyperbolic-blood-plasma]]"]
-status: verified
-updated: 2026-07-11
+status: external-unverified
+updated: 2026-11-19
 ---
 
 # ECP-2026-04-04 session
 
-**Что:** Internal session producing the dataset later cited in plasma study
+**Что:** ECP-сессия 2026-04-04: по UAP-репо – завершённая сессия по артефакту UAP-FRAG-001 (протокол ECP v2.0). ⚠️ «Producing the dataset later cited in plasma study» – [заявлено] и расходится с первичкой: данные плазмы собраны 2026-01-24…02-07, метки ECP в плазменном репо нет, хотя статья `10.66082/asrp-2026-003` называет датасет плазмы «ECP-2026-04-04» (claims-ledger C28). Источник: `maps/studies/uap-reverse-engineering.md`, `maps/studies/hyperbolic-blood-plasma.md`; `sources/research-hub/studies/uap-reverse-engineering/README.md:148`.
 
 **Тип:** `event` (см. `_taxonomy.md`)
 

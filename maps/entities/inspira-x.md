@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[daat-crystal]]", "[[inspira-x-crowdfunding]]", "[[inspira-x-patent]]", "[[pub-inspira-x-validation]]", "[[crowdfunding-inspira-x]]", "[[biophotonic-patent]]", "[[asrp-drift]]", "[[sports-nutrition-cluster]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Inspira-X
 
-**Что:** Dual-channel pneumograph + ECG · DAAT Crystal stack
+**Что:** Dual-channel pneumograph + ECG (как заявлено; статья описывает только двухканальный пневмограф) · «DAAT Crystal stack» – [заявлено]. ⚠️ Единственная эмпирика – самиздат-статья `10.66082/asrp-2026-001`: пилотное наблюдение N=77 «до/после» без контроля, рандомизации и статистических тестов – не клиническая валидация (claims-ledger C18); связь с DAAT – «declarative – not a documented technical interface». Источник: `maps/studies/inspira-x.md`; `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

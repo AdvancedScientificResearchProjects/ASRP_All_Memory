@@ -1,18 +1,18 @@
 ---
-title: "KZ 413554 — ASRP.drift Neurointegration"
+title: "KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration"
 type: patent
 lang: en
 source: "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
 cluster: rnd
-ids: {kz_patent: "KZ 413554"}
+ids: {kz_patent: "KZ 2026/0347.1"}
 related: ["[[asrp-drift]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
 updated: 2026-11-19
 ---
 
-# KZ 413554 — ASRP.drift Neurointegration
+# KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration
 
-**Что:** Kazpatent · neurointegration isomorphic-resonance platform (ASRP.drift) · публично (сайт) — KZ 413554; **в кабинете Kazpatent — 2026/0347.1, стадия «Формальная экспертиза»**, дата подачи 12.11.2025 (cabinet snapshot 2026-07-14) · owner-ruling: перенумерация той же заявки (identifiers.md caveat h). Источник: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`.
+**Что:** Заявка Kazpatent KZ 2026/0347.1 (на сайте – входящий № KZ 413554; та же заявка, owner-ruling: перенумерация – identifiers.md caveat h), краткое название в заявке «ПНИРдрифт»: подана 2026-03-24 по запросу ведомства (кабинетная дата 12.11.2025 – дата оплаты пошлины), стадия по кабинету 2026-07-14 – формальная экспертиза; заявители – два физлица (Banchenko, Kapustin), ТОО не фигурирует. ⚠️ ПРОЦЕССУАЛЬНЫЙ РИСК: запрос ведомства от 2026-05-18 о назначении патентного поверенного РК, срок ответа 2026-08-18 – без ответа заявка считается отозванной; исход в документах не виден. Источник: `maps/patents/drift.md`; `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

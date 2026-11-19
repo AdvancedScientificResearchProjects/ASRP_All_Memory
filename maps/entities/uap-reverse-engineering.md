@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[doe-los-alamos]]", "[[jinr-dubna]]", "[[government-contracts]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[boeing]]", "[[va]]", "[[us-doe-lanl]]", "[[vadim-chernobrov]]", "[[bob-lazar]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # UAP_Reverse_Engineering_Study
 
-**Что:** Public reverse-engineering analysis (DoE first-reader)
+**Что:** Мультитрековое (11 треков) исследование-свод архивов о UAP + ECP/AI-разбор одного артефакта UAP-FRAG-001 (7/10 совпадений, слепота нарушена у 2 из 3 перципиентов, chance-baseline не рассчитан) – гипотезное поле, не реверс-инжиниринг аппарата. ⚠️ «DoE first-reader» и аутрич NSWC/Stanford в репо не документированы – [заявлено] (claims-ledger C22). Источник: `maps/studies/uap-reverse-engineering.md`; `sources/research-hub/studies/uap-reverse-engineering/README.md:151`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[gfs]]", "[[stock-asrp]]", "[[kapusta-money]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # ASRP.exchange / ASRP Market
 
-**Что:** Consciousness-state marketplace
+**Что:** [дизайн] Consciousness-state marketplace: описан в whitepaper GMS/GFS как отдельная БД и биржа токенизированных состояний. ⚠️ Кода биржи/токенов нет, домены asrp.exchange / asrp.market не резолвятся (claims-ledger C14). Источник: `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:65-83`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

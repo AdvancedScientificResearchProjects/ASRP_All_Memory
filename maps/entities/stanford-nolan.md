@@ -5,13 +5,13 @@ lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[garry-nolan]]", "[[calendar-admin-stanford]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]", "[[stanford-university]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[linkedin-asrp-llc]]", "[[va]]"]
-status: verified
-updated: 2026-07-11
+status: external-unverified
+updated: 2026-11-19
 ---
 
 # Stanford / Nolan Lab — admin handoff (Feb 2026)
 
-**Что:** Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend
+**Что:** [заявлено] Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend – формулировка графа, single-source. ⚠️ Ни в UAP-репо, ни в плазменном репо следов переписки, T₊/T₀/T₋-фото или онкологической гипотезы нет; Nolan там – только автор статьи в каталоге литературы (claims-ledger C22). Источник: `maps/studies/uap-reverse-engineering.md`, `maps/studies/hyperbolic-blood-plasma.md`; `sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/README.md:97`.
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
 

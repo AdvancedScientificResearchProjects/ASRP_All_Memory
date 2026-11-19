@@ -10,7 +10,7 @@ status: verified
 updated: 2026-08-04
 ---
 
-# UAP Course Agent Team / Команда агентов курса UAP
+# UAP Course Agent Team
 
 **Канон и источник:** `maps/clusters/media.md` / `education.md`; источник — граф-seed
 

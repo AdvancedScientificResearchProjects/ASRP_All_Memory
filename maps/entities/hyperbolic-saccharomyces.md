@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[arcanum12th-education]]", "[[hyperbolic-blood-plasma]]"]
 status: verified
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # Hyperbolic_Field_Yeast_Study
 
-**Что:** CH17 +83% cell count superiority (cycles 2–3, preliminary non-confirmatory) · April 2026 cohort. ⚠️ Ранее в каноне значилось «stat. group-2 superiority» — это ошибка: group-2 = `group 2-0-P1`, провальный/пролитый сэмпл (`reports/2026-06-09_density-analysis/report_en.md:21,36`), реальный headline = CH17.
+**Что:** Исследование дрожжей под «гиперболическим полем» (репо `Hyperbolic_Field_SaccharomycesCerevisiae_Study`; каналы CH0/17/19/21): CH17 +83% по счёту клеток на статичных полях 100× в циклах 2–3 – preliminary, non-confirmatory. ⚠️ Это не кинетика ферментации (OD600/ферментация – pending); эффект держится на N=2 циклах, цикл 1 инвертирует порядок (CH21 +74%), гипотеза CH19 не подтверждена; провален один образец `2-0-P1`, а не «группа 2» (claims-ledger C20). Источник: `maps/studies/hyperbolic-saccharomyces.md`; `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

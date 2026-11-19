@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-art]]", "[[gms-patent]]", "[[pub-gms-gfs-whitepaper]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Global Mental System (GMS)
 
-**Что:** Cognitive process synchronisation · meta-cluster
+**Что:** [дизайн] Cognitive process synchronisation · meta-cluster: архитектура по whitepaper `10.33140/JIBF.03.01.03`. ⚠️ Кода и API нет («no GMS code / API has been published»); статус – три разных ярлыка (сайт «Development», study-репо «Preliminary», страница продукта «Active»); номер заявки Kazpatent не подтверждён (claims-ledger C14). Источник: `maps/studies/gms.md`; `sources/research-hub/studies/gms/README.md:85-88`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

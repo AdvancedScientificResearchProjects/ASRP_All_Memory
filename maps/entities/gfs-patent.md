@@ -12,7 +12,7 @@ updated: 2026-11-19
 
 # GFS — Global Forecasting System (Kazpatent)
 
-**Что:** Kazpatent KZ 2025/1096.1 (KZ 412106), filed 2025-11-07, stage «Экспертиза по существу» (cabinet snapshot 2026-07-14) · documents Kapusta rating-substrate mechanism · applicants are three natural persons (Ovseannicova, Banchenko, Kapustin) — ТОО is only the correspondence address, no assignment found (claims-ledger C13) · predecessor KZ 329742 (2024/1018.1) WITHDRAWN 2025-04-01. Источники: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`, `materials/claims-ledger.md` (C13).
+**Что:** Заявка Kazpatent KZ 2025/1096.1 (вх. № KZ 412106; не выданный патент): подана 2025-11-08 по переписке (кабинет: 2025-11-07), стадия «Экспертиза по существу» (cabinet snapshot 2026-07-14) · описывает Kapusta rating-substrate mechanism · заявители – три физлица (Ovseannicova, Banchenko, Kapustin), ТОО – только адрес переписки, уступки нет (claims-ledger C13, C15) · предшественник KZ 329742 (2024/1018.1), подан 2024-11-27, ОТОЗВАН 2025-04-01. ⚠️ 2026-05-18 – требование назначить патентного поверенного РК, исход неизвестен; README приписывает GFS неподтверждённый «VAu 001-625-508». Источник: `maps/patents/gfs.md`; `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

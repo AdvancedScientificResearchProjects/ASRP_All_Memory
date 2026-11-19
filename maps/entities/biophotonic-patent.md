@@ -7,12 +7,12 @@ cluster: rnd
 ids: {kz_patent: "KZ 2025/1097.1"}
 related: ["[[asrp-too-pnir-kazakhstan]]", "[[inspira-x]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # KZ 2025/1097.1 — Biophotonic Neurodiagnostic System
 
-**Что:** Kazpatent · Formal exam done → Substantive · public repo at github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
+**Что:** Заявка Kazpatent KZ 2025/1097.1 (не выданный патент), офиц. название «Биофотонная оптическая нейродиагностическая система»: подана 2025-11-08, стадия по кабинету 2026-07-14 – экспертиза по существу; заявители – три физлица, ТОО – адрес переписки. ⚠️ Хронология переписки в публичном репо ненадёжна (штрихкоды заимствованы у FBHFS) – авторитетен только кабинет; 2026-05-18 – требование о патентном поверенном, исход неизвестен. Источник: `maps/patents/biophotonic.md`; `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:36`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 

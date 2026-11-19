@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[daat-crystal]]", "[[drift-patent]]", "[[pub-bci-neural-review]]", "[[neurable]]", "[[paradromics]]", "[[inspira-x]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # ASRP.drift (PlayOne)
 
-**Что:** Neurointegration for team synchronisation
+**Что:** [дизайн] Neurointegration for team synchronisation (EEG-нейрофидбек + AI-аналитика – как описано). ⚠️ [факт] study-репо: «Статус/API/roadmap/код/демо: НЕ опубликованы»; участников, данных и результатов нет; ярлык сайта «Development» репо не подтверждает; связь с DAAT – «zero elaboration of the mechanism» (claims-ledger C23); по заявке 2026/0347.1 срок ответа ведомству истёк 2026-08-18. Источник: `maps/studies/asrp-drift.md`, `maps/patents/drift.md`; `sources/research-hub/studies/asrp-drift/intake/asrp-drift-data-pack.md:18`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
