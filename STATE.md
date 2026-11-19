@@ -25,7 +25,7 @@
 ## Следующий шаг (сессия прервана лимитом 2026-11-19)
 1. golden-v2.json (W1–W20) написан и проверен provenance-auditor — готов. Открыто: KZ 37070 «не подтверждён»,
    статус drift (кабинет vs README), реестры Florida/ТОО — STATED.
-2. Baseline 70×3 Haiku на v1 — `.eval/results/base-v1-70-haiku.json`. Ещё нужно: W1–W20 ×3 Haiku + Sonnet ×1 на v1:
+2. Baseline 70×3 Haiku на v1 — `.eval/results/base-v1-70-haiku.json`: 82.9%, но почти все провалы в повторе r2 (вероятно, обрыв по лимиту API) — r2 НЕ валиден: удалить трассы `~/.cache/asrp-memory-eval/base-v1-70-haiku/*.r2.jsonl` с пустым ответом и перезапустить (харнесс докачает). Ещё нужно: W1–W20 ×3 Haiku + Sonnet ×1 на v1:
    `python3 .eval/run_eval.py base-v1-w20-haiku --gold .eval/golden-v2.json --reps 3 --repo ~/Projects/asrp/asrp.memory`.
 3. Опись: бриф готов `~/.cache/asrp-memory-v2/inventory/BRIEF.md`; запустить 7 Haiku-агентов по группам
    (A исследования-ext, B бизнес/юр/патенты, C школа/курсы, D1 hyperbolic-*, D2 прочие studies+journal,
