@@ -235,6 +235,11 @@ def main():
             top_sub = ROOT / "/".join(src.split("/")[:2])
             if src.startswith("sources/") and (not top_sub.exists() or not any(top_sub.iterdir())):
                 continue  # субмодуль не инициализирован — проверить нельзя
+            anc = target.parent
+            while not anc.exists():
+                anc = anc.parent
+            if src.startswith("sources/") and anc != ROOT and anc.is_dir() and not any(anc.iterdir()):
+                continue  # вложенный субмодуль не инициализирован — проверить нельзя
             if not target.exists():
                 dead_sources.append(f"{p.relative_to(ROOT)} → {src}")
     print(f"\n(g) ADVISORY — паспорта субмодулей (единый шаблон metadata.yaml): {len(pass_issues)} проблем; "

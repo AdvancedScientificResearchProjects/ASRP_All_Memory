@@ -20,6 +20,7 @@ updated: 2026-11-19
 | Вопрос про… | Дом факта (читать) | Источник-подтверждение |
 |---|---|---|
 | Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X» | `maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md` | `sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/` |
+| Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула | `maps/studies/<slug>.md` · `maps/patents/<slug>.md` (досье по первоисточнику) | `sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/` |
 | Как связаны публикации, на чём основан продукт, какая эмпирическая база | `maps/publication-lineage.md` | `sources/research-hub/reports/<slug>/*.pdf` |
 | Как X связано с Y; где X упоминается в источниках; как X называется в текстах | `materials/relations-ledger.md` (связи A→B с path:line) · `materials/evidence-map.md` · `materials/aliases.md` | пути в самих реестрах |
 | Где лежит код/репозиторий проекта; какие репозитории есть у организации | `materials/repositories.md` (262 репо → сущность → путь в `sources/`) | `materials/repositories.json` (снимок GitHub API) |
@@ -255,6 +256,26 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
 ### Раскрытия (1)
 - [[asrp-group-ubo]] — ASRP Group (UBO control) · Beneficial-ownership and joint strategic control rest with V. Ovseannicova, M. Kapustin, D. Banchenko regardless of formal jurisdictional registration
+
+## Досье по первоисточникам (`maps/studies/`, `maps/patents/`)
+
+Что говорит сам репозиторий исследования / сама патентная заявка: дизайн, выборка, результаты «как заявлено», оговорки, расхождения с остальной памятью — всё с путями. `status: draft` — не утверждено владельцем.
+
+- [Досье исследования — ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграционной платформы](./maps/studies/asrp-drift.md)
+- [Досье исследования — ASRP.science Documents / Документы ASRP.science](./maps/studies/asrp-science-journal.md)
+- [Досье исследования — ASRP.art — Axionetic Sensing Reactions Platform in Art](./maps/studies/axionetic-art.md)
+- [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](./maps/studies/banchenko-dream-research.md)
+- [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](./maps/studies/global-forecasting-system.md)
+- [Досье исследования — GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ](./maps/studies/gms.md)
+- [Досье исследования — Hyperbolic Field Agricultural Study / Исследование Влияния Гиперболических Полей на Сельское Хозяйство](./maps/studies/hyperbolic-agricultural.md)
+- [Досье исследования — Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гиперболических Полей](./maps/studies/hyperbolic-blood-plasma.md)
+- [Досье исследования — Hyperbolic Field DAAT Crystal Study](./maps/studies/hyperbolic-daat-crystal.md)
+- [Досье исследования — Hyperbolic Field Emitter Programs](./maps/studies/hyperbolic-emitter-programs.md)
+- [Досье исследования — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](./maps/studies/hyperbolic-platform.md)
+- [Досье исследования — Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических Полей на Saccharomyces Cerevisiae](./maps/studies/hyperbolic-saccharomyces.md)
+- [Досье исследования — INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X](./maps/studies/inspira-x.md)
+- [Досье исследования — QTDSA — Quantum-Grade Time Deviation Sensor Array / Массив сенсоров отклонения времени квантового класса](./maps/studies/qtdsa.md)
+- [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](./maps/studies/uap-reverse-engineering.md)
 
 ## Реестры (`materials/`)
 
