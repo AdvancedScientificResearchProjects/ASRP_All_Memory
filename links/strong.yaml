@@ -123,25 +123,6 @@
   source: sources/website-content/tech/pages/collaborations/content.en.md:39
   status: stated
   origin: v1:materials/partnerships-registry.md:31
-- from: tiktok-asrp-tech
-  type: same_as
-  to: youtube-asrptech
-  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:107
-  status: proven
-  origin: v1:materials/channels.md:24
-  note: 'dedup rule: one brand @asrp.tech = @ASRPtech; identity is the concept'
-- from: tiktok-asrp-tech
-  type: same_as
-  to: telegram-asrptech
-  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:107
-  status: proven
-  origin: v1:materials/channels.md:24
-- from: tiktok-asrp-tech
-  type: same_as
-  to: x-asrptech
-  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:107
-  status: proven
-  origin: v1:materials/channels.md:24
 - from: pub-lucid-dreaming-induction
   type: describes
   to: banchenko-algorithm
@@ -269,19 +250,13 @@
   source: v1:materials/identifiers.md:84
   status: stated
   origin: v1:materials/chronology.md:91
-- from: fbhfs-patent
-  type: same_as
-  to: fbhfs
-  source: v1:materials/glossary.md:64
-  status: proven
-  origin: v1:materials/glossary.md:64
 - from: global-forecasting-system
-  type: same_as
+  type: part_of
   to: gfs
   source: v1:materials/chronology.md:109
   status: stated
   origin: v1:materials/chronology.md:109
-  note: two v1 ids for the same GFS project/study; use gfs for definitions, global-forecasting-system for study facts
+  note: study repo of the GFS project
 - from: hfas
   type: built_on
   to: fbhfs-patent
