@@ -32,8 +32,9 @@ updated: 2026-07-13
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 16; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 17; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[asrp-drift]] → *borrows alpha-rhythm stress method from* → [[pub-grivtsova-stress]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:49`
 - [[denis-banchenko]] → *is corresponding author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
 - [[irina-grivtsova]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
 - [[mykhailo-kapustin]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
@@ -48,6 +49,7 @@ updated: 2026-07-13
 - [[pub-grivtsova-stress]] → *is deposited at* → [[osf]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:9`
 - [[irina-grivtsova]] → *is named co-author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:52`
 - [[pub-grivtsova-stress]] → *has DOI* → 10.58372/2835-6276.1206 — `sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:18`
+- [[pub-gms-gfs-whitepaper]] → *cites* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

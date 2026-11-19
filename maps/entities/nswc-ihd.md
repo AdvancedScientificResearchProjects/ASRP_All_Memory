@@ -23,6 +23,14 @@ updated: 2026-07-11
 - [[nswc-ihd-outreach]] --[tracked at]-->
 - [[robert-cardillo]] --[employed at]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[robert-cardillo]] → *is NOT same person as NSWCIHD author* → [[nswc-ihd]] — `sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/sources/cardillo-2026-langley-investigation.md:3`
+<!-- harvest:end -->
+
 <!-- evidence:start -->
 ## Упоминания в источниках
 

@@ -35,8 +35,12 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 24; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 28; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[pub-forecasting-banchenko-technology]] → *has DOI / venue* → Japan Journal of Research — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:16`
+- [[pub-forecasting-banchenko-technology]] → *specifies* → Kapustin Markers Algorithm — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:17`
+- [[pub-forecasting-banchenko-technology]] → *DOI 10.33425/2690-8077.1119 historically misattributed to* → [[pub-inspira-x-validation]] — `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:25`
+- Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) → *invokes inter-brain circuit hypothesis of* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`
 - [[pub-forecasting-banchenko-technology]] → *is linked to study* → [[gfs]] — `sources/research-hub/README.md:184`
 - [[denis-banchenko]] → *is corresponding author of* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
 - [[tatyana-burilova]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
@@ -49,8 +53,6 @@ updated: 2026-07-11
 - [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
 - [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
 - [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-banchenko-market]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14`
-- [[pub-forecasting-banchenko-technology]] → *introduces* → [[gfs]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11`
-- [[pub-forecasting-banchenko-technology]] → *hypothesizes brain interaction with* → Hyperbolic field (H-field) — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

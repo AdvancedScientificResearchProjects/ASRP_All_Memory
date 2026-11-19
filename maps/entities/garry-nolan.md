@@ -26,8 +26,12 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[hyperbolic-blood-plasma]] → *T₊/T₀/T₋ photo sent to* → [[garry-nolan]] — `sources/research-hub/studies/hyperbolic-platform/SPEC.md:362`
+- [[temporal-desynchronization]] → *communicated to* → [[garry-nolan]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:60`
+- [[garry-nolan]] → *authored* → PiAS 2022 isotopic aerospace forensics — `sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/README.md:97`
+- [[uap-reverse-engineering]] → *declares person node* → [[garry-nolan]] — `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:108`
 - [[denis-banchenko]] → *contacted via LinkedIn* → [[garry-nolan]] — `sources/ecosystem-map/README.md:585`
 - [[denis-banchenko]] → *messaged* → [[garry-nolan]] — `sources/website-content/tech/pages/chronology/content.ru.md:108`
 <!-- harvest:end -->

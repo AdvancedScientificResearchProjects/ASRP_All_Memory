@@ -49,15 +49,24 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 20; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[asrp-too-pnir-kazakhstan]] → *holder of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`
+- [[asrp-too-pnir-kazakhstan]] → *organization behind* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:350`
+- [[asrp-too-pnir-kazakhstan]] → *copyright holder of* → Hyperbolic Field Emitter Programs — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4`
+- QTDSA → *concept/design-stage project of* → [[asrp-too-pnir-kazakhstan]] — `sources/research-hub/studies/qtdsa/README.md:387`
+- [[asrp-too-pnir-kazakhstan]] → *appears only as correspondence address on* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32`
+- [[asrp-too-pnir-kazakhstan]] → *licenses* → [[arcanum12th-bot]] — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:48`
+- [[asrp-too-pnir-kazakhstan]] → *licenses IP of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:251`
+- [[asrp-too-pnir-kazakhstan]] → *holds* → [[inspira-x-patent]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20`
+- [[asrp-too-pnir-kazakhstan]] → *holds* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:146`
+- [[asrp-too-pnir-kazakhstan]] → *holds and licenses* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:22`
+- [[asrp-too-pnir-kazakhstan]] → *rights holder of* → [[fbhfs-patent]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149`
+- [[asrp-too-pnir-kazakhstan]] → *organization behind the project* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/README.md:223`
+- [[asrp-too-pnir-kazakhstan]] → *payer of substantive fees 44,192.96 KZT* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:53`
 - [[asrp-too-pnir-kazakhstan]] → *holds patent portfolio filed at* → [[kazpatent]] — `sources/ecosystem-map/README.md:284`
 - [[denis-banchenko]] → *nominal founder/director of* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:292`
 - [[asrp-group-ubo]] → *applies to* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:288`
-- [[asrp-too-pnir-kazakhstan]] → *is patent-holding entity for* → [[kazpatent]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:14`
-- [[asrp-too-pnir-kazakhstan]] → *described as* → ASRP's Kazakhstan subsidiary — `sources/website-content/tech/pages/transparency/content.en.md:9`
-- [[asrp-too-pnir-kazakhstan]] → *is* → holder of the ASRP patent portfolio — `sources/website-content/tech/pages/chronology/content.ru.md:27`
-- [[asrp-too-pnir-kazakhstan]] → *identified by* → BIN ***REMOVED*** — `sources/knowledge/presentations/sources/source-map.md:41`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

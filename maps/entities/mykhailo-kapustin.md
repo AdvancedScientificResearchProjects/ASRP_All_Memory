@@ -32,8 +32,14 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 28; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 34; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[mykhailo-kapustin]] → *provides IT/AI infrastructure for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:289`
+- [[mykhailo-kapustin]] → *data infrastructure for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:482`
+- [[mykhailo-kapustin]] → *authored 2023 tproger article describing precursor stack of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:97`
+- [[mykhailo-kapustin]] → *CTO of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:168`
+- [[mykhailo-kapustin]] → *author of* → Kapustin Markers Algorithm — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:62`
+- [[mykhailo-kapustin]] → *co-author of* → [[pub-inspira-x-validation]] — `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3`
 - [[mykhailo-kapustin]] → *is CTO and Director of AI and IT of* → ASRP Research Hub — `sources/research-hub/README.md:289`
 - [[mykhailo-kapustin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[mykhailo-kapustin]] → *built and trained* → Kapustin's AI Dream Matching Model — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
@@ -44,10 +50,6 @@ updated: 2026-11-19
 - [[kapusta-money]] → *is named in honour of* → [[mykhailo-kapustin]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
 - [[mykhailo-kapustin]] → *participated in* → UAP Proof of Concept session (21 May 2026, Berlin) — `sources/website-content/tech/pages/events/content.en.md:35`
 - [[mykhailo-kapustin]] → *role* → CTO, Founder ASRP — `sources/website-content/tech/pages/team/content.en.md:15`
-- [[mykhailo-kapustin]] → *featured author on* → [[arcanum12th-education]] — `sources/website-content/arcanum12th/pages/landing/content.en.md:49`
-- [[mykhailo-kapustin]] → *translates and edits articles for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:39`
-- [[mykhailo-kapustin]] → *developed* → [[arcanum12th-bot]] — `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69`
-- [[mykhailo-kapustin]] → *interviews organizers at* → [[theta-hackathon-berlin]] — `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

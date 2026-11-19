@@ -38,22 +38,26 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 32; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../studies/global-forecasting-system.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[pub-gms-gfs-whitepaper]] → *is the paper of studies* → [[gfs]] — `sources/research-hub/README.md:182`
-- [[pub-forecasting-banchenko-technology]] → *is linked to study* → [[gfs]] — `sources/research-hub/README.md:184`
-- Banchenko Dream Research Study → *is the empirical foundation of* → [[gfs]] — `sources/research-hub/README.md:225`
-- [[gfs-patent]] → *grounds study* → [[gfs]] — `sources/research-hub/README.md:390`
-- [[gfs-patent]] → *grounds* → [[gfs]] — `sources/research-hub/metadata.yaml:231`
-- Banchenko Dream Research Study → *is family foundation of* → [[gfs]] — `sources/research-hub/metadata.yaml:152`
-- [[gfs]] → *has study repo* → Global_Forecasting_System_Study — `sources/research-hub/.gitmodules:29`
-- [[pub-forecasting-banchenko-technology]] → *introduces* → [[gfs]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11`
-- [[gfs]] → *is positioned as competitor to* → BlackRock Aladdin — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13`
-- [[gfs]] → *is based on* → biological data including dream analysis and EEG biofeedback — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13`
-- Grivtsova stress diagnosis and correction method → *prepares participants as biological sensors for* → [[gfs]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12`
-- [[gfs]] → *is a subproject of* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
-- [[pub-gms-gfs-whitepaper]] → *describes architecture of* → [[gfs]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:27`
-- [[arcanum12th-bot]] → *supplies dream and biosensor data to* → [[gfs]] — `sources/ecosystem-map/README.md:123`
+Связи, заявленные в документах (показано 16 из 55; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- Hyperbolic_Field_Platform_Study → *rests on H-field theory developed in* → [[gfs]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15`
+- [[gfs]] → *is described as forecasting from* → dreams and biosensor data — `sources/research-hub/studies/global-forecasting-system/README.md:62`
+- [[denis-banchenko]] → *is personal claimant of US Copyright TXu002114560 for* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:50`
+- Kapustin Markers Algorithm → *is claimed to be core of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:25`
+- [[gfs]] → *is forecasting superstructure on top of* → [[gms]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16`
+- [[mykhailo-kapustin]] → *authored 2023 tproger article describing precursor stack of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:97`
+- [[gfs]] → *was submitted to and not selected at* → [[astanahub-digital-bridge-2025]] — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:32`
+- [[arcanum12th-bot]] → *is described as supplying dream diary and biosensors to* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/MASTER_pipeline.md:14`
+- [[gfs]] → *is described as publishing forecasts on* → [[asrp-exchange]] — `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/MASTER_pipeline.md:18`
+- [[gfs]] → *contains real trading subsystem settling against* → Polymarket — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:107`
+- [[gfs]] → *takes as only input* → free-text dream narrative — `sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:78`
+- [[gms]] → *is substrate / marketplace layer beneath* → [[gfs]] — `sources/research-hub/studies/gms/README.md:64`
+- [[gms]] → *shares whitepaper, team and stated patent-holder with* → [[gfs]] — `sources/research-hub/studies/gms/README.md:61`
+- [[gfs]] → *consumes as substrate* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:78`
+- Kapustin Markers Algorithm → *is reused upstream in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113`
+- Kapustin's AI Dream Matching Model → *is reused in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:34`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

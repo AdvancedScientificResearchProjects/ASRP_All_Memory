@@ -33,8 +33,18 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 28; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 35; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-dream-synchronisation]] → *has DOI* → 10.33140/iimj.02.01.06 — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34`
+- [[pub-lucid-dreaming-induction]] → *is induction precondition for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:88`
+- [[pub-dream-synchronisation]] → *analysed dreams with* → Kapustin AI model (Kapustin Markers Algorithm) — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:42`
+- [[pub-dream-synchronisation]] → *has OSF preprint* → osf.io/mgpxn — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:10`
+- press item 2024-01-18 → *reports results of* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:92`
+- [[pub-banchenko-market]] → *is funding layer for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:123`
+- [[arcanum12th-bot]] → *has founding method* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:23`
+- [[asrp-drift]] → *borrows dream-sync method from* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:50`
 - [[pub-dream-synchronisation]] → *belongs to study* → Banchenko Dream Research Study — `sources/research-hub/README.md:185`
 - [[denis-banchenko]] → *is corresponding author of* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[mykhailo-kapustin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
@@ -43,12 +53,6 @@ updated: 2026-11-19
 - [[lev-shishkin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[pub-dream-synchronisation]] → *was published in* → International Internal Medicine Journal (Opast) — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[pub-dream-synchronisation]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2`
-- [[pub-dream-synchronisation]] → *defines* → Kapustin Markers Algorithm — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8`
-- [[pub-dream-synchronisation]] → *defines* → Tag-Meme — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6`
-- [[pub-dream-synchronisation]] → *applies* → Blokhin's Dreaming Cell Concept — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16`
-- [[pub-dream-synchronisation]] → *hypothesizes* → Hive collective consciousness (min. 7 individuals) — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6`
-- [[pub-dream-synchronisation]] → *was analysed with* → Arcanum12th / Kapustin Markers Algorithm — `sources/research-hub/reports/banchenko-dream-synchronization/README.md:30`
-- [[pub-dream-synchronisation]] → *was published by* → Opast Group LLC — `sources/research-hub/reports/banchenko-dream-synchronization/README.md:6`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

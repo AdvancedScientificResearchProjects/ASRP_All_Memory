@@ -27,6 +27,15 @@ updated: 2026-07-11
 **Входящие:**
 - [[stanford-nolan]] --[engaged with]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[temporal-desynchronization]] → *reading of blood-plasma work communicated to* → [[stanford-university]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:57`
+- [[stanford-university]] → *third-party source of archived data in* → RAW_DATA archive — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:46`
+<!-- harvest:end -->
+
 <!-- evidence:start -->
 ## Упоминания в источниках
 

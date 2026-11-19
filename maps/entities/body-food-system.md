@@ -30,8 +30,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 13 из 13; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[body-food-system]] → *is not supported as concept of* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md:54`
 - [[body-food-system]] → *registered as* → [[body-food-patent]] — `sources/ecosystem-map/README.md:140`
 - [[body-food-patent]] → *covers* → [[body-food-system]] — `sources/website-content/tech/pages/patents/content.en.md:16`
 - Course: extrasensory → *takes into account individual characteristics within* → [[body-food-system]] — `sources/website-content/arcanum12th/catalog/extrasensory/card.en.md:1`

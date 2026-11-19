@@ -28,8 +28,16 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 5 из 5; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — ASRP.art — Axionetic Sensing Reactions Platform in Art](../studies/axionetic-art.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[axionetic-patent]] → *has unresolved number discrepancy with* → Kazpatent No. 327274 (2024-11-18) — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:141`
+- [[axionetic-patent]] → *covers (as application, per repo: KZ 380648 in substantive exam)* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/README.md:83`
+- KZ 2024/0998.1 (KZ 327274) → *deemed withdrawn 2025-03-14; priority source for* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:13`
+- [[axionetic-patent]] → *is KZ 2025/0592.1 = KZ 380648, substantive exam in progress* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:14`
+- PCT/KZ2026/000010 (PCT 412362) → *filed 2026-03-07, deemed withdrawn 2026-05-12* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:15`
+- [[asrp-too-pnir-kazakhstan]] → *payer of substantive fees 44,192.96 KZT* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:53`
 - [[axionetic-patent]] → *grounds study* → [[asrp-art]] — `sources/research-hub/README.md:391`
 - [[axionetic-patent]] → *is attached to study* → [[asrp-art]] — `sources/research-hub/metadata.yaml:113`
 - [[asrp-art]] → *cites as proof patent* → [[axionetic-patent]] — `sources/ecosystem-map/README.md:380`

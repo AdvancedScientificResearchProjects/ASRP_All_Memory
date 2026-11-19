@@ -29,8 +29,13 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 9 из 9; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[biophotonic-patent]] → *is complementary patent to* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:281`
+- [[biophotonic-patent]] → *neurodiagnostic complement to* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:40`
+- [[biophotonic-patent]] → *cabinet-corroborated at* → [[kazpatent]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:124`
+- [[asrp-drift]] → *claims to feed subsystem* → [[biophotonic-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:123`
+- [[biophotonic-patent]] → *target (unvalidated) modality of* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/integrations/BIOPHOTONIC_NEUROINTERFACE.md:11`
 - [[biophotonic-patent]] → *is connected to* → BCI / EEG diagnostics line — `sources/research-hub/README.md:393`
 - [[biophotonic-patent]] → *grounds* → BCI / neural-interface and EEG diagnostics line — `sources/research-hub/metadata.yaml:246`
 - [[biophotonic-patent]] → *complements* → [[inspira-x]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:62`

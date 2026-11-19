@@ -34,14 +34,34 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Agricultural Study / Исследование Влияния Гиперболических Полей на Сельское Хозяйство](../studies/hyperbolic-agricultural.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[daat-crystal]] → *cites as proof patent* → [[fbhfs-patent]] — `sources/ecosystem-map/README.md:472`
-- [[asrp-fashion]] → *scientific base via* → [[fbhfs-patent]] — `sources/ecosystem-map/README.md:460`
-- [[fbhfs-patent]] → *underpins product* → [[daat-crystal]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:56`
-- [[fbhfs-patent]] → *underpins product* → [[asrp-fashion]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:56`
-- [[fbhfs-patent]] → *device used in* → [[hyperbolic-blood-plasma]] — `sources/website-content/tech/pages/patents/content.en.md:28`
-- [[hyperbolic-dispersion-cancer]] → *external literature cited for* → [[fbhfs-patent]] — `sources/ecosystem-map/whitepaper/README.md:189`
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гиперболических Полей](../studies/hyperbolic-blood-plasma.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Emitter Programs](../studies/hyperbolic-emitter-programs.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../studies/hyperbolic-platform.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических Полей на Saccharomyces Cerevisiae](../studies/hyperbolic-saccharomyces.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+Связи, заявленные в документах (показано 16 из 31; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[hyperbolic-blood-plasma]] → *uses technology protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:90`
+- [[hyperbolic-saccharomyces]] → *grounded in patent filing* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:465`
+- [[asrp-too-pnir-kazakhstan]] → *holder of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`
+- [[fbhfs-patent]] → *covers* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
+- [[fbhfs-patent]] → *covers* → [[asrp-fashion]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
+- [[fbhfs-patent]] → *covers* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
+- [[fbhfs-patent]] → *covers* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
+- [[fbhfs-patent]] → *scientific spine of* → Hyperbolic_Field_Platform_Study — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3`
+- [[bioreactor-algae-cluster]] → *applies under protocols of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:50`
+- [[hyperbolic-agricultural]] → *contradicts platform on exam status of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:38`
+- [[hyperbolic-saccharomyces]] → *cites patent* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:283`
+- [[hyperbolic-agricultural]] → *uses emitter/channel technology that is IP basis of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
+- [[hyperbolic-agricultural]] → *asserts no separate IP claim; exploratory* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
+- Blind LLM photo analysis (2026-06-16) → *cites patent* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:169`
+- Hyperbolic Field Emitter Programs → *programs are played on emitter device covered by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108`
+- Hyperbolic Field Emitter Programs → *audio intended for emitters protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:32`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

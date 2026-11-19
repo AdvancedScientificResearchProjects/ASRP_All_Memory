@@ -28,8 +28,10 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[hyperbolic-plants]] → *planned sub-study of* → Hyperbolic_Field_Platform_Study — `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:28`
+- Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) → *reports preliminary observations of* → [[hyperbolic-plants]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:79`
 - [[hyperbolic-plants]] → *is planned with OSF pre-registration at* → [[osf]] — `sources/research-hub/README.md:255`
 <!-- harvest:end -->
 

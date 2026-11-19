@@ -33,8 +33,19 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../studies/global-forecasting-system.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 20; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[kapusta-money]] → *is described as rating substrate under* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/README.md:142`
+- [[pub-gms-gfs-whitepaper]] → *introduces* → [[kapusta-money]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:32`
+- [[kapusta-money]] → *is implemented only as* → integer users.balance gamification points — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53`
+- [[asrp-exchange]] → *settles in* → [[kapusta-money]] — `sources/research-hub/studies/gms/analysis/asrp-exchange-product.md:56`
+- [[kapusta-money]] → *is not stated to run on* → [[quantum-resistant-ledger]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198`
+- [[kapusta-money]] → *intended native settlement/attestation substrate for* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/integrations/KAPUSTA_INTEGRATION.md:31`
+- [[kapusta-money]] → *has no live integration with* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/integrations/KAPUSTA_INTEGRATION.md:7`
+- [[kapusta-money]] → *payment token in legacy flow* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:94`
+- [[asrp-art]] → *uses KAPUSTA as optional anchoring (not live)* → [[kapusta-money]] — `sources/research-hub/studies/axionetic-art/README.md:59`
 - [[kapusta-money]] → *is the reward cryptocurrency of* → Dream Diary / dream-forecasting system — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5`
 - [[kapusta-money]] → *is based on* → [[quantum-resistant-ledger]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
 - [[kapusta-money]] → *is named in honour of* → [[mykhailo-kapustin]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
@@ -42,10 +53,6 @@ updated: 2026-07-11
 - [[kapusta-money]] → *rating-system substrate of* → [[gms]] — `sources/ecosystem-map/README.md:168`
 - [[kapusta-money]] → *mechanism documented in* → [[gfs-patent]] — `sources/ecosystem-map/README.md:106`
 - [[kapusta-money]] → *settlement layer pegging SPR works for* → [[asrp-art]] — `sources/ecosystem-map/whitepaper/README.md:176`
-- [[asrp-exchange]] → *settled in* → [[kapusta-money]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:45`
-- [[asrp-tech]] → *lists project* → [[kapusta-money]] — `sources/website-content/tech/pages/projects/content.en.md:16`
-- [[asrp-media]] → *rewards supporters with* → [[kapusta-money]] — `sources/website-content/media/pages/landing/content.en.md:41`
-- [[pub-gms-gfs-whitepaper]] → *section mapped to product* → [[kapusta-money]] — `sources/ecosystem-map/whitepaper/README.md:142`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

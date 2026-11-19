@@ -23,5 +23,13 @@ updated: 2026-07-11
 - --[first-read event on the repo]--> [[uap-reverse-engineering]]
 - --[first-read by]--> [[us-doe-lanl]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[uap-reverse-engineering]] → *declares outreach node* → [[doe-los-alamos]] — `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

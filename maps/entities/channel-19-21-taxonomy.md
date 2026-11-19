@@ -30,8 +30,20 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Emitter Programs](../studies/hyperbolic-emitter-programs.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../studies/hyperbolic-platform.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[channel-19-21-taxonomy]] → *defines sample groups of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:393`
+- [[channel-19-21-taxonomy]] → *assigns time acceleration to channel 19 in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:15`
+- [[channel-19-21-taxonomy]] → *assigns time deceleration to channel 21 in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:16`
+- [[channel-19-21-taxonomy]] → *extended with CH17 in* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:681`
+- [[channel-19-21-taxonomy]] → *applied in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:88`
+- [[hyperbolic-agricultural]] → *bins treatment groups by* → [[channel-19-21-taxonomy]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:80`
+- Hyperbolic Field Emitter Programs → *organises channels as 22 Tree paths (channel = tarot arcanum number)* → [[channel-19-21-taxonomy]] — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:38`
+- Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) → *tests directionality of* → [[channel-19-21-taxonomy]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:19`
 - [[channel-19-21-taxonomy]] → *internal equivalent of public T-notation used with* → [[stanford-nolan]] — `sources/ecosystem-map/README.md:346`
 - [[hyperbolic-saccharomyces]] → *framed with* → [[channel-19-21-taxonomy]] — `sources/knowledge/presentations/plans/presentation-roadmap.md:104`
 <!-- harvest:end -->

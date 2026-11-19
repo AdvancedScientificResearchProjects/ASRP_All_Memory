@@ -54,6 +54,14 @@ Bound by the ratified `.asrp/enhanced-standard.md` (1205 lines).
 
 *Provenance: created 2026-08-04 under CEO Banchenko's directive; verified against the course repo.*
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[uap-reverse-engineering]] → *pairs with course on* → [[uap-course-agent-team]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:390`
+<!-- harvest:end -->
+
 <!-- evidence:start -->
 ## Упоминания в источниках
 

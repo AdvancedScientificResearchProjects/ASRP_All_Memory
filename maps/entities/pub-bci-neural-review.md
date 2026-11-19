@@ -29,8 +29,16 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 13 из 13; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 21; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[pub-bci-neural-review]] → *reviews (registry edge; PDF unread)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:132`
+- [[pub-bci-neural-review]] → *reviews* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:51`
+- [[denis-banchenko]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
+- [[valeria-ovseannicova]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
+- [[ivan-savelev]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
+- [[pub-bci-neural-review]] → *flagship own document, content unread, of* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:157`
+- [[pub-bci-neural-review]] → *publication, year unresolved (2025 vs 2026)* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:58`
+- [[asrp-art]] → *must cite as device standards* → [[pub-bci-neural-review]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:319`
 - [[pub-bci-neural-review]] → *is written around* → [[asrp-drift]] — `sources/research-hub/README.md:243`
 - [[denis-banchenko]] → *is project leader (CEO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
 - [[valeria-ovseannicova]] → *is project leader (CBO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
@@ -39,11 +47,6 @@ updated: 2026-07-11
 - [[pub-bci-neural-review]] → *surveys devices of* → Neiry — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p30`
 - [[pub-bci-neural-review]] → *surveys device* → Hermes (Rebis) 16-channel EEG neurointerface — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p71`
 - [[pub-bci-neural-review]] → *links neurointerfaces to* → dream recording — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p16`
-- [[pub-bci-neural-review]] → *points to site* → [[asrp-tech]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
-- [[pub-bci-neural-review]] → *is* → ASRP research group report #1 (October 2025) — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md:4`
-- [[valeria-ovseannicova]] → *is listed author of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:15`
-- [[pub-bci-neural-review]] → *has ResearchGate id* → 396126506 — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:12`
-- [[pub-bci-neural-review]] → *status* → Technical Report — `sources/ecosystem-map/whitepaper/README.md:52`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

@@ -29,8 +29,17 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X](../studies/inspira-x.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[inspira-x-patent]] → *family context only for* → Hyperbolic_Field_Platform_Study — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48`
+- [[inspira-x-patent]] → *is primary patent application of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:280`
+- [[inspira-x-patent]] → *covers (provisional status)* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:23`
+- [[asrp-too-pnir-kazakhstan]] → *holds* → [[inspira-x-patent]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20`
+- [[inspira-x-patent]] → *absent from authenticated cabinet of* → [[kazpatent]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:122`
+- [[inspira-x-patent]] → *cited as KZ 2025/0914.1 in patent table* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:808`
+- [[hyperbolic-daat-crystal]] → *v1.3 device is* → [[inspira-x-patent]] — `sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:40`
 - [[inspira-x-patent]] → *grounds study* → [[inspira-x]] — `sources/research-hub/README.md:392`
 - [[inspira-x-patent]] → *underpins product* → [[inspira-x]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:57`
 - [[inspira-x-patent]] → *describes Inspira-X as module of* → [[asrp-drift]] — `sources/website-content/tech/pages/patents/content.en.md:20`

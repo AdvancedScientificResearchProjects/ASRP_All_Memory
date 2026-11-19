@@ -44,22 +44,26 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 15; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field DAAT Crystal Study](../studies/hyperbolic-daat-crystal.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 25; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[fbhfs-patent]] → *covers* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
+- [[hyperbolic-daat-crystal]] → *validates* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:44`
+- SEPHIROT/DAAT program (DAAT-1) → *co-located on Tree with* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23`
+- [[inspira-x]] → *is respiratory biosensor component of* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/README.md:244`
+- [[inspira-x]] → *is module within* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:18`
+- [[inspira-x]] → *declares membership in stack of* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:72`
+- [[pub-inspira-x-validation]] → *said to validate respiratory biosensor within* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:37`
+- [[daat-crystal]] → *AI interpretation layer* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:131`
+- [[daat-crystal]] → *AI interpretation layer (no mechanism described)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129`
+- [[daat-crystal]] → *is grown under emitter programme* → SEPHIROT/DAAT — `sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:125`
 - [[inspira-x]] → *respiratory biosensor component of* → [[daat-crystal]] — `sources/ecosystem-map/README.md:141`
 - [[daat-crystal]] → *is focusing element of stack with* → [[asrp-drift]] — `sources/ecosystem-map/README.md:465`
 - [[daat-crystal]] → *cites as proof patent* → [[fbhfs-patent]] — `sources/ecosystem-map/README.md:472`
 - [[daat-crystal]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:472`
 - [[hyperbolic-daat-crystal]] → *is the research study behind* → [[daat-crystal]] — `sources/ecosystem-map/README.md:178`
 - [[asrp-shop]] → *planned storefront for* → [[daat-crystal]] — `sources/ecosystem-map/README.md:153`
-- [[daat-crystal]] → *sold through (revenue line)* → [[direct-sales-daat]] — `sources/ecosystem-map/README.md:473`
-- [[daat-crystal]] → *pilot wearers announced in* → [[telegram-broadcast-2026-04-20]] — `sources/ecosystem-map/README.md:526`
-- [[arcanum12th-education]] → *cross-promo banner sells* → [[daat-crystal]] — `sources/ecosystem-map/README.md:433`
-- [[fbhfs-patent]] → *underpins product* → [[daat-crystal]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:56`
-- [[direct-sales-daat]] → *revenue from* → [[daat-crystal]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:24`
-- [[hyperbolic-daat-crystal]] → *tests interaction with* → [[daat-crystal]] — `sources/website-content/tech/pages/projects/content.en.md:20`
-- [[hyperbolic-daat-crystal]] → *status Active; tests* → [[daat-crystal]] — `sources/website-content/tech/pages/researches/content.en.md:7`
-- [[pub-gms-gfs-whitepaper]] → *section mapped to product* → [[daat-crystal]] — `sources/ecosystem-map/whitepaper/README.md:141`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

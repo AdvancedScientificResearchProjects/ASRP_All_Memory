@@ -25,8 +25,10 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 5 из 5; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[theta-hackathon-berlin]] → *produced* → gfs v0.1.0 MVP — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:49`
+- [[theta-hackathon-berlin]] → *win claim is contradicted by* → Devpost page — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:81`
 - [[gfs]] → *presented at* → [[theta-hackathon-berlin]] — `sources/ecosystem-map/README.md:521`
 - [[gfs]] → *demonstrated at* → [[theta-hackathon-berlin]] — `sources/website-content/tech/pages/events/content.en.md:16`
 - [[kyryl-zmiienko]] → *participated in* → [[theta-hackathon-berlin]] — `sources/website-content/tech/pages/events/content.en.md:17`

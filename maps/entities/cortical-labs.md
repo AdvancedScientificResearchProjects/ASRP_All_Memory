@@ -25,8 +25,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[hyperbolic-blood-plasma]] → *reportedly drove engagement talks with* → [[cortical-labs]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42`
 - [[hyperbolic-blood-plasma]] → *led to negotiations with* → [[cortical-labs]] — `sources/ecosystem-map/README.md:506`
 - [[cortical-labs-outreach]] → *area of interest* → [[cortical-labs]] — `sources/website-content/tech/pages/chronology/content.ru.md:99`
 - [[cortical-labs]] → *graph walk-through path to* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/graph/README.md:91`

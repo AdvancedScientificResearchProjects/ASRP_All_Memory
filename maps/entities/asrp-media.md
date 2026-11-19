@@ -40,7 +40,7 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 21; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 21; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[pub-forecasting-banchenko-technology]] → *cites interviews of* → [[asrp-media]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
 - [[pub-gms-gfs-whitepaper]] → *reports media platform* → [[asrp-media]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
@@ -56,6 +56,8 @@ updated: 2026-07-11
 - [[tatyana-burilova]] → *authored article for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37`
 - [[mykhailo-kapustin]] → *translates and edits articles for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:39`
 - [[asrp-media]] → *frames its interest in dream research as* → Association of Sleep Research Projects — `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:31`
+- [[jinr-dubna]] → *source of interview for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13`
+- [[asrp-media]] → *investigates* → [[bob-lazar]] — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

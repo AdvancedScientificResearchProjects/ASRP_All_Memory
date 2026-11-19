@@ -43,22 +43,24 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 65; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 81; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- [[denis-banchenko]] → *is Program Director and methodology author of* → ASRP Research Hub — `sources/research-hub/README.md:287`
-- [[denis-banchenko]] → *has ResearchGate profile tracked as Stream 2 in* → [[researchgate-lab]] — `sources/research-hub/CLAUDE.md:11`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
-- [[denis-banchenko]] → *developed over twenty years* → Banchenko Algorithm — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
-- [[denis-banchenko]] → *authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:7`
-- Research Institute of Sleep and Dreams (Moscow) → *did joint lucid-dream induction research with* → [[denis-banchenko]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:27`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[denis-banchenko]] → *is project leader (CEO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
-- [[denis-banchenko]] → *nominal founder/director of* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:292`
-- [[denis-banchenko]] → *contacted via LinkedIn* → [[garry-nolan]] — `sources/ecosystem-map/README.md:585`
-- [[pub-gms-gfs-whitepaper]] → *authored by* → [[denis-banchenko]] — `sources/ecosystem-map/whitepaper/README.md:13`
+- [[denis-banchenko]] → *program director of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:288`
+- [[denis-banchenko]] → *contributor to OSF registration of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16`
+- [[denis-banchenko]] → *program director and OSF registrant of* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:480`
+- [[denis-banchenko]] → *program director and methodology author of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:266`
+- [[denis-banchenko]] → *is personal claimant of US Copyright TXu002114560 for* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:50`
+- [[denis-banchenko]] → *developed* → Banchenko Algorithm — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17`
+- [[denis-banchenko]] → *CEO, program director of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:167`
+- [[denis-banchenko]] → *co-author of* → [[pub-inspira-x-validation]] — `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:21`
+- [[denis-banchenko]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
+- [[denis-banchenko]] → *first author of* → Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3`
+- [[denis-banchenko]] → *programme director, author of methodology and technology* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:773`
+- [[denis-banchenko]] → *is program director of* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:423`
+- [[ecp-2026-04-04-session]] → *validated against reference from* → [[denis-banchenko]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:27`
+- [[denis-banchenko]] → *proposed taxonomy for* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:3`
+- [[denis-banchenko]] → *hypothesizes pictograms use* → UAP propulsion technology (hyperbolic/temporal field) — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/16_krugi_topical.md:335`
+- [[denis-banchenko]] → *may have coined term* → hyperbolic lens (Lobachevsky lens) — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/catalog/deep_research.md:100`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
