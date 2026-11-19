@@ -22,14 +22,26 @@ updated: 2026-11-19
 - `sources/website-content/tech` — извлечённый контент asrp.tech: team, patents, collaborations, chronology, projects. Здесь: страницы проектов `pages/projects/`.
 
 ## Ключевые сущности
-- [[asrp-art]] — нейрофизиологическая оценка искусства (SPR — Sensing Platform of Reactions);
-  объективизирует SPR-сертифицированные состояния как Mental Objects. Патент [[axionetic-patent]]
-  (KZ 2025/0592.1 + PCT 412362; ⚠️ кабинет-№ разошёлся → 2026/000010, identifiers caveat h); картина «Bearer of Souls» (US Copyright VAu001586295).
-- [[asrp-drift]] (PlayOne) — нейроинтеграция для командной синхронизации; патент [[drift-patent]] (KZ 413554; ⚠️ кабинет-№ → 2026/0347.1, caveat h);
-  AI-слой интерпретации DAAT Crystal.
-- [[gms]] — Global Mental System: синхронизация когнитивных процессов, аналитический мета-кластер.
+- [[asrp-art]] — **[заявлено]** нейрофизиологическая оценка искусства («SPR — Sensing Platform of Reactions» — слово
+  сайта/ecosystem-map; в study-репо аббревиатуры нет, название расшифровано как «Axionetic Sensing Reactions Platform in Art»);
+  «объективизирует SPR-сертифицированные состояния как Mental Objects» — **[дизайн]**. **[факт]** по study-репо: «Specification +
+  Audit», требования не реализованы, гипотеза не проверялась; претензия «нейроданные → объективная ценность» — «NOT SUPPORTED —
+  excluded from MVP» (claims-ledger C17; [досье](../studies/axionetic-art.md)). Заявка [[axionetic-patent]]: национальная
+  KZ 2025/0592.1 (подана 2025-06-20); PCT/KZ2026/000010 (вх. «PCT 412362», в кабинете «2026/000010») **считается изъятой с
+  2026-05-12**; по решению владельца 2026/000010 = перенумерация — ruling ждёт пересмотра (identifiers caveat h;
+  [досье заявки](../patents/axionetic.md)); картина «Bearer of Souls» (US Copyright VAu001586295).
+- [[asrp-drift]] (PlayOne) — **[дизайн]** нейроинтеграция для командной синхронизации: по study-репо «Статус/API/roadmap/код/демо:
+  НЕ опубликованы», участников, данных и результатов нет (claims-ledger C23; [досье](../studies/asrp-drift.md)). Репо описывает три
+  слоя (метод Grivtsova / dream-sync / Kapustin Markers) и претензию «питает 5 подсистем» (Inspira-X, FBHFS, Biophotonic, GFS,
+  ASRP.art) — заявлено только со стороны drift, «one-sided/uncorroborated» (`sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:270`–`:283`).
+  «AI-слой интерпретации DAAT Crystal» — **[заявлено]**, «zero elaboration of the mechanism» (`…/ecosystem-relations.md:129`).
+  Заявка [[drift-patent]]: KZ 2026/0347.1 (вх. № KZ 413554), подана 2026-03-24, формальная экспертиза; ⚠️ срок ответа на запрос
+  ведомства истёк 2026-08-18 ([досье заявки](../patents/drift.md)).
+- [[gms]] — Global Mental System: синхронизация когнитивных процессов, аналитический мета-кластер — архитектура по whitepaper, кода/API нет ([досье](../studies/gms.md)).
 - [[asrp-dance]] — нейронаука движения, кортикальная активация.
-- [[daat-crystal]] — premium-устройство когнитивного усиления (crystal + Inspira-X + neurointerface).
+- [[daat-crystal]] — **[заявлено]** premium-устройство когнитивного усиления (crystal + Inspira-X + neurointerface). В исследовании
+  [[hyperbolic-daat-crystal]] стек не комбинируется, данных по людям нет, эффекты — гипотезы (claims-ledger C16;
+  [досье](../studies/hyperbolic-daat-crystal.md)); продажи — только со слов основателя (C6).
 - Каналы кластера (канон — [[channels]]):
   - [[linkedin-group-asrp-art]] — linkedin · per-project group
   - [[tiktok-asrp-art]] — tiktok · 12 followers · 34 likes
@@ -45,7 +57,9 @@ updated: 2026-11-19
 - **Tononi 2008** — «Consciousness as Integrated Information» (IIT) — `10.2307/25470707`.
 
 ## Аутрич-таргеты (Phase-4)
-- [[koniku]] · [[neurable]] · [[paradromics]] · [[saatchi]] · auction houses A/B (name withheld).
+- [[koniku]] · [[neurable]] · [[paradromics]] · [[saatchi]] · auction houses A/B (name withheld). По study-репо axionetic-art:
+  Saatchi — план listing-интеграции, аукционные дома — источник рыночных данных; статус контактов не документирован; [[rebis]] в
+  репо не упомянут, [[neiry]] — только как поддерживаемое устройство в legacy-ТЗ ([досье](../studies/axionetic-art.md)).
 - [[auction-house-a]] — Top-tier international auction house · ASRP.art Phase-4 institutional partnership target · name withheld pre-contact
 - [[auction-house-b]] — Top-tier international auction house · ASRP.art Phase-4 target · name withheld pre-contact
 
@@ -65,6 +79,6 @@ updated: 2026-11-19
 - Связи и упоминания в источниках: [relations-ledger](../../materials/relations-ledger.md) (A→B с path:line) · [evidence-map](../../materials/evidence-map.md) (сущность → документы) · [aliases](../../materials/aliases.md) (написания в текстах).
 
 ## Открытые вопросы / TO VERIFY
-- ⚠️ Номера заявок [[axionetic-patent]] и [[drift-patent]]: сайт ≠ кабинет Kazpatent (см. § Ключевые сущности) → `materials/identifiers.md` caveat (h).
+- ⚠️ Номера заявок [[axionetic-patent]] и [[drift-patent]]: сайт ≠ кабинет Kazpatent (см. § Ключевые сущности) → `materials/identifiers.md` caveat (h). 2026-11-19: документы расходятся с owner-ruling по 2026/000010 (это PCT-заявка, считается изъятой) — требуется пересмотр владельцем.
 - mental-object · neurointerface — future glossary entities (см. § Концепции).
 - Auction houses A/B — name withheld (см. § Аутрич-таргеты).
