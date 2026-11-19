@@ -57,9 +57,9 @@ updated: 2026-11-19
 Топ документов по числу упоминаний (всего документов: 20; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
 - `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` (статьи ASRP.media) ×19
+- `sources/research-hub/README.md` (публикации и исследования) ×14
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×13
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×12
-- `sources/research-hub/README.md` (публикации и исследования) ×9
 - `sources/research-hub/reports/banchenko-market-nft-funding/README.md` (публикации и исследования) ×8
 - `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
 <!-- evidence:end -->

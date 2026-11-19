@@ -55,12 +55,12 @@ updated: 2026-07-13
 
 Топ документов по числу упоминаний (всего документов: 9; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×3
-- `sources/research-hub/README.md` (публикации и исследования) ×2
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×1
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-02-transcendental-state-transfer/metadata.yaml` (публикации и исследования) ×1
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-07-alpha-range-indicators/metadata.yaml` (публикации и исследования) ×1
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×6
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-02-transcendental-state-transfer/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-07-alpha-range-indicators/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-08-brainwave-oscillation-frequency/metadata.yaml` (публикации и исследования) ×3
 <!-- evidence:end -->
 
 ---

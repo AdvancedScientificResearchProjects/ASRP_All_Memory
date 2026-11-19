@@ -58,12 +58,12 @@ updated: 2026-07-11
 
 Топ документов по числу упоминаний (всего документов: 10; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/research-hub/README.md` (публикации и исследования) ×12
+- `sources/research-hub/README.md` (публикации и исследования) ×17
 - `sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/` (статьи Arcanum12th) ×10
-- `sources/research-hub/reports/forecasting-banchenko-technology/README.md` (публикации и исследования) ×5
+- `sources/research-hub/reports/forecasting-banchenko-technology/README.md` (публикации и исследования) ×7
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×5
+- `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml` (публикации и исследования) ×4
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
-- `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml` (публикации и исследования) ×3
 <!-- evidence:end -->
 
 ---

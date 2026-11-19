@@ -55,11 +55,11 @@ updated: 2026-07-11
 Топ документов по числу упоминаний (всего документов: 17; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×41
-- `sources/research-hub/README.md` (публикации и исследования) ×18
+- `sources/research-hub/README.md` (публикации и исследования) ×21
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×13
 - `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md` (публикации и исследования) ×10
 - `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
+- `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×8
 <!-- evidence:end -->
 
 ---

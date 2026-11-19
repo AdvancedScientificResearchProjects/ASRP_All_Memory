@@ -28,7 +28,7 @@ updated: 2026-07-11
 Топ документов по числу упоминаний (всего документов: 9; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
 - `sources/legal/corporate/README.md` (корпоративные записи) ×10
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 - `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×4
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2

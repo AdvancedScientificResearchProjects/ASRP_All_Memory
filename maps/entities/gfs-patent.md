@@ -43,12 +43,12 @@ updated: 2026-11-19
 
 Топ документов по числу упоминаний (всего документов: 13; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/research-hub/README.md` (публикации и исследования) ×3
+- `sources/legal/corporate/README.md` (корпоративные записи) ×5
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×3
+- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×3
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×3
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
 <!-- evidence:end -->
 
 ---

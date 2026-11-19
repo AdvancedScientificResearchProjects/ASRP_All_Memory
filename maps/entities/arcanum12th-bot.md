@@ -53,14 +53,14 @@ updated: 2026-07-11
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 13; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 7; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×13
-- `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/` (статьи ASRP.media) ×10
-- `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×12
+- `sources/website-content/arcanum12th/pages/landing/` (сайт arcanum12th) ×4
+- `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/` (статьи ASRP.media) ×4
+- `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/` (статьи ASRP.media) ×4
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
-- `sources/knowledge/media-documents/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/` (статьи ASRP.media) ×2
-- `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/` (статьи ASRP.media) ×2
+- `sources/website-content/arcanum12th/pages/about/` (сайт arcanum12th) ×2
 <!-- evidence:end -->
 
 ---

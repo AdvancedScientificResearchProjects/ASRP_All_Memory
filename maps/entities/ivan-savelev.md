@@ -46,12 +46,14 @@ updated: 2026-11-19
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 4; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 11; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/` (статьи ASRP.media) ×19
+- `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/` (статьи ASRP.media) ×43
+- `sources/research-hub/README.md` (публикации и исследования) ×2
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/README.md` (публикации и исследования) ×1
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
+- `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×2
+- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml` (публикации и исследования) ×1
 <!-- evidence:end -->
 
 ---

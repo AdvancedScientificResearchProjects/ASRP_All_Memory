@@ -22,6 +22,7 @@ updated: 2026-11-19
 | Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X» | `maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md` | `sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/` |
 | Как связаны публикации, на чём основан продукт, какая эмпирическая база | `maps/publication-lineage.md` | `sources/research-hub/reports/<slug>/*.pdf` |
 | Как X связано с Y; где X упоминается в источниках; как X называется в текстах | `materials/relations-ledger.md` (связи A→B с path:line) · `materials/evidence-map.md` · `materials/aliases.md` | пути в самих реестрах |
+| Где лежит код/репозиторий проекта; какие репозитории есть у организации | `materials/repositories.md` (262 репо → сущность → путь в `sources/`) | `materials/repositories.json` (снимок GitHub API) |
 | Юрлица: рег. номера, EIN/BIN, статус, участники | `materials/identifiers.md` § Юридические лица | `sources/legal/corporate/entities/<slug>/metadata.yaml` |
 | Патенты: номера, стадии, заявители | `materials/identifiers.md` § Kazpatent / PCT (+ caveat h) · `materials/claims-ledger.md` C1, C13 | `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` |
 | US Copyright, товарный знак, ROR, ORCID, лицензии | `materials/identifiers.md` § Реестровые / US Copyright | `sources/legal/corporate/copyrights/<номер>/metadata.yaml` |
@@ -267,10 +268,12 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
 - [Relations Ledger](./materials/relations-ledger.md)
+- [Repositories Registry](./materials/repositories.md)
 
 ## Канон (корень + decisions/)
 
 - [AGENTS.md](./AGENTS.md) — контракт: схема frontmatter, 3 процесса, именование (`CLAUDE.md` наследует его)
+- [ONBOARDING — ASRP second-memory (asrp.memory)](./ONBOARDING.md)
 - [Taxonomy](./_taxonomy.md)
 - [ADR-0001 — Second Memory Repository](./decisions/ADR-0001-second-memory-repository.md)
 - [ADR-0002 — Canonical Writable Layer & Derived Graph](./decisions/ADR-0002-canonical-writable-layer.md)

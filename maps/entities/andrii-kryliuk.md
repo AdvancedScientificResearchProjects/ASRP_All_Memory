@@ -37,8 +37,8 @@ updated: 2026-11-19
 Топ документов по числу упоминаний (всего документов: 3; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
 - `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×2
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
 <!-- evidence:end -->
 
 ---

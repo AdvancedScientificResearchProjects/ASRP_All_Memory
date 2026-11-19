@@ -32,11 +32,11 @@ updated: 2026-07-11
 
 Топ документов по числу упоминаний (всего документов: 10; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×20
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×22
+- `sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/` (статьи Arcanum12th) ×7
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×3
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×3
-- `sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/` (статьи Arcanum12th) ×3
 - `sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/` (пресса) ×3
 <!-- evidence:end -->
 

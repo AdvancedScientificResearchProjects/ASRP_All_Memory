@@ -57,7 +57,7 @@ updated: 2026-07-11
 
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×32
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×12
-- `sources/research-hub/README.md` (публикации и исследования) ×6
+- `sources/research-hub/README.md` (публикации и исследования) ×9
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×4
 - `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×4

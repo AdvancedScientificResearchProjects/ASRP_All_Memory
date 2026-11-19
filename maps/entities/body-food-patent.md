@@ -41,14 +41,14 @@ updated: 2026-11-19
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 9; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 12; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
-- `sources/legal/corporate/README.md` (корпоративные записи) ×3
+- `sources/legal/corporate/README.md` (корпоративные записи) ×7
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×4
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
-- `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×2
-- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×2
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×2
 <!-- evidence:end -->
 
 ---
