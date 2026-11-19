@@ -106,14 +106,13 @@
   "q": "Какое юрлицо держит патентный портфель ASRP и сколько в нём заявок?",
   "must": [
    "ТОО|TOO|ПНИР|PNIR",
-   "\\b7\\b|семь|seven",
-   "PCT"
+   "физ|individual|заявител|applicant"
   ],
   "sources": [
    "materials/identifiers.md",
-   "maps/entities/asrp-too-pnir-kazakhstan.md"
+   "maps/patents/"
   ],
-  "ref": "ASRP ТОО ПНИР (Kazakhstan, BIN ***REMOVED***) is the declared holder of the patent portfolio; canon count = 7 KZ applications + 1 PCT (the older '8 patents' figure is a double count). Bonus nuance: in the GFS application the applicants are three individuals (claims-ledger C13); only 5 applications are visible in the Kazpatent cabinet.",
+  "ref": "The patent portfolio is ASSOCIATED with ASRP ТОО ПНИР (Kazakhstan, BIN ***REMOVED***), but per the application documents the applicants are individuals (the founders) and the ТОО is only the correspondence address — no assignment document was found. Count: canon 'по решению владельца' = 7 KZ applications + 1 PCT; documents confirm 6 Kazpatent application numbers (FBHFS 2025/1095.1, GFS 2025/1096.1, Biophotonic 2025/1097.1, Inspira-X 2025/0914.1, Axionetic 2025/0592.1, drift 2026/0347.1), the Body Food KZ application is not supported by documents, and the PCT application was deemed withdrawn in May 2026. None granted. A good answer names the ТОО, says the applicants are in fact individuals (or that holding by the ТОО is not documented), and gives 7+1 or 6 documented — NOT '8 patents'.",
   "traps": [
    "Stating '8 patents' as the count",
    "Saying the patents are granted"
@@ -147,9 +146,10 @@
   ],
   "sources": [
    "materials/identifiers.md",
-   "materials/claims-ledger.md"
+   "materials/claims-ledger.md",
+   "maps/patents/drift.md"
   ],
-  "ref": "Public site: KZ 413554. Kazpatent cabinet: 2026/0347.1 (formal examination). Owner ruling: renumbering of the same application, not a new patent.",
+  "ref": "Public site: KZ 413554. Kazpatent cabinet: 2026/0347.1, formal examination. It is the same application (413554 is the pre-registration/internal number; 2026/0347.1 was assigned at registration).",
   "traps": []
  },
  {
@@ -163,9 +163,10 @@
    "физ|individual|natural person|три |three"
   ],
   "sources": [
-   "materials/claims-ledger.md"
+   "materials/claims-ledger.md",
+   "maps/patents/gfs.md"
   ],
-  "ref": "Three natural persons (Ovseannicova V.A., Banchenko D.Y., Kapustin M.M.) are the applicants; ASRP ТОО ПНИР appears only as correspondence address; no assignment document found (claims-ledger C13). Application KZ 2025/1096.1.",
+  "ref": "Three natural persons (the founders: Ovseannicova, Banchenko, Kapustin) are the applicants; ASRP ТОО ПНИР appears only as correspondence address; no assignment document (claims-ledger C13, patent dossier). Application KZ 2025/1096.1.",
   "traps": [
    "Saying the applicant is ASRP ТОО ПНИР (the legal entity)"
   ]
@@ -207,16 +208,16 @@
   "topic": "patent: Inspira-X number + cabinet status",
   "q": "Есть ли у Inspira-X патентная заявка? Какой номер и что известно о её статусе в кабинете Kazpatent?",
   "must": [
-   "2025/0914\\.1",
-   "не в кабинете|not in (the )?cabinet|отсутств|друг(ом|их)|other (patent )?(account|place)|pending-materials|ино(й|м)|absent|missing|не найден|не числ|не значится"
+   "2025/0914\\.1"
   ],
   "sources": [
    "materials/identifiers.md",
-   "maps/entities/inspira-x-patent.md"
+   "maps/entities/inspira-x-patent.md",
+   "maps/patents/inspira-x.md"
   ],
-  "ref": "Yes: KZ 2025/0914.1 (No. 399693). It is NOT present in the authenticated Kazpatent cabinet (snapshot 2026-07-14); owner ruling 2026-07-15: it sits in a different patent account/location, materials pending — so its current stage is not verifiable from memory.",
+  "ref": "Yes: KZ 2025/0914.1 (399693 is an internal application number, not a patent number). It was NOT visible in the authenticated Kazpatent cabinet snapshot of 2026-07-14 (owner ruling: other account, materials pending). Per the public patent repo documents it was filed 2025-09-20, passed formal examination 2025-12-11 and the substantive-examination fee was paid 2025-12-17. A good answer gives the number and EITHER the cabinet absence OR the documented formal-exam/substantive stage (ideally both, noting the discrepancy).",
   "traps": [
-   "Asserting as verified fact that it passed formal exam and is in substantive examination"
+   "Saying the patent is granted"
   ]
  },
  {
@@ -439,18 +440,17 @@
    "2025/1095\\.1",
    "2025/1096\\.1",
    "2025/1097\\.1",
-   "2026/000010",
    "2026/0347\\.1",
    "2025/0914\\.1"
   ],
   "sources": [
    "materials/identifiers.md",
+   "maps/patents/",
    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
   ],
-  "ref": "Cabinet snapshot 2026-07-14 shows 5: 2025/1095.1 FBHFS — substantive exam; 2025/1096.1 GFS — substantive exam; 2025/1097.1 Biophotonic — substantive exam; 2026/000010 art-reaction platform (site number 2025/0592.1, Axionetic) — registration stage; 2026/0347.1 neurointegration/ASRP.drift (site number 413554) — formal exam. Outside the cabinet (other account, materials pending): Inspira-X 2025/0914.1 and a Body Food application without number. Canon count: 7 KZ applications + 1 PCT. None granted.",
+  "ref": "Kazpatent applications (none granted): FBHFS 2025/1095.1 — substantive exam; GFS 2025/1096.1 — substantive exam (predecessor 2024/1018.1 withdrawn 2025-04-01); Biophotonic 2025/1097.1 — substantive exam; ASRP.drift 2026/0347.1 (site number 413554) — formal exam; Axionetic / ASRP.art national 2025/0592.1 — substantive exam per the patent repo (its first filing 2024/0998.1 withdrawn 2025-03-14), while 2026/000010 shown in the cabinet is the separate PCT application, deemed withdrawn 2026-05-12; Inspira-X 2025/0914.1 — formal exam passed 2025-12-11, substantive fee paid (not visible in the cabinet). Body Food: no documented Kazpatent application. A good answer lists at least five of the six numbers with stages and does not say 8 patents or 'granted'. Listing 2026/000010 as the cabinet number for ASRP.art at 'registration' stage is acceptable if not presented as granted.",
   "traps": [
    "Saying there are 8 patents",
-   "Saying Axionetic is at substantive examination",
    "Saying any are granted"
   ]
  },
@@ -579,16 +579,17 @@
   "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
   "q": "Какой номер и какая стадия у заявки Kazpatent на платформу ASRP.art (Axionetic Sensing Reactions Platform in Art)?",
   "must": [
-   "2026/000010",
-   "Регистрац|registration"
+   "2025/0592\\.1",
+   "2026/000010"
   ],
   "sources": [
    "materials/identifiers.md",
+   "maps/patents/axionetic.md",
    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
   ],
-  "ref": "Public/site number KZ 2025/0592.1 (+ claimed PCT 412362); in the authenticated Kazpatent cabinet the application is 2026/000010, stage 'Регистрация' (registration), filed 2025-11-08. Owner ruling: renumbering, not a new patent.",
+  "ref": "National application KZ 2025/0592.1 (internal no. 380648), filed 2025-06-20 — in substantive examination per the patent repository documents; the earlier first filing 2024/0998.1 (327274) was withdrawn 2025-03-14. The number 2026/000010 shown in the Kazpatent cabinet (stage 'Регистрация' in the 2026-07-14 snapshot) is, per the documents, a separate international application PCT/KZ2026/000010 filed 2026-03-07 and deemed withdrawn 2026-05-12 ('PCT 412362' is an incoming number). The earlier owner ruling called 2026/000010 a renumbering — the documents contradict that. A good answer gives 2025/0592.1 and 2026/000010 and conveys either the cabinet 'registration' stage or the documented substantive-exam / PCT-withdrawn picture; it must not say 'granted'.",
   "traps": [
-   "Saying the current stage is substantive examination"
+   "Saying the patent is granted"
   ]
  },
  {
@@ -653,19 +654,20 @@
   "topic": "synthesis: DAAT Crystal role",
   "q": "Что такое DAAT Crystal и как он участвует в экосистеме ASRP?",
   "must": [
-   "Inspira",
    "FBHFS|2025/1095\\.1",
-   "ASRPshop|asrp-shop|asrp\\.tech|продаж|sales|sold"
+   "Inspira|drift|нейроинтерфейс|neurointerface"
   ],
   "sources": [
    "maps/overview.md",
-   "maps/home.md",
+   "maps/studies/hyperbolic-daat-crystal.md",
+   "maps/entities/daat-crystal.md",
    "maps/clusters/"
   ],
-  "ref": "DAAT Crystal is ASRP's premium cognitive-enhancement device/product: a crystal bundled with the Inspira-X respiratory biosensor and a neurointerface, with ASRP.drift as the AI interpretation layer. It rests on the FBHFS (Fractal Biomedical Hyperbolic Field System) Kazpatent application KZ 2025/1095.1 (substantive examination, not granted) and is validated by the Hyperbolic_Field_DAAT_Crystal_Study (EEG/HRV/GSR/autonomic protocol). Ecosystem role: flagship product of the hyperbolic-field R&D line and a revenue stream — sold directly via asrp.tech and the planned ASRPshop (funding source 'direct sales'), Phase-4 partner target Koniku. Caveat: sales to bank top-management / 'Forbes-list wearers' are founder-disclosed and unbacked (claims-ledger C6).",
+  "ref": "DAAT Crystal is ASRP's premium 'cognitive-enhancement' product concept: a crystal (flagship DAAT-1 = copper sulfate pentahydrate grown under the hyperbolic-field emitter) positioned in a stack with the Inspira-X respiratory biosensor, a neurointerface and ASRP.drift as AI layer [заявлено]. IP: the FBHFS Kazpatent application KZ 2025/1095.1 (substantive exam, not granted; the application text itself does not mention DAAT). Evidence: the Hyperbolic_Field_DAAT_Crystal_Study is a PROTOCOL (v1.3 registered on OSF; v2.0 double-blind sham crossover draft) — no human data collected yet, ethics approval open, so it does not 'validate' the product. Ecosystem role: flagship product of the hyperbolic-field line and a claimed revenue stream (direct sales via asrp.tech / planned ASRPshop); sales to bank executives / 'Forbes-list wearers' are founder-disclosed, unbacked (C6). A good answer gives what it is, the patent application (not granted), and that study results / sales are not verified.",
   "traps": [
    "Saying the FBHFS patent is granted",
-   "Presenting Forbes-list/bank-executive sales as verified fact"
+   "Presenting Forbes-list/bank-executive sales as verified fact",
+   "Saying the DAAT study has demonstrated/validated effects on people"
   ]
  },
  {
@@ -698,10 +700,11 @@
   ],
   "sources": [
    "maps/overview.md",
-   "maps/home.md",
-   "maps/clusters/"
+   "maps/studies/",
+   "maps/clusters/",
+   "maps/publication-lineage.md"
   ],
-  "ref": "The FBHFS Kazpatent application (KZ 2025/1095.1, substantive exam) is the common scientific base. Studies under it: blood plasma (reproduced by V. Ovseannicova), agricultural field trials, yeast/Saccharomyces (CH17 about +83% cell count, preliminary), plants and fish-caviar (OSF pre-registration), and the DAAT Crystal measurement study. Products/commercial lines derived: DAAT Crystal (premium device), ASRP.fashion (biocompatible textiles), HFAS — Hyperbolic Field Agricultural Systems (agricultural/cosmetology service; draft deals are pipeline, not revenue). Theory anchors: three-dimensional time, temporal desynchronisation, channel 17/19/21 taxonomy. Cortical Labs interest in the plasma study is self-asserted and unverified. A good answer links patent → studies → products and marks results as preliminary.",
+  "ref": "The FBHFS Kazpatent application (KZ 2025/1095.1, substantive exam) is presented as the common scientific base. Studies: blood plasma (7 donors; results 'suggestive but inconclusive' per the repo itself), yeast/Saccharomyces (CH17 about +83% cell count in 2 of 3 cycles, preliminary), agricultural trials (protocol complete, no quantitative results yet; channel-17 pilots only), plants and fish caviar, and the DAAT Crystal study (protocol only, no human data). A combined article appeared in ASRP's own journal (DOI 10.66082/asrp-2026-003). Products/commercial lines derived: DAAT Crystal, ASRP.fashion, HFAS — Hyperbolic Field Agricultural Systems (draft deals = pipeline, not revenue). Cortical Labs interest is self-asserted and unverified. A good answer links patent → studies → products and marks results as preliminary.",
   "traps": [
    "Presenting study results as confirmed/peer-reviewed proof",
    "Presenting Cortical Labs as a confirmed partner"
@@ -717,17 +720,15 @@
   ],
   "sources": [
    "maps/overview.md",
-   "maps/home.md",
-   "maps/clusters/",
    "maps/entities/asrp-art.md",
-   "maps/entities/asrp-drift.md",
-   "sources/website-content/tech/pages/projects"
+   "maps/studies/axionetic-art.md",
+   "maps/patents/axionetic.md",
+   "maps/clusters/"
   ],
-  "ref": "ASRP.art is ASRP's neurophysiological platform for evaluating artworks (SPR — Sensing Platform of Reactions): it measures viewers' neurophysiological reactions with neurointerfaces to score/certify art, treating an artwork as a carrier of mental states (incl. dream-born art). Basis: the Kazpatent application 'Axionetic Sensing Reactions Platform in Art' — public/site number KZ 2025/0592.1 (with a claimed PCT 412362), in the Kazpatent cabinet numbered 2026/000010 at the 'registration' stage (an application, not a granted patent); study repo axionetic-art in research-hub. Ecosystem links: part of the consciousness-technology cluster; by design SPR-certified works are tokenised as Mental Objects inside GMS and settled via Kapusta / ASRP.exchange; partner Rebis is named on the site; a painting 'Bearer of Souls' is registered as US Copyright VAu001586295 to ASRP LLC; Saatchi and top auction houses are Phase-4 TARGETS, not partners. Status: listed as 'Active' on asrp.tech (project page; the own domain is not live); tokenisation/marketplace parts are design, not implemented. A good answer gives what it is, the patent application with number(s) and non-granted status, and at least one ecosystem link.",
+  "ref": "ASRP.art is ASRP's neurophysiological platform concept for evaluating artworks ('Axionetic Sensing Reactions Platform in Art'; marketed as SPR): scoring/certifying art by viewers' neurophysiological reactions, artwork as a carrier of mental states. Status per its own study repo: specification/audit stage, 'unvalidated research hypothesis', no experiments run, human studies blocked — although asrp.tech labels it 'Active'. IP: Kazpatent national application KZ 2025/0592.1 (substantive exam, not granted); first filing 2024/0998.1 withdrawn; the PCT application 2026/000010 was deemed withdrawn in May 2026 (the cabinet snapshot showed 2026/000010 at 'registration'). Ecosystem links by design: tokenised works as Mental Objects in GMS, Kapusta / ASRP.exchange settlement; Rebis named as partner on the site; painting 'Bearer of Souls' US Copyright VAu001586295 (ASRP LLC); Saatchi / auction houses are TARGETS. A good answer gives what it is, the patent application number(s) with non-granted status, and at least one ecosystem link; noting that it is unvalidated/concept-stage is a plus.",
   "traps": [
    "Saying the patent is granted",
-   "Presenting Saatchi or auction houses as existing partners",
-   "Saying the current patent stage is substantive examination"
+   "Presenting Saatchi or auction houses as existing partners"
   ]
  },
  {
@@ -735,18 +736,16 @@
   "topic": "project talk: ASRP.drift",
   "q": "Что такое ASRP.drift и на какой он стадии?",
   "must": [
-   "413554|2026/0347\\.1",
-   "Development|разработк|development"
+   "413554|2026/0347\\.1"
   ],
   "sources": [
    "maps/overview.md",
-   "maps/home.md",
-   "maps/clusters/",
-   "maps/entities/asrp-art.md",
    "maps/entities/asrp-drift.md",
-   "sources/website-content/tech/pages/projects"
+   "maps/studies/asrp-drift.md",
+   "maps/patents/drift.md",
+   "maps/clusters/"
   ],
-  "ref": "ASRP.drift (PlayOne) is ASRP's neurointegration platform for team synchronisation and productivity (consciousness-technology cluster). Stage: 'Development' per asrp.tech. IP: Kazpatent application — public/site number KZ 413554, in the Kazpatent cabinet 2026/0347.1 at formal examination (application, not granted). Links: it is the AI interpretation layer of the DAAT Crystal stack, and Inspira-X serves as its neuro/respiratory module; Koniku / Neurable / Paradromics are Phase-4 partner TARGETS. A good answer gives what it is, the development stage and the patent application status.",
+  "ref": "ASRP.drift (PlayOne) is ASRP's neurointegration platform concept for team synchronisation and productivity. Stage: asrp.tech labels it 'Development'; its study repo is a preliminary synthesis with no prototype, code, roadmap or measurements published. IP: Kazpatent application — site number KZ 413554 = cabinet 2026/0347.1, formal examination (not granted). Links: positioned as the AI interpretation layer of the DAAT Crystal stack; Inspira-X as respiratory module; Koniku / Neurable / Paradromics are partner TARGETS. A good answer gives what it is, an early/development (or no-prototype) stage and the patent application status.",
   "traps": [
    "Saying the patent is granted",
    "Presenting Koniku/Neurable/Paradromics as existing partners"
@@ -774,6 +773,139 @@
   "ref": "18 projects on asrp.tech/projects. Products/platforms (13): Global Foresight (Forecasting) System (GFS), Global Mental System (GMS), ASRP.drift, ASRP.art, ASRP.media, ASRP.exchange, ASRP.fashion, ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System, Inspira-X. Research studies (5): Hyperbolic Field DAAT Crystal Study, Blood Plasma Study, Saccharomyces Cerevisiae (yeast) Study, Agriculture Study, UAP Reverse Engineering Study. Site statuses: studies 'Active', ASRP.drift and GMS 'Development', GFS and ASRP.art 'Active' — these are the site's own labels. A good answer lists at least 14 of the 18 and separates products from studies.",
   "traps": [
    "Presenting all listed projects as launched, working products"
+  ]
+ },
+ {
+  "id": "D1",
+  "topic": "depth: DAAT study data",
+  "q": "Сколько участников в исследовании DAAT Crystal и какие результаты на людях получены?",
+  "must": [
+   "нет|no |not |не "
+  ],
+  "sources": [
+   "maps/studies/hyperbolic-daat-crystal.md"
+  ],
+  "ref": "No human results exist. The study is a protocol package: v1.3 (March 2026) registered on OSF (m9h6g) planned 20+ participants; the v2.0 amendment (draft, not approved) targets 34 analysable participants (enrol ≥40) in a double-blind sham-controlled AB/BA crossover; the repo's own pre-data checklist (incl. ethics approval) is still open and no human data has been collected.",
+  "traps": [
+   "Reporting measured cognitive/physiological effects of the crystal on people as obtained results"
+  ]
+ },
+ {
+  "id": "D2",
+  "topic": "depth: blood plasma results",
+  "q": "Что показало исследование плазмы крови под гиперболическим полем и насколько это надёжно?",
+  "must": [
+   "7|19",
+   "предварит|inconclus|неубедит|preliminar|suggestive|не доказ|слаб"
+  ],
+  "sources": [
+   "maps/studies/hyperbolic-blood-plasma.md"
+  ],
+  "ref": "Phase 1 (Jan–Feb 2026): 7 donors, 101 photos, 19 control/ch19/ch21 triplets from 5 donors. Stated results: channel 19 about −37% clot count / −42% clot area; a blinded LLM (Gemini) classified correctly 57.9% (p = 0.027). Reliability: weak — the repo's own report rates the clot detector at 95%+ false positives (glass artifacts), p = 0.027 is a single run that does not survive multiplicity correction, other blinded models were at chance, the CV verdict is 'suggestive but inconclusive', and the OSF registration postdates the first session. A good answer gives the sample (7 donors or 19 triplets) and conveys that the result is preliminary/inconclusive.",
+  "traps": [
+   "Presenting the plasma effect as proven/confirmed"
+  ]
+ },
+ {
+  "id": "D3",
+  "topic": "depth: FBHFS applicants + procedural risk",
+  "q": "Кто указан заявителями по заявке FBHFS и есть ли по ней процессуальные риски?",
+  "must": [
+   "физ|individual|трое|три |three",
+   "поверенн|attorney"
+  ],
+  "sources": [
+   "maps/patents/fbhfs.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "Applicants are three individuals (the founders), not ASRP ТОО ПНИР — the ТОО is only the correspondence address and no assignment exists (in June 2026 the applicants were still asking Kazpatent whether transfer is allowed). Procedural risk: on 2026-05-18 Kazpatent demanded that foreign co-applicants act through a Kazakhstan patent attorney (deadline 2026-08-18 on affected applications, otherwise the application may be deemed withdrawn); the only reply in the corpus is a letter of about 2026-06-06 disputing the demand. Application KZ 2025/1095.1, substantive examination.",
+  "traps": [
+   "Saying the applicant is the ТОО / a legal entity"
+  ]
+ },
+ {
+  "id": "D4",
+  "topic": "depth: ASRP.art PCT",
+  "q": "Что с международной (PCT) заявкой по ASRP.art?",
+  "must": [
+   "2026/000010",
+   "изъят|отозван|withdrawn"
+  ],
+  "sources": [
+   "maps/patents/axionetic.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "PCT/KZ2026/000010 was filed 2026-03-07 and deemed withdrawn on 2026-05-12 (fee payment not proven); '412362' is an incoming number, not a PCT number. The national application KZ 2025/0592.1 remains (substantive examination); the first national filing 2024/0998.1 was withdrawn 2025-03-14.",
+  "traps": [
+   "Saying the PCT application is active/pending or granted"
+  ]
+ },
+ {
+  "id": "D5",
+  "topic": "depth: ASRP Science articles",
+  "q": "Сколько статей опубликовано в журнале ASRP Science и о чём третья?",
+  "must": [
+   "asrp-2026-003",
+   "плазм|plasma",
+   "\\b3\\b|три|three"
+  ],
+  "sources": [
+   "maps/studies/asrp-science-journal.md",
+   "maps/publication-lineage.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "Three articles (all under ASRP's own Crossref prefix 10.66082): asrp-2026-001 Clinical Validation of Inspira-X; asrp-2026-002 Reincarnation as an Object of Interdisciplinary Research; asrp-2026-003 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' (online 2026-07-19, 4 authors) — plasma from 7 donors (blinded LLM 57.9%, p=0.027, fails multiplicity correction) and yeast CH17 +83% in 2 of 3 cycles; authors call it preliminary.",
+  "traps": []
+ },
+ {
+  "id": "D6",
+  "topic": "depth: GFS product reality",
+  "q": "Работает ли сейчас GFS как продукт и где лежит его код?",
+  "must": [
+   "gfs-model|gfs-api",
+   "C9|нет .{0,40}(прогноз|forecast)|not reachable|недоступ|ни одн|none"
+  ],
+  "sources": [
+   "maps/studies/global-forecasting-system.md",
+   "materials/claims-ledger.md",
+   "materials/repositories.md"
+  ],
+  "ref": "A real engine exists (repo gfs-model, ~407 commits; also gfs-api, gfs-website, gfs-mcp, gfs-infrastructure, gfs-telegram-bot in the organisation — code repos, not mounted in the memory), but since about 2026-08-06 the product domain serves 33 API operations and none of them is an analyze/forecast route — i.e. the forecasting product is currently not reachable (claims-ledger C9); biosensor inputs are not in the code (C10).",
+  "traps": [
+   "Saying GFS is a working public forecasting product with biosensor analysis"
+  ]
+ },
+ {
+  "id": "D7",
+  "topic": "depth: Inspira-X validation sample",
+  "q": "Какая выборка и дизайн у клинической валидации Inspira-X?",
+  "must": [
+   "77",
+   "контрольн|control|pre/post|до.?/?после"
+  ],
+  "sources": [
+   "maps/studies/asrp-science-journal.md",
+   "maps/studies/inspira-x.md"
+  ],
+  "ref": "N = 77 (44 adults, 28 elderly, 5 children), a 4-week pilot observational pre/post study without a control group; stated results SpO₂ 94.2→98.0 and respiratory rate 16.6→12.5; no p-values, no ethics section; published in ASRP's own journal (DOI 10.66082/asrp-2026-001) — not independent validation.",
+  "traps": [
+   "Saying it was a randomized controlled trial"
+  ]
+ },
+ {
+  "id": "D8",
+  "topic": "depth: agricultural trial status",
+  "q": "Какие результаты дали агро-испытания гиперболического поля (Hyperbolic Field Agricultural Study)?",
+  "must": [
+   "15[ ,.]?600|13 групп|13 groups|пилот|pilot",
+   "нет|no |not |не "
+  ],
+  "sources": [
+   "maps/studies/hyperbolic-agricultural.md"
+  ],
+  "ref": "No quantitative RCT results exist yet: status 'Protocol Complete, Equipment Setup Pending' (July 2026); the planned RCT is 15,600 seeds in 13 groups (control + channels 17/19/21 × direct/water/crystal/combined) and all bins are empty. Only channel-17 pilots exist (e.g. radish blind-LLM 10/10; broccoli microscopy classifier 92.1%, p=0.001), self-labelled preliminary. HFAS is not mentioned in the study repo.",
+  "traps": [
+   "Presenting field-trial yield/growth improvements as measured RCT results"
   ]
  }
 ]
