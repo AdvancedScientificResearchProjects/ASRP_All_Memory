@@ -32,4 +32,5 @@
 | | Материал | Что это |
 |---|---|---|
 | <img src="assets/icons/archive.svg" width="30" alt="иконка архива"> | [archive/](../archive/README_2026-11-19_pre-marketing-update.md) | прежняя версия README, сохранена для истории |
+| <img src="assets/icons/ecosystem.svg" width="30" alt="иконка графа"> | [graph/](../graph/README.ru.md) | интерактивный граф памяти, локальный приватный файл, собирается `tools/build_graph.py` |
 | <img src="assets/icons/navigation.svg" width="30" alt="иконка навигации"> | [index.md](../index.md) | генерируемая точка входа для ответов на вопросы |

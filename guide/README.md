@@ -32,4 +32,5 @@ Detail pages behind the [front-page README](../README.md). Numbers on these page
 | | Material | What it is |
 |---|---|---|
 | <img src="assets/icons/archive.svg" width="30" alt="archive icon"> | [archive/](../archive/README_2026-11-19_pre-marketing-update.md) | earlier README version, kept for the record |
+| <img src="assets/icons/ecosystem.svg" width="30" alt="graph icon"> | [graph/](../graph/README.md) | interactive graph of the memory, a local private file built by `tools/build_graph.py` |
 | <img src="assets/icons/navigation.svg" width="30" alt="navigation icon"> | [index.md](../index.md) | the generated entry point for answering questions |
