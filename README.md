@@ -55,6 +55,7 @@ Part of Advanced Scientific Research Projects (ASRP) Ecosystem
 | <img src="guide/assets/icons/structure.svg" width="44" alt="structure icon"> | **[Structure](guide/STRUCTURE.md)** | the folder tree, generated files |
 | <img src="guide/assets/icons/maintenance.svg" width="44" alt="maintenance icon"> | **[Maintenance](guide/MAINTENANCE.md)** | preflight/postflight write ritual, three processes, CI, regenerating this page |
 | <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[ASRP Ecosystem](guide/ECOSYSTEM.md)** | related repositories, relation to the study hubs |
+| <img src="guide/assets/icons/navigation.svg" width="44" alt="graph icon"> | **[Graph](graph/README.md)** | interactive graph of entities, dossiers and article links (local file, private) |
 
 Full list: [guide index](guide/README.md).
 
@@ -254,7 +255,8 @@ asrp.memory/
 ├── scripts/                      # 12 scripts (all *.py): gen-index · gen-llms · gen-entities · gen-repositories · gen-material-links · lint · verify-freshness · link-harvest · apply-harvest · bump-submodules · coverage-manifest · submodule_walk
 ├── .github/workflows/            # CI: regen, lint, bump-submodules, freshness (+ README.md)
 ├── .eval/                        # navigation eval: golden.json, run_eval.py, results/
-├── tools/                        # showcase tooling: facts, visuals, excerpts, no-loss check; ci/verify.yml
+├── graph/                        # GENERATED interactive graph of the memory (open index.html from disk; README.md); private, never deployed
+├── tools/                        # showcase tooling: facts, visuals, excerpts, no-loss check, graph builder; ci/verify.yml
 ├── tests/                        # regression gate for the showcase (python3 -m unittest discover -s tests)
 ├── archive/                      # the previous README, kept verbatim
 └── sources/                      # materials layer, 21 submodules, see index.md § Источники
