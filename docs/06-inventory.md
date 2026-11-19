@@ -1,6 +1,14 @@
+---
+title: "Полная инвентаризация репозиториев + находки"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # Полная инвентаризация репозиториев + находки
 
-> ⚠️ Исторический документ: «8 патентов», UK «reinstatement в процессе», пути `sources/legal/patents/…` и `materials/patrons.md` устарели. Канон: `materials/identifiers.md`, `index.md`.
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md). «8 патентов», UK «reinstatement в процессе», пути `sources/legal/patents/…` и `materials/patrons.md` устарели. Канон: `materials/identifiers.md`, `index.md`.
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
