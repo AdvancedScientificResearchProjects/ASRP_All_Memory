@@ -1,0 +1,68 @@
+entity: hypercomplex-hyperbolic-math
+facts:
+- id: hypercomplex-hyperbolic-math.what-it-is
+  claim: Bilingual knowledge base on hypercomplex numbers, Finsler geometry (chiefly Berwald-Moor metric) and the hypothesised
+    H-field, plus a machine-readable layer used by ASRP mathematics agents to analyse emitter drawings and photos.
+  status: proven
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
+  as_of: 2026-11-11
+  checked: 2026-11-20
+  external: ok
+  say_en: A knowledge base on hypercomplex numbers and Finsler geometry that the team's maths agents use.
+  say_ru: База знаний по гиперкомплексным числам и финслеровой геометрии, которую используют математические агенты команды.
+  supersedes: null
+  origin: fill:G2
+- id: hypercomplex-hyperbolic-math.sources
+  claim: 'Three primary sources: the Kokarev-Pavlov book (1038 pp., 2022-2024), a mirror of hypercomplex.info (573 bibliographic
+    entries, 1323 archived pages, 396 original files), and independent journal articles.'
+  status: stated
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:19
+  also:
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:20
+  as_of: 2026-11-11
+  checked: 2026-11-20
+  external: ok
+  say_en: The base is built from a published book by Kokarev and Pavlov, a mirror of a hypercomplex-numbers journal site,
+    and journal articles.
+  say_ru: База собрана из опубликованной книги Кокарева и Павлова, зеркала сайта журнала по гиперкомплексным числам и журнальных
+    статей.
+  supersedes: null
+  origin: fill:G2
+- id: hypercomplex-hyperbolic-math.size
+  claim: 588 analytical cards, 817 key formulas, 1981 concepts, 305 authors (repo self-report; live numbers via tools/hcq.py
+    stats).
+  status: stated
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:39
+  as_of: 2026-11-11
+  checked: 2026-11-20
+  external: ok
+  say_en: The base holds about 588 analytical cards and 817 formulas (self-reported).
+  say_ru: В базе около 588 аналитических карточек и 817 формул (самоотчёт).
+  supersedes: null
+  origin: fill:G2
+- id: hypercomplex-hyperbolic-math.cards-not-peer-reviewed
+  claim: Every card is an AI-agent analysis of a primary source, not a peer-reviewed publication; physical claims carry evidence_quality
+    (anecdotal/exploratory/controlled/replicated) and must be checked against the original.
+  status: proven
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:66
+  also:
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/agents/MATH_AGENT_INTERFACE.md:58
+  as_of: 2026-11-11
+  checked: 2026-11-20
+  external: ok
+  say_en: The cards are AI-written analyses of sources, not peer-reviewed work.
+  say_ru: Карточки - анализ источников агентами ИИ, а не рецензируемая работа.
+  supersedes: null
+  origin: fill:G2
+- id: hypercomplex-hyperbolic-math.no-emitter-protocol
+  claim: The base itself states that no reproducible experimental protocol for any emitter effect exists in its corpus, only
+    descriptions without raw data; the book's lens parameters are assumed, not measured.
+  status: proven
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/docs/emitters/README.md:58
+  as_of: 2026-11-11
+  checked: 2026-11-20
+  external: ok
+  say_en: The mathematical sources describe emitter effects but give no reproducible experimental protocol.
+  say_ru: Математические источники описывают эффекты излучателей, но не дают воспроизводимого протокола эксперимента.
+  supersedes: null
+  origin: fill:G2

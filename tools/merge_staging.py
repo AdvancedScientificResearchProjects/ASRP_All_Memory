@@ -35,6 +35,7 @@ def main():
     lkeys = {(l["from"], l.get("type"), l["to"]) for l in links}
     stats, conflicts, unknown = {"ent_new": 0, "ent_upd": 0, "facts": 0, "dup": 0, "links": 0}, [], set()
     facts_out = {}
+    weak_new = []
     for d in map(Path, a.dirs):
         d = d.expanduser()
         for e in ld(d / "new-entities.yaml") or []:
@@ -74,6 +75,14 @@ def main():
             k = (l["from"], l.get("type"), l["to"])
             if k not in lkeys:
                 links.append(l); lkeys.add(k); stats["links"] += 1
+        wp = ROOT / "links/weak.yaml"
+        for l in ld(d / "weak.yaml") or []:
+            if isinstance(l, dict) and "from" in l:
+                weak_new.append(l); stats["weak"] = stats.get("weak", 0) + 1
+        pr = d / "proposals.md"
+        if pr.exists() and a.write:
+            (ROOT / "proposals").mkdir(exist_ok=True)
+            (ROOT / "proposals" / f"{d.name}.md").write_text(pr.read_text())
         um = d / "unmapped.md"
         if um.exists() and a.write:
             (ROOT / "coverage").mkdir(exist_ok=True)
@@ -96,6 +105,12 @@ def main():
         for eid, doc in facts_out.items():
             dump(ROOT / "facts" / f"{eid}.yaml", doc)
         dump(ROOT / "links/strong.yaml", links, "# Strong synapses — curated canon (schema/README.md §3).\n")
+        if weak_new:
+            wp = ROOT / "links/weak.yaml"
+            old = ld(wp) or []
+            keys = {(l["from"], l["to"], l.get("kind")) for l in old}
+            old += [l for l in weak_new if (l["from"], l["to"], l.get("kind")) not in keys]
+            dump(wp, old, "# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.\n")
         if conflicts:
             with (ROOT / "coverage/conflicts.tsv").open("a") as fh:
                 for c in conflicts:

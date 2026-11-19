@@ -1,0 +1,14 @@
+entity: web-development-course
+facts:
+- id: web-development-course.description-exists
+  claim: A course description 'Основы современной веб-разработки' (frontend basics for beginners) exists in the documents
+    repo; launch status is unknown and no course repo exists.
+  status: proven
+  source: ext/documents/courses/arcanum12th.education/Основы современной веб-разработки.md:1-3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A web-development course description exists; it is not documented as launched.
+  say_ru: Описание курса по веб-разработке есть; запуск не задокументирован.
+  supersedes: null
+  origin: fill:G4

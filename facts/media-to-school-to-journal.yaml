@@ -1,0 +1,28 @@
+entity: media-to-school-to-journal
+facts:
+- id: media-to-school-to-journal.one-account-not-verified
+  claim: Ecosystem map states that one registration in ASRP.media gives access to the journal, the school, the bot and the
+    marketplace; its own evidence table marks this NOT VERIFIED (no evidence on the page).
+  status: open
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Do not say 'one account for everything' as a working feature.
+  say_ru: Не говорить «один аккаунт ко всему» как о работающей функции.
+  supersedes: null
+  origin: fill:G4
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:149
+- id: media-to-school-to-journal.reinforce-claim
+  claim: 'Ecosystem map claims all sub-products reinforce each other: the bot feeds the forecasting system, the journal links
+    to project repos, the media turns research into mass content.'
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:21
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Describe these as ASRP's own picture of how the parts should connect.
+  say_ru: Описывать как собственную схему связей ASRP.
+  supersedes: null
+  origin: fill:G4

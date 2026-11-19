@@ -36,3 +36,19 @@ facts:
   say_ru: Конкурс NCI SBIR отменён в октябре 2025 г. из-за истечения законодательных полномочий SBIR/STTR.
   supersedes: null
   origin: v1:materials/chronology.md:62
+- id: nci-sbir-fy26.nothing-received
+  claim: 'NCI SBIR applications existed: two FY2026 applications (2025-10-16, 2025-10-17) were cancelled with the solicitation
+    after the SBIR authorization lapsed on 2025-10-01; one FY2027 application was submitted 2026-07-19 and is under review;
+    no award or receipt.'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:6
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:7
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:8
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: NCI SBIR applications existed; nothing has been received.
+  say_ru: Заявки NCI SBIR существовали; ничего не получено.
+  supersedes: null
+  origin: fill:G5

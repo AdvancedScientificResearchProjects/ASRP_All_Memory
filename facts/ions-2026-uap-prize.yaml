@@ -1,0 +1,30 @@
+entity: ions-2026-uap-prize
+facts:
+- id: ions-2026-uap-prize.direct-declined-2026-08-07
+  claim: The direct ASRP proposal to the IONS 2026 UAP Prize ($100,000 single-winner prize) was declined on 2026-08-07.
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/IONS-DIRECT-2026.md:53
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/IONS-DIRECT-2026.md:57
+  as_of: '2026-08-07'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP did not win the IONS 2026 prize.
+  say_ru: ASRP не выиграла приз IONS 2026.
+  supersedes: null
+  origin: fill:G1
+- id: ions-2026-uap-prize.referral-submitted-2026-09-22
+  claim: On 2026-09-18 a prize winner team invited ASRP into a collaborative proposal; ASRP gave team information and a conditional
+    letter of support on 2026-09-21; submission was confirmed 2026-09-22; the outcome is not established and a $11,600 line
+    is paid only if that team wins.
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/IONS/OUTCOME_2026_REFERRAL.md:5
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:29
+  as_of: '2026-09-22'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP joined a partner team proposal for IONS; no award has been made.
+  say_ru: ASRP вошла в совместную заявку партнёрской команды в IONS; награды нет.
+  supersedes: null
+  origin: fill:G1

@@ -1,0 +1,86 @@
+entity: asrp
+facts:
+- id: asrp.three-cores
+  claim: 'Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP work rests on three idea cores - (1)
+    consciousness and dreams (lucid-dream induction, dream synchronisation, dream matching), (2) the hyperbolic field with
+    three-dimensional time, (3) dreams as a signal of the future (GFS/GMS); the GFS publication guide lists "the brain as
+    an antenna of the H-field" as a mechanism hypothesis that joins cores 1 and 2.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
+  also:
+  - 'owner: 2026-11-19 overview review (overall picture confirmed)'
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible
+    signal about the future; all are research hypotheses.'
+  say_ru: 'ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал
+    о будущем; всё это исследовательские гипотезы.'
+  supersedes: null
+  origin: fill:G1
+- id: asrp.antenna-hypothesis-not-implemented
+  claim: The mechanism hypothesis "the brain as an antenna of the H-field" is a stated hypothesis in the GFS publication guide;
+    no code or data in the corpus implements or tests it.
+  status: open
+  source: sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The link between dreams and the hyperbolic field is a hypothesis, not a tested result.
+  say_ru: Связь снов и гиперболического поля - гипотеза, не проверенный результат.
+  supersedes: null
+  origin: fill:G1
+- id: asrp.team-roles-stated
+  claim: 'The ecosystem map lists seven leaders: Ovseannicova (CBE, co-founder), Kapustin (CTO, co-founder), Savelyev (CSO),
+    Zmiienko (Senior AI Engineer), Kryliuk (Lead Front-End Developer), Gromyko (Lead Backend Developer), Banchenko (CEO, founder);
+    the table is a copy of the asrp.tech team page and was not compared with it.'
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:25
+  also:
+  - sources/ecosystem-map/docs/TEAM.md:42
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The public team page names founders and five lead engineers and scientists.
+  say_ru: Публичная страница команды называет основателей и пятерых ведущих специалистов.
+  supersedes: null
+  origin: fill:G1
+- id: asrp.banchenko-title-conflict
+  claim: Banchenko is titled "CEO, Founder" on the team table, "CEO" in the Florida registry listing (roles per asrp.tech/transparency),
+    and "Program Director, Author of Research Methodology & Technology" in the hyperbolic-platform study metadata.
+  status: open
+  source: sources/ecosystem-map/docs/TEAM.md:31
+  also:
+  - sources/research-hub/studies/hyperbolic-platform/metadata.yaml:116
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Use "founder and CEO" per the team page; the study metadata uses a different title.
+  say_ru: Использовать "основатель и CEO" по странице команды; в метаданных исследования другой титул.
+  supersedes: null
+  origin: fill:G1
+- id: asrp.whitepaper-seven-coauthors
+  claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per
+    preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:21
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The flagship whitepaper has seven credited authors, not only the founders.
+  say_ru: У флагманского whitepaper семь указанных авторов, не только основатели.
+  supersedes: null
+  origin: fill:G1
+- id: asrp.founders-three-members
+  claim: 'The Florida registry listing for ASRP LLC names three members with roles: Banchenko (CEO), Kapustin (CTO), Ovseannicova
+    (CBE); roles are per asrp.tech/transparency.'
+  status: proven
+  source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: ok
+  say_en: 'ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE).'
+  say_ru: 'У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE).'
+  supersedes: null
+  origin: fill:G1

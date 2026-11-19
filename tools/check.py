@@ -82,7 +82,28 @@ def schema():
                 err.append(f"links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
             if name == "weak" and not l.get("why"):
                 err.append(f"links/weak: {l.get('from')}→{l.get('to')} has no `why`")
-    print(f"schema: {len(ids)} neurons, {len(fids)} facts — {len(err)} errors, {len(warn)} warnings")
+    pages = 0
+    for d in ("company.md", "directions", "ideas", "projects", "flows", "people"):
+        q = ROOT / d
+        for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
+            pages += 1
+            t = f.read_text(); rel = f.relative_to(ROOT)
+            m = re.search(r"^id:\s*(\S+)", t, re.M)
+            if not m or m.group(1) not in ids:
+                err.append(f"{rel}: frontmatter id missing or unknown")
+            for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
+                if r not in fids:
+                    err.append(f"{rel}: fact ref [f:{r}] does not exist")
+            for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
+                if r not in ids:
+                    warn.append(f"{rel}: [[{r}]] is not a neuron")
+            if re.search(r"\bTODO\b|\bTBD\b|lorem ipsum|\{\{", t):
+                err.append(f"{rel}: placeholder text")
+            if d != "people" and d != "company.md":
+                for sec in ("## Built on", "## Leads to"):
+                    if sec not in t:
+                        warn.append(f"{rel}: missing section {sec}")
+    print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)
     for w in warn[:15]:

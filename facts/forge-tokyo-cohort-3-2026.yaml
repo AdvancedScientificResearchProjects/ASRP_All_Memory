@@ -1,0 +1,16 @@
+entity: forge-tokyo-cohort-3-2026
+facts:
+- id: forge-tokyo-cohort-3-2026.not-selected-2026-09-25
+  claim: Inspira-X was not among the 14 startups selected for Forge Tokyo cohort 3 (public announcement 2026-09-25); the 2,000,000
+    yen figure is a programme ceiling, not ASRP capital.
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Japan-Forge-TIB/OUTCOME_2026-09-25_PUBLIC_SELECTION.md:9
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Japan-Forge-TIB/OUTCOME_2026-09-25_PUBLIC_SELECTION.md:23
+  as_of: '2026-09-25'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Inspira-X was not selected for the Forge Tokyo accelerator.
+  say_ru: Inspira-X не отобрана в акселератор Forge Tokyo.
+  supersedes: null
+  origin: fill:G1

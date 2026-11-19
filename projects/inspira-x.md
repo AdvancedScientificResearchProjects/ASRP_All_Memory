@@ -1,0 +1,32 @@
+---
+id: inspira-x
+kind: project
+title: "Inspira-X (respiratory biofeedback)"
+status: draft
+updated: 2026-11-20
+---
+
+# Inspira-X
+
+## What it is
+A planned hardware and software system for breathing training with biofeedback, in two tracks: product/hardware and a
+clinical-validation article. The study repo is a synthesis of one data pack, with no code or demo [f:inspira-x.s-inx-1].
+
+## How it came to be
+Applied for in KZ on 2025-09-20 [f:inspira-x-patent.filed-2025-09-20]; positive formal examination 2025-12-11
+[f:inspira-x-patent.formal-exam-positive-2025-12-11]. A pilot article appeared in ASRP's own journal [f:pub-inspira-x-validation.doi].
+Positioned as the respiratory module of [[asrp-drift]] [f:inspira-x.s-inx-5].
+
+## Built on
+- [[asrp-drift]] (stated, one authoring pipeline) [f:asrp-drift.s-drf-3]; breathing practices.
+
+## Leads to
+- [[inspira-x-patent]]; [[pub-inspira-x-validation]]; pre-orders through the Florida LLC are a plan [f:inspira-x.s-inx-5].
+
+## Honest status
+- Proven: no code, 22 methodologies is a number only [f:inspira-x.s-inx-2]; DAAT Crystal and ECG are not in the article [f:inspira-x.c18-daat-link].
+- Stated: the article validates the device [f:inspira-x.s-inx-3].
+- Open: article content not extracted [f:inspira-x.oq-inx-1]; application missing from the cabinet snapshot [f:inspira-x-patent.not-in-cabinet-snapshot].
+
+## How to say it outside
+"A prototype breathing-training system; a pilot article is published in ASRP's own journal; patent application is pending, applicants are individuals." [f:inspira-x-patent.applicants]

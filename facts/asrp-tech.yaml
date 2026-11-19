@@ -139,3 +139,25 @@ facts:
   origin: v1:materials/repositories.md:206
   also:
   - v1:materials/repositories.json:1137
+- id: asrp-tech.site-11-of-12-pages
+  claim: The asrp.tech content extraction (2026-07-09) holds 11 of 12 planned pages; /gfs-model returned 404.
+  status: proven
+  source: sources/website-content/tech/README.md:14-28
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The asrp.tech portfolio site has 11 content pages (projects, patents, team, partners, patrons and others).
+  say_ru: На сайте asrp.tech 11 содержательных страниц (проекты, патенты, команда и др.).
+  supersedes: null
+  origin: fill:G4
+- id: asrp-tech.site-18-projects
+  claim: The asrp.tech /projects page lists 18 projects (the brief expected 17).
+  status: proven
+  source: sources/website-content/tech/README.md:28
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The portfolio page lists 18 projects.
+  say_ru: На странице портфолио 18 проектов.
+  supersedes: null
+  origin: fill:G4

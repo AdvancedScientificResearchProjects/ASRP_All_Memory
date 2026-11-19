@@ -13,3 +13,17 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:35
   verified_by: provenance-auditor
+- id: mykhailo-kapustin.role-cto
+  claim: Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI
+    model of the dream-research study is attributed to him.
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:26
+  also:
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Mykhailo Kapustin is co-founder and CTO of ASRP.
+  say_ru: Михаил Капустин - сооснователь и CTO ASRP.
+  supersedes: null
+  origin: fill:G1

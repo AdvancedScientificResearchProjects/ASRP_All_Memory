@@ -1,0 +1,393 @@
+# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.
+- from: era-2020-school
+  to: hyperbolic-daat-crystal
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The name DAAT (an auctioned artifact "Daat or Artificial Sephira") appears in 2020 school materials; the 2026 study
+    of the DAAT crystal uses the same name. The 2020 text does not say it is the same object.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:7
+  found_by: fill:G1
+  found_at: '2026-11-20'
+- from: era-2020-school
+  to: pub-lucid-dreaming-induction
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: The 2020 course "The Art of Dreaming - The First Gates" teaches dreaming practice by the same author whose 2023 article
+    presents the Banchenko Algorithm for lucid-dream induction.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:162
+  found_by: fill:G1
+  found_at: '2026-11-20'
+- from: era-2020-school
+  to: arcanum12th-education
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The 2020 school used the Arcanum12th name; the 2025-26 platform arcanum12th.education reuses it and its catalog maps
+    old course names (dreaming, artifacts, tarot) to new dossiers.
+  evidence:
+  - v1:maps/articles/school.md:306
+  - sources/knowledge/arcanum12th-documents/README.md:7
+  found_by: fill:G1
+  found_at: '2026-11-20'
+- from: techstars-founder-catalyst-2026
+  to: forge-tokyo-cohort-3-2026
+  kind: shared-date
+  weight: 0.5
+  confidence: high
+  why: Techstars (announced 2026-09-17), Allosta (decision 2026-09-18) and Forge (announced 2026-09-25) outcomes fall in one
+    nine-day window, after IONS declined on 2026-08-07; the repo draws its gate rules from this cluster.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Techstars/OUTCOME_2026-09-17_PUBLIC_COHORT.md:9
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Japan-Forge-TIB/OUTCOME_2026-09-25_PUBLIC_SELECTION.md:9
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
+  found_by: fill:G1
+  found_at: '2026-11-20'
+- from: era-2023-dream-publications
+  to: gfs
+  kind: lineage
+  weight: 0.35
+  confidence: low
+  why: A 2024-10-06 media interview describes a pattern from employee dream data (decisions foreshadowed in dreams) six weeks
+    before the first GFS patent filing on 2024-11-27, so the media layer may be the earliest public statement of core 3.
+  evidence:
+  - sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  found_by: fill:G1
+  found_at: '2026-11-20'
+- from: neiry-referral-contract-2024
+  to: neiry-partnership-draft-2026
+  kind: lineage
+  weight: 0.55
+  confidence: high
+  why: The 2026 partnership draft follows the 2024 paid referral with the same counterparty family (AO Neyrorevolyutsiya,
+    OOO Neiry); the 2026 draft is the unsigned next step.
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:6
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0002/README.md:11
+  found_by: fill:G1
+  found_at: '2026-11-20'
+- from: pre-submission-gate
+  to: darpa-2026-abstracts
+  kind: lineage
+  weight: 0.6
+  confidence: high
+  why: The gate was written from the post-mortem of three DARPA abstracts filed in four days without a second reviewer; its
+    first checklist rows name PA-485, PA-488 and PA-026 as the cases that taught them.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/docs/playbooks/PRE_SUBMISSION_GATE.md:3
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/docs/playbooks/PRE_SUBMISSION_GATE.md:18
+  found_by: fill:G1
+  found_at: '2026-11-20'
+- from: assembly-point-lecture-2020
+  to: hyperbolic-daat-crystal
+  kind: lineage
+  weight: 0.45
+  confidence: medium
+  why: The 2026 DAAT hypothesis chain ends in the assembly point; the study's own primary source for that concept is the 2020
+    school lecture. The lecture does not mention the DAAT crystal; the link is the concept, not the product.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/ASSEMBLY_POINT.md:71
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
+  found_by: fill:G2
+  found_at: 2026-11-20
+- from: hyperbolic-plants
+  to: hyperbolic-agricultural
+  kind: semantic
+  weight: 0.35
+  confidence: low
+  why: Planned Plants study (germination and growth kinetics) and active agricultural study describe the same subject; no
+    file says whether they are one study or two.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:28
+  - sources/research-hub/studies/hyperbolic-agricultural/README.md:9
+  found_by: fill:G2
+  found_at: 2026-11-20
+- from: hyperbolic-saccharomyces
+  to: hyperbolic-plants
+  kind: shared-term
+  weight: 0.25
+  confidence: low
+  why: osf.io/Jgt3h is called the yeast preregistration in ecosystem-map but the plants/fish-caviar one in v1 memory; the
+    yeast repo cites osf.io/vxkum.
+  evidence:
+  - sources/ecosystem-map/README.ru.md:346
+  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:20
+  found_by: fill:G2
+  found_at: 2026-11-20
+- from: study-toolchain
+  to: asrp-science
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The vision-LLM provider layer was adapted from the asrp.science-llm app repo before it entered the plasma study.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:3
+  found_by: fill:G2
+  found_at: 2026-11-20
+- from: hypercomplex-hyperbolic-math
+  to: finsler-geometry
+  kind: shared-term
+  weight: 0.2
+  confidence: low
+  why: Both use Finsler geometry vocabulary (Berwald); the course teaches general Finsler connections, the maths base uses
+    the Berwald-Moor metric. No document links them.
+  evidence:
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
+  - ext/finsler-geometry-course/modules/03-connections-curvature-torsions/content.md:5
+  found_by: fill:G2
+  found_at: 2026-11-20
+- from: hyperbolic-emitter-generator
+  to: hyperbolic-emitter-programs
+  kind: co-mention
+  weight: 0.5
+  confidence: high
+  why: Generator audit measured 192 audio files while the programs catalogue counts 138 in 8 of 43 slots; the two repos describe
+    one library at different dates.
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:301
+  found_by: fill:G2
+  found_at: 2026-11-20
+- from: gfs
+  to: hyperbolic-field-theory
+  kind: semantic
+  weight: 0.45
+  confidence: medium
+  why: GFS repo calls its mechanism hypothesis 2 (brain as an H-field antenna) the direct link to the Hyperbolic Field studies;
+    no experiment or shared data exists on either side.
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:17
+  - sources/research-hub/studies/global-forecasting-system/guide/ECOSYSTEM.md:50
+  found_by: fill:G3
+  found_at: 2026-11-20
+- from: axionetic-patent
+  to: gfs-patent
+  kind: shared-date
+  weight: 0.4
+  confidence: high
+  why: First filings nine days apart (2024-11-18 and 2024-11-27), both withdrawn in spring 2025 and refiled; likely one filing
+    workflow (same applicants, same formal-examination deadline problem), not documented as such.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:36
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33
+  found_by: fill:G3
+  found_at: 2026-11-20
+- from: banchenko-dream-research
+  to: gfs
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: Idea of predicting decisions from employees' dreams voiced in media 2024-10-06, 52 days before the first GFS filing;
+    the code does not reuse the dream-study algorithm.
+  evidence:
+  - sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  - sources/research-hub/studies/global-forecasting-system/analysis/cross-repo-coverage.md
+  found_by: fill:G3
+  found_at: 2026-11-20
+- from: mnemonic-dream-synchronization
+  to: asrp-drift
+  kind: shared-term
+  weight: 0.35
+  confidence: low
+  why: Drift names Banchenko dream-sync and Kapustin Markers as product layers; only drift states this.
+  evidence:
+  - sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:85
+  found_by: fill:G3
+  found_at: 2026-11-20
+- from: neiry-bci
+  to: asrp-drift
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: Drift needs EEG hardware but its repo names no device models; Neiry headband driver is the only EEG hardware work in
+    the ecosystem. No document links them.
+  evidence:
+  - ext/Neiry_BCI/AGENTS.md:10
+  found_by: fill:G3
+  found_at: 2026-11-20
+- from: kapusta-money
+  to: mental-object
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: GMS design needs a rating/settlement layer for tokenised Mental Objects; Kapusta is the named layer, but no code implements
+    the Mental Object side.
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:44
+  found_by: fill:G3
+  found_at: 2026-11-20
+- from: asrp-media
+  to: gfs
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: A media article dated 2024-10-06 states the 'dreams show the decision before it is made' pattern 51 days before the
+    first Kazpatent GFS filing (2024-11-27); the idea may have been tested in media first.
+  evidence:
+  - sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  found_by: fill:G4
+  found_at: 2026-11-20
+- from: asrp-media
+  to: hyperbolic-field-theory
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The first plain-language media piece on the hyperbolic field (interview dated 2025-03-12) precedes the 2026 plasma,
+    yeast and plant studies by about a year.
+  evidence:
+  - sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:11
+  found_by: fill:G4
+  found_at: 2026-11-20
+- from: asrp-media
+  to: uap-reverse-engineering
+  kind: co-mention
+  weight: 0.35
+  confidence: low
+  why: Two media items (UAP interview 2025-08, Dubna article 2025-12) share the EG&G / Lazar thread and precede the 2026 UAP
+    study; the study repo does not cite them.
+  evidence:
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258
+  - sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
+  found_by: fill:G4
+  found_at: 2026-11-20
+- from: era-2020-school
+  to: tarot
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: The 2018 tarot-course copyright and the 2020-21 esoteric school content share the esoteric-teaching vocabulary and
+    the author byline; no document links them explicitly.
+  evidence:
+  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:53
+  found_by: fill:G4
+  found_at: 2026-11-20
+- from: editorial-agents
+  to: asrp-media
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: The journalist-bot prompt file and README examples target documents/asrp.media articles, so the editorial AI may be
+    the intended production tool for the media archive.
+  evidence:
+  - ext/documents/README.md:120-127
+  found_by: fill:G4
+  found_at: 2026-11-20
+- from: arcanum12th-bot
+  to: asrp-science
+  kind: semantic
+  weight: 0.2
+  confidence: low
+  why: The bot feeds a dream-research corpus that article 002 and the dream studies cite; no document shows bot data reaching
+    a journal article.
+  evidence:
+  - sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:36
+  found_by: fill:G4
+  found_at: 2026-11-20
+- from: copyright-txu002114560
+  to: gfs-patent
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The 2018 US copyright 'Global Foresight System' carries the same name as the 2024-2025 Kazpatent GFS applications;
+    the GFS idea may predate the 2024 filing by six years, but the copyright deposit text was not opened.
+  evidence:
+  - sources/legal/corporate/README.md:89
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:77
+  found_by: fill:G5
+  found_at: '2026-11-20'
+- from: grants-and-programs
+  to: patent-portfolio
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: 'The 2026 funding applications reuse the patent-application themes: DARPA PA-485 is FBHFS, PA-026 and the Techstars
+    entry are GFS, the Forge entry is Inspira-X; the patents are the only IP behind the asks, yet applicants differ (LLC for
+    grants, individuals for patents).'
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:4
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:11
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:12
+  found_by: fill:G5
+  found_at: '2026-11-20'
+- from: darpa-2026-abstracts
+  to: forge-tokyo-2026
+  kind: shared-date
+  weight: 0.3
+  confidence: medium
+  why: DARPA abstracts (2026-07-26 to 07-30), the Forge application (2026-07-17), the NCI FY2027 application (2026-07-19)
+    and the IONS letter (2026-07-22) all fall into one July 2026 submission sprint by the same applicant entity, so a shared
+    template or lessons-learned thread is likely.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:11
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:6
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:9
+  found_by: fill:G5
+  found_at: '2026-11-20'
+- from: investor-package
+  to: asrp-ecosystem-map
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: Both documents describe the KZ LLP as holder of the patent portfolio with the same wording and the same count family
+    (6-7 KZ applications plus 1 PCT), which points to one inherited seed statement rather than two independent checks.
+  evidence:
+  - ext/asrp.investor-package/00-overview/overview.en.pdf:1
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:53
+  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:39
+  found_by: fill:G5
+  found_at: '2026-11-20'
+- from: investor-package
+  to: business-ip
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The investor overview's own risk section (personal accounts, unexecuted KZ holding, rights chain) matches the owner
+    decision of 2026-11-19 to keep applicants as individuals; investor diligence will meet the same gap the owner has parked.
+  evidence:
+  - ext/asrp.investor-package/00-overview/overview.en.pdf:3
+  - owner:2026-11-19 (log.md:47)
+  found_by: fill:G5
+  found_at: '2026-11-20'
+- from: asrp-ecosystem-map
+  to: grants-and-programs
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The map's funding page speaks of grants 'in pipeline' without naming an application, while the registry documents several
+    applications and only negative outcomes; the map was last checked 2026-11-17, after all the 2026-09 rejections.
+  evidence:
+  - sources/ecosystem-map/docs/FUNDING.md:81
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  found_by: fill:G5
+  found_at: '2026-11-20'
+- from: universal-operating-system
+  to: uap-reverse-engineering
+  kind: shared-term
+  weight: 0.25
+  confidence: low
+  why: UOS names UAP and temporal-system topics as separately classified, excluded-as-evidence areas; this shares vocabulary
+    with the UAP reverse-engineering study, but no document links the two programmes.
+  evidence:
+  - ext/ASRP_Universal_Operating_System/README.md:84
+  - ext/ASRP_Universal_Operating_System/reports/scientific-evidence-audit.md:19
+  found_by: fill:G5
+  found_at: '2026-11-20'
+- from: neiry-2024-referral-payment
+  to: neiry
+  kind: co-mention
+  weight: 0.3
+  confidence: low
+  why: The only documented income (2024 referral, paid to the founder as self-employed) and the unsigned 2026 strategic-partnership
+    draft sit with the same counterparty; the 2024 deal may be the origin of the 2026 outreach.
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:6
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:21
+  found_by: fill:G5
+  found_at: '2026-11-20'
