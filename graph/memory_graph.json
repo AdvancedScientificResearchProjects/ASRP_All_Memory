@@ -22,7 +22,7 @@
    "status": "verified",
    "path": "maps/entities/aleksandr-gromyko.md",
    "updated": "2026-11-19",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "alexander-ovsyannikov",
@@ -82,7 +82,7 @@
    "status": "verified",
    "path": "maps/entities/arcanum12th-education.md",
    "updated": "2026-07-11",
-   "degree": 79
+   "degree": 80
   },
   {
    "id": "asrp-art",
@@ -94,7 +94,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-art.md",
    "updated": "2026-11-19",
-   "degree": 88
+   "degree": 90
   },
   {
    "id": "asrp-dance",
@@ -118,7 +118,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-drift.md",
    "updated": "2026-11-19",
-   "degree": 60
+   "degree": 61
   },
   {
    "id": "asrp-exchange",
@@ -184,13 +184,13 @@
    "id": "asrp-science",
    "group": "entity",
    "label": "ASRP.science",
-   "label_ru": "ASRP.science — рецензируемый журнал",
+   "label_ru": "ASRP.science — журнал (self-published; peer review не задокументирован)",
    "type": "project",
    "cluster": "science",
    "status": "verified",
    "path": "maps/entities/asrp-science.md",
    "updated": "2026-07-11",
-   "degree": 41
+   "degree": 42
   },
   {
    "id": "asrp-shop",
@@ -214,7 +214,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-tech.md",
    "updated": "2026-07-11",
-   "degree": 62
+   "degree": 64
   },
   {
    "id": "asrp-too-pnir-kazakhstan",
@@ -226,7 +226,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-too-pnir-kazakhstan.md",
    "updated": "2026-11-19",
-   "degree": 83
+   "degree": 84
   },
   {
    "id": "asrp-trademark-kz-94456",
@@ -322,7 +322,7 @@
    "status": "verified",
    "path": "maps/entities/axionetic-patent.md",
    "updated": "2026-11-19",
-   "degree": 29
+   "degree": 32
   },
   {
    "id": "banchenko-algorithm",
@@ -346,7 +346,7 @@
    "status": "draft",
    "path": "maps/entities/banchenko-dream-research.md",
    "updated": "2026-11-19",
-   "degree": 18
+   "degree": 21
   },
   {
    "id": "banchenko-tarot-copyright",
@@ -418,7 +418,7 @@
    "status": "draft",
    "path": "maps/entities/blokhin-dreaming-cell.md",
    "updated": "2026-11-19",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "bob-lazar",
@@ -466,7 +466,7 @@
    "status": "verified",
    "path": "maps/entities/boeing.md",
    "updated": "2026-07-11",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "calendar-admin-stanford",
@@ -490,7 +490,7 @@
    "status": "draft",
    "path": "maps/entities/channel-17.md",
    "updated": "2026-11-19",
-   "degree": 4
+   "degree": 6
   },
   {
    "id": "channel-19-21-taxonomy",
@@ -514,7 +514,7 @@
    "status": "external-unverified",
    "path": "maps/entities/cortical-labs-outreach.md",
    "updated": "2026-11-19",
-   "degree": 12
+   "degree": 13
   },
   {
    "id": "cortical-labs",
@@ -682,7 +682,7 @@
    "status": "verified",
    "path": "maps/entities/drift-patent.md",
    "updated": "2026-11-19",
-   "degree": 51
+   "degree": 53
   },
   {
    "id": "ecp-2026-04-04-session",
@@ -718,7 +718,7 @@
    "status": "verified",
    "path": "maps/entities/fbhfs-patent.md",
    "updated": "2026-11-19",
-   "degree": 69
+   "degree": 70
   },
   {
    "id": "garry-nolan",
@@ -754,7 +754,7 @@
    "status": "verified",
    "path": "maps/entities/gfs-patent.md",
    "updated": "2026-11-19",
-   "degree": 39
+   "degree": 42
   },
   {
    "id": "gfs",
@@ -766,7 +766,7 @@
    "status": "verified",
    "path": "maps/entities/gfs.md",
    "updated": "2026-11-19",
-   "degree": 77
+   "degree": 78
   },
   {
    "id": "gitex-ai-central-asia-2026",
@@ -787,7 +787,7 @@
    "label_ru": "GMS — Global Mental System (Kazpatent)",
    "type": "patent",
    "cluster": "rnd",
-   "status": "verified",
+   "status": "draft",
    "path": "maps/entities/gms-patent.md",
    "updated": "2026-07-11",
    "degree": 9
@@ -802,7 +802,7 @@
    "status": "verified",
    "path": "maps/entities/gms.md",
    "updated": "2026-11-19",
-   "degree": 47
+   "degree": 48
   },
   {
    "id": "government-contracts",
@@ -838,7 +838,7 @@
    "status": "verified",
    "path": "maps/entities/hyperbolic-agricultural.md",
    "updated": "2026-11-19",
-   "degree": 60
+   "degree": 62
   },
   {
    "id": "hyperbolic-blood-plasma",
@@ -850,7 +850,7 @@
    "status": "verified",
    "path": "maps/entities/hyperbolic-blood-plasma.md",
    "updated": "2026-11-19",
-   "degree": 82
+   "degree": 85
   },
   {
    "id": "hyperbolic-daat-crystal",
@@ -874,7 +874,7 @@
    "status": "verified",
    "path": "maps/entities/hyperbolic-dispersion-cancer.md",
    "updated": "2026-07-11",
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "hyperbolic-emitter-programs",
@@ -886,7 +886,7 @@
    "status": "draft",
    "path": "maps/entities/hyperbolic-emitter-programs.md",
    "updated": "2026-11-19",
-   "degree": 11
+   "degree": 15
   },
   {
    "id": "hyperbolic-field-platform",
@@ -898,7 +898,7 @@
    "status": "draft",
    "path": "maps/entities/hyperbolic-field-platform.md",
    "updated": "2026-11-19",
-   "degree": 27
+   "degree": 28
   },
   {
    "id": "hyperbolic-field-theory",
@@ -910,7 +910,7 @@
    "status": "draft",
    "path": "maps/entities/hyperbolic-field-theory.md",
    "updated": "2026-11-19",
-   "degree": 12
+   "degree": 13
   },
   {
    "id": "hyperbolic-fish-caviar",
@@ -943,7 +943,7 @@
    "label_ru": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
    "type": "project",
    "cluster": "rnd",
-   "status": "verified",
+   "status": "draft",
    "path": "maps/entities/hyperbolic-saccharomyces.md",
    "updated": "2026-11-19",
    "degree": 60
@@ -1090,7 +1090,7 @@
    "status": "verified",
    "path": "maps/entities/kapusta-money.md",
    "updated": "2026-11-19",
-   "degree": 36
+   "degree": 37
   },
   {
    "id": "kapustin-markers-algorithm",
@@ -1102,7 +1102,7 @@
    "status": "draft",
    "path": "maps/entities/kapustin-markers-algorithm.md",
    "updated": "2026-11-19",
-   "degree": 20
+   "degree": 21
   },
   {
    "id": "kazpatent",
@@ -1114,7 +1114,7 @@
    "status": "verified",
    "path": "maps/entities/kazpatent.md",
    "updated": "2026-07-11",
-   "degree": 35
+   "degree": 37
   },
   {
    "id": "koniku",
@@ -1138,7 +1138,7 @@
    "status": "verified",
    "path": "maps/entities/kyryl-zmiienko.md",
    "updated": "2026-11-19",
-   "degree": 36
+   "degree": 37
   },
   {
    "id": "kz-media-license",
@@ -1330,7 +1330,7 @@
    "status": "draft",
    "path": "maps/entities/neiry.md",
    "updated": "2026-11-19",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "neurable",
@@ -1402,7 +1402,7 @@
    "status": "verified",
    "path": "maps/entities/osf.md",
    "updated": "2026-07-11",
-   "degree": 33
+   "degree": 34
   },
   {
    "id": "osnova-gmbh",
@@ -1438,7 +1438,7 @@
    "status": "verified",
    "path": "maps/entities/patrons.md",
    "updated": "2026-11-19",
-   "degree": 34
+   "degree": 37
   },
   {
    "id": "pinterest-boards-planned",
@@ -1474,7 +1474,7 @@
    "status": "draft",
    "path": "maps/entities/pub-banchenko-business-model.md",
    "updated": "2026-11-19",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "pub-banchenko-market",
@@ -1546,7 +1546,7 @@
    "status": "verified",
    "path": "maps/entities/pub-gms-gfs-whitepaper.md",
    "updated": "2026-07-13",
-   "degree": 64
+   "degree": 65
   },
   {
    "id": "pub-grivtsova-stress",
@@ -1630,7 +1630,7 @@
    "status": "draft",
    "path": "maps/entities/rebis.md",
    "updated": "2026-11-19",
-   "degree": 9
+   "degree": 10
   },
   {
    "id": "research-grants",
@@ -1678,7 +1678,7 @@
    "status": "verified",
    "path": "maps/entities/saatchi.md",
    "updated": "2026-07-11",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "seeds-agri-inputs-cluster",
@@ -1690,7 +1690,7 @@
    "status": "verified",
    "path": "maps/entities/seeds-agri-inputs-cluster.md",
    "updated": "2026-07-11",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "sports-nutrition-cluster",
@@ -1987,10 +1987,10 @@
    "label_ru": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
    "type": "project",
    "cluster": "rnd",
-   "status": "verified",
+   "status": "draft",
    "path": "maps/entities/uap-reverse-engineering.md",
    "updated": "2026-11-19",
-   "degree": 74
+   "degree": 77
   },
   {
    "id": "us-doe-lanl",
@@ -2050,7 +2050,7 @@
    "status": "verified",
    "path": "maps/entities/valeria-ovseannicova.md",
    "updated": "2026-11-19",
-   "degree": 74
+   "degree": 75
   },
   {
    "id": "vidrush",
@@ -2178,12 +2178,12 @@
    "label": "ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграцион…",
    "label_ru": "ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграцион…",
    "type": "study",
-   "cluster": "consciousness",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/asrp-drift.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 22
+   "degree": 32
   },
   {
    "id": "studie:asrp-science-journal",
@@ -2196,7 +2196,7 @@
    "path": "maps/studies/asrp-science-journal.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 27
+   "degree": 32
   },
   {
    "id": "studie:axionetic-art",
@@ -2209,7 +2209,7 @@
    "path": "maps/studies/axionetic-art.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 19
+   "degree": 25
   },
   {
    "id": "studie:banchenko-dream-research",
@@ -2222,7 +2222,7 @@
    "path": "maps/studies/banchenko-dream-research.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 24
+   "degree": 35
   },
   {
    "id": "studie:global-forecasting-system",
@@ -2235,7 +2235,7 @@
    "path": "maps/studies/global-forecasting-system.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 25
+   "degree": 34
   },
   {
    "id": "studie:gms",
@@ -2243,12 +2243,12 @@
    "label": "GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ",
    "label_ru": "GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ",
    "type": "study",
-   "cluster": "consciousness",
+   "cluster": "rnd",
    "status": "draft",
    "path": "maps/studies/gms.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 24
+   "degree": 34
   },
   {
    "id": "studie:hyperbolic-agricultural",
@@ -2261,7 +2261,7 @@
    "path": "maps/studies/hyperbolic-agricultural.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 19
+   "degree": 20
   },
   {
    "id": "studie:hyperbolic-blood-plasma",
@@ -2274,7 +2274,7 @@
    "path": "maps/studies/hyperbolic-blood-plasma.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 20
+   "degree": 21
   },
   {
    "id": "studie:hyperbolic-daat-crystal",
@@ -2287,7 +2287,7 @@
    "path": "maps/studies/hyperbolic-daat-crystal.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 24
+   "degree": 28
   },
   {
    "id": "studie:hyperbolic-emitter-programs",
@@ -2300,7 +2300,7 @@
    "path": "maps/studies/hyperbolic-emitter-programs.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "studie:hyperbolic-platform",
@@ -2313,7 +2313,7 @@
    "path": "maps/studies/hyperbolic-platform.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 35
+   "degree": 43
   },
   {
    "id": "studie:hyperbolic-saccharomyces",
@@ -2326,7 +2326,7 @@
    "path": "maps/studies/hyperbolic-saccharomyces.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 22
+   "degree": 24
   },
   {
    "id": "studie:inspira-x",
@@ -2339,7 +2339,7 @@
    "path": "maps/studies/inspira-x.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 22
+   "degree": 25
   },
   {
    "id": "studie:qtdsa",
@@ -2352,7 +2352,7 @@
    "path": "maps/studies/qtdsa.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 16
+   "degree": 18
   },
   {
    "id": "studie:uap-reverse-engineering",
@@ -2365,7 +2365,7 @@
    "path": "maps/studies/uap-reverse-engineering.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 28
+   "degree": 40
   },
   {
    "id": "patent:axionetic",
@@ -2391,7 +2391,7 @@
    "path": "maps/patents/biophotonic.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "patent:body-food",
@@ -2430,7 +2430,7 @@
    "path": "maps/patents/fbhfs.md",
    "updated": "2026-11-19",
    "cluster_derived": true,
-   "degree": 17
+   "degree": 18
   },
   {
    "id": "patent:gfs",
@@ -4524,15 +4524,15 @@
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:42"
+     "src": "maps/entities/arcanum12th-bot.md:50"
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:48"
+     "src": "maps/entities/arcanum12th-bot.md:56"
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:49"
+     "src": "maps/entities/arcanum12th-bot.md:57"
     }
    ]
   },
@@ -4551,11 +4551,11 @@
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:51"
+     "src": "maps/entities/arcanum12th-bot.md:59"
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:52"
+     "src": "maps/entities/arcanum12th-bot.md:60"
     }
    ]
   },
@@ -4574,7 +4574,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:43"
+     "src": "maps/entities/arcanum12th-bot.md:51"
     }
    ]
   },
@@ -4608,7 +4608,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:50"
+     "src": "maps/entities/arcanum12th-bot.md:58"
     }
    ]
   },
@@ -4627,7 +4627,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:45"
+     "src": "maps/entities/arcanum12th-bot.md:53"
     }
    ]
   },
@@ -4646,7 +4646,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:53"
+     "src": "maps/entities/arcanum12th-bot.md:61"
     }
    ]
   },
@@ -4665,7 +4665,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:46"
+     "src": "maps/entities/arcanum12th-bot.md:54"
     }
    ]
   },
@@ -4676,7 +4676,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:44"
+     "src": "maps/entities/arcanum12th-bot.md:52"
     }
    ]
   },
@@ -4687,7 +4687,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:47"
+     "src": "maps/entities/arcanum12th-bot.md:55"
     }
    ]
   },
@@ -4698,7 +4698,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:55"
+     "src": "maps/entities/arcanum12th-bot.md:63"
     }
    ]
   },
@@ -4709,7 +4709,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/entities/arcanum12th-bot.md:56"
+     "src": "maps/entities/arcanum12th-bot.md:64"
     }
    ]
   },
@@ -20237,7 +20237,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:115"
+     "src": "maps/studies/asrp-drift.md:195"
     }
    ]
   },
@@ -20252,7 +20252,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:90"
+     "src": "maps/studies/asrp-drift.md:92"
     }
    ]
   },
@@ -20263,7 +20263,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:91"
+     "src": "maps/studies/asrp-drift.md:93"
     }
    ]
   },
@@ -20274,7 +20274,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:92"
+     "src": "maps/studies/asrp-drift.md:94"
     }
    ]
   },
@@ -20285,11 +20285,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:93"
+     "src": "maps/studies/asrp-drift.md:95"
     },
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:115"
+     "src": "maps/studies/asrp-drift.md:195"
     }
    ]
   },
@@ -20300,7 +20300,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:94"
+     "src": "maps/studies/asrp-drift.md:96"
     }
    ]
   },
@@ -20311,7 +20311,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:95"
+     "src": "maps/studies/asrp-drift.md:97"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:189"
     }
    ]
   },
@@ -20322,7 +20326,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:96"
+     "src": "maps/studies/asrp-drift.md:98"
     }
    ]
   },
@@ -20333,7 +20337,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:97"
+     "src": "maps/studies/asrp-drift.md:99"
     }
    ]
   },
@@ -20344,7 +20348,15 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:98"
+     "src": "maps/studies/asrp-drift.md:100"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:163"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:180"
     }
    ]
   },
@@ -20355,7 +20367,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:99"
+     "src": "maps/studies/asrp-drift.md:101"
     }
    ]
   },
@@ -20366,7 +20378,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:100"
+     "src": "maps/studies/asrp-drift.md:102"
     }
    ]
   },
@@ -20377,7 +20389,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:101"
+     "src": "maps/studies/asrp-drift.md:103"
     }
    ]
   },
@@ -20388,7 +20400,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:102"
+     "src": "maps/studies/asrp-drift.md:104"
     }
    ]
   },
@@ -20399,7 +20411,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:103"
+     "src": "maps/studies/asrp-drift.md:105"
     }
    ]
   },
@@ -20410,7 +20422,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:104"
+     "src": "maps/studies/asrp-drift.md:106"
     }
    ]
   },
@@ -20421,7 +20433,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:105"
+     "src": "maps/studies/asrp-drift.md:107"
     }
    ]
   },
@@ -20432,7 +20444,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:106"
+     "src": "maps/studies/asrp-drift.md:108"
     }
    ]
   },
@@ -20443,7 +20455,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:107"
+     "src": "maps/studies/asrp-drift.md:109"
     }
    ]
   },
@@ -20454,7 +20466,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:108"
+     "src": "maps/studies/asrp-drift.md:110"
     }
    ]
   },
@@ -20465,7 +20477,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:109"
+     "src": "maps/studies/asrp-drift.md:111"
     }
    ]
   },
@@ -20476,7 +20488,117 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-drift.md:110"
+     "src": "maps/studies/asrp-drift.md:112"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "studie:global-forecasting-system",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:164"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "studie:axionetic-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:165"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "patent:fbhfs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:166"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "patent:biophotonic",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:167"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "banchenko-dream-research",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:168"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "kapustin-markers-algorithm",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:169"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "gms",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:170"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "uap-reverse-engineering",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:171"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "axionetic-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:172"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-drift",
+   "target": "gfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-drift.md:173"
     }
    ]
   },
@@ -20491,7 +20613,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:114"
+     "src": "maps/studies/asrp-science-journal.md:116"
     }
    ]
   },
@@ -20506,7 +20628,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:115"
+     "src": "maps/studies/asrp-science-journal.md:117"
     }
    ]
   },
@@ -20539,7 +20661,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:116"
+     "src": "maps/studies/asrp-science-journal.md:118"
     }
    ]
   },
@@ -20550,7 +20672,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:117"
+     "src": "maps/studies/asrp-science-journal.md:119"
     }
    ]
   },
@@ -20561,7 +20683,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:118"
+     "src": "maps/studies/asrp-science-journal.md:120"
     }
    ]
   },
@@ -20572,7 +20694,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:119"
+     "src": "maps/studies/asrp-science-journal.md:121"
     }
    ]
   },
@@ -20583,7 +20705,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:120"
+     "src": "maps/studies/asrp-science-journal.md:122"
     }
    ]
   },
@@ -20594,7 +20716,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:121"
+     "src": "maps/studies/asrp-science-journal.md:123"
     }
    ]
   },
@@ -20605,7 +20727,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:122"
+     "src": "maps/studies/asrp-science-journal.md:124"
     }
    ]
   },
@@ -20616,7 +20738,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:123"
+     "src": "maps/studies/asrp-science-journal.md:125"
     }
    ]
   },
@@ -20627,7 +20749,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:124"
+     "src": "maps/studies/asrp-science-journal.md:126"
     }
    ]
   },
@@ -20638,7 +20760,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:125"
+     "src": "maps/studies/asrp-science-journal.md:127"
     }
    ]
   },
@@ -20649,7 +20771,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:126"
+     "src": "maps/studies/asrp-science-journal.md:128"
     }
    ]
   },
@@ -20660,7 +20782,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:127"
+     "src": "maps/studies/asrp-science-journal.md:129"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-science-journal.md:194"
     }
    ]
   },
@@ -20671,7 +20797,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:127"
+     "src": "maps/studies/asrp-science-journal.md:129"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-science-journal.md:194"
     }
    ]
   },
@@ -20682,7 +20812,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:128"
+     "src": "maps/studies/asrp-science-journal.md:130"
     }
    ]
   },
@@ -20693,7 +20823,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:129"
+     "src": "maps/studies/asrp-science-journal.md:131"
     }
    ]
   },
@@ -20704,7 +20834,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:130"
+     "src": "maps/studies/asrp-science-journal.md:132"
     }
    ]
   },
@@ -20715,7 +20845,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:131"
+     "src": "maps/studies/asrp-science-journal.md:133"
     }
    ]
   },
@@ -20726,7 +20856,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:132"
+     "src": "maps/studies/asrp-science-journal.md:134"
     }
    ]
   },
@@ -20737,7 +20867,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:133"
+     "src": "maps/studies/asrp-science-journal.md:135"
     }
    ]
   },
@@ -20748,7 +20878,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:134"
+     "src": "maps/studies/asrp-science-journal.md:136"
     }
    ]
   },
@@ -20759,7 +20889,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:135"
+     "src": "maps/studies/asrp-science-journal.md:137"
     }
    ]
   },
@@ -20770,7 +20900,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:135"
+     "src": "maps/studies/asrp-science-journal.md:137"
     }
    ]
   },
@@ -20781,7 +20911,29 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/asrp-science-journal.md:136"
+     "src": "maps/studies/asrp-science-journal.md:138"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-science-journal",
+   "target": "channel-17",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-science-journal.md:180"
+    }
+   ]
+  },
+  {
+   "source": "studie:asrp-science-journal",
+   "target": "hyperbolic-field-theory",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/asrp-science-journal.md:181"
     }
    ]
   },
@@ -20807,7 +20959,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:80"
+     "src": "maps/studies/axionetic-art.md:82"
     }
    ]
   },
@@ -20829,7 +20981,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:81"
+     "src": "maps/studies/axionetic-art.md:83"
     }
    ]
   },
@@ -20840,7 +20992,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:82"
+     "src": "maps/studies/axionetic-art.md:84"
     }
    ]
   },
@@ -20851,7 +21003,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:83"
+     "src": "maps/studies/axionetic-art.md:85"
     }
    ]
   },
@@ -20862,7 +21014,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:84"
+     "src": "maps/studies/axionetic-art.md:86"
     }
    ]
   },
@@ -20873,7 +21025,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:85"
+     "src": "maps/studies/axionetic-art.md:87"
     }
    ]
   },
@@ -20884,7 +21036,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:86"
+     "src": "maps/studies/axionetic-art.md:88"
     }
    ]
   },
@@ -20895,7 +21047,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:87"
+     "src": "maps/studies/axionetic-art.md:89"
     }
    ]
   },
@@ -20906,7 +21058,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:88"
+     "src": "maps/studies/axionetic-art.md:90"
     }
    ]
   },
@@ -20917,7 +21069,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:89"
+     "src": "maps/studies/axionetic-art.md:91"
     }
    ]
   },
@@ -20928,7 +21080,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:89"
+     "src": "maps/studies/axionetic-art.md:91"
     }
    ]
   },
@@ -20939,7 +21091,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:90"
+     "src": "maps/studies/axionetic-art.md:92"
     }
    ]
   },
@@ -20950,7 +21102,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:90"
+     "src": "maps/studies/axionetic-art.md:92"
     }
    ]
   },
@@ -20961,7 +21113,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:91"
+     "src": "maps/studies/axionetic-art.md:93"
     }
    ]
   },
@@ -20972,7 +21124,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:92"
+     "src": "maps/studies/axionetic-art.md:94"
     }
    ]
   },
@@ -20983,7 +21135,29 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/axionetic-art.md:93"
+     "src": "maps/studies/axionetic-art.md:95"
+    }
+   ]
+  },
+  {
+   "source": "studie:axionetic-art",
+   "target": "neiry",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/axionetic-art.md:159"
+    }
+   ]
+  },
+  {
+   "source": "studie:axionetic-art",
+   "target": "saatchi",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/axionetic-art.md:160"
     }
    ]
   },
@@ -20998,7 +21172,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:112"
+     "src": "maps/studies/banchenko-dream-research.md:114"
     }
    ]
   },
@@ -21013,7 +21187,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:111"
+     "src": "maps/studies/banchenko-dream-research.md:113"
     }
    ]
   },
@@ -21028,7 +21202,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:113"
+     "src": "maps/studies/banchenko-dream-research.md:115"
     }
    ]
   },
@@ -21043,11 +21217,11 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:117"
+     "src": "maps/studies/banchenko-dream-research.md:119"
     },
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:139"
+     "src": "maps/studies/banchenko-dream-research.md:219"
     }
    ]
   },
@@ -21102,7 +21276,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:114"
+     "src": "maps/studies/banchenko-dream-research.md:116"
     }
    ]
   },
@@ -21113,7 +21287,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:115"
+     "src": "maps/studies/banchenko-dream-research.md:117"
     }
    ]
   },
@@ -21124,7 +21298,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:116"
+     "src": "maps/studies/banchenko-dream-research.md:118"
     }
    ]
   },
@@ -21135,11 +21309,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:118"
+     "src": "maps/studies/banchenko-dream-research.md:120"
     },
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:139"
+     "src": "maps/studies/banchenko-dream-research.md:219"
     }
    ]
   },
@@ -21150,7 +21324,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:119"
+     "src": "maps/studies/banchenko-dream-research.md:121"
     }
    ]
   },
@@ -21161,7 +21335,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:120"
+     "src": "maps/studies/banchenko-dream-research.md:122"
     }
    ]
   },
@@ -21172,7 +21346,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:121"
+     "src": "maps/studies/banchenko-dream-research.md:123"
     }
    ]
   },
@@ -21183,7 +21357,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:122"
+     "src": "maps/studies/banchenko-dream-research.md:124"
     }
    ]
   },
@@ -21194,7 +21368,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:123"
+     "src": "maps/studies/banchenko-dream-research.md:125"
     }
    ]
   },
@@ -21205,7 +21379,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:124"
+     "src": "maps/studies/banchenko-dream-research.md:126"
     }
    ]
   },
@@ -21216,7 +21390,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:125"
+     "src": "maps/studies/banchenko-dream-research.md:127"
     }
    ]
   },
@@ -21227,7 +21401,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:126"
+     "src": "maps/studies/banchenko-dream-research.md:128"
     }
    ]
   },
@@ -21238,7 +21412,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:127"
+     "src": "maps/studies/banchenko-dream-research.md:129"
     }
    ]
   },
@@ -21249,7 +21423,128 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:128"
+     "src": "maps/studies/banchenko-dream-research.md:130"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "blokhin-dreaming-cell",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:185"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "fbhfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:186"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "axionetic-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:187"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "drift-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:188"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "gfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:189"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "hyperbolic-blood-plasma",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:190"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "studie:axionetic-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:191"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "pub-gms-gfs-whitepaper",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:192"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "pub-banchenko-business-model",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:193"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "asrp-science",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:194"
+    }
+   ]
+  },
+  {
+   "source": "studie:banchenko-dream-research",
+   "target": "patrons",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:195"
     }
    ]
   },
@@ -21260,7 +21555,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:135"
+     "src": "maps/studies/banchenko-dream-research.md:207"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:215"
     }
    ]
   },
@@ -21271,7 +21570,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/banchenko-dream-research.md:135"
+     "src": "maps/studies/banchenko-dream-research.md:207"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/banchenko-dream-research.md:215"
     }
    ]
   },
@@ -21297,7 +21600,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:103"
+     "src": "maps/studies/global-forecasting-system.md:105"
     }
    ]
   },
@@ -21312,7 +21615,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:105"
+     "src": "maps/studies/global-forecasting-system.md:107"
     }
    ]
   },
@@ -21323,7 +21626,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:97"
+     "src": "maps/studies/global-forecasting-system.md:99"
     }
    ]
   },
@@ -21334,7 +21637,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:98"
+     "src": "maps/studies/global-forecasting-system.md:100"
     }
    ]
   },
@@ -21345,7 +21648,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:99"
+     "src": "maps/studies/global-forecasting-system.md:101"
     }
    ]
   },
@@ -21356,7 +21659,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:100"
+     "src": "maps/studies/global-forecasting-system.md:102"
     }
    ]
   },
@@ -21367,7 +21670,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:101"
+     "src": "maps/studies/global-forecasting-system.md:103"
     }
    ]
   },
@@ -21378,7 +21681,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:102"
+     "src": "maps/studies/global-forecasting-system.md:104"
     }
    ]
   },
@@ -21389,7 +21692,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:104"
+     "src": "maps/studies/global-forecasting-system.md:106"
     }
    ]
   },
@@ -21400,7 +21703,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:106"
+     "src": "maps/studies/global-forecasting-system.md:108"
     }
    ]
   },
@@ -21411,7 +21714,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:107"
+     "src": "maps/studies/global-forecasting-system.md:109"
     }
    ]
   },
@@ -21422,7 +21725,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:108"
+     "src": "maps/studies/global-forecasting-system.md:110"
     }
    ]
   },
@@ -21433,7 +21736,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:109"
+     "src": "maps/studies/global-forecasting-system.md:111"
     }
    ]
   },
@@ -21444,7 +21747,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:110"
+     "src": "maps/studies/global-forecasting-system.md:112"
     }
    ]
   },
@@ -21455,7 +21758,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:111"
+     "src": "maps/studies/global-forecasting-system.md:113"
     }
    ]
   },
@@ -21466,7 +21769,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:112"
+     "src": "maps/studies/global-forecasting-system.md:114"
     }
    ]
   },
@@ -21477,7 +21780,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:113"
+     "src": "maps/studies/global-forecasting-system.md:115"
     }
    ]
   },
@@ -21488,7 +21791,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:114"
+     "src": "maps/studies/global-forecasting-system.md:116"
     }
    ]
   },
@@ -21499,7 +21802,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:114"
+     "src": "maps/studies/global-forecasting-system.md:116"
     }
    ]
   },
@@ -21510,7 +21813,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:114"
+     "src": "maps/studies/global-forecasting-system.md:116"
     }
    ]
   },
@@ -21521,7 +21824,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:115"
+     "src": "maps/studies/global-forecasting-system.md:117"
     }
    ]
   },
@@ -21532,7 +21835,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:116"
+     "src": "maps/studies/global-forecasting-system.md:118"
     }
    ]
   },
@@ -21543,7 +21846,62 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/global-forecasting-system.md:117"
+     "src": "maps/studies/global-forecasting-system.md:119"
+    }
+   ]
+  },
+  {
+   "source": "studie:global-forecasting-system",
+   "target": "valeria-ovseannicova",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/global-forecasting-system.md:171"
+    }
+   ]
+  },
+  {
+   "source": "studie:global-forecasting-system",
+   "target": "hyperbolic-blood-plasma",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/global-forecasting-system.md:172"
+    }
+   ]
+  },
+  {
+   "source": "studie:global-forecasting-system",
+   "target": "hyperbolic-agricultural",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/global-forecasting-system.md:173"
+    }
+   ]
+  },
+  {
+   "source": "studie:global-forecasting-system",
+   "target": "studie:axionetic-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/global-forecasting-system.md:174"
+    }
+   ]
+  },
+  {
+   "source": "studie:global-forecasting-system",
+   "target": "asrp-drift",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/global-forecasting-system.md:175"
     }
    ]
   },
@@ -21569,7 +21927,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:92"
+     "src": "maps/studies/gms.md:94"
     }
    ]
   },
@@ -21591,7 +21949,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:88"
+     "src": "maps/studies/gms.md:90"
     }
    ]
   },
@@ -21602,7 +21960,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:89"
+     "src": "maps/studies/gms.md:91"
     }
    ]
   },
@@ -21613,11 +21971,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:90"
+     "src": "maps/studies/gms.md:92"
     },
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:109"
+     "src": "maps/studies/gms.md:178"
     }
    ]
   },
@@ -21628,7 +21986,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:91"
+     "src": "maps/studies/gms.md:93"
     }
    ]
   },
@@ -21639,7 +21997,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:93"
+     "src": "maps/studies/gms.md:95"
     }
    ]
   },
@@ -21650,7 +22008,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:94"
+     "src": "maps/studies/gms.md:96"
     }
    ]
   },
@@ -21661,7 +22019,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:95"
+     "src": "maps/studies/gms.md:97"
     }
    ]
   },
@@ -21672,7 +22030,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:96"
+     "src": "maps/studies/gms.md:98"
     }
    ]
   },
@@ -21683,7 +22041,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:97"
+     "src": "maps/studies/gms.md:99"
     }
    ]
   },
@@ -21694,7 +22052,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:98"
+     "src": "maps/studies/gms.md:100"
     }
    ]
   },
@@ -21705,7 +22063,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:99"
+     "src": "maps/studies/gms.md:101"
     }
    ]
   },
@@ -21716,7 +22074,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:100"
+     "src": "maps/studies/gms.md:102"
     }
    ]
   },
@@ -21727,7 +22085,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:101"
+     "src": "maps/studies/gms.md:103"
     }
    ]
   },
@@ -21738,7 +22096,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:102"
+     "src": "maps/studies/gms.md:104"
     }
    ]
   },
@@ -21749,7 +22107,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:103"
+     "src": "maps/studies/gms.md:105"
     }
    ]
   },
@@ -21760,7 +22118,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:103"
+     "src": "maps/studies/gms.md:105"
     }
    ]
   },
@@ -21771,7 +22129,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:103"
+     "src": "maps/studies/gms.md:105"
     }
    ]
   },
@@ -21782,7 +22140,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:103"
+     "src": "maps/studies/gms.md:105"
     }
    ]
   },
@@ -21793,7 +22151,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:103"
+     "src": "maps/studies/gms.md:105"
     }
    ]
   },
@@ -21804,7 +22162,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:103"
+     "src": "maps/studies/gms.md:105"
     }
    ]
   },
@@ -21815,7 +22173,121 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/gms.md:103"
+     "src": "maps/studies/gms.md:105"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "rebis",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:106"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:150"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "studie:global-forecasting-system",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:145"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "kazpatent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:146"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "studie:axionetic-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:147"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "banchenko-dream-research",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:148"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "osf",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:149"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "hyperbolic-blood-plasma",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:151"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "hyperbolic-agricultural",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:152"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "kyryl-zmiienko",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:153"
+    }
+   ]
+  },
+  {
+   "source": "studie:gms",
+   "target": "aleksandr-gromyko",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/gms.md:154"
     }
    ]
   },
@@ -21841,7 +22313,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:106"
+     "src": "maps/studies/hyperbolic-agricultural.md:108"
     }
    ]
   },
@@ -21852,7 +22324,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:107"
+     "src": "maps/studies/hyperbolic-agricultural.md:109"
     }
    ]
   },
@@ -21863,7 +22335,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:108"
+     "src": "maps/studies/hyperbolic-agricultural.md:110"
     }
    ]
   },
@@ -21874,7 +22346,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:109"
+     "src": "maps/studies/hyperbolic-agricultural.md:111"
     }
    ]
   },
@@ -21885,7 +22357,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:110"
+     "src": "maps/studies/hyperbolic-agricultural.md:112"
     }
    ]
   },
@@ -21896,7 +22368,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:110"
+     "src": "maps/studies/hyperbolic-agricultural.md:112"
     }
    ]
   },
@@ -21907,7 +22379,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:111"
+     "src": "maps/studies/hyperbolic-agricultural.md:113"
     }
    ]
   },
@@ -21918,7 +22390,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:112"
+     "src": "maps/studies/hyperbolic-agricultural.md:114"
     }
    ]
   },
@@ -21929,7 +22401,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:113"
+     "src": "maps/studies/hyperbolic-agricultural.md:115"
     }
    ]
   },
@@ -21940,7 +22412,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:114"
+     "src": "maps/studies/hyperbolic-agricultural.md:116"
     }
    ]
   },
@@ -21951,7 +22423,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:114"
+     "src": "maps/studies/hyperbolic-agricultural.md:116"
     }
    ]
   },
@@ -21962,7 +22434,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:114"
+     "src": "maps/studies/hyperbolic-agricultural.md:116"
     }
    ]
   },
@@ -21973,7 +22445,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:114"
+     "src": "maps/studies/hyperbolic-agricultural.md:116"
     }
    ]
   },
@@ -21984,7 +22456,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:115"
+     "src": "maps/studies/hyperbolic-agricultural.md:117"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-agricultural.md:185"
     }
    ]
   },
@@ -21995,7 +22471,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:116"
+     "src": "maps/studies/hyperbolic-agricultural.md:118"
     }
    ]
   },
@@ -22006,7 +22482,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:116"
+     "src": "maps/studies/hyperbolic-agricultural.md:118"
     }
    ]
   },
@@ -22017,7 +22493,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:116"
+     "src": "maps/studies/hyperbolic-agricultural.md:118"
     }
    ]
   },
@@ -22028,7 +22504,18 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-agricultural.md:117"
+     "src": "maps/studies/hyperbolic-agricultural.md:119"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-agricultural",
+   "target": "hyperbolic-emitter-programs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-agricultural.md:177"
     }
    ]
   },
@@ -22054,7 +22541,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:98"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:100"
     }
    ]
   },
@@ -22076,7 +22563,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:99"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:101"
     }
    ]
   },
@@ -22087,7 +22574,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:100"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:102"
     }
    ]
   },
@@ -22098,7 +22585,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:101"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:103"
     }
    ]
   },
@@ -22109,7 +22596,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:102"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:104"
     }
    ]
   },
@@ -22120,7 +22607,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:103"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:105"
     }
    ]
   },
@@ -22131,7 +22618,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:104"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:106"
     }
    ]
   },
@@ -22142,7 +22629,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:105"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:107"
     }
    ]
   },
@@ -22153,7 +22640,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:106"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:108"
     }
    ]
   },
@@ -22164,7 +22651,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:107"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:109"
     }
    ]
   },
@@ -22175,7 +22662,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:108"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:110"
     }
    ]
   },
@@ -22186,7 +22673,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:108"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:110"
     }
    ]
   },
@@ -22197,7 +22684,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:109"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:111"
     }
    ]
   },
@@ -22208,7 +22695,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:110"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:112"
     }
    ]
   },
@@ -22219,7 +22706,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:114"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:116"
     }
    ]
   },
@@ -22230,7 +22717,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:114"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:116"
     }
    ]
   },
@@ -22241,7 +22728,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:114"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:116"
     }
    ]
   },
@@ -22252,7 +22739,18 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-blood-plasma.md:114"
+     "src": "maps/studies/hyperbolic-blood-plasma.md:116"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-blood-plasma",
+   "target": "hyperbolic-emitter-programs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-blood-plasma.md:165"
     }
    ]
   },
@@ -22267,7 +22765,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:85"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:87"
     }
    ]
   },
@@ -22282,7 +22780,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:85"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:87"
     }
    ]
   },
@@ -22293,7 +22791,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:86"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:88"
     }
    ]
   },
@@ -22304,7 +22802,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:87"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:89"
     }
    ]
   },
@@ -22315,7 +22813,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:87"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:89"
     }
    ]
   },
@@ -22326,7 +22824,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:88"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:90"
     }
    ]
   },
@@ -22337,7 +22835,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:88"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:90"
     }
    ]
   },
@@ -22348,7 +22846,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:89"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:91"
     }
    ]
   },
@@ -22359,7 +22857,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:90"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:92"
     }
    ]
   },
@@ -22370,7 +22868,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:91"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:93"
     }
    ]
   },
@@ -22381,7 +22879,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:92"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:94"
     }
    ]
   },
@@ -22392,7 +22890,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:93"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:95"
     }
    ]
   },
@@ -22403,7 +22901,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:94"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:96"
     }
    ]
   },
@@ -22414,7 +22912,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:95"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:97"
     }
    ]
   },
@@ -22425,7 +22923,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:95"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:97"
     }
    ]
   },
@@ -22436,7 +22934,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:95"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:97"
     }
    ]
   },
@@ -22447,7 +22945,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:96"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:98"
     }
    ]
   },
@@ -22458,7 +22956,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:97"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:99"
     }
    ]
   },
@@ -22469,7 +22967,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:98"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:100"
     }
    ]
   },
@@ -22480,7 +22978,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:99"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:101"
     }
    ]
   },
@@ -22491,7 +22989,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:99"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:101"
     }
    ]
   },
@@ -22502,7 +23000,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:100"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:102"
     }
    ]
   },
@@ -22513,7 +23011,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:100"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:102"
     }
    ]
   },
@@ -22524,7 +23022,51 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-daat-crystal.md:100"
+     "src": "maps/studies/hyperbolic-daat-crystal.md:102"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-daat-crystal",
+   "target": "studie:hyperbolic-platform",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-daat-crystal.md:168"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-daat-crystal",
+   "target": "hyperbolic-emitter-programs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-daat-crystal.md:169"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-daat-crystal",
+   "target": "kazpatent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-daat-crystal.md:170"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-daat-crystal",
+   "target": "studie:asrp-science-journal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-daat-crystal.md:171"
     }
    ]
   },
@@ -22539,7 +23081,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:112"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:114"
     }
    ]
   },
@@ -22554,7 +23096,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:116"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:118"
     }
    ]
   },
@@ -22576,7 +23118,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:113"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:115"
     }
    ]
   },
@@ -22587,7 +23129,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:114"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:116"
     }
    ]
   },
@@ -22598,7 +23140,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:115"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:117"
     }
    ]
   },
@@ -22609,7 +23151,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:117"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:119"
     }
    ]
   },
@@ -22620,7 +23162,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:118"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:120"
     }
    ]
   },
@@ -22631,7 +23173,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:118"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:120"
     }
    ]
   },
@@ -22642,7 +23184,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:119"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:121"
     }
    ]
   },
@@ -22653,7 +23195,18 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-emitter-programs.md:120"
+     "src": "maps/studies/hyperbolic-emitter-programs.md:122"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-emitter-programs",
+   "target": "channel-17",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-emitter-programs.md:171"
     }
    ]
   },
@@ -22668,7 +23221,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:84"
+     "src": "maps/studies/hyperbolic-platform.md:86"
     }
    ]
   },
@@ -22683,7 +23236,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:96"
+     "src": "maps/studies/hyperbolic-platform.md:98"
     }
    ]
   },
@@ -22716,7 +23269,11 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:85"
+     "src": "maps/studies/hyperbolic-platform.md:87"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:166"
     }
    ]
   },
@@ -22727,7 +23284,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:86"
+     "src": "maps/studies/hyperbolic-platform.md:88"
     }
    ]
   },
@@ -22738,7 +23295,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:87"
+     "src": "maps/studies/hyperbolic-platform.md:89"
     }
    ]
   },
@@ -22749,7 +23306,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:88"
+     "src": "maps/studies/hyperbolic-platform.md:90"
     }
    ]
   },
@@ -22760,7 +23317,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:89"
+     "src": "maps/studies/hyperbolic-platform.md:91"
     }
    ]
   },
@@ -22771,7 +23328,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:89"
+     "src": "maps/studies/hyperbolic-platform.md:91"
     }
    ]
   },
@@ -22782,7 +23339,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:90"
+     "src": "maps/studies/hyperbolic-platform.md:92"
     }
    ]
   },
@@ -22793,7 +23350,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:91"
+     "src": "maps/studies/hyperbolic-platform.md:93"
     }
    ]
   },
@@ -22804,7 +23361,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:92"
+     "src": "maps/studies/hyperbolic-platform.md:94"
     }
    ]
   },
@@ -22815,7 +23372,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:92"
+     "src": "maps/studies/hyperbolic-platform.md:94"
     }
    ]
   },
@@ -22826,7 +23383,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:93"
+     "src": "maps/studies/hyperbolic-platform.md:95"
     }
    ]
   },
@@ -22837,7 +23394,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:94"
+     "src": "maps/studies/hyperbolic-platform.md:96"
     }
    ]
   },
@@ -22848,7 +23405,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:94"
+     "src": "maps/studies/hyperbolic-platform.md:96"
     }
    ]
   },
@@ -22859,7 +23416,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:94"
+     "src": "maps/studies/hyperbolic-platform.md:96"
     }
    ]
   },
@@ -22870,7 +23427,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:95"
+     "src": "maps/studies/hyperbolic-platform.md:97"
     }
    ]
   },
@@ -22881,7 +23438,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:97"
+     "src": "maps/studies/hyperbolic-platform.md:99"
     }
    ]
   },
@@ -22892,7 +23449,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:97"
+     "src": "maps/studies/hyperbolic-platform.md:99"
     }
    ]
   },
@@ -22903,7 +23460,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:98"
+     "src": "maps/studies/hyperbolic-platform.md:100"
     }
    ]
   },
@@ -22914,7 +23471,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:99"
+     "src": "maps/studies/hyperbolic-platform.md:101"
     }
    ]
   },
@@ -22925,7 +23482,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:100"
+     "src": "maps/studies/hyperbolic-platform.md:102"
     }
    ]
   },
@@ -22936,7 +23493,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:101"
+     "src": "maps/studies/hyperbolic-platform.md:103"
     }
    ]
   },
@@ -22947,7 +23504,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:101"
+     "src": "maps/studies/hyperbolic-platform.md:103"
     }
    ]
   },
@@ -22958,7 +23515,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:102"
+     "src": "maps/studies/hyperbolic-platform.md:104"
     }
    ]
   },
@@ -22969,7 +23526,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:102"
+     "src": "maps/studies/hyperbolic-platform.md:104"
     }
    ]
   },
@@ -22980,7 +23537,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:102"
+     "src": "maps/studies/hyperbolic-platform.md:104"
     }
    ]
   },
@@ -22991,7 +23548,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:103"
+     "src": "maps/studies/hyperbolic-platform.md:105"
     }
    ]
   },
@@ -23002,7 +23559,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:103"
+     "src": "maps/studies/hyperbolic-platform.md:105"
     }
    ]
   },
@@ -23013,7 +23570,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:103"
+     "src": "maps/studies/hyperbolic-platform.md:105"
     }
    ]
   },
@@ -23024,7 +23581,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:104"
+     "src": "maps/studies/hyperbolic-platform.md:106"
     }
    ]
   },
@@ -23035,7 +23592,84 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-platform.md:105"
+     "src": "maps/studies/hyperbolic-platform.md:107"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "hyperbolic-emitter-programs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:154"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "studie:global-forecasting-system",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:155"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "uap-reverse-engineering",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:156"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "banchenko-dream-research",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:157"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "studie:asrp-science-journal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:158"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "patrons",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:159"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-platform",
+   "target": "seeds-agri-inputs-cluster",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-platform.md:160"
     }
    ]
   },
@@ -23061,7 +23695,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:100"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:102"
     }
    ]
   },
@@ -23083,7 +23717,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:99"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:101"
     }
    ]
   },
@@ -23094,7 +23728,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:101"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:103"
     }
    ]
   },
@@ -23105,7 +23739,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:102"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:104"
     }
    ]
   },
@@ -23116,7 +23750,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:103"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:105"
     }
    ]
   },
@@ -23127,7 +23761,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:104"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:106"
     }
    ]
   },
@@ -23138,7 +23772,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:105"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:107"
     }
    ]
   },
@@ -23149,7 +23783,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:106"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:108"
     }
    ]
   },
@@ -23160,7 +23794,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:107"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:109"
     }
    ]
   },
@@ -23171,7 +23805,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:108"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:110"
     }
    ]
   },
@@ -23182,7 +23816,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:108"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:110"
     }
    ]
   },
@@ -23193,7 +23827,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:109"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:111"
     }
    ]
   },
@@ -23204,7 +23838,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:109"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:111"
     }
    ]
   },
@@ -23215,7 +23849,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:110"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:112"
     }
    ]
   },
@@ -23226,7 +23860,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:110"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:112"
     }
    ]
   },
@@ -23237,7 +23871,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:110"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:112"
     }
    ]
   },
@@ -23248,7 +23882,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:110"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:112"
     }
    ]
   },
@@ -23259,7 +23893,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:111"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:113"
     }
    ]
   },
@@ -23270,7 +23904,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:113"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:115"
     }
    ]
   },
@@ -23281,7 +23915,29 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/hyperbolic-saccharomyces.md:114"
+     "src": "maps/studies/hyperbolic-saccharomyces.md:116"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-saccharomyces",
+   "target": "asrp-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-saccharomyces.md:164"
+    }
+   ]
+  },
+  {
+   "source": "studie:hyperbolic-saccharomyces",
+   "target": "uap-reverse-engineering",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/hyperbolic-saccharomyces.md:165"
     }
    ]
   },
@@ -23307,7 +23963,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:107"
+     "src": "maps/studies/inspira-x.md:109"
     }
    ]
   },
@@ -23322,7 +23978,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:109"
+     "src": "maps/studies/inspira-x.md:111"
     }
    ]
   },
@@ -23333,7 +23989,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:108"
+     "src": "maps/studies/inspira-x.md:110"
     }
    ]
   },
@@ -23344,7 +24000,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:110"
+     "src": "maps/studies/inspira-x.md:112"
     }
    ]
   },
@@ -23355,7 +24011,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:111"
+     "src": "maps/studies/inspira-x.md:113"
     }
    ]
   },
@@ -23366,7 +24022,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:112"
+     "src": "maps/studies/inspira-x.md:114"
     }
    ]
   },
@@ -23377,7 +24033,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:113"
+     "src": "maps/studies/inspira-x.md:115"
     }
    ]
   },
@@ -23388,7 +24044,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:114"
+     "src": "maps/studies/inspira-x.md:116"
     }
    ]
   },
@@ -23399,7 +24055,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:115"
+     "src": "maps/studies/inspira-x.md:117"
     }
    ]
   },
@@ -23410,7 +24066,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:115"
+     "src": "maps/studies/inspira-x.md:117"
     }
    ]
   },
@@ -23421,7 +24077,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:116"
+     "src": "maps/studies/inspira-x.md:118"
     }
    ]
   },
@@ -23432,7 +24088,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:117"
+     "src": "maps/studies/inspira-x.md:119"
     }
    ]
   },
@@ -23443,7 +24099,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:118"
+     "src": "maps/studies/inspira-x.md:120"
     }
    ]
   },
@@ -23454,7 +24110,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:119"
+     "src": "maps/studies/inspira-x.md:121"
     }
    ]
   },
@@ -23465,7 +24121,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:120"
+     "src": "maps/studies/inspira-x.md:122"
     }
    ]
   },
@@ -23476,7 +24132,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:121"
+     "src": "maps/studies/inspira-x.md:123"
     }
    ]
   },
@@ -23487,7 +24143,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:122"
+     "src": "maps/studies/inspira-x.md:124"
     }
    ]
   },
@@ -23498,7 +24154,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:123"
+     "src": "maps/studies/inspira-x.md:125"
     }
    ]
   },
@@ -23509,7 +24165,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:123"
+     "src": "maps/studies/inspira-x.md:125"
     }
    ]
   },
@@ -23520,7 +24176,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:124"
+     "src": "maps/studies/inspira-x.md:126"
     }
    ]
   },
@@ -23531,7 +24187,40 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/inspira-x.md:125"
+     "src": "maps/studies/inspira-x.md:127"
+    }
+   ]
+  },
+  {
+   "source": "studie:inspira-x",
+   "target": "studie:global-forecasting-system",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/inspira-x.md:174"
+    }
+   ]
+  },
+  {
+   "source": "studie:inspira-x",
+   "target": "asrp-tech",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/inspira-x.md:175"
+    }
+   ]
+  },
+  {
+   "source": "studie:inspira-x",
+   "target": "patrons",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/inspira-x.md:176"
     }
    ]
   },
@@ -23543,6 +24232,10 @@
     {
      "label": "related",
      "src": "maps/studies/qtdsa.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/studies/qtdsa.md:165"
     }
    ]
   },
@@ -23553,7 +24246,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:92"
+     "src": "maps/studies/qtdsa.md:94"
     }
    ]
   },
@@ -23564,7 +24257,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:93"
+     "src": "maps/studies/qtdsa.md:95"
     }
    ]
   },
@@ -23575,7 +24268,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:94"
+     "src": "maps/studies/qtdsa.md:96"
     }
    ]
   },
@@ -23586,7 +24279,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:95"
+     "src": "maps/studies/qtdsa.md:97"
     }
    ]
   },
@@ -23597,7 +24290,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:96"
+     "src": "maps/studies/qtdsa.md:98"
     }
    ]
   },
@@ -23608,7 +24301,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:97"
+     "src": "maps/studies/qtdsa.md:99"
     }
    ]
   },
@@ -23619,7 +24312,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:99"
+     "src": "maps/studies/qtdsa.md:101"
     }
    ]
   },
@@ -23630,7 +24323,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:100"
+     "src": "maps/studies/qtdsa.md:102"
     }
    ]
   },
@@ -23641,7 +24334,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:100"
+     "src": "maps/studies/qtdsa.md:102"
     }
    ]
   },
@@ -23652,7 +24345,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:100"
+     "src": "maps/studies/qtdsa.md:102"
     }
    ]
   },
@@ -23663,7 +24356,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:101"
+     "src": "maps/studies/qtdsa.md:103"
     }
    ]
   },
@@ -23674,7 +24367,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:102"
+     "src": "maps/studies/qtdsa.md:104"
     }
    ]
   },
@@ -23685,7 +24378,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:103"
+     "src": "maps/studies/qtdsa.md:105"
     }
    ]
   },
@@ -23696,7 +24389,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:103"
+     "src": "maps/studies/qtdsa.md:105"
     }
    ]
   },
@@ -23707,7 +24400,29 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/qtdsa.md:103"
+     "src": "maps/studies/qtdsa.md:105"
+    }
+   ]
+  },
+  {
+   "source": "studie:qtdsa",
+   "target": "hyperbolic-field-platform",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/qtdsa.md:144"
+    }
+   ]
+  },
+  {
+   "source": "studie:qtdsa",
+   "target": "asrp-tech",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/qtdsa.md:145"
     }
    ]
   },
@@ -23733,7 +24448,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:99"
+     "src": "maps/studies/uap-reverse-engineering.md:101"
     }
    ]
   },
@@ -23748,7 +24463,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:84"
+     "src": "maps/studies/uap-reverse-engineering.md:86"
     }
    ]
   },
@@ -23763,7 +24478,7 @@
     },
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:83"
+     "src": "maps/studies/uap-reverse-engineering.md:85"
     }
    ]
   },
@@ -23774,7 +24489,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:85"
+     "src": "maps/studies/uap-reverse-engineering.md:87"
     }
    ]
   },
@@ -23785,7 +24500,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:86"
+     "src": "maps/studies/uap-reverse-engineering.md:88"
     }
    ]
   },
@@ -23796,7 +24511,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:87"
+     "src": "maps/studies/uap-reverse-engineering.md:89"
     }
    ]
   },
@@ -23807,7 +24522,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:88"
+     "src": "maps/studies/uap-reverse-engineering.md:90"
     }
    ]
   },
@@ -23818,7 +24533,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:88"
+     "src": "maps/studies/uap-reverse-engineering.md:90"
     }
    ]
   },
@@ -23829,7 +24544,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:88"
+     "src": "maps/studies/uap-reverse-engineering.md:90"
     }
    ]
   },
@@ -23840,7 +24555,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:88"
+     "src": "maps/studies/uap-reverse-engineering.md:90"
     }
    ]
   },
@@ -23851,7 +24566,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:89"
+     "src": "maps/studies/uap-reverse-engineering.md:91"
     }
    ]
   },
@@ -23862,7 +24577,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:90"
+     "src": "maps/studies/uap-reverse-engineering.md:92"
     }
    ]
   },
@@ -23873,7 +24588,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:91"
+     "src": "maps/studies/uap-reverse-engineering.md:93"
     }
    ]
   },
@@ -23884,7 +24599,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:91"
+     "src": "maps/studies/uap-reverse-engineering.md:93"
     }
    ]
   },
@@ -23895,7 +24610,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:91"
+     "src": "maps/studies/uap-reverse-engineering.md:93"
     }
    ]
   },
@@ -23906,7 +24621,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:91"
+     "src": "maps/studies/uap-reverse-engineering.md:93"
     }
    ]
   },
@@ -23917,7 +24632,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:92"
+     "src": "maps/studies/uap-reverse-engineering.md:94"
     }
    ]
   },
@@ -23928,7 +24643,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:93"
+     "src": "maps/studies/uap-reverse-engineering.md:95"
     }
    ]
   },
@@ -23939,7 +24654,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:93"
+     "src": "maps/studies/uap-reverse-engineering.md:95"
     }
    ]
   },
@@ -23950,7 +24665,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:94"
+     "src": "maps/studies/uap-reverse-engineering.md:96"
     }
    ]
   },
@@ -23961,7 +24676,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:94"
+     "src": "maps/studies/uap-reverse-engineering.md:96"
     }
    ]
   },
@@ -23972,7 +24687,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:95"
+     "src": "maps/studies/uap-reverse-engineering.md:97"
     }
    ]
   },
@@ -23983,7 +24698,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:95"
+     "src": "maps/studies/uap-reverse-engineering.md:97"
     }
    ]
   },
@@ -23994,7 +24709,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:96"
+     "src": "maps/studies/uap-reverse-engineering.md:98"
     }
    ]
   },
@@ -24005,7 +24720,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:97"
+     "src": "maps/studies/uap-reverse-engineering.md:99"
     }
    ]
   },
@@ -24016,7 +24731,139 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:98"
+     "src": "maps/studies/uap-reverse-engineering.md:100"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "arcanum12th-education",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:155"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "kapusta-money",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:156"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "gfs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:157"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "asrp-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:158"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "axionetic-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:159"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "drift-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:160"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "gfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:161"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "hyperbolic-dispersion-cancer",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:162"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "cortical-labs-outreach",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:163"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "boeing",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:164"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "asrp-too-pnir-kazakhstan",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:165"
+    }
+   ]
+  },
+  {
+   "source": "studie:uap-reverse-engineering",
+   "target": "studie:asrp-science-journal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/studies/uap-reverse-engineering.md:166"
     }
    ]
   },
@@ -24027,7 +24874,7 @@
    "items": [
     {
      "label": "link in text",
-     "src": "maps/studies/uap-reverse-engineering.md:104"
+     "src": "maps/studies/uap-reverse-engineering.md:189"
     }
    ]
   },
@@ -34615,7 +35462,7 @@
   },
   {
    "source": "studie:asrp-drift",
-   "target": "cluster:consciousness",
+   "target": "cluster:rnd",
    "kind": "cluster",
    "items": [
     {
@@ -34670,7 +35517,7 @@
   },
   {
    "source": "studie:gms",
-   "target": "cluster:consciousness",
+   "target": "cluster:rnd",
    "kind": "cluster",
    "items": [
     {

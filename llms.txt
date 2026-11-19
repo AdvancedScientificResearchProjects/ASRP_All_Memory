@@ -15,6 +15,7 @@
 - [Claims Ledger](./materials/claims-ledger.md)
 - [Evidence Map](./materials/evidence-map.md)
 - [Glossary](./materials/glossary.md)
+- [Deep-read findings of study repositories (inputs)](./materials/harvest/deep/README.md)
 - [Identifiers Registry](./materials/identifiers.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
