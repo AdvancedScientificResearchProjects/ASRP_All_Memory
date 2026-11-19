@@ -81,5 +81,13 @@ updated: 2026-11-19
 - `sources/research-hub/README.md` (публикации и исследования) ×5
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Market of Magical forms, objects, and technologies](../../sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/) — school, описывает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

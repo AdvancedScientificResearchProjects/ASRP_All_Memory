@@ -25,6 +25,7 @@ OUT = ROOT / "materials" / "relations-ledger.md"
 # Приоритет корпусов: первичные публикации выше маркетинга и прессы.
 ORDER = ["patents", "studies-hyperbolic-core", "studies-hyperbolic-applied", "studies-gfs-gms-dreams",
          "studies-inspira-drift-journal", "studies-daat-crystal", "studies-axionetic-art", "studies-uap",
+         "courses-science", "courses-school", "courses-engineering",
          "research-hub", "ecosystem-web", "media-documents", "press", "arcanum-docs-1", "arcanum-docs-2"]
 PER_ENTITY = 16
 
@@ -98,7 +99,7 @@ def main():
 
     # Досье (maps/studies, maps/patents): frontmatter `related` → на какие сущности повесить ссылку.
     dossiers = defaultdict(list)
-    for d in sorted((ROOT / "maps").glob("studies/*.md")) + sorted((ROOT / "maps").glob("patents/*.md")):
+    for d in sorted((ROOT / "maps").glob("studies/*.md")) + sorted((ROOT / "maps").glob("patents/*.md")) + sorted((ROOT / "maps").glob("courses/*.md")):
         head = d.read_text(encoding="utf-8")[:1500]
         t = re.search(r'^title_ru: "(.*)"$', head, re.M) or re.search(r'^title: "(.*)"$', head, re.M)
         m = re.search(r"^related: \[(.*)\]$", head, re.M)

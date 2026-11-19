@@ -40,9 +40,14 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 22; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 27; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[drift-patent]] → *cites as prior art* → [[asrp-media]] — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:16`
+- ai-agents course → *uses ASRP media only as framing* → [[asrp-media]] — `sources/courses-hub/courses/ai-agents/knowledge/deep-research/school-context.md:87`
+- lucid-dreams-course → *uses as context* → [[asrp-media]] — `sources/courses-hub/courses/lucid-dreams/knowledge/source-materials/asrp-media.md:11`
+- body-building-course → *uses media interview* → [[asrp-media]] — `sources/courses-hub/courses/body-building/knowledge/deep-research/sources.yaml:189`
+- [[asrp-media]] → *has no embedded content for* → embedded-systems — `sources/courses-hub/courses/embedded-systems/knowledge/research/asrp-ecosystem.md:94`
+- microelectronics → *uses media context from* → [[asrp-media]] — `sources/courses-hub/courses/microelectronics/knowledge/source-materials/README.md:17`
 - [[pub-forecasting-banchenko-technology]] → *cites interviews of* → [[asrp-media]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
 - [[pub-gms-gfs-whitepaper]] → *reports media platform* → [[asrp-media]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
 - [[asrp-media]] → *realised revenue type* → [[affiliate-commission]] — `sources/ecosystem-map/README.md:442`
@@ -53,11 +58,6 @@ updated: 2026-07-11
 - [[asrp-media]] → *copyright held by* → [[asrp-llc-florida]] — `sources/website-content/media/pages/footer-nav/content.en.md:40`
 - [[arcanum12th-education]] → *landing cross-promotes with unverified counters* → [[asrp-media]] — `sources/website-content/arcanum12th/migration-skipped.md:63`
 - [[arcanum12th-education]] → *cross-promotes* → [[asrp-media]] — `sources/website-content/arcanum12th/pages/landing/content.en.md:99`
-- [[asrp-science]] → *distributes research together with* → [[asrp-media]] — `sources/knowledge/presentations/plans/presentation-roadmap.md:149`
-- [[tatyana-burilova]] → *authored article for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37`
-- [[mykhailo-kapustin]] → *translates and edits articles for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:39`
-- [[asrp-media]] → *frames its interest in dream research as* → [[association-of-sleep-research-projects]] — `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:31`
-- [[jinr-dubna]] → *source of interview for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

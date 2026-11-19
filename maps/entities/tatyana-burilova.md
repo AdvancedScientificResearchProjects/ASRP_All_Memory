@@ -30,8 +30,10 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 9 из 9; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[tatyana-burilova]] → *co-author of* → lucid-dreams-course — `sources/courses-hub/courses/lucid-dreams/knowledge/transcripts/README.md:9`
+- [[tatyana-burilova]] → *reviewed lesson M1-U2* → extrasensory-course — `sources/courses-hub/courses/extrasensory/docs/reviews/2026-09-07-verification.md:8`
 - [[tatyana-burilova]] → *co-authored* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[tatyana-burilova]] → *co-authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8`
 - [[tatyana-burilova]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
@@ -53,6 +55,17 @@ updated: 2026-11-19
 - `sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/` (статьи ASRP.media) ×4
 - `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/` (статьи ASRP.media) ×4
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [A chance shared dream led to a unique study of lucid dreaming. The personal story of Prof…](../../sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/) — media, упоминает
+- [Anthropology of Dreams: Alexis Karkotis' scientific research on the mystical world of luc…](../../sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/) — media, упоминает
+- [Exiting the "sandbox." Secrets of the world of dreams revealed by the renowned author of…](../../sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/) — media, упоминает
+- ["It's as if you become a superhuman with super vision and a sense of the world." An unusu…](../../sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/) — media, упоминает
+<!-- materials:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

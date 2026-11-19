@@ -154,3 +154,11 @@ updated: 2026-11-19
 - `ecosystem-reconciliation/analysis/`: `integration-map.md`, `engineering-standards.md`, `capability-inventory.md`, `ai-agent-infrastructure.md`, `adjacent-ml-capability.md`, `research-portfolio.md`, `gms-theory-of-operation.md`, `QA_REVIEW.md`, `NEXT.md`, `BRIEFING.md` — только выборочный grep.
 - `theory-of-operation.md` — прочитаны §6.1–6.3, остальное по заголовкам; `decision-queue.md` — D1 и D7.
 - Русские половины двуязычных файлов (дубли английских) и бинарные/отсутствующие в клоне диаграммы, граф, видео.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../../sources/knowledge/arcanum12th-documents/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/) — school, сообщает о результатах
+<!-- materials:end -->

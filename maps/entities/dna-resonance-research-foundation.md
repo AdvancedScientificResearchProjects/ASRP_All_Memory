@@ -35,3 +35,11 @@ _Ручная entity-страница (не из граф-seed): создана 
 
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×1
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [The Path of Knowledge: from the Biophysics of Neurons to the Mysteries of DNA and Dreams](../../sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/) — media, упоминает
+<!-- materials:end -->

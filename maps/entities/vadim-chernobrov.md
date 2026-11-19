@@ -29,7 +29,7 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](../studies/uap-reverse-engineering.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[uap-reverse-engineering]] → *has track* → [[vadim-chernobrov]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:96`
 - [[vadim-chernobrov]] → *is canonical narrative of* → parallel-reality and temporal categories — `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:57`
@@ -40,6 +40,7 @@ updated: 2026-07-11
 - [[vadim-chernobrov]] → *states time is* → [[three-dimensional-time]] — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:220`
 - [[bob-lazar]] → *overlaps conceptually with* → [[vadim-chernobrov]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:29`
 - [[vadim-chernobrov]] → *reports physiological* → [[temporal-desynchronization]] — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:188`
+- time-as-medicine → *speculative roots include* → [[vadim-chernobrov]] — `sources/courses-hub/courses/extrasensory/knowledge/documents/materials-analysis/time-as-medicine/analysis.md:62`
 - [[uap-reverse-engineering]] → *cross-references field data of* → [[vadim-chernobrov]] — `sources/ecosystem-map/README.md:517`
 <!-- harvest:end -->
 
@@ -55,6 +56,17 @@ updated: 2026-07-11
 - `sources/courses-hub/docs/review-notes/uap-reverse-engineering/REPORT-part2.md` (курсы) ×5
 - `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` (статьи Arcanum12th) ×4
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Hyperbolic Fields and the Pyramids of Giza: How Ancient Civilizations Influenced Time and…](../../sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/) — media, упоминает
+- ["This is augmented reality." Ilya Sergeyevich Blokhin talks about the incredible possibil…](../../sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/) — media, упоминает
+- [How I found my way home or events that change us forever—Part ten Part II](../../sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/) — school, описывает
+- [Time as Medicine: Prospective ASRP Research in Biomedicine](../../sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/) — school, упоминает
+<!-- materials:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

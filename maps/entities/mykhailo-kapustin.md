@@ -65,5 +65,21 @@ updated: 2026-11-19
 - `sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/` (статьи Arcanum12th) ×12
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Gadgets for Lucid Dreaming: New Horizons of Consciousness](../../sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/) — media, упоминает
+- [Innovating at BlockJam 2025: An Interview with Chang Cao](../../sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/) — media, упоминает
+- [How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../sources/knowledge/arcanum12th-documents/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/) — school, упоминает
+- [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/) — school, упоминает
+- [Как запускать LLM локально с LM Studio: Полное руководство 2026](../../sources/knowledge/arcanum12th-documents/documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/) — school, упоминает
+- [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/) — school, упоминает
+- [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, an…](../../sources/knowledge/arcanum12th-documents/documents/the-voice-ai-agent-that-doesnt-own-the-call/) — school, упоминает
+- [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/) — school, описывает
+- [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../../sources/knowledge/arcanum12th-documents/documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/) — school, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

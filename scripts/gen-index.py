@@ -48,8 +48,11 @@ ROUTES = [
      "`maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md`",
      "`sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/`"),
     ("Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула",
-     "`maps/studies/<slug>.md` · `maps/patents/<slug>.md` (досье по первоисточнику)",
+     "`maps/studies/<slug>.md` · `maps/patents/<slug>.md` · `maps/courses/<slug>.md` (досье по первоисточнику)",
      "`sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/`"),
+    ("Статьи школы и СМИ: серии, темы, какая статья о каком курсе / исследовании / патенте",
+     "`maps/articles/README.md` → `maps/articles/school.md` · `maps/articles/media.md` (связи проверены цитатой)",
+     "`sources/knowledge/arcanum12th-documents/documents/` · `sources/knowledge/media-documents/documents/`"),
     ("Как связаны публикации, на чём основан продукт, какая эмпирическая база",
      "`maps/publication-lineage.md`",
      "`sources/research-hub/reports/<slug>/*.pdf`"),
@@ -272,10 +275,10 @@ def main():
             lines.append(f"- [[{slug}]] — {d['fm'].get('title', slug)}")
         lines.append("")
 
-    dossiers = sorted([d for d in docs if str(d["path"]).startswith(("maps/studies/", "maps/patents/"))],
+    dossiers = sorted([d for d in docs if str(d["path"]).startswith(("maps/studies/", "maps/patents/", "maps/courses/"))],
                       key=lambda d: str(d["path"]))
     if dossiers:
-        lines.append("## Досье по первоисточникам (`maps/studies/`, `maps/patents/`)")
+        lines.append("## Досье по первоисточникам (`maps/studies/`, `maps/patents/`, `maps/courses/`)")
         lines.append("")
         lines.append("Что говорит сам репозиторий исследования / сама патентная заявка: дизайн, выборка, результаты «как "
                      "заявлено», оговорки, расхождения с остальной памятью — всё с путями. `status: draft` — не утверждено владельцем.")

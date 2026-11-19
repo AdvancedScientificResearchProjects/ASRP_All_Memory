@@ -70,5 +70,14 @@ updated: 2026-07-11
 - `sources/website-content/arcanum12th/pages/about/` (сайт arcanum12th) ×2
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. H…](../../sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/) — media, продвигает
+- [Gadgets for Lucid Dreaming: New Horizons of Consciousness](../../sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/) — media, описывает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -159,3 +159,14 @@ updated: 2026-11-19
 - Корневой `README.md` — прочитаны Overview, Data Pipeline, таблица команды; остальное пропущено.
 - PDF статей, рисунки и граф в клоне отсутствуют; первичные тексты статей не проверялись.
 - Русские половины двуязычных файлов (дубли английских).
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Blockchain, NFTs, and Science. The growing interest in the topic of lucid dreaming and th…](../../sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/) — media, популярно излагает
+- [In the future, dreams will be prescribed as medicine. Chinese scientists on the impact of…](../../sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/) — media, упоминает
+- ["It's as if you become a superhuman with super vision and a sense of the world." An unusu…](../../sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/) — media, сообщает о результатах
+- [The Banchenko Algorithm: A method for stimulating lucid dreaming that has a positive impa…](../../sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/) — media, популярно излагает
+<!-- materials:end -->

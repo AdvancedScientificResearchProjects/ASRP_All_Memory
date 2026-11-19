@@ -43,7 +43,9 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](../studies/uap-reverse-engineering.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 27; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье курса — UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction / Реверс-инжиниринг UAP: инженерный курс по наблюдению, форензике, движительным гипотезам и технической реконструкции](../courses/uap-reverse-engineering.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+Связи, заявленные в документах (показано 16 из 39; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[qtdsa]] → *lists as related repository* → [[uap-reverse-engineering]] — `sources/research-hub/studies/qtdsa/README.md:360`
 - [[pub-reincarnation]] → *incorporates academic UAP literature relevant to* → [[uap-reverse-engineering]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`

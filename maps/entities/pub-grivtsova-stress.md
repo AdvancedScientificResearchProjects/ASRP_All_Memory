@@ -65,5 +65,13 @@ updated: 2026-07-13
 - `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-08-brainwave-oscillation-frequency/metadata.yaml` (публикации и исследования) ×3
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [You have - match!](../../sources/knowledge/media-documents/documents/you-have-match/) — media, цитирует
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._
