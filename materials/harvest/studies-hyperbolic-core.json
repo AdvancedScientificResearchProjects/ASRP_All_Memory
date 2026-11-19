@@ -1,0 +1,1480 @@
+{
+ "corpus": "studies-hyperbolic-core",
+ "docs": [
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md",
+   "title": "Hyperbolic Field Blood Plasma Study (root README)",
+   "kind": "study",
+   "date": "2026-03",
+   "summary": "Hub page: 7 donors, 101 photos, channels 19/21 vs control, headline coagulation numbers, team, OSF and patent links.",
+   "entities": [
+    "hyperbolic-blood-plasma",
+    "fbhfs-patent",
+    "osf",
+    "valeria-ovseannicova",
+    "denis-banchenko",
+    "mykhailo-kapustin",
+    "kyryl-zmiienko",
+    "alexander-ovsyannikov",
+    "ivan-savelev",
+    "channel-19-21-taxonomy",
+    "hyperbolic-saccharomyces"
+   ],
+   "concepts": [
+    "hyperbolic field emitter",
+    "channel 19 time acceleration",
+    "channel 21 time deceleration",
+    "LLM vision analysis",
+    "coagulation stage scale"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "uses technology protected by",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:90",
+     "quote": "THIS RESEARCH USES TECHNOLOGY PROTECTED BY PATENT:",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "preregistered on",
+     "dst": "osf",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:104",
+     "quote": "THIS STUDY WAS PREREGISTERED ON OSF BEFORE DATA COLLECTION:",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "chief researcher and methodology author of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:287",
+     "quote": "Author of the experimental program and methodology",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "program director of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:288",
+     "quote": "CEO ASRP / Program Director",
+     "strength": "explicit"
+    },
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "provides IT/AI infrastructure for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:289",
+     "quote": "IT/AI Infrastructure",
+     "strength": "explicit"
+    },
+    {
+     "src": "kyryl-zmiienko",
+     "rel": "runs neural-network and multi-LLM analysis for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:290",
+     "quote": "Neural Network Analysis",
+     "strength": "explicit"
+    },
+    {
+     "src": "alexander-ovsyannikov",
+     "rel": "hardware engineer (emitter excitation) for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:291",
+     "quote": "Hyperbolic emitter excitation",
+     "strength": "explicit"
+    },
+    {
+     "src": "ivan-savelev",
+     "rel": "collaborator; assigned peer-review publication prep for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:307",
+     "quote": "PEER REVIEW PUBLICATION PREPARATION",
+     "strength": "explicit"
+    },
+    {
+     "src": "Olesya Chirkova",
+     "rel": "independent blood-plasma specialist collaborating on",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298",
+     "quote": "Independent Researcher / Blood Plasma Specialist",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "companion study of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:345",
+     "quote": "Yeast cell division dynamics — companion study, shared CH17/19/21",
+     "strength": "explicit"
+    },
+    {
+     "src": "channel-19-21-taxonomy",
+     "rel": "defines sample groups of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:393",
+     "quote": "time acceleration",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "sibling repository of",
+     "dst": "hyperbolic-daat-crystal",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:342",
+     "quote": "Human-crystal interaction",
+     "strength": "implied"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "sibling repository of",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:343",
+     "quote": "Plant & fungi growth",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Channel 19 samples show mean clot count 5.64 vs 8.92 control (−37%) and clot area 0.52% vs 0.90% (−42%).",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:131"
+    },
+    {
+     "claim": "Gemini 2.5 Flash identifies ch19 as most coagulated in 57.9% of blinded triplets, p = 0.027.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:438"
+    },
+    {
+     "claim": "README states the multi-model result is not proof of effect but a reproducible signal.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:448"
+    },
+    {
+     "claim": "Patent KZ 2025/1095.1 status is given as Filed.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:351"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md",
+   "title": "OSF Preregistration (blood plasma)",
+   "kind": "other",
+   "date": "2026-01",
+   "summary": "OSF registration osf.io/8q42f, DOI 10.17605/OSF.IO/GWA9E, dated 2026-01-25; mixed design, 5-10 donors, ANOVA, blinded analysts.",
+   "entities": [
+    "hyperbolic-blood-plasma",
+    "osf",
+    "denis-banchenko",
+    "valeria-ovseannicova",
+    "mykhailo-kapustin",
+    "ivan-savelev",
+    "hyperbolic-saccharomyces"
+   ],
+   "concepts": [
+    "chrono-regulation",
+    "biochronal therapeutics",
+    "preregistration",
+    "ANOVA Tukey-Kramer"
+   ],
+   "relations": [
+    {
+     "src": "denis-banchenko",
+     "rel": "contributor to OSF registration of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16",
+     "quote": "Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Olesia Chirkova, Ivan Savelyev",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "registered under framework title",
+     "dst": "Chrono-Regulatory and Biochronal Therapeutics",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15",
+     "quote": "A Framework for Temporal Regulation in Human Physiology",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "links related OSF study",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45",
+     "quote": "Saccharomyces cerevisiae (companion study, CH17/19/21)",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Preregistered primary outcomes are fibrin clot formation time and fibrin clot degradation rate.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:34"
+    },
+    {
+     "claim": "Registration is dated January 25, 2026 and described as made before data collection.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:14"
+    },
+    {
+     "claim": "Planned sample is 5-10 donors yielding 30-60 plasma aliquots.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:33"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md",
+   "title": "Experiment Protocol: Hyperbolic Field Blood Plasma Study",
+   "kind": "study",
+   "date": "2026-02",
+   "summary": "Protocol summary: 7 donors, centrifuged plasma split into 2 controls, ch19 and ch21 samples, ~1h12m irradiation at 17°C, smartphone photos.",
+   "entities": [
+    "hyperbolic-blood-plasma",
+    "channel-19-21-taxonomy"
+   ],
+   "concepts": [
+    "time acceleration",
+    "time deceleration",
+    "control 1.5 m from emitters"
+   ],
+   "relations": [
+    {
+     "src": "channel-19-21-taxonomy",
+     "rel": "assigns time acceleration to channel 19 in",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:15",
+     "quote": "time acceleration (hyperbolic field, channel 19)",
+     "strength": "explicit"
+    },
+    {
+     "src": "channel-19-21-taxonomy",
+     "rel": "assigns time deceleration to channel 21 in",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:16",
+     "quote": "time deceleration (hyperbolic field, channel 21)",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Controls were not irradiated and were placed 1.5 m from the emitters.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:6"
+    },
+    {
+     "claim": "Two donors were on antibiotics, giving problematic plasma.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:27"
+    },
+    {
+     "claim": "Dataset: 101 photos, 40 single-channel (13 control, 14 ch19, 13 ch21).",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:32"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md",
+   "title": "AI Analysis of the Experiment: Impact of a Hyperbolic Field on Blood Plasma",
+   "kind": "study",
+   "date": "2026-02",
+   "summary": "Automated CV/ML analysis of 40 single-channel photos: clot count, area, GLCM texture, SigLIP2 stage scores by channel.",
+   "entities": [
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "ASRP Science-LLM",
+    "SAM-2",
+    "SigLIP2",
+    "DINOv2",
+    "GLCM contrast",
+    "edge density"
+   ],
+   "relations": [
+    {
+     "src": "ASRP Science-LLM v0.5",
+     "rel": "analytical system for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:4",
+     "quote": "ASRP Science-LLM v0.5",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Ch19 clot count mean 5.64 vs control 8.92 (−36.8%); ch21 8.69 (−2.6%).",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:75"
+    },
+    {
+     "claim": "Ch21 edge density is 112.5% higher than control; ch19 GLCM contrast 27.6% higher.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:112"
+    },
+    {
+     "claim": "Report states statistical significance requires expansion to at least 30 patients.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:143"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md",
+   "title": "Blood Plasma Coagulation Analysis Report (Claude Opus 4.6)",
+   "kind": "study",
+   "date": "2026-02",
+   "summary": "Unblinded single-photo LLM assessment of 101 photos: clot frequency ch19 78% > control 65% > ch21 41%; one lysis photo.",
+   "entities": [
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "LLM vision",
+    "coagulation stage scale",
+    "EXIF temporal inference",
+    "lysis"
+   ],
+   "relations": [
+    {
+     "src": "Claude Opus 4.6",
+     "rel": "validator model for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:4",
+     "quote": "Claude Opus 4.6 (multimodal vision)",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Clot frequency in 55 single-channel photos: control 65%, ch19 78%, ch21 41%.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:101"
+    },
+    {
+     "claim": "CV segment analysis had a 95%+ false positive rate; clot counts reflect glass artifacts.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228"
+    },
+    {
+     "claim": "The LLM was not blinded and knew channel meanings and expected effects.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:244"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md",
+   "title": "Multi-Provider Comparative LLM Vision Analysis: Blood Plasma Coagulation",
+   "kind": "study",
+   "date": "2026-03",
+   "summary": "Five LLM providers compare 19 triplets and 22 multi-tube sets blinded vs unblinded; label priming shown; ch19 above chance for some.",
+   "entities": [
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "blinding protocol",
+    "label priming",
+    "batch mode",
+    "chance baseline 33.3%"
+   ],
+   "relations": [
+    {
+     "src": "Gemini 2.5 Flash",
+     "rel": "blinded comparative rater for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114",
+     "quote": "57.9%",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Blinded comparative ch19 identification: Gemini 57.9%, Mistral 44.4%, Perplexity 36.4%, Groq 33.3%, GPT-5 23.6%.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114"
+    },
+    {
+     "claim": "Perplexity picks ch19 in 53% of blinded batch verdicts but 0% when labels are shown.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:296"
+    },
+    {
+     "claim": "7 donors and 41 comparison sets are not sufficient for formal statistical significance testing.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:364"
+    },
+    {
+     "claim": "Versions 1.0-3.0 used images mistakenly downscaled to 512x512.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:9"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md",
+   "title": "Computer Vision & ML Model Analysis: Blood Plasma Coagulation",
+   "kind": "study",
+   "date": "2026-03",
+   "summary": "CV models on the same 19 triplets: zero-shot at chance, DINOv2 probe 47.4% (p=0.15); verdict suggestive but inconclusive.",
+   "entities": [
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "DINOv2 linear probe",
+    "leave-one-set-out CV",
+    "binomial test",
+    "BiomedCLIP"
+   ],
+   "relations": [
+    {
+     "src": "DINOv2-large probe",
+     "rel": "CV classifier evaluated on",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:309",
+     "quote": "DINOv2 linear probe shows a suggestive signal",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "DINOv2 probe picks ch19 in 9/19 sets (47.4%), binomial p = 0.1462, not significant.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:226"
+    },
+    {
+     "claim": "Gemini 11/19 gives one-sided binomial p = 0.027 against a 33.3% chance rate.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233"
+    },
+    {
+     "claim": "Zero-shot CV models score at or below the 33% chance baseline.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:163"
+    },
+    {
+     "claim": "Cropping to plasma region drops DINOv2 accuracy from 47.8% to 34.3%.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:277"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md",
+   "title": "Issue 5: Biochemical Analysis Integration",
+   "kind": "other",
+   "date": "",
+   "summary": "Tracks fibrinogen, D-dimer, PT, APTT, platelet integration; lists preliminary correlations without data or sample sizes.",
+   "entities": [
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "fibrinogen",
+    "D-dimer",
+    "prothrombin time"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Fibrinogen levels correlate with clot area, r = 0.72.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:179"
+    },
+    {
+     "claim": "Only Channel 19 shows elevated D-dimer.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:182"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md",
+   "title": "Issue 8: Peer Review Publication Preparation",
+   "kind": "other",
+   "date": "2026-03",
+   "summary": "Publication plan for the plasma study: draft March 2026, expected publication April-May 2026; FAQ on LLM methodology.",
+   "entities": [
+    "hyperbolic-blood-plasma",
+    "ivan-savelev"
+   ],
+   "concepts": [
+    "peer review",
+    "LLM methodology FAQ"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Expected publication of the plasma study is April-May 2026.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50"
+    },
+    {
+     "claim": "Issue lists the −37% and −42% clot results as statistically significant findings ready for publication.",
+     "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md",
+   "title": "Hyperbolic Field Saccharomyces Cerevisiae Study (root README)",
+   "kind": "study",
+   "date": "2026-06",
+   "summary": "Yeast study hub: 11 registered hypotheses, channels CH17/19/21, preliminary density results (CH17 +83%, CH21 −21%), team, OSF, patent.",
+   "entities": [
+    "hyperbolic-saccharomyces",
+    "hyperbolic-blood-plasma",
+    "fbhfs-patent",
+    "osf",
+    "valeria-ovseannicova",
+    "denis-banchenko",
+    "mykhailo-kapustin",
+    "kyryl-zmiienko",
+    "ivan-savelev",
+    "alexander-ovsyannikov",
+    "channel-19-21-taxonomy"
+   ],
+   "concepts": [
+    "chrono-regulation",
+    "CH17",
+    "CH19",
+    "CH21",
+    "fermentation indices FAI/FDI/FPI",
+    "blind LLM scoring",
+    "pseudoreplication"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "preregistered on",
+     "dst": "osf",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:109",
+     "quote": "All hypotheses are preregistered on OSF",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "grounded in patent filing",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:465",
+     "quote": "This study is grounded in the Fractal Biomedical Hyperbolic Field System patent filing",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "derives directional channel hypotheses from",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:127",
+     "quote": "Based on prior observations in plasma systems",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "chief researcher of",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:479",
+     "quote": "Chief Researcher & Head of Experimental Work",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "program director and OSF registrant of",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:480",
+     "quote": "Coordination, OSF registration, workflow",
+     "strength": "explicit"
+    },
+    {
+     "src": "alexander-ovsyannikov",
+     "rel": "hardware engineer for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:481",
+     "quote": "Electrical systems",
+     "strength": "explicit"
+    },
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "data infrastructure for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:482",
+     "quote": "Data infrastructure",
+     "strength": "explicit"
+    },
+    {
+     "src": "kyryl-zmiienko",
+     "rel": "hypothesis formulation and scientific analysis for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:483",
+     "quote": "Hypothesis formulation, scientific analysis",
+     "strength": "explicit"
+    },
+    {
+     "src": "ivan-savelev",
+     "rel": "methodology review for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:484",
+     "quote": "Data logging protocols, methodology review",
+     "strength": "explicit"
+    },
+    {
+     "src": "channel-19-21-taxonomy",
+     "rel": "extended with CH17 in",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:681",
+     "quote": "The numbers are control-software identifiers, not physical frequencies",
+     "strength": "explicit"
+    },
+    {
+     "src": "Claude Opus 4.8",
+     "rel": "blind density scorer for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:435",
+     "quote": "Blind vision density scoring",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "sibling repository of",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:568",
+     "quote": "Plant & seed growth",
+     "strength": "implied"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "sibling repository of",
+     "dst": "hyperbolic-daat-crystal",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:569",
+     "quote": "Crystal-human interaction",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "CH17 cell count at 100x is 205 vs control 112 (+83%); CH21 88 (−21%); CH19 118 (+5%).",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:378"
+    },
+    {
+     "claim": "Result is preliminary: 2 of 3 cycles agree, cycle 1 reverses ordering, needs at least 5 cycles.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:392"
+    },
+    {
+     "claim": "OSF registration osf.io/vxkum was submitted Apr 4, 2026 and accepted Apr 7, 2026.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:456"
+    },
+    {
+     "claim": "Patent KZ 2025/1095.1 status is given as Substantive Exam.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:469"
+    },
+    {
+     "claim": "Staining, OD600 and fermentation outcomes remain pending.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/README.md:237"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md",
+   "title": "OSF Preregistration (yeast)",
+   "kind": "other",
+   "date": "2026-04",
+   "summary": "Registration record osf.io/vxkum (2026-04-04, DOI pending): randomized double-blind design, channel predictions, outcomes, blinding stages.",
+   "entities": [
+    "hyperbolic-saccharomyces",
+    "osf",
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "YeastSAM",
+    "LME",
+    "Tukey HSD",
+    "budding index",
+    "double-blind"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "related OSF study",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:142",
+     "quote": "osf.io/8q42f — DOI 10.17605/OSF.IO/GWA9E",
+     "strength": "explicit"
+    },
+    {
+     "src": "CH19",
+     "rel": "pre-registered prediction is kinetic/morphological in",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:127",
+     "quote": "kinetic and morphological outcome, NOT large count increase",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Registration DOI is TBD/pending and the registration is not yet archived on archive.org.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:13"
+    },
+    {
+     "claim": "Registered cell-count outcome uses YeastSAM segmentation at 100x.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:87"
+    },
+    {
+     "claim": "Total registered sample size is N = 25-50, 5-10 per condition.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:119"
+    },
+    {
+     "claim": "CH17 effect was a-priori unknown with three scenarios; classed exploratory.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:126"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md",
+   "title": "Experiment Protocol: Hyperbolic Field Saccharomyces cerevisiae Study",
+   "kind": "study",
+   "date": "2026-06",
+   "summary": "Protocol: Dr. Oetker yeast, N/P media, CH0/17/19/21, 80 min irradiation in dark basement at 10°C, 3 cycles, endpoint microscopy.",
+   "entities": [
+    "hyperbolic-saccharomyces",
+    "hyperbolic-blood-plasma",
+    "channel-19-21-taxonomy",
+    "osf"
+   ],
+   "concepts": [
+    "experiment cycle",
+    "methylene blue viability",
+    "endpoint photography"
+   ],
+   "relations": [
+    {
+     "src": "CH17",
+     "rel": "not tested in",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:27",
+     "quote": "Not tested in plasma study",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "takes channel semantics precedent from",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:28",
+     "quote": "Fast clot formation + lysis in plasma",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Irradiation lasts 80 minutes per session in complete darkness at 10°C.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:16"
+    },
+    {
+     "claim": "Sample 2-0-P1 failed (spilled/absent) and was excluded from analysis.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:106"
+    },
+    {
+     "claim": "The first analysed microscopy batch used no viability stain.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:81"
+    },
+    {
+     "claim": "Emitter system has 6 nodes, 60W average / 144W peak, clean sine wave.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:87"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md",
+   "title": "Yeast Cell-Density Response to Hyperbolic-Field Exposure: Triangulated Image Analysis",
+   "kind": "study",
+   "date": "2026-06",
+   "summary": "Density analysis of 990 microscopy fields by Cellpose count, occupancy and blind LLM; CH17 highest, CH21 lowest in cycles 2-3; cycle 1 reversed.",
+   "entities": [
+    "hyperbolic-saccharomyces",
+    "hyperbolic-blood-plasma",
+    "valeria-ovseannicova",
+    "fbhfs-patent"
+   ],
+   "concepts": [
+    "Cellpose cyto2",
+    "occupancy",
+    "blind LLM scoring",
+    "pseudoreplication",
+    "sign-flip",
+    "morphometry"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "channel predictions originate in",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:19",
+     "quote": "These channel predictions originate in the companion ASRP",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "confirmed label semantics for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:21",
+     "quote": "Label semantics were confirmed directly by the researcher (V.)",
+     "strength": "explicit"
+    },
+    {
+     "src": "Claude Opus 4.8",
+     "rel": "blind per-field vision scorer for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:11",
+     "quote": "blind per-field vision scoring",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "cites patent",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:283",
+     "quote": "Patent: KZ 2025/1095.1",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Mean cell count at 100x: CH0 112, CH17 205 (+83%), CH19 118 (+5%), CH21 88 (−21%).",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:79"
+    },
+    {
+     "claim": "In cycle 1 CH21 is the densest channel (+74% vs control), reversing the ordering.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:113"
+    },
+    {
+     "claim": "The count effect rests on N=2 cycles; per-field p-values are descriptive only.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:185"
+    },
+    {
+     "claim": "CH19 cells are not more elongated; thinner-cell and faster-division prediction is not supported.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:201"
+    },
+    {
+     "claim": "Per-field Spearman agreement between methods at 100x is 0.81-0.89.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:138"
+    },
+    {
+     "claim": "Confirmation needs at least 5 cycles under a single imaging protocol.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:165"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-saccharomyces/data/README.md",
+   "title": "Yeast Data Hub",
+   "kind": "other",
+   "date": "2026-04",
+   "summary": "Describes flat photo set and empty protocol-aligned bins; states it reports no numerical measurements and no channel attribution.",
+   "entities": [
+    "hyperbolic-saccharomyces"
+   ],
+   "concepts": [
+    "manifest",
+    "analysis bins",
+    "protocol v8.3"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "Data hub lists 198 photos (180 HEIC, 18 PNG) dated 2026-04-19 to 2026-04-22.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/data/README.md:44"
+    },
+    {
+     "claim": "Hub does not validate the photographs as a calibrated assay.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/data/README.md:96"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-note.txt",
+   "title": "Lab journal note No. 19 (transcription)",
+   "kind": "other",
+   "date": "",
+   "summary": "Verbatim researcher note interpreting clustered yeast growth under channel 19 as accelerated local biological time.",
+   "entities": [
+    "hyperbolic-saccharomyces"
+   ],
+   "concepts": [
+    "local biological time",
+    "channel 19 frequency"
+   ],
+   "relations": [
+    {
+     "src": "CH19",
+     "rel": "interpreted by researcher as accelerating division in",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-note.txt:9",
+     "quote": "эффект привязан к каналу 19",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Journal note says yeast division rate is multiplied by the acceleration of the 19th frequency.",
+     "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-note.txt:5"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml",
+   "title": "Hyperbolic Field Platform Study — metadata",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Machine-readable facts: flat theory study, private, FBHFS patent KZ 2025/1095.1 (exam TO VERIFY), no own publications, family list, team.",
+   "entities": [
+    "fbhfs-patent",
+    "asrp-too-pnir-kazakhstan",
+    "daat-crystal",
+    "asrp-fashion",
+    "hyperbolic-blood-plasma",
+    "hyperbolic-agricultural",
+    "hyperbolic-saccharomyces",
+    "hyperbolic-daat-crystal",
+    "hyperbolic-plants",
+    "hyperbolic-fish-caviar",
+    "three-dimensional-time",
+    "denis-banchenko",
+    "ivan-savelev",
+    "mykhailo-kapustin",
+    "bioreactor-algae-cluster"
+   ],
+   "concepts": [
+    "FBHFS",
+    "flat study",
+    "TO VERIFY policy",
+    "family-map graph"
+   ],
+   "relations": [
+    {
+     "src": "Hyperbolic_Field_Platform_Study",
+     "rel": "theoretical umbrella for",
+     "dst": "Hyperbolic Field (FBHFS) family",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:30",
+     "quote": "Theoretical umbrella and cross-study synthesis for the Hyperbolic Field (FBHFS) family",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "holder of",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41",
+     "quote": "ASRP LLP (ТОО ПНИР), BIN 240140033296",
+     "strength": "explicit"
+    },
+    {
+     "src": "fbhfs-patent",
+     "rel": "covers",
+     "dst": "daat-crystal",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42",
+     "quote": "DAAT Crystal",
+     "strength": "explicit"
+    },
+    {
+     "src": "fbhfs-patent",
+     "rel": "covers",
+     "dst": "asrp-fashion",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42",
+     "quote": "ASRP.fashion",
+     "strength": "explicit"
+    },
+    {
+     "src": "fbhfs-patent",
+     "rel": "covers",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42",
+     "quote": "Hyperbolic_Field_BloodPlasma_Study",
+     "strength": "explicit"
+    },
+    {
+     "src": "fbhfs-patent",
+     "rel": "covers",
+     "dst": "hyperbolic-agricultural",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42",
+     "quote": "Hyperbolic_Field_Agricultural_Study",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "The platform repo has no publication of its own.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:48"
+    },
+    {
+     "claim": "FBHFS patent exam status is TO VERIFY.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:40"
+    },
+    {
+     "claim": "Repo visibility is private, confirmed 2026-07-18.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:24"
+    },
+    {
+     "claim": "Three-dimensional time DOI 10.1142/S2424942425500045 is not verified against source.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:55"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md",
+   "title": "MASTER — Platform Synthesis",
+   "kind": "whitepaper",
+   "date": "2026-07",
+   "summary": "Cross-study synthesis: one H-field/temporal mechanism claimed across seeds, plasma, yeast, cognition; headline conclusions per sub-study with honesty note.",
+   "entities": [
+    "hyperbolic-blood-plasma",
+    "hyperbolic-saccharomyces",
+    "hyperbolic-agricultural",
+    "hyperbolic-daat-crystal",
+    "daat-crystal",
+    "fbhfs-patent",
+    "three-dimensional-time",
+    "temporal-desynchronization",
+    "garry-nolan",
+    "stanford-university",
+    "cortical-labs",
+    "ecp-2026-04-04-session",
+    "arcanum12th-education",
+    "valeria-ovseannicova",
+    "kyryl-zmiienko"
+   ],
+   "concepts": [
+    "platform hypothesis",
+    "T₊/T₀/T₋",
+    "cross-substrate convergence",
+    "single-operator reproduction"
+   ],
+   "relations": [
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "reproduced effect of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42",
+     "quote": "reproduced by V. Ovseannicova",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "reportedly drove engagement talks with",
+     "dst": "cortical-labs",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42",
+     "quote": "external-unverified — no third-party confirmation",
+     "strength": "explicit"
+    },
+    {
+     "src": "kyryl-zmiienko",
+     "rel": "analysed",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/SPEC.md:362",
+     "quote": "analysis by Kyryl Zmiienko",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-blood-plasma",
+     "rel": "T₊/T₀/T₋ photo sent to",
+     "dst": "garry-nolan",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/SPEC.md:362",
+     "quote": "photo sent to Nolan (single-source)",
+     "strength": "explicit"
+    },
+    {
+     "src": "ecp-2026-04-04-session",
+     "rel": "named as dataset of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42",
+     "quote": "ECP-2026-04-04",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-saccharomyces",
+     "rel": "described as lab study by",
+     "dst": "arcanum12th-education",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43",
+     "quote": "arcanum12th.education",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-daat-crystal",
+     "rel": "validates",
+     "dst": "daat-crystal",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:44",
+     "quote": "protocol validating the DAAT Crystal device",
+     "strength": "explicit"
+    },
+    {
+     "src": "temporal-desynchronization",
+     "rel": "reading of blood-plasma work communicated to",
+     "dst": "stanford-university",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:57",
+     "quote": "communicated to Nolan/Stanford",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Yeast headline: CH17 +83% cell count in cycles 2-3, preliminary and non-confirmatory.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43"
+    },
+    {
+     "claim": "Earlier 'group-2 superiority' framing was wrong: group-2 was a failed/spilled sample.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43"
+    },
+    {
+     "claim": "Cross-substrate convergence is a claim of the platform, not an independently meta-analysed result.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:67"
+    },
+    {
+     "claim": "Blood plasma reproduction so far is single-operator.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:69"
+    },
+    {
+     "claim": "Agricultural study is an RCT with 13 groups, 6 crops, 8 substrates, protocol v8.3.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:41"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md",
+   "title": "Theory Foundations",
+   "kind": "whitepaper",
+   "date": "2026-07",
+   "summary": "Five theory anchors: Pavlov/Kokarev H-field, three-dimensional time T₊/T₀/T₋, temporal desynchronization, hyperbolic-dispersion-cancer, channel-19-21 taxonomy.",
+   "entities": [
+    "three-dimensional-time",
+    "temporal-desynchronization",
+    "hyperbolic-dispersion-cancer",
+    "channel-19-21-taxonomy",
+    "gfs",
+    "garry-nolan",
+    "hyperbolic-blood-plasma"
+   ],
+   "concepts": [
+    "H-field",
+    "hypercomplex numbers",
+    "hyperbolic lenses",
+    "Time Beacons",
+    "T₊/T₀/T₋"
+   ],
+   "relations": [
+    {
+     "src": "Hyperbolic_Field_Platform_Study",
+     "rel": "rests on H-field theory developed in",
+     "dst": "gfs",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15",
+     "quote": "The platform rests on the hyperbolic-field (H-field) theory of Pavlov and Kokarev",
+     "strength": "explicit"
+    },
+    {
+     "src": "Hyperbolic_Field_Platform_Study",
+     "rel": "adopts as formal language",
+     "dst": "three-dimensional-time",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:39",
+     "quote": "The platform adopts it as the formal language for describing how biological",
+     "strength": "explicit"
+    },
+    {
+     "src": "temporal-desynchronization",
+     "rel": "communicated to",
+     "dst": "garry-nolan",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:60",
+     "quote": "communicated to Nolan (Stanford)",
+     "strength": "explicit"
+    },
+    {
+     "src": "hyperbolic-dispersion-cancer",
+     "rel": "external supporting reference for",
+     "dst": "Hyperbolic_Field_Platform_Study",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:76",
+     "quote": "not an ASRP result",
+     "strength": "explicit"
+    },
+    {
+     "src": "channel-19-21-taxonomy",
+     "rel": "applied in",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:88",
+     "quote": "is a classification of channels applied in the",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Three-dimensional time is an external World Scientific publication, not an ASRP publication.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:38"
+    },
+    {
+     "claim": "Temporal desynchronization hypothesis: cancer is desynchronization of biological process kinetics, not mutagenic damage.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:57"
+    },
+    {
+     "claim": "The hyperbolic-dispersion-cancer article DOI is not on record (TODO).",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:81"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md",
+   "title": "FBHFS Patent — the platform's scientific spine",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Identifies FBHFS application KZ 2025/1095.1, holder, four covered applications, context-only sibling patents, exam-status gap.",
+   "entities": [
+    "fbhfs-patent",
+    "asrp-too-pnir-kazakhstan",
+    "daat-crystal",
+    "asrp-fashion",
+    "hyperbolic-blood-plasma",
+    "hyperbolic-agricultural",
+    "inspira-x-patent",
+    "biophotonic-patent"
+   ],
+   "concepts": [
+    "scientific spine",
+    "exam status"
+   ],
+   "relations": [
+    {
+     "src": "fbhfs-patent",
+     "rel": "scientific spine of",
+     "dst": "Hyperbolic_Field_Platform_Study",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3",
+     "quote": "The FBHFS patent is the one legal-scientific artifact that ties the family",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x-patent",
+     "rel": "family context only for",
+     "dst": "Hyperbolic_Field_Platform_Study",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48",
+     "quote": "not owned or described by this repo",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "FBHFS exam stage (formal vs substantive) is not confirmed.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:19"
+    },
+    {
+     "claim": "Patent documentation lives in denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:21"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md",
+   "title": "Family Roadmap",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Five active sub-studies and two planned (Plants, Fish Caviar) with unverified OSF registration; applications under FBHFS.",
+   "entities": [
+    "hyperbolic-plants",
+    "hyperbolic-fish-caviar",
+    "bioreactor-algae-cluster",
+    "daat-crystal",
+    "asrp-fashion",
+    "hyperbolic-agricultural",
+    "hyperbolic-blood-plasma",
+    "hyperbolic-saccharomyces",
+    "hyperbolic-daat-crystal",
+    "osf"
+   ],
+   "concepts": [
+    "planned sub-studies",
+    "OSF pre-registration TO VERIFY"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-plants",
+     "rel": "planned sub-study of",
+     "dst": "Hyperbolic_Field_Platform_Study",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:28",
+     "quote": "No repo yet for either.",
+     "strength": "explicit"
+    },
+    {
+     "src": "bioreactor-algae-cluster",
+     "rel": "applies under protocols of",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:50",
+     "quote": "applies under FBHFS protocols",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "OSF pre-registration of Plants and Fish Caviar was announced for 2026-04-22; actual registration is unverified.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:28"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md",
+   "title": "Ecosystem Relations",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Adversarially verified relations: unresolved patent exam-status conflict, one-way Inspira-X and drift links, Giza interview adjacency, DAAT Crystal framings.",
+   "entities": [
+    "fbhfs-patent",
+    "hyperbolic-agricultural",
+    "inspira-x",
+    "inspira-x-patent",
+    "asrp-drift",
+    "daat-crystal",
+    "hyperbolic-daat-crystal"
+   ],
+   "concepts": [
+    "exam-status conflict",
+    "governance gap",
+    "one-directional relation"
+   ],
+   "relations": [
+    {
+     "src": "hyperbolic-agricultural",
+     "rel": "contradicts platform on exam status of",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:38",
+     "quote": "Substantive Exam / Экспертиза по существу",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "The Kazpatent filing repo lives under a personal GitHub account not connected to the hub.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:44"
+    },
+    {
+     "claim": "The hub tree has zero mentions of Giza, pyramid or ASRP.media.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:210"
+    },
+    {
+     "claim": "The file reports two rounds of adversarial verification with zero fabrications found.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:348"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md",
+   "title": "Family Index — link-out map",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Navigation list of sub-study repos and statuses; points to asrp.research-hub as canonical registry.",
+   "entities": [
+    "hyperbolic-agricultural",
+    "hyperbolic-blood-plasma",
+    "hyperbolic-saccharomyces",
+    "hyperbolic-daat-crystal",
+    "hyperbolic-plants",
+    "hyperbolic-fish-caviar"
+   ],
+   "concepts": [
+    "canonical registry",
+    "link-out only"
+   ],
+   "relations": [
+    {
+     "src": "asrp.research-hub",
+     "rel": "canonical registry and submodule host for",
+     "dst": "Hyperbolic_Field_Platform_Study",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17",
+     "quote": "the study registry + provenance + submodule host for the whole",
+     "strength": "explicit"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "path": "sources/research-hub/studies/hyperbolic-platform/intake/hyperbolic-platform-data-pack.md",
+   "title": "Hyperbolic Field Platform data-pack (intake)",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Raw intake notes (2026-07-11) that seeded the platform repo: patent, theory anchors, sub-study one-liners, open gaps.",
+   "entities": [
+    "fbhfs-patent",
+    "three-dimensional-time",
+    "temporal-desynchronization",
+    "hyperbolic-dispersion-cancer",
+    "channel-19-21-taxonomy",
+    "hyperbolic-blood-plasma",
+    "hyperbolic-saccharomyces"
+   ],
+   "concepts": [
+    "data-pack",
+    "duplication risk"
+   ],
+   "relations": [],
+   "claims": [
+    {
+     "claim": "The platform repo has no experimental dataset of its own.",
+     "evidence": "sources/research-hub/studies/hyperbolic-platform/intake/hyperbolic-platform-data-pack.md:41"
+    }
+   ]
+  }
+ ],
+ "new_entity_candidates": [
+  {
+   "name": "Hyperbolic_Field_Platform_Study",
+   "type": "project",
+   "why": "Theory/synthesis umbrella repo of the Hyperbolic Field family; referenced in rnd.md but has no entity page.",
+   "evidence": "sources/research-hub/studies/hyperbolic-platform/metadata.yaml:21",
+   "mentions": 10
+  },
+  {
+   "name": "Hyperbolic_Field_Emitter_Programs",
+   "type": "project",
+   "why": "Fifth active sub-study (private) listed by all three repos; no entity.",
+   "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:22",
+   "mentions": 6
+  },
+  {
+   "name": "OSF registration osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E)",
+   "type": "publication",
+   "why": "Pre-registration record of the plasma study; stable external ID.",
+   "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:13",
+   "mentions": 8
+  },
+  {
+   "name": "OSF registration osf.io/vxkum",
+   "type": "publication",
+   "why": "Pre-registration record of the yeast study (2026-04-04, DOI pending).",
+   "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:12",
+   "mentions": 7
+  },
+  {
+   "name": "Olesya Chirkova",
+   "type": "person·external",
+   "why": "Independent blood-plasma specialist (SASU Point Rouge France), collaborator and OSF contributor.",
+   "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298",
+   "mentions": 3
+  },
+  {
+   "name": "SASU Point Rouge France",
+   "type": "institution",
+   "why": "Affiliation of the external plasma specialist.",
+   "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298",
+   "mentions": 1
+  },
+  {
+   "name": "CH17 (channel 17)",
+   "type": "theory-anchor",
+   "why": "Emitter channel with a-priori unknown effect; carries the +83% yeast headline; untested in plasma.",
+   "evidence": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:27",
+   "mentions": 30
+  },
+  {
+   "name": "H-field theory (Pavlov / Kokarev)",
+   "type": "theory-anchor",
+   "why": "External physics the platform rests on; developed in GFS whitepaper.",
+   "evidence": "sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:15",
+   "mentions": 4
+  },
+  {
+   "name": "ASRP Science-LLM",
+   "type": "tooling-class",
+   "why": "In-house FastAPI+PyTorch analysis platform used for the first plasma report.",
+   "evidence": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:162",
+   "mentions": 3
+  },
+  {
+   "name": "asrp.research-hub",
+   "type": "project",
+   "why": "Canonical study registry and submodule host named by the platform repo.",
+   "evidence": "sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17",
+   "mentions": 8
+  }
+ ],
+ "cross_document_patterns": [
+  "Channel semantics flow one way: plasma defines ch19=acceleration, ch21=deceleration; yeast inherits them as directional hypotheses and adds CH17 (unknown); platform names only a 'channel-19-21 taxonomy' without definitions.",
+  "T₊/T₀/T₋ appears only in the platform repo as an external formalism; neither plasma nor yeast text mentions it, and no document maps T₊/T₀/T₋ onto channels 19/0/21.",
+  "All three repos anchor on FBHFS KZ 2025/1095.1 but give three different exam statuses: plasma 'Filed', yeast 'Substantive Exam', platform 'TO VERIFY'.",
+  "The same core team recurs across plasma and yeast: Ovseannicova leads experiments, Banchenko directs and registers on OSF, Zmiienko analyses, Kapustin runs data infrastructure, Savelyev reviews.",
+  "Both experimental studies rest on smartphone photos scored by CV plus LLM vision; later reports in each repo retract or qualify earlier headline numbers while root READMEs keep the stronger wording.",
+  "Outreach claims about plasma (Nolan, Cortical Labs, ECP-2026-04-04) and yeast (arcanum12th.education) exist only in the platform synthesis and intake data-pack, not in the sub-study repos."
+ ],
+ "gaps_or_conflicts": [
+  "Plasma headline −37%/−42% clot numbers come from a CV detector the 2026-02-26 report rates at 95%+ false positives and 'glass artifacts'; README and issue 8 still present them as key/significant findings.",
+  "Plasma OSF registration is dated 2026-01-25 yet first donor session is 2026-01-24; registered primary outcomes (clot formation time, degradation rate, ANOVA) are not what reports measure.",
+  "Plasma p=0.027 is one blinded Gemini run on 19 triplets, one-sided, uncorrected; other blinded providers sit at chance and the comparative report says the sample is insufficient for significance testing.",
+  "Plasma issue 5 reports fibrinogen r=0.72 and D-dimer findings while other documents state there is no biochemical data.",
+  "Yeast +83% rests on two cycles; cycle 1 reverses the ordering (CH21 +74%). README says 'reproducible directional effect', report says 'not yet a reproducible effect'.",
+  "Yeast OSF_PREREGISTRATION.md embeds obtained results among 'preregistered elements' and report v2 says 'CH19 framing corrected'; whether CH19 'count ≈ control' predates data cannot be established from the repo.",
+  "Yeast registered tools and statistics (YeastSAM, 1-5 LLM scale, LME, fermentation indices) differ from what was applied (Cellpose cyto2, cell estimates, descriptive statistics, density only).",
+  "The 'failed group-2' is a single spilled sample coded 2-0-P1, not a group; memory and platform wording 'group-2' is imprecise.",
+  "Platform synthesis dates the plasma dataset as ECP-2026-04-04, but plasma data were collected 2026-01-24 to 2026-02-07.",
+  "Memory taxonomy '17/19/21 + ch14 mutagenic, applied in blood-plasma' is not supported by these repos: plasma used only 0/19/21, CH14 is absent from all three, CH17 was 'not tested in plasma'.",
+  "Platform ecosystem-relations cites stale README line numbers (237, 240) and says Pavlov is cited '10+ times' in theory-foundations, where the name occurs three times.",
+  "Platform is behind memory: patent exam status, both theory DOIs and plants/fish-caviar OSF registration are still TO VERIFY in the repo but recorded as verified in rnd.md.",
+  "Entity title 'Hyperbolic_Field_Yeast_Study' differs from the repo name Hyperbolic_Field_SaccharomycesCerevisiae_Study; memory overview describes it as fermentation kinetics while only cell density was measured.",
+  "Not read: per-donor plasma READMEs (health data), RU mirrors, most of platform SPEC/STYLE_GUIDE, yeast per-photo inventory; data, scripts and graph files are absent from the sparse clones."
+ ]
+}

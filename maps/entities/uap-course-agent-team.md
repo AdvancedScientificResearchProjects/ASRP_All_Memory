@@ -10,7 +10,7 @@ status: verified
 updated: 2026-08-04
 ---
 
-# UAP Course Agent Team / Команда агентов курса UAP
+# UAP Course Agent Team
 
 **Канон и источник:** `maps/clusters/media.md` / `education.md`; источник — граф-seed
 
@@ -53,6 +53,15 @@ are claims not devices; people are metadata not dossiers; open-data only (no PII
 Bound by the ratified `.asrp/enhanced-standard.md` (1205 lines).
 
 *Provenance: created 2026-08-04 under CEO Banchenko's directive; verified against the course repo.*
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[uap-reverse-engineering]] → *pairs with course on* → [[uap-course-agent-team]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:390`
+- [[uap-course-agent-team]] → *has no public catalog card on* → [[arcanum12th-education]] — `sources/website-content/arcanum12th/README.md:99`
+<!-- harvest:end -->
 
 <!-- evidence:start -->
 ## Упоминания в источниках

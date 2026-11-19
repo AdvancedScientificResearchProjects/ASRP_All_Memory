@@ -43,22 +43,24 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 65; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 94; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- [[denis-banchenko]] → *is Program Director and methodology author of* → ASRP Research Hub — `sources/research-hub/README.md:287`
-- [[denis-banchenko]] → *has ResearchGate profile tracked as Stream 2 in* → [[researchgate-lab]] — `sources/research-hub/CLAUDE.md:11`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
-- [[denis-banchenko]] → *developed over twenty years* → Banchenko Algorithm — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
-- [[denis-banchenko]] → *authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:7`
-- Research Institute of Sleep and Dreams (Moscow) → *did joint lucid-dream induction research with* → [[denis-banchenko]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:27`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
-- [[denis-banchenko]] → *is corresponding author of* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[denis-banchenko]] → *is project leader (CEO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
-- [[denis-banchenko]] → *nominal founder/director of* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:292`
-- [[denis-banchenko]] → *contacted via LinkedIn* → [[garry-nolan]] — `sources/ecosystem-map/README.md:585`
-- [[pub-gms-gfs-whitepaper]] → *authored by* → [[denis-banchenko]] — `sources/ecosystem-map/whitepaper/README.md:13`
+- [[denis-banchenko]] → *is applicant and co-inventor of* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:77`
+- [[denis-banchenko]] → *is head of* → [[asrp-too-pnir-kazakhstan]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:85`
+- [[denis-banchenko]] → *asks Kazpatent whether applicant rights may be transferred to* → [[asrp-too-pnir-kazakhstan]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88`
+- [[denis-banchenko]] → *corresponds with Kazpatent on* → [[inspira-x-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61`
+- [[denis-banchenko]] → *corresponds with Kazpatent on* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61`
+- [[gfs-patent]] → *relies on dream-synchronization method of* → [[denis-banchenko]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:10`
+- [[denis-banchenko]] → *is applicant of* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37`
+- [[denis-banchenko]] → *is applicant and inventor of* → [[biophotonic-patent]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:109`
+- [[denis-banchenko]] → *is listed as applicant (jointly with TOO name) of* → [[inspira-x-patent]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:62`
+- [[denis-banchenko]] → *is co-inventor of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130`
+- [[denis-banchenko]] → *is named applicant of first application of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/docs/APPLICATIONS_SUMMARY_EN_RU.md:20`
+- [[denis-banchenko]] → *is applicant and inventor of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:139`
+- [[denis-banchenko]] → *program director of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:288`
+- [[denis-banchenko]] → *contributor to OSF registration of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16`
+- [[denis-banchenko]] → *program director and OSF registrant of* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:480`
+- [[denis-banchenko]] → *program director and methodology author of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:266`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

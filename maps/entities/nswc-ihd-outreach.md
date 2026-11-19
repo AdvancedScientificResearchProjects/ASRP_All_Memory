@@ -5,13 +5,13 @@ lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[robert-cardillo]]", "[[nswc-ihd]]", "[[linkedin-asrp-llc]]"]
-status: verified
-updated: 2026-07-11
+status: external-unverified
+updated: 2026-11-19
 ---
 
 # NSWC IHD — Cardillo LinkedIn engagement
 
-**Что:** April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · feedback received
+**Что:** [заявлено] April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · «feedback received» – формулировка графа. ⚠️ В study-репо UAP переписки, ответов и дат контакта нет: NSWCIHD фигурирует только как автор внешнего поста (Langley Investigation, без peer review), не как адресат аутрича (claims-ledger C22). Источник: `maps/studies/uap-reverse-engineering.md`; `sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/sources/cardillo-2026-langley-investigation.md:1-12`.
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
 

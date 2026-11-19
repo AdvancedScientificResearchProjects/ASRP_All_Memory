@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[daat-crystal]]", "[[inspira-x-crowdfunding]]", "[[inspira-x-patent]]", "[[pub-inspira-x-validation]]", "[[crowdfunding-inspira-x]]", "[[biophotonic-patent]]", "[[asrp-drift]]", "[[sports-nutrition-cluster]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Inspira-X
 
-**Что:** Dual-channel pneumograph + ECG · DAAT Crystal stack
+**Что:** Dual-channel pneumograph + ECG (как заявлено; статья описывает только двухканальный пневмограф) · «DAAT Crystal stack» – [заявлено]. ⚠️ Единственная эмпирика – самиздат-статья `10.66082/asrp-2026-001`: пилотное наблюдение N=77 «до/после» без контроля, рандомизации и статистических тестов – не клиническая валидация (claims-ledger C18); связь с DAAT – «declarative – not a documented technical interface». Источник: `maps/studies/inspira-x.md`; `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
@@ -36,20 +36,28 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X](../studies/inspira-x.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[pub-inspira-x-validation]] → *is the paper of study* → [[inspira-x]] — `sources/research-hub/README.md:180`
-- [[inspira-x-patent]] → *grounds study* → [[inspira-x]] — `sources/research-hub/README.md:392`
-- [[inspira-x]] → *has study repo* → Inspira-X_Study — `sources/research-hub/.gitmodules:35`
-- [[inspira-x]] → *respiratory biosensor component of* → [[daat-crystal]] — `sources/ecosystem-map/README.md:141`
-- [[inspira-x]] → *module of* → [[asrp-drift]] — `sources/ecosystem-map/README.md:141`
-- [[crowdfunding-inspira-x]] → *planned funding for* → [[inspira-x]] — `sources/ecosystem-map/README.md:610`
-- [[asrp-science]] → *cross-promo banner sells* → [[inspira-x]] — `sources/ecosystem-map/README.md:432`
-- [[pub-inspira-x-validation]] → *validates* → [[inspira-x]] — `sources/ecosystem-map/whitepaper/README.md:51`
-- [[inspira-x-patent]] → *underpins product* → [[inspira-x]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:57`
-- [[biophotonic-patent]] → *complements* → [[inspira-x]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:62`
-- [[asrp-tech]] → *lists project* → [[inspira-x]] — `sources/website-content/tech/pages/projects/content.en.md:19`
-- [[pub-inspira-x-validation]] → *published (2025–2026) for* → [[inspira-x]] — `sources/website-content/tech/pages/chronology/content.ru.md:129`
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ИНТЕЛЛЕКТУАЛЬНЫЙ НЕЙРОСЕТЕВОЙ СПЕЦИАЛИЗИРОВАННЫЙ ПРОГРАММНЫЙ ИНСТРУМЕНТ РЕСПИРАТОРНОГО АНАЛИЗА ХАРАКТЕРИСТИК (ИНСПИРА-Х / INSPIRA-X)](../patents/inspira-x.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+Связи, заявленные в документах (показано 16 из 40; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[inspira-x]] → *is described as integral part of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:307`
+- [[asrp-drift]] → *is described as core platform unifying* → [[inspira-x]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:287`
+- [[inspira-x-patent]] → *describes* → [[inspira-x]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/claims/2025-09-20_Claims_KZ2025-0914.1_v1_Original_RU.docx:7`
+- [[inspira-x]] → *is respiratory biosensor component of* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/README.md:244`
+- [[inspira-x]] → *is neuro-integration module of* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/README.md:247`
+- [[inspira-x]] → *positioned as adjunct product for* → [[sports-nutrition-cluster]] — `sources/research-hub/studies/inspira-x/README.md:249`
+- [[asrp-too-pnir-kazakhstan]] → *licenses IP of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:251`
+- [[inspira-x-crowdfunding]] → *planned to fund* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:253`
+- [[asrp-llc-florida]] → *receives pre-orders for* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:255`
+- [[inspira-x-patent]] → *is primary patent application of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:280`
+- [[biophotonic-patent]] → *is complementary patent to* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:281`
+- [[denis-banchenko]] → *CEO, program director of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:167`
+- [[mykhailo-kapustin]] → *CTO of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:168`
+- [[valeria-ovseannicova]] → *chief biomedical engineer of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:169`
+- [[inspira-x]] → *is module within* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:18`
+- [[pub-inspira-x-validation]] → *validates* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:118`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

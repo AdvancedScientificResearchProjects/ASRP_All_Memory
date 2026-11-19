@@ -32,8 +32,8 @@ updated: 2026-11-19
 Связи, заявленные в документах (показано 8 из 8; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[lev-shishkin]] → *co-authored* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
-- [[lev-shishkin]] → *contributed duration/depth methods to* → Banchenko Algorithm — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
-- [[lev-shishkin]] → *techniques applied in* → Banchenko Algorithm — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:27`
+- [[lev-shishkin]] → *contributed duration/depth methods to* → [[banchenko-algorithm]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
+- [[lev-shishkin]] → *techniques applied in* → [[banchenko-algorithm]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:27`
 - [[lev-shishkin]] → *co-authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8`
 - [[lev-shishkin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[lev-shishkin]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`

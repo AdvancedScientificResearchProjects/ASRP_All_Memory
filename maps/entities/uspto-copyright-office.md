@@ -22,6 +22,15 @@ updated: 2026-07-11
 **Входящие:**
 - [[asrp-llc-florida]] --[files at]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[uspto-copyright-office]] → *registered copyright for* → [[gfs]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:102`
+- [[uspto-copyright-office]] → *registered copyright for* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:32`
+<!-- harvest:end -->
+
 <!-- evidence:start -->
 ## Упоминания в источниках
 

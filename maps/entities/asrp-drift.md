@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[daat-crystal]]", "[[drift-patent]]", "[[pub-bci-neural-review]]", "[[neurable]]", "[[paradromics]]", "[[inspira-x]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # ASRP.drift (PlayOne)
 
-**Что:** Neurointegration for team synchronisation
+**Что:** [дизайн] Neurointegration for team synchronisation (EEG-нейрофидбек + AI-аналитика – как описано). ⚠️ [факт] study-репо: «Статус/API/roadmap/код/демо: НЕ опубликованы»; участников, данных и результатов нет; ярлык сайта «Development» репо не подтверждает; связь с DAAT – «zero elaboration of the mechanism» (claims-ledger C23); по заявке 2026/0347.1 срок ответа ведомству истёк 2026-08-18. Источник: `maps/studies/asrp-drift.md`, `maps/patents/drift.md`; `sources/research-hub/studies/asrp-drift/intake/asrp-drift-data-pack.md:18`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
@@ -34,20 +34,28 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграционной платформы](../studies/asrp-drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[pub-bci-neural-review]] → *is written around* → [[asrp-drift]] — `sources/research-hub/README.md:243`
-- [[drift-patent]] → *grounds study* → [[asrp-drift]] — `sources/research-hub/README.md:389`
-- [[drift-patent]] → *grounds* → [[asrp-drift]] — `sources/research-hub/metadata.yaml:227`
-- [[asrp-drift]] → *has study repo* → ASRP_Drift_Study — `sources/research-hub/.gitmodules:41`
-- [[inspira-x]] → *module of* → [[asrp-drift]] — `sources/ecosystem-map/README.md:141`
-- [[daat-crystal]] → *is focusing element of stack with* → [[asrp-drift]] — `sources/ecosystem-map/README.md:465`
-- [[asrp-dance]] → *connected to* → [[asrp-drift]] — `sources/ecosystem-map/README.md:450`
-- [[asrp-drift]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:409`
-- [[drift-patent]] → *underpins product* → [[asrp-drift]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:58`
-- [[inspira-x-patent]] → *describes Inspira-X as module of* → [[asrp-drift]] — `sources/website-content/tech/pages/patents/content.en.md:20`
-- [[drift-patent]] → *covers* → [[asrp-drift]] — `sources/website-content/tech/pages/patents/content.en.md:24`
-- [[asrp-drift]] → *status* → Development — `sources/website-content/tech/pages/researches/content.en.md:12`
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)](../patents/drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
+Связи, заявленные в документах (показано 16 из 38; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[biophotonic-patent]] → *is presented as neurodiagnostics module of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:157`
+- [[body-food-patent]] → *is presented as nutrition module of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:160`
+- [[inspira-x]] → *is described as integral part of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:307`
+- [[asrp-drift]] → *is described as core platform unifying* → [[inspira-x]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:287`
+- [[inspira-x]] → *is neuro-integration module of* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/README.md:247`
+- [[inspira-x]] → *module of (architectural only, no data-flow)* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37`
+- [[asrp-drift]] → *borrows alpha-rhythm stress method from* → [[pub-grivtsova-stress]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:49`
+- [[asrp-drift]] → *borrows dream-sync method from* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:50`
+- [[asrp-drift]] → *uses as AI Prediction layer* → [[kapustin-markers-algorithm]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:51`
+- [[inspira-x]] → *module of (respiratory module)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:117`
+- [[asrp-drift]] → *claims to feed subsystem* → [[fbhfs-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:122`
+- [[asrp-drift]] → *claims to feed subsystem* → [[biophotonic-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:123`
+- [[asrp-drift]] → *claims to feed subsystem* → [[gfs]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:124`
+- [[asrp-drift]] → *claims to feed subsystem* → [[asrp-art]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:125`
+- [[daat-crystal]] → *AI interpretation layer* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:131`
+- [[pub-bci-neural-review]] → *reviews (registry edge; PDF unread)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:132`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

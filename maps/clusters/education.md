@@ -36,7 +36,10 @@ updated: 2026-11-19
     кейс-стади источник: [investigations/2026-07-16-arcanum-landing-engine](../../investigations/2026-07-16-arcanum-landing-engine.md).
     Подтверждает «14 карточек курсов» и предшествование Osnova-ребилду (~месяц). NOT canon (snapshot).
 - [[arcanum12th-bot]] — **Arcanum12thBot** (Telegram): на сайте позиционируется как доставка курсов +
-  инструменты платформы. ⚠️ Роль «дневник снов + биосенсоры → GFS/GMS» идёт из seed памяти, на
+  инструменты платформы. По study-репо линии сновидений бот — носитель «early methodology» работы об индукции осознанных снов
+  (`sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:90`), а карточка курса — промо без
+  совпадения протокола; биосенсорный вход описан лишь на уровне реестра, без данных и кода
+  (`sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:5-6`; [досье](../studies/banchenko-dream-research.md)). ⚠️ Роль «дневник снов + биосенсоры → GFS/GMS» идёт из seed памяти, на
   публичном сайте НЕ подтверждена (есть отдельный uncrawled-роут `/en/dream-diary`) — TO VERIFY.
 - Каналы кластера (канон — [[channels]]):
   - [[tiktok-arcanum12th]] — tiktok · new
@@ -62,6 +65,10 @@ updated: 2026-11-19
   System»** (на базе генетики+микробиома+биометрии) — буквальное совпадение с концептом GFS → [[gfs]].
 - Фрагменты knowledge-hub («The Art of Dreaming / Lucid Dreaming»: what-are-dreams, cocoon,
   eleven-or-twelve-dimensions…) → курс Lucid Dreams + [[pub-lucid-dreaming-induction]], [[pub-dream-synchronisation]] (consciousness).
+- **[заявлено]** лаборатория дрожжевого исследования — «at arcanum12th.education, the April 2026 cohort»: так пишет статья
+  `10.66082/asrp-2026-003` (`sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67`); в самом study-репо дрожжей
+  упоминаний школы нет (0 хитов) → [досье](../studies/hyperbolic-saccharomyces.md), `maps/clusters/rnd.md`.
+- Досье первичных источников по линии сновидений (три трека, 2026-11-19): [banchenko-dream-research](../studies/banchenko-dream-research.md).
 
 ## Агентные команды курсов (tooling-class)
 - [[uap-course-agent-team]] — 14-агентная opencode-команда для `uap-reverse-engineering-course`
@@ -71,6 +78,12 @@ updated: 2026-11-19
   Наследует паттерн `prp-happiness-formula-course` и `Oncology_Treatment_Practical_Research`.
 
 > Тулинг `asrp-courses` / `course-kit` — код, вне памяти (см. §4.2 `docs/06`).
+
+## Сущности из харвеста источников (2026-11, draft)
+
+Добавлены из кандидатов харвеста публикаций и study-репозиториев; не из граф-seed, владельцем не утверждены.
+
+- [[woolf-university]] — Публичный партнёр на asrp.tech/collaborations (образование / аккредитация)
 
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
@@ -84,7 +97,7 @@ updated: 2026-11-19
 ## Открытые вопросы / TO VERIFY
 _Сводка: harvest 2026-07-11._
 - Все 15 курс-сабмодулей пусты (не тянуты) — силлабусы/захват биоданных не проверяемы.
-- `arcanum12th-bot` dream-diary/биосенсор-роль — не подтверждена на публичном сайте.
+- `arcanum12th-bot` dream-diary/биосенсор-роль — не подтверждена на публичном сайте; в study-репо — только на уровне реестра (см. выше; claims-ledger C10).
 - tiktok/youtube @arcanum12th — не найдены ни в одном из 3 источников (хэндл/URL/статус неизвестны).
 - Маркетинговые цифры студентов/курсов — не ингестить (`unverified-marketing-claim`).
 - ⚠️ UAP Reverse Engineering — 15-й репо, **карточки на публичном сайте НЕТ** (TO VERIFY).

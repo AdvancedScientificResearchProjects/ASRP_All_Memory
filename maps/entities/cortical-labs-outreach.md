@@ -11,7 +11,7 @@ updated: 2026-11-19
 
 # Cortical Labs — active negotiations (2026-Q2)
 
-**Что:** ⚠️ **Self-asserted, `external-unverified`** — 0 third-party подтверждений, контрагент не реагировал (claims-ledger C2; `investigations/2026-07-14-cortical-labs-verification.md`). Это НЕ подтверждённое партнёрство. Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)
+**Что:** ⚠️ **Self-asserted, `external-unverified`** – 0 third-party подтверждений, контрагент не реагировал (claims-ledger C2; `investigations/2026-07-14-cortical-labs-verification.md`). Это НЕ подтверждённое партнёрство. Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026). 2026-11-19: в текстах плазменного study-репо Cortical Labs не упоминается вовсе; первоисточник прозы – platform-синтез, сам помечающий её «external-unverified – no third-party confirmation». Источник: `maps/studies/hyperbolic-blood-plasma.md`; `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42`.
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
 

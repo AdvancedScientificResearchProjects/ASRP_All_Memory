@@ -47,6 +47,9 @@ ROUTES = [
     ("Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X»",
      "`maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md`",
      "`sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/`"),
+    ("Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула",
+     "`maps/studies/<slug>.md` · `maps/patents/<slug>.md` (досье по первоисточнику)",
+     "`sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/`"),
     ("Как связаны публикации, на чём основан продукт, какая эмпирическая база",
      "`maps/publication-lineage.md`",
      "`sources/research-hub/reports/<slug>/*.pdf`"),
@@ -267,6 +270,19 @@ def main():
         for d in items:
             slug = d["path"].stem
             lines.append(f"- [[{slug}]] — {d['fm'].get('title', slug)}")
+        lines.append("")
+
+    dossiers = sorted([d for d in docs if str(d["path"]).startswith(("maps/studies/", "maps/patents/"))],
+                      key=lambda d: str(d["path"]))
+    if dossiers:
+        lines.append("## Досье по первоисточникам (`maps/studies/`, `maps/patents/`)")
+        lines.append("")
+        lines.append("Что говорит сам репозиторий исследования / сама патентная заявка: дизайн, выборка, результаты «как "
+                     "заявлено», оговорки, расхождения с остальной памятью — всё с путями. `status: draft` — не утверждено владельцем.")
+        lines.append("")
+        for d in dossiers:
+            fm = d["fm"]
+            lines.append(f"- [{fm.get('title_ru') or fm.get('title', d['path'].stem)}](./{d['path']})")
         lines.append("")
 
     lines.append("## Реестры (`materials/`)")

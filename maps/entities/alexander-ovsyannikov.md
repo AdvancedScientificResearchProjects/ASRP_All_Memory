@@ -26,8 +26,12 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[alexander-ovsyannikov]] → *hardware engineer (emitter excitation) for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:291`
+- [[alexander-ovsyannikov]] → *hardware engineer for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:481`
+- [[alexander-ovsyannikov]] → *head hardware engineer for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:265`
+- [[hyperbolic-daat-crystal]] → *EEG/GSR gloves in development, cannot record cortical EEG* → [[alexander-ovsyannikov]] — `sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:287`
 - [[alexander-ovsyannikov]] → *lead patron in* → [[patrons]] — `sources/ecosystem-map/README.md:628`
 - [[alexander-ovsyannikov]] → *lead patron of* → [[patrons]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:22`
 - [[alexander-ovsyannikov]] → *Principal Philanthropist in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:17`

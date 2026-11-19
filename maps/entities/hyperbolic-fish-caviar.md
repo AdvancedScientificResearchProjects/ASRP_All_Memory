@@ -7,12 +7,12 @@ source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[research-grants]]", "[[osf]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Hyperbolic Field Fish Caviar Study
 
-**Что:** Aquaculture embryonic kinetics · pre-registration planned 2026-04-22
+**Что:** [дизайн] Планируемое исследование икры рыб (aquaculture embryonic kinetics): study-репо нет, данных нет; OSF-регистрация `10.17605/OSF.IO/JGT3H` (заявл. 2026-04-22) резолвится – это факт регистрации, не результат. Источник: `maps/studies/hyperbolic-platform.md`; `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:39`.
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

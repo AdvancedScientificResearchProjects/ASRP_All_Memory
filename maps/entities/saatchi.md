@@ -22,5 +22,13 @@ updated: 2026-07-11
 **Входящие:**
 - [[asrp-art]] --[Phase-4 partnership target]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-art]] → *listing-integration target (plan)* → [[saatchi]] — `sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:224`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -31,35 +31,39 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 21; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[pub-lucid-dreaming-induction]] → *belongs to study* → Banchenko Dream Research Study — `sources/research-hub/README.md:187`
+Связи, заявленные в документах (показано 16 из 25; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-lucid-dreaming-induction]] → *has DOI* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:25`
+- [[pub-lucid-dreaming-induction]] → *uses for verification* → 7 Tholey / Klartraum criteria, no EEG — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:19`
+- [[pub-lucid-dreaming-induction]] → *is induction precondition for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:88`
+- [[arcanum12th-education]] → *Lucid Dreams course card does not mention protocol of* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md:49`
+- [[asrp-art]] → *must cite as induction methodology* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:320`
+- [[pub-lucid-dreaming-induction]] → *belongs to study* → [[banchenko-dream-research]] — `sources/research-hub/README.md:187`
 - [[denis-banchenko]] → *is corresponding author of* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[tatyana-burilova]] → *co-authored* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[lev-shishkin]] → *co-authored* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[pub-lucid-dreaming-induction]] → *was published in* → Brain and Nerves (ISSN 2515-012X) — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
-- [[pub-lucid-dreaming-induction]] → *defines* → Banchenko Algorithm — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4`
-- [[pub-lucid-dreaming-induction]] → *affiliates all authors with* → Association of Sleep Research Projects — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
+- [[pub-lucid-dreaming-induction]] → *defines* → [[banchenko-algorithm]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4`
+- [[pub-lucid-dreaming-induction]] → *affiliates all authors with* → [[association-of-sleep-research-projects]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[pub-lucid-dreaming-induction]] → *has Stream-1 counterpart* → lucid-dreams-course — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:10`
-- [[pub-lucid-dreaming-induction]] → *has DOI* → 10.15761/JBN.1000134 — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:13`
 - [[pub-dream-synchronisation]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2`
 - [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
 - [[pub-grivtsova-stress]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
-- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
-- [[pub-lucid-dreaming-induction]] → *defines framework* → Banchenko Algorithm — `sources/ecosystem-map/whitepaper/README.md:58`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 23; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 9; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×26
-- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×11
-- `sources/research-hub/README.md` (публикации и исследования) ×10
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
-- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×8
-- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
+- `sources/research-hub/README.md` (публикации и исследования) ×9
+- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×5
+- `sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/` (статьи ASRP.media) ×4
+- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/images/fig-01-testing-state-of-participants/metadata.yaml` (публикации и исследования) ×3
 <!-- evidence:end -->
 
 ---

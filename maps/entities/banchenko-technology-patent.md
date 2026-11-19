@@ -27,9 +27,12 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[banchenko-technology-patent]] → *has patent connection flag* → false (KZ number unconfirmed) — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:21`
+- [[banchenko-technology-patent]] → *includes EEG-based audio for* → Transfer of transcendental states — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12`
 - [[banchenko-technology-patent]] → *underpins product* → [[arcanum12th-bot]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:61`
+- [[banchenko-technology-patent]] → *combines methods of* → [[pub-dream-synchronisation]] — `sources/ecosystem-map/whitepaper/README.md:127`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

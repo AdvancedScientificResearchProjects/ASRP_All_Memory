@@ -11,7 +11,7 @@ updated: 2026-11-19
 # 💱 Commerce & Lifestyle
 
 Монетизационный слой: рынок состояний сознания, живой текстиль, рейтинг-валюта, персонализированное
-питание, розница. Расчётный слой — Kapusta.money / QRL.
+питание, розница. Расчётный слой — Kapusta.money / QRL (**[дизайн]**: в коде не реализовано, «Kapusta на QRL» не подтверждено — claims-ledger C11, C14, C25).
 
 ## Источники кластера (sources/)
 Субмодули с первичными документами кластера (описания — из `index.md` § Источники). Папка может быть пуста → `git submodule update --init --checkout --depth 1 sources/<x>`. 🔒 = PII, не цитировать · ⬜ = стаб без контента.
@@ -23,12 +23,17 @@ updated: 2026-11-19
 - `sources/website-content/tech` — извлечённый контент asrp.tech: team, patents, collaborations, chronology, projects. Здесь: страницы `pages/` investors / patrons / projects.
 
 ## Ключевые сущности
-- [[asrp-exchange]] (ASRP Market) — маркетплейс состояний сознания; публикует прогнозы GFS;
-  БД Mental Objects — subdomain [[stock-asrp]]; расчёты в [[kapusta-money]].
-- [[kapusta-money]] — рейтинг-субстрат (НЕ просто валюта), механизм патента GFS; мотивирует
-  биосенсоры (arcanum12th-bot) и точных контрибьюторов.
-- [[asrp-fashion]] — живой биосовместимый текстиль (растения/бактерии/грибы); научная база — [[fbhfs-patent]].
-- [[body-food-system]] — персонализированное питание на основе генетики; US Copyright TXu002116250 + KZ-заявка.
+- [[asrp-exchange]] (ASRP Market) — **[дизайн]** маркетплейс состояний сознания; по замыслу публикует прогнозы GFS;
+  БД Mental Objects — subdomain [[stock-asrp]]; расчёты в [[kapusta-money]]. Кода биржи/токенов нет, домены мертвы (C14;
+  [досье gms](../studies/gms.md)).
+- [[kapusta-money]] — **[дизайн]** рейтинг-субстрат (НЕ просто валюта), механизм описан в заявке GFS; по замыслу мотивирует
+  биосенсоры (arcanum12th-bot) и точных контрибьюторов. **[факт]:** в коде — целочисленный баланс за активность (C11); «на QRL» не
+  подтверждено ни одним источником (C25; [досье GFS](../studies/global-forecasting-system.md)).
+- [[asrp-fashion]] — живой биосовместимый текстиль (растения/бактерии/грибы); научная база — [[fbhfs-patent]] (**[заявлено]**: в тексте
+  заявки и патент-репо про одежду ничего нет — [досье](../patents/fbhfs.md)).
+- [[body-food-system]] — персонализированное питание на основе генетики; US Copyright TXu002116250 (2018-09-08, лично на основателя);
+  KZ-заявка — **[заявлено]**, документами не подтверждена (по решению владельца — в другом месте/аккаунте, материалы pending; C27;
+  [досье](../patents/body-food.md)).
   Проектные документы (Vision Document, v1.6, v1.8, 2018) — `sources/commerce-hub/documents/body-food-system/`.
   Из документ-анализа (`investigations/2026-07-16-bfs-document-analysis.md`, дословные цитаты file:line):
   **5 модулей** — автоматизация заведений / ДНК-анализ от НИИ-лабораторий / рекомендации блюд по генотипу /
@@ -39,7 +44,7 @@ updated: 2026-11-19
   международной экспансии — на уровне формулировки, без финансовых цифр. ⚠️ Тех-стек суб-модуля
   «BFS-Restaurant» (Java/Spring/MySQL) — 2018 draft-спецификация, НЕ подтверждён как актуальный. Бюджет/
   цена/SLA из документов — **шаблонные примеры, не канонизированы** (нет реальных цифр ни в одном файле).
-- [[asrp-shop]] — B2C-витрина: DAAT Crystal + ASRP.fashion.
+- [[asrp-shop]] — B2C-витрина: DAAT Crystal + ASRP.fashion (домен не работает; исследование DAAT продукт не валидирует — C16).
 - [[inspira-x-crowdfunding]] — Kickstarter-класс кампания для Inspira-X.
 - [[youtube-asrpfashion]] — youtube · active
 
@@ -48,8 +53,12 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 фактический UBO-triad: **V. Ovsyannicova · M. Kapustin · D. Banchenko** (независимо от юрисдикции).
 - [[asrp-llc-florida]] (L17000209665, active 2017-10-10, reinstated 2025-06-10) — операционная/
   коммерческая: Tesla Business Program, DARPA BAA, USD-контракты.
-- [[asrp-too-pnir-kazakhstan]] (BIN 240140033296, Baikonur, 2024-01-27) — патентодержатель:
-  **7 KZ-заявок + 1 PCT** (canon-fix 2026-07-13, ранее значилось «8» — двойной счёт).
+- [[asrp-too-pnir-kazakhstan]] (BIN 240140033296, Baikonur, 2024-01-27) — ⚠️ «патентодержатель: 7 KZ-заявок + 1 PCT» — **[заявлено]**
+  (canon-fix 2026-07-13 убрал двойной счёт «8»; счёт «7 + 1» — по решению владельца). **[факт] 2026-11-19:** во всех заявках заявители —
+  физлица-сооснователи, ТОО — адрес переписки и плательщик пошлин, уступки/лицензии нет; документировано 6 национальных заявок +
+  2 отозванных предшественника + 1 PCT, считающаяся изъятой с 2026-05-12 (claims-ledger C13, C15; `materials/identifiers.md` § Kazpatent).
+  Следствие для сделок: право ТОО распоряжаться заявками документами не подтверждено (вопрос юристу/владельцу); открыт
+  процессуальный риск (требование о патентном поверенном 2026-05-18).
 - [[asrp-uk-entity]] (11022831) — ⚠️ **DISSOLVED 2019-03-26**, reinstatement **опровергнут** (Companies House direct-verify 2026-07-14; identifiers.md caveat a) — не действующее юрлицо.
 - ⚠️ **4-я гео-точка присутствия: Кишинёв/Молдова** (V. Ovsyannicova; claimant US Copyright VAu001586295) —
   **адрес/локация участника, НЕ юрисдикция** (молд. реестрового entity не найдено) → identifiers caveat (g).
@@ -75,11 +84,11 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 
 ## Per-project revenue route
 - 🛸 [[uap-reverse-engineering]] — DoD primes + DARPA + DoE + VA · target ~$2M/yr entry R&D · 🎯 target
-- 🩸 [[hyperbolic-blood-plasma]] — biocomputing (Cortical Labs ⚠️ `external-unverified`, outreach-intent) + medcentres + pharma license · 🔄 pipeline
-- 🌱 [[hyperbolic-agricultural]] — UA/MD post-conflict soil-restoration grants + agri-holdings royalty · 🔄 pipeline
-- 🌐 [[gfs]] — governments + private desks + B2C bettors via B2G direct + B2B API + ASRP.exchange UI · 🟡 active-dev
-- 🎨 [[asrp-art]] — artists → galleries → collectors → auction houses (Phase-4 targets withheld pre-contact) · 🟡 active-dev
-- 🧠 [[asrp-drift]] — clinical research + sports science + defense augmentation · 🟡 active-dev
+- 🩸 [[hyperbolic-blood-plasma]] — biocomputing (Cortical Labs ⚠️ `external-unverified`, outreach-intent) + medcentres + pharma license · 🔄 pipeline · научная база: 7 доноров, «suggestive but inconclusive» (C19)
+- 🌱 [[hyperbolic-agricultural]] — UA/MD post-conflict soil-restoration grants + agri-holdings royalty · 🔄 pipeline · научная база: RCT не исполнен, «no quantitative results», study-репо HFAS не упоминает (C21)
+- 🌐 [[gfs]] — governments + private desks + B2C bettors via B2G direct + B2B API + ASRP.exchange UI · 🟡 active-dev · ⚠️ продуктовая плоскость API выключена 2026-08-06 (C9)
+- 🎨 [[asrp-art]] — artists → galleries → collectors → auction houses (Phase-4 targets withheld pre-contact) · 🟡 active-dev (ярлык графа; по study-репо — спецификация, не реализовано, C17)
+- 🧠 [[asrp-drift]] — clinical research + sports science + defense augmentation · 🟡 active-dev (ярлык графа; по study-репо кода/демо/данных нет, C23)
 - 📰 [[asrp-media]] — advertisers + Amazon affiliates; neurointerface sale realised · ✅ realised
 - 🎓 [[arcanum12th-education]] — B2C learners $9–499 courses + $5–50/mo subs + $29–99 certs; 30–70% rev-share · 🟡 active-dev
 
@@ -88,7 +97,7 @@ _Провенанс: `investigations/2026-07-14-contracts-commerce-groundtruth` 
 корп-IDNO, тарифы, структура; имена подписантов/банк/контакты — НЕ фиксируются (memory-policy §sensitive-verified)._
 
 **Продукт:** **HFAS** (Hyperbolic Field Agricultural Systems) — неинвазивная, неионизирующая полевая
-обработка биоматериала; продуктизация патента [[fbhfs-patent]] (KZ 2025/1095.1). Переприменяется по
+обработка биоматериала; продуктизация заявки [[fbhfs-patent]] (KZ 2025/1095.1 — заявка на экспертизе по существу, не выданный патент; заявители — физлица, см. § Правовая структура; study-репо агро-исследования HFAS не упоминает — C21). Переприменяется по
 вертикалям (агро → косметология).
 **Модель:** гарантированный базовый сервисный сбор (€/кг·т·сессия) **+** переменное вознаграждение за
 подтверждённый результат Δ (порог Δ≥5%, t-тест p<0.05; при Δ<5% возврат 50%). Контрактует [[asrp-llc-florida]]
@@ -121,9 +130,16 @@ hair-сделка расширяет HFAS в новую вертикаль (ко
 > Живы и отвечают 200: `asrp.tech`, `asrp.science`, `asrp.media`, `arcanum12th.education`,
 > `globalforecastingsystem.store`.
 
+## Сущности из харвеста источников (2026-11, draft)
+
+Добавлены из кандидатов харвеста публикаций и study-репозиториев; не из граф-seed, владельцем не утверждены.
+
+- [[osnova-gmbh]] — Публичный партнёр на asrp.tech/collaborations (контрактное сотрудничество)
+
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
-- [claims-ledger](../../materials/claims-ledger.md) — C4–C7 (деньги: founder-disclosed ≠ факт), C2 (Cortical Labs).
+- [claims-ledger](../../materials/claims-ledger.md) — C4–C7 (деньги: founder-disclosed ≠ факт), C2 (Cortical Labs), C15 (держатель патентов), C16/C19–C21 (научная база продуктов), C25 (Kapusta/QRL), C27 (Body Food).
+- Досье (2026-11-19): заявки — [fbhfs](../patents/fbhfs.md) · [body-food](../patents/body-food.md) · [gfs](../patents/gfs.md); исследования — [hyperbolic-agricultural](../studies/hyperbolic-agricultural.md) · [hyperbolic-daat-crystal](../studies/hyperbolic-daat-crystal.md) · [gms](../studies/gms.md) · [global-forecasting-system](../studies/global-forecasting-system.md).
 - [identifiers](../../materials/identifiers.md) — § Юридические лица (рег. номера, статусы; caveat a, g), US Copyright.
 - [partnerships-registry](../../materials/partnerships-registry.md) — публичные партнёры (B2B-клиенты HFAS туда НЕ входят).
 - [channels](../../materials/channels.md) — соц-каналы · [chronology](../../materials/chronology.md) — даты.

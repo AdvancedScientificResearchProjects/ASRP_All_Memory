@@ -28,8 +28,16 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[kyryl-zmiienko]] → *runs neural-network and multi-LLM analysis for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:290`
+- [[kyryl-zmiienko]] → *hypothesis formulation and scientific analysis for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:483`
+- [[kyryl-zmiienko]] → *analysed* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/SPEC.md:362`
+- [[kyryl-zmiienko]] → *AI/ML analysis for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:264`
+- [[kyryl-zmiienko]] → *co-author of* → [[pub-reincarnation]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3`
+- [[kyryl-zmiienko]] → *co-author of* → [[pub-chrono-regulatory]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7`
+- [[kyryl-zmiienko]] → *designs ECP protocol for* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:421`
+- [[kyryl-zmiienko]] → *moderated* → [[ecp-2026-04-04-session]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:40`
 - [[kyryl-zmiienko]] → *analysed raw data of* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/README.md:330`
 - [[kyryl-zmiienko]] → *participated in* → [[theta-hackathon-berlin]] — `sources/website-content/tech/pages/events/content.en.md:17`
 - [[kyryl-zmiienko]] → *role* → Senior AI Engineer — `sources/website-content/tech/pages/team/content.en.md:37`

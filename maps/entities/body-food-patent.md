@@ -11,7 +11,7 @@ updated: 2026-11-19
 
 # US Copyright TXu002116250 — Body Food System
 
-**Что:** US Copyright Office registration TXu002116250 (2018-09-08) — a COPYRIGHT, not a patent · Body Food System personalised-nutrition methodology · claimant: Denis Banchenko personally, NOT ASRP LLC (identifiers.md caveat b) · a separate Kazpatent Body Food application has no number in any source (pending materials). Источник: `sources/legal/corporate/copyrights/TXu002116250/metadata.yaml`.
+**Что:** US Copyright Office registration TXu002116250 (2018-09-08 по сертификату; README патент-репо пишет «2024» без источника) – a COPYRIGHT, not a patent · Body Food System personalised-nutrition methodology · claimant: Denis Banchenko personally, NOT ASRP LLC (identifiers.md caveat b). ⚠️ Заявка Kazpatent на Body Food документами не подтверждена: в репо нет ни номера, ни заявителя, ни переписки; owner-ruling 2026-07-15 («существует в другом месте/аккаунте», материалы pending) не подтверждён и не опровергнут (claims-ledger C27). Источник: `maps/patents/body-food.md`; `sources/legal/corporate/copyrights/TXu002116250/metadata.yaml`.
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 
@@ -28,8 +28,17 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела](../patents/body-food.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 13 из 13; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[body-food-patent]] → *is presented as nutrition module of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:160`
+- [[body-food-patent]] → *is identified only by copyright number* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:29`
+- [[body-food-patent]] → *has inventors listed as* → [TBD] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:34`
+- [[body-food-patent]] → *lists as related repository* → [[hyperbolic-blood-plasma]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:149`
+- [[body-food-patent]] → *lists as related repository* → [[hyperbolic-agricultural]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:150`
+- [[body-food-patent]] → *lists as related repository* → [[hyperbolic-daat-crystal]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:151`
+- [[body-food-patent]] → *labels copyright registration as patent number* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/ISSUE_1_DOCUMENTATION.md:15`
 - [[body-food-system]] → *registered as* → [[body-food-patent]] — `sources/ecosystem-map/README.md:140`
 - [[asrp-llc-florida]] → *holds* → [[body-food-patent]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:64`
 - [[body-food-patent]] → *covers* → [[body-food-system]] — `sources/website-content/tech/pages/patents/content.en.md:16`

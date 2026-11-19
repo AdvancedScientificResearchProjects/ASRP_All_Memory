@@ -1,0 +1,1256 @@
+{
+ "corpus": "studies-inspira-drift-journal",
+ "docs": [
+  {
+   "path": "sources/research-hub/studies/inspira-x/README.md",
+   "title": "Inspira-X Study (hub README)",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Hub README for Inspira-X: two tracks (product/hardware, clinical validation), patents, team, ecosystem links, crowdfunding in preparation.",
+   "entities": [
+    "inspira-x",
+    "inspira-x-patent",
+    "biophotonic-patent",
+    "pub-inspira-x-validation",
+    "daat-crystal",
+    "asrp-drift",
+    "inspira-x-crowdfunding",
+    "asrp-too-pnir-kazakhstan",
+    "asrp-llc-florida",
+    "denis-banchenko",
+    "mykhailo-kapustin",
+    "valeria-ovseannicova"
+   ],
+   "concepts": [
+    "two-channel pneumograph",
+    "ECG synchronization",
+    "AI breathing-pattern analysis",
+    "biofeedback",
+    "22 breathing methodologies",
+    "track hub"
+   ],
+   "relations": [
+    {
+     "src": "inspira-x",
+     "rel": "is respiratory biosensor component of",
+     "dst": "daat-crystal",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:244",
+     "quote": "Inspira-X is the **\"respiratory biosensor\"** component of the DAAT stack",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x",
+     "rel": "is neuro-integration module of",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:247",
+     "quote": "Inspira-X is one of its **neuro-integration modules** for team",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x",
+     "rel": "positioned as adjunct product for",
+     "dst": "sports-nutrition-cluster",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:249",
+     "quote": "biofeedback positioned as an adjunct product for the sports-nutrition",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "licenses IP of",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:251",
+     "quote": "the intellectual property is licensed via **ASRP ТОО ПНИР** (BIN 240140033296,",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x-crowdfunding",
+     "rel": "planned to fund",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:253",
+     "quote": "a **Kickstarter-class campaign is in preparation** for Inspira-X (two-channel",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-llc-florida",
+     "rel": "receives pre-orders for",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:255",
+     "quote": "pre-orders go to ASRP LLC (Florida)",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x-patent",
+     "rel": "is primary patent application of",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:280",
+     "quote": "KZ 2025/0914.1 (No. 399693) | Primary / Основной",
+     "strength": "explicit"
+    },
+    {
+     "src": "biophotonic-patent",
+     "rel": "is complementary patent to",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:281",
+     "quote": "KZ 2025/1097.1 | Complementary / Комплементарный",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "CEO, program director of",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:167",
+     "quote": "CEO & Founder; Program Director, Author of Research Methodology & Technology",
+     "strength": "explicit"
+    },
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "CTO of",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:168",
+     "quote": "CTO & Founder; Director of AI and IT Department",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "chief biomedical engineer of",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:169",
+     "quote": "Chief Biomedical Engineer & Founder",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Inspira-X has no published code, demo, live public API or versioned product page.",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:70"
+    },
+    {
+     "claim": "Primary filing KZ 2025/0914.1 passed formal examination; substantive pending; provisional, not granted, not verified against Kazpatent cabinet.",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:283"
+    },
+    {
+     "claim": "Inspira-X is a research-stage platform, not a certified medical device.",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:352"
+    },
+    {
+     "claim": "Crowdfunding campaign has no fixed launch date; only 'in preparation'.",
+     "evidence": "sources/research-hub/studies/inspira-x/README.md:255"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md",
+   "title": "MASTER — Inspira-X Product & Hardware",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Synthesis of the Inspira-X device per product page: two-belt pneumograph, conductive-thread sensors, ECG electrode, microcontroller, PC software with AI module.",
+   "entities": [
+    "inspira-x",
+    "inspira-x-patent",
+    "daat-crystal",
+    "asrp-drift",
+    "pub-inspira-x-validation"
+   ],
+   "concepts": [
+    "two-belt wearable pneumograph",
+    "conductive-thread stretch sensors",
+    "ECG electrode",
+    "AI-adaptive interpretation module",
+    "real-time biofeedback"
+   ],
+   "relations": [
+    {
+     "src": "inspira-x",
+     "rel": "is module within",
+     "dst": "daat-crystal",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:18",
+     "quote": "It is a module within the **DAAT Crystal stack** and within **ASRP.drift**",
+     "strength": "explicit"
+    },
+    {
+     "src": "pub-inspira-x-validation",
+     "rel": "validates",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:118",
+     "quote": "Track 2 — Clinical Validation (`10.66082/asrp-2026-001`) validates this device.",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x-patent",
+     "rel": "covers (provisional status)",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:23",
+     "quote": "This is the primary patent covering the Inspira-X respiratory-analysis device.",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "holds",
+     "dst": "inspira-x-patent",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20",
+     "quote": "ASRP ТОО ПНИР (BIN 240140033296, Baikonur / Байконур)",
+     "strength": "explicit"
+    },
+    {
+     "src": "biophotonic-patent",
+     "rel": "neurodiagnostic complement to",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:40",
+     "quote": "The biophotonic patent is a neurodiagnostic complement to Inspira-X.",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Hardware: two-belt wearable pneumograph, conductive-thread stretch sensors, microcontroller modules, ECG electrode, data transfer to PC.",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:57"
+    },
+    {
+     "claim": "Device supports 22 breathing methodologies; the list is not enumerated in any source.",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:38"
+    },
+    {
+     "claim": "Roadmap directions (no dates): autonomous diagnostics, cloud analytics, telemedicine, early detection of respiratory disorders.",
+     "evidence": "sources/research-hub/studies/inspira-x/product-and-hardware/analysis/roadmap.md:31"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md",
+   "title": "Inspira-X — Ecosystem Relations",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Adversarial check of Inspira-X ecosystem links: drift module relation thin, DAAT bundle declarative, patent numbers only internally cross-checked, paper content flagged as gap.",
+   "entities": [
+    "inspira-x",
+    "asrp-drift",
+    "daat-crystal",
+    "hyperbolic-daat-crystal",
+    "inspira-x-patent",
+    "biophotonic-patent",
+    "kazpatent",
+    "pub-inspira-x-validation",
+    "arcanum12th-education"
+   ],
+   "concepts": [
+    "module-of relation",
+    "respiratory biosensor",
+    "internal cross-check",
+    "provisional patent"
+   ],
+   "relations": [
+    {
+     "src": "inspira-x",
+     "rel": "module of (architectural only, no data-flow)",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37",
+     "quote": "the relation is architectural/identity-level only. Zero engineered",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x",
+     "rel": "declares membership in stack of",
+     "dst": "daat-crystal",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:72",
+     "quote": "real, but declarative — **not** a documented technical interface.",
+     "strength": "explicit"
+    },
+    {
+     "src": "pub-inspira-x-validation",
+     "rel": "is sole external-validation anchor of",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:151",
+     "quote": "this is the hub's single point of external validation.",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x-patent",
+     "rel": "absent from authenticated cabinet of",
+     "dst": "kazpatent",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:122",
+     "quote": "KZ 2025/0914.1 is filed under a separate patent account and",
+     "strength": "explicit"
+    },
+    {
+     "src": "biophotonic-patent",
+     "rel": "cabinet-corroborated at",
+     "dst": "kazpatent",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:124",
+     "quote": "its number and examination status as **provisional** until those materials arrive. KZ 2025/1097.1,",
+     "strength": "explicit"
+    },
+    {
+     "src": "arcanum12th-education",
+     "rel": "Breathing Practices course NOT related to",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:190",
+     "quote": "generic wellness copy, zero mention",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Whether the DAAT Crystal validation protocol uses Inspira-X channels could not be verified locally.",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:79"
+    },
+    {
+     "claim": "The hub states the paper's abstract, sample size and results are absent locally.",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:155"
+    },
+    {
+     "claim": "No genuine press mentions of Inspira-X were found in the ASRP press corpus.",
+     "evidence": "sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:192"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md",
+   "title": "MASTER — Inspira-X Clinical Validation (track synthesis)",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Bibliographic synthesis of the validation paper; says it validates the device and the DAAT respiratory biosensor; sample size and results not available in data-pack.",
+   "entities": [
+    "pub-inspira-x-validation",
+    "inspira-x",
+    "daat-crystal",
+    "denis-banchenko",
+    "asrp-science"
+   ],
+   "concepts": [
+    "self-published",
+    "Crossref prefix 10.66082",
+    "DOI anti-collision",
+    "biofeedback methodology"
+   ],
+   "relations": [
+    {
+     "src": "pub-inspira-x-validation",
+     "rel": "said to validate respiratory biosensor within",
+     "dst": "daat-crystal",
+     "evidence": "sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:37",
+     "quote": "**The respiratory biosensor within the DAAT Crystal stack** — Inspira-X serves as the",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-science",
+     "rel": "self-publishes",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:17",
+     "quote": "ASRP Science (self-published) — ASRP is its own Crossref publisher, prefix `10.66082`",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "co-author of",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:21",
+     "quote": "Denis Banchenko / Банченко Денис",
+     "strength": "explicit"
+    },
+    {
+     "src": "pub-forecasting-banchenko-technology",
+     "rel": "DOI 10.33425/2690-8077.1119 historically misattributed to",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:25",
+     "quote": "that is the **GFS Forecasting** paper, a documented",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "The data-pack does not provide the paper's abstract, sample size, or results.",
+     "evidence": "sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:58"
+    },
+    {
+     "claim": "The individual list of 22 breathing methodologies is not available; only the count.",
+     "evidence": "sources/research-hub/studies/inspira-x/clinical-validation/analysis/breathing-methodologies.md:27"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md",
+   "title": "MASTER — ASRP.drift Neurointegration Platform",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Synthesis of ASRP.drift/PlayOne: EEG neurofeedback + AI platform with three borrowed method layers, five 'fed' subsystems, two own documents; nothing published as code or demo.",
+   "entities": [
+    "asrp-drift",
+    "drift-patent",
+    "pub-bci-neural-review",
+    "inspira-x",
+    "daat-crystal",
+    "gfs",
+    "asrp-art",
+    "fbhfs-patent",
+    "biophotonic-patent",
+    "pub-grivtsova-stress",
+    "pub-dream-synchronisation",
+    "neurable",
+    "paradromics",
+    "asrp-too-pnir-kazakhstan"
+   ],
+   "concepts": [
+    "EEG neurofeedback",
+    "Signal Acquisition layer",
+    "Dream Synchronization layer",
+    "AI Prediction layer",
+    "Kapustin Markers Algorithm",
+    "Arcanum12th AI model",
+    "multi-human neuro-synchronization",
+    "Phase-4 partner targets"
+   ],
+   "relations": [
+    {
+     "src": "asrp-drift",
+     "rel": "borrows alpha-rhythm stress method from",
+     "dst": "pub-grivtsova-stress",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:49",
+     "quote": "EEG monitoring + alpha-rhythm analysis via the Grivtsova non-pharmacological stress-correction method",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "borrows dream-sync method from",
+     "dst": "pub-dream-synchronisation",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:50",
+     "quote": "Banchenko's Mnemonic Dream Synchronization Method + Arcanum12th AI model",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "uses as AI Prediction layer",
+     "dst": "Kapustin Markers Algorithm",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:51",
+     "quote": "Kapustin Markers Algorithm / Arcanum12th — shared analytical layer",
+     "strength": "explicit"
+    },
+    {
+     "src": "inspira-x",
+     "rel": "module of (respiratory module)",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:117",
+     "quote": "Inspira-X — `[[inspira-x]] --module of--> ASRP.drift` (respiratory module / респираторный",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "claims to feed subsystem",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:122",
+     "quote": "Fractal HFS (FBHFS) — subsystem fed by drift",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "claims to feed subsystem",
+     "dst": "biophotonic-patent",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:123",
+     "quote": "Biophotonic — subsystem fed by drift",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "claims to feed subsystem",
+     "dst": "gfs",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:124",
+     "quote": "GFS (Global Forecasting System) — subsystem fed by drift; shares the Kapustin Markers layer",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "claims to feed subsystem",
+     "dst": "asrp-art",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:125",
+     "quote": "ASRP.art — subsystem fed by drift",
+     "strength": "explicit"
+    },
+    {
+     "src": "daat-crystal",
+     "rel": "AI interpretation layer",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:131",
+     "quote": "`[[daat-crystal]] --AI interpretation layer--> ASRP.drift`.",
+     "strength": "explicit"
+    },
+    {
+     "src": "pub-bci-neural-review",
+     "rel": "reviews (registry edge; PDF unread)",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:132",
+     "quote": "`[[pub-bci-neural-review]] --reviews--> ASRP.drift`.",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "targets as Phase-4 partner",
+     "dst": "neurable",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:133",
+     "quote": "Phase-4 partner targets (external) / партнёр-таргеты Phase-4 (внешние): **Neurable**",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "targets as Phase-4 partner",
+     "dst": "paradromics",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:135",
+     "quote": "(high-bandwidth BCI implant / high-bandwidth BCI-имплант)",
+     "strength": "implied"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "holds",
+     "dst": "drift-patent",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:146",
+     "quote": "**Patent KZ 413554** — ASRP.drift Neurointegration (deep resonant sync). Holder: ASRP ТОО",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "ASRP.drift (PlayOne) is described as the central neurointegration platform of the ASRP ecosystem.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:17"
+    },
+    {
+     "claim": "drift status, API, roadmap, code and demo are not published; EEG hardware models not published.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:98"
+    },
+    {
+     "claim": "drift owns exactly two primary documents: patent KZ 413554 and the 184-page BCI technical review.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:144"
+    },
+    {
+     "claim": "None of drift's three product layers is an independent corpus of the study.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:37"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md",
+   "title": "Patent KZ 413554 — ASRP.drift Neurointegration (card)",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Patent card: application KZ 413554, holder ASRP TOO PNIR; examination status unverified; Kazpatent cabinet renumbered the same application; claims text not read.",
+   "entities": [
+    "drift-patent",
+    "asrp-drift",
+    "asrp-too-pnir-kazakhstan",
+    "kazpatent"
+   ],
+   "concepts": [
+    "deep resonant synchronization",
+    "Advanced Synchro-Resonance Platform",
+    "renumbering"
+   ],
+   "relations": [
+    {
+     "src": "drift-patent",
+     "rel": "is IP anchor of",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:66",
+     "quote": "anchor of the central neurointegration platform; the platform's ecosystem role is synthesized",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "holds and licenses",
+     "dst": "drift-patent",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:22",
+     "quote": "ASRP ТОО ПНИР (BIN / БИН `240140033296`)",
+     "strength": "explicit"
+    },
+    {
+     "src": "kazpatent",
+     "rel": "assigned new working number to",
+     "dst": "drift-patent",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:28",
+     "quote": "The authenticated Kazpatent cabinet has since assigned a",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Formal and substantive examination status of KZ 413554 is not documented in the intake.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:41"
+    },
+    {
+     "claim": "Patent claim text and scope are not included; not to be paraphrased.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:55"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md",
+   "title": "BCI Technical Review — analysis card",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Bibliographic card for the 184-page BCI/neural-interfaces technical report (2025-10, no DOI); content summary deliberately unwritten because the PDF was not read.",
+   "entities": [
+    "pub-bci-neural-review",
+    "asrp-drift",
+    "denis-banchenko",
+    "valeria-ovseannicova",
+    "ivan-savelev"
+   ],
+   "concepts": [
+    "technical report",
+    "no DOI",
+    "ResearchGate reference-only"
+   ],
+   "relations": [
+    {
+     "src": "pub-bci-neural-review",
+     "rel": "reviews",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:51",
+     "quote": "`[[pub-bci-neural-review]] --reviews--> [[asrp-drift]]`. The review is one of drift's",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "co-author of",
+     "dst": "pub-bci-neural-review",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27",
+     "quote": "Denis Banchenko · Valeria Ovseannicova · Ivan Savelyev",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "co-author of",
+     "dst": "pub-bci-neural-review",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27",
+     "quote": "Denis Banchenko · Valeria Ovseannicova · Ivan Savelyev",
+     "strength": "explicit"
+    },
+    {
+     "src": "ivan-savelev",
+     "rel": "co-author of",
+     "dst": "pub-bci-neural-review",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27",
+     "quote": "Denis Banchenko · Valeria Ovseannicova · Ivan Savelyev",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "BCI review: Report No.1, 2025-10, 184 pages, 8.9 MB, no DOI, journal article in preparation.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:23"
+    },
+    {
+     "claim": "Section-by-section summary of the review is not written; requires reading the PDF.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:65"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md",
+   "title": "ASRP.drift — Ecosystem Relations",
+   "kind": "study",
+   "date": "2026-07",
+   "summary": "Adversarial re-check of drift's relations: Inspira-X cross-consistent only, Kapustin Markers three-way share one-sided, DAAT edge thin, 'feeds GFS' unconfirmed, PlayOne not a gaming brand.",
+   "entities": [
+    "asrp-drift",
+    "inspira-x",
+    "gfs",
+    "daat-crystal",
+    "pub-bci-neural-review",
+    "drift-patent",
+    "mykhailo-kapustin",
+    "pub-dream-synchronisation"
+   ],
+   "concepts": [
+    "cross-consistency vs independent confirmation",
+    "asymmetry of inclusion",
+    "Kapustin Markers Algorithm",
+    "graph-anchor inconsistency"
+   ],
+   "relations": [
+    {
+     "src": "inspira-x",
+     "rel": "module of (cross-consistent, not independently confirmed)",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:46",
+     "quote": "same product pages/team — so agreement across the two repos is **cross-consistency within",
+     "strength": "explicit"
+    },
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "author of",
+     "dst": "Kapustin Markers Algorithm",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:62",
+     "quote": "**Authorship is not contested** — all three hubs agree the",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "claims three-way shared layer with (uncorroborated)",
+     "dst": "gfs",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:85",
+     "quote": "Treat drift's three-way framing as **one-sided/uncorroborated** until the other",
+     "strength": "explicit"
+    },
+    {
+     "src": "daat-crystal",
+     "rel": "AI interpretation layer (no mechanism described)",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129",
+     "quote": "consistently stated, but there is **zero elaboration of the mechanism** on either side — no",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-drift",
+     "rel": "feeds (asserted one-directionally)",
+     "dst": "gfs",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:194",
+     "quote": "promotional/asserted only, one direction / только промо-утверждение,",
+     "strength": "explicit"
+    },
+    {
+     "src": "pub-bci-neural-review",
+     "rel": "flagship own document, content unread, of",
+     "dst": "asrp-drift",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:157",
+     "quote": "it is drift's **flagship own primary document** (one of only two), yet its actual content",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "GFS's own corpus mentions drift only once, in a shared patent-portfolio table row.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:185"
+    },
+    {
+     "claim": "'PlayOne' is only an alternate product name; no gaming or prediction-market framing exists in the corpus.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:226"
+    },
+    {
+     "claim": "Three repos use three different graph node ids for the Kapustin Markers layer.",
+     "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:88"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md",
+   "title": "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback",
+   "kind": "publication",
+   "date": "2026-04",
+   "summary": "Pilot observational pre/post study (N=77, 4 weeks) of breathing training with the Inspira-X dual-channel biofeedback pneumograph; reports improved SpO2, RR, HR, spirometry, QoL.",
+   "entities": [
+    "pub-inspira-x-validation",
+    "inspira-x",
+    "asrp-science",
+    "valeria-ovseannicova",
+    "denis-banchenko",
+    "ivan-savelev",
+    "mykhailo-kapustin"
+   ],
+   "concepts": [
+    "dual-channel pneumograph",
+    "diaphragmatic breathing",
+    "biofeedback",
+    "SpO2",
+    "FEV1",
+    "mMRC",
+    "QoL",
+    "pilot observational study"
+   ],
+   "relations": [
+    {
+     "src": "pub-inspira-x-validation",
+     "rel": "evaluates",
+     "dst": "inspira-x",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27",
+     "quote": "aimed at evaluating the functional effects of breathing training using the dual-channel biofeedback system Inspira-X",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "first author of",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3",
+     "quote": "**Authors:** Valeria Ovseannicova (0009-0005-5038-465X), Alexandr Ovseannicov (0009-0004-9842-2566), Galina Ovseannicova",
+     "strength": "explicit"
+    },
+    {
+     "src": "denis-banchenko",
+     "rel": "co-author of",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3",
+     "quote": "Denis Banchenko (0000-0002-1286-2981), Ivan Savelev (0000-0002-7863-1377), Mykhailo Kapustin (0009-0004-6680-7349)",
+     "strength": "explicit"
+    },
+    {
+     "src": "ivan-savelev",
+     "rel": "co-author of",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3",
+     "quote": "Denis Banchenko (0000-0002-1286-2981), Ivan Savelev (0000-0002-7863-1377), Mykhailo Kapustin (0009-0004-6680-7349)",
+     "strength": "explicit"
+    },
+    {
+     "src": "mykhailo-kapustin",
+     "rel": "co-author of",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3",
+     "quote": "Denis Banchenko (0000-0002-1286-2981), Ivan Savelev (0000-0002-7863-1377), Mykhailo Kapustin (0009-0004-6680-7349)",
+     "strength": "explicit"
+    },
+    {
+     "src": "Alexandr Ovseannicov",
+     "rel": "co-author of",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3",
+     "quote": "Alexandr Ovseannicov (0009-0004-9842-2566), Galina Ovseannicova (0009-0000-8555-427X)",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-science",
+     "rel": "published (Issue 1, Article 1)",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6",
+     "quote": "journal_name: 'ASRP Journal of Ontology & Complex Systems'",
+     "strength": "explicit"
+    },
+    {
+     "src": "pub-inspira-x-validation",
+     "rel": "compares Inspira-X mode against",
+     "dst": "Buteyko / VEDB breathing",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:115",
+     "quote": "| Buteyko / VEDB | +2.2 | –4.0 | –6.5 | +15.2 |",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Pilot observational study, recruitment outside clinical settings, total N=77 (44 adults, 28 elderly, 5 children).",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27"
+    },
+    {
+     "claim": "Training protocol: 4 weeks, 6-7 sessions per week of 10-20 minutes.",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:41"
+    },
+    {
+     "claim": "SpO2 rose 94.2 to 98.0 percent and respiratory rate fell 16.6 to 12.5 breaths/min over 4 weeks.",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:63"
+    },
+    {
+     "claim": "In 71% of patients with baseline dyspnea a clinically significant symptom reduction was recorded.",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:87"
+    },
+    {
+     "claim": "Paper asserts statistically significant positive impact, but reports no p-values or tests.",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:129"
+    },
+    {
+     "claim": "DOI 10.66082/asrp-2026-001 verified against Crossref 2026-07-19; title matches exactly.",
+     "evidence": "sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:29"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md",
+   "title": "Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications",
+   "kind": "publication",
+   "date": "2026-05",
+   "summary": "Theoretical article (abstract only in repo) treating reincarnation as a cognitive, biophysical, informational construct in five aspects plus legal-futurology section on CCAE; no empirical data.",
+   "entities": [
+    "asrp-science",
+    "denis-banchenko",
+    "valeria-ovseannicova",
+    "mykhailo-kapustin",
+    "kyryl-zmiienko",
+    "ivan-savelev",
+    "uap-reverse-engineering"
+   ],
+   "concepts": [
+    "CCAE",
+    "tukdam",
+    "Banchenko-Technology cycle",
+    "cognitome",
+    "hyperbolic topologies of interaction",
+    "UAP literature",
+    "neuro-rights"
+   ],
+   "relations": [
+    {
+     "src": "denis-banchenko",
+     "rel": "first author of",
+     "dst": "Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002)",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3",
+     "quote": "**Authors:** Denis Banchenko (0000-0002-1286-2981), Valeria Ovseannicova (0009-0005-5038-465X), Mykhailo Kapustin (0009-0004-6680-7349), Kyryl Zmiienko",
+     "strength": "explicit"
+    },
+    {
+     "src": "kyryl-zmiienko",
+     "rel": "co-author of",
+     "dst": "Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002)",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3",
+     "quote": "Kyryl Zmiienko (0009-0006-6346-8286), Ivan Savelev (0000-0002-7863-1377), Nikolai Khorev (0009-0004-0874-0086)",
+     "strength": "explicit"
+    },
+    {
+     "src": "ivan-savelev",
+     "rel": "co-author of",
+     "dst": "Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002)",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3",
+     "quote": "Ivan Savelev (0000-0002-7863-1377), Nikolai Khorev (0009-0004-0874-0086), Uladzislau Semiletau (0009-0004-1723-9226)",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-science",
+     "rel": "published",
+     "dst": "Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002)",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2",
+     "quote": "doi: '10.66082/asrp-2026-002'",
+     "strength": "explicit"
+    },
+    {
+     "src": "Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002)",
+     "rel": "invokes inter-brain circuit hypothesis of",
+     "dst": "pub-forecasting-banchenko-technology",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15",
+     "quote": "from the inter-brain distributed circuit (the Banchenko-Technology cycle)",
+     "strength": "implied"
+    },
+    {
+     "src": "Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002)",
+     "rel": "incorporates academic UAP literature relevant to",
+     "dst": "uap-reverse-engineering",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15",
+     "quote": "incorporates the academic UAP literature (Vallée, Mack, Pasulka, Ring, Greyson)",
+     "strength": "implied"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Fifth, multidimensional-ontological aspect is qualified by the authors as speculative, without direct empirical verification.",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15"
+    },
+    {
+     "claim": "Full body exists only as a 34-page Russian PDF; no English full text exists.",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:35"
+    },
+    {
+     "claim": "Issue number unresolved: PDF header says Issue No.2, live site shows Issue 1 Article 2.",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:9"
+    },
+    {
+     "claim": "Published 2026-05-17 with seven authors.",
+     "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:25"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md",
+   "title": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)",
+   "kind": "publication",
+   "date": "2026-06",
+   "summary": "Combined report on three FBHFS-exposure experiments (plasma clotting, yeast density, plants); authors call the signal preliminary, exploratory, not proof; disclose COI and missing ethics approval.",
+   "entities": [
+    "fbhfs-patent",
+    "hyperbolic-blood-plasma",
+    "hyperbolic-saccharomyces",
+    "hyperbolic-plants",
+    "hyperbolic-agricultural",
+    "channel-19-21-taxonomy",
+    "ecp-2026-04-04-session",
+    "osf",
+    "arcanum12th-education",
+    "asrp-science",
+    "asrp-too-pnir-kazakhstan",
+    "kazpatent",
+    "denis-banchenko",
+    "valeria-ovseannicova",
+    "mykhailo-kapustin",
+    "kyryl-zmiienko"
+   ],
+   "concepts": [
+    "chrono-regulation",
+    "hyperbolic field",
+    "CH17",
+    "CH19",
+    "CH21",
+    "blinded LLM vision analysis",
+    "DINOv2",
+    "Cellpose cyto2",
+    "pseudoreplication",
+    "percipient survey",
+    "label priming"
+   ],
+   "relations": [
+    {
+     "src": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "rel": "uses as exposure source",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:27",
+     "quote": "The exposure source in all three studies is the Fractal Biomedical Hyperbolic Field System (FBHFS)",
+     "strength": "explicit"
+    },
+    {
+     "src": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "rel": "reports results of",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:31",
+     "quote": "## 3. Aspect one. Blood plasma: coagulation as a readable tempo scale",
+     "strength": "explicit"
+    },
+    {
+     "src": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "rel": "reports results of",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:57",
+     "quote": "The second aspect is the fermentative growth of *Saccharomyces cerevisiae*",
+     "strength": "explicit"
+    },
+    {
+     "src": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "rel": "reports preliminary observations of",
+     "dst": "hyperbolic-plants",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:79",
+     "quote": "The third aspect remains predominantly observational.",
+     "strength": "explicit"
+    },
+    {
+     "src": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "rel": "tests directionality of",
+     "dst": "channel-19-21-taxonomy",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:19",
+     "quote": "**CH19:** a channel labelled by the developer as \"acceleration\"",
+     "strength": "explicit"
+    },
+    {
+     "src": "ecp-2026-04-04-session",
+     "rel": "is identifier of plasma dataset in",
+     "dst": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41",
+     "quote": "The final dataset (internal identifier ECP-2026-04-04) comprises 101 photographs",
+     "strength": "implied"
+    },
+    {
+     "src": "osf",
+     "rel": "hosts framework preregistration for",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153",
+     "quote": "Registration: osf.io/gwa9e. DOI: 10.17605/OSF.IO/GWA9E.",
+     "strength": "explicit"
+    },
+    {
+     "src": "osf",
+     "rel": "hosts non-public preregistration for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:155",
+     "quote": "OSF preregistration (osf.io/vxkum). Not publicly accessible at the time of report preparation (HTTP 401)",
+     "strength": "explicit"
+    },
+    {
+     "src": "arcanum12th-education",
+     "rel": "hosted yeast lab study cohort for",
+     "dst": "hyperbolic-saccharomyces",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67",
+     "quote": "(a laboratory study at arcanum12th.education, the April 2026 cohort)",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-too-pnir-kazakhstan",
+     "rel": "rights holder of",
+     "dst": "fbhfs-patent",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149",
+     "quote": "the rights holder being ASRP LLP (registered as ТОО ПИНР, BIN 240140033296)",
+     "strength": "explicit"
+    },
+    {
+     "src": "valeria-ovseannicova",
+     "rel": "single operator reproducing plasma effect in",
+     "dst": "hyperbolic-blood-plasma",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41",
+     "quote": "The effect was subsequently reproduced by a single operator (V. Ovseannicova)",
+     "strength": "explicit"
+    },
+    {
+     "src": "kyryl-zmiienko",
+     "rel": "co-author of",
+     "dst": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7",
+     "quote": "**Authors:** Denis Banchenko (0000-0002-1286-2981), Valeria Ovseannicova (0009-0005-5038-465X), Mykhailo Kapustin (0009-0004-6680-7349), Kyryl Zmiienko (0009-0006-6346-8286)",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-science",
+     "rel": "published as Issue No. 3",
+     "dst": "Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003)",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141",
+     "quote": "The present article appears in the journal *ASRP.science* as Issue No. 3.",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "Blinded Gemini 2.5 Flash picked CH19 as most coagulated in 57.9% (11/19), p=0.027; 7 donors.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49"
+    },
+    {
+     "claim": "After multiplicity correction the p=0.027 result does not retain significance; treated as exploratory.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53"
+    },
+    {
+     "claim": "Yeast: CH17 density +83% vs control and CH21 -21% in cycles 2-3; cycle 1 inverts the order.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:71"
+    },
+    {
+     "claim": "CH19 morphological hypothesis in yeast was not confirmed by the direct test.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:73"
+    },
+    {
+     "claim": "Plants: self-reported biomass kale about +34%, radish about -21% (n=3); planned RCT cells all empty.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:95"
+    },
+    {
+     "claim": "No ethics-committee approval, documented donor consent or biosafety protocol is on record for the plasma line.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:145"
+    },
+    {
+     "claim": "FBHFS application KZ 2025/1095.1 is under substantive examination; no patent granted; authors disclose conflict of interest.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149"
+    },
+    {
+     "claim": "Field physical parameters are proprietary and undisclosed; external reproduction from published data is precluded.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137"
+    },
+    {
+     "claim": "Percipient blind survey scored 6/10 (p about 0.38), not above chance.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111"
+    }
+   ]
+  },
+  {
+   "path": "sources/research-hub/journal/documents/documents/README.md",
+   "title": "ASRP.science Documents Index",
+   "kind": "other",
+   "date": "2026-07",
+   "summary": "Catalog of the journal mirror: three published DOI-bearing articles (001-003), two with full body, one abstract-only; seven DB draft rows skipped.",
+   "entities": [
+    "asrp-science",
+    "pub-inspira-x-validation"
+   ],
+   "concepts": [
+    "content mirror",
+    "Crossref verification",
+    "migration-skipped drafts"
+   ],
+   "relations": [
+    {
+     "src": "asrp-science",
+     "rel": "has published catalog of 3 DOI articles incl.",
+     "dst": "pub-inspira-x-validation",
+     "evidence": "sources/research-hub/journal/documents/documents/README.md:30",
+     "quote": "[Clinical Validation of the Inspira-X System](inspira-x/README.md) | `article` | `published`",
+     "strength": "explicit"
+    },
+    {
+     "src": "asrp-science",
+     "rel": "mirror mounted as submodule in",
+     "dst": "asrp.research-hub",
+     "evidence": "sources/research-hub/journal/documents/metadata.yaml:81",
+     "quote": "path: journal/documents",
+     "strength": "explicit"
+    }
+   ],
+   "claims": [
+    {
+     "claim": "The journal has exactly 3 active, published, DOI-bearing articles.",
+     "evidence": "sources/research-hub/journal/documents/documents/README.md:21"
+    },
+    {
+     "claim": "7 of 9 source-DB rows are placeholder drafts without DOI and were not migrated.",
+     "evidence": "sources/research-hub/journal/documents/migration-skipped.md:5"
+    },
+    {
+     "claim": "Article 003 was inserted directly into the production DB on 2026-07-19, not via the author panel.",
+     "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:63"
+    },
+    {
+     "claim": "The mirror is not an independent verification of the articles' scientific claims.",
+     "evidence": "sources/research-hub/journal/documents/README.md:208"
+    }
+   ]
+  }
+ ],
+ "new_entity_candidates": [
+  {
+   "name": "Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications (DOI 10.66082/asrp-2026-002)",
+   "type": "publication",
+   "why": "Published journal article with Crossref DOI, 7 authors; memory registry lists it without an entity page.",
+   "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2",
+   "mentions": 6
+  },
+  {
+   "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (DOI 10.66082/asrp-2026-003)",
+   "type": "publication",
+   "why": "Third journal article, unknown to memory; the only published write-up of the hyperbolic plasma/yeast/plant studies, with stated limitations.",
+   "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2",
+   "mentions": 8
+  },
+  {
+   "name": "Kapustin Markers Algorithm",
+   "type": "tooling-class",
+   "why": "Named AI Prediction layer of drift, said to be shared with GFS and dream research; three repos use different node ids.",
+   "evidence": "sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:60",
+   "mentions": 12
+  },
+  {
+   "name": "Nikolai Khorev",
+   "type": "person·external",
+   "why": "Publicly credited co-author of the Reincarnation article (ORCID listed).",
+   "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3",
+   "mentions": 2
+  },
+  {
+   "name": "Uladzislau Semiletau",
+   "type": "person·external",
+   "why": "Publicly credited co-author of the Reincarnation article (ORCID listed).",
+   "evidence": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3",
+   "mentions": 2
+  },
+  {
+   "name": "Galina Ovseannicova",
+   "type": "person·external",
+   "why": "Publicly credited co-author of the Inspira-X validation article (ORCID listed).",
+   "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3",
+   "mentions": 2
+  },
+  {
+   "name": "Alexandr Ovseannicov",
+   "type": "person·external",
+   "why": "Co-author of the Inspira-X article; may be the existing entity alexander-ovsyannikov under another transliteration — identity not established.",
+   "evidence": "sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3",
+   "mentions": 2
+  },
+  {
+   "name": "OSF preregistration osf.io/gwa9e (Chrono-Regulatory and Biochronal Therapeutics framework)",
+   "type": "publication",
+   "why": "Framework preregistration (2026-01-25, DOI 10.17605/OSF.IO/GWA9E) cited as covering the blood-plasma line.",
+   "evidence": "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153",
+   "mentions": 3
+  }
+ ],
+ "cross_document_patterns": [
+  "The Inspira-X study hub says the paper's sample size and results are unavailable, while the journal mirror in the same research-hub holds the full text (N=77, 4 weeks, pre/post).",
+  "Every ecosystem edge of drift and Inspira-X (module-of, DAAT bundle, feeds GFS) traces to product pages via one authoring pipeline; both hubs self-label them architectural or promotional with no data-flow.",
+  "All three journal articles are authored by the ASRP founder team (Banchenko, Ovseannicova, Kapustin in all three) and published under ASRP's own Crossref prefix 10.66082.",
+  "Patent items across all three corpora are applications, not grants: 0914.1 outside the Kazpatent cabinet, 413554 renumbered with status unverified, 1095.1 under substantive examination.",
+  "Article 003 is the only document that states ethics gaps, conflict of interest and multiplicity limits; article 001 makes stronger efficacy claims with no statistics, ethics or COI section.",
+  "drift and Inspira-X hubs both report no code, demo, API or hardware specs; no document in these corpora evidences a working prototype of drift."
+ ],
+ "gaps_or_conflicts": [
+  "Paper title and authorship differ: study hub says 'Methodology for Correcting Breathing Patterns via Biofeedback', co-author Banchenko; journal gives longer title and six authors led by Ovseannicova.",
+  "Hub claims the paper validates the DAAT Crystal respiratory biosensor; the article text never mentions DAAT Crystal, ECG, AI analysis or 22 methodologies.",
+  "Article 001 header date 'Sept. 13, 2025' conflicts with DOI year 2026 and DB publication date 2026-04-11.",
+  "Article 001 percent changes in Tables 2-3 do not match their Pre/Post values (e.g. QoL 58.7 to 74.9 stated as 19.11%); 'more than 25%' RR drop vs table -24.70.",
+  "drift hub records 'BCI review reviews ASRP.drift' while admitting the PDF is unread; memory's lineage notes the PDF text does not mention drift.",
+  "Memory overview lists drift stage as 'Development'; the drift repo states only that status/API/roadmap/code/demo are not published.",
+  "Journal name varies: 'ASRP Journal of Ontology & Complex Systems' (001/002 metadata), 'ASRP.science' (003), 'ASRP Science' (study hubs); 'peer-reviewed' label has no supporting process evidence in repo.",
+  "Article 002 issue numbering unresolved (PDF 'Issue No.2' vs site 'Issue 1 Article 2'); RU abstract lacks the sixth-section paragraph present in EN.",
+  "Memory files do not know DOI 10.66082/asrp-2026-003 and mark texts of 001/002 as locally unavailable, though the journal submodule now contains them.",
+  "Article 003 Figure 1 shows a 'Groq' blinded detector at 33.3% that the running text never mentions.",
+  "drift metadata says visibility public while repo is private; exam_status TO VERIFY while patent card says examination ongoing after renumbering."
+ ]
+}

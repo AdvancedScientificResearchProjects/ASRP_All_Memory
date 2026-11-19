@@ -30,8 +30,15 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела](../patents/body-food.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 17; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[uspto-copyright-office]] → *registered copyright for* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:32`
+- [[body-food-patent]] → *is identified only by copyright number* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:29`
+- [[body-food-system]] → *is described as* → personalized nutrition based on genetic code analysis — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:51`
+- [[body-food-patent]] → *labels copyright registration as patent number* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/ISSUE_1_DOCUMENTATION.md:15`
+- [[body-food-system]] → *is not supported as concept of* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md:54`
 - [[body-food-system]] → *registered as* → [[body-food-patent]] — `sources/ecosystem-map/README.md:140`
 - [[body-food-patent]] → *covers* → [[body-food-system]] — `sources/website-content/tech/pages/patents/content.en.md:16`
 - Course: extrasensory → *takes into account individual characteristics within* → [[body-food-system]] — `sources/website-content/arcanum12th/catalog/extrasensory/card.en.md:1`
@@ -41,9 +48,8 @@ updated: 2026-07-11
 - [[body-food-system]] → *target users* → individuals, catering venues, producers-suppliers, research institutes/genetic labs — `sources/commerce-hub/documents/body-food-system/README.md:11`
 - [[body-food-system]] → *monetised by* → subscription — `sources/commerce-hub/documents/body-food-system/README.md:11`
 - [[arcanum12th-education]] → *personalises programs with data also used by* → [[body-food-system]] — `sources/website-content/arcanum12th/pages/about/content.en.md:59`
-- Advanced Scientific Research Projects ltd → *developed concept in 2018* → [[body-food-system]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
+- [[asrp-uk-entity]] → *developed concept in 2018* → [[body-food-system]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
 - Advanced Scientific Research Projects (international holding) → *originated concept* → [[body-food-system]] — `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:24`
-- [[body-food-system]] → *registered in* → [[body-food-patent]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
