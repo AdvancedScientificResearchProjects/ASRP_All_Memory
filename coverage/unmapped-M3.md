@@ -45,3 +45,6 @@
 
 Note: repos `woolf`, `osnova`, `osnova-contract-docs`, `Neiry_BCI` were mapped to woolf-university, osnova-gmbh, neiry (v1 left entity empty); capsule-public-v1.3.0 and Neuro_Play_SDK stay unmapped.
 - glossary.md:72 - cross-reference row (Mental Object / QRL / DAAT stack) — pointers only, each term has its own definition fact.
+
+## Out of scope (ADR-0005 D5)
+- `hyperbolic-dispersion-cancer` (v1 entity, oncology) — removed from the v2 brain 2026-11-20; v1 page stays in archive/v1/maps/entities/.

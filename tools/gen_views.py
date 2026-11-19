@@ -74,7 +74,13 @@ def main():
                 lines.append(f"| `{e['id']}` | {esc(link(e, ru))} | {len(by_e.get(e['id'], []))} | {e.get('status', '')} |")
         write(out / "catalog.md", "\n".join(lines) + "\n")
         # timeline
-        dated = [x for x in facts if re.match(r"\d{4}", str(x.get("as_of") or ""))]
+        def is_event(x):
+            d = str(x.get("as_of") or "")
+            if not re.match(r"\d{4}", d):
+                return False
+            # snapshot dates (as_of = when we looked, not when it happened) are not events
+            return not (d >= "2026-11-19" and d[:10] not in str(x.get("claim", "")) and d[:7] not in str(x.get("claim", "")))
+        dated = [x for x in facts if is_event(x)]
         dated.sort(key=lambda x: str(x["as_of"]))
         lines = [f"# {T('Timeline', 'Хронология')} ({len(dated)} {T('dated facts', 'датированных фактов')})\n"]
         year = None
@@ -102,7 +108,8 @@ def main():
         for x in facts:
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
-                lines.append(f"- {link(e, ru)} — {esc(x.get('claim'))} `{x['id']}` ⟵ `{esc(x.get('source'))}`")
+                txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
+                lines.append(f"- {link(e, ru)} — {esc(txt)} `{x['id']}` ⟵ `{esc(x.get('source'))}`")
         write(out / "open-questions.md", "\n".join(lines) + "\n")
         # briefs
         for role, (en, r, kinds_ok) in ROLES.items():

@@ -34,29 +34,29 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — Banchenko-Market was published in the Moscow Economic Journal in August 2023. `pub-banchenko-market.published-2023-08`
 - **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — DOI 10.33425/2690-8077.1119. `pub-forecasting-banchenko-technology.doi`
 - **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119). `pub-forecasting-banchenko-technology.published-2024`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — GFS's product plane has been unreachable since 2026-08-06: only billing/admin routes exist and no forecast route. `global-forecasting-system.s-gfs-1`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Kapusta is a points balance, not an accuracy credit; GFS's real money-handling code is a Polymarket betting module. `global-forecasting-system.s-gfs-2`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The only empirical test behind GFS is a 10-row regression with no significant results. `global-forecasting-system.s-gfs-3`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS hackathon win, LLP patent holding, live API and biosensor input are not supported by the cited evidence. ⚠️ `global-forecasting-system.s-gfs-4`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS 'pass' count has no consistent meaning; do not cite a pass number. ⚠️ `global-forecasting-system.s-gfs-5`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead. ⚠️ `global-forecasting-system.s-gfs-6`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — GFS request lifecycle, billing and forecast-requests are specified but not built; owner decisions D1-D8 are pending. ⚠️ `global-forecasting-system.s-gfs-7`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis. ⚠️ `global-forecasting-system.openapi-2026-08-11`
 - **Grivtsova stress diagnostics & management** — Journal DOI 10.58372/2835-6276.1206. `pub-grivtsova-stress.doi`
 - **Grivtsova stress diagnostics & management** — The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). `pub-grivtsova-stress.published-2024`
-- **Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014** — External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. `ref-hameroff-penrose-2014-orch-or.doi`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback** — Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. ⚠️ `pub-inspira-x-validation.doi`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback** — ResearchGate id 404163473. `pub-inspira-x-validation.rg-id`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback** — The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. `pub-inspira-x-validation.c18-design`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback** — Several percentages in the Inspira-X article do not match its own tables. ⚠️ `pub-inspira-x-validation.c18-percent`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback** — The Inspira-X validation article is dated 13 Sept 2025 in its header; the journal record was created on 11 April 2026. ⚠️ `pub-inspira-x-validation.journal-record-2026-04-11`
+- **Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…** — External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. `ref-hameroff-penrose-2014-orch-or.doi`
+- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. ⚠️ `pub-inspira-x-validation.doi`
+- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — ResearchGate id 404163473. `pub-inspira-x-validation.rg-id`
+- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. `pub-inspira-x-validation.c18-design`
+- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — Several percentages in the Inspira-X article do not match its own tables. ⚠️ `pub-inspira-x-validation.c18-percent`
+- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X validation article is dated 13 Sept 2025 in its header; the journal record was created on 11 April 2026. ⚠️ `pub-inspira-x-validation.journal-record-2026-04-11`
 - **LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000** — External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. `ref-laberge-2000-lucid-dreaming.doi`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — DOI 10.15761/JBN.1000134. `pub-lucid-dreaming-induction.doi`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — Publication year 2022 or 2023 is unresolved. ⚠️ `pub-lucid-dreaming-induction.date-2023-vs-2022`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023). ⚠️ `pub-lucid-dreaming-induction.published-2023`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — GFS's product plane has been unreachable since 2026-08-06: only billing/admin routes exist and no forecast route. `global-forecasting-system.s-gfs-1`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Kapusta is a points balance, not an accuracy credit; GFS's real money-handling code is a Polymarket betting module. `global-forecasting-system.s-gfs-2`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The only empirical test behind GFS is a 10-row regression with no significant results. `global-forecasting-system.s-gfs-3`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS hackathon win, LLP patent holding, live API and biosensor input are not supported by the cited evidence. ⚠️ `global-forecasting-system.s-gfs-4`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS 'pass' count has no consistent meaning; do not cite a pass number. ⚠️ `global-forecasting-system.s-gfs-5`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead. ⚠️ `global-forecasting-system.s-gfs-6`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — GFS request lifecycle, billing and forecast-requests are specified but not built; owner decisions D1-D8 are pending. ⚠️ `global-forecasting-system.s-gfs-7`
-- **Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis. ⚠️ `global-forecasting-system.openapi-2026-08-11`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — Journal DOI 10.33140/JIBF.03.01.03. `pub-gms-gfs-whitepaper.doi`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). `pub-gms-gfs-whitepaper.published-2025-01`
-- **Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008** — External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. `ref-tononi-2008-iit.doi`
+- **Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…** — External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. `ref-tononi-2008-iit.doi`
 - **Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009** — External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. `ref-voss-2009-lucid-dreaming.doi`
 
 ## consciousness
@@ -115,9 +115,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Arcanum12th_BOT** — The Arcanum12th bot code was last updated on 7 Nov 2026; deployment and user numbers are not confirmed. ⚠️ `arcanum12th-bot.last-commit-2026-11-07`
 - **Arcanum12th_BOT** — The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). ⚠️ `arcanum12th-bot.origin-2023-media`
 - **Arcanum12th_BOT** — ASRP media articles on the dream research lead readers to the Arcanum12th bot. `arcanum12th-bot.media-chain`
-- **Course dossier — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)** — The lucid-dreams course draws on the 2020 school lectures and the 2023 media articles. ⚠️ `lucid-dreams.lineage-sources`
 - **Udemy instructor profile denis-banchenko** — Banchenko has two courses on Udemy (self-reported figures). ⚠️ `udemy-denis-banchenko.profile`
 - **Web development basics course (description only)** — A web-development course description exists; it is not documented as launched. ⚠️ `web-development-course.description-exists`
+- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The lucid-dreams course draws on the 2020 school lectures and the 2023 media articles. ⚠️ `lucid-dreams.lineage-sources`
 
 ## hyperbolic-field
 
@@ -192,6 +192,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic Field Emitter Programs** — The emitter programs are filed under a symbolic naming scheme (tarot paths of the Tree of Sephirot); it is a filing scheme, not a physical description. ⚠️ `hyperbolic-emitter-programs.tree-naming`
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Plants Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-plants.osf-prereg-jgt3h`
+- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The hyperbolic-platform repo is a synthesis; it holds no raw data or own publications. `hyperbolic-platform.s-plt-1`
+- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The plasma effect, Cortical Labs talks and Stanford photos are single-source and externally unverified. ⚠️ `hyperbolic-platform.s-plt-2`
+- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The yeast +83% is a preliminary cell-count result in cycles 2-3, not a confirmed effect. ⚠️ `hyperbolic-platform.s-plt-3`
+- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The three-dimensional-time DOI is not verified and the desynchronisation hypothesis has a single internal source. ⚠️ `hyperbolic-platform.s-plt-4`
+- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The scope of KZ 2025/1095.1 over four applications is a repo statement not checked against the register. ⚠️ `hyperbolic-platform.s-plt-5`
+- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — DOI checks, patent stage, OSF registrations for plants/caviar and independent replication are all still open. ⚠️ `hyperbolic-platform.s-plt-6`
 - **Hyperbolic field (H-field) theory** — The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated. ⚠️ `hyperbolic-field-theory.definition`
 - **Hyperbolic field (H-field) theory** — ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper. ⚠️ `hyperbolic-field-theory.first-appearance-asrp-text`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative results and makes no separate IP claim. `hyperbolic-agricultural.c21-no-results`
@@ -266,12 +272,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a specification for a time-deviation sensor array, not a biological sensor. ⚠️ `qtdsa.definition`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase. `qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa`
 - **Quantum Resistant Ledger (QRL)** — QRL is a planned ledger concept; ASRP has not implemented it. ⚠️ `quantum-resistant-ledger.definition`
-- **Study dossier — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The hyperbolic-platform repo is a synthesis; it holds no raw data or own publications. `hyperbolic-platform.s-plt-1`
-- **Study dossier — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The plasma effect, Cortical Labs talks and Stanford photos are single-source and externally unverified. ⚠️ `hyperbolic-platform.s-plt-2`
-- **Study dossier — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The yeast +83% is a preliminary cell-count result in cycles 2-3, not a confirmed effect. ⚠️ `hyperbolic-platform.s-plt-3`
-- **Study dossier — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The three-dimensional-time DOI is not verified and the desynchronisation hypothesis has a single internal source. ⚠️ `hyperbolic-platform.s-plt-4`
-- **Study dossier — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The scope of KZ 2025/1095.1 over four applications is a repo statement not checked against the register. ⚠️ `hyperbolic-platform.s-plt-5`
-- **Study dossier — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — DOI checks, patent stage, OSF registrations for plants/caviar and independent replication are all still open. ⚠️ `hyperbolic-platform.s-plt-6`
 - **Three-Dimensional Time framework** — External reference: Kletetschka 2025, DOI 10.1142/S2424942425500045. `three-dimensional-time.kletetschka-doi`
 - **Three-Dimensional Time framework** — Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result. `three-dimensional-time.definition`
 - **UAP_Reverse_Engineering_Study** — The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken. `uap-reverse-engineering.s-uap-1`

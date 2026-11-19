@@ -1395,3 +1395,299 @@
   to: era-2026-studies
   source: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:9
   status: proven
+- from: big-pharma-functional-foods-cluster
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+- from: bioreactor-algae-cluster
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+- from: business-ip
+  type: part_of
+  to: asrp
+  source: directions/business-ip.md
+  status: proven
+  origin: v2:orphan-link
+- from: consciousness-dreams
+  type: part_of
+  to: asrp
+  source: directions/consciousness-dreams.md
+  status: proven
+  origin: v2:orphan-link
+- from: content-to-platform
+  type: part_of
+  to: school-media-journal
+  source: flows/content-to-platform.md
+  status: proven
+  origin: v2:orphan-link
+- from: cultured-meat-cluster
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+- from: era-2017-founding
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+  note: era of the company
+- from: era-2020-school
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+  note: era of the company
+- from: era-2023-dream-publications
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+  note: era of the company
+- from: era-2024-kz
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+  note: era of the company
+- from: era-2025-patents
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+  note: era of the company
+- from: era-2026-studies
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+  note: era of the company
+- from: flow-money
+  type: part_of
+  to: asrp
+  source: flows/money.md
+  status: proven
+  origin: v2:orphan-link
+- from: hyperbolic-field
+  type: part_of
+  to: asrp
+  source: directions/hyperbolic-field.md
+  status: proven
+  origin: v2:orphan-link
+- from: media-to-journal
+  type: part_of
+  to: school-media-journal
+  source: flows/media-to-journal.md
+  status: proven
+  origin: v2:orphan-link
+- from: media-to-school-to-journal
+  type: part_of
+  to: school-media-journal
+  source: flows/media-to-school-to-journal.md
+  status: proven
+  origin: v2:orphan-link
+- from: research-to-journal
+  type: part_of
+  to: school-media-journal
+  source: flows/research-to-journal.md
+  status: proven
+  origin: v2:orphan-link
+- from: research-to-patents-to-grants
+  type: part_of
+  to: school-media-journal
+  source: flows/research-to-patents-to-grants.md
+  status: proven
+  origin: v2:orphan-link
+- from: school-media-journal
+  type: part_of
+  to: asrp
+  source: directions/school-media-journal.md
+  status: proven
+  origin: v2:orphan-link
+- from: school-to-research-participants
+  type: part_of
+  to: school-media-journal
+  source: flows/school-to-research-participants.md
+  status: proven
+  origin: v2:orphan-link
+- from: seeds-agri-inputs-cluster
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+- from: sports-nutrition-cluster
+  type: part_of
+  to: asrp
+  source: company.md
+  status: proven
+  origin: v2:orphan-link
+- from: uap-media-to-study
+  type: part_of
+  to: school-media-journal
+  source: flows/uap-media-to-study.md
+  status: proven
+  origin: v2:orphan-link
+- from: facebook-asrp-tech
+  type: promotes
+  to: asrp-tech
+  source: v1:maps/entities/facebook-asrp-tech.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: instagram-asrp-media
+  type: promotes
+  to: asrp-media
+  source: v1:maps/entities/instagram-asrp-media.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: linkedin-asrp-llc
+  type: promotes
+  to: asrp-llc-florida
+  source: v1:maps/entities/linkedin-asrp-llc.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: linkedin-group-asrp-art
+  type: promotes
+  to: asrp-art
+  source: v1:maps/entities/linkedin-group-asrp-art.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: linkedin-group-asrp-science
+  type: promotes
+  to: asrp-science
+  source: v1:maps/entities/linkedin-group-asrp-science.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: medium-lorddenisbanchenko
+  type: part_of
+  to: denis-banchenko
+  source: v1:materials/channels.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: telegram-asrpmedia
+  type: promotes
+  to: asrp-media
+  source: v1:materials/channels.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: telegram-asrptech
+  type: promotes
+  to: asrp-tech
+  source: v1:maps/entities/telegram-asrptech.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: tiktok-arcanum12th
+  type: promotes
+  to: arcanum12th-education
+  source: v1:maps/entities/tiktok-arcanum12th.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: tiktok-asrp-art
+  type: promotes
+  to: asrp-art
+  source: v1:maps/entities/tiktok-asrp-art.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: tiktok-asrp-media
+  type: promotes
+  to: asrp-media
+  source: v1:maps/entities/tiktok-asrp-media.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: tiktok-asrp-science
+  type: promotes
+  to: asrp-science
+  source: v1:maps/entities/tiktok-asrp-science.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: tiktok-asrp-tech
+  type: promotes
+  to: asrp-tech
+  source: v1:maps/entities/tiktok-asrp-tech.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: tiktok-ovseannikova
+  type: part_of
+  to: valeria-ovseannicova
+  source: v1:maps/entities/tiktok-ovseannikova.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: udemy-denis-banchenko
+  type: part_of
+  to: denis-banchenko
+  source: v1:materials/channels.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: x-asrptech
+  type: promotes
+  to: asrp-tech
+  source: v1:maps/entities/x-asrptech.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: youtube-arcanum12th
+  type: promotes
+  to: arcanum12th-education
+  source: v1:maps/entities/youtube-arcanum12th.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: youtube-asrpart
+  type: promotes
+  to: asrp-art
+  source: v1:maps/entities/youtube-asrpart.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: youtube-asrpmedia
+  type: promotes
+  to: asrp-media
+  source: v1:maps/entities/youtube-asrpmedia.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: youtube-asrptech
+  type: promotes
+  to: asrp-tech
+  source: v1:maps/entities/youtube-asrptech.md
+  status: proven
+  origin: v2:orphan-link
+  note: channel of
+- from: qtdsa
+  type: part_of
+  to: consciousness-dreams
+  source: projects/qtdsa.md
+  status: stated
+  origin: v2:orphan-link
+- from: prp-happiness-formula-course
+  type: part_of
+  to: arcanum12th-education
+  source: projects/prp-happiness-formula-course.md
+  status: stated
+  origin: v2:orphan-link

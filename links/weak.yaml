@@ -1509,7 +1509,7 @@
   found_by: script:weave
   found_at: '2026-11-20'
 - from: finsler-geometry
-  to: school
+  to: arcanum12th-education
   kind: co-mention
   weight: 0.488
   confidence: medium
@@ -5051,7 +5051,7 @@
   found_by: script:weave
   found_at: '2026-11-20'
 - from: embedded-systems
-  to: school
+  to: arcanum12th-education
   kind: co-mention
   weight: 0.393
   confidence: medium
@@ -5661,7 +5661,7 @@
   found_by: script:weave
   found_at: '2026-11-20'
 - from: bob-lazar
-  to: school
+  to: arcanum12th-education
   kind: shared-person
   weight: 0.348
   confidence: medium
@@ -5776,7 +5776,7 @@
   found_by: script:weave
   found_at: '2026-11-20'
 - from: communication-protocols
-  to: school
+  to: arcanum12th-education
   kind: co-mention
   weight: 0.323
   confidence: medium
@@ -5845,7 +5845,7 @@
   - sources/research-hub/studies/gms/README.ru.md:72
   found_by: script:weave
   found_at: '2026-11-20'
-- from: school
+- from: arcanum12th-education
   to: three-dimensional-time
   kind: co-mention
   weight: 0.314
@@ -5914,7 +5914,7 @@
   found_by: script:weave
   found_at: '2026-11-20'
 - from: jinr-dubna
-  to: school
+  to: arcanum12th-education
   kind: co-mention
   weight: 0.295
   confidence: medium
@@ -5937,7 +5937,7 @@
   found_by: script:weave
   found_at: '2026-11-20'
 - from: boeing
-  to: school
+  to: arcanum12th-education
   kind: co-mention
   weight: 0.267
   confidence: low
@@ -5948,7 +5948,7 @@
   found_by: script:weave
   found_at: '2026-11-20'
 - from: body-building
-  to: school
+  to: arcanum12th-education
   kind: co-mention
   weight: 0.267
   confidence: low

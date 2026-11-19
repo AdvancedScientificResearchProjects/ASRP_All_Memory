@@ -2,7 +2,7 @@
 """verify-freshness.py — M2-seed: read-only freshness verifier для канона asrp.memory.
 
 Реализует verifier-feasibility matrix (investigations/2026-07-14-research-backlog §10.2).
-Извлекает внешние ID из materials/*.md, проверяет машинно-верифицируемые против ЖИВЫХ
+Извлекает внешние ID из views/identifiers.md, проверяет машинно-верифицируемые против ЖИВЫХ
 реестров и репортит ALIVE / DEAD / UNVERIFIABLE-OFFLINE. Это ловит «тихую смерть» DOI
 (как trbq5) и протухание, без ручной сверки.
 
@@ -13,9 +13,9 @@
 User-Agent. Тир ⚠️ interactive-only (Sunbiz/Kazpatent/BIN) НЕ дёргается по сети — помечается offline.
 
 Usage:
-  python3 scripts/verify-freshness.py                  # проверить views/identifiers.md (генерируется tools/gen_views.py)
-  python3 scripts/verify-freshness.py --file <path>    # иной файл
-  python3 scripts/verify-freshness.py --offline        # только классификация, без сети (dry-run)
+  python3 tools/verify-freshness.py                  # проверить views/identifiers.md (генерируется tools/gen_views.py)
+  python3 tools/verify-freshness.py --file <path>    # иной файл
+  python3 tools/verify-freshness.py --offline        # только классификация, без сети (dry-run)
 Exit code: 0 если нет DEAD; 1 если найден хоть один DEAD (CI-совместимо).
 """
 from __future__ import annotations

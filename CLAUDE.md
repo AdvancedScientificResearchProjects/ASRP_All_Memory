@@ -9,7 +9,7 @@
 2. Вопрос «о целом» → `company.md` → `directions/<...>.md`; или `python3 tools/recall.py "<вопрос>"`.
 3. Номера/даты/статусы → `facts/<id>.yaml` (статус proven/stated/open/refuted + источник path:line).
 4. Нужен первоисточник → `sources/<x>` (пустая папка: `git submodule update --init --checkout --depth 1 sources/<x>`,
-   флаг `--checkout` обязателен) или `ext/<repo>` = GitHub-репо организации.
+   флаг `--checkout` обязателен) или `ext/<repo>` — это не папка в репо, а GitHub-репо организации (читать через `gh` или клон).
 5. `archive/` — старая память v1 (снимок, не канон); `REDIRECTS.md` — куда переехал старый путь.
 
 ## Правила (Conflict Rule)
