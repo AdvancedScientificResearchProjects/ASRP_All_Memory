@@ -25,16 +25,17 @@ updated: 2026-11-19
 - **Banchenko-Market** — глобальный рынок осознанных сновидений и трансцендентальных состояний
   сознания. См. публикацию #7 [[pub-banchenko-market]] (`10.55186/2413046X_2023_8_8_414`), Medium @lorddenisbanchenko.
 - **Mental Object** — устойчивый нейронный паттерн, извлечённый из состояния сознания,
-  классифицированный AI и токенизированный на quantum-resistant ledger (QRL). Субстрат ASRP.exchange / stock.asrp.* ([[asrp-exchange]], [[stock-asrp]]).
+  классифицированный AI и токенизированный на quantum-resistant ledger (QRL). Субстрат ASRP.exchange / stock.asrp.* ([[asrp-exchange]], [[stock-asrp]]). **[дизайн]** — в коде не реализовано (claims-ledger C14).
 - **Neurointerface** (намеренно НЕ «BCI») — перенос состояний сознания между биологическими субъектами.
 - **GMS — Global Mental System** ([[gms]]) — синхронизация когнитивных процессов; аналитический мета-кластер
   экономики сознания (входные данные: сны + биосенсоры из arcanum12th).
 - **GFS — Global Forecasting System** ([[gfs]]; ⚠️ офиц. US-Copyright title = «Fore**sight**», не «Forecasting» — TXu002114560) — анализ снов + биосенсорных данных → прогнозы (B2G/B2B);
-  US Copyright TXu002114560 (2018), Kazpatent KZ 2025/1096.1 [[gfs-patent]], публикация #3 [[pub-gms-gfs-whitepaper]]. Рейтинг-субстрат — Kapusta.money ([[kapusta-money]]).
+  US Copyright TXu002114560 (2018), заявка Kazpatent KZ 2025/1096.1 [[gfs-patent]] (в ответе ведомству 2026-04-04 название унифицировано: «Global Foresight (Forecasting) System»), публикация #3 [[pub-gms-gfs-whitepaper]]. Рейтинг-субстрат — Kapusta.money ([[kapusta-money]]) — [дизайн]; биосенсорный вход и прогнозные маршруты API — C9/C10.
 - **HFAS — Hyperbolic Field Agricultural Systems** — неинвазивная, неионизирующая полевая обработка
-  биоматериала; продуктизация патента [[fbhfs-patent]] (KZ 2025/1095.1), переприменяется по вертикалям
+  биоматериала; продуктизация заявки [[fbhfs-patent]] (KZ 2025/1095.1 — заявка, не выданный патент), переприменяется по вертикалям
   (агро → косметология). Коммерческая модель (базовый сбор + переменное вознаграждение за Δ-результат) и
-  реальные draft-сделки — в [[commerce]] (`sensitivity: internal`). Первый product-brand поверх FBHFS.
+  реальные draft-сделки — в [[commerce]] (`sensitivity: internal`). Первый product-brand поверх FBHFS. ⚠️ Study-репо агро-исследования
+  HFAS не упоминает и количественных результатов RCT не имеет (claims-ledger C21).
 - **Temporal Desynchronization** — центральная патогенная гипотеза hyperbolic-платформы: рак = десинхронизация
   кинетики биопроцессов (НЕ классическое мутагенное повреждение), терапия = ре-синхронизация. См.
   [[temporal-desynchronization]] (одиночный внутр. источник, confidence medium).
@@ -42,8 +43,21 @@ updated: 2026-11-19
   (Kletetschka, World Scientific 2025, DOI `10.1142/S2424942425500045` ✅ Crossref) — НЕ работа ASRP. См. [[three-dimensional-time]].
 - **Channel Taxonomy (H-field 17/19/21)** — таксономия каналов гиперболического поля (17/19/21 + ch14 «мутагенный»);
   применяется в blood-plasma, биннится в agri-RCT (direct/water/crystal/combined). См. [[channel-19-21-taxonomy]].
+  ⚠️ 2026-11-19: набор каналов в репо разный — плазма 0/19/21; дрожжи 0/17/19/21 (+17+19); агро 17/19/21 без раскрытия смысла, 14 =
+  «мутагенный»; в emitter-programs каналы — «пути Древа сефирот», 21 зарезервирован без аудио. В статье `10.66082/asrp-2026-003`
+  каналы — «software identifiers», не физические параметры; параметры поля не раскрыты. Подробно — `maps/clusters/rnd.md` § Theory-anchors.
 - **QRL — Quantum-Resistant Ledger** — квантово-устойчивый реестр; расчётный субстрат **Mental Object** (см. выше) /
   Kapusta.money / ASRP.exchange. Основа объективизации SPR-сертифицированных состояний. См. [[quantum-resistant-ledger]].
+  **[дизайн]**: ничего из этого в коде не реализовано (C14); что Kapusta.money работает на QRL, не утверждает ни один источник
+  (`sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198`; C25).
+- **SPR — Sensing Platform of Reactions** — слово сайта / ecosystem-map для метода ASRP.art ([[spr-sensing-platform]], [[asrp-art]]). В study-репо
+  axionetic-art аббревиатуры нет (0 вхождений); название заявки расшифровано как «Axionetic Sensing Reactions Platform in Art» (C17).
+- **ECP-2026-04-04** — метка ECP-сессии 2026-04-04 по UAP-артефакту UAP-FRAG-001; та же метка в статье `10.66082/asrp-2026-003` названа
+  датасетом плазмы, собранным в январе–феврале 2026 — не сведено (C28). См. [[ecp-2026-04-04-session]].
+- **QTDSA — Quantum-Grade Time Deviation Sensor Array** ([[qtdsa]]) — README-ТЗ метрологического детектора нестабильности массива осцилляторов;
+  **не** «биохрональная сенсорная линия» и не часть гиперболического семейства (C24).
+- **вх. № (входящий номер заявки Kazpatent)** — допрегистрационный номер (напр. 399693, 412106, 413554, 380648, «PCT 412362»); **не номер патента**
+  и не регистрационный номер заявки вида `ГГГГ/NNNN.1`. См. [identifiers.md](identifiers.md) § Kazpatent.
 
 ## Фундаментальные методы (именные)
 - **Banchenko Dream Synchronization Mnemonics** — мнемонический метод синхронизации снов
@@ -52,6 +66,8 @@ updated: 2026-11-19
   Автор — **Ilya S. Blokhin** (Sleep Cube / Dreaming-Cell / Dream-Network = одно лицо, соавтор Dorokhov);
   ⚠️ НЕ путать с Tatyana Blokhina (ИВНД РАН, отдельное лицо).
 - **Kapustin Dream Match Search AI Model** — AI-модель сопоставления/поиска совпадений снов (авторство M. Kapustin [[mykhailo-kapustin]], CTO).
+  «Тот же алгоритм переиспользован в GFS» — кодом не подтверждено; GFS-репо: «conceptual, not a claim of 1:1 code correspondence»
+  (`sources/research-hub/studies/global-forecasting-system/analysis/cross-track-synthesis.md:54`).
 - **Grivtsova stress diagnostics** — методика диагностики и управления стрессом ([[irina-grivtsova]]; публикация #4 [[pub-grivtsova-stress]],
   `10.58372/2835-6276.1206`; центр «Стратегия»).
 - **Banchenko-Technology Set** — комбинированный набор методов (dream-sync + mnemonic sync + GFS +
