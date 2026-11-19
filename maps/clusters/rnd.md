@@ -284,8 +284,7 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
   «Three-Dimensional Time: A Mathematical Framework for Fundamental Physics», Gunther Kletetschka,
   *Reports in Advances of Physical Sciences* (World Scientific, 2025), DOI **10.1142/S2424942425500045**
   — ✅ верифицировано через Crossref 2026-07-14; НЕ статья ASRP.
-- [[channel-19-21-taxonomy]] — таксономия каналов H-field (17/19/21 + ch14 мутагенный); применяется
-  в blood-plasma, биннится в agricultural RCT (direct/water/crystal/combined). ⚠️ 2026-11-19 по досье: набор каналов
+- [[channel-19-21-taxonomy]] — таксономия каналов H-field (19/21; 17 — только дрожжи/агро, 14 «мутагенный» — только агро); в blood-plasma применяются лишь 0/19/21; биннится в agricultural RCT (direct/water/crystal/combined). ⚠️ 2026-11-19 по досье: набор каналов
   **разный в каждом репо** — плазма: только 0/19/21; дрожжи: 0/17/19/21 + группа 17+19, без 14; агро: 17/19/21 без раскрытия
   смысла, 14 = «мутагенный»; emitter-programs: каналы — «пути Древа» с арканами, 21 — зарезервирован без аудио; platform-репо
   знает только «channel-19-21». В статье `10.66082/asrp-2026-003` каналы названы «software identifiers», не физическими
@@ -311,6 +310,8 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 - [[rebis]] — Разработчик неинвазивных нейроинтерфейсов (rebis.site
 - [[dna-resonance-research-foundation]] — Внешняя аффилиация И
 - [[pub-chrono-regulatory]] — Статья журнала ASRP Science, DOI 10.66082/asrp-2026-003 (собственный префикс ASRP
+- [[channel-17]] — канал 17 эмиттера: headline +83% в дрожжах, в плазме не тестировался; таксономия 19/21 его не покрывает
+- [[gfs-code-repositories]] — приватные репо кода GFS (`gfs-model`/`gfs-api`/`gfs-website`/`gfs-mcp`), созданы 2026-08-06; состояние — в досье
 
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.

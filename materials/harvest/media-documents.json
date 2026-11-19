@@ -1153,7 +1153,7 @@
   {
    "name": "ASRP.media editorial authors (Anna Budanova, Marina Kutsina, Irina Bukach, Tatiana Burilova, Oksana Golovina)",
    "type": "person·team",
-   "why": "Recurring bylines across the 28 documents; only Burilova exists as an entity",
+   "why": "Recurring bylines across the 29 documents; only Burilova exists as an entity",
    "evidence": "sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37",
    "mentions": 17
   },
@@ -1174,7 +1174,7 @@
   "Most of the corpus (14+ docs) are generic external-expert interviews or explainers with no ASRP project content; ASRP.media functions as outreach/credibility layer. Kapustin translates/edits every article."
  ],
  "gaps_or_conflicts": [
-  "README/metadata say 29 documents; documents/ holds 28 article folders (plus README.md), brief said 30.",
+  "README/metadata say 29 documents; documents/ holds 29 article folders (plus README.md; recounted 2026-11-19), brief said 30.",
   "Claims published results of Banchenko Algorithm study in British journal \"Brain and Nerves\"; not matched to a DOI in entity list (pub-lucid-dreaming-induction) - verify.",
   "ASRP expanded variously as Advanced Scientific Research Projects, Advanced Science Research Projects, and \"& Association of Sleep Research Projects\"; names differ across articles.",
   "Banchenko spelled Banshenko/Banshchenko/Banchenko inconsistently; \"alliance ASRP\" archive claim (dubna) is unverifiable and marketing-framed.",

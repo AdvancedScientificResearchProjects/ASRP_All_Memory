@@ -25,7 +25,7 @@ updated: 2026-11-19
 ## 2018
 - **2018-08-27** — US Copyright **TXu002114560** «Global Foresight System» ([[gfs]]; GFS запротоколирован за 7 лет до продукта).
 - **2018-09-08** — US Copyright **TXu002116250** «Body Food System» ([[body-food-system]]).
-- **2018-10-23** — US Copyright **TXu002122428** «tarot course» (связан с книгами / репо `TARO`).
+- **2018-10-23** — US Copyright **TXu002122428** «tarot course» (связан с книгами; в репо tarot-курса не упоминается — `maps/courses/tarot.md:43`).
 
 ## 2019
 - **2019-03-26** — ⚠️ UK-юрлицо `11022831` [[asrp-uk-entity]]: по Companies House **DISSOLVED**. Внутренне заявленный

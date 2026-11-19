@@ -56,7 +56,7 @@ updated: 2026-11-19
 - Fundamentals of Microelectronics & Digital Logic — 1 / 0
 - Нулевая витрина (0/0): Security-SSH-Debugging · RTOS/Embedded OS · Embedded Systems · Communication
   Protocols/Telemetry · Robotics · Bodybuilding for Women · AI Agents · Финслерова геометрия (RU-only).
-- taro (future entity) — справочник таро (репо `TARO`; US Copyright TXu002122428). Внешняя платформа: Udemy
+- taro (future entity) — справочник таро (репо `TARO`; в courses-hub такого репо нет). US Copyright TXu002122428 к репо не привязан (репо tarot-курса его не упоминает — `maps/courses/tarot.md:43`; номер — `materials/identifiers.md:43`). Внешняя платформа: Udemy
   `denis-banchenko` (2 курса) — см. [[channels]].
 
 ## Кросс-связи (школа как input-узел экосистемы — подтверждено первоисточником)
@@ -71,7 +71,7 @@ updated: 2026-11-19
 - Досье первичных источников по линии сновидений (три трека, 2026-11-19): [banchenko-dream-research](../studies/banchenko-dream-research.md).
 
 ## Агентные команды курсов (tooling-class)
-- [[uap-course-agent-team]] — 14-агентная opencode-команда для `uap-reverse-engineering-course`
+- [[uap-course-agent-team]] — opencode-команда (сейчас 52 агента по `agents/registry.yaml:13`; стартовала с 14, 2026-08-04) для `uap-reverse-engineering-course`
   (флагманского капстона ASRP). Создана CEO Денисом Банченко 2026-08-04. Live-агенты:
   `courses/uap-reverse-engineering-course/.opencode/agent/`; каталог: `agents/README.md`;
   план: `docs/uap-course-build/CURRICULUM-MASTER-PLAN.md`; open-data crawler: `tools/ingest/`.
@@ -84,6 +84,7 @@ updated: 2026-11-19
 Добавлены из кандидатов харвеста публикаций и study-репозиториев; не из граф-seed, владельцем не утверждены.
 
 - [[woolf-university]] — Публичный партнёр на asrp.tech/collaborations (образование / аккредитация)
+- [[banchenko-tarot-copyright]] — US Copyright TXu 2-122-428 (курс/книга по Таро, 2018); реквизиты — `materials/identifiers.md:43`
 
 ## Досье курсов по первоисточнику (`maps/courses/`)
 

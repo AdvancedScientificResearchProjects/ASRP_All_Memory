@@ -80,7 +80,7 @@ updated: 2026-11-19
 - [ADR-0004](../decisions/ADR-0004-ecosystem-access-model.md) — модель доступа экосистемы.
 
 ## Числа (сверено с `index.md`)
-148 entity-страниц (147 из seed + 1 ручная [[uap-course-agent-team]]) · 16 типов · 6 кластерных MOC ·
+181 entity-страница (147 из seed + 34 ручные, в т.ч. [[uap-course-agent-team]] и draft-страницы из харвеста) · 16 типов · 6 кластерных MOC ·
 9 реестров в `materials/` (+ 1 README презентации) · 4 ADR · 21 субмодуль в `sources/`.
 
-> Онтология-seed: `ECOSYSTEM_GRAPH_SEED.md` (147 сущностей seed + 1 ручная entity-страница = 148 страниц) — исходник entity-страниц.
+> Онтология-seed: `ECOSYSTEM_GRAPH_SEED.md` (147 сущностей seed + 34 ручные entity-страницы = 181 страница) — исходник entity-страниц.
