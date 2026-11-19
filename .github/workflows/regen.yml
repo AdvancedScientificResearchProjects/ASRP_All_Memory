@@ -1,24 +1,15 @@
-name: Regenerate index & llms.txt
+name: Regenerate views
 
-# Регенерирует index.md и llms.txt из курируемого слоя (frontmatter maps/materials/decisions/
-# корня + обход .gitmodules) при изменении входных данных генерации.
-#
-# Защита от бесконечного цикла:
-#   1) path-фильтр триггера НЕ включает index.md/llms.txt — коммит бота их изменяющий не
-#      запускает workflow повторно;
-#   2) коммит бота содержит "[skip ci]" в сообщении — GitHub Actions не запускает ЛЮБОЙ
-#      workflow для коммитов с этой меткой (дополнительная защита сверху path-фильтра).
+# Regenerates views/ (catalog, timeline, claims, open-questions, briefs, identifiers; EN + RU) from the brain.
+# Loop guard: views/** is not in the trigger paths, and the bot commit carries [skip ci].
 on:
   push:
     branches: [main]
     paths:
-      - "maps/**"
-      - "materials/**"
-      - "_taxonomy.md"
-      - "AGENTS.md"
-      - "decisions/**"
-      - ".gitmodules"
-      - "scripts/**"
+      - "entities.yaml"
+      - "facts/**"
+      - "links/**"
+      - "tools/gen_views.py"
 
 permissions:
   contents: write
@@ -27,42 +18,23 @@ jobs:
   regen:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout (без рекурсивных субмодулей)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          # Курируемый слой генерится из frontmatter .md-файлов + .gitmodules (path/url/update
-          # + gitlink SHA из индекса git) — содержимое субмодулей не нужно и не клонируется.
           submodules: false
-          fetch-depth: 0
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
-      - name: Install dependencies
-        run: pip install pyyaml
-
-      - name: Run gen-index.py
-        run: python3 scripts/gen-index.py
-
-      - name: Run gen-llms.py
-        run: python3 scripts/gen-llms.py
-
+      - run: pip install pyyaml
+      - run: python3 tools/gen_views.py
       - name: Check for changes
         id: diff
         run: |
-          if git diff --quiet -- index.md llms.txt; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Commit & push regenerated files
+          if git diff --quiet -- views; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Commit & push regenerated views
         if: steps.diff.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.md llms.txt
-          git commit -m "chore: regenerate index.md + llms.txt [skip ci]"
+          git add views
+          git commit -m "chore: regenerate views [skip ci]"
           git push origin HEAD:main

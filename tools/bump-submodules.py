@@ -19,7 +19,7 @@ bump-submodules.py — обновляет gitlink-указатели субмо�
 проставляется в workflow из secrets.SUBMODULE_PAT. Без валидного токена `gh api` вернёт ошибку —
 скрипт пропускает такую запись и печатает предупреждение (graceful degradation), не падает целиком.
 
-Запуск: python3 scripts/bump-submodules.py   (из корня репозитория, требует `gh` CLI в PATH)
+Запуск: python3 tools/bump-submodules.py   (из корня репозитория, требует `gh` CLI в PATH)
 """
 import os
 import subprocess

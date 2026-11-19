@@ -149,6 +149,9 @@ def schema():
     return 1 if err else 0
 
 
+NEGATED = re.compile(r"\b(refut\w*|never|not|no|nor|false|wrong|stale)\b|опроверг\w*|никогда|\bне\b|неверн\w*|ложн\w*|заявлено", re.I)
+
+
 def text(paths):
     rules = ld(ROOT / "rules/speech.yaml") or []
     ents = ld(ROOT / "entities.yaml") or []
@@ -164,10 +167,22 @@ def text(paths):
     hits = 0
     for p in paths:
         t = sys.stdin.read() if p == "-" else Path(p).read_text(errors="ignore")
-        for ln, line in enumerate(t.splitlines(), 1):
+        paras, cur, start = [], [], 1
+        for i, line in enumerate(t.splitlines() + [""], 1):
+            if line.strip() and not re.match(r"\s*([-*|#]|\d+\.)\s", line) or (cur and line.startswith("  ") and line.strip()):
+                if not cur:
+                    start = i
+                cur.append(line.strip())
+                continue
+            if cur:
+                paras.append((start, " ".join(cur))); cur = []
+            if line.strip():
+                start = i; cur = [line.strip()]
+        for ln, line in paras:
             for sent in re.split(r"(?<=[.!?])\s+", line):
                 for r in rules:
-                    if re.search(r["pattern"], sent, re.I) and not (r.get("unless") and re.search(r["unless"], sent, re.I)):
+                    if re.search(r["pattern"], sent, re.I) and not (r.get("unless") and re.search(r["unless"], sent, re.I)) \
+                            and not NEGATED.search(sent):
                         hits += 1
                         print(f"{p}:{ln}: [{r['id']}] {sent.strip()[:160]}\n    → {r['say']}")
                 low = sent.lower()
