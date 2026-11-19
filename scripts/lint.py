@@ -207,6 +207,41 @@ def main():
               f"{', '.join(f'{t}:{v}' for t, v, _h, _p in expected[:12])}"
               f"{' …' if len(expected) > 12 else ''})")
 
+    # (g) ADVISORY — паспорта субмодулей и провенанс: проверяется только то, что есть на диске
+    # (в CI субмодули не клонируются → проверка тихо пропускает неинициализированные).
+    pass_keys = ["id", "title", "title_ru", "organization", "type", "status", "data_classification",
+                 "description", "description_ru", "language", "memory_path", "last_updated"]
+    pass_issues, dead_sources = [], []
+    gm = ROOT / ".gitmodules"
+    for sub in (re.findall(r"^\s*path = (.+)$", gm.read_text(encoding="utf-8"), flags=re.M) if gm.exists() else []):
+        d = ROOT / sub
+        if not d.exists() or not any(d.iterdir()):
+            continue
+        meta = d / "metadata.yaml"
+        if not meta.exists():
+            pass_issues.append(f"{sub}: нет metadata.yaml")
+            continue
+        top = set(re.findall(r"^([A-Za-z_]+):", meta.read_text(encoding="utf-8"), flags=re.M))
+        miss = [k for k in pass_keys if k not in top]
+        if miss:
+            pass_issues.append(f"{sub}: metadata.yaml без ключей {miss}")
+        if f"memory_path: {sub}" not in meta.read_text(encoding="utf-8"):
+            pass_issues.append(f"{sub}: memory_path не совпадает с путём монтирования")
+    for p in all_md_files():
+        fm, _body = parse_frontmatter(p)
+        src = fm.get("source")
+        if isinstance(src, str) and src.startswith(("sources/", "materials/", "maps/", "scripts/")):
+            target = ROOT / src
+            top_sub = ROOT / "/".join(src.split("/")[:2])
+            if src.startswith("sources/") and (not top_sub.exists() or not any(top_sub.iterdir())):
+                continue  # субмодуль не инициализирован — проверить нельзя
+            if not target.exists():
+                dead_sources.append(f"{p.relative_to(ROOT)} → {src}")
+    print(f"\n(g) ADVISORY — паспорта субмодулей (единый шаблон metadata.yaml): {len(pass_issues)} проблем; "
+          f"мёртвых `source:`-путей в frontmatter: {len(dead_sources)}")
+    for x in pass_issues[:30] + dead_sources[:30]:
+        print(f"    ⚠️ {x}")
+
     print("\n" + "=" * 70)
     print("Известные пробелы (НЕ автоисправляются — оставлены как факт, не выдуманы):")
     print(f"  - {len(report['missing_source'])} publication/patent без ids: seed-текст не содержит "
