@@ -5,10 +5,12 @@ type: moc
 lang: en
 status: draft
 related: ["[[hyperbolic-saccharomyces]]", "[[fbhfs-patent]]", "[[hyperbolic-blood-plasma]]", "[[channel-19-21-taxonomy]]", "[[arcanum12th-education]]"]
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # ⭐ Ecosystem Relations / Экосистемные связи — Hyperbolic Field Saccharomyces (hub-draft)
+
+> 📝 **Черновик relation-синтеза; целевой путь в study-репо — ещё не создан.** Не канон: факты сверять по `materials/` и первоисточникам в `sources/`. Список черновиков и статус — [README](README.md).
 
 > **Status:** Канонический черновик. Материал из `investigations/2026-07-13-press-knowledge-drift-
 > bilateral.md` §D + canon-fix (CH17, group-2-fix).
@@ -58,6 +60,7 @@ Kazpatent-первоисточник не цитируется.
 
 - **Depth / Глубина:** structural-direct, conflict-consensus / структурная-прямая, конфликт-консенсус
 - **Investigate-later / 🔴 Priority 1:** Kazpatent direct check.
+> ✅ **Resolved 2026-07-14:** статус FBHFS KZ 2025/1095.1 = «Экспертиза по существу» (аутентифицированный кабинет Kazpatent) — см. `materials/identifiers.md` caveat (h). Текст выше/ниже сохранён как снимок на 2026-07-13.
 
 ## 3. ✅ saccharomyces ↔ blood-plasma — companion studies (BILATERALLY CONFIRMED) / BILATERALLY CONFIRMED
 
@@ -135,6 +138,7 @@ Bilaterally, the blood-plasma companion tie is the strongest cross-study edge in
 
 **Owner-action items (open):**
 - 🔴 Priority 1: FBHFS Kazpatent direct check (saccharomyces = 2nd "Substantive Exam" voice).
+> ✅ **Resolved 2026-07-14:** статус FBHFS KZ 2025/1095.1 = «Экспертиза по существу» (аутентифицированный кабинет Kazpatent) — см. `materials/identifiers.md` caveat (h). Текст выше/ниже сохранён как снимок на 2026-07-13.
 - 🔴 Canon-fix upstream: port CH17-correction into `build_blueprint.py` (kumu still carries the wrong "group-2" description — regen-protection layer in `materials/identifiers.md` caveat (e) guards against this).
 - arcanum12th-education lab attribution: corroborate or drop.
 

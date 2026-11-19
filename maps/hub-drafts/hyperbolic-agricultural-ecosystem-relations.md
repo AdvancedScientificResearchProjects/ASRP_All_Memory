@@ -5,10 +5,12 @@ type: moc
 lang: en
 status: draft
 related: ["[[hyperbolic-agricultural]]", "[[fbhfs-patent]]", "[[hyperbolic-blood-plasma]]", "[[hyperbolic-saccharomyces]]", "[[channel-19-21-taxonomy]]", "[[daat-crystal]]"]
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # ⭐ Ecosystem Relations / Экосистемные связи — Hyperbolic Field Agricultural (hub-draft)
+
+> 📝 **Черновик relation-синтеза; целевой путь в study-репо — ещё не создан.** Не канон: факты сверять по `materials/` и первоисточникам в `sources/`. Список черновиков и статус — [README](README.md).
 
 > **Status:** Канонический черновик в `maps/hub-drafts/`. Готов к переносу в
 > `sources/research-hub/studies/hyperbolic-agricultural/analysis/ecosystem-relations.md`.
@@ -47,6 +49,7 @@ Kazpatent-первоисточник** — только self-published GitHub.
 - **What it does NOT establish:** Kazpatent primary-source verification.
 - **Verification note:** re-checked `README.md:33` verbatim — the unhedged "Substantive Exam" is the single load-bearing line. 3-hub consensus vs 1-hub dissent vs 1-hub "TO VERIFY" = genuine unresolved conflict, not a doc anomaly.
 - **Investigate-later / 🔴 Priority 1:** direct Kazpatent registry check for KZ 2025/1095.1 exam-status. Offline unresolvable.
+> ✅ **Resolved 2026-07-14:** статус FBHFS KZ 2025/1095.1 = «Экспертиза по существу» (аутентифицированный кабинет Kazpatent) — см. `materials/identifiers.md` caveat (h). Текст выше/ниже сохранён как снимок на 2026-07-13.
 
 ## 2. 🟠 Two-layer quantitative status — README disclaims, reports contain numbers / README disclaimer, reports уже имеют числа
 
@@ -159,6 +162,7 @@ explicit interdisciplinary link (agricultural ↔ biomedical).
 
 **Owner-action items (open):**
 - 🔴 FBHFS Kazpatent direct check (Priority 1, 4-pass unresolved).
+> ✅ **Resolved 2026-07-14:** статус FBHFS KZ 2025/1095.1 = «Экспертиза по существу» (аутентифицированный кабинет Kazpatent) — см. `materials/identifiers.md` caveat (h). Текст выше/ниже сохранён как снимок на 2026-07-13.
 - Reconcile README quantitative-disclaimer with reports/ preliminary numbers.
 - Confirm crystal-arm ≠/= DAAT Crystal.
 
