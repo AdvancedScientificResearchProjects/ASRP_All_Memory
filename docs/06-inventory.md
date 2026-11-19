@@ -1,5 +1,7 @@
 # Полная инвентаризация репозиториев + находки
 
+> ⚠️ Исторический документ: «8 патентов», UK «reinstatement в процессе», пути `sources/legal/patents/…` и `materials/patrons.md` устарели. Канон: `materials/identifiers.md`, `index.md`.
+
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
 ---

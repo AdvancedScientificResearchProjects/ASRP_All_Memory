@@ -1,5 +1,7 @@
 # Навигация ИИ: слои доступа, протокол, MCP, RU-поиск
 
+> ⚠️ Исторический документ: описанные здесь `.claude/skills/memory-nav` и `kb-researcher` в репо отсутствуют; команда `git submodule update` должна содержать `--checkout`. Актуально: `CLAUDE.md`.
+
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
 ---
