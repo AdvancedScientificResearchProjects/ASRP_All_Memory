@@ -20,8 +20,8 @@ GMS описан как «мета-кластер для синхронизац�
 - Заголовок whitepaper записан дословно и сверен с PDF p.1 (`S/analysis/whitepaper-figures.md:29`).
 - Fig. 4: при «хранении» процесс заканчивается, права передаются только на ветке «продажа» (PDF p.14); Fig. 5: ASRP.exchange инициирует передачу прав от создателя к покупателю (PDF p.15) (`S/analysis/whitepaper-figures.md:130`, `:160`).
 - Репо не заявляет номер заявки Kazpatent для GMS: `patent.connected: false`, номер не подтверждён (`S/metadata.yaml:19`).
-- Whitepaper p.13: «наша криптовалюта основана на QRL» — это противоречит утверждению ecosystem-relations репо, что ни один источник этого не говорит (путь см. [досье](../studies/gms.md) § Доказано); цитата — нарратив whitepaper, не код.
-- Кода GMS-дизайна (Mental Object, QRL, слой прав) нигде в организации нет — по поиску Трека 4 GFS (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/QA_REVIEW.md:92`).
+- Whitepaper p.13: «наша криптовалюта основана на QRL» — это противоречит утверждению ecosystem-relations репо, что ни один источник этого не говорит (`S/analysis/ecosystem-relations.md:198`); цитата — нарратив whitepaper, не код. Первичный источник: `sources/research-hub/studies/axionetic-art/docs/2025-J-Invest-Bank-Finance_Vol3_GMS-GFS-Right-Brain-Technologies-Banchenko-Market-EN_RU.pdf` p.13 (по досье [studies/gms](../studies/gms.md); PDF текстовым поиском не сверен).
+- Кода GMS-дизайна (Mental Object, QRL, слой прав) не найдено поиском Трека 4 GFS по организации (абсентное утверждение, не доказательство отсутствия) (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/QA_REVIEW.md:92`).
 
 ## Что заявлено, но не доказано
 - Общий правообладатель GMS и GFS — ТОО (`S/README.md:61`): по реестру ТОО — адрес и плательщик, заявители — физлица; решение владельца — не писать, что патенты принадлежат компании.
@@ -43,7 +43,7 @@ GMS — архитектурная концепция (whitepaper), а не ра
 ## Слабые места и открытые вопросы
 - Тождественны ли «Banchenko-Market» из статьи 2023 и из whitepaper 2025 или это два этапа одной концепции.
 - Кто определяет автора/правообладателя Mental Object и что входит в «full rights» и «license» (`S/analysis/whitepaper-figures.md:97`–`110`).
-- Память и репо расходятся по цепочке 327274 → KZ 2025/0592.1 + PCT: ни один источник её не связывает (досье § Поправки; решение владельца 3 отложено).
+- Память и репо расходятся по цепочке 327274 → KZ 2025/0592.1 + PCT: ни один источник её не связывает (досье § Поправки). Заявители по патентам — физлица (решение владельца 2026-11-19, `log.md`); статус цепочки не подтверждён.
 - Тексты ecosystem-relations репо и gms-whitepaper-elements местами устарели (старые цепочки жизненного цикла остались над поправкой).
 
 ## Материалы
