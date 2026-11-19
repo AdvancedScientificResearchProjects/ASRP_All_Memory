@@ -87,7 +87,7 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   as_of: 2023
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: caveat
   say_en: The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP
     media).
@@ -95,6 +95,7 @@ facts:
     ASRP).
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor
 - id: arcanum12th-bot.media-chain
   claim: 'Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article, which
     ends with a step "Go to the Arcanum12th bot".'
@@ -103,9 +104,10 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
   as_of: 2023
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: ASRP media articles on the dream research lead readers to the Arcanum12th bot.
   say_ru: Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th.
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor

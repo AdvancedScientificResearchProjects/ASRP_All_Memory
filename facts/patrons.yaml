@@ -30,6 +30,7 @@ facts:
   say_ru: Цифра по патронам - сумма публичного списка.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: patrons.payments-not-documented
   claim: 'The page evidence table marks "patrons actually paid these amounts" and "lead patron gave $100k" as STATED: no payment
     records in the repository, and the Russian text says "accumulated" not "confirmed".'
@@ -44,6 +45,7 @@ facts:
   say_ru: Взносы патронов раскрыты основателем; платёжных документов в корпусе нет.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: patrons.named-list-owner-gate
   claim: The funding page names individual patrons with amounts; keeping those names out of memory is an open owner decision
     (E-gaps O2), so no names are carried here.
@@ -56,3 +58,4 @@ facts:
   say_ru: Не называть отдельных патронов и суммы по людям.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

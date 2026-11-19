@@ -8,12 +8,13 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/scripts/llm_analysis/providers.py:4
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: The image-scoring code of the yeast study was modelled on the plasma study's code.
   say_ru: Код оценки изображений в исследовании дрожжей построен по образцу кода исследования плазмы.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: study-toolchain.svgkit-identical
   claim: tools/svgkit.py is byte-identical (md5 ea283f8b...) in five study repos (agricultural, blood-plasma, emitter-programs,
     platform, saccharomyces); verify_no_loss.py exists in all five and differs per study (five md5s). A fix in one repo does
@@ -24,12 +25,13 @@ facts:
   - sources/research-hub/studies/hyperbolic-platform/tools/svgkit.py:1
   - sources/research-hub/studies/hyperbolic-agricultural/tools/svgkit.py:1
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: The README and figure tooling is copied between study repositories rather than shared.
   say_ru: Инструменты README и рисунков скопированы между репозиториями исследований, а не общие.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: study-toolchain.blind-photo-protocol
   claim: 'Agricultural run_blind_panel.py defines a blind LLM photo protocol: neutral filenames, original (A) and horizontally
     flipped (B) orientation as position-bias control, 5+5 runs; the yeast blind runs contain no flip/orientation control,
@@ -39,12 +41,13 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/results/llm_blind/blind_run_1.json:1
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: Only the plant study's blind image test includes a flip control for position bias.
   say_ru: Контроль позиционного смещения (отражение кадра) есть только в слепом тесте изображений для растений.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: study-toolchain.agent-id-roster
   claim: 11 distinct ASRP-AGENT-* IDs appear in the DAAT (20 files) and emitter-programs (4 files) repos; the emitter WORK_LOG
     maps stages to role names and IDs and states that no autonomous-agent runtime claim is made.
@@ -54,12 +57,13 @@ facts:
   - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:43
   - sources/research-hub/studies/hyperbolic-daat-crystal/reports/evidence/meridians.json:5
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: Study documents credit AI agent roles by registered IDs; no claim is made that they run autonomously.
   say_ru: Документы исследований указывают роли ИИ-агентов по зарегистрированным ID; об автономной работе агентов не заявляется.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: study-toolchain.daat-evidence-bases
   claim: DAAT reports/evidence holds six structured JSON evidence bases (meridians, chakras, biofield_water, crystals_biology,
     penrose_quantum_biology, assembly_point), generated 2026-11-17 under UNIFIED_ASRP_STANDARD v6.1 and checked via PubMed
@@ -67,21 +71,23 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/reports/evidence/meridians.json:3
   as_of: 2026-11-17
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: The DAAT literature base is kept as structured records checked against PubMed and Crossref.
   say_ru: Литературная база DAAT хранится как структурированные записи, сверенные с PubMed и Crossref.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor
 - id: study-toolchain.daat-randomisation-code
   claim: DAAT scripts/analysis/randomize.py (blocked, stratified allocation list, protocol v2.0 draft) and power_analysis.py
     define the human-stage randomisation and sample size; the human stage has not started.
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/scripts/analysis/randomize.py:2
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: Randomisation and power code for the planned human stage exists; the stage itself has not begun.
   say_ru: Код рандомизации и расчёта мощности для запланированного этапа на людях есть; сам этап не начат.
   supersedes: null
   origin: fill:G2
+  verified_by: provenance-auditor

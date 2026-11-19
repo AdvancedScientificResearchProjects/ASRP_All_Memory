@@ -14,3 +14,4 @@ facts:
   say_ru: Прежние заявки в акселераторы Techstars отклонены.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

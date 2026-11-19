@@ -17,6 +17,7 @@ facts:
   say_ru: Три из четырёх US-копирайтов оформлены на основателя лично; один принадлежит ASRP LLC.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: us-copyrights.carried-as-is-note
   claim: The corporate registry notes that the four registrations were carried as-is from a prior verification window and
     not independently re-checked on 2026-07-09 (the register is a client-side app); TXu002114560 was later live-verified via
@@ -30,6 +31,7 @@ facts:
   say_ru: Номера взяты из корпоративного реестра; живая проверка задокументирована только для TXu002114560.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: us-copyrights.not-a-patent
   claim: 'A US copyright registration is a registration of a work (text, painting, course), not a patent application; the
     Body Food ''patent'' repository contains only TXu002116250 and the ecosystem map lists it as ''patent #7''.'
@@ -39,8 +41,9 @@ facts:
   - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:45
   as_of: '2026-11-20'
   checked: '2026-11-20'
-  external: caveat
+  external: 'no'
   say_en: TXu002116250 is a US copyright of a work, not a patent.
   say_ru: TXu002116250 — US-копирайт на произведение, не патент.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

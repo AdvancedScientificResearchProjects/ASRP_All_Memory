@@ -14,6 +14,7 @@ facts:
   say_ru: Грантовых и инвестиционных денег пока ни присуждено, ни получено.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: flow-money.dd-diagnosis
   claim: 'The repo own post-mortem: seven filings in 14 days with no second reviewer, pitching before qualifying, and written
     reasons from DARPA that concern the application itself (content and mission fit, format); gates were put in force 2026-09-26.'
@@ -29,6 +30,7 @@ facts:
   say_ru: История заявок показывает слабую дисциплину подачи; в сентябре 2026 введены процессные контроли.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: flow-money.streams-self-description
   claim: The ecosystem map lists eight income streams (patrons, ads and affiliate, direct sales, non-equity investors, crowdfunding,
     government contracts, research grants, B2B licensing) and says statuses are "as of 2026-Q2, stated by the project, not
@@ -44,6 +46,7 @@ facts:
   say_ru: Компания описывает восемь возможных потоков дохода; документ сам указывает, что статусы заявлены проектом.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: flow-money.revenue-unproven
   claim: No document in the corpus shows money received by ASRP LLC or ASRP TOO PNIR from patrons, product sales, grants or
     investors; the one paid contract chain in the contracts registry is a 15,000 RUB referral fee to the founder as self-employed.
@@ -58,3 +61,4 @@ facts:
   say_ru: Подтверждённой третьей стороной выручки пока нет.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

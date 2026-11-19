@@ -12,6 +12,7 @@ facts:
   say_ru: ASRP подала три абстракта в DARPA в 2026 году; все три отклонены.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: darpa-2026-abstracts.requested-each-1999000
   claim: Each of the three DARPA abstracts carried an estimated total of $1,999,000 (24-month base for PA-488); the ledger
     marks all three REJECTED, and the amounts are not live capital.
@@ -27,6 +28,7 @@ facts:
   say_ru: Каждый абстракт DARPA запрашивал около $2 млн; ни один не профинансирован.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: darpa-2026-abstracts.pa485-reasons
   claim: 'DARPA reasons for PA-485 as recorded: "too exploratory" and "insufficient information"; PA-485 was first returned
     on format 2026-07-27 and re-finalized 2026-07-30.'
@@ -41,6 +43,7 @@ facts:
   say_ru: DARPA назвала первый абстракт слишком исследовательским.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: darpa-2026-abstracts.reasons
   claim: 'Official reasons: PA-485 work too exploratory with no clear DARPA-aligned goal and insufficient identification of
     key challenges; PA-488 insufficient information that challenges were understood or a plan to overcome them; PA-026 abstract
@@ -57,3 +60,4 @@ facts:
   say_ru: 'DARPA назвал причины: слишком исследовательская работа, неясные задачи, нарушен шаблон.'
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

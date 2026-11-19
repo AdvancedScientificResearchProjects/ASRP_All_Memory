@@ -280,6 +280,7 @@ facts:
   origin: fill:G4
   also:
   - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+  verified_by: provenance-auditor
 - id: asrp-media.articles-2023-cluster
   claim: 20 of 29 article folders carry publication_date in 2023 (lucid-dreams-only content); 3 are dated 2024 and 6 in 2025.
   status: stated
@@ -291,6 +292,7 @@ facts:
   say_ru: Медиа началось как издание о ясных снах (2023) и со второй половины 2024 перешло к deep-tech.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-media.you-have-match-2024-10-06
   claim: 'Article ''you-have-match'' (publication_date 2024-10-06) describes a pattern where employees'' dreams show intentions
     before a decision: the earliest GFS-precursor idea text in media.'
@@ -305,6 +307,7 @@ facts:
   origin: fill:G4
   also:
   - sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  verified_by: provenance-auditor
 - id: asrp-media.asrpart-2024-12-18
   claim: ASRPART interview (publication_date 2024-12-18) cites the GMS/GFS whitepaper and says a large-scale study is being
     prepared.
@@ -320,6 +323,7 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:19
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
+  verified_by: provenance-auditor
 - id: asrp-media.hyperbolic-fields-2025-03-12
   claim: Pavlov interview 'hyperbolic fields and pyramids of Giza' (publication_date 2025-03-12) is the plain-language media
     source on the hyperbolic field.
@@ -332,6 +336,7 @@ facts:
   say_ru: Гиперболическое поле попало в медиа в 2025-03 как интервью, до исследований 2026.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-media.ot-temnoj-2025-08-10
   claim: Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10).
   status: stated
@@ -343,6 +348,7 @@ facts:
   say_ru: UAP появляется в медиа в 2025-08 как интервью.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-media.blockjam-2025-09-10
   claim: BlockJam 2025 interview (publication_date 2025-09-10) is the blockchain-event strand of the media archive.
   status: stated
@@ -354,6 +360,7 @@ facts:
   say_ru: Архив медиа включает BlockJam 2025.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-media.dubna-2025-12-09
   claim: Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest dated deep-tech piece.
   status: stated
@@ -365,6 +372,7 @@ facts:
   say_ru: Последний датированный материал в зеркале — 2025-12.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-media.media-dates-pattern
   claim: 24 of 29 media publication_date values share the time tail 25:06.805Z; only ot-temnoj, dubna and blockjam show real-looking
     times, so month-level chronology is approximate.
@@ -377,6 +385,7 @@ facts:
   say_ru: Даты медиа — «по метаданным», не дата выхода.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-media.journal-creator-line
   claim: The Banchenko UAP interview introduces him as 'creator of the scientific journal ASRP.science' (a self-description
     inside ASRP's own media).
@@ -391,6 +400,7 @@ facts:
   origin: fill:G4
   also:
   - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:7
+  verified_by: provenance-auditor
 - id: asrp-media.no-journal-links
   claim: None of the 29 English article folders contains an asrp.science URL or a 10.66082 DOI (other than the interview's
     journal-creator mention).
@@ -403,6 +413,7 @@ facts:
   say_ru: Документированной связи медиа—журнал нет.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: asrp-media.journal-listed-as-channel
   claim: The ecosystem map lists ASRP.science as a long-form text channel next to Medium, X and VK, and 'for peer-style articles'.
   status: stated
@@ -416,6 +427,7 @@ facts:
   origin: fill:G4
   also:
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:100
+  verified_by: provenance-auditor
 - id: asrp-media.uap-lineage-claims
   claim: The UAP interview claims EG&G heirs PerkinElmer and AECOM 'continue reverse engineering UAP technologies'; unchecked
     statements inside an interview.
@@ -428,3 +440,4 @@ facts:
   say_ru: Утверждение интервью; не повторять как факт.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor

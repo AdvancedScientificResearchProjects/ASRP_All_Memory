@@ -15,3 +15,4 @@ facts:
   say_ru: ASRP не отобрана в набор Forge Tokyo Cohort 3.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

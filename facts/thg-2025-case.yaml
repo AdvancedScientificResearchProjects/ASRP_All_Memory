@@ -12,3 +12,4 @@ facts:
   say_ru: Предложение THG не привело ни к сделке, ни к деньгам.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

@@ -14,3 +14,4 @@ facts:
   say_ru: Inspira-X не отобрана в акселератор Forge Tokyo.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

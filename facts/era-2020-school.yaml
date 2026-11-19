@@ -12,6 +12,7 @@ facts:
   say_ru: Банченко провёл первый курс по сновидениям летом 2020 года.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: era-2020-school.course-format-and-price
   claim: '"The Art of Dreaming - the First Gates" is a six-week weekend course priced 0.685 XAU (about 999 GBP); "Artifacts
     | Amulets" is a four-week course priced 0.476 XAU; payment in gold-denominated units.'
@@ -26,6 +27,7 @@ facts:
   say_ru: Курсы 2020 года - короткие курсы выходного дня с ценой в золотом эквиваленте.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: era-2020-school.daat-artifact-auction-2020
   claim: In 2020 an artifact called "Daat or Artificial Sephira" was auctioned on Banchenko personal Facebook profile; this
     is the earliest located use of the name DAAT, and the text does not identify it with the later DAAT Crystal product.
@@ -38,6 +40,7 @@ facts:
   say_ru: Название DAAT впервые встречается в материалах школы 2020 года; документов о связи с более поздним кристаллом нет.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: era-2020-school.covid-article-published-2020-10-09
   claim: The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in
     the media archive metadata.
@@ -50,6 +53,7 @@ facts:
   say_ru: Самая ранняя статья школьной эпохи в архиве датирована октябрём 2020 года.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor
 - id: era-2020-school.press-mentions-2021-2024
   claim: The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (dates in each mention meta.yaml,
     line 5).
@@ -62,3 +66,4 @@ facts:
   say_ru: Упоминания в прессе охватывают период с 2021 до середины 2024 года.
   supersedes: null
   origin: fill:G1
+  verified_by: provenance-auditor

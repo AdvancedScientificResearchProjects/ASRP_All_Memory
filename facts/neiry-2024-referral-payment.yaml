@@ -16,3 +16,4 @@ facts:
   say_ru: Единственный документированный платёж — 15 000 руб. лично основателю в 2024.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

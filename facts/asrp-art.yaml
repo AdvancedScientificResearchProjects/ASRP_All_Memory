@@ -465,12 +465,13 @@ facts:
   also:
   - sources/research-hub/studies/axionetic-art/docs/product/ARTIST_PASSPORT.md:16
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: The Artist Passport is a specification only; no part of it is built.
   say_ru: Паспорт художника — только спецификация; ничего не реализовано.
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor
 - id: asrp-art.rights-matrix-counsel
   claim: The ASRP.art rights matrix is a design framework, not legal advice; "COUNSEL REVIEW REQUIRED" applies to the whole
     document. No record in the repo that counsel reviewed it.
@@ -479,12 +480,13 @@ facts:
   also:
   - sources/research-hub/studies/axionetic-art/docs/ip/RIGHTS_MATRIX.md:10
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: 'no'
   say_en: The rights model for ASRP.art is a draft framework that has not been reviewed by counsel.
   say_ru: Модель прав для ASRP.art — черновая рамка, не проверенная юристом.
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor
 - id: asrp-art.terminology-adoption-open
   claim: The terminology-refinement file gives the current definition ("Objective Art Evaluation System Through Consciousness
     State Imprinting") and two options (Material and Immaterial Carriers; Physical and Digital Media) but does not record
@@ -494,12 +496,13 @@ facts:
   also:
   - sources/research-hub/studies/axionetic-art/docs/SCIENTIFIC_TERMINOLOGY_REFINEMENT_EN_RU.md:34
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: 'no'
   say_en: null
   say_ru: null
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor
 - id: asrp-art.publication-chain-2023-2026
   claim: 'Project history (Phase 2) lists the public chain: 2023 Moscow Economic Journal No. 8 (blockchain funding of science,
     lucid dreams); 2024 Russian Gallery XXI Century No. 6 (art through lucid dreams); 2025 GMS/GFS paper in the Journal of
@@ -509,13 +512,14 @@ facts:
   also:
   - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:35
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: ok
   say_en: ASRP.art grew out of the dream and blockchain-funding articles of 2023-2024, followed by the 2025 GMS/GFS paper.
   say_ru: ASRP.art выросла из статей о осознанных снах и блокчейн-финансировании 2023-2024 годов, затем последовала статья
     GMS/GFS 2025 года.
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor
 - id: asrp-art.withdraw-refile-parallel-gfs
   claim: 'The same withdraw-and-refile pattern occurs in two families in 2024-2025: ASRP.art KZ 2024/0998.1 (2024-11-18) withdrawn
     2025-03-14 and refiled as KZ 2025/0592.1 on 2025-06-20; GFS KZ 2024/1018.1 (2024-11-27) withdrawn 2025-04-01 and refiled
@@ -524,8 +528,9 @@ facts:
   source: sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:36
   also:
   - sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:39
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-11-20'
   external: 'no'
   say_en: Both applications were first filed in November 2024, withdrawn in spring 2025 and filed again; neither is a granted
     patent.
@@ -533,3 +538,6 @@ facts:
     выданным патентом.
   supersedes: null
   origin: fill:G3
+  verified_by: provenance-auditor
+  note: Axionetic withdrawal 2025-03-14 confirmed in patent repo; refile 2025-06-20 and PROJECT_HISTORY line only show the
+    Phase 3 heading.

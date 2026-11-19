@@ -524,12 +524,13 @@ facts:
   source: sources/website-content/arcanum12th/migration-skipped.md:24-34
   as_of: '2026-11-20'
   checked: '2026-11-20'
-  external: ok
+  external: 'no'
   say_en: The school's landing counters (250K students, 1 800 courses) are marketing figures without support; the catalogue
     lists 14 courses.
   say_ru: Счётчики лендинга школы (250K студентов, 1 800 курсов) не подтверждены; в каталоге 14 курсов.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.instructor-block-counters-refuted
   claim: Instructor block shows Authors 16+, Courses 14+, Students 1.2M; the audit says 1.2M is incompatible with per-course
     student counts (largest course 127).
@@ -537,11 +538,12 @@ facts:
   source: sources/website-content/arcanum12th/migration-skipped.md:36-47
   as_of: '2026-11-20'
   checked: '2026-11-20'
-  external: ok
+  external: 'no'
   say_en: Do not quote the 1.2M student figure; per-course counts in the catalogue are far smaller.
   say_ru: 'Не приводить 1,2 млн студентов: по каталогу на курс приходятся единицы-сотни.'
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.catalogue-14-courses
   claim: The live catalogue of arcanum12th.education returned exactly 14 courses at the 2026-07-09 extraction.
   status: proven
@@ -553,6 +555,7 @@ facts:
   say_ru: В каталоге платформы 14 курсов.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.lessons-zero-8-of-14
   claim: 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons and 5 to 127 students each.
   status: proven
@@ -564,6 +567,7 @@ facts:
   say_ru: У половины курсов каталога на 2026-07-09 не было видимых уроков.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.media-block-counters-unverified
   claim: Landing block C cross-promotes ASRP.media with '13 languages, 100+ articles, 23+ authors', marked unverified-marketing-claim
     by the audit.
@@ -576,6 +580,7 @@ facts:
   say_ru: Не повторять счётчики лендинга; архив медиа — порядка 29 статей в зеркале памяти.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.n9-taxonomy-ruling
   claim: 'Owner ruling N-9 (2026-09-07): canonical course content types are lesson and homework (lesson-level and module-level);
     an exam is end-of-module homework; assignments, exams, labs, lectures, projects, readings are not shipped.'
@@ -588,6 +593,7 @@ facts:
   say_ru: Внутреннее решение о формате курсов.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.n10-fork-open
   claim: 'Owner note N-10: fork between an arcanum12th-native repository (automatic idempotent upload) and GitHub-as-draft
     with manual upload on the platform; the owner calls it the main question of the whole effort; no ruling recorded.'
@@ -600,6 +606,7 @@ facts:
   say_ru: Внутреннее; не описывать выгрузку курсов как автоматическую.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.courses-13-draft
   claim: 13 of the 15 course repos in courses-hub (and the PRP course repo) carry status draft in course.yaml; extrasensory
     and body-building were not matched by that field.
@@ -615,6 +622,7 @@ facts:
   also:
   - ext/uap-reverse-engineering-course/course.yaml:9
   - ext/tarot-course/course.yaml:9
+  verified_by: provenance-auditor
 - id: arcanum12th-education.era-2020-dated-articles
   claim: In the author workspace export 20 articles carry publishDate in 2020 and 20 in 2021 (1 in 2022, 3 in 2023); the 2020
     items are esoteric (magic, artifacts, dream archetypes).
@@ -629,6 +637,7 @@ facts:
   origin: fill:G4
   also:
   - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/ab096818-8925-49b4-9bf5-a5247e5cd0ff_я-тебя-вижуэто-древнее-приветствие-у-одного-из-нар_ru.md:14
+  verified_by: provenance-auditor
 - id: arcanum12th-education.era-dates-pattern
   claim: 44 of the 54 dated workspace articles share the time tail 25:06.805Z (exactly 20 in 2020 and 20 in 2021), which looks
     like bulk-assigned timestamps rather than real publication moments.
@@ -641,6 +650,7 @@ facts:
   say_ru: Даты 2020-2021 считать приблизительными до проверки истории платформы.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.school-of-magic-framing
   claim: A 2020-dated course-fragment lesson states that teaching proceeds 'within the school of Magic of the Western tradition'
     and that artifacts are used intensively.
@@ -655,6 +665,7 @@ facts:
     геометрия).
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.egyptian-school-article-2020
   claim: A 2020-dated article asserts an 'Egyptian School of Magic' that received knowledge from Atlanteans; this is a narrative
     claim of the article, not a researched fact.
@@ -667,6 +678,7 @@ facts:
   say_ru: Не подавать атлантско-египетский нарратив статьи как установленный.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.landing-cross-promotes-media
   claim: The school landing links to ASRP.media ('experts worldwide', 'read in 13 languages').
   status: proven
@@ -678,6 +690,7 @@ facts:
   say_ru: Лендинг школы продвигает ASRP.media.
   supersedes: null
   origin: fill:G4
+  verified_by: provenance-auditor
 - id: arcanum12th-education.courses-remote-id-empty
   claim: remote_id is empty in the course.yaml of 13 of the 15 course repos (extrasensory and body-building have no such field);
     the UAP course still has course_id pending-platform-course-id; no repo records a platform course link.
@@ -692,3 +705,4 @@ facts:
   origin: fill:G4
   also:
   - ext/uap-reverse-engineering-course/README.md:19-21
+  verified_by: provenance-auditor

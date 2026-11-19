@@ -52,3 +52,4 @@ facts:
   say_ru: Заявки NCI SBIR существовали; ничего не получено.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor

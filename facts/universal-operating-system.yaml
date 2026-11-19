@@ -15,6 +15,7 @@ facts:
   say_ru: UOS — исследовательская программа и спецификация, а не рабочая ОС.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: universal-operating-system.state-table
   claim: 'Documented state: 15 requirements proposed, Universal Substrate Adapter Contract v0.1.0 proposed, kernel architecture
     open (ADR-001 not approved), production kernel not implemented, safety certification not applicable.'
@@ -31,6 +32,7 @@ facts:
   say_ru: У UOS есть предложенные требования и черновик контракта адаптера, ядра нет.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: universal-operating-system.phase0-verdict
   claim: 'Phase 0 completion assessment is PARTIAL / BLOCKED (updated 2026-10-09): independent review partial, literature
     review a scoping mapping only, no kernel or prototype started by design.'
@@ -45,6 +47,7 @@ facts:
   say_ru: Фаза 0 завершена лишь частично; реализация не начата.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: universal-operating-system.evidence-boundary
   claim: UAP and time-machine claims are excluded as engineering evidence; quantum, biological, neuromorphic and UAP topics
     are classified separately and not presented as established technology.
@@ -59,6 +62,7 @@ facts:
   say_ru: UOS не опирается на утверждения об НЛО или машине времени.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: universal-operating-system.ecosystem-boundary
   claim: UOS consumes Agents Hierarchy, AION and Model Vault only as versioned read-only artifacts; AION is never in the trusted
     hard-real-time kernel loop; all interfaces are proposed.
@@ -71,6 +75,7 @@ facts:
   say_ru: UOS читает, но не изменяет три смежные системы экосистемы.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: universal-operating-system.no-money-line
   claim: UOS is not among the 14 investor-package bundles and has no funding application, grant or revenue in the programme
     registry.
@@ -85,14 +90,16 @@ facts:
   say_ru: К UOS не привязаны ни деньги, ни запрос инвестиций.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
 - id: universal-operating-system.absent-from-self-portrait
   claim: UOS does not appear in the ecosystem map (README, docs, graph) or in the investor package; v1 memory mentions it
     only as a repository row described as an 'AI-native, real-time, substrate-agnostic operating system', which is stronger
     than the repository's own Phase 0 status.
   status: proven
-  source: v1:materials/repositories.md:292
+  source: ext/asrp.investor-package/README.md:16
   also:
   - ext/asrp.investor-package/README.md:16
+  - v1:materials/repositories.md:292
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: ok
@@ -100,3 +107,6 @@ facts:
   say_ru: UOS — внутренний исследовательский репозиторий; в публичный рассказ об экосистеме он не входит.
   supersedes: null
   origin: fill:G5
+  verified_by: provenance-auditor
+  note: 'Source moved to a path: line (14-project table, UOS absent); v1 row kept as also. Absence in the ecosystem map is
+    not re-checked line by line.'
