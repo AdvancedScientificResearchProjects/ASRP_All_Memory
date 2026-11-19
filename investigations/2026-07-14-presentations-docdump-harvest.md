@@ -10,6 +10,8 @@ updated: 2026-07-14
 
 # Presentations + doc-dump harvest
 
+> 🪦 **Источник снят:** субмодуль `sources/legal/data-dumps/documents` удалён из `.gitmodules` (2026-11). Ссылки на него ниже — исторические, путь больше не резолвится.
+
 **Что это.** Два параллельных Sonnet-harvest'а (fallback после GLM usage-cap): (S3) deck-workspace
 `sources/knowledge/presentations/`, (S4) ранний бэкап `sources/legal/data-dumps/documents/` (2026-01-12).
 Нагрузочные claim'ы перепроверены мной вручную (file:line/jq). **НЕ канон.**
