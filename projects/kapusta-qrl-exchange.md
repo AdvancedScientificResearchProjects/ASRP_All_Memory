@@ -13,7 +13,7 @@ A proposed settlement and reputation layer: a compliance-first central ledger pl
 ecosystem, with a bridge. In shipped services "Kapusta" is only a points column (+N per published dream) [f:kapusta-money.c11-balance].
 
 ## Code versus claim
-- Exists as code: a local simulation prototype of ledger and bridge, an explorer/API, four contracts, offline tests [f:kapusta-money.spec-repo-status].
+- Exists as code: a local simulation prototype of ledger and bridge, an explorer/API, four contracts [f:kapusta-money.readme-vs-status], offline tests [f:kapusta-money.spec-repo-status].
 - Does not exist: network, token sale, external audit [f:kapusta-money.no-sale-no-mainnet]; no code implements the GMS/Mental-Object/QRL token design [f:kapusta-money.c14-narrow].
 - Claimed, unbacked: "Kapusta works over QRL" [f:kapusta-money.c25-on-qrl]; "forecast accuracy maps to credit" [f:kapusta-money.c11-rating].
 - Repo contradicts itself: README says no implemented components, STATUS says prototype [f:kapusta-money.readme-vs-status].

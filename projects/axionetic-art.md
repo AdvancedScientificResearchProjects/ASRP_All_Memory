@@ -14,7 +14,7 @@ matrix, registry). Only a synthetic local demo exists as code [f:asrp-art.s-axa-
 
 ## How it came to be
 Public chain: 2023 and 2024 dream and blockchain-funding articles, then the 2025 GMS/GFS paper, then the 2026 BCI review
-[f:asrp-art.publication-chain-2023-2026]. Patent: first KZ filing 2024-11-18, withdrawn, refiled 2025-06-20, PCT filed and deemed withdrawn
+[f:asrp-art.publication-chain-2023-2026]. Patent: first KZ filing 2024-11-18, withdrawn, refiled 2025-06-20 [f:asrp-art.withdraw-refile-parallel-gfs], PCT filed and deemed withdrawn
 [f:axionetic-patent.first-application-filed-2024-11-18] [f:axionetic-patent.first-application-withdrawn-2025-03-14]
 [f:axionetic-patent.national-application-filed-2025-06-20] [f:axionetic-patent.pct-withdrawn-2026-05-12]. GFS repeated the same
 pattern [f:asrp-art.withdraw-refile-parallel-gfs]. The same neuron is `asrp-art` in the project list.

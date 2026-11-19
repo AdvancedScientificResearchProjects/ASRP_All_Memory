@@ -13,7 +13,7 @@ A specification of a multi-channel instrument that estimates time deviation indi
 many oscillators [f:qtdsa.definition]. The repo is one README; no hardware, firmware or data [f:qtdsa.s-qtd-1].
 
 ## How it came to be
-Appears in the 2026 study wave; the repo itself separates QTDSA from the Hyperbolic Field patents. The earlier memory wording
+Appears in the 2026 study wave [f:qtdsa.last-commits-2026-07-18]; the repo itself separates QTDSA from the Hyperbolic Field patents. The earlier memory wording
 "biochronal sensor line of the hyperbolic platform" was refuted [f:qtdsa.c24-biochronal].
 
 ## Built on

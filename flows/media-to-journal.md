@@ -28,7 +28,7 @@ one folder per article.
 
 ## Leads to
 - Nothing documented. A future link would be an article citing a journal DOI. (hypothesis) the media's hyperbolic-field
-  interview preceded the journal's article on the same field by about a year [f:asrp-media.hyperbolic-fields-2025-03-12].
+  interview preceded the journal's article on the same field by about a year [f:asrp-media.hyperbolic-fields-2025-03-12] [f:pub-chrono-regulatory.published-2026-07-19].
 
 ## Honest status
 Open: no documented link either way [f:asrp-media.no-journal-links].

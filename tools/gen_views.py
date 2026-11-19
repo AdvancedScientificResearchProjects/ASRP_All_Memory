@@ -124,6 +124,19 @@ def main():
                 for e, x, say in sorted(groups[g], key=lambda t: nm(t[0], ru)):
                     lines.append(f"- **{nm(e, ru)}** — {esc(say)}{' ⚠️' if x.get('external') == 'caveat' else ''} `{x['id']}`")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
+    # identifiers (EN only; input of tools/verify-freshness.py)
+    lines = ["# External identifiers (for tools/verify-freshness.py)\n", "| neuron | key | value |", "|---|---|---|"]
+    for e in sorted(ents.values(), key=lambda e: e["id"]):
+        for k, v in (e.get("ids") or {}).items():
+            if v:
+                val = f"Companies House **{v}**" if k == "companies_house" else str(v)
+                lines.append(f"| `{e['id']}` | {k} | {val} |")
+    lines.append("\n## IDs mentioned in facts\n")
+    for x in facts:
+        c = str(x.get("claim", ""))
+        if re.search(r"10\.\d{4,5}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]|[TV]Xu\d{9}|VAu\d{9}", c):
+            lines.append(f"- `{x['id']}` — {esc(c)}")
+    write(V / "identifiers.md", "\n".join(lines) + "\n")
     print("views written:", sorted(str(p.relative_to(ROOT)) for p in V.rglob("*.md"))[:20])
 
 

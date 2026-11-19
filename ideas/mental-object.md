@@ -14,7 +14,7 @@ A stable neural pattern taken from a state of consciousness, classified by AI an
 with rights passing only on sale [f:gms.s-gms-2].
 
 ## How it came to be
-Grew from dream and "state of consciousness" work (2023 articles) into the 2025 whitepaper
+Grew from dream and "state of consciousness" work (2023 articles [f:era-2023-dream-publications.media-chronology]) into the 2025 whitepaper
 [f:pub-gms-gfs-whitepaper.published-2025-01]; the media interview of 2024 already says transfer of states between people
 "remains open" [f:gfs.idea-first-text-2024-10-06].
 

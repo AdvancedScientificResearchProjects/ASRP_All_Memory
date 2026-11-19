@@ -10,11 +10,11 @@ updated: 2026-11-20
 
 ## What it is
 A hub of research tracks. Only Track 1 is ASRP's own experiment (one artefact, three percipients in a perception protocol,
-an AI/CV pipeline); the other tracks compile external material (Lazar, Chernobrov, Dubna, public archives).
+an AI/CV pipeline [f:uap-reverse-engineering.s-uap-1]); the other tracks compile external material (Lazar, Chernobrov, Dubna, public archives).
 
 ## How it came to be
 Media first: the Dubna article (2025-12) and the Banchenko UAP interview (2025-08) carry the same EG&G / Lazar thread
-[f:era-2023-dream-publications.media-chronology]. The perception session ECP-2026-04-04 followed [f:uap-reverse-engineering.s-uap-1];
+[f:asrp-media.dubna-2025-12-09] [f:asrp-media.ot-temnoj-2025-08-10]. The perception session ECP-2026-04-04 followed [f:ecp-2026-04-04-session.session-2026-04-04] [f:uap-reverse-engineering.s-uap-1];
 the AI control is dated 2026-04-09 [f:uap-reverse-engineering.ai-control-2026-04-09]. Perception-session ideas
 connect to the consciousness line through the protocol, not through shared data (hypothesis).
 

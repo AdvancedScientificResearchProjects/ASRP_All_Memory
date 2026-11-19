@@ -8,11 +8,11 @@ updated: 2026-11-20
 
 # Research to journal
 
-**What it is.** The route from ASRP's study repositories to the three DOI articles in ASRP's self-published journal.
+**What it is.** The route from ASRP's study repositories to the three DOI articles in ASRP's self-published journal [f:asrp-science.three-doi-articles].
 
 ## Evidence status
 - **file:** the journal repo holds three articles (001 Inspira-X, 002 reincarnation, 003 hyperbolic field) and the
-  journal is a mirror that does not verify the claims [f:asrp-science.s-jrn-1]; the DOI prefix belongs to ASRP LLC
+  journal is a mirror that does not verify the claims [f:asrp-science.three-doi-articles] [f:asrp-science.s-jrn-1]; the DOI prefix belongs to ASRP LLC
   [f:asrp-llc-florida.crossref-prefix]; article 003 names the school's yeast cohort [f:asrp-science.003-uses-school-cohort].
 - **self-report:** DOIs checked by owners against Crossref [f:asrp-science.s-jrn-2].
 - **claim only:** peer review. No reviewer or acceptance records exist [f:asrp-science.s-jrn-6]; the claim is refuted
@@ -20,7 +20,7 @@ updated: 2026-11-20
 
 ## How it came to be
 The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-04-11] although its header says 2025-09-13
-[f:pub-inspira-x-validation.journal-record-2026-04-11]. Article 003 reports the April 2026 yeast cycles
+[f:asrp-science.header-date-2025-09-13]. Article 003 reports the April 2026 yeast cycles
 [f:hyperbolic-saccharomyces.imaging-2026-04-19] ; a planned external journal publication of the plasma work did not happen,
 so the self-published article is the only one [f:hyperbolic-blood-plasma.c19-publication].
 

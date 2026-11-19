@@ -20,7 +20,7 @@ the documents show the parts, but only some of the links between them.
   The 2020-21 dates look bulk-assigned, so treat them as approximate [f:arcanum12th-education.era-dates-pattern].
 - **2023: lucid dreams.** Most media articles are dated 2023 and are about lucid dreaming [f:asrp-media.articles-2023-cluster];
   the Telegram bot arrives in 2023 as the dream-diary tool [f:asrp-media.bot-cta-in-articles].
-- **2024-10 to 2025-12: deep-tech turn.** Media starts carrying forecasting [f:asrp-media.you-have-match-2024-10-06],
+- **2024-10 to 2025-08: deep-tech turn.** Media starts carrying forecasting [f:asrp-media.you-have-match-2024-10-06],
   hyperbolic-field [f:asrp-media.hyperbolic-fields-2025-03-12] and UAP themes [f:asrp-media.ot-temnoj-2025-08-10].
 - **2024: legal base.** The Kazakhstan media licence for asrp.media was issued in 2024 [f:kz-media-license.issued-2024-02-21].
 - **2026: journal and studies.** The first journal record is in 2026 [f:asrp-science.first-record-2026-04-11]; the school hosts one yeast cohort [f:asrp-science.003-uses-school-cohort].
@@ -37,13 +37,13 @@ the documents show the parts, but only some of the links between them.
 | one account for all services | claim only [f:media-to-school-to-journal.one-account-not-verified] | same |
 | media to journal | no link found [f:asrp-media.no-journal-links] | [media-to-journal](../flows/media-to-journal.md) |
 | workspace to platform (api_sync) | file for the frontmatter, scripts absent [f:content-to-platform.sync-tooling-absent] | [content-to-platform](../flows/content-to-platform.md) |
-| research to journal | file (3 DOI articles) [f:asrp-science.s-jrn-1] | [research-to-journal](../flows/research-to-journal.md) |
+| research to journal | file (3 DOI articles) [f:asrp-science.three-doi-articles] | [research-to-journal](../flows/research-to-journal.md) |
 | research to patents to grants | patents are applications, grant chain not verified [f:research-to-patents-to-grants.grant-chain-not-verified] | [research-to-patents-to-grants](../flows/research-to-patents-to-grants.md) |
 | school to research participants | claim only [f:school-to-research-participants.biodata-claim-not-verified] | [school-to-research-participants](../flows/school-to-research-participants.md) |
 | UAP media to UAP study | stated by interviews [f:asrp-media.uap-lineage-claims] | [uap-media-to-study](../flows/uap-media-to-study.md) |
 
 ## Leads to
-- Study dossiers (the journal prints three of them) [f:asrp-science.s-jrn-1].
+- Study dossiers (the journal prints three of them) [f:asrp-science.three-doi-articles].
 - The patent applications cited in article 003 [f:asrp-science.003-patent-holder-wording].
 - The forecasting product narrative that the school and bot are said to feed [f:gfs.c10-biosensors].
 

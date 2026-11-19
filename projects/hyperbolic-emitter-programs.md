@@ -8,7 +8,7 @@ updated: 2026-11-20
 
 # Emitter programs (channel catalogue)
 
-**What it is.** A proprietary catalogue of audio "programs" (MP3/M4A) played through the emitter, arranged on a Tree of Sephirot (22 channel paths, 11 sefirot), plus an archive of third-party cosmic-signal recordings as input material [f:hyperbolic-emitter-programs.s-emp-2].
+**What it is.** A proprietary catalogue of audio "programs" (MP3/M4A) played through the emitter, arranged on a Tree of Sephirot (22 channel paths, 11 sefirot [f:hyperbolic-emitter-programs.reorganised-2026-11-10]), plus an archive of third-party cosmic-signal recordings as input material [f:hyperbolic-emitter-programs.s-emp-2].
 
 ## How it came to be
 The programs predate the repo's structure: the 2026-11-10 reorganisation set the Tree layout and 8 active slots [f:hyperbolic-emitter-programs.reorganised-2026-11-10]. The stated pipeline is raw signals -> mathematical transformation -> solar/planetary channels -> programs -> emitter, but no transformation code exists and the step is marked pending although programs already exist [f:hyperbolic-emitter-programs.s-emp-3], [f:hyperbolic-emitter-programs.s-emp-6]. Hardware lives in a separate repo, [[hyperbolic-emitter-generator]], which measured the audio and found channels practically identical.

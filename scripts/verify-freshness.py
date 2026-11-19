@@ -13,7 +13,7 @@
 User-Agent. Тир ⚠️ interactive-only (Sunbiz/Kazpatent/BIN) НЕ дёргается по сети — помечается offline.
 
 Usage:
-  python3 scripts/verify-freshness.py                  # проверить materials/identifiers.md
+  python3 scripts/verify-freshness.py                  # проверить views/identifiers.md (генерируется tools/gen_views.py)
   python3 scripts/verify-freshness.py --file <path>    # иной файл
   python3 scripts/verify-freshness.py --offline        # только классификация, без сети (dry-run)
 Exit code: 0 если нет DEAD; 1 если найден хоть один DEAD (CI-совместимо).
@@ -112,7 +112,7 @@ def check(registry: str, val: str):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--file", default="materials/identifiers.md")
+    ap.add_argument("--file", default="views/identifiers.md")
     ap.add_argument("--offline", action="store_true", help="только классификация, без сети")
     args = ap.parse_args()
 

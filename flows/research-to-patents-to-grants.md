@@ -22,7 +22,7 @@ and partner conversations. Each link is checked below.
   [f:research-to-patents-to-grants.plasma-replication-stated].
 
 ## How it came to be
-Patent applications came first (2024-2026) and articles later (2026). Applicants are individuals, and the Kazakhstan
+Patent applications came first (2024-2026) [f:axionetic-patent.first-application-filed-2024-11-18] [f:drift-patent.filed-2026-03-24] and articles later (2026) [f:asrp-science.first-record-2026-04-11]. Applicants are individuals, and the Kazakhstan
 LLP is only the correspondence address [f:kazpatent.applicants-individuals-owner-decision-2026-11-19]. The grant side is
 one submitted application, later cancelled with the solicitation [f:nci-sbir-fy26.application-2025-08-22].
 

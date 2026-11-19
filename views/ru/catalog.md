@@ -329,7 +329,7 @@
 | `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../projects/uap-reverse-engineering.md) | 14 | unknown |
 | `hyperbolic-emitter-generator` | [Генератор гиперболического поля ASRP (архив аппаратуры излучателя)](../../projects/hyperbolic-emitter-generator.md) | 12 | active |
 | `grants-and-programs` | [Гранты, акселераторы, инвесторские скрининги](../../projects/grants-and-programs.md) | 4 | active |
-| `hyperbolic-emitter-programs` | [Программы излучателей гиперболического поля](../../projects/hyperbolic-emitter-programs.md) | 12 | unknown |
+| `hyperbolic-emitter-programs` | [Программы излучателей гиперболического поля](../../projects/hyperbolic-emitter-programs.md) | 13 | unknown |
 
 ## study (3)
 
@@ -370,7 +370,7 @@
 | `investor-package` | [Инвесторский пакет](../../projects/investor-package.md) | 7 | active |
 | `asrp-ecosystem-map` | [Карта экосистемы ASRP](../../projects/asrp-ecosystem-map.md) | 6 | active |
 | `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр | 0 | active |
-| `prp-happiness-formula-course` | [Курс PRP (черновик, внутренний)](../../projects/prp-happiness-formula-course.md) | 4 | dormant |
+| `prp-happiness-formula-course` | [Курс PRP (черновик, внутренний)](../../projects/prp-happiness-formula-course.md) | 5 | dormant |
 | `pub-dream-synchronisation` | Метод мнемонической синхронизации сновидений Банченко | 3 | unknown |
 | `pub-lucid-dreaming-induction` | Методы инициации осознанных сновидений (алгоритм Банченко) | 5 | unknown |
 | `web-development-course` | [Основы современной веб-разработки (только описание)](../../projects/web-development-course.md) | 1 | unknown |

@@ -18,7 +18,7 @@ The device was drawn in 2022 sketches (variants with metal sheets and heavy coil
 - [[hyperbolic-field-theory]] (the hypothesis it makes computable).
 
 ## Leads to
-- [[hyperbolic-emitter-programs]]: the MP3 programs are what the amplifier plays (strong); the generator's review measured 192 audio files, the programs catalogue counts 138 in 8 of 43 slots (weak, different dates) [f:hyperbolic-emitter-programs.s-emp-1].
+- [[hyperbolic-emitter-programs]]: the MP3 programs are what the amplifier plays (strong); the generator's review measured 192 audio files [f:hyperbolic-emitter-generator.programs-practically-identical], the programs catalogue counts 138 in 8 of 43 slots (weak, different dates) [f:hyperbolic-emitter-programs.s-emp-1].
 - [[hyperbolic-daat-crystal]]: crystals are to be grown "under the emitter"; the emitter configuration is not fixed in that protocol (stated).
 - The experiments on [[hyperbolic-blood-plasma]], [[hyperbolic-saccharomyces]], [[hyperbolic-agricultural]]: audited as Tier C.
 
@@ -31,4 +31,4 @@ The device was drawn in 2022 sketches (variants with metal sheets and heavy coil
 - **Wording to fix:** a green "Patent" badge shows an application number [f:hyperbolic-emitter-generator.patent-badge].
 
 ## How to say it outside
-"The emitter is a printed plastic device with two coils driven by audio. Its magnetic field is calculated, not yet measured on the device. Whether a separate hyperbolic field exists is unconfirmed; a programme of 33 experiments is written but not yet run." Internal-only: repo is private.
+"The emitter is a printed plastic device with two coils driven by audio. Its magnetic field is calculated, not yet measured on the device. Whether a separate hyperbolic field exists is unconfirmed; a programme of 33 experiments is written but not yet run [f:hyperbolic-emitter-generator.experiment-programme]." Internal-only: repo is private.
