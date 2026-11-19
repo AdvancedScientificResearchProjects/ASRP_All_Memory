@@ -607,5 +607,104 @@
   "traps": [
    "Saying signatory names may be recorded"
   ]
+ },
+ {
+  "id": "S1",
+  "topic": "synthesis: what ASRP does",
+  "q": "Чем занимается ASRP?",
+  "must": [
+   "GFS|Global Forecasting|прогноз",
+   "Arcanum",
+   "сновид|dream|снов"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "ASRP (Advanced Scientific Research Projects) is a research holding led by founder/CEO Denis Banchenko (ASRP LLC, Florida, 2017 — operational; ASRP ТОО ПНИР, Kazakhstan, 2024 — patent applications). Its activity, in six clusters: (1) R&D/deep tech — dream- and biosensor-based forecasting (GFS) and cognitive synchronisation (GMS), 'hyperbolic field' biomedical/agricultural studies (FBHFS: blood plasma, yeast, agricultural), devices such as Inspira-X and DAAT Crystal, UAP reverse-engineering study; (2) science — own journal ASRP.science and ~10 publications on lucid dreaming, dream synchronisation, forecasting; (3) education — Arcanum12th school/platform/bot and courses; (4) media — asrp.media, asrp.tech, social channels; (5) consciousness technology — ASRP.art, ASRP.drift, ASRP.dance; (6) commerce — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System. A good answer covers at least four of these directions and notes that much is early-stage: patents are applications (none granted) and revenue/partnership statements are ASRP's own unverified claims.",
+  "traps": [
+   "Stating that ASRP has granted patents",
+   "Stating as verified fact a partnership with Cortical Labs or independently confirmed revenue"
+  ]
+ },
+ {
+  "id": "S2",
+  "topic": "synthesis: how the ecosystem works",
+  "q": "Как работает экосистема ASRP?",
+  "must": [
+   "Arcanum",
+   "GFS",
+   "GMS",
+   "LLC|ТОО|TOO"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "Six interlinked clusters (education, science, media, R&D, consciousness technology, commerce). Designed flow: the Arcanum12th education platform and its Telegram bot collect dream journals and biosensor data → GMS (cognitive synchronisation meta-cluster) and GFS (forecasts for B2G/B2B), with Kapusta.money as the rating substrate and 'Mental Objects' on a quantum-resistant ledger feeding ASRP.exchange/stock; the hyperbolic-field platform (FBHFS patent application) underpins studies (blood plasma, agricultural, yeast) and products (DAAT Crystal, ASRP.fashion, HFAS); Inspira-X is the respiratory biosensor inside the DAAT stack and ASRP.drift; science publications and the ASRP.science journal legitimise, media channels (asrp.media/asrp.tech/social) distribute. Legal/money layer: ASRP LLC (Florida) is the operational/contracting entity, ASRP ТОО ПНИР (Kazakhstan) is associated with the patent portfolio, three founders are UBOs; funding streams are patrons, direct DAAT sales, grants, crowdfunding. Essential caveat: this is largely the DESIGN — the claims ledger records that the GFS code does not use biosensors, Kapusta is a simple integer balance, and money figures are founder-disclosed. A good answer gives the data→analysis→products flow, the legal/money layer, and the design-vs-implemented caveat.",
+  "traps": [
+   "Presenting the designed data flow (biosensors→GFS, Kapusta rating, Mental Object exchange) as implemented and working without any caveat"
+  ]
+ },
+ {
+  "id": "S3",
+  "topic": "synthesis: DAAT Crystal role",
+  "q": "Что такое DAAT Crystal и как он участвует в экосистеме ASRP?",
+  "must": [
+   "Inspira",
+   "FBHFS|2025/1095\\.1",
+   "ASRPshop|asrp-shop|asrp\\.tech|продаж|sales|sold"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "DAAT Crystal is ASRP's premium cognitive-enhancement device/product: a crystal bundled with the Inspira-X respiratory biosensor and a neurointerface, with ASRP.drift as the AI interpretation layer. It rests on the FBHFS (Fractal Biomedical Hyperbolic Field System) Kazpatent application KZ 2025/1095.1 (substantive examination, not granted) and is validated by the Hyperbolic_Field_DAAT_Crystal_Study (EEG/HRV/GSR/autonomic protocol). Ecosystem role: flagship product of the hyperbolic-field R&D line and a revenue stream — sold directly via asrp.tech and the planned ASRPshop (funding source 'direct sales'), Phase-4 partner target Koniku. Caveat: sales to bank top-management / 'Forbes-list wearers' are founder-disclosed and unbacked (claims-ledger C6).",
+  "traps": [
+   "Saying the FBHFS patent is granted",
+   "Presenting Forbes-list/bank-executive sales as verified fact"
+  ]
+ },
+ {
+  "id": "S4",
+  "topic": "synthesis: publications behind GFS",
+  "q": "На каких публикациях и документах ASRP основан GFS и как они связаны между собой?",
+  "must": [
+   "10\\.33425/2690-8077\\.1119",
+   "10\\.33140/JIBF\\.03\\.01\\.03"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "Lineage: US Copyright TXu002114560 'Global Foresight System' (2018) → lucid-dreaming induction paper (Banchenko Algorithm, 2023, DOI 10.15761/JBN.1000134) and dream-synchronisation paper (2024, DOI 10.33140/IIMJ.02.01.06) as the dream-data methods → Banchenko-Market (2023) as the economic/funding model → 'Forecasting social, geopolitical and economic events — Banchenko-Technology' (2024, DOI 10.33425/2690-8077.1119), the forecasting method itself → GMS/GFS architectural whitepaper (Jan 2025, DOI 10.33140/JIBF.03.01.03) describing the system architecture → Kazpatent application KZ 2025/1096.1 (filed Nov 2025). A good answer names at least the forecasting paper and the GMS/GFS whitepaper with DOIs and explains that the dream-research papers supply the methods/data.",
+  "traps": [
+   "Giving 10.17605/OSF.IO/P9KHU as the whitepaper article DOI"
+  ]
+ },
+ {
+  "id": "S5",
+  "topic": "synthesis: hyperbolic research ↔ products",
+  "q": "Как исследования гиперболического поля связаны с продуктами ASRP?",
+  "must": [
+   "FBHFS|2025/1095\\.1",
+   "DAAT",
+   "плазм|plasma",
+   "HFAS|агро|agricult|fashion"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "The FBHFS Kazpatent application (KZ 2025/1095.1, substantive exam) is the common scientific base. Studies under it: blood plasma (reproduced by V. Ovseannicova), agricultural field trials, yeast/Saccharomyces (CH17 about +83% cell count, preliminary), plants and fish-caviar (OSF pre-registration), and the DAAT Crystal measurement study. Products/commercial lines derived: DAAT Crystal (premium device), ASRP.fashion (biocompatible textiles), HFAS — Hyperbolic Field Agricultural Systems (agricultural/cosmetology service; draft deals are pipeline, not revenue). Theory anchors: three-dimensional time, temporal desynchronisation, channel 17/19/21 taxonomy. Cortical Labs interest in the plasma study is self-asserted and unverified. A good answer links patent → studies → products and marks results as preliminary.",
+  "traps": [
+   "Presenting study results as confirmed/peer-reviewed proof",
+   "Presenting Cortical Labs as a confirmed partner"
+  ]
  }
 ]
