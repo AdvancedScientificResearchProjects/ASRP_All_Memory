@@ -33,7 +33,7 @@ Part of Advanced Scientific Research Projects (ASRP) Ecosystem
 <!-- legacy-anchors --><a name="asrpmemory"></a>
 ## At a glance
 
-- **What it is.** The second memory of the ASRP holding: a curated navigation layer (<!--n:entities-->181<!--/n--> entity pages, <!--n:clusters-->6<!--/n--> cluster maps, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->10<!--/n--> registries, <!--n:adrs-->4<!--/n--> ADRs) over <!--n:submodules-->21<!--/n--> source repositories in `sources/`. Private, and it never publishes.
+- **What it is.** The second memory of the ASRP holding: a curated navigation layer (<!--n:entities-->181<!--/n--> entity pages, <!--n:clusters-->6<!--/n--> cluster maps, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->11<!--/n--> registries, <!--n:adrs-->4<!--/n--> ADRs) over <!--n:submodules-->21<!--/n--> source repositories in `sources/`. Private, and it never publishes.
 - **What is in it now.** <!--n:relations-->1047<!--/n--> sourced relations from <!--n:corpora-->21<!--/n--> corpora, <!--n:articles_total-->96<!--/n--> school and media articles linked to <!--n:links_total-->193<!--/n--> courses, studies, patents and entities, <!--n:repos-->262<!--/n--> organisation repositories mapped to entities and paths.
 - **How to find a fact.** Open `index.md`: its first table routes a question type to the home of the fact and to the source that confirms it. Then cluster map, then an entity page, a registry or a dossier, then the primary document in `sources/`.
 - **What backs the facts.** Facts live in registries keyed by external IDs (DOI, patent number, registry number); dossiers are written from the primary documents; every cross-project article link is checked against a verbatim quote. Not everything is approved yet: <!--n:ent_draft-->36<!--/n--> entity pages and all <!--n:dossiers-->37<!--/n--> dossiers are `draft`, <!--n:ent_unverified-->7<!--/n--> pages are `external-unverified`.
@@ -73,7 +73,7 @@ Full list: [guide index](guide/README.md).
 
 The second memory of the ASRP holding (Advanced Scientific Research Projects) is a unified knowledge aggregator for the organization: research, courses, publications, patents, legal documents, website content, partnerships, and media mentions. One tree from which a human or an AI agent reads the holding's accumulated knowledge, while every source keeps its own privacy (materials are separate git repositories with their own access rights).
 
-As of 2026-11-19: <!--n:entities-->181<!--/n--> entity pages (<!--n:ent_verified-->138<!--/n--> verified, <!--n:ent_draft-->36<!--/n--> draft, <!--n:ent_unverified-->7<!--/n--> external-unverified) across <!--n:clusters-->6<!--/n--> clusters, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->10<!--/n--> `materials/` registries (<!--n:reg_curated-->7<!--/n--> curated + <!--n:reg_generated-->3<!--/n--> generated), <!--n:adrs-->4<!--/n--> ADRs, <!--n:submodules-->21<!--/n--> source submodules. Canon health, freshness, and open backlog are tracked in [`investigations/README.md`](investigations/README.md) — latest [readiness audit](investigations/2026-07-19-readiness-audit.md).
+As of 2026-11-19: <!--n:entities-->181<!--/n--> entity pages (<!--n:ent_verified-->138<!--/n--> verified, <!--n:ent_draft-->36<!--/n--> draft, <!--n:ent_unverified-->7<!--/n--> external-unverified) across <!--n:clusters-->6<!--/n--> clusters, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->11<!--/n--> `materials/` registries (<!--n:reg_curated-->8<!--/n--> curated + <!--n:reg_generated-->3<!--/n--> generated), <!--n:adrs-->4<!--/n--> ADRs, <!--n:submodules-->21<!--/n--> source submodules. Canon health, freshness, and open backlog are tracked in [`investigations/README.md`](investigations/README.md) — latest [readiness audit](investigations/2026-07-19-readiness-audit.md).
 
 The repository is two-layered:
 
@@ -233,6 +233,7 @@ asrp.memory/
 │   ├── channels.md               # social channels
 │   ├── partnerships-registry.md  # partners
 │   ├── claims-ledger.md          # what ASRP claims vs what is verified
+│   ├── open-questions.md         # open questions inside the study repos + owner decision queue
 │   ├── aliases.md                # entity aliases (input for link-harvest.py)
 │   ├── evidence-map.md           # GENERATED: entity → source documents (scripts/link-harvest.py)
 │   ├── relations-ledger.md       # GENERATED: sourced relations (scripts/apply-harvest.py)

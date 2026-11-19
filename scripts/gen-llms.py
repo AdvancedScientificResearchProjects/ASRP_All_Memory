@@ -87,6 +87,9 @@ def main():
     lines.append("- [maps/company-overview.md](./maps/company-overview.md) — картина компании на одной странице: "
                  "что доказано vs заявлено, что работает, IP-статус, как говорить снаружи, риски · "
                  "[maps/threads/README.md](./maps/threads/README.md) — 9 сквозных нитей между проектами (не канон)")
+    lines.append("- [materials/open-questions.md](./materials/open-questions.md) — что не сходится внутри study-репо "
+                 "(по классам) и очередь решений владельца; граница доказанного — S-строки "
+                 "[materials/claims-ledger.md](./materials/claims-ledger.md)")
     lines.append("- Порядок доверия: sources/ (первичный документ) > materials/ (реестры) > maps/clusters/ "
                  "> maps/entities/ > investigations/, docs/ (не канон). Заявления ASRP о себе сверяй с "
                  "materials/claims-ledger.md")
