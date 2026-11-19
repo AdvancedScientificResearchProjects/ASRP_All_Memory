@@ -40,10 +40,10 @@ Part of Advanced Scientific Research Projects (ASRP) Ecosystem / Часть Эк
 | [Overview / Обзор](#overview--обзор) | What this repo is and why it's two-layered / Что это за репо и почему он двухслойный | Available / Доступно |
 | [Architecture / Архитектура](#architecture--архитектура-мозг--материалы) | «Мозг» vs «материалы» / "Brain" vs "materials" | Available / Доступно |
 | [Navigation / Навигация](#navigation--как-навигировать) | Entry points for AI agents and humans / Точки входа для ИИ-агентов и людей | Available / Доступно |
-| [Materials Layer / Слой материалов](#materials-layer-sources--слой-материалов-sources) | 22 submodules by topic / 22 субмодуля по темам | Available / Доступно |
-| [Governance / Управление](#governance--open-questions--управление--открытые-вопросы) | Open caveat-flags requiring owner decision / Открытые caveat-флаги, требующие решения владельца | 4 open items / 4 открытых пункта |
+| [Materials Layer / Слой материалов](#materials-layer-sources--слой-материалов-sources) | 21 submodules by topic / 21 субмодуль по темам | Available / Доступно |
+| [Governance / Управление](#governance--open-questions--управление-и-открытые-вопросы) | Open caveat-flags requiring owner decision / Открытые caveat-флаги, требующие решения владельца | 4 open items / 4 открытых пункта |
 | [Structure / Структура](#structure--структура) | Folder layout / Структура папок | In sync / Синхронно |
-| [Security / Безопасность](#security--sensitivity--безопасность--чувствительность) | Data-sensitivity policy / Политика чувствительности данных | Standard / Стандарт |
+| [Security / Безопасность](#security--sensitivity--безопасность-и-чувствительность) | Data-sensitivity policy / Политика чувствительности данных | Standard / Стандарт |
 | [Maintenance / Обслуживание](#maintenance--обслуживание) | Preflight/postflight write ritual / Ритуал preflight/postflight | Standard / Стандарт |
 | [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos / Связанные репозитории | Available / Доступно |
 | [Contact / Контакты](#contact--контакты) | Org contact details / Контакты организации | Standard / Стандарт |
@@ -60,7 +60,7 @@ content, partnerships, and media mentions. One tree from which a human or an AI 
 holding's accumulated knowledge, while every source keeps its own privacy (materials are separate
 git repositories with their own access rights).
 
-As of 2026-07-19: 147 entity pages across 6 clusters, 6 `materials/` registries, 22 source
+As of 2026-07-19: 148 entity pages (147 seed-generated + 1 hand-curated) across 6 clusters, 6 `materials/` registries, 21 source
 submodules, ~222 curated files (~90k words). Canon health, freshness, and open backlog are tracked
 in [`investigations/`](investigations/) — see the latest [readiness audit](investigations/2026-07-19-readiness-audit.md).
 
@@ -72,7 +72,7 @@ in [`investigations/`](investigations/) — see the latest [readiness audit](inv
 знание холдинга, при этом каждый источник сохраняет собственную приватность (материалы — отдельные
 git-репозитории со своими правами доступа).
 
-По состоянию на 2026-07-19: 147 entity-страниц в 6 кластерах, 6 реестров `materials/`, 22
+По состоянию на 2026-07-19: 148 entity-страниц (147 из seed + 1 ручная) в 6 кластерах, 6 реестров `materials/`, 21
 source-субмодуля, ~222 курируемых файла (~90 тыс. слов). Здоровье канона, свежесть и открытый
 backlog отслеживаются в [`investigations/`](investigations/) — см. последний
 [аудит готовности](investigations/2026-07-19-readiness-audit.md).
@@ -85,8 +85,8 @@ backlog отслеживаются в [`investigations/`](investigations/) — �
 
 1. **"Brain"** (this superproject, edited continuously) — a curated navigation layer that fits
    entirely in an AI agent's context: cluster maps, identifier registries, glossary, memory policy,
-   147 entity pages generated from the ontology graph.
-2. **"Materials"** (`sources/`, "cold storage") — 22 git submodules: study repos, courses, website
+   148 entity pages (147 generated from the ontology graph + 1 hand-curated).
+2. **"Materials"** (`sources/`, "cold storage") — 21 git submodules: study repos, courses, website
    content, legal documents, press. Most are registered `update = none` — listed in `.gitmodules`
    but not cloned by default; an agent fetches a specific source on demand.
 
@@ -94,8 +94,8 @@ backlog отслеживаются в [`investigations/`](investigations/) — �
 
 1. **«Мозг»** (этот суперпроект, редактируется постоянно) — курируемый навигационный слой, который
    целиком влезает в контекст AI-агента: карты по кластерам, реестры идентификаторов, глоссарий,
-   политика памяти, 147 entity-страниц, сгенерированных из графа онтологии.
-2. **«Материалы»** (`sources/`, «холодное хранилище») — 22 git-субмодуля: study-репозитории, курсы,
+   политика памяти, 148 entity-страниц (147 сгенерированы из графа онтологии + 1 ручная).
+2. **«Материалы»** (`sources/`, «холодное хранилище») — 21 git-субмодуль: study-репозитории, курсы,
    контент сайтов, юридические документы, пресса. Большинство подключены с `update = none` —
    регистрируются в `.gitmodules`, но не клонируются по умолчанию; агент подгружает конкретный
    источник по запросу.
@@ -104,7 +104,7 @@ backlog отслеживаются в [`investigations/`](investigations/) — �
 
 ## NAVIGATION / КАК НАВИГИРОВАТЬ
 
-**EN — AI agent:** entry point [`llms.txt`](llms.txt) → [`index.md`](index.md) (master catalog) →
+**EN — AI agent:** single entry point [`index.md`](index.md) (its first table routes question type → fact home → source; [`llms.txt`](llms.txt) is the short machine summary pointing to it) →
 [`maps/home.md`](maps/home.md) (MOC-of-MOCs) → cluster MOC in [`maps/clusters/`](maps/clusters/) →
 a specific entity page in [`maps/entities/`](maps/entities/). Navigation protocol and conflict rules
 — in [`CLAUDE.md`](CLAUDE.md) / [`AGENTS.md`](AGENTS.md) and [`memory-policy.md`](memory-policy.md).
@@ -112,7 +112,7 @@ a specific entity page in [`maps/entities/`](maps/entities/). Navigation protoco
 **EN — Human:** same path — [`index.md`](index.md) for an overview, or straight into the cluster
 of interest.
 
-**RU — AI-агент:** точка входа [`llms.txt`](llms.txt) → [`index.md`](index.md) (мастер-каталог) →
+**RU — AI-агент:** единая точка входа [`index.md`](index.md) (первая таблица маршрутизирует тип вопроса → дом факта → источник; [`llms.txt`](llms.txt) — краткая машинная сводка со ссылкой на него) →
 [`maps/home.md`](maps/home.md) (MOC-of-MOCs) → кластерный MOC в [`maps/clusters/`](maps/clusters/) →
 конкретная entity-страница в [`maps/entities/`](maps/entities/). Протокол навигации и правила
 конфликтов — в [`CLAUDE.md`](CLAUDE.md) / [`AGENTS.md`](AGENTS.md) и [`memory-policy.md`](memory-policy.md).
@@ -123,10 +123,10 @@ of interest.
 
 ## MATERIALS LAYER (`sources/`) / СЛОЙ МАТЕРИАЛОВ (`sources/`)
 
-**EN:** 22 entries in `.gitmodules`, grouped by topic (not by sensitivity — privacy is an attribute
+**EN:** 21 entries in `.gitmodules`, grouped by topic (not by sensitivity — privacy is an attribute
 of the specific repository, not the folder):
 
-**RU:** 22 записи в `.gitmodules`, сгруппированные по темам (не по чувствительности — приватность —
+**RU:** 21 запись в `.gitmodules`, сгруппированные по темам (не по чувствительности — приватность —
 атрибут конкретного репозитория, не папки):
 
 | Submodule / Субмодуль | Content / Содержание |
@@ -181,13 +181,13 @@ asrp.memory/
 ├── _taxonomy.md                 # closed vocabulary — 16 entity types
 ├── log.md                       # append-only change journal
 │
-├── decisions/                   # ADR — architectural decisions (ADR-0001..0003)
+├── decisions/                   # ADR — architectural decisions (ADR-0001..0004)
 ├── materials/                   # registries: identifiers, chronology, glossary, channels,
 │                                 #   partnerships-registry, claims-ledger
 ├── maps/
 │   ├── home.md                  # MOC-of-MOCs
 │   ├── clusters/                # 6 cluster maps (rnd/media/commerce/consciousness/science/education)
-│   └── entities/                # 147 generated entity pages
+│   └── entities/                # 148 entity pages (147 seed-generated + 1 hand-curated)
 │
 ├── investigations/              # process snapshots — map→adversarial-verify, NOT canon
 │
@@ -197,7 +197,7 @@ asrp.memory/
 │
 ├── ECOSYSTEM_GRAPH_SEED.md       # ontology seed (147 entities / 256 edges) — source for entities/
 ├── docs/                         # historical project brief — NOT current-state canon, see docs/README.md
-└── sources/                      # materials layer — 22 submodules, see .gitmodules
+└── sources/                      # materials layer — 21 submodules, see index.md § Источники
 ```
 
 ---
@@ -289,4 +289,4 @@ Status / Статус: Living canon, steady-state maintenance (harvest exhausted
 
 ## NAVIGATION INDEX / НАВИГАЦИОННЫЙ ИНДЕКС
 
-[Overview / Обзор](#overview--обзор) · [Architecture / Архитектура](#architecture--архитектура-мозг--материалы) · [Navigation / Навигация](#navigation--как-навигировать) · [Materials Layer / Слой материалов](#materials-layer-sources--слой-материалов-sources) · [Governance / Управление](#governance--open-questions--управление--открытые-вопросы) · [Structure / Структура](#structure--структура) · [Security / Безопасность](#security--sensitivity--безопасность--чувствительность) · [Maintenance / Обслуживание](#maintenance--обслуживание) · [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) · [Contact / Контакты](#contact--контакты)
+[Overview / Обзор](#overview--обзор) · [Architecture / Архитектура](#architecture--архитектура-мозг--материалы) · [Navigation / Навигация](#navigation--как-навигировать) · [Materials Layer / Слой материалов](#materials-layer-sources--слой-материалов-sources) · [Governance / Управление](#governance--open-questions--управление-и-открытые-вопросы) · [Structure / Структура](#structure--структура) · [Security / Безопасность](#security--sensitivity--безопасность-и-чувствительность) · [Maintenance / Обслуживание](#maintenance--обслуживание) · [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) · [Contact / Контакты](#contact--контакты)
