@@ -54,6 +54,7 @@ updated: 2026-11-19
   формальную экспертизу); позже переподана как KZ 412106 (`2025/1096.1`) [[gfs-patent]] — см. [claims-ledger.md](claims-ledger.md) C13.
 - **2025-06-10** — **reinstatement ASRP LLC (Florida)** после админ-растворения (Sunbiz `L17000209665`, ACTIVE).
 - **2025-06-20** — **[факт]** подача национальной заявки Axionetic/ASRP.art **`2025/0592.1`** (вх. № 380648) [[axionetic-patent]]; 2025-09-17 — положительный результат формальной экспертизы (№ 2025-67049); 2025-09-24 — отказ в ускоренной экспертизе — `maps/patents/axionetic.md`.
+- **2025-07-16** — **[факт]** ведомство отклонило «ASRP.art» в названии заявки `2025/0592.1` как торговое наименование — `materials/identifiers.md` § Kazpatent.
 - **2025-08-22** — аккредитация **Tesla Business Program** [[tesla-business-program]]; подача заявки **NCI SBIR 75N91025R00005** [[nci-sbir-fy26]].
 - **2025-09-11** — **GFS @ Theta Network Hackathon (Berlin)** [[theta-hackathon-berlin]] (Habr 947040 · Medium @kapustinomm).
 - **2025-09-16** — регистрация **DARPA BAA** [[darpa-baa-access]] (proposal-portal access, НЕ merit-award).
@@ -76,11 +77,15 @@ updated: 2026-11-19
   (`sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24`); OSF-регистрация `osf.io/gwa9e` датирована **2026-01-25** — днём позже первой сессии.
 - **2026-02** — **[заявлено]** Stanford / **Nolan Lab** [[stanford-nolan]] (LinkedIn DM → admin handoff); NSWC IHD / Cardillo engagement
   [[nswc-ihd-outreach]] (04.2026). В study-репо UAP следов этих контактов нет — claims-ledger C22.
+- **2026-02-26** — **[факт, по study-репо]** отчёт LLM-анализа фото плазмы; репо само отвергает CV-детектор сгустков (95%+ ложных срабатываний) — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md`; [[hyperbolic-blood-plasma]], `maps/stories/hyperbolic-blood-plasma.md`.
 - **2026-03-07** — **[факт]** подача международной заявки **PCT/KZ2026/000010** (вх. «PCT 412362») на ASRP.art — `maps/patents/axionetic.md`.
+- **2026-03-12 / 2026-03-14** — **[факт, по study-репо]** сравнительный слепой LLM-анализ плазмы (Gemini: 11 из 19 триплетов выбрали канал 19; p≈0,024, не 0,027 из README) и CV/ML-анализ (ни одна модель не достигла p<0,05) — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md`, `…/2026-03-14_cv-ml-analysis/report_en.md`; `maps/stories/hyperbolic-blood-plasma.md`.
 - **2026-03-18** — **[факт]** FBHFS `2025/1095.1`: положительный результат формальной экспертизы (исх. 2026-22270) → экспертиза по существу — `maps/patents/fbhfs.md`.
 - **2026-03-24** — **[факт]** подача заявки drift **`2026/0347.1`** (вх. № KZ 413554), по запросу ведомства от 2026-05-18 — `maps/patents/drift.md`.
 - **2026-04-04** — сессия **ECP-2026-04-04** [[ecp-2026-04-04-session]]: по UAP-репо — завершённая ECP-сессия по артефакту UAP-FRAG-001; статья #11 той же меткой
   называет датасет плазмы, собранный в январе–феврале — расхождение, claims-ledger C28. Тем же днём подана OSF-регистрация дрожжей `osf.io/vxkum` (принята 2026-04-07).
+- **2026-04-09** — **[факт, по study-репо]** AI-контроль UAP-артефакта (визуальный классификатор не отличает окаменелость от небиологического двойника) — `sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md`; `maps/stories/uap-reverse-engineering.md`.
+- **2026-04-19…04-22** — **[факт, по study-репо]** съёмка дрожжей (датированы 198 из 990 изображений) — [[hyperbolic-saccharomyces]], `maps/stories/hyperbolic-saccharomyces.md`.
 - **2026-04-11** — запись БД журнала о публикации #1 (Inspira-X, `10.66082/asrp-2026-001`); шапка самой статьи — «Sept. 13, 2025» (обе даты — `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5`, `…/inspira-x/metadata.yaml:18`).
 - **2026-05-12** — ⛔ **[факт] PCT/KZ2026/000010 считается изъятой** (УВ-1, исх. 2026-37767, ст. 14(3) PCT: не представлены документы об уплате пошлин) — `maps/patents/axionetic.md`.
 - **2026-05-17** — публикация #9 «Reincarnation…» [[pub-reincarnation]] (`10.66082/asrp-2026-002`, самиздат, теоретическая).
@@ -88,15 +93,27 @@ updated: 2026-11-19
   запрос по `2026/0347.1` со сроком ответа **2026-08-18** (без ответа заявка считается отозванной). ~2026-06-06 — сводное письмо заявителя по шести заявкам
   (возражение + вопрос о передаче прав ТОО); ответа ведомства в корпусе нет → identifiers § Kazpatent, строка риска.
 - **2026** — OSF pre-registration `osf.io/Jgt3h` (2026-04-22); ASRP.art картина VAu001586295 (рег. 2026-01-04). (BCI report [[pub-bci-neural-review]] датирован 2025-10 — см. `maps/publication-lineage.md`.)
+- **2026-06-09** — **[факт, по study-репо]** отчёт density-analysis дрожжей (CH17 +83%, CH21 −21% по циклам 2–3 — пересчёт агента) — `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md`.
+- **2026-06-10** — **[факт, по истории коммитов study-репо]** `OSF_PREREGISTRATION.md` дрожжей впервые закоммичен — после данных (04-19…22) и отчёта 06-09: пост-хок зеркало, а не замороженный текст (регистрация до данных не подтверждена) — `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:33`.
+- **2026-06-15** — **[факт, по истории коммитов]** коммиты 8704260 и 3df2a28 в agro-репо добавили отчёты (README «нет количественных результатов» отстал) — `maps/stories/hyperbolic-agricultural.md`.
+- **2026-06-16** — **[факт, по study-репо]** слепая LLM-панель на одном кадре редиса (10/10 прогонов выбрали обработанную сторону; пиксельные метрики не подтвердили) — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md`.
+- **2026-06-29** — **[факт]** заложен exp29 (облучённое проращивание); результат роста **ожидался ≈2026-07-02 — в корпусе не получен** (**план/ожидание**, не итог) — `sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:4`.
+- **2026-07-03** — **[факт, по study-репо]** анализ паттерн-эмбеддингов агро (DINOv2 bal. acc. 0,921, p=0,001 на уровне кадра; отчёт сам называет оценку завышенной) — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md`.
+- **2026-07-18** — **[по досье, не перепроверено]** последние коммиты QTDSA (также 2026-04-18) — `maps/stories/qtdsa.md`.
 - **2026-04-21** — CEO-directive: порядок авторов в репо-таблицах (Ovseannicova первая, Banchenko последний).
 - **2026-05…06** — первые **draft-переговоры HFAS** (4 контрагента: 3 агро MD + 1 beauty UA; pipeline, НЕ выручка;
   контрагенты/тарифы — `sensitivity:internal` → см. [[commerce]]).
 - **2026-07-19** — публикация #11 [[pub-chrono-regulatory]] (`10.66082/asrp-2026-003`) на asrp.science — **первая публикация по гиперболическому полю** (самиздат;
   в Crossref-депозит подана дата 2026-07-18; оговорки — identifiers § DOI, `maps/studies/asrp-science-journal.md`).
 - **2026-08-06** — **[факт]** GFS: `/gfs-api` выключен (410 Gone, security-fix) — продуктовая плоскость недоступна, claims-ledger C9.
+- **2026-08-11** — **[факт, живая проверка]** OpenAPI продуктового домена GFS: 24 пути / 33 операции, маршрута запуска анализа нет — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:74`; `maps/stories/global-forecasting-system.md`.
 - **2026-08-18** — ⚠️ **истёк срок ответа** на запрос Kazpatent по заявке drift `2026/0347.1`; исход в корпусе не документирован — статус заявки проверить в кабинете.
 - **2026-11-10** — реорганизация study-репо [[hyperbolic-emitter-programs]] (Древо Сефирот: 22 канала + 11 сефирот, 8 активных программ) —
   `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:126`.
+- **2026-11-07** — **[факт, по коду]** последний коммит Telegram-бота Arcanum12th (grammY-версия); деплой/пользователи не подтверждены — `maps/entities/arcanum12th-bot.md`, `maps/company-overview.md`.
+- **2026-11-19** — **[решение владельца]** заявители патентов остаются физлицами, уступку на ТОО не оформлять; в публичных текстах не писать, что патенты принадлежат компании — `maps/threads/applicants-vs-too.md`, `log.md`.
+- **План (не событие):** исход запроса Kazpatent по drift `2026/0347.1` и вопроса о патентном поверенном после 2026-07-14 не документирован; результат exp29 не получен (см. выше).
+
 > ⚠️ Строка «2026 — UK reinstatement» УДАЛЕНА 2026-07-14 как ложная: UK entity `11022831` **DISSOLVED 2019-03-26**
 > (Companies House direct-verify), reinstatement опровергнут — см. identifiers caveat (a).
 
