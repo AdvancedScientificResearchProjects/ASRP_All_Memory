@@ -8,8 +8,8 @@
   v1: maps/entities/affiliate-commission.md
   v1_status: verified
 - id: ai-agents
-  name: Course dossier — ИИ-агенты — от теории к живым системам
-  name_ru: Досье курса — ИИ-агенты — от теории к живым системам
+  name: ИИ-агенты — от теории к живым системам
+  name_ru: ИИ-агенты — от теории к живым системам
   kind: work
   direction: education
   status: unknown
@@ -98,7 +98,9 @@
   - Arcanum 12 Academy
   - Arcanum12th
   - Arcanum12th.education
+  - School articles — material links
   - arcanum12th.education
+  - school
   kind: project
   v1_type: project
   direction: education
@@ -106,25 +108,27 @@
   v1: maps/entities/arcanum12th-education.md
   v1_status: verified
   home: projects/arcanum12th-education.md
+  folded:
+  - school
+  v1_extra:
+  - maps/articles/school.md
 - id: art-of-dreaming-first-gates-2020
-  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture fragments
+  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…
   kind: work
   direction: education
   status: closed
   since: '2020-06-27'
   origin: sleep:B1
 - id: artifacts
-  name: 'Course dossier — Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство
-    и использование (репо artifacts, рабочее имя «Артефакты как устройства»)'
-  name_ru: 'Досье курса — Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство
-    и использование (репо artifacts, рабочее имя «Артефакты как устройства»)'
+  name: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…'
+  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…'
   kind: work
   direction: education
   status: unknown
   v1: maps/courses/artifacts.md
   v1_status: draft
 - id: artifacts-lecture-2020-03-22
-  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively verified)
+  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively…
   kind: work
   direction: education
   status: unknown
@@ -277,7 +281,9 @@
   name_ru: ASRP.media — официальное СМИ
   aliases:
   - ASRP.media
+  - ASRP.media articles — material links
   - asrp.media
+  - media
   kind: project
   v1_type: project
   direction: media
@@ -285,6 +291,10 @@
   v1: maps/entities/asrp-media.md
   v1_status: verified
   home: projects/asrp-media.md
+  folded:
+  - media
+  v1_extra:
+  - maps/articles/media.md
 - id: asrp-media-2023-lucid-wave
   name: ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)
   kind: work
@@ -418,7 +428,7 @@
   since: null
   origin: v1:materials/channels.md:56
 - id: assembly-point-lecture-2020
-  name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming (2020-11-07)
+  name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming…
   name_ru: Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07)
   aliases:
   - Assemblage Point lecture
@@ -476,7 +486,7 @@
   desc: Key company event; dated facts live on axionetic-patent.
   origin: v1:materials/chronology.md:56
 - id: axionetic-patent
-  name: KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art)
+  name: KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…
   aliases:
   - 2025/0592.1
   - 2026/000010
@@ -537,7 +547,7 @@
   since: null
   origin: v1:materials/glossary.md:25
 - id: banchenko-tarot-book-2018
-  name: Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN 978-5-532-08114-7, Litres)
+  name: Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN…
   kind: work
   direction: education
   status: active
@@ -643,8 +653,8 @@
   v1: maps/entities/bob-lazar.md
   v1_status: verified
 - id: body-building
-  name: Course dossier — Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
-  name_ru: Досье курса — Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
+  name: Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
+  name_ru: Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
   kind: work
   direction: education
   status: unknown
@@ -708,8 +718,8 @@
   since: 2025
   home: ideas/brain-h-field-antenna.md
 - id: breathing-practices
-  name: Course dossier — Дыхательные практики (репо breathing-practices)
-  name_ru: Досье курса — Дыхательные практики (репо breathing-practices)
+  name: Дыхательные практики (репо breathing-practices)
+  name_ru: Дыхательные практики (репо breathing-practices)
   kind: work
   direction: education
   status: unknown
@@ -774,8 +784,8 @@
   since: 2026
   home: projects/channel19-chocolate-study.md
 - id: communication-protocols
-  name: Course dossier — Протоколы связи и телеметрия (Communication Protocols & Telemetry)
-  name_ru: Досье курса — Протоколы связи и телеметрия (Communication Protocols & Telemetry)
+  name: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
+  name_ru: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
   kind: work
   direction: education
   status: unknown
@@ -857,8 +867,7 @@
   v1: maps/entities/crowdfunding-inspira-x.md
   v1_status: verified
 - id: crystals-chakras-article-2025
-  name: '"Crystals and their possible interaction with the so-called human energy centers (chakras): an attempt at scientific
-    justification" (arcanum12th.education, 2025-09-29)'
+  name: '"Crystals and their possible interaction with the so-called human energy centers…'
   kind: work
   direction: hyperbolic-field
   status: active
@@ -1003,8 +1012,7 @@
   - drift
   v1_extra:
   - maps/patents/drift.md
-  name_ru: Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ
-    ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)
+  name_ru: Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…
 - id: ecp-2026-04-04-session
   name: ECP-2026-04-04 session
   kind: event
@@ -1030,8 +1038,8 @@
   home: null
   origin: fill:G4
 - id: embedded-systems
-  name: Course dossier — Программирование встроенных систем (Embedded Systems Programming)
-  name_ru: Досье курса — Программирование встроенных систем (Embedded Systems Programming)
+  name: Программирование встроенных систем (Embedded Systems Programming)
+  name_ru: Программирование встроенных систем (Embedded Systems Programming)
   kind: work
   direction: education
   status: unknown
@@ -1096,10 +1104,8 @@
     does not show a school milestone).
   origin: v1:materials/chronology.md:76
 - id: extrasensory
-  name: 'Course dossier — Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных
-    областей головного мозга (репо extrasensory; EN: Neuroengineering: Metaphysical Activation of Extrasensory Perception)'
-  name_ru: 'Досье курса — Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных
-    областей головного мозга (репо extrasensory; EN: Neuroengineering: Metaphysical Activation of Extrasensory Perception)'
+  name: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…'
+  name_ru: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…'
   kind: work
   direction: education
   status: unknown
@@ -1135,11 +1141,11 @@
   - fbhfs
   v1_extra:
   - maps/patents/fbhfs.md
-  name_ru: Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)
+  name_ru: Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS…
   home: projects/fbhfs-patent.md
 - id: finsler-geometry
-  name: Course dossier — Финслерова геометрия
-  name_ru: Досье курса — Финслерова геометрия
+  name: Финслерова геометрия
+  name_ru: Финслерова геометрия
   kind: work
   direction: education
   status: unknown
@@ -1238,8 +1244,8 @@
   v1: maps/entities/gitex-ai-central-asia-2026.md
   v1_status: draft
 - id: global-forecasting-system
-  name: Study dossier — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
-  name_ru: Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
+  name: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
+  name_ru: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
   kind: study
   status: unknown
   v1: maps/studies/global-forecasting-system.md
@@ -1362,16 +1368,6 @@
   v1_extra:
   - maps/studies/hyperbolic-daat-crystal.md
   home: projects/hyperbolic-daat-crystal.md
-- id: hyperbolic-dispersion-cancer
-  name: Hyperbolic Dispersion Materials for Cancer Detection
-  aliases:
-  - Hyperbolic Dispersion
-  kind: idea
-  v1_type: theory-anchor
-  direction: rnd
-  status: unknown
-  v1: maps/entities/hyperbolic-dispersion-cancer.md
-  v1_status: verified
 - id: hyperbolic-emitter-generator
   name: ASRP Hyperbolic Field Generator (emitter hardware archive)
   name_ru: Генератор гиперболического поля ASRP (архив аппаратуры излучателя)
@@ -1456,8 +1452,8 @@
   v1: maps/entities/hyperbolic-plants.md
   v1_status: verified
 - id: hyperbolic-platform
-  name: Study dossier — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
-  name_ru: Досье исследования — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
+  name: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
+  name_ru: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
   kind: study
   status: unknown
   v1: maps/studies/hyperbolic-platform.md
@@ -1850,8 +1846,8 @@
   v1: maps/entities/linkedin-group-asrp-science.md
   v1_status: verified
 - id: lucid-dreams
-  name: 'Course dossier — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)'
-  name_ru: 'Досье курса — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)'
+  name: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
+  name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
   kind: work
   direction: education
   status: unknown
@@ -1864,14 +1860,6 @@
   status: active
   since: '2020-10-21'
   origin: sleep:B1
-- id: media
-  name: ASRP.media articles — material links
-  name_ru: Статьи ASRP.media — связи материалов
-  kind: work
-  direction: media
-  status: unknown
-  v1: maps/articles/media.md
-  v1_status: draft
 - id: media-to-journal
   name: 'Flow: media to journal'
   name_ru: 'Поток: медиа — журнал'
@@ -1941,8 +1929,8 @@
   v1: maps/entities/michael-j-fox-foundation.md
   v1_status: verified
 - id: microelectronics
-  name: Course dossier — Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника и микроэлектроника)
-  name_ru: Досье курса — Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника и микроэлектроника)
+  name: Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…
+  name_ru: Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…
   kind: work
   direction: education
   status: unknown
@@ -2142,8 +2130,7 @@
   v1: maps/entities/osnova-gmbh.md
   v1_status: draft
 - id: ovsyannikova-banchenko-hypothesis-2026
-  name: '"The relationship between crystalline structures and biological systems: the Ovsyannikova-Banchenko hypothesis",
-    parts I and II (2026-01-11)'
+  name: '"The relationship between crystalline structures and biological systems: the…'
   kind: work
   direction: hyperbolic-field
   status: active
@@ -2186,8 +2173,7 @@
   since: '2025-03-12'
   origin: sleep:B1
 - id: pavlov-kokarev-2012-h-field-article
-  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of spatio-temporal effects of
-    the so-called hyperbolic, or H-field", Space and Time 2012(4)
+  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of…
   kind: work
   direction: hyperbolic-field
   status: unknown
@@ -2238,7 +2224,7 @@
   since: '2021-10-07'
   origin: sleep:B1
 - id: press-2022-01-25-fund-lucid-dream-research
-  name: Banchenko, "What motivates the wealthy and influential to fund research on lucid dreaming?", Digital Report, 2022-01-25
+  name: Banchenko, "What motivates the wealthy and influential to fund research on lucid…
   kind: work
   direction: consciousness-dreams
   status: active
@@ -2259,7 +2245,7 @@
   since: '2023-06-16'
   origin: sleep:B1
 - id: press-2024-06-10-economy-of-dreams
-  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10'
+  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,…'
   kind: work
   direction: consciousness-dreams
   status: active
@@ -2404,7 +2390,7 @@
   v1: maps/entities/pub-grivtsova-stress.md
   v1_status: verified
 - id: pub-inspira-x-validation
-  name: Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback
+  name: Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…
   name_ru: Inspira-X — клиническая валидация (статья)
   aliases:
   - 10.66082/asrp-2026-001
@@ -2491,7 +2477,7 @@
   v1: maps/entities/rebis.md
   v1_status: draft
 - id: ref-hameroff-penrose-2014-orch-or
-  name: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014
+  name: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…
   kind: work
   direction: null
   status: active
@@ -2509,7 +2495,7 @@
   since: null
   origin: v1:materials/identifiers.md:106
 - id: ref-tononi-2008-iit
-  name: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008'
+  name: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…'
   kind: work
   direction: null
   status: active
@@ -2573,16 +2559,16 @@
   v1: maps/entities/robert-cardillo.md
   v1_status: verified
 - id: robotics
-  name: Course dossier — Робототехника (системное проектирование роботов)
-  name_ru: Досье курса — Робототехника (системное проектирование роботов)
+  name: Робототехника (системное проектирование роботов)
+  name_ru: Робототехника (системное проектирование роботов)
   kind: work
   direction: education
   status: unknown
   v1: maps/courses/robotics.md
   v1_status: draft
 - id: rtos-embedded-os
-  name: Course dossier — RTOS и встраиваемые операционные системы
-  name_ru: Досье курса — RTOS и встраиваемые операционные системы
+  name: RTOS и встраиваемые операционные системы
+  name_ru: RTOS и встраиваемые операционные системы
   kind: work
   direction: education
   status: unknown
@@ -2598,14 +2584,6 @@
   status: unknown
   v1: maps/entities/saatchi.md
   v1_status: verified
-- id: school
-  name: School articles — material links
-  name_ru: Статьи школы Arcanum12th — связи материалов
-  kind: work
-  direction: education
-  status: unknown
-  v1: maps/articles/school.md
-  v1_status: draft
 - id: school-media-journal
   name: School, media and journal direction
   name_ru: 'Направление: школа, медиа, журнал'
@@ -2625,8 +2603,8 @@
   home: flows/school-to-research-participants.md
   origin: fill:G4
 - id: security-ssh-debugging
-  name: Course dossier — Безопасность, SSH и отладка
-  name_ru: Досье курса — Безопасность, SSH и отладка
+  name: Безопасность, SSH и отладка
+  name_ru: Безопасность, SSH и отладка
   kind: work
   direction: education
   status: unknown
@@ -2733,7 +2711,7 @@
   origin: v1:materials/glossary.md:91
 - id: study-toolchain
   name: Shared study toolchain (providers, figure kit, blind protocol, agent roster)
-  name_ru: Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр агентов)
+  name_ru: Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…
   aliases:
   - readme-figure-toolchain
   - llm-vision-provider-layer
@@ -2743,10 +2721,7 @@
   since: 2026
   origin: fill:G2
 - id: tarot
-  name: 'Course dossier — Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика,
-    метаанализ и герменевтика в исследовании сознания через архетипы (репо tarot, рабочее имя «Таро: семиотика и герменевтика»)'
-  name_ru: 'Досье курса — Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика,
-    метаанализ и герменевтика в исследовании сознания через архетипы (репо tarot, рабочее имя «Таро: семиотика и герменевтика»)'
+  name: Tarot course (12th Arcanum school)
   kind: work
   direction: education
   status: unknown
@@ -2935,8 +2910,7 @@
   v1: maps/entities/tiktok-ovseannikova.md
   v1_status: verified
 - id: time-as-medicine-article-2026
-  name: '"Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education workspace, created 2026-01-26,
-    unpublished date)'
+  name: '"Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education…'
   kind: work
   direction: hyperbolic-field
   status: unknown

@@ -20,7 +20,7 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
 2. **A specific number, date, ID, status** → `facts/<neuron-id>.yaml` (find the id in `entities.yaml` by name/alias,
    or `grep -ril "<term>" facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
 3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
-   `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = github.com/AdvancedScientificResearchProjects/<repo>,
+   `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
    `denisbanchenko/Kazpatent_*` for patent repos).
 
 ## Map

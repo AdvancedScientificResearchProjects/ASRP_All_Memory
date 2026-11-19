@@ -109,6 +109,32 @@ def seeds(q, ents, facts):
     return s
 
 
+PRIORS = [  # (question regex, kinds, factor) — what kind of neuron a question is about
+    (r"связ|как .* (с|и) |построен|основан|поток|flow|connect|relat|built on|whole|в целом|эпох|era", {"direction", "flow", "company", "era"}, 1.5),
+    (r"патент|заявк|patent|applica|правообладат|владе|принадлеж", {"patent-application", "ip-record"}, 1.4),
+    (r"\bdoi\b|стать|публикац|article|paper|журнал", {"work"}, 1.5),
+    (r"курс|course|школ|school", {"work", "project"}, 1.2),
+    (r"кто|who|роль|role|основател|founder", {"person"}, 1.4),
+]
+
+
+def apply_priors(q, seed, ents):
+    ql = expand(q).lower()
+    for rx, kinds, fac in PRIORS:
+        if re.search(rx, ql):
+            for i in seed:
+                if ents.get(i, {}).get("kind") in kinds:
+                    seed[i] *= fac
+    if not re.search(r"патент|patent|заявк|applica", ql):
+        for i in seed:
+            if ents.get(i, {}).get("kind") == "patent-application":
+                seed[i] *= 0.7
+    # "ASRP" is in almost every question — the company node only leads when the question is about the whole
+    if "asrp" in seed and not re.search(r"компани|company|в целом|whole|холдинг|эпох|era|зарабат|money|деньг", ql):
+        seed["asrp"] *= 0.4
+    return seed
+
+
 def spread(seed, edges, hops):
     act, via = dict(seed), {k: [k] for k in seed}
     frontier = dict(seed)
@@ -135,7 +161,7 @@ def main():
     ents, facts, edges = load()
     if a.no_weak:
         edges = {k: [e for e in v if e[3] == "strong"] for k, v in edges.items()}
-    act, via = spread(seeds(a.q, ents, facts), edges, a.hops)
+    act, via = spread(apply_priors(a.q, seeds(a.q, ents, facts), ents), edges, a.hops)
     top = sorted(act.items(), key=lambda x: -x[1])[: a.n]
     qt = set(toks(expand(a.q)))
     res = []

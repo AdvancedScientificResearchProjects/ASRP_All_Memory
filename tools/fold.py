@@ -58,6 +58,15 @@ def main(pairs):
         k = (l["from"], l["type"], l["to"])
         if k not in seen:
             seen.add(k); uniq.append(l)
+    wp = ROOT / "links/weak.yaml"
+    if wp.exists():
+        fold_map = {pr.split(":")[0]: pr.split(":")[1] for pr in pairs}
+        weak = yaml.safe_load(wp.read_text()) or []
+        for l in weak:
+            for k in ("from", "to"):
+                l[k] = fold_map.get(l[k], l[k])
+        weak = [l for l in weak if l["from"] != l["to"]]
+        dump(wp, weak, "# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.\n")
     dump(ROOT / "entities.yaml", ents, "# Neurons of the ASRP brain (schema: schema/README.md §1).\n")
     dump(ROOT / "links/strong.yaml", uniq, "# Strong synapses — curated canon (schema/README.md §3).\n")
 
