@@ -172,7 +172,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gfs-core (private; role: GFS; language Shell; last push
     2026-11-07) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.exchange-core
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-core
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -186,7 +186,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gfs-staff-website (private; role: GFS; last push 2026-09-29)
     belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-core
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-staff-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -200,7 +200,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-api (private; role: GFS; language TypeScript; last push
     2026-11-08) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/get_from_cameras_and_write_loop
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-api
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -214,7 +214,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-infrastructure (private; role: GFS; language Shell; last
     push 2026-11-08) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-api
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-infrastructure
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -228,7 +228,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-mcp (private; role: GFS; language TypeScript; last push
     2026-03-22) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-infrastructure
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-mcp
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -242,7 +242,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-model (private; role: GFS; language Python; last push 2026-10-09)
     belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-mcp
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-model
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -256,7 +256,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-telegram-bot (private; role: GFS; last push 2026-01-09)
     belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-model
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-telegram-bot
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -270,7 +270,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-website (private; role: GFS; language Vue; last push 2026-11-08)
     belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-telegram-bot
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -284,7 +284,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/Global_Forecasting_System_Study (private; role: GFS; language
     HTML; last push 2026-11-17) belongs to this entity. Connected to memory at sources/research-hub/studies/global-forecasting-system.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/github-sdk
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

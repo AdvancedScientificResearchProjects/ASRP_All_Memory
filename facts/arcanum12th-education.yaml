@@ -17,7 +17,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ai-agents-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/ai-agents.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/agent-project-manager
+  source: https://github.com/AdvancedScientificResearchProjects/ai-agents-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -31,7 +31,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-admin-web (private; role: платформа школы; language
     Vue; last push 2026-10-09) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ai-journalist
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-admin-web
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -45,7 +45,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-api (private; role: платформа школы; language JavaScript;
     last push 2026-10-30) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-admin-web
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-api
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -59,7 +59,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-api-nest (private; role: платформа школы; language
     TypeScript; last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-api
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-api-nest
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -73,7 +73,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-gateway (private; role: платформа школы;
     language TypeScript; last push 2026-10-11) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-api-nest
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-gateway
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -87,7 +87,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-mcp (private; role: платформа школы; language
     TypeScript; last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-gateway
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-mcp
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -101,7 +101,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-web (private; role: платформа школы; language
     Vue; last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-mcp
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-web
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -115,7 +115,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-automation (private; role: платформа школы; language
     TypeScript; last push 2026-08-19) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-web
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-automation
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -129,7 +129,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-cli (private; role: платформа школы; language Python;
     last push 2026-11-11) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-automation
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-cli
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -143,7 +143,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-core (private; role: платформа школы; language
     Shell; last push 2026-11-09) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-cli
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-core
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -157,7 +157,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-curator-web (private; role: платформа школы; language
     TypeScript; last push 2026-10-23) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-core
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-curator-web
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -171,7 +171,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-infrastructure (private; role: платформа школы;
     language Shell; last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-documents
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-infrastructure
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -185,7 +185,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-marketing (private; role: платформа школы; last
     push 2026-07-30) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-infrastructure
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-marketing
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -199,7 +199,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-mobile (private; role: платформа школы; language
     TypeScript; last push 2026-11-11) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-memory
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-mobile
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -213,7 +213,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-pentest-harness (private; role: платформа школы;
     language TypeScript; last push 2026-10-11) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-mobile
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-pentest-harness
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -227,7 +227,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-website (private; role: платформа школы; language
     Vue; last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-webapp
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -241,7 +241,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th.education (private; role: платформа школы; language
     TypeScript; last push 2026-10-11) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-website-content
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th.education
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -255,7 +255,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/artifacts-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/artifacts.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th.education-backup
+  source: https://github.com/AdvancedScientificResearchProjects/artifacts-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -269,7 +269,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-author-kit (private; role: платформа школы; language Vue;
     last push 2026-11-10) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/artifacts-course
+  source: https://github.com/AdvancedScientificResearchProjects/asrp-author-kit
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -283,7 +283,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-courses (private; role: платформа школы; language Python;
     last push 2026-06-29) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp-core
+  source: https://github.com/AdvancedScientificResearchProjects/asrp-courses
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -297,7 +297,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.author-profile-website (private; role: платформа школы;
     language Vue; last push 2026-01-06) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-website
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.author-profile-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -311,7 +311,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.school-staff-website (private; role: платформа школы;
     language JavaScript; last push 2026-11-13) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.research-hub
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.school-staff-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -325,7 +325,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course (private; role: курс;
     language HTML; last push 2026-11-15) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_AION_Command_Center
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -339,7 +339,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/body-building-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/body-building.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/birdnet-go
+  source: https://github.com/AdvancedScientificResearchProjects/body-building-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -353,7 +353,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/breathing-practices-course (private; role: курс; last push
     2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/breathing-practices.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/body-building-course
+  source: https://github.com/AdvancedScientificResearchProjects/breathing-practices-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -367,7 +367,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/communication-protocols-telemetry-course (private; role: курс;
     last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/communication-protocols.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/client-application
+  source: https://github.com/AdvancedScientificResearchProjects/communication-protocols-telemetry-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -381,7 +381,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/course-kit (private; role: платформа школы; language Python;
     last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/content-orchestrator-cursor
+  source: https://github.com/AdvancedScientificResearchProjects/course-kit
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -395,7 +395,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/embedded-systems-programming-course (private; role: курс; language
     Shell; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/embedded-systems.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/email-service
+  source: https://github.com/AdvancedScientificResearchProjects/embedded-systems-programming-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -409,7 +409,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/finsler-geometry-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/finsler-geometry.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/fewshot
+  source: https://github.com/AdvancedScientificResearchProjects/finsler-geometry-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -423,7 +423,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/lucid-dreams-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/lucid-dreams.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/leaflet_color_markers
+  source: https://github.com/AdvancedScientificResearchProjects/lucid-dreams-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -437,7 +437,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/microelectronics-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/microelectronics.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/media-service
+  source: https://github.com/AdvancedScientificResearchProjects/microelectronics-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -451,7 +451,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/prp-happiness-formula-course (private; role: курс; language
     Python; last push 2026-09-14) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/pressfeed-scrapper
+  source: https://github.com/AdvancedScientificResearchProjects/prp-happiness-formula-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -465,7 +465,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/robotics-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/robotics.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/restaurants
+  source: https://github.com/AdvancedScientificResearchProjects/robotics-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -479,7 +479,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/rtos-embedded-os-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/rtos-embedded-os.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/robotics-course
+  source: https://github.com/AdvancedScientificResearchProjects/rtos-embedded-os-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -493,7 +493,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/security-ssh-debugging-course (private; role: курс; last push
     2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/security-ssh-debugging.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/rwr_system
+  source: https://github.com/AdvancedScientificResearchProjects/security-ssh-debugging-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -507,7 +507,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/tarot-course (private; role: курс; last push 2026-10-15) belongs
     to this entity. Connected to memory at sources/courses-hub/courses/tarot.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/TARO
+  source: https://github.com/AdvancedScientificResearchProjects/tarot-course
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

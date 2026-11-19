@@ -17,7 +17,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-tech-client (private; role: asrp.tech; language TypeScript;
     last push 2026-11-04) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+  source: https://github.com/AdvancedScientificResearchProjects/asrp-tech-client
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -31,7 +31,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.donate-website- (private; role: asrp.tech; language Vue;
     last push 2026-10-09) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.docs-templates
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.donate-website-
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -45,7 +45,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api (private; role: asrp.tech; language JavaScript;
     last push 2026-11-09) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP.synchromodel
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -59,7 +59,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api-nest (private; role: asrp.tech; language TypeScript;
     last push 2026-11-15) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api-nest
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -73,7 +73,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-backup (private; role: asrp.tech; last push 2026-07-23)
     belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api-nest
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-backup
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -87,7 +87,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-core (private; role: asrp.tech; language Shell; last
     push 2026-11-09) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-backup
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-core
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -101,7 +101,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-infrastructure (private; role: asrp.tech; language
     Shell; last push 2026-11-17) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-core
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-infrastructure
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -115,7 +115,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-staff-website (private; role: asrp.tech; language
     TypeScript; last push 2026-11-15) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-infrastructure
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-staff-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -129,7 +129,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-website (private; role: asrp.tech; language Vue;
     last push 2026-11-16) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-staff-website
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

@@ -165,7 +165,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gms-core (private; role: GMS; last push 2026-08-12) belongs
     to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-staff-website
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.gms-core
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -179,7 +179,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/Global_Mental_System_Study (private; role: GMS; language Mermaid;
     last push 2026-10-09) belongs to this entity. Connected to memory at sources/research-hub/studies/gms.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
