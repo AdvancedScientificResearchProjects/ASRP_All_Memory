@@ -660,33 +660,19 @@
   status: unknown
   v1: maps/courses/body-building.md
   v1_status: draft
-- id: body-food-patent
-  name: US Copyright TXu002116250 — Body Food System
-  aliases:
-  - Kazpatent_Body_Food_System_Patent
-  - Patent dossier — Body Food System (BFS) / Система Питания Человеческого Тела
-  - TXu002116250
-  - body-food
-  kind: patent-application
-  v1_type: patent
-  status: unknown
-  ids:
-    us_copyright: TXu002116250
-  v1: maps/entities/body-food-patent.md
-  v1_status: verified
-  folded:
-  - body-food
-  v1_extra:
-  - maps/patents/body-food.md
-  name_ru: Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела
 - id: body-food-system
   name: Body Food System
   name_ru: Body Food System — персональное питание по генетике
   aliases:
   - BFS
   - Body Food System
+  - Kazpatent_Body_Food_System_Patent
+  - Patent dossier — Body Food System (BFS) / Система Питания Человеческого Тела
   - TXu002116250
+  - US Copyright TXu002116250 — Body Food System
   - alimentation based on genetic code
+  - body-food
+  - body-food-patent
   - Система Питания Тела
   - питание по генетическому коду
   kind: project
@@ -695,6 +681,12 @@
   status: unknown
   v1: maps/entities/body-food-system.md
   v1_status: verified
+  folded:
+  - body-food-patent
+  v1_extra:
+  - maps/entities/body-food-patent.md
+  ids:
+    us_copyright: TXu002116250
 - id: boeing
   name: Boeing
   aliases:

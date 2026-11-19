@@ -12,7 +12,7 @@
 | `axionetic-patent` | pct | PCT/KZ2026/000010 |
 | `banchenko-tarot-copyright` | us_copyright | TXu002122428 |
 | `biophotonic-patent` | kz_patent | KZ 2025/1097.1 |
-| `body-food-patent` | us_copyright | TXu002116250 |
+| `body-food-system` | us_copyright | TXu002116250 |
 | `copyright-txu002114560` | us_copyright | TXu002114560 |
 | `copyright-txu002116250` | us_copyright | TXu002116250 |
 | `copyright-vau001586295` | us_copyright | VAu001586295 |
@@ -60,10 +60,10 @@
 - `banchenko-tarot-copyright.registration` — US Copyright TXu002122428 registers 'The short divination tarot couse for beginners' (official typo 'couse'), dated 2018-10-23, claimant Banchenko personally.
 - `banchenko-tarot-copyright.us-copyright-2018-10-23` — US Copyright TXu002122428 'The short divination tarot course for beginners' registered 2018-10-23; tied to books; not mentioned in the tarot course repo (maps/courses/tarot.md:43).
 - `banchenko-tarot-copyright.first-appearance` — The tarot line starts with a 2018 beginners book (ISBN 978-5-532-08114-7, Litres) cited in the 2023 market article, and the copyright TXu002122428 dated 2018-10-23; the 2026 tarot course repo mentions neither.
-- `body-food-patent.filing-undocumented` — Documents do not confirm that a Kazpatent application for Body Food was ever filed: the repo holds only US Copyright TXu002116250, no correspondence or receipts; absent from the cabinet and from the ~2026-06-06 summary letter; the inventors in the README are '[TBD]'. Owner ruling 2026-07-15: it exists in 'another patent place/account', materials pending (public documents neither confirm nor refute).
-- `body-food-patent.c27-application` — Claim: Body Food System is a Kazpatent application. The repo holds only a US Copyright TXu002116250; no application number, applicant, correspondence or receipts; not in the cabinet nor the ~2026-06-06 covering letter. Owner ruling 2026-07-15: exists elsewhere/another account, materials pending.
 - `body-food-system.us-copyright-2018-09-08` — US Copyright TXu002116250 'Body Food System' registered 2018-09-08 (claimant Banchenko personally).
 - `body-food-system.first-appearance` — Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the press item "Nutrition Based on Genetic Code" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).
+- `body-food-system.filing-undocumented` — Documents do not confirm that a Kazpatent application for Body Food was ever filed: the repo holds only US Copyright TXu002116250, no correspondence or receipts; absent from the cabinet and from the ~2026-06-06 summary letter; the inventors in the README are '[TBD]'. Owner ruling 2026-07-15: it exists in 'another patent place/account', materials pending (public documents neither confirm nor refute).
+- `body-food-system.c27-application` — Claim: Body Food System is a Kazpatent application. The repo holds only a US Copyright TXu002116250; no application number, applicant, correspondence or receipts; not in the cabinet nor the ~2026-06-06 covering letter. Owner ruling 2026-07-15: exists elsewhere/another account, materials pending.
 - `channel-19-21-taxonomy.definition` — Channel taxonomy (H-field 17/19/21 plus ch14 'mutagenic'): applied in blood plasma, binned in agri-RCT (direct/water/crystal/combined). 2026-11-19: the channel set differs by repo (plasma 0/19/21; yeast 0/17/19/21 (+17+19); agro 17/19/21 without meaning, 14='mutagenic'; emitter-programs: channels = Sefirot-tree paths, 21 reserved without audio). In article 10.66082/asrp-2026-003 channels are 'software identifiers', not physical parameters; field parameters are not disclosed.
 - `copyright-txu002114560.registration` — US Copyright TXu002114560 registers 'Global Foresight System' (GFS), dated 2018-08-27, claimant Banchenko personally (live-verified via copyright.gov certificate PDF 2026-07-14).
 - `copyright-txu002114560.vau-001-625-508-unconfirmed` — The GFS patent repo README attributes a second copyright number 'VAu 001-625-508' to GFS (false/unconfirmed wording): it is absent from the Copyright Office register; the only VAu is VAu001586295 (a painting).

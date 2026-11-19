@@ -25,7 +25,7 @@ First filings were made in November 2024: Axionetic 2024/0998.1 on 2024-11-18 [f
 | PCT/KZ2026/000010 | same invention as Axionetic | 2026-03-07 [f:axionetic-patent.pct-filed-2026-03-07] | deemed withdrawn since 2026-05-12, fees not paid [f:axionetic-patent.pct-withdrawn-2026-05-12] | same as Axionetic |
 | 2024/0998.1 and 2024/1018.1 | withdrawn predecessors | see above | withdrawn 2025-03-14 [f:axionetic-patent.first-application-withdrawn-2025-03-14] and 2025-04-01 [f:gfs-patent.first-application-withdrawn-2025-04-01] | individuals |
 
-Not applications: GMS and the Banchenko-Technology set have no application number [f:gms-patent.no-number], [f:banchenko-technology-patent.no-number]; Body Food has only a US copyright [f:body-food-patent.filing-undocumented]; the Atlant repository is two 3D models [f:patent-portfolio.atlant-no-patent-text]. Incoming numbers are not patent numbers [f:kazpatent-incoming-number.definition].
+Not applications: GMS and the Banchenko-Technology set have no application number [f:gms-patent.no-number], [f:banchenko-technology-patent.no-number]; Body Food has only a US copyright [f:body-food-system.filing-undocumented]; the Atlant repository is two 3D models [f:patent-portfolio.atlant-no-patent-text]. Incoming numbers are not patent numbers [f:kazpatent-incoming-number.definition].
 
 ## Built on
 - The inventions and studies behind each row (see the project pages linked in the table); applicants are [[denis-banchenko]], [[mykhailo-kapustin]], [[valeria-ovseannicova]].
@@ -39,7 +39,7 @@ Not applications: GMS and the Banchenko-Technology set have no application numbe
 ## Honest status
 - **Proven:** numbers, filing dates, withdrawals, individual applicants, no grant [f:kazpatent.no-granted-patents].
 - **Stated:** the owner decision of 2026-11-19 keeps applicants individual, no assignment to the LLP [f:patent-portfolio.individual-applicants-rule]; the summary letter of about 2026-06-06 asked whether a transfer is allowed, no reply documented [f:fbhfs-patent.summary-letter-2026-06-06].
-- **Open:** outcome of the drift query; stage of every application after 2026-07-14 [f:kazpatent.cabinet-snapshot]; whether Body Food was ever filed [f:body-food-patent.readme-patent-numbers-unverified]; the owner ruling that cabinet 2026/000010 is a renumbering of the national Axionetic application is contradicted by documents [f:axionetic-patent.renumbering-ruling-contradicted].
+- **Open:** outcome of the drift query; stage of every application after 2026-07-14 [f:kazpatent.cabinet-snapshot]; whether Body Food was ever filed [f:body-food-system.readme-patent-numbers-unverified]; the owner ruling that cabinet 2026/000010 is a renumbering of the national Axionetic application is contradicted by documents [f:axionetic-patent.renumbering-ruling-contradicted].
 - **Risk:** the only documentation of the portfolio, seven Kazpatent repositories, sits under a personal GitHub account [f:denis-banchenko.kazpatent-repos-personal-account].
 - Older counts ("8 patents", "7 KZ + 1 PCT") are superseded [f:kazpatent.mf14-8patents].
 
