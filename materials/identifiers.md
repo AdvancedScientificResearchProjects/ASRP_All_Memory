@@ -94,6 +94,8 @@ GMS/GFS — это OSF-project-DOI, НЕ Crossref-статья; реальный
 исследований [[hyperbolic-plants]]/[[hyperbolic-fish-caviar]] (заявл. 2026-04-22). ✅ **факт регистрации
 ПОДТВЕРЖДЁН** (резолвится 200, direct-verify 2026-07-14 — снят прежний TO-VERIFY rnd.md).
 
+**OSF плазменной регистрации:** `osf.io/8q42f` (DOI `10.17605/OSF.IO/GWA9E`) — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:13`; `10.17605/OSF.IO/BKFHX` — OSF-DOI, которым forecasting-статья ошибочно цитирует dream-synchronisation (вместо `10.33140/iimj.02.01.06`), `materials/relations-ledger.md:1321` (ошибка цитирования, не отдельная публикация).
+
 **Прочие OSF-регистрации гиперболической линии (НЕ публикации; из досье, live-проверка в памяти не проводилась):** `osf.io/gwa9e` = `10.17605/OSF.IO/GWA9E` (2026-01-25) — «framework preregistration» (указана в статье #11; в `maps/clusters/rnd.md` привязана к плазме), не протокол конкретного эксперимента (`sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153`); датирована днём позже первой сессии сбора данных плазмы (2026-01-24) → `maps/studies/hyperbolic-blood-plasma.md` · `osf.io/vxkum` — дрожжи, 2026-04-04/04-07, непубличная (HTTP 401), DOI «TBD» (`sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:12`) → `maps/studies/hyperbolic-saccharomyces.md` · `osf.io/m9h6g` — протокол DAAT Crystal v1.3 (март 2026) → `maps/studies/hyperbolic-daat-crystal.md`.
 
 ## Внешние референс-DOI (классики, цитируемые в reference-DB ASRP — НЕ работы ASRP)
@@ -105,6 +107,8 @@ DOI подтверждены independent-curl Crossref 2026-07-14 (тайтл/а
 | Voss et al., «Lucid Dreaming: a State of Consciousness…», Sleep 32(9), 2009 | `10.1093/sleep/32.9.1191` | ✅ Crossref 2026-07-14 |
 | Hameroff & Penrose, «Consciousness in the universe» (Orch OR review), Phys. Life Rev. 11(1), 2014 | `10.1016/j.plrev.2013.08.002` | ✅ Crossref 2026-07-14 (⚠️ не путать с decoy 2013.11.013 «Reply» / 2016 book-chapter) |
 | Tononi, «Consciousness as Integrated Information: a Provisional Manifesto», Biol. Bull., 2008 | `10.2307/25470707` | ✅ Crossref 2026-07-14 |
+| Kletetschka, «Three-Dimensional Time: A Mathematical Framework for Fundamental Physics», Rep. Adv. Phys. Sci., World Scientific, 2025 ([[three-dimensional-time]]) | `10.1142/S2424942425500045` | ✅ Crossref 2026-07-14 (НЕ работа ASRP) |
+| Zafar & Iatsunskyi, «Evaluating Hyperbolic Dispersion Materials for Cancer Detection», Biosensors (MDPI) 13(6), 2023 ([[hyperbolic-dispersion-cancer]]) | `10.3390/bios13060595` | ✅ Crossref 2026-07-14 (НЕ работа ASRP) |
 
 ✅ **Kaplan 2024 — ЗАКРЫТО 2026-11-19:** это не научная работа, а YouTube-подкаст «Flow» (2024): «Kaplan, A. — What game are we playing?» (reference-DB study-репо axionetic-art, `SCIENTIFIC_REFERENCES_DATABASE.md:206-212` → `maps/studies/axionetic-art.md`). DOI у источника нет и присваиваться не должен; прежняя пометка «НЕ найден» снята.
 (Прежний кандидат `10.1016/j.neubiorev.2024.105621` — social play у птиц — к теме не относится.)
