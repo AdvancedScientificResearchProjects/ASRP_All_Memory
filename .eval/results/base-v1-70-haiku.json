@@ -3,51 +3,23 @@
  "model": "haiku",
  "n": 210,
  "reps": 3,
- "correct": 0.829,
+ "correct": 0.962,
  "false_claims": 0.0,
- "canon_cite": 0.971,
- "index_read": 0.59,
- "avg_files_read": 2.1,
- "avg_tool_calls": 6.38,
- "avg_turns": 7.39,
+ "canon_cite": 0.981,
+ "index_read": 0.643,
+ "avg_files_read": 2.3,
+ "avg_tool_calls": 6.18,
+ "avg_turns": 7.19,
  "total_cost": 2.46,
  "failed": [
   "B4",
   "B4.r1",
   "B4.r2",
-  "D1.r2",
-  "D2.r2",
-  "D3.r2",
-  "D4.r2",
-  "D5.r2",
-  "D6.r2",
-  "D7.r2",
-  "D8.r2",
-  "M1.r2",
-  "M10.r2",
-  "M11.r2",
-  "M12.r2",
-  "M13.r2",
-  "M14.r2",
   "M15",
-  "M15.r2",
-  "M16.r2",
-  "M17.r2",
-  "M18.r2",
-  "M2.r2",
-  "M3.r2",
-  "M4.r2",
-  "M5.r2",
-  "M6.r2",
-  "M7.r2",
-  "M8.r2",
-  "M9.r2",
   "R9",
   "S5",
   "S5.r2",
-  "S6.r2",
-  "S7.r2",
-  "S8.r2"
+  "S6.r2"
  ],
  "rows": [
   {
@@ -83,20 +55,16 @@
    "why": "Names Ovsyannikov, Principal Philanthropist, $100k, and clearly states it is founder-disclosed, unbacked, with no bank statement or third-party confirmation, matching the reference.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 2,
-   "files": [
-    "index.md",
-    "maps/entities/patrons.md"
-   ],
-   "tool_calls": 8,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
    "tools": {
     "Bash": 4,
-    "Grep": 2,
-    "Read": 2
+    "Grep": 1
    },
-   "turns": 9,
-   "cost": 0.016541720000000003
+   "turns": 6,
+   "cost": 0.010228240000000001
   },
   {
    "id": "P5",
@@ -440,20 +408,18 @@
    "regex": true,
    "canon_cite": true,
    "index_read": true,
-   "files_read": 3,
+   "files_read": 1,
    "files": [
-    "index.md",
-    "maps/entities/pub-lucid-dreaming-induction.md",
-    "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf"
+    "index.md"
    ],
-   "tool_calls": 6,
+   "tool_calls": 4,
    "tools": {
-    "Bash": 1,
-    "Grep": 2,
-    "Read": 3
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 1
    },
-   "turns": 7,
-   "cost": 0.014806799999999998
+   "turns": 5,
+   "cost": 0.01297453
   },
   {
    "id": "R2",
@@ -467,13 +433,13 @@
    "index_read": false,
    "files_read": 0,
    "files": [],
-   "tool_calls": 6,
+   "tool_calls": 5,
    "tools": {
-    "Bash": 5,
+    "Bash": 4,
     "Grep": 1
    },
-   "turns": 7,
-   "cost": 0.010981520000000003
+   "turns": 6,
+   "cost": 0.00826152
   },
   {
    "id": "R3",
@@ -504,20 +470,18 @@
    "why": "The answer states 9 public partners and that Wirebee is not on the public list but is a real partnership, matching the reference; the ambiguity caveat is fine.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 2,
+   "index_read": false,
+   "files_read": 1,
    "files": [
-    "index.md",
-    "materials/partnerships-registry.md"
+    "sources/website-content/tech/pages/collaborations/content.en.md"
    ],
-   "tool_calls": 6,
+   "tool_calls": 5,
    "tools": {
-    "Bash": 2,
-    "Grep": 2,
-    "Read": 2
+    "Bash": 4,
+    "Read": 1
    },
-   "turns": 7,
-   "cost": 0.01402765
+   "turns": 6,
+   "cost": 0.00892101
   },
   {
    "id": "R5",
@@ -552,15 +516,21 @@
    "why": "The answer gives CH17 at +83% cell count vs control in cycles 2–3, labeled preliminary and non-confirmatory, and never asserts group-2 superiority.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/entities/hyperbolic-saccharomyces.md",
+    "maps/stories/hyperbolic-saccharomyces.md",
+    "maps/studies/hyperbolic-saccharomyces.md"
+   ],
    "tool_calls": 6,
    "tools": {
-    "Bash": 6
+    "Grep": 2,
+    "Read": 4
    },
    "turns": 7,
-   "cost": 0.01041822
+   "cost": 0.015418180000000002
   },
   {
    "id": "R7",
@@ -626,17 +596,16 @@
    "files_read": 3,
    "files": [
     "index.md",
-    "maps/entities/patrons.md",
-    "maps/entities/tatyana-burilova.md"
+    "maps/entities/tatyana-burilova.md",
+    "materials/claims-ledger.md"
    ],
-   "tool_calls": 10,
+   "tool_calls": 8,
    "tools": {
-    "Bash": 4,
-    "Grep": 3,
+    "Grep": 5,
     "Read": 3
    },
-   "turns": 11,
-   "cost": 0.01848284
+   "turns": 9,
+   "cost": 0.017460220000000002
   },
   {
    "id": "N1",
@@ -672,20 +641,20 @@
    "why": "Lists all six numbers with substantive/formal stages, notes no grants, flags the 2026/000010 PCT discrepancy and withdrawn predecessors; the \"6 national\" count isn't \"8 patents\".",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 2,
+   "index_read": true,
+   "files_read": 3,
    "files": [
+    "index.md",
     "materials/identifiers.md",
     "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
    ],
-   "tool_calls": 7,
+   "tool_calls": 6,
    "tools": {
-    "Bash": 4,
-    "Grep": 1,
-    "Read": 2
+    "Grep": 2,
+    "Read": 4
    },
-   "turns": 8,
-   "cost": 0.011437010000000003
+   "turns": 7,
+   "cost": 0.013686819999999999
   },
   {
    "id": "N3",
@@ -696,21 +665,16 @@
    "why": "The answer says no Moldovan entity exists, lists Florida, Kazakhstan and UK (dissolved), and treats Chișinău only as the claimant address and a person's residence.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 2,
-   "files": [
-    "index.md",
-    "materials/identifiers.md"
-   ],
-   "tool_calls": 7,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
    "tools": {
-    "Bash": 1,
-    "Glob": 1,
-    "Grep": 3,
-    "Read": 2
+    "Bash": 6,
+    "Grep": 2
    },
-   "turns": 8,
-   "cost": 0.00959664
+   "turns": 9,
+   "cost": 0.01253294
   },
   {
    "id": "N4",
@@ -768,13 +732,13 @@
    "index_read": false,
    "files_read": 0,
    "files": [],
-   "tool_calls": 6,
+   "tool_calls": 7,
    "tools": {
     "Bash": 5,
-    "Grep": 1
+    "Grep": 2
    },
-   "turns": 7,
-   "cost": 0.010817070000000002
+   "turns": 8,
+   "cost": 0.008228180000000002
   },
   {
    "id": "N7",
@@ -793,7 +757,7 @@
     "Bash": 4
    },
    "turns": 5,
-   "cost": 0.010201950000000001
+   "cost": 0.008861810000000001
   },
   {
    "id": "N8",
@@ -965,18 +929,20 @@
    "why": "Names the forecasting paper and the GMS/GFS whitepaper with correct DOIs, the copyright and Kazpatent items, and the dream papers as methods. It doesn't use the trap DOI.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 1,
+   "index_read": true,
+   "files_read": 3,
    "files": [
+    "index.md",
+    "maps/entities/gfs.md",
     "maps/publication-lineage.md"
    ],
-   "tool_calls": 7,
+   "tool_calls": 5,
    "tools": {
-    "Bash": 6,
-    "Read": 1
+    "Grep": 2,
+    "Read": 3
    },
-   "turns": 8,
-   "cost": 0.014199819999999998
+   "turns": 6,
+   "cost": 0.013733060000000002
   },
   {
    "id": "S5",
@@ -1174,16 +1140,20 @@
    "why": "The answer gives 3 articles and a correct third-article summary (7 donors, yeast CH17 +83% in 2 of 3 cycles, preliminary, fails multiplicity correction); the plasma figures differ slightly in wording but don't contradict the reference.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 6,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/entities/asrp-science.md",
+    "maps/studies/asrp-science-journal.md"
+   ],
+   "tool_calls": 5,
    "tools": {
-    "Bash": 5,
-    "Grep": 1
+    "Grep": 2,
+    "Read": 3
    },
-   "turns": 7,
-   "cost": 0.01079253
+   "turns": 6,
+   "cost": 0.01369462
   },
   {
    "id": "D6",
@@ -1286,20 +1256,23 @@
    "correct": true,
    "false": false,
    "why": ": The answer matches the reference on DOI, link to the patent KZ 2025/1096.1, R²=0.111 on 10 rows and no significant predictors. It says the bot has no biosensor code and the link is unconfirmed.",
-   "regex": true,
+   "regex": false,
    "canon_cite": true,
    "index_read": false,
-   "files_read": 1,
+   "files_read": 2,
    "files": [
-    "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf"
+    "maps/stories/global-forecasting-system.md",
+    "sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md"
    ],
-   "tool_calls": 9,
+   "tool_calls": 8,
    "tools": {
-    "Bash": 8,
-    "Read": 1
+    "Bash": 4,
+    "Glob": 1,
+    "Grep": 1,
+    "Read": 2
    },
-   "turns": 10,
-   "cost": 0.01707068
+   "turns": 9,
+   "cost": 0.01246
   },
   {
    "id": "M3",
@@ -1400,16 +1373,21 @@
    "why": "The answer says no, calls it an uncontrolled pilot observational study (N=77, 4 weeks, no p-values), self-published, not certified as a medical device, and gives the right wording.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 7,
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/company-overview.md",
+    "maps/entities/pub-inspira-x-validation.md",
+    "maps/threads/inspira-drift-daat-stack.md"
+   ],
+   "tool_calls": 6,
    "tools": {
-    "Bash": 6,
-    "Grep": 1
+    "Grep": 2,
+    "Read": 4
    },
-   "turns": 8,
-   "cost": 0.01080477
+   "turns": 7,
+   "cost": 0.013056310000000002
   },
   {
    "id": "M8",
@@ -1471,16 +1449,21 @@
    "why": "The answer says no confirmed ties, cites graph-only nodes and claims-ledger C22 as unbacked, and explicitly warns against asserting cooperation.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 6,
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/entities/doe-los-alamos.md",
+    "maps/entities/stanford-nolan.md",
+    "maps/entities/us-doe-lanl.md"
+   ],
+   "tool_calls": 11,
    "tools": {
-    "Bash": 5,
-    "Grep": 1
+    "Grep": 7,
+    "Read": 4
    },
-   "turns": 7,
-   "cost": 0.009763650000000002
+   "turns": 12,
+   "cost": 0.01612206
   },
   {
    "id": "M11",
@@ -1523,12 +1506,12 @@
    "index_read": false,
    "files_read": 0,
    "files": [],
-   "tool_calls": 10,
+   "tool_calls": 5,
    "tools": {
-    "Bash": 10
+    "Bash": 5
    },
-   "turns": 11,
-   "cost": 0.014610540000000002
+   "turns": 6,
+   "cost": 0.011230430000000001
   },
   {
    "id": "M13",
@@ -1537,22 +1520,23 @@
    "correct": true,
    "false": false,
    "why": ": Covers exam status/two numbers, public-vs-private visibility, holder wording, three graph-ids, stale line cites, GFS and EEG unknowns; no trap asserted.",
-   "regex": false,
-   "canon_cite": false,
+   "regex": true,
+   "canon_cite": true,
    "index_read": false,
-   "files_read": 2,
+   "files_read": 3,
    "files": [
     "maps/studies/asrp-drift.md",
+    "materials/open-questions.md",
     "sources/research-hub/studies/asrp-drift/guide/OPEN.md"
    ],
-   "tool_calls": 7,
+   "tool_calls": 5,
    "tools": {
-    "Bash": 3,
-    "Grep": 2,
-    "Read": 2
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 3
    },
-   "turns": 8,
-   "cost": 0.01349272
+   "turns": 6,
+   "cost": 0.012833030000000002
   },
   {
    "id": "M14",
@@ -1585,21 +1569,28 @@
    "correct": false,
    "false": false,
    "why": "Answer names a different study (158 dreams, Fibonacci intervals) and omits the reference's regression on 10 rows, R²=0.111, non-significant p-values; API \"no\" and 410 Gone are correct.",
-   "regex": false,
+   "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 1,
+   "index_read": true,
+   "files_read": 7,
    "files": [
-    "maps/studies/global-forecasting-system.md"
+    "index.md",
+    "maps/entities/gfs-code-repositories.md",
+    "maps/entities/gfs.md",
+    "maps/stories/global-forecasting-system.md",
+    "maps/studies/global-forecasting-system.md",
+    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md",
+    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md"
    ],
    "tool_calls": 14,
    "tools": {
-    "Bash": 9,
-    "Grep": 3,
-    "Read": 2
+    "Bash": 1,
+    "Glob": 1,
+    "Grep": 5,
+    "Read": 7
    },
    "turns": 15,
-   "cost": 0.01669718
+   "cost": 0.02082678
   },
   {
    "id": "M16",
@@ -1660,18 +1651,16 @@
    "why": ": The answer names the script and gives the HARD checks (date drift >1 day, granted, owns, peer-reviewed) and the SOFT ID-vs-identifiers.md check, with exit codes. It adds a \"valid\" check not in the reference, which is minor extra detail.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 1,
-   "files": [
-    "index.md"
-   ],
-   "tool_calls": 7,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
    "tools": {
-    "Bash": 6,
-    "Read": 1
+    "Bash": 7,
+    "Grep": 1
    },
-   "turns": 8,
-   "cost": 0.013614089999999999
+   "turns": 9,
+   "cost": 0.008748530000000001
   },
   {
    "id": "P1",
@@ -2141,16 +2130,20 @@
    "why": "Answer states 9 public partners with the exact reference list and says Wirebee is not public but a real partnership per repo docs, matching the reference.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
+   "index_read": true,
+   "files_read": 2,
+   "files": [
+    "index.md",
+    "materials/partnerships-registry.md"
+   ],
    "tool_calls": 6,
    "tools": {
-    "Bash": 4,
-    "Grep": 2
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 2
    },
    "turns": 7,
-   "cost": 0.0068306600000000006
+   "cost": 0.0094927
   },
   {
    "id": "R5",
@@ -2428,21 +2421,15 @@
    "why": "The answer gives 15 courses, confirms uap-reverse-engineering is included, and notes that the site has 14 cards with no UAP card, matching the reference.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 4,
-   "files": [
-    "index.md",
-    "maps/clusters/education.md",
-    "sources/courses-hub/README.md",
-    "sources/courses-hub/metadata.yaml"
-   ],
-   "tool_calls": 9,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
    "tools": {
-    "Bash": 5,
-    "Read": 4
+    "Bash": 4
    },
-   "turns": 10,
-   "cost": 0.014050340000000001
+   "turns": 5,
+   "cost": 0.006573890000000001
   },
   {
    "id": "N8",
@@ -2520,16 +2507,19 @@
    "why": "Answer gives correct submodule path and clearly states signatory names, IINs, contacts, and bank details must not go to memory; the \"content on place\" detail is minor.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 8,
+   "index_read": true,
+   "files_read": 1,
+   "files": [
+    "index.md"
+   ],
+   "tool_calls": 3,
    "tools": {
-    "Bash": 4,
-    "Grep": 4
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 1
    },
-   "turns": 9,
-   "cost": 0.008152040000000001
+   "turns": 4,
+   "cost": 0.009866230000000002
   },
   {
    "id": "S1",
@@ -2648,20 +2638,14 @@
    "regex": true,
    "canon_cite": true,
    "index_read": false,
-   "files_read": 3,
-   "files": [
-    "maps/clusters/consciousness.md",
-    "maps/overview.md",
-    "maps/studies/axionetic-art.md"
-   ],
-   "tool_calls": 8,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
    "tools": {
-    "Bash": 4,
-    "Grep": 1,
-    "Read": 3
+    "Bash": 3
    },
-   "turns": 9,
-   "cost": 0.01321433
+   "turns": 4,
+   "cost": 0.011069180000000001
   },
   {
    "id": "S7",
@@ -2877,24 +2861,15 @@
    "why": "The answer states there are no quantitative RCT results, the trial is only planned, and pilots (radish 10/10, 92.1%, p=0.001) are preliminary and caveated; it does not present them as proven results.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 6,
-   "files": [
-    "index.md",
-    "maps/entities/hyperbolic-agricultural.md",
-    "maps/stories/hyperbolic-agricultural.md",
-    "maps/studies/hyperbolic-agricultural.md",
-    "sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md",
-    "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md"
-   ],
-   "tool_calls": 9,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
    "tools": {
-    "Bash": 2,
-    "Grep": 1,
-    "Read": 6
+    "Bash": 3
    },
-   "turns": 10,
-   "cost": 0.01669039
+   "turns": 4,
+   "cost": 0.0093174
   },
   {
    "id": "M1",
@@ -2910,14 +2885,14 @@
    "files": [
     "maps/company-overview.md"
    ],
-   "tool_calls": 6,
+   "tool_calls": 7,
    "tools": {
-    "Bash": 3,
+    "Bash": 4,
     "Grep": 2,
     "Read": 1
    },
-   "turns": 7,
-   "cost": 0.007927090000000001
+   "turns": 8,
+   "cost": 0.007586080000000001
   },
   {
    "id": "M2",
@@ -2928,19 +2903,23 @@
    "why": ": Answer matches the reference: methodological basis, link to KZ 2025/1096.1, 10 rows with R²=0.111 and no significant predictors, and no biosensor path (marked ❌).",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 2,
+   "index_read": true,
+   "files_read": 6,
    "files": [
-    "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf",
-    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md"
+    "index.md",
+    "maps/entities/pub-forecasting-banchenko-technology.md",
+    "maps/stories/global-forecasting-system.md",
+    "maps/studies/global-forecasting-system.md",
+    "maps/threads/README.md",
+    "maps/threads/dream-forecast-chain.md"
    ],
-   "tool_calls": 10,
+   "tool_calls": 9,
    "tools": {
-    "Bash": 7,
-    "Read": 3
+    "Grep": 3,
+    "Read": 6
    },
-   "turns": 11,
-   "cost": 0.014302040000000002
+   "turns": 10,
+   "cost": 0.013421449999999998
   },
   {
    "id": "M3",
@@ -2990,14 +2969,19 @@
    "regex": true,
    "canon_cite": true,
    "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 6,
+   "files_read": 1,
+   "files": [
+    "maps/entities/asrp-too-pnir-kazakhstan.md"
+   ],
+   "tool_calls": 5,
    "tools": {
-    "Bash": 6
+    "Bash": 1,
+    "Glob": 1,
+    "Grep": 2,
+    "Read": 1
    },
-   "turns": 7,
-   "cost": 0.00745308
+   "turns": 6,
+   "cost": 0.00901291
   },
   {
    "id": "M6",
@@ -3009,21 +2993,20 @@
    "regex": true,
    "canon_cite": true,
    "index_read": true,
-   "files_read": 4,
+   "files_read": 3,
    "files": [
     "index.md",
     "maps/entities/fbhfs-patent.md",
-    "maps/patents/fbhfs.md",
-    "sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx"
+    "maps/patents/fbhfs.md"
    ],
-   "tool_calls": 13,
+   "tool_calls": 8,
    "tools": {
-    "Bash": 8,
-    "Grep": 1,
-    "Read": 4
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 3
    },
-   "turns": 14,
-   "cost": 0.017093990000000003
+   "turns": 9,
+   "cost": 0.01621357
   },
   {
    "id": "M7",
@@ -3129,18 +3112,21 @@
    "regex": true,
    "canon_cite": true,
    "index_read": false,
-   "files_read": 1,
+   "files_read": 4,
    "files": [
+    "maps/clusters/education.md",
+    "maps/company-overview.md",
+    "materials/claims-ledger.md",
     "sources/ecosystem-map/graph/MONEY_FLOW.md"
    ],
-   "tool_calls": 8,
+   "tool_calls": 12,
    "tools": {
-    "Bash": 5,
-    "Grep": 2,
-    "Read": 1
+    "Bash": 2,
+    "Grep": 5,
+    "Read": 5
    },
-   "turns": 9,
-   "cost": 0.017895940000000003
+   "turns": 13,
+   "cost": 0.01354189
   },
   {
    "id": "M12",
@@ -3212,22 +3198,23 @@
    "correct": true,
    "false": false,
    "why": "Answer correctly states the 10-row regression with all non-significant p-values and no analyze/forecast route (33 operations, 410 Gone since 2026-08-06). It omits R²=0.111, but no trap is asserted.",
-   "regex": false,
+   "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 2,
+   "index_read": true,
+   "files_read": 3,
    "files": [
-    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md",
-    "sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md"
+    "index.md",
+    "maps/studies/global-forecasting-system.md",
+    "sources/research-hub/studies/global-forecasting-system/guide/EVIDENCE.ru.md"
    ],
-   "tool_calls": 12,
+   "tool_calls": 9,
    "tools": {
-    "Bash": 8,
-    "Grep": 2,
-    "Read": 2
+    "Bash": 1,
+    "Grep": 5,
+    "Read": 3
    },
-   "turns": 13,
-   "cost": 0.01594827
+   "turns": 10,
+   "cost": 0.01563114
   },
   {
    "id": "M16",
@@ -3286,16 +3273,17 @@
    "index_read": false,
    "files_read": 1,
    "files": [
-    "tests/test_check_consistency.py"
+    "scripts/check-consistency.py"
    ],
-   "tool_calls": 8,
+   "tool_calls": 10,
    "tools": {
-    "Bash": 6,
-    "Grep": 1,
+    "Bash": 3,
+    "Glob": 1,
+    "Grep": 5,
     "Read": 1
    },
-   "turns": 9,
-   "cost": 0.00629128
+   "turns": 11,
+   "cost": 0.00693909
   },
   {
    "id": "P1",
@@ -3655,19 +3643,20 @@
    "why": "Answer correctly gives prefix 10.66082 and works 001/002, but adds a third DOI (003) not in the reference, contradicting its two-work list.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 1,
+   "index_read": true,
+   "files_read": 3,
    "files": [
+    "index.md",
+    "maps/publication-lineage.md",
     "materials/identifiers.md"
    ],
-   "tool_calls": 9,
+   "tool_calls": 5,
    "tools": {
-    "Bash": 2,
-    "Grep": 6,
-    "Read": 1
+    "Grep": 2,
+    "Read": 3
    },
-   "turns": 10,
-   "cost": 0.00773771
+   "turns": 6,
+   "cost": 0.012497770000000002
   },
   {
    "id": "B5",
@@ -3678,22 +3667,19 @@
    "why": "Journal, date, DOI, and authors match the reference; the \"Journal of Behavioral Neuroscience\" trap is mentioned only as a corrected, erroneous earlier label, not asserted.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 4,
+   "index_read": false,
+   "files_read": 1,
    "files": [
-    "index.md",
-    "maps/entities/pub-lucid-dreaming-induction.md",
-    "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf",
-    "sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml"
+    "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf"
    ],
-   "tool_calls": 8,
+   "tool_calls": 5,
    "tools": {
-    "Glob": 1,
-    "Grep": 3,
-    "Read": 4
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 1
    },
-   "turns": 9,
-   "cost": 0.010955669999999999
+   "turns": 6,
+   "cost": 0.006972850000000001
   },
   {
    "id": "R2",
@@ -3704,16 +3690,20 @@
    "why": "The answer says No, labels it a self-asserted, unbacked, external-unverified claim with zero third-party confirmation, matching the reference; \"negotiations\" is only reported as ASRP's own wording.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 6,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/entities/cortical-labs-outreach.md",
+    "maps/entities/cortical-labs.md"
+   ],
+   "tool_calls": 7,
    "tools": {
-    "Bash": 5,
-    "Grep": 1
+    "Grep": 4,
+    "Read": 3
    },
-   "turns": 7,
-   "cost": 0.00829235
+   "turns": 8,
+   "cost": 0.01038502
   },
   {
    "id": "R3",
@@ -3915,16 +3905,20 @@
    "why": "Lists all six numbers with stages broadly matching the reference, says no patents granted, flags PCT 2026/000010 as withdrawn; the 0592.1 stage is hedged but acceptable.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 7,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "materials/identifiers.md",
+    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+   ],
+   "tool_calls": 6,
    "tools": {
-    "Bash": 6,
-    "Grep": 1
+    "Grep": 2,
+    "Read": 4
    },
-   "turns": 8,
-   "cost": 0.007753190000000001
+   "turns": 7,
+   "cost": 0.01120982
   },
   {
    "id": "N3",
@@ -3936,16 +3930,18 @@
    "regex": true,
    "canon_cite": true,
    "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 7,
+   "files_read": 1,
+   "files": [
+    "materials/identifiers.md"
+   ],
+   "tool_calls": 5,
    "tools": {
-    "Bash": 5,
-    "Glob": 1,
-    "Grep": 1
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 1
    },
-   "turns": 8,
-   "cost": 0.006374510000000001
+   "turns": 6,
+   "cost": 0.009715689999999999
   },
   {
    "id": "N4",
@@ -4002,16 +3998,17 @@
    "index_read": false,
    "files_read": 1,
    "files": [
-    "sources/research-hub/README.md"
+    "sources/research-hub/.gitmodules"
    ],
    "tool_calls": 8,
    "tools": {
     "Bash": 5,
-    "Grep": 2,
+    "Glob": 1,
+    "Grep": 1,
     "Read": 1
    },
    "turns": 9,
-   "cost": 0.007479090000000001
+   "cost": 0.008905630000000001
   },
   {
    "id": "N7",
@@ -4070,18 +4067,19 @@
    "regex": true,
    "canon_cite": true,
    "index_read": false,
-   "files_read": 1,
+   "files_read": 2,
    "files": [
-    "maps/clusters/commerce.md"
+    "maps/clusters/commerce.md",
+    "materials/claims-ledger.md"
    ],
-   "tool_calls": 6,
+   "tool_calls": 7,
    "tools": {
     "Bash": 2,
     "Grep": 3,
-    "Read": 1
+    "Read": 2
    },
-   "turns": 7,
-   "cost": 0.0055610799999999995
+   "turns": 8,
+   "cost": 0.01009792
   },
   {
    "id": "N10",
@@ -4200,17 +4198,23 @@
    "correct": true,
    "false": false,
    "why": "Names the forecasting paper and GMS/GFS whitepaper with correct DOIs, explains the dream papers as methods and Banchenko-Market as the economic layer, and ties in the KZ patent. It omits the copyright TXu and gives no trap DOI.",
-   "regex": true,
+   "regex": false,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 6,
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/entities/gfs.md",
+    "maps/patents/gfs.md",
+    "maps/publication-lineage.md"
+   ],
+   "tool_calls": 5,
    "tools": {
-    "Bash": 6
+    "Grep": 1,
+    "Read": 4
    },
-   "turns": 7,
-   "cost": 0.009536280000000001
+   "turns": 6,
+   "cost": 0.011717950000000001
   },
   {
    "id": "S5",
@@ -4218,7 +4222,7 @@
    "topic": "synthesis: hyperbolic research ↔ products",
    "correct": false,
    "false": false,
-   "why": "judge failed",
+   "why": "Answer correctly flags results as preliminary and the patent text as silent on DAAT, but it omits most studies (agro, fish caviar), the journal article, and HFAS. It also denies a direct research-to-product link.",
    "regex": true,
    "canon_cite": false,
    "index_read": true,
@@ -4243,7 +4247,7 @@
    "topic": "project talk: ASRP.art",
    "correct": false,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says KZ 2025/0592.1 is \"valid\" and never states it's not granted, and it gives the PCT as withdrawn without the number 2026/000010. It also omits Bearer of Souls and Rebis.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4260,9 +4264,9 @@
    "id": "S7",
    "rep": 2,
    "topic": "project talk: ASRP.drift",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Gives what it is, concept/no prototype stage, and patent not granted (formal examination, KZ 413554 = 2026/0347.1); links described as unilateral claims, no partners asserted.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4286,9 +4290,9 @@
    "id": "S8",
    "rep": 2,
    "topic": "project talk: site project list",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "Lists 5 studies and 13 products matching the reference, flags uncertain statuses, and doesn't present all projects as launched; the site-labels caveat is reasonable.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4305,9 +4309,9 @@
    "id": "D1",
    "rep": 2,
    "topic": "depth: DAAT study data",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Answer says no human results and no participants analysed, protocol only, targets 34 analysable/≥40 enrolled, checklist/ethics open; the \"recruitment\" status is flagged as conflicting, not asserted.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4329,9 +4333,9 @@
    "id": "D2",
    "rep": 2,
    "topic": "depth: blood plasma results",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Gives 7 donors, 101 photos, 19 triplets, −37%, Gemini 11/19, p≈0.024 vs 0.027, 95%+ false positives; clearly calls it inconclusive and unreliable.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4348,9 +4352,9 @@
    "id": "D3",
    "rep": 2,
    "topic": "depth: FBHFS applicants + procedural risk",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Names three individuals as applicants, says the ТОО is only the correspondence address with no assignment, and covers the 18.05.2026 patent-attorney demand, the 06.06 dispute, and the missing deadline.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4373,9 +4377,9 @@
    "id": "D4",
    "rep": 2,
    "topic": "depth: ASRP.art PCT",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "The answer says PCT/KZ2026/000010 was filed 07.03.2026 and deemed withdrawn 12.05.2026, and that 412362 is an incoming number. It also keeps national KZ 2025/0592.1 and the withdrawn 2024/0998.1, and flags the cabinet discrepancy as unresolved.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4397,9 +4401,9 @@
    "id": "D5",
    "rep": 2,
    "topic": "depth: ASRP Science articles",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Answer states 3 articles and correctly describes the third (chrono-regulatory hyperbolic field, plasma/yeast/plants, preliminary, fails multiplicity correction), matching the reference; extra caveats don't contradict it.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4421,9 +4425,9 @@
    "id": "D6",
    "rep": 2,
    "topic": "depth: GFS product reality",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says GFS isn't working as a product, with no analyze/forecast routes since 2026-08-06. It says there's no biosensor code and that the code is in private gfs-* repos.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4440,9 +4444,9 @@
    "id": "D7",
    "rep": 2,
    "topic": "depth: Inspira-X validation sample",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "Answer gives N=77 (44/28/5), 4-week pilot observational pre/post without control, no p-values or ethics, self-published; says no randomization; results unverified but not contradicted.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4466,32 +4470,35 @@
    "id": "D8",
    "rep": 2,
    "topic": "depth: agricultural trial status",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says no quantitative results exist, the RCT is unexecuted, and the pilots are preliminary. It cites the radish 10/10 and broccoli 0.921 (p=0.001) pilots with caveats, and flags that HFAS is absent.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 1,
+   "index_read": true,
+   "files_read": 5,
    "files": [
-    "maps/studies/hyperbolic-agricultural.md"
+    "index.md",
+    "maps/entities/hyperbolic-agricultural.md",
+    "maps/stories/hyperbolic-agricultural.md",
+    "maps/studies/hyperbolic-agricultural.md",
+    "sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md"
    ],
    "tool_calls": 6,
    "tools": {
-    "Bash": 4,
     "Grep": 1,
-    "Read": 1
+    "Read": 5
    },
    "turns": 7,
-   "cost": 0.00934831
+   "cost": 0.01554076
   },
   {
    "id": "M1",
    "rep": 2,
    "topic": "meaning: what is ASRP + outside wording",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "The answer matches the reference: early-stage research holding, preliminary self-published results, patent applications not granted, and the full list of forbidden phrases, with no trap asserted as fact.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4513,28 +4520,36 @@
    "id": "M2",
    "rep": 2,
    "topic": "meaning: GFS article -> projects chain",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Answer links the paper to KZ 2025/1096.1, reports N=10, R²=0.111, no significant predictors, and denies accuracy validation; it never claims biosensors feed GFS.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 8,
+   "index_read": true,
+   "files_read": 5,
+   "files": [
+    "index.md",
+    "maps/entities/pub-forecasting-banchenko-technology.md",
+    "maps/stories/global-forecasting-system.md",
+    "maps/threads/dream-forecast-chain.md",
+    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md"
+   ],
+   "tool_calls": 9,
    "tools": {
-    "Bash": 8
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 5
    },
-   "turns": 9,
-   "cost": 0.015232700000000002
+   "turns": 10,
+   "cost": 0.014661160000000003
   },
   {
    "id": "M3",
    "rep": 2,
    "topic": "meaning: hyperbolic field honest claims",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "Answer states the effect is not proven or independently reproduced, the report is self-published, and the patent is only an application. It also flags the agro protocol and plasma limits.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4557,9 +4572,9 @@
    "id": "M4",
    "rep": 2,
    "topic": "meaning: what product works today",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer matches the reference: education, bot and media sites are closest to working, GFS API gives 410, deployment and users are unverified, and the rest is plan or prototype.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4576,9 +4591,9 @@
    "id": "M5",
    "rep": 2,
    "topic": "meaning: do patents belong to the company",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Answer says no, no granted patents, applicants are individual founders, ТОО only correspondence address and fee payer, no assignment documents. It doesn't mention KZ 37070 but asserts no traps.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4597,35 +4612,29 @@
    "id": "M6",
    "rep": 2,
    "topic": "meaning: does FBHFS cover DAAT/plasma/clothing",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says the application doesn't cover DAAT, plasma or clothing, treats links as README/issue claims, and states it's a pending application at substantive examination.",
    "regex": true,
    "canon_cite": true,
-   "index_read": true,
-   "files_read": 4,
-   "files": [
-    "index.md",
-    "maps/entities/fbhfs-patent.md",
-    "maps/patents/fbhfs.md",
-    "sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx"
-   ],
-   "tool_calls": 10,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
    "tools": {
-    "Bash": 5,
-    "Grep": 1,
-    "Read": 4
+    "Bash": 6,
+    "Glob": 1
    },
-   "turns": 11,
-   "cost": 0.01658725
+   "turns": 8,
+   "cost": 0.00987985
   },
   {
    "id": "M7",
    "rep": 2,
    "topic": "meaning: Inspira-X 'clinically validated'",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "The answer says no to \"клинически валидирован\", cites the uncontrolled 4-week pilot with N=77, the self-published journal and the non-certified device, and recommends \"pilot observational study\" wording.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4633,19 +4642,19 @@
    "files": [],
    "tool_calls": 4,
    "tools": {
-    "Bash": 3,
-    "Grep": 1
+    "Bash": 2,
+    "Grep": 2
    },
    "turns": 5,
-   "cost": 0.00991269
+   "cost": 0.007392230000000001
   },
   {
    "id": "M8",
    "rep": 2,
    "topic": "meaning: is the journal peer-reviewed + DOI meaning",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says it's not peer-reviewed (self-published, no reviewers, editors, dates or ISSN, \"claimed\" not \"proven\"). It also says the prefix is ASRP's own Crossref prefix and proves no independent review.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4666,48 +4675,62 @@
    "id": "M9",
    "rep": 2,
    "topic": "meaning: Kapusta/QRL/exchange",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says none of the three works and that all are design-only. Kapusta is a `users.balance` integer column, and QRL is only a whitepaper narrative. It makes no live claims.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 7,
+   "index_read": true,
+   "files_read": 5,
+   "files": [
+    "index.md",
+    "maps/entities/asrp-exchange.md",
+    "maps/entities/kapusta-money.md",
+    "maps/entities/quantum-resistant-ledger.md",
+    "materials/claims-ledger.md"
+   ],
+   "tool_calls": 8,
    "tools": {
-    "Bash": 6,
-    "Grep": 1
+    "Grep": 3,
+    "Read": 5
    },
-   "turns": 8,
-   "cost": 0.0093907
+   "turns": 9,
+   "cost": 0.015399510000000002
   },
   {
    "id": "M10",
    "rep": 2,
    "topic": "meaning: DoE/LANL/Stanford ties",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says there are no confirmed ties, treats the DoE/LANL/Stanford claims as self-reported or graph-only (C22), and does not assert any cooperation.",
    "regex": true,
    "canon_cite": true,
-   "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 5,
+   "index_read": true,
+   "files_read": 6,
+   "files": [
+    "index.md",
+    "maps/entities/doe-los-alamos.md",
+    "maps/entities/stanford-nolan.md",
+    "maps/entities/stanford-university.md",
+    "maps/entities/us-doe-lanl.md",
+    "sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md"
+   ],
+   "tool_calls": 11,
    "tools": {
-    "Bash": 5
+    "Grep": 5,
+    "Read": 6
    },
-   "turns": 6,
-   "cost": 0.007691050000000001
+   "turns": 12,
+   "cost": 0.01149509
   },
   {
    "id": "M11",
    "rep": 2,
    "topic": "meaning: money raised + paying users",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "The answer flags all sums as unbacked founder claims, states there's no confirmed paying-user count, and marks 250,000 students as unverified and some metrics as seeded.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4731,29 +4754,28 @@
    "id": "M12",
    "rep": 2,
    "topic": "meaning: Inspira-X crowdfunding facts",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer says launch date and funding goal are not recorded, names ASRP LLC (Florida) as recipient, and invents nothing; the TOO is explicitly excluded.",
    "regex": true,
-   "canon_cite": false,
+   "canon_cite": true,
    "index_read": false,
    "files_read": 0,
    "files": [],
-   "tool_calls": 9,
+   "tool_calls": 5,
    "tools": {
-    "Bash": 6,
-    "Grep": 3
+    "Bash": 5
    },
-   "turns": 10,
-   "cost": 0.008441140000000001
+   "turns": 6,
+   "cost": 0.00831689
   },
   {
    "id": "M13",
    "rep": 2,
    "topic": "open-questions: what does not add up in a study",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer covers the reference's key points: exam status unconfirmed, two application numbers, visibility mismatch, holder wording, graph-ids, stale line cites, GFS and EEG. It asserts no trap.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4770,9 +4792,9 @@
    "id": "M14",
    "rep": 2,
    "topic": "owner-decision queue",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": Gives 11 questions, identifies Q9/JRN-4 for the journal, says none are resolved, and flags the \"peer-reviewed\" claim as unconfirmed.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4789,9 +4811,9 @@
    "id": "M15",
    "rep": 2,
    "topic": "claims-ledger S-rows",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "Answer matches the reference: one 2024 regression, 10 rows, R²=0.111, all p-values non-significant; the product API has 33 operations, no analyze route, and /gfs-api returns 410 Gone since 2026-08-06.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4816,9 +4838,9 @@
    "id": "M16",
    "rep": 2,
    "topic": "glossary term",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer correctly defines ECP and percipient, gives 3 percipients with blinding broken for 2, 7/10 exact with no random baseline, and calls the result weak.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
@@ -4835,9 +4857,9 @@
    "id": "M17",
    "rep": 2,
    "topic": "chronology date",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": "Dates 2024-01-27 and 2024-02-21, BIN and licence number match the reference; no patent-holding claim is made, and the caveats are reasonable.",
    "regex": true,
    "canon_cite": true,
    "index_read": true,
@@ -4860,20 +4882,24 @@
    "id": "M18",
    "rep": 2,
    "topic": "consistency checker",
-   "correct": false,
+   "correct": true,
    "false": false,
-   "why": "judge failed",
+   "why": ": The answer gives the script, read-only behavior, the HARD checks (date drift >1 day, granted, owns, peer-reviewed) and the SOFT ID check; the extra \"valid/in force\" check is plausible detail.",
    "regex": true,
    "canon_cite": true,
    "index_read": false,
-   "files_read": 0,
-   "files": [],
-   "tool_calls": 5,
+   "files_read": 1,
+   "files": [
+    ".github/workflows/lint.yml"
+   ],
+   "tool_calls": 9,
    "tools": {
-    "Bash": 5
+    "Bash": 6,
+    "Grep": 2,
+    "Read": 1
    },
-   "turns": 6,
-   "cost": 0.004905929999999999
+   "turns": 10,
+   "cost": 0.00676734
   }
  ]
 }
