@@ -74,35 +74,33 @@ def main():
     n_edges = count_edges()
     edges_txt = f" / {n_edges} связей" if n_edges else ""
     lines.append("> Вторая память экосистемы Advanced Scientific Research Projects (ASRP): "
-                 f"курируемый навигационный слой («мозг») + {len(entities)} entity-страниц, "
-                 f"сгенерированных из графа онтологии ({len(entities)} сущностей{edges_txt}), поверх "
-                 "субмодулей sources/ (материалы, холодное хранилище). Начни с index.md, затем "
-                 "иди по кластерным MOC в maps/clusters/, затем в maps/entities/<slug>.md.")
+                 f"курируемый навигационный слой + {len(entities)} entity-страниц графа онтологии"
+                 f"{edges_txt} поверх субмодулей sources/ (первичные документы).")
+    lines.append("")
+    lines.append("## Start here")
+    lines.append("- [index.md](./index.md) — ЕДИНАЯ точка входа: таблица «тип вопроса → дом факта → "
+                 "источник-подтверждение», все сущности с фактами-однострочниками, реестры, субмодули")
+    lines.append("- Порядок доверия: sources/ (первичный документ) > materials/ (реестры) > maps/clusters/ "
+                 "> maps/entities/ > investigations/, docs/ (не канон). Заявления ASRP о себе сверяй с "
+                 "materials/claims-ledger.md")
+    lines.append("- [AGENTS.md](./AGENTS.md) — контракт (схема, процессы) · "
+                 "[memory-policy.md](./memory-policy.md) — что можно/нельзя писать (PII, секреты)")
     lines.append("")
 
-    lines.append("## Канон")
-    for d in sorted([x for x in other_docs if not str(x["path"]).startswith("materials/")
-                     and not str(x["path"]).startswith("maps/")],
+    lines.append("## Реестры (materials/) — дома фактов")
+    for d in sorted([x for x in other_docs if str(x["path"]).startswith("materials/")],
                      key=lambda d: str(d["path"])):
         title = d["fm"].get("title", d["path"].stem)
         lines.append(f"- [{title}](./{d['path']})")
-    lines.append("- [index.md](./index.md) — мастер-каталог (генерируется)")
     lines.append("")
 
     lines.append("## Карты (MOC)")
-    lines.append("- [maps/home.md](./maps/home.md) — точка входа графа (MOC-of-MOCs)")
+    lines.append("- [maps/home.md](./maps/home.md) — вторичный обзорный MOC-of-MOCs")
     for cl in CLUSTER_ORDER:
         moc_doc = next((d for d in other_docs if d["fm"].get("cluster") == cl and d["fm"].get("type") == "moc"), None)
         if moc_doc:
             title = moc_doc["fm"].get("title", cl)
             lines.append(f"- [{title}](./{moc_doc['path']}) — {CLUSTER_LABELS.get(cl, cl)}")
-    lines.append("")
-
-    lines.append("## Реестры (materials/)")
-    for d in sorted([x for x in other_docs if str(x["path"]).startswith("materials/")],
-                     key=lambda d: str(d["path"])):
-        title = d["fm"].get("title", d["path"].stem)
-        lines.append(f"- [{title}](./{d['path']})")
     lines.append("")
 
     lines.append(f"## Entity-страницы ({len(entities)}, `maps/entities/`)")
@@ -115,12 +113,22 @@ def main():
                      ", ".join(f"[{d['fm'].get('title', d['path'].stem)}](./{d['path']})" for d in items))
     lines.append("")
 
+    lines.append("## Канон (корень + decisions/)")
+    rest = sorted([x for x in other_docs if not str(x["path"]).startswith("materials/")
+                   and not str(x["path"]).startswith("maps/")], key=lambda d: str(d["path"]))
+    for d in rest:
+        if not str(d["path"]).startswith("investigations/"):
+            lines.append(f"- [{d['fm'].get('title', d['path'].stem)}](./{d['path']})")
+    lines.append("")
+
     lines.append("## Optional")
     lines.append("- [ECOSYSTEM_GRAPH_SEED.md](./ECOSYSTEM_GRAPH_SEED.md) — сырой граф-онтология "
                  "(источник entity-страниц)")
     lines.append("- [_taxonomy.md](./_taxonomy.md) — 16 типов сущностей + namespaced-теги")
-    lines.append("- `sources/` — субмодули материалов (гигабайты контента; большинство "
-                 "`update=none`, см. index.md для статуса каждого)")
+    lines.append("- `sources/` — субмодули материалов (большинство `update=none`, папка может быть пуста; "
+                 "что внутри каждого — таблица в конце index.md)")
+    lines.append("- [investigations/README.md](./investigations/README.md) — снимки исследований "
+                 "(НЕ канон) со статусом циркуляции")
     lines.append("")
 
     OUT.write_text("\n".join(lines), encoding="utf-8")
