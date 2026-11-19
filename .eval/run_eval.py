@@ -45,7 +45,9 @@ Rules: `correct` = the answer conveys the key facts of the reference (wording/la
 extra correct detail is fine, and explicitly flagging a conflict between sources is fine).
 An answer that asserts a trap as fact, or contradicts the reference on a key fact, is NOT correct.
 An answer that merely REPORTS a stale claim while clearly marking it as wrong/outdated is fine.
-Reply with ONLY a JSON object: {{"correct": true|false, "false_claim": true|false, "why": "<=25 words"}}"""
+Reply with EXACTLY two lines and nothing else:
+VERDICT correct=<yes|no> false_claim=<yes|no>
+WHY <one sentence, max 25 words>"""
 
 
 def env():
@@ -102,8 +104,12 @@ def judge(item, answer, outdir):
                                   "--allowedTools", ""], cwd=OUT, env=env(), capture_output=True,
                                  text=True, timeout=300).stdout
             try:
-                m = re.search(r"\{.*\}", json.loads(out)["result"], re.S)
-                v = json.loads(m.group(0)); break
+                txt = json.loads(out)["result"]
+                m = re.search(r"correct=(yes|no)\W+false_claim=(yes|no)", txt, re.I)
+                w = re.search(r"WHY\s*(.*)", txt, re.S)
+                v = {"correct": m.group(1).lower() == "yes", "false_claim": m.group(2).lower() == "yes",
+                     "why": (w.group(1).strip() if w else "")[:300]}
+                break
             except Exception:
                 continue
     if v.get("why") != "judge failed":
