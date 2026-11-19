@@ -10,7 +10,7 @@ updated: 2026-11-19
 ---
 # Картина компании ASRP (одна страница для агента)
 
-> Смысловой слой (draft, не канон). Собран из историй [`stories/`](stories/README.md), нитей [`threads/`](threads/README.md) и реестров. При расхождении прав реестр `materials/`, выше — первичный документ `sources/`. Подробный справочник по проектам — [overview](overview.md). Отметки ✅ показано (есть путь/ссылка) · 🟡 только заявлено · ❌ опровергнуто или нет. Решения владельца 2026-11-19 — `log.md:46`.
+> Смысловой слой (draft, не канон). Собран из историй [`stories/`](stories/README.md), нитей [`threads/`](threads/README.md) и реестров. При расхождении прав реестр `materials/`, выше — первичный документ `sources/`. Подробный справочник по проектам — [overview](overview.md). Отметки ✅ показано (есть путь/ссылка) · 🟡 только заявлено · ❌ опровергнуто или нет. Решения владельца 2026-11-19 — `log.md:47`.
 
 ## 1. Что такое ASRP
 Advanced Scientific Research Projects — исследовательский холдинг вокруг «технологий сознания»: сны и изменённые состояния, биосенсоры и нейроинтерфейсы, «гиперболическое поле» в биомедицине и агро, плюс образование, медиа и собственный журнал. Основатели: [[denis-banchenko]] (CEO), [[valeria-ovseannicova]] (CBE), [[mykhailo-kapustin]] (CTO); бенефициары — те же трое ([[asrp-group-ubo]]; [overview](overview.md) § 1). Юрлица: [[asrp-llc-florida]] (действует, операционное), [[asrp-too-pnir-kazakhstan]] (Казахстан); британская компания ликвидирована в 2019 (`materials/identifiers.md:24-26`). Масштаб и состав — исследования ранней стадии, не выручка: денежных потоков, подтверждённых третьей стороной, нет (см. § 7).
@@ -21,7 +21,7 @@ Advanced Scientific Research Projects — исследовательский х�
 | ⚙️ R&D | [[gfs]] прогнозы по снам; семейство [[hyperbolic-field-platform]]; [[inspira-x]]; [[daat-crystal]]; [[uap-reverse-engineering]] | исследования, малые пилоты, протоколы; продуктовых результатов нет (подробно — нити ниже) | [rnd](clusters/rnd.md) |
 | 🔬 Наука | журнал [[asrp-science]], 11 публикаций в реестре, 6 заявок | 3 статьи в собственном журнале, остальные — сторонние журналы, препринты OSF, тех. отчёт; патентов нет | [science](clusters/science.md), [validation-loop](threads/validation-loop.md) |
 | 🎓 Образование | школа [[arcanum12th-education]], бот [[arcanum12th-bot]], курсы | единственное направление с живым кодом и каталогом (см. § 4) | [education](clusters/education.md) |
-| 📰 Медиа | [[asrp-media]], asrp.tech, пресса | действует лицензия KZ20VPY00087939 (`materials/identifiers.md:30`); 29 статей СМИ ([articles](articles/media.md)) | [media](clusters/media.md) |
+| 📰 Медиа | [[asrp-media]], asrp.tech, пресса | лицензия KZ20VPY00087939 выдана 2024-02-21 (`materials/identifiers.md:30`); 29 статей СМИ ([articles](articles/media.md)) | [media](clusters/media.md) |
 | 🎨 Сознание | ASRP.art, drift, GMS | спецификации и концепции; работающей платформы нет | [consciousness](clusters/consciousness.md) |
 | 💱 Коммерция | ASRP.exchange, Kapusta, fashion, Body Food | дизайн; денежные цифры — со слов основателя | [commerce](clusters/commerce.md), [kapusta-qrl](threads/kapusta-qrl.md) |
 
@@ -45,8 +45,8 @@ Advanced Scientific Research Projects — исследовательский х�
 | [UAP](stories/uap-reverse-engineering.md) | ✅ один малый эксперимент + компиляции | 🟡 связи с институциями — граф |
 | [Журнал](stories/asrp-science-journal.md) | ✅ 3 статьи, DOI под префиксом ASRP | ❌ рецензирования нет |
 
-## 4. Что работает сегодня, а что — план
-- **Arcanum12th-бот (Telegram)** — ✅ код с реализованными функциями: дневник снов (голос → текст), ИИ-толкование, напоминания, каталог курсов, Stripe через Tech API, 14 локалей; последний коммит 2026-11-07, grammY-версия (`maps/entities/arcanum12th-bot.md`, раздел «Код ботов»). ⚠️ Развёрнут ли в проде и сколько пользователей — памятью не проверено. Биосенсоров нет; прогноз GFS в новой версии скрыт (`forecast: false`).
+## 4. Что есть в коде сегодня, а что — план
+- **Arcanum12th-бот (Telegram)** — код есть (не ✅ «работает»): дневник снов (голос → текст), ИИ-толкование, напоминания, каталог курсов, Stripe через Tech API, 14 локалей; последний коммит 2026-11-07, grammY-версия (`maps/entities/arcanum12th-bot.md`, раздел «Код ботов»). ⚠️ Развёрнут ли в проде и сколько пользователей — памятью не проверено. Биосенсоров нет; прогноз GFS в новой версии скрыт (`forecast: false`).
 - **Школа Arcanum12th** — ✅ сайт, каталог 14 карточек курсов (15 репозиториев курсов); ❌ маркетинговые «250 000 студентов / 1 800 курсов» — не факт; часть метрик платформы seeded (claims-ledger C3, `materials/claims-ledger.md:45`) ([education](clusters/education.md)).
 - **asrp.media / asrp.tech** — ✅ сайты и архив статей (media 29, school 67 — [articles](articles/README.md)).
 - **GFS-сайт** — 🟡 страница с тарифами отвечает, ❌ маршрута анализа/прогноза нет, публичный путь 410 с 2026-08-06 (C9). В коде GFS есть сервис ставок на Polymarket с реальными ключами — это не бренд Kapusta/GMS (C14, `materials/claims-ledger.md:56`); ✅ как факт кода, назначение и объём торговли памятью не проверены.
@@ -55,7 +55,7 @@ Advanced Scientific Research Projects — исследовательский х�
 
 ## 5. Интеллектуальная собственность
 - ✅ **Заявки** Kazpatent (документами подтверждены): 6 национальных — 2025/1095.1 FBHFS, 2025/0914.1 Inspira-X, 2025/1096.1 GFS, 2025/1097.1 Biophotonic, 2025/0592.1 ASRP.art, 2026/0347.1 drift; 2 отозванных предшественника (GFS 2024/1018.1, ASRP.art 2024/0998.1); 1 PCT-заявка, считающаяся изъятой с 2026-05-12 (`materials/identifiers.md:54-67`). Решение владельца вёло счёт «7 KZ + 1 PCT»; документы расходятся — здесь документальный счёт (идентификаторы caveat h).
-- ❌ **Выданных патентов нет.** `KZ 37070` (из README Body Food) не выдан и не подтверждён — не подавать как патент (`log.md:46`, `materials/identifiers.md:71`). Заявка Body Food в Kazpatent документами не подтверждена.
+- ❌ **Выданных патентов нет.** `KZ 37070` (из README Body Food) не выдан и не подтверждён — не подавать как патент (`log.md:47`, `materials/identifiers.md:71`). Заявка Body Food в Kazpatent документами не подтверждена.
 - **Кто заявитель:** физические лица (три сооснователя; drift — двое; Inspira-X — физлицо и запись «Банченко / ТОО»). ТОО — адрес переписки и плательщик пошлин. **Нельзя писать, что патенты принадлежат компании** ([applicants-vs-too](threads/applicants-vs-too.md); `materials/identifiers.md:25`; C13, C15).
 - ✅ Авторское право США: 4 регистрации; три — на Banchenko, одна (картина) — на ASRP LLC (`materials/identifiers.md:38-44`). Товарный знак KZ №94456 — логотип, не продукт (`:31`).
 - 🟡 **FBHFS как «зонтик»:** текст заявки не упоминает DAAT, одежду, плазму ([fbhfs-hub](threads/fbhfs-hub.md)).

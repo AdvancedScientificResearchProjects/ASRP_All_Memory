@@ -26,8 +26,8 @@ updated: 2026-11-19
 5. Платформа → FBHFS «хребет»: 🟡 репо называет, ✅ заявка есть ([платформа](../stories/hyperbolic-platform.md)).
 6. DAAT и каталог программ → «защищены KZ 2025/1095.1»: ❌ зелёный бейдж «Patent» в README DAAT — это номер заявки на экспертизе; лицензия каталога патентных прав не даёт (`sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:40`; [DAAT](../stories/hyperbolic-daat-crystal.md), [программы](../stories/hyperbolic-emitter-programs.md)).
 7. Плазма → FBHFS: 🟡 связь только в README/issue (`ISSUE_6_RESEARCH_CONNECTION.md:87` патент-репо) ([плазма](../stories/hyperbolic-blood-plasma.md)).
-8. Патентный риск: 🟡 2026-05-18 ведомство потребовало назначить патентного поверенного РК (иностранные заявители); ~2026-06-06 направлено сводное письмо; исход не виден, вопрос отложен владельцем (`materials/identifiers.md:69`; `log.md:46`).
-9. Заявители: ✅ три физлица; ТОО — адрес переписки и плательщик пошлин; уступки нет (`materials/identifiers.md:25`; решение владельца 2026-11-19, `log.md:46`; см. [нить про формулировки](applicants-vs-too.md)).
+8. Патентный риск: 🟡 2026-05-18 ведомство потребовало назначить патентного поверенного РК (иностранные заявители); ~2026-06-06 направлено сводное письмо; исход не виден, вопрос отложен владельцем (`materials/identifiers.md:69`; `log.md:47`).
+9. Заявители: ✅ три физлица; ТОО — адрес переписки и плательщик пошлин; уступки нет (`materials/identifiers.md:25`; решение владельца 2026-11-19, `log.md:47`; см. [нить про формулировки](applicants-vs-too.md)).
 10. Путаница номеров: в репо ASRP.art `ECOSYSTEM_DEPENDENCIES.csv` назван «KZ 2025/1097.1 core patent» — это Biophotonic, не FBHFS (`materials/identifiers.md:56`, `:60`; [история ASRP.art](../stories/axionetic-art.md)). Inspira-X — 2025/0914.1, не 1095.1 ([история Inspira-X](../stories/inspira-x.md)).
 
 ## Как честно говорить снаружи
