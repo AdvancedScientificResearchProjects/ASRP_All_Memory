@@ -80,6 +80,8 @@ def main():
     lines.append("## Start here")
     lines.append("- [index.md](./index.md) — ЕДИНАЯ точка входа: таблица «тип вопроса → дом факта → "
                  "источник-подтверждение», все сущности с фактами-однострочниками, реестры, субмодули")
+    lines.append("- [maps/overview.md](./maps/overview.md) — чем занимается ASRP, как работает экосистема, проекты · "
+                 "[maps/publication-lineage.md](./maps/publication-lineage.md) — что на чём стоит")
     lines.append("- Порядок доверия: sources/ (первичный документ) > materials/ (реестры) > maps/clusters/ "
                  "> maps/entities/ > investigations/, docs/ (не канон). Заявления ASRP о себе сверяй с "
                  "materials/claims-ledger.md")

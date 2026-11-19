@@ -4,17 +4,21 @@
 
 ## Start here
 - [index.md](./index.md) — ЕДИНАЯ точка входа: таблица «тип вопроса → дом факта → источник-подтверждение», все сущности с фактами-однострочниками, реестры, субмодули
+- [maps/overview.md](./maps/overview.md) — чем занимается ASRP, как работает экосистема, проекты · [maps/publication-lineage.md](./maps/publication-lineage.md) — что на чём стоит
 - Порядок доверия: sources/ (первичный документ) > materials/ (реестры) > maps/clusters/ > maps/entities/ > investigations/, docs/ (не канон). Заявления ASRP о себе сверяй с materials/claims-ledger.md
 - [AGENTS.md](./AGENTS.md) — контракт (схема, процессы) · [memory-policy.md](./memory-policy.md) — что можно/нельзя писать (PII, секреты)
 
 ## Реестры (materials/) — дома фактов
+- [Aliases Registry](./materials/aliases.md)
 - [Social Channels Registry](./materials/channels.md)
 - [Chronology](./materials/chronology.md)
 - [Claims Ledger](./materials/claims-ledger.md)
+- [Evidence Map](./materials/evidence-map.md)
 - [Glossary](./materials/glossary.md)
 - [Identifiers Registry](./materials/identifiers.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
+- [Relations Ledger](./materials/relations-ledger.md)
 
 ## Карты (MOC)
 - [maps/home.md](./maps/home.md) — вторичный обзорный MOC-of-MOCs
