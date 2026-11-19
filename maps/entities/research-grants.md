@@ -2,6 +2,7 @@
 title: "Research grants"
 type: funding-source
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[hyperbolic-plants]]", "[[hyperbolic-fish-caviar]]", "[[mjff-outreach]]", "[[hyperbolic-agricultural]]", "[[asrp-llc-florida]]", "[[nci-sbir-fy26]]", "[[big-pharma-functional-foods-cluster]]"]
 status: verified
@@ -15,6 +16,8 @@ updated: 2026-07-11
 **Что:** UA/MD post-conflict soil-restoration grants for the agricultural study, royalty-model pilots with agri-holdings, foundation outbound (MJFF for neurodegen…
 
 **Тип:** `funding-source` (см. `_taxonomy.md`)
+
+**Канон и источник:** `maps/clusters/commerce.md` (денежные потоки) · `materials/claims-ledger.md` C4–C7 (все суммы founder-disclosed, независимо не подтверждены)
 
 ## Связи
 

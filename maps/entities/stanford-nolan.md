@@ -2,6 +2,7 @@
 title: "Stanford / Nolan Lab — admin handoff (Feb 2026)"
 type: outreach
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[garry-nolan]]", "[[calendar-admin-stanford]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]", "[[stanford-university]]", "[[temporal-desynchronization]]", "[[channel-19-21-taxonomy]]", "[[linkedin-asrp-llc]]", "[[va]]"]
 status: verified
@@ -13,6 +14,8 @@ updated: 2026-07-11
 **Что:** Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/claims-ledger.md` (статус подтверждения заявления) · `materials/chronology.md` (даты) · MOC `maps/clusters/rnd.md` / `commerce.md`; сторонних подтверждений может не быть
 
 ## Связи
 

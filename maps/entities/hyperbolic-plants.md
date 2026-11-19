@@ -3,6 +3,7 @@ title: "Hyperbolic Field Plants Study"
 title_ru: "Hyperbolic Field Plants Study — растения (OSF)"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[research-grants]]", "[[seeds-agri-inputs-cluster]]", "[[osf]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Germination + growth kinetics · pre-registration planned 2026-04-22
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

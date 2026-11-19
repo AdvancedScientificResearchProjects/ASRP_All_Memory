@@ -15,6 +15,8 @@ updated: 2026-11-19
 
 **Тип:** `patent` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/identifiers.md` § Kazpatent / PCT и § US Copyright (номера, стадии, caveat h) · `materials/claims-ledger.md` (C1, C13) · первичка: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`
+
 ## Связи
 
 **Исходящие:**

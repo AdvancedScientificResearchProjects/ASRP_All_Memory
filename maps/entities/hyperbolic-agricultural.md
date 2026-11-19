@@ -3,6 +3,7 @@ title: "Hyperbolic_Field_Agricultural_Study"
 title_ru: "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[fbhfs-patent]]", "[[channel-19-21-taxonomy]]", "[[research-grants]]", "[[bioreactor-algae-cluster]]", "[[seeds-agri-inputs-cluster]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Live agricultural field trials, Day-4+ measurements; double-blind activation
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

@@ -3,6 +3,7 @@ title: "DAAT Crystal"
 title_ru: "DAAT Crystal — премиум-устройство когнитивного усиления"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[inspira-x]]", "[[asrp-drift]]", "[[asrp-shop]]", "[[fbhfs-patent]]", "[[nci-sbir-fy26]]", "[[direct-sales-daat]]", "[[temporal-desynchronization]]", "[[koniku]]", "[[telegram-broadcast-2026-04-20]]", "[[hyperbolic-daat-crystal]]", "[[pub-inspira-x-validation]]", "[[asrp-media]]", "[[tesla-business-program]]", "[[sports-nutrition-cluster]]", "[[asrp-dance]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

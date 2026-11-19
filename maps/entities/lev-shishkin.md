@@ -2,6 +2,7 @@
 title: "Lev Shishkin"
 type: person·external
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[patrons]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]"]
 status: verified
 updated: 2026-11-19
@@ -14,6 +15,8 @@ updated: 2026-11-19
 **Что:** Dream-synchronisation paper co-author + patron
 
 **Тип:** `person·external` (см. `_taxonomy.md`)
+
+**Канон и источник:** роль и связи — только из граф-seed (`ECOSYSTEM_GRAPH_SEED.md`, маркетинговый граф, не реестр); денежные суммы — founder-disclosed, см. `materials/claims-ledger.md`
 
 ## Связи
 

@@ -2,6 +2,7 @@
 title: "Cultured-meat target cluster"
 type: cluster
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[body-food-system]]", "[[cultured-meat-outreach]]", "[[czech-cellular-meat-partner]]"]
 status: verified
@@ -15,6 +16,8 @@ updated: 2026-07-11
 **Что:** pitch: biological-response modulation → shorter…
 
 **Тип:** `cluster` (см. `_taxonomy.md`)
+
+**Канон и источник:** `maps/clusters/commerce.md` (целевые рынки — намерения, не клиенты); источник — граф-seed
 
 ## Связи
 

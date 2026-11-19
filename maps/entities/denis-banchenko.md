@@ -2,6 +2,8 @@
 title: "Denis Y. Banchenko"
 type: person·team
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
+ids: {orcid: "0000-0002-1286-2981"}
 related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]", "[[pub-inspira-x-validation]]", "[[pub-bci-neural-review]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-grivtsova-stress]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]", "[[researchgate-lab]]", "[[asrp-uk-entity]]", "[[investor-outreach-log]]", "[[body-food-patent]]"]
 status: verified
 updated: 2026-11-19
@@ -9,11 +11,13 @@ updated: 2026-11-19
 
 # Denis Y. Banchenko
 
-**Метаданные:** role=Founder & CEO of ASRP
+**Метаданные:** role=Founder & CEO of ASRP · ORCID 0000-0002-1286-2981
 
 **Что:** Banchenko-Technology architect · UAP-adjacent oncology hypothesis
 
 **Тип:** `person·team` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` (ORCID, участники LLC) · первичка: `sources/website-content/tech/pages/team/` и `sources/ecosystem-map/whitepaper/README.md` (роли)
 
 ## Связи
 

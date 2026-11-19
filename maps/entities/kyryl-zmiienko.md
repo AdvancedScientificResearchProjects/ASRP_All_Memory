@@ -2,6 +2,7 @@
 title: "Kyryl Zmiienko"
 type: person·team
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[asrp-llc-florida]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]"]
 status: verified
 updated: 2026-11-19
@@ -14,6 +15,8 @@ updated: 2026-11-19
 **Что:** Research analysis · plasma-data analyst · repositories · AI pipelines
 
 **Тип:** `person·team` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` (ORCID, участники LLC) · первичка: `sources/website-content/tech/pages/team/` и `sources/ecosystem-map/whitepaper/README.md` (роли)
 
 ## Связи
 

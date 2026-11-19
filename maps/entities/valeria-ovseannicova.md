@@ -2,6 +2,7 @@
 title: "Valeria A. Ovseannicova"
 type: person·team
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[tiktok-ovseannikova]]"]
 status: verified
 updated: 2026-11-19
@@ -14,6 +15,8 @@ updated: 2026-11-19
 **Что:** plasma/agri/yeast protocol authorship + reproduction
 
 **Тип:** `person·team` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` (ORCID, участники LLC) · первичка: `sources/website-content/tech/pages/team/` и `sources/ecosystem-map/whitepaper/README.md` (роли)
 
 ## Связи
 

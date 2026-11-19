@@ -2,6 +2,7 @@
 title: "Telegram broadcast 2026-04-20 — Forbes-list wearers"
 type: event
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[daat-crystal]]", "[[telegram-asrptech]]"]
 status: verified
 updated: 2026-07-11
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** named DAAT Crystal individual wearers from Forbes list (names not disclosed)
 
 **Тип:** `event` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/chronology.md` (даты) · `materials/claims-ledger.md` (если заявлен результат/победа)
 
 ## Связи
 

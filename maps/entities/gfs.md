@@ -3,6 +3,7 @@ title: "GFS — Global Forecasting System"
 title_ru: "GFS — Глобальная система прогнозирования"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-exchange]]", "[[kapusta-money]]", "[[gfs-patent]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-forecasting-banchenko-technology]]", "[[government-contracts]]", "[[theta-hackathon-berlin]]", "[[astanahub-digital-bridge-2025]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Dream + biosensor analysis → forecasts (B2G/B2B)
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

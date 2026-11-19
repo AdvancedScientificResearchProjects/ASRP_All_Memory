@@ -2,6 +2,7 @@
 title: "Investors (non-equity)"
 type: funding-source
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[investor-outreach-log]]", "[[asrp-llc-florida]]"]
 status: verified
@@ -15,6 +16,8 @@ updated: 2026-07-11
 **Что:** joint-activity agreements, advance-against-deliverable, structured loans — published on asrp.tech/ru/investors; deliberately preserves UBO control …
 
 **Тип:** `funding-source` (см. `_taxonomy.md`)
+
+**Канон и источник:** `maps/clusters/commerce.md` (денежные потоки) · `materials/claims-ledger.md` C4–C7 (все суммы founder-disclosed, независимо не подтверждены)
 
 ## Связи
 

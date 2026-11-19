@@ -3,6 +3,7 @@ title: "Forecasting Social, Geopolitical and Economic Events — Banchenko-Techn
 title_ru: "Прогнозирование социально-геополитических событий — Banchenko-Technology"
 type: publication
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 ids: {doi: "10.33425/2690-8077.1119", registry_url: "https://www.researchgate.net/publication/381995064"}
 related: ["[[denis-banchenko]]", "[[gfs]]", "[[irina-grivtsova]]", "[[mykhailo-kapustin]]", "[[ivan-savelev]]", "[[vlada-bilovodenko]]", "[[tatyana-burilova]]", "[[olena-mutsalkhanova-yushchenko]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** ResearchGate: https://www.researchgate.net/publication/381995064 · status: ✅ Article · July 2024 · DOI 10.33425/2690-8077.1119 · 14 authors
 
 **Тип:** `publication` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` § DOI публикаций · первичка: `sources/research-hub/README.md` (реестр) и `sources/research-hub/reports/<slug>/metadata.yaml` (авторы, журнал, даты)
 
 ## Связи
 

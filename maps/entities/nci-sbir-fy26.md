@@ -2,6 +2,7 @@
 title: "NCI SBIR FY26 — submission then systemic cancellation"
 type: outreach
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[nih-nci-contracting-specialist]]", "[[daat-crystal]]", "[[nci-nih]]", "[[research-grants]]"]
 status: verified
@@ -13,6 +14,8 @@ updated: 2026-07-11
 **Что:** Submitted 22 Aug 2025 (Notice 75N91025R00005) · NCI cancelled October 2025 due to SBIR/STTR statutory-authorization expiry · materials retained for re-submission
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/claims-ledger.md` (статус подтверждения заявления) · `materials/chronology.md` (даты) · MOC `maps/clusters/rnd.md` / `commerce.md`; сторонних подтверждений может не быть
 
 ## Связи
 

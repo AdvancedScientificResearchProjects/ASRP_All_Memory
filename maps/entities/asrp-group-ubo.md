@@ -2,6 +2,7 @@
 title: "ASRP Group (UBO control)"
 type: legal-disclosure
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[denis-banchenko]]", "[[asrp-uk-entity]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
 updated: 2026-11-19
@@ -12,6 +13,8 @@ updated: 2026-11-19
 **Что:** Beneficial-ownership and joint strategic control rest with V. Ovseannicova, M. Kapustin, D. Banchenko regardless of formal jurisdictional registration
 
 **Тип:** `legal-disclosure` (см. `_taxonomy.md`)
+
+**Канон и источник:** `maps/clusters/commerce.md` (структура группы) · `materials/identifiers.md` § Юридические лица · founder-disclosed, реестрового документа нет
 
 ## Связи
 

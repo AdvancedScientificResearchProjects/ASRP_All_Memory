@@ -16,6 +16,8 @@ updated: 2026-11-19
 
 **Тип:** `publication` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/identifiers.md` § DOI публикаций · первичка: `sources/research-hub/README.md` (реестр) и `sources/research-hub/reports/<slug>/metadata.yaml` (авторы, журнал, даты)
+
 ## Связи
 
 **Исходящие:**

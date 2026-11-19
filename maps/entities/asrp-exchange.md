@@ -3,6 +3,7 @@ title: "ASRP.exchange / ASRP Market"
 title_ru: "ASRP.exchange / ASRP Market — биржа состояний сознания"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[gfs]]", "[[stock-asrp]]", "[[kapusta-money]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Consciousness-state marketplace
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

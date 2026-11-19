@@ -3,6 +3,7 @@ title: "UAP Course Agent Team"
 title_ru: "Команда агентов курса по UAP"
 type: tooling-class
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: education
 related: ["[[arcanum12th-education]]", "[[denis-banchenko]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
@@ -10,6 +11,8 @@ updated: 2026-08-04
 ---
 
 # UAP Course Agent Team / Команда агентов курса UAP
+
+**Канон и источник:** `maps/clusters/media.md` / `education.md`; источник — граф-seed
 
 **Метаданные:** kind=opencode subagent team (**52 agents**) · created for `uap-reverse-engineering-course`
 **Что:** Multi-agent team that builds ASRP's flagship capstone course on UAP reverse engineering.

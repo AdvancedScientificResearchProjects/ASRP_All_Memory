@@ -2,6 +2,7 @@
 title: "Alireza Sepehri"
 type: person·team
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[pub-gms-gfs-whitepaper]]"]
 status: verified
 updated: 2026-07-11
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** physics co-author · whitepaper
 
 **Тип:** `person·team` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` (ORCID, участники LLC) · первичка: `sources/website-content/tech/pages/team/` и `sources/ecosystem-map/whitepaper/README.md` (роли)
 
 ## Связи
 
