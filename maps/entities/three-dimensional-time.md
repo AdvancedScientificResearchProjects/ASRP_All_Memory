@@ -30,7 +30,7 @@ updated: 2026-07-11
 
 Связи, заявленные в документах (показано 5 из 5; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- Hyperbolic_Field_Platform_Study → *adopts as formal language* → [[three-dimensional-time]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:39`
+- [[hyperbolic-field-platform]] → *adopts as formal language* → [[three-dimensional-time]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:39`
 - [[vadim-chernobrov]] → *states time is* → [[three-dimensional-time]] — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:220`
 - [[uap-reverse-engineering]] → *declares theory anchors* → [[three-dimensional-time]] — `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:113`
 - [[temporal-desynchronization]] → *made formally tractable by* → [[three-dimensional-time]] — `sources/ecosystem-map/README.md:348`

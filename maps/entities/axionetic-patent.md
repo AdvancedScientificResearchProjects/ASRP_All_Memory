@@ -32,7 +32,7 @@ updated: 2026-11-19
 
 Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- [[axionetic-patent]] → *has unresolved number discrepancy with* → Kazpatent No. 327274 (2024-11-18) — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:141`
+- [[axionetic-patent]] → *has unresolved number discrepancy with* → [[kazpatent]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:141`
 - [[axionetic-patent]] → *covers (as application, per repo: KZ 380648 in substantive exam)* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/README.md:83`
 - KZ 2024/0998.1 (KZ 327274) → *deemed withdrawn 2025-03-14; priority source for* → [[axionetic-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:13`
 - [[axionetic-patent]] → *is KZ 2025/0592.1 = KZ 380648, substantive exam in progress* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:14`

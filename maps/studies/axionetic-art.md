@@ -4,7 +4,7 @@ title_ru: "Досье исследования — ASRP.art — Axionetic Sensin
 type: moc
 lang: ru
 source: "sources/research-hub/studies/axionetic-art/README.md"
-related: ["[[asrp-art]]", "[[axionetic-patent]]"]
+related: ["[[asrp-art]]", "[[axionetic-patent]]", "[[spr-sensing-platform]]"]
 status: draft
 updated: 2026-11-19
 ---

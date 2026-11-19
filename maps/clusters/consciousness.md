@@ -49,6 +49,13 @@ updated: 2026-11-19
 - [[auction-house-a]] — Top-tier international auction house · ASRP.art Phase-4 institutional partnership target · name withheld pre-contact
 - [[auction-house-b]] — Top-tier international auction house · ASRP.art Phase-4 target · name withheld pre-contact
 
+## Сущности из харвеста источников (2026-11, draft)
+
+Добавлены из кандидатов харвеста публикаций и study-репозиториев; не из граф-seed, владельцем не утверждены.
+
+- [[mental-object]] — Центральное понятие архитектуры GMS: устойчивое состояние сознания, классифицированное ИИ и токенизируемое на квантово-устойчивом реестре
+- [[spr-sensing-platform]] — Название метода ASRP.art в маркетинговых текстах: оценка произведения по нейрофизиологической реакции зрителя
+
 ## Связанные реестры и обзоры
 - [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
 - [maps/publication-lineage.md](../publication-lineage.md) — линия публикаций: что на чём стоит.

@@ -34,8 +34,8 @@ updated: 2026-11-19
 - [[kyryl-zmiienko]] → *hypothesis formulation and scientific analysis for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:483`
 - [[kyryl-zmiienko]] → *analysed* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/SPEC.md:362`
 - [[kyryl-zmiienko]] → *AI/ML analysis for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:264`
-- [[kyryl-zmiienko]] → *co-author of* → Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3`
-- [[kyryl-zmiienko]] → *co-author of* → Chrono-regulatory effects of the hyperbolic field (10.66082/asrp-2026-003) — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7`
+- [[kyryl-zmiienko]] → *co-author of* → [[pub-reincarnation]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3`
+- [[kyryl-zmiienko]] → *co-author of* → [[pub-chrono-regulatory]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7`
 - [[kyryl-zmiienko]] → *designs ECP protocol for* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:421`
 - [[kyryl-zmiienko]] → *moderated* → [[ecp-2026-04-04-session]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:40`
 - [[kyryl-zmiienko]] → *analysed raw data of* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/README.md:330`

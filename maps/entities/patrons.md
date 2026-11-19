@@ -36,7 +36,7 @@ updated: 2026-11-19
 Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[hyperbolic-agricultural]] → *solicits support via* → [[patrons]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:25`
-- QTDSA → *solicits support via* → [[patrons]] — `sources/research-hub/studies/qtdsa/README.md:25`
+- [[qtdsa]] → *solicits support via* → [[patrons]] — `sources/research-hub/studies/qtdsa/README.md:25`
 - [[patrons]] → *support link on study README (7 tiers)* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:114`
 - [[alexander-ovsyannikov]] → *lead patron in* → [[patrons]] — `sources/ecosystem-map/README.md:628`
 - [[alexander-ovsyannikov]] → *lead patron of* → [[patrons]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:22`

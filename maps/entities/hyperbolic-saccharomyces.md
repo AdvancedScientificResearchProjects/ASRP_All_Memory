@@ -45,7 +45,7 @@ updated: 2026-07-13
 - [[channel-19-21-taxonomy]] → *extended with CH17 in* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:681`
 - Claude Opus 4.8 → *blind density scorer for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:435`
 - [[hyperbolic-saccharomyces]] → *related OSF study* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:142`
-- CH19 → *pre-registered prediction is kinetic/morphological in* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:127`
+- [[channel-19-21-taxonomy]] → *pre-registered prediction is kinetic/morphological in* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:127`
 - [[hyperbolic-saccharomyces]] → *takes channel semantics precedent from* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:28`
 <!-- harvest:end -->
 

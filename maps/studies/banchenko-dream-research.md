@@ -4,7 +4,7 @@ title_ru: "Досье исследования — BANCHENKO DREAM RESEARCH STUD
 type: moc
 lang: ru
 source: "sources/research-hub/studies/banchenko-dream-research/README.md"
-related: ["[[pub-dream-synchronisation]]", "[[pub-lucid-dreaming-induction]]", "[[pub-banchenko-market]]", "[[arcanum12th-bot]]"]
+related: ["[[pub-dream-synchronisation]]", "[[pub-lucid-dreaming-induction]]", "[[pub-banchenko-market]]", "[[arcanum12th-bot]]", "[[banchenko-dream-research]]", "[[banchenko-algorithm]]", "[[mnemonic-dream-synchronization]]", "[[kapustin-markers-algorithm]]"]
 status: draft
 updated: 2026-11-19
 ---

@@ -12,7 +12,7 @@ updated: 2026-11-19
 
 > Сгенерировано `scripts/link-harvest.py` из `materials/aliases.md` + документов `sources/`. НЕ редактировать руками — дополняй алиасы и перегенерируй. Упоминание ≠ подтверждённый факт: это указатель, КУДА идти читать.
 
-Просканировано файлов: 1802 · сущностей со словарём: 89 · с упоминаниями: 87. Договоры и дампы БД не сканируются (PII, `memory-policy.md`).
+Просканировано файлов: 1802 · сущностей со словарём: 113 · с упоминаниями: 110. Договоры и дампы БД не сканируются (PII, `memory-policy.md`).
 
 ## Сущность → документы-источники
 
@@ -146,14 +146,6 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
 - `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×6
 
-### [[pub-lucid-dreaming-induction]] — Research on methods of inducing lucid dreaming (Banchenko Algorithm) · документов: 23, упоминаний: 119
-- `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×26
-- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×11
-- `sources/research-hub/README.md` (публикации и исследования) ×10
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
-- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×8
-- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
-
 ### [[pub-banchenko-market]] — Banchenko-Market — Funding for Fundamental Science via Blockchain · документов: 20, упоминаний: 106
 - `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` (статьи ASRP.media) ×19
 - `sources/research-hub/README.md` (публикации и исследования) ×14
@@ -194,6 +186,14 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
 - `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×6
 
+### [[banchenko-algorithm]] — Banchenko Algorithm · документов: 18, упоминаний: 87
+- `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×26
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
+- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×8
+- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×6
+- `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` (статьи ASRP.media) ×6
+- `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/` (статьи ASRP.media) ×6
+
 ### [[kapusta-money]] — Kapusta.money · документов: 7, упоминаний: 85
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×54
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×12
@@ -209,6 +209,30 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×4
 - `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×4
+
+### [[hyperbolic-field-theory]] — Hyperbolic field (H-field) theory · документов: 17, упоминаний: 82
+- `sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/` (статьи ASRP.media) ×42
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` (статьи ASRP.media) ×8
+- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×3
+- `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×3
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+
+### [[association-of-sleep-research-projects]] — Association of Sleep Research Projects · документов: 9, упоминаний: 78
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×48
+- `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/` (пресса) ×5
+- `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/` (статьи ASRP.media) ×4
+- `sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/` (статьи ASRP.media) ×4
+- `sources/press/press-mentions/4-future-technologies-that-will-change-the-world/` (пресса) ×4
+- `sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/` (пресса) ×4
+
+### [[spr-sensing-platform]] — SPR — Sensing Platform of Reactions · документов: 6, упоминаний: 77
+- `sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/` (статьи Arcanum12th) ×44
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×17
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
+- `sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/images/1-eke49-wdl2mynqexxjrgea/metadata.yaml` (статьи Arcanum12th) ×1
+- `sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md` (курсы) ×1
 
 ### [[vadim-chernobrov]] — Vadim Chernobrov · документов: 11, упоминаний: 73
 - `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/` (статьи Arcanum12th) ×18
@@ -233,6 +257,14 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×6
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+
+### [[ilya-blokhin]] — Ilya S. Blokhin · документов: 7, упоминаний: 64
+- `sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/` (статьи ASRP.media) ×53
+- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×4
+- `sources/press/press-mentions/how-to-learn-lucid-dreaming/` (пресса) ×3
+- `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml` (публикации и исследования) ×1
+- `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml` (публикации и исследования) ×1
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×1
 
 ### [[cortical-labs]] — Cortical Labs · документов: 4, упоминаний: 63
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×49
@@ -320,6 +352,18 @@ updated: 2026-11-19
 - `sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/` (статьи ASRP.media) ×4
 - `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/` (статьи ASRP.media) ×4
 
+### [[rebis]] — Rebis · документов: 4, упоминаний: 45
+- `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×32
+- `sources/website-content/tech/pages/collaborations/` (сайт asrp.tech) ×10
+- `sources/website-content/tech/README.md` (сайт asrp.tech) ×2
+- `sources/partnerships-hub/README.md` (партнёрства) ×1
+
+### [[neiry]] — Neiry · документов: 4, упоминаний: 44
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×32
+- `sources/website-content/tech/pages/collaborations/` (сайт asrp.tech) ×9
+- `sources/website-content/tech/README.md` (сайт asrp.tech) ×2
+- `sources/partnerships-hub/README.md` (партнёрства) ×1
+
 ### [[drift-patent]] — KZ 413554 — ASRP.drift Neurointegration · документов: 14, упоминаний: 42
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×7
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
@@ -327,6 +371,14 @@ updated: 2026-11-19
 - `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×4
 - `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
 - `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×3
+
+### [[kapustin-markers-algorithm]] — Kapustin Markers Algorithm / AI Dream Matching Model · документов: 6, упоминаний: 42
+- `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×24
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×4
+- `sources/research-hub/reports/banchenko-dream-synchronization/README.md` (публикации и исследования) ×2
+- `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml` (публикации и исследования) ×2
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 
 ### [[biophotonic-patent]] — KZ 2025/1097.1 — Biophotonic Neurodiagnostic System · документов: 14, упоминаний: 41
 - `sources/research-hub/README.md` (публикации и исследования) ×4
@@ -366,6 +418,14 @@ updated: 2026-11-19
 - `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×3
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×3
 
+### [[pub-lucid-dreaming-induction]] — Research on methods of inducing lucid dreaming (Banchenko Algorithm) · документов: 9, упоминаний: 34
+- `sources/research-hub/README.md` (публикации и исследования) ×9
+- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×5
+- `sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/` (статьи ASRP.media) ×4
+- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/images/fig-01-testing-state-of-participants/metadata.yaml` (публикации и исследования) ×3
+
 ### [[pub-grivtsova-stress]] — Grivtsova stress diagnostics & management · документов: 9, упоминаний: 33
 - `sources/research-hub/README.md` (публикации и исследования) ×8
 - `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×6
@@ -373,6 +433,12 @@ updated: 2026-11-19
 - `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-02-transcendental-state-transfer/metadata.yaml` (публикации и исследования) ×3
 - `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-07-alpha-range-indicators/metadata.yaml` (публикации и исследования) ×3
 - `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-08-brainwave-oscillation-frequency/metadata.yaml` (публикации и исследования) ×3
+
+### [[mental-object]] — Mental Object · документов: 4, упоминаний: 33
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×20
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×7
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×1
 
 ### [[inspira-x-patent]] — KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis · документов: 13, упоминаний: 31
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
@@ -504,6 +570,21 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×2
 - `sources/website-content/tech/README.md` (сайт asrp.tech) ×1
 
+### [[blokhin-dreaming-cell]] — Blokhin's Dreaming Cell Concept · документов: 5, упоминаний: 17
+- `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×8
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×5
+- `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml` (публикации и исследования) ×2
+- `sources/research-hub/reports/banchenko-dream-synchronization/README.md` (публикации и исследования) ×1
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
+
+### [[hyperbolic-field-platform]] — Hyperbolic Field Platform Study (FBHFS umbrella) · документов: 10, упоминаний: 17
+- `sources/research-hub/README.md` (публикации и исследования) ×3
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
+- `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` (презентации) ×2
+- `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md` (презентации) ×2
+- `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×2
+- `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` (презентации) ×2
+
 ### [[asrp-shop]] — ASRPshop · документов: 2, упоминаний: 16
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×10
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
@@ -516,6 +597,14 @@ updated: 2026-11-19
 - `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml` (публикации и исследования) ×1
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 
+### [[mnemonic-dream-synchronization]] — Mnemonic Dream Synchronization Method (Banchenko) · документов: 6, упоминаний: 15
+- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×5
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×3
+- `sources/research-hub/reports/banchenko-dream-synchronization/README.md` (публикации и исследования) ×2
+- `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml` (публикации и исследования) ×2
+- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
+
 ### [[olena-mutsalkhanova-yushchenko]] — Olena Mutsalkhanova-Yushchenko · документов: 9, упоминаний: 13
 - `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×3
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
@@ -523,6 +612,12 @@ updated: 2026-11-19
 - `sources/research-hub/reports/banchenko-dream-synchronization/README.md` (публикации и исследования) ×1
 - `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml` (публикации и исследования) ×1
 - `sources/research-hub/reports/banchenko-market-nft-funding/README.md` (публикации и исследования) ×1
+
+### [[osnova-gmbh]] — OSNOVA GmbH · документов: 4, упоминаний: 13
+- `sources/website-content/tech/pages/collaborations/` (сайт asrp.tech) ×6
+- `sources/partnerships-hub/README.md` (партнёрства) ×3
+- `sources/website-content/tech/README.md` (сайт asrp.tech) ×2
+- `sources/partnerships-hub/metadata.yaml` (партнёрства) ×2
 
 ### [[garry-nolan]] — Dr. Garry Nolan · документов: 2, упоминаний: 12
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×11
@@ -551,6 +646,17 @@ updated: 2026-11-19
 - `sources/courses-hub/docs/COURSE_FORMAT_SPEC.md` (курсы) ×1
 - `sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md` (курсы) ×1
 
+### [[qtdsa]] — QTDSA — Quantum-Grade Time Deviation Sensor Array · документов: 2, упоминаний: 10
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
+
+### [[strategy-medical-center]] — Medical Center / Stress Relief Center «Strategy» · документов: 5, упоминаний: 10
+- `sources/website-content/tech/pages/collaborations/` (сайт asrp.tech) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×1
+- `sources/website-content/tech/README.md` (сайт asrp.tech) ×1
+- `sources/partnerships-hub/README.md` (партнёрства) ×1
+
 ### [[temporal-desynchronization]] — Temporal-desynchronization hypothesis · документов: 2, упоминаний: 9
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 - `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` (статьи Arcanum12th) ×3
@@ -578,10 +684,24 @@ updated: 2026-11-19
 ### [[koniku]] — Koniku · документов: 1, упоминаний: 7
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×7
 
+### [[ihna-ras]] — Institute of Higher Nervous Activity and Neurophysiology RAS (IHNA RAS) · документов: 4, упоминаний: 7
+- `sources/press/press-mentions/study-of-clear-dreams-in-russia/` (пресса) ×3
+- `sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/` (пресса) ×2
+- `sources/press/press-mentions/how-to-learn-lucid-dreaming/` (пресса) ×1
+- `sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/` (пресса) ×1
+
 ### [[alexander-ovsyannikov]] — Alexander Ovsyannikov · документов: 3, упоминаний: 6
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/patrons/` (сайт asrp.tech) ×2
+
+### [[hyperbolic-emitter-programs]] — Hyperbolic Field Emitter Programs · документов: 2, упоминаний: 6
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
+
+### [[banchenko-dream-research]] — Banchenko Dream Research Study · документов: 2, упоминаний: 6
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
 
 ### [[hyperbolic-plants]] — Hyperbolic Field Plants Study · документов: 3, упоминаний: 5
 - `sources/research-hub/README.md` (публикации и исследования) ×3
@@ -592,6 +712,11 @@ updated: 2026-11-19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
 
+### [[woolf-university]] — Woolf University · документов: 3, упоминаний: 5
+- `sources/website-content/tech/pages/collaborations/` (сайт asrp.tech) ×3
+- `sources/website-content/tech/README.md` (сайт asrp.tech) ×1
+- `sources/partnerships-hub/README.md` (партнёрства) ×1
+
 ### [[pub-inspira-x-validation]] — Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback · документов: 2, упоминаний: 4
 - `sources/research-hub/README.md` (публикации и исследования) ×2
 - `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
@@ -599,6 +724,15 @@ updated: 2026-11-19
 ### [[michael-j-fox-foundation]] — Michael J. Fox Foundation · документов: 2, упоминаний: 4
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+
+### [[grivtsova-method]] — Grivtsova stress diagnosis and correction method · документов: 3, упоминаний: 4
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/research-hub/README.md` (публикации и исследования) ×1
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×1
+
+### [[pub-reincarnation]] — Reincarnation as an Object of Interdisciplinary Research · документов: 2, упоминаний: 4
+- `sources/research-hub/README.md` (публикации и исследования) ×2
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
 
 ### [[stock-asrp]] — stock.asrp.* subdomain · документов: 1, упоминаний: 3
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
@@ -612,14 +746,20 @@ updated: 2026-11-19
 ### [[hyperbolic-dispersion-cancer]] — Hyperbolic Dispersion Materials for Cancer Detection · документов: 1, упоминаний: 2
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
 
+### [[pub-banchenko-business-model]] — Banchenko Business Model (NFT-funding) · документов: 1, упоминаний: 2
+- `sources/research-hub/README.md` (публикации и исследования) ×2
+
 ### [[banchenko-technology-patent]] — Banchenko-Technology Set (Kazpatent) · документов: 1, упоминаний: 1
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×1
+
+### [[dna-resonance-research-foundation]] — DNA Resonance Research Foundation · документов: 1, упоминаний: 1
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×1
 
 ## Сущности без единого упоминания в источниках
 
 Есть в графе, но корпус о них молчит (только граф-seed либо приватные репо):
 
-[[gms-patent]], [[saatchi]]
+[[gms-patent]], [[pub-chrono-regulatory]], [[saatchi]]
 
 ## Кандидаты в связи (обучение графа)
 
@@ -631,28 +771,34 @@ updated: 2026-11-19
 | [[hyperbolic-saccharomyces]] | [[uap-reverse-engineering]] | 9 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/notes/generation-summary-2026-06-29.md` |
 | [[asrp-science]] | [[uap-reverse-engineering]] | 7 | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` · `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` |
 | [[daat-crystal]] | [[uap-reverse-engineering]] | 6 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
+| [[hyperbolic-blood-plasma]] | [[hyperbolic-field-platform]] | 6 | `sources/knowledge/presentations/notes/generation-summary-2026-06-29.md` · `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` |
+| [[hyperbolic-field-platform]] | [[hyperbolic-saccharomyces]] | 6 | `sources/knowledge/presentations/notes/generation-summary-2026-06-29.md` · `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` |
+| [[hyperbolic-field-platform]] | [[uap-reverse-engineering]] | 6 | `sources/knowledge/presentations/notes/generation-summary-2026-06-29.md` · `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` |
 | [[asrp-science]] | [[hyperbolic-blood-plasma]] | 6 | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` · `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md` |
 | [[asrp-science]] | [[hyperbolic-saccharomyces]] | 6 | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` · `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md` |
 | [[daat-crystal]] | [[hyperbolic-blood-plasma]] | 4 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
 | [[daat-crystal]] | [[hyperbolic-saccharomyces]] | 4 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
+| [[asrp-science]] | [[hyperbolic-field-platform]] | 4 | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` · `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md` |
 | [[jinr-dubna]] | [[vadim-chernobrov]] | 4 | `sources/courses-hub/docs/review-notes/uap-reverse-engineering/00-shell-config.md` · `sources/courses-hub/docs/review-notes/uap-reverse-engineering/03-labs.md` |
 | [[asrp-art]] | [[uap-reverse-engineering]] | 3 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` |
 | [[daat-crystal]] | [[gms]] | 3 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
 | [[gms]] | [[hyperbolic-blood-plasma]] | 3 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
 | [[gms]] | [[hyperbolic-saccharomyces]] | 3 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
 | [[gms]] | [[uap-reverse-engineering]] | 3 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
+| [[hyperbolic-blood-plasma]] | [[hyperbolic-field-theory]] | 3 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` |
+| [[hyperbolic-field-theory]] | [[uap-reverse-engineering]] | 3 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` |
 | [[asrp-art]] | [[asrp-science]] | 3 | `sources/website-content/arcanum12th/pages/landing/` · `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` |
 | [[gfs]] | [[gms]] | 3 | `sources/knowledge/media-documents/documents/you-have-match/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
+| [[association-of-sleep-research-projects]] | [[banchenko-algorithm]] | 3 | `sources/press/press-mentions/4-future-technologies-that-will-change-the-world/` · `sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/` |
 | [[asrp-science]] | [[osf]] | 3 | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` · `sources/knowledge/presentations/prompts/asrp-branded-presentation-master-prompt.md` |
 | [[hyperbolic-blood-plasma]] | [[osf]] | 3 | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` · `sources/knowledge/presentations/prompts/asrp-branded-presentation-master-prompt.md` |
 | [[hyperbolic-saccharomyces]] | [[osf]] | 3 | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` · `sources/knowledge/presentations/prompts/asrp-branded-presentation-master-prompt.md` |
 | [[osf]] | [[uap-reverse-engineering]] | 3 | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md` · `sources/knowledge/presentations/prompts/asrp-branded-presentation-master-prompt.md` |
 | [[channel-19-21-taxonomy]] | [[daat-crystal]] | 3 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/deck-run-queue.md` |
+| [[channel-19-21-taxonomy]] | [[hyperbolic-field-platform]] | 3 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/deck-run-queue.md` |
 | [[channel-19-21-taxonomy]] | [[hyperbolic-saccharomyces]] | 3 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/deck-run-queue.md` |
 | [[channel-19-21-taxonomy]] | [[uap-reverse-engineering]] | 3 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/deck-run-queue.md` |
-| [[darpa]] | [[tesla-inc]] | 2 | `sources/website-content/tech/pages/collaborations/` · `sources/legal/corporate/entities/asrp-llc-florida/record.md` |
-| [[gms]] | [[irina-grivtsova]] | 2 | `sources/website-content/tech/pages/collaborations/` · `sources/knowledge/media-documents/documents/you-have-match/` |
-| [[irina-grivtsova]] | [[pub-lucid-dreaming-induction]] | 2 | `sources/website-content/tech/pages/collaborations/` · `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` |
+| [[daat-crystal]] | [[hyperbolic-field-platform]] | 3 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/deck-run-queue.md` |
 | [[aleksandr-gromyko]] | [[andrii-kryliuk]] | 2 | `sources/website-content/tech/pages/events/` · `sources/website-content/tech/pages/team/` |
 | [[aleksandr-gromyko]] | [[kyryl-zmiienko]] | 2 | `sources/website-content/tech/pages/events/` · `sources/website-content/tech/pages/team/` |
 | [[aleksandr-gromyko]] | [[valeria-ovseannicova]] | 2 | `sources/website-content/tech/pages/events/` · `sources/website-content/tech/pages/team/` |
@@ -667,23 +813,17 @@ updated: 2026-11-19
 | [[olena-mutsalkhanova-yushchenko]] | [[tatyana-burilova]] | 2 | `sources/website-content/tech/pages/patrons/` · `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` |
 | [[asrp-art]] | [[daat-crystal]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
 | [[asrp-art]] | [[hyperbolic-blood-plasma]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
+| [[asrp-art]] | [[hyperbolic-field-theory]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` |
 | [[asrp-art]] | [[hyperbolic-saccharomyces]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
+| [[daat-crystal]] | [[hyperbolic-field-theory]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
+| [[gms]] | [[hyperbolic-field-theory]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
+| [[hyperbolic-field-theory]] | [[hyperbolic-saccharomyces]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
 | [[ivan-savelev]] | [[valeria-ovseannicova]] | 2 | `sources/website-content/tech/pages/team/` · `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/` |
 | [[arcanum12th-bot]] | [[asrp-llc-florida]] | 2 | `sources/website-content/arcanum12th/pages/about/` · `sources/website-content/arcanum12th/pages/landing/` |
 | [[asrp-llc-florida]] | [[asrp-science]] | 2 | `sources/website-content/arcanum12th/pages/landing/` · `sources/knowledge/presentations/sources/source-map.md` |
-| [[pub-banchenko-market]] | [[pub-lucid-dreaming-induction]] | 2 | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` · `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` |
+| [[banchenko-algorithm]] | [[pub-banchenko-market]] | 2 | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` · `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` |
+| [[arcanum12th-bot]] | [[banchenko-algorithm]] | 2 | `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/` · `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/` |
 | [[bob-lazar]] | [[jinr-dubna]] | 2 | `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` · `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` |
+| [[hyperbolic-field-theory]] | [[vadim-chernobrov]] | 2 | `sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/` · `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` |
+| [[asrp-science]] | [[hyperbolic-field-theory]] | 2 | `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
 | [[irina-grivtsova]] | [[pub-dream-synchronisation]] | 2 | `sources/knowledge/media-documents/documents/you-have-match/` · `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` |
-| [[osf]] | [[pub-dream-synchronisation]] | 2 | `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` · `sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/` |
-| [[asrp-art]] | [[gfs]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/record.md` |
-| [[asrp-science]] | [[channel-19-21-taxonomy]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[asrp-science]] | [[daat-crystal]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[asrp-science]] | [[gfs]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[asrp-science]] | [[gms]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[channel-19-21-taxonomy]] | [[gfs]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[channel-19-21-taxonomy]] | [[gms]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[daat-crystal]] | [[gfs]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[gfs]] | [[hyperbolic-blood-plasma]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[gfs]] | [[hyperbolic-saccharomyces]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[gfs]] | [[uap-reverse-engineering]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
-| [[inspira-x]] | [[uap-reverse-engineering]] | 2 | `sources/courses-hub/docs/review-notes/uap-reverse-engineering/04-knowledge-registries-docs.md` · `sources/courses-hub/docs/review-notes/uap-reverse-engineering/REPORT-part3.md` |

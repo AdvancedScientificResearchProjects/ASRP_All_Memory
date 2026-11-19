@@ -43,7 +43,7 @@ updated: 2026-07-13
 - [[pub-gms-gfs-whitepaper]] → *describes* → [[gms]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16`
 - [[pub-gms-gfs-whitepaper]] → *introduces* → [[kapusta-money]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:32`
 - [[gms]] → *is backed by publication* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/studies/gms/metadata.yaml:28`
-- [[pub-gms-gfs-whitepaper]] → *is shared with* → Global_Forecasting_System_Study — `sources/research-hub/studies/gms/metadata.yaml:36`
+- [[pub-gms-gfs-whitepaper]] → *is shared with* → [[gfs]] — `sources/research-hub/studies/gms/metadata.yaml:36`
 - [[pub-gms-gfs-whitepaper]] → *has authors* → Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova — `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:27`
 - [[pub-gms-gfs-whitepaper]] → *PDF is stored in repo of* → [[asrp-art]] — `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:25`
 - [[pub-gms-gfs-whitepaper]] → *2025 publication in project history* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:48`

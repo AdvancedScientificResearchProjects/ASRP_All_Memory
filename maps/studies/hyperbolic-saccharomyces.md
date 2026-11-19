@@ -4,7 +4,7 @@ title_ru: "Досье исследования — Hyperbolic Field Saccharomyce
 type: moc
 lang: ru
 source: "sources/research-hub/studies/hyperbolic-saccharomyces/README.md"
-related: ["[[hyperbolic-saccharomyces]]", "[[fbhfs-patent]]"]
+related: ["[[hyperbolic-saccharomyces]]", "[[fbhfs-patent]]", "[[pub-chrono-regulatory]]"]
 status: draft
 updated: 2026-11-19
 ---

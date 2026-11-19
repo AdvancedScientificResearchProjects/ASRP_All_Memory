@@ -35,17 +35,17 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 35; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 36; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
-- [[pub-dream-synchronisation]] → *has DOI* → 10.33140/iimj.02.01.06 — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34`
+- [[pub-dream-synchronisation]] → *has DOI* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34`
 - [[pub-lucid-dreaming-induction]] → *is induction precondition for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:88`
-- [[pub-dream-synchronisation]] → *analysed dreams with* → Kapustin AI model (Kapustin Markers Algorithm) — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:42`
-- [[pub-dream-synchronisation]] → *has OSF preprint* → osf.io/mgpxn — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:10`
+- [[pub-dream-synchronisation]] → *analysed dreams with* → [[mykhailo-kapustin]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:42`
+- [[pub-dream-synchronisation]] → *has OSF preprint* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:10`
 - press item 2024-01-18 → *reports results of* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:92`
 - [[pub-banchenko-market]] → *is funding layer for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:123`
 - [[arcanum12th-bot]] → *has founding method* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:23`
 - [[asrp-drift]] → *borrows dream-sync method from* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:50`
-- [[pub-dream-synchronisation]] → *belongs to study* → Banchenko Dream Research Study — `sources/research-hub/README.md:185`
+- [[pub-dream-synchronisation]] → *belongs to study* → [[banchenko-dream-research]] — `sources/research-hub/README.md:185`
 - [[denis-banchenko]] → *is corresponding author of* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[mykhailo-kapustin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[tatyana-burilova]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`

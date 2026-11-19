@@ -43,18 +43,18 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 81; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 82; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[denis-banchenko]] → *program director of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:288`
 - [[denis-banchenko]] → *contributor to OSF registration of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16`
 - [[denis-banchenko]] → *program director and OSF registrant of* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:480`
 - [[denis-banchenko]] → *program director and methodology author of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:266`
 - [[denis-banchenko]] → *is personal claimant of US Copyright TXu002114560 for* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:50`
-- [[denis-banchenko]] → *developed* → Banchenko Algorithm — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17`
+- [[denis-banchenko]] → *developed* → [[banchenko-algorithm]] — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17`
 - [[denis-banchenko]] → *CEO, program director of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:167`
 - [[denis-banchenko]] → *co-author of* → [[pub-inspira-x-validation]] — `sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:21`
 - [[denis-banchenko]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
-- [[denis-banchenko]] → *first author of* → Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3`
+- [[denis-banchenko]] → *first author of* → [[pub-reincarnation]] — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3`
 - [[denis-banchenko]] → *programme director, author of methodology and technology* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:773`
 - [[denis-banchenko]] → *is program director of* → [[uap-reverse-engineering]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:423`
 - [[ecp-2026-04-04-session]] → *validated against reference from* → [[denis-banchenko]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:27`

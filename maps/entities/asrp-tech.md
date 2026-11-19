@@ -43,8 +43,8 @@ updated: 2026-07-11
 - [[asrp-art]] → *own domain dead; lives as project page on* → [[asrp-tech]] — `sources/website-content/tech/README.md:82`
 - [[asrp-shop]] → *own domain not serving (TLS error)* → [[asrp-tech]] — `sources/website-content/tech/README.md:83`
 - [[gfs]] → *project page slug on asrp.tech* → [[asrp-tech]] — `sources/website-content/tech/migration-skipped.md:21`
-- Woolf University → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:31`
-- OSNOVA GmbH → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:34`
+- [[woolf-university]] → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:31`
+- [[osnova-gmbh]] → *listed partner of* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:34`
 - [[tesla-business-program]] → *accreditation presented as partnership on* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:37`
 - [[darpa-baa-access]] → *registration presented as collaboration on* → [[asrp-tech]] — `sources/website-content/tech/pages/collaborations/content.en.md:40`
 - [[investors-non-equity]] → *offered via page on* → [[asrp-tech]] — `sources/website-content/tech/pages/investors/content.en.md:7`

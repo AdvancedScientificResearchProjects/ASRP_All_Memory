@@ -57,9 +57,10 @@ Bound by the ratified `.asrp/enhanced-standard.md` (1205 lines).
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[uap-reverse-engineering]] → *pairs with course on* → [[uap-course-agent-team]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:390`
+- [[uap-course-agent-team]] → *has no public catalog card on* → [[arcanum12th-education]] — `sources/website-content/arcanum12th/README.md:99`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

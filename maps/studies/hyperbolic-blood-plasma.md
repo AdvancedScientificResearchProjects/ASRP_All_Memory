@@ -4,7 +4,7 @@ title_ru: "Досье исследования — Hyperbolic Field Blood Plasma
 type: moc
 lang: ru
 source: "sources/research-hub/studies/hyperbolic-blood-plasma/README.md"
-related: ["[[hyperbolic-blood-plasma]]", "[[fbhfs-patent]]"]
+related: ["[[hyperbolic-blood-plasma]]", "[[fbhfs-patent]]", "[[pub-chrono-regulatory]]"]
 status: draft
 updated: 2026-11-19
 ---

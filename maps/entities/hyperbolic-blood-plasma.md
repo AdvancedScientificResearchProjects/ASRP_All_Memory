@@ -51,7 +51,7 @@ updated: 2026-07-11
 - [[hyperbolic-saccharomyces]] → *companion study of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:345`
 - [[channel-19-21-taxonomy]] → *defines sample groups of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:393`
 - [[denis-banchenko]] → *contributor to OSF registration of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16`
-- [[hyperbolic-blood-plasma]] → *registered under framework title* → Chrono-Regulatory and Biochronal Therapeutics — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15`
+- [[hyperbolic-blood-plasma]] → *registered under framework title* → [[pub-chrono-regulatory]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15`
 - [[hyperbolic-blood-plasma]] → *links related OSF study* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45`
 - [[channel-19-21-taxonomy]] → *assigns time acceleration to channel 19 in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:15`
 - [[channel-19-21-taxonomy]] → *assigns time deceleration to channel 21 in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:16`
