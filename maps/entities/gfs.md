@@ -63,9 +63,9 @@ updated: 2026-07-11
 
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×55
 - `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×40
-- `sources/knowledge/arcanum12th-documents/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/` (статьи Arcanum12th) ×22
-- `sources/research-hub/README.md` (публикации и исследования) ×18
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×18
+- `sources/knowledge/arcanum12th-documents/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/` (статьи Arcanum12th) ×24
+- `sources/research-hub/README.md` (публикации и исследования) ×21
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×20
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×14
 <!-- evidence:end -->
 

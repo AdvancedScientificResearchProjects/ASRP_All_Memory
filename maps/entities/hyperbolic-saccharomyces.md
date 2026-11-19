@@ -41,12 +41,12 @@ updated: 2026-07-13
 
 Топ документов по числу упоминаний (всего документов: 20; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/research-hub/README.md` (публикации и исследования) ×13
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/research-hub/README.md` (публикации и исследования) ×16
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×7
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×7
+- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×6
+- `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
 - `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×6
-- `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` (презентации) ×6
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×5
-- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×4
 <!-- evidence:end -->
 
 ---

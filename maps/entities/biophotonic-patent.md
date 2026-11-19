@@ -42,12 +42,12 @@ updated: 2026-07-11
 
 Топ документов по числу упоминаний (всего документов: 14; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
+- `sources/press/README.md` (пресса) ×4
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×4
-- `sources/research-hub/README.md` (публикации и исследования) ×3
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×3
-- `sources/press/README.md` (пресса) ×3
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
 <!-- evidence:end -->
 
 ---

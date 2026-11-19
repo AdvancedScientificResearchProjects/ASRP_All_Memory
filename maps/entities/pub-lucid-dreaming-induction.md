@@ -52,14 +52,14 @@ updated: 2026-11-19
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 21; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 23; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
 - `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×26
+- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×11
+- `sources/research-hub/README.md` (публикации и исследования) ×10
 - `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
 - `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×8
 - `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
-- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×7
-- `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` (статьи ASRP.media) ×6
 <!-- evidence:end -->
 
 ---

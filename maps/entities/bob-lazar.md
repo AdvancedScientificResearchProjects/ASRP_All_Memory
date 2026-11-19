@@ -40,12 +40,12 @@ updated: 2026-07-11
 
 Топ документов по числу упоминаний (всего документов: 10; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` (статьи ASRP.media) ×10
+- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` (статьи ASRP.media) ×14
 - `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/` (статьи Arcanum12th) ×10
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/` (статьи Arcanum12th) ×8
 - `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/` (статьи Arcanum12th) ×8
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/` (статьи Arcanum12th) ×6
+- `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` (статьи ASRP.media) ×4
 - `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×4
-- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/images/5xncpqpjrevieduzp-owk-1280x720/metadata.yaml` (статьи ASRP.media) ×3
 <!-- evidence:end -->
 
 ---

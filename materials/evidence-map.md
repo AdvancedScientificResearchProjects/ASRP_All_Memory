@@ -66,12 +66,12 @@ updated: 2026-11-19
 - `sources/research-hub/README.md` (публикации и исследования) ×7
 - `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×6
 
-### [[gfs]] — GFS — Global Forecasting System · документов: 30, упоминаний: 245
+### [[gfs]] — GFS — Global Forecasting System · документов: 30, упоминаний: 255
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×55
 - `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×40
-- `sources/knowledge/arcanum12th-documents/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/` (статьи Arcanum12th) ×22
-- `sources/research-hub/README.md` (публикации и исследования) ×18
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×18
+- `sources/knowledge/arcanum12th-documents/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/` (статьи Arcanum12th) ×24
+- `sources/research-hub/README.md` (публикации и исследования) ×21
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×20
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×14
 
 ### [[asrp-science]] — ASRP.science · документов: 27, упоминаний: 243
@@ -82,21 +82,21 @@ updated: 2026-11-19
 - `sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/` (статьи Arcanum12th) ×16
 - `sources/knowledge/arcanum12th-documents/documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/` (статьи Arcanum12th) ×16
 
-### [[jinr-dubna]] — JINR Dubna · документов: 12, упоминаний: 182
-- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` (статьи ASRP.media) ×148
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×8
+### [[valeria-ovseannicova]] — Valeria A. Ovseannicova · документов: 24, упоминаний: 196
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×96
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×23
+- `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×10
+- `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/` (статьи Arcanum12th) ×10
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/` (статьи Arcanum12th) ×8
+
+### [[jinr-dubna]] — JINR Dubna · документов: 12, упоминаний: 192
+- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` (статьи ASRP.media) ×156
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×10
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/courses-hub/docs/review-notes/uap-reverse-engineering/REPORT-part2.md` (курсы) ×4
 - `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/images/5xncpqpjrevieduzp-owk-1280x720/metadata.yaml` (статьи ASRP.media) ×3
 - `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/images/5xncpqpjrevieduzp-owk-1920x1080/metadata.yaml` (статьи ASRP.media) ×3
-
-### [[valeria-ovseannicova]] — Valeria A. Ovseannicova · документов: 22, упоминаний: 173
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×90
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×20
-- `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×10
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×8
-- `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/` (статьи Arcanum12th) ×7
-- `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×6
 
 ### [[daat-crystal]] — DAAT Crystal · документов: 13, упоминаний: 172
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×85
@@ -106,21 +106,21 @@ updated: 2026-11-19
 - `sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/` (статьи Arcanum12th) ×8
 - `sources/research-hub/README.md` (публикации и исследования) ×5
 
-### [[irina-grivtsova]] — Irina V. Grivtsova · документов: 23, упоминаний: 143
-- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×66
-- `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×14
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×12
-- `sources/research-hub/README.md` (публикации и исследования) ×7
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×7
+### [[irina-grivtsova]] — Irina V. Grivtsova · документов: 23, упоминаний: 156
+- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×70
+- `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×16
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×13
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×8
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 
-### [[gms]] — Global Mental System (GMS) · документов: 17, упоминаний: 125
+### [[gms]] — Global Mental System (GMS) · документов: 17, упоминаний: 132
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×41
-- `sources/research-hub/README.md` (публикации и исследования) ×18
+- `sources/research-hub/README.md` (публикации и исследования) ×21
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×13
 - `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md` (публикации и исследования) ×10
 - `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
+- `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×8
 
 ### [[kazpatent]] — Kazpatent · документов: 19, упоминаний: 125
 - `sources/legal/corporate/README.md` (корпоративные записи) ×20
@@ -130,6 +130,14 @@ updated: 2026-11-19
 - `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×9
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×8
 
+### [[inspira-x]] — Inspira-X · документов: 22, упоминаний: 124
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×33
+- `sources/research-hub/README.md` (публикации и исследования) ×26
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×17
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×11
+- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×5
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×3
+
 ### [[uap-reverse-engineering]] — UAP_Reverse_Engineering_Study · документов: 30, упоминаний: 120
 - `sources/research-hub/README.md` (публикации и исследования) ×16
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×14
@@ -138,13 +146,21 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
 - `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×6
 
-### [[inspira-x]] — Inspira-X · документов: 22, упоминаний: 119
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×33
-- `sources/research-hub/README.md` (публикации и исследования) ×23
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×17
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×9
-- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×5
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×3
+### [[pub-lucid-dreaming-induction]] — Research on methods of inducing lucid dreaming (Banchenko Algorithm) · документов: 23, упоминаний: 119
+- `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×26
+- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×11
+- `sources/research-hub/README.md` (публикации и исследования) ×10
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
+- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×8
+- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
+
+### [[pub-banchenko-market]] — Banchenko-Market — Funding for Fundamental Science via Blockchain · документов: 20, упоминаний: 106
+- `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` (статьи ASRP.media) ×19
+- `sources/research-hub/README.md` (публикации и исследования) ×14
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×13
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×12
+- `sources/research-hub/reports/banchenko-market-nft-funding/README.md` (публикации и исследования) ×8
+- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
 
 ### [[hyperbolic-blood-plasma]] — Hyperbolic_Field_BloodPlasma_Study · документов: 20, упоминаний: 104
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×27
@@ -154,37 +170,29 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×5
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×5
 
-### [[pub-banchenko-market]] — Banchenko-Market — Funding for Fundamental Science via Blockchain · документов: 20, упоминаний: 100
-- `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` (статьи ASRP.media) ×19
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×13
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×12
-- `sources/research-hub/README.md` (публикации и исследования) ×9
-- `sources/research-hub/reports/banchenko-market-nft-funding/README.md` (публикации и исследования) ×8
-- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
-
-### [[body-food-system]] — Body Food System · документов: 28, упоминаний: 99
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×19
+### [[body-food-system]] — Body Food System · документов: 28, упоминаний: 101
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×21
 - `sources/press/press-mentions/alimentation-based-on-genetic-code/` (пресса) ×10
 - `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/` (пресса) ×8
 - `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×8
 - `sources/commerce-hub/README.md` (документы commerce) ×5
 - `sources/legal/corporate/README.md` (корпоративные записи) ×5
 
-### [[pub-lucid-dreaming-induction]] — Research on methods of inducing lucid dreaming (Banchenko Algorithm) · документов: 21, упоминаний: 95
-- `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×26
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×8
-- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×8
-- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×8
-- `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md` (публикации и исследования) ×7
-- `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` (статьи ASRP.media) ×6
-
-### [[axionetic-patent]] — KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art) · документов: 17, упоминаний: 86
-- `sources/research-hub/README.md` (публикации и исследования) ×13
+### [[axionetic-patent]] — KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art) · документов: 17, упоминаний: 98
+- `sources/research-hub/README.md` (публикации и исследования) ×14
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×9
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×9
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×8
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/legal/corporate/README.md` (корпоративные записи) ×8
+- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×7
+
+### [[hyperbolic-saccharomyces]] — Hyperbolic_Field_Yeast_Study · документов: 20, упоминаний: 87
+- `sources/research-hub/README.md` (публикации и исследования) ×16
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×7
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×7
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×6
+- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×6
+- `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
+- `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×6
 
 ### [[kapusta-money]] — Kapusta.money · документов: 7, упоминаний: 85
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×54
@@ -194,20 +202,12 @@ updated: 2026-11-19
 - `sources/website-content/media/pages/footer-nav/` (сайт asrp.media) ×1
 - `sources/website-content/media/pages/landing/` (сайт asrp.media) ×1
 
-### [[asrp-drift]] — ASRP.drift (PlayOne) · документов: 19, упоминаний: 78
+### [[asrp-drift]] — ASRP.drift (PlayOne) · документов: 19, упоминаний: 83
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×32
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×12
-- `sources/research-hub/README.md` (публикации и исследования) ×6
+- `sources/research-hub/README.md` (публикации и исследования) ×9
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×6
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×4
-- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×4
-
-### [[hyperbolic-saccharomyces]] — Hyperbolic_Field_Yeast_Study · документов: 20, упоминаний: 73
-- `sources/research-hub/README.md` (публикации и исследования) ×13
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
-- `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×6
-- `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` (презентации) ×6
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×5
 - `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×4
 
 ### [[vadim-chernobrov]] — Vadim Chernobrov · документов: 11, упоминаний: 73
@@ -217,6 +217,14 @@ updated: 2026-11-19
 - `sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/` (статьи ASRP.media) ×10
 - `sources/courses-hub/docs/review-notes/uap-reverse-engineering/REPORT-part2.md` (курсы) ×5
 - `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` (статьи Arcanum12th) ×4
+
+### [[pub-dream-synchronisation]] — Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) · документов: 14, упоминаний: 72
+- `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×13
+- `sources/research-hub/README.md` (публикации и исследования) ×10
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×9
+- `sources/research-hub/reports/banchenko-dream-synchronization/README.md` (публикации и исследования) ×5
+- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×5
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×4
 
 ### [[asrp-exchange]] — ASRP.exchange / ASRP Market · документов: 8, упоминаний: 69
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×33
@@ -232,21 +240,37 @@ updated: 2026-11-19
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×2
 
-### [[asrp-llc-florida]] — ASRP LLC (Florida) · документов: 18, упоминаний: 58
+### [[asrp-llc-florida]] — ASRP LLC (Florida) · документов: 18, упоминаний: 59
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×10
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×9
-- `sources/legal/corporate/README.md` (корпоративные записи) ×8
+- `sources/legal/corporate/README.md` (корпоративные записи) ×9
 - `sources/website-content/tech/pages/transparency/` (сайт asrp.tech) ×5
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
 - `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×4
 
-### [[pub-dream-synchronisation]] — Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) · документов: 14, упоминаний: 58
-- `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×13
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×9
-- `sources/research-hub/README.md` (публикации и исследования) ×5
-- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×5
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×4
+### [[pub-forecasting-banchenko-technology]] — Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology · документов: 10, упоминаний: 57
+- `sources/research-hub/README.md` (публикации и исследования) ×17
+- `sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/` (статьи Arcanum12th) ×10
+- `sources/research-hub/reports/forecasting-banchenko-technology/README.md` (публикации и исследования) ×7
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×5
+- `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml` (публикации и исследования) ×4
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
+
+### [[ivan-savelev]] — Ivan V. Savelev · документов: 11, упоминаний: 57
+- `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/` (статьи ASRP.media) ×43
+- `sources/research-hub/README.md` (публикации и исследования) ×2
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×2
+- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml` (публикации и исследования) ×1
+
+### [[bob-lazar]] — Bob Lazar · документов: 10, упоминаний: 56
+- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` (статьи ASRP.media) ×14
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/` (статьи Arcanum12th) ×10
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/` (статьи Arcanum12th) ×8
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/` (статьи Arcanum12th) ×8
 - `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` (статьи ASRP.media) ×4
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×4
 
 ### [[darpa]] — DARPA · документов: 10, упоминаний: 54
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×22
@@ -256,6 +280,14 @@ updated: 2026-11-19
 - `sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/` (пресса) ×4
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×3
 
+### [[fbhfs-patent]] — KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) · документов: 15, упоминаний: 51
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×9
+- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×9
+- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×4
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×4
+- `sources/legal/corporate/README.md` (корпоративные записи) ×4
+- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×4
+
 ### [[theta-hackathon-berlin]] — Theta Network Hackathon — Berlin · документов: 7, упоминаний: 50
 - `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/` (статьи ASRP.media) ×30
 - `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/` (статьи ASRP.media) ×12
@@ -264,13 +296,13 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×2
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 
-### [[bob-lazar]] — Bob Lazar · документов: 10, упоминаний: 48
-- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` (статьи ASRP.media) ×10
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/` (статьи Arcanum12th) ×10
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/` (статьи Arcanum12th) ×8
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/` (статьи Arcanum12th) ×6
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×4
-- `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/images/5xncpqpjrevieduzp-owk-1280x720/metadata.yaml` (статьи ASRP.media) ×3
+### [[stanford-university]] — Stanford University · документов: 10, упоминаний: 48
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×22
+- `sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/` (статьи Arcanum12th) ×7
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×3
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×3
+- `sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/` (пресса) ×3
 
 ### [[osf]] — Open Science Framework (OSF) · документов: 16, упоминаний: 48
 - `sources/research-hub/README.md` (публикации и исследования) ×6
@@ -280,45 +312,29 @@ updated: 2026-11-19
 - `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×4
 - `sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/` (пресса) ×4
 
-### [[pub-forecasting-banchenko-technology]] — Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology · документов: 10, упоминаний: 44
-- `sources/research-hub/README.md` (публикации и исследования) ×12
-- `sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/` (статьи Arcanum12th) ×10
-- `sources/research-hub/reports/forecasting-banchenko-technology/README.md` (публикации и исследования) ×5
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
-- `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml` (публикации и исследования) ×3
-
-### [[tatyana-burilova]] — Tatyana Burilova · документов: 18, упоминаний: 43
-- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×7
+### [[tatyana-burilova]] — Tatyana Burilova · документов: 19, упоминаний: 46
+- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×8
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/` (статьи ASRP.media) ×4
 - `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/` (статьи ASRP.media) ×4
 - `sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/` (статьи ASRP.media) ×4
 - `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/` (статьи ASRP.media) ×4
 
-### [[arcanum12th-bot]] — Arcanum12th_BOT · документов: 13, упоминаний: 42
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×13
-- `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/` (статьи ASRP.media) ×10
-- `sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/` (статьи ASRP.media) ×4
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
-- `sources/knowledge/media-documents/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/` (статьи ASRP.media) ×2
-- `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/` (статьи ASRP.media) ×2
+### [[drift-patent]] — KZ 413554 — ASRP.drift Neurointegration · документов: 14, упоминаний: 42
+- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×7
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×3
 
-### [[fbhfs-patent]] — KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS) · документов: 15, упоминаний: 41
-- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×9
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×8
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×4
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×3
-- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×3
-- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×2
-
-### [[stanford-university]] — Stanford University · документов: 10, упоминаний: 41
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×20
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
-- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×3
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×3
-- `sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/` (статьи Arcanum12th) ×3
-- `sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/` (пресса) ×3
+### [[biophotonic-patent]] — KZ 2025/1097.1 — Biophotonic Neurodiagnostic System · документов: 14, упоминаний: 41
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
+- `sources/press/README.md` (пресса) ×4
+- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
 
 ### [[asrp-too-pnir-kazakhstan]] — ASRP ТОО ПНИР (Kazakhstan) · документов: 11, упоминаний: 37
 - `sources/legal/corporate/README.md` (корпоративные записи) ×11
@@ -328,27 +344,51 @@ updated: 2026-11-19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/legal/corporate/copyrights/TXu002116250/metadata.yaml` (корпоративные записи) ×2
 
+### [[pub-gms-gfs-whitepaper]] — Technological Transformations — GMS / GFS architectural whitepaper · документов: 13, упоминаний: 37
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md` (публикации и исследования) ×5
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/images/figure-1-market-cap/meta.yaml` (публикации и исследования) ×2
+
 ### [[asrp-fashion]] — ASRP.fashion · документов: 4, упоминаний: 35
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×24
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
 - `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×4
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 
-### [[biophotonic-patent]] — KZ 2025/1097.1 — Biophotonic Neurodiagnostic System · документов: 14, упоминаний: 30
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
-- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×4
-- `sources/research-hub/README.md` (публикации и исследования) ×3
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×3
-- `sources/press/README.md` (пресса) ×3
+### [[gfs-patent]] — GFS — Global Forecasting System (Kazpatent) · документов: 13, упоминаний: 34
+- `sources/legal/corporate/README.md` (корпоративные записи) ×5
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×3
+- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×3
+- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×3
 
-### [[drift-patent]] — KZ 413554 — ASRP.drift Neurointegration · документов: 13, упоминаний: 30
-- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×7
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
-- `sources/research-hub/README.md` (публикации и исследования) ×3
+### [[pub-grivtsova-stress]] — Grivtsova stress diagnostics & management · документов: 9, упоминаний: 33
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×6
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-02-transcendental-state-transfer/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-07-alpha-range-indicators/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-08-brainwave-oscillation-frequency/metadata.yaml` (публикации и исследования) ×3
+
+### [[inspira-x-patent]] — KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis · документов: 13, упоминаний: 31
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×3
+- `sources/legal/corporate/README.md` (корпоративные записи) ×3
 - `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×3
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
+- `sources/research-hub/README.md` (публикации и исследования) ×2
+
+### [[body-food-patent]] — US Copyright TXu002116250 — Body Food System · документов: 12, упоминаний: 31
+- `sources/legal/corporate/README.md` (корпоративные записи) ×7
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×4
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×2
 
 ### [[lev-shishkin]] — Lev Shishkin · документов: 14, упоминаний: 30
 - `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×4
@@ -358,19 +398,36 @@ updated: 2026-11-19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×3
 
-### [[uspto-copyright-office]] — USPTO / U.S. Copyright Office · документов: 9, упоминаний: 28
+### [[us-doe-lanl]] — U.S. Department of Energy / LANL · документов: 5, упоминаний: 30
+- `sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/` (статьи Arcanum12th) ×16
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×4
+- `sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/` (статьи Arcanum12th) ×3
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
+
+### [[arcanum12th-bot]] — Arcanum12th_BOT · документов: 7, упоминаний: 29
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×12
+- `sources/website-content/arcanum12th/pages/landing/` (сайт arcanum12th) ×4
+- `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/` (статьи ASRP.media) ×4
+- `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/` (статьи ASRP.media) ×4
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+- `sources/website-content/arcanum12th/pages/about/` (сайт arcanum12th) ×2
+
+### [[uspto-copyright-office]] — USPTO / U.S. Copyright Office · документов: 9, упоминаний: 29
 - `sources/legal/corporate/README.md` (корпоративные записи) ×10
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 - `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×4
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
 - `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×2
 
-### [[ivan-savelev]] — Ivan V. Savelev · документов: 4, упоминаний: 23
-- `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/` (статьи ASRP.media) ×19
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/README.md` (публикации и исследования) ×1
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
+### [[channel-19-21-taxonomy]] — Channel-19 / Channel-21 taxonomy · документов: 6, упоминаний: 22
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×10
+- `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×3
+- `sources/knowledge/presentations/prompts/deck-run-queue.md` (презентации) ×3
+- `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` (презентации) ×3
+- `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/` (статьи Arcanum12th) ×2
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 
 ### [[asrp-dance]] — ASRP.dance · документов: 4, упоминаний: 21
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×11
@@ -386,27 +443,12 @@ updated: 2026-11-19
 - `sources/website-content/tech/pages/researches/` (сайт asrp.tech) ×2
 - `sources/knowledge/media-documents/README.md` (статьи ASRP.media) ×2
 
-### [[pub-gms-gfs-whitepaper]] — Technological Transformations — GMS / GFS architectural whitepaper · документов: 12, упоминаний: 21
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×4
-- `sources/research-hub/README.md` (публикации и исследования) ×3
-- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md` (публикации и исследования) ×3
-- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml` (публикации и исследования) ×2
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×1
-
 ### [[nci-nih]] — NIH / NCI · документов: 5, упоминаний: 21
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×11
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×4
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 - `sources/website-content/tech/README.md` (сайт asrp.tech) ×1
-
-### [[us-doe-lanl]] — U.S. Department of Energy / LANL · документов: 5, упоминаний: 21
-- `sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/` (статьи Arcanum12th) ×14
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×2
-- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
-- `sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/` (статьи Arcanum12th) ×1
 
 ### [[vlada-bilovodenko]] — Vlada Bilovodenko · документов: 8, упоминаний: 20
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×7
@@ -420,29 +462,13 @@ updated: 2026-11-19
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×17
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
 
-### [[channel-19-21-taxonomy]] — Channel-19 / Channel-21 taxonomy · документов: 6, упоминаний: 20
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×8
-- `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×3
-- `sources/knowledge/presentations/prompts/deck-run-queue.md` (презентации) ×3
-- `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` (презентации) ×3
-- `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/` (статьи Arcanum12th) ×2
-- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
-
-### [[gfs-patent]] — GFS — Global Forecasting System (Kazpatent) · документов: 13, упоминаний: 19
-- `sources/research-hub/README.md` (публикации и исследования) ×3
-- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×3
+### [[pub-bci-neural-review]] — BCI Systems and Neural Interfaces — ASRP Research Group Technical Review · документов: 7, упоминаний: 19
+- `sources/research-hub/README.md` (публикации и исследования) ×6
+- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md` (публикации и исследования) ×4
+- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml` (публикации и исследования) ×3
 - `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
-
-### [[inspira-x-patent]] — KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis · документов: 13, упоминаний: 19
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
-- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×2
-- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×2
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/research-hub/CLAUDE.md` (публикации и исследования) ×1
 
 ### [[tesla-inc]] — Tesla Inc. · документов: 8, упоминаний: 19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×7
@@ -466,22 +492,14 @@ updated: 2026-11-19
 - `sources/research-hub/README.md` (публикации и исследования) ×3
 - `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
 
-### [[body-food-patent]] — US Copyright TXu002116250 — Body Food System · документов: 9, упоминаний: 18
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
-- `sources/legal/corporate/README.md` (корпоративные записи) ×3
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
-- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
-- `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×2
-- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×2
-
 ### [[kyryl-zmiienko]] — Kyryl Zmiienko · документов: 4, упоминаний: 18
 - `sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/` (статьи Arcanum12th) ×6
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×4
 - `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×4
 
-### [[nswc-ihd]] — NSWC IHD / NAVSEA · документов: 4, упоминаний: 17
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×11
+### [[nswc-ihd]] — NSWC IHD / NAVSEA · документов: 4, упоминаний: 18
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×12
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×3
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×2
 - `sources/website-content/tech/README.md` (сайт asrp.tech) ×1
@@ -498,14 +516,6 @@ updated: 2026-11-19
 - `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml` (публикации и исследования) ×1
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 
-### [[pub-grivtsova-stress]] — Grivtsova stress diagnostics & management · документов: 9, упоминаний: 13
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×3
-- `sources/research-hub/README.md` (публикации и исследования) ×2
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×1
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-02-transcendental-state-transfer/metadata.yaml` (публикации и исследования) ×1
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/images/fig-07-alpha-range-indicators/metadata.yaml` (публикации и исследования) ×1
-
 ### [[olena-mutsalkhanova-yushchenko]] — Olena Mutsalkhanova-Yushchenko · документов: 9, упоминаний: 13
 - `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×3
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
@@ -513,6 +523,10 @@ updated: 2026-11-19
 - `sources/research-hub/reports/banchenko-dream-synchronization/README.md` (публикации и исследования) ×1
 - `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml` (публикации и исследования) ×1
 - `sources/research-hub/reports/banchenko-market-nft-funding/README.md` (публикации и исследования) ×1
+
+### [[garry-nolan]] — Dr. Garry Nolan · документов: 2, упоминаний: 12
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×11
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
 
 ### [[astanahub-digital-bridge-2025]] — AstanaHub / Digital Bridge 2025 — Industry 4.0 Pitch Battle · документов: 3, упоминаний: 12
 - `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×7
@@ -524,8 +538,9 @@ updated: 2026-11-19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×2
 
-### [[garry-nolan]] — Dr. Garry Nolan · документов: 2, упоминаний: 10
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×9
+### [[robert-cardillo]] — Robert Cardillo · документов: 3, упоминаний: 10
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×7
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
 
 ### [[uap-course-agent-team]] — UAP Course Agent Team · документов: 7, упоминаний: 10
@@ -540,19 +555,20 @@ updated: 2026-11-19
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 - `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` (статьи Arcanum12th) ×3
 
+### [[andrii-kryliuk]] — Andrii Kryliuk · документов: 3, упоминаний: 8
+- `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×2
+
 ### [[aleksandr-gromyko]] — Aleksandr Gromyko · документов: 3, упоминаний: 8
 - `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×4
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×2
 
-### [[robert-cardillo]] — Robert Cardillo · документов: 2, упоминаний: 8
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
-- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×2
-
-### [[andrii-kryliuk]] — Andrii Kryliuk · документов: 3, упоминаний: 7
-- `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×4
-- `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×2
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
+### [[three-dimensional-time]] — Three-Dimensional Time framework · документов: 3, упоминаний: 8
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×3
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
 
 ### [[boeing]] — Boeing · документов: 3, упоминаний: 7
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
@@ -562,20 +578,10 @@ updated: 2026-11-19
 ### [[koniku]] — Koniku · документов: 1, упоминаний: 7
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×7
 
-### [[pub-bci-neural-review]] — BCI Systems and Neural Interfaces — ASRP Research Group Technical Review · документов: 4, упоминаний: 6
-- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml` (публикации и исследования) ×2
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md` (публикации и исследования) ×1
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
-
 ### [[alexander-ovsyannikov]] — Alexander Ovsyannikov · документов: 3, упоминаний: 6
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
 - `sources/website-content/tech/pages/patrons/` (сайт asrp.tech) ×2
-
-### [[three-dimensional-time]] — Three-Dimensional Time framework · документов: 2, упоминаний: 6
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
 
 ### [[hyperbolic-plants]] — Hyperbolic Field Plants Study · документов: 3, упоминаний: 5
 - `sources/research-hub/README.md` (публикации и исследования) ×3
@@ -646,6 +652,7 @@ updated: 2026-11-19
 | [[channel-19-21-taxonomy]] | [[uap-reverse-engineering]] | 3 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/deck-run-queue.md` |
 | [[darpa]] | [[tesla-inc]] | 2 | `sources/website-content/tech/pages/collaborations/` · `sources/legal/corporate/entities/asrp-llc-florida/record.md` |
 | [[gms]] | [[irina-grivtsova]] | 2 | `sources/website-content/tech/pages/collaborations/` · `sources/knowledge/media-documents/documents/you-have-match/` |
+| [[irina-grivtsova]] | [[pub-lucid-dreaming-induction]] | 2 | `sources/website-content/tech/pages/collaborations/` · `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` |
 | [[aleksandr-gromyko]] | [[andrii-kryliuk]] | 2 | `sources/website-content/tech/pages/events/` · `sources/website-content/tech/pages/team/` |
 | [[aleksandr-gromyko]] | [[kyryl-zmiienko]] | 2 | `sources/website-content/tech/pages/events/` · `sources/website-content/tech/pages/team/` |
 | [[aleksandr-gromyko]] | [[valeria-ovseannicova]] | 2 | `sources/website-content/tech/pages/events/` · `sources/website-content/tech/pages/team/` |
@@ -661,6 +668,8 @@ updated: 2026-11-19
 | [[asrp-art]] | [[daat-crystal]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
 | [[asrp-art]] | [[hyperbolic-blood-plasma]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
 | [[asrp-art]] | [[hyperbolic-saccharomyces]] | 2 | `sources/website-content/tech/pages/researches/` · `sources/knowledge/presentations/plans/presentation-roadmap.md` |
+| [[ivan-savelev]] | [[valeria-ovseannicova]] | 2 | `sources/website-content/tech/pages/team/` · `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/` |
+| [[arcanum12th-bot]] | [[asrp-llc-florida]] | 2 | `sources/website-content/arcanum12th/pages/about/` · `sources/website-content/arcanum12th/pages/landing/` |
 | [[asrp-llc-florida]] | [[asrp-science]] | 2 | `sources/website-content/arcanum12th/pages/landing/` · `sources/knowledge/presentations/sources/source-map.md` |
 | [[pub-banchenko-market]] | [[pub-lucid-dreaming-induction]] | 2 | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/` · `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` |
 | [[bob-lazar]] | [[jinr-dubna]] | 2 | `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/` · `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` |
@@ -678,6 +687,3 @@ updated: 2026-11-19
 | [[gfs]] | [[hyperbolic-saccharomyces]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
 | [[gfs]] | [[uap-reverse-engineering]] | 2 | `sources/knowledge/presentations/plans/presentation-roadmap.md` · `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` |
 | [[inspira-x]] | [[uap-reverse-engineering]] | 2 | `sources/courses-hub/docs/review-notes/uap-reverse-engineering/04-knowledge-registries-docs.md` · `sources/courses-hub/docs/review-notes/uap-reverse-engineering/REPORT-part3.md` |
-| [[axionetic-patent]] | [[body-food-system]] | 2 | `sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/record.md` · `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` |
-| [[axionetic-patent]] | [[fbhfs-patent]] | 2 | `sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/record.md` · `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` |
-| [[axionetic-patent]] | [[gfs]] | 2 | `sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/record.md` · `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` |

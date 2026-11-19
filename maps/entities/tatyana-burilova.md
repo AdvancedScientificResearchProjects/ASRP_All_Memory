@@ -44,9 +44,9 @@ updated: 2026-11-19
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 18; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 19; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×7
+- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×8
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
 - `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/` (статьи ASRP.media) ×4
 - `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/` (статьи ASRP.media) ×4

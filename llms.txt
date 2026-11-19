@@ -19,6 +19,7 @@
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
 - [Relations Ledger](./materials/relations-ledger.md)
+- [Repositories Registry](./materials/repositories.md)
 
 ## Карты (MOC)
 - [maps/home.md](./maps/home.md) — вторичный обзорный MOC-of-MOCs
@@ -48,6 +49,7 @@
 - **tooling-class** (4): [DOHOO — multi-platform publisher class](./maps/entities/dohoo.md), [Pinterest hourly-automation — SEO discovery class](./maps/entities/pinterest-hourly-automation.md), [UAP Course Agent Team](./maps/entities/uap-course-agent-team.md), [Vidrush — AI production class](./maps/entities/vidrush.md)
 
 ## Канон (корень + decisions/)
+- [ONBOARDING — ASRP second-memory (asrp.memory)](./ONBOARDING.md)
 - [Taxonomy](./_taxonomy.md)
 - [ADR-0001 — Second Memory Repository](./decisions/ADR-0001-second-memory-repository.md)
 - [ADR-0002 — Canonical Writable Layer & Derived Graph](./decisions/ADR-0002-canonical-writable-layer.md)

@@ -49,12 +49,14 @@ updated: 2026-07-11
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 4; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 7; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml` (публикации и исследования) ×2
+- `sources/research-hub/README.md` (публикации и исследования) ×6
+- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md` (публикации и исследования) ×4
+- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md` (публикации и исследования) ×1
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
+- `sources/research-hub/CLAUDE.md` (публикации и исследования) ×1
 <!-- evidence:end -->
 
 ---

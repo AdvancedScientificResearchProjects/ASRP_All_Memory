@@ -51,7 +51,7 @@ updated: 2026-07-11
 
 Топ документов по числу упоминаний (всего документов: 28; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×19
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×21
 - `sources/press/press-mentions/alimentation-based-on-genetic-code/` (пресса) ×10
 - `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/` (пресса) ×8
 - `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×8

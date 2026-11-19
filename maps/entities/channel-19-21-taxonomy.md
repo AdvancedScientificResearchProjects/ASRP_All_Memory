@@ -41,7 +41,7 @@ updated: 2026-07-11
 
 Топ документов по числу упоминаний (всего документов: 6; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×10
 - `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×3
 - `sources/knowledge/presentations/prompts/deck-run-queue.md` (презентации) ×3
 - `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` (презентации) ×3

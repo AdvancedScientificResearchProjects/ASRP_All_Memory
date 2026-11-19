@@ -36,11 +36,11 @@ updated: 2026-07-11
 
 Топ документов по числу упоминаний (всего документов: 5; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/` (статьи Arcanum12th) ×14
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
-- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×2
+- `sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/` (статьи Arcanum12th) ×16
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/` (статьи Arcanum12th) ×4
+- `sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/` (статьи Arcanum12th) ×3
 - `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
-- `sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/` (статьи Arcanum12th) ×1
 <!-- evidence:end -->
 
 ---

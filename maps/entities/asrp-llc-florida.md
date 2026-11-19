@@ -77,7 +77,7 @@ updated: 2026-11-19
 
 - `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×10
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×9
-- `sources/legal/corporate/README.md` (корпоративные записи) ×8
+- `sources/legal/corporate/README.md` (корпоративные записи) ×9
 - `sources/website-content/tech/pages/transparency/` (сайт asrp.tech) ×5
 - `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
 - `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×4

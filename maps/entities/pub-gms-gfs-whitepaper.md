@@ -58,14 +58,14 @@ updated: 2026-07-13
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 12; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 13; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md` (публикации и исследования) ×5
 - `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×4
-- `sources/research-hub/README.md` (публикации и исследования) ×3
-- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md` (публикации и исследования) ×3
-- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml` (публикации и исследования) ×2
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×1
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml` (публикации и исследования) ×3
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/images/figure-1-market-cap/meta.yaml` (публикации и исследования) ×2
 <!-- evidence:end -->
 
 ---

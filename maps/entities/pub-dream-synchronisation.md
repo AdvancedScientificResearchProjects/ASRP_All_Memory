@@ -57,11 +57,11 @@ updated: 2026-11-19
 Топ документов по числу упоминаний (всего документов: 14; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
 - `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×13
+- `sources/research-hub/README.md` (публикации и исследования) ×10
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×9
-- `sources/research-hub/README.md` (публикации и исследования) ×5
+- `sources/research-hub/reports/banchenko-dream-synchronization/README.md` (публикации и исследования) ×5
 - `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×5
-- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×4
-- `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` (статьи ASRP.media) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×4
 <!-- evidence:end -->
 
 ---

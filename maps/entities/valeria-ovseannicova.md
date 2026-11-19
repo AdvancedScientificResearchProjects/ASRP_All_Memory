@@ -46,14 +46,14 @@ updated: 2026-11-19
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 22; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 24; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×90
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×20
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×96
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×23
 - `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×10
+- `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/` (статьи Arcanum12th) ×10
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×8
-- `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/` (статьи Arcanum12th) ×7
-- `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×6
+- `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/` (статьи Arcanum12th) ×8
 <!-- evidence:end -->
 
 ---

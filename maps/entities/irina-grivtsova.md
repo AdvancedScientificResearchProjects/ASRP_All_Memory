@@ -50,11 +50,11 @@ updated: 2026-11-19
 
 Топ документов по числу упоминаний (всего документов: 23; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
-- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×66
-- `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×14
-- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×12
-- `sources/research-hub/README.md` (публикации и исследования) ×7
-- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×7
+- `sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/` (статьи ASRP.media) ×70
+- `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×16
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×13
+- `sources/research-hub/README.md` (публикации и исследования) ×8
+- `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×8
 - `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
 <!-- evidence:end -->
 

@@ -42,14 +42,14 @@ updated: 2026-11-19
 <!-- evidence:start -->
 ## Упоминания в источниках
 
-Топ документов по числу упоминаний (всего документов: 13; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+Топ документов по числу упоминаний (всего документов: 14; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
 
 - `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×7
-- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
-- `sources/research-hub/README.md` (публикации и исследования) ×3
-- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×3
-- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
-- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/research-hub/README.md` (публикации и исследования) ×4
+- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×4
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
+- `sources/knowledge/arcanum12th-documents/README.md` (статьи Arcanum12th) ×3
 <!-- evidence:end -->
 
 ---
