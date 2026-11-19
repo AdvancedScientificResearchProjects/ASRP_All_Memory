@@ -32,8 +32,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[fbhfs-patent]] → *covers* → [[asrp-fashion]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
 - [[asrp-fashion]] → *scientific base via* → [[fbhfs-patent]] — `sources/ecosystem-map/README.md:460`
 - [[fbhfs-patent]] → *underpins product* → [[asrp-fashion]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:56`
 <!-- harvest:end -->

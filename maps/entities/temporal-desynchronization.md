@@ -30,8 +30,11 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[temporal-desynchronization]] → *reading of blood-plasma work communicated to* → [[stanford-university]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:57`
+- [[temporal-desynchronization]] → *communicated to* → [[garry-nolan]] — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:60`
+- [[vadim-chernobrov]] → *reports physiological* → [[temporal-desynchronization]] — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:188`
 - [[temporal-desynchronization]] → *made formally tractable by* → [[three-dimensional-time]] — `sources/ecosystem-map/README.md:348`
 - [[three-dimensional-time]] → *external theoretical support for* → [[temporal-desynchronization]] — `sources/ecosystem-map/whitepaper/README.md:191`
 - [[temporal-desynchronization]] → *draws on* → Vladimir Chernobrov hypothesis — `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57`

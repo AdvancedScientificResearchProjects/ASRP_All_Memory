@@ -25,8 +25,12 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[uap-reverse-engineering]] → *has track* → [[jinr-dubna]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:97`
+- [[jinr-dubna]] → *synthesized element 115 with* → LLNL — `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:15`
+- [[jinr-dubna]] → *serves as positive control for* → element 115 — `sources/research-hub/studies/uap-reverse-engineering/osint-intelligence-analysis/analysis/uap-application.md:21`
+- [[jinr-dubna]] → *contradicts Lazar stability claim* → [[bob-lazar]] — `sources/research-hub/studies/uap-reverse-engineering/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:126`
 - [[jinr-dubna]] → *institutional context for* → [[uap-reverse-engineering]] — `sources/ecosystem-map/graph/README.md:98`
 - [[jinr-dubna]] → *source of interview for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13`
 - [[jinr-dubna]] → *synthesised element 115 (Moscovium) per article* → Bob Lazar — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9`

@@ -37,22 +37,24 @@ updated: 2026-07-13
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 36; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 46; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[pub-gms-gfs-whitepaper]] → *has DOI / venue* → Journal of Investment Banking and Finance — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:15`
+- [[pub-gms-gfs-whitepaper]] → *describes* → [[gms]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16`
+- [[pub-gms-gfs-whitepaper]] → *introduces* → [[kapusta-money]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:32`
+- [[gms]] → *is backed by publication* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/studies/gms/metadata.yaml:28`
+- [[pub-gms-gfs-whitepaper]] → *is shared with* → Global_Forecasting_System_Study — `sources/research-hub/studies/gms/metadata.yaml:36`
+- [[pub-gms-gfs-whitepaper]] → *has authors* → Banchenko, Kapustin, Bilovodenko, Ovseannicova, Savelev, Sepehri, Grivtsova — `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:27`
+- [[pub-gms-gfs-whitepaper]] → *PDF is stored in repo of* → [[asrp-art]] — `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:25`
+- [[pub-gms-gfs-whitepaper]] → *2025 publication in project history* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:48`
+- [[asrp-art]] → *must cite as technical architecture* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:318`
+- GMS & GFS paper → *presented with DOI 'Pending'* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:332`
 - [[pub-gms-gfs-whitepaper]] → *is the paper of studies* → [[gfs]] — `sources/research-hub/README.md:182`
 - [[pub-gms-gfs-whitepaper]] → *is the paper of studies* → [[gms]] — `sources/research-hub/README.md:182`
 - [[denis-banchenko]] → *is corresponding author of* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
 - [[mykhailo-kapustin]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
 - [[vlada-bilovodenko]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
 - [[valeria-ovseannicova]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[ivan-savelev]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[alireza-sepehri]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[irina-grivtsova]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[pub-gms-gfs-whitepaper]] → *was published in* → Journal of Investment, Banking and Finance (Opast) — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[pub-gms-gfs-whitepaper]] → *is a continuation of* → [[pub-banchenko-market]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
-- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
-- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p4`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

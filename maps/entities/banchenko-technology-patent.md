@@ -27,8 +27,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[banchenko-technology-patent]] → *has patent connection flag* → false (KZ number unconfirmed) — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:21`
 - [[banchenko-technology-patent]] → *underpins product* → [[arcanum12th-bot]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:61`
 <!-- harvest:end -->
 

@@ -34,20 +34,26 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграционной платформы](../studies/asrp-drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[pub-bci-neural-review]] → *is written around* → [[asrp-drift]] — `sources/research-hub/README.md:243`
-- [[drift-patent]] → *grounds study* → [[asrp-drift]] — `sources/research-hub/README.md:389`
-- [[drift-patent]] → *grounds* → [[asrp-drift]] — `sources/research-hub/metadata.yaml:227`
-- [[asrp-drift]] → *has study repo* → ASRP_Drift_Study — `sources/research-hub/.gitmodules:41`
-- [[inspira-x]] → *module of* → [[asrp-drift]] — `sources/ecosystem-map/README.md:141`
-- [[daat-crystal]] → *is focusing element of stack with* → [[asrp-drift]] — `sources/ecosystem-map/README.md:465`
-- [[asrp-dance]] → *connected to* → [[asrp-drift]] — `sources/ecosystem-map/README.md:450`
-- [[asrp-drift]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:409`
-- [[drift-patent]] → *underpins product* → [[asrp-drift]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:58`
-- [[inspira-x-patent]] → *describes Inspira-X as module of* → [[asrp-drift]] — `sources/website-content/tech/pages/patents/content.en.md:20`
-- [[drift-patent]] → *covers* → [[asrp-drift]] — `sources/website-content/tech/pages/patents/content.en.md:24`
-- [[asrp-drift]] → *status* → Development — `sources/website-content/tech/pages/researches/content.en.md:12`
+Связи, заявленные в документах (показано 16 из 34; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[inspira-x]] → *is neuro-integration module of* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/README.md:247`
+- [[inspira-x]] → *module of (architectural only, no data-flow)* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37`
+- [[asrp-drift]] → *borrows alpha-rhythm stress method from* → [[pub-grivtsova-stress]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:49`
+- [[asrp-drift]] → *borrows dream-sync method from* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:50`
+- [[asrp-drift]] → *uses as AI Prediction layer* → Kapustin Markers Algorithm — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:51`
+- [[inspira-x]] → *module of (respiratory module)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:117`
+- [[asrp-drift]] → *claims to feed subsystem* → [[fbhfs-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:122`
+- [[asrp-drift]] → *claims to feed subsystem* → [[biophotonic-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:123`
+- [[asrp-drift]] → *claims to feed subsystem* → [[gfs]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:124`
+- [[asrp-drift]] → *claims to feed subsystem* → [[asrp-art]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:125`
+- [[daat-crystal]] → *AI interpretation layer* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:131`
+- [[pub-bci-neural-review]] → *reviews (registry edge; PDF unread)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:132`
+- [[asrp-drift]] → *targets as Phase-4 partner* → [[neurable]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:133`
+- [[drift-patent]] → *is IP anchor of* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:66`
+- [[pub-bci-neural-review]] → *reviews* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:51`
+- [[inspira-x]] → *module of (cross-consistent, not independently confirmed)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:46`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

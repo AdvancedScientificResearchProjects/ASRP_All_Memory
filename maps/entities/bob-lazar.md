@@ -27,8 +27,18 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](../studies/uap-reverse-engineering.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[uap-reverse-engineering]] → *has track* → [[bob-lazar]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:95`
+- [[bob-lazar]] → *is canonical narrative of* → interstellar category — `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:45`
+- [[bob-lazar]] → *claims stable* → element 115 — `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:15`
+- [[bob-lazar]] → *narratives tested by* → OSINT validation pipeline — `sources/research-hub/studies/uap-reverse-engineering/osint-intelligence-analysis/analysis/uap-application.md:11`
+- [[bob-lazar]] → *directionally correct only on existence of* → element 115 — `sources/research-hub/studies/uap-reverse-engineering/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:55`
+- [[jinr-dubna]] → *contradicts Lazar stability claim* → [[bob-lazar]] — `sources/research-hub/studies/uap-reverse-engineering/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:126`
+- [[bob-lazar]] → *employer-of-record claim links to* → EG&G-Amentum genealogy — `sources/research-hub/studies/uap-reverse-engineering/corporate-economic-analysis/README.md:11`
+- [[bob-lazar]] → *overlaps conceptually with* → [[vadim-chernobrov]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:29`
 - [[asrp-media]] → *investigates* → [[bob-lazar]] — `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5`
 - how-i-found-my-way-home-or-events-that-change-us-forever-part-five → *compares sighting to craft of* → [[bob-lazar]] — `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3`
 - how-i-found-my-way-home-or-events-that-change-us-forever-part-seven → *retells interview of* → [[bob-lazar]] — `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11`

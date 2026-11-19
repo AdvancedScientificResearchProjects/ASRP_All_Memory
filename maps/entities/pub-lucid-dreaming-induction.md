@@ -31,8 +31,15 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 21; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 25; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-lucid-dreaming-induction]] → *has DOI* → 10.15761/JBN.1000134 — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:25`
+- [[pub-lucid-dreaming-induction]] → *uses for verification* → 7 Tholey / Klartraum criteria, no EEG — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:19`
+- [[pub-lucid-dreaming-induction]] → *is induction precondition for* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:88`
+- [[arcanum12th-education]] → *Lucid Dreams course card does not mention protocol of* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md:49`
+- [[asrp-art]] → *must cite as induction methodology* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:320`
 - [[pub-lucid-dreaming-induction]] → *belongs to study* → Banchenko Dream Research Study — `sources/research-hub/README.md:187`
 - [[denis-banchenko]] → *is corresponding author of* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[tatyana-burilova]] → *co-authored* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
@@ -41,12 +48,9 @@ updated: 2026-11-19
 - [[pub-lucid-dreaming-induction]] → *defines* → Banchenko Algorithm — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4`
 - [[pub-lucid-dreaming-induction]] → *affiliates all authors with* → Association of Sleep Research Projects — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
 - [[pub-lucid-dreaming-induction]] → *has Stream-1 counterpart* → lucid-dreams-course — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:10`
-- [[pub-lucid-dreaming-induction]] → *has DOI* → 10.15761/JBN.1000134 — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:13`
 - [[pub-dream-synchronisation]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2`
 - [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
 - [[pub-grivtsova-stress]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3`
-- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
-- [[pub-lucid-dreaming-induction]] → *defines framework* → Banchenko Algorithm — `sources/ecosystem-map/whitepaper/README.md:58`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

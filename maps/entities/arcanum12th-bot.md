@@ -35,8 +35,15 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 16; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[arcanum12th-bot]] → *is described as supplying dream diary and biosensors to* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/MASTER_pipeline.md:14`
+- [[arcanum12th-bot]] → *is described as feeding dreams and biosensor data to* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:75`
+- Banchenko Algorithm → *is registered as early methodology of* → [[arcanum12th-bot]] — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:90`
+- [[arcanum12th-bot]] → *has founding method* → [[pub-dream-synchronisation]] — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:23`
+- [[asrp-too-pnir-kazakhstan]] → *licenses* → [[arcanum12th-bot]] — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:48`
 - [[pub-gms-gfs-whitepaper]] → *reports operational dream-collecting Telegram bot* → [[arcanum12th-bot]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
 - [[arcanum12th-bot]] → *supplies dream and biosensor data to* → [[gfs]] — `sources/ecosystem-map/README.md:123`
 - [[gfs]] → *cannot function without data stream of* → [[arcanum12th-bot]] — `sources/ecosystem-map/README.md:369`

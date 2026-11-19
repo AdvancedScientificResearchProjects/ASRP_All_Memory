@@ -23,5 +23,13 @@ updated: 2026-07-11
 **Входящие:**
 - [[inspira-x]] --[campaign target product]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[inspira-x-crowdfunding]] → *planned to fund* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:253`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -29,18 +29,24 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 20; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[valeria-ovseannicova]] → *chief researcher and methodology author of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:287`
+- [[valeria-ovseannicova]] → *chief researcher of* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:479`
+- [[valeria-ovseannicova]] → *confirmed label semantics for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:21`
+- [[valeria-ovseannicova]] → *reproduced effect of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42`
+- [[valeria-ovseannicova]] → *chief researcher and head of experimental work of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:261`
+- [[valeria-ovseannicova]] → *chief biomedical engineer of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:169`
+- [[valeria-ovseannicova]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
+- [[valeria-ovseannicova]] → *first author of* → [[pub-inspira-x-validation]] — `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3`
+- [[valeria-ovseannicova]] → *single operator reproducing plasma effect in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41`
+- [[valeria-ovseannicova]] → *coordinates protocol design and EEG/GSR glove integration* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:769`
 - [[valeria-ovseannicova]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
 - [[valeria-ovseannicova]] → *is project leader (CBO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
 - [[valeria-ovseannicova]] → *is listed author of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:15`
 - [[valeria-ovseannicova]] → *reproduced protocol of* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/README.md:504`
 - [[valeria-ovseannicova]] → *role* → CBE, Founder ASRP — `sources/website-content/tech/pages/team/content.en.md:8`
 - [[valeria-ovseannicova]] → *linked channel* → [[telegram-electronics-md]] — `sources/website-content/tech/pages/team/content.en.md:11`
-- [[valeria-ovseannicova]] → *linked channel* → [[tiktok-ovseannikova]] — `sources/website-content/tech/pages/team/content.en.md:12`
-- [[valeria-ovseannicova]] → *co-author of* → [[asrp-art]] — `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7`
-- [[asrp-art]] → *team recruited painter-dreamer* → [[valeria-ovseannicova]] — `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7`
-- [[valeria-ovseannicova]] → *leads* → ASRP Department of Biomedical Research — `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:3`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

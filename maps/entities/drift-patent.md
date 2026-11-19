@@ -29,8 +29,16 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграционной платформы](../studies/asrp-drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-too-pnir-kazakhstan]] → *holds* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:146`
+- [[drift-patent]] → *is IP anchor of* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:66`
+- [[asrp-too-pnir-kazakhstan]] → *holds and licenses* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:22`
+- [[kazpatent]] → *assigned new working number to* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:28`
+- [[drift-patent]] → *appears only as patent-table row (KZ 413554)* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:810`
+- KZ 413554 → *ASRP.drift application listed in same registry* → [[drift-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:17`
 - [[drift-patent]] → *grounds study* → [[asrp-drift]] — `sources/research-hub/README.md:389`
 - [[drift-patent]] → *grounds* → [[asrp-drift]] — `sources/research-hub/metadata.yaml:227`
 - [[daat-crystal]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:472`

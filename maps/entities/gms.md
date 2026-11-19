@@ -31,22 +31,26 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 14 из 18; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL MENTAL SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ МЕНТАЛЬНОЙ СИСТЕМЫ](../studies/gms.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[pub-gms-gfs-whitepaper]] → *is the paper of studies* → [[gms]] — `sources/research-hub/README.md:182`
-- Banchenko Dream Research Study → *is the empirical foundation of* → [[gms]] — `sources/research-hub/README.md:158`
-- [[gms]] → *has study repo* → Global_Mental_System_Study — `sources/research-hub/.gitmodules:32`
-- [[gfs]] → *is a subproject of* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
-- [[asrp-exchange]] → *requests filtering of mental structures from* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p15`
-- [[kapusta-money]] → *will be emitted against consciousness states of participants of* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
-- [[pub-gms-gfs-whitepaper]] → *describes architecture of* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:26`
-- [[asrp-exchange]] → *is depicted transferring rights to mental structures with* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/images/figure-5-search-purchase-transfer-diagram/meta.yaml:4`
-- [[gms]] → *umbrella binding (forecasts as tradable asset)* → [[gfs]] — `sources/ecosystem-map/README.md:164`
-- [[gms]] → *umbrella binding (certification of consciousness specialists)* → [[arcanum12th-education]] — `sources/ecosystem-map/README.md:165`
-- [[gms]] → *umbrella binding (mental-state exchange)* → [[asrp-exchange]] — `sources/ecosystem-map/README.md:166`
-- [[gms]] → *umbrella binding (art certification)* → [[asrp-art]] — `sources/ecosystem-map/README.md:167`
-- [[kapusta-money]] → *rating-system substrate of* → [[gms]] — `sources/ecosystem-map/README.md:168`
-- [[asrp-art]] → *SPR works tokenised as Mental Objects in* → [[gms]] — `sources/ecosystem-map/whitepaper/README.md:174`
+Связи, заявленные в документах (показано 16 из 36; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-gms-gfs-whitepaper]] → *describes* → [[gms]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16`
+- [[gfs]] → *is forecasting superstructure on top of* → [[gms]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:16`
+- [[gms]] → *is substrate / marketplace layer beneath* → [[gfs]] — `sources/research-hub/studies/gms/README.md:64`
+- [[gms]] → *shares whitepaper, team and stated patent-holder with* → [[gfs]] — `sources/research-hub/studies/gms/README.md:61`
+- [[gms]] → *has no confirmed* → [[gms-patent]] — `sources/research-hub/studies/gms/README.md:206`
+- [[gms]] → *is declared* → conceptual / proposed, not deployed — `sources/research-hub/studies/gms/README.md:78`
+- [[gms]] → *is backed by publication* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/studies/gms/metadata.yaml:28`
+- [[gms]] → *has patent connection flag* → false — `sources/research-hub/studies/gms/metadata.yaml:24`
+- [[arcanum12th-bot]] → *is described as feeding dreams and biosensor data to* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:75`
+- [[arcanum12th-education]] → *is described as feeding bio-data to* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:76`
+- [[asrp-art]] → *objectifies SPR-certified states as Mental Objects into* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:77`
+- [[gfs]] → *consumes as substrate* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:78`
+- [[asrp-exchange]] → *is product layer of* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:60`
+- [[gms]] → *database stores* → mental structure with generated unique identifier — `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:52`
+- Rebis → *is credited as partner of* → [[gms]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:252`
+- [[gfs-patent]] → *is not established to cover* → [[gms]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:41`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

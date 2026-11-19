@@ -55,8 +55,9 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[asrp-llc-florida]] → *receives pre-orders for* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:255`
 - [[asrp-llc-florida]] → *operational/commercial entity carrying* → [[tesla-business-program]] — `sources/ecosystem-map/README.md:284`
 - [[asrp-llc-florida]] → *is* → operational and commercial entity — `sources/ecosystem-map/graph/MONEY_FLOW.md:13`
 - [[asrp-llc-florida]] → *holds* → [[body-food-patent]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:64`

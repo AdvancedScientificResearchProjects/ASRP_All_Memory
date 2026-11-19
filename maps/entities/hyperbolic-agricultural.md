@@ -31,10 +31,26 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Agricultural Study / Исследование Влияния Гиперболических Полей на Сельское Хозяйство](../studies/hyperbolic-agricultural.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[hyperbolic-agricultural]] → *has study repo* → Hyperbolic_Field_Agricultural_Study — `sources/research-hub/.gitmodules:3`
-- Hyperbolic Field Platform → *shared platform behind* → [[hyperbolic-agricultural]] — `sources/knowledge/presentations/plans/presentation-roadmap.md:59`
+Связи, заявленные в документах (показано 16 из 30; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[fbhfs-patent]] → *covers* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
+- [[hyperbolic-agricultural]] → *contradicts platform on exam status of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:38`
+- [[hyperbolic-blood-plasma]] → *sibling repository of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:343`
+- [[hyperbolic-saccharomyces]] → *sibling repository of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:568`
+- [[hyperbolic-agricultural]] → *uses emitter/channel technology that is IP basis of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
+- [[hyperbolic-agricultural]] → *asserts no separate IP claim; exploratory* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
+- [[hyperbolic-agricultural]] → *bins treatment groups by* → [[channel-19-21-taxonomy]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:80`
+- [[valeria-ovseannicova]] → *chief researcher and head of experimental work of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:261`
+- [[denis-banchenko]] → *program director and methodology author of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:266`
+- [[ivan-savelev]] → *science director for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:262`
+- [[kyryl-zmiienko]] → *AI/ML analysis for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:264`
+- [[alexander-ovsyannikov]] → *head hardware engineer for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:265`
+- Olesya Chirkova → *consultant (blood plasma methodology) to* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:267`
+- SASU Point Rouge → *collaborator of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:269`
+- [[hyperbolic-agricultural]] → *sibling study of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:324`
+- [[hyperbolic-agricultural]] → *sibling study of* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:325`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

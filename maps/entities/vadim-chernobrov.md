@@ -27,8 +27,19 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — UAP REVERSE ENGINEERING STUDY / ИССЛЕДОВАНИЕ ПО РЕВЕРС-ИНЖИНИРИНГУ НАЯ (Reverse Engineering Hub)](../studies/uap-reverse-engineering.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[uap-reverse-engineering]] → *has track* → [[vadim-chernobrov]] — `sources/research-hub/studies/uap-reverse-engineering/README.md:96`
+- [[vadim-chernobrov]] → *is canonical narrative of* → parallel-reality and temporal categories — `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:57`
+- [[vadim-chernobrov]] → *ran micro-temporal experiments* → Lovondatr — `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:29`
+- [[vadim-chernobrov]] → *developed* → Lovondatr — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:3`
+- [[vadim-chernobrov]] → *patent application discontinued* → RU 2003110067 — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224`
+- [[vadim-chernobrov]] → *does not state* → hyperbolic geometry — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/16_krugi_topical.md:343`
+- [[vadim-chernobrov]] → *states time is* → [[three-dimensional-time]] — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:220`
+- [[bob-lazar]] → *overlaps conceptually with* → [[vadim-chernobrov]] — `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:29`
+- [[vadim-chernobrov]] → *reports physiological* → [[temporal-desynchronization]] — `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:188`
 - [[uap-reverse-engineering]] → *cross-references field data of* → [[vadim-chernobrov]] — `sources/ecosystem-map/README.md:517`
 <!-- harvest:end -->
 

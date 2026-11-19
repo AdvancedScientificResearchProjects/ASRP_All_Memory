@@ -25,8 +25,12 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- QTDSA → *not tied to any filing at* → [[kazpatent]] — `sources/research-hub/studies/qtdsa/README.md:334`
+- [[inspira-x-patent]] → *absent from authenticated cabinet of* → [[kazpatent]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:122`
+- [[biophotonic-patent]] → *cabinet-corroborated at* → [[kazpatent]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:124`
+- [[kazpatent]] → *assigned new working number to* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:28`
 - [[asrp-too-pnir-kazakhstan]] → *holds patent portfolio filed at* → [[kazpatent]] — `sources/ecosystem-map/README.md:284`
 - [[asrp-too-pnir-kazakhstan]] → *is patent-holding entity for* → [[kazpatent]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:14`
 <!-- harvest:end -->

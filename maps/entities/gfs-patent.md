@@ -29,8 +29,16 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 5 из 5; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../studies/global-forecasting-system.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[kapusta-money]] → *is described as rating substrate under* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/README.md:142`
+- [[gfs-patent]] → *names as applicants* → three individuals (Ovseannicova, Banchenko, Kapustin) — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32`
+- [[asrp-too-pnir-kazakhstan]] → *appears only as correspondence address on* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32`
+- [[gfs-patent]] → *re-files withdrawn application* → KZ 329742 (2024/1018.1) — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33`
+- [[gfs-patent]] → *is said to protect* → accuracy ↔ credit feedback loop — `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/kapusta-rating-mechanism.md:19`
+- [[gfs-patent]] → *is not established to cover* → [[gms]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:41`
 - [[gfs-patent]] → *grounds study* → [[gfs]] — `sources/research-hub/README.md:390`
 - [[gfs-patent]] → *grounds* → [[gfs]] — `sources/research-hub/metadata.yaml:231`
 - [[kapusta-money]] → *mechanism documented in* → [[gfs-patent]] — `sources/ecosystem-map/README.md:106`
