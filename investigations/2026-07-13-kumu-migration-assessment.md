@@ -10,6 +10,8 @@ updated: 2026-07-13
 
 # Kumu-Migration Assessment — 2026-07-13
 
+> ⏭️ **Continued in** [2026-07-15-kumu-migration-readiness](./2026-07-15-kumu-migration-readiness.md) → [2026-07-15-f3-prep](./2026-07-15-f3-prep.md).
+
 Investigation-слой (Trust Order: work-log/investigations, НЕ канон). Оценка миграции
 `gen-entities.py` с чтения `ECOSYSTEM_GRAPH_SEED.md` на прямое чтение `sources/ecosystem-map/
 graph/asrp_kumu.json` (в рамках ADR-0002 Phase-1). Вердикт: **миграция технически подготовлена,
