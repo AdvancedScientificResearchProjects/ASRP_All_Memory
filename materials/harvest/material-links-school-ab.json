@@ -1,0 +1,1106 @@
+{
+ "corpus": "arcanum12th-documents",
+ "articles": [
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-six",
+   "title": "How I found my way home or events that change us forever—part six",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 19,
+   "summary": "History of Area 51, the U-2/A-12/Aurora secret aircraft and Bob Lazar's 1989 S-4 disclosures as background to the author's UFO narrative.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 6,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-extraterrestrial-civilizations",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "bob-lazar",
+     "rel": "describes",
+     "quote": "He claims that as a physicist and engineer, he worked on an anti-gravity flying saucer reactor.",
+     "quote_file": "content.en.md",
+     "note": "Lazar's S-4/Area 51 story is the article's pivot"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "about higher and extraterrestrial civilizations part one.",
+     "quote_file": "content.en.md",
+     "note": "embedded podcast of Banchenko on extraterrestrial civilizations"
+    }
+   ]
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-ten",
+   "title": "How I found my way home or events that change us forever—part ten",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 8,
+   "summary": "Silicon-based life hypotheses (Volcani, Scripps) tied to the Chilbolton 'Arecibo reply' and Soviet-era popular science about life on Mars.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 10,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-extraterrestrial-civilizations",
+   "internal_refs": [
+    {
+     "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-one",
+     "quote": "From the first article of this series",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii",
+   "title": "How I found my way home or events that change us forever—Part ten Part II",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 46,
+   "summary": "CIA UFO files, the Soviet 'Znanie' publishing house and the Kosmopoisk association (Chernobrov) as organised research into anomalous phenomena and crop circles.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 11,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-extraterrestrial-civilizations",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "vadim-chernobrov",
+     "rel": "describes",
+     "quote": "The All-Russian public association ***“Cosmopoisk”*** was founded ***in 1980*** as a research group at the",
+     "quote_file": "content.en.md",
+     "note": "Kosmopoisk and its founder Chernobrov are described at length"
+    }
+   ]
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-three",
+   "title": "How I found my way home or events that change us forever—part three",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 12,
+   "summary": "The 2001-2002 Chilbolton and Crabwood crop formations read as replies to the Arecibo message, and the decoding of the ASCII disc.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 3,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-extraterrestrial-civilizations",
+   "internal_refs": [],
+   "links": []
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-two",
+   "title": "How I found my way home or events that change us forever—part two",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 22,
+   "summary": "The 1962 'Peace, Lenin, USSR' transmission from Evpatoria and the Arecibo message as the first deliberate interstellar radio messages.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 2,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-extraterrestrial-civilizations",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "Photo by the author of this article - Lord Banchenko Denis Yurievich",
+     "quote_file": "content.en.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+   "title": "How to become a successful person or what am I doing wrong",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 7,
+   "summary": "Success means different things for the three human 'Castes' (Workers, Merchants, Warriors); explains each caste's evolutionary task and advertises caste-determination courses.",
+   "series": null,
+   "translation_of": "",
+   "theme": "castes",
+   "internal_refs": [
+    {
+     "slug": "motivation-and-value-scale-or-the-continuation-of-the-story-with-castes",
+     "quote": "\"Motivation and Value Scale or the Continuation of the Story with 'Castes'\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "technologies of creation and use—**fragment of the full course“Artifacts”**located on the resource",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "The force of attraction or the 6th systemic channel “Genius of the planet Earth”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "know-your-caste",
+     "quote": "a service description in the form of an article posted on the **Medium** platform",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "philosophy-and-the-secret-meaning-donation",
+     "quote": "about the philosophy and meaning of donation, you can read by following this link",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "promotes",
+     "quote": "course by **Lord Denis Banchenko** at **Udemy International Academy**",
+     "quote_file": "content.en.md",
+     "note": "Udemy 'Tarot as a Science' offered for learning caste determination"
+    },
+    {
+     "level": "course",
+     "target": "extrasensory",
+     "rel": "promotes",
+     "quote": "And the second one is a course on ***“Fundamentals of Extrasensory Perception”***, it is studied either in person",
+     "quote_file": "content.en.md",
+     "note": "extrasensory course advertised; dossier lists 'Castes' interviews as its source"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "course by **Lord Denis Banchenko** at **Udemy International Academy**",
+     "quote_file": "content.en.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice",
+   "title": "How to Call the “Other Side”, or About the Phenomenon of Electronic Voice",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 34,
+   "summary": "History of Electronic Voice Phenomenon and instrumental transcommunication (Jürgenson, Raudive, Bacci, Spiricom) presented as a 'magical technology' for contact with the dead.",
+   "series": {
+    "id": "magical-technologies",
+    "title": "Magical technologies",
+    "part": 2,
+    "quote": "In this fragment, I continue a series of articles-posts in which I will reveal some",
+    "quote_file": "content.en.md"
+   },
+   "translation_of": "",
+   "theme": "magical-technologies",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "promotes",
+     "quote": "students' review of the course in the business profile of Lord Denis Banchenko on the social network Facebook",
+     "quote_file": "content.en.md",
+     "note": "links student reviews of 'The Art of Dreaming' course"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "students' review of the course in the business profile of Lord Denis Banchenko on the social network Facebook",
+     "quote_file": "content.en.md",
+     "note": "course author named in text"
+    }
+   ]
+  },
+  {
+   "slug": "how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples",
+   "title": "How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 59,
+   "summary": "Step-by-step guide to wiring a Google ADK agent into a custom UI: sessions, runner, events and streaming, with code.",
+   "series": null,
+   "translation_of": "",
+   "theme": "google-adk",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "ai-agents",
+     "rel": "fragment-of",
+     "quote": "course_id: 8ca42d7c-962e-40bb-98ae-00bc8cb34ea1",
+     "quote_file": "metadata.yaml",
+     "note": "metadata: lesson of platform course 8ca42d7c (= ai-agents dossier id); no in-text mention"
+    },
+    {
+     "level": "entity",
+     "target": "mykhailo-kapustin",
+     "rel": "mentions",
+     "quote": "I’m a developer with 10 years of experience,",
+     "quote_file": "content.en.md",
+     "note": "author self-introduction, ASRP co-founder and CTO"
+    }
+   ]
+  },
+  {
+   "slug": "how-to-run-llms-locally-with-lm-studio-complete-guide-2026",
+   "title": "How to Run LLMs Locally with LM Studio: Complete Guide 2026",
+   "langs": [
+    "en"
+   ],
+   "kind": "article",
+   "index": 102,
+   "summary": "Complete guide to LM Studio for running LLMs locally: installation, models, CLI, OpenAI-compatible API, comparison with Ollama and licensing.",
+   "series": {
+    "id": "local-llm-path-to-independence-from-corporations",
+    "title": "Local LLM: Path to Independence from Corporations",
+    "part": null,
+    "quote": "Local LLM: Path to Independence from Corporations",
+    "quote_file": "content.en.md"
+   },
+   "translation_of": "kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026",
+   "theme": "local-llm",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "mykhailo-kapustin",
+     "rel": "mentions",
+     "quote": "My name is Mykhailo Kapustin, and I am Co-Founder & CTO at Advanced Scientific Research Projects (ASRP).",
+     "quote_file": "content.en.md",
+     "note": "author self-introduction"
+    },
+    {
+     "level": "entity",
+     "target": "asrp-science",
+     "rel": "mentions",
+     "quote": "This article is part of the ASRP research publication series.",
+     "quote_file": "content.en.md",
+     "note": "article points readers to ASRP.science"
+    }
+   ]
+  },
+  {
+   "slug": "i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus",
+   "title": "“I See You” is an ancient greeting among one of the African peoples, namely the Zulus",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 21,
+   "summary": "The '4th Caste' and the Assemblage Point reaching Anahata: how 'seeing' (extrasensory perception, the Third Eye) works, with adverts for the dreaming, extrasensory and artifacts courses.",
+   "series": null,
+   "translation_of": "",
+   "theme": "castes",
+   "internal_refs": [
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "technologies of creation and usage—**fragment of the full course****“Artifacts”**located on the resource",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "The force of attraction or the 6th systemic channel “Genius of the planet Earth”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m",
+     "quote": "(second lecture of the second cycle—part two)—“**The Place Where Perception Gathers**”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+     "quote": "\"How to become a successful person or what I am doing wrong\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "motivation-and-value-scale-or-the-continuation-of-the-story-with-castes",
+     "quote": "\"Motivation and Value Scale or Again on Castes\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird",
+     "quote": "\"Why would an eagle need binoculars if it doesn't even look towards the hummingbird\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi",
+     "quote": "(first lecture, first cycle—part one)—**\"Biological Communication Systems\"** presented as an article",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir",
+     "quote": "\"Eleven or all twelve dimensions of Your consciousness\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate",
+     "quote": "“Adrenochrome, or How to Become a Superhuman”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "market-of-magical-forms-objects-and-technologies",
+     "quote": "“Closed Market of Artifacts”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "the-society-of-magi-a-fragment-of-the-artifacts-course",
+     "quote": "“Socium “Magov”—fragment of the course Artifacts”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "philosophy-and-the-secret-meaning-donation",
+     "quote": "about the philosophy and meaning of donation, you can read by following this link",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "promotes",
+     "quote": "The duration of the course ***\"The Art of Dreaming - the First Gates\"*** is six weeks.",
+     "quote_file": "content.en.md",
+     "note": "advertises the dreaming course: schedule and format"
+    },
+    {
+     "level": "course",
+     "target": "artifacts",
+     "rel": "promotes",
+     "quote": "(non-extended) course \"Artifacts | Amulets\" is four weeks.",
+     "quote_file": "content.en.md",
+     "note": "advertises the artifacts course: schedule and format"
+    },
+    {
+     "level": "course",
+     "target": "extrasensory",
+     "rel": "promotes",
+     "quote": "This is what students learn in the course on ***“Fundamentals of extrasensory perception”***",
+     "quote_file": "content.en.md",
+     "note": "extrasensory course named as where this skill is taught"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "a lecture given by Lord Denis Banchenko in Los Angeles",
+     "quote_file": "content.en.md",
+     "note": "author's own 2019 lecture embedded"
+    }
+   ]
+  },
+  {
+   "slug": "kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026",
+   "title": "Как запускать LLM локально с LM Studio: Полное руководство 2026",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 103,
+   "summary": "Complete guide to LM Studio for running LLMs locally: installation, models, CLI, OpenAI-compatible API, comparison with Ollama and licensing. (RU edition; folder also carries the EN text.)",
+   "series": {
+    "id": "local-llm-path-to-independence-from-corporations",
+    "title": "Local LLM: Path to Independence from Corporations",
+    "part": null,
+    "quote": "Local LLM: Path to Independence from Corporations",
+    "quote_file": "content.en.md"
+   },
+   "translation_of": "how-to-run-llms-locally-with-lm-studio-complete-guide-2026",
+   "theme": "local-llm",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "mykhailo-kapustin",
+     "rel": "mentions",
+     "quote": "Меня зовут Михаил Капустин, я сооснователь и CTO в Advanced Scientific Research Projects (ASRP).",
+     "quote_file": "content.ru.md",
+     "note": "author self-introduction"
+    },
+    {
+     "level": "entity",
+     "target": "asrp-science",
+     "rel": "mentions",
+     "quote": "Эта статья — часть серии публикаций ASRP.",
+     "quote_file": "content.ru.md",
+     "note": "article points readers to ASRP.science"
+    }
+   ]
+  },
+  {
+   "slug": "know-your-caste",
+   "title": "Знай свою “Касту” (Know Your “Caste”)",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 3,
+   "summary": "Description of the paid 'Know your Caste' service: why caste must be determined before Tarot 'Career'/'Purpose' layouts and artifact making, and which courses teach it.",
+   "series": null,
+   "translation_of": "",
+   "theme": "castes",
+   "internal_refs": [
+    {
+     "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+     "quote": "“Как стать успешным человеком или что я делаю не так”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "motivation-and-value-scale-or-the-continuation-of-the-story-with-castes",
+     "quote": "”Мотивация и шкала ценностей или снова о Кастах”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird",
+     "quote": "“Для чего орлу бинокль если в сторону колибри он даже не смотрит”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m",
+     "quote": "“Точка Сорки”**—статья размещённая в **бизнеспрофиле** социальной сети",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "market-of-magical-forms-objects-and-technologies",
+     "quote": "Закрытый рынок **“Артефактов”**—статья **“Фрагмент полного курса**",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "технологии создания и использования—**фрагмент полного курса** **“Артефакты”** расположенная на ресурсе",
+     "quote_file": "content.ru.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "promotes",
+     "quote": "курс **Лорда Дениса Банченко** в **международной академии Udemy**",
+     "quote_file": "content.ru.md",
+     "note": "Udemy 'Tarot as a Science' offered for learning caste determination"
+    },
+    {
+     "level": "course",
+     "target": "extrasensory",
+     "rel": "promotes",
+     "quote": "это курс по ***“Основам экстрасенсорного восприятия”***, изучается он очно или в режиме живой видеосвязи",
+     "quote_file": "content.ru.md",
+     "note": "extrasensory course advertised as second path"
+    },
+    {
+     "level": "course",
+     "target": "artifacts",
+     "rel": "mentions",
+     "quote": "С самой концепцией того, что такое ***“Артефакт”*** можно узнать посмотрев фрагменты курса",
+     "quote_file": "content.ru.md",
+     "note": "points to Artifacts course fragments"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "курс **Лорда Дениса Банченко** в **международной академии Udemy**",
+     "quote_file": "content.ru.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "liberate-yourself",
+   "title": "Liberate Yourself",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 13,
+   "summary": "Description of the paid 'Liberate Yourself' service for breaking parasitic emotional/intimate attachments to another person.",
+   "series": null,
+   "translation_of": "",
+   "theme": "magical-services",
+   "internal_refs": [
+    {
+     "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+     "quote": "\"How to become a successful person or what I am doing wrong\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "motivation-and-value-scale-or-the-continuation-of-the-story-with-castes",
+     "quote": "\"Motivation and Value Scale or Again on Castes\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird",
+     "quote": "\"Why would an eagle need binoculars if it doesn't even look towards the hummingbird\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "The force of attraction or the 6th systemic channel “Genius of the planet Earth”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "philosophy-and-the-secret-meaning-donation",
+     "quote": "about the philosophy and meaning of donation, you can read here",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "Photo by the author of this article - Lord Banchenko DenisYuryevich",
+     "quote_file": "content.en.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "magical-technologies-part-one",
+   "title": "Магические технологии—часть первая (Magical technologies—part one)",
+   "langs": [
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 23,
+   "summary": "Opens a series demystifying 'magical technologies': childhood memories of Jambul, the Taraz TV tower and mass mind-influence broadcasting compared with the Strugatskys' 'Inhabited Island'.",
+   "series": {
+    "id": "magical-technologies",
+    "title": "Magical technologies",
+    "part": 1,
+    "quote": "я начинаю серию статей, в которых буду рассказывать о некоторых Магических технологиях",
+    "quote_file": "content.ru.md"
+   },
+   "translation_of": "",
+   "theme": "magical-technologies",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "artifacts",
+     "rel": "fragment-of",
+     "quote": "course_id: c5273db3-e078-4485-8e0d-6795bf8dab1f",
+     "quote_file": "metadata.yaml",
+     "note": "metadata: lesson of platform course c5273db3 shared with Artifacts fragments; no in-text mention"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "статья **автора Лорда Дениса Банченко**",
+     "quote_file": "content.ru.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "market-of-magical-forms-objects-and-technologies",
+   "title": "Market of Magical forms, objects, and technologies",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 48,
+   "summary": "Fragment of the Artifacts course: three levels of the closed 'Market of Magic' (esoteric shops, closed artifact trade incl. the DAAT Ver. 2.0 crystal, trade with higher civilizations).",
+   "series": null,
+   "translation_of": "",
+   "theme": "artifacts-course",
+   "internal_refs": [
+    {
+     "slug": "know-your-caste",
+     "quote": "description of the process and services for defining caste",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+     "quote": "“How to become a successful person or what I'm doing wrong”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "\"The Law of Attraction or the 6th System Channel 'Genius of the Earth'",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "“Artifacts | Amulets - manufacturing and usage technologies - course fragment”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-one",
+     "quote": "“How I Found the Way Home or Events That Change Us Forever—Part One”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-two",
+     "quote": "\"How I Found the Way Home or Events That Change Us Forever—Part Two\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped",
+     "quote": "“The Seductress Mummy, or it wouldn't have been happiness, but happiness helped”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m",
+     "quote": "“Assembly Point”**—an article by author **Lord Denis Banchenko**",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "artifacts",
+     "rel": "fragment-of",
+     "quote": "Closed Market of Artifacts - Fragment of the Course 'Artifacts'",
+     "quote_file": "content.en.md",
+     "note": "subtitle declares it a fragment of the Artifacts course; course_id c5273db3"
+    },
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "mentions",
+     "quote": "auction held among students and graduates of courses on **Magic**, such as **\"Art of Dreaming\"**",
+     "quote_file": "content.en.md",
+     "note": "lists the dreaming course among the school's courses"
+    },
+    {
+     "level": "course",
+     "target": "extrasensory",
+     "rel": "mentions",
+     "quote": "**\"Course on Basics of Extrasensory Perception\"**, **\"Course on Tarot System\"**",
+     "quote_file": "content.en.md",
+     "note": "lists the extrasensory course among the school's courses"
+    },
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "mentions",
+     "quote": "**\"Course on Basics of Extrasensory Perception\"**, **\"Course on Tarot System\"**",
+     "quote_file": "content.en.md",
+     "note": "lists the Tarot course among the school's courses"
+    },
+    {
+     "level": "entity",
+     "target": "daat-crystal",
+     "rel": "describes",
+     "quote": "Crystal DAAT Ver. 2.0 grown by special Magical technology",
+     "quote_file": "content.en.md",
+     "note": "early (2020) account of the DAAT Ver. 2.0 crystal as an auctioned artifact"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "“Assembly Point”**—an article by author **Lord Denis Banchenko**",
+     "quote_file": "content.en.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "motivation-and-value-scale-or-the-continuation-of-the-story-with-castes",
+   "title": "Мотивация и шкала ценностей или продолжение истории с “Кастами” (Motivation and value scale or the continuation of the story with \"Castes\")",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 26,
+   "summary": "Continuation of the Castes cycle: motivation and value scales of Workers, Merchants and Warriors, humans vs Magi, illustrated with film fragments and Tarot glyphs.",
+   "series": null,
+   "translation_of": "",
+   "theme": "castes",
+   "internal_refs": [
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "“Артефакты | Амулеты—технологии изготовления и использования—фрагмент курса”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+     "quote": "“Как стать успешным человеком или что я делаю не так”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "the-society-of-magi-a-fragment-of-the-artifacts-course",
+     "quote": "“Социум Магов”**—статья опубликованная в бизнеспрофиле социальной сети facebook",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "know-your-caste",
+     "quote": "“Знай свою касту”**—услуга и её описание опубликованные в бизнес профиле",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "“Сила притяжения или 6—й системный канал “Гения планеты земля”",
+     "quote_file": "content.ru.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "promotes",
+     "quote": "Подробно же сами глифы разбираются на моём авторском курсе ***“Таро как наука”*** в международной академии ***Udemy***",
+     "quote_file": "content.ru.md",
+     "note": "author's Udemy 'Tarot as a Science' course advertised"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "статья разсещённая на ресурсе **Medium** автора **Дениса Банченко**",
+     "quote_file": "content.ru.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk",
+   "title": "My Personal Exam: How I Built an MVP LLM Agent on Google ADK",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 61,
+   "summary": "ASRP CTO's account of building an MVP knowledge-assessment LLM agent on Google ADK (LlmAgent, Sequential/ParallelAgent), with management lessons and an invite to his course.",
+   "series": null,
+   "translation_of": "",
+   "theme": "google-adk",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "ai-agents",
+     "rel": "promotes",
+     "quote": "I invite everyone interested in creating LLM agents to join my author’s",
+     "quote_file": "content.en.md",
+     "note": "invite links to platform course 8ca42d7c (= ai-agents); metadata course_id matches"
+    }
+   ]
+  },
+  {
+   "slug": "philosophy-and-the-secret-meaning-donation",
+   "title": "Философия и тайный смысл - “Donation” (Philosophy and the secret meaning - 'Donation')",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 10,
+   "summary": "Explains donation as a 'declaration of intent' and feedback to the author, with the widow's mite parable, Tarot-work examples and payment details.",
+   "series": null,
+   "translation_of": "",
+   "theme": "",
+   "internal_refs": [
+    {
+     "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+     "quote": "“Как стать успешным человеком или что я делаю не так”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "motivation-and-value-scale-or-the-continuation-of-the-story-with-castes",
+     "quote": "”Мотивация и шкала ценностей или снова о Кастах”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird",
+     "quote": "“Для чего орлу бинокль если в сторону колибри он даже не смотрит”",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "технологии создания и использования—фрагмент полного курса **“Артефакты”** расположенная на ресурсе",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "“Сила притяжения или 6—й системный канал “Гения планеты земля”",
+     "quote_file": "content.ru.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "mentions",
+     "quote": "Вводная лекция курса— “Таро” (Таро как наука).",
+     "quote_file": "content.ru.md",
+     "note": "embeds the introductory lecture of the Tarot course"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "работу с Таро проводит автор **Лорд Денис Банченко**",
+     "quote_file": "content.ru.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  },
+  {
+   "slug": "postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam",
+   "title": "Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 67,
+   "summary": "Case study: how ASRP helped a client turn one large AI-agent monorepo into scalable infrastructure, comparing three ways of packaging and exposing tools to agents.",
+   "series": null,
+   "translation_of": "",
+   "theme": "ai-agent-infrastructure",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "ai-agents",
+     "rel": "fragment-of",
+     "quote": "course_id: 8ca42d7c-962e-40bb-98ae-00bc8cb34ea1",
+     "quote_file": "metadata.yaml",
+     "note": "metadata only: attached to platform course 8ca42d7c (= ai-agents); no in-text mention"
+    },
+    {
+     "level": "entity",
+     "target": "mykhailo-kapustin",
+     "rel": "mentions",
+     "quote": "я Co-Founder & CTO трансатлантического холдинга компаний **ASRP**",
+     "quote_file": "content.ru.md",
+     "note": "author self-introduction"
+    },
+    {
+     "level": "entity",
+     "target": "kyryl-zmiienko",
+     "rel": "mentions",
+     "quote": "Kyryl Zmiienko, Senior Artificial Intelligence Engineer (AI/ML) ASRP**, чьи советы",
+     "quote_file": "content.ru.md",
+     "note": "credited as contributor to the article"
+    }
+   ]
+  },
+  {
+   "slug": "profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future",
+   "title": "Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 57,
+   "summary": "Using the IntelSEAPI instrumentation library to profile autopilot software on the QNX RTOS (NVIDIA DRIVE context), with strategic recommendations.",
+   "series": null,
+   "translation_of": "",
+   "theme": "rtos",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "rtos-embedded-os",
+     "rel": "fragment-of",
+     "quote": "course_id: c827c08d-429a-40ff-8443-0dafaa19c935",
+     "quote_file": "metadata.yaml",
+     "note": "metadata: lesson of platform course c827c08d (= rtos-embedded-os dossier id); no in-text mention"
+    }
+   ]
+  },
+  {
+   "slug": "psychokinesis-psionics-are-myths-and-charlatan-fabrications",
+   "title": "'Psychokinesis', 'Psionics' are myths and charlatan fabrications?",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 4,
+   "summary": "Collects published evidence for psychokinesis (Kaznacheev's mitogenetic-radiation work, Soviet/Russian military 'metacommunication', Der Spiegel 1974, police psychics) to argue it is real.",
+   "series": null,
+   "translation_of": "",
+   "theme": "magic-scientific-evidence",
+   "internal_refs": [
+    {
+     "slug": "what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi",
+     "quote": "I explain this in detail in one of my articles",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "mentions",
+     "quote": "a course fragment—“The Art of Dreaming”—“The First Gates” (the first lecture, the first cycle—part one)",
+     "quote_file": "content.en.md",
+     "note": "cites a fragment of the dreaming course for the training state"
+    }
+   ]
+  },
+  {
+   "slug": "rs-latch-explained-how-the-simplest-memory-element-works",
+   "title": "RS Latch Explained: How the Simplest Memory Element Works",
+   "langs": [
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 56,
+   "summary": "Short lesson on the RS latch: inputs, feedback loop, truth table and why it stores one bit.",
+   "series": null,
+   "translation_of": "",
+   "theme": "digital-electronics",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "security-ssh-debugging",
+     "rel": "fragment-of",
+     "quote": "course_id: 7fdc5f29-8bb2-4e61-8314-74bdf2df1bcf",
+     "quote_file": "metadata.yaml",
+     "note": "metadata id = security-ssh-debugging dossier id, but topic is digital logic (microelectronics) — verify"
+    }
+   ]
+  },
+  {
+   "slug": "secret-spell-known-to-all-ussr-citizens-from-tv-screens",
+   "title": "Secret spell known to all USSR citizens from TV screens",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 6,
+   "summary": "Argues that music, books and films can act as 'spells' shifting the Assemblage Point, analysing the Soviet 'Good night, kids' lullaby and films about parallel worlds.",
+   "series": null,
+   "translation_of": "",
+   "theme": "",
+   "internal_refs": [
+    {
+     "slug": "market-of-magical-forms-objects-and-technologies",
+     "quote": "Closed Market **“Artifacts”**—an article **“Fragment of the full course",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "\"Artifacts | Amulets - technologies of manufacturing and use - fragment of the course\"",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "“Attraction Force or 6th System Channel 'Genius of the Earth' and the Layout in the 'Tarot System' Reflecting Its Work”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m",
+     "quote": "(second lecture of the second cycle - part two) - “**The Place Where Perception Gathers**”",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "what-is-cocoon-the-art-of-dreaming-first-gate",
+     "quote": "an article placed on the **Medium** platform by author **Lord Denis Banchenko**.",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "artifacts",
+     "rel": "mentions",
+     "quote": "as many students remember from my course on creating and using",
+     "quote_file": "content.en.md",
+     "note": "refers readers and students to the Artifacts course"
+    },
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "mentions",
+     "quote": "can be found in another fragment of the course ***“The Art of Dreaming”***, the link to which is located below.",
+     "quote_file": "content.en.md",
+     "note": "points to dreaming-course fragments (Assemblage Point, Cocoon)"
+    },
+    {
+     "level": "course",
+     "target": "extrasensory",
+     "rel": "mentions",
+     "quote": "within the framework of the Moscow seminar on the course \"Fundamentals of Extrasensory Perception\"",
+     "quote_file": "content.en.md",
+     "note": "embeds Moscow seminar footage of the extrasensory course"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "an article placed on the **Medium** platform by author **Lord Denis Banchenko**.",
+     "quote_file": "content.en.md",
+     "note": "article names Denis Banchenko as author"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Series 'how-i-found-my-way-home-or-events-that-change-us-forever': corpus holds parts one..ten plus 'part-ten-part-ii' (numbered here as part 11; this batch = 2, 3, 6, 10, 11). Part ten ends with 'To be continued...' and Part ten Part II is the last folder - no closing part exists. Folders part-two and part-ten-part-ii have no H1 title in content.en.md.",
+  "Series 'magical-technologies': 'magical-technologies-part-one' says it STARTS the series, 'how-to-call-the-other-side...' says it CONTINUES it (numbered part 2 here), yet metadata dates are reversed (how-to-call 2020-11-03, part one 2021-09-16). No folder titled 'part two' exists - order should be confirmed by the owner.",
+  "Platform course_id c5273db3-e078-4485-8e0d-6795bf8dab1f (magical-technologies-part-one, market-of-magical-forms..., plus 4 Artifacts-course folders in other batches) is not recorded in maps/courses/artifacts.md; it is evidently the Artifacts course id - dossier should carry it.",
+  "rs-latch-explained...: metadata course_id 7fdc5f29-... equals the id that maps/courses/security-ssh-debugging.md records for 'Security, SSH and debugging', but the lesson is pure digital logic (fits microelectronics, id c9af9eab). Either the article is attached to the wrong course or the dossier/course.yaml id is wrong. Folder also has only content.ru.md although metadata lists an EN title.",
+  "LM Studio article exists twice: 'how-to-run-llms-locally-with-lm-studio-complete-guide-2026' (EN only, index 102) and 'kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026' (RU + a near-identical EN copy, index 103) - marked as mutual translation_of. Both declare the series 'Local LLM: Path to Independence from Corporations' (status Draft) and announce a next article on OpenHands/OpenCode; no other part of that series is in the corpus (part left null).",
+  "Castes cycle (theme 'castes'): how-to-become-a-successful-person, motivation-and-value-scale..., why-would-an-eagle... (other batch), i-see-you... (4th caste) and know-your-caste cross-reference each other as a 'cycle of articles' but share no common title, so no series id was assigned. They embed the 'Castes' interview videos which maps/courses/extrasensory.md names as source material of the extrasensory course - the dossier does not know about these articles.",
+  "Old course names in the 2020-21 articles ('The Art of Dreaming - First Gates', 'Fundamentals of Extrasensory Perception', Udemy 'Tarot as a Science', 'Artifacts | Amulets') were mapped to dossiers lucid-dreams, extrasensory, tarot, artifacts; the dossiers describe later rewritten Arcanum12th repos (tarot dossier says its lessons are NOT a retelling of the author's lectures), so these are lineage links, rel promotes/mentions.",
+  "market-of-magical-forms... (2020) describes 'Crystal DAAT Ver. 2.0' as an artifact grown in a 'Magic Machine' and auctioned to course graduates - an early product claim not reflected in maps/entities/daat-crystal.md or the hyperbolic-daat-crystal study dossier (linked to the entity only). The same article says an 'Advanced Aerospace Transport' is 'currently in the stage of reverse engineering' - not linked to the UAP study (no explicit support), flagged for the owner.",
+  "profiling-autopilot-systems-on-qnx... contains a speculative passage on QNX in 'reverse engineering of UAV (Unidentified Aerial Phenomena)' - generic, not linked to the UAP study/course.",
+  "Course links for how-to-integrate-google-adk..., postroenie-infrastruktury-ai-agentov..., profiling-autopilot-systems-on-qnx..., rs-latch-explained..., magical-technologies-part-one rest on metadata.yaml course_id only (quote_file = metadata.yaml, quote is the course_id line, shorter than 5 words) - the article texts do not name the course.",
+  "know-your-caste, magical-technologies-part-one, motivation-and-value-scale..., philosophy-and-the-secret-meaning-donation list EN titles/languages in metadata but contain only content.ru.md (EN text missing).",
+  "postroenie-infrastruktury-ai-agentov... describes an ASRP client engagement (German-market client, agent monorepo) - client-contract material published on the school site; check against portfolio confidentiality rules."
+ ]
+}

@@ -49,5 +49,13 @@ updated: 2026-07-11
 - `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` (статьи Arcanum12th) ×3
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Time as Medicine: Prospective ASRP Research in Biomedicine](../../sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/) — school, описывает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

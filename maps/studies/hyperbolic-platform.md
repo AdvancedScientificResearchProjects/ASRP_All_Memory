@@ -131,3 +131,11 @@ updated: 2026-11-19
 - `graph/README.md` — прочитаны начало и блок про confidence.
 - `README.md` — прочитан до раздела Disclaimer (≈`:330`), хвост не читался.
 - `graph/fragments/*.py`, `*_kumu.json`, диаграммы — отсутствуют в sparse-клоне.
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Time as Medicine: Prospective ASRP Research in Biomedicine](../../sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/) — school, популярно излагает
+<!-- materials:end -->

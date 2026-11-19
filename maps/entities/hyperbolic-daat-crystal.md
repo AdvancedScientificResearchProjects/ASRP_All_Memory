@@ -30,7 +30,7 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field DAAT Crystal Study](../studies/hyperbolic-daat-crystal.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 37; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 38; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-daat-crystal]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:53`
 - [[hyperbolic-daat-crystal]] → *crystals produced with emitters said to be protected by* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:58`

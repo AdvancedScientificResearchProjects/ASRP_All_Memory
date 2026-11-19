@@ -14,7 +14,7 @@ updated: 2026-11-19
 
 Каждая строка = «документ-источник утверждает связь A → B». Это **заявленное в документе**, не подтверждённый факт: маркетинговые тексты и пресса говорят о планах как о сделанном. Проверяемые факты — `materials/identifiers.md`; статус заявлений — `materials/claims-ledger.md`. `status: draft` — связи не прошли аппрув владельца как канон.
 
-Всего связей: 968 · корпусов: 14 · кандидатов в новые сущности: 132.
+Всего связей: 1046 · корпусов: 17 · кандидатов в новые сущности: 144.
 
 ## Связи
 
@@ -45,6 +45,7 @@ updated: 2026-11-19
 | [[arcanum12th-education]] | hosted yeast lab study cohort for | [[hyperbolic-saccharomyces]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67` | studies-inspira-drift-journal |
 | [[arcanum12th-education]] | Breathing Practices course NOT related to | [[inspira-x]] | `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:190` | studies-inspira-drift-journal |
 | [[arcanum12th-education]] | candidate training partner for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/integrations/ARCANUM12TH_EXPERT_TRAINING.md:7` | studies-axionetic-art |
+| [[arcanum12th-education]] | hosts course | embedded-systems | `sources/courses-hub/courses/embedded-systems/knowledge/research/asrp-ecosystem.md:18` | courses-engineering |
 | [[arcanum12th-education]] | was developed by | [[mykhailo-kapustin]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3` | research-hub |
 | [[arcanum12th-education]] | offers course | Course: ai-agents | `sources/website-content/arcanum12th/catalog/ai-agents/card.en.md:1` | ecosystem-web |
 | [[arcanum12th-education]] | offers course | Course: artifacts | `sources/website-content/arcanum12th/catalog/artifacts/card.en.md:1` | ecosystem-web |
@@ -130,6 +131,7 @@ updated: 2026-11-19
 | [[asrp-llc-florida]] | is | operational legal entity of the group since 2017 | `sources/website-content/tech/pages/chronology/content.ru.md:13` | ecosystem-web |
 | [[asrp-llc-florida]] | operational/commercial entity carrying | [[tesla-business-program]] | `sources/ecosystem-map/README.md:284` | ecosystem-web |
 | [[asrp-llc-florida]] | described as | the US holding company | `sources/website-content/tech/pages/transparency/content.en.md:18` | ecosystem-web |
+| [[asrp-media]] | has no embedded content for | embedded-systems | `sources/courses-hub/courses/embedded-systems/knowledge/research/asrp-ecosystem.md:94` | courses-engineering |
 | [[asrp-media]] | operates under KZ media licence | Media License KZ20VPY00087939 | `sources/website-content/media/README.md:42` | ecosystem-web |
 | [[asrp-media]] | realised revenue type | [[affiliate-commission]] | `sources/ecosystem-map/README.md:442` | ecosystem-web |
 | [[asrp-media]] | copyright held by | [[asrp-llc-florida]] | `sources/website-content/media/pages/footer-nav/content.en.md:40` | ecosystem-web |
@@ -181,6 +183,7 @@ updated: 2026-11-19
 | [[asrp-too-pnir-kazakhstan]] | holds | [[inspira-x-patent]] | `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20` | studies-inspira-drift-journal |
 | [[asrp-too-pnir-kazakhstan]] | organization behind the project | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/README.md:223` | studies-axionetic-art |
 | [[asrp-too-pnir-kazakhstan]] | payer of substantive fees 44,192.96 KZT | [[axionetic-patent]] | `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:53` | studies-axionetic-art |
+| [[asrp-too-pnir-kazakhstan]] | patent holder named in | [[uap-reverse-engineering]] | `sources/courses-hub/courses/uap-reverse-engineering/AGENTS.md:24` | courses-science |
 | [[asrp-too-pnir-kazakhstan]] | described as | ASRP's Kazakhstan subsidiary | `sources/website-content/tech/pages/transparency/content.en.md:9` | ecosystem-web |
 | [[asrp-too-pnir-kazakhstan]] | identified by | BIN ***REMOVED*** | `sources/knowledge/presentations/sources/source-map.md:41` | ecosystem-web |
 | [[asrp-too-pnir-kazakhstan]] | is | holder of the ASRP patent portfolio | `sources/website-content/tech/pages/chronology/content.ru.md:27` | ecosystem-web |
@@ -306,6 +309,18 @@ updated: 2026-11-19
 | [[denis-banchenko]] | may have coined term | hyperbolic lens (Lobachevsky lens) | `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/catalog/deep_research.md:100` | studies-uap |
 | [[denis-banchenko]] | is program director of | [[uap-reverse-engineering]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:423` | studies-uap |
 | [[denis-banchenko]] | proposed taxonomy for | [[uap-reverse-engineering]] | `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:3` | studies-uap |
+| [[denis-banchenko]] | created personally | [[uap-course-agent-team]] | `sources/courses-hub/courses/uap-reverse-engineering/agents/README.md:3` | courses-science |
+| [[denis-banchenko]] | architect of | [[uap-reverse-engineering]] | `sources/courses-hub/courses/uap-reverse-engineering/AGENTS.md:3` | courses-science |
+| [[denis-banchenko]] | author of taxonomy vocabulary | [[uap-reverse-engineering]] | `sources/courses-hub/courses/uap-reverse-engineering/knowledge/research/archive-taxonomy-synthesis.md:26` | courses-science |
+| [[denis-banchenko]] | lecturer of | extrasensory-course | `sources/courses-hub/courses/extrasensory/knowledge/COURSE_STRUCTURE.md:28` | courses-school |
+| [[denis-banchenko]] | lectures source of | lucid-dreams-course | `sources/courses-hub/courses/lucid-dreams/knowledge/transcripts/README.md:8` | courses-school |
+| [[denis-banchenko]] | author mechanics in lessons | lucid-dreams-course | `sources/courses-hub/courses/lucid-dreams/docs/reviews/2026-09-07-external-review.md:51` | courses-school |
+| [[denis-banchenko]] | architected course for | communication-protocols | `sources/courses-hub/courses/communication-protocols/.asrp/project.yaml:2` | courses-engineering |
+| [[denis-banchenko]] | architected course for | embedded-systems | `sources/courses-hub/courses/embedded-systems/.asrp/project.yaml:2` | courses-engineering |
+| [[denis-banchenko]] | architected course for | microelectronics | `sources/courses-hub/courses/microelectronics/.asrp/project.yaml:2` | courses-engineering |
+| [[denis-banchenko]] | architected course for | robotics | `sources/courses-hub/courses/robotics/.asrp/project.yaml:2` | courses-engineering |
+| [[denis-banchenko]] | architected course for | rtos-embedded-os | `sources/courses-hub/courses/rtos-embedded-os/.asrp/project.yaml:2` | courses-engineering |
+| [[denis-banchenko]] | architected course for | security-ssh-debugging | `sources/courses-hub/courses/security-ssh-debugging/.asrp/project.yaml:2` | courses-engineering |
 | [[denis-banchenko]] | is Program Director and methodology author of | ASRP Research Hub | `sources/research-hub/README.md:287` | research-hub |
 | [[denis-banchenko]] | developed over twenty years | [[banchenko-algorithm]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
 | [[denis-banchenko]] | authored | [[pub-banchenko-market]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:7` | research-hub |
@@ -871,6 +886,8 @@ updated: 2026-11-19
 | [[stanford-university]] | third-party source of archived data in | RAW_DATA archive | `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:46` | studies-hyperbolic-applied |
 | [[strategy-medical-center]] | partner on project | [[arcanum12th-education]] | `sources/website-content/tech/pages/collaborations/content.en.md:22` | ecosystem-web |
 | [[strategy-medical-center]] | led by | [[irina-grivtsova]] | `sources/website-content/tech/pages/collaborations/content.en.md:21` | ecosystem-web |
+| [[tatyana-burilova]] | reviewed lesson M1-U2 | extrasensory-course | `sources/courses-hub/courses/extrasensory/docs/reviews/2026-09-07-verification.md:8` | courses-school |
+| [[tatyana-burilova]] | co-author of | lucid-dreams-course | `sources/courses-hub/courses/lucid-dreams/knowledge/transcripts/README.md:9` | courses-school |
 | [[tatyana-burilova]] | co-authored | [[pub-banchenko-market]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8` | research-hub |
 | [[tatyana-burilova]] | co-authored | [[pub-dream-synchronisation]] | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
 | [[tatyana-burilova]] | co-authored | [[pub-forecasting-banchenko-technology]] | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1` | research-hub |
@@ -886,6 +903,12 @@ updated: 2026-11-19
 | [[theta-hackathon-berlin]] | win claim is contradicted by | Devpost page | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:81` | studies-gfs-gms-dreams |
 | [[theta-hackathon-berlin]] | produced | gfs v0.1.0 MVP | `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:49` | studies-gfs-gms-dreams |
 | [[three-dimensional-time]] | external theoretical support for | [[temporal-desynchronization]] | `sources/ecosystem-map/whitepaper/README.md:191` | ecosystem-web |
+| [[uap-course-agent-team]] | started as | 14-agent team | `sources/courses-hub/courses/uap-reverse-engineering/agents/improvement-log.md:14` | courses-science |
+| [[uap-course-agent-team]] | registry declares size | 52 agents | `sources/courses-hub/courses/uap-reverse-engineering/agents/registry.yaml:13` | courses-science |
+| [[uap-course-agent-team]] | modelled on | Oncology_Treatment_Practical_Research | `sources/courses-hub/courses/uap-reverse-engineering/agents/README.md:14` | courses-science |
+| [[uap-course-agent-team]] | covers KZ/PCT portfolio via | [[asrp-too-pnir-kazakhstan]] | `sources/courses-hub/courses/uap-reverse-engineering/agents/README.md:90` | courses-science |
+| [[uap-course-agent-team]] | modelled on | prp-happiness-formula-course | `sources/courses-hub/courses/uap-reverse-engineering/agents/README.md:13` | courses-science |
+| [[uap-course-agent-team]] | builds | [[uap-reverse-engineering]] | `sources/courses-hub/courses/uap-reverse-engineering/agents/README.md:5` | courses-science |
 | [[uap-course-agent-team]] | has no public catalog card on | [[arcanum12th-education]] | `sources/website-content/arcanum12th/README.md:99` | ecosystem-web |
 | [[uap-reverse-engineering]] | has track | [[bob-lazar]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:95` | studies-uap |
 | [[uap-reverse-engineering]] | declares outreach node | [[doe-los-alamos]] | `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109` | studies-uap |
@@ -899,6 +922,12 @@ updated: 2026-11-19
 | [[uap-reverse-engineering]] | declares theory anchors | [[three-dimensional-time]] | `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:113` | studies-uap |
 | [[uap-reverse-engineering]] | pairs with course on | [[uap-course-agent-team]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:390` | studies-uap |
 | [[uap-reverse-engineering]] | has track | [[vadim-chernobrov]] | `sources/research-hub/studies/uap-reverse-engineering/README.md:96` | studies-uap |
+| [[uap-reverse-engineering]] | grades ECP session as L0 author model | ECP | `sources/courses-hub/courses/uap-reverse-engineering/knowledge/research/archive-taxonomy-synthesis.md:26` | courses-science |
+| [[uap-reverse-engineering]] | plans module on | ECP | `sources/courses-hub/courses/uap-reverse-engineering/modules/README.md:37` | courses-science |
+| [[uap-reverse-engineering]] | is course on platform | [[arcanum12th-education]] | `sources/courses-hub/courses/uap-reverse-engineering/README.md:19-21` | courses-science |
+| [[uap-reverse-engineering]] | is top of ladder for | [[arcanum12th-education]] | `sources/courses-hub/courses/uap-reverse-engineering/AGENTS.md:14` | courses-science |
+| [[uap-reverse-engineering]] | explicitly disclaims | extraterrestrial origin | `sources/courses-hub/courses/uap-reverse-engineering/README.md:147` | courses-science |
+| [[uap-reverse-engineering]] | course derives lesson from study archive | [[uap-reverse-engineering]] | `sources/courses-hub/courses/uap-reverse-engineering/knowledge/research/archive-taxonomy-synthesis.md:7` | courses-science |
 | [[uap-reverse-engineering]] | has study repo | [[uap-reverse-engineering]] | `sources/research-hub/.gitmodules:12` | research-hub |
 | [[uap-reverse-engineering]] | framed in decks as | archival/research methodology | `sources/knowledge/presentations/notes/generation-summary-2026-06-29.md:77` | ecosystem-web |
 | [[uap-reverse-engineering]] | to be presented as | cautious research and archival methodology | `sources/knowledge/presentations/plans/presentation-roadmap.md:113` | ecosystem-web |
@@ -981,13 +1010,62 @@ updated: 2026-11-19
 | Research Institute of Sleep and Dreams (Moscow) | did joint lucid-dream induction research with | [[denis-banchenko]] | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:27` | research-hub |
 | SASU Point Rouge | collaborator of | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:269` | studies-hyperbolic-applied |
 | SEPHIROT/DAAT program (DAAT-1) | co-located on Tree with | [[daat-crystal]] | `sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23` | studies-hyperbolic-applied |
+| ai-agents course | is course on platform | [[arcanum12th-education]] | `sources/courses-hub/courses/ai-agents/README.md:12` | courses-science |
+| ai-agents course | uses ASRP media only as framing | [[asrp-media]] | `sources/courses-hub/courses/ai-agents/knowledge/deep-research/school-context.md:87` | courses-science |
+| ai-agents course | created for ASRP by | [[denis-banchenko]] | `sources/courses-hub/courses/ai-agents/.asrp/project.yaml:2` | courses-science |
+| artifacts-course | published on | [[arcanum12th-education]] | `sources/courses-hub/courses/artifacts/course.yaml:7` | courses-school |
+| artifacts-course | has direct school fragments | [[arcanum12th-education]] | `sources/courses-hub/courses/artifacts/knowledge/deep-research/school-context.md:34` | courses-school |
+| artifacts-course | treats as hypothesis only | [[hyperbolic-daat-crystal]] | `sources/courses-hub/courses/artifacts/knowledge/deep-research/school-context.md:38` | courses-school |
+| artifacts-course | uses only for boundary-setting | [[uap-reverse-engineering]] | `sources/courses-hub/courses/artifacts/knowledge/deep-research/school-context.md:28` | courses-school |
 | asrp.research-hub | canonical registry and submodule host for | [[hyperbolic-field-platform]] | `sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17` | studies-hyperbolic-core |
+| body-building-course | wording taken from site of | [[arcanum12th-education]] | `sources/courses-hub/courses/body-building/knowledge/source-materials/README.md:7` | courses-school |
+| body-building-course | uses media interview | [[asrp-media]] | `sources/courses-hub/courses/body-building/knowledge/deep-research/sources.yaml:189` | courses-school |
+| breathing-practices-course | published on | [[arcanum12th-education]] | `sources/courses-hub/courses/breathing-practices/course.yaml:7` | courses-school |
+| breathing-practices-course | adjacent topic to | [[inspira-x]] | `sources/courses-hub/courses/breathing-practices/modules/04-hrv-biofeedback/lessons/01-hrv-basics-and-resonance-breathing/content.md:19` | courses-school |
 | building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization | feeds as signal source | [[gfs]] | `sources/knowledge/arcanum12th-documents/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:1` | arcanum-docs-1 |
+| communication-protocols | is course published via | [[arcanum12th-education]] | `sources/courses-hub/courses/communication-protocols/README.md:60` | courses-engineering |
+| communication-protocols | uses orchestrator | [[asrp-tech]] | `sources/courses-hub/courses/communication-protocols/.asrp/project.yaml:25` | courses-engineering |
 | crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif | says unsupported claim of | [[hyperbolic-field-theory]] | `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:105` | arcanum-docs-1 |
+| embedded-systems | is course on platform | [[arcanum12th-education]] | `sources/courses-hub/courses/embedded-systems/README.md:119` | courses-engineering |
+| embedded-systems | aimed at publication on | [[arcanum12th-education]] | `sources/courses-hub/courses/embedded-systems/docs/reviews/2026-09-07-verification.md:38` | courses-engineering |
+| embedded-systems | uses UAP framing from | [[uap-reverse-engineering]] | `sources/courses-hub/courses/embedded-systems/knowledge/research/INTEGRATION-PLAN.md:128` | courses-engineering |
+| extrasensory-course | title claims dependence on | [[body-food-system]] | `sources/courses-hub/courses/extrasensory/course.yaml:9` | courses-school |
+| extrasensory-course | strongest tie to | [[body-food-system]] | `sources/courses-hub/courses/extrasensory/knowledge/COURSE_STRUCTURE.md:130` | courses-school |
+| extrasensory-course | does not feature | [[hyperbolic-field-theory]] | `sources/courses-hub/courses/extrasensory/knowledge/COURSE_STRUCTURE.md:134` | courses-school |
+| extrasensory-course | flags as hypothetical | [[hyperbolic-field-theory]] | `sources/courses-hub/courses/extrasensory/knowledge/documents/materials-analysis/crystals-energy-centers/analysis.md:13` | courses-school |
+| extrasensory-course | contains claim attributed to | [[ivan-savelev]] | `sources/courses-hub/courses/extrasensory/docs/reviews/2026-09-07-verification.md:25` | courses-school |
+| finsler-geometry course | is course on platform | [[arcanum12th-education]] | `sources/courses-hub/courses/finsler-geometry/README.md:11-14` | courses-science |
+| finsler-geometry course | restricts physics claims | [[hyperbolic-field-theory]] | `sources/courses-hub/courses/finsler-geometry/README.md:58` | courses-science |
+| finsler-geometry course | forbids implying unsupported physics/consciousness via Finsler | [[hyperbolic-field-theory]] | `sources/courses-hub/courses/finsler-geometry/knowledge/safety/finsler-geometry-safety.md:3-6` | courses-science |
 | how-i-found-my-way-home-or-events-that-change-us-forever-part-five | compares sighting to craft of | [[bob-lazar]] | `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3` | arcanum-docs-1 |
 | how-i-found-my-way-home-or-events-that-change-us-forever-part-seven | retells interview of | [[bob-lazar]] | `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11` | arcanum-docs-1 |
 | how-i-found-my-way-home-or-events-that-change-us-forever-part-six | narrates claims of | [[bob-lazar]] | `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3` | arcanum-docs-1 |
+| lucid-dreams-course | published on | [[arcanum12th-education]] | `sources/courses-hub/courses/lucid-dreams/course.yaml:7` | courses-school |
+| lucid-dreams-course | platform backup commit of | [[arcanum12th-education]] | `sources/courses-hub/courses/lucid-dreams/knowledge/platform-snapshot/README.md:7` | courses-school |
+| lucid-dreams-course | uses as context | [[asrp-media]] | `sources/courses-hub/courses/lucid-dreams/knowledge/source-materials/asrp-media.md:11` | courses-school |
+| lucid-dreams-course | treats with caution | [[banchenko-algorithm]] | `sources/courses-hub/courses/lucid-dreams/knowledge/source-materials/asrp-media.md:31` | courses-school |
+| lucid-dreams-course | omits platform module | [[banchenko-algorithm]] | `sources/courses-hub/courses/lucid-dreams/docs/reviews/2026-09-07-external-review.md:222` | courses-school |
+| lucid-dreams-course | platform has module | [[banchenko-algorithm]] | `sources/courses-hub/courses/lucid-dreams/docs/reviews/2026-09-07-external-review.md:105` | courses-school |
+| lucid-dreams-course | title claims dependence on | [[body-food-system]] | `sources/courses-hub/courses/lucid-dreams/course.yaml:5` | courses-school |
+| lucid-dreams-course | promises but does not teach | [[body-food-system]] | `sources/courses-hub/courses/lucid-dreams/docs/reviews/2026-09-07-external-review.md:97` | courses-school |
+| lucid-dreams-course | transcript intro with | [[ihna-ras]] | `sources/courses-hub/courses/lucid-dreams/knowledge/transcripts/README.md:10` | courses-school |
+| microelectronics | is course published via | [[arcanum12th-education]] | `sources/courses-hub/courses/microelectronics/README.md:60` | courses-engineering |
+| microelectronics | uses media context from | [[asrp-media]] | `sources/courses-hub/courses/microelectronics/knowledge/source-materials/README.md:17` | courses-engineering |
+| microelectronics | uses orchestrator | [[asrp-tech]] | `sources/courses-hub/courses/microelectronics/.asrp/project.yaml:25` | courses-engineering |
+| microelectronics | references media doc on | [[jinr-dubna]] | `sources/courses-hub/courses/microelectronics/knowledge/source-materials/README.md:21` | courses-engineering |
 | press item 2024-01-18 | reports results of | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:92` | studies-gfs-gms-dreams |
+| robotics | is course published via | [[arcanum12th-education]] | `sources/courses-hub/courses/robotics/README.md:60` | courses-engineering |
+| robotics | uses orchestrator | [[asrp-tech]] | `sources/courses-hub/courses/robotics/.asrp/project.yaml:25` | courses-engineering |
+| rtos-embedded-os | is course published via | [[arcanum12th-education]] | `sources/courses-hub/courses/rtos-embedded-os/README.md:60` | courses-engineering |
+| rtos-embedded-os | uses orchestrator | [[asrp-tech]] | `sources/courses-hub/courses/rtos-embedded-os/.asrp/project.yaml:25` | courses-engineering |
+| security-ssh-debugging | is course published via | [[arcanum12th-education]] | `sources/courses-hub/courses/security-ssh-debugging/README.md:60` | courses-engineering |
+| security-ssh-debugging | uses orchestrator | [[asrp-tech]] | `sources/courses-hub/courses/security-ssh-debugging/.asrp/project.yaml:25` | courses-engineering |
+| tarot-course | published on | [[arcanum12th-education]] | `sources/courses-hub/courses/tarot/course.yaml:7` | courses-school |
+| tarot-course | uses school documents of | [[arcanum12th-education]] | `sources/courses-hub/courses/tarot/knowledge/deep-research/school-context.md:60` | courses-school |
+| tarot-course | uses interview with | [[denis-banchenko]] | `sources/courses-hub/courses/tarot/knowledge/deep-research/school-context.md:82` | courses-school |
+| tarot-course | platform thread titled like registered work | [[uspto-copyright-office]] | `sources/courses-hub/courses/tarot/knowledge/deep-research/school-context.md:50` | courses-school |
+| time-as-medicine | central mechanism is | [[hyperbolic-field-theory]] | `sources/courses-hub/courses/extrasensory/knowledge/documents/materials-analysis/time-as-medicine/analysis.md:39` | courses-school |
+| time-as-medicine | speculative roots include | [[vadim-chernobrov]] | `sources/courses-hub/courses/extrasensory/knowledge/documents/materials-analysis/time-as-medicine/analysis.md:62` | courses-school |
 
 ## Кандидаты в новые сущности (очередь обучения)
 
@@ -1034,6 +1112,7 @@ updated: 2026-11-19
 | asrp.research-hub | project | Canonical study registry and submodule host named by the platform repo. | `sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17` | 8 | studies-hyperbolic-core |
 | Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (DOI 10.66082/asrp-2026-003) | publication | Third journal article, unknown to memory; the only published write-up of the hyperbolic plasma/yeast/plant studies, with stated limitations. | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2` | 8 | studies-inspira-drift-journal |
 | Certified Expert Evaluator programme | project | Specified (not implemented) certification of expert evaluators C0-C4 with held-out validation | `sources/research-hub/studies/axionetic-art/docs/product/CERTIFIED_EXPERT_EVALUATOR.md:7` | 8 | studies-axionetic-art |
+| extrasensory-course | project | Largest course repo (40 lessons, 9 modules, RU/EN); ties to Body Food System and Banchenko lectures | `sources/courses-hub/courses/extrasensory/README.md:32` | 8 | courses-school |
 | Blokhin's Dreaming Cell Concept (Dream Honeycombs / Cubbit Theory) | theory-anchor | 7-member (6+1) 'hive' model of collective dreaming used as theoretical frame in 2024 papers. | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16` | 8 | research-hub |
 | Ilya Blokhin | person·external | Co-author of two papers; Founder & CEO, Center for Neurotechnology of Sleep and Wakefulness; author of the dreaming-cell concept. | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | 8 | research-hub |
 | Grivtsova stress diagnosis and correction method (EEG-to-audio alpha neurotraining) | theory-anchor | Distinct method positioned as subsystem of the Banchenko Algorithm and entry step to GFS participation. | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | 8 | research-hub |
@@ -1048,6 +1127,7 @@ updated: 2026-11-19
 | Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications (DOI 10.66082/asrp-2026-002) | publication | Published journal article with Crossref DOI, 7 authors; memory registry lists it without an entity page. | `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2` | 6 | studies-inspira-drift-journal |
 | OSF m9h6g (DAAT Crystal Study v1.3 preregistration) | publication | registration ID to key in identifiers registry | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:813` | 6 | studies-daat-crystal |
 | UAP origin taxonomy (Banchenko) | theory-anchor | Interstellar/parallel-reality/temporal classification placing ECP artifact in temporal | `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:3` | 6 | studies-uap |
+| lucid-dreams-course | project | Arcanum12th course repo (7 local lessons, 53 platform lessons) not in entities; evidence for the course-product layer | `sources/courses-hub/courses/lucid-dreams/course.yaml:3` | 6 | courses-school |
 | Banchenko-Technology Set | theory-anchor | Umbrella term bundling Algorithm, Mnemonic Synchronization, Grivtsova audio method and state transfer; matches patent entity banchenko-technology-patent. | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | 6 | research-hub |
 | Mental Object | theory-anchor | Defined term: form- and content-stable creation of consciousness that can be induced into others' dreams and tokenized. | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p10` | 6 | research-hub |
 | Stress Relief Center "Strategy" | institution | Grivtsova's centre; source of the 25-patient sample and her affiliation in three papers. | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6` | 6 | research-hub |
@@ -1058,6 +1138,7 @@ updated: 2026-11-19
 | Rebis | institution | Neurointerface company credited on ASRP collaborations page as partner for ASRP.art and Global Mental System; thematic only. | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:250` | 5 | studies-gfs-gms-dreams |
 | Devpost submission (Polkadot Cloud hackathon, 2025-10-19) | event | The page cited as proof of a Theta EuroCon win shows no award and a different hackathon tag. | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:81` | 5 | studies-gfs-gms-dreams |
 | Gershtein archive (Track 10) | publication | ~62 interview corpus; plasma-phenomena theme | `sources/research-hub/studies/uap-reverse-engineering/README.md:361` | 5 | studies-uap |
+| Arcanum course repo skeleton (CourseKit) | tooling-class | 5 малых курсов + ещё курсы делят идентичный скелет .asrp/knowledge/modules; стоит одной записью | `sources/courses-hub/courses/robotics/README.md:5` | 5 | courses-engineering |
 | Dream Diary (multilingual web application) / Event Diary | project | Data-collection product feeding the forecasting pipeline; described as developed and implemented. | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4` | 5 | research-hub |
 | QTDSA — Quantum-Grade Time Deviation Sensor Array | project | Public study repo in the registry with no entity slug. | `sources/research-hub/README.md:151` | 5 | research-hub |
 | Hermes interface (Rebis) | institution | Neurointerface named as collaborator in the GMS paper and profiled in the BCI review. | `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p71` | 5 | research-hub |
@@ -1080,6 +1161,9 @@ updated: 2026-11-19
 | ASRP Science-LLM | tooling-class | In-house FastAPI+PyTorch analysis platform used for the first plasma report. | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:162` | 3 | studies-hyperbolic-core |
 | OSF preregistration osf.io/gwa9e (Chrono-Regulatory and Biochronal Therapeutics framework) | publication | Framework preregistration (2026-01-25, DOI 10.17605/OSF.IO/GWA9E) cited as covering the blood-plasma line. | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153` | 3 | studies-inspira-drift-journal |
 | DAAT-1 specimen set ASRP-CRYSTAL-DAAT-SPF-HF-202602 (VORTEX, MOSEDEUS, MOZO, ZEURTEX) | project | four catalogued reference crystals, no sham twins | `sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:39` | 3 | studies-daat-crystal |
+| uap-reverse-engineering-course | project | Separate course repo (6 modules/14 lessons draft) vs the study; no entity distinguishes course from study | `sources/courses-hub/courses/uap-reverse-engineering/course.yaml:4` | 3 | courses-science |
+| ASRP_Agent_Hierarchy | tooling-class | Central agent control plane referenced by every course repo bootstrap | `sources/courses-hub/courses/ai-agents/.asrp/project.yaml:9-11` | 3 | courses-science |
+| tarot-course | project | Tarot research course; platform thread title resembles registered work TXu002122428 | `sources/courses-hub/courses/tarot/knowledge/deep-research/school-context.md:50` | 3 | courses-school |
 | Reincarnation as an Object of Interdisciplinary Research (10.66082/asrp-2026-002) | publication | Second ASRP Science DOI-bearing article; registry row 9 has no publication entity. | `sources/research-hub/README.md:188` | 3 | research-hub |
 | KZ Media License KZ20VPY00087939 (21.02.2024) | accreditation | Media licence in asrp.media footer; external ID suitable as registry key. | `sources/website-content/media/pages/footer-nav/content.en.md:42` | 3 | ecosystem-web |
 | Kosmopoisk | institution | Research group (with Chernobrov) whose archive is cross-referenced in the UAP study. | `sources/ecosystem-map/README.md:518` | 3 | ecosystem-web |
@@ -1098,6 +1182,8 @@ updated: 2026-11-19
 | Alexandr Ovseannicov | person·external | Co-author of the Inspira-X article; may be the existing entity alexander-ovsyannikov under another transliteration — identity not established. | `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3` | 2 | studies-inspira-drift-journal |
 | Combined report DOI 10.66082/asrp-2026-003 (hyperbolic field in plasma, yeast, plants) | publication | external DOI cited as basis for prior data; verify in registry | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:640` | 2 | studies-daat-crystal |
 | Cyprus research institute (collaboration pending) | institution | named partner, details pending, relevant to ethics approval | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:776` | 2 | studies-daat-crystal |
+| Yulia Khimyak | person·external | Psychologist, interview partner in 'Castes' I-XI lectures that feed the extrasensory course | `sources/courses-hub/courses/extrasensory/knowledge/COURSE_STRUCTURE.md:29` | 2 | courses-school |
+| Vladislava Semiletova | person·external | Named co-author of the practical axis of the extrasensory course | `sources/courses-hub/courses/extrasensory/knowledge/COURSE_STRUCTURE.md:47` | 2 | courses-school |
 | Research Institute of Sleep and Dreams (Moscow) | institution | Named partner of Banchenko in partly NFT-funded lucid-dream induction research. | `sources/research-hub/reports/banchenko-market-nft-funding/README.md:28` | 2 | research-hub |
 | Neiry (incl. Neiry/Waverox) | institution | EEG/neurointerface maker listed as partner; tech integrated into Arcanum12th courses. | `sources/website-content/tech/pages/collaborations/content.en.md:15` | 2 | ecosystem-web |
 | Rebis (incl. NeuroSputnik cluster) | institution | Non-invasive neurointerface partner on ASRP.art and GMS. | `sources/website-content/tech/pages/collaborations/content.en.md:25` | 2 | ecosystem-web |
@@ -1109,6 +1195,10 @@ updated: 2026-11-19
 | Ovsyannikova-Banchenko hypothesis (crystals/biological systems) | publication | Two-part 2026-01 hypothesis article, no existing pub slug | `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:3` | 2 | arcanum-docs-2 |
 | SASU Point Rouge France | institution | Affiliation of the external plasma specialist. | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298` | 1 | studies-hyperbolic-core |
 | SASU Point Rouge (France) | institution | Named collaborator of the agricultural study. | `sources/research-hub/studies/hyperbolic-agricultural/README.md:269` | 1 | studies-hyperbolic-applied |
+| finsler-geometry-course | project | Arcanum12th course c41fafce-..., draft, 10 lessons; no entity | `sources/courses-hub/courses/finsler-geometry/course.yaml:2` | 1 | courses-science |
+| ai-agents-course | project | Arcanum12th course 8ca42d7c-..., draft; used as scaffold template for 7 courses | `sources/courses-hub/courses/ai-agents/course.yaml:2` | 1 | courses-science |
+| Time as Medicine (ASRP biomedicine hypothesis) | theory-anchor | School document claiming locally modulated time rhythm as active therapeutic factor; hyperbolic fields as mechanism | `sources/courses-hub/courses/extrasensory/knowledge/documents/materials-analysis/time-as-medicine/analysis.md:17` | 1 | courses-school |
+| DRAKON visual language module | theory-anchor | 10-уроковый модуль в embedded-systems, не связан с продуктами ASRP | `sources/courses-hub/courses/embedded-systems/README.md:97` | 1 | courses-engineering |
 | Banchenko Business Model (NFT-funding) — OSF osf.io/3k7tn | publication | Registry row 10 (2024-06) with OSF id only; no entity and no report folder. | `sources/research-hub/README.md:189` | 1 | research-hub |
 | Woolf University | institution | Listed blockchain-accredited education partner. | `sources/website-content/tech/pages/collaborations/content.en.md:30` | 1 | ecosystem-web |
 | OSNOVA GmbH | institution | German digital-platform firm listed as partner on analytical modules. | `sources/website-content/tech/pages/collaborations/content.en.md:33` | 1 | ecosystem-web |
@@ -1205,6 +1295,19 @@ updated: 2026-11-19
 - (studies-uap) AI report 0.98 (cropped) vs 0.8912 (full photo, indistinguishable from echinoid fossils) while reference calls material 'biometal'; discrepancy not discussed.
 - (studies-uap) memory says Lazar fails 5/5 OSINT criteria; repo shows S-4 and gravity narratives fail criteria 1-3 while Element 115 passes as standard physics; no '5/5' wording found.
 - (studies-uap) Chernobrov period/counts inconsistent: 1988-2017 vs 1982-2017 vs Kosmopoisk 1980/1988; ~22 vs 21(19 distinct) transcripts.
+- (courses-science) Memory entity uap-course-agent-team gives 52, 14-agent, and 'Состав (24)' simultaneously; repo: 52 current, 14 initial, 24 stale heading; .opencode/agent file count not verifiable in sparse clone.
+- (courses-science) modules/README.md:27-38 lists 8-module OCW map with phantom module 07 ECP; only 6 modules exist.
+- (courses-science) Three different UAP course titles in course.yaml:5, SYLLABUS.md:4-6, .asrp/context.md:9.
+- (courses-science) hyperbolic-field-theory entity ties H-field to Finsler geometry; the Finsler course contains no such claim, so the tie lives only in memory/ASRP publications.
+- (courses-science) education.md:74 says 14-agent team; registry says 52.
+- (courses-school) Memory education.md: Tarot 25 lessons, Lucid 33, Bodybuilding for Women; repos show 10, 7 (53 on platform), 10 and no 'women' anywhere. Metrics come from the site crawl, not the repos.
+- (courses-school) Memory education.md:59 attaches TXu002122428 to a 'TARO' reference repo that is not in courses-hub; the tarot course repo never mentions the registration, only the platform thread title resembles it.
+- (courses-school) Memory places Extrasensory as psychophysiological; the repo's own reviews describe an esoteric author model with author_model/contested/mainstream labels.
+- (courses-school) Extrasensory is internally inconsistent: 15 vs 16 source videos, COURSE_STRUCTURE says 21 lessons/7 modules while README says 40/9.
+- (courses-engineering) education.md:57 держит все шесть в «0/0» без объёма; в репо — 10 или 52 написанных урока.
+- (courses-engineering) Название автора: «Bachenko» в project.yaml vs «Banchenko» в памяти.
+- (courses-engineering) embedded-systems: syllabus 24 лабы vs calendar 15 vs labs/README 28; лабораторных заданий нет.
+- (courses-engineering) microelectronics: course.yaml обещает CMOS/timing, уроков по ним нет.
 - (research-hub) README caveat says rows 1 and 8 are ASRP-imprint and rows 3, 4, 6 are conceptual; the table shows imprint rows 1 and 9 and conceptual rows 3, 5, 7. Row numbers in the caveat are stale.
 - (research-hub) CLAUDE.md still calls journal/documents and researchgate/ unimplemented and cites flat reports/<name>.pdf paths; README/metadata say Stream 3 was connected 2026-07-19 and reports are nested folders.
 - (research-hub) Lucid-dreaming paper: 18 volunteers, '11 people dropped out', then 'of the remaining 11 participants, 7 completed'. Arithmetic is inconsistent; dropouts are relabelled as the control group.

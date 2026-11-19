@@ -55,3 +55,11 @@ _Ручная entity-страница (не из граф-seed): создана 
 - `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml` (публикации и исследования) ×1
 - `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×1
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- ["This is augmented reality." Ilya Sergeyevich Blokhin talks about the incredible possibil…](../../sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/) — media, интервью
+<!-- materials:end -->

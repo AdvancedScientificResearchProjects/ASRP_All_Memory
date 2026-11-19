@@ -1,0 +1,845 @@
+{
+ "corpus": "arcanum12th-documents",
+ "articles": [
+  {
+   "slug": "adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate",
+   "title": "Adrenochrome, or how to become a superhuman—fragment of the course \"The Art of Dreaming—The First Gate\"",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 44,
+   "summary": "Lecture fragment of the \"Art of Dreaming — First Gate\" course on the pineal gland, the blood-brain barrier and endogenous adrenochrome as a consciousness-training topic.",
+   "series": null,
+   "translation_of": "",
+   "theme": "art-of-dreaming-course",
+   "internal_refs": [
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "The power of attraction or the 6th systemic channel \"Genius of the planet Earth\" and the layout in the \"Tarot System\" reflecting its work",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "fragment-of",
+     "quote": "This mode of consciousness operation was detailed in one of the lectures of this course.",
+     "quote_file": "content.en.md",
+     "note": "Title and text mark it as a lecture of the Art of Dreaming course"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "posted on the resource **medium**, authored by **Lord** **Denis Banchenko**",
+     "quote_file": "content.en.md",
+     "note": "Author byline of the lecture and the cited article"
+    }
+   ]
+  },
+  {
+   "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+   "title": "Artifacts | Amulets—manufacturing and usage technologies—course fragment",
+   "langs": [
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 29,
+   "summary": "First lecture of the \"Artifacts\" course: defines artifacts and amulets as \"high-tech devices\", the noosphere and Gaia background, and gives the course schedule and price.",
+   "series": null,
+   "translation_of": "",
+   "theme": "artifacts-course",
+   "internal_refs": [
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "Сила притяжения или 6—й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped",
+     "quote": "**“Мумия совратительница, или не было бы счатья, да не счастье помогло”**—статья в социальной сети **facebook**",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "market-of-magical-forms-objects-and-technologies",
+     "quote": "**Закрытый рынок “Артефактов”—Фрагмент курса “Артефакты”**—статья **Lord Denis Banchenko**",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "philosophy-and-the-secret-meaning-donation",
+     "quote": "Поддержите Автора в виде donation, о философии и смысле donation, Вы можете прочитать по этой ссылке.",
+     "quote_file": "content.ru.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "artifacts",
+     "rel": "fragment-of",
+     "quote": "Итак, начинаем нашу первую лекцию ***по созданию и использованию “Артефактов”***.",
+     "quote_file": "content.ru.md",
+     "note": "First lecture of the Artifacts course; also advertises schedule and price"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "*© Фото автора данной статьи Лорд Банченко Дениса Юрьевича .*",
+     "quote_file": "content.ru.md",
+     "note": "Author byline"
+    }
+   ]
+  },
+  {
+   "slug": "biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids",
+   "title": "Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 65,
+   "summary": "Review-style article on the limits of invasive neurointerfaces (Utah array, Neuropixels, Neuralink) and the prospect of autologous organoid / biohybrid interfaces.",
+   "series": null,
+   "translation_of": "",
+   "theme": "",
+   "internal_refs": [],
+   "links": []
+  },
+  {
+   "slug": "bits-and-bytes-demystified-understanding-how-digital-information-forms",
+   "title": "Bits and Bytes Demystified: Understanding How Digital Information Forms",
+   "langs": [
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 53,
+   "summary": "Beginner lesson on bits, bytes, binary number representation and text encodings (ASCII, UTF-8), written from a video lesson.",
+   "series": null,
+   "translation_of": "",
+   "theme": "electronics-basics",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "embedded-systems",
+     "rel": "fragment-of",
+     "quote": "Информация основана на видеоматериале \"bytes-0-1.mp4\" [1].",
+     "quote_file": "content.ru.md",
+     "note": "Lesson summarising a course video; metadata course_id 17e056bb = embedded-systems-programming"
+    }
+   ]
+  },
+  {
+   "slug": "building-a-resume-matcher-with-trpc-nlp-and-vertex-ai",
+   "title": "Building a Resume Matcher with tRPC, NLP, and Vertex AI",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 62,
+   "summary": "Developer walkthrough of a TypeScript resume-vs-job matcher built with tRPC, PDF parsing and Vertex AI (Gemini 1.5 Flash).",
+   "series": null,
+   "translation_of": "",
+   "theme": "nlp-llm-pipelines",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "ai-agents",
+     "rel": "fragment-of",
+     "quote": "For the core matching logic, I decided to call out to Google’s Vertex AI with the new Gemini 1.5 Flash model.",
+     "quote_file": "content.en.md",
+     "note": "metadata course_id 8ca42d7c = ai-agents; dossier lists Vertex AI among school topics"
+    }
+   ]
+  },
+  {
+   "slug": "building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization",
+   "title": "Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 64,
+   "summary": "Walkthrough of a Python pipeline (TF-IDF, VADER, FastAPI, charts) that turns App Store reviews into sentiment and topic insights, framed as a social-signal experiment for GFS.",
+   "series": null,
+   "translation_of": "",
+   "theme": "nlp-llm-pipelines",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "study",
+     "target": "global-forecasting-system",
+     "rel": "reports",
+     "quote": "As part of my broader **Global Forecasting System (GFS)** research, I became interested in how user feedback can reflect social dynamics",
+     "quote_file": "content.en.md",
+     "note": "Self-described side experiment within the GFS research"
+    }
+   ]
+  },
+  {
+   "slug": "communication-protocols-the-language-of-electronic-devices",
+   "title": "Communication Protocols: The Language of Electronic Devices",
+   "langs": [
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 54,
+   "summary": "Introductory lesson on communication protocols as the \"language\" of electronic devices, with a focus on serial protocols and where they are used.",
+   "series": null,
+   "translation_of": "",
+   "theme": "electronics-basics",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "communication-protocols",
+     "rel": "fragment-of",
+     "quote": "протоколы связи — это такие языки, на которых общаются электронные устройства",
+     "quote_file": "content.ru.md",
+     "note": "metadata course_id c16f6ce7 = communication-protocols course id"
+    }
+   ]
+  },
+  {
+   "slug": "consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm",
+   "title": "“Consciousness access to the subconscious and direct control of the body”—“Autonomous nervous system”— course fragment—“The Art of Dreaming”—“The First Gate”",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 42,
+   "summary": "Course fragment arguing, via the PNAS Wim Hof study, that the autonomic nervous and immune systems can be voluntarily influenced; ends with the course schedule and price.",
+   "series": null,
+   "translation_of": "",
+   "theme": "art-of-dreaming-course",
+   "internal_refs": [
+    {
+     "slug": "philosophy-and-the-secret-meaning-donation",
+     "quote": "Support the Author in the form of a donation, about the philosophy and meaning of donation, you can read by following this link.",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "fragment-of",
+     "quote": "The duration of the course ***\"The Art of Dreaming - the First Gates\"*** is six weeks.",
+     "quote_file": "content.en.md",
+     "note": "Fragment of the Art of Dreaming course; advertises duration and price"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "*© Photo by the author of this article - Lord Banchenko Denis Yurievich .*",
+     "quote_file": "content.en.md",
+     "note": "Author byline"
+    }
+   ]
+  },
+  {
+   "slug": "crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif",
+   "title": "Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 58,
+   "summary": "Literature review trying to ground \"chakras\", \"aura\" and crystal effects in biofield physiology, piezoelectricity and EEG studies of quartz contact.",
+   "series": null,
+   "translation_of": "",
+   "theme": "crystals-and-biological-systems",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "hyperbolic-field-theory",
+     "rel": "mentions",
+     "quote": "Претензии о роли “гравитационных” взаимодействий или о “[гиперболических полях]",
+     "quote_file": "content.ru.md",
+     "note": "Links an asrp.media article on hyperbolic fields; treats the claim as not yet reducible"
+    }
+   ]
+  },
+  {
+   "slug": "docling-in-working-with-texts-languages-and-knowledge",
+   "title": "Docling in Working with Texts, Languages, and Knowledge",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 60,
+   "summary": "Report on evaluating the Docling document-parsing platform for the ASRP.science journal submission pipeline, with examples of structured JSON export for LLM workflows.",
+   "series": null,
+   "translation_of": "",
+   "theme": "nlp-llm-pipelines",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "asrp-science",
+     "rel": "describes",
+     "quote": "aimed at creating a new-generation academic journal named [ASRP.science]",
+     "quote_file": "content.en.md",
+     "note": "Work done for the ASRP.science journal submission pipeline"
+    },
+    {
+     "level": "entity",
+     "target": "pub-forecasting-banchenko-technology",
+     "rel": "cites",
+     "quote": "Title: Forecasting Social, Geopolitical, and Economic Events Using the 'Banchenko-Technology'",
+     "quote_file": "content.en.md",
+     "note": "Paper (DOI 10.33425/2690-8077.1119) used as the parsing example"
+    },
+    {
+     "level": "course",
+     "target": "ai-agents",
+     "rel": "fragment-of",
+     "quote": "Docling can serve as an interface for interaction with AI systems, including LLMs.",
+     "quote_file": "content.en.md",
+     "note": "metadata course_id 8ca42d7c = ai-agents; dossier lists Docling among school topics"
+    }
+   ]
+  },
+  {
+   "slug": "does-magic-exist",
+   "title": "Does Magic Exist",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 36,
+   "summary": "Essay arguing that magic is as real as electricity, with examples from Castaneda and a numbered list of the author's posts, ending with a Tarot book and course offer.",
+   "series": null,
+   "translation_of": "",
+   "theme": "does-magic-exist",
+   "internal_refs": [
+    {
+     "slug": "philosophy-and-the-secret-meaning-donation",
+     "quote": "about the philosophy and meaning of donation, you can read here",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "promotes",
+     "quote": "Or if you wish, you can take the course available at the link below:",
+     "quote_file": "content.en.md",
+     "note": "Closes with a link to the Tarot course (Udemy) and the Tarot beginner book"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "(c) Photo by the author of this article Denis Yuryevich Banchenko.",
+     "quote_file": "content.en.md",
+     "note": "Author byline"
+    }
+   ]
+  },
+  {
+   "slug": "electronics-and-microelectronics",
+   "title": "Electronics and Microelectronics",
+   "langs": [
+    "ru"
+   ],
+   "kind": null,
+   "index": 52,
+   "summary": "Course text on breadboards and basic components, measurement tools, digital logic and prototyping with logic analysers.",
+   "series": null,
+   "translation_of": "",
+   "theme": "electronics-basics",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "course",
+     "target": "microelectronics",
+     "rel": "fragment-of",
+     "quote": "Макетная плата — это инструмент, который позволяет быстро и удобно собирать электронные схемы без необходимости пайки.",
+     "quote_file": "content.ru.md",
+     "note": "metadata course_id c9af9eab = microelectronics course id; matches breadboard module"
+    }
+   ]
+  },
+  {
+   "slug": "eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir",
+   "title": "Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate'",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "lesson",
+   "index": 28,
+   "summary": "Final lecture of the fourth cycle of the \"Art of Lucid Dreaming — First Gates\" course: Blue Brain multidimensional neuron cliques, the pineal gland, DMT and \"epiphysis reanimation\".",
+   "series": null,
+   "translation_of": "",
+   "theme": "art-of-dreaming-course",
+   "internal_refs": [
+    {
+     "slug": "adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate",
+     "quote": "**Adrenochrome**, or how to become a superhuman—a fragment of the course **“The Art of Lucid Dreaming—The First Gates”**",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi",
+     "quote": "Fragment of the course **“THE ART OF LUCID DREAMING—THE FIRST GATE (FIRST LECTURE OF THE FIRST CYCLE—PART ONE)** May 16, 2020—**“WHAT ARE DREAMS””**",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-one",
+     "quote": "***“How I found my way home or events that change us forever—part one”***—the first article in the series posted on the **medium** platform",
+     "quote_file": "content.en.md"
+    },
+    {
+     "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-two",
+     "quote": "—the second article in the series posted on the **medium** platform, by author **Lord Denis Banchenko**.",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "lucid-dreams",
+     "rel": "fragment-of",
+     "quote": "This article is a fragment of the course **\"ART OF LUCID DREAMING - \"FIRST GATES\" (FINAL LECTURE, FOURTH CYCLE - EPYPHYSIS REANIMATION)\"**",
+     "quote_file": "content.en.md",
+     "note": "Explicitly a lecture fragment of the Art of Lucid Dreaming course"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "the course itself is organized as an online event, through the business profile **Facebook**, by the organizer **Lord Denis Banchenko**",
+     "quote_file": "content.en.md",
+     "note": "Named as course organizer and author"
+    }
+   ]
+  },
+  {
+   "slug": "for-the-chosen-ones-or-does-magic-really-exist-part-one",
+   "title": "“For the Chosen Ones” or does “Magic” really exist — Part One",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 37,
+   "summary": "First part: what the author actually does — studying occultism, magic and Tarot \"from a scientific point of view\" — with pointers to his articles on artifacts, castes and totems and to course videos.",
+   "series": {
+    "id": "for-the-chosen-ones-or-does-magic-really-exist",
+    "title": "“For the Chosen Ones” or does “Magic” really exist",
+    "part": 1,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "does-magic-exist",
+   "internal_refs": [
+    {
+     "slug": "market-of-magical-forms-objects-and-technologies",
+     "quote": "**“Закрытый рынок “Артефактов””**—**“Фрагмент полного курса** **“Артефакты”,**",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "artifacts-amulets-manufacturing-and-usage-technologies-course-fragment",
+     "quote": "**“Артефакты | Амулеты**—**технологии создания и использования”**—**фрагмент полного курса** **“Артефакты”**",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "the-society-of-magi-a-fragment-of-the-artifacts-course",
+     "quote": "**“Социум “Магов”—фрагмент курса Артефакты”**—**фрагмент полного курса** **“Артефакты”**",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus",
+     "quote": "раскрывается в моей статье под названием [***“Я Тебя вижу” или “Древний Египет и эпифиз”***]",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "secret-spell-known-to-all-ussr-citizens-from-tv-screens",
+     "quote": "**“Заклинания, восприятие, пересекающиеся миры, порталы и Магия Жестов”**—статья автора",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-",
+     "quote": "**“Сила притяжения или 6—й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу”**",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "totem-or-magical-animal-of-power",
+     "quote": "О том что такое ***“Тотем”*** можно прочитать в одной из моих статей, ссылка на которую расположена ниже.",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "how-to-become-a-successful-person-or-what-am-i-doing-wrong",
+     "quote": "**“Как стать успешным человеком или что я делаю не так”**—статья автора",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "motivation-and-value-scale-or-the-continuation-of-the-story-with-castes",
+     "quote": "**”Мотивация и шкала ценностей или снова о Кастах”**—статья автора",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird",
+     "quote": "**“Для чего орлу бинокль если в сторону колибри он даже не смотрит”**—статья автора",
+     "quote_file": "content.ru.md"
+    },
+    {
+     "slug": "know-your-caste",
+     "quote": "**“Знай свою “Касту””**—описание услуги ввиде статьи автора",
+     "quote_file": "content.ru.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "artifacts",
+     "rel": "mentions",
+     "quote": "**“Социум “Магов”—фрагмент курса Артефакты”**—**фрагмент полного курса** **“Артефакты”**",
+     "quote_file": "content.ru.md",
+     "note": "Points readers to three fragments of the Artifacts course"
+    },
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "mentions",
+     "quote": "*Вводная лекция курса— “Таро” (Таро как наука).*",
+     "quote_file": "content.ru.md",
+     "note": "Embeds the introductory lecture of the Tarot course"
+    },
+    {
+     "level": "course",
+     "target": "extrasensory",
+     "rel": "mentions",
+     "quote": "*Часть 1-я . Основы экстрасенсорики .*",
+     "quote_file": "content.ru.md",
+     "note": "Embeds the four \"Basics of extrasensory perception\" videos, the course source lectures"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "е статьи автора **Лорда Дениса Банченко**",
+     "quote_file": "content.ru.md",
+     "note": "Author; lists his own articles"
+    }
+   ]
+  },
+  {
+   "slug": "for-the-chosen-ones-or-does-magic-really-exist-part-two",
+   "title": "“For the chosen ones” or does “Magic” really exist — part two",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 9,
+   "summary": "Second part: answers \"does magic really exist\" with the electricity analogy, a long list of dated Tarot readings, Castaneda quotes and an offer of the Tarot book and course.",
+   "series": {
+    "id": "for-the-chosen-ones-or-does-magic-really-exist",
+    "title": "“For the Chosen Ones” or does “Magic” really exist",
+    "part": 2,
+    "quote": "первый вопрос и ответ на него подробно освещён в первой части этой статьи",
+    "quote_file": "content.ru.md"
+   },
+   "translation_of": "",
+   "theme": "does-magic-exist",
+   "internal_refs": [
+    {
+     "slug": "for-the-chosen-ones-or-does-magic-really-exist-part-one",
+     "quote": "первый вопрос и ответ на него подробно освещён в первой части этой статьи",
+     "quote_file": "content.ru.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "tarot",
+     "rel": "promotes",
+     "quote": "*Лекция — ”Таро как наука” , читает Лорд Денис Банченко .*",
+     "quote_file": "content.ru.md",
+     "note": "Embeds the \"Tarot as a science\" lecture and offers the Tarot book/course"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "*Лекция — ”Таро как наука” , читает Лорд Денис Банченко .*",
+     "quote_file": "content.ru.md",
+     "note": "Author; named as lecturer of the embedded Tarot lecture"
+    }
+   ]
+  },
+  {
+   "slug": "google-adk-and-startup-technical-guide-ai-agents",
+   "title": "Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": null,
+   "index": 63,
+   "summary": "Commentary on Google Cloud's \"Startup Technical Guide: AI Agents\": ADK, AgentOps, RAG/memory, evaluation and security practices for production LLM agents.",
+   "series": null,
+   "translation_of": "",
+   "theme": "google-adk",
+   "internal_refs": [
+    {
+     "slug": "how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples",
+     "quote": "wrote a Medium article about [**Google ADK** and integrating an AI agent into a custom UI]",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "course",
+     "target": "ai-agents",
+     "rel": "fragment-of",
+     "quote": "They’re valuable for **any developer building LLM-based agents**",
+     "quote_file": "content.en.md",
+     "note": "metadata course_id 8ca42d7c = ai-agents; dossier lists Google ADK among school topics"
+    }
+   ]
+  },
+  {
+   "slug": "hard-in-learning-easy-in-space",
+   "title": "Hard in learning, easy in space",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 32,
+   "summary": "Autobiographical story of the author's move from Baikonur to military service and work at the cosmodrome, and how Castaneda's \"recapitulation\" practice carried him through.",
+   "series": null,
+   "translation_of": "",
+   "theme": "author-memoir",
+   "internal_refs": [],
+   "links": []
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-eight",
+   "title": "How I found my way home or events that change us forever—part eight",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 2,
+   "summary": "Part eight: the author's 1998 daytime sighting of a large object over Taraz, and Soviet/German disc-shaped aircraft projects (Epp) as a possible earthly explanation.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 8,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-contact-memoir",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "*© Photo by the author of this article - Lord Banchenko Denis Yurievich .*",
+     "quote_file": "content.en.md",
+     "note": "Author byline; first-person eyewitness account"
+    }
+   ]
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-five",
+   "title": "How I found my way home or events that change us forever—part five",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 17,
+   "summary": "Part five: the author's childhood close encounter with a disc-shaped object, compared with the craft Bob Lazar described at S-4.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 5,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-contact-memoir",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "bob-lazar",
+     "rel": "mentions",
+     "quote": "From December 1988 to April 1989 a young physicist named Bob Lazar worked at a government research center",
+     "quote_file": "content.en.md",
+     "note": "Compares the sighted object with Lazar's S-4 craft"
+    }
+   ]
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-four",
+   "title": "How I found my way home or events that change us forever—part four",
+   "langs": [
+    "ru"
+   ],
+   "kind": "article",
+   "index": 18,
+   "summary": "Part four: declassified UK intelligence files on UFOs from the 1950s and the Pentagon's release of US Navy UAP videos.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 4,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-contact-memoir",
+   "internal_refs": [],
+   "links": []
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-nine",
+   "title": "How I found my way home or events that change us forever—part nine",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 47,
+   "summary": "Part nine: vimanas, \"progressive aerospace transport\", Lazar's claims of archaeological origin of the discs, genetic access to alien technology and a closed market trading it.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 9,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-contact-memoir",
+   "internal_refs": [
+    {
+     "slug": "market-of-magical-forms-objects-and-technologies",
+     "quote": "they actively trade them. There is a [***closed market***]",
+     "quote_file": "content.en.md"
+    }
+   ],
+   "links": [
+    {
+     "level": "entity",
+     "target": "bob-lazar",
+     "rel": "mentions",
+     "quote": "one can notice the fact that [***Robert Scott Lazar (Bob Lazar)***]",
+     "quote_file": "content.en.md",
+     "note": "Relies on Lazar's account of the origin of the discs"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "*© Photo of the author of this article - Lord Banchenko Denis Yurievich.*",
+     "quote_file": "content.en.md",
+     "note": "Author byline"
+    }
+   ]
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-one",
+   "title": "How I found my way home or events that change us forever—part one",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 38,
+   "summary": "Part one: the 1974 Arecibo message and the 2001 Chilbolton crop pictogram read as a reply from another civilisation.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 1,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-contact-memoir",
+   "internal_refs": [],
+   "links": []
+  },
+  {
+   "slug": "how-i-found-my-way-home-or-events-that-change-us-forever-part-seven",
+   "title": "How I found my way home or events that change us forever—part seven",
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "kind": "article",
+   "index": 16,
+   "summary": "Part seven: George Knapp's interviews with Bob Lazar about S-4, element 115 and its later synthesis at JINR Dubna.",
+   "series": {
+    "id": "how-i-found-my-way-home-or-events-that-change-us-forever",
+    "title": "How I found my way home or events that change us forever",
+    "part": 7,
+    "quote": "",
+    "quote_file": ""
+   },
+   "translation_of": "",
+   "theme": "uap-contact-memoir",
+   "internal_refs": [],
+   "links": [
+    {
+     "level": "entity",
+     "target": "bob-lazar",
+     "rel": "describes",
+     "quote": "*Bob Lazar sparked an alien frenzy back in 1989 after claiming to have been part",
+     "quote_file": "content.en.md",
+     "note": "Whole part retells Lazar's S-4 / element 115 story"
+    },
+    {
+     "level": "entity",
+     "target": "jinr-dubna",
+     "rel": "mentions",
+     "quote": "The research was carried out at the [***Joint Institute for Nuclear Research***]",
+     "quote_file": "content.en.md",
+     "note": "Element 115 synthesis at JINR Dubna cited as support for Lazar"
+    },
+    {
+     "level": "entity",
+     "target": "denis-banchenko",
+     "rel": "mentions",
+     "quote": "*Podcast Lord Denis Banchenko , interview with psychologist",
+     "quote_file": "content.en.md",
+     "note": "Embeds the author's podcast on extraterrestrial civilisations"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Series 'how-i-found-my-way-home-or-events-that-change-us-forever': 11 folders in the corpus (parts one..ten plus 'part-ten-part-ii', which I would number part 11); batch school-aa holds parts 1, 4, 5, 7, 8, 9 — parts 2, 3, 6, 10, 10-II belong to other batches. No part is missing from the corpus.",
+  "Series 'for-the-chosen-ones-or-does-magic-really-exist' (2 parts, RU only) and the standalone 'does-magic-exist' (EN+RU): part two and 'does-magic-exist' share the same opening and closing text — 'does-magic-exist' looks like the earlier Facebook version / EN translation base of part two. Treat as near-duplicates, not as a translation pair.",
+  "'crystals-and-their-possible-interaction-...': content.en.md is NOT English — it holds Russian text (slightly different from content.ru.md). The EN translation is effectively missing.",
+  "Metadata course_id without any support in the text (no link emitted): 'biologically-harmonized-neurointerfaces-...' -> 17e056bb (embedded-systems-programming; topic is BCI/organoids, looks like a platform default), 'building-an-app-store-review-analysis-pipeline-...' -> 8ca42d7c (ai-agents; text is about NLP sentiment and GFS), 'crystals-and-their-possible-interaction-...' -> c5273db3 (same id as the Artifacts course fragment; text never mentions the course).",
+  "Course UUIDs aac1c47f (Art of Dreaming — First Gate; 3 fragments in this batch) and c5273db3 (Artifacts) are not recorded in maps/courses/lucid-dreams.md / artifacts.md, and 17e056bb is known only from sources/courses-hub/docs/COURSE_FORMAT_SPEC.md (slug embedded-systems-programming), not from maps/courses/embedded-systems.md — worth adding the platform ids to the dossiers.",
+  "'building-an-app-store-review-analysis-pipeline-...' calls itself part of 'my broader Global Forecasting System (GFS) research'; maps/studies/global-forecasting-system.md does not mention App Store reviews or this pipeline (repo appstore-insights).",
+  "'docling-in-working-with-texts-languages-and-knowledge' reports Docling work for the ASRP.science submission pipeline and parses the 'Banchenko-Technology' forecasting paper (DOI 10.33425/2690-8077.1119) as its example; maps/studies/asrp-science-journal.md (content-mirror dossier) does not mention Docling.",
+  "'biologically-harmonized-neurointerfaces-...' is thematically close to entity pub-bci-neural-review (ASRP BCI technical review), but the text names neither ASRP nor that report, so no link was made.",
+  "'crystals-...' is thematically close to study hyperbolic-daat-crystal (its repo has EVIDENCE_CHAKRAS / EVIDENCE_CRYSTALS_BIOLOGY docs), but the text never names DAAT; only a passing, sceptical link to an asrp.media article on hyperbolic fields is present (linked to entity hyperbolic-field-theory as 'mentions').",
+  "The 'how I found my way home' parts 5, 7, 9 cover Bob Lazar / S-4 / element 115 / JINR Dubna — the same material as lecture 08 of the uap-reverse-engineering course and Track 2 of the UAP study, but the 2021 articles do not name the course or study; linked only to entities bob-lazar and jinr-dubna.",
+  "Art of Dreaming fragments (adrenochrome, pineal 'epiphysis reanimation', voluntary control of the autonomic nervous system) are the author's school material that maps/courses/lucid-dreams.md says is quarantined as 'author model' in the rewritten repo course; the links point at the dossier as the home of the original Banchenko course.",
+  "The four developer articles (resume matcher, App Store pipeline, Google ADK guide, and the Medium link in the ADK article) point to GitHub/Medium accounts that appear to belong to entity mykhailo-kapustin, but he is not named in the text, so no person link was made.",
+  "Internal ref for-the-chosen-ones part one -> secret-spell-known-to-all-ussr-citizens-from-tv-screens is inferred from the linked title ('Заклинания, восприятие, пересекающиеся миры, порталы и Магия Жестов') and matching topic (gesture magic); titles differ, please confirm. Same for -> i-see-you-... (linked as '“Я Тебя вижу” или “Древний Египет и эпифиз”') and for 'Закрытый рынок “Артефактов”' -> market-of-magical-forms-objects-and-technologies (confirmed: that article's heading is exactly this)."
+ ]
+}

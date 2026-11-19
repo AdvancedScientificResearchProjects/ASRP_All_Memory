@@ -33,6 +33,8 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+📄 **Досье по первоисточнику:** [Досье курса — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)](../courses/lucid-dreams.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
 Связи, заявленные в документах (показано 16 из 25; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[pub-lucid-dreaming-induction]] → *has DOI* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:25`
@@ -65,6 +67,14 @@ updated: 2026-11-19
 - `sources/research-hub/metadata.yaml` (публикации и исследования) ×3
 - `sources/research-hub/reports/banchenko-lucid-dreaming-induction/images/fig-01-testing-state-of-participants/metadata.yaml` (публикации и исследования) ×3
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. H…](../../sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/) — media, цитирует
+<!-- materials:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

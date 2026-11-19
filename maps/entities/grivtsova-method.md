@@ -49,3 +49,11 @@ _Ручная entity-страница (не из граф-seed): создана 
 - `sources/research-hub/README.md` (публикации и исследования) ×1
 - `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md` (публикации и исследования) ×1
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [Stress Kills: How to Bring the Brain Back to Normal Life](../../sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/) — media, популярно излагает
+<!-- materials:end -->

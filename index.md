@@ -20,7 +20,8 @@ updated: 2026-11-19
 | Вопрос про… | Дом факта (читать) | Источник-подтверждение |
 |---|---|---|
 | Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X» | `maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md` | `sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/` |
-| Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула | `maps/studies/<slug>.md` · `maps/patents/<slug>.md` (досье по первоисточнику) | `sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/` |
+| Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула | `maps/studies/<slug>.md` · `maps/patents/<slug>.md` · `maps/courses/<slug>.md` (досье по первоисточнику) | `sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/` |
+| Статьи школы и СМИ: серии, темы, какая статья о каком курсе / исследовании / патенте | `maps/articles/README.md` → `maps/articles/school.md` · `maps/articles/media.md` (связи проверены цитатой) | `sources/knowledge/arcanum12th-documents/documents/` · `sources/knowledge/media-documents/documents/` |
 | Как связаны публикации, на чём основан продукт, какая эмпирическая база | `maps/publication-lineage.md` | `sources/research-hub/reports/<slug>/*.pdf` |
 | Как X связано с Y; где X упоминается в источниках; как X называется в текстах | `materials/relations-ledger.md` (связи A→B с path:line) · `materials/evidence-map.md` · `materials/aliases.md` | пути в самих реестрах |
 | Где лежит код/репозиторий проекта; какие репозитории есть у организации | `materials/repositories.md` (262 репо → сущность → путь в `sources/`) | `materials/repositories.json` (снимок GitHub API) |
@@ -281,10 +282,25 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 ### Раскрытия (1)
 - [[asrp-group-ubo]] — ASRP Group (UBO control) · Beneficial-ownership and joint strategic control rest with V. Ovseannicova, M. Kapustin, D. Banchenko regardless of formal jurisdictional registration
 
-## Досье по первоисточникам (`maps/studies/`, `maps/patents/`)
+## Досье по первоисточникам (`maps/studies/`, `maps/patents/`, `maps/courses/`)
 
 Что говорит сам репозиторий исследования / сама патентная заявка: дизайн, выборка, результаты «как заявлено», оговорки, расхождения с остальной памятью — всё с путями. `status: draft` — не утверждено владельцем.
 
+- [Досье курса — ИИ-агенты — от теории к живым системам](./maps/courses/ai-agents.md)
+- [Досье курса — Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование (репо artifacts, рабочее имя «Артефакты как устройства»)](./maps/courses/artifacts.md)
+- [Досье курса — Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)](./maps/courses/body-building.md)
+- [Досье курса — Дыхательные практики (репо breathing-practices)](./maps/courses/breathing-practices.md)
+- [Досье курса — Протоколы связи и телеметрия (Communication Protocols & Telemetry)](./maps/courses/communication-protocols.md)
+- [Досье курса — Программирование встроенных систем (Embedded Systems Programming)](./maps/courses/embedded-systems.md)
+- [Досье курса — Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки малоактивных областей головного мозга (репо extrasensory; EN: Neuroengineering: Metaphysical Activation of Extrasensory Perception)](./maps/courses/extrasensory.md)
+- [Досье курса — Финслерова геометрия](./maps/courses/finsler-geometry.md)
+- [Досье курса — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)](./maps/courses/lucid-dreams.md)
+- [Досье курса — Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника и микроэлектроника)](./maps/courses/microelectronics.md)
+- [Досье курса — Робототехника (системное проектирование роботов)](./maps/courses/robotics.md)
+- [Досье курса — RTOS и встраиваемые операционные системы](./maps/courses/rtos-embedded-os.md)
+- [Досье курса — Безопасность, SSH и отладка](./maps/courses/security-ssh-debugging.md)
+- [Досье курса — Курс по технологии взаимодействия и синергии в системе Таро как области исследования: семиотика, метаанализ и герменевтика в исследовании сознания через архетипы (репо tarot, рабочее имя «Таро: семиотика и герменевтика»)](./maps/courses/tarot.md)
+- [Досье курса — UAP Reverse Engineering: Engineering Course on Observation, Forensics, Propulsion Hypotheses and Technical Reconstruction / Реверс-инжиниринг UAP: инженерный курс по наблюдению, форензике, движительным гипотезам и технической реконструкции](./maps/courses/uap-reverse-engineering.md)
 - [Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО](./maps/patents/axionetic.md)
 - [Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА](./maps/patents/biophotonic.md)
 - [Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела](./maps/patents/body-food.md)
@@ -377,6 +393,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [Fable work-plan for asrp.memory (2026-07-19)](./investigations/2026-07-19-fable-workplan.md)
 - [Readiness audit — canon health, backlog status, Phase-1 sibling repos (2026-07-19)](./investigations/2026-07-19-readiness-audit.md)
 - [Ecosystem access model — grounded research (2026-08-21)](./investigations/2026-08-21-access-model-research.md)
+- [Agent navigability of asrp.memory — before/after on the golden set](./investigations/2026-11-19-agent-navigability.md)
 
 ## Источники (`sources/`, git submodules)
 
@@ -385,8 +402,8 @@ Bulk-контент и первичные документы. Папка мож�
 | путь | репозиторий | что внутри | update | SHA |
 |---|---|---|---|---|
 | `sources/commerce-hub` | `asrp.commerce-hub` | проектные документы commerce-кластера (Body Food System) | `none` | `da1a50a247` |
-| `sources/courses-hub` | `asrp.courses-hub` | 15 course-репо школы Arcanum12th (вложенные субмодули `courses/`) | `none` | `93be56c462` |
-| `sources/ecosystem-map` | `ASRP_ecosystem_marketing` | граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed | `checkout` | `9ee6438b3b` |
+| `sources/courses-hub` | `asrp.courses-hub` | 15 course-репо школы Arcanum12th (вложенные субмодули `courses/`) | `none` | `b6dc01a06a` |
+| `sources/ecosystem-map` | `ASRP_ecosystem_marketing` | граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed | `checkout` | `63d1f1c48b` |
 | `sources/knowledge/arcanum12th-documents` | `arcanum12th-documents` | статьи/документы Arcanum12th (EN/RU, по темам) | `none` | `9eb7a212e0` |
 | `sources/knowledge/av-archive` | `asrp.av-archive` | ⬜ стаб: только README-спецификация аудио/видео-архива | `none` | `19f641ac43` |
 | `sources/knowledge/books` | `asrp.books` | ⬜ стаб: только README-спецификация книг | `none` | `122fc72a34` |

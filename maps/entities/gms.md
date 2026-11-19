@@ -66,5 +66,13 @@ updated: 2026-11-19
 - `sources/knowledge/media-documents/documents/you-have-match/` (статьи ASRP.media) ×8
 <!-- evidence:end -->
 
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [You have - match!](../../sources/knowledge/media-documents/documents/you-have-match/) — media, упоминает
+<!-- materials:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

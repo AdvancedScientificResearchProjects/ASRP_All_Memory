@@ -37,7 +37,7 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 46; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 66; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[hyperbolic-saccharomyces]] → *described as lab study by* → [[arcanum12th-education]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43`
 - [[arcanum12th-education]] → *is described as feeding bio-data to* → [[gms]] — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:76`
@@ -46,15 +46,15 @@ updated: 2026-07-11
 - [[arcanum12th-education]] → *Breathing Practices course NOT related to* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:190`
 - [[arcanum12th-education]] → *hosted yeast lab study cohort for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67`
 - [[arcanum12th-education]] → *candidate training partner for* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/integrations/ARCANUM12TH_EXPERT_TRAINING.md:7`
-- [[arcanum12th-education]] → *was developed by* → [[mykhailo-kapustin]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3`
-- [[pub-dream-synchronisation]] → *was analysed with* → [[arcanum12th-education]] — `sources/research-hub/reports/banchenko-dream-synchronization/README.md:30`
-- [[pub-forecasting-banchenko-technology]] → *cites course material of* → [[arcanum12th-education]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15`
-- [[pub-gms-gfs-whitepaper]] → *reports lucid-dreaming school* → [[arcanum12th-education]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
-- [[arcanum12th-education]] → *collects raw biological data from students for analytics layer of* → [[gfs]] — `sources/ecosystem-map/README.md:102`
-- [[gms]] → *umbrella binding (certification of consciousness specialists)* → [[arcanum12th-education]] — `sources/ecosystem-map/README.md:165`
-- [[arcanum12th-education]] → *cross-promo banner sells* → [[daat-crystal]] — `sources/ecosystem-map/README.md:433`
-- [[neiry]] → *EEG/neurointerface supplier integrated into* → [[arcanum12th-education]] — `sources/website-content/tech/pages/collaborations/content.en.md:16`
-- [[strategy-medical-center]] → *partner on project* → [[arcanum12th-education]] — `sources/website-content/tech/pages/collaborations/content.en.md:22`
+- [[uap-reverse-engineering]] → *is course on platform* → [[arcanum12th-education]] — `sources/courses-hub/courses/uap-reverse-engineering/README.md:19-21`
+- [[uap-reverse-engineering]] → *is top of ladder for* → [[arcanum12th-education]] — `sources/courses-hub/courses/uap-reverse-engineering/AGENTS.md:14`
+- finsler-geometry course → *is course on platform* → [[arcanum12th-education]] — `sources/courses-hub/courses/finsler-geometry/README.md:11-14`
+- ai-agents course → *is course on platform* → [[arcanum12th-education]] — `sources/courses-hub/courses/ai-agents/README.md:12`
+- lucid-dreams-course → *published on* → [[arcanum12th-education]] — `sources/courses-hub/courses/lucid-dreams/course.yaml:7`
+- lucid-dreams-course → *platform backup commit of* → [[arcanum12th-education]] — `sources/courses-hub/courses/lucid-dreams/knowledge/platform-snapshot/README.md:7`
+- tarot-course → *published on* → [[arcanum12th-education]] — `sources/courses-hub/courses/tarot/course.yaml:7`
+- tarot-course → *uses school documents of* → [[arcanum12th-education]] — `sources/courses-hub/courses/tarot/knowledge/deep-research/school-context.md:60`
+- artifacts-course → *published on* → [[arcanum12th-education]] — `sources/courses-hub/courses/artifacts/course.yaml:7`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

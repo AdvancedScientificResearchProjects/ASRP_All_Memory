@@ -25,10 +25,11 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[uspto-copyright-office]] → *registered copyright for* → [[gfs]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:102`
 - [[uspto-copyright-office]] → *registered copyright for* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:32`
+- tarot-course → *platform thread titled like registered work* → [[uspto-copyright-office]] — `sources/courses-hub/courses/tarot/knowledge/deep-research/school-context.md:50`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
@@ -43,6 +44,14 @@ updated: 2026-07-11
 - `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
 - `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×2
 <!-- evidence:end -->
+
+<!-- materials:start -->
+## Статьи школы и СМИ об этом
+
+Связи подтверждены цитатой из статьи (`maps/articles/README.md`).
+
+- [You Have the Right](../../sources/knowledge/arcanum12th-documents/documents/you-have-the-right/) — school, упоминает
+<!-- materials:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._
