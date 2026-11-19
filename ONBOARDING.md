@@ -3,6 +3,10 @@
 **You are taking over the structuring of ASRP's "second memory":** curating the company knowledge
 base, filling the public study hubs, and growing ASRP's institutional memory.
 
+> **Answering a question about ASRP?** Do not start here — open [`index.md`](index.md): its first table routes
+> question type → fact home → source. This page is the onboarding for **curators/maintainers** of the memory.
+> Live status of investigations and backlog: [`investigations/README.md`](investigations/README.md) (the 2026-07-15 handoff below is a dated snapshot).
+
 **Start in one move:** open a Claude Code session in this repo and say:
 
 > Read `investigations/2026-07-15-handoff.md` and continue.

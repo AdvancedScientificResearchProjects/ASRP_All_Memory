@@ -4,7 +4,7 @@ title_ru: "Таксономия"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-09
+updated: 2026-11-19
 ---
 
 # _taxonomy.md — закрытый словарь типов + namespaced-теги
@@ -30,7 +30,7 @@ updated: 2026-07-09
 | `cluster` | 5 | целевой рыночный кластер (cultured-meat, big-pharma, agri…) |
 | `event` | 4 | событие (Theta Hackathon Berlin, AstanaHub pitch…) |
 | `legal-entity` | 3 | юрлицо (ASRP LLC FL, ASRP ТОО ПНИР KZ, ASRP UK) |
-| `tooling-class` | 3 | класс контент-конвейера (Vidrush, DOHOO, Pinterest-automation) |
+| `tooling-class` | 4 | класс контент-конвейера (Vidrush, DOHOO, Pinterest-automation) |
 | `accreditation` | 2 | аккредитация/доступ (DARPA BAA portal, Tesla Business Program) |
 | `legal-disclosure` | 1 | раскрытие (UBO control / ASRP Group) |
 
