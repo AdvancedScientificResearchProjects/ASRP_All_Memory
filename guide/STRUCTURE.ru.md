@@ -25,7 +25,7 @@ asrp.memory/
 ├── _taxonomy.md                  # закрытый словарь: 16 типов сущностей
 ├── log.md                        # журнал изменений только на дописывание
 ├── index.md                      # ГЕНЕРИРУЕМАЯ точка входа (frontmatter + .gitmodules); руками не править
-├── llms.txt                      # ГЕНЕРИРУЕМАЯ краткая машинная сводка
+├── llms.txt                      # ГЕНЕРИРУЕМАЯ краткая машинная сводка, руками не править
 ├── ECOSYSTEM_GRAPH_SEED.md       # seed онтологии (147 сущностей / 256 связей), исходник для maps/entities/
 ├── decisions/                    # ADR, архитектурные решения (ADR-0001..0004)
 ├── materials/                    # реестры, дом фактов (ключ — внешние ID)
@@ -46,7 +46,7 @@ asrp.memory/
 │   ├── publication-lineage.md    # что добавляет каждая статья, какой продукт питает
 │   ├── home.md                   # вторичный MOC-of-MOCs
 │   ├── clusters/                 # 6 карт кластеров (rnd/media/commerce/consciousness/science/education)
-│   ├── entities/                 # 172 entity-страниц
+│   ├── entities/                 # 172 entity-страниц (147 из seed + 1 ручная + черновики из источников)
 │   ├── studies/                  # 15 досье исследований
 │   ├── patents/                  # 7 досье патентных семейств
 │   ├── courses/                  # 15 досье курсов

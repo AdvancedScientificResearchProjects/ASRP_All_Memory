@@ -38,7 +38,7 @@ Part of Advanced Scientific Research Projects (ASRP) Ecosystem
 - **How to find a fact.** Open `index.md`: its first table routes a question type to the home of the fact and to the source that confirms it. Then cluster map, then an entity page, a registry or a dossier, then the primary document in `sources/`.
 - **What backs the facts.** Facts live in registries keyed by external IDs (DOI, patent number, registry number); dossiers are written from the primary documents; every cross-project article link is checked against a verbatim quote. Not everything is approved yet: <!--n:ent_draft-->24<!--/n--> entity pages and all <!--n:dossiers-->37<!--/n--> dossiers are `draft`, <!--n:ent_unverified-->7<!--/n--> pages are `external-unverified`.
 - **How it is kept healthy.** A report-only lint, a weekly freshness check of external IDs, and a golden-set eval on a clean agent: correct answers <!--n:eval_before-->78<!--/n-->% → <!--n:eval_after-->97<!--/n-->%, false claims <!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->% (<!--n:eval_questions-->52<!--/n--> questions, <!--n:eval_reps-->3<!--/n--> runs each).
-- **What is open.** <!--n:owner_decisions-->14<!--/n--> owner decisions (patent assignment, Kazpatent deadlines, personal-data review of files in `sources/legal/`, approval of drafts), two open governance items, the weak spots of the eval (DAAT Crystal first). See [Governance](guide/GOVERNANCE.md).
+- **What is open.** <!--n:owner_decisions-->14<!--/n--> owner decisions (patent assignment, Kazpatent deadlines, personal-data review of files in `sources/legal/`, approval of drafts), two open governance items (governance table: 2 open · 1 ruled, materials pending · 1 resolved), the weak spots of the eval (DAAT Crystal first). See [Governance](guide/GOVERNANCE.md).
 
 <!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
 ## Quick navigation
@@ -53,7 +53,7 @@ Part of Advanced Scientific Research Projects (ASRP) Ecosystem
 | <img src="guide/assets/icons/governance.svg" width="44" alt="governance icon"> | **[Governance](guide/GOVERNANCE.md)** | caveat flags and their state, open decisions of the owner |
 | <img src="guide/assets/icons/security.svg" width="44" alt="security icon"> | **[Security](guide/SECURITY.md)** | three tiers of sensitivity, what never goes into git |
 | <img src="guide/assets/icons/structure.svg" width="44" alt="structure icon"> | **[Structure](guide/STRUCTURE.md)** | the folder tree, generated files |
-| <img src="guide/assets/icons/maintenance.svg" width="44" alt="maintenance icon"> | **[Maintenance](guide/MAINTENANCE.md)** | write ritual, three processes, CI, regenerating this page |
+| <img src="guide/assets/icons/maintenance.svg" width="44" alt="maintenance icon"> | **[Maintenance](guide/MAINTENANCE.md)** | preflight/postflight write ritual, three processes, CI, regenerating this page |
 | <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[ASRP Ecosystem](guide/ECOSYSTEM.md)** | related repositories, relation to the study hubs |
 
 Full list: [guide index](guide/README.md).
@@ -222,7 +222,7 @@ asrp.memory/
 ├── _taxonomy.md                  # closed vocabulary: 16 entity types
 ├── log.md                        # append-only change journal
 ├── index.md                      # GENERATED entry point (frontmatter + .gitmodules); do not edit by hand
-├── llms.txt                      # GENERATED short machine summary
+├── llms.txt                      # GENERATED short machine summary, do not edit by hand
 ├── ECOSYSTEM_GRAPH_SEED.md       # ontology seed (147 entities / 256 edges), source for maps/entities/
 ├── decisions/                    # ADR, architectural decisions (ADR-0001..0004)
 ├── materials/                    # registries, the home of facts (keyed by external IDs)
@@ -243,7 +243,7 @@ asrp.memory/
 │   ├── publication-lineage.md    # what each paper adds, which product it feeds
 │   ├── home.md                   # secondary MOC-of-MOCs
 │   ├── clusters/                 # 6 cluster maps (rnd/media/commerce/consciousness/science/education)
-│   ├── entities/                 # 172 entity pages
+│   ├── entities/                 # 172 entity pages (147 seed-generated + 1 hand-curated + drafts from sources)
 │   ├── studies/                  # 15 study dossiers
 │   ├── patents/                  # 7 patent-family dossiers
 │   ├── courses/                  # 15 course dossiers

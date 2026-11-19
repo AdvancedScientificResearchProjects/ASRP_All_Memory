@@ -24,7 +24,7 @@
 | <img src="assets/icons/governance.svg" width="30" alt="иконка управления"> | [Управление](GOVERNANCE.ru.md) | caveat-флаги и их состояние, открытые решения владельца |
 | <img src="assets/icons/security.svg" width="30" alt="иконка безопасности"> | [Безопасность](SECURITY.ru.md) | три уровня чувствительности, что никогда не попадает в git, ограниченные источники |
 | <img src="assets/icons/structure.svg" width="30" alt="иконка структуры"> | [Структура](STRUCTURE.ru.md) | дерево папок, генерируемые и ручные файлы |
-| <img src="assets/icons/maintenance.svg" width="30" alt="иконка обслуживания"> | [Обслуживание](MAINTENANCE.ru.md) | ритуал записи, три процесса, CI, пересборка этой витрины |
+| <img src="assets/icons/maintenance.svg" width="30" alt="иконка обслуживания"> | [Обслуживание](MAINTENANCE.ru.md) | ритуал записи preflight/postflight, три процесса, CI, пересборка этой витрины |
 | <img src="assets/icons/ecosystem.svg" width="30" alt="иконка экосистемы"> | [Экосистема ASRP](ECOSYSTEM.ru.md) | связанные репозитории и связь памяти со study-хабами |
 
 ## Связанные материалы

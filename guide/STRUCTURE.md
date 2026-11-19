@@ -25,7 +25,7 @@ asrp.memory/
 ├── _taxonomy.md                  # closed vocabulary: 16 entity types
 ├── log.md                        # append-only change journal
 ├── index.md                      # GENERATED entry point (frontmatter + .gitmodules); do not edit by hand
-├── llms.txt                      # GENERATED short machine summary
+├── llms.txt                      # GENERATED short machine summary, do not edit by hand
 ├── ECOSYSTEM_GRAPH_SEED.md       # ontology seed (147 entities / 256 edges), source for maps/entities/
 ├── decisions/                    # ADR, architectural decisions (ADR-0001..0004)
 ├── materials/                    # registries, the home of facts (keyed by external IDs)
@@ -46,7 +46,7 @@ asrp.memory/
 │   ├── publication-lineage.md    # what each paper adds, which product it feeds
 │   ├── home.md                   # secondary MOC-of-MOCs
 │   ├── clusters/                 # 6 cluster maps (rnd/media/commerce/consciousness/science/education)
-│   ├── entities/                 # 172 entity pages
+│   ├── entities/                 # 172 entity pages (147 seed-generated + 1 hand-curated + drafts from sources)
 │   ├── studies/                  # 15 study dossiers
 │   ├── patents/                  # 7 patent-family dossiers
 │   ├── courses/                  # 15 course dossiers

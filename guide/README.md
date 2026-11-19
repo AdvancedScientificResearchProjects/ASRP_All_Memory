@@ -24,7 +24,7 @@ Detail pages behind the [front-page README](../README.md). Numbers on these page
 | <img src="assets/icons/governance.svg" width="30" alt="governance icon"> | [Governance](GOVERNANCE.md) | caveat flags with their state, the open decisions of the owner |
 | <img src="assets/icons/security.svg" width="30" alt="security icon"> | [Security](SECURITY.md) | three tiers of sensitivity, what never goes into git, restricted sources |
 | <img src="assets/icons/structure.svg" width="30" alt="structure icon"> | [Structure](STRUCTURE.md) | the folder tree, generated and hand-written files |
-| <img src="assets/icons/maintenance.svg" width="30" alt="maintenance icon"> | [Maintenance](MAINTENANCE.md) | the write ritual, the three processes, CI, regenerating this showcase |
+| <img src="assets/icons/maintenance.svg" width="30" alt="maintenance icon"> | [Maintenance](MAINTENANCE.md) | the preflight/postflight write ritual, the three processes, CI, regenerating this showcase |
 | <img src="assets/icons/ecosystem.svg" width="30" alt="ecosystem icon"> | [ASRP Ecosystem](ECOSYSTEM.md) | related repositories and how the memory relates to the study hubs |
 
 ## Related material
