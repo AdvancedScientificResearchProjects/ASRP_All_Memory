@@ -1,4 +1,14 @@
+---
+title: "Слой материалов — структура субмодулей (sources/)"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # Слой материалов — структура субмодулей (sources/)
+
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md).
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 

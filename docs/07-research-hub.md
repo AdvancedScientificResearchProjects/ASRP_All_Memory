@@ -1,6 +1,14 @@
+---
+title: "Research-хаб (3 потока) + реестр публикаций"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # Research-хаб (3 потока) + реестр публикаций
 
-> ⚠️ Исторический документ: таблица DOI здесь до-коррекционная (в т.ч. мёртвый `osf.io/trbq5`, журнал публикации #6). Канон: `materials/identifiers.md` § DOI публикаций.
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md). Таблица DOI здесь до-коррекционная (в т.ч. мёртвый `osf.io/trbq5`, журнал публикации #6). Канон: `materials/identifiers.md` § DOI публикаций.
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 

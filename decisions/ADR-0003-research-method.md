@@ -5,7 +5,7 @@ type: moc
 lang: ru
 status: verified
 related: ["[[ADR-0002-canonical-writable-layer]]", "[[2026-07-14-research-backlog]]", "[[2026-07-14-session-reflection-orchestrator]]", "[[2026-07-14-m1-cheap-ingest-design]]"]
-updated: 2026-07-14
+updated: 2026-11-19
 ---
 
 # ADR-0003 — Метод ресёрча: map→adversarial-verify + маршрутизация моделей
@@ -51,7 +51,7 @@ PDF-timestamp). Названия компаний-контрагентов = OK 
 ## Пайплайн (steady state)
 1. Пул → harvest (GLM offline / Sonnet web), отчёт с ID BLOCK (`TYPE|VALUE|SOURCE|STATUS|IN_CANON?`).
 2. Adversarial-verify (verifier ≠ harvester; нагрузочное — лично).
-3. investigation-снимок + строка в `investigations/README` (ingest-статус) — циркуляционный инвариант.
+3. investigation-снимок + строка в `investigations/README.md` (ingest-статус) — циркуляционный инвариант.
 4. Канон-кандидаты → **skill `ingest`** (⚠️ удалён из репо в #2, commit 78fc452; процесс остаётся — M1: finding-record → дом → canon-ready patch → аппрув владельца).
 5. Свежесть: `verify-freshness.py` (M2) репортит dead/stale → update-patch через тот же ingest.
 

@@ -1,6 +1,14 @@
+---
+title: "Навигация ИИ: слои доступа, протокол, MCP, RU-поиск"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # Навигация ИИ: слои доступа, протокол, MCP, RU-поиск
 
-> ⚠️ Исторический документ: описанные здесь `.claude/skills/memory-nav` и `kb-researcher` в репо отсутствуют; команда `git submodule update` должна содержать `--checkout`. Актуально: `CLAUDE.md`.
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md). Описанные здесь `.claude/skills/memory-nav` и `kb-researcher` в репо отсутствуют; команда `git submodule update` должна содержать `--checkout`. Актуально: `CLAUDE.md`.
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 

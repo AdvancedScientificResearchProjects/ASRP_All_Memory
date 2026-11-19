@@ -1,4 +1,14 @@
+---
+title: "Цель, идентичность ASRP, решения владельца"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # Цель, идентичность ASRP, решения владельца
+
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md).
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 

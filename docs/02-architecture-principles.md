@@ -1,4 +1,14 @@
+---
+title: "Архитектура: «мозг» ≠ «материалы», layout, git"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # Архитектура: «мозг» ≠ «материалы», layout, git
+
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md).
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 
