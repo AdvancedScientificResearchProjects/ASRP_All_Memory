@@ -34,10 +34,10 @@ updated: 2026-07-09
 - **Ingest.** Новое знание → определи `type` и `cluster` → напиши/обнови наименьший релевантный
   файл (entity-страница или реестр `materials/`) → ключуй по внешнему ID → добавь ≥1 wikilink в MOC
   (нет сирот) → допиши строку в `log.md`. PII студентов / секреты — НИКОГДА (см. `memory-policy.md`).
-  Механика (M1 write-path): skill `ingest` (`.claude/skills/ingest/SKILL.md`) — finding-record →
-  дом → canon-ready patch (аппрув владельцем); `scripts/lint.py` (f) advisory сторожит ADR-0002 «один дом».
+  Механика (M1 write-path): finding-record → дом → canon-ready patch (аппрув владельцем); skill `ingest`
+  удалён из репо в #2 — дизайн см. `investigations/2026-07-14-m1-cheap-ingest-design.md`; `scripts/lint.py` (f) advisory сторожит ADR-0002 «один дом».
   Метод харвеста (map→adversarial-verify + model-routing + PII-граница): `decisions/ADR-0003`.
-- **Query.** Вопрос → `index.md` (единая точка входа: покрывает и кластеры, и разрез «по типу» —
+- **Query.** Вопрос → `index.md` (единая точка входа: таблица «тип вопроса → дом факта → источник», кластеры и разрез «по типу» —
   юрлица/команда достижимы только отсюда, home→clusters их не содержит) → `maps/clusters/<кластер>.md`
   → `maps/entities/<slug>.md`. `maps/home.md` — вторичный обзорный MOC-of-MOCs.
   Bulk-контент → стаб + `sources/<x>` (папка может быть пуста: `git submodule status`, затем
