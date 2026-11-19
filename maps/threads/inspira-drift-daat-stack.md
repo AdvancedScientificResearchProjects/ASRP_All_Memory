@@ -5,7 +5,6 @@ type: moc
 lang: ru
 source: "materials/claims-ledger.md"
 related: ["[[inspira-x]]", "[[asrp-drift]]", "[[daat-crystal]]", "[[hyperbolic-daat-crystal]]", "[[inspira-x-patent]]", "[[biophotonic-patent]]", "[[drift-patent]]", "[[pub-inspira-x-validation]]", "[[inspira-x-crowdfunding]]", "[[crowdfunding-inspira-x]]"]
-cluster: rnd
 status: draft
 updated: 2026-11-19
 ---

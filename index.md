@@ -21,6 +21,8 @@ updated: 2026-11-19
 |---|---|---|
 | Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X» | `maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md` | `sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/` |
 | Исследование или патент в деталях: дизайн, выборка, результаты, стадия, формула | `maps/studies/<slug>.md` · `maps/patents/<slug>.md` · `maps/courses/<slug>.md` (досье по первоисточнику) | `sources/research-hub/studies/<slug>/` · `sources/legal/patents-hub/patents/kazpatent/documents/` |
+| Общая картина компании: что такое ASRP, что доказано vs заявлено, что работает сегодня, IP-статус, как говорить снаружи, риски (напр. подготовка краудфандинга) | `maps/company-overview.md` (одна страница; каждое утверждение со ссылкой на историю / нить / реестр; не канон) | `maps/stories/README.md` · `maps/threads/README.md` · `materials/identifiers.md` · `materials/claims-ledger.md` |
+| Как связаны проекты между собой: цепочка «сон → прогноз», Kapusta/QRL, гиперболическое семейство и каналы, FBHFS как хаб, «ТОО держит» vs заявители, стек Inspira-X/drift/DAAT, журнал ↔ исследования, UAP-рёбра, «соседство ≠ зависимость» | `maps/threads/README.md` → `maps/threads/<нить>.md` (сквозные нити с отметками ✅/🟡/❌; не канон) | истории `maps/stories/<slug>.md` → `materials/relations-ledger.md` · `materials/claims-ledger.md` |
 | Смысл / зачем / как говорить о проекте снаружи: зачем исследование, что доказано vs заявлено, откуда и куда ведёт цепочка (✅/🟡/❌) | `maps/stories/README.md` → `maps/stories/<slug>.md` (одна история на исследование; не канон) | досье `maps/studies/<slug>.md` → `sources/research-hub/studies/<slug>/` |
 | Статьи школы и СМИ: серии, темы, какая статья о каком курсе / исследовании / патенте | `maps/articles/README.md` → `maps/articles/school.md` · `maps/articles/media.md` (связи проверены цитатой) | `sources/knowledge/arcanum12th-documents/documents/` · `sources/knowledge/media-documents/documents/` |
 | Как связаны публикации, на чём основан продукт, какая эмпирическая база | `maps/publication-lineage.md` | `sources/research-hub/reports/<slug>/*.pdf` |
@@ -353,6 +355,20 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [История — Inspira-X: дыхательный биофидбек-прибор, пилотная статья, патентные заявки](./maps/stories/inspira-x.md)
 - [История — QTDSA: массив осцилляторов для измерения отклонения времени, стадия концепции](./maps/stories/qtdsa.md)
 - [История — хаб UAP reverse engineering: один собственный эксперимент и десять компиляционных треков](./maps/stories/uap-reverse-engineering.md)
+
+## Нити и картина компании (`maps/threads/`, `maps/company-overview.md`)
+
+Сквозной слой смысла: [maps/company-overview.md](./maps/company-overview.md) — картина компании; вход в нити — [maps/threads/README.md](./maps/threads/README.md). `status: draft` — не канон.
+
+- [Нить — заявители физлица против формулировки «ТОО держит»](./maps/threads/applicants-vs-too.md)
+- [Нить — цепочка «сон → прогноз» (метод Банченко → бот → GFS)](./maps/threads/dream-forecast-chain.md)
+- [Нить — FBHFS (KZ 2025/1095.1) как хаб гиперболической линии](./maps/threads/fbhfs-hub.md)
+- [Нить — семейство «гиперболического поля» и таксономия каналов](./maps/threads/hyperbolic-family.md)
+- [Нить — «стек» Inspira-X / Drift / DAAT: маркетинговая связка против интерфейсов](./maps/threads/inspira-drift-daat-stack.md)
+- [Нить — Kapusta.money, QRL и слой токена/биржи](./maps/threads/kapusta-qrl.md)
+- [Нить — «списки соседей» не зависимости (QTDSA и «Related Research Repositories»)](./maps/threads/sibling-lists-not-dependencies.md)
+- [Нить — UAP: рёбра только из графа (институции и связи с экосистемой)](./maps/threads/uap-graph-only-edges.md)
+- [Нить — самоопубликованный контур валидации (журнал ↔ исследования)](./maps/threads/validation-loop.md)
 
 ## Реестры (`materials/`)
 

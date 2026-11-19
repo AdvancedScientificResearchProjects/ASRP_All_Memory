@@ -5,7 +5,6 @@ type: moc
 lang: ru
 source: "sources/research-hub/journal/documents/README.md"
 related: ["[[asrp-science]]", "[[pub-inspira-x-validation]]", "[[pub-chrono-regulatory]]", "[[pub-reincarnation]]", "[[inspira-x]]", "[[hyperbolic-blood-plasma]]", "[[hyperbolic-saccharomyces]]", "[[hyperbolic-agricultural]]"]
-cluster: science
 status: draft
 updated: 2026-11-19
 ---

@@ -5,7 +5,6 @@ type: moc
 lang: ru
 source: "materials/identifiers.md"
 related: ["[[fbhfs-patent]]", "[[hyperbolic-field-platform]]", "[[daat-crystal]]", "[[hyperbolic-blood-plasma]]", "[[hyperbolic-agricultural]]", "[[hyperbolic-emitter-programs]]", "[[biophotonic-patent]]", "[[asrp-too-pnir-kazakhstan]]"]
-cluster: rnd
 status: draft
 updated: 2026-11-19
 ---
