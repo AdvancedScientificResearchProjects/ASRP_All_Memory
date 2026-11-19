@@ -125,7 +125,7 @@
 - **2025-11-12** · Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ… — Заявка drift подана 24 марта 2026 г., а не 12 ноября 2025 г. _(refuted)_ `drift-patent.cabinet-date-is-fee-payment`
 - **2025-11-12** · Kazpatent — Несколько заявок приходятся на одну неделю ноября 2025. _(proven)_ `kazpatent.nov-2025-batch`
 - **2025-12-09** · [ASRP.media — официальное СМИ](../../projects/asrp-media.md) — Последний датированный материал в зеркале — 2025-12. _(stated)_ `asrp-media.dubna-2025-12-09`
-- **2025-12-11** · Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела — Не утверждать, что заявка на Body Food подана: документов нет. _(open)_ `body-food-patent.no-filing-documented`
+- **2025-12-11** · Body Food System — персональное питание по генетике — Не утверждать, что заявка на Body Food подана: документов нет. _(open)_ `body-food-system.no-filing-documented`
 - **2025-12-11** · KZ 2025/0914.1 — Inspira-X Respiratory Analysis — Заявка Inspira-X прошла формальную экспертизу 11 декабря 2025 г. _(proven)_ `inspira-x-patent.formal-exam-positive-2025-12-11`
 - **2025-12-17** · KZ 2025/0914.1 — Inspira-X Respiratory Analysis — Inspira-X прошла формальную экспертизу в декабре 2025; начало экспертизы по существу не подтверждено. _(proven)_ `inspira-x-patent.stage`
 
@@ -220,7 +220,7 @@
 - **2026-07-14** · Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,… — Внешняя работа: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. _(proven)_ `ref-tononi-2008-iit.doi`
 - **2026-07-14** · Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 — Внешняя работа: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. _(proven)_ `ref-voss-2009-lucid-dreaming.doi`
 - **2026-07-14** · Three-Dimensional Time framework — Внешняя работа: Kletetschka 2025, DOI 10.1142/S2424942425500045. _(proven)_ `three-dimensional-time.kletetschka-doi`
-- **2026-07-15** · Досье патентной заявки — Body Food System (BFS) / Система Питания Человеческого Тела — Заявка на Body Food в наших данных документально не подтверждена. _(open)_ `body-food-patent.filing-undocumented`
+- **2026-07-15** · Body Food System — персональное питание по генетике — Заявка на Body Food в наших данных документально не подтверждена. _(open)_ `body-food-system.filing-undocumented`
 - **2026-07-15** · KZ 2025/0914.1 — Inspira-X Respiratory Analysis — Заявка Inspira-X ведётся в Казпатенте; кабинет отдельный. _(open)_ `inspira-x-patent.other-patent-accounts-ruling`
 - **2026-07-15** · Temporal-desynchronization hypothesis — Временная десинхронизация - гипотеза; контролируемых исследований, подтверждающих медицинский эффект, нет. _(stated)_ `temporal-desynchronization.c8-pilot`
 - **2026-07-16** · [Инвесторский пакет](../../projects/investor-package.md) — Существует конфиденциальный инвесторский пакет по 14 проектам. _(proven)_ `investor-package.v1-2026-07-16`

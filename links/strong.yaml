@@ -1691,3 +1691,16 @@
   source: projects/prp-happiness-formula-course.md
   status: stated
   origin: v2:orphan-link
+- from: hyperbolic-daat-crystal
+  type: tests
+  to: daat-crystal
+  source: projects/hyperbolic-daat-crystal.md
+  status: stated
+  origin: v2:review-R2
+- from: asrp
+  type: funded_by
+  to: direct-sales-daat
+  source: v1:maps/entities/direct-sales-daat.md
+  status: stated
+  origin: v2:review-R2
+  note: stated income stream; amounts not documented

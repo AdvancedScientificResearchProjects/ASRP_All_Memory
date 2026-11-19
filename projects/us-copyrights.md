@@ -21,7 +21,7 @@ updated: 2026-11-20
 - Claimants: [[denis-banchenko]] (three) and [[asrp-llc-florida]] (one) [f:asrp-llc-florida.holds-1-of-4-copyrights].
 
 ## Leads to
-- Naming and chronology of [[gfs-patent]] and [[body-food-patent]]: the repo "Body Food patent" holds only the copyright, so it is not a patent application [f:us-copyrights.not-a-patent].
+- Naming and chronology of [[gfs-patent]] and [[body-food-system]]: the repo "Body Food patent" holds only the copyright, so it is not a patent application [f:us-copyrights.not-a-patent].
 - [[legal-entities]] and [[business-ip]]: three of four registrations are personal [f:denis-banchenko.holds-3-of-4-us-copyrights].
 
 ## Honest status
