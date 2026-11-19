@@ -70,7 +70,7 @@
    "status": "verified",
    "path": "maps/entities/arcanum12th-bot.md",
    "updated": "2026-07-11",
-   "degree": 40
+   "degree": 42
   },
   {
    "id": "arcanum12th-education",
@@ -82,7 +82,7 @@
    "status": "verified",
    "path": "maps/entities/arcanum12th-education.md",
    "updated": "2026-07-11",
-   "degree": 80
+   "degree": 82
   },
   {
    "id": "asrp-art",
@@ -94,7 +94,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-art.md",
    "updated": "2026-11-19",
-   "degree": 90
+   "degree": 92
   },
   {
    "id": "asrp-dance",
@@ -118,7 +118,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-drift.md",
    "updated": "2026-11-19",
-   "degree": 61
+   "degree": 63
   },
   {
    "id": "asrp-exchange",
@@ -130,7 +130,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-exchange.md",
    "updated": "2026-11-19",
-   "degree": 32
+   "degree": 33
   },
   {
    "id": "asrp-fashion",
@@ -154,7 +154,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-group-ubo.md",
    "updated": "2026-11-19",
-   "degree": 14
+   "degree": 16
   },
   {
    "id": "asrp-llc-florida",
@@ -166,7 +166,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-llc-florida.md",
    "updated": "2026-11-19",
-   "degree": 61
+   "degree": 63
   },
   {
    "id": "asrp-media",
@@ -178,7 +178,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-media.md",
    "updated": "2026-07-11",
-   "degree": 64
+   "degree": 65
   },
   {
    "id": "asrp-science",
@@ -190,7 +190,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-science.md",
    "updated": "2026-07-11",
-   "degree": 42
+   "degree": 44
   },
   {
    "id": "asrp-shop",
@@ -226,7 +226,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-too-pnir-kazakhstan.md",
    "updated": "2026-11-19",
-   "degree": 84
+   "degree": 87
   },
   {
    "id": "asrp-trademark-kz-94456",
@@ -250,7 +250,7 @@
    "status": "verified",
    "path": "maps/entities/asrp-uk-entity.md",
    "updated": "2026-11-19",
-   "degree": 7
+   "degree": 8
   },
   {
    "id": "asrpart-exp-001",
@@ -322,7 +322,7 @@
    "status": "verified",
    "path": "maps/entities/axionetic-patent.md",
    "updated": "2026-11-19",
-   "degree": 32
+   "degree": 33
   },
   {
    "id": "banchenko-algorithm",
@@ -334,7 +334,7 @@
    "status": "draft",
    "path": "maps/entities/banchenko-algorithm.md",
    "updated": "2026-11-19",
-   "degree": 33
+   "degree": 34
   },
   {
    "id": "banchenko-dream-research",
@@ -394,7 +394,7 @@
    "status": "verified",
    "path": "maps/entities/biophotonic-patent.md",
    "updated": "2026-11-19",
-   "degree": 33
+   "degree": 35
   },
   {
    "id": "bioreactor-algae-cluster",
@@ -442,7 +442,7 @@
    "status": "verified",
    "path": "maps/entities/body-food-patent.md",
    "updated": "2026-11-19",
-   "degree": 24
+   "degree": 25
   },
   {
    "id": "body-food-system",
@@ -490,7 +490,7 @@
    "status": "draft",
    "path": "maps/entities/channel-17.md",
    "updated": "2026-11-19",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "channel-19-21-taxonomy",
@@ -502,7 +502,7 @@
    "status": "verified",
    "path": "maps/entities/channel-19-21-taxonomy.md",
    "updated": "2026-11-19",
-   "degree": 29
+   "degree": 30
   },
   {
    "id": "cortical-labs-outreach",
@@ -538,7 +538,7 @@
    "status": "verified",
    "path": "maps/entities/crowdfunding-inspira-x.md",
    "updated": "2026-07-11",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "cultured-meat-cluster",
@@ -586,7 +586,7 @@
    "status": "external-unverified",
    "path": "maps/entities/daat-crystal.md",
    "updated": "2026-11-19",
-   "degree": 60
+   "degree": 63
   },
   {
    "id": "darpa-baa-access",
@@ -622,7 +622,7 @@
    "status": "verified",
    "path": "maps/entities/denis-banchenko.md",
    "updated": "2026-11-19",
-   "degree": 175
+   "degree": 176
   },
   {
    "id": "direct-sales-daat",
@@ -658,7 +658,7 @@
    "status": "external-unverified",
    "path": "maps/entities/doe-los-alamos.md",
    "updated": "2026-11-19",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "dohoo",
@@ -682,7 +682,7 @@
    "status": "verified",
    "path": "maps/entities/drift-patent.md",
    "updated": "2026-11-19",
-   "degree": 53
+   "degree": 55
   },
   {
    "id": "ecp-2026-04-04-session",
@@ -718,7 +718,7 @@
    "status": "verified",
    "path": "maps/entities/fbhfs-patent.md",
    "updated": "2026-11-19",
-   "degree": 70
+   "degree": 75
   },
   {
    "id": "garry-nolan",
@@ -730,7 +730,7 @@
    "status": "verified",
    "path": "maps/entities/garry-nolan.md",
    "updated": "2026-07-11",
-   "degree": 15
+   "degree": 16
   },
   {
    "id": "gfs-code-repositories",
@@ -754,7 +754,7 @@
    "status": "verified",
    "path": "maps/entities/gfs-patent.md",
    "updated": "2026-11-19",
-   "degree": 42
+   "degree": 44
   },
   {
    "id": "gfs",
@@ -766,7 +766,7 @@
    "status": "verified",
    "path": "maps/entities/gfs.md",
    "updated": "2026-11-19",
-   "degree": 78
+   "degree": 81
   },
   {
    "id": "gitex-ai-central-asia-2026",
@@ -802,7 +802,7 @@
    "status": "verified",
    "path": "maps/entities/gms.md",
    "updated": "2026-11-19",
-   "degree": 48
+   "degree": 51
   },
   {
    "id": "government-contracts",
@@ -838,7 +838,7 @@
    "status": "verified",
    "path": "maps/entities/hyperbolic-agricultural.md",
    "updated": "2026-11-19",
-   "degree": 62
+   "degree": 65
   },
   {
    "id": "hyperbolic-blood-plasma",
@@ -850,7 +850,7 @@
    "status": "verified",
    "path": "maps/entities/hyperbolic-blood-plasma.md",
    "updated": "2026-11-19",
-   "degree": 85
+   "degree": 88
   },
   {
    "id": "hyperbolic-daat-crystal",
@@ -862,7 +862,7 @@
    "status": "verified",
    "path": "maps/entities/hyperbolic-daat-crystal.md",
    "updated": "2026-11-19",
-   "degree": 44
+   "degree": 46
   },
   {
    "id": "hyperbolic-dispersion-cancer",
@@ -886,7 +886,7 @@
    "status": "draft",
    "path": "maps/entities/hyperbolic-emitter-programs.md",
    "updated": "2026-11-19",
-   "degree": 15
+   "degree": 17
   },
   {
    "id": "hyperbolic-field-platform",
@@ -898,7 +898,7 @@
    "status": "draft",
    "path": "maps/entities/hyperbolic-field-platform.md",
    "updated": "2026-11-19",
-   "degree": 28
+   "degree": 33
   },
   {
    "id": "hyperbolic-field-theory",
@@ -910,7 +910,7 @@
    "status": "draft",
    "path": "maps/entities/hyperbolic-field-theory.md",
    "updated": "2026-11-19",
-   "degree": 13
+   "degree": 14
   },
   {
    "id": "hyperbolic-fish-caviar",
@@ -946,7 +946,7 @@
    "status": "draft",
    "path": "maps/entities/hyperbolic-saccharomyces.md",
    "updated": "2026-11-19",
-   "degree": 60
+   "degree": 62
   },
   {
    "id": "ihna-ras",
@@ -982,7 +982,7 @@
    "status": "verified",
    "path": "maps/entities/inspira-x-crowdfunding.md",
    "updated": "2026-07-11",
-   "degree": 4
+   "degree": 6
   },
   {
    "id": "inspira-x-patent",
@@ -994,7 +994,7 @@
    "status": "external-unverified",
    "path": "maps/entities/inspira-x-patent.md",
    "updated": "2026-11-19",
-   "degree": 37
+   "degree": 39
   },
   {
    "id": "inspira-x",
@@ -1006,7 +1006,7 @@
    "status": "verified",
    "path": "maps/entities/inspira-x.md",
    "updated": "2026-11-19",
-   "degree": 59
+   "degree": 62
   },
   {
    "id": "instagram-asrp-media",
@@ -1090,7 +1090,7 @@
    "status": "verified",
    "path": "maps/entities/kapusta-money.md",
    "updated": "2026-11-19",
-   "degree": 37
+   "degree": 39
   },
   {
    "id": "kapustin-markers-algorithm",
@@ -1282,7 +1282,7 @@
    "status": "verified",
    "path": "maps/entities/mykhailo-kapustin.md",
    "updated": "2026-11-19",
-   "degree": 92
+   "degree": 94
   },
   {
    "id": "natasha-cortical-labs-contact",
@@ -1486,7 +1486,7 @@
    "status": "verified",
    "path": "maps/entities/pub-banchenko-market.md",
    "updated": "2026-11-19",
-   "degree": 41
+   "degree": 42
   },
   {
    "id": "pub-bci-neural-review",
@@ -1510,7 +1510,7 @@
    "status": "draft",
    "path": "maps/entities/pub-chrono-regulatory.md",
    "updated": "2026-11-19",
-   "degree": 26
+   "degree": 28
   },
   {
    "id": "pub-dream-synchronisation",
@@ -1522,7 +1522,7 @@
    "status": "verified",
    "path": "maps/entities/pub-dream-synchronisation.md",
    "updated": "2026-11-19",
-   "degree": 59
+   "degree": 60
   },
   {
    "id": "pub-forecasting-banchenko-technology",
@@ -1534,7 +1534,7 @@
    "status": "verified",
    "path": "maps/entities/pub-forecasting-banchenko-technology.md",
    "updated": "2026-07-11",
-   "degree": 58
+   "degree": 59
   },
   {
    "id": "pub-gms-gfs-whitepaper",
@@ -1546,7 +1546,7 @@
    "status": "verified",
    "path": "maps/entities/pub-gms-gfs-whitepaper.md",
    "updated": "2026-07-13",
-   "degree": 65
+   "degree": 66
   },
   {
    "id": "pub-grivtsova-stress",
@@ -1570,7 +1570,7 @@
    "status": "verified",
    "path": "maps/entities/pub-inspira-x-validation.md",
    "updated": "2026-11-19",
-   "degree": 29
+   "degree": 31
   },
   {
    "id": "pub-lucid-dreaming-induction",
@@ -1582,7 +1582,7 @@
    "status": "verified",
    "path": "maps/entities/pub-lucid-dreaming-induction.md",
    "updated": "2026-11-19",
-   "degree": 44
+   "degree": 45
   },
   {
    "id": "pub-reincarnation",
@@ -1594,7 +1594,7 @@
    "status": "draft",
    "path": "maps/entities/pub-reincarnation.md",
    "updated": "2026-11-19",
-   "degree": 19
+   "degree": 20
   },
   {
    "id": "qtdsa",
@@ -1606,7 +1606,7 @@
    "status": "draft",
    "path": "maps/entities/qtdsa.md",
    "updated": "2026-11-19",
-   "degree": 27
+   "degree": 28
   },
   {
    "id": "quantum-resistant-ledger",
@@ -1618,7 +1618,7 @@
    "status": "verified",
    "path": "maps/entities/quantum-resistant-ledger.md",
    "updated": "2026-07-11",
-   "degree": 14
+   "degree": 15
   },
   {
    "id": "rebis",
@@ -1726,7 +1726,7 @@
    "status": "external-unverified",
    "path": "maps/entities/stanford-nolan.md",
    "updated": "2026-11-19",
-   "degree": 20
+   "degree": 21
   },
   {
    "id": "stanford-university",
@@ -1978,7 +1978,7 @@
    "status": "draft",
    "path": "maps/entities/uap-proof-of-concept-berlin-2026.md",
    "updated": "2026-11-19",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "uap-reverse-engineering",
@@ -1990,7 +1990,7 @@
    "status": "draft",
    "path": "maps/entities/uap-reverse-engineering.md",
    "updated": "2026-11-19",
-   "degree": 77
+   "degree": 80
   },
   {
    "id": "us-doe-lanl",
@@ -2050,7 +2050,7 @@
    "status": "verified",
    "path": "maps/entities/valeria-ovseannicova.md",
    "updated": "2026-11-19",
-   "degree": 75
+   "degree": 76
   },
   {
    "id": "vidrush",
@@ -2637,6 +2637,126 @@
    "path": "maps/courses/uap-reverse-engineering.md",
    "updated": "2026-11-19",
    "degree": 11
+  },
+  {
+   "id": "thread:applicants-vs-too",
+   "group": "thread",
+   "label": "Thread — applicants are individuals vs 'the LLP/TOO holds' wording drift",
+   "label_ru": "Нить — заявители физлица против формулировки «ТОО держит»",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/applicants-vs-too.md",
+   "updated": "2026-11-19",
+   "degree": 10
+  },
+  {
+   "id": "thread:dream-forecast-chain",
+   "group": "thread",
+   "label": "Thread — dream-to-forecast chain (Banchenko method → Arcanum12th bot → GFS)",
+   "label_ru": "Нить — цепочка «сон → прогноз» (метод Банченко → бот → GFS)",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/dream-forecast-chain.md",
+   "updated": "2026-11-19",
+   "degree": 10
+  },
+  {
+   "id": "thread:fbhfs-hub",
+   "group": "thread",
+   "label": "Thread — FBHFS (KZ 2025/1095.1) as the hub of the hyperbolic line",
+   "label_ru": "Нить — FBHFS (KZ 2025/1095.1) как хаб гиперболической линии",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/fbhfs-hub.md",
+   "updated": "2026-11-19",
+   "degree": 8
+  },
+  {
+   "id": "thread:hyperbolic-family",
+   "group": "thread",
+   "label": "Thread — hyperbolic field family and channel taxonomy",
+   "label_ru": "Нить — семейство «гиперболического поля» и таксономия каналов",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/hyperbolic-family.md",
+   "updated": "2026-11-19",
+   "degree": 11
+  },
+  {
+   "id": "thread:inspira-drift-daat-stack",
+   "group": "thread",
+   "label": "Thread — Inspira-X / drift / DAAT 'stack' (marketing stack vs interfaces)",
+   "label_ru": "Нить — «стек» Inspira-X / Drift / DAAT: маркетинговая связка против интерфейсов",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/inspira-drift-daat-stack.md",
+   "updated": "2026-11-19",
+   "degree": 10
+  },
+  {
+   "id": "thread:kapusta-qrl",
+   "group": "thread",
+   "label": "Thread — Kapusta.money, QRL and the token/exchange layer",
+   "label_ru": "Нить — Kapusta.money, QRL и слой токена/биржи",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/kapusta-qrl.md",
+   "updated": "2026-11-19",
+   "degree": 9
+  },
+  {
+   "id": "thread:sibling-lists-not-dependencies",
+   "group": "thread",
+   "label": "Thread — 'sibling lists' are not dependencies (QTDSA and 'Related Research Repositories')",
+   "label_ru": "Нить — «списки соседей» не зависимости (QTDSA и «Related Research Repositories»)",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/sibling-lists-not-dependencies.md",
+   "updated": "2026-11-19",
+   "degree": 6
+  },
+  {
+   "id": "thread:uap-graph-only-edges",
+   "group": "thread",
+   "label": "Thread — UAP: graph-only edges to institutions and the rest of the ecosystem",
+   "label_ru": "Нить — UAP: рёбра только из графа (институции и связи с экосистемой)",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/uap-graph-only-edges.md",
+   "updated": "2026-11-19",
+   "degree": 7
+  },
+  {
+   "id": "thread:validation-loop",
+   "group": "thread",
+   "label": "Thread — self-published validation loop (journal ↔ studies)",
+   "label_ru": "Нить — самоопубликованный контур валидации (журнал ↔ исследования)",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/threads/validation-loop.md",
+   "updated": "2026-11-19",
+   "degree": 8
+  },
+  {
+   "id": "thread:company-overview",
+   "group": "thread",
+   "label": "Company picture — what ASRP is, what is proven, what is claimed",
+   "label_ru": "Картина компании — что такое ASRP, что доказано, что заявлено",
+   "type": "thread",
+   "cluster": "",
+   "status": "draft",
+   "path": "maps/company-overview.md",
+   "updated": "2026-11-19",
+   "degree": 17
   },
   {
    "id": "cluster:commerce",
@@ -27014,6 +27134,1426 @@
     {
      "label": "in cluster",
      "src": "maps/courses/uap-reverse-engineering.md (frontmatter cluster)"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "asrp-too-pnir-kazakhstan",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "asrp-llc-florida",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "asrp-group-ubo",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "gfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "fbhfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "drift-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "inspira-x-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "axionetic-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "body-food-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/applicants-vs-too.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:applicants-vs-too",
+   "target": "asrp-uk-entity",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/threads/applicants-vs-too.md:33"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "banchenko-algorithm",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "pub-dream-synchronisation",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "pub-lucid-dreaming-induction",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "arcanum12th-bot",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:20"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "arcanum12th-education",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:20"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "gfs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:21"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "gfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:21"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:32"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "pub-forecasting-banchenko-technology",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:21"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "kapusta-money",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:22"
+    }
+   ]
+  },
+  {
+   "source": "thread:dream-forecast-chain",
+   "target": "gms",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/dream-forecast-chain.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/dream-forecast-chain.md:22"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "fbhfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/fbhfs-hub.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "hyperbolic-field-platform",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/fbhfs-hub.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "daat-crystal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/fbhfs-hub.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "hyperbolic-blood-plasma",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/fbhfs-hub.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "hyperbolic-agricultural",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/fbhfs-hub.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "hyperbolic-emitter-programs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/fbhfs-hub.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "biophotonic-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/fbhfs-hub.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:fbhfs-hub",
+   "target": "asrp-too-pnir-kazakhstan",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/fbhfs-hub.md (frontmatter related)"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "hyperbolic-field-platform",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "hyperbolic-field-theory",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "channel-19-21-taxonomy",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "channel-17",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "hyperbolic-blood-plasma",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "hyperbolic-saccharomyces",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "hyperbolic-agricultural",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "hyperbolic-daat-crystal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "hyperbolic-emitter-programs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "pub-chrono-regulatory",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:hyperbolic-family",
+   "target": "fbhfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/hyperbolic-family.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/hyperbolic-family.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "inspira-x",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "asrp-drift",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "daat-crystal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "hyperbolic-daat-crystal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "inspira-x-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "biophotonic-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "drift-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "pub-inspira-x-validation",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "inspira-x-crowdfunding",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:19"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:32"
+    }
+   ]
+  },
+  {
+   "source": "thread:inspira-drift-daat-stack",
+   "target": "crowdfunding-inspira-x",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/inspira-drift-daat-stack.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/inspira-drift-daat-stack.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "kapusta-money",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "quantum-resistant-ledger",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "gms",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "asrp-exchange",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "pub-banchenko-market",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "pub-gms-gfs-whitepaper",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "gfs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "asrp-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/kapusta-qrl.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:kapusta-qrl",
+   "target": "mykhailo-kapustin",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/kapusta-qrl.md (frontmatter related)"
+    }
+   ]
+  },
+  {
+   "source": "thread:sibling-lists-not-dependencies",
+   "target": "qtdsa",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/sibling-lists-not-dependencies.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/sibling-lists-not-dependencies.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:sibling-lists-not-dependencies",
+   "target": "hyperbolic-field-platform",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/sibling-lists-not-dependencies.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/sibling-lists-not-dependencies.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:sibling-lists-not-dependencies",
+   "target": "asrp-art",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/sibling-lists-not-dependencies.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/sibling-lists-not-dependencies.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:sibling-lists-not-dependencies",
+   "target": "asrp-drift",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/sibling-lists-not-dependencies.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/sibling-lists-not-dependencies.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:sibling-lists-not-dependencies",
+   "target": "uap-reverse-engineering",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/sibling-lists-not-dependencies.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/sibling-lists-not-dependencies.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:sibling-lists-not-dependencies",
+   "target": "gms",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/sibling-lists-not-dependencies.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/sibling-lists-not-dependencies.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:uap-graph-only-edges",
+   "target": "uap-reverse-engineering",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/uap-graph-only-edges.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/uap-graph-only-edges.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:uap-graph-only-edges",
+   "target": "uap-proof-of-concept-berlin-2026",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/uap-graph-only-edges.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/uap-graph-only-edges.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:uap-graph-only-edges",
+   "target": "doe-los-alamos",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/uap-graph-only-edges.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/uap-graph-only-edges.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:uap-graph-only-edges",
+   "target": "stanford-nolan",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/uap-graph-only-edges.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/uap-graph-only-edges.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:uap-graph-only-edges",
+   "target": "garry-nolan",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/uap-graph-only-edges.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/uap-graph-only-edges.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:uap-graph-only-edges",
+   "target": "hyperbolic-field-platform",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/uap-graph-only-edges.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/uap-graph-only-edges.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:uap-graph-only-edges",
+   "target": "fbhfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/uap-graph-only-edges.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/uap-graph-only-edges.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "asrp-science",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "pub-inspira-x-validation",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "pub-chrono-regulatory",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "pub-reincarnation",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "inspira-x",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "hyperbolic-blood-plasma",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "hyperbolic-saccharomyces",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:validation-loop",
+   "target": "hyperbolic-agricultural",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/threads/validation-loop.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/threads/validation-loop.md:19"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "asrp-group-ubo",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "asrp-llc-florida",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "asrp-too-pnir-kazakhstan",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "denis-banchenko",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "valeria-ovseannicova",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "mykhailo-kapustin",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:16"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "arcanum12th-bot",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:23"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "arcanum12th-education",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:23"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "gfs",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:21"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "inspira-x",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:21"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "hyperbolic-field-platform",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:21"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "asrp-science",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:22"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "asrp-media",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:24"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "fbhfs-patent",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "inspira-x-crowdfunding",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "related",
+     "src": "maps/company-overview.md (frontmatter related)"
+    },
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:54"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "daat-crystal",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:21"
+    }
+   ]
+  },
+  {
+   "source": "thread:company-overview",
+   "target": "uap-reverse-engineering",
+   "kind": "curated",
+   "items": [
+    {
+     "label": "link in text",
+     "src": "maps/company-overview.md:21"
     }
    ]
   },
