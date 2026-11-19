@@ -5,7 +5,7 @@ submodule_walk.py — парсит .gitmodules (path/url/update) + текущи�
 в gen-index.py. Graceful degradation: НЕ падает, если субмодуль приватный/не
 инициализирован/git недоступен — просто помечает статус.
 
-Может использоваться и как CLI: `python3 scripts/submodule_walk.py` печатает таблицу.
+Может использоваться и как CLI: `python3 tools/submodule_walk.py` печатает таблицу.
 """
 import re
 import subprocess

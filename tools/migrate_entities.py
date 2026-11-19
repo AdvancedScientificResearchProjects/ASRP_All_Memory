@@ -11,6 +11,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+V1 = ROOT / "archive/v1"  # v1 lives here since phase 7
 KIND = {"project": "project", "channel": "channel", "institution": "organization",
         "person·external": "person", "person·team": "person", "patent": "patent-application",
         "publication": "work", "outreach": "event", "funding-source": "organization",
@@ -35,7 +36,7 @@ def main():
     out = ROOT / "entities.yaml"
     rows = {r["id"]: r for r in (yaml.safe_load(out.read_text()) or [])} if out.exists() else {}
     seen = {}
-    for p in sorted((ROOT / "maps/entities").glob("*.md")):
+    for p in sorted((V1 / "maps/entities").glob("*.md")):
         fm = front(p)
         title = str(fm.get("title", p.stem))
         ids = {k: v for k, v in (fm.get("ids") or {}).items() if v}
@@ -46,7 +47,7 @@ def main():
                         "v1": f"maps/entities/{p.name}", "v1_status": fm.get("status")}
     for sub, kind in (("studies", "study"), ("courses", "work"), ("patents", "patent-application"),
                       ("articles", "work")):
-        for p in sorted((ROOT / "maps" / sub).glob("*.md")):
+        for p in sorted((V1 / "maps" / sub).glob("*.md")):
             if p.stem in ("README", "index"):
                 continue
             fm = front(p)
@@ -56,7 +57,7 @@ def main():
                                       "status": "unknown", "ids": None, "since": None, "home": None,
                                       "v1": f"maps/{sub}/{p.name}", "v1_status": fm.get("status")})
             r.setdefault("v1_extra", []).append(f"maps/{sub}/{p.name}") if r.get("v1") != f"maps/{sub}/{p.name}" else None
-    for line in (ROOT / "materials/aliases.md").read_text().splitlines():
+    for line in (V1 / "materials/aliases.md").read_text().splitlines():
         m = re.match(r"\|\s*([a-z0-9][a-z0-9-]+)\s*\|\s*(.+?)\s*\|\s*$", line)
         if not m or m.group(1) == "slug":
             continue
