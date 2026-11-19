@@ -21,7 +21,7 @@
 <!-- badges -->
 ![Entities](https://img.shields.io/badge/entity--%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86-181-1f6feb?style=flat-square)
 ![Sources](https://img.shields.io/badge/%D1%81%D1%83%D0%B1%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2-21-8957e5?style=flat-square)
-![Eval](https://img.shields.io/badge/%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0-78%25_%E2%86%92_97%25-34d399?style=flat-square)
+![Eval](https://img.shields.io/badge/%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0-97%25_%E2%86%92_97%25-34d399?style=flat-square)
 <!-- /badges -->
 
 </div>
@@ -36,7 +36,7 @@
 - **Что в нём сейчас.** <!--n:relations-->1047<!--/n--> связей с источником из <!--n:corpora-->21<!--/n--> корпусов, <!--n:articles_total-->96<!--/n--> статей школы и СМИ со связями (<!--n:links_total-->193<!--/n-->) к курсам, исследованиям, патентам и сущностям, <!--n:repos-->262<!--/n--> репозиториев организации, сопоставленных сущностям и путям.
 - **Как найти факт.** Открой `index.md`: его первая таблица маршрутизирует тип вопроса в дом факта и в источник, который его подтверждает. Затем карта кластера, затем entity-страница, реестр или досье, затем первичный документ в `sources/`.
 - **Что подтверждает факты.** Факты лежат в реестрах с ключом по внешним ID (DOI, номер патента, регистрационный номер); досье написаны по первичным документам; каждая связь статьи между проектами проверена дословной цитатой. Не всё ещё утверждено: <!--n:ent_draft-->36<!--/n--> entity-страниц и все <!--n:dossiers-->37<!--/n--> досье в статусе `draft`, <!--n:ent_unverified-->7<!--/n--> страниц — `external-unverified`.
-- **Как память держат в порядке.** Отчётный линт, еженедельная сверка свежести внешних ID и замер на эталонном наборе чистым агентом: верных ответов <!--n:eval_before-->78<!--/n-->% → <!--n:eval_after-->97<!--/n-->%, ложных утверждений <!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->% (<!--n:eval_questions-->70<!--/n--> вопроса, по <!--n:eval_reps-->3<!--/n--> прогона).
+- **Как память держат в порядке.** Отчётный линт, еженедельная сверка свежести внешних ID и замер на эталонном наборе чистым агентом: верных ответов <!--n:eval_before-->97<!--/n-->% → <!--n:eval_after-->97<!--/n-->%, ложных утверждений <!--n:eval_false_before-->0.0<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->% (<!--n:eval_questions-->70<!--/n--> вопроса, по <!--n:eval_reps-->3<!--/n--> прогона).
 - **Что открыто.** <!--n:owner_decisions-->14<!--/n--> решений владельца (уступка патентов, сроки Kazpatent, просмотр файлов в `sources/legal/` на персональные данные, утверждение черновиков), два открытых governance-пункта (таблица управления: 2 открыты · 1 решён, материалы ожидаются · 1 закрыт), слабые места замера (сначала DAAT Crystal). См. [Управление](guide/GOVERNANCE.ru.md).
 
 ## Быстрая навигация
@@ -161,19 +161,19 @@
 
 <!-- excerpt QUALITY 0 -->
 <div align="center">
-<img src="guide/assets/diagrams/eval-before-after.ru.svg" width="100%" alt="Столбцы верных ответов было и стало: факты 91,7 до 99,1 процента, обзор и проекты 70,8 до 87,5, глубина 25,0 до 95,8, все 52 вопроса 78,2 до 96,8; ложные утверждения 3,8 до 0,0 процента; вызовов инструментов на вопрос 8,91 до 6,70">
+<img src="guide/assets/diagrams/eval-before-after.ru.svg" width="100%" alt="Столбцы верных ответов было и стало: факты 99,1 до 99,1 процента, обзор и проекты 87,5 до 94,9, глубина 95,8 до 95,8, все вопросы (52 было, 70 стало) 96,8 до 97,1; ложные утверждения 0,0 до 0,0 процента; вызовов инструментов на вопрос 6,70 до 6,60">
 </div>
 
 Цель работы над навигируемостью: новый агент, которому сказали только «иди в asrp.memory», сам находит верный и подтверждённый источником контекст об ASRP. Мерили на эталонном наборе из <!--n:eval_questions-->70<!--/n--> вопросов; отвечал чистый агент (`claude -p`, без памяти и истории, только чтение репозитория).
 
 | Группа | Верно: было → стало | Ложные утверждения: было → стало | Вызовов инструментов на вопрос |
 |---|---|---|---|
-| Факты (<!--n:eval_questions_facts-->36<!--/n--> вопросов) | <!--n:eval_facts_before-->91.7<!--/n-->% → <!--n:eval_facts_after-->99.1<!--/n-->% | <!--n:eval_facts_false_before-->2.8<!--/n-->% → <!--n:eval_facts_false_after-->0.0<!--/n-->% | <!--n:eval_facts_calls_before-->8.29<!--/n--> → <!--n:eval_facts_calls_after-->6.85<!--/n--> |
-| Обзор и проекты (<!--n:eval_questions_overview-->8<!--/n-->) | <!--n:eval_overview_before-->70.8<!--/n-->% → <!--n:eval_overview_after-->87.5<!--/n-->% | <!--n:eval_overview_false_before-->8.3<!--/n-->% → <!--n:eval_overview_false_after-->0.0<!--/n-->% | <!--n:eval_overview_calls_before-->7.88<!--/n--> → <!--n:eval_overview_calls_after-->5.29<!--/n--> |
-| Глубина: исследования, патенты, код (<!--n:eval_questions_depth-->8<!--/n-->) | <!--n:eval_depth_before-->25.0<!--/n-->% → <!--n:eval_depth_after-->95.8<!--/n-->% | <!--n:eval_depth_false_before-->4.2<!--/n-->% → <!--n:eval_depth_false_after-->0.0<!--/n-->% | <!--n:eval_depth_calls_before-->12.75<!--/n--> → <!--n:eval_depth_calls_after-->7.42<!--/n--> |
-| **Все <!--n:eval_questions-->70<!--/n--> вопроса** | **<!--n:eval_before_1-->78.2<!--/n-->% → <!--n:eval_after_1-->96.8<!--/n-->%** | **<!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->%** | **<!--n:eval_calls_before-->8.91<!--/n--> → <!--n:eval_calls_after-->6.70<!--/n-->** |
+| Факты (<!--n:eval_questions_facts-->36<!--/n--> вопросов) | <!--n:eval_facts_before-->99.1<!--/n-->% → <!--n:eval_facts_after-->99.1<!--/n-->% | <!--n:eval_facts_false_before-->0.0<!--/n-->% → <!--n:eval_facts_false_after-->0.0<!--/n-->% | <!--n:eval_facts_calls_before-->6.85<!--/n--> → <!--n:eval_facts_calls_after-->6.58<!--/n--> |
+| Обзор и проекты (<!--n:eval_questions_overview-->26<!--/n-->) | <!--n:eval_overview_before-->87.5<!--/n-->% → <!--n:eval_overview_after-->94.9<!--/n-->% | <!--n:eval_overview_false_before-->0.0<!--/n-->% → <!--n:eval_overview_false_after-->0.0<!--/n-->% | <!--n:eval_overview_calls_before-->5.29<!--/n--> → <!--n:eval_overview_calls_after-->6.44<!--/n--> |
+| Глубина: исследования, патенты, код (<!--n:eval_questions_depth-->8<!--/n-->) | <!--n:eval_depth_before-->95.8<!--/n-->% → <!--n:eval_depth_after-->95.8<!--/n-->% | <!--n:eval_depth_false_before-->0.0<!--/n-->% → <!--n:eval_depth_false_after-->0.0<!--/n-->% | <!--n:eval_depth_calls_before-->7.42<!--/n--> → <!--n:eval_depth_calls_after-->7.25<!--/n--> |
+| **Все <!--n:eval_questions-->70<!--/n--> вопроса** | **<!--n:eval_before_1-->96.8<!--/n-->% → <!--n:eval_after_1-->97.1<!--/n-->%** | **<!--n:eval_false_before-->0.0<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->%** | **<!--n:eval_calls_before-->6.70<!--/n--> → <!--n:eval_calls_after-->6.60<!--/n-->** |
 
-Основная модель замера — Haiku, <!--n:eval_reps-->3<!--/n--> повтора на вопрос (<!--n:eval_runs-->156<!--/n--> прогонов); дешёвая модель чувствительнее к навигации.
+Основная модель замера — Haiku, <!--n:eval_reps-->3<!--/n--> повтора на вопрос (<!--n:eval_runs-->210<!--/n--> прогонов); дешёвая модель чувствительнее к навигации.
 <!-- /excerpt -->
 
 Полная страница: [Качество](guide/QUALITY.ru.md)

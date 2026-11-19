@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
 <title id="t">Agent accuracy on the golden set: before and after</title>
-<desc id="d">Grouped bars, share of correct answers by a clean Haiku agent, 3 runs per question, 70 questions. Facts (36): 91.7% before, 99.1% after. Overview and projects (8): 70.8% before, 87.5% after. Depth (8): 25.0% before, 95.8% after. All 70: 78.2% before, 96.8% after. False claims 3.8% before, 0.0% after; tool calls per question 8.91 before, 6.70 after.</desc>
+<desc id="d">Grouped bars, share of correct answers by a clean Haiku agent, 3 runs per question, 70 questions. Facts (36): 99.1% before, 99.1% after. Overview and projects (26): 87.5% before, 94.9% after. Depth (8): 95.8% before, 95.8% after. All 70: 96.8% before, 97.1% after. False claims 0.0% before, 0.0% after; tool calls per question 6.70 before, 6.60 after.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='640' rx='18' fill='url(#bg)'/>
 
@@ -17,48 +17,48 @@
 <text x='730.0' y='524' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100%</text>
 <text x='24' y='168' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Facts</text>
 <text x='24' y='190' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>36 questions</text>
-<rect x='270' y='146' width='421.8' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
+<rect x='270' y='146' width='455.7' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
 <text x='278' y='164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='800'>before</text>
-<text x='699.8199999999999' y='164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>91.7%</text>
+<text x='733.7407407407406' y='164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>99.1%</text>
 <rect x='270' y='180' width='455.7' height='26' rx='5' fill='#34d399' fill-opacity='0.9'/>
 <text x='278' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#070b18' text-anchor='start' font-weight='800'>after</text>
 <text x='733.7407407407406' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>99.1%</text>
-<text x='790' y='168' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2.8% → 0.0%</text>
-<text x='985' y='168' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>8.29 → 6.85</text>
+<text x='790' y='168' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>0.0% → 0.0%</text>
+<text x='985' y='168' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>6.85 → 6.58</text>
 <text x='24' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Overview and projects</text>
-<text x='24' y='286' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>8 questions</text>
-<rect x='270' y='242' width='325.7' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
+<text x='24' y='286' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>26 questions</text>
+<rect x='270' y='242' width='402.5' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
 <text x='278' y='260' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='800'>before</text>
-<text x='603.6800000000001' y='260' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>70.8%</text>
-<rect x='270' y='276' width='402.5' height='26' rx='5' fill='#34d399' fill-opacity='0.9'/>
+<text x='680.5' y='260' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>87.5%</text>
+<rect x='270' y='276' width='436.4' height='26' rx='5' fill='#34d399' fill-opacity='0.9'/>
 <text x='278' y='294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#070b18' text-anchor='start' font-weight='800'>after</text>
-<text x='680.5' y='294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>87.5%</text>
-<text x='790' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>8.3% → 0.0%</text>
-<text x='985' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>7.88 → 5.29</text>
+<text x='714.4102564102564' y='294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>94.9%</text>
+<text x='790' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>0.0% → 0.0%</text>
+<text x='985' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5.29 → 6.44</text>
 <text x='24' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Depth: studies, patents, code</text>
 <text x='24' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>8 questions</text>
-<rect x='270' y='338' width='115.0' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
+<rect x='270' y='338' width='440.8' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
 <text x='278' y='356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='800'>before</text>
-<text x='393.0' y='356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>25.0%</text>
+<text x='718.8333333333333' y='356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>95.8%</text>
 <rect x='270' y='372' width='440.8' height='26' rx='5' fill='#34d399' fill-opacity='0.9'/>
 <text x='278' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#070b18' text-anchor='start' font-weight='800'>after</text>
 <text x='718.8333333333333' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>95.8%</text>
-<text x='790' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4.2% → 0.0%</text>
-<text x='985' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>12.75 → 7.42</text>
+<text x='790' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>0.0% → 0.0%</text>
+<text x='985' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>7.42 → 7.25</text>
 <text x='24' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>All questions</text>
 <text x='24' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>70 questions</text>
-<rect x='270' y='434' width='359.7' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
+<rect x='270' y='434' width='445.3' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
 <text x='278' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='800'>before</text>
-<text x='637.72' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>78.2%</text>
-<rect x='270' y='468' width='445.3' height='26' rx='5' fill='#34d399' fill-opacity='0.9'/>
+<text x='723.2564102564102' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>96.8%</text>
+<rect x='270' y='468' width='446.9' height='26' rx='5' fill='#34d399' fill-opacity='0.9'/>
 <text x='278' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#070b18' text-anchor='start' font-weight='800'>after</text>
-<text x='723.2564102564102' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>96.8%</text>
-<text x='790' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3.8% → 0.0%</text>
-<text x='985' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>8.91 → 6.70</text>
+<text x='724.8571428571429' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>97.1%</text>
+<text x='790' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>0.0% → 0.0%</text>
+<text x='985' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>6.70 → 6.60</text>
 <rect x='24' y='558' width='16' height='16' rx='3' fill='#8ea0d6' fill-opacity='0.55'/>
 <text x='48' y='571' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>before</text>
 <rect x='134' y='558' width='16' height='16' rx='3' fill='#34d399' fill-opacity='0.9'/>
 <text x='158' y='571' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>after</text>
-<text x='24' y='606' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Before: state at 78fc452, re-judged against the current golden set.</text>
-<text x='24' y='626' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>After: .eval/results/final-haiku.json.</text>
+<text x='24' y='606' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Before: previous run, .eval/results/final-haiku.json (52 questions).</text>
+<text x='24' y='626' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>After: .eval/results/after-meaning.json (70 questions).</text>
 </svg>
