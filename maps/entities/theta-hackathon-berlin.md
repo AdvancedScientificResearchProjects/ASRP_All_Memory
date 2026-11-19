@@ -2,6 +2,7 @@
 title: "Theta Network Hackathon — Berlin"
 type: event
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[gfs]]"]
 status: verified
@@ -14,10 +15,37 @@ updated: 2026-07-11
 
 **Тип:** `event` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/chronology.md` (даты) · `materials/claims-ledger.md` (если заявлен результат/победа)
+
 ## Связи
 
 **Исходящие:**
 - --[presented]--> [[gfs]]
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 5 из 5; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[gfs]] → *presented at* → [[theta-hackathon-berlin]] — `sources/ecosystem-map/README.md:521`
+- [[gfs]] → *demonstrated at* → [[theta-hackathon-berlin]] — `sources/website-content/tech/pages/events/content.en.md:16`
+- [[kyryl-zmiienko]] → *participated in* → [[theta-hackathon-berlin]] — `sources/website-content/tech/pages/events/content.en.md:17`
+- [[mykhailo-kapustin]] → *interviews organizers at* → [[theta-hackathon-berlin]] — `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3`
+- [[asrp-media]] → *covers* → [[theta-hackathon-berlin]] — `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 7; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/` (статьи ASRP.media) ×30
+- `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/` (статьи ASRP.media) ×12
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×2
+- `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×2
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
+<!-- evidence:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

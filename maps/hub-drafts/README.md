@@ -4,10 +4,24 @@ title_ru: "Hub-Drafts — канонические черновики ecosystem-
 type: moc
 lang: ru
 status: draft
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # maps/hub-drafts/ — канонические черновики ecosystem-relations
+
+> 📝 **Черновики relation-синтеза; целевые пути в study-репо — ещё не созданы.** Не канон: факты сверять по
+> `materials/` и первоисточникам в `sources/`. Вход сюда: [index.md](../../index.md) → [maps/home.md](../home.md) →
+> этот файл; также из MOC [[rnd]] и [[science]] (§ Связанные реестры и обзоры).
+
+**Единое оформление черновиков (2026-11-19).** Каждый файл: frontmatter (`type: moc`, `status: draft`) → H1 →
+баннер «черновик relation-синтеза; целевой путь в study-репо — ещё не создан» → `> **Status:**` → EN/RU-интро →
+numbered relations → Survivors / Headline / Owner-action items. Там, где черновик описывает уже закрытый вопрос
+как открытый, под пассажем стоит однострочный указатель `> ✅ **Resolved …**` (сам пассаж не переписывается —
+это снимок на 2026-07-13).
+
+**Закрытые после написания черновиков вопросы:**
+- FBHFS KZ 2025/1095.1 exam-status («🔴 Priority 1» в agricultural / blood-plasma / saccharomyces) — ✅ resolved
+  2026-07-14: «Экспертиза по существу», см. `materials/identifiers.md` caveat (h). Указатели проставлены в трёх черновиках.
 
 **Назначение.** Здесь живут готовые к переносу в study-хабы `analysis/ecosystem-relations.md`
 черновики, **сгенерированные канонической памятью** по тому же шаблону, что и 6 уже существующих
@@ -26,6 +40,8 @@ numbered relations с полями Depth / What establishes / What NOT establish
 Investigate-later.
 
 ## Черновики (готовы к переносу)
+
+Целевой файл `sources/research-hub/studies/<hub>/analysis/ecosystem-relations.md` ни для одного из четырёх пока не существует.
 
 - [uap-reverse-engineering](uap-reverse-engineering-ecosystem-relations.md) — 1518 файлов, 11 треков.
   Источник-investigation: `2026-07-13-uap-agricultural-ecosystem-relations.md` §1.

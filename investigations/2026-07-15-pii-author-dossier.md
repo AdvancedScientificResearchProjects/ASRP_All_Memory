@@ -10,6 +10,8 @@ updated: 2026-07-15
 
 # PII-author dossier — owner-decision #2 (для ruling владельца)
 
+> ✅ **RULED (2026-07-15):** owner-decision #2 принято — см. `log.md`. Файл — снимок на дату.
+
 Досье для owner-decision #2 (флагнутые «possibly-private» ФИО+отчество из education-backup/docdump).
 GLM-4.7 harvest (PII-safe: только снимки + docdump-метаданные, НЕ student-DB) → нагрузочное verified мной.
 

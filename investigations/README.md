@@ -4,7 +4,7 @@ title_ru: "Investigations — индекс и статус кровообращ�
 type: moc
 lang: ru
 status: verified
-updated: 2026-08-21
+updated: 2026-11-19
 ---
 
 # investigations/ — индекс + статус ingest
@@ -12,8 +12,13 @@ updated: 2026-08-21
 Процессные снимки (map→adversarial-verify), **НЕ канон** (Trust Order: investigations > архив).
 Колонка **Ingest** = дошли ли находки до канона. Это делает circulation-gap видимым (M1).
 
-**Легенда:** ✅ ingested (в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
-📋 active (живой рабочий док) · 🗄️ superseded (ценность снята/заменён).
+**Легенда (единый словарь колонки Ingest — одно состояние = один эмодзи):**
+✅ ingested (находки в каноне) · 🟡 partial (часть в каноне) · ⏳ pending (ждёт решения/работы) ·
+📋 active (живой рабочий док) · 📄 report (отчёт/синтез без ingest-целей) ·
+⚖️ ruled (owner-решение вынесено, зафиксировано в `log.md`) · 🗄️ superseded (ценность снята/заменён).
+
+Каждый файл `investigations/*.md` имеет строку ниже (сверено 2026-11-19: 36 файлов, пропусков нет).
+Таблицы — в едином формате `Файл | Тема | Ingest | Ключевое`.
 
 ## 2026-08-21 — Ecosystem access model (staff/admin unification)
 | Файл | Тема | Ingest | Ключевое |
@@ -50,9 +55,9 @@ owner-flip. 1 blocker (group-2), студенческая биодата + fabri
 ## 2026-07-14 — GLM+Sonnet research round + первая канонизация
 | Файл | Тема | Ingest | Ключевое |
 |---|---|---|---|
-| [handoff](2026-07-14-handoff.md) | **точка передачи** (заменяет 07-13) | 📋 active | **START HERE** — состояние, decisions, resume |
-| [session-report-fable](2026-07-14-session-report-fable.md) | финальный отчёт (Fable, EN) | 📋 report | executive: что сделано / как использовать / хабы / риски |
-| [session-reflection-orchestrator](2026-07-14-session-reflection-orchestrator.md) | рефлексия оркестратора (EN) | 📋 report | метод, model-routing, PII-практика, что изменить |
+| [handoff](2026-07-14-handoff.md) | точка передачи (заменяла 07-13) | 🗄️ superseded | заменён [2026-07-15-handoff](2026-07-15-handoff.md) — состояние, decisions, resume на 07-14 |
+| [session-report-fable](2026-07-14-session-report-fable.md) | финальный отчёт (Fable, EN) | 📄 report | executive: что сделано / как использовать / хабы / риски |
+| [session-reflection-orchestrator](2026-07-14-session-reflection-orchestrator.md) | рефлексия оркестратора (EN) | 📄 report | метод, model-routing, PII-практика, что изменить |
 | [research-backlog](2026-07-14-research-backlog.md) | мастер-план (T1-T24, M1-M6, роутинг, промпты) | 📋 active | единая точка входа research + memory-plan |
 | [banchenko-biography](2026-07-14-banchenko-biography.md) | биография из прессы | ⏳ pending | placement отложен (entity regen-protected) |
 | [education-backup-harvest](2026-07-14-education-backup-harvest.md) | Arcanum 12 Academy DB | 🟡 partial | seeded-метрики/fake-feedbacks (⏳ commerce), DOI-cross-check ✅ |
@@ -63,38 +68,40 @@ owner-flip. 1 blocker (group-2), студенческая биодата + fabri
 | [contracts-commerce-groundtruth](2026-07-14-contracts-commerce-groundtruth.md) | реальные B2B-сделки | ✅ ingested | HFAS + 4 deals → commerce.md (sensitivity:internal) |
 | [wave2-arcanum-axionetic](2026-07-14-wave2-arcanum-axionetic.md) | arcanum-deep + refs | 🟡 partial | 4/5 классик-DOI → identifiers.md ✅ (Crossref); Kaplan 2024 НЕ найден (⏳) |
 | [moneyflow-geography](2026-07-14-moneyflow-geography.md) | MONEY_FLOW claim-audit + whitepaper geo | ✅ ingested | **claims-ledger СОЗДАН** (C4-C7); commerce evidence-caveat; Молдова 2-й источник (caveat g) |
-| [m1-cheap-ingest-design](2026-07-14-m1-cheap-ingest-design.md) | M1 write-path дизайн (GLM judge-panel) | ✅ built | реализован (skill+lint f); панель поймала мисклассификацию «2 заявки» |
-| [owner-decisions](2026-07-14-owner-decisions.md) | 2 оставшихся owner-decision + evidence | 📋 active | #1 patent-account · #2 PII-authors — вынесены на ruling с рекомендациями |
+| [m1-cheap-ingest-design](2026-07-14-m1-cheap-ingest-design.md) | M1 write-path дизайн (GLM judge-panel) | ✅ ingested | реализован (skill `ingest` + lint f); skill затем удалён из репо — commit `78fc452` (#2), lint (f) и процесс M1 остаются; панель поймала мисклассификацию «2 заявки» |
+| [owner-decisions](2026-07-14-owner-decisions.md) | 2 оставшихся owner-decision + evidence | ⚖️ ruled | owner-rulings 2026-07-15 (`log.md`): #1 patent-account — Inspira-X/Body Food в других патентных аккаунтах, материалы pending (`materials/identifiers.md` caveat h) · #2 PII-authors — все 6 имён = PUBLIC |
 | _(patents-hub)_ cabinet-status-2026-07-14 | Kazpatent кабинет | ✅ ingested | статусы+номера → identifiers.md caveat (h) |
-| [capitalization-asset-based](2026-07-14-capitalization-asset-based.md) | капитализация — asset-based синтез | 📋 report | сводка по IP/HFAS-pipeline/founder-cash-in с confidence-разметкой; нет ingest-целей (синтез существующего) |
+| [capitalization-asset-based](2026-07-14-capitalization-asset-based.md) | капитализация — asset-based синтез | 📄 report | сводка по IP/HFAS-pipeline/founder-cash-in с confidence-разметкой; нет ingest-целей (синтез существующего) |
 | [person-candidates](2026-07-14-person-candidates.md) | person·external консолидация (P1) | ⏳ pending | 14 кандидатов (+Khimyak) + Blokhin-дизамбигуация; entity ждут Ф3 kumu-migration |
 | [kumu-migration-readiness](2026-07-15-kumu-migration-readiness.md) | Ф3 diagnostic (R1, GLM-5) | 📋 active | 4 бага localized (upstream build_blueprint.py); title_ru×34 payoff; blockers = upstream-PR + CI selective-init + owner-аппрув |
 | [f3-prep](2026-07-15-f3-prep.md) | Ф3 execution-план + upstream-diff'ы | 📋 active | ordered: Gate→upstream-fix(4 diff)→миграция→CI; НЕ исполнено (гейт upstream+аппрув) |
-| [pii-author-dossier](2026-07-15-pii-author-dossier.md) | owner-decision #2 per-name (PII) | ⏳ pending | 6 имён (не 7), все = публичные контрибьюторы → рекоменд. PUBLIC; ждёт owner-confirm |
+| [pii-author-dossier](2026-07-15-pii-author-dossier.md) | owner-decision #2 per-name (PII) | ⚖️ ruled | 6 имён (не 7), все = публичные контрибьюторы → owner-ruling 2026-07-15: все 6 = PUBLIC (`log.md`); 4 без entity → при Ф3 |
 
 _Audit-раунды без снимков (applied-to-canon, записи в `log.md`): N1 self-consistency (9), N2 chronology (8),
 N3 cross-link (11), N4 glossary (10), P1 media (13), P2 channels/P3 partnerships (12), Q1 docs-drift (15),
 Q2 sci/consc + Q3 ID-sweep (14), R2 arcanum + R3 presentations (16), + Track B M1-M6 (6-7)._
 
 ## 2026-07-13 — ecosystem-relations harvest (waves 7-9) + handoff
-| Файл | Ingest | Заметка |
-|---|---|---|
-| [handoff](2026-07-13-handoff.md) | 🗄️ superseded | заменён этой сессией + research-backlog |
-| [kumu-migration-assessment](2026-07-13-kumu-migration-assessment.md) | 📋 active | блокирует ADR-0002 Phase-1 (4 upstream-бага) |
-| [press-knowledge-drift-bilateral](2026-07-13-press-knowledge-drift-bilateral.md) | 🟡 partial | quad-pass; Cortical §D → ingested 07-14 |
-| [uap-agricultural-ecosystem-relations](2026-07-13-uap-agricultural-ecosystem-relations.md) | 🟡 partial | harvest 7-й прогон |
-| [media-documents-relations](2026-07-13-media-documents-relations.md) | 🟡 partial | harvest 9-й прогон |
+| Файл | Тема | Ingest | Ключевое |
+|---|---|---|---|
+| [handoff](2026-07-13-handoff.md) | передача — harvest экосистемных связей и насыщение | 🗄️ superseded | заменён [2026-07-14-handoff](2026-07-14-handoff.md) + research-backlog |
+| [kumu-migration-assessment](2026-07-13-kumu-migration-assessment.md) | оценка kumu-миграции — seed vs kumu.json как источник истины | 📋 active | блокирует ADR-0002 Phase-1 (4 upstream-бага) |
+| [press-knowledge-drift-bilateral](2026-07-13-press-knowledge-drift-bilateral.md) | пресса + знания Arcanum12th + канон-дрейф + билатеральная сверка 6 хабов | 🟡 partial | quad-pass; Cortical §D → ingested 07-14 |
+| [uap-agricultural-ecosystem-relations](2026-07-13-uap-agricultural-ecosystem-relations.md) | экосистемные связи — UAP-хаб + Hyperbolic Agricultural | 🟡 partial | harvest 7-й прогон |
+| [media-documents-relations](2026-07-13-media-documents-relations.md) | экосистемные связи — корпус media-documents | 🟡 partial | harvest 9-й прогон |
 
 ## 2026-07-10..11 — фундамент (аудит + первый ingest)
-| Файл | Ingest | Заметка |
-|---|---|---|
-| [liveness-audit](2026-07-10-liveness-audit.md) | 🗄️ superseded | → ADR-0002 (действие принято) |
-| [fable-review](2026-07-10-fable-review.md) | 🗄️ superseded | second-opinion → ADR-0002 |
-| [ecosystem-relations-mapping](2026-07-11-ecosystem-relations-mapping.md) | 🟡 partial | 5-hub серия |
-| [hyperbolic-platform-ecosystem-relations](2026-07-11-hyperbolic-platform-ecosystem-relations.md) | 🟡 partial | platform harvest |
+| Файл | Тема | Ingest | Ключевое |
+|---|---|---|---|
+| [liveness-audit](2026-07-10-liveness-audit.md) | аудит живости второй памяти | 🗄️ superseded | → ADR-0002 (действие принято) |
+| [fable-review](2026-07-10-fable-review.md) | Fable — независимая проверка аудита живости | 🗄️ superseded | second-opinion → ADR-0002 |
+| [ecosystem-relations-mapping](2026-07-11-ecosystem-relations-mapping.md) | экосистемные связи — 5 приватных study-хабов | 🟡 partial | 5-hub серия |
+| [hyperbolic-platform-ecosystem-relations](2026-07-11-hyperbolic-platform-ecosystem-relations.md) | экосистемные связи — Hyperbolic Field Platform | 🟡 partial | platform harvest |
 
 ## Открытая ingest-очередь (⏳/🟡 → канон)
-- 🔴 owner-decisions: patent-account (Inspira-X/BodyFood), PII-author ruling; **Молдова → evidence склоняет к
+- ⚖️ owner-decisions patent-account (Inspira-X/BodyFood) и PII-author — **вынесены 2026-07-15** (`log.md`;
+  `materials/identifiers.md` caveat h): остаётся только приём материалов по Inspira-X/Body Food (⏳).
+- 🔴 owner-decision (открыт, `materials/identifiers.md` caveat g): **Молдова → evidence склоняет к
   «адрес, не юрисдикция»** (2 источника — copyright VAu + whitepaper:73 — но оба про человека/claimant; молд.
   реестрового entity нет). Для закрытия — web-проверка молд. бизнес-реестра.
 - 🆕 MONEY_FLOW upstream stale (сообщить владельцу): source-файл несёт 3 уже-исправленных в каноне ошибки

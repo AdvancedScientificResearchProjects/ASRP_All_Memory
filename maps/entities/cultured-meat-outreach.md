@@ -2,6 +2,7 @@
 title: "Cultured-meat outreach (private)"
 type: outreach
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[czech-cellular-meat-partner]]", "[[body-food-system]]", "[[cultured-meat-cluster]]"]
 status: verified
 updated: 2026-07-11
@@ -12,6 +13,8 @@ updated: 2026-07-11
 **Что:** Track to FDA/EU-accredited and scaling cultured-meat producers; entry pitch: biological response modulation → shorter doubling time → lower media cost per kg
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/claims-ledger.md` (статус подтверждения заявления) · `materials/chronology.md` (даты) · MOC `maps/clusters/rnd.md` / `commerce.md`; сторонних подтверждений может не быть
 
 ## Связи
 

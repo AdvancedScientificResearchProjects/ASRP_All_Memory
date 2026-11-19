@@ -3,6 +3,7 @@ title: "UAP Course Agent Team"
 title_ru: "Команда агентов курса по UAP"
 type: tooling-class
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: education
 related: ["[[arcanum12th-education]]", "[[denis-banchenko]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
@@ -10,6 +11,8 @@ updated: 2026-08-04
 ---
 
 # UAP Course Agent Team / Команда агентов курса UAP
+
+**Канон и источник:** `maps/clusters/media.md` / `education.md`; источник — граф-seed
 
 **Метаданные:** kind=opencode subagent team (**52 agents**) · created for `uap-reverse-engineering-course`
 **Что:** Multi-agent team that builds ASRP's flagship capstone course on UAP reverse engineering.
@@ -50,3 +53,29 @@ are claims not devices; people are metadata not dossiers; open-data only (no PII
 Bound by the ratified `.asrp/enhanced-standard.md` (1205 lines).
 
 *Provenance: created 2026-08-04 under CEO Banchenko's directive; verified against the course repo.*
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 7; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/website-content/arcanum12th/README.md` (сайт arcanum12th) ×3
+- `sources/website-content/arcanum12th/migration-skipped.md` (сайт arcanum12th) ×2
+- `sources/courses-hub/README.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_INVENTORY.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_SPEC.md` (курсы) ×1
+- `sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md` (курсы) ×1
+<!-- evidence:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 7; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/website-content/arcanum12th/README.md` (сайт arcanum12th) ×3
+- `sources/website-content/arcanum12th/migration-skipped.md` (сайт arcanum12th) ×2
+- `sources/courses-hub/README.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_INVENTORY.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_SPEC.md` (курсы) ×1
+- `sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md` (курсы) ×1
+<!-- evidence:end -->

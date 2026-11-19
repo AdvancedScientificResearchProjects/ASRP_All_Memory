@@ -2,6 +2,7 @@
 title: "Temporal-desynchronization hypothesis"
 type: theory-anchor
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[hyperbolic-blood-plasma]]", "[[daat-crystal]]", "[[three-dimensional-time]]", "[[stanford-nolan]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 
 **Тип:** `theory-anchor` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/glossary.md` (определение) · `materials/identifiers.md` § Внешние референс-DOI
+
 ## Связи
 
 **Исходящие:**
@@ -23,6 +26,25 @@ updated: 2026-07-11
 **Входящие:**
 - [[three-dimensional-time]] --[formal backbone for]-->
 - [[stanford-nolan]] --[communicated to Nolan as core hypothesis]-->
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[temporal-desynchronization]] → *made formally tractable by* → [[three-dimensional-time]] — `sources/ecosystem-map/README.md:348`
+- [[three-dimensional-time]] → *external theoretical support for* → [[temporal-desynchronization]] — `sources/ecosystem-map/whitepaper/README.md:191`
+- [[temporal-desynchronization]] → *draws on* → Vladimir Chernobrov hypothesis — `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 2; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/` (статьи Arcanum12th) ×3
+<!-- evidence:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

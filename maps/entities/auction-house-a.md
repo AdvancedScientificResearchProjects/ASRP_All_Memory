@@ -2,6 +2,7 @@
 title: "Top-tier auction house A (Phase-4)"
 type: institution
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[asrp-art]]"]
 status: verified
@@ -13,6 +14,8 @@ updated: 2026-07-11
 **Что:** Top-tier international auction house · ASRP.art Phase-4 institutional partnership target · name withheld pre-contact
 
 **Тип:** `institution` (см. `_taxonomy.md`)
+
+**Канон и источник:** внешняя организация; характер связи с ASRP — в секции «Связи» и в `materials/claims-ledger.md` (партнёрство ≠ подтверждено); источник описания — граф-seed
 
 ## Связи
 

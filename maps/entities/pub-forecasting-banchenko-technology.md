@@ -3,6 +3,7 @@ title: "Forecasting Social, Geopolitical and Economic Events — Banchenko-Techn
 title_ru: "Прогнозирование социально-геополитических событий — Banchenko-Technology"
 type: publication
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 ids: {doi: "10.33425/2690-8077.1119", registry_url: "https://www.researchgate.net/publication/381995064"}
 related: ["[[denis-banchenko]]", "[[gfs]]", "[[irina-grivtsova]]", "[[mykhailo-kapustin]]", "[[ivan-savelev]]", "[[vlada-bilovodenko]]", "[[tatyana-burilova]]", "[[olena-mutsalkhanova-yushchenko]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** ResearchGate: https://www.researchgate.net/publication/381995064 · status: ✅ Article · July 2024 · DOI 10.33425/2690-8077.1119 · 14 authors
 
 **Тип:** `publication` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` § DOI публикаций · первичка: `sources/research-hub/README.md` (реестр) и `sources/research-hub/reports/<slug>/metadata.yaml` (авторы, журнал, даты)
 
 ## Связи
 
@@ -28,6 +31,40 @@ updated: 2026-07-11
 - [[vlada-bilovodenko]] --[co-author]-->
 - [[tatyana-burilova]] --[co-author]-->
 - [[olena-mutsalkhanova-yushchenko]] --[co-author]-->
+
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 14 из 24; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-forecasting-banchenko-technology]] → *is linked to study* → [[gfs]] — `sources/research-hub/README.md:184`
+- [[denis-banchenko]] → *is corresponding author of* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[tatyana-burilova]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[olena-mutsalkhanova-yushchenko]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[lev-shishkin]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[irina-grivtsova]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[vlada-bilovodenko]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[ivan-savelev]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
+- [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
+- [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-banchenko-market]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14`
+- [[pub-forecasting-banchenko-technology]] → *introduces* → [[gfs]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11`
+- [[pub-forecasting-banchenko-technology]] → *hypothesizes brain interaction with* → Hyperbolic field (H-field) — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 10; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/research-hub/README.md` (публикации и исследования) ×17
+- `sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/` (статьи Arcanum12th) ×10
+- `sources/research-hub/reports/forecasting-banchenko-technology/README.md` (публикации и исследования) ×7
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×5
+- `sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml` (публикации и исследования) ×4
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
+<!-- evidence:end -->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

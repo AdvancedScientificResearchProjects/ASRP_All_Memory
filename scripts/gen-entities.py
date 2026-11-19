@@ -166,6 +166,27 @@ NAV_CLUSTER = {
 }
 
 
+# Куда идти за проверяемым фактом, по типу сущности (строка «Канон и источник» на странице).
+PROVENANCE = {
+    'legal-entity': '`materials/identifiers.md` § Юридические лица (рег. номера, статус, участники) · первичка: `sources/legal/corporate/entities/{slug}/metadata.yaml`',
+    'legal-disclosure': '`maps/clusters/commerce.md` (структура группы) · `materials/identifiers.md` § Юридические лица · founder-disclosed, реестрового документа нет',
+    'patent': '`materials/identifiers.md` § Kazpatent / PCT и § US Copyright (номера, стадии, caveat h) · `materials/claims-ledger.md` (C1, C13) · первичка: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`',
+    'publication': '`materials/identifiers.md` § DOI публикаций · первичка: `sources/research-hub/README.md` (реестр) и `sources/research-hub/reports/<slug>/metadata.yaml` (авторы, журнал, даты)',
+    'person·team': '`materials/identifiers.md` (ORCID, участники LLC) · первичка: `sources/website-content/tech/pages/team/` и `sources/ecosystem-map/whitepaper/README.md` (роли)',
+    'person·external': 'роль и связи — только из граф-seed (`ECOSYSTEM_GRAPH_SEED.md`, маркетинговый граф, не реестр); денежные суммы — founder-disclosed, см. `materials/claims-ledger.md`',
+    'project': 'MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)',
+    'channel': '`materials/channels.md` (хэндлы, метрики — единственный дом цифр) · первичка: `sources/ecosystem-map/README.md`',
+    'outreach': '`materials/claims-ledger.md` (статус подтверждения заявления) · `materials/chronology.md` (даты) · MOC `maps/clusters/rnd.md` / `commerce.md`; сторонних подтверждений может не быть',
+    'funding-source': '`maps/clusters/commerce.md` (денежные потоки) · `materials/claims-ledger.md` C4–C7 (все суммы founder-disclosed, независимо не подтверждены)',
+    'accreditation': '`materials/partnerships-registry.md` · `materials/chronology.md` (дата) · аккредитация ≠ контракт/грант',
+    'event': '`materials/chronology.md` (даты) · `materials/claims-ledger.md` (если заявлен результат/победа)',
+    'institution': 'внешняя организация; характер связи с ASRP — в секции «Связи» и в `materials/claims-ledger.md` (партнёрство ≠ подтверждено); источник описания — граф-seed',
+    'theory-anchor': '`materials/glossary.md` (определение) · `materials/identifiers.md` § Внешние референс-DOI',
+    'cluster': '`maps/clusters/commerce.md` (целевые рынки — намерения, не клиенты); источник — граф-seed',
+    'tooling-class': '`maps/clusters/media.md` / `education.md`; источник — граф-seed',
+}
+
+
 def bold_labels(body: str):
     return re.findall(r"^-\s+\*\*(.+?)\*\*(.*)$", body, flags=re.M)
 
@@ -262,6 +283,7 @@ def render_frontmatter(entity, related_slugs):
     lines.append(f'title: "{yaml_escape(entity["label"])}"')
     lines.append(f'type: {entity["type"]}')
     lines.append("lang: en")
+    lines.append('source: "ECOSYSTEM_GRAPH_SEED.md"')
     cl = NAV_CLUSTER.get(entity["slug"])
     if cl:
         lines.append(f"cluster: {cl}")
@@ -292,6 +314,10 @@ def render_body(entity, meta, out_edges, in_edges):
     lines.append("")
     lines.append(f"**Тип:** `{entity['type']}` (см. `_taxonomy.md`)")
     lines.append("")
+    prov = PROVENANCE.get(entity["type"])
+    if prov:
+        lines.append("**Канон и источник:** " + prov.format(slug=entity["slug"]))
+        lines.append("")
     if out_edges or in_edges:
         lines.append("## Связи")
         if out_edges:
@@ -314,6 +340,12 @@ def render_body(entity, meta, out_edges, in_edges):
 
 
 def main():
+    # ⚠️ Регенерация ПЕРЕЗАПИСЫВАЕТ страницы целиком: ручные правки (title_ru, уточнённые «Что», ids,
+    # source, status) на ~40 страницах будут потеряны. Запуск — только осознанно, с --force, и с
+    # последующим просмотром `git diff maps/entities/`.
+    if "--force" not in sys.argv:
+        sys.exit("gen-entities: отказ без --force — регенерация затрёт ручные правки entity-страниц "
+                 "(см. materials/identifiers.md caveat e). Правь страницу и seed синхронно либо запускай с --force.")
     entities, edge_part = parse_entities()
     label2slug = {e["label"]: e["slug"] for e in entities}
     slug2entity = {e["slug"]: e for e in entities}

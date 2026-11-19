@@ -5,13 +5,28 @@ type: moc
 lang: en
 cluster: science
 status: verified
-updated: 2026-07-19
+updated: 2026-11-19
 ---
 
 # 🔬 Science
 
 Рецензируемый журнал asrp.science (ASRP — собственный Crossref-издатель, префикс 10.66082),
 research-хаб (3 потока: study-репо ↔ ResearchGate ↔ журнал), патентный портфель.
+
+## Источники кластера (sources/)
+Субмодули с первичными документами кластера (описания — из `index.md` § Источники). Папка может быть пуста → `git submodule update --init --checkout --depth 1 sources/<x>`. 🔒 = PII, не цитировать · ⬜ = стаб без контента.
+- `sources/research-hub` — реестр публикаций (DOI), 14 study-репо (`studies/`), PDF-отчёты (`reports/`), журнал.
+- `sources/legal/patents-hub` — патентный портфель: снимок кабинета Kazpatent, Atlant (вложенный субмодуль). Здесь: ground-truth статусов заявок: `patents/kazpatent/cabinet-status-2026-07-14.md`.
+- `sources/legal/corporate` — корпоративные записи: 3 юрлица, 4 US Copyright, лицензии, ROR, снимки реестров. Здесь: US Copyright (`copyrights/<номер>/metadata.yaml`), ROR.
+- `sources/website-content/science` — ⬜ стаб: сайт asrp.science (контент не извлечён).
+- `sources/legal/grants` — ⬜ стаб: только README-спецификация грантов.
+
+## Ключевые сущности
+Подробные перечни — в тематических секциях ниже (публикации · исследования · патенты · theory-anchors · институции).
+- [[asrp-science]] — Peer-review scientific journal
+- Каналы кластера (канон — [[channels]]):
+  - [[linkedin-group-asrp-science]] — linkedin · per-project group
+  - [[tiktok-asrp-science]] — tiktok · 20 followers · 353 likes
 
 ## Публикации (ключ — DOI; см. `materials/identifiers.md`)
 - [[pub-inspira-x-validation]] (DOI 10.66082/asrp-2026-001) · [[pub-bci-neural-review]] ·
@@ -37,12 +52,20 @@ research-хаб (3 потока: study-репо ↔ ResearchGate ↔ журна�
 
 ## Институции / OSF / реестры
 - [[osf]] · [[kazpatent]] · crossref (future entity) · [[researchgate-lab]].
+- [[uspto-copyright-office]] — U.S. patent and copyright registry
 
+## Связанные реестры и обзоры
+- [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
+- [maps/publication-lineage.md](../publication-lineage.md) — линия публикаций: что на чём стоит.
+- [identifiers](../../materials/identifiers.md) — DOI публикаций, Kazpatent / PCT (+ caveat h), US Copyright, ROR, ORCID.
+- [claims-ledger](../../materials/claims-ledger.md) — C1, C13 (патенты: заявление ≠ факт).
+- [glossary](../../materials/glossary.md) — концепции и именные методы · [chronology](../../materials/chronology.md) — даты.
+- [hub-drafts/README](../hub-drafts/README.md) — черновики relation-синтезов по study-хабам (не канон).
+- Связи и упоминания в источниках: [relations-ledger](../../materials/relations-ledger.md) (A→B с path:line) · [evidence-map](../../materials/evidence-map.md) (сущность → документы) · [aliases](../../materials/aliases.md) (написания в текстах).
+
+## Открытые вопросы / TO VERIFY
 > ⚠️ Тип издания фиксировать в метаданных: OAText/Opast/Science Excel числятся в pay-to-publish списках;
 > мейнстрим портфеля — Moscow Economic Journal (ВАК). Честная внутренняя картина.
 
-## Автодополнено линтом (сироты, привязанные к кластеру)
-- [[asrp-science]]
-- [[uspto-copyright-office]]
-- [[linkedin-group-asrp-science]]
-- [[tiktok-asrp-science]]
+- Future entities без entity-страницы (см. секции выше): pub-reincarnation · hyperbolic-emitter-programs · qtdsa · axionetic-art · crossref.
+- ⚠️ в § Патенты: документация патентов — репо `denisbanchenko`; статусы сверять по `materials/identifiers.md` (caveat b, h).

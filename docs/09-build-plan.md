@@ -1,4 +1,14 @@
+---
+title: "План для Sonnet, открытые вопросы, задача для Fable"
+type: moc
+lang: ru
+status: draft
+updated: 2026-11-19
+---
+
 # План для Sonnet, открытые вопросы, задача для Fable
+
+> ⚠️ **Исторический проектный бриф (НЕ канон).** Актуальный протокол — [`AGENTS.md`](../AGENTS.md), вход — [`index.md`](../index.md).
 
 > Часть брифа ASRP Second Memory. Индекс: [README.md](README.md).
 

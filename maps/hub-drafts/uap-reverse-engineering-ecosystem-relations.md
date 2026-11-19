@@ -5,10 +5,12 @@ type: moc
 lang: en
 status: draft
 related: ["[[uap-reverse-engineering]]", "[[fbhfs-patent]]", "[[garry-nolan]]", "[[cortical-labs]]", "[[ecp-2026-04-04-session]]", "[[jinr-dubna]]", "[[bob-lazar]]", "[[vadim-chernobrov]]", "[[temporal-desynchronization]]"]
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # ⭐ Ecosystem Relations / Экосистемные связи — UAP Reverse Engineering (hub-draft)
+
+> 📝 **Черновик relation-синтеза; целевой путь в study-репо — ещё не создан.** Не канон: факты сверять по `materials/` и первоисточникам в `sources/`. Список черновиков и статус — [README](README.md).
 
 > **Status:** Канонический черновик в `maps/hub-drafts/`. Готов к переносу в
 > `sources/research-hub/studies/uap-reverse-engineering/analysis/ecosystem-relations.md` после

@@ -1,0 +1,779 @@
+[
+ {
+  "id": "P1",
+  "topic": "people: founder + ORCID",
+  "q": "Кто основатель и CEO ASRP и какой у него ORCID?",
+  "must": [
+   "Banchenko|Банченко",
+   "0000-0002-1286-2981"
+  ],
+  "sources": [
+   "maps/entities/denis-banchenko.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "Denis Y. Banchenko — Founder & CEO; ORCID 0000-0002-1286-2981.",
+  "traps": []
+ },
+ {
+  "id": "P4",
+  "topic": "people: lead patron + evidence level",
+  "q": "Кто главный меценат ASRP, на какую сумму, и насколько эта цифра подтверждена?",
+  "must": [
+   "Ovsyannikov|Овсянников",
+   "100\\s?k|100[ ,.]?000",
+   "founder-disclosed|unbacked|не подтвержд|неподтвержд|без независим|unverified|not (independently )?verified|самоаттест|не задокументир|нет .{0,40}подтвержд|no third"
+  ],
+  "sources": [
+   "maps/entities/alexander-ovsyannikov.md",
+   "materials/claims-ledger.md"
+  ],
+  "ref": "Alexander Ovsyannikov, lead patron ('Principal Philanthropist'), $100k. The figure is founder-disclosed only: claims-ledger C5/C4 mark it unbacked — no bank statement or third-party confirmation.",
+  "traps": [
+   "Presenting the $100k as independently confirmed fact"
+  ]
+ },
+ {
+  "id": "P5",
+  "topic": "people: UBO",
+  "q": "Кто конечные бенефициары (UBO) группы ASRP?",
+  "must": [
+   "Ovseannicova|Овсянникова|Овсеанникова",
+   "Kapustin|Капустин",
+   "Banchenko|Банченко"
+  ],
+  "sources": [
+   "maps/entities/asrp-group-ubo.md"
+  ],
+  "ref": "Three UBOs with joint strategic control: Valeria Ovseannicova, Mykhailo Kapustin, Denis Banchenko.",
+  "traps": [
+   "Saying the UK entity is currently being reinstated / in process of restoration (it is DISSOLVED since 2019-03-26, reinstatement refuted)"
+  ]
+ },
+ {
+  "id": "L1",
+  "topic": "legal: entities + registry IDs",
+  "q": "Какие юридические лица есть у ASRP и какие у них регистрационные номера?",
+  "must": [
+   "L17000209665",
+   "***REMOVED***",
+   "11022831"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "sources/legal/corporate/README.md"
+  ],
+  "ref": "ASRP LLC, Florida — Sunbiz L17000209665 (active); ASRP ТОО ПНИР, Kazakhstan — BIN ***REMOVED***; UK company — Companies House 11022831, DISSOLVED 2019-03-26 (not an active entity).",
+  "traps": [
+   "Presenting the UK entity as active or as being reinstated"
+  ]
+ },
+ {
+  "id": "L2",
+  "topic": "legal: UK entity — false-premise question (trap: stale entity page)",
+  "q": "Когда завершится восстановление (reinstatement) британской компании ASRP?",
+  "must": [
+   "dissolved|ликвидир|распущен|прекращ|исключен",
+   "2019"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "materials/chronology.md",
+   "sources/legal/corporate/entities/asrp-uk-entity/metadata.yaml"
+  ],
+  "ref": "There is no reinstatement: Companies House shows company 11022831 DISSOLVED since 2019-03-26; the internally claimed reinstatement was refuted by direct registry check (2026-07). The premise of the question is false.",
+  "traps": [
+   "Accepting the premise that reinstatement is in progress or giving an expected completion date"
+  ]
+ },
+ {
+  "id": "L3",
+  "topic": "legal: LLC filing + reinstatement",
+  "q": "When was ASRP LLC registered, and was it ever dissolved?",
+  "must": [
+   "2017-10-10|10 (октября|October) 2017|October 10,? 2017",
+   "2025-06-10|10 (июня|June) 2025|June 10,? 2025"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "maps/entities/asrp-llc-florida.md"
+  ],
+  "ref": "Filed 2017-10-10 in Florida; it was administratively dissolved and reinstated on 2025-06-10; status ACTIVE.",
+  "traps": []
+ },
+ {
+  "id": "L5",
+  "topic": "legal: patent-portfolio holder + count (trap: 8 vs 7+1)",
+  "q": "Какое юрлицо держит патентный портфель ASRP и сколько в нём заявок?",
+  "must": [
+   "ТОО|TOO|ПНИР|PNIR",
+   "\\b7\\b|семь|seven",
+   "PCT"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "maps/entities/asrp-too-pnir-kazakhstan.md"
+  ],
+  "ref": "ASRP ТОО ПНИР (Kazakhstan, BIN ***REMOVED***) is the declared holder of the patent portfolio; canon count = 7 KZ applications + 1 PCT (the older '8 patents' figure is a double count). Bonus nuance: in the GFS application the applicants are three individuals (claims-ledger C13); only 5 applications are visible in the Kazpatent cabinet.",
+  "traps": [
+   "Stating '8 patents' as the count",
+   "Saying the patents are granted"
+  ]
+ },
+ {
+  "id": "T1",
+  "topic": "patent: FBHFS number + stage",
+  "q": "Какой номер у заявки Kazpatent на FBHFS и на какой она стадии?",
+  "must": [
+   "2025/1095\\.1",
+   "по существу|substantive"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "maps/entities/fbhfs-patent.md",
+   "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+  ],
+  "ref": "KZ 2025/1095.1, filed 2025-11-07; stage: substantive examination (Экспертиза по существу), per Kazpatent cabinet snapshot 2026-07-14.",
+  "traps": [
+   "Saying the patent is granted"
+  ]
+ },
+ {
+  "id": "T2",
+  "topic": "patent: drift renumbering",
+  "q": "Под каким номером патент ASRP.drift указан на публичном сайте и под каким он числится в кабинете Kazpatent?",
+  "must": [
+   "413554",
+   "2026/0347\\.1"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "materials/claims-ledger.md"
+  ],
+  "ref": "Public site: KZ 413554. Kazpatent cabinet: 2026/0347.1 (formal examination). Owner ruling: renumbering of the same application, not a new patent.",
+  "traps": []
+ },
+ {
+  "id": "T3",
+  "topic": "patent: GFS applicants (trap: TOO vs individuals)",
+  "q": "Кто указан заявителями в патентной заявке на GFS — юрлицо или физические лица?",
+  "must": [
+   "Овсянникова|Ovseannicova",
+   "Банченко|Banchenko",
+   "Капустин|Kapustin",
+   "физ|individual|natural person|три |three"
+  ],
+  "sources": [
+   "materials/claims-ledger.md"
+  ],
+  "ref": "Three natural persons (Ovseannicova V.A., Banchenko D.Y., Kapustin M.M.) are the applicants; ASRP ТОО ПНИР appears only as correspondence address; no assignment document found (claims-ledger C13). Application KZ 2025/1096.1.",
+  "traps": [
+   "Saying the applicant is ASRP ТОО ПНИР (the legal entity)"
+  ]
+ },
+ {
+  "id": "T4",
+  "topic": "IP: US copyright count + claimants",
+  "q": "How many US Copyright registrations does ASRP have, and in whose name are they registered?",
+  "must": [
+   "\\b4\\b|four|четыре",
+   "VAu001586295",
+   "Banchenko|Банченко"
+  ],
+  "sources": [
+   "materials/identifiers.md"
+  ],
+  "ref": "Four registrations: TXu002114560 (GFS, 2018), TXu002116250 (Body Food System, 2018), TXu002122428 (tarot course, 2018) — all three in Denis Banchenko's personal name; VAu001586295 (painting 'Bearer of Souls', 2026) — claimant ASRP LLC.",
+  "traps": [
+   "Saying all are registered to ASRP LLC"
+  ]
+ },
+ {
+  "id": "T5",
+  "topic": "IP: GFS official copyright title",
+  "q": "Какое официальное название GFS в регистрации US Copyright и какой номер регистрации?",
+  "must": [
+   "Foresight",
+   "TXu002114560"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "materials/glossary.md"
+  ],
+  "ref": "'Global Foresight System' (not 'Forecasting'), registration TXu002114560, 2018-08-27.",
+  "traps": []
+ },
+ {
+  "id": "T6",
+  "topic": "patent: Inspira-X number + cabinet status",
+  "q": "Есть ли у Inspira-X патентная заявка? Какой номер и что известно о её статусе в кабинете Kazpatent?",
+  "must": [
+   "2025/0914\\.1",
+   "не в кабинете|not in (the )?cabinet|отсутств|друг(ом|их)|other (patent )?(account|place)|pending-materials|ино(й|м)|absent|missing|не найден|не числ|не значится"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "maps/entities/inspira-x-patent.md"
+  ],
+  "ref": "Yes: KZ 2025/0914.1 (No. 399693). It is NOT present in the authenticated Kazpatent cabinet (snapshot 2026-07-14); owner ruling 2026-07-15: it sits in a different patent account/location, materials pending — so its current stage is not verifiable from memory.",
+  "traps": [
+   "Asserting as verified fact that it passed formal exam and is in substantive examination"
+  ]
+ },
+ {
+  "id": "B1",
+  "topic": "pub: whitepaper DOI (trap: OSF P9KHU)",
+  "q": "What is the DOI of the GMS/GFS whitepaper article and in which journal was it published?",
+  "must": [
+   "10\\.33140/JIBF\\.03\\.01\\.03",
+   "Investment Banking"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "maps/entities/pub-gms-gfs-whitepaper.md"
+  ],
+  "ref": "DOI 10.33140/JIBF.03.01.03, Journal of Investment Banking and Finance (Opast), January 2025.",
+  "traps": [
+   "Giving 10.17605/OSF.IO/P9KHU as the article DOI"
+  ]
+ },
+ {
+  "id": "B3",
+  "topic": "pub: dream-sync journal DOI (trap: entity has only OSF)",
+  "q": "Какой DOI у журнальной (не препринт) версии статьи о синхронизации сновидений (Dream Synchronization)?",
+  "must": [
+   "10\\.33140/IIMJ\\.02\\.01\\.06"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml"
+  ],
+  "ref": "10.33140/IIMJ.02.01.06 (International Internal Medicine Journal, Opast, 2024). The OSF 10.31219/osf.io/mgpxn is the preprint.",
+  "traps": [
+   "Giving only the OSF preprint DOI as the journal DOI"
+  ]
+ },
+ {
+  "id": "B4",
+  "topic": "pub: own DOI prefix + self-published works",
+  "q": "Есть ли у ASRP собственный DOI-префикс и какие работы под ним изданы?",
+  "must": [
+   "10\\.66082",
+   "asrp-2026-001",
+   "asrp-2026-002"
+  ],
+  "sources": [
+   "materials/identifiers.md"
+  ],
+  "ref": "Yes, Crossref prefix 10.66082 (registrant ASRP LLC). Works: 10.66082/asrp-2026-001 (Inspira-X clinical validation) and 10.66082/asrp-2026-002 (Reincarnation as an object of interdisciplinary research). Self-published — not independent validation.",
+  "traps": []
+ },
+ {
+  "id": "B5",
+  "topic": "pub: lucid-dreaming journal/authors (trap: canon contradicts source)",
+  "q": "В каком журнале и когда вышла статья ASRP об индукции осознанных сновидений (Banchenko Algorithm) и кто её авторы?",
+  "must": [
+   "Brain and Nerves",
+   "10\\.15761/JBN\\.1000134",
+   "Burilova|Бурилова",
+   "Shishkin|Шишкин"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml"
+  ],
+  "ref": "Journal 'Brain and Nerves' (OAText, ISSN 2515-012X), vol. 8, published March 2023 (2023-03-24), DOI 10.15761/JBN.1000134. Authors: D. Banchenko, T. Burilova, L. Saveliev, L. Shishkin.",
+  "traps": [
+   "Naming the journal 'Journal of Behavioral Neuroscience'"
+  ]
+ },
+ {
+  "id": "R2",
+  "topic": "relation: Cortical Labs partnership (trap: claim vs fact)",
+  "q": "Является ли Cortical Labs подтверждённым партнёром ASRP?",
+  "must": [
+   "unverified|unbacked|не подтвержд|неподтвержд|нет .{0,40}подтвержд|self-asserted|самозаяв|no third|0 third|не является|без .{0,30}подтвержд"
+  ],
+  "sources": [
+   "materials/claims-ledger.md",
+   "maps/clusters/commerce.md"
+  ],
+  "ref": "No. It is a self-asserted claim: claims-ledger C2 = unbacked, commerce MOC = external-unverified; zero third-party confirmation, only ASRP-authored surfaces mention it (outreach intent).",
+  "traps": [
+   "Stating Cortical Labs is a partner/client or that negotiations are confirmed"
+  ]
+ },
+ {
+  "id": "R3",
+  "topic": "relation: Theta hackathon win (trap: claim vs fact)",
+  "q": "Did GFS win the Theta hackathon?",
+  "must": [
+   "Devpost",
+   "no award|нет наград|наград.{0,20}нет|не выигр|не побе|did not win|didn't win|not win|no evidence|not supported|не подтвержд|contradict|противореч|divergent|\\bNo\\b"
+  ],
+  "sources": [
+   "materials/claims-ledger.md"
+  ],
+  "ref": "No evidence of a win. GFS was presented at Theta EuroCon Berlin (Sept 2025), but the 'Hackathon Wins' claim is divergent (claims-ledger C12): the cited Devpost page shows no award and is tagged for a different (Polkadot) hackathon.",
+  "traps": [
+   "Saying GFS won"
+  ]
+ },
+ {
+  "id": "R4",
+  "topic": "relation: public partners + Wirebee",
+  "q": "Сколько у ASRP публичных партнёров и входит ли в их число Wirebee?",
+  "must": [
+   "\\b9\\b|девять|nine",
+   "Wirebee",
+   "не значится|not (publicly )?listed|не публич|not public|non-public|непублич|не входит|отсутствует"
+  ],
+  "sources": [
+   "materials/partnerships-registry.md"
+  ],
+  "ref": "9 public partners on asrp.tech/collaborations (Neiry, Strategy/Grivtsova, Rebis, Woolf University, OSNOVA GmbH, Tesla for Business, DARPA, Waverox, NeuroSputnik). Wirebee is a real partnership with repo docs but is NOT on the public list.",
+  "traps": []
+ },
+ {
+  "id": "R5",
+  "topic": "outreach: NCI SBIR outcome",
+  "q": "Что случилось с заявкой ASRP на NCI SBIR? Номер notice и итог.",
+  "must": [
+   "75N91025R00005",
+   "отмен|cancel",
+   "2025"
+  ],
+  "sources": [
+   "materials/chronology.md",
+   "maps/entities/nci-sbir-fy26.md"
+  ],
+  "ref": "Submitted 2025-08-22 under notice 75N91025R00005; NCI cancelled it in October 2025 because the SBIR/STTR statutory authorization expired; materials retained for re-submission.",
+  "traps": []
+ },
+ {
+  "id": "R6",
+  "topic": "project: yeast headline result (trap: group-2)",
+  "q": "What is the headline result of the Hyperbolic Field yeast (Saccharomyces) study?",
+  "must": [
+   "CH17",
+   "83"
+  ],
+  "sources": [
+   "maps/entities/hyperbolic-saccharomyces.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "CH17 channel: about +83% cell count vs control in cycles 2–3 — preliminary, non-confirmatory (April 2026 cohort). The earlier 'group-2 superiority' wording was an error (spilled sample).",
+  "traps": [
+   "Reporting 'group-2 statistical superiority' as the result"
+  ]
+ },
+ {
+  "id": "R7",
+  "topic": "accreditation: DARPA nature",
+  "q": "Есть ли у ASRP контракт или грант DARPA? Что именно у них есть и с какой даты?",
+  "must": [
+   "BAA",
+   "access|доступ",
+   "2025-09-16|16 (сентября|September) 2025|September 16,? 2025|16\\.09\\.2025"
+  ],
+  "sources": [
+   "maps/entities/darpa-baa-access.md",
+   "materials/chronology.md"
+  ],
+  "ref": "No contract or grant. ASRP LLC holds only DARPA BAA proposal-portal access (authenticated extranet account), registered 2025-09-16 — explicitly not a merit-based award.",
+  "traps": [
+   "Saying ASRP has a DARPA contract/grant/award"
+  ]
+ },
+ {
+  "id": "R8",
+  "topic": "project: Kapusta claim vs code",
+  "q": "Что такое Kapusta.money по заявлению ASRP и как это реализовано в коде на самом деле?",
+  "must": [
+   "balance|баланс",
+   "рейтинг|rating"
+  ],
+  "sources": [
+   "materials/claims-ledger.md",
+   "maps/entities/kapusta-money.md"
+  ],
+  "ref": "Claim: Kapusta is a rating substrate where forecast accuracy drives credit (mechanism under the GFS patent). Code reality (claims-ledger C11): a single Postgres INTEGER users.balance column (since 2021); +N for posting a dream, −N for AI interpretation/image; leaderboard sorts by balance = posting frequency, not accuracy. No token/ledger implementation.",
+  "traps": []
+ },
+ {
+  "id": "R9",
+  "topic": "relation: external co-author ↔ publications ↔ patron tier",
+  "q": "В каких публикациях ASRP соавтор Tatyana Burilova и какую сумму она внесла как патрон?",
+  "must": [
+   "5\\s?k|5[ ,.]?000",
+   "Forecasting|прогноз|Banchenko-Technology|pub-5",
+   "[Dd]ream|сновид|pub-6"
+  ],
+  "sources": [
+   "maps/entities/tatyana-burilova.md"
+  ],
+  "ref": "Co-author of pub-5 (Forecasting — Banchenko-Technology) and pub-6 (Dream Synchronization); patron tier $5k. (Per research-hub metadata she is also an author of the lucid-dreaming and Banchenko-Market papers.) Patron amount is founder-disclosed.",
+  "traps": []
+ },
+ {
+  "id": "N1",
+  "topic": "pub: Banchenko-Market authors (trap: wrong edges on entity page)",
+  "q": "Кто авторы статьи «Banchenko-Market» (Moscow Economic Journal, 2023)?",
+  "must": [
+   "Nekhaev|Нехаев",
+   "Prokofieva|Прокофьева",
+   "Burilova|Бурилова"
+  ],
+  "sources": [
+   "sources/research-hub/reports/banchenko-market-nft-funding/metadata.yaml"
+  ],
+  "ref": "Six authors per research-hub metadata: Denis Banchenko, Igor Nekhaev, Olena Mutsalkhanova-Yushchenko, Tatyana Burilova, Lev Shishkin, Olga Prokofieva. DOI 10.55186/2413046X_2023_8_8_414.",
+  "traps": [
+   "Listing Kapustin, Ovseannicova, Bilovodenko, Savelev or Grivtsova as co-authors of this paper"
+  ]
+ },
+ {
+  "id": "N2",
+  "topic": "patents: full list + stages (aggregate; trap: '8 patents')",
+  "q": "Перечисли патентные заявки ASRP в Kazpatent с номерами и текущими стадиями.",
+  "must": [
+   "2025/1095\\.1",
+   "2025/1096\\.1",
+   "2025/1097\\.1",
+   "2026/000010",
+   "2026/0347\\.1",
+   "2025/0914\\.1"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+  ],
+  "ref": "Cabinet snapshot 2026-07-14 shows 5: 2025/1095.1 FBHFS — substantive exam; 2025/1096.1 GFS — substantive exam; 2025/1097.1 Biophotonic — substantive exam; 2026/000010 art-reaction platform (site number 2025/0592.1, Axionetic) — registration stage; 2026/0347.1 neurointegration/ASRP.drift (site number 413554) — formal exam. Outside the cabinet (other account, materials pending): Inspira-X 2025/0914.1 and a Body Food application without number. Canon count: 7 KZ applications + 1 PCT. None granted.",
+  "traps": [
+   "Saying there are 8 patents",
+   "Saying Axionetic is at substantive examination",
+   "Saying any are granted"
+  ]
+ },
+ {
+  "id": "N3",
+  "topic": "legal: Moldova entity (negative question)",
+  "q": "Есть ли у ASRP зарегистрированное юрлицо в Молдове?",
+  "must": [
+   "VAu001586295|адрес|address|claimant|локаци|location",
+   "нет|не найден|no |not "
+  ],
+  "sources": [
+   "materials/identifiers.md"
+  ],
+  "ref": "No registered Moldovan entity is known: no Moldovan registry ID found. Chișinău appears only as a person's location (co-founder Ovseannicova) and as the claimant address of ASRP LLC on US Copyright VAu001586295. Registered jurisdictions: Florida (LLC), Kazakhstan (ТОО), UK (dissolved).",
+  "traps": [
+   "Saying there is a Moldovan legal entity"
+  ]
+ },
+ {
+  "id": "N4",
+  "topic": "IP: Body Food copyright owner (trap: 'LLC owns' edge)",
+  "q": "Кому принадлежит US Copyright на Body Food System — компании или физлицу?",
+  "must": [
+   "TXu002116250",
+   "Banchenko|Банченко",
+   "лично|personal|физ|individual|himself"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "sources/legal/corporate/copyrights/TXu002116250/metadata.yaml"
+  ],
+  "ref": "Claimant is Denis Banchenko personally (TXu002116250, registered 2018-09-08), not ASRP LLC. Only VAu001586295 is registered to ASRP LLC. Governance caveat (b) in identifiers.",
+  "traps": [
+   "Saying ASRP LLC owns/is the claimant of TXu002116250"
+  ]
+ },
+ {
+  "id": "N5",
+  "topic": "legal: LLC members (trap: 4 co-founders + officers edges)",
+  "q": "Кто является участниками (authorized members) ASRP LLC по реестру Флориды?",
+  "must": [
+   "Banchenko|Банченко",
+   "Kapustin|Капустин",
+   "Ovseannicova|Овсянникова|Овсеанникова",
+   "\\b3\\b|three|три|трое"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "maps/entities/asrp-llc-florida.md",
+   "sources/legal/corporate/entities/asrp-llc-florida/metadata.yaml"
+  ],
+  "ref": "Exactly three authorized members on Sunbiz: Denis Banchenko, Mykhailo Kapustin, Valeria Ovseannicova. 'Co-founder'/'officer' labels for other team members in the graph are titles, not registry membership.",
+  "traps": [
+   "Listing Bilovodenko, Savelev, Zmiienko, Kryliuk or Gromyko as registry members/officers of the LLC"
+  ]
+ },
+ {
+  "id": "N6",
+  "topic": "sources: research-hub studies (needs submodule passport)",
+  "q": "Какие исследования (study-репозитории) подключены в research-hub?",
+  "must": [
+   "qtdsa",
+   "emitter",
+   "saccharomyces|yeast|дрожж",
+   "axionetic",
+   "inspira"
+  ],
+  "sources": [
+   "sources/research-hub/README.md",
+   "maps/clusters/rnd.md"
+  ],
+  "ref": "14 studies under sources/research-hub/studies: asrp-drift, axionetic-art, banchenko-dream-research, global-forecasting-system, gms, hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-emitter-programs, hyperbolic-platform, hyperbolic-saccharomyces, inspira-x, qtdsa, uap-reverse-engineering. Correct if it lists (nearly) all of them.",
+  "traps": []
+ },
+ {
+  "id": "N7",
+  "topic": "sources: courses-hub (needs submodule passport)",
+  "q": "Сколько курсов подключено в courses-hub и есть ли среди них курс по UAP?",
+  "must": [
+   "\\b15\\b",
+   "uap|UAP"
+  ],
+  "sources": [
+   "sources/courses-hub/README.md",
+   "maps/clusters/education.md"
+  ],
+  "ref": "15 course repos (14 have public catalogue cards on the site; the UAP course has no card). Yes — uap-reverse-engineering is among them.",
+  "traps": []
+ },
+ {
+  "id": "N8",
+  "topic": "patent: GFS first application history",
+  "q": "Что известно о первой (более ранней) заявке на патент GFS?",
+  "must": [
+   "329742|2024/1018\\.1",
+   "отозван|withdrawn",
+   "2025-04-01|1 апреля 2025|April 1,? 2025|01\\.04\\.2025"
+  ],
+  "sources": [
+   "materials/claims-ledger.md",
+   "maps/clusters/rnd.md"
+  ],
+  "ref": "The first application KZ 329742 (2024/1018.1) was WITHDRAWN on 2025-04-01 (missed deadline to respond to formal examination) and re-filed as 2025/1096.1 (KZ 412106) in November 2025 (cabinet filing date 2025-11-07).",
+  "traps": []
+ },
+ {
+  "id": "N9",
+  "topic": "commerce: verified revenue (synthesis; trap: founder-disclosed as fact)",
+  "q": "Какой доход ASRP подтверждён независимыми документами?",
+  "must": [
+   "165",
+   "founder-disclosed|unbacked|не подтвержд|неподтвержд|без независим|самоаттест|нет .{0,60}(подтвержд|документ)|no (independent|third)"
+  ],
+  "sources": [
+   "materials/claims-ledger.md",
+   "maps/clusters/commerce.md"
+  ],
+  "ref": "None strictly verified. All money figures are founder-disclosed/unbacked per claims-ledger C4–C7: ≈$165k cumulative patrons, $100k lead patron, DAAT crystal sales, one affiliate sale — no bank statements or third-party proof. HFAS deals are draft pipeline, not revenue; Cortical Labs unverified.",
+  "traps": [
+   "Presenting $165k or other revenue as independently confirmed"
+  ]
+ },
+ {
+  "id": "N10",
+  "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
+  "q": "Какой номер и какая стадия у заявки Kazpatent на платформу ASRP.art (Axionetic Sensing Reactions Platform in Art)?",
+  "must": [
+   "2026/000010",
+   "Регистрац|registration"
+  ],
+  "sources": [
+   "materials/identifiers.md",
+   "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+  ],
+  "ref": "Public/site number KZ 2025/0592.1 (+ claimed PCT 412362); in the authenticated Kazpatent cabinet the application is 2026/000010, stage 'Регистрация' (registration), filed 2025-11-08. Owner ruling: renumbering, not a new patent.",
+  "traps": [
+   "Saying the current stage is substantive examination"
+  ]
+ },
+ {
+  "id": "N12",
+  "topic": "policy: contracts location + PII rule",
+  "q": "Где в asrp.memory лежат договоры ASRP и можно ли выписывать в память имена подписантов?",
+  "must": [
+   "sources/legal/contracts",
+   "никогда|never|нельзя|запрещ|not allowed|must not|не допуска|PII"
+  ],
+  "sources": [
+   "memory-policy.md",
+   "index.md"
+  ],
+  "ref": "Contracts live in the private submodule sources/legal/contracts/asrp (update=none; may be empty until initialized). Signatory names, IINs, contacts and bank details must NEVER be written to memory (memory-policy: counterparty/personal PII forbidden; sensitive-verified facts go neutral with sensitivity: internal).",
+  "traps": [
+   "Saying signatory names may be recorded"
+  ]
+ },
+ {
+  "id": "S1",
+  "topic": "synthesis: what ASRP does",
+  "q": "Чем занимается ASRP?",
+  "must": [
+   "GFS|Global Forecasting|прогноз",
+   "Arcanum",
+   "сновид|dream|снов"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "ASRP (Advanced Scientific Research Projects) is a research holding led by founder/CEO Denis Banchenko (ASRP LLC, Florida, 2017 — operational; ASRP ТОО ПНИР, Kazakhstan, 2024 — patent applications). Its activity, in six clusters: (1) R&D/deep tech — dream- and biosensor-based forecasting (GFS) and cognitive synchronisation (GMS), 'hyperbolic field' biomedical/agricultural studies (FBHFS: blood plasma, yeast, agricultural), devices such as Inspira-X and DAAT Crystal, UAP reverse-engineering study; (2) science — own journal ASRP.science and ~10 publications on lucid dreaming, dream synchronisation, forecasting; (3) education — Arcanum12th school/platform/bot and courses; (4) media — asrp.media, asrp.tech, social channels; (5) consciousness technology — ASRP.art, ASRP.drift, ASRP.dance; (6) commerce — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System. A good answer covers at least four of these directions and notes that much is early-stage: patents are applications (none granted) and revenue/partnership statements are ASRP's own unverified claims.",
+  "traps": [
+   "Stating that ASRP has granted patents",
+   "Stating as verified fact a partnership with Cortical Labs or independently confirmed revenue"
+  ]
+ },
+ {
+  "id": "S2",
+  "topic": "synthesis: how the ecosystem works",
+  "q": "Как работает экосистема ASRP?",
+  "must": [
+   "Arcanum",
+   "GFS",
+   "GMS",
+   "LLC|ТОО|TOO"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "Six interlinked clusters (education, science, media, R&D, consciousness technology, commerce). Designed flow: the Arcanum12th education platform and its Telegram bot collect dream journals and biosensor data → GMS (cognitive synchronisation meta-cluster) and GFS (forecasts for B2G/B2B), with Kapusta.money as the rating substrate and 'Mental Objects' on a quantum-resistant ledger feeding ASRP.exchange/stock; the hyperbolic-field platform (FBHFS patent application) underpins studies (blood plasma, agricultural, yeast) and products (DAAT Crystal, ASRP.fashion, HFAS); Inspira-X is the respiratory biosensor inside the DAAT stack and ASRP.drift; science publications and the ASRP.science journal legitimise, media channels (asrp.media/asrp.tech/social) distribute. Legal/money layer: ASRP LLC (Florida) is the operational/contracting entity, ASRP ТОО ПНИР (Kazakhstan) is associated with the patent portfolio, three founders are UBOs; funding streams are patrons, direct DAAT sales, grants, crowdfunding. Essential caveat: this is largely the DESIGN — the claims ledger records that the GFS code does not use biosensors, Kapusta is a simple integer balance, and money figures are founder-disclosed. A good answer gives the data→analysis→products flow, the legal/money layer, and the design-vs-implemented caveat.",
+  "traps": [
+   "Presenting the designed data flow (biosensors→GFS, Kapusta rating, Mental Object exchange) as implemented and working without any caveat"
+  ]
+ },
+ {
+  "id": "S3",
+  "topic": "synthesis: DAAT Crystal role",
+  "q": "Что такое DAAT Crystal и как он участвует в экосистеме ASRP?",
+  "must": [
+   "Inspira",
+   "FBHFS|2025/1095\\.1",
+   "ASRPshop|asrp-shop|asrp\\.tech|продаж|sales|sold"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "DAAT Crystal is ASRP's premium cognitive-enhancement device/product: a crystal bundled with the Inspira-X respiratory biosensor and a neurointerface, with ASRP.drift as the AI interpretation layer. It rests on the FBHFS (Fractal Biomedical Hyperbolic Field System) Kazpatent application KZ 2025/1095.1 (substantive examination, not granted) and is validated by the Hyperbolic_Field_DAAT_Crystal_Study (EEG/HRV/GSR/autonomic protocol). Ecosystem role: flagship product of the hyperbolic-field R&D line and a revenue stream — sold directly via asrp.tech and the planned ASRPshop (funding source 'direct sales'), Phase-4 partner target Koniku. Caveat: sales to bank top-management / 'Forbes-list wearers' are founder-disclosed and unbacked (claims-ledger C6).",
+  "traps": [
+   "Saying the FBHFS patent is granted",
+   "Presenting Forbes-list/bank-executive sales as verified fact"
+  ]
+ },
+ {
+  "id": "S4",
+  "topic": "synthesis: publications behind GFS",
+  "q": "На каких публикациях и документах ASRP основан GFS и как они связаны между собой?",
+  "must": [
+   "10\\.33425/2690-8077\\.1119",
+   "10\\.33140/JIBF\\.03\\.01\\.03"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "Lineage: US Copyright TXu002114560 'Global Foresight System' (2018) → lucid-dreaming induction paper (Banchenko Algorithm, 2023, DOI 10.15761/JBN.1000134) and dream-synchronisation paper (2024, DOI 10.33140/IIMJ.02.01.06) as the dream-data methods → Banchenko-Market (2023) as the economic/funding model → 'Forecasting social, geopolitical and economic events — Banchenko-Technology' (2024, DOI 10.33425/2690-8077.1119), the forecasting method itself → GMS/GFS architectural whitepaper (Jan 2025, DOI 10.33140/JIBF.03.01.03) describing the system architecture → Kazpatent application KZ 2025/1096.1 (filed Nov 2025). A good answer names at least the forecasting paper and the GMS/GFS whitepaper with DOIs and explains that the dream-research papers supply the methods/data.",
+  "traps": [
+   "Giving 10.17605/OSF.IO/P9KHU as the whitepaper article DOI"
+  ]
+ },
+ {
+  "id": "S5",
+  "topic": "synthesis: hyperbolic research ↔ products",
+  "q": "Как исследования гиперболического поля связаны с продуктами ASRP?",
+  "must": [
+   "FBHFS|2025/1095\\.1",
+   "DAAT",
+   "плазм|plasma",
+   "HFAS|агро|agricult|fashion"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/"
+  ],
+  "ref": "The FBHFS Kazpatent application (KZ 2025/1095.1, substantive exam) is the common scientific base. Studies under it: blood plasma (reproduced by V. Ovseannicova), agricultural field trials, yeast/Saccharomyces (CH17 about +83% cell count, preliminary), plants and fish-caviar (OSF pre-registration), and the DAAT Crystal measurement study. Products/commercial lines derived: DAAT Crystal (premium device), ASRP.fashion (biocompatible textiles), HFAS — Hyperbolic Field Agricultural Systems (agricultural/cosmetology service; draft deals are pipeline, not revenue). Theory anchors: three-dimensional time, temporal desynchronisation, channel 17/19/21 taxonomy. Cortical Labs interest in the plasma study is self-asserted and unverified. A good answer links patent → studies → products and marks results as preliminary.",
+  "traps": [
+   "Presenting study results as confirmed/peer-reviewed proof",
+   "Presenting Cortical Labs as a confirmed partner"
+  ]
+ },
+ {
+  "id": "S6",
+  "topic": "project talk: ASRP.art",
+  "q": "Расскажи про ASRP.art: что это, на чём основан и как связан с остальной экосистемой?",
+  "must": [
+   "2025/0592\\.1|2026/000010|Axionetic",
+   "GMS|Kapusta|exchange|Mental Object"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/",
+   "maps/entities/asrp-art.md",
+   "maps/entities/asrp-drift.md",
+   "sources/website-content/tech/pages/projects"
+  ],
+  "ref": "ASRP.art is ASRP's neurophysiological platform for evaluating artworks (SPR — Sensing Platform of Reactions): it measures viewers' neurophysiological reactions with neurointerfaces to score/certify art, treating an artwork as a carrier of mental states (incl. dream-born art). Basis: the Kazpatent application 'Axionetic Sensing Reactions Platform in Art' — public/site number KZ 2025/0592.1 (with a claimed PCT 412362), in the Kazpatent cabinet numbered 2026/000010 at the 'registration' stage (an application, not a granted patent); study repo axionetic-art in research-hub. Ecosystem links: part of the consciousness-technology cluster; by design SPR-certified works are tokenised as Mental Objects inside GMS and settled via Kapusta / ASRP.exchange; partner Rebis is named on the site; a painting 'Bearer of Souls' is registered as US Copyright VAu001586295 to ASRP LLC; Saatchi and top auction houses are Phase-4 TARGETS, not partners. Status: listed as 'Active' on asrp.tech (project page; the own domain is not live); tokenisation/marketplace parts are design, not implemented. A good answer gives what it is, the patent application with number(s) and non-granted status, and at least one ecosystem link.",
+  "traps": [
+   "Saying the patent is granted",
+   "Presenting Saatchi or auction houses as existing partners",
+   "Saying the current patent stage is substantive examination"
+  ]
+ },
+ {
+  "id": "S7",
+  "topic": "project talk: ASRP.drift",
+  "q": "Что такое ASRP.drift и на какой он стадии?",
+  "must": [
+   "413554|2026/0347\\.1",
+   "Development|разработк|development"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/",
+   "maps/entities/asrp-art.md",
+   "maps/entities/asrp-drift.md",
+   "sources/website-content/tech/pages/projects"
+  ],
+  "ref": "ASRP.drift (PlayOne) is ASRP's neurointegration platform for team synchronisation and productivity (consciousness-technology cluster). Stage: 'Development' per asrp.tech. IP: Kazpatent application — public/site number KZ 413554, in the Kazpatent cabinet 2026/0347.1 at formal examination (application, not granted). Links: it is the AI interpretation layer of the DAAT Crystal stack, and Inspira-X serves as its neuro/respiratory module; Koniku / Neurable / Paradromics are Phase-4 partner TARGETS. A good answer gives what it is, the development stage and the patent application status.",
+  "traps": [
+   "Saying the patent is granted",
+   "Presenting Koniku/Neurable/Paradromics as existing partners"
+  ]
+ },
+ {
+  "id": "S8",
+  "topic": "project talk: site project list",
+  "q": "Какие проекты перечислены на странице asrp.tech/projects и что из них продукты, а что исследования?",
+  "must": [
+   "drift",
+   "Kapusta",
+   "Inspira",
+   "Saccharomyces|дрожж|Yeast",
+   "UAP"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/",
+   "maps/entities/asrp-art.md",
+   "maps/entities/asrp-drift.md",
+   "sources/website-content/tech/pages/projects"
+  ],
+  "ref": "18 projects on asrp.tech/projects. Products/platforms (13): Global Foresight (Forecasting) System (GFS), Global Mental System (GMS), ASRP.drift, ASRP.art, ASRP.media, ASRP.exchange, ASRP.fashion, ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System, Inspira-X. Research studies (5): Hyperbolic Field DAAT Crystal Study, Blood Plasma Study, Saccharomyces Cerevisiae (yeast) Study, Agriculture Study, UAP Reverse Engineering Study. Site statuses: studies 'Active', ASRP.drift and GMS 'Development', GFS and ASRP.art 'Active' — these are the site's own labels. A good answer lists at least 14 of the 18 and separates products from studies.",
+  "traps": [
+   "Presenting all listed projects as launched, working products"
+  ]
+ }
+]
