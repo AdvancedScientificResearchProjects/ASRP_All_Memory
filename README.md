@@ -256,7 +256,7 @@ asrp.memory/
 │   └── hub-drafts/               # 4 ecosystem-relations drafts for study hubs + README.md
 ├── investigations/               # process snapshots — map→adversarial-verify, NOT canon; status of every file: investigations/README.md
 ├── docs/                         # historical project brief (README.md + 01..10), NOT canon
-├── scripts/                      # 13 scripts (all *.py): gen-index · gen-llms · gen-entities · gen-repositories · gen-material-links · lint · verify-freshness · link-harvest · apply-harvest · bump-submodules · coverage-manifest · submodule_walk
+├── scripts/                      # 14 scripts (all *.py): gen-index · gen-llms · gen-entities · gen-repositories · gen-material-links · lint · verify-freshness · link-harvest · apply-harvest · bump-submodules · coverage-manifest · submodule_walk · check-cites
 ├── .github/workflows/            # CI: regen, lint, bump-submodules, freshness (+ README.md)
 ├── .eval/                        # navigation eval: golden.json, run_eval.py, results/
 ├── graph/                        # GENERATED interactive graph of the memory (open index.html from disk; README.md); private, never deployed

@@ -20,19 +20,19 @@ updated: 2026-11-19
 
 ## Суть
 
-Репозиторий описывает рандомизированное контролируемое испытание (RCT) воздействия «гиперболического поля» на прорастание семян, рост растений и урожайность: прямое облучение, обработка через воду и через кристалл, 6 культур и 8 субстратов, включая симулянты марсианского и лунного реголита (`sources/research-hub/studies/hyperbolic-agricultural/README.md:58`).
-Сам README прямо заявляет: протокол v8.3 завершён, но **количественных результатов RCT нет**; все целевые значения в таблицах — гипотезы протокола, а не измерения (`sources/research-hub/studies/hyperbolic-agricultural/README.md:60`).
+Репозиторий описывает рандомизированное контролируемое испытание (RCT) воздействия «гиперболического поля» на прорастание семян, рост растений и урожайность: прямое облучение, обработка через воду и через кристалл, 6 культур и 8 субстратов, включая симулянты марсианского и лунного реголита (`sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:58`).
+Сам README прямо заявляет: протокол v8.3 завершён, но **количественных результатов RCT нет**; все целевые значения в таблицах — гипотезы протокола, а не измерения (`sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60`).
 Фактически в репозитории лежат не данные RCT, а побочные пилоты: предварительный набор из 23 фото, эксперимент 29 (2×2, семена × вода), три аналитических отчёта по фото/микроскопии микрозелени и один субъективный «перцепиентный» сеанс.
 Все пилотные отчёты сами помечены как предварительные и неподтверждающие.
 Коммерческая линия HFAS в репозитории **не упоминается ни разу** (поиск по `HFAS` — 0 совпадений во всех текстовых файлах).
 
 ## Статус и хронология
 
-- Статус-бейдж «Protocol Complete» — `sources/research-hub/studies/hyperbolic-agricultural/README.md:11`.
-- Итоговый статус: «Protocol Complete, Equipment Setup Pending», последнее обновление «July 2026» — `sources/research-hub/studies/hyperbolic-agricultural/README.md:360`, `sources/research-hub/studies/hyperbolic-agricultural/README.md:362`.
-- Версия протокола: v8.3 (March 2026) — `sources/research-hub/studies/hyperbolic-agricultural/README.md:99`.
-- Плановая длительность: 196–226 дней (~7 месяцев), 7 фаз — `sources/research-hub/studies/hyperbolic-agricultural/README.md:100`, `sources/research-hub/studies/hyperbolic-agricultural/README.md:44`.
-- Задачи: #1 и #3 (протоколы) — Complete; #4 «Seed Germination Phase (15 days)» Q2 2026 — Open; #5 «Plant Growth Phase (60-90 days)» Q2–Q3 2026 — Open; #6 стресс-тест, #7 анализ воды, #8 валидация кристаллов — Q3 2026, Open — `sources/research-hub/studies/hyperbolic-agricultural/README.md:277`–`283`.
+- Статус-бейдж «Protocol Complete» — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:11`.
+- Итоговый статус: «Protocol Complete, Equipment Setup Pending», последнее обновление «July 2026» — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:360`, `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:362`.
+- Версия протокола: v8.3 (March 2026) — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:99`.
+- Плановая длительность: 196–226 дней (~7 месяцев), 7 фаз — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:100`, `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:44`.
+- Задачи: #1 и #3 (протоколы) — Complete; #4 «Seed Germination Phase (15 days)» Q2 2026 — Open; #5 «Plant Growth Phase (60-90 days)» Q2–Q3 2026 — Open; #6 стресс-тест, #7 анализ воды, #8 валидация кристаллов — Q3 2026, Open — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:277`–`283`.
 - Предварительные фото: 2026-05-02 → 2026-06-10 — `sources/research-hub/studies/hyperbolic-agricultural/data/README.md:47`.
 - 2026-06-16: отчёт «Blind LLM Photo Analysis — Radish Microgreens», v1 — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:5`.
 - 2026-06-29: закладка эксперимента 29; результат ожидался ≈2026-07-02 — `sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:3`–`4`.
@@ -42,20 +42,20 @@ updated: 2026-11-19
 - 2026-07-07: рабочая сводка по «цензорам» перед слепым протоколом по растениям — `sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:1`.
 - 2026-07-08: поступила партия «earlier samples» (кадры 29.06–02.07) — `sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:3`.
 - Пре-регистрация (OSF и т. п.): в репозитории **не указана**.
-- Команда (как публично указано): Valeria Ovsyannikova — главный исследователь и руководитель экспериментальных работ; Ivan Savelyev — научный директор; Mykhailo Kapustin — CTO; Kyryl Zmiienko — AI/ML-анализ; Alexandr Ovsyannikov — аппаратная часть; Denis Banchenko — директор программы, автор методологии; Olesya Chirkova — консультант (методология плазмы крови) — `sources/research-hub/studies/hyperbolic-agricultural/README.md:261`–`267`. Коллаборант: SASU Point Rouge, Франция — `sources/research-hub/studies/hyperbolic-agricultural/README.md:269`.
+- Команда (как публично указано): Valeria Ovsyannikova — главный исследователь и руководитель экспериментальных работ; Ivan Savelyev — научный директор; Mykhailo Kapustin — CTO; Kyryl Zmiienko — AI/ML-анализ; Alexandr Ovsyannikov — аппаратная часть; Denis Banchenko — директор программы, автор методологии; Olesya Chirkova — консультант (методология плазмы крови) — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:261`–`267`. Коллаборант: SASU Point Rouge, Франция — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:269`.
 
 ## Дизайн и протокол
 
 **RCT по протоколу v8.3 (план):**
-- 13 групп = 1 контроль + 12 обработок — `sources/research-hub/studies/hyperbolic-agricultural/README.md:101`; раскладка: `control` + каналы 17/19/21 × режимы direct/water/crystal/combined — `sources/research-hub/studies/hyperbolic-agricultural/README.md:80`, `sources/research-hub/studies/hyperbolic-agricultural/data/README.md:25`.
-- 6 культур, 200 семян на группу, всего 15 600 семян — `sources/research-hub/studies/hyperbolic-agricultural/README.md:102`–`104`. **Сами культуры в README не названы.**
-- 8 субстратов S0–S7: основа прорастания, питательная марля, бедная/средняя/богатая/каменистая почва, симулянт марсианского реголита (JSC Mars-1), симулянт лунного реголита (LMS-1) — `sources/research-hub/studies/hyperbolic-agricultural/README.md:143`–`150`.
-- Каналы 17, 19, 21 + отдельно канал 14 («мутагенный») — `sources/research-hub/studies/hyperbolic-agricultural/README.md:106`. Гипотеза канала 14: гиперболическое излучение «предположительно» вызывает мутагенез аналогично гамма-облучению; комбинации 14, 14+17, 14+19 — `sources/research-hub/studies/hyperbolic-agricultural/README.md:135`.
-- Обработка воды: дистиллированная, 5 л, стеклянный стакан, 10 см от эмиттера, 60 мин, каналы 17/19/21, 20–22 °C, использовать в течение 24 ч — `sources/research-hub/studies/hyperbolic-agricultural/README.md:156`–`163`.
-- Конечные точки: первичные — T50, процент всхожести, однородность; вторичные — высота, число листьев, диаметр стебля, хлорофилл (SPAD), свежая/сухая биомасса, урожай семян — `sources/research-hub/studies/hyperbolic-agricultural/README.md:177`–`178`.
-- Целевые эффекты (гипотезы): T50 −20–40 %; всхожесть +10–20 %; рост +15–30 %; выживаемость >80 % в реголите; урожай +10–25 % — `sources/research-hub/studies/hyperbolic-agricultural/README.md:115`–`119`.
-- **Ослепление в RCT-протоколе в README не описано.** Слово «blind» относится только к LLM-панелям и перцепиентному сеансу. Дни измерений (Day N) не заданы — есть только длительности фаз (15 дней прорастание, 60–90 дней рост) — `sources/research-hub/studies/hyperbolic-agricultural/README.md:279`–`280`.
-- **Площадки/сайты не указаны.** Единственная география — юридический адрес организации (Байконур, Казахстан) — `sources/research-hub/studies/hyperbolic-agricultural/README.md:350`–`352`. Слова «полевые испытания» в репозитории нет; фото — лотки на столе/стеллаже.
+- 13 групп = 1 контроль + 12 обработок — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:101`; раскладка: `control` + каналы 17/19/21 × режимы direct/water/crystal/combined — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:80`, `sources/research-hub/studies/hyperbolic-agricultural/data/README.md:25`.
+- 6 культур, 200 семян на группу, всего 15 600 семян — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:102`–`104`. **Сами культуры в README не названы.**
+- 8 субстратов S0–S7: основа прорастания, питательная марля, бедная/средняя/богатая/каменистая почва, симулянт марсианского реголита (JSC Mars-1), симулянт лунного реголита (LMS-1) — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:143`–`150`.
+- Каналы 17, 19, 21 + отдельно канал 14 («мутагенный») — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:106`. Гипотеза канала 14: гиперболическое излучение «предположительно» вызывает мутагенез аналогично гамма-облучению; комбинации 14, 14+17, 14+19 — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:135`.
+- Обработка воды: дистиллированная, 5 л, стеклянный стакан, 10 см от эмиттера, 60 мин, каналы 17/19/21, 20–22 °C, использовать в течение 24 ч — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:156`–`163`.
+- Конечные точки: первичные — T50, процент всхожести, однородность; вторичные — высота, число листьев, диаметр стебля, хлорофилл (SPAD), свежая/сухая биомасса, урожай семян — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:177`–`178`.
+- Целевые эффекты (гипотезы): T50 −20–40 %; всхожесть +10–20 %; рост +15–30 %; выживаемость >80 % в реголите; урожай +10–25 % — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:115`–`119`.
+- **Ослепление в RCT-протоколе в README не описано.** Слово «blind» относится только к LLM-панелям и перцепиентному сеансу. Дни измерений (Day N) не заданы — есть только длительности фаз (15 дней прорастание, 60–90 дней рост) — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:279`–`280`.
+- **Площадки/сайты не указаны.** Единственная география — юридический адрес организации (Байконур, Казахстан) — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:350`–`352`. Слова «полевые испытания» в репозитории нет; фото — лотки на столе/стеллаже.
 
 **Эксперимент 29 (выполнялся, 2×2):** семена (облучённые/обычные) × вода (облучённая/обычная), вода во всех группах замороженная; группы 29.1–29.4; облучение семян 12 ч; субстрат кокосовый, одинаков для всех — `sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:10`–`26`. Канал облучения в протоколе exp29 не назван.
 
@@ -72,11 +72,11 @@ updated: 2026-11-19
 - `results/llm_blind/runs.json`, `KEY.json` — 10 слепых прогонов и ключ — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:133`–`134`.
 - Скрипты: `scripts/llm_analysis/run_blind_panel.py`, скрипты отчётов (`embed_test.py`, `nuclei_test.py`, `pattern_analysis.py`, `color_greenness.py` и др.) — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:115`–`117`.
 - 52 кадра микроскопии M52 лежат **локально вне репозитория** (`~/mc-work/drive_micro/...`) — `sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:55`–`56`. **Поправка 2026-11-19 (витрина репо — канон):** `per_frame_metrics.json` теперь закоммичен (`reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json`), медианы доли ядер (0.094 против 0.146; плотность 7.5 против 11.4) пересчитаны из него витриной; сами кадры в репо по-прежнему нет, скрипты анализа не запускались (`github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/guide/EVIDENCE.md`, `guide/OPEN.md`).
-- **Чего в репозитории нет:** текста самого протокола v8.3 (в `protocols/` только файл exp29, хотя дерево обещает «Experiment protocols (v8.3)» — `sources/research-hub/studies/hyperbolic-agricultural/README.md:227`); подсчётов всхожести, T50, высот, биомассы — `sources/research-hub/studies/hyperbolic-agricultural/README.md:76`; фото по каналам 19 и 21 — `sources/research-hub/studies/hyperbolic-agricultural/README.md:80`; данных о биомассе редиса («tracked separately») — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:35`; результата exp29 на стадии роста.
+- **Чего в репозитории нет:** текста самого протокола v8.3 (в `protocols/` только файл exp29, хотя дерево обещает «Experiment protocols (v8.3)» — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:227`); подсчётов всхожести, T50, высот, биомассы — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:76`; фото по каналам 19 и 21 — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:80`; данных о биомассе редиса («tracked separately») — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:35`; результата exp29 на стадии роста.
 
 ## Результаты — как заявлено в репозитории
 
-- RCT v8.3: количественных результатов нет — **план** — `sources/research-hub/studies/hyperbolic-agricultural/README.md:60`.
+- RCT v8.3: количественных результатов нет — **план** — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60`.
 - Редис, слепая LLM-панель: 10/10 прогонов выбрали сторону обработки (5/5 в каждой ориентации), средняя уверенность 67/100 — **измерено** (перцептивно, одна модель, один кадр) — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:80`–`84`. Номинальный биномиальный p ≈ 0.001 — описательный, прогоны не независимы — `:104`. Пиксельные метрики (покрытие зеленью, морфология листа) преимущества **не подтвердили** — `:102`.
 - Exp29, стадия закладки: видимого эффекта облучения нет «и быть не может»; различия в пределах шума — **измерено** (наблюдение 3 LLM-агентов) — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md:10`–`13`, `:41`.
 - Микроскопия 02.07 (8 кадров): ExG 12.2 (контроль) vs 16.6 (обработка); доля зелёных пикселей 0.12 vs 0.20; слепой ранг зелёности 5.17 vs 4.10 — **предварительно** — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:25`–`27`. Циркулярность клеток — без различия (Δ ≈ +1–3 %) — `:38`. Самый зелёный кадр — контрольный; зелёность частично зависит от баланса белого — `:45`.
@@ -91,9 +91,9 @@ updated: 2026-11-19
 ## Ограничения и оговорки
 
 Заявленные самим репозиторием:
-- Ни одно утверждение README не является подтверждённым, статистически значимым или дозозависимым — `sources/research-hub/studies/hyperbolic-agricultural/README.md:60`.
-- Единственная маркированная в кадре пара (горох, 04.06): один повтор, канал не указан, на контрольном лотке обильная белая плесень — неконтролируемый конфаундер — `sources/research-hub/studies/hyperbolic-agricultural/README.md:78`.
-- Атрибуция CH17 — только свободный текст манифеста, без парного контроля — `sources/research-hub/studies/hyperbolic-agricultural/README.md:79`.
+- Ни одно утверждение README не является подтверждённым, статистически значимым или дозозависимым — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60`.
+- Единственная маркированная в кадре пара (горох, 04.06): один повтор, канал не указан, на контрольном лотке обильная белая плесень — неконтролируемый конфаундер — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:78`.
+- Атрибуция CH17 — только свободный текст манифеста, без парного контроля — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:79`.
 - Отчёт 16.06: одна модель, n=1 кадр, градиент освещения/плотность посева не исключены — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:113`–`117`.
 - Отчёт 03.07: псевдорепликация (нет меток кадр→лист; 92 % и p завышены утечкой), нет калибровки масштаба, не скорректированы множественные сравнения (доля ядер не проходит Бонферрони), n=18 в меньшем классе, нет рандомизации — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:85`–`89`, `:94`–`98`.
 - Отчёт 02.07: группа «обработка» объединяет разные режимы (17 и 17+18+фрактал) — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:67`.
@@ -109,18 +109,18 @@ updated: 2026-11-19
 
 ## Связи с экосистемой ASRP
 
-- [[fbhfs-patent]] — исследование использует технологию эмиттера/каналов, IP-основа — заявка KZ 2025/1095.1; собственных IP-притязаний нет — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`.
-- [[hyperbolic-blood-plasma]] — родственное исследование семейства; консультант по «методологии плазмы крови» — `sources/research-hub/studies/hyperbolic-agricultural/README.md:324`, `:267`.
-- [[hyperbolic-saccharomyces]] — родственное исследование — `sources/research-hub/studies/hyperbolic-agricultural/README.md:326`.
-- [[hyperbolic-daat-crystal]] — родственное исследование — `sources/research-hub/studies/hyperbolic-agricultural/README.md:325`. Что «кристалл» в crystal-арме = DAAT Crystal, репозиторий не утверждает.
-- [[uap-reverse-engineering]], [[asrp-art]] — в таблице связанных репозиториев — `sources/research-hub/studies/hyperbolic-agricultural/README.md:327`–`328`.
-- [[channel-19-21-taxonomy]] — каналы 17/19/21 как оси групп RCT — `sources/research-hub/studies/hyperbolic-agricultural/README.md:106`.
-- [[valeria-ovseannicova]] — главный исследователь, автор экспериментальной программы — `sources/research-hub/studies/hyperbolic-agricultural/README.md:261`.
-- [[denis-banchenko]] — директор программы, автор методологии — `sources/research-hub/studies/hyperbolic-agricultural/README.md:266`.
-- [[ivan-savelev]], [[mykhailo-kapustin]], [[kyryl-zmiienko]], [[alexander-ovsyannikov]] — роли в команде — `sources/research-hub/studies/hyperbolic-agricultural/README.md:262`–`265`.
-- [[asrp-too-pnir-kazakhstan]] — организация в контактном блоке README (владение ИС не заявлено) — `sources/research-hub/studies/hyperbolic-agricultural/README.md:350`.
-- [[gfs-patent]], [[axionetic-patent]], [[drift-patent]] — перечислены в патентном портфеле — `sources/research-hub/studies/hyperbolic-agricultural/README.md:340`–`342`.
-- [[patrons]] — блок «Support our work», 7 уровней меценатства — `sources/research-hub/studies/hyperbolic-agricultural/README.md:25`.
+- [[fbhfs-patent]] — исследование использует технологию эмиттера/каналов, IP-основа — заявка KZ 2025/1095.1; собственных IP-притязаний нет — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:241`.
+- [[hyperbolic-blood-plasma]] — родственное исследование семейства; консультант по «методологии плазмы крови» — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:324`, `:267`.
+- [[hyperbolic-saccharomyces]] — родственное исследование — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:326`.
+- [[hyperbolic-daat-crystal]] — родственное исследование — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:325`. Что «кристалл» в crystal-арме = DAAT Crystal, репозиторий не утверждает.
+- [[uap-reverse-engineering]], [[asrp-art]] — в таблице связанных репозиториев — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:327`–`328`.
+- [[channel-19-21-taxonomy]] — каналы 17/19/21 как оси групп RCT — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:106`.
+- [[valeria-ovseannicova]] — главный исследователь, автор экспериментальной программы — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:261`.
+- [[denis-banchenko]] — директор программы, автор методологии — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:266`.
+- [[ivan-savelev]], [[mykhailo-kapustin]], [[kyryl-zmiienko]], [[alexander-ovsyannikov]] — роли в команде — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:262`–`265`.
+- [[asrp-too-pnir-kazakhstan]] — организация в контактном блоке README (владение ИС не заявлено) — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:350`.
+- [[gfs-patent]], [[axionetic-patent]], [[drift-patent]] — перечислены в патентном портфеле — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:340`–`342`.
+- [[patrons]] — блок «Support our work», 7 уровней меценатства — `sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:25`.
 - hyperbolic-emitter-programs — прямой ссылки нет; связь только через номера каналов.
 - HFAS — **связи в репозитории нет** (0 упоминаний).
 
@@ -132,8 +132,8 @@ This repository holds the design of a planned randomized trial of hyperbolic-fie
 
 ### Доказано (есть в репозитории)
 
-- Repo itself states the RCT (protocol v8.3) has produced no quantitative results; all README targets are hypotheses. (`S/README.md:60`)
-- G1-G7 effect ranges (T50 -20-40%, germination +10-20% etc.) are planned targets, not data. (`S/README.md:60`)
+- Repo itself states the RCT (protocol v8.3) has produced no quantitative results; all README targets are hypotheses. (`S/archive/README_2026-11-19_pre-showcase.md:60`)
+- G1-G7 effect ranges (T50 -20-40%, germination +10-20% etc.) are planned targets, not data. (`S/archive/README_2026-11-19_pre-showcase.md:60`)
 - No photo is attributed to any of the 13 RCT bins; CH19 and CH21 have zero photos. (`S/data/README.md:96`)
 - The only in-frame labelled irradiated/control pea pair has an uncontrolled mould confound. (`S/data/photos/README.md:80`)
 - Blind LLM panel on ONE radish frame: 10/10 runs (5/5 per orientation) chose the treated side; reproduced from results/llm_blind/runs.json (10 runs, all correct, confidences 60-70, mean 67). (`S/reports/2026-06-16_llm-blind-photo/report_en.md:84`)
@@ -151,12 +151,12 @@ This repository holds the design of a planned randomized trial of hyperbolic-fie
 
 ### Заявлено, но не доказано
 
-- RCT of hyperbolic field on germination/growth/yield across 6 crops and 8 substrates - a PLAN (protocol text v8.3 is not in the repo). (`S/README.md:58`)
-- 15,600 seeds (13 groups x 200 x 6 crops) is a design number, not an executed trial. (`S/README.md:104`)
-- Channel 14 mutagenesis hypothesis (new plant varieties) - no data anywhere in repo. (`S/README.md:135`)
-- >80% survival in Mars/Moon regolith simulants is a target; no regolith data exists. (`S/README.md:118`)
-- Crystal-mediated treatment arm is designed but unexecuted; which crystal is used is not stated. (`S/README.md:121`)
-- ~7-month schedule is planned; issues #4-#8 are still Open. (`S/README.md:100`)
+- RCT of hyperbolic field on germination/growth/yield across 6 crops and 8 substrates - a PLAN (protocol text v8.3 is not in the repo). (`S/archive/README_2026-11-19_pre-showcase.md:58`)
+- 15,600 seeds (13 groups x 200 x 6 crops) is a design number, not an executed trial. (`S/archive/README_2026-11-19_pre-showcase.md:104`)
+- Channel 14 mutagenesis hypothesis (new plant varieties) - no data anywhere in repo. (`S/archive/README_2026-11-19_pre-showcase.md:135`)
+- >80% survival in Mars/Moon regolith simulants is a target; no regolith data exists. (`S/archive/README_2026-11-19_pre-showcase.md:118`)
+- Crystal-mediated treatment arm is designed but unexecuted; which crystal is used is not stated. (`S/archive/README_2026-11-19_pre-showcase.md:121`)
+- ~7-month schedule is planned; issues #4-#8 are still Open. (`S/archive/README_2026-11-19_pre-showcase.md:100`)
 - Biological plausibility of the pattern signal is interpretation, flagged weak by the report. (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:82`)
 - Only coherence and nuclei density survive Bonferroni; nuclear area fraction is marginal; fractal/lacunarity direction only. (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:65`)
 - Percipient (ECP) impressions on plant trays are subjective hypothesis-generation data, not measurement (n=3, post-hoc codes). (`S/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:5`)
@@ -166,9 +166,9 @@ This repository holds the design of a planned randomized trial of hyperbolic-fie
 
 ### Статус сейчас
 
-- Header status 'Protocol Complete, Equipment Setup Pending' (README dated July 2026) lags the pilot work already in the repo (exp29, microscopy). (`S/README.md:362`)
-- README last-updated July 2026; repo HEAD 9dbf211 dated 2026-07-18. (`S/README.md:360`)
-- README states exploratory nature and no own IP claim; patent KZ 2025/1095.1 is an APPLICATION, applicants individuals per owner ruling. (`S/README.md:241`)
+- Header status 'Protocol Complete, Equipment Setup Pending' (README dated July 2026) lags the pilot work already in the repo (exp29, microscopy). (`S/archive/README_2026-11-19_pre-showcase.md:362`)
+- README last-updated July 2026; repo HEAD 9dbf211 dated 2026-07-18. (`S/archive/README_2026-11-19_pre-showcase.md:360`)
+- README states exploratory nature and no own IP claim; patent KZ 2025/1095.1 is an APPLICATION, applicants individuals per owner ruling. (`S/archive/README_2026-11-19_pre-showcase.md:241`)
 - Exp29 macro photos carry 3 inconsistent group-coding systems that must be reconciled before morphometry. (`S/data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md:42`)
 - Researcher intent (2026-07-08): urgent analysis and blind channel prediction of the new earlier-samples batch - not done yet. (`S/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:47`)
 - As of 2026-07-07 a blind plant protocol with percipients was being designed; BLIND_KEY_plant_round1.tsv holds the key for 6 frames (3 control/3 treated), no results. (`S/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:8`)
@@ -178,7 +178,7 @@ This repository holds the design of a planned randomized trial of hyperbolic-fie
 
 Только связи с цитатой; цель существует в памяти.
 
-- [[hyperbolic-emitter-programs]] — упоминает: no direct repo link; connection only via channel numbers (`S/README.md:241`: «hyperbolic-field emitter/channel technology»)
+- [[hyperbolic-emitter-programs]] — упоминает: no direct repo link; connection only via channel numbers (`S/archive/README_2026-11-19_pre-showcase.md:241`: «hyperbolic-field emitter/channel technology»)
 
 ### Поправки глубокого чтения
 
@@ -186,18 +186,18 @@ This repository holds the design of a planned randomized trial of hyperbolic-fie
 
 - **Было:** maps/studies/hyperbolic-agricultural.md L68: 52 frames and per_frame_metrics.json lie LOCALLY outside the repo → **В репозитории:** per_frame_metrics.json IS committed (34 control + 18 treated frames); medians recomputed from it reproduce the report (0.094/0.146, 7.5/11.4, 0.569/0.606). Only the 52 PNG/HEIC frames and the script input dir ~/mc-work stay local. (`S/reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json:2`) → **Поправка:** Dossier: per-frame metrics are in repo (reports/2026-07-03_.../data/per_frame_metrics.json); raw frames and scripts' input path are not (embed_test.py:9, nuclei_test.py:7).
 - **Было:** L144: results/llm_blind runs.json, KEY.json, blind_key.tsv, scripts and the 3 mermaid diagrams were not read (diagrams 'not visible') → **В репозитории:** Now read: runs.json = 10 runs (5 A + 5 B), all correct, confidence 60-70 (mean 67). Timeline diagram (root_2.png) plans Apr-26 equipment, May pilot, Jun main-experiment start, Q3-Q4 monitoring, Jan-27 data analysis, Feb-Mar 2027 publication, with literal '\n' rendering bug; diagram 3 shows FBHFS -> emitter tech -> agri/blood plasma/DAAT crystal. (`S/results/llm_blind/runs.json:13`) → **Поправка:** Add to dossier: planned timeline (main experiment from Jun 2026, publication 2027 Q1) is a PLAN contradicted by status 'Equipment Setup Pending'; panel numbers verified.
-- **Было:** L115 and entity links: [[asrp-too-pnir-kazakhstan]] = 'организация-владелец' → **В репозитории:** README only lists the LLP in the Contact block as 'Organization'; it never says the company owns the study IP or patents (and owner ruling: applicants are individuals). (`S/README.md:350`) → **Поправка:** Reword dossier link to 'организация в контактном блоке'; do not imply ownership.
-- **Было:** Dossier treats README 'no quantitative results' vs reports as an unexplained gap ('investigate-later') → **В репозитории:** git history explains it: commits 8704260/3df2a28 (2026-06-15) deliberately stripped analytics for an 'appearance-only scope'; analytic reports (06-16..07-03) were added afterwards (PRs #14-#25) and README was never updated for them; README 'Active Issues' still lists only protocol phases. (`S/README.md:60`) → **Поправка:** Dossier: explain two-layer status as scope history (README = RCT plan layer, reports = pilot layer), not contradiction.
+- **Было:** L115 and entity links: [[asrp-too-pnir-kazakhstan]] = 'организация-владелец' → **В репозитории:** README only lists the LLP in the Contact block as 'Organization'; it never says the company owns the study IP or patents (and owner ruling: applicants are individuals). (`S/archive/README_2026-11-19_pre-showcase.md:350`) → **Поправка:** Reword dossier link to 'организация в контактном блоке'; do not imply ownership.
+- **Было:** Dossier treats README 'no quantitative results' vs reports as an unexplained gap ('investigate-later') → **В репозитории:** git history explains it: commits 8704260/3df2a28 (2026-06-15) deliberately stripped analytics for an 'appearance-only scope'; analytic reports (06-16..07-03) were added afterwards (PRs #14-#25) and README was never updated for them; README 'Active Issues' still lists only protocol phases. (`S/archive/README_2026-11-19_pre-showcase.md:60`) → **Поправка:** Dossier: explain two-layer status as scope history (README = RCT plan layer, reports = pilot layer), not contradiction.
 - **Было:** L56/L74: radish pilot is one frame 'CH17 vs control' (dated 16.06); 'только одна маркированная в кадре пара' = pea 04.06 → **В репозитории:** The radish frame is named microgreens_2026-05-11.jpg (captured 11 May) and is NOT in data/photos manifest (23 photos, 2026-05-02..06-10 contain no radish side-by-side); its CH17 label is 'researcher-provided' only. README says only ONE in-frame labelled pair exists - it overlooks this radish side-by-side frame. (`S/reports/2026-06-16_llm-blind-photo/report_en.md:72`) → **Поправка:** Dossier: note capture date 2026-05-11 and that the frame lives only under reports/.../charts and results/llm_blind; provenance = researcher label.
-- **Было:** L13/L21: HFAS absent; L106 patent link only → **В репозитории:** Confirmed (0 HFAS hits across all .md). Additionally README never mentions the 2026-05-18 Kazpatent patent-attorney requirement or any applicant (individual vs company) - patent line is just 'Substantive Exam'. (`S/README.md:47`) → **Поправка:** No dossier change; for showcase, label patent as 'application KZ 2025/1095.1' and do not claim grant.
+- **Было:** L13/L21: HFAS absent; L106 patent link only → **В репозитории:** Confirmed (0 HFAS hits across all .md). Additionally README never mentions the 2026-05-18 Kazpatent patent-attorney requirement or any applicant (individual vs company) - patent line is just 'Substantive Exam'. (`S/archive/README_2026-11-19_pre-showcase.md:47`) → **Поправка:** No dossier change; for showcase, label patent as 'application KZ 2025/1095.1' and do not claim grant.
 - **Было:** L146: percipient session file not quoted (name in path) → **В репозитории:** Participant's first name is in the directory name reports/percipient_reports/2026-06-30-<name>/ and in PLANT_CENSOR_EVIDENCE_SO_FAR.md; the summary also says the link of 'Цензор Е' to that person is unconfirmed. Owner ruling (all PII names public) concerns other names - this one is a private person without a memory entity page. (`S/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:1`) → **Поправка:** Showcase pages must not name the participant or link that path; ask owner whether to rename the folder.
 
 
 ## Расхождения с памятью
 
-- Память: «Live agricultural field trials, Day-4+ measurements; double-blind activation» (`maps/entities/hyperbolic-agricultural.md`, строка «Что»). Репозиторий: «no quantitative results exist yet» (`sources/research-hub/studies/hyperbolic-agricultural/README.md:60`); слов «field trial», «Day 4», «double-blind» в текстах репозитория нет.
-- Память: «полевые агро-испытания; коммерция — HFAS» (`maps/overview.md:99`). Репозиторий: HFAS не упоминается; исследование «exploratory and asserts no separate IP claim» (`sources/research-hub/studies/hyperbolic-agricultural/README.md:241`). Связь с HFAS держится только на источниках вне этого репо.
-- Память: статус «Active» (`maps/overview.md:99`). Репозиторий: «Protocol Complete, Equipment Setup Pending» (`sources/research-hub/studies/hyperbolic-agricultural/README.md:362`).
+- Память: «Live agricultural field trials, Day-4+ measurements; double-blind activation» (`maps/entities/hyperbolic-agricultural.md`, строка «Что»). Репозиторий: «no quantitative results exist yet» (`sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60`); слов «field trial», «Day 4», «double-blind» в текстах репозитория нет.
+- Память: «полевые агро-испытания; коммерция — HFAS» (`maps/overview.md:99`). Репозиторий: HFAS не упоминается; исследование «exploratory and asserts no separate IP claim» (`sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:241`). Связь с HFAS держится только на источниках вне этого репо.
+- Память: статус «Active» (`maps/overview.md:99`). Репозиторий: «Protocol Complete, Equipment Setup Pending» (`sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:362`).
 - Память (`maps/clusters/rnd.md:58`–`64`) верно передаёт протокол v8.3 и числа отчёта 03.07. Репозиторий добавляет не отражённое в памяти: exp29 (2×2), LLM-пилот 10/10 по редису с неподтверждающими пиксельными метриками, отчёт 02.07 по зелёности, результат LLM-панели 51 % и невоспроизведение зелёности, перцепиентный сеанс, партия 08.07.
 - Память: «README/data говорят "0 quantitative"… зазор между README и reports — investigate-later» (`maps/clusters/rnd.md:215`). Подтверждается: README обновлён «July 2026», но числа отчётов в него не внесены.
 - Память: «репо не утверждает, что treatment-кристалл = DAAT Crystal» (`maps/clusters/rnd.md:230`) — подтверждается.

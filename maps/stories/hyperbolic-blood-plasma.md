@@ -19,7 +19,7 @@ updated: 2026-11-19
 
 ## Что доказано
 - Набор данных по README: 7 доноров, 101 фото, 11 PDF-протоколов (`S/original_research/README.md:77`); сверка сумм с `analysis.json` (`S/original_research/data/patient-02/en/analysis.json` и др.) здесь не повторялась.
-- Слепой прогон Gemini: 11 из 19 триплетов выбрали пробу канала 19 (B=11, A=5, C=3) (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114`); точный биномиальный p для 11/19 против 1/3 — 0,024, не 0,027 из README (`S/README.md:43`, `:386`).
+- Слепой прогон Gemini: 11 из 19 триплетов выбрали пробу канала 19 (B=11, A=5, C=3) (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114`); точный биномиальный p для 11/19 против 1/3 — 0,024, не 0,027 из README (`S/archive/README_2026-11-19_pre-showcase.md:84`, `:438`).
 - Ни одна CV-модель не достигает p<0,05 на 19 триплетах; zero-shot — на уровне или ниже случайности (26–37%); лучший результат авторы называют «suggestive but inconclusive» (p=0,15) (`S/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231`, `:253`).
 - Обрезка до плазмы убирает сигнал DINOv2 (47,8% → 34,3%): сигнал — контекст пробирки, не жидкость (`S/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:277`).
 - Прайминг меткой реален: те же фото, слепо 53% ch19, неслепо 0% (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:296`).
@@ -29,7 +29,7 @@ updated: 2026-11-19
 
 ## Что заявлено, но не доказано
 - Issue #1 объявляет гипотезу подтверждённой при неслепом описательном анализе без теста; Issue #8 называет цифры детектора «готовыми к публикации» (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md`, `S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317`).
-- p=0,027 в KEY METRICS как «Significant»: один прогон, 19 вердиктов, односторонний, без поправок (`S/README.md:43`).
+- p=0,027 в KEY METRICS как «Significant»: один прогон, 19 вердиктов, односторонний, без поправок (`S/archive/README_2026-11-19_pre-showcase.md:84`).
 - Биохимия (фибриноген r=0,72, D-димер) — без данных, n и метода; папки данных «planned» (досье § Заявлено).
 - Рецензируемая публикация «апрель–май 2026» — план, рукописи нет (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50`); OSF «до сбора данных» датирована 25.01.2026 (`S/OSF_PREREGISTRATION.md:14`; заголовок — `:3`), а сессия донора 01 — 24.01.2026 (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:65`).
 - «Воспроизводимый сигнал» при большинстве слепых прогонов на уровне случайности (GPT-5 23,6%, Groq 33,3%) (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:117`–`118`).

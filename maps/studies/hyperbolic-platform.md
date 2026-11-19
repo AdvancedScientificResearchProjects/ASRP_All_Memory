@@ -32,8 +32,8 @@ updated: 2026-11-19
 - Патент FBHFS: заявка KZ 2025/1095.1, статус экспертизы «TO VERIFY» — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:39`–`:40`.
 
 ## Дизайн и протокол
-- Экспериментального дизайна нет. Репо держит ровно четыре слоя: общая теория, патент как хребет, кросс-синтез, дорожная карта + карта семейства — `sources/research-hub/studies/hyperbolic-platform/README.md:61`–`:65`.
-- Граница ответственности: реестр/субмодули/провенанс → `asrp.research-hub`; данные и протоколы → репо под-исследований — `sources/research-hub/studies/hyperbolic-platform/README.md:100`.
+- Экспериментального дизайна нет. Репо держит ровно четыре слоя: общая теория, патент как хребет, кросс-синтез, дорожная карта + карта семейства — `sources/research-hub/studies/hyperbolic-platform/archive/README_2026-11-19_pre-showcase.md:61`–`:65`.
+- Граница ответственности: реестр/субмодули/провенанс → `asrp.research-hub`; данные и протоколы → репо под-исследований — `sources/research-hub/studies/hyperbolic-platform/archive/README_2026-11-19_pre-showcase.md:100`.
 - Три секции: theory-foundations, cross-study-synthesis, patent-and-roadmap — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:61`–`:81`.
 - Правило честности: значения с пометкой `# TO VERIFY` «NOT confirmed against source» — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:13`–`:14`.
 - Граф семейства: факт-узлы несут `confidence` и `source`; неподтверждённые — `confidence="low"` — `sources/research-hub/studies/hyperbolic-platform/graph/README.md:92`–`:94`.
@@ -42,9 +42,9 @@ updated: 2026-11-19
 - T₊/T₀/T₋ — «three dimensions of time»; соответствие T₊/T₀/T₋ каналам 19/0/21 нигде не задано — `sources/research-hub/studies/hyperbolic-platform/analysis/theory-foundations.md:36`–`:37`.
 
 ## Данные и артефакты
-- Документы: `analysis/MASTER_platform-synthesis.md` (ключевой артефакт), `theory-foundations.md`, `fbhfs-patent.md`, `family-roadmap.md`, `ecosystem-relations.md`; `catalog/family-index.md`; `metadata.yaml`; `SPEC.md`, `STYLE_GUIDE.md` — `sources/research-hub/studies/hyperbolic-platform/README.md:192`–`:217`.
+- Документы: `analysis/MASTER_platform-synthesis.md` (ключевой артефакт), `theory-foundations.md`, `fbhfs-patent.md`, `family-roadmap.md`, `ecosystem-relations.md`; `catalog/family-index.md`; `metadata.yaml`; `SPEC.md`, `STYLE_GUIDE.md` — `sources/research-hub/studies/hyperbolic-platform/archive/README_2026-11-19_pre-showcase.md:192`–`:217`.
 - Граф: `graph/hyperbolic-field-platform_kumu.json`, собирается из `graph/fragments/platform-constellation.py` — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:134`–`:137` (в sparse-клоне .py/.json отсутствуют).
-- «No per-study raw data, no PII» — `sources/research-hub/studies/hyperbolic-platform/README.md:237`.
+- «No per-study raw data, no PII» — `sources/research-hub/studies/hyperbolic-platform/archive/README_2026-11-19_pre-showcase.md:237`.
 - «Нет собственного экспериментального датасета у ЭТОГО репо» — `sources/research-hub/studies/hyperbolic-platform/intake/hyperbolic-platform-data-pack.md:41`.
 - Под-исследования не вложены субмодулями; тяжёлые репо (плазма 948 MB, дрожжи 2.4 GB) «NOT mirrored here» — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:91`, `:94`.
 
@@ -106,7 +106,7 @@ updated: 2026-11-19
 - [[arcanum12th-education]] — «lab study by» для дрожжей — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43`
 - [[valeria-ovseannicova]], [[kyryl-zmiienko]] — воспроизведение и анализ плазмы — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42`
 - [[denis-banchenko]], [[ivan-savelev]], [[mykhailo-kapustin]] — команда репо — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:114`, `:119`, `:124`
-- [[inspira-x-patent]], [[biophotonic-patent]] — «context only … not owned or described by this repo» — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48`, `:58`–`:59`; [[gfs-patent]] KZ 2025/1096.1 — `sources/research-hub/studies/hyperbolic-platform/README.md:275`
+- [[inspira-x-patent]], [[biophotonic-patent]] — «context only … not owned or described by this repo» — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48`, `:58`–`:59`; [[gfs-patent]] KZ 2025/1096.1 — `sources/research-hub/studies/hyperbolic-platform/archive/README_2026-11-19_pre-showcase.md:275`
 - [[asrp-drift]] — односторонняя заявка «drift feeds FBHFS», здесь не подтверждена — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:154`–`:158`
 - [[inspira-x]] — фрейминг «DAAT Crystal bundle» не взаимный — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:105`–`:112`
 - asrp.research-hub (нет сущности) — канонический реестр + хост субмодулей — `sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17`
@@ -120,12 +120,12 @@ A flat, theory-and-synthesis umbrella over the Hyperbolic Field family. It links
 
 ### Доказано (есть в репозитории)
 
-- Repo holds theory and synthesis only: no per-study raw data, no PII (self-declared; tree listing confirms 26 files, no data/protocol/raw folders) (`S/README.md:237`)
-- No sub-study submodules: sub-studies are linked by URL, research-hub is the submodule host (no .gitmodules in tree) (`S/README.md:104`)
+- Repo holds theory and synthesis only: no per-study raw data, no PII (self-declared; tree listing confirms 26 files, no data/protocol/raw folders) (`S/archive/README_2026-11-19_pre-showcase.md:237`)
+- No sub-study submodules: sub-studies are linked by URL, research-hub is the submodule host (no .gitmodules in tree) (`S/archive/README_2026-11-19_pre-showcase.md:104`)
 - Study is flat (single topic), not a multi-track hub; TRACK_TEMPLATE is dormant (`S/metadata.yaml:18`)
 - Repo states it has no publication of its own; the only external theory entries are a DOI and an article with DOI TODO (`S/metadata.yaml:48`)
 - Family-map graph rebuilds from source: 43 elements, 54 connections, 0 orphans, 0 dangling, 100% RU labels; committed JSON content identical on rebuild (checked in work dir) (`S/graph/build_blueprint.py:206`)
-- Repo marks unconfirmed values TO VERIFY and says they are not established fact (`S/README.md:329`)
+- Repo marks unconfirmed values TO VERIFY and says they are not established fact (`S/archive/README_2026-11-19_pre-showcase.md:329`)
 
 ### Заявлено, но не доказано
 
@@ -146,7 +146,7 @@ A flat, theory-and-synthesis umbrella over the Hyperbolic Field family. It links
 ### Статус сейчас
 
 - Status Active; mode flat; visibility private (metadata, 'confirmed by repo assignment 2026-07-18') (`S/metadata.yaml:24`)
-- Version 1.0 (flat study); latest commits: 075380c merge of PR #2 (template alignment, 2026-07-18); cfdd2da public-ready release (2026-07-15) (`S/README.md:342`)
+- Version 1.0 (flat study); latest commits: 075380c merge of PR #2 (template alignment, 2026-07-18); cfdd2da public-ready release (2026-07-15) (`S/archive/README_2026-11-19_pre-showcase.md:342`)
 - FBHFS exam status: TO VERIFY; repo's own conflict with hyperbolic-agricultural is UNRESOLVED (`S/analysis/fbhfs-patent.md:19`)
 - Planned plants / fish-caviar: no repos; OSF status TO VERIFY (`S/analysis/family-roadmap.md:59`)
 - Emitter Programs repo URL (private) still TO VERIFY (`S/analysis/family-roadmap.md:60`)
@@ -155,19 +155,19 @@ A flat, theory-and-synthesis umbrella over the Hyperbolic Field family. It links
 
 Только связи с цитатой; цель существует в памяти.
 
-- [[hyperbolic-emitter-programs]] — упоминает: private repo, link TO VERIFY (`S/README.md:172`: «**Hyperbolic Field Emitter Programs** (private) | Active / Активен»)
+- [[hyperbolic-emitter-programs]] — упоминает: private repo, link TO VERIFY (`S/archive/README_2026-11-19_pre-showcase.md:172`: «**Hyperbolic Field Emitter Programs** (private) | Active / Активен»)
 - [[global-forecasting-system]] — зависит от: H-field physics source; repo says do not re-derive (`S/metadata.yaml:68`: «H-field physics points to GFS whitepaper §hypothesis-2»)
 - [[uap-reverse-engineering]] — зависит от: viewer boilerplate (preview.html, libs/) is copied from this study; files absent from repo; build script also derived from it (`S/graph/README.md:10`: «copy them verbatim from `UAP_Reverse_Engineering_Study/graph/` and»)
 - [[banchenko-dream-research]] — упоминает: sibling list (Banchenko_Dream_Research_Study, ASRP_Drift_Study) continues on line 12; reference, not copy (`S/intake/fable-brief.md:11`: «Прецедент: `UAP_Reverse_Engineering_Study`. Sibling-репо (ссылаться, не копировать):»)
 - [[asrp-science-journal]] — упоминает: journal named in team role (`S/metadata.yaml:121`: «role_en: "Science Director & Editor-in-Chief of ASRP.science"»)
-- [[patrons]] — упоминает: support link (asrp.tech/en/patrons) (`S/README.md:30`: «**If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.»)
+- [[patrons]] — упоминает: support link (asrp.tech/en/patrons) (`S/archive/README_2026-11-19_pre-showcase.md:30`: «**If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.»)
 - [[seeds-agri-inputs-cluster]] — applies-under: target cluster of planned plants study (`S/analysis/family-roadmap.md:38`: «Germination + growth kinetics / Кинетика прорастания и роста | seeds-agri-inputs-cluster»)
 
 ### Поправки глубокого чтения
 
 Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
 
-- **Было:** hyperbolic-platform dossier: 'правообладатель патента — [[asrp-too-pnir-kazakhstan]], BIN 240140033296'; owner ruling in log.md:25-27 (2026-11-19) says applicants are individuals → **В репозитории:** metadata.yaml: holder ASRP LLP (ТОО ПНИР); README.md:142 same holder wording (`S/metadata.yaml:41`) → **Поправка:** Owner ruling 2026-11-19: applicants are individuals; do not write company ownership in public text. Repo wording needs owner-side edit; memory dossier should drop the 'правообладатель' line or mark it as conflicting.
+- **Было:** hyperbolic-platform dossier: 'правообладатель патента — [[asrp-too-pnir-kazakhstan]], BIN 240140033296'; owner ruling in log.md:25-27 (2026-11-19) says applicants are individuals → **В репозитории:** metadata.yaml: holder ASRP LLP (ТОО ПНИР); archive/README_2026-11-19_pre-showcase.md:142 same holder wording (`S/metadata.yaml:41`) → **Поправка:** Owner ruling 2026-11-19: applicants are individuals; do not write company ownership in public text. Repo wording needs owner-side edit; memory dossier should drop the 'правообладатель' line or mark it as conflicting.
 - **Было:** rnd.md:328 'FBHFS KZ 2025/1095.1 — РАЗРЕШЕНО 2026-07-14'; rnd.md:90 '2025/1095.1 = Экспертиза по существу' via authenticated Kazpatent cabinet → **В репозитории:** fbhfs-patent.md:19 says exam status TO VERIFY and ecosystem-relations.md §1 keeps conflict UNRESOLVED (`S/analysis/fbhfs-patent.md:19`) → **Поправка:** Repo lags memory, and memory cites an authenticated source. Repo should cite the Kazpatent check (date, source) in metadata and fbhfs-patent.md; the hyperbolic-agricultural conflict in ecosystem-relations §1 then closes. Owner edit.
 - **Было:** rnd.md: 'three-dimensional-time DOI верифицировано через Crossref 2026-07-14'; hyperbolic-dispersion-cancer DOI 10.3390/bios13060595 (dossier cites rnd.md:223-224) → **В репозитории:** metadata.yaml:55 verified_against_source false; metadata.yaml:58 hyperbolic-dispersion-cancer DOI TODO (`S/metadata.yaml:55`) → **Поправка:** If the Crossref check is real, record source and date in metadata and flip the flag. Otherwise keep memory's DOI marked unverified. The dispersion-cancer DOI exists only in memory and must not be copied to the repo unverified.
 - **Было:** rnd.md 'OSF plants / fish-caviar: факт регистрации подтверждён 2026-07-14' (dossier cites rnd.md:226) → **В репозитории:** family-roadmap.md:59 TO VERIFY (announced 2026-04-22; not confirmed) (`S/analysis/family-roadmap.md:59`) → **Поправка:** Memory says confirmed; repo says TO VERIFY. Record the registry ID and date in memory with source; repo should follow once it has the ID.

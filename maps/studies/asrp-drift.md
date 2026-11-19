@@ -24,9 +24,9 @@ updated: 2026-11-19
 
 ## Статус и хронология
 
-- Бейдж статуса: «Active · Preliminary» — `sources/research-hub/studies/asrp-drift/README.md:13`.
-- Итоговый статус: «Active — preliminary synthesis…; BCI technical-review analysis is in progress; EEG hardware specs plus the KZ 413554 examination status remain pending owner verification» — `sources/research-hub/studies/asrp-drift/README.md:419`.
-- Версия 1.0 (Flat study structure), Last Updated July 2026 — `sources/research-hub/studies/asrp-drift/README.md:415`, `:417`.
+- Бейдж статуса: «Active · Preliminary» — `sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:13`.
+- Итоговый статус: «Active — preliminary synthesis…; BCI technical-review analysis is in progress; EEG hardware specs plus the KZ 413554 examination status remain pending owner verification» — `sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:419`.
+- Версия 1.0 (Flat study structure), Last Updated July 2026 — `sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:415`, `:417`.
 - Data-pack собран 2026-07-11 — `sources/research-hub/studies/asrp-drift/intake/asrp-drift-data-pack.md:1`.
 - Структура: `structure: flat`, треков нет (`tracks: []`) — `sources/research-hub/studies/asrp-drift/metadata.yaml:14`, `:74`.
 - Стадия продукта: «Статус/API/roadmap/код/демо: НЕ опубликованы» — `sources/research-hub/studies/asrp-drift/intake/asrp-drift-data-pack.md:18`. Слов «prototype»/«Development» в репо нет.
@@ -53,7 +53,7 @@ updated: 2026-11-19
 - Диаграмма `integration-map.png` «not yet rendered» — `sources/research-hub/studies/asrp-drift/diagrams/rendered/README.md:3`.
 - PDF BCI-обзора в репо не скопирован, лежит в `asrp.research-hub: reports/bci-systems-and-neural-interfaces-review/` — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:35`–`:39`.
 - Текст формулы патента в репо отсутствует: «Claim text and scope are not included» — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:55`.
-- НЕТ в репо: кода, API, демо, roadmap, схем прототипа, моделей EEG-железа, сырых EEG-данных, каких-либо измерений — `sources/research-hub/studies/asrp-drift/README.md:91`–`:95`.
+- НЕТ в репо: кода, API, демо, roadmap, схем прототипа, моделей EEG-железа, сырых EEG-данных, каких-либо измерений — `sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:91`–`:95`.
 - Контрольные суммы PDF — «TODO: worker» — `sources/research-hub/studies/asrp-drift/catalog/sources.md:38`.
 
 ## Результаты — как заявлено в репозитории
@@ -73,8 +73,8 @@ updated: 2026-11-19
 ## Ограничения и оговорки
 
 **Заявленные самим репо:**
-- «All findings are preliminary and subject to validation» — `sources/research-hub/studies/asrp-drift/README.md:405`.
-- Нет кода/API/roadmap/демо; модели EEG не опубликованы; статус экспертизы патента не задокументирован — `sources/research-hub/studies/asrp-drift/README.md:91`–`:95`.
+- «All findings are preliminary and subject to validation» — `sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:405`.
+- Нет кода/API/roadmap/демо; модели EEG не опубликованы; статус экспертизы патента не задокументирован — `sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:91`–`:95`.
 - Связь с Inspira-X — не «independent bidirectional confirmation», а «cross-consistency within one authoring process» (оба репо собраны одним пайплайном из одних продуктовых страниц) — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:44`–`:48`.
 - Связь с DAAT Crystal — «thematic/promotional, genuine but shallow»; «zero elaboration of the mechanism» — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129`, `:133`.
 - «feeds GFS» — «promotional/asserted only, one direction» — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:194`.
@@ -125,14 +125,14 @@ ASRP.drift is presented as a central platform combining EEG neurofeedback with A
 
 - Structure decision recorded: flat single study, no tracks (SPEC section 1) (`S/metadata.yaml:14`)
 - Own corpus is two primary documents: patent KZ 413554 and a 184-page BCI technical review (`S/analysis/MASTER_asrp-drift.md:22`)
-- Purpose: drift's value is relational; a hub of relations feeding subsystems, borrowing methods, targeting partners (`S/README.md:239`)
+- Purpose: drift's value is relational; a hub of relations feeding subsystems, borrowing methods, targeting partners (`S/archive/README_2026-11-19_pre-showcase.md:239`)
 - Question the study works on: how each drift relation holds up when checked against the primary text on both sides (`S/analysis/ecosystem-relations.md:11`)
-- Three product layers are cross-references to sibling methods, not independent corpora of this study (`S/README.md:64`)
+- Three product layers are cross-references to sibling methods, not independent corpora of this study (`S/archive/README_2026-11-19_pre-showcase.md:64`)
 - DEPENDS ON: Signal Acquisition layer = Grivtsova alpha-rhythm method (primary material elsewhere) (`S/analysis/MASTER_asrp-drift.md:49`)
 - DEPENDS ON: Dream Synchronization layer = Banchenko method + Arcanum12th (sibling study) (`S/analysis/MASTER_asrp-drift.md:50`)
 - DEPENDS ON: AI Prediction layer = Kapustin Markers Algorithm (shared analytical layer) (`S/analysis/MASTER_asrp-drift.md:51`)
 - FEEDS: the KZ 413554 patent is the IP anchor of the platform (`S/analysis/patent-kz-413554.md:66`)
-- No drift code, API, roadmap or demo is published (repo's own statement) (`S/README.md:92`)
+- No drift code, API, roadmap or demo is published (repo's own statement) (`S/archive/README_2026-11-19_pre-showcase.md:92`)
 - Patent examination status is not documented in intake; metadata marks it TO VERIFY (`S/metadata.yaml:37`)
 - BCI review content is not summarized; the 184-page PDF has not been read in this repo (`S/analysis/bci-technical-review.md:67`)
 - Graph invariant: every element needs at least one connection (measured in JSON: 19 elements, 20 connections, 0 orphans) (`S/graph/README.md:106`)
@@ -145,7 +145,7 @@ ASRP.drift is presented as a central platform combining EEG neurofeedback with A
 - Inspira-X is a respiratory module of drift; both repos agree, but from one authoring pipeline (not independent) (`S/analysis/ecosystem-relations.md:45`)
 - Kapustin Markers shared layer with GFS and dream research: three-way claim by drift only, one-sided (`S/analysis/ecosystem-relations.md:85`)
 - DAAT Crystal is the AI interpretation layer of drift; no mechanism described on either side (`S/analysis/ecosystem-relations.md:130`)
-- Patent holder is ASRP ТОО ПНИР (BIN 240140033296) and IP is licensed through it (conflicts with owner ruling that applicants are individuals) (`S/README.md:318`)
+- Patent holder is ASRP ТОО ПНИР (BIN 240140033296) and IP is licensed through it (conflicts with owner ruling that applicants are individuals) (`S/archive/README_2026-11-19_pre-showcase.md:318`)
 - Patent examination is ongoing (card) while metadata says exam status TO VERIFY (`S/analysis/patent-kz-413554.md:30`)
 - BCI review 'reviews' drift (registry edge; review content has not been read) (`S/analysis/bci-technical-review.md:51`)
 - Phase-4 partner targets: Neurable and Paradromics (no contact evidence in repo) (`S/analysis/MASTER_asrp-drift.md:133`)
@@ -155,7 +155,7 @@ ASRP.drift is presented as a central platform combining EEG neurofeedback with A
 
 ### Статус сейчас
 
-- Repo status: Active, preliminary synthesis (final status line) (`S/README.md:419`)
+- Repo status: Active, preliminary synthesis (final status line) (`S/archive/README_2026-11-19_pre-showcase.md:419`)
 - BCI review content summary: in progress (PDF not read) (`S/analysis/bci-technical-review.md:5`)
 - Patent stage per memory cabinet record (not in repo): formal examination as of 2026-07-14 (`memory:maps/entities/drift-patent.md:15`) *(источник — PDF/не сверено текстовым поиском)*
 - Memory-only procedural risk: Kazpatent query, response due 2026-08-18 or application deemed withdrawn; outcome not visible in documents (legal decision owner-deferred) (`memory:maps/entities/drift-patent.md:15`) *(источник — PDF/не сверено текстовым поиском)*
@@ -164,32 +164,32 @@ ASRP.drift is presented as a central platform combining EEG neurofeedback with A
 
 Только связи с цитатой; цель существует в памяти.
 
-- [[gfs]] — на уровне заявки (не в study-репо): пункт 4 формулы изобретения (FormulaSynchroV1.docx, внешний файл `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5`) называет серверную подсистему прогнозирования (GFS); study-репо drift потока данных в GFS не описывает (`S/README.md:302`, см. ниже)
-- [[global-forecasting-system]] — описывает: claimed feed; GFS side silent (`S/README.md:302`: «Subsystem fed by drift (shares Kapustin Markers)»)
+- [[gfs]] — на уровне заявки (не в study-репо): пункт 4 формулы изобретения (FormulaSynchroV1.docx, внешний файл `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5`) называет серверную подсистему прогнозирования (GFS); study-репо drift потока данных в GFS не описывает (`S/archive/README_2026-11-19_pre-showcase.md:302`, см. ниже)
+- [[global-forecasting-system]] — описывает: claimed feed; GFS side silent (`S/archive/README_2026-11-19_pre-showcase.md:302`: «Subsystem fed by drift (shares Kapustin Markers)»)
 - [[axionetic-art]] — описывает: ASRP.art study; claimed feed (`S/analysis/MASTER_asrp-drift.md:125`: «ASRP.art — subsystem fed by drift»)
-- [[fbhfs]] — описывает: repo URL TODO; memory has patent page fbhfs-patent (`S/README.md:300`: «Fractal HFS (FBHFS) / Фрактальная HFS»)
+- [[fbhfs]] — описывает: repo URL TODO; memory has patent page fbhfs-patent (`S/archive/README_2026-11-19_pre-showcase.md:300`: «Fractal HFS (FBHFS) / Фрактальная HFS»)
 - [[biophotonic]] — описывает: repo URL TODO; memory has patent page only (`S/analysis/MASTER_asrp-drift.md:123`: «Biophotonic — subsystem fed by drift»)
 - [[banchenko-dream-research]] — зависит от: borrowed layer; not re-analyzed here (`S/analysis/MASTER_asrp-drift.md:50`: «Banchenko's Mnemonic Dream Synchronization Method + Arcanum12th AI model»)
 - [[kapustin-markers-algorithm]] — зависит от: shared layer; three-way claim one-sided (`S/analysis/MASTER_asrp-drift.md:51`: «Kapustin Markers Algorithm / Arcanum12th — shared analytical layer»)
-- [[gms]] — упоминает: flat-form precedent (`S/README.md:82`: «`Global_Mental_System_Study`), organized as `analysis/` sections rather than tracks.»)
+- [[gms]] — упоминает: flat-form precedent (`S/archive/README_2026-11-19_pre-showcase.md:82`: «`Global_Mental_System_Study`), organized as `analysis/` sections rather than tracks.»)
 - [[uap-reverse-engineering]] — упоминает: style and graph precedent (`S/STYLE_GUIDE.md:4`: «Derived from the reference hub `UAP_Reverse_Engineering_Study`»)
-- [[axionetic-patent]] — упоминает: ecosystem portfolio row; PCT question deferred (`S/README.md:339`: «ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT»)
-- [[gfs-patent]] — упоминает: ecosystem portfolio row (`S/README.md:341`: «GFS / ГСП** | KZ 2025/1096.1»)
+- [[axionetic-patent]] — упоминает: ecosystem portfolio row; PCT question deferred (`S/archive/README_2026-11-19_pre-showcase.md:339`: «ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT»)
+- [[gfs-patent]] — упоминает: ecosystem portfolio row (`S/archive/README_2026-11-19_pre-showcase.md:341`: «GFS / ГСП** | KZ 2025/1096.1»)
 
 ### Поправки глубокого чтения
 
 Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
 
-- **Было:** держатель и лицензиар ИС (BIN 240140033296) [memory:maps/studies/asrp-drift.md:91] → **В репозитории:** IP is licensed through ASRP ТОО ПНИР (`S/README.md:318`) → **Поправка:** Owner ruling (memory log.md:26): applicants stay individuals, no assignment to the TOO yet. Re-label the dossier link; repo README, metadata and diagram 'holds & licenses IP' arrow need owner-approved wording.
+- **Было:** держатель и лицензиар ИС (BIN 240140033296) [memory:maps/studies/asrp-drift.md:91] → **В репозитории:** IP is licensed through ASRP ТОО ПНИР (`S/archive/README_2026-11-19_pre-showcase.md:318`) → **Поправка:** Owner ruling (memory log.md:26): applicants stay individuals, no assignment to the TOO yet. Re-label the dossier link; repo README, metadata and diagram 'holds & licenses IP' arrow need owner-approved wording.
 - **Было:** includes forecasting subsystem* → [[gfs]] [memory:maps/entities/drift-patent.md:40] → **В репозитории:** no data-flow claim, nothing describing drift as an input (`S/analysis/ecosystem-relations.md:187`) → **Поправка:** Claim para 4 of external FormulaSynchroV1.docx names 'серверную подсистему прогнозирования (GFS)'. Repo patent card holds no claim text. Add claim-level GFS link to ecosystem-relations section 5; GFS-side silence still stands.
-- **Было:** names field of use* → military-operational and rescue structures [memory:maps/entities/drift-patent.md:44] → **В репозитории:** EEG neurofeedback combined with AI analytics for stress management, cognitive (`S/README.md:57`) → **Поправка:** Description para 8 of external OpisanieSynchroV1.docx lists sports, military-operational and rescue fields. Repo public framing omits them. Owner decision on public wording; do not present as validated.
+- **Было:** names field of use* → military-operational and rescue structures [memory:maps/entities/drift-patent.md:44] → **В репозитории:** EEG neurofeedback combined with AI analytics for stress management, cognitive (`S/archive/README_2026-11-19_pre-showcase.md:57`) → **Поправка:** Description para 8 of external OpisanieSynchroV1.docx lists sports, military-operational and rescue fields. Repo public framing omits them. Owner decision on public wording; do not present as validated.
 - **Было:** кабинетный номер 2026/0347.1 [memory:maps/studies/asrp-drift.md:116] → **В репозитории:** examination is ongoing. Reconcile the current number and status with the owner (`S/analysis/patent-kz-413554.md:30`) → **Поправка:** Owner-confirmed renumbering (memory). Once owner confirms, card gives KZ 2026/0347.1 as working number. Memory is inconsistent on filing date: drift-patent.md says подана 2026-03-24, dossier says подача 12.11.2025.
 - **Было:** срок ответа 2026-08-18 [memory:maps/entities/drift-patent.md:15] → **В репозитории:** Claim text and scope are (`S/analysis/patent-kz-413554.md:55`) → **Поправка:** Repo has no Kazakh-attorney request or deadline. Owner has deferred the legal decision: report as fact only, unresolved. Per memory the deadline has passed (today 2026-11-19).
 - **Было:** GFS forecast API currently down [brief:BRIEF-deepread.md:11] → **В репозитории:** unlike GFS) / **Статус / API / roadmap / код / демо: не опубликованы** (`S/analysis/MASTER_asrp-drift.md:101`) → **Поправка:** Write 'GFS publishes an API, currently down' rather than implying a working API. Owner ruling respected: no resolution.
-- **Было:** is presented as nutrition module of [memory:maps/entities/asrp-drift.md:44] → **В репозитории:** (FBHFS), Biophotonic, GFS (Global Forecasting System), and ASRP.art (`S/README.md:63`) → **Поправка:** Repo lists five fed subsystems; Body Food appears nowhere in the repo, and Biophotonic is 'subsystem fed by drift', not 'module'. Keep the Body Food edge unverified, not a drift subsystem (owner decision deferred).
-- **Было:** стадия drift «Development» [memory:maps/studies/asrp-drift.md:114] → **В репозитории:** Status / API / roadmap / code / demo: not published (`S/README.md:187`) → **Поправка:** Study repo never says 'Development'. Keep stage as 'not published / not documented in study repo'.
+- **Было:** is presented as nutrition module of [memory:maps/entities/asrp-drift.md:44] → **В репозитории:** (FBHFS), Biophotonic, GFS (Global Forecasting System), and ASRP.art (`S/archive/README_2026-11-19_pre-showcase.md:63`) → **Поправка:** Repo lists five fed subsystems; Body Food appears nowhere in the repo, and Biophotonic is 'subsystem fed by drift', not 'module'. Keep the Body Food edge unverified, not a drift subsystem (owner decision deferred).
+- **Было:** стадия drift «Development» [memory:maps/studies/asrp-drift.md:114] → **В репозитории:** Status / API / roadmap / code / demo: not published (`S/archive/README_2026-11-19_pre-showcase.md:187`) → **Поправка:** Study repo never says 'Development'. Keep stage as 'not published / not documented in study repo'.
 - **Было:** в текстовом клоне .py/.json отсутствуют [memory:maps/studies/asrp-drift.md:46] → **В репозитории:** is the single source of truth: (`S/graph/README.md:71`) → **Поправка:** Graph is in the repo: build_blueprint.py, fragments/asrp-drift.py, asrp-drift-study_kumu.json (19 elements, 20 connections). Refresh dossier data section and 'what was not read' list.
-- **Было:** not yet rendered [memory:maps/studies/asrp-drift.md:47] → **В репозитории:** PNG exports / экспорт PNG (TODO: render) (`S/README.md:224`) → **Поправка:** PNG is committed (diagrams/rendered/integration-map.png, 69,560 B, 784x444). diagrams/rendered/README.md and README:224 are stale; both still say not rendered. Update dossier and repo.
+- **Было:** not yet rendered [memory:maps/studies/asrp-drift.md:47] → **В репозитории:** PNG exports / экспорт PNG (TODO: render) (`S/archive/README_2026-11-19_pre-showcase.md:224`) → **Поправка:** PNG is committed (diagrams/rendered/integration-map.png, 69,560 B, 784x444). diagrams/rendered/README.md and README:224 are stale; both still say not rendered. Update dossier and repo.
 - **Было:** нейромодуль в ASRP.drift [memory:maps/studies/asrp-drift.md:119] → **В репозитории:** Inspira-X — `[[inspira-x]] --module of--> ASRP.drift` (respiratory module (`S/analysis/MASTER_asrp-drift.md:117`) → **Поправка:** Repo says respiratory module of drift. Owner to confirm canonical label before memory uses 'нейромодуль'.
 
 
