@@ -22,7 +22,7 @@ updated: 2026-11-19
 **Исходящие:**
 - --[primary contact]--> [[natasha-cortical-labs-contact]]
 - --[subject of engagement]--> [[hyperbolic-blood-plasma]]
-- --[secondary subject]--> [[uap-reverse-engineering]]
+- --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: secondary subject]--> [[uap-reverse-engineering]]
 - --[engaged with]--> [[cortical-labs]]
 
 **Входящие:**

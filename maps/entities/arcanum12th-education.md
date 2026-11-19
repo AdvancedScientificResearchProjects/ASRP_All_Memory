@@ -32,7 +32,7 @@ updated: 2026-07-11
 - [[kapusta-money]] --[promotes accurate contributors]-->
 - [[pub-grivtsova-stress]] --[method used in]-->
 - [[asrp-dance]] --[taught at]-->
-- [[hyperbolic-saccharomyces]] --[lab study by]-->
+- [[hyperbolic-saccharomyces]] --[memory-only, unverified — в репо дрожжей «arcanum» 0 совпадений; lab study by]-->
 
 <!-- harvest:start -->
 ## Что говорят источники

@@ -6,7 +6,7 @@ lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[arcanum12th-education]]", "[[hyperbolic-blood-plasma]]"]
-status: verified
+status: draft
 updated: 2026-11-19
 ---
 

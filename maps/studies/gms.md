@@ -101,9 +101,9 @@ updated: 2026-11-19
 - [[asrp-science]] — дочерний проект (научный журнал) — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:56`.
 - [[asrp-dance]] — дочерний проект (творческие практики) — `sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md:57`.
 - [[pub-banchenko-market]] — другая статья (DOI `10.55186/2413046X_2023_8_8_414`) под тем же ярлыком «Banchenko-Market»; коллизия имён, TO VERIFY — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:433`.
-- [[asrp-too-pnir-kazakhstan]] — назван патентодержателем (BIN ***REMOVED***) — `sources/research-hub/studies/gms/README.md:61-62`.
+- [[asrp-too-pnir-kazakhstan]] — в репо «патентодержатель» (BIN ***REMOVED***); реестр: заявители — физлица, ТОО — адрес/плательщик пошлин (решение владельца 2026-11-19) — `sources/research-hub/studies/gms/README.md:61-62`.
 - [[denis-banchenko]], [[mykhailo-kapustin]], [[vlada-bilovodenko]], [[valeria-ovseannicova]], [[ivan-savelev]], [[alireza-sepehri]], [[irina-grivtsova]] — семь авторов whitepaper — `sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md:27`.
-- Rebis (сущности в памяти нет) — партнёр по нейроинтерфейсам, указан для ASRP.art и GMS; связь тематическая — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:250-252`.
+- [[rebis]] — партнёр по нейроинтерфейсам, указан для ASRP.art и GMS; связь тематическая — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:250-252`.
 
 ## Доказано / заявлено
 

@@ -84,7 +84,7 @@ updated: 2026-11-19
 
 ## Связи с экосистемой ASRP
 - [[fbhfs-patent]] — «научный хребет» платформы; заявка KZ 2025/1095.1 — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3`, `:18`
-- [[asrp-too-pnir-kazakhstan]] — правообладатель патента, BIN ***REMOVED*** — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`
+- [[asrp-too-pnir-kazakhstan]] — в metadata.yaml «holder» патента, BIN ***REMOVED*** (источник пишет так; реестр: заявители — физлица, ТОО — адрес/плательщик пошлин; решение владельца 2026-11-19) — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`
 - [[hyperbolic-blood-plasma]] — под-исследование; покрыто патентом; «самая сильная нить» синтеза — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42`, `:55`
 - [[hyperbolic-saccharomyces]] — под-исследование; единственный количественный вывод синтеза — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43`
 - [[hyperbolic-agricultural]] — под-исследование; покрыто патентом; источник противоречащего статуса экспертизы — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:41`, `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:37`

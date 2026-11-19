@@ -12,7 +12,7 @@ updated: 2026-07-11
 
 # Arcanum12th_BOT
 
-**Что:** Dreams journal + biosensor data → GFS
+**Что:** Dreams journal (текст снов) → GFS. ⚠️ «biosensor data» — только заявление графа/реестров: в коде 4 репозиториев бота биосенсорного кода нет; в старом Telegraf-боте сон-текст отправляется в платный необязательный GFS `/analyze` (`github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot/src/lib/pgBoss/handlers/gfs.js:130-144` @208a4f2 (``), в текущем grammY-боте `forecast: false` — прогноз скрыт (`github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy/src/handlers/dreams.ts:16` @b1e55eb (``); API GFS сейчас не работает (решение владельца 2026-11-19). Разбор кода: `materials/harvest/deep/README.md`
 
 **Тип:** `project` (см. `_taxonomy.md`)
 
@@ -21,8 +21,8 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
-- --[feeds biosensor data to]--> [[gfs]]
-- --[feeds dreams + biosensor → analytical layer]--> [[gms]]
+- --[claimed: feeds dream text (not biosensor data) to; optional paid /analyze in legacy bot]--> [[gfs]]
+- --[claimed: feeds dreams (+ biosensor, no code evidence) → analytical layer]--> [[gms]]
 
 **Входящие:**
 - [[arcanum12th-education]] --[courses + bot are dual data sources]-->
@@ -31,6 +31,14 @@ updated: 2026-07-11
 - [[pub-dream-synchronisation]] --[founding method (mnemonic dream sync)]-->
 - [[pub-lucid-dreaming-induction]] --[early lucid-dream methodology]-->
 - [[asrp-too-pnir-kazakhstan]] --[IP licensed via]-->
+
+## Код ботов (чтение 2026-11-19)
+
+Источник: code read 4 репозиториев `github.com/AdvancedScientificResearchProjects/…` (не субмодули; вход — не канон).
+- Цепочка: прототип 2023 `12thArcanumBot` (TS, langchain; «find matches between dreams») → `arcanum12th-telegram-bot` (Telegraf + Sequelize + pg-boss, 2025–26) → `arcanum12th-telegram-bot-grammy` (grammY + Fastify, Redis-сессии; последний коммит 2026-11-07; Nest/Prisma — под тегом `nest-legacy`) + Mini App `arcanum12th-telegram-webapp` (Vue). `gfs-telegram-bot` — пустой.
+- Функции: дневник снов (голос → Whisper STT), ИИ-толкование, напоминания о сне, каталог курсов/центр, Stripe-оплата через Tech API, рефералы, 14 локалей, каталог статей asrp.media.
+- Данные в GFS: только текст сна, через платный пользовательский вызов GFS `/analyze` в старом Telegraf-боте (`docs/api/GFS.md`; кеш Redis 24 ч); в grammy `dreamActions = { interpretation: true, forecast: false }` (`src/handlers/dreams.ts:16`) — прогноз скрыт. Биосенсорного/носимого кода нет ни в одном репозитории; модели Капустина в коде нет. GFS API сейчас не работает (владелец, 2026-11-19).
+- Связь исследования снов с ботом: в статье Track 2 дневники велись через Telegram, Arcanum12th — модель анализа; бот как сборщик данных — заявление репо/реестров, ребро «бот → GFS» остаётся заявленным (`maps/studies/banchenko-dream-research.md`).
 
 <!-- harvest:start -->
 ## Что говорят источники

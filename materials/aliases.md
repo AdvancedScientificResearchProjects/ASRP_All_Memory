@@ -125,7 +125,7 @@ updated: 2026-11-19
 | hyperbolic-field-theory | Hyperbolic field (H-field; H-field theory; H-field; H-поле; гиперболического поля; гиперболических полей; hyperbolic fields; Pavlov–Kokarev |
 | hyperbolic-field-platform | Hyperbolic_Field_Platform_Study; Hyperbolic Field Platform Study; Hyperbolic Field Platform |
 | hyperbolic-emitter-programs | Hyperbolic_Field_Emitter_Programs; Hyperbolic Field Emitter Programs; Emitter Programs |
-| qtdsa | QTDSA; Quantum-Grade Time Deviation Sensor Array |
+| qtdsa | QTDSA; Quantum-Grade Time Deviation Sensor Array; Quantum Time Deviation Sensor Array (прежний заголовок README до 2026-07); qtdsa-quantum-time-deviation-sensor-array (прежнее планируемое имя репо) |
 | banchenko-dream-research | Banchenko_Dream_Research_Study; Banchenko Dream Research Study; Banchenko Dream Research |
 | grivtsova-method | Grivtsova stress diagnosis and correction method; Grivtsova method; alpha neurotraining; Grivtsova stress diagnostics; методик Гривцовой; метод Гривцовой |
 | strategy-medical-center | Stress Relief Center "Strategy"; Stress Relief Center «Strategy»; Medical Center "Strategy"; Medical Center «Strategy»; Strategy International Research Center; центр «Стратегия»; Центр «Стратегия» |

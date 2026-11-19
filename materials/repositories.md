@@ -15,7 +15,7 @@ updated: 2026-11-19
 **Что здесь:** все 262 репозиториев GitHub-организации `AdvancedScientificResearchProjects` (снимок 2026-11-19), каждый привязан к сущности памяти и к пути, по которому он подключён в `sources/` (если подключён).
 **Ключ:** имя репозитория. **Первичный источник:** GitHub API (`gh repo list`, см. `repositories.json`).
 **Как читать:** «в памяти» = путь субмодуля (контент доступен после `git submodule update --init --checkout`); пусто = репозиторий НЕ подключён, память знает о нём только то, что написано здесь. Код-репозитории в память не входят по политике (`memory-policy.md`), но перечислены, чтобы агент знал, где искать реализацию.
-**Итого:** 262 репозиториев · подключено в память: 45 · привязано к сущности: 133 · форков: 27 · не классифицировано: 19. `status: draft` — привязка по правилам, владельцем не утверждена.
+**Итого:** 262 репозиториев · подключено в память: 45 · привязано к сущности: 134 · форков: 27 · не классифицировано: 19. `status: draft` — привязка по правилам, владельцем не утверждена.
 
 ## Память и хабы (26)
 
@@ -149,7 +149,7 @@ updated: 2026-11-19
 
 | репозиторий | вид. | язык | сущность | роль | в памяти | описание (GitHub) |
 |---|---|---|---|---|---|---|
-| `ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA` | pub |  | — | QTDSA (сущности нет) | `sources/research-hub/studies/qtdsa` | ASRP Quantum-Grade Time Deviation Sensor Array (QTDSA) — a multi-channel high-precision system for detecting u |
+| `ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA` | pub |  | [[qtdsa]] | QTDSA (концепт-ТЗ) | `sources/research-hub/studies/qtdsa` | ASRP Quantum-Grade Time Deviation Sensor Array (QTDSA) — a multi-channel high-precision system for detecting u |
 | `capsule-public-v1.3.0` | pri | HTML | — | SDK нейроинтерфейсов партнёров (код, вне памяти) |  |  |
 | `Inspira-X_Study` | pri | Mermaid | [[inspira-x]] | Inspira-X | `sources/research-hub/studies/inspira-x` | Inspira-X — research study (respiratory biofeedback, patent, DAAT Crystal bundle) |
 | `Neiry_BCI` | pri | Python | — | SDK нейроинтерфейсов партнёров (код, вне памяти) |  |  |

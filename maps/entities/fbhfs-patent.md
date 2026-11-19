@@ -27,7 +27,7 @@ updated: 2026-11-19
 - --[scientific base]--> [[hyperbolic-agricultural]]
 
 **Входящие:**
-- [[asrp-too-pnir-kazakhstan]] --[owns]-->
+- [[asrp-too-pnir-kazakhstan]] --[source says: owns; registry: applicants are individuals]-->
 - [[bioreactor-algae-cluster]] --[applies under FBHFS protocols]-->
 - [[hyperbolic-daat-crystal]] --[scientific basis under FBHFS patent]-->
 

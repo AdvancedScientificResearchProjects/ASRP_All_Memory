@@ -91,7 +91,7 @@ QTDSA — это концепция аппаратно-программной (h
 
 ## Связи с экосистемой ASRP
 
-- [[asrp-too-pnir-kazakhstan]] — организация-владелец репозитория — `sources/research-hub/studies/qtdsa/README.md:387`.
+- [[asrp-too-pnir-kazakhstan]] — организация в контактном блоке README (владение ИС не заявлено) — `sources/research-hub/studies/qtdsa/README.md:387`.
 - [[hyperbolic-agricultural]] — указан как смежный репозиторий (не зависимость) — `sources/research-hub/studies/qtdsa/README.md:356`.
 - [[hyperbolic-blood-plasma]] — смежный репозиторий — `sources/research-hub/studies/qtdsa/README.md:357`.
 - [[hyperbolic-saccharomyces]] — смежный репозиторий — `sources/research-hub/studies/qtdsa/README.md:358`.
@@ -162,7 +162,7 @@ QTDSA is a concept-stage technical specification for a multi-channel system that
 - Память: «биохрональная сенсорная линия». Репозиторий: слов «biochronal / биохрональный» нет; объект описан как метрологический — «hardware/metrology concept» (`sources/research-hub/studies/qtdsa/README.md:333`–`334`), детектор нестабильности осцилляторов (`:71`). Биологических сенсоров в ТЗ нет.
 - Память: «qtdsa — пустой stub» (`maps/clusters/rnd.md:233`). Репозиторий: стаб по содержанию работ (0 артефактов), но не пустой по тексту.
 - Память помещает qtdsa в раздел «Hardware» рядом с hiperbolic-generator и в семейство гиперболической платформы (`maps/clusters/rnd.md:80`). Репозиторий: «unlike the Hyperbolic Field / consciousness-cluster studies, does not tie to any existing ASRP Kazpatent filing» (`sources/research-hub/studies/qtdsa/README.md:334`–`335`) — т. е. связи с FBHFS и гиперболическим полем нет.
-- `maps/clusters/science.md:41` называет qtdsa «future entity… без отдельной страницы» — это остаётся верным; в `entities.tsv` слага `qtdsa` нет.
+- `maps/clusters/science.md:41` называет qtdsa «future entity… без отдельной страницы» — это остаётся верным; сущность теперь есть: [[qtdsa]] (`maps/entities/qtdsa.md`, создана 2026-11-19; `entities.tsv` в `materials/` не существует).
 - В `maps/overview.md`, `maps/publication-lineage.md`, `materials/identifiers.md`, `materials/claims-ledger.md` QTDSA не упоминается (поиск по `qtdsa` — 0 совпадений в этих файлах); репозиторий не даёт для них внешних ID — патента, DOI, OSF у проекта нет.
 
 ## Открытые вопросы

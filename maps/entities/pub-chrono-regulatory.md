@@ -12,7 +12,7 @@ updated: 2026-11-19
 
 # Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants
 
-**Что:** Статья журнала ASRP Science, DOI 10.66082/asrp-2026-003 (собственный префикс ASRP; Crossref-проверка в памяти не проводилась), онлайн с 2026-07-19, 4 автора. Первая публикация по гиперболическому полю: плазма 7 доноров (слепая оценка LLM 57.9%, p=0.027 — не выдерживает поправку на множественность), дрожжи CH17 +83% в 2 из 3 циклов. Сами авторы: предварительно, не доказательство. Свидетельство: `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2`.
+**Что:** Статья журнала ASRP Science, DOI 10.66082/asrp-2026-003 (собственный префикс ASRP; Crossref-проверка в памяти не проводилась), онлайн с 2026-07-19, 4 автора. Первая публикация по гиперболическому полю: плазма 7 доноров (слепая оценка LLM 57.9%, p=0.027 — не выдерживает поправку на множественность), дрожжи CH17 +83% по счёту клеток (измерен в 2 циклах, N=2; цикл 1 — только occupancy и там порядок обратный; не подтверждение). Сами авторы: предварительно, не доказательство. Свидетельство: `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2`.
 
 **Тип:** `publication` (см. `_taxonomy.md`)
 

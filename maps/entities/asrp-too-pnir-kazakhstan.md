@@ -22,15 +22,15 @@ updated: 2026-11-19
 ## Связи
 
 **Исходящие:**
-- --[owns]--> [[fbhfs-patent]]
-- --[owns]--> [[inspira-x-patent]]
-- --[owns]--> [[drift-patent]]
-- --[owns]--> [[gfs-patent]]
-- --[owns]--> [[gms-patent]]
-- --[owns]--> [[banchenko-technology-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[fbhfs-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[inspira-x-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[drift-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[gfs-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[gms-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[banchenko-technology-patent]]
 - --[files at]--> [[kazpatent]]
-- --[owns]--> [[biophotonic-patent]]
-- --[owns]--> [[axionetic-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[biophotonic-patent]]
+- --[source says: owns; registry: applicants are individuals]--> [[axionetic-patent]]
 - --[IP licensed via]--> [[daat-crystal]]
 - --[IP licensed via]--> [[asrp-fashion]]
 - --[IP licensed via]--> [[hyperbolic-blood-plasma]]

@@ -23,7 +23,7 @@ updated: 2026-11-19
 - --[covers]--> [[asrp-art]]
 
 **Входящие:**
-- [[asrp-too-pnir-kazakhstan]] --[owns]-->
+- [[asrp-too-pnir-kazakhstan]] --[source says: owns; registry: applicants are individuals]-->
 
 <!-- harvest:start -->
 ## Что говорят источники

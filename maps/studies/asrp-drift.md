@@ -90,7 +90,7 @@ updated: 2026-11-19
 ## Связи с экосистемой ASRP
 
 - [[drift-patent]] — ИС-якорь платформы: заявка KZ 413554 «ASRP.drift Neurointegration (… Deep Resonant Sync)» — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:18`
-- [[asrp-too-pnir-kazakhstan]] — держатель и лицензиар ИС (BIN ***REMOVED***) — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:22`
+- [[asrp-too-pnir-kazakhstan]] — в репо «держатель и лицензиар ИС» (BIN ***REMOVED***) (источник пишет так; реестр: заявители — физлица, ТОО — адрес/плательщик пошлин; решение владельца 2026-11-19) — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:22`
 - [[kazpatent]] — кабинет присвоил заявке новый рабочий номер — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:28`
 - [[pub-bci-neural-review]] — «reviews → ASRP.drift»; флагманский собственный документ, содержание не разобрано — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:51`
 - [[daat-crystal]] — «AI interpretation layer → ASRP.drift» (однострочное ребро без описания механизма) — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:131`
@@ -160,6 +160,7 @@ ASRP.drift is presented as a central platform combining EEG neurofeedback with A
 
 Только связи с цитатой; цель существует в памяти.
 
+- [[gfs]] — на уровне заявки (не в study-репо): пункт 4 формулы изобретения (FormulaSynchroV1.docx, внешний файл `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5`) называет серверную подсистему прогнозирования (GFS); study-репо drift потока данных в GFS не описывает (`S/README.md:302`, см. ниже)
 - [[global-forecasting-system]] — описывает: claimed feed; GFS side silent (`S/README.md:302`: «Subsystem fed by drift (shares Kapustin Markers)»)
 - [[axionetic-art]] — описывает: ASRP.art study; claimed feed (`S/analysis/MASTER_asrp-drift.md:125`: «ASRP.art — subsystem fed by drift»)
 - [[fbhfs]] — описывает: repo URL TODO; memory has patent page fbhfs-patent (`S/README.md:300`: «Fractal HFS (FBHFS) / Фрактальная HFS»)

@@ -21,7 +21,7 @@ updated: 2026-07-11
 
 **Входящие:**
 - [[doe-los-alamos]] --[first-read by]-->
-- [[uap-reverse-engineering]] --[engagement target (institutional)]-->
+- [[uap-reverse-engineering]] --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: engagement target (institutional)]-->
 
 <!-- harvest:start -->
 ## Что говорят источники

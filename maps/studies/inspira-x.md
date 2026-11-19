@@ -113,7 +113,7 @@ Study-репо результатов не содержит («does not provide 
 - [[hyperbolic-daat-crystal]] — протокол валидации DAAT (EEG/HRV/GSR) не сверен с каналами Inspira-X: папка была не выгружена — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:76`
 - [[asrp-drift]] — Inspira-X = «module of» (респираторный модуль нейроинтеграции) — `sources/research-hub/studies/inspira-x/README.md:247`
 - [[sports-nutrition-cluster]] — B2B-таргет: биофидбек как adjunct-продукт — `sources/research-hub/studies/inspira-x/README.md:249`
-- [[asrp-too-pnir-kazakhstan]] — держатель ИС (BIN ***REMOVED***, Байконур) — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20`
+- [[asrp-too-pnir-kazakhstan]] — в репо «держатель ИС» (BIN ***REMOVED***, Байконур) (источник пишет так; реестр: заявители — физлица, ТОО — адрес/плательщик пошлин; решение владельца 2026-11-19) — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:20`
 - [[inspira-x-crowdfunding]] / [[crowdfunding-inspira-x]] — кампания Kickstarter-класса в подготовке — `sources/research-hub/studies/inspira-x/README.md:253`
 - [[asrp-llc-florida]] — получатель pre-order'ов — `sources/research-hub/studies/inspira-x/README.md:255`
 - [[kazpatent]] — ведомство; заявка 0914.1 вне аутентифицированного кабинета — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:122`
