@@ -37,6 +37,14 @@ class CheckConsistency(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
         self.assertIn("conflicting filing dates", r.stdout)
 
+    def test_valid_without_negation(self):
+        d = tree({"materials/identifiers.md": REG, "maps/a.md": "По документам № 2025/1095.1 действителен.\n"})
+        r = run("--root", d)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("valid/действителен", r.stdout)
+        d = tree({"materials/identifiers.md": REG, "maps/a.md": "KZ 2025/1095.1 не действителен как патент (заявка).\n"})
+        self.assertEqual(run("--root", d).returncode, 0)
+
     def test_one_day_tolerated(self):
         d = tree({"materials/identifiers.md": REG, "maps/a.md": "KZ 2025/1095.1 подана 2025-11-07\n"})
         self.assertEqual(run("--root", d).returncode, 0)

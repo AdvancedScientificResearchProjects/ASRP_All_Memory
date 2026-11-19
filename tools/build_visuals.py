@@ -26,7 +26,7 @@ import facts as factsmod  # noqa: E402
 
 F = factsmod.facts()
 AFTER, RAW = factsmod.eval_after()
-BEFORE = factsmod.investigation_before()
+BEFORE = factsmod.eval_before()
 NODE_COLORS = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER]
 CLUSTERS = factsmod.CLUSTERS
 
@@ -392,7 +392,7 @@ EVAL = {
         "n": "{n} questions",
         "before": "before", "after": "after",
         "cols": ["FALSE CLAIMS", "CALLS / QUESTION"],
-        "foot": ["Before: state at 78fc452, re-judged against the current golden set.", "After: .eval/results/final-haiku.json."],
+        "foot": ["Before: previous run, .eval/results/final-haiku.json (52 questions).", "After: .eval/results/after-meaning.json (70 questions)."],
     },
     "ru": {
         "title": "Точность агента на эталонном наборе: было и стало",
@@ -409,7 +409,7 @@ EVAL = {
         "n": "{n} вопросов",
         "before": "было", "after": "стало",
         "cols": ["ЛОЖНЫЕ УТВ.", "ВЫЗОВОВ / ВОПРОС"],
-        "foot": ["Было: состояние 78fc452, пересужено по текущему эталону.", "Стало: .eval/results/final-haiku.json."],
+        "foot": ["Было: предыдущий прогон, .eval/results/final-haiku.json (52 вопроса).", "Стало: .eval/results/after-meaning.json (70 вопросов)."],
     },
 }
 

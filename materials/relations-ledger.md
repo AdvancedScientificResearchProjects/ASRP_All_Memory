@@ -1225,7 +1225,7 @@ updated: 2026-11-19
 
 - (patents) Memory caveat (h) calls 2026/000010 a renumbering of 2025/0592.1; documents show a separate international application PCT/KZ2026/000010, deemed withdrawn 12.05.2026, while 2025/0592.1 stays the national number.
 - (patents) Memory row "KZ 2025/0592.1 + PCT 412362" presents the PCT as live; the PCT route ended 12.05.2026 and 412362 is an internal six-digit number.
-- (patents) Claims-ledger C1 says the public site cites numbers the office no longer has; per documents 2025/0592.1 is still valid and 413554 is the pre-registration number of 2026/0347.1.
+- (patents) Claims-ledger C1 says the public site cites numbers the office no longer has; per documents 2025/0592.1 is still a pending (not withdrawn, not granted) national application and 413554 is the pre-registration number of 2026/0347.1.
 - (patents) identifiers.md says the TOO holds the whole patent portfolio; no assignment exists and in June 2026 the applicant was still asking Kazpatent whether transfer to the TOO is allowed.
 - (patents) Memory lists a "KZ application (Body Food)"; the public repository has no Kazpatent application, only US copyright TXu002116250, and dates it 2024 against memory 2018-09-08.
 - (patents) Memory writes Inspira-X as "(№ 399693)"; the repository calls 399693 an internal number. Second applicant is ambiguous: one cell reads "Banchenko / TOO".

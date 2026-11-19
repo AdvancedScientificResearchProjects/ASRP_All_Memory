@@ -124,7 +124,7 @@ updated: 2026-11-19
 | 17 | Hyperbolic Field Agriculture Study | [[hyperbolic-agricultural]] | агро-RCT v8.3 — [дизайн]; есть только предварительные фото-отчёты по микрозелени | Active → репо: «Protocol Complete, Equipment Setup Pending», «no quantitative results exist yet» | [[fbhfs-patent]] (само исследование — «no separate IP claim») | C21: полевых испытаний и «Day-4+» в репо нет; HFAS репо не упоминает; сделки HFAS — черновой pipeline | [исследование](./studies/hyperbolic-agricultural.md) |
 | 18 | UAP Reverse Engineering Study | [[uap-reverse-engineering]] | сведение архивов + ECP/AI-разбор одного артефакта (гипотезное поле, не реверс-инжиниринг аппарата) | Active → репо: 11 треков; 7/10 совпадений без chance-baseline, слепота нарушена у 2 из 3 перципиентов | — | C22: аутрич DoE/LANL, NSWC, Stanford в репо не документирован; «first reader» не найден | [исследование](./studies/uap-reverse-engineering.md) |
 Продукты/платформы — №1–13; исследования — №14–18. DAAT Crystal на сайте в списке проектов отдельной строкой
-не стоит: он представлен исследованием №14.
+не стоит: он представлен исследованием №14. Тип по строкам: продукт/платформа — №1–13, исследование — №14–18. ASRP.dance (№8): данных нет, только название — не описывать. Как честно говорить о гиперболических исследованиях и заявке FBHFS — [threads/hyperbolic-family](./threads/hyperbolic-family.md), [threads/fbhfs-hub](./threads/fbhfs-hub.md).
 
 Сопутствующие study-репо без строки на сайте: [платформа H-поля](./studies/hyperbolic-platform.md) (теоретический зонтик) ·
 [программы излучателей](./studies/hyperbolic-emitter-programs.md) (каталог аудиопрограмм, не ПО управления) · [QTDSA](./studies/qtdsa.md) (README-ТЗ, C24) ·
