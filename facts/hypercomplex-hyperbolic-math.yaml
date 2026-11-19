@@ -71,3 +71,15 @@ facts:
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
+- id: hypercomplex-hyperbolic-math.conferences-2004-2019
+  claim: 'The mirrored hypercomplex.info site belongs to the journal "Hypercomplex Numbers in Geometry and Physics" and the
+    FERT conferences 2004-2019.'
+  status: stated
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:20
+  as_of: 2026-11-11
+  checked: '2026-11-20'
+  external: ok
+  say_en: The mirrored site covers a journal on hypercomplex numbers and conferences held from 2004 to 2019.
+  say_ru: Зеркало сайта охватывает журнал по гиперкомплексным числам и конференции 2004-2019 годов.
+  supersedes: null
+  origin: fill:pagefix

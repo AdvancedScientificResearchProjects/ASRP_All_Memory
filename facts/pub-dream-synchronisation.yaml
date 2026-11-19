@@ -4,7 +4,7 @@ facts:
   claim: Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn;
     ResearchGate 378492219.
   status: proven
-  source: sources/research-hub/studies/studies/banchenko-dream-research/metadata.yaml:34
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: ok
@@ -13,7 +13,7 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:81
   also:
-  - sources/research-hub/studies/studies/banchenko-dream-research/metadata.yaml:40
+  - sources/research-hub/studies/banchenko-dream-research/metadata.yaml:40
   verified_by: provenance-auditor
 - id: pub-dream-synchronisation.published-2024
   claim: 'Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.'

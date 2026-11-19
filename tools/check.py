@@ -30,6 +30,42 @@ def ld(p):
     return yaml.safe_load(p.read_text()) if p.exists() else None
 
 
+def resolve(src):
+    """sources/... → submodule file (this checkout, else main checkout); ext/<repo>/... → local clone cache."""
+    m = re.match(r"(sources/[^:]+|ext/[^:]+)(?::(\d+))?", src)
+    if not m:
+        return None, None
+    path, line = m.group(1), m.group(2)
+    if path.startswith("ext/"):
+        cands = [Path.home() / ".cache/asrp-memory-v2" / path]
+    else:
+        cands = [ROOT / path, Path.home() / "Projects/asrp/asrp.memory" / path]
+    for c in cands:
+        if c.exists():
+            return c, int(line) if line else None
+    return False, None
+
+
+def cites():
+    """--cites: every sources/ext path:line in facts exists and the line is inside the file (where checkable)."""
+    bad = ok = unk = 0
+    for f in sorted((ROOT / "facts").glob("*.yaml")):
+        for x in (yaml.safe_load(f.read_text()) or {}).get("facts") or []:
+            for src in [x.get("source")] + list(x.get("also") or []):
+                c, line = resolve(str(src or ""))
+                if c is None:
+                    continue
+                if c is False:
+                    unk += 1; continue
+                if line and c.suffix not in (".pdf",) and c.is_file():
+                    n = sum(1 for _ in c.open(errors="ignore"))
+                    if line > n:
+                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines)"); continue
+                ok += 1
+    print(f"cites: {ok} ok, {bad} line beyond file, {unk} not resolvable locally (submodule not checked out / repo not cloned)")
+    return 1 if bad else 0
+
+
 def schema():
     err, warn = [], []
     ents = ld(ROOT / "entities.yaml") or []
@@ -148,4 +184,4 @@ def text(paths):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    sys.exit(schema() if not a or a == ["--schema"] else text(a))
+    sys.exit(schema() if not a or a == ["--schema"] else cites() if a == ["--cites"] else text(a))
