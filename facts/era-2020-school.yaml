@@ -67,3 +67,35 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
+- id: era-2020-school.channels-17-15-daat-artifact
+  claim: A 2020-10-09 article says the auctioned artifact 'Daat or Artificial Sephira' contains the frequencies of the seventeenth
+    and fifteenth channels of the 'Earth Genius'; the author later added practice on the fifteenth channel to the course 'Artifacts'.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
+  as_of: '2020-10-09'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A 2020 school article already speaks of numbered channels and a Daat artifact.
+  say_ru: Статья школы 2020 года уже говорит о нумерованных каналах и артефакте Даат.
+  supersedes: null
+  origin: sleep:B2
+- id: era-2020-school.system-channels-are-arcana
+  claim: 2020-era school articles describe 22 numbered 'system channels' of the Earth, each shown by one Major Arcanum of
+    the tarot (the 15th and 17th named explicitly); the publish date of these documents is a bulk import time, so only 'after
+    2020-08' (the First Gates course is cited as past) is safe.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:208
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
+  as_of: '2020-10-09'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: 'The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.'
+  say_ru: 'Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.'
+  supersedes: null
+  origin: sleep:B2

@@ -168,15 +168,16 @@ facts:
   as_of: '2026-11-10'
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Re-pointed: line 126 was a heading. Date only via WORK_LOG reference (README:251: log of the 2026-11-10 session); 8 active programs at :44, 22 paths/11 nodes at :131."
+  note: 'Re-pointed: line 126 was a heading. Date only via WORK_LOG reference (README:251: log of the 2026-11-10 session);
+    8 active programs at :44, 22 paths/11 nodes at :131.'
   external: ok
   say_en: The emitter-programs repo was reorganised on 10 Nov 2026 around a Sefirot-tree structure.
   say_ru: Репозиторий emitter-programs реорганизован 10 ноября 2026 г. вокруг структуры Древа сефирот.
   supersedes: null
   origin: v1:materials/chronology.md:111
 - id: hyperbolic-emitter-programs.daat1-crossing-paths-15-17
-  claim: 'In the repo map DAAT-1, the active programme node, is drawn at the crossing of path 15 (Tiferet to Yesod) and path
-    17 (Netzach to Hod); a layout convention of the diagram.'
+  claim: In the repo map DAAT-1, the active programme node, is drawn at the crossing of path 15 (Tiferet to Yesod) and path
+    17 (Netzach to Hod); a layout convention of the diagram.
   status: proven
   source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23
   also:
@@ -188,3 +189,36 @@ facts:
   say_ru: В каталоге программ DAAT-1 - позиция на карте на пересечении двух путей дерева, условность нумерации.
   supersedes: null
   origin: fill:pagefix
+- id: hyperbolic-emitter-programs.tree-naming
+  claim: The 22 program channels are filed as paths of a Tree of Sephirot with tarot names ('path number = tarot arcanum number
+    = channel folder number'); the populated channels are 14 (Temperance, Netzach to Tiferet), 17 (The Star, Netzach to Hod)
+    and 19 (The Sun, Netzach to Malkut), so all three start at Netzach.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md:30
+  also:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:33
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The emitter programs are filed under a symbolic naming scheme (tarot paths of the Tree of Sephirot); it is a filing
+    scheme, not a physical description.
+  say_ru: Программы эмиттера разложены по символической схеме (пути Древа Сефирот с названиями таро); это схема каталога,
+    а не физическое описание.
+  supersedes: null
+  origin: sleep:B2
+- id: hyperbolic-emitter-programs.daat-is-sephira-node
+  claim: DAAT in the emitter catalogue is the Sephira node Daat (DAAT-1, 9 files, 1 h 15 m 15 s) and the only one of the 11
+    nodes that holds audio.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:35
+  also:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:129
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: DAAT is a node name in the emitter's symbolic Tree.
+  say_ru: DAAT - имя узла в символическом Древе эмиттера.
+  supersedes: null
+  origin: sleep:B2

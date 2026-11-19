@@ -376,6 +376,18 @@
   status: unknown
   v1: maps/entities/asrpart-exp-001.md
   v1_status: draft
+- id: asrpart-interview-2024-12
+  name: ASRPART interview, 2024-12-18 (earliest located "mental object")
+  name_ru: Интервью ASRPART, 2024-12-18
+  aliases: []
+  kind: work
+  direction: media
+  status: active
+  ids: {}
+  since: '2024-12-18'
+  home: null
+  origin: sleep:B2
+  note: Media piece that cites the GMS/GFS whitepaper and describes a mental object attached to a physical carrier (canvas).
 - id: asrppromos-bot
   name: ASRPROMOS bot
   kind: channel
@@ -2833,6 +2845,21 @@
   status: unknown
   v1: maps/entities/traktor-camp-6.md
   v1_status: draft
+- id: tree-of-sephirot-scheme
+  name: Tree-of-Sephirot filing scheme of the emitter programs
+  name_ru: Схема Древа Сефирот для программ эмиттера
+  aliases:
+  - 22 paths / 11 nodes
+  - path = arcanum = channel
+  kind: concept
+  direction: hyperbolic-field
+  status: active
+  ids: {}
+  since: 2026
+  home: null
+  origin: sleep:B2
+  note: 22 program channels = Tree paths = tarot arcana, 11 nodes incl. DAAT; a naming scheme, not a device description (emitter-programs
+    README:30). Same numbering logic as 2020 school texts.
 - id: uap-course-agent-team
   name: UAP Course Agent Team
   name_ru: Команда агентов курса по UAP

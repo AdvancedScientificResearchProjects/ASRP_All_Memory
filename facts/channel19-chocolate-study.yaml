@@ -32,3 +32,18 @@ facts:
   supersedes: null
   origin: fill:G3
   verified_by: provenance-auditor
+- id: channel19-chocolate-study.netzach-dream-label
+  claim: The chocolate study's model file labels Netzach as a working classification for dream and altered-state phenomenology
+    (explicitly not REM sleep); Channel 19, Ajna, crystal, Netzach and tarot practice are listed as the ASRP experimental
+    track.
+  status: proven
+  source: ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:150
+  also:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/evidence/epistemic_framework.md:31
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The chocolate study keeps ASRP model terms apart from measured records.
+  say_ru: Исследование шоколада держит модельные термины ASRP отдельно от измеренных записей.
+  supersedes: null
+  origin: sleep:B2

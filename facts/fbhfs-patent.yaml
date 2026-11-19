@@ -217,3 +217,17 @@ facts:
   say_ru: FBHFS — название патентной заявки, не выданного патента.
   supersedes: null
   origin: v1:materials/glossary.md:64
+- id: fbhfs-patent.filed-before-plasma-data
+  claim: FBHFS was filed 2025-11-08 (cabinet 2025-11-07), about 77 days before the first plasma session (2026-01-24), so the
+    application text predates all hyperbolic-field experiments.
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  as_of: '2025-11-08'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The FBHFS application was filed before the plasma experiments began.
+  say_ru: Заявка FBHFS подана до начала экспериментов с плазмой.
+  supersedes: null
+  origin: sleep:B2

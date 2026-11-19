@@ -106,6 +106,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Global Mental System (GMS)** — GMS code, API, dataset, exchange pricing and a patent number are not published or confirmed. ⚠️ `gms.s-gms-6`
 - **Global Mental System (GMS)** — GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. ⚠️ `gms.definition`
 - **Mental Object** — Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented. ⚠️ `mental-object.definition`
+- **Mental Object** — The Mental Object idea is first met in a December 2024 interview about ASRP.art. ⚠️ `mental-object.first-appearance`
 - **SPR — Sensing Platform of Reactions** — SPR is the website's name for the ASRP.art method. ⚠️ `spr-sensing-platform.definition`
 
 ## consciousness-dreams
@@ -148,6 +149,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — Study documents credit AI agent roles by registered IDs; no claim is made that they run autonomously. `study-toolchain.agent-id-roster`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — The DAAT literature base is kept as structured records checked against PubMed and Crossref. `study-toolchain.daat-evidence-bases`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — Randomisation and power code for the planned human stage exists; the stage itself has not begun. `study-toolchain.daat-randomisation-code`
+- **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — One shared figure toolkit is used across the science, consciousness and journal repositories. ⚠️ `study-toolchain.svgkit-spread`
 
 ## media
 
@@ -201,6 +203,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic Field Emitter Programs** — Emitter and session documentation, and provenance of the 8 existing programs, are still missing. ⚠️ `hyperbolic-emitter-programs.s-emp-6`
 - **Hyperbolic Field Emitter Programs** — The emitter-programs repo was reorganised on 10 Nov 2026 around a Sefirot-tree structure. `hyperbolic-emitter-programs.reorganised-2026-11-10`
 - **Hyperbolic Field Emitter Programs** — In the programs catalogue, DAAT-1 is a map position at the crossing of two paths of the tree, a naming convention. `hyperbolic-emitter-programs.daat1-crossing-paths-15-17`
+- **Hyperbolic Field Emitter Programs** — The emitter programs are filed under a symbolic naming scheme (tarot paths of the Tree of Sephirot); it is a filing scheme, not a physical description. ⚠️ `hyperbolic-emitter-programs.tree-naming`
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Plants Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-plants.osf-prereg-jgt3h`
 - **Hyperbolic field (H-field) theory** — The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated. ⚠️ `hyperbolic-field-theory.definition`

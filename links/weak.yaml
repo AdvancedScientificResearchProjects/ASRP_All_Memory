@@ -5980,3 +5980,650 @@
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/MATHEMATICAL_BASIS.md:88
   found_by: script:weave
   found_at: '2026-11-20'
+- from: hyperbolic-emitter-programs
+  to: era-2020-school
+  kind: shared-term
+  weight: 0.55
+  confidence: medium
+  why: The 2026 emitter catalogue files its 22 programs as tarot arcana and Tree-of-Life paths ('path number = tarot arcanum
+    number = channel folder number'). The 2020 school articles already describe 22 'system channels' of the Earth, each one
+    a Major Arcanum. Same numbering scheme six years apart; no 2026 document cites the 2020 one.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:30
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: channel-19-21-taxonomy
+  to: era-2020-school
+  kind: shared-term
+  weight: 0.5
+  confidence: medium
+  why: Memory says channels 17/19/21 are software labels with no disclosed meaning. The emitter catalogue does name them (path
+    14 Temperance, 17 The Star, 19 The Sun), and the 2020 school texts use the same 'channel N = arcanum N' rule, so the label
+    has a documented origin in school vocabulary.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: channel-17
+  to: era-2020-school
+  kind: lineage
+  weight: 0.45
+  confidence: low
+  why: A 2020 article says the auctioned 'Daat or Artificial Sephira' artifact carries the frequencies of channels 17 and
+    15. In 2026 channel 17 is the largest program (88 files) and the yeast channel with +83 percent cells. Number 17 recurs;
+    the texts do not say it is the same channel.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:33
+  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:45
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: hyperbolic-emitter-programs
+  to: hyperbolic-daat-crystal
+  kind: shared-term
+  weight: 0.5
+  confidence: high
+  why: In the emitter catalogue DAAT is a Sephira node of the Tree (DAAT-1, 9 files, the only node that holds audio). The
+    crystal study uses the name DAAT for a worn crystal and never says it is that node; memory could not find an expansion
+    of the word, and this is one.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:35
+  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:129
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: channel19-chocolate-study
+  to: channel-19-21-taxonomy
+  kind: shared-term
+  weight: 0.5
+  confidence: medium
+  why: The chocolate protocol of the consciousness line tests 'Channel 19' and uses Netzach as its label for dream and altered-state
+    episodes. In the emitter catalogue all three populated channels (14, 17, 19) start at Netzach. Same vocabulary in both
+    directions; the chocolate repo never says its Channel 19 is the emitter's.
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:8
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:150
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:33
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: channel19-chocolate-study
+  to: hyperbolic-daat-crystal
+  kind: shared-term
+  weight: 0.4
+  confidence: medium
+  why: The chocolate repo's 'Ajna / DAAT theoretical integration' page treats a DAAT crystal practice as a separate, longer-running
+    exposure from the 2026 Ajna crystal event. The 2026 DAAT study frames the crystal as a centre-feeding device. Two repos
+    hold the same crystal vocabulary with different roles (participant practice versus product hypothesis).
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:44
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:45
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: tarot
+  to: channel19-chocolate-study
+  kind: lineage
+  weight: 0.35
+  confidence: medium
+  why: The 2018 tarot-course copyright and 2020 teaching present tarot as a way to tune the brain to 'systemic channels'.
+    The 2026 chocolate protocol keeps a TAROT task (10 min) and lists 'Tarot-related practice' in the ASRP experimental track,
+    now with frozen targets and scoring. Same practice, moved from teaching into a protocol.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:208
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/prospective_research_design.md:32
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/evidence/epistemic_framework.md:31
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: channel19-chocolate-study
+  to: ecp-protocol
+  kind: semantic
+  weight: 0.35
+  confidence: medium
+  why: The UAP ECP session scored ten parameters after the reference was revealed and blinding was broken. The chocolate protocol
+    defines tarot and perception tasks with an 'immutable target statement', a resolution deadline and a non-tarot control,
+    which reads like the repair of that weakness in the next study.
+  evidence:
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:43
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/prospective_research_design.md:60
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/prospective_research_design.md:63
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: hyperbolic-agricultural
+  to: ecp-protocol
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: 'The percipient (ECP) method of the UAP artefact study is also used on plant trays in the agricultural study: four
+    ''censors'' give impressions, flagged as the ASRP model layer, not measurement. The UAP side lists a percipient roster
+    with a moderator. A method born in the UAP line is now applied to a hyperbolic-field experiment.'
+  evidence:
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:3
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:9
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:40
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: mental-object
+  to: asrp-art
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: The earliest located text on Mental Objects (ASRPART interview, 2024-12-18) describes a mental object attached to a
+    physical carrier such as a canvas. That is the picture behind ASRP.art. The 2026 ASRP.art executive summary then says
+    state transfer is 'NOT CLAIMED as fact' and neurodata-to-value is 'NOT SUPPORTED'.
+  evidence:
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
+  - sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md:18
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: copyright-vau001586295
+  to: mental-object
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: The only copyright registered to the LLC (2026-01-04) is a painting titled 'Bearer of Souls'. The 2024-12-18 interview
+    describes a physical carrier to which a mental object is attached. The title fits that idea; no document links them.
+  evidence:
+  - sources/legal/corporate/README.md:92
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: brain-h-field-antenna
+  to: hyperbolic-daat-crystal
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The 2025 hypothesis 'the brain as an antenna of the H-field' (GFS guide) and the 2026 DAAT hypothesis (a crystal under
+    the emitter 'feeds' a body centre and raises the assembly point) both treat the body as a receiver of the same field.
+    One idea, written in a forecasting repo and again in a crystal protocol; neither cites the other.
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:82
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: asrp-art
+  to: hyperbolic-daat-crystal
+  kind: shared-term
+  weight: 0.4
+  confidence: high
+  why: The ASRP.art reference database lists Penrose and Hameroff (Orch OR) as section 5.1; the DAAT study has a whole page
+    on Penrose, Orch OR and quantum biology. One external theory bridges the art and crystal lines; neither project cites
+    the other for it.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:179
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:9
+  - sources/research-hub/studies/hyperbolic-daat-crystal/references/bibliography.bib:2154
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: asrp-art
+  to: hyperbolic-daat-crystal
+  kind: semantic
+  weight: 0.3
+  confidence: medium
+  why: 'Both studies sit on the idea that a state of consciousness can be located and moved: ASRP.art on a viewer-creator
+    state transfer (unvalidated), DAAT on raising an assembly point. Both repos mark that layer as the author''s model.'
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md:18
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:45
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: study-toolchain
+  to: uap-course-agent-team
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The emitter work log assigns stages to named agent roles with IDs (AcademicAgent, Physicist, Chrono Physicist). The
+    UAP course repo ships a physicist agent and others in its own agent team. The same role vocabulary is used for research
+    work and for course production.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
+  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:23
+  - ext/uap-reverse-engineering-course/AGENTS.md:6
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: study-toolchain
+  to: editorial-agents
+  kind: semantic
+  weight: 0.35
+  confidence: medium
+  why: Research repos credit work to registered agent IDs; the media archive has a prompt-file agent (journalist-bot) meant
+    to format all future articles. Same practice of agent-as-staff in the science and media lines, with separate rosters.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
+  - ext/documents/README.md:125
+  - ext/documents/README.md:127
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: study-toolchain
+  to: universal-operating-system
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: UOS plans to consume an 'Agents Hierarchy' (registry of roles, origin and routing) as a read-only artifact. The research
+    repos already keep an informal registry of agent IDs and roles in work logs. A platform idea whose pilot data sits in
+    the studies.
+  evidence:
+  - ext/ASRP_Universal_Operating_System/integration/README.md:5
+  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: grants-and-programs
+  to: study-toolchain
+  kind: semantic
+  weight: 0.35
+  confidence: medium
+  why: 'The funding line is run with a 17-agent due-diligence team; the studies are run with agent IDs. The same operating
+    model (AI agents with defined roles) is used for science and for funder analysis, and its failure mode is documented in
+    one place: the GFS agent inventory.'
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/agents/README.md:3
+  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:110
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: gfs
+  to: study-toolchain
+  kind: semantic
+  weight: 0.35
+  confidence: medium
+  why: The GFS reconciliation inventories AI-agent tooling across the whole organisation and records cases of wrong or dangerous
+    agent output. It is the only place where the agent practice of the studies is audited, though it is filed under a forecasting
+    product.
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:3
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:110
+  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:43
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: hypercomplex-hyperbolic-math
+  to: study-toolchain
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The maths base states that its 588 cards are AI-agent analyses, not peer review, and that agents read emitter drawings
+    and photos with it. The studies use agent IDs and vision-LLM scorers on the same photos. The maths layer and the experiment
+    layer are both produced by agents and cross-support each other.
+  evidence:
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:66
+  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: pre-submission-gate
+  to: asrp-science
+  kind: semantic
+  weight: 0.45
+  confidence: medium
+  why: Since 2026-09-26 nothing goes to a funder without a second reviewer. The journal that supplies the funders' evidence
+    is self-published and its repo holds no reviewer, dates or ISSN. The control sits at the last step, not at the source.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/docs/playbooks/PRE_SUBMISSION_GATE.md:3
+  - sources/research-hub/journal/documents/README.md:81
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: hyperbolic-saccharomyces
+  to: pub-forecasting-banchenko-technology
+  kind: shared-term
+  weight: 0.4
+  confidence: high
+  why: 'OSF identifiers get attached to the wrong thing in several directions: the yeast registration id is attributed to
+    different studies in different files, and the forecasting article cites the dream-sync paper by an OSF id that belongs
+    to nothing else. Same error class, different lines.'
+  evidence:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
+  - sources/ecosystem-map/README.ru.md:346
+  - sources/research-hub/journal/documents/guide/STUDIES.md:21
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: pub-gms-gfs-whitepaper
+  to: pub-grivtsova-stress
+  kind: shared-term
+  weight: 0.4
+  confidence: high
+  why: 'Two journal-era papers had a wrong identifier in internal files: an OSF project id passed off as the GMS/GFS article
+    DOI, and an OSF DOI for the Grivtsova paper that returns 404. Both were found in the identifier audit, in different directions
+    (forecasting versus diagnostics).'
+  evidence:
+  - sources/research-hub/journal/documents/guide/ARTICLES.md:50
+  - v1:materials/identifiers.md:79
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: channel19-chocolate-study
+  to: hyperbolic-saccharomyces
+  kind: semantic
+  weight: 0.3
+  confidence: medium
+  why: The chocolate repo keeps every dated measurement before any intervention and splits instrument records from model constructs.
+    The yeast OSF text was first committed after the data and contains the result. The consciousness line shows the stricter
+    practice the hyperbolic line lacks.
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:22
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:59
+  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: fbhfs-patent
+  to: hyperbolic-blood-plasma
+  kind: shared-date
+  weight: 0.55
+  confidence: high
+  why: 'FBHFS was filed on 2025-11-08 (cabinet: 11-07). The first plasma session was 2026-01-24, about 11 weeks (77 days)
+    later, and the OSF framework a day after that. So the application cannot rest on the plasma experiments; the experiments
+    came after the claim.'
+  evidence:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: kazpatent-triple-filing-2025-11
+  to: darpa-2026-abstracts
+  kind: shared-date
+  weight: 0.45
+  confidence: medium
+  why: Five applications are dated 7-12 November 2025; three DARPA abstracts were filed 26-30 July 2026. Both are batch pushes
+    in a few days. The ASRP post-mortem names 'seven filings in 14 days, no second reviewer'.
+  evidence:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:31
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA485.md:57
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: allosta-partners-screening
+  to: kazpatent-triple-filing-2025-11
+  kind: shared-date
+  weight: 0.3
+  confidence: low
+  why: Allosta's first rejection of GFS is dated 2025-10-19; the GFS refiling and two new applications follow on 2025-11-07/08,
+    twenty days later. The Theta hackathon submission page carries the same 2025-10-19 date. Order is documented; a causal
+    link is not.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2025-GFS.md:53
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:27
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: drift-patent
+  to: darpa-2026-abstracts
+  kind: shared-date
+  weight: 0.5
+  confidence: high
+  why: The examiner's reply deadline on the Drift application expired on 2026-08-18. The Drift abstract (PA-488, submitted
+    2026-07-28) was rejected on 2026-08-19, the next day. A funder pitch rested on an application with an open query.
+  evidence:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA488.md:53
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA488.md:146
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: gfs-patent
+  to: drift-patent
+  kind: lineage
+  weight: 0.45
+  confidence: medium
+  why: 'Across families the same administrative failure repeats: GFS (2025-04-01) and ASRP.art (2025-03-14) predecessors were
+    withdrawn for unanswered office queries, the ASRP.art PCT lapsed for unpaid fees (2026-05-12), and the Drift reply deadline
+    passed (2026-08-18). Four families, one failure mode.'
+  evidence:
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:77
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:47
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: axionetic-patent
+  to: drift-patent
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The ASRP.art PCT was deemed withdrawn on 2026-05-12 because fee documents were not submitted; Drift's reply deadline
+    lapsed on 2026-08-18. After the first PCT loss no document shows a deadline calendar being set up.
+  evidence:
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:13
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: pub-chrono-regulatory
+  to: darpa-2026-abstracts
+  kind: shared-date
+  weight: 0.3
+  confidence: low
+  why: Article 003 (dated June 2026 at month level, folder added and confirmed live 2026-07-19) is the only hyperbolic-field
+    publication behind FBHFS. PA-485 (FBHFS) was filed a week later and rejected as 'too exploratory'; the article calls itself
+    exploratory. Whether the abstract cited it is not in the corpus.
+  evidence:
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:4
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:16
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA485.md:57
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: hyperbolic-saccharomyces
+  to: ecp-2026-04-04-session
+  kind: shared-date
+  weight: 0.2
+  confidence: low
+  why: 'On 2026-04-04 three unrelated things are dated: the yeast OSF registration, the ECP session on the UAP artefact, and
+    the GFS reply that unified the title name. One article already confuses the ECP label with a plasma dataset. Probably
+    coincidence; listed because labels are being mixed.'
+  evidence:
+  - v1:materials/chronology.md:85
+  - v1:materials/chronology.md:86
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: hfas
+  to: hyperbolic-agricultural
+  kind: semantic
+  weight: 0.55
+  confidence: high
+  why: HFAS calls the agricultural study its 'commercial basis'. The study's own repo says no quantitative results exist,
+    does not mention HFAS and claims no IP. The product rests on a study that does not know about it.
+  evidence:
+  - v1:materials/claims-ledger.md:63
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: investor-package
+  to: hyperbolic-agricultural
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: The package has an asrp.agro bundle (memo, model, agreement). The agricultural study has no quantitative results and
+    its blind photo panel is at chance. The agreement is ahead of the evidence.
+  evidence:
+  - ext/asrp.investor-package/README.md:19
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: investor-package
+  to: hyperbolic-daat-crystal
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: The package has a daat-crystal bundle. The DAAT repo says no human-subject data exists and ethics approval is not received.
+  evidence:
+  - ext/asrp.investor-package/README.md:26
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: investor-package
+  to: gms
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: The package has a global-mental-system bundle. The GMS study found no code for the Mental Object / QRL / Kapusta design
+    (0 hits in 220 manifests).
+  evidence:
+  - ext/asrp.investor-package/README.md:29
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: investor-package
+  to: gfs
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: The package has a gfs bundle. The GFS API was disabled on 2026-08-06 and has no forecast route; the fund screened it
+    twice and declined.
+  evidence:
+  - ext/asrp.investor-package/README.md:28
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:76
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: investor-package
+  to: uap-reverse-engineering
+  kind: semantic
+  weight: 0.45
+  confidence: high
+  why: The package has a uap-reverse-engineering bundle. The UAP study has one ECP session with broken blinding, no lab analysis,
+    no OSF and no patent.
+  evidence:
+  - ext/asrp.investor-package/README.md:31
+  - sources/research-hub/studies/uap-reverse-engineering/README.md:48
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: investor-package
+  to: asrp-drift
+  kind: semantic
+  weight: 0.45
+  confidence: high
+  why: The package has an asrp.drift bundle. The drift study has two documents, no code, data or measurement; its application
+    is awaiting a reply that was due 2026-08-18.
+  evidence:
+  - ext/asrp.investor-package/README.md:21
+  - sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: asrp-drift
+  to: hyperbolic-daat-crystal
+  kind: semantic
+  weight: 0.45
+  confidence: high
+  why: Drift calls itself the AI layer of the DAAT stack; the DAAT protocol keeps Drift only as a patent line and says Inspira-X
+    is not operated in its sessions. The upstream is claimed from one side only.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:289
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:37
+  - sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: direct-sales-daat
+  to: hyperbolic-daat-crystal
+  kind: semantic
+  weight: 0.55
+  confidence: high
+  why: Money map marks DAAT crystal sales as 'realised' (founder-disclosed, no names). The DAAT study says no human-subject
+    data exists. The sale of the object came before any test of what the object does.
+  evidence:
+  - sources/ecosystem-map/graph/MONEY_FLOW.md:32
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: direct-sales-daat
+  to: era-2020-school
+  kind: lineage
+  weight: 0.35
+  confidence: low
+  why: The first documented 'DAAT' commerce is the 2020 artifact auction under the same name on a personal profile, with courses
+    priced in gold. The 2026 'DAAT crystal' sales claim reuses the name for a new object; no text links them.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  - sources/ecosystem-map/graph/MONEY_FLOW.md:32
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: gfs
+  to: allosta-partners-screening
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: GFS is the most-pitched asset (2018 copyright, 2025 and 2026 fund screenings, accelerator, DARPA PA-026). Between the
+    two Allosta decisions its API was switched off. The same story was pitched before and after it ceased to run.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:76
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: neiry-partnership-draft-2026
+  to: neiry-bci
+  kind: semantic
+  weight: 0.45
+  confidence: medium
+  why: The only prospective money event (the unsigned Neiry partnership) depends on the headband working with ASRP's stack.
+    The driver project reports pairing denied in 976 of 976 attempts.
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0002/README.md:11
+  - ext/Neiry_BCI/STATE.md:6
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: kyryl-zmiienko
+  to: uap-reverse-engineering
+  kind: shared-person
+  weight: 0.5
+  confidence: high
+  why: The Chief AI Engineer moderated and analysed the UAP ECP session. The same person is author on the hyperbolic article
+    and on the reincarnation article. One engineer connects the UAP, hyperbolic and consciousness lines.
+  evidence:
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:40
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:191
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: kyryl-zmiienko
+  to: pub-reincarnation
+  kind: shared-person
+  weight: 0.4
+  confidence: high
+  why: He is a listed author of the reincarnation paper (consciousness line) and of the plasma article (hyperbolic line);
+    the UAP session is the third.
+  evidence:
+  - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: irina-grivtsova
+  to: asrp-drift
+  kind: shared-person
+  weight: 0.4
+  confidence: medium
+  why: The Grivtsova stress-method paper and its DOI sit in the drift study's metadata, so a diagnostics person's work is
+    filed inside the neuro-integration product repo.
+  evidence:
+  - sources/research-hub/studies/asrp-drift/metadata.yaml:63
+  - sources/research-hub/studies/asrp-drift/metadata.yaml:66
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: tree-of-sephirot-scheme
+  to: era-2020-school
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: The Tree-of-Sephirot filing scheme (22 paths = tarot arcana, 11 nodes incl. DAAT) that organises the 2026 emitter programs
+    repeats the 2020 school logic 'system channel N = Major Arcanum N'. The 2026 repo presents it as a naming scheme, not
+    a device description.
+  evidence:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:30
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+- from: tree-of-sephirot-scheme
+  to: channel19-chocolate-study
+  kind: shared-term
+  weight: 0.45
+  confidence: medium
+  why: Netzach, Channel 19 and Ajna appear as ASRP-model terms in the chocolate repo; in the Tree scheme Netzach is the node
+    from which paths 14, 17 and 19 leave. The consciousness-line study and the hyperbolic-line catalogue share one symbolic
+    address book.
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/evidence/epistemic_framework.md:31
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
+  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
+  found_by: sleep:B2
+  found_at: '2026-11-20'

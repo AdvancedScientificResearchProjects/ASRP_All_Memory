@@ -13,3 +13,19 @@ facts:
   say_ru: Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
   supersedes: null
   origin: v1:materials/glossary.md:27
+- id: mental-object.first-appearance
+  claim: 'Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-18, describing a mental object attached
+    to a physical carrier (a mandala, a canvas); the same interview cites the GMS/GFS whitepaper (dated 2025-01 elsewhere),
+    so their order is open. Earlier 2023 texts are not in the pinned sources.'
+  status: proven
+  source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+  also:
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:11
+  as_of: '2024-12-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The Mental Object idea is first met in a December 2024 interview about ASRP.art.
+  say_ru: Идея Mental Object впервые встречается в интервью про ASRP.art в декабре 2024.
+  supersedes: null
+  origin: sleep:B2

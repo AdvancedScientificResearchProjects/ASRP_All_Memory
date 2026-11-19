@@ -91,3 +91,23 @@ facts:
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
+- id: study-toolchain.svgkit-spread
+  claim: 'tools/svgkit.py has the same md5 (ea283f8b) in 12 repos, not 5: the four hyperbolic studies already listed, emitter-programs,
+    platform, and also the journal repo and the studies of dream research, drift, GFS, Inspira-X and UAP; GMS and ASRP.art
+    carry separate variants (three other md5s).'
+  status: proven
+  source: sources/research-hub/studies/inspira-x/tools/svgkit.py:1
+  also:
+  - sources/research-hub/studies/asrp-drift/tools/svgkit.py:1
+  - sources/research-hub/studies/global-forecasting-system/tools/svgkit.py:1
+  - sources/research-hub/studies/uap-reverse-engineering/tools/svgkit.py:1
+  - sources/research-hub/journal/documents/tools/svgkit.py:1
+  - sources/research-hub/studies/gms/tools/showcase/svgkit.py:1
+  - sources/research-hub/studies/axionetic-art/tools/svgkit.py:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: One shared figure toolkit is used across the science, consciousness and journal repositories.
+  say_ru: Один общий набор для рисунков используется в репозиториях науки, сознания и журнала.
+  supersedes: study-toolchain.svgkit-identical@2026-11-19
+  origin: sleep:B2
