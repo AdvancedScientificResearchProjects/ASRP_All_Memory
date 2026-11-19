@@ -5,7 +5,6 @@ type: moc
 lang: ru
 source: "sources/research-hub/studies/hyperbolic-platform/README.md"
 related: ["[[hyperbolic-field-platform]]", "[[hyperbolic-field-theory]]", "[[channel-19-21-taxonomy]]", "[[channel-17]]", "[[hyperbolic-blood-plasma]]", "[[hyperbolic-saccharomyces]]", "[[hyperbolic-agricultural]]", "[[hyperbolic-daat-crystal]]", "[[hyperbolic-emitter-programs]]", "[[pub-chrono-regulatory]]", "[[fbhfs-patent]]"]
-cluster: rnd
 status: draft
 updated: 2026-11-19
 ---

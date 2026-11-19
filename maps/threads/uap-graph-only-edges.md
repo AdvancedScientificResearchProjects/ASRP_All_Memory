@@ -5,7 +5,6 @@ type: moc
 lang: ru
 source: "sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md"
 related: ["[[uap-reverse-engineering]]", "[[uap-proof-of-concept-berlin-2026]]", "[[doe-los-alamos]]", "[[stanford-nolan]]", "[[garry-nolan]]", "[[hyperbolic-field-platform]]", "[[fbhfs-patent]]"]
-cluster: rnd
 status: draft
 updated: 2026-11-19
 ---
