@@ -24,10 +24,10 @@ updated: 2026-11-19
 3. Выданные патенты: ❌ нет ни одного. KZ 37070 (из README Body Food) — не подавать как выданный патент, чей это документ — не установлено (`materials/identifiers.md:71`; `log.md:47`).
 4. Дрейф формулировок (это 🟡 — каждое утверждение «ТОО/LLP держит» — слово репозитория, не документ):
    - GFS: «ASRP LLP» держит патент — RU-половина README и страницы треков ([история GFS](../stories/global-forecasting-system.md), «Что заявлено»).
-   - drift: правообладатель «ТОО ПНИР» (`sources/research-hub/studies/asrp-drift/README.md:318`).
+   - drift: правообладатель «ТОО ПНИР» (`sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:318`).
    - Inspira-X: держатель «ТОО ПНИР», лицензирование через ТОО ([история](../stories/inspira-x.md)).
-   - Сновидения: «предполагаемый правообладатель» — ТОО (`sources/research-hub/studies/banchenko-dream-research/README.md:341`).
-   - GMS: общий правообладатель GMS и GFS — ТОО (`sources/research-hub/studies/gms/README.md:61`).
+   - Сновидения: «предполагаемый правообладатель» — ТОО (`sources/research-hub/studies/banchenko-dream-research/archive/README_2026-11-19_pre-showcase.md:341`).
+   - GMS: общий правообладатель GMS и GFS — ТОО (`sources/research-hub/studies/gms/archive/README_2026-11-19_pre-showcase.md:61`).
    - Платформа: «ASRP LLP» (`sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`); журнал, статья 003: «ASRP LLP» ([история](../stories/asrp-science-journal.md)).
    - Seed/MONEY_FLOW: ТОО «holds the patent portfolio» (`materials/claims-ledger.md:57`, C15).
 5. Три разных названия юрлица в текстах — ASRP LLC (Florida, действует), ASRP ТОО ПНИР (Казахстан), «ASRP LLP» — последнее в реестре как действующее юрлицо отсутствует; UK-компания ликвидирована в 2019 ([[asrp-uk-entity]]; `materials/identifiers.md:24-26`).

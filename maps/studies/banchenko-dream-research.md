@@ -22,7 +22,7 @@ updated: 2026-11-19
 
 ## Суть
 
-Репозиторий — трёхтрековый хаб, названный «методологическим фундаментом» программы ASRP по исследованию сновидений (`sources/research-hub/studies/banchenko-dream-research/README.md:62-67`). Он собирает три опубликованные работы: «Алгоритм Банченко» для индукции осознанных сновидений (Трек 1), эмпирическое исследование мнемонической синхронизации сновидений с «ячейкой Блохина» и ИИ-моделью сопоставления снов Капустина (Трек 2, основной) и модель блокчейн/NFT-финансирования «Banchenko-Market» (Трек 3). По утверждению репозитория, на этой базе стоят сиблинг-исследования GFS (прогнозирование) и GMS (рынок состояний) (`sources/research-hub/studies/banchenko-dream-research/README.md:69-72`). Единственный трек с числовыми данными по участникам — Трек 2 (8 участников, 366 снов); Трек 1 изложен на уровне аннотации, Трек 3 — частично, без полного текста статьи.
+Репозиторий — трёхтрековый хаб, названный «методологическим фундаментом» программы ASRP по исследованию сновидений (`sources/research-hub/studies/banchenko-dream-research/archive/README_2026-11-19_pre-showcase.md:62-67`). Он собирает три опубликованные работы: «Алгоритм Банченко» для индукции осознанных сновидений (Трек 1), эмпирическое исследование мнемонической синхронизации сновидений с «ячейкой Блохина» и ИИ-моделью сопоставления снов Капустина (Трек 2, основной) и модель блокчейн/NFT-финансирования «Banchenko-Market» (Трек 3). По утверждению репозитория, на этой базе стоят сиблинг-исследования GFS (прогнозирование) и GMS (рынок состояний) (`sources/research-hub/studies/banchenko-dream-research/archive/README_2026-11-19_pre-showcase.md:69-72`). Единственный трек с числовыми данными по участникам — Трек 2 (8 участников, 366 снов); Трек 1 изложен на уровне аннотации, Трек 3 — частично, без полного текста статьи.
 
 ## Статус и хронология
 
@@ -35,7 +35,7 @@ updated: 2026-11-19
 - Трек 3: Moscow Economic Journal (ВАК), 8(8):599–620, август 2023; DOI `10.55186/2413046X_2023_8_8_414`; RG 378492156 — `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:14-15`.
 - 2026-07-11 — все три DOI сверены через Crossref — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33`, `:42`, `:51`.
 - Пре-регистрации нет; OSF `osf.io/mgpxn` — препринт, не протокол — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/catalog/sources.md:18`.
-- Кто вёл: корреспондирующий автор всех трёх работ — Денис Банченко — `sources/research-hub/studies/banchenko-dream-research/README.md:241`. Команда хаба: Банченко, Савельев, Капустин, Шишкин, Блохин, Бурилова — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:91-116`.
+- Кто вёл: корреспондирующий автор всех трёх работ — Денис Банченко — `sources/research-hub/studies/banchenko-dream-research/archive/README_2026-11-19_pre-showcase.md:241`. Команда хаба: Банченко, Савельев, Капустин, Шишкин, Блохин, Бурилова — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:91-116`.
 - Патент: «Banchenko-Technology Set» (Kazpatent) — `connected: false`, номер KZ не подтверждён — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:17-21`.
 
 ## Дизайн и протокол
@@ -61,8 +61,8 @@ updated: 2026-11-19
 
 ## Данные и артефакты
 
-- По тексту репозитория есть: PDF статьи Трека 1 (0.8 МБ, `lucid-dreaming-induction/raw/`) и Трека 2 (0.9 МБ, `dream-synchronization/raw/`) — `sources/research-hub/studies/banchenko-dream-research/README.md:274`, `:281`. В разреженном клоне PDF отсутствуют.
-- Трек 3: `raw/` нет, полный PDF «never preserved», сохранились только два рисунка — `sources/research-hub/studies/banchenko-dream-research/README.md:286`, `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:3-4`.
+- По тексту репозитория есть: PDF статьи Трека 1 (0.8 МБ, `lucid-dreaming-induction/raw/`) и Трека 2 (0.9 МБ, `dream-synchronization/raw/`) — `sources/research-hub/studies/banchenko-dream-research/archive/README_2026-11-19_pre-showcase.md:274`, `:281`. В разреженном клоне PDF отсутствуют.
+- Трек 3: `raw/` нет, полный PDF «never preserved», сохранились только два рисунка — `sources/research-hub/studies/banchenko-dream-research/archive/README_2026-11-19_pre-showcase.md:286`, `sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:3-4`.
 - Рисунки (в клоне отсутствуют): по два на каждый трек в `diagrams/rendered/` — `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:79-82`, `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:82-85`.
 - Граф `graph/banchenko-dream-research_kumu.json` заявлен — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:125`.
 - Чего в репозитории НЕТ: самого корпуса 366 снов, дневников, анкет PWB, кода модели Капустина — «No code or dataset is committed to git» — `sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:96-97`.
@@ -156,7 +156,7 @@ This hub collects three published papers on lucid-dream induction, group dream s
 
 ### Заявлено, но не доказано
 
-- Arcanum12th (bot+education) is the data input of all three tracks. Not shown by the papers: JBN paper never mentions Arcanum12th; Track 3 is a model paper without data; Track 2 says diaries were kept in Telegram. (`S/README.md:76`)
+- Arcanum12th (bot+education) is the data input of all three tracks. Not shown by the papers: JBN paper never mentions Arcanum12th; Track 3 is a model paper without data; Track 2 says diaries were kept in Telegram. (`S/archive/README_2026-11-19_pre-showcase.md:76`)
 - arcanum12th-education supplies raw bio-data (genetics/EEG/GSR/ANS) feeding GFS/GMS - registry-level claim, no dataset or code in repo. (`S/analysis/data-pipeline-arcanum12th.md:36`)
 - The same Kapustin Markers algorithm is reused in GFS - asserted, code unpublished, GFS repo calls it conceptual (per memory dossier). (`S/analysis/data-pipeline-arcanum12th.md:61`)
 - GFS forecasting stands on dream-sync methodology + Kapustin Markers; the forecasting paper is deliberately not analysed here. (`S/analysis/cross-track-synthesis.md:67`)
@@ -168,18 +168,18 @@ This hub collects three published papers on lucid-dream induction, group dream s
 - Paper concedes results may be subjective (next line: 'also be considered subjective'). (PDF (извлечённый текст `pdf-text/ld.txt:676`)) *(источник — PDF/не сверено текстовым поиском)*
 - Market funds the 'states' corpus of Tracks 1-2 - a model; no evidence in repo that any funding mechanism operates (paper text not preserved). (`S/banchenko-market-economics/analysis/MASTER_banchenko-market.md:123`)
 - NFT model (2) 'used' - abstract-level only, full text missing. (`S/banchenko-market-economics/analysis/MASTER_banchenko-market.md:67`)
-- A Kazpatent bundle 'Banchenko-Technology Set' is only 'understood (internally)' to cover the dream bundle; no number in repo. (`S/README.md:340`)
+- A Kazpatent bundle 'Banchenko-Technology Set' is only 'understood (internally)' to cover the dream bundle; no number in repo. (`S/archive/README_2026-11-19_pre-showcase.md:340`)
 
 ### Статус сейчас
 
 - Patent connection flagged false; KZ number unconfirmed (owner ruling: never present KZ 37070 as granted). (`S/metadata.yaml:21`)
-- README states no dedicated patent covers this study. (`S/README.md:335`)
-- CONFLICT with owner ruling: repo names the company as intended patent holder; applicants are individuals. (`S/README.md:341`)
+- README states no dedicated patent covers this study. (`S/archive/README_2026-11-19_pre-showcase.md:335`)
+- CONFLICT with owner ruling: repo names the company as intended patent holder; applicants are individuals. (`S/archive/README_2026-11-19_pre-showcase.md:341`)
 - Track 3 paper PDF missing; synthesis is abstract-level (status partial). (`S/banchenko-market-economics/catalog/sources.md:19`)
 - Course repo lucid-dreams-course is referenced but explicitly NOT connected to this hub. (`S/lucid-dreaming-induction/catalog/sources.md:28`)
 - Wikipedia mention is external-unverified with COI/notability risk. (`S/lucid-dreaming-induction/catalog/sources.md:37`)
 - Press item about Track 2 has status not-found: only a self-hosted copy survives. (`S/analysis/ecosystem-relations.md:16`)
-- Hub 'active'; Tracks 1-2 analysed, Track 3 partial; all findings preliminary. (`S/README.md:440`)
+- Hub 'active'; Tracks 1-2 analysed, Track 3 partial; all findings preliminary. (`S/archive/README_2026-11-19_pre-showcase.md:440`)
 - Repo is private (corrected 2026-07-18). (`S/metadata.yaml:7`)
 
 ### Связи по глубокому чтению
@@ -187,16 +187,16 @@ This hub collects three published papers on lucid-dream induction, group dream s
 Только связи с цитатой; цель существует в памяти.
 
 - [[blokhin-dreaming-cell]] — описывает: Cell concept; paper says cell = 7 members, study had 8. (`S/dream-synchronization/analysis/methods-glossary.md:23`: «## Blokhin's Dreaming Cell Concept»)
-- [[fbhfs-patent]] — упоминает: Standing portfolio table; not IP basis of this study. (`S/README.md:369`: «| **Fractal Biomedical System / Фрактальная биомедицинская система** | KZ 2025/1095.1»)
-- [[axionetic-patent]] — упоминает: Portfolio table row; PCT status is a deferred legal matter. (`S/README.md:370`: «| **ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT»)
-- [[drift-patent]] — упоминает: Portfolio table row. (`S/README.md:371`: «| **ASRP.drift / ПНИР.дрифт** | KZ 413554»)
-- [[gfs-patent]] — упоминает: Portfolio table row; GFS patent application. (`S/README.md:372`: «| **GFS / ГСП** | KZ 2025/1096.1»)
-- [[hyperbolic-blood-plasma]] — упоминает: Ecosystem table sibling, no dependency stated. (`S/README.md:326`: «| **Hyperbolic Field Blood Plasma Study / Исследование плазмы крови**»)
-- [[axionetic-art]] — упоминает: Ecosystem table sibling. (`S/README.md:327`: «| **ASRP.art** | Art & consciousness»)
+- [[fbhfs-patent]] — упоминает: Standing portfolio table; not IP basis of this study. (`S/archive/README_2026-11-19_pre-showcase.md:369`: «| **Fractal Biomedical System / Фрактальная биомедицинская система** | KZ 2025/1095.1»)
+- [[axionetic-patent]] — упоминает: Portfolio table row; PCT status is a deferred legal matter. (`S/archive/README_2026-11-19_pre-showcase.md:370`: «| **ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT»)
+- [[drift-patent]] — упоминает: Portfolio table row. (`S/archive/README_2026-11-19_pre-showcase.md:371`: «| **ASRP.drift / ПНИР.дрифт** | KZ 413554»)
+- [[gfs-patent]] — упоминает: Portfolio table row; GFS patent application. (`S/archive/README_2026-11-19_pre-showcase.md:372`: «| **GFS / ГСП** | KZ 2025/1096.1»)
+- [[hyperbolic-blood-plasma]] — упоминает: Ecosystem table sibling, no dependency stated. (`S/archive/README_2026-11-19_pre-showcase.md:326`: «| **Hyperbolic Field Blood Plasma Study / Исследование плазмы крови**»)
+- [[axionetic-art]] — упоминает: Ecosystem table sibling. (`S/archive/README_2026-11-19_pre-showcase.md:327`: «| **ASRP.art** | Art & consciousness»)
 - [[pub-gms-gfs-whitepaper]] — упоминает: Different mechanism also called Banchenko-Market (naming collision). (`S/analysis/ecosystem-relations.md:95`: «| DOI | `10.55186/2413046X_2023_8_8_414` | `10.33140/JIBF.03.01.03` (shared GMS/GFS whitepaper) |»)
 - [[pub-banchenko-business-model]] — упоминает: Related OSF work, not folded into the paper. (`S/banchenko-market-economics/catalog/sources.md:28`: «| OSF | `osf.io/3k7tn` |»)
-- [[asrp-science]] — упоминает: Journal editor in team table. (`S/README.md:242`: «| **Savelyev Ivan / Савельев Иван** | Science Director & Editor-in-Chief of ASRP.science»)
-- [[patrons]] — продвигает: Patron funnel badge asrp.tech/en/patrons. (`S/README.md:28`: «[![💛 Support our work / Поддержать]»)
+- [[asrp-science]] — упоминает: Journal editor in team table. (`S/archive/README_2026-11-19_pre-showcase.md:242`: «| **Savelyev Ivan / Савельев Иван** | Science Director & Editor-in-Chief of ASRP.science»)
+- [[patrons]] — продвигает: Patron funnel badge asrp.tech/en/patrons. (`S/archive/README_2026-11-19_pre-showcase.md:28`: «[![💛 Support our work / Поддержать]»)
 
 ### Поправки глубокого чтения
 
@@ -207,7 +207,7 @@ This hub collects three published papers on lucid-dream induction, group dream s
 - **Было:** Dossier (study page): phases 30+16+30 days vs window 2023-05-05..07-30 flagged as internal inconsistency; Track 2 described as 'before/after'. → **В репозитории:** The PDF resolves part of it: Period No.2 is 'from the 1st to the 30th day after the start of Synchronization' (i.e. overlaps the 16 viewing days), whereas README/MASTER say '30 days after'. Abstract says 'after the start of synchronization'. (PDF (извлечённый текст `pdf-text/sync.txt:610`)) *(PDF/не сверено)* → **Поправка:** Correct dossier and MASTER wording: Period 2 = 30 days from sync start, not after it ends.
 - **Было:** Dossier did not read PDFs ('данные, скрипты и PDF не читались'); Track 1 n is absent from repo text; memory publication-lineage says 18 volunteers, 7 completed. → **В репозитории:** Confirmed in the Track 1 PDF: 18 volunteers (6 M / 12 F), 11 remaining, 7 completed; the '90%' / '10%' figures are from this small group. Also: results 'can also be considered subjective', EEG confirmation deferred. (PDF (извлечённый текст `pdf-text/ld.txt:459`)) *(PDF/не сверено)* → **Поправка:** Memory is right and more detailed than repo .md; add attrition 18->11->7 and 'subjective' caveat to the dossier; note repo MASTER omits n.
 - **Было:** Dossier lists group-dream rise 21 -> 55 (x2.5) as measured, without lucid share. → **В репозитории:** Paper table: group dreams 21 (20 LDs) in period 1 vs 55 (10 LDs) in period 2 - i.e. group-featuring lucid dreams halved; also 'Number of participants regularly keeping dream journals: 4' of 8 and 5 regular viewers; Blokhin cell is defined as 7 members but 8 took part. (PDF (извлечённый текст `pdf-text/sync.txt:743`)) *(PDF/не сверено)* → **Поправка:** Add LD sub-count (20 -> 10), adherence (4/8 journals, 5/8 viewings) and cell-size mismatch to Track 2 dossier.
-- **Было:** Entity banchenko-technology-patent: 'asrp-too-pnir-kazakhstan --[owns]-->'; repo gives ASRP ТОО ПНИР as 'intended patent holder, once confirmed'. → **В репозитории:** README: 'Intended patent holder, once confirmed: ASRP ТОО ПНИР (BIN 240140033296, Baikonur)'; metadata.yaml patent.connected false; no KZ number. Owner ruling 2026-11-19: applicants are individuals. (`S/README.md:341`) → **Поправка:** Memory: drop 'owns' for the company on this bundle; mark repo statement as superseded by owner ruling. Do not resolve legal questions.
+- **Было:** Entity banchenko-technology-patent: 'asrp-too-pnir-kazakhstan --[owns]-->'; repo gives ASRP ТОО ПНИР as 'intended patent holder, once confirmed'. → **В репозитории:** README: 'Intended patent holder, once confirmed: ASRP ТОО ПНИР (BIN 240140033296, Baikonur)'; metadata.yaml patent.connected false; no KZ number. Owner ruling 2026-11-19: applicants are individuals. (`S/archive/README_2026-11-19_pre-showcase.md:341`) → **Поправка:** Memory: drop 'owns' for the company on this bundle; mark repo statement as superseded by owner ruling. Do not resolve legal questions.
 - **Было:** Memory publication-lineage: work 2 (Banchenko-Market) feeds [[asrp-exchange]] and [[kapusta-money]]; dossier flags this as memory inference. → **В репозитории:** Repo says only that Track 3 is the 'funding layer' for the Tracks 1-2 corpus and names a second, unrelated 'Banchenko-Market' mechanism in GMS (DOI 10.33140/JIBF.03.01.03); the Track 2 paper declares 'No funding was received'. (PDF (извлечённый текст `pdf-text/sync.txt:1168`)) *(PDF/не сверено)* → **Поправка:** Keep inference labelled; add that no repo evidence shows the market funding anything, and that the label names two mechanisms.
 - **Было:** Thread 'dream research -> Arcanum12th bot -> GMS/GFS -> forecasts' presented as a pipeline in several entity/relations rows. → **В репозитории:** Hub explicitly refuses to analyse forecasting and holds no data/code for the chain: 'is **not analyzed here**' for the GFS paper; Arcanum12th 'no own corpus, dataset, or code in git'. So this repo proves only the first hop (papers + AI model description); hops bot->GFS->forecasts are registry claims. GFS forecast API currently down per owner log. (`S/analysis/data-pipeline-arcanum12th.md:5`) → **Поправка:** Mark edges bot->GFS and algorithm->GFS as 'claimed by hub README, unproven here'; point forecasts evidence to the GFS repo only.
 
