@@ -23,8 +23,9 @@ _Ручная entity-страница (не из граф-seed): создана 
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- lucid-dreams-course → *transcript intro with* → [[ihna-ras]] — `sources/courses-hub/courses/lucid-dreams/knowledge/transcripts/README.md:10`
 - [[denis-banchenko]] → *agreed joint experiment with* → [[ihna-ras]] — `sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:5`
 - [[denis-banchenko]] → *joint project with* → [[ihna-ras]] — `sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:3`
 <!-- harvest:end -->

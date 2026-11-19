@@ -33,6 +33,8 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+📄 **Досье по первоисточнику:** [Досье курса — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)](../courses/lucid-dreams.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
+
 Связи, заявленные в документах (показано 16 из 25; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[pub-lucid-dreaming-induction]] → *has DOI* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:25`

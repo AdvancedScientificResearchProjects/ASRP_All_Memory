@@ -40,7 +40,7 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье патентной заявки — ИНТЕЛЛЕКТУАЛЬНЫЙ НЕЙРОСЕТЕВОЙ СПЕЦИАЛИЗИРОВАННЫЙ ПРОГРАММНЫЙ ИНСТРУМЕНТ РЕСПИРАТОРНОГО АНАЛИЗА ХАРАКТЕРИСТИК (ИНСПИРА-Х / INSPIRA-X)](../patents/inspira-x.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 40; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 41; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[inspira-x]] → *is described as integral part of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:307`
 - [[asrp-drift]] → *is described as core platform unifying* → [[inspira-x]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:287`

@@ -25,10 +25,11 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[uspto-copyright-office]] → *registered copyright for* → [[gfs]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:102`
 - [[uspto-copyright-office]] → *registered copyright for* → [[body-food-system]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:32`
+- tarot-course → *platform thread titled like registered work* → [[uspto-copyright-office]] — `sources/courses-hub/courses/tarot/knowledge/deep-research/school-context.md:50`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

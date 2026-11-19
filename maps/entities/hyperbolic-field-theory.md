@@ -25,8 +25,15 @@ _Ручная entity-страница (не из граф-seed): создана 
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../studies/hyperbolic-platform.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье курса — Финслерова геометрия](../courses/finsler-geometry.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 8 из 8; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- finsler-geometry course → *restricts physics claims* → [[hyperbolic-field-theory]] — `sources/courses-hub/courses/finsler-geometry/README.md:58`
+- finsler-geometry course → *forbids implying unsupported physics/consciousness via Finsler* → [[hyperbolic-field-theory]] — `sources/courses-hub/courses/finsler-geometry/knowledge/safety/finsler-geometry-safety.md:3-6`
+- extrasensory-course → *does not feature* → [[hyperbolic-field-theory]] — `sources/courses-hub/courses/extrasensory/knowledge/COURSE_STRUCTURE.md:134`
+- extrasensory-course → *flags as hypothetical* → [[hyperbolic-field-theory]] — `sources/courses-hub/courses/extrasensory/knowledge/documents/materials-analysis/crystals-energy-centers/analysis.md:13`
+- time-as-medicine → *central mechanism is* → [[hyperbolic-field-theory]] — `sources/courses-hub/courses/extrasensory/knowledge/documents/materials-analysis/time-as-medicine/analysis.md:39`
 - [[asrp-art]] → *claimed to become financial foundation via* → [[hyperbolic-field-theory]] — `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:284`
 - [[denis-banchenko]] → *cites theory of* → [[hyperbolic-field-theory]] — `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:111`
 - crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif → *says unsupported claim of* → [[hyperbolic-field-theory]] — `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:105`
