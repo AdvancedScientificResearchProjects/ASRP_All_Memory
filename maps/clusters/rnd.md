@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: rnd
 status: verified
-updated: 2026-07-19
+updated: 2026-11-19
 ---
 
 # ⚙️ R&D / Deep Tech
@@ -99,7 +99,7 @@ ASRP.exchange, расчёт в Kapusta.money поверх QRL (quantum-resistant
   (точность прогноза ↔ кредит Kapusta). (prov: GFS study catalog/identifiers.md)
   ⚠️ **2026-08-11:** в самой заявке **заявители — три физлица** (Овсянникова, Банченко, Капустин), ТОО —
   только адрес для переписки, документа об уступке не найдено (→ **C13**). Первая заявка
-  **KZ 329742 (2024/1018.1) отозвана 2025-04-01**, переподана как KZ 412106 (2025/1096.1) 2025-11-08.
+  **KZ 329742 (2024/1018.1) отозвана 2025-04-01**, переподана как KZ 412106 (2025/1096.1); дата подачи по кабинету Kazpatent — **2025-11-07** (README патент-репо: 08.11).
   Защищаемый incentive-механизм (точность ↔ кредит Kapusta) **в коде не реализован** (→ **C11**).
 - [[gms-patent]] — ⚠️ **номер НЕ подтверждён** (`patent.connected: false`, TODO owner) — не выдумывать.
 - [[kapusta-money]] — рейтинг-субстрат (не просто валюта): точность прогноза поставщика двигает его
@@ -191,7 +191,7 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 - **DOI** ✅ (оба сверены 2026-07-14): hyperbolic-dispersion-cancer `10.3390/bios13060595` ·
   three-dimensional-time `10.1142/S2424942425500045` (Kletetschka, World Scientific). Остаются плейсхолдеры:
   точные заголовки статей JIBF / Japan Journal (10.33425/2690-8077.1119).
-- **OSF pre-registration** plants/fish-caviar (окно 2026-04-22 прошло) — факт регистрации не подтверждён.
+- **OSF pre-registration** plants/fish-caviar (окно 2026-04-22 прошло) — ✅ факт регистрации подтверждён 2026-07-14 (`materials/identifiers.md`, `10.17605/OSF.IO/JGT3H`).
 - **Видимость** hyperbolic-platform: metadata «public # TO VERIFY» ↔ research-hub реестр «private».
 - **Slug-варианты**: `hyperbolic-blood-plasma` (wikilink) ↔ `hyperbolic-field-blood-plasma` (metadata) — свести.
 - **Emitter Programs** repo URL (private) · Inspira-X: список 22 методик + метрики статьи (только с DOI-страницы).

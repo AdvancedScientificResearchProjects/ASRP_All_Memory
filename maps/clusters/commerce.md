@@ -5,7 +5,7 @@ type: moc
 lang: en
 cluster: commerce
 status: verified
-updated: 2026-07-19
+updated: 2026-11-19
 ---
 
 # 💱 Commerce & Lifestyle
@@ -20,7 +20,7 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
   коммерческая: Tesla Business Program, DARPA BAA, USD-контракты.
 - [[asrp-too-pnir-kazakhstan]] (BIN ***REMOVED***, Baikonur, 2024-01-27) — патентодержатель:
   **7 KZ-заявок + 1 PCT** (canon-fix 2026-07-13, ранее значилось «8» — двойной счёт).
-- [[asrp-uk-entity]] (11022831) — ⚠️ DISSOLVED 2019-03-26, reinstatement заявлено (см. identifiers.md caveat a).
+- [[asrp-uk-entity]] (11022831) — ⚠️ **DISSOLVED 2019-03-26**, reinstatement **опровергнут** (Companies House direct-verify 2026-07-14; identifiers.md caveat a) — не действующее юрлицо.
 - ⚠️ **4-я гео-точка присутствия: Кишинёв/Молдова** (V. Ovsyannicova; claimant US Copyright VAu001586295) —
   **адрес/локация участника, НЕ юрисдикция** (молд. реестрового entity не найдено) → identifiers caveat (g).
 
