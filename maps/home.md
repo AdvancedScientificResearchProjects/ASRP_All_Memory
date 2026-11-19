@@ -4,10 +4,10 @@ title_ru: "Дом — карта карт"
 type: moc
 lang: en
 status: verified
-updated: 2026-07-09
+updated: 2026-11-19
 ---
 
-# maps/home.md — MOC-of-MOCs (точка входа графа)
+# maps/home.md — MOC-of-MOCs (вторичный обзор; единая точка входа — `index.md`)
 
 Точка входа навигационного слоя. Отсюда — в кластерные MOC, затем в entity-страницы (Фаза 3).
 
@@ -24,7 +24,7 @@ updated: 2026-07-09
 - [chronology](../materials/chronology.md) — летопись 2017→2026 (канон: asrp.tech/chronology).
 - [glossary](../materials/glossary.md) — концепции и методы.
 - [channels](../materials/channels.md) — ⭐ канонический реестр соц-каналов.
-- [partnerships-registry](../materials/partnerships-registry.md) — 7 публичных партнёров.
+- [partnerships-registry](../materials/partnerships-registry.md) — 9 публичных партнёров.
 - [claims-ledger](../materials/claims-ledger.md) — заявления ASRP (claim ≠ факт): patent-divergence, Cortical, MONEY_FLOW founder-disclosed.
 
 ## Hub-Drafts (канонические черновики ecosystem-relations)
@@ -38,4 +38,4 @@ updated: 2026-07-09
 - [ADR-0001](../decisions/ADR-0001-second-memory-repository.md) — зачем вторая память.
 - [AGENTS.md](../AGENTS.md) — схема frontmatter + процессы Ingest/Query/Lint.
 
-> Онтология-seed: `ECOSYSTEM_GRAPH_SEED.md` (147 сущностей / 256 рёбер) — исходник entity-страниц (Фаза 3).
+> Онтология-seed: `ECOSYSTEM_GRAPH_SEED.md` (147 сущностей seed + 1 ручная entity-страница = 148 страниц) — исходник entity-страниц (Фаза 3).
