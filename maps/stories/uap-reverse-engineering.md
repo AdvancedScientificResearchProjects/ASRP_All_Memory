@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # UAP reverse engineering: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/main/guide/FIGURES.md)
+
 > Смысловой слой (draft, не канон). Досье: [studies/uap-reverse-engineering](../studies/uap-reverse-engineering.md). `S/` = `sources/research-hub/studies/uap-reverse-engineering/`.
 
 ## Зачем

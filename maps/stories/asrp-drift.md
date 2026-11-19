@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # ASRP.drift: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/guide/FIGURES.md)
+
 > Смысловой слой (draft, не канон). Досье: [studies/asrp-drift](../studies/asrp-drift.md). `S/` = `sources/research-hub/studies/asrp-drift/`. При расхождении прав реестр (`materials/`), выше — первичный документ.
 
 ## Зачем
