@@ -111,3 +111,18 @@ facts:
   supersedes: null
   origin: fill:G3
   verified_by: provenance-auditor
+- id: arcanum12th-bot.dream-journal-2021-hint
+  claim: 'The Kapusta balance migration of 2021-06-23 is described as belonging to a dream-journal Telegram bot stack, which
+    would put a dream-journal bot two years before the 2023 media statement that the bot was released in 2023; the study repo
+    does not date the bot itself. Open: which repo and which date.'
+  status: open
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
+  also:
+  - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+  as_of: '2021-06-23'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: 'Release year of the dream-journal bot is open: media say 2023, code traces point to 2021.'
+  say_ru: 'Год выхода бота-дневника снов открыт: СМИ пишут про 2023, следы в коде указывают на 2021.'
+  supersedes: null
+  origin: sleep:B1

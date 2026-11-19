@@ -15,6 +15,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## commerce
 
 - **Body Food System** — Body Food System was copyright-registered in the US in 2018 (TXu002116250) by an individual author. ⚠️ `body-food-system.us-copyright-2018-09-08`
+- **Body Food System** — Body Food System dates from 2018 and was publicly described in 2021. ⚠️ `body-food-system.first-appearance`
+- **Body Food System** — Body Food System is an ASRP nutrition concept from 2018, separate from GFS. ⚠️ `body-food-system.origin-answers-open-question`
 - **Kapusta.money** — Kapusta is a points balance in a 2021 database column, earned by posting dreams. `kapusta-money.c11-balance`
 - **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
@@ -91,6 +93,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Global Mental System (GMS)** — GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. ⚠️ `gms.definition`
 - **Mental Object** — Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented. ⚠️ `mental-object.definition`
 - **Mental Object** — The Mental Object idea is first met in a December 2024 interview about ASRP.art. ⚠️ `mental-object.first-appearance`
+- **Mental Object** — Mental Object is a 2025 whitepaper concept. ⚠️ `mental-object.first-in-papers`
 - **SPR — Sensing Platform of Reactions** — SPR is the website's name for the ASRP.art method. ⚠️ `spr-sensing-platform.definition`
 
 ## consciousness-dreams
@@ -112,6 +115,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Arcanum12th_BOT** — The Arcanum12th bot code was last updated on 7 Nov 2026; deployment and user numbers are not confirmed. ⚠️ `arcanum12th-bot.last-commit-2026-11-07`
 - **Arcanum12th_BOT** — The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). ⚠️ `arcanum12th-bot.origin-2023-media`
 - **Arcanum12th_BOT** — ASRP media articles on the dream research lead readers to the Arcanum12th bot. `arcanum12th-bot.media-chain`
+- **Course dossier — Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики (репо lucid-dreams)** — The lucid-dreams course draws on the 2020 school lectures and the 2023 media articles. ⚠️ `lucid-dreams.lineage-sources`
 - **Udemy instructor profile denis-banchenko** — Banchenko has two courses on Udemy (self-reported figures). ⚠️ `udemy-denis-banchenko.profile`
 - **Web development basics course (description only)** — A web-development course description exists; it is not documented as launched. ⚠️ `web-development-course.description-exists`
 
@@ -128,6 +132,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The programme audio files differ little between channels, and the channel-21 file is missing from the archive. ⚠️ `hyperbolic-emitter-generator.programs-practically-identical`
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter hypotheses are derived from a published two-dimensional-algebras book; their application to the device is the team's extension. `hyperbolic-emitter-generator.built-on-kokarev-pavlov`
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter is a 3D-printed plastic body with two perpendicular coils and a pyramid, driven by an audio amplifier. `hyperbolic-emitter-generator.as-built-plastic`
+- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter design goes back to 2022 drawings. ⚠️ `hyperbolic-emitter-generator.first-appearance`
 
 ## media
 
@@ -141,6 +146,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — Latest dated media item in the mirror is 2025-12. ⚠️ `asrp-media.dubna-2025-12-09`
 - **ASRP.media** — The journal is ASRP's own self-published venue. ⚠️ `asrp-media.journal-creator-line`
 - **ASRP.media** — Say 'ASRP.science is ASRP's own journal'; no peer review is documented. ⚠️ `asrp-media.journal-listed-as-channel`
+- **ASRP.media** — ASRP.media began on 10 March 2023; its early articles are cited in later papers. ⚠️ `asrp-media.first-articles-2023-03-10`
+- **ASRP.media** — Some ASRP papers cite ASRP.media interviews as sources. ⚠️ `asrp-media.journal-cites-media`
 - **Facebook /asrp.tech/** — ASRP has a Facebook page used for cross-posting. `facebook-asrp-tech.crosspost`
 - **Instagram @asrp.media** — ASRP cross-posts on Instagram. `instagram-asrp-media.crosspost`
 - **LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC** — ASRP has a LinkedIn company page with about 50+ followers. ⚠️ `linkedin-asrp-llc.company-page`
@@ -186,6 +193,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Plants Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-plants.osf-prereg-jgt3h`
 - **Hyperbolic field (H-field) theory** — The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated. ⚠️ `hyperbolic-field-theory.definition`
+- **Hyperbolic field (H-field) theory** — ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper. ⚠️ `hyperbolic-field-theory.first-appearance-asrp-text`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative results and makes no separate IP claim. `hyperbolic-agricultural.c21-no-results`
 - **Hyperbolic_Field_Agricultural_Study** — Agricultural pilot reports are not proof of a treatment effect. `hyperbolic-agricultural.c21-pilot`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative RCT results; the stated target ranges are plans. `hyperbolic-agricultural.s-agr-1`
@@ -224,6 +232,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal design is a sham-controlled crossover plan; Inspira-X and drift are not part of the sessions. `hyperbolic-daat-crystal.c16-design`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The study's assembly-point idea comes from a 2020 course lecture, which the study classes as an author's model. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The study tests a hypothesis; it does not assert that the crystal works. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
+- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — A yeast OSF registration exists but is not public. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast +83% rests on two cycles only. `hyperbolic-saccharomyces.c20-n2`
@@ -291,6 +300,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.science** — The yeast data were collected by a school-affiliated group; no external lab. ⚠️ `asrp-science.003-uses-school-cohort`
 - **ASRP.science** — The article header carries the date 13 Sept 2025; the journal record was created in April 2026. ⚠️ `asrp-science.header-date-2025-09-13`
 - **ASRP.science** — The journal has three articles with DOIs under ASRP's own prefix. ⚠️ `asrp-science.three-doi-articles`
+- **Banchenko Algorithm** — The Banchenko Algorithm was published in March 2023. ⚠️ `banchenko-algorithm.first-appearance`
 - **Banchenko Business Model (NFT-funding)** — An OSF preprint (10.31219/osf.io/3k7tn). `pub-banchenko-business-model.osf-doi`
 - **Banchenko Business Model (NFT-funding)** — The Banchenko Business Model text is an OSF preprint, not a journal article. ⚠️ `pub-banchenko-business-model.osf-2024`
 - **Banchenko Dream Research Study** — Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. `banchenko-dream-research.s-drm-1`

@@ -441,3 +441,34 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
+- id: asrp-media.first-articles-2023-03-10
+  claim: The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the Schredl interview
+    is cited in the Moscow Economic Journal article of August 2023 and eight 2023 interviews are cited in the forecasting
+    paper (refs 20-27).
+  status: proven
+  source: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  as_of: '2023-03-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP.media began on 10 March 2023; its early articles are cited in later papers.
+  say_ru: ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.
+  supersedes: null
+  origin: sleep:B1
+- id: asrp-media.journal-cites-media
+  claim: 'Journal papers cite ASRP.media articles: the forecasting paper (2024) cites eight 2023 media interviews as references
+    20-27, and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note "no media-to-journal
+    link" concerns links in the other direction.'
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  as_of: '2024-07-04'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Some ASRP papers cite ASRP.media interviews as sources.
+  say_ru: Некоторые работы ASRP цитируют интервью ASRP.media как источники.
+  supersedes: null
+  origin: sleep:B1

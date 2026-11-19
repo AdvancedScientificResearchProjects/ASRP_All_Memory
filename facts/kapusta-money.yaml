@@ -152,3 +152,19 @@ facts:
   origin: fill:G3
   verified_by: provenance-auditor
   note: Source line corrected from 44 to 42.
+- id: kapusta-money.first-appearance
+  claim: The earliest trace of "Kapusta" is a Postgres integer points balance in the asrp.tech API (migration 2021-06-23)
+    used by a dream-journal bot stack; the currency "Kapusta" is first described in a publication on 2024-07-04 (forecasting
+    paper p5); the study repo suspects the name was later put on the older points system.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:96
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:214
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5
+  as_of: '2021-06-23'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Kapusta in code started in 2021 as a points counter; the currency idea was published in 2024.
+  say_ru: В коде Kapusta появилась в 2021 году как счётчик очков; идея валюты опубликована в 2024.
+  supersedes: null
+  origin: sleep:B1

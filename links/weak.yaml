@@ -6627,3 +6627,304 @@
   - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
   found_by: sleep:B2
   found_at: '2026-11-20'
+- from: pub-forecasting-banchenko-technology
+  to: hyperbolic-field-theory
+  kind: lineage
+  weight: 0.5
+  confidence: high
+  why: The July 2024 forecasting paper (mechanism hypothesis 2, "brain as H-field antenna") is the earliest ASRP text that
+    cites Pavlov/Kokarev hyperbolic-field work, 16 months before the FBHFS filing; the 2026 H-field programme rests on the
+    same authors.
+  evidence:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:17
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: pavlov-kokarev-2012-h-field-article
+  to: hyperbolic-field-theory
+  kind: lineage
+  weight: 0.55
+  confidence: medium
+  why: The 2012 Pavlov-Kokarev article cited in the 2024 paper has the same cyberleninka slug as the PDF in the H-field repo
+    Articles/ folder; same document seems to feed both.
+  evidence:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/Articles/poiskovye-issledovaniya-prostranstvenno-vremennyh-effektov-tak-nazyvaemogo-giperbolicheskogo-ili-n-polya.pdf:1
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:21
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: press-2024-06-10-economy-of-dreams
+  to: gfs
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: 'Banchenko says in June 2024 that his group described "a market of dreams and other transcendental states"; 24 days
+    later the forecasting paper names GFS and 118 days later "you-have-match" states predict-from-dreams: an earlier public
+    statement of the dreams-and-markets idea.'
+  evidence:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:3
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: time-as-medicine-article-2026
+  to: hyperbolic-blood-plasma
+  kind: lineage
+  weight: 0.45
+  confidence: medium
+  why: The "Time as Medicine" text (created 2026-01-26) says blood plasma is processed in hyperbolically modulated fields;
+    plasma data were collected from 2026-01-24 and channels 19/21 are labelled acceleration/deceleration of biological time.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:9
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:24
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: time-as-medicine-article-2026
+  to: pub-chrono-regulatory
+  kind: semantic
+  weight: 0.4
+  confidence: low
+  why: Both texts speak of shifting the pace of biological processes with the field; the unpublished 2026-01 text frames it
+    as a medical programme, the journal report calls the same idea chrono-regulation.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:19
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: pub-lucid-dreaming-induction
+  to: body-food-system
+  kind: lineage
+  weight: 0.4
+  confidence: low
+  why: The 2023 Banchenko Algorithm contains a dietary system (sugar-free choline diet); the 2018 Body Food System copyright
+    and the 2026 course titles join diet to dreaming; no document ties the two.
+  evidence:
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
+  - sources/legal/corporate/metadata.yaml:62
+  - ext/lucid-dreams-course/course.yaml:5
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: pub-lucid-dreaming-induction
+  to: inspira-x
+  kind: lineage
+  weight: 0.35
+  confidence: low
+  why: Breathing techniques are called "one of the most significant mechanisms" of the 2023 algorithm; Inspira-X (2025) is
+    a breathing-correction biofeedback device.
+  evidence:
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:15
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: pub-banchenko-market
+  to: inspira-x
+  kind: lineage
+  weight: 0.3
+  confidence: low
+  why: The 2023 market article sizes the breathing-training-device market (USD 21.61 million in 2020) as part of the Banchenko
+    Market, two years before the Inspira-X patent filing.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p7
+  - https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:47
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: banchenko-tarot-copyright
+  to: banchenko-tarot-book-2018
+  kind: lineage
+  weight: 0.6
+  confidence: high
+  why: US copyright TXu002122428 (2018-10-23) and the 2018 Litres book cited in the 2023 market article have the same title
+    ("short/brief course on tarot for beginners") and year.
+  evidence:
+  - sources/legal/corporate/metadata.yaml:68
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: banchenko-tarot-book-2018
+  to: tarot
+  kind: lineage
+  weight: 0.45
+  confidence: medium
+  why: The 2026 tarot course (semiotics, archetypes, hermeneutics) is the later research-framed form of the 2018 beginners
+    tarot book; the course repo does not mention the book or the copyright.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  - ext/tarot-course/README.md:1
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: banchenko-tarot-book-2018
+  to: extrasensory
+  kind: lineage
+  weight: 0.35
+  confidence: low
+  why: The extrasensory course (module 6 "Tarot and elements") puts tarot beside neurotraining; the same tarot line started
+    with the 2018 book.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  - ext/extrasensory-course/README.md:60
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: market-of-magic-lecture-2020
+  to: pub-banchenko-market
+  kind: lineage
+  weight: 0.3
+  confidence: low
+  why: A 2020 Artifacts-course lecture analyses a tiered "market of magic" with price ranges; the 2023 paper analyses a "Banchenko
+    Market" of lucid-dream goods and courses, listing the 12th Arcanum school as a key player.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:2
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: kapusta-money
+  to: arcanum12th-bot
+  kind: lineage
+  weight: 0.55
+  confidence: medium
+  why: The only implemented "Kapusta" is a points balance in the dream-journal bot stack (migration 2021-06-23), earlier than
+    the 2024 paper that introduced the Kapusta currency; the study repo reads this as later branding on an older points system.
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:96
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: arcanum12th-education
+  to: arcanum12th-bot
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: The name "Arcanum12th" moves from the 2020 school to the 2024 paper where it is "a model developed by Mikhail Kapustin";
+    in 2023 the school was listed as a key player in the lucid-dream education market.
+  evidence:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:139
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: pub-gms-gfs-whitepaper
+  to: neiry-referral-contract-2024
+  kind: shared-date
+  weight: 0.4
+  confidence: medium
+  why: The whitepaper (submitted 2024-12-11) claims "collaborations with neurointerface manufacturers such as Neiry"; the
+    only documented relation is a 15,000 RUB referral contract dated 2024-12-02, nine days earlier.
+  evidence:
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:13
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:5
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: pub-inspira-x-validation
+  to: inspira-x-filing-2025-09-20
+  kind: shared-date
+  weight: 0.35
+  confidence: low
+  why: The Inspira-X article header says "Sept. 13, 2025" (the journal database record is 2026-04-11); the patent application
+    was filed seven days later.
+  evidence:
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5
+  - https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:47
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: asrp-art
+  to: pub-banchenko-market
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: The ASRP.art project history lists the 2023 Moscow Economic Journal article as the first dated public publication of
+    the project, before any ASRP.art patent filing.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:24
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p1
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: banchenko-market
+  to: asrp-exchange
+  kind: lineage
+  weight: 0.35
+  confidence: low
+  why: The 2025 whitepaper presents itself as the continuation of the 2023 market article and then introduces the exchange;
+    the study repo itself does not assert the exchange grows out of the market article.
+  evidence:
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
+  - sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:123
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: blokhin-dreaming-cell
+  to: hyperbolic-emitter-generator
+  kind: semantic
+  weight: 0.25
+  confidence: low
+  why: 'Both involve weak low-frequency electromagnetic fields for sleep/biology: the Blokhin gadget (1-49 Hz pulses, 2023
+    market article) and the 2026 coil emitter; nothing links them.'
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:25
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: rtos-embedded-os
+  to: universal-operating-system
+  kind: lineage
+  weight: 0.3
+  confidence: low
+  why: The RTOS course materials (QNX profiling 2025-09, TRON article 2025-12) precede the UOS research programme (first commit
+    2026-10-09); both concern portable embedded operating systems.
+  evidence:
+  - ext/rtos-embedded-os-course/course.yaml:2
+  - ext/ASRP_Universal_Operating_System/README.md:80
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: crystals-chakras-article-2025
+  to: hyperbolic-field-theory
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The 2025 crystals/chakras text discusses claims about "hyperbolic fields" (links the media interview) as not reducible
+    to electromagnetism; the 2026 DAAT study treats the hyperbolic field as its L1 author model.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:105
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:45
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: artifacts
+  to: hyperbolic-daat-crystal
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: A concept taught in the 2020 Artifacts course (crystal/artifact power) reappears as a 2025 Artifacts-course article
+    on crystals and chakras, then as the 2026 DAAT crystal study.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:2
+  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:701
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: artifacts
+  to: asrp-art
+  kind: lineage
+  weight: 0.45
+  confidence: medium
+  why: ASRP.art traces its concept period to a 2020 lecture on artifacts as carriers of thought-forms, the same topic as the
+    Artifacts course whose 2020 fragments date from 2020-09-30.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:16
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+- from: press-2024-06-10-economy-of-dreams
+  to: body-food-system
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: The 2024 interview insists treatment needs a dietitian, a sleep specialist and the microbiome together, the same triad
+    as the course titles ("Body Food System", genetics, microbiome, dreams).
+  evidence:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:11
+  - ext/lucid-dreams-course/course.yaml:5
+  found_by: sleep:B1
+  found_at: '2026-11-20'

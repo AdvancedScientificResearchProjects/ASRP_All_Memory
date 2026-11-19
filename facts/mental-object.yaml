@@ -29,3 +29,18 @@ facts:
   say_ru: Идея Mental Object впервые встречается в интервью про ASRP.art в декабре 2024.
   supersedes: null
   origin: sleep:B2
+- id: mental-object.first-in-papers
+  claim: The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), published 2025-01-23; the three earlier
+    papers (2023 market, 2024 forecasting, 2024 dream synchronisation) and the 2024 stress paper contain no occurrence of
+    "mental object" or QRL.
+  status: proven
+  source: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p2
+  also:
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:13
+  as_of: '2025-01-23'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Mental Object is a 2025 whitepaper concept.
+  say_ru: Mental Object - понятие white paper 2025 года.
+  supersedes: null
+  origin: sleep:B1

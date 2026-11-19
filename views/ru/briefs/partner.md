@@ -15,6 +15,8 @@
 ## commerce
 
 - **Body Food System — персональное питание по генетике** — Body Food System зарегистрирована в US Copyright Office в 2018 г. (TXu002116250) на физлицо. ⚠️ `body-food-system.us-copyright-2018-09-08`
+- **Body Food System — персональное питание по генетике** — Body Food System датируется 2018 годом, публично описана в 2021. ⚠️ `body-food-system.first-appearance`
+- **Body Food System — персональное питание по генетике** — Body Food System - концепция питания ASRP 2018 года, отдельная от GFS. ⚠️ `body-food-system.origin-answers-open-question`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta - баланс очков в колонке БД 2021 года, начисляется за публикацию снов. `kapusta-money.c11-balance`
 - **Kapusta.money — субстрат рейтинговой системы** — Кода кошелька, токена или расчёта через QRL для Kapusta/GMS в организации нет. `kapusta-money.c14-narrow`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. ⚠️ `kapusta-money.definition`
@@ -138,6 +140,7 @@
 - **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Аудиофайлы программ мало различаются между каналами, файла канала 21 в архиве нет. ⚠️ `hyperbolic-emitter-generator.programs-practically-identical`
 - **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Гипотезы по излучателю выведены из опубликованной книги по двумерным алгебрам; перенос на устройство - расширение команды. `hyperbolic-emitter-generator.built-on-kokarev-pavlov`
 - **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Излучатель - напечатанный пластиковый корпус с двумя перпендикулярными катушками и пирамидой, питается от аудиоусилителя. `hyperbolic-emitter-generator.as-built-plastic`
+- **Генератор гиперболического поля ASRP (архив аппаратуры излучателя)** — Конструкция излучателя восходит к чертежам 2022 года. ⚠️ `hyperbolic-emitter-generator.first-appearance`
 
 ## media
 
@@ -151,6 +154,8 @@
 - **ASRP.media — официальное СМИ** — Последний датированный материал в зеркале — 2025-12. ⚠️ `asrp-media.dubna-2025-12-09`
 - **ASRP.media — официальное СМИ** — Журнал — собственное самоиздаваемое издание ASRP. ⚠️ `asrp-media.journal-creator-line`
 - **ASRP.media — официальное СМИ** — ASRP.science — собственный журнал; рецензирование не задокументировано. ⚠️ `asrp-media.journal-listed-as-channel`
+- **ASRP.media — официальное СМИ** — ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах. ⚠️ `asrp-media.first-articles-2023-03-10`
+- **ASRP.media — официальное СМИ** — Некоторые работы ASRP цитируют интервью ASRP.media как источники. ⚠️ `asrp-media.journal-cites-media`
 - **asrp.tech — портфолио проектов и патентов** — ASRP указывает девять публичных партнёров на странице сотрудничества. `asrp-tech.public-partner-count`
 - **asrp.tech — портфолио проектов и патентов** — На сайте asrp.tech 11 содержательных страниц (проекты, патенты, команда и др.). `asrp-tech.site-11-of-12-pages`
 - **asrp.tech — портфолио проектов и патентов** — На странице портфолио 18 проектов. `asrp-tech.site-18-projects`
@@ -214,6 +219,7 @@
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Дизайн DAAT Crystal - план кроссовера с sham; Inspira-X и drift в сессиях не участвуют. `hyperbolic-daat-crystal.c16-design`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Идея точки сборки в исследовании взята из лекции курса 2020 года, которую исследование относит к авторской модели. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование проверяет гипотезу и не утверждает, что кристалл работает. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
+- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Регистрация исследования дрожжей на OSF существует, но не публична. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — +83% по дрожжам основано всего на двух циклах. `hyperbolic-saccharomyces.c20-n2`

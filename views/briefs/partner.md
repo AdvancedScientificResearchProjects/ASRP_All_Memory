@@ -15,6 +15,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## commerce
 
 - **Body Food System** — Body Food System was copyright-registered in the US in 2018 (TXu002116250) by an individual author. ⚠️ `body-food-system.us-copyright-2018-09-08`
+- **Body Food System** — Body Food System dates from 2018 and was publicly described in 2021. ⚠️ `body-food-system.first-appearance`
+- **Body Food System** — Body Food System is an ASRP nutrition concept from 2018, separate from GFS. ⚠️ `body-food-system.origin-answers-open-question`
 - **Kapusta.money** — Kapusta is a points balance in a 2021 database column, earned by posting dreams. `kapusta-money.c11-balance`
 - **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
@@ -138,6 +140,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The programme audio files differ little between channels, and the channel-21 file is missing from the archive. ⚠️ `hyperbolic-emitter-generator.programs-practically-identical`
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter hypotheses are derived from a published two-dimensional-algebras book; their application to the device is the team's extension. `hyperbolic-emitter-generator.built-on-kokarev-pavlov`
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter is a 3D-printed plastic body with two perpendicular coils and a pyramid, driven by an audio amplifier. `hyperbolic-emitter-generator.as-built-plastic`
+- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter design goes back to 2022 drawings. ⚠️ `hyperbolic-emitter-generator.first-appearance`
 
 ## media
 
@@ -151,6 +154,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — Latest dated media item in the mirror is 2025-12. ⚠️ `asrp-media.dubna-2025-12-09`
 - **ASRP.media** — The journal is ASRP's own self-published venue. ⚠️ `asrp-media.journal-creator-line`
 - **ASRP.media** — Say 'ASRP.science is ASRP's own journal'; no peer review is documented. ⚠️ `asrp-media.journal-listed-as-channel`
+- **ASRP.media** — ASRP.media began on 10 March 2023; its early articles are cited in later papers. ⚠️ `asrp-media.first-articles-2023-03-10`
+- **ASRP.media** — Some ASRP papers cite ASRP.media interviews as sources. ⚠️ `asrp-media.journal-cites-media`
 - **asrp.tech** — ASRP lists nine public partners on its collaborations page. `asrp-tech.public-partner-count`
 - **asrp.tech** — The asrp.tech portfolio site has 11 content pages (projects, patents, team, partners, patrons and others). `asrp-tech.site-11-of-12-pages`
 - **asrp.tech** — The portfolio page lists 18 projects. `asrp-tech.site-18-projects`
@@ -223,6 +228,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal design is a sham-controlled crossover plan; Inspira-X and drift are not part of the sessions. `hyperbolic-daat-crystal.c16-design`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The study's assembly-point idea comes from a 2020 course lecture, which the study classes as an author's model. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The study tests a hypothesis; it does not assert that the crystal works. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
+- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — A yeast OSF registration exists but is not public. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast +83% rests on two cycles only. `hyperbolic-saccharomyces.c20-n2`

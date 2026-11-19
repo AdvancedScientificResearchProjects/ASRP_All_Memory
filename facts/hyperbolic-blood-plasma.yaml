@@ -398,3 +398,18 @@ facts:
   origin: v1:materials/repositories.md:140
   also:
   - v1:materials/repositories.json:1287
+- id: hyperbolic-blood-plasma.first-concept-text
+  claim: The earliest text that describes processing blood plasma in hyperbolically modulated fields as a medical concept
+    is "Time as Medicine" (workspace record created 2026-01-26, no publication date), two days after plasma data collection
+    began (2026-01-24).
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:9
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  as_of: '2026-01-26'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A "temporal medicine" text on plasma was written in January 2026.
+  say_ru: Текст о «временной медицине» с плазмой написан в январе 2026 года.
+  supersedes: null
+  origin: sleep:B1

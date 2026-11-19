@@ -66,6 +66,7 @@
 - **Woolf University** — Woolf University указан как партнёр на сайте ASRP. ⚠️ `woolf-university.partner-collaborations-page`
 - **Авторское право US на курс/книгу по Таро (TXu 2-122-428)** — TXu002122428 (2018-10-23) — US-копирайт на краткий курс таро, на основателя лично. ⚠️ `banchenko-tarot-copyright.registration`
 - **Авторское право US на курс/книгу по Таро (TXu 2-122-428)** — Курс таро для начинающих зарегистрирован в US Copyright Office в 2018 г. (TXu002122428) на физлицо. ⚠️ `banchenko-tarot-copyright.us-copyright-2018-10-23`
+- **Авторское право US на курс/книгу по Таро (TXu 2-122-428)** — Банченко написал курс по Таро для начинающих в 2018 году. ⚠️ `banchenko-tarot-copyright.first-appearance`
 
 ## rnd
 
