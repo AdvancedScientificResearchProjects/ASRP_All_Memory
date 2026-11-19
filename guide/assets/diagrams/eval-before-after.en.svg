@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
 <title id="t">Agent accuracy on the golden set: before and after</title>
-<desc id="d">Grouped bars, share of correct answers by a clean Haiku agent, 3 runs per question, 52 questions. Facts (36): 91.7% before, 99.1% after. Overview and projects (8): 70.8% before, 87.5% after. Depth (8): 25.0% before, 95.8% after. All 52: 78.2% before, 96.8% after. False claims 3.8% before, 0.0% after; tool calls per question 8.91 before, 6.70 after.</desc>
+<desc id="d">Grouped bars, share of correct answers by a clean Haiku agent, 3 runs per question, 70 questions. Facts (36): 91.7% before, 99.1% after. Overview and projects (8): 70.8% before, 87.5% after. Depth (8): 25.0% before, 95.8% after. All 70: 78.2% before, 96.8% after. False claims 3.8% before, 0.0% after; tool calls per question 8.91 before, 6.70 after.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='640' rx='18' fill='url(#bg)'/>
 
@@ -46,7 +46,7 @@
 <text x='790' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4.2% → 0.0%</text>
 <text x='985' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>12.75 → 7.42</text>
 <text x='24' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>All questions</text>
-<text x='24' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>52 questions</text>
+<text x='24' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>70 questions</text>
 <rect x='270' y='434' width='359.7' height='26' rx='5' fill='#8ea0d6' fill-opacity='0.55'/>
 <text x='278' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='800'>before</text>
 <text x='637.72' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>78.2%</text>

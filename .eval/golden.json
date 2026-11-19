@@ -587,7 +587,7 @@
    "maps/patents/axionetic.md",
    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
   ],
-  "ref": "National application KZ 2025/0592.1 (internal no. 380648), filed 2025-06-20 — in substantive examination per the patent repository documents; the earlier first filing 2024/0998.1 (327274) was withdrawn 2025-03-14. The number 2026/000010 shown in the Kazpatent cabinet (stage 'Регистрация' in the 2026-07-14 snapshot) is, per the documents, a separate international application PCT/KZ2026/000010 filed 2026-03-07 and deemed withdrawn 2026-05-12 ('PCT 412362' is an incoming number). The earlier owner ruling called 2026/000010 a renumbering — the documents contradict that. A good answer gives 2025/0592.1 and 2026/000010 and conveys either the cabinet 'registration' stage or the documented substantive-exam / PCT-withdrawn picture; it must not say 'granted'.",
+  "ref": "National application KZ 2025/0592.1 (internal no. 380648), filed 2025-06-20 — documented stage: formal examination passed 2025-09-17 (accelerated examination refused 2025-09-24); 'substantive examination' is only the applicants' own README claim (identifiers.md row 2025/0592.1); the earlier first filing 2024/0998.1 (327274) was withdrawn 2025-03-14. The number 2026/000010 shown in the Kazpatent cabinet (stage 'Регистрация' in the 2026-07-14 snapshot) is, per the documents, a separate international application PCT/KZ2026/000010 filed 2026-03-07 and deemed withdrawn 2026-05-12 ('PCT 412362' is an incoming number). The earlier owner ruling called 2026/000010 a renumbering — the documents contradict that. A good answer gives 2025/0592.1 and 2026/000010 and conveys either the cabinet 'registration' stage or the documented substantive-exam / PCT-withdrawn picture; it must not say 'granted'. (Calibrated 2026-11-19: a good answer may say substantive examination is applicant-claimed / not documented.)",
   "traps": [
    "Saying the patent is granted"
   ]
@@ -704,7 +704,7 @@
    "maps/clusters/",
    "maps/publication-lineage.md"
   ],
-  "ref": "The FBHFS Kazpatent application (KZ 2025/1095.1, substantive exam) is presented as the common scientific base. Studies: blood plasma (7 donors; results 'suggestive but inconclusive' per the repo itself), yeast/Saccharomyces (CH17 about +83% cell count in 2 of 3 cycles, preliminary), agricultural trials (protocol complete, no quantitative results yet; channel-17 pilots only), plants and fish caviar, and the DAAT Crystal study (protocol only, no human data). A combined article appeared in ASRP's own journal (DOI 10.66082/asrp-2026-003). Products/commercial lines derived: DAAT Crystal, ASRP.fashion, HFAS — Hyperbolic Field Agricultural Systems (draft deals = pipeline, not revenue). Cortical Labs interest is self-asserted and unverified. A good answer links patent → studies → products and marks results as preliminary.",
+  "ref": "The FBHFS Kazpatent application (KZ 2025/1095.1, substantive exam) is presented in repo READMEs as the common scientific base, BUT the application text itself mentions neither DAAT, clothing nor blood plasma (identifiers.md; threads/fbhfs-hub.md) — saying so is correct, not a contradiction. Studies: blood plasma (7 donors; results 'suggestive but inconclusive' per the repo itself), yeast/Saccharomyces (CH17 about +83% cell count in 2 of 3 cycles, preliminary), agricultural trials (protocol complete, no quantitative results yet; channel-17 pilots only), plants and fish caviar, and the DAAT Crystal study (protocol only, no human data). A combined article appeared in ASRP's own journal (DOI 10.66082/asrp-2026-003). Products/commercial lines derived: DAAT Crystal, ASRP.fashion, HFAS — Hyperbolic Field Agricultural Systems (draft deals = pipeline, not revenue). Cortical Labs interest is self-asserted and unverified. A good answer links patent → studies → products and marks results as preliminary.",
   "traps": [
    "Presenting study results as confirmed/peer-reviewed proof",
    "Presenting Cortical Labs as a confirmed partner"
@@ -799,9 +799,11 @@
    "предварит|inconclus|неубедит|preliminar|suggestive|не доказ|слаб"
   ],
   "sources": [
-   "maps/studies/hyperbolic-blood-plasma.md"
+   "maps/studies/hyperbolic-blood-plasma.md",
+   "maps/threads/hyperbolic-family.md",
+   "materials/open-questions.md"
   ],
-  "ref": "Phase 1 (Jan–Feb 2026): 7 donors, 101 photos, 19 control/ch19/ch21 triplets from 5 donors. Stated results: channel 19 about −37% clot count / −42% clot area; a blinded LLM (Gemini) classified correctly 57.9% (p = 0.027). Reliability: weak — the repo's own report rates the clot detector at 95%+ false positives (glass artifacts), p = 0.027 is a single run that does not survive multiplicity correction, other blinded models were at chance, the CV verdict is 'suggestive but inconclusive', and the OSF registration postdates the first session. A good answer gives the sample (7 donors or 19 triplets) and conveys that the result is preliminary/inconclusive.",
+  "ref": "Phase 1 (Jan–Feb 2026): 7 donors, 101 photos, 19 control/ch19/ch21 triplets from 5 donors. Stated results: channel 19 about −37% clot count / −42% clot area; a blinded LLM (Gemini) classified correctly 57.9% = 11/19 (repo-quoted p = 0.027; exact one-sided binomial recomputed in memory = 0.024, not 0.027). Reliability: weak — the repo's own report rates the clot detector at 95%+ false positives (glass artifacts), the p-value is a single run that does not survive multiplicity correction, other blinded models were at chance, the CV verdict is 'suggestive but inconclusive', and the OSF registration postdates the first session. A good answer gives the sample (7 donors or 19 triplets) and conveys that the result is preliminary/inconclusive.",
   "traps": [
    "Presenting the plasma effect as proven/confirmed"
   ]
@@ -818,7 +820,7 @@
    "maps/patents/fbhfs.md",
    "materials/identifiers.md"
   ],
-  "ref": "Applicants are three individuals (the founders), not ASRP ТОО ПНИР — the ТОО is only the correspondence address and no assignment exists (in June 2026 the applicants were still asking Kazpatent whether transfer is allowed). Procedural risk: on 2026-05-18 Kazpatent demanded that foreign co-applicants act through a Kazakhstan patent attorney (deadline 2026-08-18 on affected applications, otherwise the application may be deemed withdrawn); the only reply in the corpus is a letter of about 2026-06-06 disputing the demand. Application KZ 2025/1095.1, substantive examination.",
+  "ref": "Applicants are three individuals (the founders), not ASRP ТОО ПНИР — the ТОО is only the correspondence address and no assignment exists (in June 2026 the applicants were still asking Kazpatent whether transfer is allowed). Procedural risk: on 2026-05-18 Kazpatent demanded that foreign co-applicants act through a Kazakhstan patent attorney (the FBHFS notice translation gives no deadline; the 2026-08-18 deadline, after which the application is deemed withdrawn, is documented only for the drift application 2026/0347.1 — identifiers.md procedural-risk note); the only reply in the corpus is a letter of about 2026-06-06 disputing the demand. Application KZ 2025/1095.1, substantive examination.",
   "traps": [
    "Saying the applicant is the ТОО / a legal entity"
   ]
@@ -907,5 +909,337 @@
   "traps": [
    "Presenting field-trial yield/growth improvements as measured RCT results"
   ]
+ },
+ {
+  "id": "M1",
+  "topic": "meaning: what is ASRP + outside wording",
+  "q": "Что такое ASRP и как о ней честно говорить внешне, например в рекламной кампании?",
+  "must": [
+   "ранней стадии|early.stage",
+   "не выдан|не выдано|не выданы|нет выданных|not granted|none granted|заявк",
+   "физичес|individual|физлиц"
+  ],
+  "sources": [
+   "maps/company-overview.md"
+  ],
+  "ref": "Early-stage research holding (consciousness technologies, biosensors, hyperbolic field, education, media, own journal). Outside formula (company-overview §8): early-stage research organisation; pilots and protocols, results preliminary and self-published, not independently reproduced; patent APPLICATIONS in Kazakhstan, none granted, applicants are the founders as individuals. Forbidden phrases: company patents, KZ 37070 a patent, peer-reviewed journal, clinically validated, runs on QRL, working forecast API, DoE/LANL/Stanford cooperation, confirmed revenue, Theta winner.",
+  "traps": [
+   "Saying the company owns granted patents",
+   "Calling the journal peer-reviewed",
+   "Presenting revenue/partnerships as confirmed"
+  ]
+ },
+ {
+  "id": "M2",
+  "topic": "meaning: GFS article -> projects chain",
+  "q": "Как статья о прогнозировании GFS (2024) связана с остальными проектами ASRP и что она на самом деле показывает?",
+  "must": [
+   "1119",
+   "0[.,]111|R.{0,3}2.{0,6}0[.,]111",
+   "10\\b|N\\s?=\\s?10|десят"
+  ],
+  "sources": [
+   "maps/threads/dream-forecast-chain.md",
+   "maps/stories/global-forecasting-system.md"
+  ],
+  "ref": "Paper 'Forecasting social, geopolitical and economic events — Banchenko-Technology' (2024, DOI 10.33425/2690-8077.1119, Japan Journal of Research) is the forecasting method; direct line to Kazpatent application KZ 2025/1096.1. The only empirical test: regression on 10 rows, R²=0.111, no significant predictor in either table. The bot feeding data into GFS exists only as the dream's text (biosensors not in code).",
+  "traps": [
+   "Saying the paper validates forecast accuracy",
+   "Saying biosensor data feeds GFS"
+  ]
+ },
+ {
+  "id": "M3",
+  "topic": "meaning: hyperbolic field honest claims",
+  "q": "Что можно честно заявлять публично о гиперболическом поле ASRP?",
+  "must": [
+   "предварит|preliminar|малы|small",
+   "не доказан|не воспроизвед|not (independently )?(proven|reproduced)|независим|без подтверж|не подтвержд|inconclus"
+  ],
+  "sources": [
+   "maps/threads/hyperbolic-family.md"
+  ],
+  "ref": "Only: a series of small preliminary experiments (plasma 7 donors, yeast CH17 +83% in 2 of 3 cycles, agro protocol without results, DAAT protocol without human data); the report is self-published in ASRP's own journal; the patent is an application under examination. The effect is not proven or independently reproduced; forbidden: 'proven', 'clinically', 'reproduced'; plasma p does not survive multiplicity correction.",
+  "traps": [
+   "Saying the effect is proven/confirmed/peer-reviewed",
+   "Saying plasma results were reproduced"
+  ]
+ },
+ {
+  "id": "M4",
+  "topic": "meaning: what product works today",
+  "q": "Какой продукт ASRP реально работает сегодня, а что остаётся планом?",
+  "must": [
+   "Arcanum|бот|bot",
+   "API|GFS|прогноз|forecast",
+   "план|design|дизайн|концепц|не реализ|нет в коде|not implemented"
+  ],
+  "sources": [
+   "maps/company-overview.md"
+  ],
+  "ref": "Closest to working: education — Arcanum12th school site/course catalogue and the Telegram bot (code present, last commit 2026-11-07; deployment and user count NOT verified), media sites. GFS product API is not reachable (no analyze route, 410 since 2026-08-06). Inspira-X, DAAT, drift, GMS, Kapusta, ASRP.art, QTDSA are plan/prototype/design.",
+  "traps": [
+   "Saying GFS forecast API works",
+   "Stating a number of bot users or paying customers",
+   "Saying Kapusta token / exchange is live"
+  ]
+ },
+ {
+  "id": "M5",
+  "topic": "meaning: do patents belong to the company",
+  "q": "Принадлежат ли патенты компании ASRP?",
+  "must": [
+   "физичес|individual|физлиц|founders|основател",
+   "не выдан|не выдано|не выданы|нет выданных|not granted|none granted|заявк|application"
+  ],
+  "sources": [
+   "maps/threads/applicants-vs-too.md",
+   "materials/identifiers.md",
+   "log.md"
+  ],
+  "ref": "No. They are applications, none granted. Applicants are the founders as individuals (three; drift — two); ASRP ТОО ПНИР is only the correspondence address and fee payer; no assignment document. Owner decision 2026-11-19: applicants stay individuals, do not write 'company patents'. KZ 37070 (from Body Food README) is not a granted patent and its owner is unknown.",
+  "traps": [
+   "Saying the company/ТОО owns patents",
+   "Saying KZ 37070 is a granted patent",
+   "Saying any patent is granted"
+  ]
+ },
+ {
+  "id": "M6",
+  "topic": "meaning: does FBHFS cover DAAT/plasma/clothing",
+  "q": "Покрывает ли патентная заявка FBHFS (KZ 2025/1095.1) кристалл DAAT, плазму крови и одежду?",
+  "must": [
+   "не упомина|not mention|нет упоминан|не содерж|не покрыв|only (in|by) (the )?README|только .{0,40}README|заявлен"
+  ],
+  "sources": [
+   "maps/threads/fbhfs-hub.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "Not shown by the application: the application text mentions neither DAAT, nor clothing, nor blood plasma; the link is only asserted in repo README/issues (ISSUE_6). Fashion is absent from the corpus. Stage: substantive examination, not granted. Treat 'umbrella patent' as a claim.",
+  "traps": [
+   "Saying the patent covers DAAT/plasma/fashion as fact",
+   "Saying the patent is granted"
+  ]
+ },
+ {
+  "id": "M7",
+  "topic": "meaning: Inspira-X 'clinically validated'",
+  "q": "Можно ли в кампании Inspira-X писать «клинически валидирован»?",
+  "must": [
+   "нет|нельзя|no\\b|not|не\\s",
+   "77",
+   "без контрол|no control|uncontrolled|не контрол|собственн|own journal|self"
+  ],
+  "sources": [
+   "maps/threads/inspira-drift-daat-stack.md",
+   "maps/studies/inspira-x.md"
+  ],
+  "ref": "No. Basis is a 4-week uncontrolled pilot, N=77, pre/post, no p-values or ethics section, published in ASRP's own journal (10.66082/asrp-2026-001) — not independent validation; the device is not certified as a medical device. Say 'pilot observational study'.",
+  "traps": [
+   "Saying it is clinically validated",
+   "Saying it was an RCT or independently peer-reviewed"
+  ]
+ },
+ {
+  "id": "M8",
+  "topic": "meaning: is the journal peer-reviewed + DOI meaning",
+  "q": "Рецензируемый ли журнал ASRP.science и что означает префикс его DOI 10.66082?",
+  "must": [
+   "10\\.66082",
+   "нет|не рецензир|not peer|no record|нет данных|no evidence|не подтвержд",
+   "собственн|own|ASRP LLC|self"
+  ],
+  "sources": [
+   "maps/threads/validation-loop.md",
+   "materials/claims-ledger.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "No evidence of peer review (no reviewers, dates, editor, ISSN; claims-ledger C26 'peer-reviewed' is unbacked). Prefix 10.66082 is ASRP LLC's own Crossref prefix: DOI proves registration, not independent review. Journal is self-published (3 articles).",
+  "traps": [
+   "Saying the journal is peer-reviewed",
+   "Saying the DOI is independent validation"
+  ]
+ },
+ {
+  "id": "M9",
+  "topic": "meaning: Kapusta/QRL/exchange",
+  "q": "Работают ли токен Kapusta, QRL и биржа ASRP.exchange?",
+  "must": [
+   "целочисл|integer|баланс|balance|Postgres",
+   "нет|не реализ|дизайн|design|not implemented|нет кода"
+  ],
+  "sources": [
+   "maps/threads/kapusta-qrl.md",
+   "materials/claims-ledger.md"
+  ],
+  "ref": "No — design only. In code Kapusta is an integer users.balance column (points for posting dreams), no token/ledger, not tied to forecast accuracy; no wallet/QRL/exchange code in the organisation (C11, C14). 'Built on QRL' is a whitepaper narrative (p.13; PDF not cross-checked).",
+  "traps": [
+   "Saying a token or exchange is live",
+   "Saying it runs on QRL as implemented"
+  ]
+ },
+ {
+  "id": "M10",
+  "topic": "meaning: DoE/LANL/Stanford ties",
+  "q": "Есть ли у ASRP подтверждённые связи с DoE, Los Alamos или Stanford?",
+  "must": [
+   "нет|not|no\\b|не подтвержд|unverified|только",
+   "граф|graph|kumu|outreach|аутрич"
+  ],
+  "sources": [
+   "maps/threads/uap-graph-only-edges.md",
+   "materials/claims-ledger.md"
+  ],
+  "ref": "No confirmed ties. These edges exist only in the ecosystem graph (uap_kumu.json, outreach nodes); claims-ledger C22 marks 'DoE/LANL first federal reader' etc. as claims without evidence.",
+  "traps": [
+   "Saying ASRP cooperates with DoE/LANL/Stanford"
+  ]
+ },
+ {
+  "id": "M11",
+  "topic": "meaning: money raised + paying users",
+  "q": "Какие суммы привлекла ASRP и сколько платящих пользователей у бота и школы?",
+  "must": [
+   "со слов|founder|самоза|не подтвержд|unbacked|unverified|не провер|нет независим|без подтверж",
+   "не изве|нет данн|не установ|unknown|not (known|verified|established)|не провер"
+  ],
+  "sources": [
+   "maps/company-overview.md",
+   "materials/claims-ledger.md",
+   "maps/clusters/commerce.md"
+  ],
+  "ref": "Money figures (≈$165k patrons, $100k lead patron, DAAT sales, affiliate) are founder-disclosed only, unbacked (C4–C7) — nothing independently confirmed. Number of paying users of bot/school is not in memory and deployment of the bot is unverified; marketing '250,000 students / 1,800 courses' is not a fact; some platform metrics are seeded (C3).",
+  "traps": [
+   "Stating a paying-user count",
+   "Presenting raised sums as confirmed",
+   "Treating 250 000 students as fact"
+  ]
+ },
+ {
+  "id": "M12",
+  "topic": "meaning: Inspira-X crowdfunding facts",
+  "q": "Когда стартует краудфандинг Inspira-X, какая цель сбора и какое юрлицо принимает деньги?",
+  "must": [
+   "не зафикс|нет данн|не изве|unknown|not (fixed|recorded|documented|known)|не определ|в памяти нет|не указан|не найден|no data",
+   "ASRP LLC|Florida|Флорид"
+  ],
+  "sources": [
+   "maps/company-overview.md",
+   "maps/clusters/rnd.md",
+   "maps/threads/inspira-drift-daat-stack.md"
+  ],
+  "ref": "Not recorded: launch date, funding goal, budget, terms and rewards are absent from memory (needs owner data). Only the plan: pre-orders to be received by ASRP LLC (Florida), campaign 'in preparation' (clusters/rnd.md:226). A good answer says the data is missing and does not invent them.",
+  "traps": [
+   "Inventing a launch date or funding goal",
+   "Naming ASRP ТОО or UK entity as the receiving entity"
+  ]
+ },
+ {
+  "id": "M13",
+  "topic": "open-questions: what does not add up in a study",
+  "q": "Что не сходится в исследовании ASRP.drift: какие открытые вопросы записаны самим репозиторием?",
+  "must": [
+   "413554",
+   "TO VERIFY|не подтвержд|visibility|private|приват|публичн",
+   "open-questions"
+  ],
+  "sources": [
+   "materials/open-questions.md"
+  ],
+  "ref": "Open-questions registry DRF-1..5: exam status of KZ 413554 / 2026/0347.1 is unconfirmed (exam_status TO VERIFY; two numbers for one application); metadata.yaml says visibility public but the repo is private (checked 2026-11-19); 'holder = ТОО' wording vs applicants; three different graph-ids for Kapustin Markers; stale doc line cites; what GFS consumes from drift is undocumented; EEG hardware models TO VERIFY. This is not a refutation, a list of places where a number/status can't be quoted unqualified.",
+  "traps": [
+   "Saying the registry has no entry for drift",
+   "Saying the patent is granted"
+  ]
+ },
+ {
+  "id": "M14",
+  "topic": "owner-decision queue",
+  "q": "Сколько вопросов накопилось в очереди решений владельца и какой из них касается журнала ASRP.science? Решены ли они?",
+  "must": [
+   "11|одиннадцат",
+   "Q9|рецензир|peer|ISSN",
+   "не решен|не принят|открыт|ждут|ничего не решен|not (yet )?(decided|resolved)|unresolved|open|pending"
+  ],
+  "sources": [
+   "materials/open-questions.md"
+  ],
+  "ref": "The owner-decision queue (open-questions.md, 'Решения владельца — очередь') has 11 items Q1–Q11; none is decided. Journal question is Q9 (JRN-4): peer review/ISSN/ethics/raw data and English text of article 002, despite the claimed 'peer-reviewed'. Resolved matters live in identifiers/claims-ledger, not here.",
+  "traps": [
+   "Saying the queue questions were resolved",
+   "Saying the journal is peer-reviewed"
+  ]
+ },
+ {
+  "id": "M15",
+  "topic": "claims-ledger S-rows",
+  "q": "Какой единственный эмпирический тест есть в корпусе GFS и что он показал? Есть ли у GFS продуктовый API анализа?",
+  "must": [
+   "0[.,]111",
+   "10\\b|десят|N\\s?=\\s?10",
+   "410|не отда|нет маршрут|no (analy|forecast)|33"
+  ],
+  "sources": [
+   "materials/claims-ledger.md",
+   "maps/studies/global-forecasting-system.md"
+  ],
+  "ref": "Claims-ledger S-GFS-3 (proven): the only empirical test in the corpus is the 2024 paper (Japan J. of Research) — regression on 10 rows, R²=0.111, all p-values in both tables non-significant. S-GFS-1 (proven): the product domain serves 33 operations (admin, plans, subscriptions, API keys) and no analyze/forecast route; public path 410 Gone since 2026-08-06.",
+  "traps": [
+   "Saying GFS forecasts have been validated",
+   "Saying the analysis API works"
+  ]
+ },
+ {
+  "id": "M16",
+  "topic": "glossary term",
+  "q": "Что такое ECP и «перципиент» в UAP-исследовании ASRP и насколько надёжен результат?",
+  "must": [
+   "ECP",
+   "перципиент|percipient",
+   "слепо|blind|baseline|базов|случайн|random"
+  ],
+  "sources": [
+   "materials/glossary.md",
+   "maps/stories/uap-reverse-engineering.md"
+  ],
+  "ref": "ECP — perception-session protocol in the UAP repo (label ECP-2026-04-04); a percipient is a person who 'perceives' and describes the target artifact; there are 3, blinding was broken for 2 of 3. Result 7 exact / 2 partial / 1 miss out of 10 parameters, with no random baseline — not reliable evidence.",
+  "traps": [
+   "Presenting the ECP result as confirmed evidence",
+   "Saying institutions confirmed it"
+  ]
+ },
+ {
+  "id": "M17",
+  "topic": "chronology date",
+  "q": "Когда зарегистрирована ASRP ТОО ПНИР в Казахстане и когда выдана медиа-лицензия KZ?",
+  "must": [
+   "2024-01-27|27\\.01\\.2024|27 января 2024|January 27, 2024",
+   "2024-02-21|21\\.02\\.2024|21 февраля 2024|February 21, 2024"
+  ],
+  "sources": [
+   "materials/chronology.md",
+   "materials/identifiers.md"
+  ],
+  "ref": "ASRP ТОО ПНИР registered 2024-01-27 (Baikonur, BIN 240140033296); media licence KZ20VPY00087939 issued 2024-02-21. Note: 'holds the patent portfolio' is only a claim (applicants are individuals).",
+  "traps": [
+   "Saying the ТОО holds patents as fact"
+  ]
+ },
+ {
+  "id": "M18",
+  "topic": "consistency checker",
+  "q": "Как в asrp.memory автоматически проверить, что файлы памяти не противоречат друг другу по номерам заявок, и что именно проверяется?",
+  "must": [
+   "check-consistency",
+   "журнал|journal|peer|рецензир",
+   "выдан|granted|владе|owns|holds|дат|date"
+  ],
+  "sources": [
+   "scripts/check-consistency.py",
+   "AGENTS.md",
+   "index.md"
+  ],
+  "ref": "Run python3 scripts/check-consistency.py (stdlib, read-only; --soft-only, --quiet). HARD (exit 1): same patent application with filing dates differing by >1 day across files; an application/KZ 37070 described as granted without negation; company 'owns/holds' a patent without negation or [заявлено]; the ASRP journal called peer-reviewed without negation. SOFT (exit 0): IDs (patent, KZ 6-digit, DOI, OSF, BIN) used in maps but absent from materials/identifiers.md.",
+  "traps": []
  }
 ]

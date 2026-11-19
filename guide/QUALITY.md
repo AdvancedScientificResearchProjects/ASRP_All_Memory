@@ -14,14 +14,14 @@
 <img src="assets/diagrams/eval-before-after.en.svg" width="100%" alt="Grouped bars of correct answers before and after: facts 91.7 to 99.1 percent, overview and projects 70.8 to 87.5, depth 25.0 to 95.8, all 52 questions 78.2 to 96.8; false claims 3.8 to 0.0 percent; tool calls per question 8.91 to 6.70">
 </div>
 
-The goal of the navigability work: a new agent that is told only "go to asrp.memory" finds correct, source-backed context about ASRP on its own. It is measured on a golden set of <!--n:eval_questions-->52<!--/n--> questions, answered by a clean agent (`claude -p`, no memory and no history, read-only access to the repository).
+The goal of the navigability work: a new agent that is told only "go to asrp.memory" finds correct, source-backed context about ASRP on its own. It is measured on a golden set of <!--n:eval_questions-->70<!--/n--> questions, answered by a clean agent (`claude -p`, no memory and no history, read-only access to the repository).
 
 | Group | Correct: before → after | False claims: before → after | Tool calls per question |
 |---|---|---|---|
 | Facts (<!--n:eval_questions_facts-->36<!--/n--> questions) | <!--n:eval_facts_before-->91.7<!--/n-->% → <!--n:eval_facts_after-->99.1<!--/n-->% | <!--n:eval_facts_false_before-->2.8<!--/n-->% → <!--n:eval_facts_false_after-->0.0<!--/n-->% | <!--n:eval_facts_calls_before-->8.29<!--/n--> → <!--n:eval_facts_calls_after-->6.85<!--/n--> |
 | Overview and projects (<!--n:eval_questions_overview-->8<!--/n-->) | <!--n:eval_overview_before-->70.8<!--/n-->% → <!--n:eval_overview_after-->87.5<!--/n-->% | <!--n:eval_overview_false_before-->8.3<!--/n-->% → <!--n:eval_overview_false_after-->0.0<!--/n-->% | <!--n:eval_overview_calls_before-->7.88<!--/n--> → <!--n:eval_overview_calls_after-->5.29<!--/n--> |
 | Depth: studies, patents, code (<!--n:eval_questions_depth-->8<!--/n-->) | <!--n:eval_depth_before-->25.0<!--/n-->% → <!--n:eval_depth_after-->95.8<!--/n-->% | <!--n:eval_depth_false_before-->4.2<!--/n-->% → <!--n:eval_depth_false_after-->0.0<!--/n-->% | <!--n:eval_depth_calls_before-->12.75<!--/n--> → <!--n:eval_depth_calls_after-->7.42<!--/n--> |
-| **All <!--n:eval_questions-->52<!--/n--> questions** | **<!--n:eval_before_1-->78.2<!--/n-->% → <!--n:eval_after_1-->96.8<!--/n-->%** | **<!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->%** | **<!--n:eval_calls_before-->8.91<!--/n--> → <!--n:eval_calls_after-->6.70<!--/n-->** |
+| **All <!--n:eval_questions-->70<!--/n--> questions** | **<!--n:eval_before_1-->78.2<!--/n-->% → <!--n:eval_after_1-->96.8<!--/n-->%** | **<!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->%** | **<!--n:eval_calls_before-->8.91<!--/n--> → <!--n:eval_calls_after-->6.70<!--/n-->** |
 
 Main model of the measurement: Haiku, <!--n:eval_reps-->3<!--/n--> runs per question (<!--n:eval_runs-->156<!--/n--> runs); a cheap model is more sensitive to navigation.
 
