@@ -1,0 +1,194 @@
+entity: global-forecasting-system
+facts:
+- id: global-forecasting-system.s-gfs-1
+  claim: 'The product domain exposes no analysis route: 33 operations (admin, plans, subscriptions, API keys); the public
+    path was moved to 410 Gone on 2026-08-06; the replacement is specified, not built. Track 4 verdict on 2026-08-11: ''GFS
+    is real, substantial, and currently unreachable''; about 407 engine commits.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/call-graph.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: 'GFS''s product plane has been unreachable since 2026-08-06: only billing/admin routes exist and no forecast route.'
+  say_ru: 'Продуктовый домен не отдаёт ни одного маршрута анализа: 33 операции (admin, планы, подписки, ключи API), публичный
+    путь выведен на 410 Gone 2026-08-06; замена специфицирована, не построена - Вердикт Track 4 на 2026-08-11: «GFS is real,
+    substantial, and currently unreachable»; ~407 коммитов движка'
+  ledger: S-GFS-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:159
+- id: global-forecasting-system.s-gfs-2
+  claim: There is no code for the GMS whitepaper design (Mental Object, QRL, rights, marketplace); 'Kapusta' is a points balance
+    in a 2021 Postgres column unrelated to forecast accuracy. But the GFS model has a Polymarket betting subsystem with real
+    order signing and settlement, with no overlap with Kapusta/GMS branding.
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/MASTER_reconciliation.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Kapusta is a points balance, not an accuracy credit; GFS's real money-handling code is a Polymarket betting module.
+  say_ru: Нет кода для дизайна GMS из whitepaper (Mental Object, QRL, права, площадка); «Kapusta» — баланс очков на колонке
+    Postgres 2021 года, не связан с точностью прогноза - Но в модели GFS есть подсистема ставок Polymarket с реальным подписью
+    ордеров и расчётом — нулевое пересечение с брендом Kapusta/GMS
+  ledger: S-GFS-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:160
+- id: global-forecasting-system.s-gfs-3
+  claim: 'The corpus''s only empirical test: a 2024 article (Japan Journal of Research), a regression on 10 rows, R2=0.111,
+    all p-values in both tables non-significant; first read 2026-08-12.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The only empirical test behind GFS is a 10-row regression with no significant results.
+  say_ru: 'Единственный эмпирический тест корпуса: статья 2024 (Japan Journal of Research) — регрессия на 10 строках, R²=0.111,
+    все p-значения в обеих таблицах незначимы - Прочитана впервые 2026-08-12'
+  ledger: S-GFS-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:161
+- id: global-forecasting-system.s-gfs-4
+  claim: 'Claim: hackathon win; patent held by the LLP; ''working product with live API''; biosensor input on the homepage.
+    The cited hackathon evidence shows no award; the application names three individuals; the repo returns 404; no biosensor
+    ingestion code.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/MASTER_reconciliation.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The GFS hackathon win, LLP patent holding, live API and biosensor input are not supported by the cited evidence.
+  say_ru: Победа на хакатоне; патент у ТОО; «рабочий продукт с живым API»; биосенсорный ввод на главной - Собственное цитированное
+    доказательство хакатона не показывает награды; в заявке — три физлица; репо возвращает 404; кода ингестии биосенсоров
+    нет
+  ledger: S-GFS-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:162
+- id: global-forecasting-system.s-gfs-5
+  claim: 'Claim: ''Pass 5/6/7'' pass counts. There are 5 incompatible numbering schemes, ''Pass 5'' has five meanings; there
+    is no honest single number.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/QA_REVIEW.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The GFS 'pass' count has no consistent meaning; do not cite a pass number.
+  say_ru: «Пасс 5/6/7» — число проходов - 5 несовместимых схем нумерации, «Pass 5» с пятью смыслами; честного единого числа
+    нет
+  ledger: S-GFS-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:163
+- id: global-forecasting-system.s-gfs-6
+  claim: 'Claim: all subscriptions are purchasable; a second /analyze entry on the corporate site. Subscriptions unverified
+    (withdrawn); the second entry is probably dead but undetermined without server access.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/decision-queue.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead.
+  say_ru: Все подписки покупаемы; второй вход `/analyze` на корпоративном сайте - Подписки — unverified (отозвано); второй
+    вход, вероятно, мёртв, не определено без доступа к серверу
+  ledger: S-GFS-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:164
+- id: global-forecasting-system.s-gfs-7
+  claim: 'Not done: request lifecycle, result storage, metering and billing (specified, never built); forecast-requests; 14
+    TO VERIFY gaps; 8 owner forks (D1-D8); 11 open design questions. Owner decisions queued, not taken.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/decision-queue.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: GFS request lifecycle, billing and forecast-requests are specified but not built; owner decisions D1-D8 are pending.
+  say_ru: Жизненный цикл запроса, хранение результатов, метеринг и биллинг (specified, never built); `forecast-requests`;
+    14 TO VERIFY gaps; 8 owner-форков (D1–D8); 11 открытых design-вопросов - Решения владельца в очереди, не приняты
+  ledger: S-GFS-7
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:165
+- id: global-forecasting-system.oq-gfs-1
+  claim: 'Eight owner forks D1-D8 are queued, not resolved: Polymarket betting; the truth about the pass count; grammY bot;
+    how GFS will return a callable endpoint; Foresight vs Forecasting; 8 public claims that did not survive checking; GMS
+    status; fixing study_repo: null.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/decision-queue.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: '8 владельческих форков D1–D8 (ставки Polymarket; какая правда о числе пассов; бот grammY; как GFS вернёт вызываемый
+    endpoint; Foresight vs Forecasting; 8 публичных утверждений, не пережившие проверку; статус GMS; исправление `study_repo:
+    null`) — в очереди, не решены'
+  ledger: GFS-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:169
+- id: global-forecasting-system.oq-gfs-2
+  claim: 'Server access needed: whether the second /analyze entry (GraphQL on the corporate site) is alive; whether nginx
+    matches the committed config; whether NCI SBIR/IONS is the same application as the cancelled solicitation or a new one;
+    identities of three unmatched names; whether a config defect bit in production; 14 TO VERIFY gaps.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/NEXT.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Доступ к серверу: жив ли второй вход `/analyze` (GraphQL на корпоративном сайте); соответствует ли nginx закоммиченному
+    конфигу; NCI SBIR/IONS — та же заявка, что отменённый солицитейшн, или новая; личности трёх несопоставленных имён; кусал
+    ли дефект конфигурации в продакшене; 14 TO VERIFY gaps'
+  ledger: GFS-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:170
+- id: global-forecasting-system.oq-gfs-3
+  claim: 'Patent holder: about 10 places in the study say ''ASRP LLP'' while the application names three individuals; an assignment
+    instrument or an owner statement is needed.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/decision-queue.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Патентообладатель: ≈10 мест study говорят «ASRP LLP», в заявке — три физлица; нужен инструмент уступки или заявление
+    владельца'
+  ledger: GFS-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:171
+- id: global-forecasting-system.oq-gfs-4
+  claim: 'Old README: three independent directions vs four in the table; raw dumps 14 vs 15; ''callers mapped'' 11 vs 10 table
+    rows; Track 2 ''working product with a live API'' vs Track 4 ''no route''; routes 65 vs 77.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/ecosystem-reconciliation/analysis/QA_REVIEW.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Прежний README: три независимых направления против четырёх в таблице; сырых дампов 14 против 15; «callers mapped»
+    11 против 10 строк таблицы; Track 2 «working product with a live API» против Track 4 «no route»; маршруты 65 против 77'
+  ledger: GFS-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:172
+- id: global-forecasting-system.oq-gfs-5
+  claim: Track 1-3 pages still say 'held by ASRP LLP'; exact titles of two articles are TODO(worker) though Crossref gives
+    them; two videos (about 250 MB) in Git LFS against STYLE_GUIDE s.4; Track 2 raw/ 'Planned' with three stubs; the last
+    dated API check is 2026-08-11, the 2026-11-19 'API down' state is an oral owner statement not a repo record.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study/blob/main/guide/OPEN.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Track 1–3 страницы всё ещё несут «held by ASRP LLP»; точные названия двух статей — `TODO(worker)`, хотя Crossref
+    их даёт; две видеозаписи (≈250 МБ) в Git LFS вопреки `STYLE_GUIDE.md` §4; Track 2 README `raw/` «Planned» при трёх заглушках;
+    последняя датированная проверка API — 2026-08-11, состояние 2026-11-19 («API down») — устное заявление владельца, не запись
+    в репо
+  ledger: GFS-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:173
+- id: global-forecasting-system.openapi-2026-08-11
+  claim: 'Live check 2026-08-11: GFS product-domain OpenAPI has 24 paths / 33 operations and no analysis-run route.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:74
+  as_of: '2026-08-11'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis.
+  say_ru: На 11 августа 2026 г. API GFS содержал 24 пути и не имел маршрута запуска анализа.
+  supersedes: null
+  origin: v1:materials/chronology.md:109

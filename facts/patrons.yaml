@@ -1,0 +1,15 @@
+entity: patrons
+facts:
+- id: patrons.c4-165k
+  claim: 'Founder-disclosed claim: about $165k cumulative patron funding ''confirmed'' from 22+ contributors; no bank statement
+    or third-party confirmation; inherited verbatim into the v1 commerce canon.'
+  status: stated
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:22
+  as_of: 2026-07-14
+  checked: 2026-07-14
+  external: 'no'
+  say_en: About $165k from 22+ patrons is founder-disclosed and has not been independently verified.
+  say_ru: Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено.
+  ledger: C4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:46

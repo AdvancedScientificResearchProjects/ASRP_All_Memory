@@ -1,0 +1,16 @@
+entity: banchenko-market
+facts:
+- id: banchenko-market.definition
+  claim: 'Banchenko-Market: a global market for lucid dreaming and transcendental states of consciousness; see publication
+    #7.'
+  status: stated
+  source: v1:materials/glossary.md:25
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Banchenko-Market is ASRP's concept of a global market for lucid dreams and altered states of consciousness (concept,
+    not an operating market).
+  say_ru: Banchenko-Market — концепция ASRP глобального рынка осознанных сновидений и изменённых состояний сознания (концепция,
+    не работающий рынок).
+  supersedes: null
+  origin: v1:materials/glossary.md:25

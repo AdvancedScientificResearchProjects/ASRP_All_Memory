@@ -1,0 +1,267 @@
+entity: axionetic-patent
+facts:
+- id: axionetic-patent.number-and-filing
+  claim: KZ national application 2025/0592.1 (incoming no. 380648; 'Platform for noogenetic measurement of reactions to art')
+    was filed 2025-06-20; absent from the cabinet snapshot; the office rejected 'ASRP.art' in the title as a trade name on
+    2025-07-16.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:56
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:60
+  as_of: '2025-06-20'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The Axionetic national application is KZ 2025/0592.1 (filed June 2025).
+  say_ru: Национальная заявка Axionetic — KZ 2025/0592.1 (июнь 2025).
+  supersedes: null
+  origin: v1:materials/identifiers.md:61
+- id: axionetic-patent.stage
+  claim: Positive formal-exam result 2025-09-17 (no. 2025-67049); accelerated examination refused 2025-09-24; substantive
+    examination is STATED only (README).
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:190
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:55
+  as_of: '2025-09-24'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Axionetic passed formal examination in September 2025; later stages are unconfirmed.
+  say_ru: Axionetic прошла формальную экспертизу в сентябре 2025; дальнейшие стадии не подтверждены.
+  supersedes: null
+  origin: v1:materials/identifiers.md:61
+- id: axionetic-patent.applicants
+  claim: Inventors are the three co-founders; first filings were in Banchenko's name; the LLP is the correspondence address
+    and fee payer.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:219
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The applicants are the inventors as individuals.
+  say_ru: Заявители — изобретатели как физлица.
+  supersedes: null
+  origin: v1:materials/identifiers.md:61
+- id: axionetic-patent.pct-withdrawn
+  claim: 'PCT/KZ2026/000010 (incoming ''PCT 412362''; cabinet ''2026/000010''), same invention, filed 2026-03-07, is DEEMED
+    WITHDRAWN since 2026-05-12 (notice УВ-1, out. 2026-37767, art. 14(3) PCT: fee documents not submitted). Cabinet 2026-07-14
+    still showed ''Registration''; README still says ACTIVE.'
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:60
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:58
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:37
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:69
+  as_of: '2026-05-12'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The international (PCT) application for Axionetic is deemed withdrawn since May 2026.
+  say_ru: Международная (PCT) заявка Axionetic считается изъятой с мая 2026.
+  supersedes: null
+  origin: v1:materials/identifiers.md:62
+- id: axionetic-patent.renumbering-ruling-contradicted
+  claim: 'Owner ruling 2026-07-14: cabinet 2026/000010 is a renumbering of national 2025/0592.1 (not a new patent). Documents
+    contradict: 2026/000010 is the separate PCT application (filed 2026-03-07); national 2025/0592.1 keeps its number. The
+    ruling itself is unchanged pending owner review; the site''s 0592.1 cites the live national number, only the PCT part
+    is stale.'
+  status: open
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:58
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:37
+  as_of: '2026-07-14'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Axionetic has a national application (0592.1) and a separate PCT filing that is withdrawn.
+  say_ru: У Axionetic есть национальная заявка (0592.1) и отдельная PCT-заявка, которая изъята.
+  supersedes: null
+  origin: v1:materials/identifiers.md:187
+- id: axionetic-patent.predecessor-2024-0998-1
+  claim: Predecessor KZ 2024/0998.1 (incoming 327274), first Axionetic application filed 2024-11-18, was WITHDRAWN 2025-03-14
+    (out. 2025-18717; no response to the 2024-12-13 query in 3 months; reinstatement possible until 2026-03-13). The README
+    gives the priority date three ways; priority recognition is not confirmed by a document; the GMS study repo treats the
+    link 327274 to 0592.1 as unestablished.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:47
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:40
+  - sources/research-hub/studies/gms/analysis/ecosystem-relations.md:143
+  as_of: '2025-03-14'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: A first Axionetic application (2024/0998.1) was withdrawn in March 2025.
+  say_ru: Первая заявка Axionetic (2024/0998.1) отозвана в марте 2025.
+  supersedes: null
+  origin: v1:materials/identifiers.md:63
+- id: axionetic-patent.c1-national
+  claim: Kazakh national application 2025/0592.1 (incoming no. 380648) is valid; it was cited in a letter of about 2026-06-06.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The ASRP.art national application KZ 2025/0592.1 is valid (a patent application, not a granted patent).
+  say_ru: Национальная заявка ASRP.art KZ 2025/0592.1 действительна (это заявка, не выданный патент).
+  ledger: C1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:43
+- id: axionetic-patent.c1-pct
+  claim: International application PCT/KZ2026/000010 (filed 2026-03-07; website cites it as 2026/000010) is considered withdrawn
+    since 2026-05-12.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:58
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:60
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The PCT application PCT/KZ2026/000010 has been withdrawn since 2026-05-12; do not describe it as active.
+  say_ru: Международная заявка PCT/KZ2026/000010 считается изъятой с 2026-05-12; не называть её действующей.
+  ledger: C1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:43
+- id: axionetic-patent.c1-readme-pct-active
+  claim: The patent repo README states the PCT application is ACTIVE.
+  status: refuted
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:69
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: The PCT application is withdrawn; the README and any site text calling it active are outdated.
+  say_ru: PCT-заявка изъята; README и тексты сайта, называющие её действующей, устарели.
+  ledger: C1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:43
+- id: axionetic-patent.c1-pct-412362
+  claim: '''PCT 412362'' is an incoming (registration) number, not a PCT number.'
+  status: stated
+  source: v1:materials/claims-ledger.md:43
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: 412362 is an incoming number of the filing, not a PCT application number.
+  say_ru: 412362 - входящий номер, а не номер PCT-заявки.
+  ledger: C1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:43
+- id: axionetic-patent.first-application-filed-2024-11-18
+  claim: First Kazpatent application of the Axionetic/ASRP.art family, 2024/0998.1 (incoming no. 327274), was filed 2024-11-18.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:38
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:39
+  as_of: '2024-11-18'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The first Kazakhstan application for the ASRP.art system was filed on 18 November 2024 (no. 2024/0998.1).
+  say_ru: Первая казахстанская заявка на систему ASRP.art подана 18 ноября 2024 г. (№ 2024/0998.1).
+  supersedes: null
+  origin: v1:materials/chronology.md:45
+- id: axionetic-patent.first-application-withdrawn-2025-03-14
+  claim: First application 2024/0998.1 was withdrawn on 2025-03-14 (office letter 2025-18717; no reply to the formal-examination
+    request of 2024-12-13).
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:47
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:11
+  as_of: '2025-03-14'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The first ASRP.art application was withdrawn on 14 March 2025 because the formal-examination request went unanswered.
+  say_ru: 'Первая заявка ASRP.art отозвана 14 марта 2025 г.: не был дан ответ на запрос формальной экспертизы.'
+  supersedes: null
+  origin: v1:materials/chronology.md:52
+- id: axionetic-patent.national-application-filed-2025-06-20
+  claim: National application 2025/0592.1 (incoming no. 380648) filed 2025-06-20; an application, not a granted patent.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:54
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:56
+  as_of: '2025-06-20'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The national application for the ASRP.art system was filed on 20 June 2025 (no. 2025/0592.1); it is an application,
+    not a granted patent.
+  say_ru: Национальная заявка на систему ASRP.art подана 20 июня 2025 г. (№ 2025/0592.1); это заявка, а не выданный патент.
+  supersedes: null
+  origin: v1:materials/chronology.md:56
+- id: axionetic-patent.formal-exam-positive-2025-09-17
+  claim: Positive formal-examination result no. 2025-67049 on 2025-09-17 for 2025/0592.1.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:190
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:199
+  as_of: '2025-09-17'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The formal examination of the ASRP.art national application was passed on 17 September 2025.
+  say_ru: Формальная экспертиза национальной заявки ASRP.art пройдена 17 сентября 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:56
+- id: axionetic-patent.expedited-exam-refused-2025-09-24
+  claim: Request for expedited examination refused (no. 2025-69083) on 2025-09-24.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:249
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:254
+  as_of: '2025-09-24'
+  checked: '2026-11-19'
+  external: ok
+  say_en: A request for expedited examination of the ASRP.art application was refused on 24 September 2025.
+  say_ru: В ускоренной экспертизе заявки ASRP.art отказано 24 сентября 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:56
+- id: axionetic-patent.trade-name-refused-2025-07-16
+  claim: On 2025-07-16 the office (no. 2025-50798) found 'ASRP.art' in the application title inadmissible as a trade name.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:92
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:99
+  as_of: '2025-07-16'
+  checked: '2026-11-19'
+  external: ok
+  say_en: On 16 July 2025 the patent office rejected 'ASRP.art' as a trade name in the application title.
+  say_ru: 16 июля 2025 г. ведомство отклонило «ASRP.art» в названии заявки как торговое наименование.
+  supersedes: null
+  origin: v1:materials/chronology.md:57
+- id: axionetic-patent.pct-filed-2026-03-07
+  claim: International application PCT/KZ2026/000010 (incoming 'PCT 412362') filed 2026-03-07.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:69
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:73
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:74
+  as_of: '2026-03-07'
+  checked: '2026-11-19'
+  external: ok
+  say_en: An international (PCT) application for the ASRP.art system was filed on 7 March 2026 (PCT/KZ2026/000010).
+  say_ru: Международная (PCT) заявка на систему ASRP.art подана 7 марта 2026 г. (PCT/KZ2026/000010).
+  supersedes: null
+  origin: v1:materials/chronology.md:65
+- id: axionetic-patent.pct-withdrawn-2026-05-12
+  claim: 'PCT/KZ2026/000010 is considered withdrawn: notice UV-1 no. 2026-37767 of 2026-05-12, PCT Art. 14(3), fees not paid.'
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:13
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:60
+  as_of: '2026-05-12'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The international application PCT/KZ2026/000010 is considered withdrawn since 12 May 2026 for non-payment of fees.
+  say_ru: Международная заявка PCT/KZ2026/000010 считается изъятой с 12 мая 2026 г. из-за неуплаты пошлин.
+  supersedes: null
+  origin: v1:materials/chronology.md:90
+- id: axionetic-patent.cabinet-date-2025-11-08-not-a-filing
+  claim: 'The cabinet shows ''art 2026/000010'' on 2025-11-08; by documents that is not a filing: 2026/000010 is the PCT application
+    of 2026-03-07; nearest event is the fee payment of 2025-11-09.'
+  status: refuted
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/docs/APPLICATIONS_SUMMARY_EN_RU.md:129
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:29
+  as_of: '2025-11-08'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Do not cite 8 November 2025 as an ASRP.art filing date; the national filing is 20 June 2025 and the PCT filing 7
+    March 2026.
+  say_ru: 'Не называть 8 ноября 2025 г. датой подачи ASRP.art: национальная подача — 20 июня 2025 г., PCT — 7 марта 2026 г.'
+  supersedes: null
+  origin: v1:materials/chronology.md:65

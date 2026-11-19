@@ -1,0 +1,37 @@
+entity: nci-sbir-fy26
+facts:
+- id: nci-sbir-fy26.application-id
+  claim: The NCI SBIR grant application number is 75N91025R00005; the application was cancelled in 10.2025.
+  status: proven
+  source: v1:materials/identifiers.md:33
+  as_of: 2025-10
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The NCI SBIR application 75N91025R00005 was cancelled in October 2025.
+  say_ru: Заявка NCI SBIR 75N91025R00005 отменена в октябре 2025.
+  supersedes: null
+  origin: v1:materials/identifiers.md:33
+- id: nci-sbir-fy26.application-2025-08-22
+  claim: NCI SBIR 75N91025R00005 application submitted 2025-08-22.
+  status: stated
+  source: v1:materials/chronology.md:58
+  also:
+  - v1:materials/identifiers.md:33
+  as_of: '2025-08-22'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: ASRP submitted an application to the NCI SBIR programme in August 2025.
+  say_ru: ASRP подала заявку на NCI SBIR в августе 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:58
+- id: nci-sbir-fy26.cancelled-2025-10
+  claim: NCI SBIR solicitation cancelled in 2025-10 (SBIR/STTR statutory authorization lapsed); materials kept for resubmission.
+  status: stated
+  source: v1:materials/identifiers.md:33
+  as_of: 2025-10
+  checked: '2026-11-19'
+  external: ok
+  say_en: The NCI SBIR solicitation was cancelled in October 2025 because the SBIR/STTR authorization lapsed.
+  say_ru: Конкурс NCI SBIR отменён в октябре 2025 г. из-за истечения законодательных полномочий SBIR/STTR.
+  supersedes: null
+  origin: v1:materials/chronology.md:62

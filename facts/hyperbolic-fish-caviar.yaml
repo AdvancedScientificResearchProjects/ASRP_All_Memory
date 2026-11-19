@@ -1,0 +1,13 @@
+entity: hyperbolic-fish-caviar
+facts:
+- id: hyperbolic-fish-caviar.osf-prereg-jgt3h
+  claim: The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study.
+  status: proven
+  source: https://doi.org/10.17605/OSF.IO/JGT3H
+  as_of: '2026-04-22'
+  checked: '2026-07-14'
+  external: ok
+  say_en: A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication.
+  say_ru: На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация.
+  supersedes: null
+  origin: v1:materials/identifiers.md:93

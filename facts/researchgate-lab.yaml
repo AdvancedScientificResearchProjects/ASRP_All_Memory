@@ -1,0 +1,29 @@
+entity: researchgate-lab
+facts:
+- id: researchgate-lab.profiles
+  claim: ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsova (academic; identifiers in identifiers.md);
+    the page returned 403 to automated checks (not verified).
+  status: stated
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:175
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: ASRP has a ResearchGate lab profile.
+  say_ru: У ASRP есть профиль лаборатории на ResearchGate.
+  supersedes: null
+  origin: v1:materials/channels.md:47
+- id: researchgate-lab.channel-policy-canon
+  claim: Canon of the channel registry is materials/channels.md (review decision), not asrp.press or a separate repo; ground
+    truth is 'Distribution Channels' in the ecosystem map.
+  status: proven
+  source: v1:materials/channels.md:18
+  also:
+  - v1:materials/channels.md:19
+  - v1:materials/channels.md:20
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal canon note.
+  say_ru: Внутренняя заметка о каноне.
+  supersedes: null
+  origin: v1:materials/channels.md:18

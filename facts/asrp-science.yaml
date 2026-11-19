@@ -1,0 +1,228 @@
+entity: asrp-science
+facts:
+- id: asrp-science.c26-peer-reviewed
+  claim: 'Claim: ASRP.science is a peer-reviewed journal. The repo has no review information (reviewers, submission/acceptance
+    dates); no ISSN found; the DB has 3 DOI articles + 7 placeholder drafts; all three articles are by the ASRP team; the
+    hub is ''not ... an independent verification of its scientific claims''.'
+  status: refuted
+  source: sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:261
+  also:
+  - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:55
+  - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:62
+  - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:206
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: ASRP.science is a self-published journal; there is no peer-review record and no ISSN.
+  say_ru: ASRP.science - самоиздаваемый журнал; записей рецензирования и ISSN нет.
+  ledger: C26
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:68
+- id: asrp-science.self-published-journal
+  claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; peer
+    review is stated but no reviewers, dates or ISSN are in the journal repo - do NOT write 'peer-reviewed'.
+  status: stated
+  source: v1:materials/glossary.md:73
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: ASRP's journal is self-published; do not call it peer-reviewed.
+  say_ru: Журнал ASRP — самиздат; не называть его рецензируемым.
+  supersedes: null
+  origin: v1:materials/glossary.md:73
+- id: asrp-science.repo-asrp-science-api
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-api (private; role: ASRP.science; last push 2026-10-09)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.school-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:219
+  also:
+  - v1:materials/repositories.json:917
+- id: asrp-science.repo-asrp-science-api-graphql
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-api-graphql (private; role: ASRP.science; language
+    JavaScript; last push 2026-10-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-api
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:220
+  also:
+  - v1:materials/repositories.json:927
+- id: asrp-science.repo-asrp-science-api-nest
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-api-nest (private; role: ASRP.science; language
+    TypeScript; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-api-graphql
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:221
+  also:
+  - v1:materials/repositories.json:937
+- id: asrp-science.repo-asrp-science-author-mcp
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-author-mcp (private; role: ASRP.science; language
+    TypeScript; last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-api-nest
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:222
+  also:
+  - v1:materials/repositories.json:947
+- id: asrp-science.repo-asrp-science-author-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-author-web (private; role: ASRP.science; language
+    Vue; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-author-mcp
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:223
+  also:
+  - v1:materials/repositories.json:957
+- id: asrp-science.repo-asrp-science-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-core (private; role: ASRP.science; language Shell;
+    last push 2026-11-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-author-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:224
+  also:
+  - v1:materials/repositories.json:967
+- id: asrp-science.repo-asrp-science-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-infrastructure (private; role: ASRP.science; language
+    Shell; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:225
+  also:
+  - v1:materials/repositories.json:987
+- id: asrp-science.repo-asrp-science-llm
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-llm (private; role: ASRP.science; language Python;
+    last push 2026-10-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:226
+  also:
+  - v1:materials/repositories.json:997
+- id: asrp-science.repo-asrp-science-staff-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-staff-website (private; role: ASRP.science; language
+    TypeScript; last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-llm
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:227
+  also:
+  - v1:materials/repositories.json:1007
+- id: asrp-science.repo-asrp-science-studio
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-studio (private; role: ASRP.science; language
+    TypeScript; last push 2026-10-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:228
+  also:
+  - v1:materials/repositories.json:1017
+- id: asrp-science.repo-asrp-science-telegram-bot
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-telegram-bot (private; role: ASRP.science; language
+    JavaScript; last push 2026-01-28) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-studio
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:229
+  also:
+  - v1:materials/repositories.json:1027
+- id: asrp-science.repo-asrp-science-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-website (private; role: ASRP.science; language
+    Vue; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-telegram-bot
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:230
+  also:
+  - v1:materials/repositories.json:1037
+- id: asrp-science.repo-crossref-service
+  claim: 'GitHub repository AdvancedScientificResearchProjects/crossref-service (private; role: ASRP.science; language JavaScript;
+    last push 2026-11-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/course-kit
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:231
+  also:
+  - v1:materials/repositories.json:1727
+- id: asrp-science.repo-docling
+  claim: 'GitHub repository AdvancedScientificResearchProjects/docling (private; role: ASRP.science; language Python; last
+    push 2026-01-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/docgen
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:232
+  also:
+  - v1:materials/repositories.json:1787

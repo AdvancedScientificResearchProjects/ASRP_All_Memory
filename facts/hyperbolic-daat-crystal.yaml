@@ -1,0 +1,82 @@
+entity: hyperbolic-daat-crystal
+facts:
+- id: hyperbolic-daat-crystal.osf-m9h6g
+  claim: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
+  status: stated
+  source: v1:materials/identifiers.md:99
+  as_of: 2026-03
+  checked: '2026-11-19'
+  external: caveat
+  say_en: A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g).
+  say_ru: Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g).
+  supersedes: null
+  origin: v1:materials/identifiers.md:99
+- id: hyperbolic-daat-crystal.c16-no-data
+  claim: 'The study repo is a protocol package: ''no human-subject data has been collected yet - every effect on this page
+    is a hypothesis''; ''not a medical device''.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39-40
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:876
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The DAAT Crystal study has collected no human data; all effects are hypotheses.
+  say_ru: В исследовании DAAT Crystal данные на людях не собраны; все эффекты - гипотезы.
+  ledger: C16
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:58
+- id: hyperbolic-daat-crystal.c16-ethics
+  claim: Status 'recruitment'; readiness checklist all Open; ethics approval not received; protocol v2.0 is a 'Draft amendment
+    - not yet registered or approved'.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:62-72
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The DAAT Crystal protocol has no ethics approval and is not registered.
+  say_ru: Протокол DAAT Crystal не имеет этического одобрения и не зарегистрирован.
+  ledger: C16
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:58
+- id: hyperbolic-daat-crystal.c16-design
+  claim: Design (emitter crystals vs sham, AB/BA crossover, primary endpoint ln RMSSD) is a design only; Inspira-X 'not operated
+    during any v2.0 session'; ASRP.drift appears only as a patent line; no sales or carriers in the repo.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:288-289
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The DAAT Crystal design is a sham-controlled crossover plan; Inspira-X and drift are not part of the sessions.
+  say_ru: Дизайн DAAT Crystal - план кроссовера с sham; Inspira-X и drift в сессиях не участвуют.
+  ledger: C16
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:58
+- id: hyperbolic-daat-crystal.oq-dat-1
+  claim: The repo has no guide/EVIDENCE.md, OPEN.md or FIGURES.md pages in main or in branch fix/showcase-rules-2026-11; reconciliation
+    C16 rests on the earlier reading; repeat after restructuring the repo.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Страниц guide/EVIDENCE.md, guide/OPEN.md, guide/FIGURES.md в репо нет ни в main, ни в ветке `fix/showcase-rules-2026-11`
+    — сверка C16 держится на прежнем чтении; повторить после рестуктуризации репо
+  ledger: DAT-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:92
+- id: hyperbolic-daat-crystal.repo-asrp-hyperbolic-field-daat-crystal-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private; role: исследование;
+    language Python; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:141
+  also:
+  - v1:materials/repositories.json:1297

@@ -1,0 +1,79 @@
+entity: denis-banchenko
+facts:
+- id: denis-banchenko.orcid
+  claim: Banchenko's ORCID iD is 0000-0002-1286-2981.
+  status: proven
+  source: https://pub.orcid.org/v3.0/0000-0002-1286-2981
+  as_of: '2026-07-14'
+  checked: '2026-07-14'
+  external: ok
+  say_en: 'ORCID iD: 0000-0002-1286-2981.'
+  say_ru: 'ORCID: 0000-0002-1286-2981.'
+  supersedes: null
+  origin: v1:materials/identifiers.md:34
+- id: denis-banchenko.repo-denis-banchenko-workspace
+  claim: 'GitHub repository AdvancedScientificResearchProjects/DENIS_BANCHENKO_WORKSPACE (private; role: личное рабочее пространство;
+    language Shell; last push 2026-02-05) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/crystal-oscillator
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:312
+  also:
+  - v1:materials/repositories.json:1747
+- id: denis-banchenko.repo-personal-lord-guardian
+  claim: 'GitHub repository AdvancedScientificResearchProjects/PERSONAL_LORD_GUARDIAN (private; role: личное рабочее пространство;
+    language Python; last push 2026-02-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/patents-reverse-engineering
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:313
+  also:
+  - v1:materials/repositories.json:2307
+- id: denis-banchenko.repo-taro
+  claim: 'GitHub repository AdvancedScientificResearchProjects/TARO (private; role: личное рабочее пространство; language
+    Java; last push 2026-01-14) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/sub-contracts
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:314
+  also:
+  - v1:materials/repositories.json:2497
+- id: denis-banchenko.holds-3-of-4-us-copyrights
+  claim: 3 of 4 US Copyright registrations (TXu002114560, TXu002116250, TXu002122428) list Denis Banchenko personally as claimant,
+    not ASRP LLC; only VAu001586295 is registered to ASRP LLC.
+  status: proven
+  source: sources/legal/corporate/README.md
+  as_of: '2026-07-14'
+  checked: '2026-07-14'
+  external: 'no'
+  say_en: Some ASRP-related works are registered to the founder personally.
+  say_ru: Часть работ ASRP зарегистрирована на основателя лично.
+  supersedes: null
+  origin: v1:materials/identifiers.md:126-127
+- id: denis-banchenko.kazpatent-repos-personal-account
+  claim: All 7 Kazpatent documentation repos live under the personal GitHub account denisbanchenko, outside the ASRP organisation
+    — a single point of failure for the only pre-grant documentation.
+  status: proven
+  source: https://github.com/denisbanchenko?tab=repositories
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ''
+  say_ru: ''
+  supersedes: null
+  origin: v1:materials/identifiers.md:128-130

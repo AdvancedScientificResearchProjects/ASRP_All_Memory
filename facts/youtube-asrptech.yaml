@@ -1,0 +1,17 @@
+entity: youtube-asrptech
+facts:
+- id: youtube-asrptech.main-reach
+  claim: 'YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not
+    re-measured, start date not checked); unique long-form content (lectures, collabs such as Enigma) that lives nowhere else.'
+  status: stated
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:129
+  also:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:172
+  - v1:materials/channels.md:29
+  as_of: '2026-06-30'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
+  say_ru: Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
+  supersedes: null
+  origin: v1:materials/channels.md:39

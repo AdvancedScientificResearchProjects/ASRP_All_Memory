@@ -1,0 +1,14 @@
+entity: banchenko-technology-set
+facts:
+- id: banchenko-technology-set.definition
+  claim: 'Banchenko-Technology Set: combined set of methods (dream-sync + mnemonic sync + GFS + Banchenko-Market); publications
+    #5, #7; Kazpatent application with no assigned number (identifiers caveat c).'
+  status: stated
+  source: v1:materials/glossary.md:86
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: 'A bundle of ASRP methods described in publications #5 and #7; its patent application has no confirmed number.'
+  say_ru: 'Набор методов ASRP, описан в публикациях #5 и #7; номер патентной заявки не подтверждён.'
+  supersedes: null
+  origin: v1:materials/glossary.md:86

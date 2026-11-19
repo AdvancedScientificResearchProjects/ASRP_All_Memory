@@ -1,0 +1,15 @@
+entity: affiliate-commission
+facts:
+- id: affiliate-commission.c7-proof
+  claim: Affiliate sale of the neurointerface is presented as proof-of-mechanism of the single realised deal; no amount and
+    no commission statement exist, so it fails the strict 'realised' bar.
+  status: stated
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:68
+  as_of: 2026-07-14
+  checked: 2026-07-14
+  external: 'no'
+  say_en: An affiliate sale of the neurointerface is claimed; the amount and commission are undocumented.
+  say_ru: Партнёрская продажа нейроинтерфейса заявлена; сумма и комиссия не задокументированы.
+  ledger: C7
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:49

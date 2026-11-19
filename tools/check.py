@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""check — keep the brain and any text honest (ADR-0005 D1: no placeholders; discrepancies are caught, not hidden).
+
+    python3 tools/check.py --schema            # validate entities.yaml, facts/, links/, PII patterns; exit 1 on errors
+    python3 tools/check.py FILE [FILE...]      # text check: speech rules + mentions of refuted/open facts
+    echo "text" | python3 tools/check.py -     # same for stdin (e.g. an article before pushing it to a site)
+
+Text check prints, per sentence: violated speech rules (rules/speech.yaml) with the honest wording, and for every
+neuron mentioned, its refuted/open facts whose wording overlaps the sentence (so the writer can verify).
+"""
+import re, sys
+from pathlib import Path
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+KINDS = set("""company legal-entity direction idea concept method project product study work patent-application
+ip-record person organization grant-application event era channel flow""".split())
+STATUS = {"proven", "stated", "open", "refuted"}
+EXTERNAL = {"ok", "caveat", "no"}
+LINK_TYPES = set("""part_of built_on grew_out_of applies tests produces describes cites published_in authored_by role
+member_of protects filed_by holds operates funded_by applied_to promotes teaches flows_to supersedes same_as
+contradicts during""".split())
+WEAK_KINDS = {"lineage", "shared-person", "shared-term", "shared-date", "co-mention", "semantic", "usage"}
+PII = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]{2,}|\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d|\bИИН\b\s*:?\s*\d|\bIIN\b\s*:?\s*\d{6}")
+PII_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
+SRC = re.compile(r"^(sources/|ext/|https?://|v1:|decisions/|owner:)")
+
+
+def ld(p):
+    return yaml.safe_load(p.read_text()) if p.exists() else None
+
+
+def schema():
+    err, warn = [], []
+    ents = ld(ROOT / "entities.yaml") or []
+    ids = set()
+    for e in ents:
+        i = e.get("id")
+        if not i or not re.fullmatch(r"[a-z0-9][a-z0-9\-\.]*", str(i)):
+            err.append(f"entities: bad id {i!r}")
+        if i in ids:
+            err.append(f"entities: duplicate id {i}")
+        ids.add(i)
+        if e.get("kind") not in KINDS:
+            err.append(f"entities:{i}: kind {e.get('kind')!r} not in schema")
+        if e.get("home") and not (ROOT / e["home"]).exists():
+            warn.append(f"entities:{i}: home {e['home']} missing")
+    fids = set()
+    for f in sorted((ROOT / "facts").glob("*.yaml")):
+        d = ld(f) or {}
+        eid = d.get("entity", f.stem)
+        if eid not in ids:
+            err.append(f"{f.name}: entity {eid} not in entities.yaml")
+        for x in d.get("facts") or []:
+            fid = x.get("id")
+            if fid in fids:
+                err.append(f"{f.name}: duplicate fact id {fid}")
+            fids.add(fid)
+            if x.get("status") not in STATUS:
+                err.append(f"{f.name}:{fid}: status {x.get('status')!r}")
+            if x.get("external") not in EXTERNAL:
+                err.append(f"{f.name}:{fid}: external {x.get('external')!r}")
+            if not x.get("claim"):
+                err.append(f"{f.name}:{fid}: empty claim")
+            src = str(x.get("source") or "")
+            if not SRC.match(src):
+                (err if x.get("status") == "proven" else warn).append(f"{f.name}:{fid}: source {src[:60]!r} not a path/URL")
+            elif x.get("status") == "proven" and src.startswith("v1:"):
+                warn.append(f"{f.name}:{fid}: proven but source is only v1 memory")
+            if not x.get("origin"):
+                warn.append(f"{f.name}:{fid}: no origin")
+            blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru"))
+            for m in PII.finditer(blob):
+                if not PII_OK.search(m.group(0)):
+                    err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
+    for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
+        for l in ld(ROOT / "links" / f"{name}.yaml") or []:
+            for k in ("from", "to"):
+                if l.get(k) not in ids and l.get(k) not in fids:
+                    err.append(f"links/{name}: unknown {k} {l.get(k)!r}")
+            if l.get(key) not in types:
+                err.append(f"links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
+            if name == "weak" and not l.get("why"):
+                err.append(f"links/weak: {l.get('from')}→{l.get('to')} has no `why`")
+    print(f"schema: {len(ids)} neurons, {len(fids)} facts — {len(err)} errors, {len(warn)} warnings")
+    for e in err[:60]:
+        print("  ERROR", e)
+    for w in warn[:15]:
+        print("  warn ", w)
+    if len(warn) > 15:
+        print(f"  … {len(warn) - 15} more warnings")
+    return 1 if err else 0
+
+
+def text(paths):
+    rules = ld(ROOT / "rules/speech.yaml") or []
+    ents = ld(ROOT / "entities.yaml") or []
+    facts = {}
+    for f in (ROOT / "facts").glob("*.yaml"):
+        d = ld(f) or {}
+        facts[d.get("entity", f.stem)] = [x for x in d.get("facts") or [] if x.get("status") in ("refuted", "open")]
+    names = []
+    for e in ents:
+        for n in [e.get("name")] + list(e.get("aliases") or []):
+            if n and len(str(n)) >= 4:
+                names.append((str(n), e["id"]))
+    hits = 0
+    for p in paths:
+        t = sys.stdin.read() if p == "-" else Path(p).read_text(errors="ignore")
+        for ln, line in enumerate(t.splitlines(), 1):
+            for sent in re.split(r"(?<=[.!?])\s+", line):
+                for r in rules:
+                    if re.search(r["pattern"], sent, re.I) and not (r.get("unless") and re.search(r["unless"], sent, re.I)):
+                        hits += 1
+                        print(f"{p}:{ln}: [{r['id']}] {sent.strip()[:160]}\n    → {r['say']}")
+                low = sent.lower()
+                for n, eid in names:
+                    if n.lower() in low:
+                        words = set(re.findall(r"\w{5,}", low))
+                        for x in facts.get(eid, []):
+                            if len(words & set(re.findall(r"\w{5,}", str(x.get("claim", "")).lower()))) >= 2:
+                                print(f"{p}:{ln}: [{x['status']} fact {x['id']}] {str(x.get('claim'))[:140]}\n    → {x.get('say_en', '')}")
+                        break
+    print(f"{hits} speech-rule violations")
+    return 1 if hits else 0
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    sys.exit(schema() if not a or a == ["--schema"] else text(a))

@@ -1,0 +1,139 @@
+entity: asrp-too-pnir-kazakhstan
+facts:
+- id: asrp-too-pnir-kazakhstan.bin
+  claim: ASRP TOO PNIR has BIN ***REMOVED*** and was registered 2024-01-27 in Kazakhstan (Baikonur).
+  status: proven
+  source: sources/legal/corporate/README.md:75
+  also:
+  - sources/legal/corporate/metadata.yaml:36
+  as_of: '2024-01-27'
+  checked: '2026-11-19'
+  external: ok
+  say_en: ASRP TOO PNIR is a Kazakhstan LLP (BIN ***REMOVED***).
+  say_ru: ТОО ПНИР — казахстанское ТОО (БИН ***REMOVED***).
+  supersedes: null
+  origin: v1:materials/identifiers.md:25
+- id: asrp-too-pnir-kazakhstan.not-patent-applicant
+  claim: 'In the application documents the LLP is the correspondence address and fee payer, not the applicant; applicants
+    are individuals (FBHFS/GFS/Biophotonic: three co-founders; drift: two; Inspira-X: an individual plus an ambiguous ''Banchenko
+    / TOO'' entry; Axionetic: TOO = address and fee payer 2025-09-17).'
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:98
+  also:
+  - github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37
+  - github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:108
+  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:160
+  - github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:62
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:219
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Patent applications are filed by the inventors as individuals; the LLP is the correspondence address and fee payer.
+  say_ru: Заявки поданы изобретателями как физлицами; ТОО — адрес для переписки и плательщик пошлин.
+  supersedes: null
+  origin: v1:materials/identifiers.md:25
+- id: asrp-too-pnir-kazakhstan.no-assignment-document
+  claim: No assignment or licence document in favour of the LLP exists; in the ~2026-06-06 summary letter the applicant asks
+    the office whether transferring applicants' rights to the LLP is permissible.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88
+  as_of: '2026-06-06'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: There is no document transferring the patent applications to the company.
+  say_ru: Документа о передаче заявок компании нет.
+  supersedes: null
+  origin: v1:materials/identifiers.md:25
+- id: asrp-too-pnir-kazakhstan.holds-portfolio-claim
+  claim: 'STATED: the LLP holds the whole patent portfolio (7 KZ applications + 1 PCT) — wording of the site, ecosystem map
+    and former canon; not confirmed by documents as to holder or count (claims-ledger C13, C15).'
+  status: stated
+  source: sources/legal/corporate/README.md:75
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Do not say the company holds the patent portfolio; applicants are individuals.
+  say_ru: 'Не говорить, что компания владеет патентным портфелем: заявители — физлица.'
+  supersedes: null
+  origin: v1:materials/identifiers.md:25
+- id: asrp-too-pnir-kazakhstan.live-status-unverified
+  claim: The LLP's live status in the register was not directly verified (kyc.kz returned 410/404); name and director are
+    confirmed.
+  status: open
+  source: sources/legal/corporate/README.md:141
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The LLP's current register status was not independently re-checked.
+  say_ru: Текущий статус ТОО в реестре независимо не перепроверен.
+  supersedes: null
+  origin: v1:materials/identifiers.md:25
+- id: asrp-too-pnir-kazakhstan.c15-holds-portfolio
+  claim: 'Claim: ASRP TOO PNIR holds the whole patent portfolio of 7 KZ applications + 1 PCT (ecosystem seed ''holds the patent
+    portfolio'', MONEY_FLOW:14).'
+  status: refuted
+  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88
+  also:
+  - sources/ecosystem-map/graph/MONEY_FLOW.md:14
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: ASRP TOO PNIR does not hold the patents; applications are filed by individuals and no assignment exists.
+  say_ru: ТОО не держит патенты; заявки поданы физлицами, уступки нет.
+  ledger: C15
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:57
+- id: asrp-too-pnir-kazakhstan.c15-applicants
+  claim: 'In every application with documents the applicants are individuals (FBHFS/GFS/Biophotonic/Axionetic: the three co-founders;
+    drift: two, the TOO not even as address; Inspira-X: an individual plus an ambiguous ''Banchenko / TOO'' entry); the TOO
+    is correspondence address and fee payer.'
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:160
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Patent applications are filed by the inventors as individuals; ASRP TOO PNIR is only the correspondence address
+    and fee payer.
+  say_ru: Заявки поданы изобретателями как физлицами; ТОО - только адрес переписки и плательщик пошлин.
+  ledger: C15
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:57
+- id: asrp-too-pnir-kazakhstan.c15-no-assignment
+  claim: No assignment or licence to the TOO exists; in the letter of about 2026-06-06 the applicant asks whether a rights
+    transfer to the TOO is admissible.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: No rights assignment to ASRP TOO PNIR has been made.
+  say_ru: Передачи прав ТОО ASRP не произведено.
+  ledger: C15
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:57
+- id: asrp-too-pnir-kazakhstan.registered-2024
+  claim: ASRP TOO PNIR was registered in Kazakhstan (Baikonur) on 2024-01-27, BIN ***REMOVED***.
+  status: proven
+  source: sources/legal/corporate/metadata.yaml:37
+  as_of: '2024-01-27'
+  checked: '2026-11-19'
+  external: ok
+  say_en: ASRP TOO PNIR was registered in Kazakhstan on 27 January 2024.
+  say_ru: ТОО ПНИР зарегистрировано в Казахстане 27 января 2024 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:40
+- id: asrp-too-pnir-kazakhstan.holds-portfolio-stated-not-fact
+  claim: 'Claim that the TOO holds the patent portfolio is only [stated]: per application documents the TOO is the correspondence
+    address and fee payer; applicants are individuals (claims-ledger C15).'
+  status: refuted
+  source: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:142
+  also:
+  - github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:219
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: The patent applications are filed by the inventors as individuals; the TOO is only the correspondence address and
+    fee payer.
+  say_ru: Заявки поданы изобретателями как физическими лицами; ТОО — лишь адрес для переписки и плательщик пошлин.
+  supersedes: null
+  origin: v1:materials/chronology.md:40

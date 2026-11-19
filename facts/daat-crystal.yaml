@@ -1,0 +1,27 @@
+entity: daat-crystal
+facts:
+- id: daat-crystal.c16-working-stack
+  claim: 'Claim: DAAT Crystal is a working stack ''crystal + Inspira-X + neurointerface + ASRP.drift AI layer'' validated
+    by the DAAT study.'
+  status: refuted
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:288-289
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: DAAT Crystal is a research concept; the study has no human data and does not combine the stack.
+  say_ru: DAAT Crystal - исследовательская концепция; данных на людях нет, стек в исследовании не комбинируется.
+  ledger: C16
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:58
+- id: daat-crystal.definition
+  claim: 'DAAT Crystal: product name of a ''crystal'' based on FBHFS; the stack crystal + Inspira-X + neurointerface is [stated]
+    by the website; the expansion of DAAT is not found in the corpus.'
+  status: stated
+  source: v1:materials/glossary.md:67
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: DAAT Crystal is a product concept announced on the website; it is not a verified product.
+  say_ru: DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт.
+  supersedes: null
+  origin: v1:materials/glossary.md:67

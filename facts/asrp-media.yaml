@@ -1,0 +1,268 @@
+entity: asrp-media
+facts:
+- id: asrp-media.repo-ai-journalist
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ai-journalist (private; role: ASRP.media / контент-фабрика;
+    language Vue; last push 2026-01-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ai-agents-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:186
+  also:
+  - v1:materials/repositories.json:57
+- id: asrp-media.repo-asrp-media
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP.media (private; role: ASRP.media / контент-фабрика; last
+    push 2023-10-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.market-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:189
+  also:
+  - v1:materials/repositories.json:697
+- id: asrp-media.repo-asrp-media-api
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-api (private; role: ASRP.media / контент-фабрика;
+    language JavaScript; last push 2026-11-03) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP.media
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:190
+  also:
+  - v1:materials/repositories.json:707
+- id: asrp-media.repo-asrp-media-api-nest
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-api-nest (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-api
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:191
+  also:
+  - v1:materials/repositories.json:717
+- id: asrp-media.repo-asrp-media-author-mcp
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-author-mcp (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-api-nest
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:192
+  also:
+  - v1:materials/repositories.json:727
+- id: asrp-media.repo-asrp-media-author-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-author-web (private; role: ASRP.media / контент-фабрика;
+    language Vue; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-author-mcp
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:193
+  also:
+  - v1:materials/repositories.json:737
+- id: asrp-media.repo-asrp-media-backup
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-backup (private; role: ASRP.media / контент-фабрика;
+    last push 2026-03-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-author-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:194
+  also:
+  - v1:materials/repositories.json:747
+- id: asrp-media.repo-asrp-media-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-core (private; role: ASRP.media / контент-фабрика;
+    language Shell; last push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-backup
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:195
+  also:
+  - v1:materials/repositories.json:757
+- id: asrp-media.repo-asrp-media-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-infrastructure (private; role: ASRP.media / контент-фабрика;
+    language Shell; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-documents
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:196
+  also:
+  - v1:materials/repositories.json:777
+- id: asrp-media.repo-asrp-media-mobile
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-mobile (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-10-25) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:197
+  also:
+  - v1:materials/repositories.json:787
+- id: asrp-media.repo-asrp-media-staff-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-staff-website (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-mobile
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:198
+  also:
+  - v1:materials/repositories.json:797
+- id: asrp-media.repo-asrp-media-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-website (private; role: ASRP.media / контент-фабрика;
+    language Vue; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:199
+  also:
+  - v1:materials/repositories.json:807
+- id: asrp-media.repo-asrp-marketing-engine
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_marketing_engine (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-05-31) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Legal_Entities_and_Contracts_Registry
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:207
+  also:
+  - v1:materials/repositories.json:1367
+- id: asrp-media.repo-content-orchestrator-agentic
+  claim: 'GitHub repository AdvancedScientificResearchProjects/content-orchestrator-agentic (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-01-24) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/communication-protocols-telemetry-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:208
+  also:
+  - v1:materials/repositories.json:1697
+- id: asrp-media.repo-content-orchestrator-cursor
+  claim: 'GitHub repository AdvancedScientificResearchProjects/content-orchestrator-cursor (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-10-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/content-orchestrator-agentic
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:209
+  also:
+  - v1:materials/repositories.json:1707
+- id: asrp-media.repo-media-service
+  claim: 'GitHub repository AdvancedScientificResearchProjects/media-service (private; role: ASRP.media / контент-фабрика;
+    language JavaScript; last push 2026-10-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/lumus-ai
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:210
+  also:
+  - v1:materials/repositories.json:2157
+- id: asrp-media.repo-presfeed-scrapper
+  claim: 'GitHub repository AdvancedScientificResearchProjects/presfeed-scrapper (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-03-08) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/presentations
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:211
+  also:
+  - v1:materials/repositories.json:2367
+- id: asrp-media.repo-pressfeed-scrapper
+  claim: 'GitHub repository AdvancedScientificResearchProjects/pressfeed-scrapper (private; role: ASRP.media / контент-фабрика;
+    last push 2026-01-29) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/presfeed-scrapper
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:212
+  also:
+  - v1:materials/repositories.json:2377
+- id: asrp-media.repo-video-uploader-engine
+  claim: 'GitHub repository AdvancedScientificResearchProjects/video-uploader-engine (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-05-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/the_engine_of_sites_on_the_clojur
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:213
+  also:
+  - v1:materials/repositories.json:2547

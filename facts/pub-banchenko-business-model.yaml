@@ -1,0 +1,24 @@
+entity: pub-banchenko-business-model
+facts:
+- id: pub-banchenko-business-model.osf-doi
+  claim: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn and no other DOI.
+  status: stated
+  source: v1:materials/identifiers.md:85
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: An OSF preprint (10.31219/osf.io/3k7tn).
+  say_ru: Препринт на OSF (10.31219/osf.io/3k7tn).
+  supersedes: null
+  origin: v1:materials/identifiers.md:85
+- id: pub-banchenko-business-model.osf-2024
+  claim: 'Publication #10 (Banchenko Business Model), OSF 3k7tn, listed under 2024.'
+  status: stated
+  source: v1:materials/identifiers.md:85
+  as_of: '2024'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The Banchenko Business Model text is an OSF preprint, not a journal article.
+  say_ru: Banchenko Business Model — препринт на OSF, не журнальная статья.
+  supersedes: null
+  origin: v1:materials/chronology.md:42

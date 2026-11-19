@@ -1,0 +1,47 @@
+# Speech rules — how ASRP may talk outside (schema/README.md §6). Used by tools/check.py on any text.
+# pattern: Python regex, case-insensitive. unless: if this regex matches the same sentence, it's fine (negation/caveat).
+- id: company-patent
+  pattern: "(патент\\w*\\s+(компании|ASRP|ТОО|LLC))|((company|ASRP)['’]?s?\\s+patents?)"
+  unless: "не\\s|not\\s|no\\s"
+  say: "Patent applications are filed by the inventors as individuals; no assignment to an ASRP entity is documented."
+  source: decisions/ADR-0005-memory-v2-brain.md
+- id: application-granted
+  pattern: "(выдан\\w*\\s+патент|патент\\w*\\s+выдан|granted\\s+patent|patent\\s+(was\\s+)?granted|действующ\\w+\\s+патент)"
+  unless: "не\\s+выдан|not\\s+(yet\\s+)?granted|no\\s+patent"
+  say: "Say 'patent application No. … (stage: …)'; no ASRP-related patent grant is documented."
+  source: materials/identifiers.md
+- id: application-valid
+  pattern: "(заявк\\w+[^.]{0,60}действител\\w*|application[^.]{0,60}\\b(valid|in force)\\b)"
+  unless: "не\\s|not\\s"
+  say: "An application is not 'valid'; state its number and documented stage."
+  source: scripts/check-consistency.py
+- id: kz-37070
+  pattern: "37070"
+  unless: "не\\s+(выдан|подтвержд)|not\\s+(granted|confirmed)|unconfirmed|не подтвержд"
+  say: "KZ 37070: no grant document found — do not present as granted."
+  source: QUESTIONS-FOR-OWNER.md
+- id: peer-reviewed-journal
+  pattern: "(рецензируем\\w*|peer[- ]reviewed)"
+  unless: "не\\s+рецензир|not\\s+peer|self-published|самоизда"
+  say: "ASRP.science is self-published by ASRP (DOI prefix 10.66082 registered by ASRP LLC); no external peer review is documented."
+  source: materials/identifiers.md
+- id: clinically-validated
+  pattern: "(клинически\\s+(валидир|подтвержд|доказ)\\w*|clinically\\s+(validated|proven|tested))"
+  unless: "не\\s|not\\s|no\\s"
+  say: "No clinical validation is documented; say 'research prototype / study protocol'."
+  source: materials/claims-ledger.md
+- id: student-counters
+  pattern: "(250\\s?[kк]\\+?|250\\s?000)\\s*(student|студент|ученик)|1\\s?800\\+?\\s*(course|курс)"
+  unless: "не\\s+подтвержд|unverified|not verified|заявлено"
+  say: "Landing counters (250K students, 1 800 courses) are not supported by any source."
+  source: materials/claims-ledger.md
+- id: gov-labs-partnership
+  pattern: "(DoE|Department of Energy|Los Alamos|LANL|Stanford|DARPA)[^.]{0,60}(partner|сотрудни|партнер|партнёр|cooperat|collaborat|грант от|grant from)"
+  unless: "не\\s|not\\s|no\\s|rejected|отклон"
+  say: "No partnership with DoE/LANL/Stanford/DARPA is documented (DARPA abstracts were rejected)."
+  source: materials/claims-ledger.md
+- id: llp-holds-portfolio
+  pattern: "(ТОО|LLP)[^.]{0,40}(держ\\w+|влад\\w+|hold\\w*|own\\w*)[^.]{0,30}(портфел|патент|portfolio|patent)"
+  unless: "не\\s|not\\s"
+  say: "The KZ LLP is the correspondence address and fee payer of the applications, not the applicant or holder."
+  source: materials/identifiers.md
