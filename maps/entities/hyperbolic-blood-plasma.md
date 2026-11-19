@@ -37,8 +37,11 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Blood Plasma Study / Исследование Плазмы Крови после воздействия Гиперболических Полей](../studies/hyperbolic-blood-plasma.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 56; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 59; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-blood-plasma]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:51`
+- [[hyperbolic-blood-plasma]] → *uses emitters said to be protected by* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:42`
+- [[body-food-patent]] → *lists as related repository* → [[hyperbolic-blood-plasma]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:149`
 - [[hyperbolic-blood-plasma]] → *uses technology protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:90`
 - [[hyperbolic-blood-plasma]] → *preregistered on* → [[osf]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:104`
 - [[valeria-ovseannicova]] → *chief researcher and methodology author of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:287`
@@ -52,9 +55,6 @@ updated: 2026-07-11
 - [[channel-19-21-taxonomy]] → *defines sample groups of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:393`
 - [[denis-banchenko]] → *contributor to OSF registration of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16`
 - [[hyperbolic-blood-plasma]] → *registered under framework title* → [[pub-chrono-regulatory]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:15`
-- [[hyperbolic-blood-plasma]] → *links related OSF study* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45`
-- [[channel-19-21-taxonomy]] → *assigns time acceleration to channel 19 in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:15`
-- [[channel-19-21-taxonomy]] → *assigns time deceleration to channel 21 in* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:16`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

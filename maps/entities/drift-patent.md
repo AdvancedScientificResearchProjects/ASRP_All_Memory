@@ -31,20 +31,26 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграционной платформы](../studies/asrp-drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 12 из 12; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)](../patents/drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-- [[asrp-too-pnir-kazakhstan]] → *holds* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:146`
-- [[drift-patent]] → *is IP anchor of* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:66`
-- [[asrp-too-pnir-kazakhstan]] → *holds and licenses* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:22`
-- [[kazpatent]] → *assigned new working number to* → [[drift-patent]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:28`
-- [[drift-patent]] → *appears only as patent-table row (KZ 413554)* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:810`
-- [[drift-patent]] → *ASRP.drift application listed in same registry* → [[drift-patent]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:17`
-- [[drift-patent]] → *grounds study* → [[asrp-drift]] — `sources/research-hub/README.md:389`
-- [[drift-patent]] → *grounds* → [[asrp-drift]] — `sources/research-hub/metadata.yaml:227`
-- [[daat-crystal]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:472`
-- [[asrp-drift]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:409`
-- [[drift-patent]] → *underpins product* → [[asrp-drift]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:58`
-- [[drift-patent]] → *covers* → [[asrp-drift]] — `sources/website-content/tech/pages/patents/content.en.md:24`
+Связи, заявленные в документах (показано 16 из 30; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[drift-patent]] → *is core system containing* → [[inspira-x-patent]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:331`
+- [[drift-patent]] → *claims (single independent claim)* → multi-level collective neurosynchronisation system — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5`
+- [[drift-patent]] → *includes forecasting subsystem* → [[gfs]] — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5`
+- [[drift-patent]] → *has short title* → ПНИРдрифт — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:4`
+- [[drift-patent]] → *cites as prior art* → [[asrp-media]] — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:16`
+- [[drift-patent]] → *names server subsystem* → [[gfs]] — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:26`
+- [[drift-patent]] → *names field of use* → military-operational and rescue structures — `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:9`
+- [[denis-banchenko]] → *is applicant and inventor of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:139`
+- [[mykhailo-kapustin]] → *is applicant and inventor of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:140`
+- [[valeria-ovseannicova]] → *is inventor (not applicant) of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:138`
+- [[inspira-x-patent]] → *is part of system of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:312`
+- [[drift-patent]] → *pre-registration number is* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:18`
+- [[kazpatent]] → *identifies application as* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42`
+- [[kazpatent]] → *requires appointment of a Kazakhstan patent attorney for* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:58`
+- [[mykhailo-kapustin]] → *is the foreign co-applicant named in query on* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:50`
+- [[pub-dream-synchronisation]] → *is presented as foundational method of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:21`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

@@ -14,7 +14,7 @@ updated: 2026-11-19
 
 Каждая строка = «документ-источник утверждает связь A → B». Это **заявленное в документе**, не подтверждённый факт: маркетинговые тексты и пресса говорят о планах как о сделанном. Проверяемые факты — `materials/identifiers.md`; статус заявлений — `materials/claims-ledger.md`. `status: draft` — связи не прошли аппрув владельца как канон.
 
-Всего связей: 871 · корпусов: 13 · кандидатов в новые сущности: 124.
+Всего связей: 968 · корпусов: 14 · кандидатов в новые сущности: 132.
 
 ## Связи
 
@@ -95,6 +95,7 @@ updated: 2026-11-19
 | [[asrp-art]] | plans release of quantum-resistant blockchain currency before NFT platform | [[quantum-resistant-ledger]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:121` | media-documents |
 | [[asrp-art]] | team recruited painter-dreamer | [[valeria-ovseannicova]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7` | media-documents |
 | [[asrp-dance]] | connected to | [[asrp-drift]] | `sources/ecosystem-map/README.md:450` | ecosystem-web |
+| [[asrp-drift]] | is described as core platform unifying | [[inspira-x]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:287` | patents |
 | [[asrp-drift]] | claims to feed subsystem | [[asrp-art]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:125` | studies-inspira-drift-journal |
 | [[asrp-drift]] | claims to feed subsystem | [[biophotonic-patent]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:123` | studies-inspira-drift-journal |
 | [[asrp-drift]] | claims to feed subsystem | [[fbhfs-patent]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:122` | studies-inspira-drift-journal |
@@ -162,6 +163,12 @@ updated: 2026-11-19
 | [[asrp-tech]] | lists project | [[inspira-x]] | `sources/website-content/tech/pages/projects/content.en.md:19` | ecosystem-web |
 | [[asrp-tech]] | lists project | [[kapusta-money]] | `sources/website-content/tech/pages/projects/content.en.md:16` | ecosystem-web |
 | [[asrp-tech]] | lists project | [[uap-reverse-engineering]] | `sources/website-content/tech/pages/projects/content.en.md:24` | ecosystem-web |
+| [[asrp-too-pnir-kazakhstan]] | is correspondence address for | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:142` | patents |
+| [[asrp-too-pnir-kazakhstan]] | paid examination fees for | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:219` | patents |
+| [[asrp-too-pnir-kazakhstan]] | is correspondence address (not applicant) for | [[biophotonic-patent]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:116` | patents |
+| [[asrp-too-pnir-kazakhstan]] | is correspondence address (not applicant) for | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:98` | patents |
+| [[asrp-too-pnir-kazakhstan]] | is correspondence address (not applicant) for | [[gfs-patent]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:59` | patents |
+| [[asrp-too-pnir-kazakhstan]] | is correspondence address for | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:66` | patents |
 | [[asrp-too-pnir-kazakhstan]] | holder of | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41` | studies-hyperbolic-core |
 | [[asrp-too-pnir-kazakhstan]] | organization behind | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:350` | studies-hyperbolic-applied |
 | [[asrp-too-pnir-kazakhstan]] | copyright holder of | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:4` | studies-hyperbolic-applied |
@@ -183,6 +190,14 @@ updated: 2026-11-19
 | [[asrp-uk-entity]] | status per document | reinstatement | `sources/ecosystem-map/graph/MONEY_FLOW.md:15` | ecosystem-web |
 | [[asrp-uk-entity]] | status per site | reinstating | `sources/website-content/tech/pages/chronology/content.ru.md:134` | ecosystem-web |
 | [[asrp-uk-entity]] | developed concept in 2018 | [[body-food-system]] | `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21` | press |
+| [[axionetic-patent]] | has withdrawn predecessor | 2024/0998.1 (internal No. 327274) | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:38` | patents |
+| [[axionetic-patent]] | specifies token standards | Ethereum and IPFS | `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:13` | patents |
+| [[axionetic-patent]] | claims tokenisation of artworks as | NFT with biometric metadata | `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:4` | patents |
+| [[axionetic-patent]] | has international application | PCT/KZ2026/000010 (internal No. 412362) | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:73` | patents |
+| [[axionetic-patent]] | covers technology of | [[asrp-art]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:1` | patents |
+| [[axionetic-patent]] | national application number is | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:54` | patents |
+| [[axionetic-patent]] | claims (single independent claim) | system for objective evaluation of artworks | `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:4` | patents |
+| [[axionetic-patent]] | was retitled to | Платформа ноогенетического измерения реакций на искусство | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:151` | patents |
 | [[axionetic-patent]] | has unresolved number discrepancy with | [[kazpatent]] | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:141` | studies-gfs-gms-dreams |
 | [[axionetic-patent]] | covers (as application, per repo: KZ 380648 in substantive exam) | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/README.md:83` | studies-axionetic-art |
 | [[axionetic-patent]] | is KZ 2025/0592.1 = KZ 380648, substantive exam in progress | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:14` | studies-axionetic-art |
@@ -204,6 +219,10 @@ updated: 2026-11-19
 | [[banchenko-technology-patent]] | includes EEG-based audio for | Transfer of transcendental states | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | research-hub |
 | [[banchenko-technology-patent]] | underpins product | [[arcanum12th-bot]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:61` | ecosystem-web |
 | [[banchenko-technology-patent]] | combines methods of | [[pub-dream-synchronisation]] | `sources/ecosystem-map/whitepaper/README.md:127` | ecosystem-web |
+| [[biophotonic-patent]] | asserts correlation with | EEG alpha rhythm | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1097.1/FormulaEEGoptichV1.docx:9` | patents |
+| [[biophotonic-patent]] | has embodiment | VR headset module | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1097.1/FormulaEEGoptichV1.docx:12` | patents |
+| [[biophotonic-patent]] | is presented as neurodiagnostics module of | [[asrp-drift]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:157` | patents |
+| [[biophotonic-patent]] | claims (single independent claim) | passive reading of eye biophoton emission | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1097.1/FormulaEEGoptichV1.docx:3` | patents |
 | [[biophotonic-patent]] | is complementary patent to | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:281` | studies-inspira-drift-journal |
 | [[biophotonic-patent]] | neurodiagnostic complement to | [[inspira-x]] | `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:40` | studies-inspira-drift-journal |
 | [[biophotonic-patent]] | cabinet-corroborated at | [[kazpatent]] | `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:124` | studies-inspira-drift-journal |
@@ -219,7 +238,15 @@ updated: 2026-11-19
 | [[bob-lazar]] | directionally correct only on existence of | element 115 | `sources/research-hub/studies/uap-reverse-engineering/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:55` | studies-uap |
 | [[bob-lazar]] | is canonical narrative of | interstellar category | `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:45` | studies-uap |
 | [[bob-lazar]] | overlaps conceptually with | [[vadim-chernobrov]] | `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:29` | studies-uap |
+| [[body-food-patent]] | has inventors listed as | [TBD] | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:34` | patents |
+| [[body-food-patent]] | is presented as nutrition module of | [[asrp-drift]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:160` | patents |
+| [[body-food-patent]] | is identified only by copyright number | [[body-food-system]] | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:29` | patents |
+| [[body-food-patent]] | labels copyright registration as patent number | [[body-food-system]] | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/ISSUE_1_DOCUMENTATION.md:15` | patents |
+| [[body-food-patent]] | lists as related repository | [[hyperbolic-agricultural]] | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:150` | patents |
+| [[body-food-patent]] | lists as related repository | [[hyperbolic-blood-plasma]] | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:149` | patents |
+| [[body-food-patent]] | lists as related repository | [[hyperbolic-daat-crystal]] | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:151` | patents |
 | [[body-food-patent]] | covers | [[body-food-system]] | `sources/website-content/tech/pages/patents/content.en.md:16` | ecosystem-web |
+| [[body-food-system]] | is described as | personalized nutrition based on genetic code analysis | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:51` | patents |
 | [[body-food-system]] | is not supported as concept of | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md:54` | studies-gfs-gms-dreams |
 | [[body-food-system]] | project documents stored in | asrp.commerce-hub | `sources/commerce-hub/README.md:14` | ecosystem-web |
 | [[body-food-system]] | registered as | [[body-food-patent]] | `sources/ecosystem-map/README.md:140` | ecosystem-web |
@@ -242,6 +269,7 @@ updated: 2026-11-19
 | [[cortical-labs-outreach]] | area of interest | [[cortical-labs]] | `sources/website-content/tech/pages/chronology/content.ru.md:99` | ecosystem-web |
 | [[crowdfunding-inspira-x]] | planned funding for | [[inspira-x]] | `sources/ecosystem-map/README.md:610` | ecosystem-web |
 | [[czech-cellular-meat-partner]] | status | placeholder pending public-naming confirmation | `sources/ecosystem-map/graph/README.md:101` | ecosystem-web |
+| [[daat-crystal]] | is said to have Kazakhstan patent | KZ patent 37070 (DAAT Crystal Production) | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:160` | patents |
 | [[daat-crystal]] | AI interpretation layer | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:131` | studies-inspira-drift-journal |
 | [[daat-crystal]] | AI interpretation layer (no mechanism described) | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129` | studies-inspira-drift-journal |
 | [[daat-crystal]] | is grown under emitter programme | SEPHIROT/DAAT | `sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:125` | studies-daat-crystal |
@@ -252,6 +280,17 @@ updated: 2026-11-19
 | [[daat-crystal]] | pilot wearers announced in | [[telegram-broadcast-2026-04-20]] | `sources/ecosystem-map/README.md:526` | ecosystem-web |
 | [[daat-crystal]] | conceptually precedes | Ovsyannikova-Banchenko hypothesis Part II | `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:3` | arcanum-docs-2 |
 | [[darpa-baa-access]] | registration presented as collaboration on | [[asrp-tech]] | `sources/website-content/tech/pages/collaborations/content.en.md:40` | ecosystem-web |
+| [[denis-banchenko]] | is head of | [[asrp-too-pnir-kazakhstan]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:85` | patents |
+| [[denis-banchenko]] | asks Kazpatent whether applicant rights may be transferred to | [[asrp-too-pnir-kazakhstan]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88` | patents |
+| [[denis-banchenko]] | corresponds with Kazpatent on | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61` | patents |
+| [[denis-banchenko]] | is co-inventor of | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130` | patents |
+| [[denis-banchenko]] | is named applicant of first application of | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/docs/APPLICATIONS_SUMMARY_EN_RU.md:20` | patents |
+| [[denis-banchenko]] | is applicant and inventor of | [[biophotonic-patent]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:109` | patents |
+| [[denis-banchenko]] | is applicant and inventor of | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:139` | patents |
+| [[denis-banchenko]] | is applicant and co-inventor of | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:77` | patents |
+| [[denis-banchenko]] | is applicant of | [[gfs-patent]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37` | patents |
+| [[denis-banchenko]] | corresponds with Kazpatent on | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61` | patents |
+| [[denis-banchenko]] | is listed as applicant (jointly with TOO name) of | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:62` | patents |
 | [[denis-banchenko]] | program director of | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:288` | studies-hyperbolic-core |
 | [[denis-banchenko]] | contributor to OSF registration of | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16` | studies-hyperbolic-core |
 | [[denis-banchenko]] | program director and OSF registrant of | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:480` | studies-hyperbolic-core |
@@ -327,6 +366,14 @@ updated: 2026-11-19
 | [[denis-banchenko]] | teaches course on Udemy | Tarot as Science | `sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:65` | arcanum-docs-2 |
 | [[direct-sales-daat]] | revenue from | [[daat-crystal]] | `sources/ecosystem-map/graph/MONEY_FLOW.md:24` | ecosystem-web |
 | [[dohoo]] | fans one asset out to channels | [[tiktok-asrp-tech]] | `sources/ecosystem-map/README.md:716` | ecosystem-web |
+| [[drift-patent]] | cites as prior art | [[asrp-media]] | `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:16` | patents |
+| [[drift-patent]] | pre-registration number is | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:18` | patents |
+| [[drift-patent]] | includes forecasting subsystem | [[gfs]] | `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5` | patents |
+| [[drift-patent]] | names server subsystem | [[gfs]] | `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:26` | patents |
+| [[drift-patent]] | is core system containing | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:331` | patents |
+| [[drift-patent]] | names field of use | military-operational and rescue structures | `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/OpisanieSynchroV1.docx:9` | patents |
+| [[drift-patent]] | claims (single independent claim) | multi-level collective neurosynchronisation system | `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:5` | patents |
+| [[drift-patent]] | has short title | ПНИРдрифт | `sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:4` | patents |
 | [[drift-patent]] | is IP anchor of | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:66` | studies-inspira-drift-journal |
 | [[drift-patent]] | appears only as patent-table row (KZ 413554) | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:810` | studies-daat-crystal |
 | [[drift-patent]] | ASRP.drift application listed in same registry | [[drift-patent]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:17` | studies-axionetic-art |
@@ -338,6 +385,12 @@ updated: 2026-11-19
 | [[ecp-2026-04-04-session]] | is identifier of plasma dataset in | [[pub-chrono-regulatory]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41` | studies-inspira-drift-journal |
 | [[ecp-2026-04-04-session]] | reference places artifact in | Tian Shan, Taraz (Kazakhstan) | `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:56` | studies-uap |
 | [[ecp-2026-04-04-session]] | validated against reference from | [[denis-banchenko]] | `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:27` | studies-uap |
+| [[fbhfs-patent]] | claims (as filed, single independent claim) | Hyperbolic field generation and modulation system | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx:3` | patents |
+| [[fbhfs-patent]] | claims effect on | cell proliferation, differentiation and regeneration | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx:12` | patents |
+| [[fbhfs-patent]] | emitter technology used in | [[hyperbolic-agricultural]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:52` | patents |
+| [[fbhfs-patent]] | emitter technology used in | [[hyperbolic-blood-plasma]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:51` | patents |
+| [[fbhfs-patent]] | emitter technology used in | [[hyperbolic-daat-crystal]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:53` | patents |
+| [[fbhfs-patent]] | emitter technology used in | [[hyperbolic-saccharomyces]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:54` | patents |
 | [[fbhfs-patent]] | covers | [[asrp-fashion]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42` | studies-hyperbolic-core |
 | [[fbhfs-patent]] | covers | [[daat-crystal]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42` | studies-hyperbolic-core |
 | [[fbhfs-patent]] | covers | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42` | studies-hyperbolic-core |
@@ -368,7 +421,14 @@ updated: 2026-11-19
 | [[gfs]] | applied to, not selected | [[astanahub-digital-bridge-2025]] | `sources/website-content/tech/pages/events/content.en.md:22` | ecosystem-web |
 | [[gfs]] | presented at | [[theta-hackathon-berlin]] | `sources/ecosystem-map/README.md:521` | ecosystem-web |
 | [[gfs]] | demonstrated at | [[theta-hackathon-berlin]] | `sources/website-content/tech/pages/events/content.en.md:16` | ecosystem-web |
-| [[gfs-patent]] | re-files withdrawn application | KZ 329742 (2024/1018.1) | `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33` | studies-gfs-gms-dreams |
+| [[gfs-patent]] | English title unified as | Global Foresight (Forecasting) System | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:30` | patents |
+| [[gfs-patent]] | re-files withdrawn application | KZ 329742 (2024/1018.1) | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:75` | patents |
+| [[gfs-patent]] | claims use of | Kapustin-Banchenko algorithm | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5` | patents |
+| [[gfs-patent]] | relies on dream-synchronization method of | [[denis-banchenko]] | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:10` | patents |
+| [[gfs-patent]] | describes | [[gfs]] | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:3` | patents |
+| [[gfs-patent]] | has registration number and filing date | [[gfs-patent]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:17` | patents |
+| [[gfs-patent]] | claims user rewards in | [[kapusta-money]] | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5` | patents |
+| [[gfs-patent]] | cites as scientific basis | [[pub-forecasting-banchenko-technology]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:418` | patents |
 | [[gfs-patent]] | is said to protect | accuracy ↔ credit feedback loop | `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/kapusta-rating-mechanism.md:19` | studies-gfs-gms-dreams |
 | [[gfs-patent]] | is not established to cover | [[gms]] | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:41` | studies-gfs-gms-dreams |
 | [[gfs-patent]] | names as applicants | three individuals (Ovseannicova, Banchenko, Kapustin) | `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32` | studies-gfs-gms-dreams |
@@ -407,6 +467,7 @@ updated: 2026-11-19
 | [[hyperbolic-agricultural]] | solicits support via | [[patrons]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:25` | studies-hyperbolic-applied |
 | [[hyperbolic-agricultural]] | sister study motivating hypothesis | [[hyperbolic-daat-crystal]] | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:646` | studies-daat-crystal |
 | [[hyperbolic-agricultural]] | has study repo | [[hyperbolic-agricultural]] | `sources/research-hub/.gitmodules:3` | research-hub |
+| [[hyperbolic-blood-plasma]] | uses emitters said to be protected by | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:42` | patents |
 | [[hyperbolic-blood-plasma]] | reportedly drove engagement talks with | [[cortical-labs]] | `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42` | studies-hyperbolic-core |
 | [[hyperbolic-blood-plasma]] | uses technology protected by | [[fbhfs-patent]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:90` | studies-hyperbolic-core |
 | [[hyperbolic-blood-plasma]] | T₊/T₀/T₋ photo sent to | [[garry-nolan]] | `sources/research-hub/studies/hyperbolic-platform/SPEC.md:362` | studies-hyperbolic-core |
@@ -423,6 +484,7 @@ updated: 2026-11-19
 | [[hyperbolic-blood-plasma]] | DOI reference | [[osf]] | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:43` | ecosystem-web |
 | [[hyperbolic-blood-plasma]] | preregistered at | [[osf]] | `sources/knowledge/presentations/sources/source-map.md:31` | ecosystem-web |
 | [[hyperbolic-blood-plasma]] | applies fields to | autologous blood concentrates | `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:23` | arcanum-docs-2 |
+| [[hyperbolic-daat-crystal]] | crystals produced with emitters said to be protected by | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:58` | patents |
 | [[hyperbolic-daat-crystal]] | validates | [[daat-crystal]] | `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:44` | studies-hyperbolic-core |
 | [[hyperbolic-daat-crystal]] | has status without human data | OSF m9h6g (v1.3 registered) | `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39` | studies-daat-crystal |
 | [[hyperbolic-daat-crystal]] | EEG/GSR gloves in development, cannot record cortical EEG | [[alexander-ovsyannikov]] | `sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:287` | studies-daat-crystal |
@@ -473,6 +535,7 @@ updated: 2026-11-19
 | [[hyperbolic-saccharomyces]] | OSF reference | [[osf]] | `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:44` | ecosystem-web |
 | [[ilya-blokhin]] | authored | [[blokhin-dreaming-cell]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:26` | studies-gfs-gms-dreams |
 | [[ilya-blokhin]] | is Founder & CEO of | Center for Neurotechnology of Sleep and Wakefulness | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1` | research-hub |
+| [[inspira-x]] | is described as integral part of | [[asrp-drift]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:307` | patents |
 | [[inspira-x]] | is neuro-integration module of | [[asrp-drift]] | `sources/research-hub/studies/inspira-x/README.md:247` | studies-inspira-drift-journal |
 | [[inspira-x]] | module of (architectural only, no data-flow) | [[asrp-drift]] | `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37` | studies-inspira-drift-journal |
 | [[inspira-x]] | module of (respiratory module) | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:117` | studies-inspira-drift-journal |
@@ -489,6 +552,11 @@ updated: 2026-11-19
 | [[inspira-x]] | module of | [[asrp-drift]] | `sources/ecosystem-map/README.md:141` | ecosystem-web |
 | [[inspira-x]] | respiratory biosensor component of | [[daat-crystal]] | `sources/ecosystem-map/README.md:141` | ecosystem-web |
 | [[inspira-x-crowdfunding]] | planned to fund | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:253` | studies-inspira-drift-journal |
+| [[inspira-x-patent]] | asserts software library of | 22 breathing techniques | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/claims/2025-09-20_Claims_KZ2025-0914.1_v1_Original_RU.docx:13` | patents |
+| [[inspira-x-patent]] | is part of system of | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:312` | patents |
+| [[inspira-x-patent]] | describes | [[inspira-x]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/claims/2025-09-20_Claims_KZ2025-0914.1_v1_Original_RU.docx:7` | patents |
+| [[inspira-x-patent]] | has internal number | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:45` | patents |
+| [[inspira-x-patent]] | claims (single independent claim) | two-channel pneumograph for thoracic and abdominal breathing | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/claims/2025-09-20_Claims_KZ2025-0914.1_v1_Original_RU.docx:3` | patents |
 | [[inspira-x-patent]] | family context only for | [[hyperbolic-field-platform]] | `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:48` | studies-hyperbolic-core |
 | [[inspira-x-patent]] | is primary patent application of | [[inspira-x]] | `sources/research-hub/studies/inspira-x/README.md:280` | studies-inspira-drift-journal |
 | [[inspira-x-patent]] | covers (provisional status) | [[inspira-x]] | `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:23` | studies-inspira-drift-journal |
@@ -551,6 +619,16 @@ updated: 2026-11-19
 | [[kapustin-markers-algorithm]] | is claimed to be core of | [[gfs]] | `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:25` | studies-gfs-gms-dreams |
 | [[kapustin-markers-algorithm]] | is reused upstream in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113` | studies-gfs-gms-dreams |
 | [[kapustin-markers-algorithm]] | is reused in | [[gfs]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:34` | studies-gfs-gms-dreams |
+| [[kazpatent]] | declared deemed withdrawn | PCT/KZ2026/000010 (internal No. 412362) | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:60` | patents |
+| [[kazpatent]] | rejected adding trade name to title of | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:99` | patents |
+| [[kazpatent]] | rejected accelerated examination of | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:254` | patents |
+| [[kazpatent]] | examines on the merits | [[biophotonic-patent]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:55` | patents |
+| [[kazpatent]] | issued foreign-applicant notice for | [[biophotonic-patent]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:14` | patents |
+| [[kazpatent]] | identifies application as | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42` | patents |
+| [[kazpatent]] | requires appointment of a Kazakhstan patent attorney for | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:58` | patents |
+| [[kazpatent]] | examines on the merits | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:114` | patents |
+| [[kazpatent]] | requires appointment of a Kazakhstan patent attorney for | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87` | patents |
+| [[kazpatent]] | issued positive formal examination result for | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/translations/2025-12-11_PositiveFormalResult_EN_RU.md:14` | patents |
 | [[kazpatent]] | assigned new working number to | [[drift-patent]] | `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:28` | studies-inspira-drift-journal |
 | [[kyryl-zmiienko]] | runs neural-network and multi-LLM analysis for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:290` | studies-hyperbolic-core |
 | [[kyryl-zmiienko]] | analysed | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-platform/SPEC.md:362` | studies-hyperbolic-core |
@@ -574,6 +652,12 @@ updated: 2026-11-19
 | [[linkedin-asrp-llc]] | highest-yield channel that opened | [[cortical-labs-outreach]] | `sources/ecosystem-map/README.md:737` | ecosystem-web |
 | [[linkedin-asrp-second-company]] | status | skeleton (URLs unconfirmed) | `sources/ecosystem-map/graph/README.md:99` | ecosystem-web |
 | [[mnemonic-dream-synchronization]] | is operationalised as | synchronous series viewing plus Telegram discussion | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p7` | research-hub |
+| [[mykhailo-kapustin]] | is co-inventor of | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130` | patents |
+| [[mykhailo-kapustin]] | is applicant and inventor of | [[biophotonic-patent]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:110` | patents |
+| [[mykhailo-kapustin]] | is applicant and inventor of | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:140` | patents |
+| [[mykhailo-kapustin]] | is the foreign co-applicant named in query on | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:50` | patents |
+| [[mykhailo-kapustin]] | is applicant and co-inventor of | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:78` | patents |
+| [[mykhailo-kapustin]] | is applicant of | [[gfs-patent]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37` | patents |
 | [[mykhailo-kapustin]] | provides IT/AI infrastructure for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:289` | studies-hyperbolic-core |
 | [[mykhailo-kapustin]] | data infrastructure for | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:482` | studies-hyperbolic-core |
 | [[mykhailo-kapustin]] | authored 2023 tproger article describing precursor stack of | [[gfs]] | `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:97` | studies-gfs-gms-dreams |
@@ -635,6 +719,7 @@ updated: 2026-11-19
 | [[pub-banchenko-market]] | analyses market for | lucid-dream goods (herbal teas, cocoa, pillows, devices) | `sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:27` | media-documents |
 | [[pub-banchenko-market]] | presents | Lucid Dreams Market | `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:65` | press |
 | [[pub-banchenko-market]] | describes | Lucid Dreams Market | `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:25` | press |
+| [[pub-bci-neural-review]] | is presented as hardware foundation of | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:51` | patents |
 | [[pub-bci-neural-review]] | reviews (registry edge; PDF unread) | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:132` | studies-inspira-drift-journal |
 | [[pub-bci-neural-review]] | reviews | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:51` | studies-inspira-drift-journal |
 | [[pub-bci-neural-review]] | flagship own document, content unread, of | [[asrp-drift]] | `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:157` | studies-inspira-drift-journal |
@@ -653,6 +738,7 @@ updated: 2026-11-19
 | [[pub-chrono-regulatory]] | reports results of | [[hyperbolic-blood-plasma]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:31` | studies-inspira-drift-journal |
 | [[pub-chrono-regulatory]] | reports preliminary observations of | [[hyperbolic-plants]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:79` | studies-inspira-drift-journal |
 | [[pub-chrono-regulatory]] | reports results of | [[hyperbolic-saccharomyces]] | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:57` | studies-inspira-drift-journal |
+| [[pub-dream-synchronisation]] | is presented as foundational method of | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:21` | patents |
 | [[pub-dream-synchronisation]] | analysed dreams with | [[mykhailo-kapustin]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:42` | studies-gfs-gms-dreams |
 | [[pub-dream-synchronisation]] | has DOI | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34` | studies-gfs-gms-dreams |
 | [[pub-dream-synchronisation]] | has OSF preprint | [[pub-dream-synchronisation]] | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:10` | studies-gfs-gms-dreams |
@@ -724,6 +810,7 @@ updated: 2026-11-19
 | [[pub-gms-gfs-whitepaper]] | section mapped to product | [[kapusta-money]] | `sources/ecosystem-map/whitepaper/README.md:142` | ecosystem-web |
 | [[pub-gms-gfs-whitepaper]] | has DOI registered at | [[osf]] | `sources/ecosystem-map/whitepaper/README.md:18` | ecosystem-web |
 | [[pub-gms-gfs-whitepaper]] | proposes | [[quantum-resistant-ledger]] | `sources/ecosystem-map/whitepaper/README.md:87` | ecosystem-web |
+| [[pub-grivtsova-stress]] | provides preparation protocols for | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:36` | patents |
 | [[pub-grivtsova-stress]] | was published in | American Journal of Medical and Clinical Research & Reviews | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1` | research-hub |
 | [[pub-grivtsova-stress]] | describes method | EEG-to-audio conversion | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3` | research-hub |
 | [[pub-grivtsova-stress]] | is deposited at | [[osf]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:9` | research-hub |
@@ -818,6 +905,8 @@ updated: 2026-11-19
 | [[uap-reverse-engineering]] | positioned with | explicit disclaimers | `sources/knowledge/presentations/notes/subagent-workstreams-2026-06-29.md:55` | ecosystem-web |
 | [[uap-reverse-engineering]] | first federal reader (self-reported) | [[us-doe-lanl]] | `sources/ecosystem-map/README.md:501` | ecosystem-web |
 | [[uap-reverse-engineering]] | cross-references field data of | [[vadim-chernobrov]] | `sources/ecosystem-map/README.md:517` | ecosystem-web |
+| [[uspto-copyright-office]] | registered copyright for | [[body-food-system]] | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:32` | patents |
+| [[uspto-copyright-office]] | registered copyright for | [[gfs]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:102` | patents |
 | [[vadim-chernobrov]] | ran micro-temporal experiments | Lovondatr | `sources/research-hub/studies/uap-reverse-engineering/analysis/cross-archive-synthesis.md:29` | studies-uap |
 | [[vadim-chernobrov]] | developed | Lovondatr | `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:3` | studies-uap |
 | [[vadim-chernobrov]] | patent application discontinued | RU 2003110067 | `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224` | studies-uap |
@@ -825,6 +914,13 @@ updated: 2026-11-19
 | [[vadim-chernobrov]] | is canonical narrative of | parallel-reality and temporal categories | `sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:57` | studies-uap |
 | [[vadim-chernobrov]] | reports physiological | [[temporal-desynchronization]] | `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:188` | studies-uap |
 | [[vadim-chernobrov]] | states time is | [[three-dimensional-time]] | `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/topical/11_12_topical.md:220` | studies-uap |
+| [[valeria-ovseannicova]] | is co-inventor of | [[axionetic-patent]] | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130` | patents |
+| [[valeria-ovseannicova]] | is applicant and inventor of | [[biophotonic-patent]] | `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:108` | patents |
+| [[valeria-ovseannicova]] | is inventor (not applicant) of | [[drift-patent]] | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:138` | patents |
+| [[valeria-ovseannicova]] | is applicant and co-inventor of | [[fbhfs-patent]] | `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:76` | patents |
+| [[valeria-ovseannicova]] | is applicant of | [[gfs-patent]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37` | patents |
+| [[valeria-ovseannicova]] | is applicant and inventor of | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:61` | patents |
+| [[valeria-ovseannicova]] | is named applicant in notice for | [[inspira-x-patent]] | `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/translations/2025-12-11_PositiveFormalResult_EN_RU.md:32` | patents |
 | [[valeria-ovseannicova]] | chief researcher and methodology author of | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:287` | studies-hyperbolic-core |
 | [[valeria-ovseannicova]] | reproduced effect of | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42` | studies-hyperbolic-core |
 | [[valeria-ovseannicova]] | chief researcher of | [[hyperbolic-saccharomyces]] | `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:479` | studies-hyperbolic-core |
@@ -872,6 +968,7 @@ updated: 2026-11-19
 | GMS & GFS paper | presented with DOI 'Pending' | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:332` | studies-axionetic-art |
 | Gemini 2.5 Flash | blinded comparative rater for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114` | studies-hyperbolic-core |
 | KZ 2024/0998.1 (KZ 327274) | deemed withdrawn 2025-03-14; priority source for | [[axionetic-patent]] | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:13` | studies-axionetic-art |
+| KZ 329742 (2024/1018.1) | claimed user rewards in | [[kapusta-money]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/docs/claims/2024-11-27_Claims_KZ329742_v1_Original_RU.docx:13` | patents |
 | Microscopy cell-structure report (2026-07-02) | pilot report within | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:68` | studies-hyperbolic-applied |
 | Olesya Chirkova | independent blood-plasma specialist collaborating on | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298` | studies-hyperbolic-core |
 | Olesya Chirkova | consultant (blood plasma methodology) to | [[hyperbolic-agricultural]] | `sources/research-hub/studies/hyperbolic-agricultural/README.md:267` | studies-hyperbolic-applied |
@@ -913,13 +1010,16 @@ updated: 2026-11-19
 | Banchenko Algorithm | theory-anchor | Lucid-dream induction method underlying Track 1 and described as early methodology of arcanum12th-bot. | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17` | 15 | studies-gfs-gms-dreams |
 | RU 2848137 C1 (Neurosputnik LLC) — Method for processing brain signals | patent | Third-party patent proposed as state-similarity engine core; rights undocumented | `sources/research-hub/studies/axionetic-art/docs/patents/PARTNER_PATENT_ANALYSIS.md:27` | 15 | studies-axionetic-art |
 | Neiry | institution | Neurointerface maker named as ASRP collaborator in the GMS paper and catalogued in the BCI review. | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13` | 15 | research-hub |
+| KZ 2024/1018.1 (internal No. 329742) — withdrawn first GFS application | patent | Withdrawn 01.04.2025; currently only a note inside gfs-patent and claims-ledger C13. | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:75` | 14 | patents |
 | Arcanum12th course catalog (14 courses) | project | Individual courses (lucid-dreams, tarot, extrasensory, breathing-practices) carry product links but have no entity slugs. | `sources/website-content/arcanum12th/README.md:21` | 14 | ecosystem-web |
+| PCT/KZ2026/000010 (international application, internal No. 412362) | patent | Separate international application of the art-platform family, filed 07.03.2026, deemed withdrawn 12.05.2026; memory treats its number as a renumbering of 2025/ | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:60` | 12 | patents |
 | Polymarket betting subsystem (gfs-model) | project | Real wallet-signing trading code attributing bets to dreams; live unauthenticated until 2026-08-06; unrelated to Kapusta/GMS branding. | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:107` | 12 | studies-gfs-gms-dreams |
 | Kapustin Markers Algorithm | tooling-class | Named AI Prediction layer of drift, said to be shared with GFS and dream research; three repos use different node ids. | `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:60` | 12 | studies-inspira-drift-journal |
 | KZ 2024/0998.1 (KZ 327274) | patent | Withdrawn first filing; priority source for 0592.1 | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:13` | 12 | studies-axionetic-art |
 | Mnemonic Dream Synchronization Method (Banchenko) | theory-anchor | Group co-viewing/tag-meme method; second pillar of 'Banchenko-Technology' cited by forecasting, Grivtsova and GMS papers. | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p4` | 12 | research-hub |
 | Quantum intelligence (four-regions hypothesis) | theory-anchor | Speculative particle-identity hypothesis in the GMS paper discussion, with white-hole/black-hole regions figure. | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p15` | 12 | research-hub |
 | Banchenko-Market | project | Named marketplace concept (Global Market of Lucid Dreams) central to GMS and two flagship papers; no own slug, only pub-banchenko-market. | `sources/ecosystem-map/README.md:484` | 12 | ecosystem-web |
+| KZ 2024/0998.1 (internal No. 327274) — withdrawn first art-platform application | patent | First national filing of 18.11.2024, withdrawn 14.03.2025; priority source for later filings; number absent from memory registry. | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:38` | 10 | patents |
 | Hyperbolic_Field_Platform_Study | project | Theory/synthesis umbrella repo of the Hyperbolic Field family; referenced in rnd.md but has no entity page. | `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:21` | 10 | studies-hyperbolic-core |
 | QTDSA — Quantum-Grade Time Deviation Sensor Array | project | Study repo with no entity page; concept-stage metrology spec, single README, no patent. | `sources/research-hub/studies/qtdsa/README.md:1` | 10 | studies-hyperbolic-applied |
 | PCT/KZ2026/000010 (PCT 412362) | patent | Separate withdrawn PCT filing, distinct identity in repo vs memory's cabinet 2026/000010 | `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:15` | 10 | studies-axionetic-art |
@@ -928,6 +1028,8 @@ updated: 2026-11-19
 | Hyperbolic field (H-field, Pavlov–Kokarev) | theory-anchor | Physics hypothesis the forecasting paper uses to explain precognitive dreams; conceptual bridge to the Hyperbolic Field study family. | `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12` | 10 | research-hub |
 | asrp.research-hub | project | The registry itself: three-stream index of studies, publications and patents; natural hub node for the publication graph. | `sources/research-hub/README.md:63` | 10 | research-hub |
 | SPR — Sensing Platform of Reactions | theory-anchor | Measurement/certification layer of ASRP.art; basis of paid SPR certification revenue. | `sources/ecosystem-map/README.md:376` | 10 | ecosystem-web |
+| Foreign-applicant patent-attorney requirement (Kazpatent notices of 18.05.2026) | event | Notices on at least four applications plus a deadline-bound query on 2026/0347.1; open procedural risk for the portfolio. | `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:58` | 9 | patents |
+| Kapustin-Banchenko algorithm | theory-anchor | Named element of the GFS independent claim (both 2024 and 2025 filings) for matching dream descriptions with events. | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5` | 8 | patents |
 | OSF registration osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E) | publication | Pre-registration record of the plasma study; stable external ID. | `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:13` | 8 | studies-hyperbolic-core |
 | asrp.research-hub | project | Canonical study registry and submodule host named by the platform repo. | `sources/research-hub/studies/hyperbolic-platform/catalog/family-index.md:17` | 8 | studies-hyperbolic-core |
 | Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (DOI 10.66082/asrp-2026-003) | publication | Third journal article, unknown to memory; the only published write-up of the hyperbolic plasma/yeast/plant studies, with stated limitations. | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2` | 8 | studies-inspira-drift-journal |
@@ -937,6 +1039,7 @@ updated: 2026-11-19
 | Grivtsova stress diagnosis and correction method (EEG-to-audio alpha neurotraining) | theory-anchor | Distinct method positioned as subsystem of the Banchenko Algorithm and entry step to GFS participation. | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12` | 8 | research-hub |
 | Banchenko Dream Research Study | project | Registered private study repo, declared empirical foundation of GFS/GMS; home of three dream papers. | `sources/research-hub/README.md:158` | 8 | research-hub |
 | OSF registration osf.io/vxkum | publication | Pre-registration record of the yeast study (2026-04-04, DOI pending). | `sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:12` | 7 | studies-hyperbolic-core |
+| Kazakhstan patents 36553 / 37070 / 37321 and innovation patents 8277 / 8502 / 8609 | patent | Six patent numbers for hyperbolic field generator, DAAT crystal production and application method listed only in the Body Food README; unverified and absent fro | `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:158` | 6 | patents |
 | Hyperbolic_Field_Emitter_Programs | project | Fifth active sub-study (private) listed by all three repos; no entity. | `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:22` | 6 | studies-hyperbolic-core |
 | Experiment 29 (2×2 seeds × water germination) | event | Only actually executed designed experiment in the agricultural repo; set up 2026-06-29. | `sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:1` | 6 | studies-hyperbolic-applied |
 | Channel 14 (mutagenic / Temperance) | theory-anchor | Separate mutagenesis hypothesis in agricultural protocol; active audio program in emitter repo; not covered by channel-19-21 taxonomy. | `sources/research-hub/studies/hyperbolic-agricultural/README.md:135` | 6 | studies-hyperbolic-applied |
@@ -972,6 +1075,7 @@ updated: 2026-11-19
 | NCI SBIR Notice 75N91025R00005 | funding-source | External solicitation ID usable as foreign key for nci-sbir-fy26. | `sources/ecosystem-map/README.md:533` | 4 | ecosystem-web |
 | Blokhin Dream Network Concept / Kapustin Dream Match Search AI Model | theory-anchor | Named methods inside the Banchenko-Technology Set and dream-synchronisation paper. | `sources/ecosystem-map/whitepaper/README.md:124` | 4 | ecosystem-web |
 | Banchenko Algorithm / lucid dream induction (JBN 2023) | publication | Frequently cited as basis in Kapustin tproger pieces; may be pub-lucid-dreaming-induction | `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:9` | 4 | press |
+| US Copyright VAu 001-625-508 | legal-disclosure | GFS README attributes a second (visual art) copyright number to GFS; not in memory registry, unverified. | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:99` | 3 | patents |
 | Olesya Chirkova | person·external | Independent blood-plasma specialist (SASU Point Rouge France), collaborator and OSF contributor. | `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298` | 3 | studies-hyperbolic-core |
 | ASRP Science-LLM | tooling-class | In-house FastAPI+PyTorch analysis platform used for the first plasma report. | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:162` | 3 | studies-hyperbolic-core |
 | OSF preregistration osf.io/gwa9e (Chrono-Regulatory and Biochronal Therapeutics framework) | publication | Framework preregistration (2026-01-25, DOI 10.17605/OSF.IO/GWA9E) cited as covering the blood-plasma line. | `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153` | 3 | studies-inspira-drift-journal |
@@ -984,6 +1088,7 @@ updated: 2026-11-19
 | Ilya Blokhin (Dream Cube / Dreaming Cell concept) | person·external | Co-researcher; his concept underpins dream-synchronization study | `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:111` | 3 | press |
 | Yulia Khimyak | person·external | Psychologist interviewed with Banchenko on castes and extraterrestrial civilisations (public podcasts) | `sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:171` | 3 | arcanum-docs-1 |
 | Jambonz voice-AI article / Kapustin engineering articles | publication | CTO-authored 2025 technical articles (Jambonz, ADK, agent infrastructure) evidencing ASRP tech capability | `sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9` | 3 | arcanum-docs-2 |
+| BWTC Metaverse Store | institution | Japanese company cited in the 11.07.2025 petition to expand the art-platform application scope. | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:74` | 2 | patents |
 | Olesya Chirkova | person·external | Publicly credited consultant (blood plasma methodology) on the agricultural study. | `sources/research-hub/studies/hyperbolic-agricultural/README.md:267` | 2 | studies-hyperbolic-applied |
 | PLFM RADAR | project | Listed as related research repository in agricultural and QTDSA READMEs; no entity. | `sources/research-hub/studies/qtdsa/README.md:361` | 2 | studies-hyperbolic-applied |
 | US Copyright VAu 001-625-508 (Global Foresight System, visual art) | patent | Second 2018-08-27 copyright registration alongside TXu 002-114-560, registered to Banchenko personally. | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:80` | 2 | studies-gfs-gms-dreams |
@@ -1027,6 +1132,16 @@ updated: 2026-11-19
 
 Противоречия источников между собой и с каноном. Разбирать по Conflict Rule; решённое — переносить в `materials/claims-ledger.md` / `identifiers.md`.
 
+- (patents) Memory caveat (h) calls 2026/000010 a renumbering of 2025/0592.1; documents show a separate international application PCT/KZ2026/000010, deemed withdrawn 12.05.2026, while 2025/0592.1 stays the national number.
+- (patents) Memory row "KZ 2025/0592.1 + PCT 412362" presents the PCT as live; the PCT route ended 12.05.2026 and 412362 is an internal six-digit number.
+- (patents) Claims-ledger C1 says the public site cites numbers the office no longer has; per documents 2025/0592.1 is still valid and 413554 is the pre-registration number of 2026/0347.1.
+- (patents) identifiers.md says the TOO holds the whole patent portfolio; no assignment exists and in June 2026 the applicant was still asking Kazpatent whether transfer to the TOO is allowed.
+- (patents) Memory lists a "KZ application (Body Food)"; the public repository has no Kazpatent application, only US copyright TXu002116250, and dates it 2024 against memory 2018-09-08.
+- (patents) Memory writes Inspira-X as "(№ 399693)"; the repository calls 399693 an internal number. Second applicant is ambiguous: one cell reads "Banchenko / TOO".
+- (patents) Biophotonic repository reuses FBHFS barcodes (3805316, 3845793, 3900450) and dates a response after the stated positive result; its correspondence chronology is unreliable.
+- (patents) GFS README claims priority both from 2024 application KZ 329742 and from a 2018 US copyright; no office document confirms either.
+- (patents) Drift query deadline of 18.08.2026 passed before this study; the corpus has only a letter disputing the requirement, no attorney appointment and no office reply.
+- (patents) Kapustin is described as citizen of Ukraine in the GFS response but as a foreign person of Germany in Kazpatent notices.
 - (studies-hyperbolic-core) Plasma headline −37%/−42% clot numbers come from a CV detector the 2026-02-26 report rates at 95%+ false positives and 'glass artifacts'; README and issue 8 still present them as key/significant findings.
 - (studies-hyperbolic-core) Plasma OSF registration is dated 2026-01-25 yet first donor session is 2026-01-24; registered primary outcomes (clot formation time, degradation rate, ANOVA) are not what reports measure.
 - (studies-hyperbolic-core) Plasma p=0.027 is one blinded Gemini run on 19 triplets, one-sided, uncorrected; other blinded providers sit at chance and the comparative report says the sample is insufficient for significance testing.

@@ -36,8 +36,14 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — ASRP.drift — Neurointegration Platform Study / ASRP.drift — исследование нейроинтеграционной платформы](../studies/asrp-drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 34; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)](../patents/drift.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 38; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[biophotonic-patent]] → *is presented as neurodiagnostics module of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:157`
+- [[body-food-patent]] → *is presented as nutrition module of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:160`
+- [[inspira-x]] → *is described as integral part of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:307`
+- [[asrp-drift]] → *is described as core platform unifying* → [[inspira-x]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:287`
 - [[inspira-x]] → *is neuro-integration module of* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/README.md:247`
 - [[inspira-x]] → *module of (architectural only, no data-flow)* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37`
 - [[asrp-drift]] → *borrows alpha-rhythm stress method from* → [[pub-grivtsova-stress]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:49`
@@ -50,10 +56,6 @@ updated: 2026-07-11
 - [[asrp-drift]] → *claims to feed subsystem* → [[asrp-art]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:125`
 - [[daat-crystal]] → *AI interpretation layer* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:131`
 - [[pub-bci-neural-review]] → *reviews (registry edge; PDF unread)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:132`
-- [[asrp-drift]] → *targets as Phase-4 partner* → [[neurable]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:133`
-- [[drift-patent]] → *is IP anchor of* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md:66`
-- [[pub-bci-neural-review]] → *reviews* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:51`
-- [[inspira-x]] → *module of (cross-consistent, not independently confirmed)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:46`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

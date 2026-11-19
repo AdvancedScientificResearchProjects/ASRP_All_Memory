@@ -38,8 +38,13 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — INSPIRA-X STUDY / ИССЛЕДОВАНИЕ INSPIRA-X](../studies/inspira-x.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 37; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ИНТЕЛЛЕКТУАЛЬНЫЙ НЕЙРОСЕТЕВОЙ СПЕЦИАЛИЗИРОВАННЫЙ ПРОГРАММНЫЙ ИНСТРУМЕНТ РЕСПИРАТОРНОГО АНАЛИЗА ХАРАКТЕРИСТИК (ИНСПИРА-Х / INSPIRA-X)](../patents/inspira-x.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 40; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[inspira-x]] → *is described as integral part of* → [[asrp-drift]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:307`
+- [[asrp-drift]] → *is described as core platform unifying* → [[inspira-x]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:287`
+- [[inspira-x-patent]] → *describes* → [[inspira-x]] — `github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/claims/2025-09-20_Claims_KZ2025-0914.1_v1_Original_RU.docx:7`
 - [[inspira-x]] → *is respiratory biosensor component of* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/README.md:244`
 - [[inspira-x]] → *is neuro-integration module of* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/README.md:247`
 - [[inspira-x]] → *positioned as adjunct product for* → [[sports-nutrition-cluster]] — `sources/research-hub/studies/inspira-x/README.md:249`
@@ -53,9 +58,6 @@ updated: 2026-07-11
 - [[valeria-ovseannicova]] → *chief biomedical engineer of* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/README.md:169`
 - [[inspira-x]] → *is module within* → [[daat-crystal]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:18`
 - [[pub-inspira-x-validation]] → *validates* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/MASTER_inspira-x-product.md:118`
-- [[inspira-x-patent]] → *covers (provisional status)* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:23`
-- [[biophotonic-patent]] → *neurodiagnostic complement to* → [[inspira-x]] — `sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:40`
-- [[inspira-x]] → *module of (architectural only, no data-flow)* → [[asrp-drift]] — `sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:37`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

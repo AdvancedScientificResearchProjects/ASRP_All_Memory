@@ -35,8 +35,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 29; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 30; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[gfs-patent]] → *cites as scientific basis* → [[pub-forecasting-banchenko-technology]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:418`
 - [[pub-forecasting-banchenko-technology]] → *has DOI / venue* → Japan Journal of Research — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:16`
 - [[pub-forecasting-banchenko-technology]] → *specifies* → [[kapustin-markers-algorithm]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:17`
 - [[pub-forecasting-banchenko-technology]] → *means dream bundle here but forecasting methodology in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md:74`
@@ -52,7 +53,6 @@ updated: 2026-07-11
 - [[vlada-bilovodenko]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
 - [[ivan-savelev]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
 - [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
-- [[pub-forecasting-banchenko-technology]] → *builds on* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p2`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

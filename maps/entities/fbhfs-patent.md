@@ -44,24 +44,26 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Saccharomyces Cerevisiae Study / Исследование Влияния Гиперболических Полей на Saccharomyces Cerevisiae](../studies/hyperbolic-saccharomyces.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 31; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)](../patents/fbhfs.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 45; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[fbhfs-patent]] → *claims (as filed, single independent claim)* → Hyperbolic field generation and modulation system — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx:3`
+- [[fbhfs-patent]] → *claims effect on* → cell proliferation, differentiation and regeneration — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx:12`
+- [[valeria-ovseannicova]] → *is applicant and co-inventor of* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:76`
+- [[denis-banchenko]] → *is applicant and co-inventor of* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:77`
+- [[mykhailo-kapustin]] → *is applicant and co-inventor of* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:78`
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address (not applicant) for* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:98`
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-blood-plasma]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:51`
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-agricultural]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:52`
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-daat-crystal]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:53`
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-saccharomyces]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:54`
+- [[kazpatent]] → *examines on the merits* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:114`
+- [[hyperbolic-blood-plasma]] → *uses emitters said to be protected by* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:42`
+- [[hyperbolic-daat-crystal]] → *crystals produced with emitters said to be protected by* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:58`
+- [[kazpatent]] → *requires appointment of a Kazakhstan patent attorney for* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87`
 - [[hyperbolic-blood-plasma]] → *uses technology protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:90`
 - [[hyperbolic-saccharomyces]] → *grounded in patent filing* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:465`
-- [[asrp-too-pnir-kazakhstan]] → *holder of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:41`
-- [[fbhfs-patent]] → *covers* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
-- [[fbhfs-patent]] → *covers* → [[asrp-fashion]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
-- [[fbhfs-patent]] → *covers* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
-- [[fbhfs-patent]] → *covers* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
-- [[fbhfs-patent]] → *scientific spine of* → [[hyperbolic-field-platform]] — `sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md:3`
-- [[bioreactor-algae-cluster]] → *applies under protocols of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:50`
-- [[hyperbolic-agricultural]] → *contradicts platform on exam status of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:38`
-- [[hyperbolic-saccharomyces]] → *cites patent* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:283`
-- [[hyperbolic-agricultural]] → *uses emitter/channel technology that is IP basis of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
-- [[hyperbolic-agricultural]] → *asserts no separate IP claim; exploratory* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:241`
-- Blind LLM photo analysis (2026-06-16) → *cites patent* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:169`
-- [[hyperbolic-emitter-programs]] → *programs are played on emitter device covered by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108`
-- [[hyperbolic-emitter-programs]] → *audio intended for emitters protected by* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:32`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

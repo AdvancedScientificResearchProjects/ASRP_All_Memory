@@ -32,8 +32,14 @@ updated: 2026-11-19
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 35; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 41; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[mykhailo-kapustin]] → *is applicant and co-inventor of* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:78`
+- [[mykhailo-kapustin]] → *is applicant of* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37`
+- [[mykhailo-kapustin]] → *is applicant and inventor of* → [[biophotonic-patent]] — `github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:110`
+- [[mykhailo-kapustin]] → *is co-inventor of* → [[axionetic-patent]] — `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:130`
+- [[mykhailo-kapustin]] → *is applicant and inventor of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:140`
+- [[mykhailo-kapustin]] → *is the foreign co-applicant named in query on* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:50`
 - [[mykhailo-kapustin]] → *provides IT/AI infrastructure for* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:289`
 - [[mykhailo-kapustin]] → *data infrastructure for* → [[hyperbolic-saccharomyces]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:482`
 - [[mykhailo-kapustin]] → *authored 2023 tproger article describing precursor stack of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:97`
@@ -44,12 +50,6 @@ updated: 2026-11-19
 - [[mykhailo-kapustin]] → *is CTO and Director of AI and IT of* → ASRP Research Hub — `sources/research-hub/README.md:289`
 - [[mykhailo-kapustin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
 - [[mykhailo-kapustin]] → *built and trained* → [[kapustin-markers-algorithm]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
-- [[arcanum12th-education]] → *was developed by* → [[mykhailo-kapustin]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3`
-- [[mykhailo-kapustin]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
-- [[mykhailo-kapustin]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
-- [[mykhailo-kapustin]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
-- [[kapusta-money]] → *is named in honour of* → [[mykhailo-kapustin]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
-- [[mykhailo-kapustin]] → *participated in* → UAP Proof of Concept session (21 May 2026, Berlin) — `sources/website-content/tech/pages/events/content.en.md:35`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

@@ -30,8 +30,11 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field DAAT Crystal Study](../studies/hyperbolic-daat-crystal.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 34; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 37; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-daat-crystal]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:53`
+- [[hyperbolic-daat-crystal]] → *crystals produced with emitters said to be protected by* → [[fbhfs-patent]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:58`
+- [[body-food-patent]] → *lists as related repository* → [[hyperbolic-daat-crystal]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:151`
 - [[hyperbolic-daat-crystal]] → *validates* → [[daat-crystal]] — `sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:44`
 - [[hyperbolic-blood-plasma]] → *sibling repository of* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:342`
 - [[hyperbolic-saccharomyces]] → *sibling repository of* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:569`
@@ -45,9 +48,6 @@ updated: 2026-07-11
 - [[drift-patent]] → *appears only as patent-table row (KZ 413554)* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:810`
 - [[hyperbolic-blood-plasma]] → *sister study motivating Stage A/B (CH19 78% vs CH21 41%)* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:644`
 - [[hyperbolic-saccharomyces]] → *sister study motivating hypothesis* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:645`
-- [[hyperbolic-agricultural]] → *sister study motivating hypothesis* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:646`
-- [[hyperbolic-daat-crystal]] → *continues process-pace hypothesis of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:656`
-- [[denis-banchenko]] → *programme director, author of methodology and technology* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:773`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

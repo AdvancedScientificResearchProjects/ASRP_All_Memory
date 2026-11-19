@@ -35,8 +35,10 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../studies/global-forecasting-system.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 20; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 22; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[gfs-patent]] → *claims user rewards in* → [[kapusta-money]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5`
+- KZ 329742 (2024/1018.1) → *claimed user rewards in* → [[kapusta-money]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/docs/claims/2024-11-27_Claims_KZ329742_v1_Original_RU.docx:13`
 - [[kapusta-money]] → *is described as rating substrate under* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/README.md:142`
 - [[pub-gms-gfs-whitepaper]] → *introduces* → [[kapusta-money]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:32`
 - [[kapusta-money]] → *is implemented only as* → integer users.balance gamification points — `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53`
@@ -51,8 +53,6 @@ updated: 2026-07-11
 - [[kapusta-money]] → *is named in honour of* → [[mykhailo-kapustin]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
 - [[kapusta-money]] → *will be emitted against consciousness states of participants of* → [[gms]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
 - [[kapusta-money]] → *rating-system substrate of* → [[gms]] — `sources/ecosystem-map/README.md:168`
-- [[kapusta-money]] → *mechanism documented in* → [[gfs-patent]] — `sources/ecosystem-map/README.md:106`
-- [[kapusta-money]] → *settlement layer pegging SPR works for* → [[asrp-art]] — `sources/ecosystem-map/whitepaper/README.md:176`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

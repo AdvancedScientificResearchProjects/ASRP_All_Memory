@@ -31,19 +31,26 @@ updated: 2026-11-19
 
 📄 **Досье по первоисточнику:** [Досье исследования — GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../studies/global-forecasting-system.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+📄 **Досье по первоисточнику:** [Досье патентной заявки — ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)](../patents/gfs.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
+Связи, заявленные в документах (показано 16 из 22; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[gfs-patent]] → *claims user rewards in* → [[kapusta-money]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5`
+- [[gfs-patent]] → *claims use of* → Kapustin-Banchenko algorithm — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5`
+- [[gfs-patent]] → *relies on dream-synchronization method of* → [[denis-banchenko]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:10`
+- [[gfs-patent]] → *describes* → [[gfs]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:3`
+- [[denis-banchenko]] → *is applicant of* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37`
+- [[valeria-ovseannicova]] → *is applicant of* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37`
+- [[mykhailo-kapustin]] → *is applicant of* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37`
+- [[asrp-too-pnir-kazakhstan]] → *is correspondence address (not applicant) for* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:59`
+- [[gfs-patent]] → *re-files withdrawn application* → KZ 329742 (2024/1018.1) — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:75`
+- [[gfs-patent]] → *cites as scientific basis* → [[pub-forecasting-banchenko-technology]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:418`
+- [[gfs-patent]] → *has registration number and filing date* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:17`
+- [[gfs-patent]] → *English title unified as* → Global Foresight (Forecasting) System — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:30`
 - [[kapusta-money]] → *is described as rating substrate under* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/README.md:142`
 - [[gfs-patent]] → *names as applicants* → three individuals (Ovseannicova, Banchenko, Kapustin) — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32`
 - [[asrp-too-pnir-kazakhstan]] → *appears only as correspondence address on* → [[gfs-patent]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32`
-- [[gfs-patent]] → *re-files withdrawn application* → KZ 329742 (2024/1018.1) — `sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33`
 - [[gfs-patent]] → *is said to protect* → accuracy ↔ credit feedback loop — `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/kapusta-rating-mechanism.md:19`
-- [[gfs-patent]] → *is not established to cover* → [[gms]] — `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:41`
-- [[gfs-patent]] → *grounds study* → [[gfs]] — `sources/research-hub/README.md:390`
-- [[gfs-patent]] → *grounds* → [[gfs]] — `sources/research-hub/metadata.yaml:231`
-- [[kapusta-money]] → *mechanism documented in* → [[gfs-patent]] — `sources/ecosystem-map/README.md:106`
-- [[gfs-patent]] → *underpins product* → [[gfs]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:59`
-- [[gfs-patent]] → *covers* → [[gfs]] — `sources/website-content/tech/pages/patents/content.en.md:36`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

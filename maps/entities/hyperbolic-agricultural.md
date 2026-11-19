@@ -33,8 +33,10 @@ updated: 2026-07-11
 
 📄 **Досье по первоисточнику:** [Досье исследования — Hyperbolic Field Agricultural Study / Исследование Влияния Гиперболических Полей на Сельское Хозяйство](../studies/hyperbolic-agricultural.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 16 из 30; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 32; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[fbhfs-patent]] → *emitter technology used in* → [[hyperbolic-agricultural]] — `github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:52`
+- [[body-food-patent]] → *lists as related repository* → [[hyperbolic-agricultural]] — `github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:150`
 - [[fbhfs-patent]] → *covers* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-platform/metadata.yaml:42`
 - [[hyperbolic-agricultural]] → *contradicts platform on exam status of* → [[fbhfs-patent]] — `sources/research-hub/studies/hyperbolic-platform/analysis/ecosystem-relations.md:38`
 - [[hyperbolic-blood-plasma]] → *sibling repository of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:343`
@@ -49,8 +51,6 @@ updated: 2026-07-11
 - [[alexander-ovsyannikov]] → *head hardware engineer for* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:265`
 - Olesya Chirkova → *consultant (blood plasma methodology) to* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:267`
 - SASU Point Rouge → *collaborator of* → [[hyperbolic-agricultural]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:269`
-- [[hyperbolic-agricultural]] → *sibling study of* → [[hyperbolic-blood-plasma]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:324`
-- [[hyperbolic-agricultural]] → *sibling study of* → [[hyperbolic-daat-crystal]] — `sources/research-hub/studies/hyperbolic-agricultural/README.md:325`
 <!-- harvest:end -->
 
 <!-- evidence:start -->

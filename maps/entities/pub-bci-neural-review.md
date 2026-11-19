@@ -29,8 +29,9 @@ updated: 2026-07-11
 <!-- harvest:start -->
 ## Что говорят источники
 
-Связи, заявленные в документах (показано 16 из 21; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 16 из 22; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[pub-bci-neural-review]] → *is presented as hardware foundation of* → [[drift-patent]] — `github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:51`
 - [[pub-bci-neural-review]] → *reviews (registry edge; PDF unread)* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:132`
 - [[pub-bci-neural-review]] → *reviews* → [[asrp-drift]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:51`
 - [[denis-banchenko]] → *co-author of* → [[pub-bci-neural-review]] — `sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md:27`
@@ -46,7 +47,6 @@ updated: 2026-07-11
 - [[pub-bci-neural-review]] → *is issued by* → [[association-of-sleep-research-projects]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2`
 - [[pub-bci-neural-review]] → *surveys devices of* → [[neiry]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p30`
 - [[pub-bci-neural-review]] → *surveys device* → [[rebis]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p71`
-- [[pub-bci-neural-review]] → *links neurointerfaces to* → dream recording — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p16`
 <!-- harvest:end -->
 
 <!-- evidence:start -->
