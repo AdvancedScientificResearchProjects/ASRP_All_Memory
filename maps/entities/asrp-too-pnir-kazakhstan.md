@@ -2,17 +2,18 @@
 title: "ASRP ТОО ПНИР (Kazakhstan)"
 type: legal-entity
 lang: en
-ids: {pct: "PCT 412362", registry_url: "https://kyc.kz/search/bin/***REMOVED***"}
+source: "sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/metadata.yaml"
+ids: {bin: "***REMOVED***", registry_url: "https://kyc.kz/search/bin/***REMOVED***"}
 related: ["[[denis-banchenko]]", "[[fbhfs-patent]]", "[[inspira-x-patent]]", "[[drift-patent]]", "[[gfs-patent]]", "[[gms-patent]]", "[[banchenko-technology-patent]]", "[[kazpatent]]", "[[biophotonic-patent]]", "[[axionetic-patent]]", "[[asrp-group-ubo]]", "[[daat-crystal]]", "[[asrp-fashion]]", "[[hyperbolic-blood-plasma]]", "[[inspira-x]]", "[[asrp-drift]]", "[[gfs]]", "[[gms]]", "[[arcanum12th-bot]]", "[[asrp-art]]", "[[hyperbolic-agricultural]]"]
 status: verified
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # ASRP ТОО ПНИР (Kazakhstan)
 
 **Метаданные:** jurisdiction=Kazakhstan · Baikonur · registry=https://kyc.kz/search/bin/***REMOVED***
 
-**Что:** 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN ***REMOVED***, Baikonur, 27 Jan 2024) holds the patent portfolio. ⚠️ **Canon-fix 2026-07-13:** ранее значилось «8 patents (6 Kazpatent + PCT 412362 + biophotonic + ASRP.art)» — внутренне ошибочно: biophotonic УЖЕ одна из 6 Kazpatent-заявок, ASRP.art = Axionetic (уже с PCT). Корректный счёт: **7 KZ-заявок (FBHFS, Inspira-X, GFS, Biophotonic, Axionetic, ASRP.drift, Body Food) + 1 PCT (412362, к Axionetic)** = 7 KZ + 1 PCT. «8» появилось из двойного счёта. См. `sources/legal/corporate/README.md:26` (корректный) vs `MONEY_FLOW.md`/`identifiers.md` (ошибочный, pending upstream-fix в `build_blueprint.py`).
+**Что:** 📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN ***REMOVED***, Baikonur, 27 Jan 2024) holds the patent portfolio. ⚠️ **Canon-fix 2026-07-13:** ранее значилось «8 patents (6 Kazpatent + PCT 412362 + biophotonic + ASRP.art)» — внутренне ошибочно: biophotonic УЖЕ одна из 6 Kazpatent-заявок, ASRP.art = Axionetic (уже с PCT). Корректный счёт: **7 KZ-заявок (FBHFS, Inspira-X, GFS, Biophotonic, Axionetic, ASRP.drift, Body Food) + 1 PCT (412362, к Axionetic)** = 7 KZ + 1 PCT. «8» появилось из двойного счёта. См. `materials/identifiers.md` (канон-дом) и `sources/legal/corporate/README.md`. ⚠️ В кабинете Kazpatent видны 5 заявок (`sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`); в заявке GFS заявители — физлица (claims-ledger C13).
 
 **Тип:** `legal-entity` (см. `_taxonomy.md`)
 

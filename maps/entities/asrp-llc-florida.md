@@ -2,10 +2,11 @@
 title: "ASRP LLC (Florida)"
 type: legal-entity
 lang: en
+source: "sources/legal/corporate/entities/asrp-llc-florida/metadata.yaml"
 ids: {registry_url: "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC"}
-related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[body-food-patent]]", "[[linkedin-asrp-llc]]", "[[linkedin-asrp-second-company]]", "[[uspto-copyright-office]]", "[[darpa-baa-access]]", "[[tesla-business-program]]", "[[kyryl-zmiienko]]", "[[andrii-kryliuk]]", "[[aleksandr-gromyko]]", "[[affiliate-commission]]", "[[direct-sales-daat]]", "[[government-contracts]]", "[[research-grants]]", "[[crowdfunding-inspira-x]]", "[[asrp-group-ubo]]", "[[patrons]]", "[[investors-non-equity]]", "[[body-food-system]]"]
+related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[linkedin-asrp-llc]]", "[[linkedin-asrp-second-company]]", "[[uspto-copyright-office]]", "[[darpa-baa-access]]", "[[tesla-business-program]]", "[[kyryl-zmiienko]]", "[[andrii-kryliuk]]", "[[aleksandr-gromyko]]", "[[affiliate-commission]]", "[[direct-sales-daat]]", "[[government-contracts]]", "[[research-grants]]", "[[crowdfunding-inspira-x]]", "[[asrp-group-ubo]]", "[[patrons]]", "[[investors-non-equity]]", "[[body-food-system]]"]
 status: verified
-updated: 2026-07-23
+updated: 2026-11-19
 ---
 
 # ASRP LLC (Florida)
@@ -24,7 +25,6 @@ updated: 2026-07-23
 ## Связи
 
 **Исходящие:**
-- --[owns]--> [[body-food-patent]]
 - --[company page]--> [[linkedin-asrp-llc]]
 - --[second company page]--> [[linkedin-asrp-second-company]]
 - --[files at]--> [[uspto-copyright-office]]
@@ -33,14 +33,14 @@ updated: 2026-07-23
 - --[IP licensed via]--> [[body-food-system]]
 
 **Входящие:**
-- [[denis-banchenko]] --[founder & CEO]-->
-- [[valeria-ovseannicova]] --[co-founder]-->
-- [[mykhailo-kapustin]] --[co-founder]-->
-- [[vlada-bilovodenko]] --[co-founder]-->
-- [[ivan-savelev]] --[officer]-->
-- [[kyryl-zmiienko]] --[officer]-->
-- [[andrii-kryliuk]] --[officer]-->
-- [[aleksandr-gromyko]] --[officer]-->
+- [[denis-banchenko]] --[founder & CEO · authorized member (Sunbiz)]-->
+- [[valeria-ovseannicova]] --[co-founder · authorized member (Sunbiz)]-->
+- [[mykhailo-kapustin]] --[co-founder · authorized member (Sunbiz)]-->
+- [[vlada-bilovodenko]] --[co-founder (title; not a Sunbiz member)]-->
+- [[ivan-savelev]] --[team member (not a Sunbiz member)]-->
+- [[kyryl-zmiienko]] --[team member (not a Sunbiz member)]-->
+- [[andrii-kryliuk]] --[team member (not a Sunbiz member)]-->
+- [[aleksandr-gromyko]] --[team member (not a Sunbiz member)]-->
 - [[affiliate-commission]] --[revenue routes via]-->
 - [[direct-sales-daat]] --[USD contracting through]-->
 - [[government-contracts]] --[B2G contracting through]-->

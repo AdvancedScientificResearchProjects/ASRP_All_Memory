@@ -3,15 +3,16 @@ title: "Banchenko-Market — Funding for Fundamental Science via Blockchain"
 title_ru: "Banchenko-Market — финансирование фундаментальной науки на блокчейне"
 type: publication
 lang: en
+source: "sources/research-hub/reports/banchenko-market-nft-funding/metadata.yaml"
 ids: {doi: "10.55186/2413046X_2023_8_8_414", registry_url: "https://www.researchgate.net/publication/378492156"}
-related: ["[[denis-banchenko]]", "[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[vlada-bilovodenko]]", "[[ivan-savelev]]", "[[irina-grivtsova]]", "[[asrp-exchange]]", "[[kapusta-money]]"]
+related: ["[[denis-banchenko]]", "[[asrp-exchange]]", "[[kapusta-money]]", "[[olena-mutsalkhanova-yushchenko]]", "[[tatyana-burilova]]", "[[lev-shishkin]]"]
 status: verified
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # Banchenko-Market — Funding for Fundamental Science via Blockchain
 
-**Что:** ResearchGate: https://www.researchgate.net/publication/378492156 · status: ✅ Article (journal accepted nonstandard framing after KZ/UA/US/UK rejections)
+**Что:** Moscow Economic Journal 8(8), 2023-08 · DOI 10.55186/2413046X_2023_8_8_414 · ResearchGate: https://www.researchgate.net/publication/378492156 · status: ✅ Article (journal accepted nonstandard framing after KZ/UA/US/UK rejections) · authors (6): D. Banchenko, I. N. Nekhaev, O. Mutsalkhanova-Yushchenko, T. V. Burilova, L. K. Shishkin, O. V. Prokofieva. ⚠️ Canon-fix 2026-11-19: прежние рёбра co-author (Ovseannicova, Kapustin, Bilovodenko, Savelev, Grivtsova) были скопированы с авторов whitepaper и НЕ подтверждаются источником — сняты.
 
 **Тип:** `publication` (см. `_taxonomy.md`)
 
@@ -22,12 +23,10 @@ updated: 2026-07-13
 - --[blockchain-funding architecture]--> [[kapusta-money]]
 
 **Входящие:**
+- [[lev-shishkin]] --[co-author]-->
+- [[tatyana-burilova]] --[co-author]-->
+- [[olena-mutsalkhanova-yushchenko]] --[co-author]-->
 - [[denis-banchenko]] --[co-author]-->
-- [[valeria-ovseannicova]] --[co-author]-->
-- [[mykhailo-kapustin]] --[co-author]-->
-- [[vlada-bilovodenko]] --[co-author]-->
-- [[ivan-savelev]] --[co-author]-->
-- [[irina-grivtsova]] --[co-author]-->
 
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

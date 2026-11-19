@@ -2,9 +2,9 @@
 title: "Mykhailo M. Kapustin"
 type: person·team
 lang: en
-related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-banchenko-market]]", "[[pub-grivtsova-stress]]", "[[pub-dream-synchronisation]]", "[[pub-forecasting-banchenko-technology]]"]
+related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-grivtsova-stress]]", "[[pub-dream-synchronisation]]", "[[pub-forecasting-banchenko-technology]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Mykhailo M. Kapustin
@@ -19,9 +19,8 @@ updated: 2026-07-11
 
 **Исходящие:**
 - --[UBO of]--> [[asrp-group-ubo]]
-- --[co-founder]--> [[asrp-llc-florida]]
+- --[co-founder · authorized member (Sunbiz)]--> [[asrp-llc-florida]]
 - --[co-author]--> [[pub-gms-gfs-whitepaper]]
-- --[co-author]--> [[pub-banchenko-market]]
 - --[co-author]--> [[pub-grivtsova-stress]]
 - --[co-author (Kapustin Dream Match Search AI Model)]--> [[pub-dream-synchronisation]]
 - --[co-author]--> [[pub-forecasting-banchenko-technology]]

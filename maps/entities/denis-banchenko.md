@@ -2,9 +2,9 @@
 title: "Denis Y. Banchenko"
 type: person·team
 lang: en
-related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]", "[[pub-inspira-x-validation]]", "[[pub-bci-neural-review]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-grivtsova-stress]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]", "[[researchgate-lab]]", "[[asrp-uk-entity]]", "[[investor-outreach-log]]"]
+related: ["[[asrp-group-ubo]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]", "[[pub-inspira-x-validation]]", "[[pub-bci-neural-review]]", "[[pub-gms-gfs-whitepaper]]", "[[pub-grivtsova-stress]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]", "[[researchgate-lab]]", "[[asrp-uk-entity]]", "[[investor-outreach-log]]", "[[body-food-patent]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Denis Y. Banchenko
@@ -18,8 +18,9 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
+- --[claimant (personal, not ASRP LLC)]--> [[body-food-patent]]
 - --[UBO of]--> [[asrp-group-ubo]]
-- --[founder & CEO]--> [[asrp-llc-florida]]
+- --[founder & CEO · authorized member (Sunbiz)]--> [[asrp-llc-florida]]
 - --[formal sole executive (legal-technical only)]--> [[asrp-too-pnir-kazakhstan]]
 - --[co-author]--> [[pub-inspira-x-validation]]
 - --[co-author]--> [[pub-bci-neural-review]]
@@ -29,7 +30,7 @@ updated: 2026-07-11
 - --[co-author]--> [[pub-dream-synchronisation]]
 - --[co-author]--> [[pub-banchenko-market]]
 - --[co-author]--> [[pub-lucid-dreaming-induction]]
-- --[executive (group level)]--> [[asrp-uk-entity]]
+- --[executive (group level; entity dissolved 2019)]--> [[asrp-uk-entity]]
 - --[owner of pipeline]--> [[investor-outreach-log]]
 
 **Входящие:**

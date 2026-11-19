@@ -4,7 +4,7 @@ type: legal-disclosure
 lang: en
 related: ["[[valeria-ovseannicova]]", "[[mykhailo-kapustin]]", "[[denis-banchenko]]", "[[asrp-uk-entity]]", "[[asrp-llc-florida]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # ASRP Group (UBO control)
@@ -16,7 +16,7 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
-- --[Group includes (UK reinstatement entity)]--> [[asrp-uk-entity]]
+- --[Group included (UK entity — dissolved 2019-03-26)]--> [[asrp-uk-entity]]
 - --[Group includes (US operational entity)]--> [[asrp-llc-florida]]
 - --[Group includes (KZ patent-holding entity)]--> [[asrp-too-pnir-kazakhstan]]
 

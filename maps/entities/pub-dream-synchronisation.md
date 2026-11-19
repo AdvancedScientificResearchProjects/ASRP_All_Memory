@@ -3,15 +3,16 @@ title: "Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
 title_ru: "Метод мнемонической синхронизации сновидений Банченко"
 type: publication
 lang: en
-ids: {doi: "10.31219/osf.io/mgpxn", registry_url: "https://www.researchgate.net/publication/378492219"}
-related: ["[[denis-banchenko]]", "[[mykhailo-kapustin]]", "[[arcanum12th-bot]]", "[[tatyana-burilova]]", "[[lev-shishkin]]"]
+source: "sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml"
+ids: {doi: "10.33140/IIMJ.02.01.06", registry_url: "https://www.researchgate.net/publication/378492219"}
+related: ["[[denis-banchenko]]", "[[mykhailo-kapustin]]", "[[arcanum12th-bot]]", "[[tatyana-burilova]]", "[[lev-shishkin]]", "[[olena-mutsalkhanova-yushchenko]]"]
 status: verified
-updated: 2026-07-13
+updated: 2026-11-19
 ---
 
 # Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
 
-**Что:** ResearchGate: https://www.researchgate.net/publication/378492219 · status: ✅ Article (after preprint 377492383)
+**Что:** International Internal Medicine Journal 2(1) (Opast), 2024-01 · journal DOI **10.33140/IIMJ.02.01.06** · OSF preprint 10.31219/osf.io/mgpxn · ResearchGate: https://www.researchgate.net/publication/378492219 (after preprint 377492383) · status: ✅ Article · authors (8): M. M. Kapustin, I. N. Bukach, A. S. Budanova, T. V. Burilova, O. Mutsalkhanova-Yushchenko, I. S. Blokhin, L. K. Shishkin, D. Banchenko
 
 **Тип:** `publication` (см. `_taxonomy.md`)
 
@@ -21,6 +22,7 @@ updated: 2026-07-13
 - --[founding method (mnemonic dream sync)]--> [[arcanum12th-bot]]
 
 **Входящие:**
+- [[olena-mutsalkhanova-yushchenko]] --[co-author]-->
 - [[denis-banchenko]] --[co-author]-->
 - [[mykhailo-kapustin]] --[co-author (Kapustin Dream Match Search AI Model)]-->
 - [[tatyana-burilova]] --[co-author]-->

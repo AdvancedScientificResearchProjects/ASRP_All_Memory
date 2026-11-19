@@ -2,9 +2,9 @@
 title: "Tatyana Burilova"
 type: person·external
 lang: en
-related: ["[[patrons]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-dream-synchronisation]]"]
+related: ["[[patrons]]", "[[pub-forecasting-banchenko-technology]]", "[[pub-dream-synchronisation]]", "[[pub-banchenko-market]]", "[[pub-lucid-dreaming-induction]]"]
 status: verified
-updated: 2026-07-11
+updated: 2026-11-19
 ---
 
 # Tatyana Burilova
@@ -18,6 +18,8 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
+- --[co-author]--> [[pub-lucid-dreaming-induction]]
+- --[co-author]--> [[pub-banchenko-market]]
 - --[patron]--> [[patrons]]
 - --[co-author]--> [[pub-forecasting-banchenko-technology]]
 - --[co-author]--> [[pub-dream-synchronisation]]
