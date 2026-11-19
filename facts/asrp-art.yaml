@@ -541,3 +541,21 @@ facts:
   verified_by: provenance-auditor
   note: Axionetic withdrawal 2025-03-14 confirmed in patent repo; refile 2025-06-20 and PROJECT_HISTORY line only show the
     Phase 3 heading.
+- id: asrp-art.planned-dependencies-register
+  claim: The ASRP.art dependency register lists planned integrations with the Biophotonic, ASRP.drift and Inspira-X application
+    families, with the note 'family rights assumption undocumented', plus the Kapusta ledger as planned settlement/rating
+    layer and the RU 2848137 algorithm.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:4
+  also:
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:5
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:6
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:7
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:3
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP.art plans to use three other application families; rights to do so are not documented.
+  say_ru: ASRP.art планирует использовать три другие заявочные семьи; права на это не задокументированы.
+  supersedes: null
+  origin: sleep:B2

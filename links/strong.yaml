@@ -1037,3 +1037,100 @@
   source: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:39
   status: stated
   origin: fill:G5
+- from: banchenko-dream-research
+  type: applies
+  to: study-toolchain
+  source: sources/research-hub/studies/banchenko-dream-research/tools/build_visuals.py:18
+  status: proven
+  note: svgkit.py md5 ea283f8b, same as the hyperbolic studies
+  origin: sleep:B2
+- from: asrp-drift
+  type: applies
+  to: study-toolchain
+  source: sources/research-hub/studies/asrp-drift/tools/build_visuals.py:14
+  status: proven
+  note: svgkit.py md5 ea283f8b
+  origin: sleep:B2
+- from: global-forecasting-system
+  type: applies
+  to: study-toolchain
+  source: sources/research-hub/studies/global-forecasting-system/tools/build_visuals.py:19
+  status: proven
+  note: svgkit.py md5 ea283f8b
+  origin: sleep:B2
+- from: inspira-x
+  type: applies
+  to: study-toolchain
+  source: sources/research-hub/studies/inspira-x/tools/build_visuals.py:18
+  status: proven
+  note: svgkit.py md5 ea283f8b
+  origin: sleep:B2
+- from: uap-reverse-engineering
+  type: applies
+  to: study-toolchain
+  source: sources/research-hub/studies/uap-reverse-engineering/tools/build_visuals.py:23
+  status: proven
+  note: svgkit.py md5 ea283f8b
+  origin: sleep:B2
+- from: asrp-science
+  type: applies
+  to: study-toolchain
+  source: sources/research-hub/journal/documents/tools/build_visuals.py:16
+  status: proven
+  note: journal repo svgkit.py md5 ea283f8b
+  origin: sleep:B2
+- from: biophotonic-patent
+  type: protects
+  to: inspira-x
+  source: sources/research-hub/studies/inspira-x/product-and-hardware/analysis/patents.md:36
+  status: stated
+  note: 'documented role: neurodiagnostic complement to Inspira-X, not the primary patent'
+  origin: sleep:B2
+- from: asrp-art
+  type: built_on
+  to: biophotonic-patent
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:4
+  status: stated
+  note: planned hardware integration; family rights assumption undocumented
+  origin: sleep:B2
+- from: asrp-art
+  type: built_on
+  to: drift-patent
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:5
+  status: stated
+  note: planned integration; family rights assumption undocumented
+  origin: sleep:B2
+- from: asrp-art
+  type: built_on
+  to: inspira-x-patent
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:6
+  status: stated
+  note: planned respiration covariate subsystem; rights assumption undocumented
+  origin: sleep:B2
+- from: asrp-art
+  type: built_on
+  to: kapusta-money
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:7
+  status: stated
+  note: planned settlement/rating layer; Kapusta itself has no sale and no mainnet
+  origin: sleep:B2
+- from: asrpart-interview-2024-12
+  type: describes
+  to: mental-object
+  source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+  status: proven
+  note: earliest located use of the term, as a Tibetan-practice idea of a mental object attached to a physical carrier
+  origin: sleep:B2
+- from: hyperbolic-emitter-programs
+  type: applies
+  to: tree-of-sephirot-scheme
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md:30
+  status: proven
+  origin: sleep:B2
+- from: channel-19-21-taxonomy
+  type: built_on
+  to: tree-of-sephirot-scheme
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
+  status: stated
+  note: paths 14, 17, 19 are named by tree position in the catalogue
+  origin: sleep:B2

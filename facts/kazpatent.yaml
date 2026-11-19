@@ -203,3 +203,20 @@ facts:
   also:
   - v1:materials/repositories.json:2297
   verified_by: provenance-auditor
+- id: kazpatent.nov-2025-batch
+  claim: The 2026-07-14 cabinet lists five applications dated 7-12 November 2025 (FBHFS and GFS 07.11, Biophotonic and the
+    ASRP.art PCT entry 08.11, Drift 12.11; the last two cabinet dates are fee-payment dates, not filings).
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:27
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:28
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:29
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
+  as_of: '2025-11-12'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Several applications cluster in one week of November 2025.
+  say_ru: Несколько заявок приходятся на одну неделю ноября 2025.
+  supersedes: null
+  origin: sleep:B2

@@ -111,3 +111,18 @@ facts:
   say_ru: Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).
   supersedes: null
   origin: v1:materials/chronology.md:106
+- id: pub-chrono-regulatory.dated-june-2026-live-2026-07-19
+  claim: The journal metadata of article 003 gives publication_date '2026-06' (month precision only); 2026-07-19 is the date
+    the folder was added and the live page confirmed, not a publication date.
+  status: open
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:16
+  also:
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:17
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:4
+  as_of: 2026-06
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Article 003 is dated June 2026; it was confirmed live on 2026-07-19.
+  say_ru: Статья 003 датирована июнем 2026; подтверждена онлайн 2026-07-19.
+  supersedes: null
+  origin: sleep:B2

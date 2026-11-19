@@ -182,6 +182,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic Field Emitter Programs** — Emitter and session documentation, and provenance of the 8 existing programs, are still missing. ⚠️ `hyperbolic-emitter-programs.s-emp-6`
 - **Hyperbolic Field Emitter Programs** — The emitter-programs repo was reorganised on 10 Nov 2026 around a Sefirot-tree structure. `hyperbolic-emitter-programs.reorganised-2026-11-10`
 - **Hyperbolic Field Emitter Programs** — In the programs catalogue, DAAT-1 is a map position at the crossing of two paths of the tree, a naming convention. `hyperbolic-emitter-programs.daat1-crossing-paths-15-17`
+- **Hyperbolic Field Emitter Programs** — The emitter programs are filed under a symbolic naming scheme (tarot paths of the Tree of Sephirot); it is a filing scheme, not a physical description. ⚠️ `hyperbolic-emitter-programs.tree-naming`
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Plants Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-plants.osf-prereg-jgt3h`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative results and makes no separate IP claim. `hyperbolic-agricultural.c21-no-results`
