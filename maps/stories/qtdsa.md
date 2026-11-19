@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # QTDSA: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/guide/EVIDENCE.md) (в репо есть только `guide/EVIDENCE.md`; OPEN и FIGURES пока нет)
+
 > Смысловой слой (draft, не канон). Досье: [studies/qtdsa](../studies/qtdsa.md). `S/` = `sources/research-hub/studies/qtdsa/`.
 
 ## Зачем

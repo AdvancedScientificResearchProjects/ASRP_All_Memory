@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # DAAT Crystal: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/blob/main/README.md) (страниц `guide/` в репо пока нет; граница доказанного и открытые вопросы — в этом файле и в `materials/claims-ledger.md`)
+
 > Смысловой слой (draft, не канон). Досье: [studies/hyperbolic-daat-crystal](../studies/hyperbolic-daat-crystal.md). `S/` = `sources/research-hub/studies/hyperbolic-daat-crystal/`. **Номера строк `S/…` проверены по origin/main `3a9e754`, а не по закреплённому пину `7597cf2`** (на пине README — 359 строк и нет `protocols/`, `docs/`, `references/`); указатель субмодуля не менялся.
 
 ## Зачем

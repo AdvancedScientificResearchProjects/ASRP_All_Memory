@@ -149,6 +149,45 @@ def top_docs(counter):
     return sorted(counter.items(), key=rank)[:TOP_DOCS]
 
 
+# Витрины study-репозиториев (guide/EVIDENCE · OPEN · FIGURES на main, 2026-11-19). Статичный указатель:
+# куда идти за границей «заявлено vs показано». Не скан sources/ — страницы лежат только на GitHub.
+ORG_URL = "github.com/AdvancedScientificResearchProjects/"
+SHOWCASE = [  # (slug досье, репо, страницы витрины: E=EVIDENCE O=OPEN F=FIGURES)
+    ("axionetic-art", "ASRP_Axionetic_Sensing_Reactions_Platform_in_Art", "EOF"),
+    ("asrp-drift", "ASRP_Drift_Study", "EOF"),
+    ("hyperbolic-agricultural", "ASRP_Hyperbolic_Field_Agricultural_Study", "EOF"),
+    ("hyperbolic-blood-plasma", "ASRP_Hyperbolic_Field_BloodPlasma_Study", "EOF"),
+    ("hyperbolic-daat-crystal", "ASRP_Hyperbolic_Field_DAAT_Crystal_Study", ""),
+    ("hyperbolic-emitter-programs", "ASRP_Hyperbolic_Field_Emitter_Programs", "EOF"),
+    ("hyperbolic-platform", "ASRP_Hyperbolic_Field_Platform_Study", "EOF"),
+    ("hyperbolic-saccharomyces", "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study", "EOF"),
+    ("qtdsa", "ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA", "E"),
+    ("uap-reverse-engineering", "ASRP_UAP_Reverse_Engineering_Study", "EOF"),
+    ("banchenko-dream-research", "Banchenko_Dream_Research_Study", "EOF"),
+    ("global-forecasting-system", "Global_Forecasting_System_Study", "EOF"),
+    ("gms", "Global_Mental_System_Study", "EOF"),
+    ("inspira-x", "Inspira-X_Study", "EOF"),
+    ("asrp-science-journal", "asrp.science-documents", "EOF"),
+]
+
+
+def showcase_lines():
+    L = ["## Витрины study-репозиториев (guide/)", "",
+         "Каждое study-репо после рестуктуризации держит страницы `guide/EVIDENCE.md` (заявлено vs показано, строки с путями), "
+         "`guide/OPEN.md` (неувязки внутри репо), `guide/FIGURES.md`. Ссылка: `" + ORG_URL + "<репо>/blob/main/<путь>`. "
+         "Строки границы доказанного — `materials/claims-ledger.md` (`S-…`); открытые вопросы — `materials/open-questions.md`. "
+         "Нет страниц: `hyperbolic-daat-crystal` (guide/ в репо нет), `qtdsa` — только EVIDENCE.", "",
+         "| досье | репо | README | EVIDENCE | OPEN | FIGURES |", "|---|---|---|---|---|---|"]
+    for slug, repo, pages in SHOWCASE:
+        base = ORG_URL + repo + "/blob/main/"
+        cells = ["`" + base + "README.md`"]
+        for ch, name in (("E", "EVIDENCE"), ("O", "OPEN"), ("F", "FIGURES")):
+            cells.append("`" + base + "guide/" + name + ".md`" if ch in pages else "—")
+        L.append("| [studies/%s](../maps/studies/%s.md) | %s | %s |" % (slug, slug, repo, " | ".join(cells)))
+    L.append("")
+    return L
+
+
 def main():
     aliases = load_aliases()
     missing = [s for s in aliases if not (ENT / f"{s}.md").exists()]
@@ -189,6 +228,7 @@ def main():
         L += ["## Сущности без единого упоминания в источниках", "",
               "Есть в графе, но корпус о них молчит (только граф-seed либо приватные репо):", "",
               ", ".join(f"[[{s}]]" for s in silent), ""]
+    L += showcase_lines()
     L += ["## Кандидаты в связи (обучение графа)", "",
           f"Пары, встречающиеся вместе в ≥{MIN_SHARED} документах (без обзорных документов и хабов), но НЕ связанные "
           "в `related:`. Это гипотезы: открой общие документы, и если связь подтверждается текстом — добавь типизированное "

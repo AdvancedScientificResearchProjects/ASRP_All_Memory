@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # Hyperbolic Field Emitter Programs
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/FIGURES.md)
+
 > История и смысл: [hyperbolic-emitter-programs](../stories/hyperbolic-emitter-programs.md) — зачем проект, что доказано/заявлено, откуда и куда, как говорить снаружи.
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
@@ -70,7 +72,7 @@ updated: 2026-11-19
 ## Данные и артефакты
 
 - Программное аудио: 138 файлов, 7 ч 16 м 26 с, 302.14 МБ — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:131`.
-- RAW_DATA: 75 файлов, из них 54 аудио, ≈175 МБ — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:132`; состав: 54 аудио (вкл. 12 AIFF) + 9 LBL + 1 DAT + 8 PNG + 3 GIF — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:58`.
+- RAW_DATA: заявлено 75 файлов, из них 54 аудио, ≈175 МБ — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:132`; **пересчёт витрины репо 2026-11-19:** 89 нетекстовых файлов и 68 аудио в `RAW_DATA/` (разница с заявленным — 14 аудиофайлов пирамиды, ≈173 МиБ; их родительские страницы пишут «no files», бейдж папки — 8 файлов; записи без источника и лицензии) — `github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md`; состав: 54 аудио (вкл. 12 AIFF) + 9 LBL + 1 DAT + 8 PNG + 3 GIF — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:58`.
 - Источники RAW_DATA: дословные копии открытых научных архивов — NASA, University of Iowa, Stanford, Jodrell Bank; ASRP не заявляет авторства измерений — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:45`–`49`.
 - Объекты: Солнце (SOHO/MDI + Stanford «Singing Sun»), Voyager 1 и 2 (PWS), Juno, Cassini, магнитосфера Земли (Van Allen Probes), звёзды Kepler, пульсары — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:47`–`53`.
 - Два уровня «сырого»: прямое воспроизведение измерений (Voyager PWS) и официальные научные сонификации — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:23`–`27`.

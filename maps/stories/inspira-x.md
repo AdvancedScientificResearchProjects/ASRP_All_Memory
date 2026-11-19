@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # Inspira-X: история и смысл
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/guide/FIGURES.md)
+
 > Смысловой слой (draft, не канон). Досье: [studies/inspira-x](../studies/inspira-x.md). `S/` = `sources/research-hub/studies/inspira-x/`.
 
 ## Зачем

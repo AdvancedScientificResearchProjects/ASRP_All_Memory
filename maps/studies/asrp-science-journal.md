@@ -10,6 +10,8 @@ updated: 2026-11-19
 ---
 # ASRP.science Documents / Документы ASRP.science
 
+**Витрина репозитория:** [README](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/README.md) · [guide/EVIDENCE](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/EVIDENCE.md) · [guide/OPEN](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/OPEN.md) · [guide/FIGURES](https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/FIGURES.md)
+
 > История и смысл: [asrp-science-journal](../stories/asrp-science-journal.md) — зачем проект, что доказано/заявлено, откуда и куда, как говорить снаружи.
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
