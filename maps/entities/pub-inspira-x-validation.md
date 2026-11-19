@@ -3,6 +3,7 @@ title: "Inspira-X Clinical Validation — Methodology for Correcting Breathing P
 title_ru: "Inspira-X — клиническая валидация (статья)"
 type: publication
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 ids: {doi: "10.66082/asrp-2026-001", registry_url: "https://www.researchgate.net/publication/404163473"}
 related: ["[[denis-banchenko]]", "[[inspira-x]]", "[[daat-crystal]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-13
 **Что:** ResearchGate: https://www.researchgate.net/publication/404163473 · status: ✅ Article
 
 **Тип:** `publication` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` § DOI публикаций · первичка: `sources/research-hub/README.md` (реестр) и `sources/research-hub/reports/<slug>/metadata.yaml` (авторы, журнал, даты)
 
 ## Связи
 

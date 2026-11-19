@@ -2,6 +2,7 @@
 title: "Tesla Inc."
 type: institution
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[tesla-business-program]]"]
 status: verified
 updated: 2026-07-11
@@ -12,6 +13,8 @@ updated: 2026-07-11
 **Что:** Tesla Business Program · corporate enterprise accreditation
 
 **Тип:** `institution` (см. `_taxonomy.md`)
+
+**Канон и источник:** внешняя организация; характер связи с ASRP — в секции «Связи» и в `materials/claims-ledger.md` (партнёрство ≠ подтверждено); источник описания — граф-seed
 
 ## Связи
 

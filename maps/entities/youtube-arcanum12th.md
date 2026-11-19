@@ -2,6 +2,7 @@
 title: "YouTube @Arcanum12th"
 type: channel
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: education
 related: ["[[arcanum12th-education]]"]
 status: verified
@@ -13,6 +14,8 @@ updated: 2026-07-11
 **Что:** youtube · active
 
 **Тип:** `channel` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/channels.md` (хэндлы, метрики — единственный дом цифр) · первичка: `sources/ecosystem-map/README.md`
 
 ## Связи
 

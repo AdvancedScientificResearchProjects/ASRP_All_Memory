@@ -3,6 +3,7 @@ title: "ASRP.art"
 title_ru: "ASRP.art — нейрофизиологическая оценка искусства"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: consciousness
 related: ["[[gms]]", "[[tiktok-asrp-art]]", "[[youtube-asrpart]]", "[[linkedin-group-asrp-art]]", "[[axionetic-patent]]", "[[pinterest-boards-planned]]", "[[auction-house-a]]", "[[auction-house-b]]", "[[saatchi]]", "[[asrp-too-pnir-kazakhstan]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Neurophysiological art valuation (SPR)
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

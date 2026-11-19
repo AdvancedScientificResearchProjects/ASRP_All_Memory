@@ -2,6 +2,7 @@
 title: "Crowdfunding (Inspira-X)"
 type: funding-source
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[inspira-x]]", "[[asrp-llc-florida]]"]
 status: verified
@@ -13,6 +14,8 @@ updated: 2026-07-11
 **Что:** Kickstarter-class crowdfunding campaign in preparation for Inspira-X dual-channel pneumograph+ECG; pre-launch donate link already live at asrp.tech/ru/donate/asrp; pre-orders feed …
 
 **Тип:** `funding-source` (см. `_taxonomy.md`)
+
+**Канон и источник:** `maps/clusters/commerce.md` (денежные потоки) · `materials/claims-ledger.md` C4–C7 (все суммы founder-disclosed, независимо не подтверждены)
 
 ## Связи
 

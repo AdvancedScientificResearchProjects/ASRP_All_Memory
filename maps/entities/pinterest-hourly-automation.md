@@ -2,6 +2,7 @@
 title: "Pinterest hourly-automation — SEO discovery class"
 type: tooling-class
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: media
 related: ["[[asrp-media]]", "[[pinterest-boards-planned]]"]
 status: verified
@@ -13,6 +14,8 @@ updated: 2026-07-11
 **Что:** Hourly cron · 3 boards parallel · ≈15-day ramp-up to first US traffic
 
 **Тип:** `tooling-class` (см. `_taxonomy.md`)
+
+**Канон и источник:** `maps/clusters/media.md` / `education.md`; источник — граф-seed
 
 ## Связи
 

@@ -2,6 +2,7 @@
 title: "Andrii Kryliuk"
 type: person·team
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[asrp-llc-florida]]"]
 status: verified
 updated: 2026-11-19
@@ -14,6 +15,8 @@ updated: 2026-11-19
 **Что:** _(нет описания в seed — заполнить вручную)_
 
 **Тип:** `person·team` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/identifiers.md` (ORCID, участники LLC) · первичка: `sources/website-content/tech/pages/team/` и `sources/ecosystem-map/whitepaper/README.md` (роли)
 
 ## Связи
 

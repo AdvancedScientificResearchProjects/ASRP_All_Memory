@@ -3,6 +3,7 @@ title: "Kapusta.money"
 title_ru: "Kapusta.money — субстрат рейтинговой системы"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: commerce
 related: ["[[gfs]]", "[[arcanum12th-bot]]", "[[arcanum12th-education]]", "[[asrp-exchange]]", "[[pub-banchenko-market]]", "[[quantum-resistant-ledger]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Rating-system substrate (NOT just a currency) · GFS-patent mechanism
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

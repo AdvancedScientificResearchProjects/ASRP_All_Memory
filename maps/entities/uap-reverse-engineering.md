@@ -3,6 +3,7 @@ title: "UAP_Reverse_Engineering_Study"
 title_ru: "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом"
 type: project
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[cortical-labs-outreach]]", "[[stanford-nolan]]", "[[doe-los-alamos]]", "[[jinr-dubna]]", "[[government-contracts]]", "[[hyperbolic-dispersion-cancer]]", "[[kyryl-zmiienko]]", "[[boeing]]", "[[va]]", "[[us-doe-lanl]]", "[[vadim-chernobrov]]", "[[bob-lazar]]"]
 status: verified
@@ -14,6 +15,8 @@ updated: 2026-07-11
 **Что:** Public reverse-engineering analysis (DoE first-reader)
 
 **Тип:** `project` (см. `_taxonomy.md`)
+
+**Канон и источник:** MOC кластера в `maps/clusters/` (контекст, статус) · заявления о продукте сверяй с `materials/claims-ledger.md` · первичка: `sources/research-hub/studies/` (исследования), `sources/website-content/tech/pages/` (сайт)
 
 ## Связи
 

@@ -17,6 +17,8 @@ updated: 2026-11-19
 
 **Тип:** `legal-entity` (см. `_taxonomy.md`)
 
+**Канон и источник:** `materials/identifiers.md` § Юридические лица (рег. номера, статус, участники) · первичка: `sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/metadata.yaml`
+
 ## Связи
 
 **Исходящие:**

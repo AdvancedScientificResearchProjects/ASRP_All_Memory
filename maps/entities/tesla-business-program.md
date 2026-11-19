@@ -2,6 +2,7 @@
 title: "Tesla Business Program accreditation"
 type: accreditation
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 related: ["[[tesla-inc]]", "[[asrp-llc-florida]]", "[[daat-crystal]]"]
 status: verified
 updated: 2026-07-11
@@ -12,6 +13,8 @@ updated: 2026-07-11
 **Что:** Corporate-enterprise accreditation
 
 **Тип:** `accreditation` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/partnerships-registry.md` · `materials/chronology.md` (дата) · аккредитация ≠ контракт/грант
 
 ## Связи
 

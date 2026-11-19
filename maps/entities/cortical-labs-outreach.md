@@ -2,6 +2,7 @@
 title: "Cortical Labs — active negotiations (2026-Q2)"
 type: outreach
 lang: en
+source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[natasha-cortical-labs-contact]]", "[[hyperbolic-blood-plasma]]", "[[uap-reverse-engineering]]", "[[cortical-labs]]", "[[linkedin-asrp-llc]]"]
 status: external-unverified
@@ -13,6 +14,8 @@ updated: 2026-11-19
 **Что:** ⚠️ **Self-asserted, `external-unverified`** — 0 third-party подтверждений, контрагент не реагировал (claims-ledger C2; `investigations/2026-07-14-cortical-labs-verification.md`). Это НЕ подтверждённое партнёрство. Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)
 
 **Тип:** `outreach` (см. `_taxonomy.md`)
+
+**Канон и источник:** `materials/claims-ledger.md` (статус подтверждения заявления) · `materials/chronology.md` (даты) · MOC `maps/clusters/rnd.md` / `commerce.md`; сторонних подтверждений может не быть
 
 ## Связи
 
