@@ -159,9 +159,8 @@ def main():
                "avg_files_read": avg("files_read"), "avg_tool_calls": avg("tool_calls"),
                "avg_turns": avg("turns"), "total_cost": round(sum((r["cost"] or 0) for r in rows), 2),
                "failed": sorted(r["id"] + (f".r{r['rep']}" if r["rep"] else "") for r in rows if not r["correct"]), "rows": rows}
-    if not a.ids:
-        (HERE / "results").mkdir(exist_ok=True)
-        (HERE / "results" / f"{a.label}.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n")
+    (HERE / "results").mkdir(exist_ok=True)  # also for --ids subsets: <label>.json
+    (HERE / "results" / f"{a.label}.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n")
     print(json.dumps({k: v for k, v in summary.items() if k != "rows"}, ensure_ascii=False))
     for r in rows:
         print(f"{r['id']:3} {'ok  ' if r['correct'] else 'FAIL'} {'FALSE' if r['false'] else '     '} "

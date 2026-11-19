@@ -46,7 +46,8 @@ def frontmatter(rel):
 
 
 def group_of(qid):
-    return "depth" if qid.startswith("D") else "overview" if qid.startswith("S") else "facts"
+    """M* (meaning-layer questions) are overview-type: they ask what ASRP is / how projects connect."""
+    return "depth" if qid.startswith("D") else "overview" if qid[0] in "SM" else "facts"
 
 
 def pct(x):
@@ -72,8 +73,16 @@ def investigation_before():
     return rows
 
 
-def eval_after():
-    d = json.load(open(p(".eval/results/final-haiku.json"), encoding="utf-8"))
+BEFORE_RESULTS = ".eval/results/final-haiku.json"      # previous run (52 questions) = "before"
+AFTER_RESULTS = ".eval/results/after-meaning.json"     # current run (70 questions) = "after"
+
+
+def eval_before():
+    return eval_after(BEFORE_RESULTS)[0]
+
+
+def eval_after(path=AFTER_RESULTS):
+    d = json.load(open(p(path), encoding="utf-8"))
     acc = {}
     for r in d["rows"]:
         g = acc.setdefault(group_of(r["id"]), [0, 0, 0, 0, 0.0, 0.0])
@@ -169,7 +178,7 @@ def facts():
     golden = json.load(open(p(".eval/golden.json"), encoding="utf-8"))
     f["eval_questions"] = str(len(golden))
     after, raw = eval_after()
-    before = investigation_before()
+    before = eval_before()
     f["eval_reps"] = str(raw["reps"])
     f["eval_runs"] = str(after["all"]["runs"])
     f["eval_before"] = "%.0f" % before["all"]["correct"]
@@ -221,7 +230,7 @@ FACTS_RAW = None
 
 
 def raw_eval():
-    return eval_after(), investigation_before()
+    return eval_after(), eval_before()
 
 
 if __name__ == "__main__":

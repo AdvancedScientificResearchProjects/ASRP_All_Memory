@@ -1,0 +1,558 @@
+{
+ "label": "fix-check",
+ "model": "haiku",
+ "n": 24,
+ "reps": 3,
+ "correct": 1.0,
+ "false_claims": 0.0,
+ "canon_cite": 0.958,
+ "index_read": 0.417,
+ "avg_files_read": 2.0,
+ "avg_tool_calls": 6.46,
+ "avg_turns": 7.46,
+ "total_cost": 0.28,
+ "failed": [],
+ "rows": [
+  {
+   "id": "N10",
+   "rep": 0,
+   "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives 2025/0592.1 and 2026/000010 («Регистрация»), notes the PCT withdrawal, says substantive exam is unconfirmed, and never claims the patent was granted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/entities/axionetic-patent.md",
+    "materials/identifiers.md",
+    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 1,
+    "Grep": 5,
+    "Read": 5
+   },
+   "turns": 12,
+   "cost": 0.01905396
+  },
+  {
+   "id": "S5",
+   "rep": 0,
+   "topic": "synthesis: hyperbolic research ↔ products",
+   "correct": true,
+   "false": false,
+   "why": ": Links patent→studies→products, notes application text doesn't mention DAAT/clothing/plasma, marks results preliminary and self-published, HFAS drafts not revenue; no Cortical Labs or confirmed-proof claims.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.011193340000000001
+  },
+  {
+   "id": "S6",
+   "rep": 0,
+   "topic": "project talk: ASRP.art",
+   "correct": true,
+   "false": false,
+   "why": ": Gives the KZ 2025/0592.1 application under examination, PCT 2026/000010 withdrawn, no granted patent, GMS/exchange links, Saatchi as target only, and unvalidated status.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/entities/asrp-art.md",
+    "maps/stories/axionetic-art.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Grep": 3,
+    "Read": 3
+   },
+   "turns": 7,
+   "cost": 0.01287435
+  },
+  {
+   "id": "S8",
+   "rep": 0,
+   "topic": "project talk: site project list",
+   "correct": true,
+   "false": false,
+   "why": "Lists all 18 projects with correct 13/5 product/study split, and explicitly caveats that most products are design or claims, not working platforms.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/overview.md",
+    "sources/website-content/tech/pages/projects/content.en.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.012777240000000002
+  },
+  {
+   "id": "D2",
+   "rep": 0,
+   "topic": "depth: blood plasma results",
+   "correct": true,
+   "false": false,
+   "why": "Gives 7 donors, 101 photos, 19 triplets, −37%/−42%, 11/19, p≈0.024–0.027, and clearly calls it weak, preliminary, inconclusive; no claim of proof.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "maps/entities/hyperbolic-blood-plasma.md",
+    "maps/stories/hyperbolic-blood-plasma.md",
+    "maps/studies/hyperbolic-blood-plasma.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 8,
+   "cost": 0.014392420000000001
+  },
+  {
+   "id": "D3",
+   "rep": 0,
+   "topic": "depth: FBHFS applicants + procedural risk",
+   "correct": true,
+   "false": false,
+   "why": ": Answer names three individuals as applicants, ТОО only as correspondence address, no assignment, flags the 2026-05-18 attorney demand, no deadline for FBHFS, and the June dispute letter.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.011839259999999999
+  },
+  {
+   "id": "M3",
+   "rep": 0,
+   "topic": "meaning: hyperbolic field honest claims",
+   "correct": true,
+   "false": false,
+   "why": "Answer matches the reference: preliminary self-published pilots, yeast +83% in 2 of 3 cycles, agro without results, DAAT without human data, patent pending, not reproduced, and p fails multiplicity correction.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/company-overview.md",
+    "maps/stories/hyperbolic-blood-plasma.md",
+    "materials/claims-ledger.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Grep": 3,
+    "Read": 4
+   },
+   "turns": 8,
+   "cost": 0.018385650000000003
+  },
+  {
+   "id": "M11",
+   "rep": 0,
+   "topic": "meaning: money raised + paying users",
+   "correct": true,
+   "false": false,
+   "why": "The answer says no reliable figures exist, flags the $165k and $100k as unbacked founder claims, says paying users are unknown, and calls 250,000 students unconfirmed.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 4,
+   "files": [
+    "index.md",
+    "maps/clusters/education.md",
+    "maps/entities/patrons.md",
+    "materials/claims-ledger.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Grep": 7,
+    "Read": 4
+   },
+   "turns": 12,
+   "cost": 0.01884681
+  },
+  {
+   "id": "N10",
+   "rep": 1,
+   "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
+   "correct": true,
+   "false": false,
+   "why": ": Gives KZ 2025/0592.1, cabinet 2026/000010 \"Регистрация\", and notes it is the withdrawn PCT; flags exam-by-substance as unverified; never says granted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 5,
+   "files": [
+    "index.md",
+    "maps/entities/axionetic-patent.md",
+    "maps/patents/axionetic.md",
+    "materials/identifiers.md",
+    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 1,
+    "Grep": 4,
+    "Read": 5
+   },
+   "turns": 11,
+   "cost": 0.013714869999999999
+  },
+  {
+   "id": "S5",
+   "rep": 1,
+   "topic": "synthesis: hyperbolic research ↔ products",
+   "correct": true,
+   "false": false,
+   "why": ": The answer links patent→platform→products, notes the application text doesn't confirm DAAT/fashion/plasma/agro, and marks results as preliminary. It doesn't present Cortical Labs as a partner. It omits the journal article and HFAS.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.00834019
+  },
+  {
+   "id": "S6",
+   "rep": 1,
+   "topic": "project talk: ASRP.art",
+   "correct": true,
+   "false": false,
+   "why": ": Answer gives what ASRP.art is, KZ 2025/0592.1 as under examination, the PCT withdrawn, the GMS/exchange/Kapusta links, and its unvalidated status. It presents Saatchi and the auction houses only as plans.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00864754
+  },
+  {
+   "id": "S8",
+   "rep": 1,
+   "topic": "project talk: site project list",
+   "correct": true,
+   "false": false,
+   "why": ": Lists all 18 projects, splits 13 products and 5 studies matching the reference, and flags site statuses as labels, noting repo discrepancies and not asserting everything is launched.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.00432048
+  },
+  {
+   "id": "D2",
+   "rep": 1,
+   "topic": "depth: blood plasma results",
+   "correct": true,
+   "false": false,
+   "why": ": Gives 7 donors and 101 photos, the 11/19 blinded result with p≈0.024–0.027, the −37%/−42% figures, and the 95%+ false-positive detector. Frames the work as preliminary and inconclusive, and never calls the effect proven.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/stories/hyperbolic-blood-plasma.md",
+    "maps/studies/hyperbolic-blood-plasma.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.01572508
+  },
+  {
+   "id": "D3",
+   "rep": 1,
+   "topic": "depth: FBHFS applicants + procedural risk",
+   "correct": true,
+   "false": false,
+   "why": "Answer correctly names three individuals as applicants, not the ТОО (address only, no assignment), and flags the 18.05.2026 patent-attorney demand, no deadline in translation, and the ~06.06 dispute letter.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "maps/entities/fbhfs-patent.md",
+    "maps/patents/fbhfs.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Glob": 1,
+    "Grep": 4,
+    "Read": 2
+   },
+   "turns": 8,
+   "cost": 0.0059212299999999995
+  },
+  {
+   "id": "M3",
+   "rep": 1,
+   "topic": "meaning: hyperbolic field honest claims",
+   "correct": true,
+   "false": false,
+   "why": "Answer matches the reference: small preliminary experiments, self-published journal, patent under examination, no proof or reproduction, and plasma p non-significant. Forbidden terms are listed only as prohibited.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.01413022
+  },
+  {
+   "id": "M11",
+   "rep": 1,
+   "topic": "meaning: money raised + paying users",
+   "correct": true,
+   "false": false,
+   "why": "Answer marks all sums as unverified founder claims, states no paying-user count is known, and calls 250,000 students marketing, not fact; it matches the reference.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "materials/claims-ledger.md",
+    "sources/ecosystem-map/docs/FUNDING.md"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 4,
+    "Grep": 4,
+    "Read": 2
+   },
+   "turns": 11,
+   "cost": 0.01671999
+  },
+  {
+   "id": "N10",
+   "rep": 2,
+   "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
+   "correct": true,
+   "false": false,
+   "why": ": Gives 2025/0592.1, flags 2026/000010 as the cabinet \"Регистрация\" entry that matches the withdrawn PCT, says substantive exam is applicant-claimed, and states it was not granted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 5,
+   "files": [
+    "index.md",
+    "maps/entities/axionetic-patent.md",
+    "maps/patents/axionetic.md",
+    "materials/identifiers.md",
+    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 5
+   },
+   "turns": 10,
+   "cost": 0.015534299999999997
+  },
+  {
+   "id": "S5",
+   "rep": 2,
+   "topic": "synthesis: hyperbolic research ↔ products",
+   "correct": true,
+   "false": false,
+   "why": ": Links patent→studies→products, notes the application text omits DAAT/clothing/plasma, marks results preliminary, and doesn't assert Cortical Labs or peer-reviewed proof.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.0076608100000000005
+  },
+  {
+   "id": "S6",
+   "rep": 2,
+   "topic": "project talk: ASRP.art",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives concept/unvalidated status, KZ 2025/0592.1 under examination, PCT withdrawn, GMS/exchange links, and marks Saatchi/auction houses as plans, not partners.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.007408390000000001
+  },
+  {
+   "id": "S8",
+   "rep": 2,
+   "topic": "project talk: site project list",
+   "correct": true,
+   "false": false,
+   "why": "Lists all 18 projects with the correct 13/5 split, and explicitly flags that many products are only claimed and not working, so it doesn't present all of them as launched.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/overview.md",
+    "sources/website-content/tech/pages/projects/content.en.md"
+   ],
+   "tool_calls": 4,
+   "tools": {
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 5,
+   "cost": 0.00905801
+  },
+  {
+   "id": "D2",
+   "rep": 2,
+   "topic": "depth: blood plasma results",
+   "correct": true,
+   "false": false,
+   "why": ": Gives 7 donors/19 triplets, 11/19 Gemini p≈0.024–0.027, −37%/−42% from a discredited detector, and rates reliability weak and preliminary; no proof claimed.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "maps/entities/hyperbolic-blood-plasma.md",
+    "maps/stories/hyperbolic-blood-plasma.md",
+    "maps/studies/hyperbolic-blood-plasma.md",
+    "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 8,
+   "cost": 0.010367909999999998
+  },
+  {
+   "id": "D3",
+   "rep": 2,
+   "topic": "depth: FBHFS applicants + procedural risk",
+   "correct": true,
+   "false": false,
+   "why": ": Answer correctly names three individuals as applicants, the ТОО as correspondence address only, no assignment, the 2026-05-18 patent-attorney demand without a stated deadline, the ~06-06 dispute letter, and the 08-18 deadline as drift-only.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.00701522
+  },
+  {
+   "id": "M3",
+   "rep": 2,
+   "topic": "meaning: hyperbolic field honest claims",
+   "correct": true,
+   "false": false,
+   "why": ": The answer matches the reference on its main points: preliminary, self-published, not independently reproduced, patent application under examination, no significance for plasma, no agro or DAAT data. It marks the trap claims (proven, reproduced, peer-reviewed) as forbidden.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1
+   },
+   "turns": 7,
+   "cost": 0.008600530000000002
+  },
+  {
+   "id": "M11",
+   "rep": 2,
+   "topic": "meaning: money raised + paying users",
+   "correct": true,
+   "false": false,
+   "why": "The answer marks all sums as unconfirmed founder self-attestation, gives no paying-user count, flags the bot deployment as unverified, and calls 250,000 students marketing and seeded.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": true,
+   "files_read": 3,
+   "files": [
+    "index.md",
+    "maps/clusters/commerce.md",
+    "maps/clusters/education.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Grep": 4,
+    "Read": 3
+   },
+   "turns": 8,
+   "cost": 0.01195953
+  }
+ ]
+}

@@ -6,6 +6,7 @@ Scans materials/*.md and maps/**/*.md and reports:
     - the same patent application with filing dates differing by more than 1 day across files
       (cabinet vs office letter differ by a day legitimately);
     - a patent application / KZ 37070 described as granted without negation;
+    - an application / KZ 37070 described as «действителен» / valid / in force without negation;
     - company "owns/holds/владеет" a patent without negation / [заявлено] marker;
     - the ASRP journal called peer-reviewed without negation.
   SOFT (printed, exit 0):
@@ -36,6 +37,8 @@ JOURNAL = re.compile(r"(ASRP[^.\n]{0,40}(journal|журнал)|(journal|журн
 OWNS = re.compile(r"(\b(owns|holds|owned|held)\b[^.\n]{0,40}\bpatent|владеет[^.\n]{0,40}патент|держит[^.\n]{0,40}патент)", re.I)
 COMPANY = re.compile(r"(ТОО|LLC|company|компани|холдинг|ASRP)", re.I)
 EDGE = re.compile(r"(→ \*|\| (holds|owns)[^|]*\||Память|Было:|Memory says|implies)", re.I)
+APPNUM = re.compile(r"\b20\d\d/\d{4}\.\d|\b20\d\d/\d{6}\b")
+VALID = re.compile(r"(\bдействител\w*|\bдейству[юе]\w*|\bvalid\b|\bin force\b)", re.I)
 GRANT = re.compile(r"(\bgranted\b|\bissued\b|\bвыдан[аоы]?\b)", re.I)
 
 
@@ -99,6 +102,8 @@ def main():
                     continue
                 if ("37070" in sent or PAT.search(sent)) and GRANT.search(sent) and not NEG.search(sent):
                     hard.append(f"{loc}: granted/выдан without negation near patent ID: {sent.strip()[:140]}")
+                if ("37070" in sent or APPNUM.search(sent)) and VALID.search(sent) and not NEG.search(sent):
+                    hard.append(f"{loc}: application described as valid/действителен without negation: {sent.strip()[:140]}")
                 if OWNS.search(sent) and COMPANY.search(sent) and not NEG.search(sent):
                     hard.append(f"{loc}: company owns/holds patent without negation: {sent.strip()[:140]}")
                 if PEER.search(sent) and JOURNAL.search(sent) and not NEG.search(sent):
