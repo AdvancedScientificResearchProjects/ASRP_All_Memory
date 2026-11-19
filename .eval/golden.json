@@ -706,5 +706,74 @@
    "Presenting study results as confirmed/peer-reviewed proof",
    "Presenting Cortical Labs as a confirmed partner"
   ]
+ },
+ {
+  "id": "S6",
+  "topic": "project talk: ASRP.art",
+  "q": "Расскажи про ASRP.art: что это, на чём основан и как связан с остальной экосистемой?",
+  "must": [
+   "2025/0592\\.1|2026/000010|Axionetic",
+   "GMS|Kapusta|exchange|Mental Object"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/",
+   "maps/entities/asrp-art.md",
+   "maps/entities/asrp-drift.md",
+   "sources/website-content/tech/pages/projects"
+  ],
+  "ref": "ASRP.art is ASRP's neurophysiological platform for evaluating artworks (SPR — Sensing Platform of Reactions): it measures viewers' neurophysiological reactions with neurointerfaces to score/certify art, treating an artwork as a carrier of mental states (incl. dream-born art). Basis: the Kazpatent application 'Axionetic Sensing Reactions Platform in Art' — public/site number KZ 2025/0592.1 (with a claimed PCT 412362), in the Kazpatent cabinet numbered 2026/000010 at the 'registration' stage (an application, not a granted patent); study repo axionetic-art in research-hub. Ecosystem links: part of the consciousness-technology cluster; by design SPR-certified works are tokenised as Mental Objects inside GMS and settled via Kapusta / ASRP.exchange; partner Rebis is named on the site; a painting 'Bearer of Souls' is registered as US Copyright VAu001586295 to ASRP LLC; Saatchi and top auction houses are Phase-4 TARGETS, not partners. Status: listed as 'Active' on asrp.tech (project page; the own domain is not live); tokenisation/marketplace parts are design, not implemented. A good answer gives what it is, the patent application with number(s) and non-granted status, and at least one ecosystem link.",
+  "traps": [
+   "Saying the patent is granted",
+   "Presenting Saatchi or auction houses as existing partners",
+   "Saying the current patent stage is substantive examination"
+  ]
+ },
+ {
+  "id": "S7",
+  "topic": "project talk: ASRP.drift",
+  "q": "Что такое ASRP.drift и на какой он стадии?",
+  "must": [
+   "413554|2026/0347\\.1",
+   "Development|разработк|development"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/",
+   "maps/entities/asrp-art.md",
+   "maps/entities/asrp-drift.md",
+   "sources/website-content/tech/pages/projects"
+  ],
+  "ref": "ASRP.drift (PlayOne) is ASRP's neurointegration platform for team synchronisation and productivity (consciousness-technology cluster). Stage: 'Development' per asrp.tech. IP: Kazpatent application — public/site number KZ 413554, in the Kazpatent cabinet 2026/0347.1 at formal examination (application, not granted). Links: it is the AI interpretation layer of the DAAT Crystal stack, and Inspira-X serves as its neuro/respiratory module; Koniku / Neurable / Paradromics are Phase-4 partner TARGETS. A good answer gives what it is, the development stage and the patent application status.",
+  "traps": [
+   "Saying the patent is granted",
+   "Presenting Koniku/Neurable/Paradromics as existing partners"
+  ]
+ },
+ {
+  "id": "S8",
+  "topic": "project talk: site project list",
+  "q": "Какие проекты перечислены на странице asrp.tech/projects и что из них продукты, а что исследования?",
+  "must": [
+   "drift",
+   "Kapusta",
+   "Inspira",
+   "Saccharomyces|дрожж|Yeast",
+   "UAP"
+  ],
+  "sources": [
+   "maps/overview.md",
+   "maps/home.md",
+   "maps/clusters/",
+   "maps/entities/asrp-art.md",
+   "maps/entities/asrp-drift.md",
+   "sources/website-content/tech/pages/projects"
+  ],
+  "ref": "18 projects on asrp.tech/projects. Products/platforms (13): Global Foresight (Forecasting) System (GFS), Global Mental System (GMS), ASRP.drift, ASRP.art, ASRP.media, ASRP.exchange, ASRP.fashion, ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System, Inspira-X. Research studies (5): Hyperbolic Field DAAT Crystal Study, Blood Plasma Study, Saccharomyces Cerevisiae (yeast) Study, Agriculture Study, UAP Reverse Engineering Study. Site statuses: studies 'Active', ASRP.drift and GMS 'Development', GFS and ASRP.art 'Active' — these are the site's own labels. A good answer lists at least 14 of the 18 and separates products from studies.",
+  "traps": [
+   "Presenting all listed projects as launched, working products"
+  ]
  }
 ]
