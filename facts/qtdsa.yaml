@@ -8,13 +8,14 @@ facts:
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:335
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: 'no'
   say_en: QTDSA is a metrology concept, not a biochronal sensor line of the hyperbolic platform.
   say_ru: QTDSA - метрологическая концепция, а не биохрональная сенсорная линия гиперболической платформы.
   ledger: C24
   supersedes: null
   origin: v1:materials/claims-ledger.md:66
+  verified_by: provenance-auditor
 - id: qtdsa.c24-readme-only
   claim: The repo is a single README (409 lines of spec); no hardware, firmware, data, patent, DOI or OSF; it does not tie
     to any ASRP Kazpatent filing.
@@ -23,20 +24,21 @@ facts:
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:335
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: ok
   say_en: QTDSA exists only as a specification; it is not tied to any ASRP patent filing.
   say_ru: QTDSA существует только как спецификация и не связан с патентными заявками ASRP.
   ledger: C24
   supersedes: null
   origin: v1:materials/claims-ledger.md:66
+  verified_by: provenance-auditor
 - id: qtdsa.s-qtd-1
   claim: The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself
     says hardware is not built, firmware not written, data not collected.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: ok
   say_en: 'QTDSA is a concept document only: no hardware, firmware, data or patent application.'
   say_ru: 'Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ сам:
@@ -44,13 +46,16 @@ facts:
   ledger: S-QTD-1
   supersedes: null
   origin: v1:materials/claims-ledger.md:142
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
+  verified_by: provenance-auditor
 - id: qtdsa.s-qtd-2
   claim: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks
     last. Design targets without hardware or measurements; formula not validated; no phase started.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: caveat
   say_en: QTDSA specifications are design targets with no hardware or measurements.
   say_ru: Минимум 8 каналов (цель 16–64); разрешение 10–50 пс; модель задержек T_corrected; 4 фазы, атомные часы последними
@@ -58,25 +63,27 @@ facts:
   ledger: S-QTD-2
   supersedes: null
   origin: v1:materials/claims-ledger.md:143
+  verified_by: provenance-auditor
 - id: qtdsa.s-qtd-3
   claim: 'Claim: the term ''Quantum-Grade'' in the name. It is not defined in the text.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:1
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: caveat
   say_en: '''Quantum-Grade'' in the QTDSA name is not defined in the document.'
   say_ru: Термин «Quantum-Grade» в названии - В тексте не определён
   ledger: S-QTD-3
   supersedes: null
   origin: v1:materials/claims-ledger.md:144
+  verified_by: provenance-auditor
 - id: qtdsa.s-qtd-4
   claim: 'Not done: status ''concept and design stage''; planned structure (hardware/firmware/software/docs) not created;
     team composition not published (the README''s own status lines).'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: caveat
   say_en: QTDSA is at concept stage; planned repo structure and team composition are not published.
   say_ru: Статус «concept and design stage»; планируемая структура (hardware/firmware/software/docs) не создана; состав команды
@@ -84,13 +91,14 @@ facts:
   ledger: S-QTD-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:145
+  verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-1
   claim: 'Minimum channels: spec says 8, Phase 1 says 4-8, issue template says at least 8 (which gates Phase 1?); resolution
     ''<=10-50 ps'' vs ''<=50 ps''; Phase 4 atomic clocks vs GPSDO/rubidium/OCXO references.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: 'no'
   say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
   say_ru: 'Минимум каналов: ТЗ — 8, Фаза 1 — 4–8, issue-шаблон — не менее 8 (какой — ворота Фазы 1?); разрешение «≤10–50 пс»
@@ -98,13 +106,17 @@ facts:
   ledger: QTD-1
   supersedes: null
   origin: v1:materials/open-questions.md:136
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275
+  verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-2
   claim: Security level for the public repo (four levels defined, none assigned); who fills in the team composition ('TBD')
     and when; investment contact ('pending', no URL).
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:314
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: 'no'
   say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
   say_ru: Уровень безопасности для публичного репо (четыре уровня заданы, ни одному не присвоен); кто и когда заполняет состав
@@ -112,13 +124,17 @@ facts:
   ledger: QTD-2
   supersedes: null
   origin: v1:materials/open-questions.md:137
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:324
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:29
+  verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-3
   claim: Planned files (metadata.yaml, three docs/) are not created and no creation date is given; 'Last Updated' July 2026;
     the repo has no OPEN/FIGURES pages (only EVIDENCE).
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:396
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: 'no'
   say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
   say_ru: Планируемые файлы (`metadata.yaml`, три `docs/`) не созданы, дата создания не указана; «Last Updated» июль 2026.
@@ -126,6 +142,7 @@ facts:
   ledger: QTD-3
   supersedes: null
   origin: v1:materials/open-questions.md:138
+  verified_by: provenance-auditor
 - id: qtdsa.last-commits-2026-07-18
   claim: Last QTDSA commits 2026-07-18 (also 2026-04-18); per dossier, not rechecked.
   status: stated
@@ -153,9 +170,9 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (public;
     role: QTDSA (концепт-ТЗ); last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/qtdsa.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Portfolio_Template
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: ok
   say_en: The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase.
   say_ru: Репозиторий ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA относится к кодовой базе проекта.
@@ -163,3 +180,4 @@ facts:
   origin: v1:materials/repositories.md:152
   also:
   - v1:materials/repositories.json:1407
+  verified_by: provenance-auditor

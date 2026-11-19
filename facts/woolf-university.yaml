@@ -6,19 +6,20 @@ facts:
   status: stated
   source: sources/website-content/tech/pages/collaborations/content.en.md:30
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: Woolf University is listed as a collaboration partner on the ASRP site.
   say_ru: Woolf University указан как партнёр на сайте ASRP.
   supersedes: null
   origin: v1:materials/partnerships-registry.md:28
+  verified_by: provenance-auditor
 - id: woolf-university.repo-woolf
   claim: 'GitHub repository AdvancedScientificResearchProjects/woolf (private; role: партнёр (см. partnerships-registry);
     language TypeScript; last push 2026-01-06) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/wirebee-phone-platform
+  source: https://github.com/AdvancedScientificResearchProjects/woolf
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.
@@ -26,3 +27,4 @@ facts:
   origin: v1:materials/repositories.md:268
   also:
   - v1:materials/repositories.json:2617
+  verified_by: provenance-auditor

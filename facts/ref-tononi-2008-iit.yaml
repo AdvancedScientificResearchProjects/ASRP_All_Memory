@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.2307/25470707
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: '2026-11-20'
   external: ok
   say_en: 'External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008,
     DOI 10.2307/25470707.'
@@ -15,3 +15,4 @@ facts:
     DOI 10.2307/25470707.'
   supersedes: null
   origin: v1:materials/identifiers.md:109
+  verified_by: provenance-auditor

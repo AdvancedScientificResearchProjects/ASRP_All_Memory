@@ -186,7 +186,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:74
   as_of: '2026-08-11'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis.
   say_ru: На 11 августа 2026 г. API GFS содержал 24 пути и не имел маршрута запуска анализа.

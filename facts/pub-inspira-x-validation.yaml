@@ -5,14 +5,15 @@ facts:
     has self-published DOI 10.66082/asrp-2026-001 (article header ''Sept. 13, 2025'', journal DB record 2026-04-11; title
     checked against Crossref).'
   status: proven
-  source: sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:1
+  source: sources/research-hub/studies/journal/documents/documents/inspira-x/metadata.yaml:2
   as_of: '2026-04-11'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation.
   say_ru: Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация.
   supersedes: null
   origin: v1:materials/identifiers.md:76
+  verified_by: provenance-auditor
 - id: pub-inspira-x-validation.rg-id
   claim: ResearchGate publication id is 404163473.
   status: stated
@@ -29,13 +30,14 @@ facts:
   status: refuted
   source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: 'no'
   say_en: The article is an uncontrolled pilot observation, not a clinical validation.
   say_ru: Статья - неконтролируемое пилотное наблюдение, а не клиническая валидация.
   ledger: C18
   supersedes: null
   origin: v1:materials/claims-ledger.md:60
+  verified_by: provenance-auditor
 - id: pub-inspira-x-validation.c18-design
   claim: 'Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks, recruitment outside a clinic; control,
     randomisation, blinding and statistical tests are not described; ''statistically significant'' with no p-value; no ethics
@@ -45,26 +47,30 @@ facts:
   also:
   - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:49
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: ok
   say_en: The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described.
   say_ru: Статья об Inspira-X - неконтролируемый пилот до/после на 77 людях без описанного статистического теста.
   ledger: C18
   supersedes: null
   origin: v1:materials/claims-ledger.md:60
+  verified_by: provenance-auditor
 - id: pub-inspira-x-validation.c18-percent
   claim: 5 of 12 percentages in the tables do not recompute from their own before/after values (RR 32.00 % vs 27.6 %); the
     Inspira-X row of table 4 differs from tables 1-2.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/EVIDENCE.md
+  source: sources/research-hub/studies/journal/documents/guide/EVIDENCE.md:45
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: caveat
   say_en: Several percentages in the Inspira-X article do not match its own tables.
   say_ru: Часть процентов в статье об Inspira-X не сходится с её собственными таблицами.
   ledger: C18
   supersedes: null
   origin: v1:materials/claims-ledger.md:60
+  also:
+  - sources/research-hub/studies/journal/documents/guide/EVIDENCE.md:46
+  verified_by: provenance-auditor
 - id: pub-inspira-x-validation.journal-record-2026-04-11
   claim: 'The journal database record of publication #1 (Inspira-X, 10.66082/asrp-2026-001) is dated 2026-04-11; the article
     header says ''Sept. 13, 2025''.'
@@ -72,11 +78,13 @@ facts:
   source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5
   also:
   - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:18
+  - sources/research-hub/studies/journal/documents/documents/inspira-x/metadata.yaml:18
   as_of: '2026-04-11'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: The Inspira-X validation article is dated 13 Sept 2025 in its header; the journal record was created on 11 April
     2026.
   say_ru: Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; запись в журнале создана 11 апреля 2026 г.
   supersedes: null
   origin: v1:materials/chronology.md:89
+  verified_by: provenance-auditor

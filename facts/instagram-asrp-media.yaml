@@ -3,11 +3,12 @@ facts:
 - id: instagram-asrp-media.crosspost
   claim: Instagram @asrp.media is active (login-gated preview); cross-post.
   status: stated
-  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:139
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:140
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: ok
   say_en: ASRP cross-posts on Instagram.
   say_ru: ASRP кросс-постит в Instagram.
   supersedes: null
   origin: v1:materials/channels.md:44
+  verified_by: provenance-auditor

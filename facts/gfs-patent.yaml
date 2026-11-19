@@ -20,7 +20,8 @@ facts:
   status: proven
   source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:35
   as_of: '2026-07-14'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: GFS was at substantive examination as of July 2026 per the cabinet.
   say_ru: GFS по кабинету на июль 2026 — экспертиза по существу.
@@ -70,9 +71,10 @@ facts:
   claim: The first application KZ 329742 (2024/1018.1), filed 2024-11-27, was withdrawn on 2025-04-01 (missed formal-examination
     reply deadline) and refiled as KZ 412106 (2025/1096.1) on 2025-11-08 by correspondence (2025-11-07 per the cabinet).
   status: proven
-  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:32-33
+  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The first GFS application was withdrawn in 2025-04 and refiled as KZ 2025/1096.1 in November 2025.
   say_ru: Первая заявка GFS отозвана в апреле 2025 и подана заново как KZ 2025/1096.1 в ноябре 2025.

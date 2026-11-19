@@ -4,30 +4,37 @@ facts:
   claim: 'All portfolio rows are applications; zero patents are granted; trust order for numbers/dates: office letter > cabinet
     > repo README; incoming (''вх.'') numbers are not patent numbers.'
   status: proven
-  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:19
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-30
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: ok
   say_en: ASRP has patent applications filed with Kazpatent; no patent has been granted.
   say_ru: У ASRP есть заявки в Казпатент; выданных патентов нет.
   supersedes: null
   origin: v1:materials/identifiers.md:52
+  note: 'Snapshot-scoped: table l.26-30 lists only applications at examination/registration stages; trust-order wording is
+    not in this file (only l.19-20: cabinet stage dates = sync date, only Дата подачи authoritative).'
+  verified_by: provenance-auditor
 - id: kazpatent.documented-count
   claim: 'Documented count (2026-11-19): 6 numbered national Kazpatent applications (2025/1095.1, 2025/0914.1, 2025/1096.1,
     2025/1097.1, 2025/0592.1, 2026/0347.1) + 2 withdrawn predecessors (2024/0998.1 Axionetic, 2024/1018.1 GFS) + 1 PCT application
     deemed withdrawn (PCT/KZ2026/000010); a Body Food application is not documented; 0 granted. The older formula ''7 KZ +
     1 PCT'' survives only by owner decision (caveat h).'
-  status: proven
-  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  status: stated
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-30
   also:
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:38-39
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:37
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: Six numbered Kazakh patent applications are documented; none is granted.
   say_ru: Документально подтверждены шесть номерных заявок в Казпатент; выданных патентов нет.
   supersedes: null
   origin: v1:materials/identifiers.md:67
+  note: 'Aggregate count is derived: cabinet l.26-30 shows 4 national + PCT record; 2024/0998.1 withdrawn confirmed (Axionetic
+    README:38-39); 2024/1018.1 GFS withdrawn and PCT deemed withdrawn not re-found at a line.'
+  verified_by: provenance-auditor
 - id: kazpatent.cabinet-snapshot
   claim: Authenticated cabinet newcab.kazpatent.kz (2026-07-14) shows four national applications (1095.1, 1096.1, 1097.1,
     0347.1) plus the PCT record 2026/000010; national 2025/0592.1 and 2025/0914.1 are absent from the snapshot.
@@ -36,27 +43,31 @@ facts:
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:60
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: '2026-11-20'
   external: 'no'
   say_en: The cabinet snapshot of 2026-07-14 does not show every application.
   say_ru: Снимок кабинета на 2026-07-14 показывает не все заявки.
   supersedes: null
   origin: v1:materials/identifiers.md:175
+  verified_by: provenance-auditor
 - id: kazpatent.filing-dates-cabinet-vs-office
   claim: 'Filing dates differ between cabinet and office letters: FBHFS and GFS cabinet 2025-11-07 vs office 2025-11-08; drift
     cabinet 2025-11-12 (fee payment date) vs office 2026-03-24; PCT cabinet 2025-11-08 vs office 2026-03-07.'
   status: proven
-  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:19
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:112
   also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-29
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:74
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
   as_of: '2026-07-14'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Cabinet and office filing dates differ; the office letter prevails.
   say_ru: Даты подачи в кабинете и письмах ведомства различаются; приоритет у письма ведомства.
   supersedes: null
   origin: v1:materials/identifiers.md:191
+  verified_by: provenance-auditor
 - id: kazpatent.foreign-applicant-attorney-requirement
   claim: 'On 2026-05-18 the office required a KZ patent attorney because applicants include foreign individuals (notices for
     2025/1095.1, 2025/1096.1, 2025/1097.1; query for 2026/0347.1 with response deadline 2026-08-18, otherwise deemed withdrawn
@@ -70,13 +81,14 @@ facts:
   - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:62
   - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
   as_of: '2026-06-06'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: The current status of the six applications is not confirmed; an attorney requirement from May 2026 is unresolved
     in our records.
   say_ru: Текущий статус шести заявок не подтверждён; требование о патентном поверенном от мая 2026 в наших данных не закрыто.
   supersedes: null
   origin: v1:materials/identifiers.md:69
+  verified_by: provenance-auditor
 - id: kazpatent.kumu-migration-blocked
   claim: 'Kumu migration (ADR-0002 phase 1) must not run before prerequisites: kumu carries the same upstream errors (saccharomyces
     group-2, OSF DOI, patent count ''8''); order: port fixes to this registry (done), fix upstream build_blueprint.py, unblock
@@ -108,15 +120,16 @@ facts:
   claim: MONEY_FLOW:14 says '8 patents'; the canon corrected this to '7 KZ + 1 PCT' (double-count fix 2026-07-13) and on 2026-11-19
     to a documented 6 national applications + 2 withdrawn predecessors + 1 withdrawn PCT with individual applicants.
   status: refuted
-  source: sources/ecosystem-map/graph/MONEY_FLOW.md:14
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:22
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: 'no'
   say_en: Do not say 'eight patents'; ASRP has patent applications, 6 of them documented as national filings.
   say_ru: 'Не говорить «восемь патентов»: у ASRP заявки, из них документированы 6 национальных.'
   ledger: MF-stale
   supersedes: null
   origin: v1:materials/claims-ledger.md:81
+  verified_by: provenance-auditor
 - id: kazpatent.applicants-individuals-owner-decision-2026-11-19
   claim: 'Owner decision 2026-11-19: patent applicants stay individuals, no assignment to the TOO; public texts must not say
     the patents belong to the company.'
@@ -138,19 +151,20 @@ facts:
   also:
   - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:13
   as_of: '2026-05-18'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: 'Internal: foreign applicants must appoint a local patent attorney.'
   say_ru: 'Внутреннее: иностранным заявителям нужно назначить местного патентного поверенного.'
   supersedes: null
   origin: v1:materials/chronology.md:92
+  verified_by: provenance-auditor
 - id: kazpatent.repo-atlant-patents
   claim: 'GitHub repository AdvancedScientificResearchProjects/Atlant_Patents (private; role: патентные инструменты/портфель;
     last push 2018-02-15) belongs to this entity. Connected to memory at sources/legal/patents-hub/patents/atlant.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/atlant_inception_3D_models
+  source: https://github.com/AdvancedScientificResearchProjects/Atlant_Patents
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.
@@ -158,13 +172,14 @@ facts:
   origin: v1:materials/repositories.md:177
   also:
   - v1:materials/repositories.json:1517
+  verified_by: provenance-auditor
 - id: kazpatent.repo-kazpatent
   claim: 'GitHub repository AdvancedScientificResearchProjects/kazpatent (private; role: патентные инструменты/портфель; language
     Python; last push 2026-07-15) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/JOR_PYMC_V3_1
+  source: https://github.com/AdvancedScientificResearchProjects/kazpatent
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.
@@ -172,13 +187,14 @@ facts:
   origin: v1:materials/repositories.md:179
   also:
   - v1:materials/repositories.json:2107
+  verified_by: provenance-auditor
 - id: kazpatent.repo-patents-reverse-engineering
   claim: 'GitHub repository AdvancedScientificResearchProjects/patents-reverse-engineering (private; role: патентные инструменты/портфель;
     last push 2026-05-05) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/packages
+  source: https://github.com/AdvancedScientificResearchProjects/patents-reverse-engineering
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.
@@ -186,3 +202,4 @@ facts:
   origin: v1:materials/repositories.md:180
   also:
   - v1:materials/repositories.json:2297
+  verified_by: provenance-auditor

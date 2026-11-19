@@ -57,9 +57,14 @@ facts:
   claim: 3 of 4 US Copyright registrations (TXu002114560, TXu002116250, TXu002122428) list Denis Banchenko personally as claimant,
     not ASRP LLC; only VAu001586295 is registered to ASRP LLC.
   status: proven
-  source: sources/legal/corporate/README.md
+  source: sources/legal/corporate/README.md:89
+  also:
+  - sources/legal/corporate/README.md:90
+  - sources/legal/corporate/README.md:91
+  - sources/legal/corporate/README.md:92
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: Some ASRP-related works are registered to the founder personally.
   say_ru: Часть работ ASRP зарегистрирована на основателя лично.

@@ -6,12 +6,13 @@ facts:
   status: stated
   source: sources/website-content/tech/pages/collaborations/content.en.md:37
   as_of: '2025-08-22'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract.
   say_ru: ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт.
   supersedes: null
   origin: v1:materials/partnerships-registry.md:30
+  verified_by: provenance-auditor
 - id: tesla-business-program.accredited-2025-08-22
   claim: Tesla Business Program accreditation dated 2025-08-22.
   status: stated

@@ -5,7 +5,8 @@ facts:
   status: refuted
   source: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
   say_ru: Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
@@ -21,7 +22,8 @@ facts:
   - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:362
   - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:241
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The agricultural study has no quantitative results and makes no separate IP claim.
   say_ru: В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет.
@@ -38,7 +40,8 @@ facts:
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:71
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: Agricultural pilot reports are not proof of a treatment effect.
   say_ru: Пилотные отчёты по агро не доказывают эффекта обработки.
@@ -217,10 +220,12 @@ facts:
   origin: v1:materials/open-questions.md:70
 - id: hyperbolic-agricultural.reports-commits-2026-06-15
   claim: 2026-06-15 commits 8704260 and 3df2a28 added reports to the agro repo (README 'no quantitative results' lags behind).
-  status: proven
+  status: stated
   source: v1:maps/stories/hyperbolic-agricultural.md
   as_of: '2026-06-15'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "no primary source found (commit hashes absent from submodule; shallow clone)"
   external: ok
   say_en: The agro study repo gained analysis reports on 15 June 2026.
   say_ru: В репозиторий агро-исследования 15 июня 2026 г. добавлены аналитические отчёты.
@@ -229,9 +234,10 @@ facts:
 - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16
   claim: '2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.'
   status: proven
-  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:95
   as_of: '2026-06-16'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it.
   say_ru: Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
@@ -243,7 +249,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:4
   as_of: '2026-06-29'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: 'Internal: the exp29 result has not been received.'
   say_ru: 'Внутреннее: результат exp29 не получен.'
@@ -253,9 +260,12 @@ facts:
   claim: 2026-07-03 pattern-embedding analysis (DINOv2 balanced accuracy 0.921, p=0.001 at frame level; the report calls the
     estimate inflated).
   status: proven
-  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:85
   as_of: '2026-07-03'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says
     the estimate is inflated.

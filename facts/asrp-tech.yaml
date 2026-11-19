@@ -6,7 +6,8 @@ facts:
   status: proven
   source: sources/website-content/tech/pages/collaborations/content.en.md:15
   as_of: '2026-07-14'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP lists nine public partners on its collaborations page.
   say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.

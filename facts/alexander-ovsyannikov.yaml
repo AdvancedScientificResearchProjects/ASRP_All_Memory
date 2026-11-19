@@ -3,9 +3,10 @@ facts:
 - id: alexander-ovsyannikov.c5-lead-tier
   claim: Founder-disclosed claim of a lead-tier patron contribution of $100k attributed to this person; receipt not documented.
   status: stated
-  source: sources/ecosystem-map/graph/MONEY_FLOW.md:22
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:30
   as_of: 2026-07-14
-  checked: 2026-07-14
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: A lead-tier patron contribution is founder-disclosed; the receipt is not documented.
   say_ru: Взнос уровня lead-tier раскрыт основателем; поступление не задокументировано.

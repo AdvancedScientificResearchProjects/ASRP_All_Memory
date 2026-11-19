@@ -4,12 +4,15 @@ facts:
   claim: Article cards name the publisher 'ASRP Science'; the journal is 'ASRP Journal of Ontology & Complex Systems' (001/002)
     or 'ASRP.science' (003); no ISSN found.
   status: proven
-  source: sources/research-hub/journal/documents/README.md:261
+  source: sources/research-hub/journal/documents/README.md:81
   also:
+  - sources/research-hub/journal/documents/README.md:88
+  - sources/research-hub/journal/documents/README.md:186
   - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:6
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed 261->81 (file has 258 lines); ISSN absence at README:186 (missing records)."
   external: caveat
   say_en: The journal has no ISSN.
   say_ru: У журнала нет ISSN.
@@ -193,7 +196,8 @@ facts:
   status: proven
   source: sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:18
   as_of: '2026-04-11'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: ASRP's own journal published its first article record in April 2026; it is self-published.
   say_ru: Собственный журнал ASRP создал первую запись о статье в апреле 2026 г.; это самиздат.

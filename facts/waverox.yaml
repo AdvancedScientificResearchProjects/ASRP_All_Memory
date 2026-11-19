@@ -6,9 +6,10 @@ facts:
   status: stated
   source: sources/website-content/tech/pages/collaborations/content.en.md:42
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: Waverox is listed with Neiry as a collaboration partner on the ASRP site.
   say_ru: Waverox указан вместе с Neiry как партнёр на сайте ASRP.
   supersedes: null
   origin: v1:materials/partnerships-registry.md:32
+  verified_by: provenance-auditor

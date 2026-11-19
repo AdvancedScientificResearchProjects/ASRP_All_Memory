@@ -21,7 +21,8 @@ facts:
   status: proven
   source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:36
   as_of: '2026-07-14'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: Biophotonic was at substantive examination as of July 2026 per the cabinet.
   say_ru: Biophotonic на июль 2026 — экспертиза по существу (по кабинету).

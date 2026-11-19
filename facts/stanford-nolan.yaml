@@ -4,15 +4,16 @@ facts:
   claim: 'Claim: Stanford/Nolan ''admin handoff''. Nolan appears only as an article author in the literature catalogue; no
     correspondence is documented.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109
+  source: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:108-109
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-11-20'
   external: 'no'
   say_en: No contact with Stanford/Nolan is documented beyond a literature citation.
   say_ru: Контакт со Stanford/Nolan не задокументирован, есть лишь литературная ссылка.
   ledger: C22
   supersedes: null
   origin: v1:materials/claims-ledger.md:64
+  verified_by: provenance-auditor
 - id: stanford-nolan.contact-2026-02-stated
   claim: '2026-02: Stanford / Nolan Lab contact (LinkedIn DM, admin handoff) is [stated]; no trace in the UAP study repo (claims-ledger
     C22).'

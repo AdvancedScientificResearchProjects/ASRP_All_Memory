@@ -6,9 +6,10 @@ facts:
   status: proven
   source: https://pub.orcid.org/v3.0/0009-0004-6680-7349
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: '2026-11-20'
   external: ok
   say_en: 'ORCID iD: 0009-0004-6680-7349.'
   say_ru: 'ORCID: 0009-0004-6680-7349.'
   supersedes: null
   origin: v1:materials/identifiers.md:35
+  verified_by: provenance-auditor

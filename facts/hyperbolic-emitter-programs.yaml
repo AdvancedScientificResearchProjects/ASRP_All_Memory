@@ -161,9 +161,14 @@ facts:
 - id: hyperbolic-emitter-programs.reorganised-2026-11-10
   claim: '2026-11-10 reorganisation of the emitter-programs repo (Sefirot Tree: 22 channels + 11 sefirot, 8 active programs).'
   status: proven
-  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md:126
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md:251
+  also:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:44
+  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:131
   as_of: '2026-11-10'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Re-pointed: line 126 was a heading. Date only via WORK_LOG reference (README:251: log of the 2026-11-10 session); 8 active programs at :44, 22 paths/11 nodes at :131."
   external: ok
   say_en: The emitter-programs repo was reorganised on 10 Nov 2026 around a Sefirot-tree structure.
   say_ru: Репозиторий emitter-programs реорганизован 10 ноября 2026 г. вокруг структуры Древа сефирот.

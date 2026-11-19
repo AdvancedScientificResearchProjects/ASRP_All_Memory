@@ -19,7 +19,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:876
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The DAAT Crystal study has collected no human data; all effects are hypotheses.
   say_ru: В исследовании DAAT Crystal данные на людях не собраны; все эффекты - гипотезы.
@@ -32,7 +33,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:62-72
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The DAAT Crystal protocol has no ethics approval and is not registered.
   say_ru: Протокол DAAT Crystal не имеет этического одобрения и не зарегистрирован.
@@ -43,9 +45,13 @@ facts:
   claim: Design (emitter crystals vs sham, AB/BA crossover, primary endpoint ln RMSSD) is a design only; Inspira-X 'not operated
     during any v2.0 session'; ASRP.drift appears only as a patent line; no sales or carriers in the repo.
   status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:288-289
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:37-38
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:289
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed: AB/BA crossover and ln RMSSD at README:37-38; Inspira-X not operated at MEASUREMENT_PROTOCOL:289. \"ASRP.drift only as patent line\" not checked."
   external: ok
   say_en: The DAAT Crystal design is a sham-controlled crossover plan; Inspira-X and drift are not part of the sessions.
   say_ru: Дизайн DAAT Crystal - план кроссовера с sham; Inspira-X и drift в сессиях не участвуют.

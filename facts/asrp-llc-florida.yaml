@@ -5,7 +5,9 @@ facts:
   status: proven
   source: sources/legal/corporate/README.md:74
   as_of: '2026-07-23'
-  checked: '2026-07-23'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Sunbiz number and date verified in corporate README; FEI/EIN 82-3065295 is not in the corporate registry files (appears only in ASRP-own contract legal/contracts/asrp/deals/eco-walnuts/01-offer.tex:411)."
   external: ok
   say_en: ASRP LLC is a Florida limited liability company (Sunbiz L17000209665).
   say_ru: ASRP LLC — компания во Флориде (Sunbiz L17000209665).
@@ -16,19 +18,20 @@ facts:
   status: proven
   source: sources/legal/corporate/entities/asrp-llc-florida/metadata.yaml:5
   as_of: '2017-10-10'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP LLC was incorporated in Florida on 2017-10-10.
   say_ru: ASRP LLC зарегистрирована во Флориде 2017-10-10.
   supersedes: null
   origin: v1:materials/identifiers.md:24
 - id: asrp-llc-florida.reinstated-active
-  claim: After administrative dissolution ASRP LLC was reinstated on 2025-06-10 and is ACTIVE; the registered agent changed
-    in 06.2025.
+  claim: After administrative dissolution ASRP LLC was reinstated on 2025-06-10 and is ACTIVE.
   status: proven
   source: sources/legal/corporate/entities/asrp-llc-florida/record.md:13
   as_of: '2025-06-10'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP LLC is active in Florida (reinstated 2025-06-10).
   say_ru: ASRP LLC действует во Флориде (восстановлена 2025-06-10).
@@ -40,7 +43,8 @@ facts:
   status: proven
   source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: 'The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova.'
   say_ru: 'В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова.'
@@ -50,9 +54,13 @@ facts:
   claim: As of LIVE verification 2026-07-23 the Principal/Mailing/Registered-Agent address is 7901 4th St N Ste 300, St. Petersburg,
     FL 33702 (changed 2026-02-28) and is a registered-agent address (Registered Agents Inc), not an operating office.
   status: proven
-  source: v1:materials/identifiers.md:24
+  source: sources/legal/corporate/entities/asrp-llc-florida/record.md:15
+  also:
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:14
   as_of: '2026-07-23'
-  checked: '2026-07-23'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Address and registered agent (Registered Agents Inc) verified in record.md; the \"changed 2026-02-28 / live 2026-07-23\" details are not in the corporate files."
   external: caveat
   say_en: The registered address is a registered-agent address in St. Petersburg, Florida, not an operating office.
   say_ru: Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис.
@@ -65,7 +73,8 @@ facts:
   also:
   - sources/legal/corporate/README.md:89
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: ASRP LLC is claimant on one of the four US copyright registrations; the other three are in the founder's personal
     name.
@@ -77,33 +86,37 @@ facts:
   status: proven
   source: sources/legal/corporate/README.md:107
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP's ROR identifier is 03v7hjb52.
   say_ru: ROR-идентификатор ASRP — 03v7hjb52.
   supersedes: null
   origin: v1:materials/identifiers.md:29
 - id: asrp-llc-florida.moldova-location-not-entity
-  claim: 'Chisinau (Moldova) appears as the claimant address on VAu001586295 and as one author''s location, but no Moldovan
-    registry id exists: it is a presence location, not a registered jurisdiction; owner decision pending (leaning: address
-    annotation).'
+  claim: ASRP has no registered Moldovan entity or registry id; the corporate registry files do not document a Chisinau address for the VAu001586295 claimant, so any Moldova presence is an unverified address annotation, not a jurisdiction; owner decision pending.
   status: open
   source: sources/legal/corporate/README.md:92
-  also:
-  - sources/ecosystem-map/whitepaper/README.md:73
   as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: caveat
-  say_en: A team member and one copyright claimant address are in Chisinau; ASRP has no registered Moldovan entity.
-  say_ru: Участник и адрес заявителя по копирайту — в Кишинёве; молдавского юрлица ASRP нет.
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Chisinau claimant address not found in sources/legal/corporate; person-location clause and whitepaper reference removed (home cities are private PII per record.md:17)."
+  external: 'no'
+  say_en: ASRP has no registered Moldovan entity.
+  say_ru: Молдавского юрлица ASRP нет.
   supersedes: null
   origin: v1:materials/identifiers.md:164
 - id: asrp-llc-florida.crossref-prefix
   claim: The Crossref DOI prefix 10.66082 is registered to Advanced Scientific Research Projects LLC (ASRP as its own publisher).
   status: proven
-  source: sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6
+  source: sources/research-hub/journal/documents/README.md:81
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:2
+  - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:29
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Re-pointed: metadata.yaml:6 did not contain the prefix; journal README:81 states prefix 10.66082 and registrant; metadata:29 records crossref_verified."
   external: caveat
   say_en: DOIs under prefix 10.66082 are ASRP self-published.
   say_ru: DOI с префиксом 10.66082 — самоиздание ASRP.
@@ -114,7 +127,8 @@ facts:
   status: refuted
   source: sources/legal/corporate/README.md:134
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: Reinstatement of the UK company is not under way; it is dissolved.
   say_ru: Восстановление британской компании не идёт; она ликвидирована.
@@ -129,7 +143,8 @@ facts:
   also:
   - sources/legal/corporate/README.md:92
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: Most IP records are under the founder's personal name; ASRP LLC holds one copyright.
   say_ru: Большинство IP-записей оформлено на основателя лично; ASRP LLC держит один копирайт.
@@ -140,7 +155,8 @@ facts:
   status: proven
   source: sources/legal/corporate/metadata.yaml:21
   as_of: '2017-10-10'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP LLC was registered in Florida on 10 October 2017.
   say_ru: ASRP LLC зарегистрирована во Флориде 10 октября 2017 г.
@@ -151,7 +167,8 @@ facts:
   status: proven
   source: sources/legal/corporate/metadata.yaml:23
   as_of: '2025-06-10'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP LLC was reinstated in Florida on 10 June 2025 and is active.
   say_ru: ASRP LLC восстановлена во Флориде 10 июня 2025 г., статус active.

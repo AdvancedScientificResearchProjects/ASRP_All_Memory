@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.1016/j.plrev.2013.08.002
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: '2026-11-20'
   external: ok
   say_en: 'External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1),
     2014, DOI 10.1016/j.plrev.2013.08.002.'
@@ -15,3 +15,4 @@ facts:
     DOI 10.1016/j.plrev.2013.08.002.'
   supersedes: null
   origin: v1:materials/identifiers.md:108
+  verified_by: provenance-auditor

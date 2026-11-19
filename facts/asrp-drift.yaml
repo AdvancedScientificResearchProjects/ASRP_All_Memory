@@ -5,7 +5,8 @@ facts:
   status: refuted
   source: sources/research-hub/studies/asrp-drift/intake/asrp-drift-data-pack.md:18
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: ASRP.drift has no published status, API, roadmap, code or demo; it is not demonstrably in development.
   say_ru: У ASRP.drift нет опубликованных статуса, API, roadmap, кода и демо; стадию «Development» подтвердить нельзя.
@@ -18,7 +19,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: No mechanism is documented for drift feeding DAAT or other subsystems.
   say_ru: Механизм питания drift-ом DAAT и других подсистем не задокументирован.

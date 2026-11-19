@@ -157,7 +157,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:18
   as_of: 2023-05
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams.
   say_ru: 'В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.'

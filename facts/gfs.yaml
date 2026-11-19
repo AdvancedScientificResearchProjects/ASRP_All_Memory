@@ -5,7 +5,8 @@ facts:
   status: refuted
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
   as_of: 2026-08-11
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: GFS currently has a billing/storefront plane but no reachable forecast or analysis API.
   say_ru: У GFS сейчас есть биллинг/витрина, но нет доступного API прогнозов или анализа.
@@ -18,7 +19,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
   as_of: 2026-08-11
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The live GFS API exposes only admin/billing routes (24 paths, 33 operations); no forecast route.
   say_ru: Живой API GFS отдаёт только админ/биллинг-маршруты (24 пути, 33 операции); маршрута прогноза нет.
@@ -29,9 +31,13 @@ facts:
   claim: The historical /gfs-api path returns 410 Gone, disabled 2026-08-06 as a security fix (unauthenticated proxy, about
     77 routes, a private key in env).
   status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:76
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:48
   as_of: 2026-08-06
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed 73-74->76 (410 Gone, retired 2026-08-06 as security fix). The details \"about 77 routes, private key in env\" were not checked."
   external: caveat
   say_en: The old GFS API path was switched off on 2026-08-06 for security reasons.
   say_ru: Старый путь API GFS отключён 2026-08-06 из соображений безопасности.
@@ -41,10 +47,12 @@ facts:
 - id: gfs.c9-active-label
   claim: The site label 'Active' applies to billing/storefront, not to forecasts; the product plane has been unavailable since
     2026-08-06.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:122
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Downgraded: source shows a billing control plane without a product plane (call-graph:122); the site label \"Active\" itself was not located in the memory-accessible sources (MONEY_FLOW:44 uses \"active-dev\" for GFS)."
   external: caveat
   say_en: The 'Active' label refers to billing and storefront, not to forecasting.
   say_ru: Ярлык «Active» относится к биллингу и витрине, а не к прогнозированию.
@@ -57,7 +65,8 @@ facts:
   status: open
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/README.md:203-207
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: A second GFS entry point (GraphQL on the corporate site) is probably dead; this is not verified.
   say_ru: Второй вход GFS (GraphQL на корпоративном сайте), вероятно, не работает; не проверено.
@@ -68,9 +77,13 @@ facts:
   claim: 'Claim: GFS analyses biosensor data (EEG, GSR, ANS). Code accepts only free-text dream_text + date + language; repo-wide
     grep for biosensor/eeg/gsr/galvanic/astrolog/natal gives 0 code hits.'
   status: refuted
-  source: gfs-website:pages/index.vue:187-189
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:543
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:24
   as_of: 2026-08-11
-  checked: 2026-08-11
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Re-pointed: gfs-website is not in ext cache; DECISIONS:543 states no biosensor ingestion path exists, MASTER_reconciliation:24 records the homepage claim. The 0-hits grep count was not re-run."
   external: 'no'
   say_en: GFS does not analyse biosensor data; it processes free-text dream descriptions.
   say_ru: GFS не анализирует данные биосенсоров; обрабатывается свободный текст описаний снов.
@@ -92,12 +105,16 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:56
 - id: gfs.mf59-title
-  claim: MONEY_FLOW:59 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System' (identifiers.md).
+  claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System' (identifiers.md).
   status: refuted
-  source: sources/ecosystem-map/graph/MONEY_FLOW.md:59
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:67
+  also:
+  - sources/ecosystem-map/graph/MONEY_FLOW.md:44
   as_of: 2026-07-14
-  checked: 2026-07-14
-  external: caveat
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed 59->67 (also 44). external set to no (refuted wording)."
+  external: 'no'
   say_en: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
   say_ru: Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
   ledger: MF-stale
@@ -111,7 +128,8 @@ facts:
   also:
   - sources/legal/corporate/metadata.yaml:57
   as_of: '2018-08-27'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: GFS was registered with the US Copyright Office in 2018 (TXu002114560, title 'Global Foresight System'), by an individual
     author, not the company.
