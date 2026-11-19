@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 Репозиторий документирует эксперимент, в котором плазму крови 7 доноров делили на контроль и две пробы, помещённые на излучатели «гиперболического поля» в режимах «канал 19» (заявлен как «ускорение времени») и «канал 21» («замедление времени»), после чего пробирки фотографировали смартфоном. Гипотеза: поле сдвигает динамику свёртывания (канал 19 — быстрый цикл сгусток→лизис, канал 21 — задержанное, но плотное свёртывание). Вся доказательная база — анализ 101 фотографии классическим CV, zero-shot/probe-моделями и несколькими LLM-vision провайдерами; биохимии в отчётах нет. Сами отчёты называют сигнал «suggestive / not proof», тогда как корневой README и issue-документы подают его как «Hypothesis Supported» и «statistically significant».
 
@@ -112,6 +114,71 @@ updated: 2026-11-19
 - ASRP Science-LLM v0.5 (нет сущности) — аналитическая система первого отчёта — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:4`
 - Hyperbolic_Field_Emitter_Programs (нет сущности) — ПО управления излучателями — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:344`
 - [[three-dimensional-time]], [[garry-nolan]], [[cortical-labs]], [[ecp-2026-04-04-session]] — в текстовых файлах этого репо НЕ упоминаются (grep по T₊/Nolan/Cortical/ECP — 0 совпадений).
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`64ab1a66`; указатель `sources/research-hub` → `22127ac1`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-blood-plasma/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @64ab1a66»). Входные данные: `materials/harvest/deep/hyperbolic-blood-plasma.json` (не канон).
+
+A pilot of seven plasma donors, photographed after exposure to two field settings and an untreated control, with 101 images scored by computer-vision and AI vision models. The authors' own CV report calls the best result suggestive but inconclusive, and blinded AI scorers agree only weakly (best 11 of 19 triplets, not robust to multiple testing). No clotting-time or biochemical measurements are in the repository; treat it as hypothesis-generating, not as evidence that the field affects coagulation.
+
+### Доказано (есть в репозитории)
+
+- Dataset as built: 7 donors, 101 photographs, 11 PDF protocols; the 101 reconcile with per-donor analysis.json (13+25+16+4+10+3+30). (`S/original_research/README.md:77`)
+- Blinded Gemini comparative run: 11 of 19 triplets picked the sample that is channel 19 (re-counted from raw results.json: B=11, A=5, C=3). (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114`)
+- No computer-vision model reaches p<0.05 on the 19 triplets; zero-shot models sit at or below chance (26-37%). (`S/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231`)
+- Cropping to the plasma removes the DINOv2 signal (47.8% full photo -> 34.3% SAM-2 crop): signal is tube context, not liquid. (`S/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:277`)
+- Prompt-label priming is real in the data: same photos, blinded 53% ch19 vs unblinded 0% ch19 (Perplexity batch). (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:296`)
+- The repo itself rejects its CV clot detector (source of the -37%/-42% headline): 95%+ false positives, detects glass artefacts. (`S/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228`)
+- Exactly one photograph of 101 shows lysis (one donor, channel 19) - an n=1 observation. (`S/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:150`)
+- Earlier LLM report versions (1.0-3.0) were computed on images wrongly downscaled to 512x512; Mistral stayed at 512px. (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:9`)
+- Blinding label order is fixed, not randomised (A=control, B=ch19, C=ch21); no shuffle/seed anywhere in llm_analysis, so letter-position bias is confounded with channel (Gemini picked B 11/19). (`S/original_research/scripts/llm_analysis/data.py:18`)
+- Authors' own verdict on the best CV result: suggestive but inconclusive (p=0.15 on 19 sets). (`S/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253`)
+
+### Заявлено, но не доказано
+
+- Issue #1 declares the hypothesis supported although its analysis is unblinded CV/LLM descriptives with no inferential test. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:482`)
+- Root README lists p = 0.027 (Gemini) as 'Significant' in KEY METRICS: one run, 19 verdicts, one-sided, uncorrected; exact binomial for 11/19 vs 1/3 is 0.024, not 0.027. (`S/README.md:84`)
+- Issue #8 calls the CV-detector numbers 'statistically significant findings ready for publication' - no test behind -37%/-42%. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317`)
+- Peer-reviewed publication timeline (April-May 2026) is a plan; repo contains no manuscript and no submission record. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50`)
+- OSF text says registered before data collection, but dated 25 Jan 2026 while donors session is 24 Jan 2026. (`S/OSF_PREREGISTRATION.md:3`)
+- Biochemistry (fibrinogen r=0.72, D-dimer only in ch19) is reported as preliminary with no data, n or method; data folders are marked planned and absent. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:179`)
+- Time-lapse imaging 1 frame / 5 min for 24-48 h is documented as the system used, but the dataset is 101 stills; time-lapse is also listed as a future recommendation. (`S/README.md:159`)
+- 'Time acceleration' / 'time deceleration' are channel labels only; no frequency, power or geometry of the emitters is given anywhere in the repo. (`S/original_research/reports/experiment_protocol_en.md:15`)
+- README presents multi-model agreement as 'reproducible signal' although most blinded runs are at/below chance (GPT-5 23.6%, Groq 33.3%). (`S/README.md:448`)
+- 03-12 report concludes ch19 is consistently most coagulated; its own aggregate table shows GPT-5 23.6% and Groq 33.3% (only 'blinding-stable' providers are counted). (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:379`)
+- Informed consent and donor screening (no antibiotics 14 d) are specified in the protocol issue; no consent artefact is in the repo and the protocol summary admits 2 donors on antibiotics. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:33`)
+- Root README: 'uses technology protected by patent' - KZ 2025/1095.1 is an application (applicants are individuals), not a granted patent; the repo itself says only Filed. (`S/README.md:90`)
+- Expansion to 30 donors (issue #4) is a plan, priority Low. (`S/README.md:311`)
+
+### Статус сейчас
+
+- Repo self-declares Active Research, content last updated 26 March 2026 (last git commit 2026-07-18 is template/PII hygiene, not content). (`S/README.md:474`)
+- All listed GitHub issues, incl. #9 patent application (Critical), are Open; only #1 and #3 documents are marked Complete. (`S/README.md:306`)
+- Biochemical analysis is 'in progress / in production' (6th report). (`S/README.md:273`)
+- Data hub is version 4.0 (2026-03-26). (`S/original_research/data/README.md:156`)
+- Target venue is ASRP.science (own journal); manuscript status 'In Production'. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:387`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[hyperbolic-emitter-programs]] — упоминает: Emitter control software; no code or settings imported here. (`S/README.md:344`: «| 4 | **Emitter Programs** |»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** Dossier: данные, скрипты и PDF не читались; в sparse-клоне нет фото/PDF/JSON/скриптов. → **В репозитории:** Full tree is present: 553 tracked files (104 jpg + 98 HEIC, 83 png, 11 PDF 19.7-93.5 MB, ~13.8k lines of Python, 102 per-photo ML JSON, 47 LLM result JSON, 871 API-log lines, a 42.9 MB notebook). README numbers (101 photos, 40 single-channel 13/14/13) reconcile with analysis.json. (`S/original_research/README.md:35`) → **Поправка:** Rewrite 'Данные и артефакты' from the real tree; claims about counts can now be marked measured.
+- **Было:** Dossier §Дизайн: облучение ~1 ч 12 мин. → **В репозитории:** Per-donor logs give 68-94 min windows (4 donors with both stamps; 2 donors only an end time); issue #1 says 35-40 min per channel, issue #3 says 30 min. (`S/original_research/data/patient-NN/en/README.md:15`) *(PDF/не сверено)* → **Поправка:** State protocol drift: 1h12 (summary) vs 30 / 35-40 min (issues) vs 68-94 min (logs).
+- **Было:** Dossier: протокол 2000 RPM 5 мин; про состав пробирок и скрининг молчит. → **В репозитории:** Issue #3 (status Complete) prescribes EDTA tubes, 3000 rpm 10 min, 30 min exposure, no antibiotics; issue #1 says anticoagulant-free tubes; data logs say 2000 rpm 5 min; summary says 2 donors on antibiotics. EDTA plasma would not clot unaided. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:36`) → **Поправка:** Add 'protocol documents disagree' bullet; mark tube/anticoagulant type NOT VERIFIED.
+- **Было:** Memory entity page: 'один оператор (V. Ovseannicova)'. → **В репозитории:** Program hub lists an external plasma specialist for laboratory execution, blood collection, centrifugation and equipment provision; Ovseannicova is lead/experimental design. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md:37`) → **Поправка:** Drop 'single-operator'; attribute lab execution to the external collaborator (no new facts needed).
+- **Было:** Dossier open question: время от облучения до фото не приведено. → **В репозитории:** Answerable from analysis.json: nearly all photos fall in one session (per-donor spans omitted). On the same clock, photos precede/overlap irradiation for donors (per-donor times omitted). A +3 h EXIF-vs-protocol clock offset would reconcile all, but none is documented. (`S/original_research/data/patient-NN/en/README.md:15`) *(PDF/не сверено)* → **Поправка:** Add 'clock reconciliation unverified' to open questions; do not claim a coagulation time axis.
+- **Было:** Dossier: 24 vs 34 multi-channel photos is an unresolved inconsistency. → **В репозитории:** Reconciles: analysis.json gives 40 labelled single + 24 multi + 37 with no parsed sample; 37 = 15 EXIF-inferred + 12 unclassified + 10 multi-tube photos enriched from README (24+10=34). (`S/original_research/reports/experiment_protocol_en.md:33`) → **Поправка:** Replace 'несостыковка' with the reconciliation (arithmetic inference, marked).
+- **Было:** Dossier/entity: p=0.027 'один прогон... не выдерживает поправки'. → **В репозитории:** Raw results.json confirm gemini-2.5-flash-lite, 11 B / 5 A / 3 C; blind order is fixed A=ctrl B=ch19 C=ch21 (position-B preference is indistinguishable from ch19); exact one-sided binomial p=0.024 (report: 0.027). (`S/original_research/scripts/llm_analysis/data.py:18`) → **Поправка:** Add position-confound as a named limitation next to the multiplicity caveat.
+- **Было:** Dossier lists internal contradictions but not these. → **В репозитории:** (a) 02-25 text says ch19 has the highest lysis score but its table gives ch21 0.626 > ch19 0.595; (b) 03-12 section 7.2 claims CH19>CH21>Control while its Gemini row has control 26.3% > ch21 15.8%, and the 02-26 report orders Ch19>Control>Ch21; (c) issue #5 lists fibrinogen as 'In Progress' yet reports r=0.72, and PT/APTT 'Complete' with data folders '(planned)'. (`S/original_research/reports/2026-02-25_ai-analysis/report_en.md:99`) → **Поправка:** Append as 'internal inconsistencies' (3 bullets) with the quoted lines.
+- **Было:** Dossier: 'LLM-vision провайдеры', Claude Opus 4.6 как участник; '8 LLM + CV'. → **В репозитории:** Comparative/batch blinded runs use 5 providers (GPT-5, Groq Llama-4-Scout, Gemini flash-lite, Perplexity sonar-pro, Mistral Pixtral-2411); Claude was used only in the unblinded 02-26 pass; providers.py lists claude-sonnet-4-6, not Opus; Mistral is quoted as 44.4% (comparative) and 49.5% (combined). (`S/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:5`) → **Поправка:** Split providers into blinded (5) vs unblinded; fix model names.
+- **Было:** Memory pub-chrono-regulatory: статья онлайн с 2026-07-19 (DOI 10.66082/asrp-2026-003) с плазмой 7 доноров; dossier: 'плановый срок прошёл без следов'. → **В репозитории:** Repo never mentions the article, DOI, ASRP Science release or the memory-level claims (grep 0 hits); issue #8 still 'In Production' with April-May 2026 window; study docs frozen at 26 March 2026. (`S/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:3`) → **Поправка:** Link dossier -> pub-chrono-regulatory explicitly; note repo is stale vs publication, and check article's numbers against reports.
+
 
 ## Расхождения с памятью
 - Память: «воспроизв. Ovseannicova single-operator → драйвер входа к Cortical Labs; анализ Zmiienko; T₊/T₀/T₋ фото → Nolan; ECP-2026-04-04» (`maps/clusters/rnd.md:65`–`:66`, с пометкой graph-only). Репо: ни Nolan, ни Cortical, ни ECP, ни T₊/T₀/T₋ в текстах нет; данные собраны 24 января — 7 февраля 2026 (`sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24`), т.е. датасет не может быть «ECP-2026-04-04». Подтверждает пометку памяти и добавляет несовпадение дат.

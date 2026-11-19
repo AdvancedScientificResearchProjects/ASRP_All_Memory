@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 
 Репозиторий описывает рандомизированное контролируемое испытание (RCT) воздействия «гиперболического поля» на прорастание семян, рост растений и урожайность: прямое облучение, обработка через воду и через кристалл, 6 культур и 8 субстратов, включая симулянты марсианского и лунного реголита (`sources/research-hub/studies/hyperbolic-agricultural/README.md:58`).
@@ -117,6 +119,75 @@ updated: 2026-11-19
 - [[patrons]] — блок «Support our work», 7 уровней меценатства — `sources/research-hub/studies/hyperbolic-agricultural/README.md:25`.
 - hyperbolic-emitter-programs — прямой ссылки нет; связь только через номера каналов.
 - HFAS — **связи в репозитории нет** (0 упоминаний).
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`9dbf211f`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-agricultural/`. Входные данные: `materials/harvest/deep/hyperbolic-agricultural.json` (не канон).
+
+This repository holds the design of a planned randomized trial of hyperbolic-field exposure on seed germination and plant growth, plus early pilot observations (photos, a microscopy pattern analysis, one blind image-model comparison). The repository itself states that no quantitative RCT results exist yet and that the pilot analyses are preliminary and not evidence of a treatment effect. The study is exploratory, relies on the emitter technology described in patent application KZ 2025/1095.1 (an application, not a granted patent), and makes no separate IP claim.
+
+### Доказано (есть в репозитории)
+
+- Repo itself states the RCT (protocol v8.3) has produced no quantitative results; all README targets are hypotheses. (`S/README.md:60`)
+- G1-G7 effect ranges (T50 -20-40%, germination +10-20% etc.) are planned targets, not data. (`S/README.md:60`)
+- No photo is attributed to any of the 13 RCT bins; CH19 and CH21 have zero photos. (`S/data/README.md:96`)
+- The only in-frame labelled irradiated/control pea pair has an uncontrolled mould confound. (`S/data/photos/README.md:80`)
+- Blind LLM panel on ONE radish frame: 10/10 runs (5/5 per orientation) chose the treated side; reproduced from results/llm_blind/runs.json (10 runs, all correct, confidences 60-70, mean 67). (`S/reports/2026-06-16_llm-blind-photo/report_en.md:84`)
+- Pixel metrics did NOT confirm the LLM's perceptual preference on the radish frame. (`S/reports/2026-06-16_llm-blind-photo/report_en.md:102`)
+- The p-value is descriptive only; runs are one model on one frame, not independent. (`S/reports/2026-06-16_llm-blind-photo/report_en.md:104`)
+- At exp29 setup stage (12 h soak) three blind LLM observers saw no effect; observation only confirms the set-up happened. (`S/reports/2026-06-29_exp29-setup-observation/report_ru.md:10`)
+- 8-frame microscopy pilot (3 control / 5 treated): ExG 12.2 vs 16.6, green fraction 0.12 vs 0.20 - preliminary, partly white-balance dependent. (`S/reports/2026-07-02_microscopy-cell-structure/report_en.md:14`)
+- Greenness cannot be attributed to treatment on uncalibrated phone-eyepiece frames. (`S/reports/2026-07-02_microscopy-cell-structure/report_en.md:45`)
+- Cell shape (circularity) shows no treated-vs-control difference; cell size could not be measured (no scale). (`S/reports/2026-07-02_microscopy-cell-structure/report_en.md:41`)
+- 52-frame set (34 control / 18 treated): DINOv2 logistic-regression balanced accuracy 0.921, permutation p=0.001 (frame-level, leakage-inflated by report's own admission). (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42`)
+- Nuclear area fraction medians 0.094 vs 0.146; independently reproduced from committed per_frame_metrics.json (34+18 frames; also density 7.5 vs 11.4, coherence 0.569 vs 0.606). (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:55`)
+- Blind LLM panel on 16 balanced frames: 51% = chance. (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:68`)
+- The 07-02 greenness result does not reproduce on the 52-frame set (g_chroma 0.514 vs 0.517). (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:71`)
+- Report's own conclusion: reliably distinguishable at frame level but not proof of a treatment effect (pseudoreplication, uncontrolled capture). (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:91`)
+
+### Заявлено, но не доказано
+
+- RCT of hyperbolic field on germination/growth/yield across 6 crops and 8 substrates - a PLAN (protocol text v8.3 is not in the repo). (`S/README.md:58`)
+- 15,600 seeds (13 groups x 200 x 6 crops) is a design number, not an executed trial. (`S/README.md:104`)
+- Channel 14 mutagenesis hypothesis (new plant varieties) - no data anywhere in repo. (`S/README.md:135`)
+- >80% survival in Mars/Moon regolith simulants is a target; no regolith data exists. (`S/README.md:118`)
+- Crystal-mediated treatment arm is designed but unexecuted; which crystal is used is not stated. (`S/README.md:121`)
+- ~7-month schedule is planned; issues #4-#8 are still Open. (`S/README.md:100`)
+- Biological plausibility of the pattern signal is interpretation, flagged weak by the report. (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:82`)
+- Only coherence and nuclei density survive Bonferroni; nuclear area fraction is marginal; fractal/lacunarity direction only. (`S/reports/2026-07-03_pattern-embedding-analysis/report_en.md:65`)
+- Percipient (ECP) impressions on plant trays are subjective hypothesis-generation data, not measurement (n=3, post-hoc codes). (`S/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:5`)
+- Censor fractal sessions were not blind - the summary itself rates them as suggestion, zero evidential value. (`S/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:49`)
+- Exp29 (2x2 seed x water, coconut substrate) was only laid down 2026-06-29; its growth-stage result is expected, not present. (`S/protocols/2026-06-29_exp29-irradiated-germination.md:4`)
+- Cross-model, replicated fixed-geometry imaging and independent morphometry still needed to upgrade the radish pilot. (`S/reports/2026-06-16_llm-blind-photo/report_en.md:119`)
+
+### Статус сейчас
+
+- Header status 'Protocol Complete, Equipment Setup Pending' (README dated July 2026) lags the pilot work already in the repo (exp29, microscopy). (`S/README.md:362`)
+- README last-updated July 2026; repo HEAD 9dbf211 dated 2026-07-18. (`S/README.md:360`)
+- README states exploratory nature and no own IP claim; patent KZ 2025/1095.1 is an APPLICATION, applicants individuals per owner ruling. (`S/README.md:241`)
+- Exp29 macro photos carry 3 inconsistent group-coding systems that must be reconciled before morphometry. (`S/data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md:42`)
+- Researcher intent (2026-07-08): urgent analysis and blind channel prediction of the new earlier-samples batch - not done yet. (`S/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:47`)
+- As of 2026-07-07 a blind plant protocol with percipients was being designed; BLIND_KEY_plant_round1.tsv holds the key for 6 frames (3 control/3 treated), no results. (`S/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:8`)
+- data/ has two surfaces: flat photos/ (canonical, 23 images) and 13 empty RCT bins awaiting researcher attribution. (`S/data/README.md:22`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[hyperbolic-emitter-programs]] — упоминает: no direct repo link; connection only via channel numbers (`S/README.md:241`: «hyperbolic-field emitter/channel technology»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** maps/studies/hyperbolic-agricultural.md L68: 52 frames and per_frame_metrics.json lie LOCALLY outside the repo → **В репозитории:** per_frame_metrics.json IS committed (34 control + 18 treated frames); medians recomputed from it reproduce the report (0.094/0.146, 7.5/11.4, 0.569/0.606). Only the 52 PNG/HEIC frames and the script input dir ~/mc-work stay local. (`S/reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json:2`) → **Поправка:** Dossier: per-frame metrics are in repo (reports/2026-07-03_.../data/per_frame_metrics.json); raw frames and scripts' input path are not (embed_test.py:9, nuclei_test.py:7).
+- **Было:** L144: results/llm_blind runs.json, KEY.json, blind_key.tsv, scripts and the 3 mermaid diagrams were not read (diagrams 'not visible') → **В репозитории:** Now read: runs.json = 10 runs (5 A + 5 B), all correct, confidence 60-70 (mean 67). Timeline diagram (root_2.png) plans Apr-26 equipment, May pilot, Jun main-experiment start, Q3-Q4 monitoring, Jan-27 data analysis, Feb-Mar 2027 publication, with literal '\n' rendering bug; diagram 3 shows FBHFS -> emitter tech -> agri/blood plasma/DAAT crystal. (`S/results/llm_blind/runs.json:13`) → **Поправка:** Add to dossier: planned timeline (main experiment from Jun 2026, publication 2027 Q1) is a PLAN contradicted by status 'Equipment Setup Pending'; panel numbers verified.
+- **Было:** L115 and entity links: [[asrp-too-pnir-kazakhstan]] = 'организация-владелец' → **В репозитории:** README only lists the LLP in the Contact block as 'Organization'; it never says the company owns the study IP or patents (and owner ruling: applicants are individuals). (`S/README.md:350`) → **Поправка:** Reword dossier link to 'организация в контактном блоке'; do not imply ownership.
+- **Было:** Dossier treats README 'no quantitative results' vs reports as an unexplained gap ('investigate-later') → **В репозитории:** git history explains it: commits 8704260/3df2a28 (2026-06-15) deliberately stripped analytics for an 'appearance-only scope'; analytic reports (06-16..07-03) were added afterwards (PRs #14-#25) and README was never updated for them; README 'Active Issues' still lists only protocol phases. (`S/README.md:60`) → **Поправка:** Dossier: explain two-layer status as scope history (README = RCT plan layer, reports = pilot layer), not contradiction.
+- **Было:** L56/L74: radish pilot is one frame 'CH17 vs control' (dated 16.06); 'только одна маркированная в кадре пара' = pea 04.06 → **В репозитории:** The radish frame is named microgreens_2026-05-11.jpg (captured 11 May) and is NOT in data/photos manifest (23 photos, 2026-05-02..06-10 contain no radish side-by-side); its CH17 label is 'researcher-provided' only. README says only ONE in-frame labelled pair exists - it overlooks this radish side-by-side frame. (`S/reports/2026-06-16_llm-blind-photo/report_en.md:72`) → **Поправка:** Dossier: note capture date 2026-05-11 and that the frame lives only under reports/.../charts and results/llm_blind; provenance = researcher label.
+- **Было:** L13/L21: HFAS absent; L106 patent link only → **В репозитории:** Confirmed (0 HFAS hits across all .md). Additionally README never mentions the 2026-05-18 Kazpatent patent-attorney requirement or any applicant (individual vs company) - patent line is just 'Substantive Exam'. (`S/README.md:47`) → **Поправка:** No dossier change; for showcase, label patent as 'application KZ 2025/1095.1' and do not claim grant.
+- **Было:** L146: percipient session file not quoted (name in path) → **В репозитории:** Participant's first name is in the directory name reports/percipient_reports/2026-06-30-<name>/ and in PLANT_CENSOR_EVIDENCE_SO_FAR.md; the summary also says the link of 'Цензор Е' to that person is unconfirmed. Owner ruling (all PII names public) concerns other names - this one is a private person without a memory entity page. (`S/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:1`) → **Поправка:** Showcase pages must not name the participant or link that path; ask owner whether to rename the folder.
+
 
 ## Расхождения с памятью
 

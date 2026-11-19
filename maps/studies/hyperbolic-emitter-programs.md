@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 
 Репозиторий — это каталог **аудиофайлов-«программ»** (MP3/M4A), которые проигрываются через «эмиттер гиперболического поля», плюс архив «сырых» измеренных космических сигналов как входной материал (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:7`–`8`).
@@ -119,6 +121,65 @@ updated: 2026-11-19
 - [[stanford-university]] — источник набора «Singing Sun» (открытый архив, не партнёрство) — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:45`–`46`.
 - [[uap-course-agent-team]] — не упомянут; здесь фигурирует иной реестр ролей — ASRP_Agents_Hierarchy — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:14`–`15`.
 - HFAS, эмиттер как изделие, люди команды — **не упоминаются**.
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`1f792b26`; указатель `sources/research-hub` → `dbfce0e5`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-emitter-programs/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @1f792b26»). Входные данные: `materials/harvest/deep/hyperbolic-emitter-programs.json` (не канон).
+
+This repository is a catalogue of audio programs organised along the Tree of Sephirot, together with an archive of publicly released space-signal recordings (NASA, Stanford, Jodrell Bank) held as source material. It records what files exist (138 program audio files) and how they are organised; it contains no experimental protocol, device documentation or results, and makes no medical claim. The programs are described as intended for emitters covered by patent application KZ 2025/1095.1, whose status is pending and not a granted patent.
+
+### Доказано (есть в репозитории)
+
+- The repo inventories 8 active program slots and 35 reserved (43 = 22 paths + 11 nodes + 7 chakras + 3 open-ended). Counted: 90+9+24+13+1+1=138 program audio files exist on disk. (`S/README.md:129`)
+- Channel 17 has 88 mp3 on disk (ffprobe sum 1h08m08s); channels 14 and 19 one file each (1h12m18s / 1h12m59s). (`S/CHANNELS/README.md:36`)
+- Only 3 of 22 Tree paths carry audio; DAAT-1 (9 files, 1h15m14s) is the only active sephira. (`S/docs/TREE_OF_SEPHIROT.md:54`)
+- Organising principle: 22 channels = 22 Tree paths = tarot arcana numbers; a naming/ordering scheme, not a physical parameter. (`S/docs/TREE_OF_SEPHIROT.md:14`)
+- Flagship checksum reproduces: shasum -a 256 of sun_sonification.wav equals the catalog value. (`S/docs/CATALOG.md:63`)
+- RAW_DATA is declared an input archive of third-party measured data, not programs; sources cited with NASA/PDS/Stanford licence status per dataset README. (`S/RAW_DATA/README.md:18`)
+- The 2026-11-10 RAW_DATA session is documented with agent-role IDs; repo itself disclaims autonomous-agent runtime. (`S/RAW_DATA/WORK_LOG.md:45`)
+- Licence is proprietary all-rights-reserved and disclaims medical use/efficacy; no patent right is granted by it. (`S/LICENSE.md:40`)
+- Muladhara has 24 files (01.mp3, a voice announcement, removed; gap intentional); ffprobe sum 1h12m00s confirms the program README, not the catalog row (25). (`S/CHAKRAS/MULADHARA/README.md:45`)
+
+### Заявлено, но не доказано
+
+- Pipeline RAW_DATA -> mathematical transform -> solar/planetary-genius channels -> programs -> emitter is declared; no code, parameters or output of the transform exists in the repo. (`S/README.md:116`)
+- The transformation pipeline is explicitly pending, yet 8 programs already exist; their origin (e.g. audiotarot014.mp3, 19channel.mp3) is undocumented. (`S/RAW_DATA/WORK_LOG.md:39`)
+- Adam Kadmon is said to normalise all other programs; no normalisation procedure is described. (`S/REFERENCE_FIELDS/ADAM_KADMON/README.md:13`)
+- Solar p-mode band as base reference of the 'solar-genius channel' is a stated intended use; no channel built from it is shown. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/README.md:52`)
+- Claim of working use as spectral alphabet; no experiment or analysis in repo. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/STANFORD_SINGING_SUN/README.md:135`)
+- Signal chain to an emitter is asserted; the emitter is not described anywhere in the repo (no hardware, interface, firmware). (`S/docs/PLAYBACK_GUIDE.md:13`)
+- A research protocol/session log is referenced but is not in this repo. (`S/docs/PLAYBACK_GUIDE.md:13`)
+- Planet correspondences are flagged as to be cross-checked against 'Avvadon system'; unresolved. (`S/docs/TREE_OF_SEPHIROT.md:72`)
+- Programs are 'intended for use' with emitters protected by KZ 2025/1095.1: an application number (patent-pending status per memory), not a granted patent; licence grants no patent right. (`S/LICENSE.md:31`)
+
+### Статус сейчас
+
+- Self-declared status; last update 10 Nov 2026 in README, content commits to 2026-11-13. (`S/README.md:136`)
+- README footer date predates the Egypt additions of 2026-11-12. (`S/README.md:190`)
+- Pyramid folder now holds 14 audio files (4 AUDIO + 4 FREQUENCIES + 1 ambience + 5 PURE_TONES) but parent counts still say 0 / PLANNED; its own counters say 8, 4 and 10. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:3`)
+- The same README's search conclusion (no open recording) contradicts the 4+4+1 files added the next day; provenance of the files not recorded (names look like YouTube IDs). (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:46`)
+- Pure-tone files are synthetic, not measurements; ffprobe: each is 10 seconds (43-55 KB), not '10 min' as the table says. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:90`)
+- Raw totals exclude pyramid; in git 89 non-md raw files (68 audio incl. 14 pyramid). Badges in same file say 54/42/46 MB (stale). (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:57`)
+- Catalog says Muladhara 25 files; disk and program README say 24 (rows sum 139, total says 138). (`S/docs/CATALOG.md:19`)
+- Verification section of the design audit is empty. (`S/docs/UX_REVIEW.md:28`)
+- Branch docs/daat-1-2-3-geometry-note (6bc4813, 2026-11-13) is already merged into main as PR #1: DAAT-1/2/3 positions; no unmerged remote branches. (`S/docs/TREE_OF_SEPHIROT.md:23`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[channel-17]] — описывает: 88-segment channel 17 playlist (`S/CHANNELS/README.md:36`: «| CHANNEL_17 | path 17 · The Star · NETZACH → HOD | **ACTIVE** | 88 |»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** Dossier (and memory) treat Muladhara/Adam Kadmon as lacking 'egregore' and 'healing' wording in current version; memory rnd.md describes Adam Kadmon as 'human egregore' calibration, Muladhara 'healing'. → **В репозитории:** Current files avoid these words, but git history holds them: Jan 2026 commits by Denis Banchenko (e0ca665 Adam Kadmon 'human egregore' calibration README; 96ec7f5 'Audio healing program for the Muladhara (Root) Chakra'; 8a75e75 'genitourinary system healing video'). Wording was scrubbed in the 2026-07/11 restructure; programs authored Jan 2026 (Banchenko), restructure by org account. (`S/LICENSE.md:40`) → **Поправка:** Add history/authorship note: ADAM_KADMON, LEFT_KIDNEY, GENITOURINARY, MULADHARA were first committed 2026-01-18 by Denis Banchenko; later reframed 'research artifacts, no medical claim'.
+- **Было:** Dossier: 'Pyramid folder: Catalog 0 files PLANNED; index ARCHIVED 0 files'; says dossier was built from sparse clone, audio absent. → **В репозитории:** With full tree: 14 audio files on disk in EGYPT_GREAT_PYRAMID (4 AUDIO + 4 FREQUENCIES + 1 chamber ambience + 5 PURE_TONES), ~182 MB; pure tones are 10 SECONDS (43-55 KB), README says 10 min; frequency/ambience file names are YouTube-style IDs (provenance unrecorded, possible third-party copyright), contradicting the folder's own authenticity rule. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:90`) → **Поправка:** Record: 14 files, pure tones synthetic 10 s, provenance/licence of pyr_/pyf_/chamber files unverified; raw totals exclude them.
+- **Было:** Dossier: audio files and SVG not read; 'sparse clone'; Muladhara file count 24 vs 25 inconsistency; 'no code, no data'. → **В репозитории:** Verified with ffprobe on full clone: program audio = 138 files (90+9+24+13+1+1), runtimes match catalog except Muladhara row (25 files / 1h12m17 is stale vs 24 / 1h12m00); SHA-256 of sun_sonification.wav matches; channel 14 README lists file as '#3', systems file '#3' (numbering from removed siblings). (`S/docs/CATALOG.md:19`) → **Поправка:** Mark counts as measured/verified; note stale Muladhara catalog row; checksum verified.
+- **Было:** Dossier: branch status not covered; memory notes repo visibility unknown/private. → **В репозитории:** Only branches: main and origin/docs/daat-1-2-3-geometry-note (6bc4813, 2026-11-13), already merged (PR #1, 1f792b2). It adds DAAT-1/2/3 crossing positions (paths 15x17, 09, 04) to the geometry note; no unmerged work. Repo is under org AdvancedScientificResearchProjects, ~552 MiB pack, 138 program audio, no Git LFS. (`S/docs/TREE_OF_SEPHIROT.md:23`) → **Поправка:** Add DAAT-1/2/3 geometry and branch merged note to dossier; keep the DAAT-crystal link marked implied-only.
+- **Было:** Memory/dossier: 'repo has no research protocol or data'; 'patent KZ 2025/1095.1' repeated in README as badge 'Patent' (green). → **В репозитории:** README presents a green 'Patent KZ 2025/1095.1' badge and LICENSE says 'protected by patent'; per owner rulings this is an application (applicants individuals), not a granted patent; also Contact lists 'Komarova 37/56, Baikonur' as ASRP address. (`S/README.md:19`) → **Поправка:** Public-facing wording should say 'patent application KZ 2025/1095.1'; do not claim company ownership.
+
 
 ## Расхождения с памятью
 
