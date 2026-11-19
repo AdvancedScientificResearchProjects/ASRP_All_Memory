@@ -19,6 +19,9 @@ updated: 2026-11-19
 
 | Вопрос про… | Дом факта (читать) | Источник-подтверждение |
 |---|---|---|
+| Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X» | `maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md` | `sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/` |
+| Как связаны публикации, на чём основан продукт, какая эмпирическая база | `maps/publication-lineage.md` | `sources/research-hub/reports/<slug>/*.pdf` |
+| Как X связано с Y; где X упоминается в источниках; как X называется в текстах | `materials/relations-ledger.md` (связи A→B с path:line) · `materials/evidence-map.md` · `materials/aliases.md` | пути в самих реестрах |
 | Юрлица: рег. номера, EIN/BIN, статус, участники | `materials/identifiers.md` § Юридические лица | `sources/legal/corporate/entities/<slug>/metadata.yaml` |
 | Патенты: номера, стадии, заявители | `materials/identifiers.md` § Kazpatent / PCT (+ caveat h) · `materials/claims-ledger.md` C1, C13 | `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` |
 | US Copyright, товарный знак, ROR, ORCID, лицензии | `materials/identifiers.md` § Реестровые / US Copyright | `sources/legal/corporate/copyrights/<номер>/metadata.yaml` |
@@ -254,13 +257,16 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
 ## Реестры (`materials/`)
 
+- [Aliases Registry](./materials/aliases.md)
 - [Social Channels Registry](./materials/channels.md)
 - [Chronology](./materials/chronology.md)
 - [Claims Ledger](./materials/claims-ledger.md)
+- [Evidence Map](./materials/evidence-map.md)
 - [Glossary](./materials/glossary.md)
 - [Identifiers Registry](./materials/identifiers.md)
 - [Partnerships Registry](./materials/partnerships-registry.md)
 - [GFS — Techstars Founder Catalyst 2026 application deck](./materials/presentations/gfs-founder-catalyst-2026/README.md)
+- [Relations Ledger](./materials/relations-ledger.md)
 
 ## Канон (корень + decisions/)
 
@@ -272,6 +278,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [ADR-0004 — Ecosystem access model: one Person, product-local Grants, permissions in code](./decisions/ADR-0004-ecosystem-access-model.md)
 - [Work Log](./log.md)
 - [Memory Policy](./memory-policy.md)
+- [maps/overview.md](./maps/overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта · [maps/publication-lineage.md](./maps/publication-lineage.md) — линия публикаций
 - [maps/home.md](./maps/home.md) — вторичный обзорный MOC-of-MOCs · [maps/hub-drafts/](./maps/hub-drafts/README.md) — черновики relation-синтезов
 - [ECOSYSTEM_GRAPH_SEED.md](./ECOSYSTEM_GRAPH_SEED.md) — граф-seed (исходник entity-страниц) · [docs/](./docs/README.md) — проектный бриф (исторический, НЕ канон)
 
@@ -322,27 +329,27 @@ Bulk-контент и первичные документы. Папка мож�
 
 | путь | репозиторий | что внутри | update | SHA |
 |---|---|---|---|---|
-| `sources/commerce-hub` | `asrp.commerce-hub` | проектные документы commerce-кластера (Body Food System) | `none` | `6b134e4a5a` |
-| `sources/courses-hub` | `asrp.courses-hub` | 15 course-репо школы Arcanum12th (вложенные субмодули `courses/`) | `none` | `14e54e2eff` |
-| `sources/ecosystem-map` | `ASRP_ecosystem_marketing` | граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed | `checkout` | `cfd19407c1` |
-| `sources/knowledge/arcanum12th-documents` | `arcanum12th-documents` | статьи/документы Arcanum12th (EN/RU, по темам) | `none` | `07eba1d215` |
-| `sources/knowledge/av-archive` | `asrp.av-archive` | ⬜ стаб: только README-спецификация аудио/видео-архива | `none` | `96e42c57ff` |
-| `sources/knowledge/books` | `asrp.books` | ⬜ стаб: только README-спецификация книг | `none` | `e742f7d027` |
-| `sources/knowledge/brand` | `asrp.brand` | бренд-система: логотипы, токены, brand-system.md | `none` | `f2a62b39f8` |
-| `sources/knowledge/media-documents` | `asrp.media-documents` | редакционные материалы ASRP.media (EN/RU, по темам) | `none` | `94f98a49c5` |
-| `sources/knowledge/presentations` | `presentations` | деки ASRP (master / research / investor), исходники и планы | `none` | `2df57fc815` |
-| `sources/legal/contracts/asrp` | `asrp.contracts` | 🔒 договоры и сделки (HFAS): deals/, templates/, schemes/ — PII контрагентов НЕ выписывать | `none` | `3537d1993b` |
-| `sources/legal/corporate` | `asrp.corporate-records` | корпоративные записи: 3 юрлица, 4 US Copyright, лицензии, ROR, снимки реестров | `none` | `f5295dc289` |
-| `sources/legal/data-dumps/education-backup` | `arcanum12th.education-backup` | 🔒 дамп БД Arcanum 12 Academy — содержит PII студентов, НЕ цитировать | `none` | `e6755f0c6b` |
-| `sources/legal/grants` | `asrp.grants` | ⬜ стаб: только README-спецификация грантов | `none` | `d11c312bab` |
-| `sources/legal/patents-hub` | `asrp.patents-hub` | патентный портфель: снимок кабинета Kazpatent, Atlant (вложенный субмодуль) | `none` | `23c2cb672c` |
-| `sources/partnerships-hub` | `asrp.partnerships-hub` | партнёрские репо-доки (OSNOVA, Wirebee — вложенные субмодули) | `none` | `eabc99beed` |
-| `sources/press` | `asrp.press` | упоминания в прессе: 29 записей (`press-mentions/`, index.json) | `none` | `924e7b5e35` |
-| `sources/research-hub` | `asrp.research-hub` | реестр публикаций (DOI), 14 study-репо (`studies/`), PDF-отчёты (`reports/`), журнал | `none` | `b80867e235` |
-| `sources/website-content/arcanum12th` | `arcanum12th-website-content` | извлечённый контент сайта arcanum12th (каталог курсов, страницы) | `none` | `f0c7e8b305` |
-| `sources/website-content/media` | `asrp.media-website-content` | извлечённый контент сайта asrp.media | `none` | `60452aed02` |
-| `sources/website-content/science` | `asrp.science-website-content` | ⬜ стаб: сайт asrp.science (контент не извлечён) | `none` | `991da1ab22` |
-| `sources/website-content/tech` | `asrp.tech-website-content` | извлечённый контент asrp.tech: team, patents, collaborations, chronology, projects | `none` | `f6c1058beb` |
+| `sources/commerce-hub` | `asrp.commerce-hub` | проектные документы commerce-кластера (Body Food System) | `none` | `da1a50a247` |
+| `sources/courses-hub` | `asrp.courses-hub` | 15 course-репо школы Arcanum12th (вложенные субмодули `courses/`) | `none` | `93be56c462` |
+| `sources/ecosystem-map` | `ASRP_ecosystem_marketing` | граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed | `checkout` | `9ee6438b3b` |
+| `sources/knowledge/arcanum12th-documents` | `arcanum12th-documents` | статьи/документы Arcanum12th (EN/RU, по темам) | `none` | `9eb7a212e0` |
+| `sources/knowledge/av-archive` | `asrp.av-archive` | ⬜ стаб: только README-спецификация аудио/видео-архива | `none` | `19f641ac43` |
+| `sources/knowledge/books` | `asrp.books` | ⬜ стаб: только README-спецификация книг | `none` | `122fc72a34` |
+| `sources/knowledge/brand` | `asrp.brand` | бренд-система: логотипы, токены, brand-system.md | `none` | `79a2378d56` |
+| `sources/knowledge/media-documents` | `asrp.media-documents` | редакционные материалы ASRP.media (EN/RU, по темам) | `none` | `5b611654e5` |
+| `sources/knowledge/presentations` | `presentations` | деки ASRP (master / research / investor), исходники и планы | `none` | `e36377a2a8` |
+| `sources/legal/contracts/asrp` | `asrp.contracts` | 🔒 договоры и сделки (HFAS): deals/, templates/, schemes/ — PII контрагентов НЕ выписывать | `none` | `5802e284e0` |
+| `sources/legal/corporate` | `asrp.corporate-records` | корпоративные записи: 3 юрлица, 4 US Copyright, лицензии, ROR, снимки реестров | `none` | `9d1582dedf` |
+| `sources/legal/data-dumps/education-backup` | `arcanum12th.education-backup` | 🔒 дамп БД Arcanum 12 Academy — содержит PII студентов, НЕ цитировать | `none` | `c97ebd6107` |
+| `sources/legal/grants` | `asrp.grants` | ⬜ стаб: только README-спецификация грантов | `none` | `a5af738552` |
+| `sources/legal/patents-hub` | `asrp.patents-hub` | патентный портфель: снимок кабинета Kazpatent, Atlant (вложенный субмодуль) | `none` | `6bb06cb6a1` |
+| `sources/partnerships-hub` | `asrp.partnerships-hub` | партнёрские репо-доки (OSNOVA, Wirebee — вложенные субмодули) | `none` | `3ac8f79e5e` |
+| `sources/press` | `asrp.press` | упоминания в прессе: 29 записей (`press-mentions/`, index.json) | `none` | `d04c7be692` |
+| `sources/research-hub` | `asrp.research-hub` | реестр публикаций (DOI), 14 study-репо (`studies/`), PDF-отчёты (`reports/`), журнал | `none` | `c3085f0d12` |
+| `sources/website-content/arcanum12th` | `arcanum12th-website-content` | извлечённый контент сайта arcanum12th (каталог курсов, страницы) | `none` | `6fe9639395` |
+| `sources/website-content/media` | `asrp.media-website-content` | извлечённый контент сайта asrp.media | `none` | `812179e8c7` |
+| `sources/website-content/science` | `asrp.science-website-content` | ⬜ стаб: сайт asrp.science (контент не извлечён) | `none` | `1c22ecd375` |
+| `sources/website-content/tech` | `asrp.tech-website-content` | извлечённый контент asrp.tech: team, patents, collaborations, chronology, projects | `none` | `8ff85869b3` |
 
 _Всего субмодулей: 21._
 

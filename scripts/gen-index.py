@@ -44,6 +44,15 @@ CLUSTER_ORDER = ["education", "science", "media", "rnd", "consciousness", "comme
 # Маршрутизация «тип вопроса → дом факта → источник-подтверждение». Статична намеренно:
 # это контракт навигации (AGENTS.md §Query), а не производная от frontmatter.
 ROUTES = [
+    ("Обзор: чем занимается ASRP, как устроена экосистема, «расскажи о проекте X»",
+     "`maps/overview.md` (факт / заявлено / дизайн; таблица 18 проектов сайта) → `maps/entities/<slug>.md`",
+     "`sources/ecosystem-map/README.md` · `sources/website-content/tech/pages/projects/`"),
+    ("Как связаны публикации, на чём основан продукт, какая эмпирическая база",
+     "`maps/publication-lineage.md`",
+     "`sources/research-hub/reports/<slug>/*.pdf`"),
+    ("Как X связано с Y; где X упоминается в источниках; как X называется в текстах",
+     "`materials/relations-ledger.md` (связи A→B с path:line) · `materials/evidence-map.md` · `materials/aliases.md`",
+     "пути в самих реестрах"),
     ("Юрлица: рег. номера, EIN/BIN, статус, участники",
      "`materials/identifiers.md` § Юридические лица",
      "`sources/legal/corporate/entities/<slug>/metadata.yaml`"),
@@ -275,6 +284,8 @@ def main():
         if str(d["path"]).startswith("investigations/"):
             continue
         lines.append(f"- [{d['fm'].get('title', d['path'].stem)}](./{d['path']})")
+    lines.append("- [maps/overview.md](./maps/overview.md) — обзор: чем занимается ASRP, как работает экосистема, "
+                 "18 проектов сайта · [maps/publication-lineage.md](./maps/publication-lineage.md) — линия публикаций")
     lines.append("- [maps/home.md](./maps/home.md) — вторичный обзорный MOC-of-MOCs · "
                  "[maps/hub-drafts/](./maps/hub-drafts/README.md) — черновики relation-синтезов")
     lines.append("- [ECOSYSTEM_GRAPH_SEED.md](./ECOSYSTEM_GRAPH_SEED.md) — граф-seed (исходник entity-страниц) · "
