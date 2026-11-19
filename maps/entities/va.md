@@ -21,10 +21,10 @@ updated: 2026-07-11
 
 **Исходящие:**
 - --[Gulf War Syndrome programmes — cancer-treatment pathway target]--> [[stanford-nolan]]
-- --[VA veterans-care funnel for UAP-adjacent oncology]--> [[uap-reverse-engineering]]
+- --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: VA veterans-care funnel for UAP-adjacent oncology]--> [[uap-reverse-engineering]]
 
 **Входящие:**
-- [[uap-reverse-engineering]] --[Gulf War Syndrome track target]-->
+- [[uap-reverse-engineering]] --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: Gulf War Syndrome track target]-->
 - [[stanford-university]] --[Gulf War Syndrome programme adjacency]-->
 
 <!-- harvest:start -->

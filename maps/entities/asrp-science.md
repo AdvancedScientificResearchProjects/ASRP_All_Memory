@@ -1,6 +1,6 @@
 ---
 title: "ASRP.science"
-title_ru: "ASRP.science — рецензируемый журнал"
+title_ru: "ASRP.science — журнал (self-published; peer review не задокументирован)"
 type: project
 lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
@@ -12,7 +12,7 @@ updated: 2026-07-11
 
 # ASRP.science
 
-**Что:** Peer-review scientific journal
+**Что:** Scientific journal — self-published (ASRP); «peer-review» заявлено, но в репо журнала нет рецензентов, редакторов, дат рецензирования и ISSN (`sources/research-hub/journal/documents/` read 2026-11-19; claims-ledger C26). Таблицы статьи 001 внутренне не сходятся (RR −24.70% vs «more than 25%», Table 3 RR 32.00% vs пересчитанные −27.6%) — `maps/studies/asrp-science-journal.md`
 
 **Тип:** `project` (см. `_taxonomy.md`)
 

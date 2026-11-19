@@ -20,7 +20,7 @@ updated: 2026-11-19
 ## Связи
 
 **Исходящие:**
-- --[first-read event on the repo]--> [[uap-reverse-engineering]]
+- --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: first-read event on the repo]--> [[uap-reverse-engineering]]
 - --[first-read by]--> [[us-doe-lanl]]
 
 <!-- harvest:start -->

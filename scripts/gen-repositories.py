@@ -40,7 +40,7 @@ RULES = [
     (r"^ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study$", "R&D — гиперболическое поле", "hyperbolic-saccharomyces", "исследование"),
     (r"^(ASRP_Hyperbolic_Field_(Emitter_Programs|Platform_Study)|ASRP_Hiperbolic_Emitter_Generator|ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields|ASRP_Channel19_Chocolate_Neurocognitive_Research|crystal-oscillator|ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings)$", "R&D — гиперболическое поле", "fbhfs-patent", "платформа H-поля"),
     (r"^Inspira-X_Study$", "R&D — устройства", "inspira-x", "Inspira-X"),
-    (r"^ASRP_Quantum-Grade", "R&D — устройства", "", "QTDSA (сущности нет)"),
+    (r"^ASRP_Quantum-Grade", "R&D — устройства", "qtdsa", "QTDSA (концепт-ТЗ)"),
     (r"^(Neiry_BCI|Neuro_Play_SDK|capsule-public)", "R&D — устройства", "", "SDK нейроинтерфейсов партнёров (код, вне памяти)"),
     (r"^ASRP_UAP_Reverse_Engineering_Study$", "R&D — UAP", "uap-reverse-engineering", "исследование"),
     (r"^ASRP_Oncology", "R&D — биомед", "temporal-desynchronization", "онкологические наблюдения (🔒 pending IP, memory-policy)"),

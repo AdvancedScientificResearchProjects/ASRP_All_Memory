@@ -114,7 +114,7 @@ updated: 2026-11-19
 - [[valeria-ovseannicova]] — главный исследователь, автор экспериментальной программы — `sources/research-hub/studies/hyperbolic-agricultural/README.md:261`.
 - [[denis-banchenko]] — директор программы, автор методологии — `sources/research-hub/studies/hyperbolic-agricultural/README.md:266`.
 - [[ivan-savelev]], [[mykhailo-kapustin]], [[kyryl-zmiienko]], [[alexander-ovsyannikov]] — роли в команде — `sources/research-hub/studies/hyperbolic-agricultural/README.md:262`–`265`.
-- [[asrp-too-pnir-kazakhstan]] — организация-владелец — `sources/research-hub/studies/hyperbolic-agricultural/README.md:350`.
+- [[asrp-too-pnir-kazakhstan]] — организация в контактном блоке README (владение ИС не заявлено) — `sources/research-hub/studies/hyperbolic-agricultural/README.md:350`.
 - [[gfs-patent]], [[axionetic-patent]], [[drift-patent]] — перечислены в патентном портфеле — `sources/research-hub/studies/hyperbolic-agricultural/README.md:340`–`342`.
 - [[patrons]] — блок «Support our work», 7 уровней меценатства — `sources/research-hub/studies/hyperbolic-agricultural/README.md:25`.
 - hyperbolic-emitter-programs — прямой ссылки нет; связь только через номера каналов.

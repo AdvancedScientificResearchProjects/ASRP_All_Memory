@@ -22,7 +22,7 @@ updated: 2026-07-11
 - --[covers]--> [[arcanum12th-bot]]
 
 **Входящие:**
-- [[asrp-too-pnir-kazakhstan]] --[owns]-->
+- [[asrp-too-pnir-kazakhstan]] --[source says: owns; registry: applicants are individuals]-->
 
 <!-- harvest:start -->
 ## Что говорят источники

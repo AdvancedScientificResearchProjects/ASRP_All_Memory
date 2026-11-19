@@ -20,10 +20,10 @@ updated: 2026-07-11
 ## Связи
 
 **Исходящие:**
-- --[DoD reverse-engineering benchmark (~$40M illustrative)]--> [[uap-reverse-engineering]]
+- --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: DoD reverse-engineering benchmark (~$40M illustrative)]--> [[uap-reverse-engineering]]
 
 **Входящие:**
-- [[uap-reverse-engineering]] --[DoD prime engagement target (~$40M reverse-engineering benchmark)]-->
+- [[uap-reverse-engineering]] --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: DoD prime engagement target (~$40M reverse-engineering benchmark)]-->
 
 <!-- evidence:start -->
 ## Упоминания в источниках

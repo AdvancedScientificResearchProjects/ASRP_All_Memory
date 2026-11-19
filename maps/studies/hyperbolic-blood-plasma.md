@@ -109,7 +109,7 @@ updated: 2026-11-19
 - [[hyperbolic-saccharomyces]] — «companion study», OSF osf.io/vxkum; наследует семантику каналов 19/21 — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:345`, `sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45`
 - [[hyperbolic-daat-crystal]], [[hyperbolic-agricultural]] — соседние репо семейства — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:342`, `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:343`
 - [[channel-19-21-taxonomy]] — 0 = контроль, 19 = «ускорение», 21 = «замедление» — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:392`–`:394`
-- [[asrp-too-pnir-kazakhstan]] — организация-владелец репо — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:361`
+- [[asrp-too-pnir-kazakhstan]] — организация в контактном блоке README (владение ИС не заявлено) — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:361`
 - Olesya Chirkova (нет сущности) — независимый исследователь, специалист по плазме, SASU Point Rouge France — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:298`
 - ASRP Science-LLM v0.5 (нет сущности) — аналитическая система первого отчёта — `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:4`
 - Hyperbolic_Field_Emitter_Programs (нет сущности) — ПО управления излучателями — `sources/research-hub/studies/hyperbolic-blood-plasma/README.md:344`

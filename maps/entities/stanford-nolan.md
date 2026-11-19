@@ -23,7 +23,7 @@ updated: 2026-11-19
 - --[target]--> [[garry-nolan]]
 - --[operational contact (admin)]--> [[calendar-admin-stanford]]
 - --[subject of letter (with T₊/T₀/T₋ photo)]--> [[hyperbolic-blood-plasma]]
-- --[scientific framing]--> [[uap-reverse-engineering]]
+- --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: scientific framing]--> [[uap-reverse-engineering]]
 - --[engaged with]--> [[stanford-university]]
 - --[communicated to Nolan as core hypothesis]--> [[temporal-desynchronization]]
 - --[communicated as plasma-fibrin T-notation]--> [[channel-19-21-taxonomy]]

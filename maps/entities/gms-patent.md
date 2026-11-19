@@ -5,7 +5,7 @@ lang: en
 source: "ECOSYSTEM_GRAPH_SEED.md"
 cluster: rnd
 related: ["[[gms]]", "[[asrp-too-pnir-kazakhstan]]"]
-status: verified
+status: draft
 updated: 2026-07-11
 ---
 
@@ -23,7 +23,7 @@ updated: 2026-07-11
 - --[covers]--> [[gms]]
 
 **Входящие:**
-- [[asrp-too-pnir-kazakhstan]] --[owns]-->
+- [[asrp-too-pnir-kazakhstan]] --[source says: owns; registry: applicants are individuals]-->
 
 <!-- harvest:start -->
 ## Что говорят источники

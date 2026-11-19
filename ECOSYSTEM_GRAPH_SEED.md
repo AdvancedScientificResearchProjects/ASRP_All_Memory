@@ -37,9 +37,9 @@
 - **Bob Lazar** · role=UAP reverse-engineering historical anchor — Historical lineage anchor for UAP reverse-engineering claims (S-4, element-115)
 
 ### project (26)
-- **Arcanum12th_BOT** — Dreams journal + biosensor data → GFS
+- **Arcanum12th_BOT** — Dreams journal (текст снов) → GFS. ⚠️ «biosensor data» — только заявление графа/реестров: в коде 4 репозиториев бота биосенсорного кода нет; в старом Telegraf-боте сон-текст отправляется в платный необязательный GFS `/analyze` (`github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot/src/lib/pgBoss/handlers/gfs.js:130-144` @208a4f2 (``), в текущем grammY-боте `forecast: false` — прогноз скрыт (`github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy/src/handlers/dreams.ts:16` @b1e55eb (``); API GFS сейчас не работает (решение владельца 2026-11-19). Разбор кода: `materials/harvest/deep/README.md`
 - **ASRP.media** — Official media + science-popularising content
-- **ASRP.science** — Peer-review scientific journal
+- **ASRP.science** — Scientific journal — self-published (ASRP); «peer-review» заявлено, но в репо журнала нет рецензентов, редакторов, дат рецензирования и ISSN (`sources/research-hub/journal/documents/` read 2026-11-19; claims-ledger C26). Таблицы статьи 001 внутренне не сходятся (RR −24.70% vs «more than 25%», Table 3 RR 32.00% vs пересчитанные −27.6%) — `maps/studies/asrp-science-journal.md`
 - **asrp.tech** — Projects & patents portfolio site
 - **Arcanum12th.education** — Educational platform · raw biological-data source (genetic, EEG, GSR, ANS)
 - **ASRP.art** — [дизайн] Платформа измерения реакций зрителей на произведения искусства («Neurophysiological art valuation (SPR)» – формулировка сайта). ⚠️ [факт] study-репо – «Specification + Audit»: требования не реализованы, гипотеза не проверялась, претензия «нейроданные → объективная ценность» исключена из MVP как NOT SUPPORTED; аббревиатуры SPR в репо нет (claims-ledger C17); PCT-заявка считается изъятой с 2026-05-12 (C1). Источник: `maps/studies/axionetic-art.md`, `maps/patents/axionetic.md`; `sources/research-hub/studies/axionetic-art/README.md:7`.
@@ -52,12 +52,12 @@
 - **ASRP.fashion** — Living biocompatible textiles (plant/bacteria/fungi)
 - **DAAT Crystal** — [заявлено] Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface – продуктовый стек существует только как заявление сайта/графа. ⚠️ [факт] в исследовании [[hyperbolic-daat-crystal]] стек не комбинируется (Inspira-X «not operated during any v2.0 session»), данных по людям нет, «not a medical device»; есть 4 референсных образца кристаллов без sham-пар; продажи – только со слов основателя (claims-ledger C6, C16). Источник: `maps/studies/hyperbolic-daat-crystal.md`; `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39-40`.
 - **ASRP.exchange / ASRP Market** — [дизайн] Consciousness-state marketplace: описан в whitepaper GMS/GFS как отдельная БД и биржа токенизированных состояний. ⚠️ Кода биржи/токенов нет, домены asrp.exchange / asrp.market не резолвятся (claims-ledger C14). Источник: `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/whitepaper-figures.md:65-83`.
-- **Kapusta.money** — [дизайн] Rating-system substrate (NOT just a currency) · механизм описан в заявке GFS. ⚠️ [факт] в коде Kapusta – целочисленный баланс `users.balance` за активность (+1 за опубликованный сон), а не рейтинг точности (claims-ledger C11); «работает на QRL» не утверждает ни один источник (C25). Статус: не развёрнуто / концептуально — по реконсиляции GFS эмиссия и биржа не реализованы (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:50-53`). Источник: `maps/studies/global-forecasting-system.md`, `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198`.
+- **Kapusta.money** — [дизайн] Rating-system substrate (NOT just a currency) · механизм описан в заявке GFS. ⚠️ [факт] в коде Kapusta – целочисленный баланс `users.balance` за активность (+1 за опубликованный сон), а не рейтинг точности (claims-ledger C11); «работает на QRL»: ни одно study-репо этого не утверждает, но whitepaper p.13 пишет «Our cryptocurrency, based on the Quantum Resistant Ledger (QRL)» — нарратив whitepaper, не код (C25; `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`). Статус: не развёрнуто / концептуально — по реконсиляции GFS эмиссия и биржа не реализованы (`sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:50-53`). Источник: `maps/studies/global-forecasting-system.md`, `maps/studies/gms.md`; `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198`.
 - **ASRPshop** — B2C storefront for DAAT crystals + ASRP.fashion
 - **stock.asrp.* subdomain** — Mental Objects database, neurointerface ingest
 - **Inspira-X crowdfunding** — Kickstarter-class campaign
 - **UAP_Reverse_Engineering_Study** — Мультитрековое (11 треков) исследование-свод архивов о UAP + ECP/AI-разбор одного артефакта UAP-FRAG-001 (7/10 совпадений, слепота нарушена у 2 из 3 перципиентов, chance-baseline не рассчитан) – гипотезное поле, не реверс-инжиниринг аппарата. ⚠️ «DoE first-reader» и аутрич NSWC/Stanford в репо не документированы – [заявлено] (claims-ledger C22). Источник: `maps/studies/uap-reverse-engineering.md`; `sources/research-hub/studies/uap-reverse-engineering/README.md:151`.
-- **Hyperbolic_Field_BloodPlasma_Study** — Исследование свёртывания плазмы крови под «гиперболическим полем»: 7 доноров, 101 фото, каналы 0/19/21, один оператор (V. Ovseannicova), сбор 2026-01-24…02-07. ⚠️ Итог самих отчётов – «suggestive but inconclusive»: p=0.027 – один прогон на 19 триплетах, не выдерживает поправки на множественность; −37%/−42% получены детектором с «95%+ false positive rate»; «drove Cortical Labs engagement» – [заявлено], в репо следов нет (claims-ledger C2, C19). Источник: `maps/studies/hyperbolic-blood-plasma.md`; `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253`.
+- **Hyperbolic_Field_BloodPlasma_Study** — Исследование свёртывания плазмы крови под «гиперболическим полем»: 7 доноров, 101 фото, каналы 0/19/21, руководитель и дизайн эксперимента — V. Ovseannicova; лабораторную часть (забор крови, центрифугирование, оборудование) по хабу ИТ-программы выполняет внешний специалист (не «один оператор»), сбор 2026-01-24…02-07. Документы протокола расходятся: облучение 30 / 35–40 / 68–94 мин, пробирки EDTA vs без антикоагулянта, 2000 vs 3000 об/мин — тип пробирки НЕ ПОДТВЕРЖДЁН. ⚠️ Итог самих отчётов – «suggestive but inconclusive»: p=0.027 – один прогон на 19 триплетах, не выдерживает поправки на множественность (порядок слепого теста фиксирован A=control B=ch19 C=ch21: предпочтение позиции B неотличимо от ch19; точный односторонний биномиальный p=0.024 по пересчёту); −37%/−42% получены детектором с «95%+ false positive rate»; «drove Cortical Labs engagement» – [заявлено], в репо следов нет (claims-ledger C2, C19). Источник: `maps/studies/hyperbolic-blood-plasma.md`; `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253`.
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — Исследование дрожжей под «гиперболическим полем» (репо `Hyperbolic_Field_SaccharomycesCerevisiae_Study`; каналы CH0/17/19/21): CH17 +83% по счёту клеток на статичных полях 100× в циклах 2–3 – preliminary, non-confirmatory. ⚠️ Это не кинетика ферментации (OD600/ферментация – pending); эффект держится на N=2 циклах, цикл 1 инвертирует порядок (CH21 +74%), гипотеза CH19 не подтверждена; провален один образец `2-0-P1`, а не «группа 2» (claims-ledger C20). Источник: `maps/studies/hyperbolic-saccharomyces.md`; `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111`.
 - **Hyperbolic_Field_DAAT_Crystal_Study** — [дизайн] Пакет протоколов (не отчёт о результатах): кристаллы, выращенные под эмиттером, vs идентичный sham, двойной слепой AB/BA-кроссовер, первичная точка ln RMSSD (HRV), N≥40; EEG / HRV / GSR – измерительный протокол. ⚠️ Продукт НЕ валидирует: «no human-subject data has been collected yet – every effect on this page is a hypothesis», статус «recruitment», этическое одобрение не получено, v2.0 не зарегистрирован (claims-ledger C16). Источник: `maps/studies/hyperbolic-daat-crystal.md`; `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39-40`.
 - **Hyperbolic Field Plants Study** — [дизайн] Планируемое исследование растений (germination + growth kinetics): study-репо нет; OSF-регистрация `10.17605/OSF.IO/JGT3H` (заявл. 2026-04-22) резолвится – это факт регистрации, не результат. ⚠️ Данные по растениям пока есть только в агро-репо и в самиздат-статье `10.66082/asrp-2026-003` (n=3, самоотчёт; плановый RCT не проводился). Источник: `maps/studies/hyperbolic-platform.md`; `sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:38`.
@@ -196,10 +196,10 @@
 - Mykhailo M. Kapustin --[co-founder · authorized member (Sunbiz)]--> ASRP LLC (Florida)
 - Vlada Bilovodenko --[co-founder (title; not a Sunbiz member)]--> ASRP LLC (Florida)
 - Ivan V. Savelev --[team member (not a Sunbiz member)]--> ASRP LLC (Florida)
-- Arcanum12th_BOT --[feeds biosensor data to]--> GFS — Global Forecasting System
+- Arcanum12th_BOT --[claimed: feeds dream text (not biosensor data) to; optional paid /analyze in legacy bot]--> GFS — Global Forecasting System
 - Arcanum12th.education --[feeds raw biological data to (genetic / EEG / GSR / ANS)]--> GFS — Global Forecasting System
 - Arcanum12th.education --[courses + bot are dual data sources]--> Arcanum12th_BOT
-- Arcanum12th_BOT --[feeds dreams + biosensor → analytical layer]--> Global Mental System (GMS)
+- Arcanum12th_BOT --[claimed: feeds dreams (+ biosensor, no code evidence) → analytical layer]--> Global Mental System (GMS)
 - Arcanum12th.education --[feeds biological data → analytical layer]--> Global Mental System (GMS)
 - GFS — Global Forecasting System --[publishes forecasts on]--> ASRP.exchange / ASRP Market
 - GFS — Global Forecasting System --[rating substrate · accuracy ↑/↓ ↔ Kapusta credit]--> Kapusta.money
@@ -224,12 +224,12 @@
 - GMS — Global Mental System (Kazpatent) --[covers]--> Global Mental System (GMS)
 - US Copyright TXu002116250 — Body Food System --[covers]--> Body Food System
 - Banchenko-Technology Set (Kazpatent) --[covers]--> Arcanum12th_BOT
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/0914.1 — Inspira-X Respiratory Analysis
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> GFS — Global Forecasting System (Kazpatent)
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> GMS — Global Mental System (Kazpatent)
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> Banchenko-Technology Set (Kazpatent)
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> KZ 2025/0914.1 — Inspira-X Respiratory Analysis
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> GFS — Global Forecasting System (Kazpatent)
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> GMS — Global Mental System (Kazpatent)
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> Banchenko-Technology Set (Kazpatent)
 - Denis Y. Banchenko --[co-author]--> Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback
 - Denis Y. Banchenko --[co-author]--> BCI Systems and Neural Interfaces — ASRP Research Group Technical Review
 - Denis Y. Banchenko --[co-author]--> Technological Transformations — GMS / GFS architectural whitepaper
@@ -281,10 +281,10 @@
 - NCI SBIR FY26 — submission then systemic cancellation --[submission contact]--> NIH/NCI Contracting Specialist
 - NSWC IHD — Cardillo LinkedIn engagement --[engaged participant]--> Robert Cardillo
 - Cortical Labs — active negotiations (2026-Q2) --[subject of engagement]--> Hyperbolic_Field_BloodPlasma_Study
-- Cortical Labs — active negotiations (2026-Q2) --[secondary subject]--> UAP_Reverse_Engineering_Study
+- Cortical Labs — active negotiations (2026-Q2) --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: secondary subject]--> UAP_Reverse_Engineering_Study
 - Stanford / Nolan Lab — admin handoff (Feb 2026) --[subject of letter (with T₊/T₀/T₋ photo)]--> Hyperbolic_Field_BloodPlasma_Study
-- Stanford / Nolan Lab — admin handoff (Feb 2026) --[scientific framing]--> UAP_Reverse_Engineering_Study
-- DoE / Los Alamos — first-reader event --[first-read event on the repo]--> UAP_Reverse_Engineering_Study
+- Stanford / Nolan Lab — admin handoff (Feb 2026) --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: scientific framing]--> UAP_Reverse_Engineering_Study
+- DoE / Los Alamos — first-reader event --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: first-read event on the repo]--> UAP_Reverse_Engineering_Study
 - NCI SBIR FY26 — submission then systemic cancellation --[novel therapeutic technology submitted]--> DAAT Crystal
 - Cortical Labs — active negotiations (2026-Q2) --[engaged with]--> Cortical Labs
 - Stanford / Nolan Lab — admin handoff (Feb 2026) --[engaged with]--> Stanford University
@@ -317,8 +317,8 @@
 - Hyperbolic Dispersion Materials for Cancer Detection --[external support for]--> UAP_Reverse_Engineering_Study
 - Stanford / Nolan Lab — admin handoff (Feb 2026) --[communicated to Nolan as core hypothesis]--> Temporal-desynchronization hypothesis
 - Stanford / Nolan Lab — admin handoff (Feb 2026) --[communicated as plasma-fibrin T-notation]--> Channel-19 / Channel-21 taxonomy
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/1097.1 — Biophotonic Neurodiagnostic System
-- ASRP ТОО ПНИР (Kazakhstan) --[owns]--> KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art)
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> KZ 2025/1097.1 — Biophotonic Neurodiagnostic System
+- ASRP ТОО ПНИР (Kazakhstan) --[source says: owns; registry: applicants are individuals]--> KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art)
 - KZ 2025/1097.1 — Biophotonic Neurodiagnostic System --[covers (neurodiagnostic complement)]--> Inspira-X
 - KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions Platform in Art (ASRP.art) --[covers]--> ASRP.art
 - Alexander Ovsyannikov --[lead patron]--> Patrons (≈$165k cumulative)
@@ -361,9 +361,9 @@
 - Research grants --[potential funder]--> Hyperbolic_Field_Agricultural_Study
 - Inspira-X --[module of]--> ASRP.drift (PlayOne)
 - Hyperbolic_Field_DAAT_Crystal_Study --[protocol to test]--> DAAT Crystal
-- UAP_Reverse_Engineering_Study --[DoD prime engagement target (~$40M reverse-engineering benchmark)]--> Boeing
-- UAP_Reverse_Engineering_Study --[Gulf War Syndrome track target]--> U.S. Department of Veterans Affairs
-- UAP_Reverse_Engineering_Study --[engagement target (institutional)]--> U.S. Department of Energy / LANL
+- UAP_Reverse_Engineering_Study --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: DoD prime engagement target (~$40M reverse-engineering benchmark)]--> Boeing
+- UAP_Reverse_Engineering_Study --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: Gulf War Syndrome track target]--> U.S. Department of Veterans Affairs
+- UAP_Reverse_Engineering_Study --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: engagement target (institutional)]--> U.S. Department of Energy / LANL
 - Stanford University --[Gulf War Syndrome programme adjacency]--> U.S. Department of Veterans Affairs
 - Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via Biofeedback --[validates respiratory biosensor in DAAT stack]--> DAAT Crystal
 - Irina V. Grivtsova --[co-author]--> Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
@@ -410,7 +410,7 @@
 - Sports-nutrition cluster --[cognitive-stack adjunct positioning]--> DAAT Crystal
 - ASRP.dance --[taught at]--> Arcanum12th.education
 - ASRP.dance --[parallel cognitive-enhancement track (movement vs crystal)]--> DAAT Crystal
-- Hyperbolic_Field_SaccharomycesCerevisiae_Study --[lab study by]--> Arcanum12th.education
+- Hyperbolic_Field_SaccharomycesCerevisiae_Study --[memory-only, unverified — в репо дрожжей «arcanum» 0 совпадений; lab study by]--> Arcanum12th.education
 - Hyperbolic_Field_SaccharomycesCerevisiae_Study --[same hyperbolic-field protocol family]--> Hyperbolic_Field_BloodPlasma_Study
 - Hyperbolic_Field_DAAT_Crystal_Study --[protocol to test, no results yet]--> DAAT Crystal
 - Hyperbolic_Field_DAAT_Crystal_Study --[scientific basis under FBHFS patent]--> KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
@@ -420,8 +420,8 @@
 - X (Twitter) @ASRPtech --[broadcasts via]--> ASRP.media
 - Investor outreach log — pending material --[feeds into]--> Investors (non-equity)
 - U.S. Department of Veterans Affairs --[Gulf War Syndrome programmes — cancer-treatment pathway target]--> Stanford / Nolan Lab — admin handoff (Feb 2026)
-- U.S. Department of Veterans Affairs --[VA veterans-care funnel for UAP-adjacent oncology]--> UAP_Reverse_Engineering_Study
-- Boeing --[DoD reverse-engineering benchmark (~$40M illustrative)]--> UAP_Reverse_Engineering_Study
+- U.S. Department of Veterans Affairs --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: VA veterans-care funnel for UAP-adjacent oncology]--> UAP_Reverse_Engineering_Study
+- Boeing --[заявлено, только граф uap_kumu.json — в корпусе не подтверждено: DoD reverse-engineering benchmark (~$40M illustrative)]--> UAP_Reverse_Engineering_Study
 - Open Science Framework (OSF) --[preregistration platform]--> Hyperbolic Field Plants Study
 - Open Science Framework (OSF) --[preregistration platform]--> Hyperbolic Field Fish Caviar Study
 - Patrons (≈$165k cumulative) --[funds]--> ASRP LLC (Florida)

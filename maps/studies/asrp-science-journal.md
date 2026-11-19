@@ -92,7 +92,7 @@ updated: 2026-11-19
 **Заявленные самим репо/статьями:**
 - Хаб — «not … an independent verification of its scientific claims» — `sources/research-hub/journal/documents/README.md:206`–`:208`.
 - 003, этика: нет записей об одобрении этического комитета, информированном согласии доноров и протоколе биобезопасности — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:145`.
-- 003, конфликт интересов: авторы аффилированы с правообладателем заявки KZ 2025/1095.1; патент не выдан — `:149`.
+- 003, конфликт интересов: авторы аффилированы с организацией, названной в статье правообладателем заявки KZ 2025/1095.1 (реестр: заявители — физлица); патент не выдан — `:149`.
 - 003: девять ограничений, включая малые выборки, псевдорепликацию, закрытость излучателя («independent reproduction by an external group … is precluded») и «scale gap» (наблюдаемые +83%/+55% на порядки выше допустимого радикально-парным механизмом ~10 ppm) — `:137`.
 - 003: все 13 ячеек планового RCT по растениям пусты — рандомизированное сравнение не проводилось — `:117`.
 - 003: расхождение рисунка и текста — на рис. 1 есть детектор «Groq (LLM blinded)» ровно на 33.3%, которого нет в тексте — `sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:30`–`:35`.
@@ -131,7 +131,7 @@ updated: 2026-11-19
 - [[ecp-2026-04-04-session]] — датасет плазмы имеет внутренний идентификатор ECP-2026-04-04 — `:41`
 - [[osf]] — пре-регистрации osf.io/gwa9e и osf.io/vxkum — `:153`, `:155`
 - [[arcanum12th-education]] — дрожжевая лабораторная работа проведена на когорте arcanum12th.education (апрель 2026) — `:67`
-- [[asrp-too-pnir-kazakhstan]] — правообладатель заявки FBHFS (в статье «ТОО ПИНР», BIN 240140033296) — `:149`
+- [[asrp-too-pnir-kazakhstan]] — в статье «правообладатель» заявки FBHFS («ТОО ПИНР», BIN 240140033296) (источник пишет так; реестр: заявители — физлица, ТОО — адрес/плательщик пошлин; решение владельца 2026-11-19) — `:149`
 - [[kazpatent]] — заявка 1095.1 на экспертизе по существу — `:149`
 - [[uap-reverse-engineering]] — 002 включает академическую UAP-литературу и DIA DIRD #26 (тематическая связь) — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`
 - [[pub-forecasting-banchenko-technology]] / [[banchenko-technology-patent]] — 002 опирается на «Banchenko-Technology cycle» как межмозговой распределённый контур — `sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:15`

@@ -94,7 +94,7 @@ updated: 2026-11-19
 - [[arcanum12th-education]] — кандидат-партнёр по обучению экспертов, COI не документирован — `ARCANUM12TH_EXPERT_TRAINING.md:7-17`.
 - [[uap-reverse-engineering]] — стратегическая цель legacy-ТЗ: мост обмена с «UAP/extraterrestrial representatives» — `TECHNICAL_SPECIFICATION.md:50`.
 - Neiry — поставщик устройства (Headband Pro / Headphones Pro), в ТЗ «Native», задача интеграции Todo; партнёрство не упомянуто — `TECHNICAL_SPECIFICATION.md:191-192`; `ISSUE-001-PLATFORM-ARCHITECTURE.md:177,213`.
-- Rebis — в репозитории не упомянут (0 попаданий по EN/RU).
+- Rebis — в текстах репозитория не упомянут; встречается один раз внутри PDF обзора BCI 2026 как устройство в списке обзора; партнёрская роль не документирована (глубокое чтение 2026-11-19).
 - Цели (target, не партнёры): Saatchi Art, Artsy, Artnet как «Listing integration» (план) — `TECHNICAL_SPECIFICATION.md:224`; Christie's/Sotheby's — только как рыночные данные, не партнёры — `docs/executive/EXECUTIVE_SUMMARY.md:50-51`. M9 «Gallery pilot — Partner workflow trial» — не начат — `docs/roadmap/IMPLEMENTATION_ROADMAP.md:21`.
 - Партнёрский патент RU 2848137 C1 (Neurosputnik LLC; изобретатель Bernadott/Bernadotte) — кандидат «core technology dependency»; права неизвестны — `PARTNER_PATENT_ANALYSIS.md:27-28,114`.
 

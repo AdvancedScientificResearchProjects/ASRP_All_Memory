@@ -112,7 +112,7 @@ updated: 2026-11-19
 ## Связи с экосистемой ASRP
 
 - [[fbhfs-patent]] — программы предназначены для эмиттеров, защищённых KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:31`–`33`; «Patent KZ 2025/1095.1 (Fractal FBHFS)» — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:134`.
-- [[asrp-too-pnir-kazakhstan]] — правообладатель (ТОО, Байконур) — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:3`–`5`.
+- [[asrp-too-pnir-kazakhstan]] — в LICENSE указана как правообладатель репозитория (ТОО, Байконур); на патенты это не распространяется: заявители — физлица — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:3`–`5`.
 - [[daat-crystal]] — узел DAAT-1 описан как «the active programme and the DAAT crystal» — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23`. Единственное упоминание кристалла; механизм связи не раскрыт.
 - [[hyperbolic-daat-crystal]] — прямой ссылки нет; связь только через DAAT-1 (implied).
 - [[channel-19-21-taxonomy]] — канал 19 = «The Sun, Netzach → Malkut» (активен), канал 21 = «The World, Hod → Malkut» (зарезервирован) — `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md:38`, `:40`. Кинетической трактовки (ускорение/замедление) здесь нет.
