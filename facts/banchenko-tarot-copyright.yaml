@@ -6,7 +6,8 @@ facts:
   status: proven
   source: sources/legal/corporate/README.md:91
   as_of: '2018-10-23'
-  checked: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: TXu002122428 (2018-10-23) is a US copyright for a short tarot course, registered to the founder personally.
   say_ru: TXu002122428 (2018-10-23) — US-копирайт на краткий курс таро, на основателя лично.
@@ -20,7 +21,8 @@ facts:
   also:
   - sources/legal/corporate/metadata.yaml:67
   as_of: '2018-10-23'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: A beginners' tarot course was copyright-registered in the US in 2018 (TXu002122428) by an individual author.
   say_ru: Курс таро для начинающих зарегистрирован в US Copyright Office в 2018 г. (TXu002122428) на физлицо.

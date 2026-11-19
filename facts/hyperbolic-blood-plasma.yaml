@@ -5,7 +5,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:13
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E).
   say_ru: У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E).
@@ -17,7 +18,8 @@ facts:
   status: proven
   source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153
   as_of: '2026-01-25'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: The OSF framework registration was filed one day after data collection began, so it is not a true pre-registration
     of the plasma experiment.
@@ -30,7 +32,8 @@ facts:
   status: refuted
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: The plasma result is suggestive but inconclusive; it is not a demonstrated or reproduced effect.
   say_ru: Результат по плазме - наводящий, но неубедительный; эффект не доказан и не воспроизведён.
@@ -40,9 +43,13 @@ facts:
 - id: hyperbolic-blood-plasma.c19-data
   claim: The dataset is n=7 donors, 101 photos, 19 triplets from 5 donors, one operator, collected 2026-01-24..02-07.
   status: proven
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:22
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed 24->22 (101 images). 7 donors / 19 triplets / 5 donors not located in data/README."
   external: ok
   say_en: The plasma study has 7 donors, 101 photos and 19 triplets from 5 donors, a single operator.
   say_ru: 'Исследование плазмы: 7 доноров, 101 фото, 19 триплетов от 5 доноров, один оператор.'
@@ -54,7 +61,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The -37%/-42% figures come from a detector with over 95% false positives.
   say_ru: Цифры -37%/-42% получены детектором с долей ложных срабатываний свыше 95%.
@@ -82,7 +90,8 @@ facts:
   status: proven
   source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The authors state the result does not survive multiplicity correction.
   say_ru: Авторы сами пишут, что значимость не выдерживает поправки на множественность.
@@ -331,8 +340,12 @@ facts:
     2026-01-25, a day after the first session.'
   status: proven
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:22
   as_of: '2026-01-24'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Period 2026-01-24..02-07 and 101 photos confirmed; \"7 sessions, 7 donors\" not located in data/README."
   external: caveat
   say_en: The plasma study collected data in 7 sessions with 7 donors between 24 January and 7 February 2026; the OSF registration
     is dated one day after the first session.
@@ -343,9 +356,10 @@ facts:
 - id: hyperbolic-blood-plasma.llm-report-2026-02-26
   claim: 2026-02-26 LLM photo-analysis report; the repo itself rejects the CV clot detector (95%+ false positives).
   status: proven
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
   as_of: '2026-02-26'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector
     as unreliable.
@@ -356,11 +370,13 @@ facts:
   claim: '2026-03-12/14 comparative blind LLM analysis (Gemini: 11 of 19 triplets chose channel 19; p≈0.024, not 0.027 as
     in the README) and CV/ML analysis (no model reached p<0.05).'
   status: proven
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
   also:
   - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
   as_of: '2026-03-12'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Gemini 11 of 19 (57.9%) confirmed at line 114; \"p~0.024\" and \"no CV/ML model reached p<0.05\" not located by grep."
   external: caveat
   say_en: 'Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19 (p about 0.024); CV/ML models did not reach
     p<0.05. Exploratory, not confirmatory.'

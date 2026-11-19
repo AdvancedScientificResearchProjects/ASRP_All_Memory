@@ -1,12 +1,13 @@
 entity: affiliate-commission
 facts:
 - id: affiliate-commission.c7-proof
-  claim: Affiliate sale of the neurointerface is presented as proof-of-mechanism of the single realised deal; no amount and
-    no commission statement exist, so it fails the strict 'realised' bar.
+  claim: Affiliate sale of the neurointerface is presented as proof-of-mechanism of the single realised deal; the source says a commission was received (MONEY_FLOW:76) but gives no amount or receipt, so it fails the strict 'realised' bar.
   status: stated
-  source: sources/ecosystem-map/graph/MONEY_FLOW.md:68
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:31
   as_of: 2026-07-14
-  checked: 2026-07-14
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed 68->31; MONEY_FLOW:76 asserts the affiliate commission was received, so the gap is amount/receipt, not absence of a statement."
   external: 'no'
   say_en: An affiliate sale of the neurointerface is claimed; the amount and commission are undocumented.
   say_ru: Партнёрская продажа нейроинтерфейса заявлена; сумма и комиссия не задокументированы.

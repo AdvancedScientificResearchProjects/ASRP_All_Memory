@@ -7,7 +7,8 @@ facts:
   also:
   - sources/legal/corporate/metadata.yaml:36
   as_of: '2024-01-27'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP TOO PNIR is a Kazakhstan LLP (BIN ***REMOVED***).
   say_ru: ТОО ПНИР — казахстанское ТОО (БИН ***REMOVED***).
@@ -50,7 +51,8 @@ facts:
   status: stated
   source: sources/legal/corporate/README.md:75
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: Do not say the company holds the patent portfolio; applicants are individuals.
   say_ru: 'Не говорить, что компания владеет патентным портфелем: заявители — физлица.'
@@ -62,7 +64,8 @@ facts:
   status: open
   source: sources/legal/corporate/README.md:141
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: The LLP's current register status was not independently re-checked.
   say_ru: Текущий статус ТОО в реестре независимо не перепроверен.
@@ -116,7 +119,8 @@ facts:
   status: proven
   source: sources/legal/corporate/metadata.yaml:37
   as_of: '2024-01-27'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: ASRP TOO PNIR was registered in Kazakhstan on 27 January 2024.
   say_ru: ТОО ПНИР зарегистрировано в Казахстане 27 января 2024 г.

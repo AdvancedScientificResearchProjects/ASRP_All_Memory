@@ -4,14 +4,17 @@ facts:
   claim: Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (journal 'Brain and Nerves', OAText, vol.
     8, 2023-03-24).
   status: proven
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
+  source: sources/research-hub/studies/studies/banchenko-dream-research/metadata.yaml:25
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: ok
   say_en: DOI 10.15761/JBN.1000134.
   say_ru: DOI 10.15761/JBN.1000134.
   supersedes: null
   origin: v1:materials/identifiers.md:83
+  also:
+  - sources/research-hub/studies/studies/banchenko-dream-research/metadata.yaml:33
+  verified_by: provenance-auditor
 - id: pub-lucid-dreaming-induction.rg-370913525-disputed
   claim: 'ResearchGate id 370913525 is DISPUTED: flagged fabricated on 2026-07-11 (0 occurrences in sources/ then), but present
     in sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml while the study repo says ''removed:
@@ -21,27 +24,29 @@ facts:
   also:
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Cite the DOI; do not cite the ResearchGate id.
   say_ru: Ссылаться на DOI; id ResearchGate не указывать.
   supersedes: null
   origin: v1:materials/identifiers.md:83
+  verified_by: provenance-auditor
 - id: pub-lucid-dreaming-induction.date-2023-vs-2022
   claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled.
   status: open
   source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: Publication year 2022 or 2023 is unresolved.
   say_ru: Год публикации (2022 или 2023) не сведён.
   supersedes: null
   origin: v1:materials/identifiers.md:83
+  verified_by: provenance-auditor
 - id: pub-lucid-dreaming-induction.seed-correction-rg
   claim: RG 370913525 was demoted from 'fabricated' to 'disputed' on 2026-11-19; entity and seed were synchronised, kumu was
     not.
-  status: proven
+  status: stated
   source: v1:materials/identifiers.md:153
   as_of: '2026-11-19'
   checked: '2026-11-19'
@@ -50,16 +55,18 @@ facts:
   say_ru: Внутренняя заметка о защите от регенерации.
   supersedes: null
   origin: v1:materials/identifiers.md:153
+  note: no primary source found
 - id: pub-lucid-dreaming-induction.published-2023
   claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, canon date 2023-03-24;
     Crossref per the study repo gives year 2022 (not reconciled).'
   status: open
   source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
   as_of: '2023-03-24'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs
     between sources (2022 vs 2023).
   say_ru: Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023).
   supersedes: null
   origin: v1:materials/chronology.md:35
+  verified_by: provenance-auditor

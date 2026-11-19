@@ -9,9 +9,10 @@ facts:
   - v1:materials/channels.md:51
   - v1:materials/channels.md:52
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: ok
   say_en: These channels are planned and not yet launched.
   say_ru: Эти каналы запланированы, но ещё не запущены.
   supersedes: null
   origin: v1:materials/channels.md:50
+  verified_by: provenance-auditor

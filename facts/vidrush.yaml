@@ -14,9 +14,10 @@ facts:
   - v1:materials/channels.md:31
   - v1:materials/channels.md:33
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Social posts are mostly automated derivatives of a few primary sources.
   say_ru: Соцпосты — в основном автоматические производные от нескольких первичных источников.
   supersedes: null
   origin: v1:materials/channels.md:32
+  verified_by: provenance-auditor

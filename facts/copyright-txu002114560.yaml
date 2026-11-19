@@ -6,7 +6,8 @@ facts:
   status: proven
   source: sources/legal/corporate/README.md:89
   as_of: '2018-08-27'
-  checked: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: TXu002114560 (2018-08-27) is a US copyright registered to the founder personally.
   say_ru: TXu002114560 (2018-08-27) — US-копирайт на основателя лично.

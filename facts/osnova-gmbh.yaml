@@ -8,19 +8,20 @@ facts:
   also:
   - v1:materials/partnerships-registry.md:20
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: OSNOVA GmbH is listed as a collaboration partner on the ASRP site.
   say_ru: OSNOVA GmbH указана как партнёр на сайте ASRP.
   supersedes: null
   origin: v1:materials/partnerships-registry.md:29
+  verified_by: provenance-auditor
 - id: osnova-gmbh.repo-osnova
   claim: 'GitHub repository AdvancedScientificResearchProjects/osnova (private; role: партнёр (см. partnerships-registry);
     language TypeScript; last push 2026-10-01) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/orcahand_description
+  source: https://github.com/AdvancedScientificResearchProjects/osnova
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.
@@ -28,13 +29,14 @@ facts:
   origin: v1:materials/repositories.md:263
   also:
   - v1:materials/repositories.json:2267
+  verified_by: provenance-auditor
 - id: osnova-gmbh.repo-osnova-contract-docs
   claim: 'GitHub repository AdvancedScientificResearchProjects/osnova-contract-docs (private; role: партнёр (см. partnerships-registry);
     language HTML; last push 2026-10-09) belongs to this entity. Connected to memory at sources/partnerships-hub/partnerships/osnova/contract-docs.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/osnova
+  source: https://github.com/AdvancedScientificResearchProjects/osnova-contract-docs
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.
@@ -42,3 +44,4 @@ facts:
   origin: v1:materials/repositories.md:264
   also:
   - v1:materials/repositories.json:2277
+  verified_by: provenance-auditor

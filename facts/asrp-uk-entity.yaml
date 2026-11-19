@@ -4,24 +4,28 @@ facts:
   claim: ASRP UK entity (ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD, Companies House 11022831) was incorporated 2017-10-19
     and DISSOLVED on 2019-03-26 with no sign of restoration (direct Companies House query 2026-07-14, HTTP 200).
   status: proven
-  source: sources/legal/corporate/entities/asrp-uk-entity/metadata.yaml:16
+  source: sources/legal/corporate/entities/asrp-uk-entity/metadata.yaml:8
   also:
+  - sources/legal/corporate/entities/asrp-uk-entity/metadata.yaml:16
   - sources/legal/corporate/README.md:76
   - sources/legal/corporate/README.md:134
   as_of: '2019-03-26'
-  checked: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed 16->8 (dissolution_date). Source files record the Companies House verification as 2026-07-09, not 2026-07-14."
   external: ok
   say_en: The UK company 11022831 is dissolved (2019-03-26); it is not an active entity.
   say_ru: Британская компания 11022831 ликвидирована 2019-03-26; не действующее юрлицо.
   supersedes: null
   origin: v1:materials/identifiers.md:26
 - id: asrp-uk-entity.mf15-uk
-  claim: MONEY_FLOW:15 says the UK entity is 'undergoing reinstatement'; the canon says the UK entity was DISSOLVED in 2019
-    and the reinstatement claim was refuted on 2026-07-14.
+  claim: MONEY_FLOW:23 says the UK entity is 'undergoing reinstatement'; the canon says the UK entity was DISSOLVED in 2019 and the reinstatement claim was refuted on 2026-07-14.
   status: refuted
-  source: sources/ecosystem-map/graph/MONEY_FLOW.md:15
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:23
   as_of: 2026-07-14
-  checked: 2026-07-14
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Line fixed 15->23."
   external: 'no'
   say_en: The UK entity was dissolved in 2019; it is not being reinstated.
   say_ru: Британская компания ликвидирована в 2019 году; восстановление не идёт.
@@ -34,7 +38,8 @@ facts:
   status: proven
   source: sources/legal/corporate/metadata.yaml:50
   as_of: '2019-03-26'
-  checked: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The UK company 11022831 was dissolved on 26 March 2019 and is not a current legal entity.
   say_ru: Британская компания 11022831 распущена 26 марта 2019 г. и не является действующим юрлицом.
@@ -45,7 +50,8 @@ facts:
   status: refuted
   source: sources/legal/corporate/metadata.yaml:112
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: 'There was no reinstatement: the UK entity remains dissolved.'
   say_ru: 'Восстановления не было: британское юрлицо остаётся распущенным.'

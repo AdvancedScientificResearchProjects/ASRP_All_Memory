@@ -6,7 +6,8 @@ facts:
   status: refuted
   source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:288-289
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: DAAT Crystal is a research concept; the study has no human data and does not combine the stack.
   say_ru: DAAT Crystal - исследовательская концепция; данных на людях нет, стек в исследовании не комбинируется.

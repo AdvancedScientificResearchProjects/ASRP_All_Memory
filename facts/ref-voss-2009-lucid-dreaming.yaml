@@ -6,9 +6,10 @@ facts:
   status: proven
   source: https://doi.org/10.1093/sleep/32.9.1191
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: '2026-11-20'
   external: ok
   say_en: 'External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191.'
   say_ru: 'Внешняя работа: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191.'
   supersedes: null
   origin: v1:materials/identifiers.md:107
+  verified_by: provenance-auditor

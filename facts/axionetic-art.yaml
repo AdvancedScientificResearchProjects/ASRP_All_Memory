@@ -5,11 +5,13 @@ facts:
     A. — What game are we playing?'; it has no DOI and none should be assigned (earlier 'not found' note withdrawn; candidate
     10.1016/j.neubiorev.2024.105621 about birds' social play is unrelated).
   status: proven
-  source: sources/research-hub/studies/axionetic-art/SCIENTIFIC_REFERENCES_DATABASE.md:206
+  source: sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:206
   also:
   - v1:materials/identifiers.md:114
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Path re-pointed (file moved under docs/scientific-references/)."
   external: ok
   say_en: The Kaplan 2024 reference is a podcast episode, not a journal article.
   say_ru: Ссылка Kaplan 2024 — подкаст, а не журнальная статья.

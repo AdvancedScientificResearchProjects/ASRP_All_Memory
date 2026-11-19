@@ -6,9 +6,10 @@ facts:
   status: proven
   source: sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: caveat
   say_en: QRL is a planned ledger concept; ASRP has not implemented it.
   say_ru: QRL — планируемая концепция реестра; ASRP её не реализовала.
   supersedes: null
   origin: v1:materials/glossary.md:49
+  verified_by: provenance-auditor

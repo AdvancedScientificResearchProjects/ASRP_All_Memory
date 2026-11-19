@@ -7,7 +7,8 @@ facts:
   also:
   - sources/legal/corporate/metadata.yaml:63
   as_of: '2018-09-08'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: Body Food System was copyright-registered in the US in 2018 (TXu002116250) by an individual author.
   say_ru: Body Food System зарегистрирована в US Copyright Office в 2018 г. (TXu002116250) на физлицо.

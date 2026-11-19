@@ -5,14 +5,17 @@ facts:
     on the public asrp.tech/collaborations page; the partnership is real (documents exist) but not public; code wirebee-core
     / wirebee-phone-platform is outside memory.
   status: proven
-  source: sources/website-content/tech/pages/collaborations/content.en.md:15
+  source: sources/website-content/tech/pages/collaborations/content.en.md:1
   also:
   - v1:materials/partnerships-registry.md:38
   - v1:materials/partnerships-registry.md:39
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Wirebee is a non-public partner; it is not listed on the public collaborations page.
   say_ru: Wirebee — непубличный партнёр; на публичной странице сотрудничества он не указан.
   supersedes: null
   origin: v1:materials/partnerships-registry.md:36
+  note: 'Absence claim: grep finds 0 occurrences of "wirebee" in the collaborations page (previous line 15 was the Neiry entry,
+    irrelevant).'
+  verified_by: provenance-auditor

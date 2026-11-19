@@ -14,9 +14,11 @@ facts:
 - id: arcanum12th-bot.last-commit-2026-11-07
   claim: Last commit of the Arcanum12th Telegram bot (grammY version) 2026-11-07; deployment and users not confirmed.
   status: proven
-  source: v1:maps/entities/arcanum12th-bot.md
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy
   as_of: '2026-11-07'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Verified live via gh api: last commit 2026-11-07T15:54Z, repo PRIVATE."
   external: caveat
   say_en: The Arcanum12th bot code was last updated on 7 Nov 2026; deployment and user numbers are not confirmed.
   say_ru: Код бота Arcanum12th обновлён 7 ноября 2026 г.; деплой и число пользователей не подтверждены.
@@ -26,9 +28,11 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/12thArcanumBot (private; role: Telegram-бот / webapp; language
     TypeScript; last push 2023-10-23) belongs to this entity.'
   status: proven
-  source: v1:materials/repositories.json:7
+  source: https://github.com/AdvancedScientificResearchProjects/12thArcanumBot
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Verified live via gh: PRIVATE, pushedAt 2023-10-23."
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.

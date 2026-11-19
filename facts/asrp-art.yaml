@@ -7,7 +7,8 @@ facts:
   also:
   - sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:40-41
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: ASRP.art is a specification and audit; the platform is not implemented and no certifications exist.
   say_ru: ASRP.art - спецификация и аудит; платформа не реализована, сертификаций нет.
@@ -23,7 +24,8 @@ facts:
   also:
   - sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:30-34
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The ASRP.art repo itself marks neurodata valuation as unsupported and state transfer as not claimed.
   say_ru: Сам репо ASRP.art отмечает оценку по нейроданным как неподтверждённую, перенос состояния - как не заявленный.
@@ -37,7 +39,8 @@ facts:
   also:
   - sources/legal/corporate/metadata.yaml:74
   as_of: '2026-01-04'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The painting 'Bearer of Souls' (ASRP.art) is copyright-registered (VAu001586295), registration date 4 January 2026.
   say_ru: Картина 'Bearer of Souls' (ASRP.art) зарегистрирована в Copyright Office (VAu001586295), дата 4 января 2026 г.

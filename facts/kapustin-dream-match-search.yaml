@@ -17,9 +17,10 @@ facts:
   status: proven
   source: sources/research-hub/studies/global-forecasting-system/analysis/cross-track-synthesis.md:54
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Do not say the dream-matching algorithm is reused in GFS; it is conceptual only.
   say_ru: Не утверждать, что алгоритм сопоставления снов переиспользован в GFS; это лишь концепция.
   supersedes: null
   origin: v1:materials/glossary.md:82
+  verified_by: provenance-auditor

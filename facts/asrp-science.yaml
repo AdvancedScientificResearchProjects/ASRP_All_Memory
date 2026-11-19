@@ -11,7 +11,8 @@ facts:
   - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:62
   - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:206
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: ASRP.science is a self-published journal; there is no peer-review record and no ISSN.
   say_ru: ASRP.science - самоиздаваемый журнал; записей рецензирования и ISSN нет.

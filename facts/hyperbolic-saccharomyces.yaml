@@ -5,7 +5,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:12
   as_of: '2026-04-07'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: A yeast OSF registration exists but is not public.
   say_ru: Регистрация исследования дрожжей на OSF существует, но не публична.
@@ -20,7 +21,8 @@ facts:
   also:
   - v1:materials/identifiers.md:149
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3.
   say_ru: Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3.
@@ -31,7 +33,8 @@ facts:
   status: refuted
   source: sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:237
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: 'no'
   say_en: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
   say_ru: +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
@@ -44,7 +47,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: The yeast +83% rests on two cycles only.
   say_ru: +83% по дрожжам основано всего на двух циклах.
@@ -56,7 +60,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:113
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: One of three yeast cycles contradicts the result.
   say_ru: Один из трёх циклов по дрожжам противоречит результату.
@@ -272,9 +277,10 @@ facts:
 - id: hyperbolic-saccharomyces.imaging-2026-04-19
   claim: Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).
   status: proven
-  source: v1:materials/chronology.md:88
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:159
   as_of: '2026-04-19'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: ok
   say_en: Yeast imaging took place 19-22 April 2026.
   say_ru: Съёмка дрожжей проведена 19-22 апреля 2026 г.
@@ -283,9 +289,10 @@ facts:
 - id: hyperbolic-saccharomyces.density-analysis-2026-06-09
   claim: 2026-06-09 density-analysis report (CH17 +83%, CH21 -21% for cycles 2-3 - agent recalculation).
   status: proven
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
   as_of: '2026-06-09'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
   external: caveat
   say_en: A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures.
   say_ru: Анализ плотности изображений дрожжей (июнь 2026 г.) показывает различия по каналам; разведочные, пересчитанные агентом
@@ -296,9 +303,13 @@ facts:
   claim: 'OSF_PREREGISTRATION.md of the yeast repo was first committed on 2026-06-10, after the data (04-19..22) and the 06-09
     report: a post-hoc mirror, not a frozen pre-data text.'
   status: proven
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:33
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:33
   as_of: '2026-06-10'
-  checked: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Re-pointed: README:365 states the file was first committed 2026-06-10 and contains an already-obtained result; git log in the shallow submodule could not confirm the commit date."
   external: caveat
   say_en: The yeast preregistration text was committed after data collection; do not call it a pre-data preregistration.
   say_ru: Текст пререгистрации по дрожжам закоммичен после сбора данных; не называть его пререгистрацией до данных.

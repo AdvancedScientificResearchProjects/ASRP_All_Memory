@@ -4,14 +4,17 @@ facts:
   claim: Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn;
     ResearchGate 378492219.
   status: proven
-  source: v1:materials/identifiers.md:81
+  source: sources/research-hub/studies/studies/banchenko-dream-research/metadata.yaml:34
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: ok
   say_en: DOI 10.33140/IIMJ.02.01.06.
   say_ru: DOI 10.33140/IIMJ.02.01.06.
   supersedes: null
   origin: v1:materials/identifiers.md:81
+  also:
+  - sources/research-hub/studies/studies/banchenko-dream-research/metadata.yaml:40
+  verified_by: provenance-auditor
 - id: pub-dream-synchronisation.published-2024
   claim: 'Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.'
   status: stated
@@ -27,9 +30,9 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study (private; role: исследование
     сновидений; language JavaScript; last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/banchenko-dream-research.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/avex
+  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Internal repository; not public.
   say_ru: Внутренний репозиторий; не публичный.
@@ -37,3 +40,4 @@ facts:
   origin: v1:materials/repositories.md:123
   also:
   - v1:materials/repositories.json:1557
+  verified_by: provenance-auditor
