@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 Исследование проверяет, меняет ли облучение «гиперболическим полем» (каналы излучателя CH17, CH19, CH21 против контроля CH0) динамику деления и ферментации пекарских дрожжей. Предсказания по каналам перенесены из плазменного исследования: CH19 — «ускорение», CH21 — «замедление», CH17 — заранее неизвестно. Зарегистрированная программа — про кинетику ферментации (11 гипотез, RCT N=25–50), но проанализирован пока только первый пакет статичных микрофотографий, и он даёт плотность клеток, а не ферментацию и не жизнеспособность. Отчёт сам квалифицирует результат как «Preliminary signal — not confirmatory».
 
@@ -112,6 +114,68 @@ updated: 2026-11-19
 - Hyperbolic_Field_Emitter_Programs (нет сущности) — ПО излучателей — `sources/research-hub/studies/hyperbolic-saccharomyces/README.md:567`
 - [[arcanum12th-education]] — в текстовых файлах репо НЕ упоминается (0 совпадений).
 - [[three-dimensional-time]] — T₊/T₀/T₋ в репо НЕ упоминается.
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`5942aa84`; указатель `sources/research-hub` → `bb53ce89`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-saccharomyces/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @5942aa84»). Входные данные: `materials/harvest/deep/hyperbolic-saccharomyces.json` (не канон).
+
+Yeast cells were imaged under four conditions (a control and three emitter channels) in three repeated experiments. In the two repeats that have cell counts, channel 17 shows more cells per field than control and channel 21 fewer, and a blind AI scorer agrees on the ordering; the third repeat points the other way. The authors call this a preliminary directional signal, not a confirmed effect; fermentation kinetics, viability and the channel-19 division-rate hypothesis have not been tested.
+
+### Доказано (есть в репозитории)
+
+- Cell count per 100x field (cyto2), cycles 2-3: CH0 112, CH17 205 (+83%), CH19 118, CH21 88 (-21%). Independently recomputed from results/cv_analysis/white_counts.csv joined to data/photos/journal-mapping.csv: same n (82/112/110/94), means 112/205/118/88. (`S/reports/2026-06-09_density-analysis/report_en.md:79`)
+- Per-cycle counts reproduce (cycle 2 and 3); CH17 rank 1 and CH21 rank 4 in both cycles that have 100x data. (`S/reports/2026-06-09_density-analysis/report_en.md:106`)
+- Occupancy by magnification recomputed from occupancy_full.csv + journal mapping: 10x 0.580/0.608/0.572/0.460, 100x 0.321/0.433/0.342/0.259. (`S/reports/2026-06-09_density-analysis/report_en.md:94`)
+- Cycle 1 (occupancy only) reverses the ordering: CH21 0.246 vs control 0.141 (recomputed), CH17 0.189 - the repo documents the sign-flip itself. (`S/reports/2026-06-09_density-analysis/report_en.md:113`)
+- Method agreement between cyto2 count, occupancy and blind LLM is strong per field (rho 0.81-0.89, 100x). Reported, not recomputed here. (`S/reports/2026-06-09_density-analysis/report_en.md:138`)
+- CH19 thinner/elongated-cell and accelerated-division prediction is not supported on this endpoint batch (cell area -7.6% but all field channels smaller; budding flat). (`S/reports/2026-06-09_density-analysis/report_en.md:201`)
+- One sample (2-0-P1: cycle 2, control, nutrient medium, replicate 1) failed/spilled and is excluded; journal-mapping.csv has two blank 0/0 rows for it. It is one sample, not a failed 'group 2'. (`S/reports/experiment_protocol_en.md:106`)
+- Image set = 990 files (972 HEIC + 18 PNG); data/photos/manifest.json confirms the split; only 198 carry a date (2026-04-19 / 2026-04-22), 792 are undated. (`S/reports/2026-06-09_density-analysis/report_en.md:6`)
+- The analysed batch used no viability stain (researcher-confirmed); it measures cell density only, not live/dead or fermentation. (`S/reports/experiment_protocol_en.md:81`)
+- OSF project osf.io/vxkum registered 2026-04-04 (accepted 2026-04-07 per README); the registration DOI is still 'TBD - pending' and not archived. (`S/OSF_PREREGISTRATION.md:13`)
+
+### Заявлено, но не доказано
+
+- Registered/primary programme is fermentation kinetics (rate, gas production, FAI/FDI/FPI indices). No fermentation, gas, OD600 or kinetic data exist in the repo. (`S/README.md:66`)
+- Planned LME analysis on OD over timepoints. Not run: no OD data, results are descriptive only. (`S/README.md:311`)
+- 11 hypotheses 'preregistered before data collection'. The in-repo OSF_PREREGISTRATION.md was first committed 2026-06-10 (after data 2026-04-19..22 and the 2026-06-09 report) and itself contains results; the OSF page text itself is not in the repo. (`S/README.md:109`)
+- A file labelled as the preregistration contains an observed result ('found'), so it is a post-hoc authored mirror, not the frozen April registration text. (`S/OSF_PREREGISTRATION.md:33`)
+- README says 'reproducible directional effect'; the report itself says 'not yet a reproducible effect' - README is stronger than its source. (`S/README.md:402`)
+- RCT, double-blind, simple RNG randomisation, N=25-50, 5 groups. Evidence in repo shows blinding only at scoring; channel attribution comes from a handwritten journal; no randomisation log; CH17+CH19 group is absent from data. (`S/README.md:187`)
+- Precedent for CH17 'found in blue whale research' - unsourced anywhere in the repo. (`S/README.md:204`)
+- Confirmation of the CH17/CH21 density signal requires >=5 cycles under one imaging protocol - future work. (`S/reports/2026-06-09_density-analysis/report_en.md:165`)
+- OD600 doubling-time curve, budding-index time-course, viability stain and time-lapse are proposed follow-ups, not done. (`S/reports/2026-06-09_density-analysis/report_en.md:203`)
+- Roadmap items pending: >=5 cycles, staining/viability, OD600 calibration, full CV pipeline scripts. (`S/README.md:709`)
+
+### Статус сейчас
+
+- Status: preliminary results; irradiation/fermentation track 'ongoing'. README 'Last Updated: June 2026'; latest git commits 2026-07-18 (template alignment); single branch main, no tags. (`S/README.md:701`)
+- Density report v2 (2026-06-09) is the only analysis report; self-classified preliminary, not confirmatory. (`S/reports/2026-06-09_density-analysis/report_en.md:8`)
+- Linked patent filing KZ 2025/1095.1 shown as 'Substantive Exam' (an application, not a granted patent; applicant is not stated in this repo). (`S/README.md:469`)
+- Verified: 2050 tracked files; working tree 2.4 GB, .git 2.3 GB (4.7 GB total on disk). Mostly photos; no LFS pointers. (`S/README.md:552`)
+- Emitter software lives in a separate repo; this study logs only channel identifiers. (`S/README.md:567`)
+- data/README.md is stale: states 198 photos / 180 HEIC and 'does NOT attribute photos', contradicting photos/README.md (990) and the journal mapping. (`S/data/README.md:44`)
+- Pilot blind runs (24 images, 3 'analysts') presume a methylene-blue-type stain; superseded by researcher confirmation of no stain. Final scoring = llm_full.json, 920 single-pass fields. (`S/results/llm_blind/blind_run_2.json:13`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[asrp-art]] — упоминает: Ecosystem listing only (`S/README.md:570`: «| **ASRP.art** | Art & consciousness / Искусство и сознание |»)
+- [[uap-reverse-engineering]] — упоминает: Ecosystem listing only (`S/README.md:571`: «| **UAP Reverse Engineering** | UAP analysis / Анализ НЛО |»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** OSF_PREREGISTRATION.md: file contains already-obtained results inside 'Key Preregistered Elements'; unclear whether CH19 wording was in OSF before data. → **В репозитории:** git history: the file was first added 2026-06-10 (commit 0461da9), i.e. after data (2026-04-19..22) and the 2026-06-09 report; it lists cell-count/occupancy/LLM as primary outcomes whereas the April README (commit c2367b8, 2026-04-09) listed fermentation outcomes as primary. (`S/OSF_PREREGISTRATION.md:33`) → **Поправка:** Treat in-repo file as a post-hoc mirror; do not cite it as the frozen registration. Primary outcomes registered on 2026-04-04 are unverifiable from the repo (check osf.io/vxkum directly). Add git-provenance sentence to dossier.
+- **Было:** Entity page hyperbolic-saccharomyces: edge '--[lab study by]--> arcanum12th-education' (status verified). → **В репозитории:** The only organisation named is Advanced Scientific Research Projects LLP; 'arcanum' has 0 matches in the repo (all text files, incl. en/ru READMEs). (`S/README.md:594`) → **Поправка:** Mark the arcanum12th-education edge memory-only/unverified or drop it; entity status 'verified' overstates.
+- **Было:** pub-chrono-regulatory / entity: 'дрожжи CH17 +83% в 2 из 3 циклов'. → **В репозитории:** The +83% count exists only in cycles 2-3 (cycle 1 has no 100x/count data); on occupancy cycle 1 reverses the order (CH21 densest, +74%). '2 of 3 cycles' is an ordering claim, not a count replicated in 3 cycles. (`S/reports/2026-06-09_density-analysis/report_en.md:113`) → **Поправка:** Phrase as: count measured in 2 cycles (N=2), cycle 1 (occupancy only) contradicts; not confirmatory.
+- **Было:** Dossier was built from text files only (data, scripts, PDFs not read); results CSV/JSON 'not in sparse clone'. → **В репозитории:** Full repo checked: results recomputed from white_counts.csv, occupancy_full.csv + journal-mapping.csv reproduce every headline number (112/205/118/88; per-cycle; occupancy by zone; cell area -12.8/-7.6/-6.1%). Mapping = 81 rows, 967 images, 3 sets, 20-21 groups per channel, confidence high 72 / med 6 / low 3. (`S/reports/2026-06-09_density-analysis/report_en.md:214`) → **Поправка:** Upgrade headline numbers from 'reported' to 'recomputed (arithmetic, not independent imaging validation)'.
+- **Было:** Dossier lists blind LLM scoring as the scorer (920 fields) only. → **В репозитории:** results/llm_blind holds two earlier pilot runs (24 images, 6 per channel, '3 independent blind analysts') + KEY.json; they assume a methylene-blue-type stain 'unconfirmed', later superseded by researcher confirmation of NO stain. Pilot meta also states the hypothesis 'field accelerates division -> higher density + more clustering'. (`S/results/llm_blind/blind_run_1.json:11`) → **Поправка:** Add a one-line note: pilots are superseded; do not cite their 'stain' remarks; final = llm_full.json single-pass, temperature 0, neutral filenames (scripts/llm_analysis).
+- **Было:** Repo ≈2.4 GB (README line 552) used as size. → **В репозитории:** Tracked tree 2.4 GB; .git adds 2.3 GB (4.7 GB on disk); 2050 tracked files confirmed; single branch main (no other branches/tags); 21 commits 2026-03-28..2026-07-18. (`S/README.md:552`) → **Поправка:** Quote 2.4 GB working tree / 4.7 GB incl. history; note data/README.md (198 photos) is stale vs 990.
+- **Было:** Dossier: staining formula discrepancy and 'numbers are not physical frequencies' vs journal note. → **В репозитории:** Confirmed and still open: README:100 '0.1% MB + 0.01% sodium citrate' vs README:231 and protocol '0.1 mg/mL in 2% sodium citrate dihydrate'; journal-note.txt:5 'ускорение 19-й частоты' vs README:681 'not physical frequencies'. Neither resolved in the repo. (`S/README.md:100`) → **Поправка:** Keep both as open inconsistencies in the dossier; no resolution available.
+
 
 ## Расхождения с памятью
 - Память: «дрожжи: кинетика ферментации | Active | CH17 ≈ +83% — предварительно» (`maps/overview.md:98`). Репо: +83% — это счёт клеток на статичных полях 100× в циклах 2–3, не кинетика ферментации; «Staining / OD600 / fermentation outcomes remain pending» (`sources/research-hub/studies/hyperbolic-saccharomyces/README.md:237`).

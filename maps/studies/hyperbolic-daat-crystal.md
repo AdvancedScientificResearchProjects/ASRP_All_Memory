@@ -11,6 +11,8 @@ updated: 2026-11-19
 # Hyperbolic Field DAAT Crystal Study
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
+
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
 (в репозитории: «Crystals grown in hyperbolic space-time — one for each neuroendocrine centre — and their test in a randomised, double-blind, placebo-controlled human study»; `sources/research-hub/studies/hyperbolic-daat-crystal/README.md:9-10`)
 
 Префикс путей ниже: `S/` = `sources/research-hub/studies/hyperbolic-daat-crystal/`.
@@ -98,6 +100,90 @@ n: целевой d_z=0.5 ⇒ 34 анализируемых; набор ≥40 (1
 - [[osf]] — предрегистрация osf.io/m9h6g (v1.3) — `S/README.md:813`
 - [[three-dimensional-time]] / [[temporal-desynchronization]] — родственная теория не цитируется; в репо — double numbers / Berwald–Moor H4 «no experiment tests H4 directly» — `S/README.md:345`
 - [[axionetic-patent]], [[gfs-patent]], [[biophotonic-patent]] — перечислены в патентной таблице как экосистема — `S/README.md:809`, `:811-812`
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`3a9e7543`; указатель `sources/research-hub` → `7597cf20`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-daat-crystal/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @3a9e7543»). Входные данные: `materials/harvest/deep/hyperbolic-daat-crystal.json` (не канон).
+
+This is a protocol and literature package for a planned randomised, double-blind, sham-controlled study of whether a copper-sulfate crystal grown under an ASRP emitter changes heart-rate variability when worn. No human data have been collected and no growth experiments are reported; the emitter's hyperbolic field is a model, not a measurement. Related patent filings are applications under examination, not granted patents, and the crystals are not medical devices.
+
+### Доказано (есть в репозитории)
+
+- The repo is a protocol + literature package for a human study; no human-subject data exist yet (`S/README.md:39`)
+- Protocols index independently confirms human data = none collected (`S/protocols/README.md:35`)
+- v1.3 (March 2026) is registered on OSF m9h6g; v2.0 is only a draft amendment, not registered or approved (`S/protocols/README.md:24`)
+- All 7 pre-data-collection checklist items are Open (ethics approval, OSF amendment, Stage A runs, leach test, third party, EEG validation, TO CONFIRM fields) (`S/protocols/README.md:69`)
+- The flagship DAAT-1 is CuSO4.5H2O, centrosymmetric P1-bar, therefore not piezoelectric (crystallographic fact, L3) (`S/README.md:403`)
+- The internal specification's 'trigonal' is an error the repo corrected to triclinic (`S/docs/CRYSTAL_GROWTH_PROTOCOL.md:56`)
+- Power calculation (design arithmetic, not a result): N=34 analysable, enrol >=40, v1.3 N=20 has power 0.56 (`S/README.md:564`)
+- Field at the sample is a computed Biot-Savart value from CAD geometry, not a measurement of the real devices (`S/docs/MATHEMATICAL_BASIS.md:38`)
+- A literature base of 719 sources / 713 verified (Crossref/OpenAlex/PMC) exists as machine-readable files (`S/references/README.md:25`)
+- The repo audited its own internal specification: 9 of 32 references do not exist, 7 point to unrelated papers (`S/README.md:665`)
+- Literature review finding: no blinded test found a crystal-specific effect (expectancy explains the effect) (`S/README.md:485`)
+- The DAAT-specific ASRP sources form one citation origin (counts as 1 L1 source, not independent support) (`S/docs/LITERATURE.md:284`)
+- Photo/video intake of 2026-11 exists: 82 photos + 9 videos received 2026-11-13 (manifest); EXIF already stripped (`S/data/crystals/photos/2026-11_raw/MANIFEST.md:5`)
+- Four reference specimens exist as photographs; they are reference/pilot specimens outside the main comparison (`S/README.md:497`)
+- Operational code exists: power analysis, blocked stratified randomisation with opaque crystal codes, hyperbolic-zone field model (`S/scripts/analysis/randomize.py:3`)
+- Hyperbolic-zone model is explicitly L1: existence of the hyperbolic field is not confirmed, amplitudes are free parameters (`S/data/model/hyperbolic_zone.json:1`)
+
+### Заявлено, но не доказано
+
+- Central hypothesis: a crystal grown under the emitter and worn at its centre 'feeds' that centre (L1, untested) (`S/README.md:79`)
+- Chain claim: the centre raises the assembly point and unlocks cognitive capacities (author's model; only proxies measured) (`S/README.md:83`)
+- Hyperbolic component of the emitter field: L1 model, amplitude unknown, never measured (`S/README.md:312`)
+- Hypothesis H1: active crystal raises vagal tone (ln RMSSD) over sham - a prediction, no data (`S/README.md:572`)
+- Hypothesis H8: the emitter changes crystal growth (Stage A) - protocol only, no growth run reported with results (`S/README.md:579`)
+- Stage A needs a CH21 audio file that is missing; E4 (CH19 vs CH21) is blocked (`S/README.md:559`)
+- Emitter configuration fields (channel, schedule, power) are still TO CONFIRM (`S/docs/CRYSTAL_GROWTH_PROTOCOL.md:29`)
+- Prior ASRP cross-system 'signal' (plasma, yeast, plants) is preliminary and rated tier C by an audit in the generator repo (`S/README.md:649`)
+- Sister-study numbers cited as motivation (plasma 7 donors; yeast 2 of 3 cycles; plants pseudo-replicates) are preliminary (`S/README.md:644`)
+- Author-model equivalence 'DAAT-1 sits at crossing of channels 15 and 17 of the Tree of Sephirot' is a naming convention (`S/README.md:81`)
+- Subjective-minute interpretation bands are not psychometrically validated (repo reproduces them from v1.3) (`S/README.md:623`)
+- Null result is expected to be inconclusive, not falsifying (low power for equivalence) (`S/README.md:582`)
+
+### Статус сейчас
+
+- Status badge says 'recruitment' while no data collected and ethics/OSF-v2.0 steps Open (internal tension) (`S/README.md:12`)
+- Protocol v2.0 must be ethics-approved and OSF-filed BEFORE first v2.0 participant (`S/protocols/README.md:17`)
+- Proposed amendment v2.1 (Stage-A exploratory add-on tests) is itself unregistered (`S/docs/CRYSTAL_GROWTH_PROTOCOL.md:45`)
+- IP: FBHFS is patent APPLICATION KZ 2025/1095.1, status 'substantive examination' (not granted) (`S/README.md:807`)
+- IP: LITERATURE calls it 'patent application ... (under substantive examination)'; applicant named is an individual author (Banchenko D.) (`S/docs/LITERATURE.md:86`)
+- IP: InspirA-X KZ 2025/0914.1 listed with status 'scientific publication pending' (an application number, not a granted patent) (`S/README.md:808`)
+- IP: 'KZ 413554' for ASRP.drift is shown as the 'Number' with status dash; memory registry: 413554 is a pre-registration incoming number, application is 2026/0347.1 (`S/README.md:810`)
+- IP: ASRP.art row 'KZ 2025/0592.1 + PCT' has no status in this repo (`S/README.md:809`)
+- Patent badge in the header is GREEN and reads Patent-KZ 2025/1095.1: visually implies a granted patent; underlying status is application under examination (`S/README.md:21`)
+- Conflict of interest declared: team members hold patents/applications related to the technology (`S/docs/SAFETY_AND_ETHICS.md:178`)
+- Investigator COI rated HIGH, mitigated by third-party randomisation and blinded analysis (`S/docs/STUDY_DESIGN.md:515`)
+- InspirA-X is NOT operated in any v2.0 session; synergy question deferred to separate amendment (`S/docs/MEASUREMENT_PROTOCOL.md:289`)
+- Ethics committee/jurisdiction open: Cyprus partner 'details pending' (`S/README.md:776`)
+- All human-study issues #3-#7 dated Q2-Q3 2026 remain open in a repo last updated 14 Nov 2026 (`S/README.md:791`)
+- Repo is RESTRICTED and must be private; contains the internal DSP specification (docx, 228 KB) (`S/README.md:833`)
+- Not a medical device; no medical claims (`S/README.md:850`)
+- Last update 14 November 2026, standard UNIFIED_ASRP_STANDARD v6.1 (`S/README.md:870`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[hyperbolic-platform]] — упоминает: platform study, role listed only (`S/README.md:221`: «| Platform | [ASRP_Hyperbolic_Field_Platform_Study]»)
+- [[hyperbolic-emitter-programs]] — зависит от: SEPHIROT/DAAT programme, 22 channels + 11 sephirot (`S/README.md:219`: «| Programmes | [ASRP_Hyperbolic_Field_Emitter_Programs]»)
+- [[kazpatent]] — упоминает: applications at Kazpatent (`S/docs/LITERATURE.md:86`: «*Kazpatent, application KZ 2025/1095.1 (under substantive examination)*»)
+- [[asrp-science-journal]] — упоминает: hosts the combined report (`S/README.md:639`: «[asrp.science](https://asrp.science/en/articles/fc1c4fbd-045d-453b-8ed9-92f081d10884)»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** Single commit in the clone (2026-11-17, merge PR #18); no v1.3 text history in the clone → **В репозитории:** Full clone has 40 commits back to 2026-03-15 (initial) incl. 7597cf2 'Merge PR #12' (v1.3 era, April 2026); six feat/fix branches are all merged into main; only lang/en (1 line) and lang/ru (Russian README) are unmerged (`S/protocols/README.md:27`) → **Поправка:** Dossier should cite the full history; v1.3 text is recoverable at 7597cf2
+- **Было:** DAAT_internal_specification_DSP.docx absent / not read → **В репозитории:** docx is in the repo (227,596 bytes, 283 paragraphs, 6 tables, in Russian); the repo calls it RESTRICTED and the source of the crystal catalog, with 9 of 32 refs nonexistent (`S/docs/internal/README.md:18`) → **Поправка:** Record docx exists; keep contents out of public layers (RESTRICTED)
+- **Было:** README Fig.15 says '64 photos and 7 videos' vs manifest '82 photos + 9 videos' (flagged as discrepancy) → **В репозитории:** Both are true of different things: README text is stale; tree holds 65 jpg in 2026-11_raw (+13 older specimen jpg) and 8 mp4 in data/crystals/video (none match 64/7 or 82/9 exactly); manifest says 2 byte-identical duplicates deleted and 1 withheld for privacy (`S/README.md:513`) → **Поправка:** Keep as an unresolved internal inconsistency; count from git ls-files, not README
+- **Было:** memory (rnd.md:72): study 'validates DAAT Crystal' → **В репозитории:** Study tests emitter-grown crystal vs identical sham; explicitly not a medical device; no results; nothing validated (`S/README.md:33`) → **Поправка:** Replace 'validates' with 'will test (protocol, no data)'
+- **Было:** KZ 2025/1095.1 = FBHFS, substantive examination (matches memory); README shows it as green Patent badge → **В репозитории:** Header badge colour (green) and label 'Patent' suggest an issued patent; text says only 'substantive examination'. No granted patent anywhere in this repo; 'KZ 37070' does not occur in this repo at all (`S/README.md:21`) → **Поправка:** Always write 'application KZ 2025/1095.1 (substantive examination), applicants are individuals'; never 'patent KZ 2025/1095.1 granted'. 37070 belongs to Body Food README numbers, unconfirmed, absent here
+- **Было:** InspirA-X 0914.1 'not in cabinet' (memory) vs repo 'scientific publication pending' → **В репозитории:** Repo lists it as 'scientific publication pending' in the same patents table; no number of a granted patent; memory log (ruling 07-15) says it sits in other accounts (`S/README.md:808`) → **Поправка:** Keep both statements; status unverified from this repo
+- **Было:** KZ 413554 -> memory: cabinet 2026/0347.1 (formal examination) → **В репозитории:** Repo table gives '| ASRP.drift | KZ 413554 | — |' as if it were the application number; memory identifiers say 413554 is the pre-registration incoming number (`S/README.md:810`) → **Поправка:** Cite 2026/0347.1 as application number, 413554 as incoming number
+- **Было:** Dossier scope excluded reading code, data, JSON, CIF → **В репозитории:** Code is substantial (~10k lines Python: stats power/randomisation, field model, 4 PyVista renderers, 7 SVG-figure generators, crystal_agent CLI+MCP server); 8 CIF files; 6 evidence JSON; sources.json 719; 3 vendored submodules (ase, spglib, mcp-atomictoolkit) (`S/scripts/analysis/power_analysis.py:2`) → **Поправка:** Add 'Code and data' paragraph: all tooling is design/visual/model support, none processes participant data
+- **Было:** Stack 'crystal + Inspira-X + neurointerface + asrp-drift AI layer' (marketing) → **В репозитории:** Not combined in the study; v1.3 InspirA-X processing 'to be confirmed'; E-SYN deferred; EEG gloves 'in development' (`S/docs/MEASUREMENT_PROTOCOL.md:289`) → **Поправка:** Keep separation: study tests crystal only
+
 
 ## Расхождения с памятью
 - Память (`maps/clusters/rnd.md:72`): hyperbolic-daat-crystal — «протокол EEG/HRV/GSR/autonomic, валидирует DAAT Crystal». Репозиторий: протокол НЕ validates продукт; тест эмиттер-кристаллов vs sham, первичная точка ln RMSSD, «no human data», «not a medical device» (`S/README.md:39-40`, `:850`). Продукт-слово «DAAT crystal» в репо — исследовательский образец.

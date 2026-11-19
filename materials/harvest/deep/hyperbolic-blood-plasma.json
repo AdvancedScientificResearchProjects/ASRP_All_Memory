@@ -379,7 +379,7 @@
   {
    "dossier_says": "Dossier §Дизайн: облучение ~1 ч 12 мин.",
    "repo_says": "Per-donor logs give 68-94 min windows (4 donors with both stamps; 2 donors only an end time); issue #1 says 35-40 min per channel, issue #3 says 30 min.",
-   "file": "original_research/data/one donor/en/README.md:15",
+   "file": "original_research/data/patient-NN/en/README.md:15",
    "quote": "[redacted: per-donor timing]",
    "fix": "State protocol drift: 1h12 (summary) vs 30 / 35-40 min (issues) vs 68-94 min (logs)."
   },
@@ -400,7 +400,7 @@
   {
    "dossier_says": "Dossier open question: время от облучения до фото не приведено.",
    "repo_says": "Answerable from analysis.json: nearly all photos fall in one session (per-donor spans omitted). On the same clock, photos precede/overlap irradiation for donors (per-donor times omitted). A +3 h EXIF-vs-protocol clock offset would reconcile all, but none is documented.",
-   "file": "original_research/data/one donor/en/README.md:15",
+   "file": "original_research/data/patient-NN/en/README.md:15",
    "quote": "[redacted: per-donor timing]",
    "fix": "Add 'clock reconciliation unverified' to open questions; do not claim a coagulation time axis."
   },
