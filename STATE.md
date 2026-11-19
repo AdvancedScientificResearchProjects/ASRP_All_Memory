@@ -22,5 +22,11 @@
 | 8 замер «после» + ревью | — | |
 | 9 сон | — | |
 
-## Следующий шаг
-Слить заметки агентов описи в registry-dirs.tsv; Sonnet baseline + W-вопросы на v1.
+## Следующий шаг (сессия прервана лимитом 2026-11-19)
+1. golden-v2.json (W1–W20) написан и проверен provenance-auditor — готов. Открыто: KZ 37070 «не подтверждён»,
+   статус drift (кабинет vs README), реестры Florida/ТОО — STATED.
+2. Baseline 70×3 Haiku на v1 — `.eval/results/base-v1-70-haiku.json`. Ещё нужно: W1–W20 ×3 Haiku + Sonnet ×1 на v1:
+   `python3 .eval/run_eval.py base-v1-w20-haiku --gold .eval/golden-v2.json --reps 3 --repo ~/Projects/asrp/asrp.memory`.
+3. Опись: бриф готов `~/.cache/asrp-memory-v2/inventory/BRIEF.md`; запустить 7 Haiku-агентов по группам
+   (A исследования-ext, B бизнес/юр/патенты, C школа/курсы, D1 hyperbolic-*, D2 прочие studies+journal,
+   E медиа/пресса/сайты, F DENIS_BANCHENKO_WORKSPACE+documents), затем слить в registry-dirs.tsv.
