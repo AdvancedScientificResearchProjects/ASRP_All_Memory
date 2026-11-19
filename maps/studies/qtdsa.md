@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 ## Суть
 
 QTDSA — это концепция аппаратно-программной (hardware/firmware/software) многоканальной системы, которая определяет отклонение времени косвенно: через измерение нестабильности фазы и частоты в массиве разнородных независимых осцилляторов (кварц, TCXO, OCXO, экспериментальные MCU-часы) с компенсацией задержек кабелей, аппаратуры и связи (`sources/research-hub/studies/qtdsa/README.md:56`–`60`).
@@ -102,6 +104,57 @@ QTDSA — это концепция аппаратно-программной (h
 - [[patrons]] — блок «Support our work», 7 уровней меценатства — `sources/research-hub/studies/qtdsa/README.md:25`.
 - [[temporal-desynchronization]], [[three-dimensional-time]], [[vadim-chernobrov]] — **связи в репозитории нет**: ни гипотеза темпоральной десинхронизации, ни T₊/T₀/T₋, ни гиперболическое поле как объект измерения в README не упоминаются. README, наоборот, противопоставляет QTDSA исследованиям «Hyperbolic Field / consciousness-cluster» — `sources/research-hub/studies/qtdsa/README.md:334`.
 - Люди: никто не назван.
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`0b2bdfdd`. Префикс `S/` = `sources/research-hub/studies/qtdsa/`. Входные данные: `materials/harvest/deep/qtdsa.json` (не канон).
+
+QTDSA is a concept-stage technical specification for a multi-channel system that measures oscillator phase and frequency instability to infer time deviation. The repository currently contains only a README; no hardware, firmware, or measurement data exist and no results are claimed. Channel counts and resolution figures are design targets, not measurements.
+
+### Доказано (есть в репозитории)
+
+- The repository tracks exactly one file, README.md; no code, data, hardware or firmware files exist in HEAD (`S/README.md:230`)
+- The document itself states that no hardware has been built, no firmware written and no measurement data collected (`S/README.md:63`)
+- The repository title and name use the term Quantum-Grade (the term is not defined in the text) (`S/README.md:1`)
+- No QTDSA-specific patent filing or number is stated; the README disclaims any patent basis (`S/README.md:333`)
+- The document describes the measurement principle as phase and frequency instability, not direct time measurement (a description of the concept, not a result) (`S/README.md:68`)
+
+### Заявлено, но не доказано
+
+- Minimum topology of 8 channels; target 16-64 channels (design target, no hardware) (`S/README.md:126`)
+- Measurement resolution of 10-50 ps (target characteristic, no measurement in repo) (`S/README.md:134`)
+- MCU-based clocks are experimental and only an auxiliary channel (stated limitation, not tested) (`S/README.md:121`)
+- Delay-compensation model T_corrected = T_measured - T_cable - T_hw - T_comm (a formula in the spec, not validated) (`S/README.md:148`)
+- Four-phase roadmap, the last phase being atomic clock integration (plan only) (`S/README.md:221`)
+- Positioning: the system is a detector of instability, not a clock (interpretation) (`S/README.md:71`)
+- Issue template requires phase resolution of 50 ps or better (requirement, not result) (`S/README.md:276`)
+
+### Статус сейчас
+
+- Self-declared status: concept / design stage; no hardware, firmware or data (`S/README.md:398`)
+- Roadmap: none of the four phases has started (`S/README.md:223`)
+- Planned repository layout (hardware/firmware/software/docs) is not yet created (`S/README.md:232`)
+- Research team not published; roster is TBD (`S/README.md:307`)
+- Last-updated date stated in the README is July 2026 (`S/README.md:396`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[hyperbolic-field-platform]] — упоминает: explicit contrast: no link to the hyperbolic-field cluster (`S/README.md:334`: «unlike the Hyperbolic Field / consciousness-cluster studies, does not tie to»)
+- [[asrp-tech]] — упоминает: organization website in contact table (`S/README.md:389`: «**Website / Веб-сайт** | [asrp.tech](https://asrp.tech)»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** Git history (.git) was not analysed; first-commit date and authorship are not established → **В репозитории:** git log --all shows 4 commits on main: 2026-04-18 'Initial commit' and 'Revise README' by Lord Denis Banchenko (memory denis-banchenko); 2026-07-18 'docs: align README to house template' and merge of PR #1 (fix/template-alignment) by Mykhailo Kapustin. Only main and origin/main exist. (`S/README.md:1`) → **Поправка:** Add a history section to maps/studies/qtdsa.md (dates, the two authors, PR #1); link both person entity pages
+- **Было:** Naming: aliases list only 'QTDSA; Quantum-Grade Time Deviation Sensor Array' → **В репозитории:** Pre-2026-07 README title was 'QTDSA — Quantum Time Deviation Sensor Array' (no 'Grade') and the README planned repo name 'qtdsa-quantum-time-deviation-sensor-array' (removed in commit 5dff834) (`S/README.md:1`) → **Поправка:** Add the old title and old planned repo name to materials/aliases.md (line 128) so searches resolve
+- **Было:** Ecosystem ties: sibling repos listed; PLFM RADAR is a sibling (no entity page); memory treats external forks as not ASRP-owned (maps/clusters/rnd.md:297, materials/repositories.md:365 'форк чужого open-source') → **В репозитории:** README lists 'PLFM RADAR' under 'Related Research Repositories' with a link into the AdvancedScientificResearchProjects organization (`S/README.md:361`) → **Поправка:** State in the dossier that the repo presents PLFM_RADAR as an ecosystem repo while memory classes it as an external fork; do not add it as an ASRP study
+- **Было:** Patent-link section (maps/studies/qtdsa.md) states no QTDSA patent, and the dossier does not check the ecosystem patent IDs → **В репозитории:** Ecosystem table gives ASRP.art as 'KZ 2025/0592.1 + PCT' and ASRP.drift as 'KZ 413554'; memory identifiers say PCT/KZ2026/000010 was deemed withdrawn 2026-05-12 (materials/identifiers.md:183) and 413554 is the incoming number of registration 2026/0347.1 (materials/identifiers.md:64, 184) (`S/README.md:377`) → **Поправка:** Record in dossier that the repo's ID column is stale; keep canonical memory IDs (conflict rule: repo is lower trust than the registry)
+- **Было:** Registry says qtdsa has no entity slug ('в entities.tsv слага qtdsa нет'; repositories.md:152 'сущности нет'; relations-ledger.md:1103 'no entity page') → **В репозитории:** Not a repo fact; memory now has maps/entities/qtdsa.md (created 2026-11-19) and no entities.tsv exists under materials/ (`S/README.md:1`) → **Поправка:** Update materials/repositories.md:152 and the dossier line 112 to point at maps/entities/qtdsa.md; drop the entities.tsv reference
+- **Было:** Cites maps/clusters/rnd.md:80-81 for the 'submodule пуст' and 'биохрональная' statements, and rnd.md:80 for family placement → **В репозитории:** The README has no 'biochronal' wording and disclaims the hyperbolic family (README.md:334); memory has already corrected this in rnd.md:144-145, so the dossier citations point at stale lines (`S/README.md:334`) → **Поправка:** Update the dossier citations to rnd.md:144-145 and drop the stale 'submodule пуст' framing (repo now has 1 README)
+
 
 ## Расхождения с памятью
 

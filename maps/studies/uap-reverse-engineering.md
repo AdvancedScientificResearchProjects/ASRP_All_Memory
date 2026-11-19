@@ -12,6 +12,8 @@ updated: 2026-11-19
 
 > Досье собрано агентом-харвестером 2026-11-19 по ТЕКСТОВЫМ файлам репозитория исследования (данные, скрипты и PDF не читались). Это «что говорит сам репозиторий», с путями `sources/research-hub/…:строка` (папка субмодуля может быть пуста — см. `index.md` § Источники). `status: draft`: владельцем не утверждено. Обзор экосистемы — [overview](../overview.md).
 
+> **Обновлено 2026-11-19 глубоким чтением полного клона:** разделы «Доказано / заявлено» и «Поправки глубокого чтения» ниже уточняют и частично заменяют утверждения о sparse-клоне и непрочитанных данных.
+
 Пути ниже даны относительно `sources/research-hub/studies/uap-reverse-engineering/` (сокращённо `S/`).
 
 ## Суть
@@ -97,6 +99,89 @@ updated: 2026-11-19
 - [[osf]] — планируемая препрегистрация, статус не определён — S/README.md:543-548.
 - [[patrons]] — баннер поддержки asrp.tech/patrons; инвестиционный URL «pending» — S/README.md:31-37.
 - [[ecp-2026-04-04-session]] — master event, shared id `ev-ecp` — S/graph/README.md:114.
+
+## Доказано / заявлено
+
+> Глубокое чтение 2026-11-19, repo @`9f6101ff`. Префикс `S/` = `sources/research-hub/studies/uap-reverse-engineering/`. Входные данные: `materials/harvest/deep/uap-reverse-engineering.json` (не канон).
+
+The UAP Reverse Engineering Study is a private, exploratory research hub. Its one experiment, a three-person Extended Cognitive Perception session on a single object, produced descriptive overlap counts (7 of 10 reference parameters) that the study itself says do not show independent convergence because blinding was compromised. The remaining tracks are curated archives of public material (testimony, interviews, declassified records, literature) and a methodology layer; they record claims without validating them. No patent, preregistration or published course exists yet.
+
+### Доказано (есть в репозитории)
+
+- ECP session produced descriptive overlap counts only (7 exact / 2 partial / 1 miss of 10 reference parameters); the report itself denies independent convergence (`S/analysis/ecp_validation_report.md:93`)
+- Blinding was compromised for 2 of 3 percipients (same group call); future sessions must be individual (`S/analysis/ecp_validation_report.md:162`)
+- AI control test: artifact is visually inside the range of echinoid fossils and far above negative controls (SigLIP2, n=5 similar fossils) (`S/reports/ai_reports/AI-2026-04-09-control-test.md:141`)
+- The control test itself says the visual classifier cannot tell a fossil from a non-biological look-alike; only lab analysis can (`S/reports/ai_reports/AI-2026-04-09-control-test.md:157`)
+- The control test neither confirms nor excludes anomalous origin (`S/reports/ai_reports/AI-2026-04-09-control-test.md:241`)
+- A 10-stage CV pipeline exists as runnable code (Grounding DINO, SAM2, DINOv2, SigLIP2, EfficientAD, CLIP, Depth-Anything) and its stage outputs are committed in data/processed (`S/pipeline/run.py:45`)
+- OSINT methodology applied to Lazar narratives: only Element 115 passes, and as standard physics (JINR+LLNL synthesis is a published external result) (`S/osint-intelligence-analysis/analysis/uap-application.md:21`)
+- Taxonomy is explicitly a vocabulary, not a research finding (`S/analysis/uap-taxonomy.md:130`)
+- Chernobrov's Russian patent application was discontinued, never granted (record of an external fact kept in the archive) (`S/chernobrov-archive/README.md:209`)
+- Track 6 archive records public sources only and makes no cause-of-death or UAP attribution (`S/people-analysis/README.md:177`)
+- Track 7 archive does not assert any named company performed UAP reverse engineering (`S/corporate-economic-analysis/README.md:177`)
+
+### Заявлено, но не доказано
+
+- Artifact function 'navigation beacon / triangulation system' rests only on the Program Director's disclosed reference; no independent measurement or document is in the repo (`S/analysis/ecp_validation_report.md:53`)
+- Artifact material 'biometal' and 'variable radioactivity' are reference statements only; no SEM/XRF/gamma report is committed (`S/analysis/ecp_validation_report.md:58`)
+- Placement of the artifact in the 'temporal' origin category rests on a single phrase from the Program Director and is a working hypothesis (`S/analysis/uap-taxonomy.md:116`)
+- Working-hypothesis table labels 'Supported' for signal/navigation function although blinding was compromised for 2 of 3 (`S/README.md:181`)
+- 'Temporal navigation' hypothesis: weak indirect support from one percipient's wording only (`S/README.md:186`)
+- ECP is called a hypothesis-generation tool, not validation (`S/analysis/ecp_validation_report.md:180`)
+- Lazar S-4 / gravity-propulsion stay single-witness claims with no physical material in public hands (`S/analysis/uap-taxonomy.md:46`)
+- Fuel-supply-chain loop Lazar -> 115 -> JINR/LLNL -> Amentum is a hypothesis-space mapping, not an institutional pipeline (`S/README.md:329`)
+- Banchenko's Kazakhstan geology/UAP link is a conjecture that must become falsifiable before it is a claim (`S/dubna-element-115-analysis/analysis/kazakhstan-uap-geological.md:3`)
+- Chernobrov Lovondatr-7 time-shift (~-3 % over 30 min) is an archive-recorded claim, not a verified measurement (`S/chernobrov-archive/README.md:207`)
+- PURSUE QA 'certifying 100 percent record coverage' is the repo's own self-assessment (`S/README.md:378`)
+- Outreach nodes in graph (DoE/LANL 'first-reader event') are asserted only in uap_kumu.json; no letter, reply or date exists in the corpus (`S/graph/uap_kumu.json:361`)
+- Graph says the FBHFS patent is the anchor linking UAP to 'UAP-adjacent oncology'; the hub README says no patent underlies this study (`S/graph/uap_kumu.json:202`)
+- Education/commercialization loop (research -> course -> license -> patron income) is a stated model; course not live (`S/README.md:390`)
+
+### Статус сейчас
+
+- Hub status ACTIVE, version 3.0 'Hub structure', last updated July 2026 (`S/README.md:646`)
+- Hub status line ACTIVE (badge says Active/Preliminary) (`S/README.md:647`)
+- Only one ECP session (ECP-2026-04-04, 3 percipients) exists in the repo; no repeat or individually-blinded session is recorded (`S/README.md:148`)
+- OSF preregistration status undetermined, no ID (`S/README.md:547`)
+- No patent filing for this study; sibling patents are ecosystem references only (`S/README.md:554`)
+- Course on Arcanum-12 is in development, pending course page; not live, no dates, no credentials (`S/README.md:390`)
+- Source photo data/raw/UAP-FRAG-001.jpg is required by the pipeline but referenced as an open issue (Issue #4) (`S/pipeline/README.md:32`)
+- Investment-inquiry URL still pending (`S/README.md:37`)
+
+### Связи по глубокому чтению
+
+Только связи с цитатой; цель существует в памяти.
+
+- [[arcanum12th-education]] — продвигает: UAP course on Arcanum-12, in development (`S/README.md:390`: «paired with an **educational program** at the **Arcanum-12 platform**»)
+- [[kapusta-money]] — упоминает: named as part of the commercialization architecture (`S/README.md:392`: «including Arcanum-12, GFS, ASRP.media, and the Kapusta rating substrate»)
+- [[gfs]] — упоминает: GFS named in ecosystem sentence (`S/README.md:392`: «including Arcanum-12, GFS, ASRP.media, and the Kapusta rating substrate»)
+- [[asrp-art]] — упоминает: sibling repo, link only (`S/README.md:584`: «| **ASRP.art** | Art & consciousness / Искусство и сознание |»)
+- [[axionetic-patent]] — упоминает: listed as sibling application; PCT status deferred by owner (`S/README.md:595`: «| **ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT |»)
+- [[drift-patent]] — упоминает: repo uses incoming no. 413554; memory registry has reg. 2026/0347.1 (`S/README.md:596`: «| **ASRP.drift / ПНИР.дрифт** | KZ 413554 |»)
+- [[gfs-patent]] — упоминает: sibling application listed as reference (`S/README.md:597`: «| **GFS / ГСП** | KZ 2025/1096.1 |»)
+- [[hyperbolic-dispersion-cancer]] — упоминает: only Chernobrov speculation; graph links ECP to oncology separately (`S/chernobrov-archive/analysis/books/chunks/TPV-01_part2_extract.md:52`: «Proposed oncology application: selectively slow time inside cancer cells while keeping healthy cells at normal rate»)
+- [[cortical-labs-outreach]] — упоминает: graph-only outreach node, no corpus evidence (`S/graph/uap_kumu.json:397`: «Cortical Labs is reviewing ASRP plasma research · 2026-Q2 active engagement»)
+- [[boeing]] — упоминает: graph-only node; ~$40M/yr is 'illustrative' (`S/graph/uap_kumu.json:301`: «disclosed DARPA BAA reverse-engineering line ≈$40M/year (illustrative DoD prime engagement target)»)
+- [[asrp-too-pnir-kazakhstan]] — описывает: footer contact legal entity (Baikonur) (`S/README.md:615`: «| **Organization / Организация** | ТОО "Перспективные Научно-Исследовательские Разработки"»)
+- [[asrp-science-journal]] — упоминает: team role mention only (`S/README.md:419`: «Science Director & Editor-in-Chief of ASRP.science»)
+
+### Поправки глубокого чтения
+
+Сверка досье с полным клоном; приоритет над утверждениями выше о sparse-клоне. Формат: было → в репозитории → поправка.
+
+- **Было:** Repo graph = 275 entities, 447 links, 64 facts (40/17/7) → **В репозитории:** README of graph says 275/447/64, but actual graph/uap_kumu.json has 499 elements, 896 connections, 83 facts (55 high / 20 medium / 7 low / 1 unset); 10 fragments incl. Tracks 7,9,10,11 now built (`S/graph/uap_kumu.json:1`) → **Поправка:** Quote 499/896/83 (counted from JSON); mark graph/README.md stats stale. Its Tracks-covered table still says Track 7 'placeholder'.
+- **Было:** Dossier read as sparse clone: pipeline code, data and build_blueprint.py 'absent' → **В репозитории:** Full repo has 10 pipeline stage files (1225 py lines), 11 data/processed JSON outputs, graph/build_blueprint.py + 10 fragments, 14 control images; only the original artifact photo data/raw/UAP-FRAG-001.jpg is missing (a copy named artifact-uap-frag-001.jpg sits in data/raw/control-images) (`S/pipeline/README.md:23`) → **Поправка:** Replace 'code absent' with 'code and stage outputs present; source photo absent from data/raw (copy in control-images)'
+- **Было:** AI/CV: SigLIP2 biological/coral 0.98 as headline AI result → **В репозитории:** 0.98 is the family score on the cropped artifact; the control test scores the full photo 0.8912, below the nearest dark fossil 0.987, within 1 std of fossil mean, with 5 stated limitations and 'neither confirms nor excludes anomalous origin' (`S/reports/ai_reports/AI-2026-04-09-control-test.md:230`) → **Поправка:** Cite the control-test verdict, not 0.98, as the AI result
+- **Было:** PURSUE: 161+64=225 records; per-doc cards 158/164, MASTER 6362 lines (README numbers) → **В репозитории:** Files on disk: 222 per-document files, 10 topical files, MASTER_pursue_claims.md is 9306 lines; track README itself mixes R01-only (158 cards, 7 topicals, 161 records) with R01+R02 (225) numbers; root README says 8 topical syntheses and 6362 lines (`S/war-gov-pursue-archive/README.md:15`) → **Поправка:** Use 225 records (manifests) and treat card/topical/line counts as unreconciled until counted from files
+- **Было:** Hub has 11 tracks incl. Track 8 synthesis; 'Все десять активных треков (трек 10 зарезервирован)' as internal inconsistency → **В репозитории:** Track 10 (Gershtein, 62 transcripts, 263 files) is Available and the 'reserved' RU wording is stale; also Track 1 has no lead-file link and Track 8 is a root analysis/ folder, not an archive (`S/README.md:108`) → **Поправка:** State 11 tracks, all with content; 9 archives + Track 1 + Track 8 in root folders
+- **Было:** Dubna track described as interview with anonymised JINR rep; no mention of Lazar-side copy → **В репозитории:** The same ASRP.media interview is also archived inside the Lazar archive (catalog/asrp_media_115_interview.md, fetched 2026-04-15 from asrp.media public GraphQL) with an editorial note about a psycho-linguistic expertise of the audio commissioned by ASRP (`S/bob-lazar-archive/catalog/asrp_media_115_interview.md:21`) → **Поправка:** Add cross-link Track 2 <-> Track 4; the media article in memory materials maps to this file
+- **Было:** Outreach (DoE/LANL first-reader, Stanford, Cortical, NCI) 'declared, undeveloped'; first reader not found in repo → **В репозитории:** Confirmed and located: the only source is graph/uap_kumu.json nodes or-doe/or-stanford/or-nci/or-cortical (no source field, description-only); inst-boeing '~$40M/year' is labelled illustrative; acc-darpa 'ASRP holds DARPA BAA portal access' is also graph-only (`S/graph/uap_kumu.json:356`) → **Поправка:** Tag these memory edges 'graph-only, uncorroborated in corpus'; do not promote to facts
+- **Было:** Corpus has NO oncology hypothesis; only physiological desynchronisation and EM 'channel desynchronization' → **В репозитории:** Chernobrov books extracted in the archive propose an oncology application of time-slowing (slow cancer cells, keep healthy cells normal) as a FUTURE/nanotech idea; the catalog also records a claim that Chernobrov died of a haematological cancer. So an oncology thread exists, but as Chernobrov's speculation, not as an ASRP or ECP result (`S/chernobrov-archive/analysis/books/chunks/TPV-01_part2_extract.md:52`) → **Поправка:** Replace '0 oncology' with 'oncology = Chernobrov book speculation (TPV-01, TV-99 8.9); no ASRP oncology experiment in this repo'
+- **Было:** Memory entity: status verified; links to hyperbolic-dispersion-cancer / VA / Boeing as targets → **В репозитории:** Hub README states no patent and no IP link; the only UAP<->FBHFS/oncology link is the graph node pat-fbhfs description 'UAP-adjacent oncology'; no oncology hypothesis text anywhere in the corpus (oncology appears only as Chernobrov book speculation and in 3 graph descriptions) (`S/graph/uap_kumu.json:1`) → **Поправка:** Downgrade entity status to draft for the oncology/VA/Boeing edges
+- **Было:** ASRP.drift patent shown as 'KZ 413554' → **В репозитории:** README Patent Portfolio lists 'KZ 413554' in the Application column; memory registry holds 413554 as incoming no. and registration 2026/0347.1 (`S/README.md:596`) → **Поправка:** In showcase use '2026/0347.1 (incoming 413554)'; owner-deferred items (PCT, attorney) untouched
+- **Было:** Dossier names only 3 percipient records read; 'individual answers not read' → **В репозитории:** 3 full percipient reports (152-156 lines each) plus cross_comparison (130 lines) with a 14-parameter agreement table; validation 10-parameter table; agreement levels HIGH/MEDIUM/LOW; names of all 3 percipients and moderator appear in repo (HSP group table) (`S/analysis/cross_comparison.md:15`) → **Поправка:** Reuse only aggregate counts; percipient names stay out of showcase pages unless owner confirms
+- **Было:** No archive branches mentioned → **В репозитории:** origin/archive/bob-lazar-archive (265 files, last commit 2026-04-22, 34 commits, early single-archive hub snapshot with Lazar+Chernobrov) and origin/archive/gershtein-archive (726 files, last 2026-05-09, 78 commits, snapshot before PURSUE tracks); both are ancestors-style snapshots, main has since added tracks 4-11 restructure (`S/README.md:1`) → **Поправка:** Add 'archive branches' note to dossier; do not treat as separate studies
+
 
 ## Расхождения с памятью
 - rnd.md: «Element-115 … Lazar-lore «stable-115 fuel» (failed-validation)» и «провал 5/5 OSINT-критериев» (maps/clusters/rnd.md:161, 166). Репо: OSINT-таблица по трём нарративам; провалы по критериям 1-3 у S-4 и gravity-propulsion, а Element 115 (реальный синтез) проходит как стандартная физика (S/osint-intelligence-analysis/analysis/uap-application.md:21). Формулировки «5/5» в репо не найдено.
