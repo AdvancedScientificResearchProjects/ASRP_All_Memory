@@ -114,18 +114,19 @@ def main():
     reg = cov / "registry-dirs.tsv"
     old = {}
     if reg.exists():
-        for line in reg.read_text().splitlines()[1:]:
-            c = line.split("\t")
-            if len(c) >= 9:
-                old[(c[0], c[1])] = (c[7], c[8])
+        rows = reg.read_text().splitlines()
+        h = rows[0].split("\t")
+        for line in rows[1:]:
+            c = dict(zip(h, line.split("\t")))
+            old[(c["source"], c["dir"])] = (c.get("status", "todo"), c.get("kinds", ""), c.get("home_or_reason", ""), c.get("group", ""))
     cls = ["cited", "text", "doc", "bulk", "sensitive"]
     with reg.open("w") as f:
-        f.write("source\tdir\tfiles\t" + "\t".join(cls) + "\tstatus\thome_or_reason\n")
+        f.write("source\tdir\tfiles\t" + "\t".join(cls) + "\tstatus\tkinds\thome_or_reason\tgroup\n")
         for (s, d), v in sorted(dirs.items()):
-            st, home = old.get((s, d), ("todo" if v["text"] + v["doc"] else "auto", ""))
+            st, kinds, home, grp = old.get((s, d), ("todo" if v["text"] + v["doc"] else "auto", "", "", ""))
             if st == "auto" and not home:
                 home = "metadata-only (bulk/sensitive/already cited)"
-            f.write(f"{s}\t{d}\t{v['files']}\t" + "\t".join(str(v[c]) for c in cls) + f"\t{st}\t{home}\n")
+            f.write(f"{s}\t{d}\t{v['files']}\t" + "\t".join(str(v[c]) for c in cls) + f"\t{st}\t{kinds}\t{home}\t{grp}\n")
     agg = defaultdict(int)
     for v in dirs.values():
         for c in cls:

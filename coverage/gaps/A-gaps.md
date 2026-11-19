@@ -1,0 +1,43 @@
+# Group A gaps (phase 1 inventory, 8 ext repos, 82 registry rows)
+
+Paths are relative to ~/.cache/asrp-memory-v2/ (ext/<repo>/...). Tags: [documented] = file proves it; [stated] = a README or owner-facing claim, not checked against data.
+
+## Access notes
+- ext/ASRP_Channel19_Chocolate_Neurocognitive_Research and ext/Neiry_BCI were not opened (brief rule). A Bash read attempt on the Channel19 path was refused by the permission classifier during this run; I did not try to route around it. Both repos are metadata-only in A.tsv.
+- ext/ASRP_WebAR_MiniScene: checkout is empty (0 files, .git only) and has NO registry rows. Nothing classified. v1 describes it as a WebAR testbed for D.A.A.T. crystals (materials/repositories.md:293) [stated].
+- ext/ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings: README is one title line (40 bytes), single commit. skip.
+- Binaries (Hypercomplex Articles/ and BooK/ PDFs, emitter media, CAD) not opened; claims about them rest on filenames or on the repo's own text.
+
+## Gaps: what memory v1 does not know
+1. Emitter Generator is a full device dossier (geometry from CAD, 33-experiment programme, hypotheses H1-H6, critic reviews). v1 knows only a repositories.md row. [documented] ext/ASRP_Hiperbolic_Emitter_Generator/README.md:34-65. kind: project. home: projects/hyperbolic-emitter-generator.
+2. Self-declared evidence status: classical field calculated, not measured; hyperbolic wave H1-H6 none confirmed or refuted; wave speed not measured. [documented] ext/ASRP_Hiperbolic_Emitter_Generator/README.md:299. kinds: claim, open-question. home: facts/hyperbolic-emitter-evidence.
+3. Speed of the hyperbolic wave in the literature: Pavlov 2010 "from zero to all possible speeds"; Panchelyuga 2012 "close to the speed of light". The corpus review finds no statistical tests, blind controls or replication, and no published null results. [documented] ext/ASRP_Hiperbolic_Emitter_Generator/docs/analysis/corpus/CORPUS_REVIEW.md:21, :22, :24, :80. kinds: claim, fact. home: facts/hyperbolic-wave-speed.
+4. The Hypercomplex base is self-described as AI-agent analysis, not peer review; physical claims carry evidence_quality (anecdotal / exploratory / controlled / replicated). [documented] ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:66. kind: method. home: methods/hyperbolic-evidence-policy. Use as the source-grade rule for all H-field claims.
+5. The Kokarev-Pavlov book's emitter-physics claims are graded anecdotal: Delta-theory spherical source (book-kp-12 Ch.10), vortex sources (Ch.11), frequency shift (book-kp-11 Ch.8), hyperbolic lens (book-kp-13 Ch.13). [documented] ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/docs/emitters/README.md:19-22. kind: claim. home: facts/hyperbolic-field-claims.
+6. Emitter-relevant literature: 36 cards rated 3 (explicit emitter / H-field / experiment) and 179 rated 2 or above, e.g. Panchelyuga and Shnoll 2006 on alpha-decay rate fluctuations (site-272). [documented] ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/docs/catalog/by-emitter-relevance.md:13-14. kinds: work, claim. home: works/hyperbolic-field-experimental-literature.
+7. Hypercomplex scale: 588 analytical cards, 817 formulas, 1981 concepts, 305 authors, 396 original documents, 1323 archived pages. [documented] ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:39-47. home: works/hypercomplex-kb.
+8. KAPUSTA is a specification dossier plus an offline Phase-1 prototype (bridge, wallet, OTS guard; 29/29 offline tests). No mainnet, no token issued, external crypto audit NOT ENGAGED. [documented] ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/STATUS.md (table), README.md:13 (badges: token sale NO, mainnet NO). kinds: project, claim. home: projects/kapusta.
+9. CONFLICT with v1: maps/threads/kapusta-qrl.md item 3 and claims-ledger say the wallet/QRL code was "not found" (from a GFS QA review). The KAPUSTA repo now has src/kapusta/wallet.py and bridge.py (mock). Either the claim is stale or the scope differs. [documented] for the repo; owner decision (see D2).
+10. "Built around QRL" is marketing: STATUS.md lists "QRL v1 integration pilot" as PLANNED (testnet only), and QRL 2.0 depends on an audited Zond mainnet outside ASRP control. STATUS.md:5 says it overrides marketing status ("active-dev" in ASRP_ecosystem_marketing). [documented] STATUS.md:5, :23. kind: claim. home: projects/kapusta.
+11. Programme count conflict: emitter README says the content of 192 audio files was measured. v1 hyperbolic-emitter-programs entity says 138 files, 8 active programmes (programs repo). Likely different file sets, not verified. [documented] ext/ASRP_Hiperbolic_Emitter_Generator/README.md:301; v1 maps/entities/hyperbolic-emitter-programs.md.
+12. CH21 programme file is absent from the programs repo (CHANNEL_21 folder holds only a README, checked 2026-11-12); the emitter docs list it as the first thing to obtain (checksum). [documented] README.md:301 and README "What has to be measured first", item 4. kind: open-question. home: projects/hyperbolic-emitter-generator.
+13. Provenance link: emitter photos and videos "received with the DAAT crystal material", sorted out of the DAAT repo raw_data; GPS stripped, no EXIF date. [documented] ext/ASRP_Hiperbolic_Emitter_Generator/media/MEDIA_2026-11.md:3-5. kind: event. home: timeline (2026-11) and projects/hyperbolic-daat-crystal.
+14. Stale cross-reference: the Hypercomplex emitter bridge page says the emitter repo "will hold the drawings and photographs" (docs/emitters/README.md:6). The emitter repo already holds hardware/ and media/. [documented]. Fix on next sync.
+15. Universal OS status: "PHASE 0 - RESEARCH / SPECIFICATION - BLOCKED FOR PHASE 1"; explicitly not a production OS; UAP and time-machine claims excluded as engineering evidence. [documented] ext/ASRP_Universal_Operating_System/README.md:11; reports/scientific-evidence-audit.md:19. kinds: project, claim. home: projects/universal-operating-system.
+16. UOS ecosystem boundary: consumes Agents Hierarchy, AION and Model Vault as read-only versioned artifacts; AION never in the hard-real-time kernel loop. [documented] ext/ASRP_Universal_Operating_System/docs/ (D06 table, integration/README). AION and Model Vault appear in v1 only in materials/repositories.md (1 hit), so they have no entity. kind: flow. home: flows/uos-to-agents-aion-model-vault (plus entities if in scope, see D6).
+17. Person title conflict: Hypercomplex README.md:75 says Denis Banchenko is "CEO & Founder"; v1 study metadata says "Program Director" (sources/research-hub/studies/hyperbolic-platform/metadata.yaml:114, cited in maps/studies/hyperbolic-platform.md). [documented] both. See D3.
+18. Name origin: the KAPUSTA name was proposed by Banchenko in honour of ASRP's chief IT specialist (Kapustin); origin paper pp. 12-13 in research/primary_sources. [documented] ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:23. Non-obvious person-project link. home: projects/kapusta.
+19. Articles/ holds two PDFs; one Russian-language paper on "spatio-temporal effects of the so-called hyperbolic or n-field" (filename only, not opened). kind: work. home: works/hyperbolic-field-articles. Low priority.
+20. Neiry_BCI and Channel19 reports (see D1): if owner allows non-participant layers, the Channel19 reports/ (143 files), analysis/ and manuscript/ are likely the study's main knowledge. Currently not in memory beyond the repo row (materials/repositories.md:136) [documented].
+
+## Links noticed (not yet in v1)
+- Emitter repo README.md:411-418 lists the Hypercomplex KB, the emitter programs repo, Agents Hierarchy and the Hyperbolic_Field_*_Study family as one cluster. v1 has no cluster page tying the emitter repo to the KB. [documented]
+- Hypercomplex KB is a named input to the mathematics agents (agents/knowledge_source.yaml), so it is a dependency of any H-field analysis. [documented]
+
+## Owner decisions needed
+- D1. Channel19 and Neiry_BCI: keep metadata-only, or allow a phase-2 pass over non-participant layers (Channel19 reports/, analysis/, manuscript/; Neiry docs/, spec/, protocol/)? [stated by brief]
+- D2. KAPUSTA: correct v1's "code not found" line and mark "built around QRL" as planned, per STATUS.md. Which scope did the "not found" claim cover?
+- D3. Canonical title for Denis Banchenko (CEO & Founder vs Program Director).
+- D4. Programme count (138 vs 192) and whether the CH21 file has been obtained.
+- D5. ext/ASRP_WebAR_MiniScene: add a registry row and check out, or drop. ext/ASRP_D_G_Ahmetov: keep as skip, or find its content.
+- D6. Are AION and Model Vault in scope as entities, or only as UOS boundary references?
