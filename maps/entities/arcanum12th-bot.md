@@ -38,6 +38,7 @@ updated: 2026-07-11
 - Цепочка: прототип 2023 `12thArcanumBot` (TS, langchain; «find matches between dreams») → `arcanum12th-telegram-bot` (Telegraf + Sequelize + pg-boss, 2025–26) → `arcanum12th-telegram-bot-grammy` (grammY + Fastify, Redis-сессии; последний коммит 2026-11-07; Nest/Prisma — под тегом `nest-legacy`) + Mini App `arcanum12th-telegram-webapp` (Vue). `gfs-telegram-bot` — пустой.
 - Функции: дневник снов (голос → Whisper STT), ИИ-толкование, напоминания о сне, каталог курсов/центр, Stripe-оплата через Tech API, рефералы, 14 локалей, каталог статей asrp.media.
 - Данные в GFS: только текст сна, через платный пользовательский вызов GFS `/analyze` в старом Telegraf-боте (`docs/api/GFS.md`; кеш Redis 24 ч); в grammy `dreamActions = { interpretation: true, forecast: false }` (`src/handlers/dreams.ts:16`) — прогноз скрыт. Биосенсорного/носимого кода нет ни в одном репозитории; модели Капустина в коде нет. GFS API сейчас не работает (владелец, 2026-11-19).
+- Деплой и пользователи: Mini App доступен по `arcanum12th.education/app` (по REPORT code-read); развёрнут ли бот в проде и сколько у него пользователей — **не подтверждено** (в коде только workflow сборки Docker Hub). Живой бот — `arcanum12th-telegram-bot-grammy`; Telegraf-бот (2025) — предшественник.
 - Связь исследования снов с ботом: в статье Track 2 дневники велись через Telegram, Arcanum12th — модель анализа; бот как сборщик данных — заявление репо/реестров, ребро «бот → GFS» остаётся заявленным (`maps/studies/banchenko-dream-research.md`).
 
 <!-- harvest:start -->
