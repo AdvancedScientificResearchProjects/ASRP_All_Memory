@@ -22,5 +22,13 @@ updated: 2026-07-11
 **Исходящие:**
 - --[AI production layer for]--> [[asrp-media]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[vidrush]] → *AI production layer of content factory feeding* → [[dohoo]] — `sources/ecosystem-map/README.md:715`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

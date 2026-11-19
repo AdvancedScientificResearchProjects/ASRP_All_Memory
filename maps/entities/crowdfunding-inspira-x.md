@@ -23,5 +23,13 @@ updated: 2026-07-11
 - --[campaign for]--> [[inspira-x]]
 - --[campaign proceeds to]--> [[asrp-llc-florida]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[crowdfunding-inspira-x]] → *planned funding for* → [[inspira-x]] — `sources/ecosystem-map/README.md:610`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

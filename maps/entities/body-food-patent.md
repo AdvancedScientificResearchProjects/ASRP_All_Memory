@@ -25,5 +25,31 @@ updated: 2026-11-19
 **Входящие:**
 - [[denis-banchenko]] --[claimant (personal, not ASRP LLC)]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[body-food-system]] → *registered as* → [[body-food-patent]] — `sources/ecosystem-map/README.md:140`
+- [[asrp-llc-florida]] → *holds* → [[body-food-patent]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:64`
+- [[body-food-patent]] → *covers* → [[body-food-system]] — `sources/website-content/tech/pages/patents/content.en.md:16`
+- [[body-food-system]] → *linked external ID* → [[body-food-patent]] — `sources/commerce-hub/documents/body-food-system/README.md:4`
+- [[denis-banchenko]] → *claimant of* → [[body-food-patent]] — `sources/commerce-hub/documents/body-food-system/README.md:4`
+- [[body-food-system]] → *registered in* → [[body-food-patent]] — `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 9; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/legal/corporate/README.md` (корпоративные записи) ×3
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
+- `sources/commerce-hub/documents/body-food-system/README.md` (документы commerce) ×2
+- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×2
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

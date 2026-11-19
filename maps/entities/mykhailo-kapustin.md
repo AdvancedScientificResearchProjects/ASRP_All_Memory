@@ -29,5 +29,39 @@ updated: 2026-11-19
 - --[co-author (Kapustin Dream Match Search AI Model)]--> [[pub-dream-synchronisation]]
 - --[co-author]--> [[pub-forecasting-banchenko-technology]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 14 из 28; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[mykhailo-kapustin]] → *is CTO and Director of AI and IT of* → ASRP Research Hub — `sources/research-hub/README.md:289`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[mykhailo-kapustin]] → *built and trained* → Kapustin's AI Dream Matching Model — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- Arcanum12th (AI dream model) → *was developed by* → [[mykhailo-kapustin]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[kapusta-money]] → *is named in honour of* → [[mykhailo-kapustin]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
+- [[mykhailo-kapustin]] → *participated in* → UAP Proof of Concept session (21 May 2026, Berlin) — `sources/website-content/tech/pages/events/content.en.md:35`
+- [[mykhailo-kapustin]] → *role* → CTO, Founder ASRP — `sources/website-content/tech/pages/team/content.en.md:15`
+- [[mykhailo-kapustin]] → *featured author on* → [[arcanum12th-education]] — `sources/website-content/arcanum12th/pages/landing/content.en.md:49`
+- [[mykhailo-kapustin]] → *translates and edits articles for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:39`
+- [[mykhailo-kapustin]] → *developed* → [[arcanum12th-bot]] — `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69`
+- [[mykhailo-kapustin]] → *interviews organizers at* → [[theta-hackathon-berlin]] — `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 70; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×24
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×19
+- `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×18
+- `sources/knowledge/arcanum12th-documents/documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/` (статьи Arcanum12th) ×16
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×13
+- `sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/` (статьи Arcanum12th) ×12
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -26,5 +26,22 @@ updated: 2026-07-11
 **Входящие:**
 - [[nswc-ihd-outreach]] --[engaged participant]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[nswc-ihd-outreach]] → *triggered by analysis of* → [[robert-cardillo]] — `sources/website-content/tech/pages/chronology/content.ru.md:121`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 2; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×6
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×2
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

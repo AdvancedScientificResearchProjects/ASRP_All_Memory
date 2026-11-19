@@ -27,5 +27,32 @@ updated: 2026-11-19
 - --[co-author]--> [[pub-forecasting-banchenko-technology]]
 - --[co-author]--> [[pub-dream-synchronisation]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[tatyana-burilova]] → *co-authored* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
+- [[tatyana-burilova]] → *co-authored* → [[pub-banchenko-market]] — `sources/research-hub/reports/banchenko-market-nft-funding/README.md:8`
+- [[tatyana-burilova]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[tatyana-burilova]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[pub-dream-synchronisation]] → *authored by* → [[tatyana-burilova]] — `sources/ecosystem-map/whitepaper/README.md:33`
+- [[tatyana-burilova]] → *Supporting Donor in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:31`
+- [[tatyana-burilova]] → *authored article for* → [[asrp-media]] — `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 18; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×7
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/` (статьи ASRP.media) ×4
+- `sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/` (статьи ASRP.media) ×4
+- `sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/` (статьи ASRP.media) ×4
+- `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/` (статьи ASRP.media) ×4
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

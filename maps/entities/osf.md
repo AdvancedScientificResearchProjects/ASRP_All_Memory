@@ -23,5 +23,36 @@ updated: 2026-07-11
 - --[preregistration platform]--> [[hyperbolic-plants]]
 - --[preregistration platform]--> [[hyperbolic-fish-caviar]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[hyperbolic-plants]] → *is planned with OSF pre-registration at* → [[osf]] — `sources/research-hub/README.md:255`
+- [[hyperbolic-fish-caviar]] → *is planned with OSF pre-registration at* → [[osf]] — `sources/research-hub/README.md:256`
+- [[pub-dream-synchronisation]] → *is deposited at* → [[osf]] — `sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:18`
+- [[pub-grivtsova-stress]] → *is deposited at* → [[osf]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:9`
+- [[pub-gms-gfs-whitepaper]] → *has DOI registered at* → [[osf]] — `sources/ecosystem-map/whitepaper/README.md:18`
+- [[hyperbolic-saccharomyces]] → *preregistered at* → [[osf]] — `sources/website-content/tech/pages/chronology/content.ru.md:103`
+- [[hyperbolic-blood-plasma]] → *preregistered at* → [[osf]] — `sources/knowledge/presentations/sources/source-map.md:31`
+- [[hyperbolic-blood-plasma]] → *OSF reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:42`
+- [[hyperbolic-blood-plasma]] → *DOI reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:43`
+- [[hyperbolic-saccharomyces]] → *OSF reference* → [[osf]] — `sources/knowledge/presentations/notes/session-summary-2026-06-29.md:44`
+- [[pub-dream-synchronisation]] → *preprinted on* → [[osf]] — `sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:13`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 16; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/research-hub/README.md` (публикации и исследования) ×6
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×4
+- `sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/` (пресса) ×4
+- `sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/` (пресса) ×4
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

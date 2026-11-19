@@ -26,5 +26,13 @@ updated: 2026-07-11
 - --[submitted to programme]--> [[research-grants]]
 - --[submission to authority]--> [[nci-nih]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[nci-sbir-fy26]] → *cancelled system-wide by* → [[nci-nih]] — `sources/ecosystem-map/README.md:535`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

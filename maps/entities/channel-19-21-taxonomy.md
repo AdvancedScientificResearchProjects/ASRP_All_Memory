@@ -27,5 +27,27 @@ updated: 2026-07-11
 - [[three-dimensional-time]] --[formal backbone for]-->
 - [[stanford-nolan]] --[communicated as plasma-fibrin T-notation]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[channel-19-21-taxonomy]] → *internal equivalent of public T-notation used with* → [[stanford-nolan]] — `sources/ecosystem-map/README.md:346`
+- [[hyperbolic-saccharomyces]] → *framed with* → [[channel-19-21-taxonomy]] — `sources/knowledge/presentations/plans/presentation-roadmap.md:104`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 6; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/knowledge/presentations/plans/presentation-roadmap.md` (презентации) ×3
+- `sources/knowledge/presentations/prompts/deck-run-queue.md` (презентации) ×3
+- `sources/knowledge/presentations/prompts/user-request-2026-06-29.md` (презентации) ×3
+- `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/` (статьи Arcanum12th) ×2
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -53,3 +53,29 @@ are claims not devices; people are metadata not dossiers; open-data only (no PII
 Bound by the ratified `.asrp/enhanced-standard.md` (1205 lines).
 
 *Provenance: created 2026-08-04 under CEO Banchenko's directive; verified against the course repo.*
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 7; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/website-content/arcanum12th/README.md` (сайт arcanum12th) ×3
+- `sources/website-content/arcanum12th/migration-skipped.md` (сайт arcanum12th) ×2
+- `sources/courses-hub/README.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_INVENTORY.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_SPEC.md` (курсы) ×1
+- `sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md` (курсы) ×1
+<!-- evidence:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 7; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/website-content/arcanum12th/README.md` (сайт arcanum12th) ×3
+- `sources/website-content/arcanum12th/migration-skipped.md` (сайт arcanum12th) ×2
+- `sources/courses-hub/README.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_INVENTORY.md` (курсы) ×1
+- `sources/courses-hub/docs/COURSE_FORMAT_SPEC.md` (курсы) ×1
+- `sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md` (курсы) ×1
+<!-- evidence:end -->

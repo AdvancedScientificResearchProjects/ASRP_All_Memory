@@ -27,5 +27,16 @@ updated: 2026-07-11
 **Входящие:**
 - [[investor-outreach-log]] --[feeds into]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 4 из 4; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[investors-non-equity]] → *offered via page on* → [[asrp-tech]] — `sources/website-content/tech/pages/investors/content.en.md:7`
+- [[investors-non-equity]] → *scheme* → Revenue-Based Financing — `sources/website-content/tech/pages/investors/content.en.md:12`
+- [[investors-non-equity]] → *scheme* → Royalty Financing — `sources/website-content/tech/pages/investors/content.en.md:18`
+- [[investors-non-equity]] → *scheme* → Pre-Sales with Exclusive Perks — `sources/website-content/tech/pages/investors/content.en.md:42`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

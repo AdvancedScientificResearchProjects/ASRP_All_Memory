@@ -52,5 +52,36 @@ updated: 2026-11-19
 - [[patrons]] --[funds]-->
 - [[investors-non-equity]] --[investor inflows (when activated)]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-llc-florida]] → *operational/commercial entity carrying* → [[tesla-business-program]] — `sources/ecosystem-map/README.md:284`
+- [[asrp-llc-florida]] → *is* → operational and commercial entity — `sources/ecosystem-map/graph/MONEY_FLOW.md:13`
+- [[asrp-llc-florida]] → *holds* → [[body-food-patent]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:64`
+- [[asrp-llc-florida]] → *described as* → the US holding company — `sources/website-content/tech/pages/transparency/content.en.md:18`
+- [[asrp-llc-florida]] → *reinstated 2025 after* → administrative dissolution — `sources/website-content/tech/pages/transparency/content.en.md:23`
+- [[asrp-llc-florida]] → *is* → operational legal entity of the group since 2017 — `sources/website-content/tech/pages/chronology/content.ru.md:13`
+- [[tesla-business-program]] → *granted to* → [[asrp-llc-florida]] — `sources/website-content/tech/pages/chronology/content.ru.md:83`
+- [[asrp-media]] → *copyright held by* → [[asrp-llc-florida]] — `sources/website-content/media/pages/footer-nav/content.en.md:40`
+- [[arcanum12th-education]] → *copyright held by* → [[asrp-llc-florida]] — `sources/website-content/arcanum12th/pages/landing/content.en.md:116`
+- [[asrp-llc-florida]] → *verifiable via* → Florida Sunbiz record — `sources/knowledge/presentations/sources/source-map.md:40`
+- [[asrp-llc-florida]] → *operational/commercial entity carrying* → [[darpa-baa-access]] — `sources/ecosystem-map/README.md:232`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 18; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×10
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×9
+- `sources/legal/corporate/README.md` (корпоративные записи) ×8
+- `sources/website-content/tech/pages/transparency/` (сайт asrp.tech) ×5
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×4
+- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×4
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

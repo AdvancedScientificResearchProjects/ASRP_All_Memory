@@ -26,5 +26,33 @@ updated: 2026-11-19
 - --[co-author]--> [[pub-forecasting-banchenko-technology]]
 - --[co-author]--> [[pub-grivtsova-stress]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[ivan-savelev]] → *is Science Director and Editor-in-Chief of* → [[asrp-science]] — `sources/research-hub/README.md:288`
+- [[ivan-savelev]] → *co-authored* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1`
+- [[ivan-savelev]] → *co-authored* → [[pub-grivtsova-stress]] — `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1`
+- [[ivan-savelev]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[ivan-savelev]] → *is project leader (CSO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
+- [[ivan-savelev]] → *role* → CSO; Senior Researcher DNA Resonance Research Foundation — `sources/ecosystem-map/whitepaper/README.md:76`
+- [[ivan-savelev]] → *role* → CSO — `sources/website-content/tech/pages/team/content.en.md:26`
+- [[ivan-savelev]] → *collaborates with* → [[denis-banchenko]] — `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:21`
+- [[ivan-savelev]] → *researched DNA resonance with* → Maxim Myakyshev-Rempel — `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:19`
+- [[ivan-savelev]] → *plans to test dream quality vs* → dream awareness — `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:167`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 4; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/` (статьи ASRP.media) ×19
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/research-hub/README.md` (публикации и исследования) ×1
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

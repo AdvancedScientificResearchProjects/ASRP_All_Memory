@@ -30,5 +30,21 @@ updated: 2026-11-19
 - [[vlada-bilovodenko]] --[patron]-->
 - [[irina-grivtsova]] --[patron]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 9 из 9; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[alexander-ovsyannikov]] → *lead patron in* → [[patrons]] — `sources/ecosystem-map/README.md:628`
+- [[alexander-ovsyannikov]] → *lead patron of* → [[patrons]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:22`
+- [[alexander-ovsyannikov]] → *Principal Philanthropist in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:17`
+- [[vlada-bilovodenko]] → *Major Benefactor in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:26`
+- [[tatyana-burilova]] → *Supporting Donor in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:31`
+- [[olena-mutsalkhanova-yushchenko]] → *Contributing Member in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:36`
+- [[lev-shishkin]] → *Contributing Member in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:40`
+- [[irina-grivtsova]] → *Individual Contributor in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:46`
+- [[patrons]] → *fund* → [[researchgate-lab]] — `sources/ecosystem-map/whitepaper/README.md:7`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

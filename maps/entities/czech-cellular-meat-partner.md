@@ -22,5 +22,13 @@ updated: 2026-07-11
 - [[cultured-meat-outreach]] --[primary contact (Czech pizza-meat partner)]-->
 - [[cultured-meat-cluster]] --[includes (named contact)]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[czech-cellular-meat-partner]] → *status* → placeholder pending public-naming confirmation — `sources/ecosystem-map/graph/README.md:101`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

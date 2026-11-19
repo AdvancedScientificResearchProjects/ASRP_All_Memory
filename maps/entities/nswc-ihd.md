@@ -23,5 +23,16 @@ updated: 2026-07-11
 - [[nswc-ihd-outreach]] --[tracked at]-->
 - [[robert-cardillo]] --[employed at]-->
 
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 4; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×11
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×3
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×2
+- `sources/website-content/tech/README.md` (сайт asrp.tech) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

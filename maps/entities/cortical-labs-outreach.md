@@ -28,5 +28,14 @@ updated: 2026-11-19
 **Входящие:**
 - [[linkedin-asrp-llc]] --[channel of]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[linkedin-asrp-llc]] → *highest-yield channel that opened* → [[cortical-labs-outreach]] — `sources/ecosystem-map/README.md:737`
+- [[cortical-labs-outreach]] → *area of interest* → [[cortical-labs]] — `sources/website-content/tech/pages/chronology/content.ru.md:99`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

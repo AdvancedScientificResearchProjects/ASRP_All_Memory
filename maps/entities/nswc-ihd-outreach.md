@@ -26,5 +26,14 @@ updated: 2026-07-11
 **Входящие:**
 - [[linkedin-asrp-llc]] --[channel of]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[nswc-ihd-outreach]] → *ASRP supplied repo references* → [[uap-reverse-engineering]] — `sources/ecosystem-map/README.md:563`
+- [[nswc-ihd-outreach]] → *triggered by analysis of* → [[robert-cardillo]] — `sources/website-content/tech/pages/chronology/content.ru.md:121`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -23,5 +23,25 @@ updated: 2026-07-11
 **Исходящие:**
 - --[lead patron]--> [[patrons]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[alexander-ovsyannikov]] → *lead patron in* → [[patrons]] — `sources/ecosystem-map/README.md:628`
+- [[alexander-ovsyannikov]] → *lead patron of* → [[patrons]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:22`
+- [[alexander-ovsyannikov]] → *Principal Philanthropist in* → [[patrons]] — `sources/website-content/tech/pages/patrons/content.en.md:17`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 3; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+- `sources/website-content/tech/pages/patrons/` (сайт asrp.tech) ×2
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._
