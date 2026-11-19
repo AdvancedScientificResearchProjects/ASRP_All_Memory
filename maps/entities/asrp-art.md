@@ -51,7 +51,7 @@ updated: 2026-11-19
 - [[asrp-drift]] → *claims to feed subsystem* → [[asrp-art]] — `sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md:125`
 - [[axionetic-patent]] → *covers (as application, per repo: KZ 380648 in substantive exam)* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/README.md:83`
 - [[asrp-too-pnir-kazakhstan]] → *organization behind the project* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/README.md:223`
-- ASRPART-EXP-001 → *is draft protocol for* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:7`
+- [[asrpart-exp-001]] → *is draft protocol for* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:7`
 - [[axionetic-patent]] → *is KZ 2025/0592.1 = KZ 380648, substantive exam in progress* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:14`
 - RU 2848137 C1 (Neurosputnik LLC) → *third-party method, rights to ASRP.art undocumented* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md:16`
 - [[pub-banchenko-market]] → *earlier publication (2023) in project history* → [[asrp-art]] — `sources/research-hub/studies/axionetic-art/docs/patents/PATENT_TIMELINE.md:42`

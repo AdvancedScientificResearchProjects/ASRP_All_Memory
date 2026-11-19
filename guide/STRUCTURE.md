@@ -46,7 +46,7 @@ asrp.memory/
 │   ├── publication-lineage.md    # what each paper adds, which product it feeds
 │   ├── home.md                   # secondary MOC-of-MOCs
 │   ├── clusters/                 # 6 cluster maps (rnd/media/commerce/consciousness/science/education)
-│   ├── entities/                 # 172 entity pages (147 seed-generated + 1 hand-curated + drafts from sources)
+│   ├── entities/                 # 181 entity pages (147 seed-generated + 1 hand-curated + drafts from sources)
 │   ├── studies/                  # 15 study dossiers
 │   ├── patents/                  # 7 patent-family dossiers
 │   ├── courses/                  # 15 course dossiers

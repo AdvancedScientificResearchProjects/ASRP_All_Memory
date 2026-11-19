@@ -46,7 +46,7 @@ asrp.memory/
 │   ├── publication-lineage.md    # что добавляет каждая статья, какой продукт питает
 │   ├── home.md                   # вторичный MOC-of-MOCs
 │   ├── clusters/                 # 6 карт кластеров (rnd/media/commerce/consciousness/science/education)
-│   ├── entities/                 # 172 entity-страниц (147 из seed + 1 ручная + черновики из источников)
+│   ├── entities/                 # 181 entity-страниц (147 из seed + 1 ручная + черновики из источников)
 │   ├── studies/                  # 15 досье исследований
 │   ├── patents/                  # 7 досье патентных семейств
 │   ├── courses/                  # 15 досье курсов

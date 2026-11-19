@@ -19,7 +19,7 @@
 [![Mode](https://img.shields.io/badge/Mode-Private%20Brain-lightgrey)]()
 [![Status](https://img.shields.io/badge/Status-Living%20Canon-success)]()
 <!-- badges -->
-![Entities](https://img.shields.io/badge/entity_pages-172-1f6feb?style=flat-square)
+![Entities](https://img.shields.io/badge/entity_pages-181-1f6feb?style=flat-square)
 ![Sources](https://img.shields.io/badge/source_submodules-21-8957e5?style=flat-square)
 ![Eval](https://img.shields.io/badge/agent_accuracy-78%25_%E2%86%92_97%25-34d399?style=flat-square)
 <!-- /badges -->
@@ -33,10 +33,10 @@ Part of Advanced Scientific Research Projects (ASRP) Ecosystem
 <!-- legacy-anchors --><a name="asrpmemory"></a>
 ## At a glance
 
-- **What it is.** The second memory of the ASRP holding: a curated navigation layer (<!--n:entities-->172<!--/n--> entity pages, <!--n:clusters-->6<!--/n--> cluster maps, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->10<!--/n--> registries, <!--n:adrs-->4<!--/n--> ADRs) over <!--n:submodules-->21<!--/n--> source repositories in `sources/`. Private, and it never publishes.
-- **What is in it now.** <!--n:relations-->1046<!--/n--> sourced relations from <!--n:corpora-->17<!--/n--> corpora, <!--n:articles_total-->96<!--/n--> school and media articles linked to <!--n:links_total-->193<!--/n--> courses, studies, patents and entities, <!--n:repos-->262<!--/n--> organisation repositories mapped to entities and paths.
+- **What it is.** The second memory of the ASRP holding: a curated navigation layer (<!--n:entities-->181<!--/n--> entity pages, <!--n:clusters-->6<!--/n--> cluster maps, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->10<!--/n--> registries, <!--n:adrs-->4<!--/n--> ADRs) over <!--n:submodules-->21<!--/n--> source repositories in `sources/`. Private, and it never publishes.
+- **What is in it now.** <!--n:relations-->1047<!--/n--> sourced relations from <!--n:corpora-->21<!--/n--> corpora, <!--n:articles_total-->96<!--/n--> school and media articles linked to <!--n:links_total-->193<!--/n--> courses, studies, patents and entities, <!--n:repos-->262<!--/n--> organisation repositories mapped to entities and paths.
 - **How to find a fact.** Open `index.md`: its first table routes a question type to the home of the fact and to the source that confirms it. Then cluster map, then an entity page, a registry or a dossier, then the primary document in `sources/`.
-- **What backs the facts.** Facts live in registries keyed by external IDs (DOI, patent number, registry number); dossiers are written from the primary documents; every cross-project article link is checked against a verbatim quote. Not everything is approved yet: <!--n:ent_draft-->24<!--/n--> entity pages and all <!--n:dossiers-->37<!--/n--> dossiers are `draft`, <!--n:ent_unverified-->7<!--/n--> pages are `external-unverified`.
+- **What backs the facts.** Facts live in registries keyed by external IDs (DOI, patent number, registry number); dossiers are written from the primary documents; every cross-project article link is checked against a verbatim quote. Not everything is approved yet: <!--n:ent_draft-->33<!--/n--> entity pages and all <!--n:dossiers-->37<!--/n--> dossiers are `draft`, <!--n:ent_unverified-->7<!--/n--> pages are `external-unverified`.
 - **How it is kept healthy.** A report-only lint, a weekly freshness check of external IDs, and a golden-set eval on a clean agent: correct answers <!--n:eval_before-->78<!--/n-->% → <!--n:eval_after-->97<!--/n-->%, false claims <!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->% (<!--n:eval_questions-->52<!--/n--> questions, <!--n:eval_reps-->3<!--/n--> runs each).
 - **What is open.** <!--n:owner_decisions-->14<!--/n--> owner decisions (patent assignment, Kazpatent deadlines, personal-data review of files in `sources/legal/`, approval of drafts), two open governance items (governance table: 2 open · 1 ruled, materials pending · 1 resolved), the weak spots of the eval (DAAT Crystal first). See [Governance](guide/GOVERNANCE.md).
 
@@ -72,11 +72,11 @@ Full list: [guide index](guide/README.md).
 
 The second memory of the ASRP holding (Advanced Scientific Research Projects) is a unified knowledge aggregator for the organization: research, courses, publications, patents, legal documents, website content, partnerships, and media mentions. One tree from which a human or an AI agent reads the holding's accumulated knowledge, while every source keeps its own privacy (materials are separate git repositories with their own access rights).
 
-As of 2026-11-19: <!--n:entities-->172<!--/n--> entity pages (<!--n:ent_verified-->141<!--/n--> verified, <!--n:ent_draft-->24<!--/n--> draft, <!--n:ent_unverified-->7<!--/n--> external-unverified) across <!--n:clusters-->6<!--/n--> clusters, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->10<!--/n--> `materials/` registries (<!--n:reg_curated-->7<!--/n--> curated + <!--n:reg_generated-->3<!--/n--> generated), <!--n:adrs-->4<!--/n--> ADRs, <!--n:submodules-->21<!--/n--> source submodules. Canon health, freshness, and open backlog are tracked in [`investigations/README.md`](investigations/README.md) — latest [readiness audit](investigations/2026-07-19-readiness-audit.md).
+As of 2026-11-19: <!--n:entities-->181<!--/n--> entity pages (<!--n:ent_verified-->141<!--/n--> verified, <!--n:ent_draft-->33<!--/n--> draft, <!--n:ent_unverified-->7<!--/n--> external-unverified) across <!--n:clusters-->6<!--/n--> clusters, <!--n:dossiers-->37<!--/n--> dossiers, <!--n:registries-->10<!--/n--> `materials/` registries (<!--n:reg_curated-->7<!--/n--> curated + <!--n:reg_generated-->3<!--/n--> generated), <!--n:adrs-->4<!--/n--> ADRs, <!--n:submodules-->21<!--/n--> source submodules. Canon health, freshness, and open backlog are tracked in [`investigations/README.md`](investigations/README.md) — latest [readiness audit](investigations/2026-07-19-readiness-audit.md).
 
 The repository is two-layered:
 
-1. **"Brain"** (this superproject, edited continuously) — a curated navigation layer that fits entirely in an AI agent's context: cluster maps, identifier registries, glossary, memory policy, <!--n:entities-->172<!--/n--> entity pages (<!--n:seed_entities-->147<!--/n--> generated from the ontology graph, 1 hand-curated, the rest added from primary sources as drafts).
+1. **"Brain"** (this superproject, edited continuously) — a curated navigation layer that fits entirely in an AI agent's context: cluster maps, identifier registries, glossary, memory policy, <!--n:entities-->181<!--/n--> entity pages (<!--n:seed_entities-->147<!--/n--> generated from the ontology graph, 1 hand-curated, the rest added from primary sources as drafts).
 2. **"Materials"** (`sources/`, "cold storage") — <!--n:submodules-->21<!--/n--> git submodules: study repos, courses, website content, legal documents, press. Most are registered `update = none` — listed in `.gitmodules` but not cloned by default; an agent fetches a specific source on demand.
 <!-- /excerpt -->
 
@@ -151,7 +151,7 @@ Full page: [Sources](guide/SOURCES.md)
 The memory learns in four lanes. Each one reads primary documents in `sources/`, passes through a script, and leaves a **generated file** that names its generator and is never edited by hand:
 
 - **Aliases → evidence map.** [`materials/aliases.md`](materials/aliases.md) lists the names an entity goes by in the texts. `scripts/link-harvest.py` scans the sources for them and writes [`materials/evidence-map.md`](materials/evidence-map.md): entity → documents that mention it, plus candidate relations. Entity pages get a "Mentions in sources" block.
-- **Harvest records → relations ledger.** Reading agents write finding records, <!--n:harvest_files-->21<!--/n--> JSON files in [`materials/harvest/`](materials/harvest/). `scripts/apply-harvest.py` turns them into [`materials/relations-ledger.md`](materials/relations-ledger.md): <!--n:relations-->1046<!--/n--> relations from <!--n:corpora-->17<!--/n--> corpora, each with `path:line`, plus <!--n:candidates-->144<!--/n--> candidates for new entities and <!--n:conflicts-->145<!--/n--> discrepancies between documents.
+- **Harvest records → relations ledger.** Reading agents write finding records, <!--n:harvest_files-->21<!--/n--> JSON files in [`materials/harvest/`](materials/harvest/). `scripts/apply-harvest.py` turns them into [`materials/relations-ledger.md`](materials/relations-ledger.md): <!--n:relations-->1047<!--/n--> relations from <!--n:corpora-->21<!--/n--> corpora, each with `path:line`, plus <!--n:candidates-->144<!--/n--> candidates for new entities and <!--n:conflicts-->145<!--/n--> discrepancies between documents.
 - **Repositories registry.** [`materials/repositories.md`](materials/repositories.md) lists all <!--n:repos-->262<!--/n--> repositories of the organisation from a GitHub API snapshot; <!--n:repos_linked-->133<!--/n--> are bound to an entity and <!--n:repos_mounted-->45<!--/n--> are mounted in `sources/`.
 - **Material links.** `scripts/gen-material-links.py` writes [`maps/articles/`](maps/articles/README.md): <!--n:articles_total-->96<!--/n--> school and media articles with series and themes inside each project, and <!--n:links_total-->193<!--/n--> links from articles to courses, studies, patents and entities. Every cross-project link is checked against a verbatim quote from the article; <!--n:school_dropped-->0<!--/n--> were dropped for lack of a quote.
 
@@ -243,7 +243,7 @@ asrp.memory/
 │   ├── publication-lineage.md    # what each paper adds, which product it feeds
 │   ├── home.md                   # secondary MOC-of-MOCs
 │   ├── clusters/                 # 6 cluster maps (rnd/media/commerce/consciousness/science/education)
-│   ├── entities/                 # 172 entity pages (147 seed-generated + 1 hand-curated + drafts from sources)
+│   ├── entities/                 # 181 entity pages (147 seed-generated + 1 hand-curated + drafts from sources)
 │   ├── studies/                  # 15 study dossiers
 │   ├── patents/                  # 7 patent-family dossiers
 │   ├── courses/                  # 15 course dossiers

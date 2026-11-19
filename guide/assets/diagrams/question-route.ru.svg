@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
 <title id="t">Как вопрос находит факт</title>
-<desc id="d">Поток слева направо: вопрос агента или человека идёт в index.md, чья первая таблица маршрутизирует тип вопроса в дом факта и источник; затем карта кластера (6 в maps/clusters/); затем одна из трёх страниц: entity-страница (172 в maps/entities/), реестр (10 в materials/) или досье (37 в maps/studies, patents, courses); ответ подтверждается первичным документом в sources/ (21 субмодуль). Пунктир: index.md может отправить сразу в реестр или досье.</desc>
+<desc id="d">Поток слева направо: вопрос агента или человека идёт в index.md, чья первая таблица маршрутизирует тип вопроса в дом факта и источник; затем карта кластера (6 в maps/clusters/); затем одна из трёх страниц: entity-страница (181 в maps/entities/), реестр (10 в materials/) или досье (37 в maps/studies, patents, courses); ответ подтверждается первичным документом в sources/ (21 субмодуль). Пунктир: index.md может отправить сразу в реестр или досье.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='640' rx='18' fill='url(#bg)'/>
 
@@ -31,7 +31,7 @@
 <text x='746' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.6'>4 · Дом факта</text>
 <rect x='742' y='138' width='192' height='80' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
 <text x='752' y='175.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Entity-страница</text>
-<text x='752' y='195.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>maps/entities/ · 172</text>
+<text x='752' y='195.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>maps/entities/ · 181</text>
 <rect x='742' y='228' width='192' height='80' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
 <text x='752' y='265.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='700'>Реестр</text>
 <text x='752' y='285.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>materials/ · 10</text>
