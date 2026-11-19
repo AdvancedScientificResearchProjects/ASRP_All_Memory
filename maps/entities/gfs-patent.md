@@ -26,5 +26,30 @@ updated: 2026-11-19
 **Входящие:**
 - [[asrp-too-pnir-kazakhstan]] --[owns]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 5 из 5; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[gfs-patent]] → *grounds study* → [[gfs]] — `sources/research-hub/README.md:390`
+- [[gfs-patent]] → *grounds* → [[gfs]] — `sources/research-hub/metadata.yaml:231`
+- [[kapusta-money]] → *mechanism documented in* → [[gfs-patent]] — `sources/ecosystem-map/README.md:106`
+- [[gfs-patent]] → *underpins product* → [[gfs]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:59`
+- [[gfs-patent]] → *covers* → [[gfs]] — `sources/website-content/tech/pages/patents/content.en.md:36`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 13; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/research-hub/README.md` (публикации и исследования) ×3
+- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×3
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
+- `sources/website-content/tech/pages/patents/` (сайт asrp.tech) ×2
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

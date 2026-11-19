@@ -25,5 +25,23 @@ updated: 2026-07-11
 - [[seeds-agri-inputs-cluster]] --[Phase-3 large-scale field partners]-->
 - [[osf]] --[preregistration platform]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[hyperbolic-plants]] → *is planned with OSF pre-registration at* → [[osf]] — `sources/research-hub/README.md:255`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 3; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/research-hub/README.md` (публикации и исследования) ×3
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×1
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

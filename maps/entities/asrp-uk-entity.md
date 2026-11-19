@@ -25,5 +25,27 @@ updated: 2026-11-19
 - [[asrp-group-ubo]] --[Group included (UK entity — dissolved 2019-03-26)]-->
 - [[denis-banchenko]] --[executive (group level; entity dissolved 2019)]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-uk-entity]] → *described as part of group, status* → [[asrp-group-ubo]] — `sources/ecosystem-map/README.md:250`
+- [[asrp-uk-entity]] → *status per document* → reinstatement — `sources/ecosystem-map/graph/MONEY_FLOW.md:15`
+- [[asrp-uk-entity]] → *status per site* → reinstating — `sources/website-content/tech/pages/chronology/content.ru.md:134`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 5; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/legal/corporate/entities/asrp-uk-entity/record.md` (корпоративные записи) ×6
+- `sources/press/press-mentions/alimentation-based-on-genetic-code/` (пресса) ×4
+- `sources/legal/corporate/entities/asrp-uk-entity/metadata.yaml` (корпоративные записи) ×3
+- `sources/legal/corporate/metadata.yaml` (корпоративные записи) ×3
+- `sources/legal/corporate/README.md` (корпоративные записи) ×2
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -26,5 +26,13 @@ updated: 2026-07-11
 - --[B2G target]--> [[gfs]]
 - --[B2G contracting through]--> [[asrp-llc-florida]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[government-contracts]] → *target counterparty* → [[va]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:27`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

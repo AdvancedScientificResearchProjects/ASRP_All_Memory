@@ -25,5 +25,23 @@ updated: 2026-07-11
 - --[formal backbone for]--> [[channel-19-21-taxonomy]]
 - --[theoretical backbone cited in]--> [[pub-gms-gfs-whitepaper]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[temporal-desynchronization]] → *made formally tractable by* → [[three-dimensional-time]] — `sources/ecosystem-map/README.md:348`
+- [[three-dimensional-time]] → *external theoretical support for* → [[temporal-desynchronization]] — `sources/ecosystem-map/whitepaper/README.md:191`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 2; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

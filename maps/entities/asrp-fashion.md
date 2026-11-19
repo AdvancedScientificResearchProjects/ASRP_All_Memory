@@ -29,5 +29,25 @@ updated: 2026-07-11
 - [[fbhfs-patent]] --[covers]-->
 - [[asrp-too-pnir-kazakhstan]] --[IP licensed via]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-fashion]] → *scientific base via* → [[fbhfs-patent]] — `sources/ecosystem-map/README.md:460`
+- [[fbhfs-patent]] → *underpins product* → [[asrp-fashion]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:56`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 4; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×24
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
+- `sources/website-content/tech/pages/projects/` (сайт asrp.tech) ×4
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

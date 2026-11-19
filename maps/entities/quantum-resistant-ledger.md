@@ -23,5 +23,24 @@ updated: 2026-07-11
 - --[substrate for]--> [[kapusta-money]]
 - --[settlement substrate for]--> [[asrp-exchange]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 3 из 3; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[kapusta-money]] → *is based on* → [[quantum-resistant-ledger]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13`
+- [[pub-gms-gfs-whitepaper]] → *proposes* → [[quantum-resistant-ledger]] — `sources/ecosystem-map/whitepaper/README.md:87`
+- [[asrp-art]] → *plans release of quantum-resistant blockchain currency before NFT platform* → [[quantum-resistant-ledger]] — `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:121`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 2; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×17
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×3
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

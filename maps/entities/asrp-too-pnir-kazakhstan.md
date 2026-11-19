@@ -46,5 +46,32 @@ updated: 2026-11-19
 - [[denis-banchenko]] --[formal sole executive (legal-technical only)]-->
 - [[asrp-group-ubo]] --[Group includes (KZ patent-holding entity)]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 7 из 7; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-too-pnir-kazakhstan]] → *holds patent portfolio filed at* → [[kazpatent]] — `sources/ecosystem-map/README.md:284`
+- [[denis-banchenko]] → *nominal founder/director of* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:292`
+- [[asrp-group-ubo]] → *applies to* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:288`
+- [[asrp-too-pnir-kazakhstan]] → *is patent-holding entity for* → [[kazpatent]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:14`
+- [[asrp-too-pnir-kazakhstan]] → *described as* → ASRP's Kazakhstan subsidiary — `sources/website-content/tech/pages/transparency/content.en.md:9`
+- [[asrp-too-pnir-kazakhstan]] → *is* → holder of the ASRP patent portfolio — `sources/website-content/tech/pages/chronology/content.ru.md:27`
+- [[asrp-too-pnir-kazakhstan]] → *identified by* → BIN ***REMOVED*** — `sources/knowledge/presentations/sources/source-map.md:41`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 11; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/legal/corporate/README.md` (корпоративные записи) ×11
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×6
+- `sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/record.md` (корпоративные записи) ×6
+- `sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/metadata.yaml` (корпоративные записи) ×4
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/legal/corporate/copyrights/TXu002116250/metadata.yaml` (корпоративные записи) ×2
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

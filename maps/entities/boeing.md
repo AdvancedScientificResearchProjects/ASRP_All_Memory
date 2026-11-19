@@ -25,5 +25,15 @@ updated: 2026-07-11
 **Входящие:**
 - [[uap-reverse-engineering]] --[DoD prime engagement target (~$40M reverse-engineering benchmark)]-->
 
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 3; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×4
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+- `sources/ecosystem-map/graph/README.md` (карта экосистемы, whitepaper) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

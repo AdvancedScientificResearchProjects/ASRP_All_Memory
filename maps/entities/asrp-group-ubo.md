@@ -28,5 +28,14 @@ updated: 2026-11-19
 - [[mykhailo-kapustin]] --[UBO of]-->
 - [[denis-banchenko]] --[UBO of]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[asrp-group-ubo]] → *applies to* → [[asrp-too-pnir-kazakhstan]] — `sources/ecosystem-map/README.md:288`
+- [[asrp-uk-entity]] → *described as part of group, status* → [[asrp-group-ubo]] — `sources/ecosystem-map/README.md:250`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

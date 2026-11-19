@@ -26,5 +26,31 @@ updated: 2026-11-19
 **Входящие:**
 - [[asrp-too-pnir-kazakhstan]] --[owns]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 6 из 6; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[drift-patent]] → *grounds study* → [[asrp-drift]] — `sources/research-hub/README.md:389`
+- [[drift-patent]] → *grounds* → [[asrp-drift]] — `sources/research-hub/metadata.yaml:227`
+- [[daat-crystal]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:472`
+- [[asrp-drift]] → *cites as proof patent* → [[drift-patent]] — `sources/ecosystem-map/README.md:409`
+- [[drift-patent]] → *underpins product* → [[asrp-drift]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:58`
+- [[drift-patent]] → *covers* → [[asrp-drift]] — `sources/website-content/tech/pages/patents/content.en.md:24`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 13; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md` (патенты) ×7
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×5
+- `sources/research-hub/README.md` (публикации и исследования) ×3
+- `sources/legal/patents-hub/patents/kazpatent/README.md` (патенты) ×3
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×2
+- `sources/ecosystem-map/graph/MONEY_FLOW.md` (карта экосистемы, whitepaper) ×2
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

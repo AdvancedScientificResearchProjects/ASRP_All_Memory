@@ -24,5 +24,13 @@ updated: 2026-07-11
 **Входящие:**
 - [[denis-banchenko]] --[owner of pipeline]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[investor-outreach-log]] → *status* → placeholder node — `sources/ecosystem-map/graph/README.md:100`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -32,5 +32,13 @@ updated: 2026-07-11
 - [[nci-sbir-fy26]] --[submitted to programme]-->
 - [[big-pharma-functional-foods-cluster]] --[grant pipeline target]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[research-grants]] → *outbound targets* → [[michael-j-fox-foundation]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:28`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -22,5 +22,13 @@ updated: 2026-07-11
 **Исходящие:**
 - --[engineering channel for technical audience]--> [[asrp-tech]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[valeria-ovseannicova]] → *linked channel* → [[telegram-electronics-md]] — `sources/website-content/tech/pages/team/content.en.md:11`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

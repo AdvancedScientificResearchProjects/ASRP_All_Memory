@@ -25,5 +25,14 @@ updated: 2026-07-11
 - --[revenue from]--> [[daat-crystal]]
 - --[USD contracting through]--> [[asrp-llc-florida]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 2 из 2; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[daat-crystal]] → *sold through (revenue line)* → [[direct-sales-daat]] — `sources/ecosystem-map/README.md:473`
+- [[direct-sales-daat]] → *revenue from* → [[daat-crystal]] — `sources/ecosystem-map/graph/MONEY_FLOW.md:24`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

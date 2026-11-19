@@ -26,5 +26,35 @@ updated: 2026-11-19
 - --[co-author]--> [[pub-gms-gfs-whitepaper]]
 - --[personal channel of]--> [[tiktok-ovseannikova]]
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[valeria-ovseannicova]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[valeria-ovseannicova]] → *is project leader (CBO) of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
+- [[valeria-ovseannicova]] → *is listed author of* → [[pub-bci-neural-review]] — `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:15`
+- [[valeria-ovseannicova]] → *reproduced protocol of* → [[hyperbolic-blood-plasma]] — `sources/ecosystem-map/README.md:504`
+- [[valeria-ovseannicova]] → *role* → CBE, Founder ASRP — `sources/website-content/tech/pages/team/content.en.md:8`
+- [[valeria-ovseannicova]] → *linked channel* → [[telegram-electronics-md]] — `sources/website-content/tech/pages/team/content.en.md:11`
+- [[valeria-ovseannicova]] → *linked channel* → [[tiktok-ovseannikova]] — `sources/website-content/tech/pages/team/content.en.md:12`
+- [[valeria-ovseannicova]] → *co-author of* → [[asrp-art]] — `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7`
+- [[asrp-art]] → *team recruited painter-dreamer* → [[valeria-ovseannicova]] — `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7`
+- [[valeria-ovseannicova]] → *leads* → ASRP Department of Biomedical Research — `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:3`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 22; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×90
+- `sources/ecosystem-map/README.md` (карта экосистемы, whitepaper) ×20
+- `sources/website-content/tech/pages/events/` (сайт asrp.tech) ×10
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×8
+- `sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/` (статьи Arcanum12th) ×7
+- `sources/website-content/tech/pages/team/` (сайт asrp.tech) ×6
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

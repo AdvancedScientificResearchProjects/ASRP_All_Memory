@@ -32,5 +32,13 @@ updated: 2026-07-11
 - [[linkedin-asrp-llc]] --[channel of]-->
 - [[va]] --[Gulf War Syndrome programmes — cancer-treatment pathway target]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 1 из 1; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[channel-19-21-taxonomy]] → *internal equivalent of public T-notation used with* → [[stanford-nolan]] — `sources/ecosystem-map/README.md:346`
+<!-- harvest:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

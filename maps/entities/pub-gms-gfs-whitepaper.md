@@ -34,5 +34,39 @@ updated: 2026-07-13
 - [[alireza-sepehri]] --[co-author]-->
 - [[three-dimensional-time]] --[theoretical backbone cited in]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 14 из 36; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-gms-gfs-whitepaper]] → *is the paper of studies* → [[gfs]] — `sources/research-hub/README.md:182`
+- [[pub-gms-gfs-whitepaper]] → *is the paper of studies* → [[gms]] — `sources/research-hub/README.md:182`
+- [[denis-banchenko]] → *is corresponding author of* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[vlada-bilovodenko]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[valeria-ovseannicova]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[ivan-savelev]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[alireza-sepehri]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[irina-grivtsova]] → *co-authored* → [[pub-gms-gfs-whitepaper]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[pub-gms-gfs-whitepaper]] → *was published in* → Journal of Investment, Banking and Finance (Opast) — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[pub-gms-gfs-whitepaper]] → *is a continuation of* → [[pub-banchenko-market]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1`
+- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
+- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p9`
+- [[pub-gms-gfs-whitepaper]] → *builds on* → [[pub-forecasting-banchenko-technology]] — `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p4`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 12; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/` (статьи ASRP.media) ×4
+- `sources/research-hub/README.md` (публикации и исследования) ×3
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md` (публикации и исследования) ×3
+- `sources/research-hub/reports/gms-gfs-architectural-whitepaper/metadata.yaml` (публикации и исследования) ×2
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×2
+- `sources/research-hub/metadata.yaml` (публикации и исследования) ×1
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._

@@ -30,5 +30,39 @@ updated: 2026-11-19
 - [[tatyana-burilova]] --[co-author]-->
 - [[lev-shishkin]] --[co-author]-->
 
+<!-- harvest:start -->
+## Что говорят источники
+
+Связи, заявленные в документах (показано 14 из 28; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+
+- [[pub-dream-synchronisation]] → *belongs to study* → Banchenko Dream Research Study — `sources/research-hub/README.md:185`
+- [[denis-banchenko]] → *is corresponding author of* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[mykhailo-kapustin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[tatyana-burilova]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[olena-mutsalkhanova-yushchenko]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[lev-shishkin]] → *co-authored* → [[pub-dream-synchronisation]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[pub-dream-synchronisation]] → *was published in* → International Internal Medicine Journal (Opast) — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1`
+- [[pub-dream-synchronisation]] → *builds on* → [[pub-lucid-dreaming-induction]] — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2`
+- [[pub-dream-synchronisation]] → *defines* → Kapustin Markers Algorithm — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8`
+- [[pub-dream-synchronisation]] → *defines* → Tag-Meme — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6`
+- [[pub-dream-synchronisation]] → *applies* → Blokhin's Dreaming Cell Concept — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16`
+- [[pub-dream-synchronisation]] → *hypothesizes* → Hive collective consciousness (min. 7 individuals) — `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6`
+- [[pub-dream-synchronisation]] → *was analysed with* → Arcanum12th / Kapustin Markers Algorithm — `sources/research-hub/reports/banchenko-dream-synchronization/README.md:30`
+- [[pub-dream-synchronisation]] → *was published by* → Opast Group LLC — `sources/research-hub/reports/banchenko-dream-synchronization/README.md:6`
+<!-- harvest:end -->
+
+<!-- evidence:start -->
+## Упоминания в источниках
+
+Топ документов по числу упоминаний (всего документов: 14; полная карта — `materials/evidence-map.md`). Упоминание ≠ подтверждённый факт.
+
+- `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/` (пресса) ×13
+- `sources/ecosystem-map/whitepaper/README.md` (карта экосистемы, whitepaper) ×9
+- `sources/research-hub/README.md` (публикации и исследования) ×5
+- `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/` (пресса) ×5
+- `sources/website-content/tech/pages/chronology/` (сайт asrp.tech) ×4
+- `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/` (статьи ASRP.media) ×4
+<!-- evidence:end -->
+
 ---
 _Сгенерировано `scripts/gen-entities.py` из `ECOSYSTEM_GRAPH_SEED.md`. Не редактировать вручную секцию «Связи» — перегенерировать._
