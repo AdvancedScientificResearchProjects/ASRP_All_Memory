@@ -1,0 +1,63 @@
+**English | [Русский](QUALITY.ru.md)**
+
+[← asrp.memory](../README.md) · [Guide index](README.md)
+
+<div align="center">
+
+# Quality: lint, freshness and the agent eval
+
+</div>
+
+## Does a new agent find the right fact?
+
+<div align="center">
+<img src="assets/diagrams/eval-before-after.en.svg" width="100%" alt="Grouped bars of correct answers before and after: facts 91.7 to 99.1 percent, overview and projects 70.8 to 87.5, depth 25.0 to 95.8, all 52 questions 78.2 to 96.8; false claims 3.8 to 0.0 percent; tool calls per question 8.91 to 6.70">
+</div>
+
+The goal of the navigability work: a new agent that is told only "go to asrp.memory" finds correct, source-backed context about ASRP on its own. It is measured on a golden set of <!--n:eval_questions-->52<!--/n--> questions, answered by a clean agent (`claude -p`, no memory and no history, read-only access to the repository).
+
+| Group | Correct: before → after | False claims: before → after | Tool calls per question |
+|---|---|---|---|
+| Facts (<!--n:eval_questions_facts-->36<!--/n--> questions) | <!--n:eval_facts_before-->91.7<!--/n-->% → <!--n:eval_facts_after-->99.1<!--/n-->% | <!--n:eval_facts_false_before-->2.8<!--/n-->% → <!--n:eval_facts_false_after-->0.0<!--/n-->% | <!--n:eval_facts_calls_before-->8.29<!--/n--> → <!--n:eval_facts_calls_after-->6.85<!--/n--> |
+| Overview and projects (<!--n:eval_questions_overview-->8<!--/n-->) | <!--n:eval_overview_before-->70.8<!--/n-->% → <!--n:eval_overview_after-->87.5<!--/n-->% | <!--n:eval_overview_false_before-->8.3<!--/n-->% → <!--n:eval_overview_false_after-->0.0<!--/n-->% | <!--n:eval_overview_calls_before-->7.88<!--/n--> → <!--n:eval_overview_calls_after-->5.29<!--/n--> |
+| Depth: studies, patents, code (<!--n:eval_questions_depth-->8<!--/n-->) | <!--n:eval_depth_before-->25.0<!--/n-->% → <!--n:eval_depth_after-->95.8<!--/n-->% | <!--n:eval_depth_false_before-->4.2<!--/n-->% → <!--n:eval_depth_false_after-->0.0<!--/n-->% | <!--n:eval_depth_calls_before-->12.75<!--/n--> → <!--n:eval_depth_calls_after-->7.42<!--/n--> |
+| **All <!--n:eval_questions-->52<!--/n--> questions** | **<!--n:eval_before_1-->78.2<!--/n-->% → <!--n:eval_after_1-->96.8<!--/n-->%** | **<!--n:eval_false_before-->3.8<!--/n-->% → <!--n:eval_false_after-->0.0<!--/n-->%** | **<!--n:eval_calls_before-->8.91<!--/n--> → <!--n:eval_calls_after-->6.70<!--/n-->** |
+
+Main model of the measurement: Haiku, <!--n:eval_reps-->3<!--/n--> runs per question (<!--n:eval_runs-->156<!--/n--> runs); a cheap model is more sensitive to navigation.
+
+## Lint
+
+[`scripts/lint.py`](../scripts/lint.py) checks the curated layer. It only reports and always exits 0; with `--fix` it additionally appends orphans to cluster MOCs (the only mutating mode, explicit).
+
+| Check | What it looks for |
+|---|---|
+| (a) | broken wikilinks: `[[x]]` pointing to a missing entity slug or file |
+| (b) | orphans: an entity that no MOC links to |
+| (c) | a missing `source:` on press and contract types |
+| (d) | stale or inconsistent EN/RU pairs (a title without `title_ru`, a stale `updated` date) |
+| (e) | `ids` keys outside the closed vocabulary of the schema |
+| (f) | advisory: one external fact key in more than one writable registry (ADR-0002, "one home") |
+| (g) | advisory: submodule passport keys and dead `source:` paths, when a submodule is initialised |
+
+The CI workflow `lint.yml` runs it on every pull request and push to `main`, non-blocking (`continue-on-error`).
+
+## Freshness of external IDs
+
+[`scripts/verify-freshness.py`](../scripts/verify-freshness.py) extracts external IDs from the `materials/` registries and checks the machine-verifiable ones against live registries (doi.org, Crossref, copyright.gov, Companies House): ALIVE, DEAD or UNVERIFIABLE-OFFLINE. It is read-only and never writes `last_verified` back. The weekly workflow `freshness.yml` (Monday 07:00 UTC, no secrets) opens an issue labelled `freshness` when a new dead ID appears.
+
+## The eval harness
+
+The harness is [`.eval/run_eval.py`](../.eval/run_eval.py); the golden set is [`.eval/golden.json`](../.eval/golden.json); summaries are in [`.eval/results/`](../.eval/results/).
+
+- <!--n:eval_questions_facts-->36<!--/n--> factual questions (people, legal entities, patents, projects, publications, relations; some with traps on stale pages), <!--n:eval_questions_overview-->8<!--/n--> overview and project questions, <!--n:eval_questions_depth-->8<!--/n--> deep ones (study design and results, patent correspondence, the journal, code). Each has a reference answer, source paths and traps.
+- The reference is removed from the tree while the agent runs. The judge is a separate model (Sonnet) that compares the answer with the reference: "correct" and "contains a false claim".
+- "Before" is the same questions on the state before the work (`78fc452`; for the deep ones before the studies were read, `69a1472`), re-judged against the current golden set. That is why `.eval/results/base-haiku.json` (36 questions, judged by the earlier set) does not reproduce the "before" figures; the "before" column is taken from [`investigations/2026-11-19-agent-navigability.md`](../investigations/2026-11-19-agent-navigability.md), the "after" column is computed from `.eval/results/final-haiku.json`.
+- Sonnet, one run on <!--n:sonnet_runs-->52<!--/n--> questions after the work: correct <!--n:sonnet_correct-->94.2<!--/n-->%, false claims <!--n:sonnet_false-->1.9<!--/n-->%, <!--n:sonnet_calls-->4.27<!--/n--> tool calls per question.
+- Share of answers that started from `index.md`: <!--n:eval_index_read-->67<!--/n-->% for Haiku and <!--n:sonnet_index_read-->54<!--/n-->% for Sonnet; the rest go straight to registries and dossiers on the hint in `CLAUDE.md` and answer correctly.
+
+## What is still weak
+
+- **DAAT Crystal.** Two of three correct for Haiku, a failure for Sonnet: the agent calls application `2025/1095.1` a "patent", and Sonnet took the number `KZ 37070` as an issued patent. The number occurs in the sources; its status is not settled in the memory.
+- **The publication chain behind GFS.** Some answers omit Banchenko-Market as a link.
+- **Ecosystem overview and the own DOI prefix.** One failure in three each; in the DOI question the reference is at fault: the agent found a third journal article that the reference lacks.
+- One answer was counted as a failure because of a judge format glitch (the judge itself corrected the verdict to "correct").
