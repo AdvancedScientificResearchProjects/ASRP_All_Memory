@@ -1,0 +1,171 @@
+entity: hyperbolic-emitter-programs
+facts:
+- id: hyperbolic-emitter-programs.s-emp-1
+  claim: 'Catalogue: 138 audio files in 8 of 43 slots (35 reserved), recounted from disk; channel 17 has 88 files (1 h 08
+    m 09 s); only 3 of 22 paths carry audio; DAAT-1 is the only active node (9 files).'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/CATALOG.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The emitter-programs catalogue holds 138 audio files in 8 of 43 slots; most slots are empty or reserved.
+  say_ru: 'Каталог: 138 аудиофайлов в 8 из 43 слотов (35 зарезервировано), пересчитано с диска; канал 17 — 88 файлов (1 ч
+    08 м 09 с) - Длительности по ffprobe; только 3 из 22 путей несут аудио, DAAT-1 — единственный активный узел (9 файлов)'
+  ledger: S-EMP-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:123
+- id: hyperbolic-emitter-programs.s-emp-2
+  claim: The licence is proprietary, disclaims medical or efficacy claims and grants no patent rights; RAW_DATA is an archive
+    of third-party input data, not programs.
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/LICENSE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The emitter-programs licence disclaims medical claims and grants no patent rights.
+  say_ru: Лицензия проприетарная, отказывается от медицинских/эффективных заявлений и не даёт патентных прав; RAW_DATA — архив
+    сторонних входных данных, не программы - Прочитано
+  ledger: S-EMP-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:124
+- id: hyperbolic-emitter-programs.s-emp-3
+  claim: 'Claim: raw data are mathematically transformed into solar/planetary channels, then programs, then emitter. No code,
+    parameters or transformation output exist; provenance of the 8 programs is undocumented.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/RAW_DATA/WORK_LOG.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The raw-data-to-channel transformation is claimed but no code, parameters or output are in the repo.
+  say_ru: Сырые данные математически преобразуются в солнечные/планетарные каналы → программы → излучатель - Кода, параметров
+    и вывода преобразования нет; происхождение 8 программ (`audiotarot014.mp3`, `19channel.mp3`) не задокументировано
+  ledger: S-EMP-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:125
+- id: hyperbolic-emitter-programs.s-emp-4
+  claim: 'Claim: emitter, session protocol, Adam Kadmon normalisation and verification by the ''Avaddon system''. The emitter
+    is described nowhere (no hardware or firmware); session protocol/log not in repo; normalisation and verification procedures
+    absent.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/PLAYBACK_GUIDE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The emitter, session protocol and normalisation procedures are not documented in the repo.
+  say_ru: Излучатель, протокол сессий, нормировка Adam Kadmon, проверка по «системе Аваддон» - Излучатель нигде не описан
+    (ни железа, ни прошивки); протокол/лог сессий не в репо; процедуры нормировки и проверки нет
+  ledger: S-EMP-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:126
+- id: hyperbolic-emitter-programs.s-emp-5
+  claim: 'Claim: programs are for emitters and ''protected by KZ 2025/1095.1''. That is an application number, not a patent;
+    the licence grants no patent rights.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/LICENSE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: KZ 2025/1095.1 is a patent application, not a granted patent; the licence gives no patent rights.
+  say_ru: Программы предназначены для излучателей, «protected by KZ 2025/1095.1» - Номер заявки, не патент; лицензия патентных
+    прав не даёт
+  ledger: S-EMP-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:127
+- id: hyperbolic-emitter-programs.s-emp-6
+  claim: 'Not done: the transformation is pending although 8 programs already exist; emitter and session documentation absent
+    (see OPEN: provenance gaps).'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Emitter and session documentation, and provenance of the 8 existing programs, are still missing.
+  say_ru: 'Преобразование pending, но 8 программ уже существуют; эмиттерная и сессионная документация - См. OPEN: провенанс-пробелы'
+  ledger: S-EMP-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:128
+- id: hyperbolic-emitter-programs.oq-emp-1
+  claim: 'Catalogue vs recount: Muladhara 25 files / 1 h 12 m 17 s / 41.36 MB vs counted 24 / 1 h 12 m 00 s / 41.20 MiB; catalogue
+    rows sum to 139, total says 138; RAW_DATA claims 75 files / 54 audio / about 46 MB, counted 89 non-text / 68 audio (14
+    pyramid audio files); pyramid folder badge 8 files vs 14 audio about 173 MiB; pure tones ''10 min'' vs 10 seconds.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/CATALOG.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Muladhara: каталог 25 файлов/1 ч 12 м 17 с/41.36 МБ против посчитанных 24/1 ч 12 м 00 с/41.20 МиБ; строки каталога
+    дают 139, итог 138; RAW_DATA: заявлено 75 файлов/54 аудио/≈46 МБ, посчитано 89 нетекстовых/68 аудио (разница — 14 аудио
+    пирамид); папка пирамид — бейдж 8 файлов, на деле 14 аудио ≈173 МиБ; чистые тоны «10 мин» против 10 секунд'
+  ledger: EMP-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:100
+- id: hyperbolic-emitter-programs.oq-emp-2
+  claim: 'Dates: ''Last Updated 10 November 2026'' vs commits up to 2026-11-13; numbering of the only Channel 14 / Systems
+    files ''3''; the ''Verification'' section of the UX audit is empty.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/UX_REVIEW.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Даты: «Last Updated 10 November 2026» против коммитов до 2026-11-13; нумерация единственных файлов Channel 14/Systems
+    «3»; раздел «Verification» в UX-аудите пуст'
+  ledger: EMP-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:101
+- id: hyperbolic-emitter-programs.oq-emp-3
+  claim: Provenance of the 8 programs is undocumented while the transform is pending; Great Pyramid recordings lack source/licence
+    (names resemble video-platform IDs); research protocol and session logs not in repo; what the 'Avaddon system' is; how
+    Adam Kadmon normalises; where the emitter is described; whether channels 14/17/19/21 match other studies' channels.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/RAW_DATA/WORK_LOG.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Происхождение 8 программ не задокументировано при pending-трансформе; записи Великой пирамиды без источника/лицензии
+    (имена похожи на ID видеоплатформы); протокол исследований и логи сессий не в репо; что такое «система Аваддон»; как Adam
+    Kadmon нормирует; где описан излучатель; соответствуют ли каналы 14/17/19/21 каналам других исследований
+  ledger: EMP-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:102
+- id: hyperbolic-emitter-programs.oq-emp-4
+  claim: LICENSE.md and the old README say emitters are 'protected by patent KZ 2025/1095.1' (green badge); this is an application,
+    and new pages say so; an early healing-framed wording stays in git history.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/LICENSE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: В `LICENSE.md` и прежнем README — излучатели «protected by patent KZ 2025/1095.1» (зелёный бейдж); это заявка, новые
+    страницы так и говорят; ранняя формулировка в терминах исцеления остаётся в истории git
+  ledger: EMP-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:103
+- id: hyperbolic-emitter-programs.oq-emp-5
+  claim: The contact block carries a postal address and a shared ASRP corporate e-mail; the repo has no Git LFS (about 1.2
+    GB, pack about 552 MiB).
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Контактный блок содержит почтовый адрес и общий корпоративный e-mail ASRP; репо без Git LFS (~1.2 ГБ, pack ≈552
+    МиБ)
+  ledger: EMP-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:104
+- id: hyperbolic-emitter-programs.reorganised-2026-11-10
+  claim: '2026-11-10 reorganisation of the emitter-programs repo (Sefirot Tree: 22 channels + 11 sefirot, 8 active programs).'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md:126
+  as_of: '2026-11-10'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The emitter-programs repo was reorganised on 10 Nov 2026 around a Sefirot-tree structure.
+  say_ru: Репозиторий emitter-programs реорганизован 10 ноября 2026 г. вокруг структуры Древа сефирот.
+  supersedes: null
+  origin: v1:materials/chronology.md:111

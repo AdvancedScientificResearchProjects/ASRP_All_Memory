@@ -1,0 +1,30 @@
+entity: neiry
+facts:
+- id: neiry.partner-collaborations-page
+  claim: Neiry (neiry.ru; EEG / neurointerface) is listed as a partner on asrp.tech/collaborations; no repo docs; a possible
+    link to the SDK 'capsule' is to be checked (the SDK is code, outside memory).
+  status: stated
+  source: sources/website-content/tech/pages/collaborations/content.en.md:15
+  also:
+  - sources/website-content/tech/pages/collaborations/content.en.md:42
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Neiry is listed as a collaboration partner on the ASRP site.
+  say_ru: Neiry указана как партнёр на сайте ASRP.
+  supersedes: null
+  origin: v1:materials/partnerships-registry.md:25
+- id: neiry.repo-neiry-bci
+  claim: 'GitHub repository AdvancedScientificResearchProjects/Neiry_BCI (private; role: SDK нейроинтерфейсов партнёров (код,
+    вне памяти); language Python; last push 2026-10-04) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/naturelm-audio-demo
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:155
+  also:
+  - v1:materials/repositories.json:2217

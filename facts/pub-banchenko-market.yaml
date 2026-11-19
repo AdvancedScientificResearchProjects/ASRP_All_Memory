@@ -1,0 +1,26 @@
+entity: pub-banchenko-market
+facts:
+- id: pub-banchenko-market.doi
+  claim: Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal, VAK); ResearchGate 378492156.
+  status: proven
+  source: v1:materials/identifiers.md:82
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: DOI 10.55186/2413046X_2023_8_8_414.
+  say_ru: DOI 10.55186/2413046X_2023_8_8_414.
+  supersedes: null
+  origin: v1:materials/identifiers.md:82
+- id: pub-banchenko-market.published-2023-08
+  claim: 'Publication #7 ''Banchenko-Market'', Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414, 2023-08.'
+  status: stated
+  source: v1:materials/chronology.md:37
+  also:
+  - v1:materials/identifiers.md:82
+  as_of: 2023-08
+  checked: '2026-11-19'
+  external: ok
+  say_en: Banchenko-Market was published in the Moscow Economic Journal in August 2023.
+  say_ru: Banchenko-Market опубликован в Moscow Economic Journal в августе 2023 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:37

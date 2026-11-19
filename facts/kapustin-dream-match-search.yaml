@@ -1,0 +1,25 @@
+entity: kapustin-dream-match-search
+facts:
+- id: kapustin-dream-match-search.definition
+  claim: 'Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).'
+  status: stated
+  source: v1:materials/glossary.md:81
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: An AI model for matching dreams, authored by M. Kapustin.
+  say_ru: AI-модель сопоставления снов, автор М. Капустин.
+  supersedes: null
+  origin: v1:materials/glossary.md:81
+- id: kapustin-dream-match-search.reuse-in-gfs-unconfirmed
+  claim: '''The same algorithm is reused in GFS'' is not confirmed by code; the GFS repo says ''conceptual, not a claim of
+    1:1 code correspondence''.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/analysis/cross-track-synthesis.md:54
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Do not say the dream-matching algorithm is reused in GFS; it is conceptual only.
+  say_ru: Не утверждать, что алгоритм сопоставления снов переиспользован в GFS; это лишь концепция.
+  supersedes: null
+  origin: v1:materials/glossary.md:82

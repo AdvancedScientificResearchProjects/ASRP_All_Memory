@@ -1,0 +1,291 @@
+entity: hyperbolic-agricultural
+facts:
+- id: hyperbolic-agricultural.c21-claim
+  claim: 'Claim: live field trials, Day-4+ measurements, double-blind; the agricultural study is the commercial basis of HFAS.'
+  status: refuted
+  source: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
+  say_ru: Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
+  ledger: C21
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:63
+- id: hyperbolic-agricultural.c21-no-results
+  claim: 'Repo: ''no quantitative results exist yet''; status ''Protocol Complete, Equipment Setup Pending''; the terms ''field
+    trial'', ''Day 4'', ''double-blind'' do not occur; HFAS is not mentioned and the study ''asserts no separate IP claim''.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:362
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:241
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The agricultural study has no quantitative results and makes no separate IP claim.
+  say_ru: В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет.
+  ledger: C21
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:63
+- id: hyperbolic-agricultural.c21-pilot
+  claim: 'Pilot reports are proxies not RCT: the 03.07 report concludes ''not proof of treatment effect'', blind LLM panel
+    51 %, greenness not reproduced; RCT v8.3 is a design (all 13 cells empty in article #11); the v8.3 protocol text is not
+    in the repo; 15,600 seeds is a computed design number.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:91
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:71
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Agricultural pilot reports are not proof of a treatment effect.
+  say_ru: Пилотные отчёты по агро не доказывают эффекта обработки.
+  ledger: C21
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:63
+- id: hyperbolic-agricultural.s-agr-1
+  claim: No quantitative RCT results exist; target ranges (T50 -20-40 %, germination +10-20 %) are plans not data; no photo
+    is assigned to any of the 13 RCT bins; CH19 and CH21 have 0 photos.
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The agricultural study has no quantitative RCT results; the stated target ranges are plans.
+  say_ru: Количественных результатов RCT нет; целевые диапазоны (T50 −20–40 %, всхожесть +10–20 %) — планы, не данные - Прямо
+    в README; ни одно фото не отнесено ни к одному из 13 RCT-бинов; CH19 и CH21 — 0 фото
+  ledger: S-AGR-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:108
+- id: hyperbolic-agricultural.s-agr-2
+  claim: 'Radish: in 10 of 10 runs a blind LLM chose the treated side; pixel metrics did not confirm. One model series on
+    one frame, runs not independent; p is descriptive only.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/2026-06-16_llm-blind-photo/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: A blind-LLM preference for the treated radish side was seen in one frame; it is descriptive and not confirmed by
+    pixel metrics.
+  say_ru: 'Редис: 10 из 10 прогонов слепой LLM выбрали обработанную сторону; пиксельные метрики не подтвердили - Один модельный
+    ряд на одном кадре, прогоны не независимы; p — только описательный'
+  ledger: S-AGR-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:109
+- id: hyperbolic-agricultural.s-agr-3
+  claim: 'Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM
+    panel 51 % (chance). Frame-level with leakage (admitted); report verdict ''distinguishable but not proof of effect'' (pseudoreplication);
+    greenness on 02.07 not reproduced.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect.
+  say_ru: 'Паттерн-анализ 52 кадров (34 контроль/18 обработка): balanced accuracy 0.921, perm. p=0.001; слепая LLM-панель
+    51 % (шанс) - Кадровый уровень с утечкой (признано отчётом); вывод отчёта — «distinguishable, но не доказательство эффекта»
+    (pseudoreplication); greenness 02.07 не воспроизвелась (g_chroma 0.514 vs 0.517)'
+  ledger: S-AGR-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:110
+- id: hyperbolic-agricultural.s-agr-4
+  claim: 'Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups x 200 x 6). The v8.3 protocol text
+    is not in the repo; 15,600 is a design number, not an executed experiment.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo.
+  say_ru: RCT по 6 культурам и 8 субстратам (протокол v8.3); 15 600 семян (13 групп × 200 × 6) - Текста протокола v8.3 в репо
+    нет; 15 600 — расчётное число дизайна, не исполненный эксперимент
+  ledger: S-AGR-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:111
+- id: hyperbolic-agricultural.s-agr-5
+  claim: 'Claim: channel 14 (new cultivars), >80 % survival in Mars/Moon regolith, crystal-mediated arm. No data at all; which
+    crystal is not stated.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Channel 14, regolith survival and a crystal arm are claimed without any data.
+  say_ru: Канал 14 (новые сорта), выживаемость >80 % в реголите Марса/Луны, кристалл-опосредованное плечо - Ни одного данного;
+    какой именно кристалл — не сказано
+  ledger: S-AGR-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:112
+- id: hyperbolic-agricultural.s-agr-6
+  claim: 'Claim: percipient impressions on plant trays (n=3) and ''censored'' sessions. Subjective, post-hoc codes, not blind,
+    ''zero evidential value''.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Percipient impressions on plant trays have no evidential value by the repo's own assessment.
+  say_ru: Впечатления перципиентов на лотках растений (n=3); «цензурные» сессии - Субъективно, пост-хок коды; не слепые, «zero
+    evidential value»
+  ledger: S-AGR-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:113
+- id: hyperbolic-agricultural.s-agr-7
+  claim: 'Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/protocols/2026-06-29_exp29-irradiated-germination.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: 'Exp29 has no result yet; the schedule and issues #4-#8 are open.'
+  say_ru: 'Exp29 (заложен 2026-06-29): результат стадии роста; ~7-месячный график; issues #4–#8 - Ожидается; результата нет;
+    issues открыты'
+  ledger: S-AGR-7
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:114
+- id: hyperbolic-agricultural.oq-agr-1
+  claim: The protocol v8.3 text is absent from the repo; the 15,600-seed goals and design cannot be traced to it; which crystal
+    is in arm G7 (DAAT or other) and further folder security-level placements are unresolved.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Текст протокола v8.3 отсутствует в репо; цели и дизайн 15 600 семян к нему не прослеживаются; какой кристалл в плече
+    G7 (DAAT или иной); дальнейшие размещения security-уровней папок
+  ledger: AGR-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:66
+- id: hyperbolic-agricultural.oq-agr-2
+  claim: 'README status header lags the work: July 2026 README says ''Protocol Complete, Equipment Setup Pending'' though
+    exp29, microscopy and the radish panel are in the repo; plan schedule (issues #4-#8, June 2026 start) vs recorded absence
+    of the main experiment; hot-linked diagrams from the old repo name.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Шапка статуса отстаёт от работ: README июля 2026 «Protocol Complete, Equipment Setup Pending», при том что exp29,
+    микроскопия и редис-панель уже в репо; график планов (issues #4–#8, старт в июне 2026) против записанного отсутствия основного
+    эксперимента; hot-linked диаграммы старого имени репо'
+  ledger: AGR-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:67
+- id: hyperbolic-agricultural.oq-agr-3
+  claim: 'README ''no quantitative results'' vs three reports with numbers (pilot proxies, not RCT); microscopy frames 07-02:
+    report says 8 (3/5), blind_key.tsv has 9 rows (3/6); a radish frame is not in the 23-photo manifest; exp29 mixes in an
+    ''experiment 17'' without protocol and three group-code systems.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'README «no quantitative results» против трёх отчётов с числами (пилотные прокси, не RCT); кадры микроскопии 07-02:
+    отчёт — 8 (3/5), `blind_key.tsv` — 9 строк (3/6); кадр редиса не в манифесте из 23 фото; в exp29 примешан «experiment
+    17» без протокола и три системы кодов групп'
+  ledger: AGR-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:68
+- id: hyperbolic-agricultural.oq-agr-4
+  claim: 'Patent status: the old README says ''substantive examination'' with no independent confirmation and no named applicants.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Статус патента: прежний README — «substantive examination», независимого подтверждения нет, заявители не названы'
+  ledger: AGR-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:69
+- id: hyperbolic-agricultural.oq-agr-5
+  claim: Participant consent to be mentioned in the (public) percipient layer of the repo is not recorded.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/percipient_reports/
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Согласие участников на упоминание в (публичном) репо перципиентского слоя не зафиксировано
+  ledger: AGR-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:70
+- id: hyperbolic-agricultural.reports-commits-2026-06-15
+  claim: 2026-06-15 commits 8704260 and 3df2a28 added reports to the agro repo (README 'no quantitative results' lags behind).
+  status: proven
+  source: v1:maps/stories/hyperbolic-agricultural.md
+  as_of: '2026-06-15'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The agro study repo gained analysis reports on 15 June 2026.
+  say_ru: В репозиторий агро-исследования 15 июня 2026 г. добавлены аналитические отчёты.
+  supersedes: null
+  origin: v1:materials/chronology.md:98
+- id: hyperbolic-agricultural.llm-blind-panel-2026-06-16
+  claim: '2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md
+  as_of: '2026-06-16'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it.
+  say_ru: Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
+  supersedes: null
+  origin: v1:materials/chronology.md:99
+- id: hyperbolic-agricultural.exp29-laid-2026-06-29
+  claim: exp29 (irradiated germination) was set up 2026-06-29; the growth result was expected ~2026-07-02 and is not in the
+    corpus (plan, not outcome).
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:4
+  as_of: '2026-06-29'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: the exp29 result has not been received.'
+  say_ru: 'Внутреннее: результат exp29 не получен.'
+  supersedes: null
+  origin: v1:materials/chronology.md:100
+- id: hyperbolic-agricultural.pattern-embedding-2026-07-03
+  claim: 2026-07-03 pattern-embedding analysis (DINOv2 balanced accuracy 0.921, p=0.001 at frame level; the report calls the
+    estimate inflated).
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  as_of: '2026-07-03'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says
+    the estimate is inflated.
+  say_ru: Анализ эмбеддингов агро-фото (июль 2026 г.) даёт высокую точность на уровне кадров, но сам отчёт называет оценку
+    завышенной.
+  supersedes: null
+  origin: v1:materials/chronology.md:101
+- id: hyperbolic-agricultural.hfas-draft-negotiations-2026-05
+  claim: 'May-June 2026: first draft negotiations for HFAS (4 counterparties: 3 agro MD, 1 beauty UA); pipeline, not revenue;
+    counterparties/tariffs are internal.'
+  status: stated
+  source: v1:materials/chronology.md:104
+  as_of: 2026-05
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: early commercial discussions for HFAS exist; they are a pipeline, not revenue.'
+  say_ru: 'Внутреннее: идут ранние коммерческие обсуждения HFAS; это pipeline, а не выручка.'
+  supersedes: null
+  origin: v1:materials/chronology.md:104
+- id: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study (public; role: исследование;
+    language Python; last push 2026-07-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hiperbolic_Emitter_Generator
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The ASRP_Hyperbolic_Field_Agricultural_Study repository belongs to this project's codebase.
+  say_ru: Репозиторий ASRP_Hyperbolic_Field_Agricultural_Study относится к кодовой базе проекта.
+  supersedes: null
+  origin: v1:materials/repositories.md:139
+  also:
+  - v1:materials/repositories.json:1277

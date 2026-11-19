@@ -1,0 +1,14 @@
+entity: hyperbolic-field-theory
+facts:
+- id: hyperbolic-field-theory.definition
+  claim: 'Hyperbolic field (H-field): a non-ionising field whose action ASRP''s small experiments study (plasma, yeast, plants);
+    the effect is not proven nor independently reproduced; field parameters are not disclosed.'
+  status: stated
+  source: v1:materials/glossary.md:65
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated.
+  say_ru: «Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён.
+  supersedes: null
+  origin: v1:materials/glossary.md:65

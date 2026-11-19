@@ -1,0 +1,15 @@
+entity: direct-sales-daat
+facts:
+- id: direct-sales-daat.c6-realised
+  claim: MONEY_FLOW marks the DAAT-crystal stream (bank top-management and Forbes-list wearers) as 'realised' while the same
+    file says 'founder-disclosed; names not disclosed'; zero third-party evidence.
+  status: stated
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:24
+  as_of: 2026-07-14
+  checked: 2026-07-14
+  external: 'no'
+  say_en: DAAT crystal sales to named-category buyers are founder-disclosed only; no third-party evidence of realised sales.
+  say_ru: Продажи DAAT-кристаллов заявлены основателем; независимого подтверждения нет.
+  ledger: C6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:48

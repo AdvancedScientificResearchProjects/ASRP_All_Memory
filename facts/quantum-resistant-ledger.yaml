@@ -1,0 +1,14 @@
+entity: quantum-resistant-ledger
+facts:
+- id: quantum-resistant-ledger.definition
+  claim: 'QRL - Quantum-Resistant Ledger: settlement substrate for Mental Object / Kapusta.money / ASRP.exchange. [design]:
+    none implemented (C14); no source states Kapusta.money runs on QRL (C25).'
+  status: proven
+  source: sources/research-hub/studies/gms/analysis/ecosystem-relations.md:198
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: QRL is a planned ledger concept; ASRP has not implemented it.
+  say_ru: QRL — планируемая концепция реестра; ASRP её не реализовала.
+  supersedes: null
+  origin: v1:materials/glossary.md:49

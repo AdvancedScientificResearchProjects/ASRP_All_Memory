@@ -1,0 +1,180 @@
+entity: inspira-x
+facts:
+- id: inspira-x.c18-daat-link
+  claim: DAAT Crystal, the ECG channel, AI analysis and '22 methodologies' are not mentioned in the article; the study repo
+    calls the DAAT link 'declarative - not a documented technical interface'.
+  status: proven
+  source: sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:72
+  also:
+  - sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:37
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Inspira-X's link to DAAT is declarative; no technical interface is documented.
+  say_ru: Связь Inspira-X с DAAT декларативна; технический интерфейс не задокументирован.
+  ledger: C18
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:60
+- id: inspira-x.s-inx-1
+  claim: The repo is a secondary synthesis of one data pack (2026-07-10) and a product page; 0 code files, no raw signals,
+    measurement protocol or results. The device is declared as not a certified medical device.
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/product-and-hardware/raw/PROVENANCE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The Inspira-X study repo is a secondary synthesis with no code, signals or results; the device is not a certified
+    medical device.
+  say_ru: Репо — вторичный синтез одного дата-пака (2026-07-10) и страницы продукта; 0 файлов кода, нет сырых сигналов, протокола
+    измерений и результатов - Устройство заявлено как не сертифицированное медицинское
+  ledger: S-INX-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:172
+- id: inspira-x.s-inx-2
+  claim: '''22 breathing methodologies'' is a number only; no list in the source; applications KZ 2025/0914.1 (main) and KZ
+    2025/1097.1 (complementary) are recorded as is; the methodology table is TO VERIFY.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/clinical-validation/analysis/breathing-methodologies.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The '22 methodologies' figure has no list behind it; the two KZ numbers are recorded unverified.
+  say_ru: 22 методики дыхания — только число; перечня в источнике нет; заявки KZ 2025/0914.1 (основная) и KZ 2025/1097.1 (комплементарная)
+    записаны как есть - Таблица методик — TO VERIFY
+  ledger: S-INX-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:173
+- id: inspira-x.s-inx-3
+  claim: 'Claim: the article validates the device and the respiratory biosensor in the DAAT stack. The article text (abstract,
+    N, results) is not in the repo; the DAAT link is declarative; verified_against_source: true contradicts the missing text.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/clinical-validation/analysis/MASTER_clinical-validation.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The claim that the article validates Inspira-X within the DAAT stack is unsupported by the repo.
+  say_ru: 'Статья валидирует устройство и респираторный биосенсор в стеке DAAT - Текста статьи (аннотация, N, результаты)
+    в репо нет; связь с DAAT — декларативная, протокол DAAT не сверен; `verified_against_source: true` расходится с отсутствием
+    текста'
+  ledger: S-INX-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:174
+- id: inspira-x.s-inx-4
+  claim: 'Claim: application KZ 2025/0914.1 passed formal examination, substantive expected. Recorded as provisional; not
+    found in the authenticated cabinet; official materials pending.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: KZ 2025/0914.1 is not confirmed in the Kazpatent cabinet; its examination stage is unverified.
+  say_ru: Заявка KZ 2025/0914.1 прошла формальную экспертизу, содержательная ожидается - Записано как provisional; в аутентифицированном
+    кабинете не найдена, официальные материалы pending
+  ledger: S-INX-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:175
+- id: inspira-x.s-inx-5
+  claim: 'Claim: Inspira-X is an ASRP.drift module; pre-order through ASRP LLC (Florida); B2B sports nutrition. Claimed from
+    drift''s side in another repo, with no data flow; a plan with no launch date.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Inspira-X as a drift module, the pre-order channel and B2B plans are claims with no documented data flow or launch
+    date.
+  say_ru: Inspira-X — модуль ASRP.drift; предзаказ через ASRP LLC (Florida); B2B спортивное питание - Заявлено со стороны
+    drift в другом репо, потока данных нет; плана без даты запуска
+  ledger: S-INX-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:176
+- id: inspira-x.s-inx-6
+  claim: 'Not done: code/demo/API; extraction of article results; list of 22 methodologies; dated roadmap; crowdfunding date;
+    reconciling KZ 2025/0914.1 with the cabinet. Open.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/product-and-hardware/analysis/roadmap.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Inspira-X code, article extraction, methodology list, roadmap and patent reconciliation are all open.
+  say_ru: Код/демо/API; извлечение результатов статьи; перечень 22 методик; датированный roadmap; дата краудфандинга; сверка
+    KZ 2025/0914.1 с кабинетом - Открыто
+  ledger: S-INX-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:177
+- id: inspira-x.oq-inx-1
+  claim: Content of article 10.66082/asrp-2026-001 (abstract, N, results - extract only from the DOI page); the list of 22
+    methodologies; roadmap dates; crowdfunding date; check of the DAAT protocol against Inspira-X channels; which signal Inspira-X
+    passes to drift - all unknown.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/clinical-validation/analysis/MASTER_clinical-validation.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Содержание статьи 10.66082/asrp-2026-001 (аннотация, N, результаты — извлечь только со страницы DOI); перечень 22
+    методик; даты roadmap; дата краудфандинга; проверка протокола DAAT на каналы Inspira-X; какой сигнал Inspira-X передаёт
+    в drift
+  ledger: INX-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:192
+- id: inspira-x.oq-inx-2
+  claim: KZ 2025/0914.1 is absent from the authenticated cabinet, official materials pending; the status of KZ 2025/1097.1
+    is 'formal to substantive' in metadata.yaml and 'corroborated by cabinet (substantive)' in the ecosystem analysis, neither
+    confirmed here; patents.md lists a 'Holder' with unnamed applicants.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: KZ 2025/0914.1 в аутентифицированном кабинете отсутствует, официальные материалы pending; статус KZ 2025/1097.1
+    — «formal → substantive» в `metadata.yaml`, «corroborated by cabinet (substantive)» в анализе экосистемы, ни то ни другое
+    не подтверждено здесь; в `patents.md` указан «Holder» при ненаименованных заявителях
+  ledger: INX-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:193
+- id: inspira-x.oq-inx-3
+  claim: 'metadata.yaml says the publication is verified_against_source: true although abstract/N/results are absent from
+    the repo; drift''s role is ''neuro-integration modules'' vs ''respiratory module''; patents.md cites section 9 of the
+    data pack which ends at section 7.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: '`metadata.yaml`: публикация `verified_against_source: true`, при том что аннотация/N/результаты в репо отсутствуют;
+    роль drift — «neuro-integration modules» против «respiratory module»; `patents.md` ссылается на раздел 9 дата-пака, а
+    дата-пак заканчивается разделом 7'
+  ledger: INX-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:194
+- id: inspira-x.oq-inx-4
+  claim: SPEC.md says visibility public while metadata.yaml says private (fixed 2026-07-18); diagrams marked 'In progress'/'PNG
+    - TODO owner' although Mermaid and PNG exist.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study/blob/main/SPEC.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: '`SPEC.md` — visibility public, `metadata.yaml` — private (исправлено 2026-07-18); диаграммы «In progress»/«PNG
+    — TODO owner» при наличии Mermaid и PNG'
+  ledger: INX-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:195
+- id: inspira-x.repo-inspira-x-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/Inspira-X_Study (private; role: Inspira-X; language Mermaid;
+    last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/inspira-x.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/graphql-schema-watcher
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:154
+  also:
+  - v1:materials/repositories.json:2067

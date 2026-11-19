@@ -1,0 +1,16 @@
+entity: asrp-shop
+facts:
+- id: asrp-shop.repo-asrp-shop-backup
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.shop-backup- (private; role: ASRPshop; last push 2026-03-09)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-website-content
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:241
+  also:
+  - v1:materials/repositories.json:1057

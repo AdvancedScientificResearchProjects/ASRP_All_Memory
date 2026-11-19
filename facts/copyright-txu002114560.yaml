@@ -1,0 +1,42 @@
+entity: copyright-txu002114560
+facts:
+- id: copyright-txu002114560.registration
+  claim: US Copyright TXu002114560 registers 'Global Foresight System' (GFS), dated 2018-08-27, claimant Banchenko personally
+    (live-verified via copyright.gov certificate PDF 2026-07-14).
+  status: proven
+  source: sources/legal/corporate/README.md:89
+  as_of: '2018-08-27'
+  checked: '2026-07-14'
+  external: caveat
+  say_en: TXu002114560 (2018-08-27) is a US copyright registered to the founder personally.
+  say_ru: TXu002114560 (2018-08-27) — US-копирайт на основателя лично.
+  supersedes: null
+  origin: v1:materials/identifiers.md:41
+- id: copyright-txu002114560.official-title-foresight
+  claim: The official registered title says 'Foresight', not 'Forecasting'; 'Foresight' and 'Forecasting' denote the same
+    object (applicants unified the name in the 2026-04-04 reply, out. 33).
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:30
+  also:
+  - sources/legal/corporate/README.md:89
+  as_of: '2026-04-04'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The registered title is 'Global Foresight System'.
+  say_ru: Зарегистрированное название — «Global Foresight System».
+  supersedes: null
+  origin: v1:materials/identifiers.md:48
+- id: copyright-txu002114560.vau-001-625-508-unconfirmed
+  claim: 'The GFS patent repo README attributes a second copyright number ''VAu 001-625-508'' to GFS (false/unconfirmed wording):
+    it is absent from the Copyright Office register; the only VAu is VAu001586295 (a painting).'
+  status: open
+  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:99
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:80
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Do not cite a second GFS copyright number; only TXu002114560 is confirmed.
+  say_ru: Не указывать второй номер копирайта GFS; подтверждён только TXu002114560.
+  supersedes: null
+  origin: v1:materials/identifiers.md:47

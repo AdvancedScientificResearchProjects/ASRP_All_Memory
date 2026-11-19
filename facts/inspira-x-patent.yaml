@@ -1,0 +1,96 @@
+entity: inspira-x-patent
+facts:
+- id: inspira-x-patent.number-and-filing
+  claim: KZ application 2025/0914.1 (INSPIRA-X, neural-network respiratory analysis tool) was filed 2025-09-20; incoming ('internal')
+    number 399693 is not a patent number; absent from the 2026-07-14 cabinet snapshot.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:47
+  also:
+  - github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:45
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:60
+  as_of: '2025-09-20'
+  checked: '2026-11-19'
+  external: ok
+  say_en: Inspira-X is patent application KZ 2025/0914.1 (filed September 2025); 399693 is an incoming number, not a patent.
+  say_ru: Inspira-X — заявка KZ 2025/0914.1 (сентябрь 2025); 399693 — входящий номер, не патент.
+  supersedes: null
+  origin: v1:materials/identifiers.md:57
+- id: inspira-x-patent.stage
+  claim: Formal examination passed 2025-12-11 (barcode 3773669); substantive examination fee paid 2025-12-17; start of substantive
+    examination not documented.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/translations/2025-12-11_PositiveFormalResult_EN_RU.md:15
+  also:
+  - github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:165
+  as_of: '2025-12-17'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Inspira-X passed formal examination in December 2025; substantive examination start is unconfirmed.
+  say_ru: Inspira-X прошла формальную экспертизу в декабре 2025; начало экспертизы по существу не подтверждено.
+  supersedes: null
+  origin: v1:materials/identifiers.md:57
+- id: inspira-x-patent.applicants
+  claim: 'Applicants are individuals: the addressee of the positive result is Ovsyannikova; the second applicant is ambiguously
+    recorded ''Banchenko / TOO''; the LLP is the correspondence address.'
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:62
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Applicants are individuals; the entry for the second applicant is ambiguous in the file.
+  say_ru: Заявители — физлица; запись о втором заявителе в деле двусмысленна.
+  supersedes: null
+  origin: v1:materials/identifiers.md:57
+- id: inspira-x-patent.other-patent-accounts-ruling
+  claim: Owner ruling 2026-07-15 said Inspira-X 0914.1 sits in 'other patent places/accounts' (materials pending); documents
+    show it is in the same Kazpatent (formal exam 2025-12-11, included in the ~2026-06-06 letter) — compatible with a different
+    cabinet account, not a different patent office; pending-materials can be dropped for number/dates.
+  status: open
+  source: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
+  also:
+  - github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/translations/2025-12-11_PositiveFormalResult_EN_RU.md:15
+  as_of: '2026-07-15'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: The Inspira-X application is held in Kazpatent; the cabinet account is separate.
+  say_ru: Заявка Inspira-X ведётся в Казпатенте; кабинет отдельный.
+  supersedes: null
+  origin: v1:materials/identifiers.md:189
+- id: inspira-x-patent.filed-2025-09-20
+  claim: Inspira-X application 2025/0914.1 (incoming no. 399693) filed 2025-09-20.
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:47
+  as_of: '2025-09-20'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The Inspira-X application (2025/0914.1) was filed on 20 September 2025.
+  say_ru: Заявка Inspira-X (2025/0914.1) подана 20 сентября 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:61
+- id: inspira-x-patent.formal-exam-positive-2025-12-11
+  claim: '2025/0914.1: positive formal-examination result on 2025-12-11 (barcode 3773669); substantive-examination fee paid
+    2025-12-17, start of examination not documented.'
+  status: proven
+  source: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/translations/2025-12-11_PositiveFormalResult_EN_RU.md:15
+  also:
+  - github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:82
+  - github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:165
+  as_of: '2025-12-11'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The Inspira-X application passed formal examination on 11 December 2025.
+  say_ru: Заявка Inspira-X прошла формальную экспертизу 11 декабря 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:69
+- id: inspira-x-patent.not-in-cabinet-snapshot
+  claim: 'Inspira-X 2025/0914.1 is absent from the Kazpatent cabinet snapshot of 2026-07-14; owner-decision #1 (2026-07-15):
+    filed in ''another patent account''; discrepancy recorded in identifiers caveat (h).'
+  status: open
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:60
+  as_of: '2026-07-14'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: the Inspira-X application is tracked in another patent account.'
+  say_ru: 'Внутреннее: заявка Inspira-X ведётся в другом патентном аккаунте.'
+  supersedes: null
+  origin: v1:materials/chronology.md:70

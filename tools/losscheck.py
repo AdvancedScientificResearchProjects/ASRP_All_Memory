@@ -26,10 +26,23 @@ def origins():
                 for n in range(a, b + 1):
                     seen.add((Path(m.group(1)).name, n))
     um = "\n".join(p.read_text() for p in (ROOT / "coverage").glob("unmapped-*.md")) if (ROOT / "coverage").exists() else ""
-    for m in re.finditer(r"([\w\-]+\.md):(\d+)(?:-(\d+))?", um):
-        a, b = int(m.group(2)), int(m.group(3) or m.group(2))
-        for n in range(a, b + 1):
-            seen.add((m.group(1), n))
+    cur = None
+    for line in um.splitlines():
+        # "file.md:11-17,22,25" lists
+        for m in re.finditer(r"([\w\-]+\.md):([\d,\-– ]+)", line):
+            cur = m.group(1)
+            for part in re.split(r"[, ]+", m.group(2)):
+                r = re.match(r"(\d+)(?:[-–](\d+))?$", part)
+                if r:
+                    for n in range(int(r.group(1)), int(r.group(2) or r.group(1)) + 1):
+                        seen.add((cur, n))
+        hdr = re.search(r"([\w\-]+\.md)", line)
+        if hdr and not re.search(r"\.md:\d", line):
+            cur = hdr.group(1)
+        # "(L24)" or "L24-30" refer to the last named file (default repositories.md)
+        for m in re.finditer(r"\bL(\d+)(?:[-–](\d+))?\b", line):
+            for n in range(int(m.group(1)), int(m.group(2) or m.group(1)) + 1):
+                seen.add((cur or "repositories.md", n))
     return seen, um
 
 
@@ -43,11 +56,14 @@ def main():
         if p is None:
             print("missing", name); continue
         miss = []
-        for i, line in enumerate(p.read_text().splitlines(), 1):
+        lines = p.read_text().splitlines()
+        for i, line in enumerate(lines, 1):
             s = line.strip()
             row = s.startswith("|") and not re.fullmatch(r"\|[\s:\-|]+\|?", s)
-            if row and i > 1 and re.search(r"\|\s*(#|slug|Entity|Claim|Работа|Партнёр)\s*\|", s):
-                row = False  # header
+            if row and i < len(lines) and re.fullmatch(r"\|[\s:\-|]+\|?", lines[i].strip()):
+                row = False  # header row (next line is the separator)
+            if re.match(r"- \*\*(Что здесь|Ключ|Первичный источник|Связанные реестры)", s):
+                continue  # standard registry preamble — moves to schema/views, not facts
             if not (row or (s.startswith(("- ", "* ")) and len(s) >= 40)):
                 continue
             total += 1

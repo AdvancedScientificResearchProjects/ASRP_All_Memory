@@ -1,0 +1,15 @@
+entity: spr-sensing-platform
+facts:
+- id: spr-sensing-platform.definition
+  claim: 'SPR - Sensing Platform of Reactions: wording of the website / ecosystem-map for the ASRP.art method; the axionetic-art
+    study repo does not use the abbreviation (0 hits); the application title is expanded as ''Axionetic Sensing Reactions
+    Platform in Art'' (C17).'
+  status: stated
+  source: v1:materials/glossary.md:53
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: SPR is the website's name for the ASRP.art method.
+  say_ru: SPR — название метода ASRP.art на сайте.
+  supersedes: null
+  origin: v1:materials/glossary.md:53

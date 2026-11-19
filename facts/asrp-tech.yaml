@@ -1,0 +1,140 @@
+entity: asrp-tech
+facts:
+- id: asrp-tech.public-partner-count
+  claim: The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because they
+    were on the site but missing in the registry).
+  status: proven
+  source: sources/website-content/tech/pages/collaborations/content.en.md:15
+  as_of: '2026-07-14'
+  checked: '2026-11-19'
+  external: ok
+  say_en: ASRP lists nine public partners on its collaborations page.
+  say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.
+  supersedes: null
+  origin: v1:materials/partnerships-registry.md:18
+- id: asrp-tech.repo-asrp-tech-client
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-tech-client (private; role: asrp.tech; language TypeScript;
+    last push 2026-11-04) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:187
+  also:
+  - v1:materials/repositories.json:387
+- id: asrp-tech.repo-asrp-donate-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.donate-website- (private; role: asrp.tech; language Vue;
+    last push 2026-10-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.docs-templates
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:188
+  also:
+  - v1:materials/repositories.json:607
+- id: asrp-tech.repo-asrp-tech-api
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api (private; role: asrp.tech; language JavaScript;
+    last push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP.synchromodel
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:200
+  also:
+  - v1:materials/repositories.json:1077
+- id: asrp-tech.repo-asrp-tech-api-nest
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api-nest (private; role: asrp.tech; language TypeScript;
+    last push 2026-11-15) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:201
+  also:
+  - v1:materials/repositories.json:1087
+- id: asrp-tech.repo-asrp-tech-backup
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-backup (private; role: asrp.tech; last push 2026-07-23)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api-nest
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:202
+  also:
+  - v1:materials/repositories.json:1097
+- id: asrp-tech.repo-asrp-tech-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-core (private; role: asrp.tech; language Shell; last
+    push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-backup
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:203
+  also:
+  - v1:materials/repositories.json:1107
+- id: asrp-tech.repo-asrp-tech-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-infrastructure (private; role: asrp.tech; language
+    Shell; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-core
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:204
+  also:
+  - v1:materials/repositories.json:1117
+- id: asrp-tech.repo-asrp-tech-staff-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-staff-website (private; role: asrp.tech; language
+    TypeScript; last push 2026-11-15) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:205
+  also:
+  - v1:materials/repositories.json:1127
+- id: asrp-tech.repo-asrp-tech-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-website (private; role: asrp.tech; language Vue;
+    last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:206
+  also:
+  - v1:materials/repositories.json:1137

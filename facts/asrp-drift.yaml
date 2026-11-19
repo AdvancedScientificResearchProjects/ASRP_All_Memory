@@ -1,0 +1,212 @@
+entity: asrp-drift
+facts:
+- id: asrp-drift.c23-stage
+  claim: 'Claim: ASRP.drift (PlayOne) is at stage ''Development''; drift is the AI layer of the DAAT stack.'
+  status: refuted
+  source: sources/research-hub/studies/asrp-drift/intake/asrp-drift-data-pack.md:18
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: ASRP.drift has no published status, API, roadmap, code or demo; it is not demonstrably in development.
+  say_ru: У ASRP.drift нет опубликованных статуса, API, roadmap, кода и демо; стадию «Development» подтвердить нельзя.
+  ledger: C23
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:65
+- id: asrp-drift.c23-dAAT-edge
+  claim: The edge from drift to DAAT has 'zero elaboration of the mechanism'; the claim that drift feeds 5 subsystems is stated
+    only from drift's side; no participants, protocol, data or results exist.
+  status: proven
+  source: sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: No mechanism is documented for drift feeding DAAT or other subsystems.
+  say_ru: Механизм питания drift-ом DAAT и других подсистем не задокументирован.
+  ledger: C23
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:65
+- id: asrp-drift.s-drf-1
+  claim: The drift study corpus is two primary documents (application KZ 413554 and a 184-page BCI review); there is no code,
+    data or measurement. The graph has 19 nodes, 20 links, 0 orphans.
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/MASTER_asrp-drift.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The ASRP.drift study consists of two documents and a graph; there is no code, data or measurements.
+  say_ru: Корпус исследования — два первичных документа (заявка KZ 413554 и 184-страничный BCI-обзор); кода, данных и измерений
+    нет - Репо показывает только структуру, граф (19 узлов, 20 связей, 0 сирот) и два документа; код/API/roadmap/demo не опубликованы
+  ledger: S-DRF-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:102
+- id: asrp-drift.s-drf-2
+  claim: 'Claim: drift feeds five subsystems (Inspira-X, FBHFS, Biophotonic, GFS, ASRP.art). This is one-directional and stated
+    by drift itself; GFS''s own reconciliation names no narrative, data flow or entry that mentions drift.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The claim that drift feeds five subsystems is stated by drift only and is not confirmed from the other side.
+  say_ru: drift питает пять подсистем (Inspira-X, FBHFS, Biophotonic, GFS, ASRP.art) - Однонаправлено и заявлено самим drift;
+    со стороны GFS в собственной сверке нет ни одного нарратива, потока данных или входа, называющих drift
+  ledger: S-DRF-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:103
+- id: asrp-drift.s-drf-3
+  claim: 'Claim: Inspira-X is drift''s respiratory module; the Kapustin Markers layer is shared by drift, dream research and
+    GFS; DAAT Crystal is drift''s AI layer. First is cross-consistent but from one authoring pipeline; second is three-way
+    only from drift''s side; third is ''genuine but thin'' with no mechanism.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Links of drift to Inspira-X, Kapustin Markers and DAAT are declared by drift; no technical mechanism is documented.
+  say_ru: Inspira-X — респираторный модуль drift; слой Kapustin Markers общий для drift, dream research и GFS; DAAT Crystal
+    — ИИ-слой drift - Первое — cross-consistent, но из одного авторского конвейера; второе — трёхстороннее только со стороны
+    drift (другие подтверждают двустороннее); третье — «genuine but thin», механизма нет
+  ledger: S-DRF-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:104
+- id: asrp-drift.s-drf-4
+  claim: 'Claim: application KZ 413554 is ''under examination''. It is an application, not a patent; examination status is
+    unconfirmed (metadata.yaml exam_status: TO VERIFY).'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/patent-kz-413554.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: KZ 413554 is a patent application whose examination status is unconfirmed.
+  say_ru: 'Заявка KZ 413554 «под экспертизой» - Это заявка, не патент; статус экспертизы не подтверждён (`metadata.yaml` `exam_status:
+    TO VERIFY`)'
+  ledger: S-DRF-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:105
+- id: asrp-drift.s-drf-5
+  claim: 'Claim: BCI review of 184 pages / 8.9 MB, partner targets Neurable/Paradromics, multi-human neuro-coordination. The
+    PDF is absent from the repo and was not opened; no partner contact exists; capabilities come from a product page.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/bci-technical-review.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The BCI review PDF is not in the repo and no partner contact is documented; capabilities cited are from product
+    pages.
+  say_ru: 'BCI-обзор: 184 стр., 8.9 МБ; цели партнёров Neurable/Paradromics; мультичеловеческая нейро-координация - PDF в
+    репо отсутствует и не открывался; контактов с партнёрами нет; возможности взяты со страницы продукта'
+  ledger: S-DRF-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:106
+- id: asrp-drift.s-drf-6
+  claim: 'Not done: BCI review summary, EEG hardware models, FBHFS and Biophotonic repo URLs, PDF checksums, application formula
+    text (in progress / TO VERIFY / TODO).'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/MASTER_asrp-drift.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: 'Several drift-study items remain open: BCI summary, EEG hardware models, PDF checksums, application formula text.'
+  say_ru: Конспект BCI-обзора; модели EEG-железа; URL репо FBHFS и Biophotonic; контрольные суммы PDF; тексты формулы заявки
+    - В работе / TO VERIFY / TODO; формула заявки не включена в intake
+  ledger: S-DRF-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:107
+- id: asrp-drift.oq-drf-1
+  claim: 'Examination status of application KZ 413554 is unconfirmed (exam_status: TO VERIFY); the site shows KZ 413554 while
+    the cabinet gave the same application a working number.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/patent-kz-413554.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Статус экспертизы заявки KZ 413554 не подтверждён (`exam_status: TO VERIFY`); какой номер текущий — сайт показывает
+    KZ 413554, кабинет присвоил рабочий номер той же заявке'
+  ledger: DRF-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:54
+- id: asrp-drift.oq-drf-2
+  claim: Owner must align the 'holder = TOO' wording (the application has applicants not a holder; individuals unnamed), the
+    Russian spelling and graph id of the third team member, FBHFS and Biophotonic repo URLs and PDF checksums.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Согласовать с владельцем: формулировка «holder = ТОО» (у заявки заявители, не держатель; физлица не названы); русское
+    написание и граф-id третьего члена команды; URL репо FBHFS и Biophotonic; контрольные суммы PDF'
+  ledger: DRF-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:55
+- id: asrp-drift.oq-drf-3
+  claim: metadata.yaml says visibility 'public' but the repo is private on GitHub (checked 2026-11-19); the patent card says
+    'examination is ongoing' versus TO VERIFY; three different graph ids for the shared Kapustin Markers layer.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: '`metadata.yaml`: visibility «public», а репо private на GitHub (проверено 2026-11-19); карта патента «examination
+    is ongoing» против `TO VERIFY`; три разных граф-id для общего слоя Kapustin Markers'
+  ledger: DRF-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:56
+- id: asrp-drift.oq-drf-4
+  claim: Line references to MASTER_asrp-drift.md in ecosystem-relations.md are stale (feeds list is now on p.116); STYLE_GUIDE
+    and build_blueprint.py still say 'track-hub'; 'PNG not yet rendered' notes while the PNG is committed.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Ссылки на строки `MASTER_asrp-drift.md` в `ecosystem-relations.md` устарели (feeds list теперь на стр. 116); STYLE_GUIDE
+    и `build_blueprint.py` всё ещё про «track-hub»; заметки «PNG not yet rendered» при закоммиченном PNG
+  ledger: DRF-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:57
+- id: asrp-drift.oq-drf-5
+  claim: What GFS actually consumes from drift, if a flow exists, is documented on neither side; EEG hardware models are TO
+    VERIFY; the content of the 184-page BCI review (PDF must be read) is unknown.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Что GFS реально потребляет от drift, если поток существует — не задокументировано ни с одной стороны; модели ЭЭГ-железа
+    — TO VERIFY; содержание 184-страничного BCI-обзора (PDF надо прочитать)
+  ledger: DRF-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:58
+- id: asrp-drift.repo-asrp-synchromodel
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP.synchromodel (private; role: ASRP.drift; last push 2023-10-06)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.shop-backup-
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:111
+  also:
+  - v1:materials/repositories.json:1067
+- id: asrp-drift.repo-asrp-drift-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Drift_Study (private; role: ASRP.drift; language JavaScript;
+    last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/asrp-drift.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:113
+  also:
+  - v1:materials/repositories.json:1237

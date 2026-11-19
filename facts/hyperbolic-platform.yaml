@@ -1,0 +1,159 @@
+entity: hyperbolic-platform
+facts:
+- id: hyperbolic-platform.s-plt-1
+  claim: 'The platform repo is theory and synthesis: 12 pages, 0 own publications, no raw data; sub-studies only by reference.
+    Graph of 43 nodes / 54 links, 0 orphans; 31 TO VERIFY marks.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The hyperbolic-platform repo is a synthesis; it holds no raw data or own publications.
+  say_ru: 'Репо — теория и синтез: 12 страниц, 0 собственных публикаций, сырых данных нет; суб-исследования только ссылками
+    - Вердикт файла дерева; граф 43 узла / 54 связи, 0 сирот; 31 пометка TO VERIFY'
+  ledger: S-PLT-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:129
+- id: hyperbolic-platform.s-plt-2
+  claim: 'Claim: plasma effect ''reproduced''; Cortical Labs negotiations; photos at Stanford. One operator, confidence medium;
+    external-unverified, single-source.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/MASTER_platform-synthesis.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The plasma effect, Cortical Labs talks and Stanford photos are single-source and externally unverified.
+  say_ru: 'Плазма крови: эффект «воспроизведён»; переговоры Cortical Labs; фото в Stanford - Один оператор, confidence `medium`;
+    external-unverified, single-source'
+  ledger: S-PLT-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:130
+- id: hyperbolic-platform.s-plt-3
+  claim: 'Claim: yeast CH17 +83 % cell count in cycles 2-3. Preliminary and non-confirmatory; the earlier ''group-2 superiority''
+    was an error and retracted.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/MASTER_platform-synthesis.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The yeast +83% is a preliminary cell-count result in cycles 2-3, not a confirmed effect.
+  say_ru: 'Дрожжи: CH17 +83 % число клеток в циклах 2–3 - Предварительно, неподтверждающе; ранняя «group-2 superiority» была
+    ошибкой и снята'
+  ledger: S-PLT-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:131
+- id: hyperbolic-platform.s-plt-4
+  claim: 'Claim: three-dimensional time (DOI in the repo''s metadata.yaml) as formal backbone; temporal desynchronisation
+    as the central hypothesis. The DOI is not checked against the journal page; the hypothesis comes from one internal source.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/theory-foundations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The three-dimensional-time DOI is not verified and the desynchronisation hypothesis has a single internal source.
+  say_ru: Трёхмерное время (DOI в `metadata.yaml` репо) как формальный остов; временная десинхронизация как центральная гипотеза
+    - DOI не сверен со страницей журнала; гипотеза из одного внутреннего источника
+  ledger: S-PLT-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:132
+- id: hyperbolic-platform.s-plt-5
+  claim: 'Claim: FBHFS KZ 2025/1095.1 covers four applications. Stated by the repo, not checked against the register; examination
+    stage TO VERIFY.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/fbhfs-patent.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The scope of KZ 2025/1095.1 over four applications is a repo statement not checked against the register.
+  say_ru: FBHFS KZ 2025/1095.1 покрывает четыре заявки - Утверждение репо; не сверено с реестром; стадия экспертизы TO VERIFY
+  ledger: S-PLT-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:133
+- id: hyperbolic-platform.s-plt-6
+  claim: 'Not done: verify the three-dimensional-time DOI; DOI of the dispersion-and-cancer article; stage of KZ 2025/1095.1;
+    OSF for plants and caviar (announced 2026-04-22); independent plasma replication. Open, TO VERIFY; no replication or meta-analysis.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/family-roadmap.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: DOI checks, patent stage, OSF registrations for plants/caviar and independent replication are all still open.
+  say_ru: Верификация DOI трёхмерного времени; DOI статьи о дисперсии и раке; стадия KZ 2025/1095.1; OSF для растений и икры
+    (анонс 2026-04-22); независимая репликация плазмы - Открыто, TO VERIFY; репликаций/метаанализа нет
+  ledger: S-PLT-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:134
+- id: hyperbolic-platform.oq-plt-1
+  claim: 'Examination stage of KZ 2025/1095.1: this repo says TO VERIFY while hyperbolic-agricultural names a concrete stage
+    for the same number; the register or the application itself is needed.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/fbhfs-patent.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Стадия экспертизы KZ 2025/1095.1: это репо — TO VERIFY, а `hyperbolic-agricultural` называет конкретную стадию
+    для того же номера; нужен реестр или сама заявка'
+  ledger: PLT-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:112
+- id: hyperbolic-platform.oq-plt-2
+  claim: '''holder = company'' wording in metadata.yaml and the old README with unnamed applicants (needs owner correction);
+    a link to the private Emitter Programs repo; the graph holds unsourced details (a Cortical Labs counterparty note, role/personal
+    fields of nodes) - source or remove before wider release.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Формулировка «holder = компания» в `metadata.yaml` и прежнем README при ненаименованных заявителях (нужна правка
+    у владельца); ссылка на приватный репо Emitter Programs; граф содержит детали без источника (замечание о контрагенте Cortical
+    Labs, поля ролей/личных данных узлов) — источник или удалить до широкого релиза
+  ledger: PLT-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:113
+- id: hyperbolic-platform.oq-plt-3
+  claim: 'Patent scope: the synthesis (section 1) says seeds, plasma, yeast, cognition; the patent page and metadata say four
+    applications (DAAT Crystal, ASRP.fashion, plasma, agro) with no yeast; yeast heading ''cell count'' (EN) vs ''cell mass''
+    (RU); ''Pavlov 10+ times'' vs two rows.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/MASTER_platform-synthesis.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Охват патента: синтез (раздел 1) — семена, плазма, дрожжи, когниция; страница патента и метаданные — четыре заявки
+    (DAAT Crystal, ASRP.fashion, плазма, агро), дрожжей нет; заголовок дрожжей «cell count» (EN) против «cell mass» (RU);
+    «Павлов 10+ раз» против двух строк'
+  ledger: PLT-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:114
+- id: hyperbolic-platform.oq-plt-4
+  claim: SPEC.md says visibility public/TO VERIFY while metadata.yaml says private (2026-07-18); a 'today' of 2026-07-11 in
+    the roadmap makes the OSF window stale; graph/README names preview.html and libs/ that do not exist.
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/SPEC.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: '`SPEC.md` — visibility public/TO VERIFY, `metadata.yaml` — private (2026-07-18); дата «today» 2026-07-11 в roadmap
+    делает окно OSF устаревшим; `graph/README.md` называет `preview.html` и `libs/`, которых нет'
+  ledger: PLT-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:115
+- id: hyperbolic-platform.oq-plt-5
+  claim: 'External sources needed: verify the three-dimensional-time DOI; DOI of the dispersion-and-cancer article; OSF registration
+    of the plant and caviar studies; whether the plasma effect holds beyond one operator.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study/blob/main/analysis/theory-foundations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Внешние источники: верификация DOI трёхмерного времени; DOI статьи о дисперсии и раке; регистрация OSF исследований
+    растений и икры; удержится ли эффект плазмы за пределами одного оператора'
+  ledger: PLT-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:116

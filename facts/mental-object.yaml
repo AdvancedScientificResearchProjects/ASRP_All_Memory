@@ -1,0 +1,15 @@
+entity: mental-object
+facts:
+- id: mental-object.definition
+  claim: 'Mental Object: a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised on
+    a quantum-resistant ledger (QRL); substrate of ASRP.exchange / stock.asrp. [design] - not implemented in code (claims-ledger
+    C14).'
+  status: stated
+  source: v1:materials/glossary.md:27
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.
+  say_ru: Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
+  supersedes: null
+  origin: v1:materials/glossary.md:27
