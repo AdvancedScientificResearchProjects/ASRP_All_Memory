@@ -1,0 +1,66 @@
+entity: grants-and-programs
+facts:
+- id: grants-and-programs.received-zero
+  claim: 'Programme registry KPI: received money is 0; no award, contract or receipt is evidenced in any funding or accelerator
+    case (registry state of the 2026-09-25 ingest).'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/FINANCIAL_KPIS.csv:12
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/FUNDING_VALUE.md:40
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: No grant, prize or investment money is documented as received from the funding programmes.
+  say_ru: Поступлений от грантовых программ, премий и инвесторов в документах нет.
+  supersedes: null
+  origin: fill:G5
+- id: grants-and-programs.paid-zero-to-apply
+  claim: The funding summary states that ASRP paid 0 USD to apply to any of the programmes (no fee, retainer, success fee
+    or equity).
+  status: stated
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/FUNDING_VALUE.md:30
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Applying to the programmes cost ASRP no fees, according to the funding summary.
+  say_ru: По сводке, подача заявок в программы не требовала платежей.
+  supersedes: null
+  origin: fill:G5
+- id: grants-and-programs.unmatched-grant-claims
+  claim: The ecosystem map says research grants are 'in pipeline' (agri grants UA/MD, foundations) while naming no application
+    or grantor; the registry documents DARPA, NCI, IONS, Forge, Techstars and Allosta cases and records MJFF, NORD and OpenGrant
+    only as contact or planned, with no outcome.
+  status: proven
+  source: sources/ecosystem-map/docs/FUNDING.md:81
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:16
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:17
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:18
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Documented applications are the DARPA, NCI, IONS, Forge, Techstars and Allosta cases; other named funders are contacts
+    only.
+  say_ru: Документированы заявки в DARPA, NCI, IONS, Forge, Techstars и Allosta; остальные фонды — только контакты.
+  supersedes: null
+  origin: fill:G5
+- id: grants-and-programs.autumn-2026-cluster
+  claim: 'Between 2026-08-07 and 2026-09-25 the documented funding outcomes all went against ASRP: IONS direct letter declined
+    (2026-08-07), DARPA abstracts not invited (2026-08-11 and 2026-08-19), Allosta screening declined (2026-09-18), Techstars
+    cohort list published without ASRP (2026-09-17), Forge cohort list published without ASRP (2026-09-25).'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:9
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:3
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:4
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:11
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:12
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:20
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Every documented funding or accelerator decision of August-September 2026 was negative; no money was won.
+  say_ru: Все документированные решения по финансированию августа-сентября 2026 отрицательные; денег не получено.
+  supersedes: null
+  origin: fill:G5

@@ -1,0 +1,31 @@
+entity: channel19-chocolate-study
+facts:
+- id: channel19-chocolate-study.design-and-phase
+  claim: 'Channel19 Chocolate study is an N-of-1 pre/post protocol testing whether chocolate treated with the proposed "Channel
+    19" concept is associated with marker change against a baseline. Phase: pre-intervention baseline; treated chocolate not
+    started; Neiry electrophysiology integration in progress with no recording yet; nothing in the repo is a Channel19 result.'
+  status: proven
+  source: ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:12
+  also:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:16
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  external: caveat
+  say_en: The Channel19 chocolate study is a single-person protocol still at baseline; the intervention has not started and
+    there are no results.
+  say_ru: Исследование «шоколад Channel19» — протокол на одном участнике, пока на стадии базовой линии; воздействие не начиналось,
+    результатов нет.
+  supersedes: null
+  origin: fill:G3
+- id: channel19-chocolate-study.three-claim-kinds
+  claim: The repo separates conventional evidence (dated instrument or lab records) from ASRP model constructs ("Channel 19",
+    "Ajna", "Netzach") that are proposed terms, never merged.
+  status: proven
+  source: ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:56
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  external: ok
+  say_en: The study keeps measured evidence apart from ASRP model terms.
+  say_ru: Исследование разделяет измеренные данные и модельные термины ASRP.
+  supersedes: null
+  origin: fill:G3

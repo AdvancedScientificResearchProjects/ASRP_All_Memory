@@ -51,7 +51,8 @@ facts:
   as_of: 2026-11-19
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Line fixed: AB/BA crossover and ln RMSSD at README:37-38; Inspira-X not operated at MEASUREMENT_PROTOCOL:289. \"ASRP.drift only as patent line\" not checked."
+  note: 'Line fixed: AB/BA crossover and ln RMSSD at README:37-38; Inspira-X not operated at MEASUREMENT_PROTOCOL:289. "ASRP.drift
+    only as patent line" not checked.'
   external: ok
   say_en: The DAAT Crystal design is a sham-controlled crossover plan; Inspira-X and drift are not part of the sessions.
   say_ru: Дизайн DAAT Crystal - план кроссовера с sham; Inspira-X и drift в сессиях не участвуют.
@@ -86,3 +87,33 @@ facts:
   origin: v1:materials/repositories.md:141
   also:
   - v1:materials/repositories.json:1297
+- id: hyperbolic-daat-crystal.assembly-point-2020-lecture
+  claim: The DAAT study cites as its L1 (author-model) primary source a 2020-11-07 lecture by D. Banchenko in the Arcanum12th
+    course on the art of dreaming (assembly point as perceptual aperture), updated 2025-11-12; the study treats it as an author
+    model, not peer-reviewed, with two unsupported factual claims.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/ASSEMBLY_POINT.md:71
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/references/sources.json:105
+  as_of: 2026-11-17
+  checked: 2026-11-20
+  external: caveat
+  say_en: The study's assembly-point idea comes from a 2020 course lecture, which the study classes as an author's model.
+  say_ru: Идея точки сборки в исследовании взята из лекции курса 2020 года, которую исследование относит к авторской модели.
+  supersedes: null
+  origin: fill:G2
+- id: hyperbolic-daat-crystal.central-hypothesis
+  claim: 'Central hypothesis (v1.3 wording, March 2026): a DAAT crystal grown under the hyperbolic emitter and worn at its
+    neuroendocrine centre (flagship: Anahata) ''feeds'' the centre, which raises the assembly point; every link is turned
+    into a measurable proxy and the chain is only as strong as its weakest link.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:90
+  as_of: 2026-03-31
+  checked: 2026-11-20
+  external: caveat
+  say_en: The study tests a hypothesis; it does not assert that the crystal works.
+  say_ru: Исследование проверяет гипотезу и не утверждает, что кристалл работает.
+  supersedes: null
+  origin: fill:G2

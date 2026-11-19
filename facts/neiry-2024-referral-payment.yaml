@@ -1,0 +1,18 @@
+entity: neiry-2024-referral-payment
+facts:
+- id: neiry-2024-referral-payment.paid-to-founder
+  claim: 'The only documented executed payment chain is the 2024 Neiry referral: 15,000 RUB, invoice 2024-12-02, act 2024-12-10,
+    payment order of 2024-12-12, receipt 2024-12-18, paid by the Neiry company to Banchenko as a self-employed person, not
+    to an ASRP entity; the 2026 draft commission contract was not executed and no payments were made.'
+  status: proven
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:6
+  also:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:21
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:5
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The only documented payment is 15,000 RUB paid to the founder personally in 2024.
+  say_ru: Единственный документированный платёж — 15 000 руб. лично основателю в 2024.
+  supersedes: null
+  origin: fill:G5

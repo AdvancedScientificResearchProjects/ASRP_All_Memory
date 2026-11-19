@@ -1,0 +1,17 @@
+entity: allosta-partners-screening
+facts:
+- id: allosta-partners-screening.rejected-2025-and-2026
+  claim: 'Allosta Partners screened GFS twice: rejected 2025-10-19 and rejected 2026-09-18 (the 2026 deal did not pass the
+    second stage, citing mandate and missing verified economics).'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2025-GFS.md:53
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:31
+  as_of: '2026-09-18'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: An investment fund screened GFS twice and declined both times.
+  say_ru: Инвестиционный фонд дважды проверил GFS и оба раза отказал.
+  supersedes: null
+  origin: fill:G1

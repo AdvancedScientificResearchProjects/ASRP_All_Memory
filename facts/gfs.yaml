@@ -37,7 +37,8 @@ facts:
   as_of: 2026-08-06
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Line fixed 73-74->76 (410 Gone, retired 2026-08-06 as security fix). The details \"about 77 routes, private key in env\" were not checked."
+  note: Line fixed 73-74->76 (410 Gone, retired 2026-08-06 as security fix). The details "about 77 routes, private key in
+    env" were not checked.
   external: caveat
   say_en: The old GFS API path was switched off on 2026-08-06 for security reasons.
   say_ru: Старый путь API GFS отключён 2026-08-06 из соображений безопасности.
@@ -52,7 +53,8 @@ facts:
   as_of: 2026-11-19
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Downgraded: source shows a billing control plane without a product plane (call-graph:122); the site label \"Active\" itself was not located in the memory-accessible sources (MONEY_FLOW:44 uses \"active-dev\" for GFS)."
+  note: 'Downgraded: source shows a billing control plane without a product plane (call-graph:122); the site label "Active"
+    itself was not located in the memory-accessible sources (MONEY_FLOW:44 uses "active-dev" for GFS).'
   external: caveat
   say_en: The 'Active' label refers to billing and storefront, not to forecasting.
   say_ru: Ярлык «Active» относится к биллингу и витрине, а не к прогнозированию.
@@ -83,7 +85,8 @@ facts:
   as_of: 2026-08-11
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Re-pointed: gfs-website is not in ext cache; DECISIONS:543 states no biosensor ingestion path exists, MASTER_reconciliation:24 records the homepage claim. The 0-hits grep count was not re-run."
+  note: 'Re-pointed: gfs-website is not in ext cache; DECISIONS:543 states no biosensor ingestion path exists, MASTER_reconciliation:24
+    records the homepage claim. The 0-hits grep count was not re-run.'
   external: 'no'
   say_en: GFS does not analyse biosensor data; it processes free-text dream descriptions.
   say_ru: GFS не анализирует данные биосенсоров; обрабатывается свободный текст описаний снов.
@@ -105,7 +108,8 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:56
 - id: gfs.mf59-title
-  claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System' (identifiers.md).
+  claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System'
+    (identifiers.md).
   status: refuted
   source: sources/ecosystem-map/graph/MONEY_FLOW.md:67
   also:
@@ -113,7 +117,7 @@ facts:
   as_of: 2026-07-14
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Line fixed 59->67 (also 44). external set to no (refuted wording)."
+  note: Line fixed 59->67 (also 44). external set to no (refuted wording).
   external: 'no'
   say_en: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
   say_ru: Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
@@ -290,3 +294,38 @@ facts:
   origin: v1:materials/repositories.md:130
   also:
   - v1:materials/repositories.json:2027
+- id: gfs.idea-first-text-2024-10-06
+  claim: 'The earliest GFS-precursor text in ASRP media is the interview "You have - match!" (publication_date 2024-10-06):
+    Banchenko says that when processing employees'' dreams "before a person consciously makes a decision ... their subconscious
+    has already formed certain intentions", which can be "predicted in advance". It predates the first GFS Kazpatent filing
+    of 2024-11-27 by 52 days.'
+  status: proven
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  as_of: 2024-10-06
+  checked: 2026-11-20
+  external: caveat
+  say_en: The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent
+    filing; this is a statement of the idea, not a validated result.
+  say_ru: Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, до первой патентной заявки; это
+    высказывание идеи, а не проверенный результат.
+  supersedes: null
+  origin: fill:G3
+- id: gfs.antenna-hypothesis
+  claim: GFS repo lists "The brain as an antenna of the H-field" as mechanism hypothesis 2 (hyperbolic fields of Pavlov/Kokarev,
+    Kazakov "Time Beacons"), calling it "the direct link" to the ASRP Hyperbolic Field studies. It is a stated hypothesis;
+    the repo gives no experiment for it.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:17
+  also:
+  - sources/research-hub/studies/global-forecasting-system/guide/ECOSYSTEM.md:50
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  external: caveat
+  say_en: One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested
+    hypothesis.
+  say_ru: Одна из четырёх гипотез механизма в исследовании GFS предполагает, что мозг принимает гиперболическое поле; гипотеза
+    не проверена.
+  supersedes: null
+  origin: fill:G3

@@ -1,0 +1,21 @@
+entity: neiry-referral-contract-2024
+facts:
+- id: neiry-referral-contract-2024.executed-paid
+  claim: 'Contract ASRP-CTR-2024-0001: a referral-services contract worth 15,000 RUB between the founder as self-employed
+    and AO Neyrorevolyutsiya was executed and paid: invoice 2024-12-02, act 2024-12-10, payment order 892 of 2024-12-12, receipt
+    2024-12-18; no signed copies on file and the act mixes AO and OOO names.'
+  status: proven
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:5
+  also:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:6
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:11
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:13
+  as_of: '2024-12-18'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The only documented paid contract with Neiry is a 15,000 RUB referral fee in December 2024, paid to the founder
+    as self-employed.
+  say_ru: Единственный документированный оплаченный договор с Neiry - реферальная плата 15 000 руб. в декабре 2024, выплаченная
+    основателю как самозанятому.
+  supersedes: null
+  origin: fill:G1
