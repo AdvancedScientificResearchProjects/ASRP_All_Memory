@@ -20,16 +20,16 @@ updated: 2026-11-19
 
 ## Суть
 
-Репозиторий — это каталог **аудиофайлов-«программ»** (MP3/M4A), которые проигрываются через «эмиттер гиперболического поля», плюс архив «сырых» измеренных космических сигналов как входной материал (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:7`–`8`).
-Программы организованы по Древу Сефирот: 22 канала = 22 пути Древа, номер пути = номер аркана таро = номер папки канала; 11 сефирот = узлы (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:37`–`38`).
+Репозиторий — это каталог **аудиофайлов-«программ»** (MP3/M4A), которые проигрываются через «эмиттер гиперболического поля», плюс архив «сырых» измеренных космических сигналов как входной материал (`sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:7`–`8`).
+Программы организованы по Древу Сефирот: 22 канала = 22 пути Древа, номер пути = номер аркана таро = номер папки канала; 11 сефирот = узлы (`sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:37`–`38`).
 Это **не исследование с протоколом и не ПО управления прибором**: в репозитории нет ни аппаратной документации, ни прошивок, ни кода, ни данных экспериментов — только аудио, описания и стандарт оформления.
-Из 43 слотов программ заполнены 8, 35 зарезервированы (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:90`).
-Материалы объявлены экспериментальными исследовательскими артефактами, без медицинских притязаний (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:170`–`172`).
+Из 43 слотов программ заполнены 8, 35 зарезервированы (`sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:90`).
+Материалы объявлены экспериментальными исследовательскими артефактами, без медицинских притязаний (`sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:170`–`172`).
 
 ## Статус и хронология
 
-- Статус: «Active Research» — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:136`.
-- Последнее обновление: 10 November 2026; стандарт оформления UNIFIED_ASRP_STANDARD v6.1 — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:190`–`191`.
+- Статус: «Active Research» — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:136`.
+- Последнее обновление: 10 November 2026; стандарт оформления UNIFIED_ASRP_STANDARD v6.1 — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:190`–`191`.
 - Сессия работ по RAW_DATA: 10 November 2026 — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:36`.
 - Поиск записей по пирамиде датирован 2026-11-11 (позже «Last Updated») — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:37`.
 - Следующий шаг: «mathematical transformation pipeline (spectral analysis → channel synthesis) — pending ASRP mathematics command» — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:39`.
@@ -41,14 +41,14 @@ updated: 2026-11-19
 
 Экспериментального дизайна (групп, n, ослепления, конечных точек) в репозитории нет. Есть структура каталога и правила воспроизведения.
 
-**Категории (6 программных + 1 архивная)** — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:127`:
-- CHANNELS — 22 пути Древа; 3 активных / 19 зарезервированных; 90 файлов; 3 ч 33 м — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:84`.
-- SEPHIROT — 11 узлов; 1 активный / 10 зарезервированных; 9 файлов; 1 ч 15 м — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:85`.
-- CHAKRAS — 7 центров; 1 активный / 6 зарезервированных — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:86`.
-- REFERENCE_FIELDS — «species baselines»; 1 активная; 13 файлов — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:87`.
-- ORGANS — 1 активная, 1 файл, 1 м 06 с — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:88`.
-- SYSTEMS — 1 активная, 1 файл, 0 м 58 с — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:89`.
-- RAW_DATA — архив измеренных сигналов, «never playback programs» — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:96`–`97`.
+**Категории (6 программных + 1 архивная)** — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:127`:
+- CHANNELS — 22 пути Древа; 3 активных / 19 зарезервированных; 90 файлов; 3 ч 33 м — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:84`.
+- SEPHIROT — 11 узлов; 1 активный / 10 зарезервированных; 9 файлов; 1 ч 15 м — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:85`.
+- CHAKRAS — 7 центров; 1 активный / 6 зарезервированных — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:86`.
+- REFERENCE_FIELDS — «species baselines»; 1 активная; 13 файлов — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:87`.
+- ORGANS — 1 активная, 1 файл, 1 м 06 с — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:88`.
+- SYSTEMS — 1 активная, 1 файл, 0 м 58 с — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:89`.
+- RAW_DATA — архив измеренных сигналов, «never playback programs» — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:96`–`97`.
 
 **Активные каналы:**
 - CHANNEL_14 — Temperance, путь Netzach → Tiferet; один непрерывный файл `audiotarot014.mp3`, 1 ч 12 м 19 с — `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_14/README.md:13`, `:38`.
@@ -65,14 +65,14 @@ updated: 2026-11-19
 
 **Сигнальная цепочка:** файл программы (.mp3/.m4a) → устройство воспроизведения → эмиттер гиперболического поля (KZ 2025/1095.1) → модулированное поле → оператор; наблюдения сессии записываются в исследовательский протокол — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md:13`.
 **Режимы:** одиночный проход или последовательный плейлист 01 → NN — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md:20`–`21`. Правила: без пауз, короткие сегменты-маркеры не пропускать, стабильная громкость, вести протокол — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md:28`–`32`.
-**Оборудование:** эмиттер упомянут только как «Emitter device KZ 2025/1095.1» — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:108`. Характеристик, схем, прошивки, интерфейса подключения нет.
+**Оборудование:** эмиттер упомянут только как «Emitter device KZ 2025/1095.1» — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:108`. Характеристик, схем, прошивки, интерфейса подключения нет.
 
-**Заявленный конвейер:** RAW_DATA (измеренный сигнал) → математическое преобразование → «field channels — solar & planetary genius» → файлы программ → эмиттер — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:105`–`108`.
+**Заявленный конвейер:** RAW_DATA (измеренный сигнал) → математическое преобразование → «field channels — solar & planetary genius» → файлы программ → эмиттер — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:105`–`108`.
 
 ## Данные и артефакты
 
-- Программное аудио: 138 файлов, 7 ч 16 м 26 с, 302.14 МБ — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:131`.
-- RAW_DATA: заявлено 75 файлов, из них 54 аудио, ≈175 МБ — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:132`; **пересчёт витрины репо 2026-11-19:** 89 нетекстовых файлов и 68 аудио в `RAW_DATA/` (разница с заявленным — 14 аудиофайлов пирамиды, ≈173 МиБ; их родительские страницы пишут «no files», бейдж папки — 8 файлов; записи без источника и лицензии) — `github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md`; состав: 54 аудио (вкл. 12 AIFF) + 9 LBL + 1 DAT + 8 PNG + 3 GIF — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:58`.
+- Программное аудио: 138 файлов, 7 ч 16 м 26 с, 302.14 МБ — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:131`.
+- RAW_DATA: заявлено 75 файлов, из них 54 аудио, ≈175 МБ — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:132`; **пересчёт витрины репо 2026-11-19:** 89 нетекстовых файлов и 68 аудио в `RAW_DATA/` (разница с заявленным — 14 аудиофайлов пирамиды, ≈173 МиБ; их родительские страницы пишут «no files», бейдж папки — 8 файлов; записи без источника и лицензии) — `github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md`; состав: 54 аудио (вкл. 12 AIFF) + 9 LBL + 1 DAT + 8 PNG + 3 GIF — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:58`.
 - Источники RAW_DATA: дословные копии открытых научных архивов — NASA, University of Iowa, Stanford, Jodrell Bank; ASRP не заявляет авторства измерений — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/README.md:45`–`49`.
 - Объекты: Солнце (SOHO/MDI + Stanford «Singing Sun»), Voyager 1 и 2 (PWS), Juno, Cassini, магнитосфера Земли (Van Allen Probes), звёзды Kepler, пульсары — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:47`–`53`.
 - Два уровня «сырого»: прямое воспроизведение измерений (Voyager PWS) и официальные научные сонификации — `sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:23`–`27`.
@@ -97,16 +97,16 @@ updated: 2026-11-19
 ## Ограничения и оговорки
 
 Заявленные самим репозиторием:
-- Не сертифицированные медизделия, не диагноз, не замена медицинской помощи — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:170`–`172`.
+- Не сертифицированные медизделия, не диагноз, не замена медицинской помощи — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:170`–`172`.
 - Лицензия не даёт прав по патенту KZ 2025/1095.1 — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:31`–`34`.
 - Файлы RAW_DATA — не программы для сессий — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md:37`.
 - Из MULADHARA удалён `01.mp3` (17 с, голосовое объявление); пропуск в нумерации намеренный — `sources/research-hub/studies/hyperbolic-emitter-programs/CHAKRAS/MULADHARA/README.md:49`–`51`.
 
 Внутренние несоответствия:
 - **Конвейер не связан с имеющимися программами.** Конвейер RAW_DATA → каналы помечен как ожидающий (`sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:39`), но 8 программ уже существуют; имена исходников (`audiotarot014.mp3`, `19channel.mp3` — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:95`–`96`) указывают на иное происхождение, которое не задокументировано.
-- Счётчики RAW_DATA расходятся: бейджи «54 data files», «42 audio», «≈46 MB» (`sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:8`–`10`) против итога «75 data files · 54 audio · ≈174 MB» в том же файле (`:57`) и «≈175 MB» в каталоге (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:58`). Корневой бейдж «Raw data files — 54» (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:15`) против «75 data files» (`:91`).
+- Счётчики RAW_DATA расходятся: бейджи «54 data files», «42 audio», «≈46 MB» (`sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:8`–`10`) против итога «75 data files · 54 audio · ≈174 MB» в том же файле (`:57`) и «≈175 MB» в каталоге (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:58`). Корневой бейдж «Raw data files — 54» (`sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:15`) против «75 data files» (`:91`).
 - Солнце: 14 файлов / 35.8 МБ в каталоге (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:49`) против 29 файлов / ≈163.6 МБ в индексе (`sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:47`). Voyager: 20 против 26 (`docs/CATALOG.md:50` / `RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:48`).
-- MULADHARA: 24 файла / 1 ч 12 м 0 с в README программы (`sources/research-hub/studies/hyperbolic-emitter-programs/CHAKRAS/MULADHARA/README.md:45`) против 25 файлов / 1 ч 12 м 17 с в каталоге (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:36`) и в строке категории (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:86`). Итоги «138 файлов · 7 ч 16 м 26 с» сходятся только при 24 файлах, т. е. строки категории CHAKRAS устарели после удаления `01.mp3`.
+- MULADHARA: 24 файла / 1 ч 12 м 0 с в README программы (`sources/research-hub/studies/hyperbolic-emitter-programs/CHAKRAS/MULADHARA/README.md:45`) против 25 файлов / 1 ч 12 м 17 с в каталоге (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:36`) и в строке категории (`sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:86`). Итоги «138 файлов · 7 ч 16 м 26 с» сходятся только при 24 файлах, т. е. строки категории CHAKRAS устарели после удаления `01.mp3`.
 - **Пирамида Гизы нарушает собственное правило подлинности.** Каталог: 0 файлов, PLANNED (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:57`); индекс — ARCHIVED, 0 файлов (`sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/README.md:55`). Но README набора перечисляет файлы: записи «тонирования» в Камере Царя, «Pyramid Frequencies (meditation / trance)», и синусы, «generated with numpy» (`sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:54`–`57`, `:65`–`68`, `:90`) — при том, что тот же файл заключает «0 scientific recordings» (`:41`) и правило запрещает сгенерированное (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/STRUCTURE.md:54`). Провенанс этих файлов не указан.
 - В том же файле счётчики противоречат друг другу: бейдж «Files-8» (`:8`), «Total: 4 files · 26 m 62 s» (`:59`), «Total: 10 files · ≈65 MB» (`:92`).
 - Путь 17 обозначен «Netzach ↔ Hod» в каталоге (`sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:33`) и «NETZACH → HOD» в индексе каналов (`sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/README.md:36`).
@@ -115,7 +115,7 @@ updated: 2026-11-19
 
 ## Связи с экосистемой ASRP
 
-- [[fbhfs-patent]] — программы предназначены для эмиттеров, защищённых KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:31`–`33`; «Patent KZ 2025/1095.1 (Fractal FBHFS)» — `sources/research-hub/studies/hyperbolic-emitter-programs/README.md:134`.
+- [[fbhfs-patent]] — программы предназначены для эмиттеров, защищённых KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:31`–`33`; «Patent KZ 2025/1095.1 (Fractal FBHFS)» — `sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:134`.
 - [[asrp-too-pnir-kazakhstan]] — в LICENSE указана как правообладатель репозитория (ТОО, Байконур); на патенты это не распространяется: заявители — физлица — `sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:3`–`5`.
 - [[daat-crystal]] — узел DAAT-1 описан как «the active programme and the DAAT crystal» — `sources/research-hub/studies/hyperbolic-emitter-programs/docs/TREE_OF_SEPHIROT.md:23`. Единственное упоминание кристалла; механизм связи не раскрыт.
 - [[hyperbolic-daat-crystal]] — прямой ссылки нет; связь только через DAAT-1 (implied).
@@ -128,13 +128,13 @@ updated: 2026-11-19
 
 ## Доказано / заявлено
 
-> Глубокое чтение 2026-11-19, repo @`1f792b26`; указатель `sources/research-hub` → `dbfce0e5`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-emitter-programs/` (в смонтированной копии пути могут отсутствовать — тогда читать как «repo main @1f792b26»). Входные данные: `materials/harvest/deep/hyperbolic-emitter-programs.json` (не канон).
+> Глубокое чтение 2026-11-19, repo @`1f792b26`. Префикс `S/` = `sources/research-hub/studies/hyperbolic-emitter-programs/`. Входные данные: `materials/harvest/deep/hyperbolic-emitter-programs.json` (не канон).
 
 This repository is a catalogue of audio programs organised along the Tree of Sephirot, together with an archive of publicly released space-signal recordings (NASA, Stanford, Jodrell Bank) held as source material. It records what files exist (138 program audio files) and how they are organised; it contains no experimental protocol, device documentation or results, and makes no medical claim. The programs are described as intended for emitters covered by patent application KZ 2025/1095.1, whose status is pending and not a granted patent.
 
 ### Доказано (есть в репозитории)
 
-- The repo inventories 8 active program slots and 35 reserved (43 = 22 paths + 11 nodes + 7 chakras + 3 open-ended). Counted: 90+9+24+13+1+1=138 program audio files exist on disk. (`S/README.md:129`)
+- The repo inventories 8 active program slots and 35 reserved (43 = 22 paths + 11 nodes + 7 chakras + 3 open-ended). Counted: 90+9+24+13+1+1=138 program audio files exist on disk. (`S/archive/README_2026-11-19_pre-showcase.md:129`)
 - Channel 17 has 88 mp3 on disk (ffprobe sum 1h08m08s); channels 14 and 19 one file each (1h12m18s / 1h12m59s). (`S/CHANNELS/README.md:36`)
 - Only 3 of 22 Tree paths carry audio; DAAT-1 (9 files, 1h15m14s) is the only active sephira. (`S/docs/TREE_OF_SEPHIROT.md:54`)
 - Organising principle: 22 channels = 22 Tree paths = tarot arcana numbers; a naming/ordering scheme, not a physical parameter. (`S/docs/TREE_OF_SEPHIROT.md:14`)
@@ -146,7 +146,7 @@ This repository is a catalogue of audio programs organised along the Tree of Sep
 
 ### Заявлено, но не доказано
 
-- Pipeline RAW_DATA -> mathematical transform -> solar/planetary-genius channels -> programs -> emitter is declared; no code, parameters or output of the transform exists in the repo. (`S/README.md:116`)
+- Pipeline RAW_DATA -> mathematical transform -> solar/planetary-genius channels -> programs -> emitter is declared; no code, parameters or output of the transform exists in the repo. (`S/archive/README_2026-11-19_pre-showcase.md:116`)
 - The transformation pipeline is explicitly pending, yet 8 programs already exist; their origin (e.g. audiotarot014.mp3, 19channel.mp3) is undocumented. (`S/RAW_DATA/WORK_LOG.md:39`)
 - Adam Kadmon is said to normalise all other programs; no normalisation procedure is described. (`S/REFERENCE_FIELDS/ADAM_KADMON/README.md:13`)
 - Solar p-mode band as base reference of the 'solar-genius channel' is a stated intended use; no channel built from it is shown. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/SUN/README.md:52`)
@@ -158,8 +158,8 @@ This repository is a catalogue of audio programs organised along the Tree of Sep
 
 ### Статус сейчас
 
-- Self-declared status; last update 10 Nov 2026 in README, content commits to 2026-11-13. (`S/README.md:136`)
-- README footer date predates the Egypt additions of 2026-11-12. (`S/README.md:190`)
+- Self-declared status; last update 10 Nov 2026 in README, content commits to 2026-11-13. (`S/archive/README_2026-11-19_pre-showcase.md:136`)
+- README footer date predates the Egypt additions of 2026-11-12. (`S/archive/README_2026-11-19_pre-showcase.md:190`)
 - Pyramid folder now holds 14 audio files (4 AUDIO + 4 FREQUENCIES + 1 ambience + 5 PURE_TONES) but parent counts still say 0 / PLANNED; its own counters say 8, 4 and 10. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:3`)
 - The same README's search conclusion (no open recording) contradicts the 4+4+1 files added the next day; provenance of the files not recorded (names look like YouTube IDs). (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:46`)
 - Pure-tone files are synthetic, not measurements; ffprobe: each is 10 seconds (43-55 KB), not '10 min' as the table says. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:90`)
@@ -182,13 +182,13 @@ This repository is a catalogue of audio programs organised along the Tree of Sep
 - **Было:** Dossier: 'Pyramid folder: Catalog 0 files PLANNED; index ARCHIVED 0 files'; says dossier was built from sparse clone, audio absent. → **В репозитории:** With full tree: 14 audio files on disk in EGYPT_GREAT_PYRAMID (4 AUDIO + 4 FREQUENCIES + 1 chamber ambience + 5 PURE_TONES), ~182 MB; pure tones are 10 SECONDS (43-55 KB), README says 10 min; frequency/ambience file names are YouTube-style IDs (provenance unrecorded, possible third-party copyright), contradicting the folder's own authenticity rule. (`S/RAW_DATA/COSMIC_PLANETARY_SOUNDS/EARTH_STRUCTURES/EGYPT_GREAT_PYRAMID/README.md:90`) → **Поправка:** Record: 14 files, pure tones synthetic 10 s, provenance/licence of pyr_/pyf_/chamber files unverified; raw totals exclude them.
 - **Было:** Dossier: audio files and SVG not read; 'sparse clone'; Muladhara file count 24 vs 25 inconsistency; 'no code, no data'. → **В репозитории:** Verified with ffprobe on full clone: program audio = 138 files (90+9+24+13+1+1), runtimes match catalog except Muladhara row (25 files / 1h12m17 is stale vs 24 / 1h12m00); SHA-256 of sun_sonification.wav matches; channel 14 README lists file as '#3', systems file '#3' (numbering from removed siblings). (`S/docs/CATALOG.md:19`) → **Поправка:** Mark counts as measured/verified; note stale Muladhara catalog row; checksum verified.
 - **Было:** Dossier: branch status not covered; memory notes repo visibility unknown/private. → **В репозитории:** Only branches: main and origin/docs/daat-1-2-3-geometry-note (6bc4813, 2026-11-13), already merged (PR #1, 1f792b2). It adds DAAT-1/2/3 crossing positions (paths 15x17, 09, 04) to the geometry note; no unmerged work. Repo is under org AdvancedScientificResearchProjects, ~552 MiB pack, 138 program audio, no Git LFS. (`S/docs/TREE_OF_SEPHIROT.md:23`) → **Поправка:** Add DAAT-1/2/3 geometry and branch merged note to dossier; keep the DAAT-crystal link marked implied-only.
-- **Было:** Memory/dossier: 'repo has no research protocol or data'; 'patent KZ 2025/1095.1' repeated in README as badge 'Patent' (green). → **В репозитории:** README presents a green 'Patent KZ 2025/1095.1' badge and LICENSE says 'protected by patent'; per owner rulings this is an application (applicants individuals), not a granted patent; also Contact lists 'Komarova 37/56, Baikonur' as ASRP address. (`S/README.md:19`) → **Поправка:** Public-facing wording should say 'patent application KZ 2025/1095.1'; do not claim company ownership.
+- **Было:** Memory/dossier: 'repo has no research protocol or data'; 'patent KZ 2025/1095.1' repeated in README as badge 'Patent' (green). → **В репозитории:** README presents a green 'Patent KZ 2025/1095.1' badge and LICENSE says 'protected by patent'; per owner rulings this is an application (applicants individuals), not a granted patent; also Contact lists 'Komarova 37/56, Baikonur' as ASRP address. (`S/archive/README_2026-11-19_pre-showcase.md:19`) → **Поправка:** Public-facing wording should say 'patent application KZ 2025/1095.1'; do not claim company ownership.
 
 
 ## Расхождения с памятью
 
 - Память: «содержит эзотерические аудио-терапевтические MP3 — Adam Kadmon «human egregore» calibration, Muladhara chakra healing, kidney «G-channel» — НЕ emitter control software» (`maps/clusters/rnd.md:74`–`76`). Репозиторий подтверждает суть (аудио, не ПО), но в текущей версии слов «egregore» и «healing» в описаниях программ нет: Adam Kadmon — «species-level reference field… baseline calibration» (`sources/research-hub/studies/hyperbolic-emitter-programs/REFERENCE_FIELDS/ADAM_KADMON/README.md:13`), Muladhara — «Field program for the… Root centre» (`sources/research-hub/studies/hyperbolic-emitter-programs/CHAKRAS/MULADHARA/README.md:13`). Формулировки памяти отражают более раннюю редакцию.
-- Память не знает о реорганизации от 10.11.2026: Древо Сефирот как принцип, 22 канала + 11 сефирот, 8 активных / 35 резервных, архив RAW_DATA (NASA/Stanford/Iowa/Jodrell Bank), каналы 14/17/19 и DAAT-1 как активные программы (`sources/research-hub/studies/hyperbolic-emitter-programs/README.md:126`–`132`).
+- Память не знает о реорганизации от 10.11.2026: Древо Сефирот как принцип, 22 канала + 11 сефирот, 8 активных / 35 резервных, архив RAW_DATA (NASA/Stanford/Iowa/Jodrell Bank), каналы 14/17/19 и DAAT-1 как активные программы (`sources/research-hub/studies/hyperbolic-emitter-programs/archive/README_2026-11-19_pre-showcase.md:126`–`132`).
 - Память: «visibility: public» (`maps/clusters/rnd.md:76`) и одновременно «(private, future entity)» (`maps/clusters/science.md:40`), «Emitter Programs repo URL (private)» (`maps/clusters/rnd.md:229`) — внутренний конфликт памяти. Репозиторий видимость не сообщает; он лишь объявляет проприетарную лицензию (`sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md:1`).
 - Память: «Channel-19 = acceleration kinetics · Channel-21 = deceleration kinetics» (`maps/entities/channel-19-21-taxonomy.md:14`). Репозиторий: каналы — пути Древа с арканами; для канала 21 «Reserved slot — audio pending» (`sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_21/README.md:36`).
 - Память (`maps/clusters/rnd.md:29`): хаб emitter «не тянут», выводы «как заявлено» — теперь прочитан.
