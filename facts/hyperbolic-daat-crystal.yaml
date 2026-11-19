@@ -77,7 +77,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private; role: исследование;
     language Python; last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

@@ -225,7 +225,7 @@ facts:
   as_of: '2026-06-15'
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "no primary source found (commit hashes absent from submodule; shallow clone)"
+  note: no primary source found (commit hashes absent from submodule; shallow clone)
   external: ok
   say_en: The agro study repo gained analysis reports on 15 June 2026.
   say_ru: В репозиторий агро-исследования 15 июня 2026 г. добавлены аналитические отчёты.
@@ -289,7 +289,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study (public; role: исследование;
     language Python; last push 2026-07-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hiperbolic_Emitter_Generator
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: ok

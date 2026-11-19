@@ -42,7 +42,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-bot (private; role: Telegram-бот / webapp;
     language JavaScript; last push 2026-10-25) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-pentest-harness
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -56,7 +56,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy (private; role: Telegram-бот
     / webapp; language TypeScript; last push 2026-11-08) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -70,7 +70,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-webapp (private; role: Telegram-бот /
     webapp; language TypeScript; last push 2026-11-16) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-webapp
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

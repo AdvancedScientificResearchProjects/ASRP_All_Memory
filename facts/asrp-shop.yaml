@@ -4,7 +4,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.shop-backup- (private; role: ASRPshop; last push 2026-03-09)
     belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-website-content
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.shop-backup-
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

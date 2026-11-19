@@ -62,7 +62,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-api-nest (private; role: ASRP.art; language TypeScript;
     last push 2026-11-17) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.application-submissions
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-api-nest
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -76,7 +76,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-author-mcp (private; role: ASRP.art; language TypeScript;
     last push 2026-11-16) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-api-nest
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-author-mcp
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -90,7 +90,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-author-web (private; role: ASRP.art; language TypeScript;
     last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-author-mcp
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-author-web
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -104,7 +104,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-core (private; role: ASRP.art; language Shell; last
     push 2026-11-09) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-author-web
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-core
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -118,7 +118,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-expert-web (private; role: ASRP.art; language TypeScript;
     last push 2026-11-14) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-core
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-expert-web
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -132,7 +132,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-infrastructure (private; role: ASRP.art; language
     Shell; last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-expert-web
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-infrastructure
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -146,7 +146,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-staff-web (private; role: ASRP.art; language TypeScript;
     last push 2026-11-14) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-infrastructure
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-staff-web
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -160,7 +160,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-web (private; role: ASRP.art; language TypeScript;
     last push 2026-11-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-staff-web
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-web
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -174,7 +174,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-website (private; role: ASRP.art; language JavaScript;
     last push 2026-01-13) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-web
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -188,7 +188,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art (private;
     role: ASRP.art; language Python; last push 2026-11-17) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

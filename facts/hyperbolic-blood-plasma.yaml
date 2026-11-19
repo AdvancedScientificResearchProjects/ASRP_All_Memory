@@ -49,7 +49,7 @@ facts:
   as_of: 2026-11-19
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Line fixed 24->22 (101 images). 7 donors / 19 triplets / 5 donors not located in data/README."
+  note: Line fixed 24->22 (101 images). 7 donors / 19 triplets / 5 donors not located in data/README.
   external: ok
   say_en: The plasma study has 7 donors, 101 photos and 19 triplets from 5 donors, a single operator.
   say_ru: 'Исследование плазмы: 7 доноров, 101 фото, 19 триплетов от 5 доноров, один оператор.'
@@ -345,7 +345,7 @@ facts:
   as_of: '2026-01-24'
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Period 2026-01-24..02-07 and 101 photos confirmed; \"7 sessions, 7 donors\" not located in data/README."
+  note: Period 2026-01-24..02-07 and 101 photos confirmed; "7 sessions, 7 donors" not located in data/README.
   external: caveat
   say_en: The plasma study collected data in 7 sessions with 7 donors between 24 January and 7 February 2026; the OSF registration
     is dated one day after the first session.
@@ -376,7 +376,7 @@ facts:
   as_of: '2026-03-12'
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Gemini 11 of 19 (57.9%) confirmed at line 114; \"p~0.024\" and \"no CV/ML model reached p<0.05\" not located by grep."
+  note: Gemini 11 of 19 (57.9%) confirmed at line 114; "p~0.024" and "no CV/ML model reached p<0.05" not located by grep.
   external: caveat
   say_en: 'Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19 (p about 0.024); CV/ML models did not reach
     p<0.05. Exploratory, not confirmatory.'
@@ -388,7 +388,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study (public; role: исследование;
     language Jupyter Notebook; last push 2026-07-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: ok

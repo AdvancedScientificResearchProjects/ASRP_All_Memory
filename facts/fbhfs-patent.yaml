@@ -111,7 +111,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Channel19_Chocolate_Neurocognitive_Research (private;
     role: платформа H-поля; language Python; last push 2026-09-14) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Channel19_Chocolate_Neurocognitive_Research
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -125,7 +125,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings (private; role: платформа
     H-поля; last push 2026-11-10) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Crowdfunding_Research
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -139,7 +139,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hiperbolic_Emitter_Generator (private; role: платформа
     H-поля; last push 2026-11-17) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Funding_Correspondence_Processor
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hiperbolic_Emitter_Generator
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -153,7 +153,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs (private; role: платформа
     H-поля; last push 2026-11-14) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -167,7 +167,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study (private; role: платформа
     H-поля; language Python; last push 2026-07-18) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -181,7 +181,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields (private;
     role: платформа H-поля; language HTML; last push 2026-11-11) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Single_Study_Template
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -195,7 +195,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/crystal-oscillator (private; role: платформа H-поля; last push
     2026-02-03) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/crossref-service
+  source: https://github.com/AdvancedScientificResearchProjects/crystal-oscillator
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

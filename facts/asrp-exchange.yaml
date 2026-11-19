@@ -4,7 +4,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.exchange-core (private; role: ASRP.exchange / Market;
     last push 2026-08-12) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.donate-website-
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.exchange-core
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -18,7 +18,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.market-api (private; role: ASRP.exchange / Market; language
     JavaScript; last push 2026-01-07) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.investor-package
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.market-api
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -32,7 +32,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.market-website (private; role: ASRP.exchange / Market;
     language Vue; last push 2026-10-09) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.market-api
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.market-website
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

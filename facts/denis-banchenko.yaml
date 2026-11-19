@@ -15,7 +15,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/DENIS_BANCHENKO_WORKSPACE (private; role: личное рабочее пространство;
     language Shell; last push 2026-02-05) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/crystal-oscillator
+  source: https://github.com/AdvancedScientificResearchProjects/DENIS_BANCHENKO_WORKSPACE
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -29,7 +29,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/PERSONAL_LORD_GUARDIAN (private; role: личное рабочее пространство;
     language Python; last push 2026-02-06) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/patents-reverse-engineering
+  source: https://github.com/AdvancedScientificResearchProjects/PERSONAL_LORD_GUARDIAN
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -43,7 +43,7 @@ facts:
   claim: 'GitHub repository AdvancedScientificResearchProjects/TARO (private; role: личное рабочее пространство; language
     Java; last push 2026-01-14) belongs to this entity.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/sub-contracts
+  source: https://github.com/AdvancedScientificResearchProjects/TARO
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
