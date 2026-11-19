@@ -13,16 +13,14 @@ updated: 2026-11-19
 Монетизационный слой: рынок состояний сознания, живой текстиль, рейтинг-валюта, персонализированное
 питание, розница. Расчётный слой — Kapusta.money / QRL.
 
-## Правовая структура (UBO)
-ASRP — multi-jurisdiction group. Формальная регистрация на Banchenko в KZ — **legal-technical only**;
-фактический UBO-triad: **V. Ovsyannicova · M. Kapustin · D. Banchenko** (независимо от юрисдикции).
-- [[asrp-llc-florida]] (L17000209665, active 2017-10-10, reinstated 2025-06-10) — операционная/
-  коммерческая: Tesla Business Program, DARPA BAA, USD-контракты.
-- [[asrp-too-pnir-kazakhstan]] (BIN 240140033296, Baikonur, 2024-01-27) — патентодержатель:
-  **7 KZ-заявок + 1 PCT** (canon-fix 2026-07-13, ранее значилось «8» — двойной счёт).
-- [[asrp-uk-entity]] (11022831) — ⚠️ **DISSOLVED 2019-03-26**, reinstatement **опровергнут** (Companies House direct-verify 2026-07-14; identifiers.md caveat a) — не действующее юрлицо.
-- ⚠️ **4-я гео-точка присутствия: Кишинёв/Молдова** (V. Ovsyannicova; claimant US Copyright VAu001586295) —
-  **адрес/локация участника, НЕ юрисдикция** (молд. реестрового entity не найдено) → identifiers caveat (g).
+## Источники кластера (sources/)
+Субмодули с первичными документами кластера (описания — из `index.md` § Источники). Папка может быть пуста → `git submodule update --init --checkout --depth 1 sources/<x>`. 🔒 = PII, не цитировать · ⬜ = стаб без контента.
+- `sources/commerce-hub` — проектные документы commerce-кластера (Body Food System). Здесь: `documents/body-food-system/`.
+- `sources/legal/contracts/asrp` — 🔒 договоры и сделки (HFAS): deals/, templates/, schemes/ — **PII — не цитировать** (PII контрагентов НЕ выписывать). Здесь: HFAS-сделки; в память — только non-PII (см. § HFAS).
+- `sources/legal/corporate` — корпоративные записи: 3 юрлица, 4 US Copyright, лицензии, ROR, снимки реестров. Здесь: юрлица: `entities/<slug>/metadata.yaml`.
+- `sources/ecosystem-map` — граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed. Здесь: `graph/MONEY_FLOW.md` (income streams).
+- `sources/partnerships-hub` — партнёрские репо-доки (OSNOVA, Wirebee — вложенные субмодули).
+- `sources/website-content/tech` — извлечённый контент asrp.tech: team, patents, collaborations, chronology, projects. Здесь: страницы `pages/` investors / patrons / projects.
 
 ## Ключевые сущности
 - [[asrp-exchange]] (ASRP Market) — маркетплейс состояний сознания; публикует прогнозы GFS;
@@ -43,6 +41,18 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
   цена/SLA из документов — **шаблонные примеры, не канонизированы** (нет реальных цифр ни в одном файле).
 - [[asrp-shop]] — B2C-витрина: DAAT Crystal + ASRP.fashion.
 - [[inspira-x-crowdfunding]] — Kickstarter-класс кампания для Inspira-X.
+- [[youtube-asrpfashion]] — youtube · active
+
+## Правовая структура (UBO)
+ASRP — multi-jurisdiction group. Формальная регистрация на Banchenko в KZ — **legal-technical only**;
+фактический UBO-triad: **V. Ovsyannicova · M. Kapustin · D. Banchenko** (независимо от юрисдикции).
+- [[asrp-llc-florida]] (L17000209665, active 2017-10-10, reinstated 2025-06-10) — операционная/
+  коммерческая: Tesla Business Program, DARPA BAA, USD-контракты.
+- [[asrp-too-pnir-kazakhstan]] (BIN 240140033296, Baikonur, 2024-01-27) — патентодержатель:
+  **7 KZ-заявок + 1 PCT** (canon-fix 2026-07-13, ранее значилось «8» — двойной счёт).
+- [[asrp-uk-entity]] (11022831) — ⚠️ **DISSOLVED 2019-03-26**, reinstatement **опровергнут** (Companies House direct-verify 2026-07-14; identifiers.md caveat a) — не действующее юрлицо.
+- ⚠️ **4-я гео-точка присутствия: Кишинёв/Молдова** (V. Ovsyannicova; claimant US Copyright VAu001586295) —
+  **адрес/локация участника, НЕ юрисдикция** (молд. реестрового entity не найдено) → identifiers caveat (g).
 
 ## Income streams (harvest 2026-07-13 из `sources/ecosystem-map/graph/MONEY_FLOW.md`)
 | # | Stream | Status | Mechanism |
@@ -74,7 +84,6 @@ ASRP — multi-jurisdiction group. Формальная регистрация �
 - 🎓 [[arcanum12th-education]] — B2C learners $9–499 courses + $5–50/mo subs + $29–99 certs; 30–70% rev-share · 🟡 active-dev
 
 ## HFAS — реальные B2B-сделки (⚠️ `sensitivity: internal`; harvest контрактов 2026-07-14)
-
 _Провенанс: `investigations/2026-07-14-contracts-commerce-groundtruth` (GLM-5, verify мной). Non-PII:
 корп-IDNO, тарифы, структура; имена подписантов/банк/контакты — НЕ фиксируются (memory-policy §sensitive-verified)._
 
@@ -111,6 +120,16 @@ hair-сделка расширяет HFAS в новую вертикаль (ко
 > → шаблон «has been recently registered»), т.е. зарегистрированы, но ни на что не указывают.
 > Живы и отвечают 200: `asrp.tech`, `asrp.science`, `asrp.media`, `arcanum12th.education`,
 > `globalforecastingsystem.store`.
+
+## Связанные реестры и обзоры
+- [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
+- [claims-ledger](../../materials/claims-ledger.md) — C4–C7 (деньги: founder-disclosed ≠ факт), C2 (Cortical Labs).
+- [identifiers](../../materials/identifiers.md) — § Юридические лица (рег. номера, статусы; caveat a, g), US Copyright.
+- [partnerships-registry](../../materials/partnerships-registry.md) — публичные партнёры (B2B-клиенты HFAS туда НЕ входят).
+- [channels](../../materials/channels.md) — соц-каналы · [chronology](../../materials/chronology.md) — даты.
+- Связи и упоминания в источниках: [relations-ledger](../../materials/relations-ledger.md) (A→B с path:line) · [evidence-map](../../materials/evidence-map.md) (сущность → документы) · [aliases](../../materials/aliases.md) (написания в текстах).
+
+## Открытые вопросы / TO VERIFY
 > ⚠️ Cortical Labs (income stream #8, blood-plasma route) — **`external-unverified`, downgrade 2026-07-14.**
 > Присутствует в 5 ASRP-авторских слоях (entities + ecosystem-map + research-hub + **публичный сайт**
 > chronology «переговоры 2025») — но **0 third-party/counterparty corroboration** (web) и **0 следов в
@@ -118,5 +137,6 @@ hair-сделка расширяет HFAS в новую вертикаль (ко
 > подтверждён. Формулировка «Q2 2026 active talks» переоценивала — понижено до outreach-intent. ⚠️ date drift:
 > сайт «2025» vs граф «Q2 2026». (prov: `investigations/2026-07-14-cortical-labs-verification`)
 
-## Автодополнено линтом (сироты, привязанные к кластеру)
-- [[youtube-asrpfashion]]
+- Income streams 1–3: цифры founder-disclosed, не подтверждены third-party (см. Evidence-caveat в § Income streams) → [[claims-ledger]] C4–C7.
+- 4 HFAS-сделки — все «Проект»/DRAFT, НЕ закрытая выручка (см. § HFAS).
+- 4-я гео-точка (Кишинёв/Молдова) — адрес участника, НЕ юрисдикция (см. § Правовая структура) → identifiers caveat (g).

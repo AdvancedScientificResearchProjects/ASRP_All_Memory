@@ -13,12 +13,33 @@ updated: 2026-11-19
 UAP reverse engineering, hyperbolic field studies, forecasting (GFS/GMS), нейроинтерфейсы,
 биомед, hardware, AI. Самый связанный слой графа (хаб FBHFS/Hyperbolic Field).
 
+## Источники кластера (sources/)
+Субмодули с первичными документами кластера (описания — из `index.md` § Источники). Папка может быть пуста → `git submodule update --init --checkout --depth 1 sources/<x>`. 🔒 = PII, не цитировать · ⬜ = стаб без контента.
+- `sources/research-hub` — реестр публикаций (DOI), 14 study-репо (`studies/`), PDF-отчёты (`reports/`), журнал. Здесь: study-репо `studies/<x>` (данные/протоколы), реестр публикаций, отчёты.
+- `sources/legal/patents-hub` — патентный портфель: снимок кабинета Kazpatent, Atlant (вложенный субмодуль). Здесь: ground-truth статусов заявок: `patents/kazpatent/cabinet-status-2026-07-14.md`.
+- `sources/ecosystem-map` — граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed. Здесь: graph-слой (`graph/`), whitepaper.
+- `sources/knowledge/presentations` — деки ASRP (master / research / investor), исходники и планы.
+- `sources/website-content/tech` — извлечённый контент asrp.tech: team, patents, collaborations, chronology, projects. Здесь: страницы проектов `pages/projects/`.
+- `sources/legal/grants` — ⬜ стаб: только README-спецификация грантов.
+
 > **Роль этой карты.** Навигация + кросс-синтез со ссылками на канон. Данные/протоколы живут
 > в study-репо (`sources/research-hub/studies/<x>`) и в реестре research-hub — здесь их НЕ
 > дублируем. Провенанс у каждого пункта: DOI / номер патента / путь репо. Синтез собран harvest-
 > проходом 2026-07-11 из вычекнутых study-репо; тяжёлые gitlink (blood-plasma 948 MB,
 > saccharomyces 2.4 GB, daat-crystal, emitter) не тянуты — их выводы даны «как заявлено» в
 > platform-синтезе, не сверены с сырыми данными.
+
+## Ключевые сущности
+Подробные карточки — в тематических секциях ниже (хаб Hyperbolic Field / FBHFS · GFS / GMS · нейроинтерфейсы / биомед · UAP · аутрич-таргеты · theory-anchors). Якоря секций: [[fbhfs-patent]] · [[gfs]] · [[gms]] · [[inspira-x]] · [[uap-reverse-engineering]].
+Сущности кластера, не описанные в секциях ниже (описание = строка «Что» entity-страницы):
+- [[cortical-labs-outreach]] — ⚠️ **Self-asserted, `external-unverified`** — 0 third-party подтверждений, контрагент не реагировал (claims-ledger C2; `investigations/2026-07-14-cortical-labs-verification.md`). Это НЕ подтверждённое партнёрство. Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)
+- [[ecp-2026-04-04-session]] — Internal session producing the dataset later cited in plasma study
+- [[mjff-outreach]] — Feb 28 / Mar 2 2026 correspondence dates · no public signal yet
+- [[nci-sbir-fy26]] — Submitted 22 Aug 2025 (Notice 75N91025R00005) · NCI cancelled October 2025 due to SBIR/STTR statutory-authorization expiry · materials retained for re-submission
+- [[stanford-university]] — UAP-adjacent oncology research
+- `cluster: rnd` во frontmatter, подробно — в других MOC:
+  - [[drift-patent]] — Kazpatent · neurointegration isomorphic-resonance platform (ASRP.drift) · публично (сайт) — KZ 413554; **в кабинете Kazpatent — 2026/0347.1, стадия «Формальная экспертиза»**, дата подачи 12.11.2025 (cabinet snapshot 2026-07-14) · owner-ruling: перенумерация той же заявки (identifiers.md caveat h). Источник: `sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md`. (см. [[consciousness]], [[science]])
+  - [[quantum-resistant-ledger]] — Quantum-resistant blockchain for secure transmission and storage of Mental Objects · substrate for Kapusta.money settlement layer (см. [[science]], [[consciousness]])
 
 ## Хаб Hyperbolic Field / FBHFS
 Зонтичная платформа: один H-field/temporal-kinetics механизм → сдвиг кинетики в биологически
@@ -175,7 +196,18 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 
 > ⚠️ Внешние форки (`JOR_PYMC_V3_1`, `PLFM_RADAR`, биоакустика…) — не собственная память ASRP (§4.6).
 
-## TO VERIFY (сводка harvest 2026-07-11 + расширение 2026-07-13)
+## Связанные реестры и обзоры
+- [maps/overview.md](../overview.md) — обзор: чем занимается ASRP, как работает экосистема, 18 проектов сайта.
+- [maps/publication-lineage.md](../publication-lineage.md) — линия публикаций: что на чём стоит.
+- [identifiers](../../materials/identifiers.md) — DOI, Kazpatent / PCT (+ caveat h), OSF.
+- [claims-ledger](../../materials/claims-ledger.md) — C2 (Cortical Labs), C9–C14 (GFS / GMS: код vs заявления).
+- [glossary](../../materials/glossary.md) — концепции и именные методы · [chronology](../../materials/chronology.md) — даты.
+- [GFS — Founder Catalyst 2026 deck](../../materials/presentations/gfs-founder-catalyst-2026/README.md) — презентация GFS (EN/RU).
+- [hub-drafts/README](../hub-drafts/README.md) — черновики relation-синтезов (UAP, agricultural, blood-plasma, saccharomyces; не канон).
+- Связи и упоминания в источниках: [relations-ledger](../../materials/relations-ledger.md) (A→B с path:line) · [evidence-map](../../materials/evidence-map.md) (сущность → документы) · [aliases](../../materials/aliases.md) (написания в текстах).
+
+## Открытые вопросы / TO VERIFY
+_Сводка: harvest 2026-07-11 + расширение 2026-07-13._
 - ✅ **FBHFS KZ 2025/1095.1 — РАЗРЕШЕНО 2026-07-14** (было приоритет-1). Аутентифицированный кабинет
   `newcab.kazpatent.kz` (org-tool + ЭЦП): **Экспертиза по существу** (в работе). Прежний конфликт
   (3 хаба «по существу» vs blood-plasma «Подан» vs platform «TO VERIFY»; ни один не цитировал Kazpatent-
@@ -210,14 +242,3 @@ PURSUE федеральная дисклоза) + ECP+AI артефакт-study 
 - **Arcanum12th → GFS:** операциональный claim *«raw biodata + dream diary + biosensors → 5-pass
   pipeline»* (rnd.md выше) **живёт только в памяти** — архив даёт **zero** biosensor/biodata/Pinecone
   хитов across 65 docs; только концептуальная связь (Banchenko-Technology paper + app-store pipeline).
-
-## Автодополнено линтом (сироты, привязанные к кластеру)
-- [[astanahub-digital-bridge-2025]]
-- [[cortical-labs-outreach]]
-- [[ecp-2026-04-04-session]]
-- [[gms-patent]]
-- [[mjff-outreach]]
-- [[nci-sbir-fy26]]
-- [[nswc-ihd-outreach]]
-- [[stanford-university]]
-- [[us-doe-lanl]]
