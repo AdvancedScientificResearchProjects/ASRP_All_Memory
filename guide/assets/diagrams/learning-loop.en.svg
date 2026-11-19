@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d">
 <title id="t">How the memory learns from its sources</title>
-<desc id="d">Four lanes from sources/ to the brain. Lane 1: aliases.md goes through link-harvest.py into evidence-map.md. Lane 2: 21 harvest records of reading agents go through apply-harvest.py into relations-ledger.md with 1046 relations, 144 entity candidates and 145 conflicts. Lane 3: article text goes through gen-material-links.py into maps/articles with 96 articles and 193 quote-verified links. Lane 4: the GitHub API goes through gen-repositories.py into repositories.md with 262 repositories, 133 linked to entities. All four feed entity pages, dossiers and maps.</desc>
+<desc id="d">Four lanes from sources/ to the brain. Lane 1: aliases.md goes through link-harvest.py into evidence-map.md. Lane 2: 21 harvest records of reading agents go through apply-harvest.py into relations-ledger.md with 1047 relations, 144 entity candidates and 145 conflicts. Lane 3: article text goes through gen-material-links.py into maps/articles with 96 articles and 193 quote-verified links. Lane 4: the GitHub API goes through gen-repositories.py into repositories.md with 262 repositories, 133 linked to entities. All four feed entity pages, dossiers and maps.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='700' rx='18' fill='url(#bg)'/>
 
@@ -17,7 +17,7 @@
 <text x='88.0' y='415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>21 submodules</text>
 <rect x='918' y='132' width='258' height='490' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
 <text x='1047.0' y='355.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Brain</text>
-<text x='1047.0' y='375.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>entity pages (172)</text>
+<text x='1047.0' y='375.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>entity pages (181)</text>
 <text x='1047.0' y='395.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>dossiers (37)</text>
 <text x='1047.0' y='415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>cluster maps (6)</text>
 <rect x='174' y='132' width='226' height='112' rx='12' fill='#0b1430' stroke='#2a3b78' stroke-width='1.6'/>
@@ -45,7 +45,7 @@
 <text x='434' y='332.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>checks every record</text>
 <rect x='670' y='258' width='226' height='112' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
 <text x='682' y='302.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>relations-ledger.md</text>
-<text x='682' y='322.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>1046 relations · 144</text>
+<text x='682' y='322.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>1047 relations · 144</text>
 <text x='682' y='342.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>candidates · 145 conflicts</text>
 <path d='M154.0,314.0 L171.0,314.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
 <path d='M402.0,314.0 L419.0,314.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>

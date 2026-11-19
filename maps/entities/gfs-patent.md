@@ -36,7 +36,7 @@ updated: 2026-11-19
 Связи, заявленные в документах (показано 16 из 22; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
 - [[gfs-patent]] → *claims user rewards in* → [[kapusta-money]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5`
-- [[gfs-patent]] → *claims use of* → Kapustin-Banchenko algorithm — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5`
+- [[gfs-patent]] → *claims use of* → [[kapustin-markers-algorithm]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5`
 - [[gfs-patent]] → *relies on dream-synchronization method of* → [[denis-banchenko]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:10`
 - [[gfs-patent]] → *describes* → [[gfs]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:3`
 - [[denis-banchenko]] → *is applicant of* → [[gfs-patent]] — `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37`

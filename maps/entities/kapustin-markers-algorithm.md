@@ -25,8 +25,9 @@ _Ручная entity-страница (не из граф-seed): создана 
 
 📄 **Досье по первоисточнику:** [Досье исследования — BANCHENKO DREAM RESEARCH STUDY / ИССЛЕДОВАНИЕ СНОВИДЕНИЙ БАНЧЕНКО](../studies/banchenko-dream-research.md) — читай его первым: дизайн, выборка, результаты и оговорки с путями.
 
-Связи, заявленные в документах (показано 10 из 10; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
+Связи, заявленные в документах (показано 11 из 11; все — `materials/relations-ledger.md`). «Документ говорит» ≠ подтверждённый факт.
 
+- [[gfs-patent]] → *claims use of* → [[kapustin-markers-algorithm]] — `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5`
 - [[pub-forecasting-banchenko-technology]] → *specifies* → [[kapustin-markers-algorithm]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:17`
 - [[kapustin-markers-algorithm]] → *is claimed to be core of* → [[gfs]] — `sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:25`
 - [[kapustin-markers-algorithm]] → *is reused upstream in* → [[gfs]] — `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:113`

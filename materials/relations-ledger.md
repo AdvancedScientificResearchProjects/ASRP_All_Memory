@@ -14,7 +14,7 @@ updated: 2026-11-19
 
 Каждая строка = «документ-источник утверждает связь A → B». Это **заявленное в документе**, не подтверждённый факт: маркетинговые тексты и пресса говорят о планах как о сделанном. Проверяемые факты — `materials/identifiers.md`; статус заявлений — `materials/claims-ledger.md`. `status: draft` — связи не прошли аппрув владельца как канон.
 
-Всего связей: 1046 · корпусов: 17 · кандидатов в новые сущности: 144.
+Всего связей: 1047 · корпусов: 21 · кандидатов в новые сущности: 144.
 
 ## Связи
 
@@ -193,6 +193,7 @@ updated: 2026-11-19
 | [[asrp-uk-entity]] | status per document | reinstatement | `sources/ecosystem-map/graph/MONEY_FLOW.md:15` | ecosystem-web |
 | [[asrp-uk-entity]] | status per site | reinstating | `sources/website-content/tech/pages/chronology/content.ru.md:134` | ecosystem-web |
 | [[asrp-uk-entity]] | developed concept in 2018 | [[body-food-system]] | `sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21` | press |
+| [[asrpart-exp-001]] | is draft protocol for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:7` | studies-axionetic-art |
 | [[axionetic-patent]] | has withdrawn predecessor | 2024/0998.1 (internal No. 327274) | `github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:38` | patents |
 | [[axionetic-patent]] | specifies token standards | Ethereum and IPFS | `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:13` | patents |
 | [[axionetic-patent]] | claims tokenisation of artworks as | NFT with biometric metadata | `sources/legal/patents-hub/patents/kazpatent/documents/2026_000010/Формула изобретения _Система анализа и передачи состояний через произведения искусства Овсянниковой-Банченко_.doc:4` | patents |
@@ -332,13 +333,13 @@ updated: 2026-11-19
 | [[denis-banchenko]] | is corresponding author of | [[pub-lucid-dreaming-induction]] | `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1` | research-hub |
 | [[denis-banchenko]] | has ResearchGate profile tracked as Stream 2 in | [[researchgate-lab]] | `sources/research-hub/CLAUDE.md:11` | research-hub |
 | [[denis-banchenko]] | role | CEO, Founder ASRP | `sources/website-content/tech/pages/team/content.en.md:47` | ecosystem-web |
-| [[denis-banchenko]] | participated in | GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty) | `sources/website-content/tech/pages/events/content.en.md:29` | ecosystem-web |
-| [[denis-banchenko]] | participated in | Traktor CAMP 6 (5–7 June 2026, Moldova) | `sources/website-content/tech/pages/events/content.en.md:11` | ecosystem-web |
 | [[denis-banchenko]] | featured author on | [[arcanum12th-education]] | `sources/website-content/arcanum12th/pages/landing/content.en.md:50` | ecosystem-web |
 | [[denis-banchenko]] | nominal founder/director of | [[asrp-too-pnir-kazakhstan]] | `sources/ecosystem-map/README.md:292` | ecosystem-web |
 | [[denis-banchenko]] | claimant of | [[body-food-patent]] | `sources/commerce-hub/documents/body-food-system/README.md:4` | ecosystem-web |
 | [[denis-banchenko]] | contacted via LinkedIn | [[garry-nolan]] | `sources/ecosystem-map/README.md:585` | ecosystem-web |
 | [[denis-banchenko]] | messaged | [[garry-nolan]] | `sources/website-content/tech/pages/chronology/content.ru.md:108` | ecosystem-web |
+| [[denis-banchenko]] | participated in | [[gitex-ai-central-asia-2026]] | `sources/website-content/tech/pages/events/content.en.md:29` | ecosystem-web |
+| [[denis-banchenko]] | participated in | [[traktor-camp-6]] | `sources/website-content/tech/pages/events/content.en.md:11` | ecosystem-web |
 | [[denis-banchenko]] | ran seminar attended by participant | Anna Budanova | `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7` | media-documents |
 | [[denis-banchenko]] | founder and interviewee of | [[asrp-art]] | `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7` | media-documents |
 | [[denis-banchenko]] | co-authored interview with Blokhin | [[asrp-media]] | `sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89` | media-documents |
@@ -436,13 +437,14 @@ updated: 2026-11-19
 | [[gfs]] | applied to, not selected | [[astanahub-digital-bridge-2025]] | `sources/website-content/tech/pages/events/content.en.md:22` | ecosystem-web |
 | [[gfs]] | presented at | [[theta-hackathon-berlin]] | `sources/ecosystem-map/README.md:521` | ecosystem-web |
 | [[gfs]] | demonstrated at | [[theta-hackathon-berlin]] | `sources/website-content/tech/pages/events/content.en.md:16` | ecosystem-web |
+| [[gfs-code-repositories]] | lacks code for | forecast-requests / published-forecasts modules | `sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:23` | studies-gfs-gms-dreams |
 | [[gfs-patent]] | English title unified as | Global Foresight (Forecasting) System | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:30` | patents |
 | [[gfs-patent]] | re-files withdrawn application | KZ 329742 (2024/1018.1) | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:75` | patents |
-| [[gfs-patent]] | claims use of | Kapustin-Banchenko algorithm | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5` | patents |
 | [[gfs-patent]] | relies on dream-synchronization method of | [[denis-banchenko]] | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:10` | patents |
 | [[gfs-patent]] | describes | [[gfs]] | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:3` | patents |
 | [[gfs-patent]] | has registration number and filing date | [[gfs-patent]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:17` | patents |
 | [[gfs-patent]] | claims user rewards in | [[kapusta-money]] | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5` | patents |
+| [[gfs-patent]] | claims use of | [[kapustin-markers-algorithm]] | `sources/legal/patents-hub/patents/kazpatent/documents/2025_1096.1/GFS_CLAIMS_V1.docx:5` | patents |
 | [[gfs-patent]] | cites as scientific basis | [[pub-forecasting-banchenko-technology]] | `github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:418` | patents |
 | [[gfs-patent]] | is said to protect | accuracy ↔ credit feedback loop | `sources/research-hub/studies/global-forecasting-system/dream-biosensor-pipeline/analysis/kapusta-rating-mechanism.md:19` | studies-gfs-gms-dreams |
 | [[gfs-patent]] | is not established to cover | [[gms]] | `sources/research-hub/studies/gms/analysis/ecosystem-relations.md:41` | studies-gfs-gms-dreams |
@@ -686,8 +688,8 @@ updated: 2026-11-19
 | [[mykhailo-kapustin]] | co-authored | [[pub-gms-gfs-whitepaper]] | `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1` | research-hub |
 | [[mykhailo-kapustin]] | co-authored | [[pub-grivtsova-stress]] | `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1` | research-hub |
 | [[mykhailo-kapustin]] | role | CTO, Founder ASRP | `sources/website-content/tech/pages/team/content.en.md:15` | ecosystem-web |
-| [[mykhailo-kapustin]] | participated in | UAP Proof of Concept session (21 May 2026, Berlin) | `sources/website-content/tech/pages/events/content.en.md:35` | ecosystem-web |
 | [[mykhailo-kapustin]] | featured author on | [[arcanum12th-education]] | `sources/website-content/arcanum12th/pages/landing/content.en.md:49` | ecosystem-web |
+| [[mykhailo-kapustin]] | participated in | [[uap-proof-of-concept-berlin-2026]] | `sources/website-content/tech/pages/events/content.en.md:35` | ecosystem-web |
 | [[mykhailo-kapustin]] | developed | [[arcanum12th-bot]] | `sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69` | media-documents |
 | [[mykhailo-kapustin]] | translates and edits articles for | [[asrp-media]] | `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:39` | media-documents |
 | [[mykhailo-kapustin]] | interviews organizers at | [[theta-hackathon-berlin]] | `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3` | media-documents |
@@ -980,7 +982,6 @@ updated: 2026-11-19
 | ASRP Agents Hierarchy | agent roles executed design audit of | [[hyperbolic-emitter-programs]] | `sources/research-hub/studies/hyperbolic-emitter-programs/docs/UX_REVIEW.md:13` | studies-hyperbolic-applied |
 | ASRP Board of Directors | also board of | [[association-of-sleep-research-projects]] | `sources/website-content/tech/pages/about/content.en.md:25` | ecosystem-web |
 | ASRP Science-LLM v0.5 | analytical system for | [[hyperbolic-blood-plasma]] | `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:4` | studies-hyperbolic-core |
-| ASRPART-EXP-001 | is draft protocol for | [[asrp-art]] | `sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:7` | studies-axionetic-art |
 | Advanced Scientific Research Projects (international holding) | originated concept | [[body-food-system]] | `sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:24` | press |
 | Alexandr Ovseannicov | co-author of | [[pub-inspira-x-validation]] | `sources/research-hub/journal/documents/documents/inspira-x/content.en.md:3` | studies-inspira-drift-journal |
 | Anna Budanova | participated in | [[banchenko-algorithm]] | `sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7` | media-documents |
@@ -1083,7 +1084,7 @@ updated: 2026-11-19
 | Kapustin Markers Algorithm / AI Dream Matching Model | theory-anchor | Named analytic method bridging the dream-synchronization paper, Paper 2 and the GFS product; code unpublished. | `sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/methods-glossary.md:33` | 20 | studies-gfs-gms-dreams |
 | ASRPART-EXP-001 | event | Draft viewer-response feasibility protocol, unregistered | `sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:7` | 20 | studies-axionetic-art |
 | Kapustin Markers Algorithm / Kapustin's AI Dream Matching Model (Arcanum12th model) | theory-anchor | AI dream-marker extraction and dream-to-news matching engine; technical core of GFS forecasting module. | `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8` | 18 | research-hub |
-| ASRP.media editorial authors (Anna Budanova, Marina Kutsina, Irina Bukach, Tatiana Burilova, Oksana Golovina) | person·team | Recurring bylines across the 28 documents; only Burilova exists as an entity | `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37` | 17 | media-documents |
+| ASRP.media editorial authors (Anna Budanova, Marina Kutsina, Irina Bukach, Tatiana Burilova, Oksana Golovina) | person·team | Recurring bylines across the 29 documents; only Burilova exists as an entity | `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37` | 17 | media-documents |
 | Channel 17 (The Star) | theory-anchor | Only channel actually used in agricultural pilots and largest emitter program (88 segments). | `sources/research-hub/studies/hyperbolic-emitter-programs/CHANNELS/CHANNEL_17/README.md:13` | 15 | studies-hyperbolic-applied |
 | Banchenko Algorithm | theory-anchor | Lucid-dream induction method underlying Track 1 and described as early methodology of arcanum12th-bot. | `sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:17` | 15 | studies-gfs-gms-dreams |
 | RU 2848137 C1 (Neurosputnik LLC) — Method for processing brain signals | patent | Third-party patent proposed as state-similarity engine core; rights undocumented | `sources/research-hub/studies/axionetic-art/docs/patents/PARTNER_PATENT_ANALYSIS.md:27` | 15 | studies-axionetic-art |
@@ -1347,7 +1348,7 @@ updated: 2026-11-19
 - (ecosystem-web) Roadmap mentions CH17 and "17-ch modulation" (README:904) besides Channel-19/21; entity channel-19-21-taxonomy does not cover channel 17.
 - (ecosystem-web) asrp.media "100+ articles in 13 languages / 23+ authors" appears only as Arcanum12th cross-promo; 29 articles actually migrated.
 - (ecosystem-web) Collaborations page presents Tesla Business Program and DARPA BAA registration as "partners"; README itself says DARPA access is not an award.
-- (media-documents) README/metadata say 29 documents; documents/ holds 28 article folders (plus README.md), brief said 30.
+- (media-documents) README/metadata say 29 documents; documents/ holds 29 article folders (plus README.md; recounted 2026-11-19), brief said 30.
 - (media-documents) Claims published results of Banchenko Algorithm study in British journal "Brain and Nerves"; not matched to a DOI in entity list (pub-lucid-dreaming-induction) - verify.
 - (media-documents) ASRP expanded variously as Advanced Scientific Research Projects, Advanced Science Research Projects, and "& Association of Sleep Research Projects"; names differ across articles.
 - (media-documents) Banchenko spelled Banshenko/Banshchenko/Banchenko inconsistently; "alliance ASRP" archive claim (dubna) is unverifiable and marketing-framed.

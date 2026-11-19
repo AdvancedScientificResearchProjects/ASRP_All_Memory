@@ -37,7 +37,7 @@ Patents and legal:
 
 Memory and schema:
 
-6. All dossiers and the <!--n:ent_draft-->24<!--/n--> new pages are `draft`: approve or return them.
+6. All dossiers and the <!--n:ent_draft-->33<!--/n--> new pages are `draft`: approve or return them.
 7. The <!--n:candidates-->144<!--/n--> entity candidates and <!--n:conflicts-->145<!--/n--> discrepancies in `materials/relations-ledger.md` are not triaged.
 8. ADR-0004 has `status: accepted`, a value that is not in the schema vocabulary: extend the vocabulary or change the status.
 9. `scripts/gen-entities.py` erases manual edits on regeneration; it is currently guarded by the `--force` flag.

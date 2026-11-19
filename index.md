@@ -47,7 +47,7 @@ updated: 2026-11-19
 ### 🎓 Education
 MOC: [Cluster — Education](./maps/clusters/education.md)
 
-Сущности: [[arcanum12th-education]], [[arcanum12th-bot]], [[tiktok-arcanum12th]], [[uap-course-agent-team]], [[woolf-university]], [[youtube-arcanum12th]]
+Сущности: [[arcanum12th-education]], [[arcanum12th-bot]], [[banchenko-tarot-copyright]], [[tiktok-arcanum12th]], [[uap-course-agent-team]], [[woolf-university]], [[youtube-arcanum12th]]
 
 ### 🔬 Science
 MOC: [Cluster — Science](./maps/clusters/science.md)
@@ -57,12 +57,12 @@ MOC: [Cluster — Science](./maps/clusters/science.md)
 ### 📰 Media
 MOC: [Cluster — Media](./maps/clusters/media.md)
 
-Сущности: [[asrp-media]], [[dohoo]], [[facebook-asrp-tech]], [[instagram-asrp-media]], [[linkedin-asrp-llc]], [[linkedin-asrp-second-company]], [[medium-planned]], [[pinterest-boards-planned]], [[pinterest-hourly-automation]], [[telegram-asrptech]], [[telegram-electronics-md]], [[tiktok-asrp-media]], [[tiktok-asrp-tech]], [[tiktok-ovseannikova]], [[vk-planned]], [[vidrush]], [[x-asrptech]], [[youtube-asrpmedia]], [[youtube-asrptech]], [[asrp-tech]]
+Сущности: [[asrp-media]], [[asrpart-exp-001]], [[dohoo]], [[facebook-asrp-tech]], [[gitex-ai-central-asia-2026]], [[instagram-asrp-media]], [[linkedin-asrp-llc]], [[linkedin-asrp-second-company]], [[medium-planned]], [[pinterest-boards-planned]], [[pinterest-hourly-automation]], [[telegram-asrptech]], [[telegram-electronics-md]], [[tiktok-asrp-media]], [[tiktok-asrp-tech]], [[tiktok-ovseannikova]], [[traktor-camp-6]], [[uap-proof-of-concept-berlin-2026]], [[vk-planned]], [[vidrush]], [[x-asrptech]], [[youtube-asrpmedia]], [[youtube-asrptech]], [[asrp-tech]]
 
 ### ⚙️ R&D / Deep Tech
 MOC: [Cluster — R&D / Deep Tech](./maps/clusters/rnd.md)
 
-Сущности: [[astanahub-digital-bridge-2025]], [[bob-lazar]], [[boeing]], [[channel-19-21-taxonomy]], [[pub-chrono-regulatory]], [[cortical-labs]], [[cortical-labs-outreach]], [[darpa]], [[dna-resonance-research-foundation]], [[doe-los-alamos]], [[ecp-2026-04-04-session]], [[gfs]], [[gfs-patent]], [[gms-patent]], [[grivtsova-method]], [[hyperbolic-dispersion-cancer]], [[hyperbolic-emitter-programs]], [[hyperbolic-fish-caviar]], [[hyperbolic-plants]], [[hyperbolic-field-platform]], [[hyperbolic-field-theory]], [[hyperbolic-agricultural]], [[hyperbolic-blood-plasma]], [[hyperbolic-daat-crystal]], [[hyperbolic-saccharomyces]], [[inspira-x]], [[jinr-dubna]], [[inspira-x-patent]], [[fbhfs-patent]], [[biophotonic-patent]], [[drift-patent]], [[mjff-outreach]], [[strategy-medical-center]], [[michael-j-fox-foundation]], [[nci-sbir-fy26]], [[nci-nih]], [[nswc-ihd]], [[nswc-ihd-outreach]], [[neiry]], [[qtdsa]], [[quantum-resistant-ledger]], [[rebis]], [[stanford-nolan]], [[stanford-university]], [[temporal-desynchronization]], [[theta-hackathon-berlin]], [[three-dimensional-time]], [[us-doe-lanl]], [[va]], [[uap-reverse-engineering]], [[vadim-chernobrov]]
+Сущности: [[astanahub-digital-bridge-2025]], [[bob-lazar]], [[boeing]], [[channel-17]], [[channel-19-21-taxonomy]], [[pub-chrono-regulatory]], [[cortical-labs]], [[cortical-labs-outreach]], [[darpa]], [[dna-resonance-research-foundation]], [[doe-los-alamos]], [[ecp-2026-04-04-session]], [[gfs-code-repositories]], [[gfs]], [[gfs-patent]], [[gms-patent]], [[grivtsova-method]], [[hyperbolic-dispersion-cancer]], [[hyperbolic-emitter-programs]], [[hyperbolic-fish-caviar]], [[hyperbolic-plants]], [[hyperbolic-field-platform]], [[hyperbolic-field-theory]], [[hyperbolic-agricultural]], [[hyperbolic-blood-plasma]], [[hyperbolic-daat-crystal]], [[hyperbolic-saccharomyces]], [[inspira-x]], [[jinr-dubna]], [[inspira-x-patent]], [[fbhfs-patent]], [[biophotonic-patent]], [[drift-patent]], [[mjff-outreach]], [[strategy-medical-center]], [[michael-j-fox-foundation]], [[nci-sbir-fy26]], [[nci-nih]], [[nswc-ihd]], [[nswc-ihd-outreach]], [[neiry]], [[qtdsa]], [[quantum-resistant-ledger]], [[rebis]], [[stanford-nolan]], [[stanford-university]], [[temporal-desynchronization]], [[theta-hackathon-berlin]], [[three-dimensional-time]], [[us-doe-lanl]], [[va]], [[uap-reverse-engineering]], [[vadim-chernobrov]]
 
 ### 🎨 Consciousness Technology
 MOC: [Cluster — Consciousness Technology](./maps/clusters/consciousness.md)
@@ -72,7 +72,7 @@ MOC: [Cluster — Consciousness Technology](./maps/clusters/consciousness.md)
 ### 💱 Commerce & Lifestyle
 MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 
-Сущности: [[asrp-exchange]], [[asrp-fashion]], [[asrp-shop]], [[affiliate-commission]], [[big-pharma-functional-foods-cluster]], [[bioreactor-algae-cluster]], [[body-food-system]], [[crowdfunding-inspira-x]], [[cultured-meat-cluster]], [[direct-sales-daat]], [[government-contracts]], [[inspira-x-crowdfunding]], [[investors-non-equity]], [[kapusta-money]], [[osnova-gmbh]], [[patrons]], [[research-grants]], [[seeds-agri-inputs-cluster]], [[sports-nutrition-cluster]], [[youtube-asrpfashion]], [[stock-asrp]]
+Сущности: [[asrp-trademark-kz-94456]], [[asrp-exchange]], [[asrp-fashion]], [[asrp-shop]], [[affiliate-commission]], [[big-pharma-functional-foods-cluster]], [[bioreactor-algae-cluster]], [[body-food-system]], [[crowdfunding-inspira-x]], [[cultured-meat-cluster]], [[direct-sales-daat]], [[government-contracts]], [[inspira-x-crowdfunding]], [[investors-non-equity]], [[kz-media-license]], [[kapusta-money]], [[osnova-gmbh]], [[patrons]], [[research-grants]], [[seeds-agri-inputs-cluster]], [[sports-nutrition-cluster]], [[youtube-asrpfashion]], [[stock-asrp]]
 
 ## Все сущности по типу (`maps/entities/`)
 
@@ -101,7 +101,7 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[hyperbolic-agricultural]] — Hyperbolic_Field_Agricultural_Study · [дизайн] Агро-исследование «гиперболического поля»: RCT-протокол v8.3 (13 групп × 6 культур) написан, но не исполнен – статус репо «Protocol…
 - [[hyperbolic-blood-plasma]] — Hyperbolic_Field_BloodPlasma_Study · Исследование свёртывания плазмы крови под «гиперболическим полем»: 7 доноров, 101 фото, каналы 0/19/21, один оператор (V. Ovseannicova), сбор…
 - [[hyperbolic-daat-crystal]] — Hyperbolic_Field_DAAT_Crystal_Study · [дизайн] Пакет протоколов (не отчёт о результатах): кристаллы, выращенные под эмиттером, vs идентичный sham, двойной слепой AB/BA-кроссовер,…
-- [[hyperbolic-saccharomyces]] — Hyperbolic_Field_Yeast_Study · Исследование дрожжей под «гиперболическим полем» (репо Hyperbolic_Field_SaccharomycesCerevisiae_Study; каналы CH0/17/19/21): CH17 +83% по счёту…
+- [[hyperbolic-saccharomyces]] — Hyperbolic_Field_SaccharomycesCerevisiae_Study · Исследование дрожжей под «гиперболическим полем» (репо Hyperbolic_Field_SaccharomycesCerevisiae_Study; каналы CH0/17/19/21): CH17 +83% по счёту…
 - [[inspira-x]] — Inspira-X · Dual-channel pneumograph + ECG (как заявлено; статья описывает только двухканальный пневмограф) · «DAAT Crystal stack» – [заявлено]. ⚠️ Единственная…
 - [[inspira-x-crowdfunding]] — Inspira-X crowdfunding · Kickstarter-class campaign
 - [[kapusta-money]] — Kapusta.money · [дизайн] Rating-system substrate (NOT just a currency) · механизм описан в заявке GFS. ⚠️ [факт] в коде Kapusta – целочисленный баланс users.balance…
@@ -134,9 +134,10 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[drift-patent]] — KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration · Заявка Kazpatent KZ 2026/0347.1 (на сайте – входящий № KZ 413554; та же заявка, owner-ruling: перенумерация – identifiers.md caveat h), краткое…
 - [[body-food-patent]] — US Copyright TXu002116250 — Body Food System · US Copyright Office registration TXu002116250 (2018-09-08 по сертификату; README патент-репо пишет «2024» без источника) – a COPYRIGHT, not a patent…
 
-### Теоретический каркас (13)
+### Теоретический каркас (14)
 - [[banchenko-algorithm]] — Banchenko Algorithm · Именной метод индукции осознанных сновидений (12 гипотез, дневник снов, проверки реальности); определён в публикации 2023 г. (DOI… · `draft`
 - [[blokhin-dreaming-cell]] — Blokhin's Dreaming Cell Concept · Сетевая модель снов И. С. Блохина (Dreaming Cell / Dream Honeycombs / Dream Network); применена в публикации о синхронизации сновидений (2024). Не… · `draft`
+- [[channel-17]] — CH17 (channel 17) · Канал 17 эмиттера гиперболического поля. В emitter-programs — CHANNEL_17 «The Star» (путь Netzach → Hod;… · `draft`
 - [[channel-19-21-taxonomy]] — Channel-19 / Channel-21 taxonomy · [заявлено] Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in…
 - [[grivtsova-method]] — Grivtsova stress diagnosis and correction method · ЭЭГ→аудио альфа-нейротренинг И. В. Гривцовой: запись ЭЭГ преобразуется в аудиофайл, который пациент слушает месяц; публикация 2024 г. (DOI… · `draft`
 - [[hyperbolic-dispersion-cancer]] — Hyperbolic Dispersion Materials for Cancer Detection · External peer-reviewed paper supporting the hyperbolic-fields × oncology framing
@@ -225,11 +226,15 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[nswc-ihd-outreach]] — NSWC IHD — Cardillo LinkedIn engagement · [заявлено] April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · «feedback received» –… · `external-unverified`
 - [[stanford-nolan]] — Stanford / Nolan Lab — admin handoff (Feb 2026) · [заявлено] Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋… · `external-unverified`
 
-### События (4)
+### События (8)
+- [[asrpart-exp-001]] — ASRPART-EXP-001 · Черновик (v0.1) экспериментального дизайна исследования axionetic-art: оценка внутрисубъектной разницы ответа на целевое произведение против… · `draft`
 - [[astanahub-digital-bridge-2025]] — AstanaHub / Digital Bridge 2025 — Industry 4.0 Pitch Battle · GFS submitted; did not pass selection stage
 - [[ecp-2026-04-04-session]] — ECP-2026-04-04 session · ECP-сессия 2026-04-04: по UAP-репо – завершённая сессия по артефакту UAP-FRAG-001 (протокол ECP v2.0). ⚠️ «Producing the dataset later cited in… · `external-unverified`
+- [[gitex-ai-central-asia-2026]] — GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty) · Технологическая конференция (ИИ, облака, кибербезопасность), Алматы, 4–5 мая 2026; на странице событий asrp.tech участниками названы Banchenko,… · `draft`
 - [[telegram-broadcast-2026-04-20]] — Telegram broadcast 2026-04-20 — Forbes-list wearers · named DAAT Crystal individual wearers from Forbes list (names not disclosed)
 - [[theta-hackathon-berlin]] — Theta Network Hackathon — Berlin · GFS presented at European conference and hackathon
+- [[traktor-camp-6]] — Traktor CAMP 6 (5–7 June 2026, Moldova) · Ежегодный международный кемп для предпринимателей, Молдова, 5–7 июня 2026; на странице событий asrp.tech участниками названы Kapustin, Ovseannicova,… · `draft`
+- [[uap-proof-of-concept-berlin-2026]] — UAP Proof of Concept session (21 May 2026, Berlin) · Сессия «Unidentified Aerial Phenomena: Proof of Concept for a New Class of Energy and Propulsion Technologies», Берлин, 21 мая 2026; спикер Georg… · `draft`
 
 ### Целевые кластеры (рынок) (5)
 - [[big-pharma-functional-foods-cluster]] — Big-pharma / functional-foods cluster · Phase-3 functional-drinks + Phase-5 pharma adjunct targets
@@ -264,8 +269,9 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[youtube-asrptech]] — YouTube @ASRPtech · youtube · 447 subs · 22 videos · 27K views (since Jan 2018)
 - [[youtube-arcanum12th]] — YouTube @Arcanum12th · youtube · active
 
-### Контент-тулинг (4)
+### Контент-тулинг (5)
 - [[dohoo]] — DOHOO — multi-platform publisher class · Cross-platform auto-posting with Video-to-Text + ChatGPT per-platform adaptation
+- [[gfs-code-repositories]] — GFS code repositories (gfs-model / gfs-api / gfs-website / gfs-mcp) · Приватные репозитории кода GFS (созданы 2026-08-06): gfs-model (Python/FastAPI, движок), gfs-api (NestJS BFF), gfs-website (Nuxt 3), gfs-mcp (71… · `draft`
 - [[pinterest-hourly-automation]] — Pinterest hourly-automation — SEO discovery class · Hourly cron · 3 boards parallel · ≈15-day ramp-up to first US traffic
 - [[uap-course-agent-team]] — UAP Course Agent Team · Multi-agent team that builds ASRP's flagship capstone course on UAP reverse engineering.
 - [[vidrush]] — Vidrush — AI production class · Text-prompt → full documentary video; reference example for ASRP content factory's AI production layer
@@ -279,8 +285,11 @@ MOC: [Cluster — Commerce & Lifestyle](./maps/clusters/commerce.md)
 - [[darpa-baa-access]] — DARPA BAA proposal-portal access · explicitly clarified
 - [[tesla-business-program]] — Tesla Business Program accreditation · Corporate-enterprise accreditation
 
-### Раскрытия (1)
+### Раскрытия (4)
 - [[asrp-group-ubo]] — ASRP Group (UBO control) · Beneficial-ownership and joint strategic control rest with V. Ovseannicova, M. Kapustin, D. Banchenko regardless of formal jurisdictional registration
+- [[asrp-trademark-kz-94456]] — ASRP trademark KZ certificate No. 94456 · Товарный знак логотипа ASRP (не продукта), Казахстан, 2024-09-30; номер и реквизиты живут ТОЛЬКО в реестре. Свидетельство:… · `draft`
+- [[banchenko-tarot-copyright]] — Banchenko tarot book/course copyright TXu 2-122-428 · US Copyright, зарегистрирован 2018-10-23 на Banchenko лично; номер, название и статус — ТОЛЬКО в реестре. К репо tarot-курса не привязан (репо номер… · `draft`
+- [[kz-media-license]] — KZ media license KZ20VPY00087939 (2024-02-21) · Лицензия на СМИ asrp.media (Казахстан), выдана 2024-02-21; номер и реквизиты живут ТОЛЬКО в реестре. Свидетельство:… · `draft`
 
 ## Досье по первоисточникам (`maps/studies/`, `maps/patents/`, `maps/courses/`)
 
@@ -404,7 +413,7 @@ Bulk-контент и первичные документы. Папка мож�
 | `sources/commerce-hub` | `asrp.commerce-hub` | проектные документы commerce-кластера (Body Food System) | `none` | `da1a50a247` |
 | `sources/courses-hub` | `asrp.courses-hub` | 15 course-репо школы Arcanum12th (вложенные субмодули `courses/`) | `none` | `b6dc01a06a` |
 | `sources/ecosystem-map` | `ASRP_ecosystem_marketing` | граф экосистемы (kumu), whitepaper, MONEY_FLOW, маркетинговая карта — исходник seed | `checkout` | `63d1f1c48b` |
-| `sources/knowledge/arcanum12th-documents` | `arcanum12th-documents` | статьи/документы Arcanum12th (EN/RU, по темам) | `none` | `9eb7a212e0` |
+| `sources/knowledge/arcanum12th-documents` | `arcanum12th-documents` | статьи/документы Arcanum12th (EN/RU, по темам) | `none` | `0d6b219aef` |
 | `sources/knowledge/av-archive` | `asrp.av-archive` | ⬜ стаб: только README-спецификация аудио/видео-архива | `none` | `19f641ac43` |
 | `sources/knowledge/books` | `asrp.books` | ⬜ стаб: только README-спецификация книг | `none` | `122fc72a34` |
 | `sources/knowledge/brand` | `asrp.brand` | бренд-система: логотипы, токены, brand-system.md | `none` | `79a2378d56` |
