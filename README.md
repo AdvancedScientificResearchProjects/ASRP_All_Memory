@@ -151,6 +151,22 @@ from `sources/` by owner decision (2026-07-09).
 см. ниже. `banchenko-workspace` (Obsidian vault), `courses/tarot-reference`+`_catalog` — удалены из
 `sources/` по решению владельца (2026-07-09).
 
+### Submodule passport standard / Стандарт паспорта субмодуля
+
+Every submodule under `sources/` carries the same passport (checked by `scripts/lint.py` (g) when the
+submodule is initialized) / У каждого субмодуля в `sources/` одинаковый паспорт (проверяет `scripts/lint.py` (g)):
+
+- **`metadata.yaml`** — common top-level keys / общие ключи верхнего уровня:
+  `id` (repo name) · `title` · `title_ru` · `organization` · `type` · `status` (`active|stub|planned|archived`) ·
+  `data_classification` (`PUBLIC|INTERNAL|RESTRICTED`) · `description` · `description_ru` · `language` ·
+  `memory_path` (mount point in asrp.memory) · `last_updated`. Repo-specific blocks may follow.
+- **`README.md`** — right under the H1 a passport line (`<!-- asrp.memory:passport -->`): id · status ·
+  classification · mount path · link to `metadata.yaml`; `RESTRICTED` repos add a no-PII warning, stubs a stub
+  banner. Target section order for full READMEs: QUICK NAVIGATION → OVERVIEW → registry/catalog → STRUCTURE →
+  SECURITY → ASRP ECOSYSTEM → CONTACT → NAVIGATION INDEX.
+- What each submodule contains is listed in [`index.md` § Источники](index.md). `asrp.contracts` ignores `*.md`
+  by design, so its passport is `metadata.yaml` only.
+
 ---
 
 ## GOVERNANCE & OPEN QUESTIONS / УПРАВЛЕНИЕ И ОТКРЫТЫЕ ВОПРОСЫ
