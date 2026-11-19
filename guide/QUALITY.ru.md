@@ -41,6 +41,10 @@
 
 CI-workflow `lint.yml` запускает его на каждом pull request и push в `main`, неблокирующе (`continue-on-error`).
 
+## Согласованность между файлами
+
+`python3 scripts/check-consistency.py` (stdlib, только чтение) читает `materials/*.md` и `maps/**/*.md`. Код выхода 1 при жёстких конфликтах: одна заявка с датами подачи, расходящимися больше чем на день; заявка или KZ 37070 названы выданными без отрицания; компания «владеет/держит» патент без отрицания или `[заявлено]`; журнал ASRP назван рецензируемым без отрицания. Мягкие предупреждения: ID (патент, KZ-номер, DOI, OSF, BIN) в картах отсутствует в `materials/identifiers.md`. Флаги: `--quiet`, `--soft-only`, `--root DIR`. Истина: реестр, затем первичный источник. Тест: `tests/test_check_consistency.py`.
+
 ## Свежесть внешних ID
 
 [`scripts/verify-freshness.py`](../scripts/verify-freshness.py) извлекает внешние ID из реестров `materials/` и проверяет машинно-верифицируемые против живых реестров (doi.org, Crossref, copyright.gov, Companies House): ALIVE, DEAD или UNVERIFIABLE-OFFLINE. Он только читает и никогда не пишет `last_verified` обратно. Еженедельный workflow `freshness.yml` (понедельник 07:00 UTC, секреты не нужны) заводит issue с меткой `freshness`, когда появляется новый мёртвый ID.
