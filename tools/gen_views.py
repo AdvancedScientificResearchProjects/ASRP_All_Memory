@@ -115,7 +115,7 @@ def main():
         for role, (en, r, kinds_ok) in ROLES.items():
             groups = defaultdict(list)
             for x in facts:
-                if x.get("external") not in ("ok", "caveat"):
+                if x.get("external") not in ("ok", "caveat") or x.get("status") not in ("proven", "stated"):
                     continue
                 e = ents.get(x["_e"])
                 if not e or (kinds_ok and e.get("kind") not in kinds_ok):

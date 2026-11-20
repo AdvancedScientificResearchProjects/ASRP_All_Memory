@@ -13,7 +13,6 @@
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (компания целиком)** — Связь снов и гиперболического поля - гипотеза, не проверенный результат. ⚠️ `asrp.antenna-hypothesis-not-implemented`
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC — компания во Флориде (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
 - **ASRP LLC (Florida)** — ASRP LLC зарегистрирована во Флориде 2017-10-10. `asrp-llc-florida.filed-date`
@@ -30,7 +29,6 @@
 - **ASRP ТОО ПНИР (Kazakhstan)** — ТОО ПНИР — казахстанское ТОО (БИН 240140033296). `asrp-too-pnir-kazakhstan.bin`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Заявки поданы изобретателями как физлицами; ТОО — адрес для переписки и плательщик пошлин. ⚠️ `asrp-too-pnir-kazakhstan.not-patent-applicant`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Документа о передаче заявок компании нет. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
-- **ASRP ТОО ПНИР (Kazakhstan)** — Текущий статус ТОО в реестре независимо не перепроверен. ⚠️ `asrp-too-pnir-kazakhstan.live-status-unverified`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Заявки поданы изобретателями как физлицами; ТОО - только адрес переписки и плательщик пошлин. `asrp-too-pnir-kazakhstan.c15-applicants`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Передачи прав ТОО ASRP не произведено. `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **ASRP ТОО ПНИР (Kazakhstan)** — ТОО ПНИР зарегистрировано в Казахстане 27 января 2024 г. `asrp-too-pnir-kazakhstan.registered-2024`
