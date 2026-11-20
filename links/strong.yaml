@@ -1650,3 +1650,27 @@
   status: proven
   origin: owner:2026-11-20
   note: Head Hardware Engineer (electrical systems); same person as the lead patron (owner)
+- from: drift-patent
+  type: protects
+  to: asrp-drift
+  source: sources/research-hub/studies/asrp-drift/README.md:41
+  status: proven
+  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+- from: pub-inspira-x-validation
+  type: describes
+  to: inspira-x
+  source: sources/research-hub/studies/inspira-x/README.md:117
+  status: proven
+  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+- from: axionetic-patent
+  type: protects
+  to: asrp-art
+  source: sources/research-hub/studies/axionetic-art/README.md:32
+  status: proven
+  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+- from: pub-gms-gfs-whitepaper
+  type: describes
+  to: global-forecasting-system
+  source: sources/research-hub/studies/global-forecasting-system/README.md:149
+  status: proven
+  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
