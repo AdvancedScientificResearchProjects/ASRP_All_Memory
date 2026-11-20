@@ -297,7 +297,7 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `arcanum12th-education` | [Arcanum12th.education](../projects/arcanum12th-education.md) | 51 | unknown |
-| `arcanum12th-bot` | [Arcanum12th_BOT](../projects/arcanum12th-bot.md) | 11 | unknown |
+| `arcanum12th-bot` | [Arcanum12th_BOT](../projects/arcanum12th-bot.md) | 12 | unknown |
 | `hyperbolic-emitter-generator` | [ASRP Hyperbolic Field Generator (emitter hardware archive)](../projects/hyperbolic-emitter-generator.md) | 13 | active |
 | `portfolio` | [ASRP project portfolio (the 18 projects on asrp.tech/projects)](../projects/portfolio.md) | 10 | active |
 | `universal-operating-system` | [ASRP Universal Operating System (UOS)](../projects/universal-operating-system.md) | 7 | active |
@@ -320,7 +320,7 @@
 | `hyperbolic-plants` | Hyperbolic Field Plants Study | 1 | unknown |
 | `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../projects/hyperbolic-agricultural.md) | 22 | unknown |
 | `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study](../projects/hyperbolic-blood-plasma.md) | 30 | unknown |
-| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study](../projects/hyperbolic-daat-crystal.md) | 9 | unknown |
+| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study](../projects/hyperbolic-daat-crystal.md) | 10 | unknown |
 | `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study](../projects/hyperbolic-saccharomyces.md) | 23 | unknown |
 | `inspira-x` | [Inspira-X](../projects/inspira-x.md) | 12 | unknown |
 | `inspira-x-crowdfunding` | Inspira-X crowdfunding | 0 | unknown |

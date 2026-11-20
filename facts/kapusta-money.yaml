@@ -14,9 +14,9 @@ facts:
   origin: v1:materials/claims-ledger.md:53
   verified_by: provenance-auditor
 - id: kapusta-money.c11-balance
-  claim: In code Kapusta is a single Postgres INTEGER column users.balance (migration 2021-06-23), +N per dream posted, -N
+  claim: In code Kapusta is a single Postgres INTEGER column users.balance (created by a migration file named 20210623075501-users.js), +N per dream posted, -N
     per AI interpretation/image; the 'Dream League' leaderboard ranks by balance, i.e. posting frequency not accuracy; the
-    column predates the whitepaper.
+    column is part of the general users table.
   status: proven
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53
   as_of: 2026-08-11
@@ -28,6 +28,8 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:53
   verified_by: provenance-auditor
+  note: 'The 20210623 file-name timestamp is not a date of use: the file entered asrp.tech-api in its first commit on
+    2024-09-16 (https://github.com/AdvancedScientificResearchProjects/asrp.tech-api/commits/main/src/migrations/20210623075501-users.js).'
 - id: kapusta-money.c14-narrow
   claim: 'No code implements the GMS / Mental-Object / QRL / Kapusta-token design: a sweep of 220 repo manifests over 15 chain
     libraries plus .sol/.vy files gives 0 hits.'
@@ -152,10 +154,10 @@ facts:
   verified_by: provenance-auditor
   note: Source line corrected from 44 to 42.
 - id: kapusta-money.first-appearance
-  claim: The earliest trace of "Kapusta" is a Postgres integer points balance in the asrp.tech API (migration 2021-06-23)
-    used by a dream-journal bot stack; the currency "Kapusta" is first described in a publication on 2024-07-04 (forecasting
+  claim: The earliest trace of "Kapusta" is a Postgres integer points balance in the asrp.tech API (migration file named
+    2021-06-23) used by a dream-journal bot stack; the currency "Kapusta" is first described in a publication on 2024-07-04 (forecasting
     paper p5); the study repo suspects the name was later put on the older points system.
-  status: stated
+  status: refuted
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:96
   also:
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:214
@@ -163,7 +165,9 @@ facts:
   as_of: '2021-06-23'
   checked: '2026-11-20'
   external: 'no'
-  say_en: Kapusta in code started in 2021 as a points counter; the currency idea was published in 2024.
-  say_ru: В коде Kapusta появилась в 2021 году как счётчик очков; идея валюты опубликована в 2024.
+  say_en: Kapusta in code is a points counter added to the API in 2024; the currency idea was published in 2024.
+  say_ru: В коде Kapusta — счётчик баллов, добавленный в API в 2024 году; идея валюты опубликована в 2024.
   supersedes: null
   origin: sleep:B1
+  note: 'Refuted 2026-11-20 as a 2021 trace: the migration file entered asrp.tech-api on 2024-09-16 (first commit); the
+    2021 timestamp comes from the file name only. Owner: bot development began in 2023.'

@@ -297,7 +297,7 @@
 | id | имя | фактов | статус |
 |---|---|---|---|
 | `arcanum12th-education` | [Arcanum12th.education — образовательная платформа](../../projects/arcanum12th-education.md) | 51 | unknown |
-| `arcanum12th-bot` | [Arcanum12th_BOT — дневник снов](../../projects/arcanum12th-bot.md) | 11 | unknown |
+| `arcanum12th-bot` | [Arcanum12th_BOT — дневник снов](../../projects/arcanum12th-bot.md) | 12 | unknown |
 | `universal-operating-system` | [ASRP Universal Operating System](../../projects/universal-operating-system.md) | 7 | active |
 | `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../projects/axionetic-art.md) | 41 | unknown |
 | `asrp-dance` | ASRP.dance — нейронаука движений | 0 | unknown |
@@ -317,7 +317,7 @@
 | `hyperbolic-plants` | Hyperbolic Field Plants Study — растения (OSF) | 1 | unknown |
 | `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../projects/hyperbolic-agricultural.md) | 22 | unknown |
 | `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../projects/hyperbolic-blood-plasma.md) | 30 | unknown |
-| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../projects/hyperbolic-daat-crystal.md) | 9 | unknown |
+| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../projects/hyperbolic-daat-crystal.md) | 10 | unknown |
 | `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../projects/hyperbolic-saccharomyces.md) | 23 | unknown |
 | `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../projects/inspira-x.md) | 12 | unknown |
 | `inspira-x-crowdfunding` | Inspira-X — краудфандинг | 0 | unknown |

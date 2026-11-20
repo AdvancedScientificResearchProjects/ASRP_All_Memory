@@ -128,6 +128,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Arcanum12th_BOT** — The Arcanum12th bot code was last updated on 7 Nov 2026; deployment and user numbers are not confirmed. ⚠️ `arcanum12th-bot.last-commit-2026-11-07`
 - **Arcanum12th_BOT** — The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). ⚠️ `arcanum12th-bot.origin-2023-media`
 - **Arcanum12th_BOT** — ASRP media articles on the dream research lead readers to the Arcanum12th bot. `arcanum12th-bot.media-chain`
+- **Arcanum12th_BOT** — The dream-journal bot has been developed since 2023. ⚠️ `arcanum12th-bot.dev-started-2023-owner`
 - **Udemy instructor profile denis-banchenko** — Banchenko has two courses on Udemy (self-reported figures). ⚠️ `udemy-denis-banchenko.profile`
 - **Web development basics course (description only)** — A web-development course description exists; it is not documented as launched. ⚠️ `web-development-course.description-exists`
 - **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The lucid-dreams course draws on the 2020 school lectures and the 2023 media articles. ⚠️ `lucid-dreams.lineage-sources`
@@ -245,6 +246,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The study's assembly-point idea comes from a 2020 course lecture, which the study classes as an author's model. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The study tests a hypothesis; it does not assert that the crystal works. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
+- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal continues an idea the founder first used in 2020, a "Daat" artifact tied to channels 17 and 15. ⚠️ `hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — A yeast OSF registration exists but is not public. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast +83% rests on two cycles only. `hyperbolic-saccharomyces.c20-n2`

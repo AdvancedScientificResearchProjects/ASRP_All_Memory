@@ -144,6 +144,7 @@
 - **Arcanum12th_BOT — дневник снов** — Код бота Arcanum12th обновлён 7 ноября 2026 г.; деплой и число пользователей не подтверждены. ⚠️ `arcanum12th-bot.last-commit-2026-11-07`
 - **Arcanum12th_BOT — дневник снов** — Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP). ⚠️ `arcanum12th-bot.origin-2023-media`
 - **Arcanum12th_BOT — дневник снов** — Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th. `arcanum12th-bot.media-chain`
+- **Arcanum12th_BOT — дневник снов** — Бот-дневник снов разрабатывается с 2023 года. ⚠️ `arcanum12th-bot.dev-started-2023-owner`
 - **Основы современной веб-разработки (только описание)** — Описание курса по веб-разработке есть; запуск не задокументирован. ⚠️ `web-development-course.description-exists`
 - **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — Курс об осознанных снах опирается на лекции школы 2020 года и статьи СМИ 2023 года. ⚠️ `lucid-dreams.lineage-sources`
 
@@ -256,6 +257,7 @@
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Идея точки сборки в исследовании взята из лекции курса 2020 года, которую исследование относит к авторской модели. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование проверяет гипотезу и не утверждает, что кристалл работает. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
+- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — DAAT-кристалл продолжает идею, впервые использованную основателем в 2020 году, — артефакт «Даат», связанный с каналами 17 и 15. ⚠️ `hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Регистрация исследования дрожжей на OSF существует, но не публична. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — +83% по дрожжам основано всего на двух циклах. `hyperbolic-saccharomyces.c20-n2`

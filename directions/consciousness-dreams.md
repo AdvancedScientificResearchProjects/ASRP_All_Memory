@@ -18,7 +18,7 @@ Kapusta) that is much larger than the code behind it.
 - 2023: the dream-synchronisation experiment [f:banchenko-dream-research.dream-sync-experiment-2023] and the first
   wave of media articles [f:era-2023-dream-publications.media-chronology]. The Arcanum12th bot appears the same year
   as a dream journal "based on the research" [f:arcanum12th-bot.origin-2023-media].
-- Earlier trace, 2021: a Kapusta points balance exists in the asrp.tech API from the migration of 2021-06-23, said to belong to a dream-journal bot stack [f:kapusta-money.first-appearance]. The original bot repository starts on 2023-07-18 [f:arcanum12th-bot.first-commit-2023-07-18]. Whether a dream-journal bot ran in 2021 is open; the name Kapusta may have been put on an older points system later [f:arcanum12th-bot.kapusta-balance-predates-bot-code] (hypothesis).
+- The dream-journal bot is developed from 2023: its repository starts on 2023-07-18 [f:arcanum12th-bot.first-commit-2023-07-18] [f:arcanum12th-bot.dev-started-2023-owner]. A "2021" Kapusta trace in the API is only a migration file-name timestamp; the file was added in 2024 [f:kapusta-money.first-appearance].
 - 2023-2024 articles on lucid dreams and blockchain funding lead into ASRP.art [f:asrp-art.publication-chain-2023-2026].
 - 2024-10-06: the first public statement of "predict decisions from dreams" [f:gfs.idea-first-text-2024-10-06], 52 days
   before the first GFS filing [f:gfs-patent.first-application-filed-2024-11-27].

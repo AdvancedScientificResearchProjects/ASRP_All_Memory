@@ -6986,8 +6986,8 @@
   kind: lineage
   weight: 0.618
   confidence: medium
-  why: The only implemented "Kapusta" is a points balance in the dream-journal bot stack (migration 2021-06-23), earlier than
-    the 2024 paper that introduced the Kapusta currency; the study repo reads this as later branding on an older points system.
+  why: The only implemented "Kapusta" is a points balance driven by dream-journal actions; the 2021 date of its migration is a
+    file-name timestamp only (file added 2024-09-16), so it does not predate the bot.
   evidence:
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:96
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5

@@ -115,15 +115,19 @@ facts:
   claim: 'The Kapusta balance migration of 2021-06-23 is described as belonging to a dream-journal Telegram bot stack, which
     would put a dream-journal bot two years before the 2023 media statement that the bot was released in 2023; the study repo
     does not date the bot itself. Open: which repo and which date.'
-  status: open
+  status: refuted
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
   also:
   - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+  - https://github.com/AdvancedScientificResearchProjects/asrp.tech-api/commits/main/src/migrations/20210623075501-users.js
   as_of: '2021-06-23'
   checked: '2026-11-20'
   external: 'no'
-  say_en: 'Release year of the dream-journal bot is open: media say 2023, code traces point to 2021.'
-  say_ru: 'Год выхода бота-дневника снов открыт: СМИ пишут про 2023, следы в коде указывают на 2021.'
+  say_en: The dream-journal bot dates from 2023; "2021" is only the timestamp in a migration file name added in 2024.
+  say_ru: Бот-дневник снов — с 2023 года; «2021» — лишь метка в имени файла миграции, добавленного в 2024.
+  note: 'Refuted 2026-11-20: owner says bot development began in 2023; the migration file 20210623075501-users.js entered
+    asrp.tech-api in its first commit "Init project" on 2024-09-16 (GitHub history), so the 2021 timestamp is inherited
+    from a template, not a date of use.'
   supersedes: null
   origin: sleep:B1
 - id: arcanum12th-bot.first-commit-2023-07-18
@@ -147,7 +151,7 @@ facts:
   claim: The Kapusta points balance (migration 2021-06-23) is two years older than the first dated commit of the original
     bot repository (2023-07-18) and of the 2023 media statement that the bot was released; whether a dream-journal bot ran
     in 2021 is not documented (the study repo ties the balance to a dream-journal bot stack).
-  status: open
+  status: refuted
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
   also:
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53
@@ -155,7 +159,22 @@ facts:
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
-  say_en: Whether a dream-journal bot existed in 2021 is not documented.
-  say_ru: Существовал ли бот-дневник снов в 2021 г., не задокументировано.
+  say_en: The points balance is not older than the bot; its migration file was added to the API in 2024.
+  say_ru: 'Баланс баллов не старше бота: файл миграции добавлен в API в 2024 году.'
+  note: 'Refuted 2026-11-20: see arcanum12th-bot.dream-journal-2021-hint (migration file added 2024-09-16; owner: bot from 2023).'
   supersedes: null
   origin: agent:2026-11-20
+- id: arcanum12th-bot.dev-started-2023-owner
+  claim: 'Owner 2026-11-20: development of the dream-journal bot began in 2023 (consistent with the first commit of 12thArcanumBot
+    on 2023-07-18).'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - ext/12thArcanumBot/package.json:1
+  as_of: '2023-07-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The dream-journal bot has been developed since 2023.
+  say_ru: Бот-дневник снов разрабатывается с 2023 года.
+  supersedes: arcanum12th-bot.dream-journal-2021-hint@2026-11-20
+  origin: owner:2026-11-20
