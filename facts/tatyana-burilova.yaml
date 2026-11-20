@@ -1,0 +1,26 @@
+entity: tatyana-burilova
+facts:
+- status: stated
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  id: tatyana-burilova.patron-5k
+  claim: 'Founder-disclosed: Tatyana Burilova is listed as a Supporting Donor ($5k) on the ecosystem funding page; not confirmed
+    by payment records.'
+  source: sources/ecosystem-map/docs/FUNDING.md:46
+  say_en: Listed as a supporting donor on the funding page (founder-disclosed).
+  say_ru: Указана как поддерживающий донор на странице финансирования (со слов основателя).
+  origin: v1:maps/entities/tatyana-burilova.md
+- status: proven
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: ok
+  supersedes: null
+  id: tatyana-burilova.co-author
+  claim: Tatyana Burilova is a co-author of ASRP papers on dream research (Banchenko dream research study metadata lists her
+    as author).
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:114
+  say_en: Tatyana Burilova co-authored ASRP dream-research papers.
+  say_ru: Татьяна Бурилова — соавтор статей ASRP об исследовании снов.
+  origin: v1:maps/entities/tatyana-burilova.md

@@ -1,0 +1,64 @@
+entity: flow-money
+facts:
+- id: flow-money.grants-zero-received
+  claim: 'Across the due-diligence repo: DARPA 3 x $1,999,000 requested; all 19 analysed cases show $0 awarded and $0 received
+    (snapshot 2026-09-26).'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:29
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/ANALYTICS_CASES.csv:1
+  as_of: '2026-09-26'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: No grant or investment money has been awarded or received so far.
+  say_ru: Грантовых и инвестиционных денег пока ни присуждено, ни получено.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: flow-money.dd-diagnosis
+  claim: 'The repo own post-mortem: seven filings in 14 days with no second reviewer, pitching before qualifying, and written
+    reasons from DARPA that concern the application itself (content and mission fit, format); gates were put in force 2026-09-26.'
+  status: stated
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:31
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:32
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:33
+  as_of: '2026-09-26'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The grant record shows weak application discipline; process controls were added in September 2026.
+  say_ru: История заявок показывает слабую дисциплину подачи; в сентябре 2026 введены процессные контроли.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: flow-money.streams-self-description
+  claim: The ecosystem map lists eight income streams (patrons, ads and affiliate, direct sales, non-equity investors, crowdfunding,
+    government contracts, research grants, B2B licensing) and says statuses are "as of 2026-Q2, stated by the project, not
+    independently re-verified".
+  status: stated
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:30
+  also:
+  - sources/ecosystem-map/graph/MONEY_FLOW.md:11
+  as_of: 2026-Q2
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The company describes eight possible income streams; the document itself says the statuses are self-reported.
+  say_ru: Компания описывает восемь возможных потоков дохода; документ сам указывает, что статусы заявлены проектом.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: flow-money.revenue-unproven
+  claim: No document in the corpus shows money received by ASRP LLC or ASRP TOO PNIR from patrons, product sales, grants or
+    investors; the one paid contract chain in the contracts registry is a 15,000 RUB referral fee to the founder as self-employed.
+  status: open
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:6
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:29
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: There is no third-party-confirmed revenue yet.
+  say_ru: Подтверждённой третьей стороной выручки пока нет.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor

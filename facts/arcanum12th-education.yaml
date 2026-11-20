@@ -1,0 +1,696 @@
+entity: arcanum12th-education
+facts:
+- id: arcanum12th-education.c3-metrics
+  claim: Metrics and reviews of the Arcanum 12 Academy education platform in the education-backup DB are partly seeded (not
+    organic users).
+  status: stated
+  source: v1:materials/claims-ledger.md:45
+  as_of: 2026-07-14
+  checked: 2026-07-14
+  external: 'no'
+  say_en: Do not present Arcanum 12 Academy metrics or reviews as traction; part of them are seeded.
+  say_ru: 'Метрики и отзывы Arcanum 12 Academy не подавать как traction: часть засеяна.'
+  ledger: C3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:45
+- id: arcanum12th-education.repo-ai-agents-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ai-agents-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/ai-agents.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ai-agents-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:56
+  also:
+  - v1:materials/repositories.json:47
+- id: arcanum12th-education.repo-arcanum12th-admin-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-admin-web (private; role: платформа школы; language
+    Vue; last push 2026-10-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-admin-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:57
+  also:
+  - v1:materials/repositories.json:67
+- id: arcanum12th-education.repo-arcanum12th-api
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-api (private; role: платформа школы; language JavaScript;
+    last push 2026-10-30) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-api
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:58
+  also:
+  - v1:materials/repositories.json:77
+- id: arcanum12th-education.repo-arcanum12th-api-nest
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-api-nest (private; role: платформа школы; language
+    TypeScript; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-api-nest
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:59
+  also:
+  - v1:materials/repositories.json:87
+- id: arcanum12th-education.repo-arcanum12th-author-gateway
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-gateway (private; role: платформа школы;
+    language TypeScript; last push 2026-10-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-gateway
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:60
+  also:
+  - v1:materials/repositories.json:97
+- id: arcanum12th-education.repo-arcanum12th-author-mcp
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-mcp (private; role: платформа школы; language
+    TypeScript; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-mcp
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:61
+  also:
+  - v1:materials/repositories.json:107
+- id: arcanum12th-education.repo-arcanum12th-author-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-web (private; role: платформа школы; language
+    Vue; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:62
+  also:
+  - v1:materials/repositories.json:117
+- id: arcanum12th-education.repo-arcanum12th-automation
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-automation (private; role: платформа школы; language
+    TypeScript; last push 2026-08-19) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-automation
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:63
+  also:
+  - v1:materials/repositories.json:127
+- id: arcanum12th-education.repo-arcanum12th-cli
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-cli (private; role: платформа школы; language Python;
+    last push 2026-11-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-cli
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:64
+  also:
+  - v1:materials/repositories.json:137
+- id: arcanum12th-education.repo-arcanum12th-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-core (private; role: платформа школы; language
+    Shell; last push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-core
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:65
+  also:
+  - v1:materials/repositories.json:147
+- id: arcanum12th-education.repo-arcanum12th-curator-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-curator-web (private; role: платформа школы; language
+    TypeScript; last push 2026-10-23) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-curator-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:66
+  also:
+  - v1:materials/repositories.json:157
+- id: arcanum12th-education.repo-arcanum12th-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-infrastructure (private; role: платформа школы;
+    language Shell; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:67
+  also:
+  - v1:materials/repositories.json:177
+- id: arcanum12th-education.repo-arcanum12th-marketing
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-marketing (private; role: платформа школы; last
+    push 2026-07-30) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-marketing
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:68
+  also:
+  - v1:materials/repositories.json:187
+- id: arcanum12th-education.repo-arcanum12th-mobile
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-mobile (private; role: платформа школы; language
+    TypeScript; last push 2026-11-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-mobile
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:69
+  also:
+  - v1:materials/repositories.json:207
+- id: arcanum12th-education.repo-arcanum12th-pentest-harness
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-pentest-harness (private; role: платформа школы;
+    language TypeScript; last push 2026-10-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-pentest-harness
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:70
+  also:
+  - v1:materials/repositories.json:217
+- id: arcanum12th-education.repo-arcanum12th-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-website (private; role: платформа школы; language
+    Vue; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:74
+  also:
+  - v1:materials/repositories.json:257
+- id: arcanum12th-education.repo-arcanum12th-education
+  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th.education (private; role: платформа школы; language
+    TypeScript; last push 2026-10-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th.education
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:75
+  also:
+  - v1:materials/repositories.json:277
+- id: arcanum12th-education.repo-artifacts-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/artifacts-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/artifacts.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/artifacts-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:76
+  also:
+  - v1:materials/repositories.json:297
+- id: arcanum12th-education.repo-asrp-author-kit
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-author-kit (private; role: платформа школы; language Vue;
+    last push 2026-11-10) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp-author-kit
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:77
+  also:
+  - v1:materials/repositories.json:307
+- id: arcanum12th-education.repo-asrp-courses
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-courses (private; role: платформа школы; language Python;
+    last push 2026-06-29) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp-courses
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:78
+  also:
+  - v1:materials/repositories.json:327
+- id: arcanum12th-education.repo-asrp-author-profile-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.author-profile-website (private; role: платформа школы;
+    language Vue; last push 2026-01-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.author-profile-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:79
+  also:
+  - v1:materials/repositories.json:507
+- id: arcanum12th-education.repo-asrp-school-staff-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.school-staff-website (private; role: платформа школы;
+    language JavaScript; last push 2026-11-13) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.school-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:80
+  also:
+  - v1:materials/repositories.json:907
+- id: arcanum12th-education.repo-asrp-arcanum12th-extrasensory-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course (private; role: курс;
+    language HTML; last push 2026-11-15) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:81
+  also:
+  - v1:materials/repositories.json:1187
+- id: arcanum12th-education.repo-body-building-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/body-building-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/body-building.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/body-building-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:83
+  also:
+  - v1:materials/repositories.json:1627
+- id: arcanum12th-education.repo-breathing-practices-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/breathing-practices-course (private; role: курс; last push
+    2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/breathing-practices.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/breathing-practices-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:84
+  also:
+  - v1:materials/repositories.json:1637
+- id: arcanum12th-education.repo-communication-protocols-telemetry-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/communication-protocols-telemetry-course (private; role: курс;
+    last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/communication-protocols.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/communication-protocols-telemetry-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:85
+  also:
+  - v1:materials/repositories.json:1687
+- id: arcanum12th-education.repo-course-kit
+  claim: 'GitHub repository AdvancedScientificResearchProjects/course-kit (private; role: платформа школы; language Python;
+    last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/course-kit
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:86
+  also:
+  - v1:materials/repositories.json:1717
+- id: arcanum12th-education.repo-embedded-systems-programming-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/embedded-systems-programming-course (private; role: курс; language
+    Shell; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/embedded-systems.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/embedded-systems-programming-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:87
+  also:
+  - v1:materials/repositories.json:1877
+- id: arcanum12th-education.repo-finsler-geometry-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/finsler-geometry-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/finsler-geometry.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/finsler-geometry-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:88
+  also:
+  - v1:materials/repositories.json:1907
+- id: arcanum12th-education.repo-lucid-dreams-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/lucid-dreams-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/lucid-dreams.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/lucid-dreams-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:89
+  also:
+  - v1:materials/repositories.json:2137
+- id: arcanum12th-education.repo-microelectronics-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/microelectronics-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/microelectronics.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/microelectronics-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:90
+  also:
+  - v1:materials/repositories.json:2167
+- id: arcanum12th-education.repo-robotics-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/robotics-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/robotics.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/robotics-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:92
+  also:
+  - v1:materials/repositories.json:2407
+- id: arcanum12th-education.repo-rtos-embedded-os-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/rtos-embedded-os-course (private; role: курс; last push 2026-10-15)
+    belongs to this entity. Connected to memory at sources/courses-hub/courses/rtos-embedded-os.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/rtos-embedded-os-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:93
+  also:
+  - v1:materials/repositories.json:2417
+- id: arcanum12th-education.repo-security-ssh-debugging-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/security-ssh-debugging-course (private; role: курс; last push
+    2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/security-ssh-debugging.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/security-ssh-debugging-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:94
+  also:
+  - v1:materials/repositories.json:2437
+- id: arcanum12th-education.repo-tarot-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/tarot-course (private; role: курс; last push 2026-10-15) belongs
+    to this entity. Connected to memory at sources/courses-hub/courses/tarot.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/tarot-course
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:95
+  also:
+  - v1:materials/repositories.json:2507
+- id: arcanum12th-education.landing-counters-refuted
+  claim: Landing hero block shows 'Students 250K+' and 'Courses 1 800+'; the migration audit marks both unverified and contradicted
+    by the visible catalogue of 14 courses.
+  status: refuted
+  source: sources/website-content/arcanum12th/migration-skipped.md:24-34
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The school's landing counters (250K students, 1 800 courses) are marketing figures without support; the catalogue
+    lists 14 courses.
+  say_ru: Счётчики лендинга школы (250K студентов, 1 800 курсов) не подтверждены; в каталоге 14 курсов.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.instructor-block-counters-refuted
+  claim: Instructor block shows Authors 16+, Courses 14+, Students 1.2M; the audit says 1.2M is incompatible with per-course
+    student counts (largest course 127).
+  status: refuted
+  source: sources/website-content/arcanum12th/migration-skipped.md:36-47
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Do not quote the 1.2M student figure; per-course counts in the catalogue are far smaller.
+  say_ru: 'Не приводить 1,2 млн студентов: по каталогу на курс приходятся единицы-сотни.'
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.catalogue-14-courses
+  claim: The live catalogue of arcanum12th.education returned exactly 14 courses at the 2026-07-09 extraction.
+  status: proven
+  source: sources/website-content/arcanum12th/migration-skipped.md:86
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The platform catalogue has 14 courses.
+  say_ru: В каталоге платформы 14 курсов.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.lessons-zero-8-of-14
+  claim: 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons and 5 to 127 students each.
+  status: proven
+  source: sources/website-content/arcanum12th/migration-skipped.md:88-92
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction.
+  say_ru: У половины курсов каталога на 2026-07-09 не было видимых уроков.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.media-block-counters-unverified
+  claim: Landing block C cross-promotes ASRP.media with '13 languages, 100+ articles, 23+ authors', marked unverified-marketing-claim
+    by the audit.
+  status: stated
+  source: sources/website-content/arcanum12th/migration-skipped.md:55-64
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Say what the media archive actually holds (about 29 article folders in the memory mirror), not the landing counters.
+  say_ru: Не повторять счётчики лендинга; архив медиа — порядка 29 статей в зеркале памяти.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.n9-taxonomy-ruling
+  claim: 'Owner ruling N-9 (2026-09-07): canonical course content types are lesson and homework (lesson-level and module-level);
+    an exam is end-of-module homework; assignments, exams, labs, lectures, projects, readings are not shipped.'
+  status: proven
+  source: sources/courses-hub/docs/OWNER_NOTES_RECONCILIATION.md:174-186
+  as_of: '2026-09-07'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal course-format decision.
+  say_ru: Внутреннее решение о формате курсов.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.courses-13-draft
+  claim: 13 of the 15 course repos in courses-hub (and the PRP course repo) carry status draft in course.yaml; extrasensory
+    and body-building were not matched by that field.
+  status: proven
+  source: ext/ai-agents-course/course.yaml:9
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Course repositories are drafts; say 'in preparation', not 'launched'.
+  say_ru: 'Репозитории курсов — черновики: «в подготовке», не «запущены».'
+  supersedes: null
+  origin: fill:G4
+  also:
+  - ext/uap-reverse-engineering-course/course.yaml:9
+  - ext/tarot-course/course.yaml:9
+  verified_by: provenance-auditor
+- id: arcanum12th-education.era-2020-dated-articles
+  claim: In the author workspace export 20 articles carry publishDate in 2020 and 20 in 2021 (1 in 2022, 3 in 2023); the 2020
+    items are esoteric (magic, artifacts, dream archetypes).
+  status: stated
+  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:15
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Do not cite exact 2020-2021 publication dates; they are platform metadata of uncertain origin.
+  say_ru: 'Не цитировать точные даты 2020-2021: это метаданные платформы неясного происхождения.'
+  supersedes: null
+  origin: fill:G4
+  also:
+  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/ab096818-8925-49b4-9bf5-a5247e5cd0ff_я-тебя-вижуэто-древнее-приветствие-у-одного-из-нар_ru.md:14
+  verified_by: provenance-auditor
+- id: arcanum12th-education.era-dates-pattern
+  claim: 44 of the 54 dated workspace articles share the time tail 25:06.805Z (exactly 20 in 2020 and 20 in 2021), which looks
+    like bulk-assigned timestamps rather than real publication moments.
+  status: stated
+  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:15
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The 2020-2021 dates are real (owner); the shared time of day is a migration artefact.
+  say_ru: Даты 2020-2021 настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
+  supersedes: null
+  note: 'Owner 2026-11-20: the dates are real; only the identical time tail 25:06.805Z is bulk-assigned.'
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.school-of-magic-framing
+  claim: A 2020-dated course-fragment lesson states that teaching proceeds 'within the school of Magic of the Western tradition'
+    and that artifacts are used intensively.
+  status: proven
+  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:53
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The early school (2020-21 content) was framed as an esoteric school; today's catalogue is broader (AI agents, embedded
+    systems, geometry).
+  say_ru: Ранняя школа (контент 2020-21) подавалась как эзотерическая; нынешний каталог шире (ИИ-агенты, встраиваемые системы,
+    геометрия).
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.egyptian-school-article-2020
+  claim: A 2020-dated article asserts an 'Egyptian School of Magic' that received knowledge from Atlanteans; this is a narrative
+    claim of the article, not a researched fact.
+  status: stated
+  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/ab096818-8925-49b4-9bf5-a5247e5cd0ff_я-тебя-вижуэто-древнее-приветствие-у-одного-из-нар_ru.md:79
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Do not present the article's Atlantis/Egypt narrative as established.
+  say_ru: Не подавать атлантско-египетский нарратив статьи как установленный.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.landing-cross-promotes-media
+  claim: The school landing links to ASRP.media ('experts worldwide', 'read in 13 languages').
+  status: proven
+  source: sources/website-content/arcanum12th/pages/landing/content.en.md:99
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The school landing promotes ASRP.media.
+  say_ru: Лендинг школы продвигает ASRP.media.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: arcanum12th-education.courses-remote-id-empty
+  claim: remote_id is empty in the course.yaml of 13 of the 15 course repos (extrasensory and body-building have no such field);
+    the UAP course still has course_id pending-platform-course-id; no repo records a platform course link.
+  status: proven
+  source: ext/ai-agents-course/course.yaml:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Say course material is prepared in repositories; upload to the platform is not documented.
+  say_ru: Материалы курсов готовятся в репозиториях; выгрузка на платформу не задокументирована.
+  supersedes: null
+  origin: fill:G4
+  also:
+  - ext/uap-reverse-engineering-course/README.md:19-21
+  verified_by: provenance-auditor
+- id: arcanum12th-education.n10-github-canon-owner-2026-11-20
+  claim: 'Owner ruling 2026-11-20 on fork N-10: the GitHub course repositories are the canonical version of each course; the
+    arcanum12th.education platform shows what is uploaded from them.'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - sources/courses-hub/docs/OWNER_NOTES_RECONCILIATION.md:201-218
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The course repositories on GitHub are the master copy of the school's courses.
+  say_ru: Главная версия курсов школы — их репозитории на GitHub.
+  supersedes: arcanum12th-education.n10-fork-open@2026-09-07
+  origin: owner:2026-11-20

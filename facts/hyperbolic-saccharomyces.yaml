@@ -1,0 +1,328 @@
+entity: hyperbolic-saccharomyces
+facts:
+- id: hyperbolic-saccharomyces.osf-vxkum
+  claim: osf.io/vxkum is the yeast registration (2026-04-04/04-07); non-public (HTTP 401), DOI 'TBD'.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:12
+  as_of: '2026-04-07'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: A yeast OSF registration exists but is not public.
+  say_ru: Регистрация исследования дрожжей на OSF существует, но не публична.
+  supersedes: null
+  origin: v1:materials/identifiers.md:99
+- id: hyperbolic-saccharomyces.group2-correction
+  claim: 'Regen-protection: ''stat. group-2 superiority'' was replaced by ''CH17 +83% cell count superiority (cycles 2-3,
+    preliminary)''; the failed sample was a single spilled sample 2-0-P1, not the whole group 2 (bilateral-verify 2026-07-13,
+    refined 2026-11-19). Fixed in seed but not in kumu/build_blueprint.py.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:106
+  also:
+  - v1:materials/identifiers.md:149
+  as_of: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3.
+  say_ru: Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3.
+  supersedes: null
+  origin: v1:materials/identifiers.md:147
+- id: hyperbolic-saccharomyces.c20-claim
+  claim: 'Claim: yeast ''CH17 +83 %'' is an effect on fermentation kinetics.'
+  status: refuted
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:237
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: 'no'
+  say_en: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
+  say_ru: +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
+  ledger: C20
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:62
+- id: hyperbolic-saccharomyces.c20-n2
+  claim: '+83 % is a cell count at static 100x fields (Cellpose) in cycles 2-3: ''the count effect is N=2 cycles''; CH21 -21
+    %; the CH19 hypothesis is not confirmed.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: The yeast +83% rests on two cycles only.
+  say_ru: +83% по дрожжам основано всего на двух циклах.
+  ledger: C20
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:62
+- id: hyperbolic-saccharomyces.c20-flip
+  claim: 'Cycle 1 flips the order (CH21 densest, +74 %): ''2 of 3 cycles support... 1 of 3 contradicts it (sign-flipped)''.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:113
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: One of three yeast cycles contradicts the result.
+  say_ru: Один из трёх циклов по дрожжам противоречит результату.
+  ledger: C20
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:62
+- id: hyperbolic-saccharomyces.c20-prereg
+  claim: OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (2026-04-19..04-22) and the 06-09 report, and
+    contains the obtained result; registration DOI 'TBD - pending'; README 'reproducible' vs the report's 'not yet a reproducible
+    effect'; the CH17+CH19 group is absent from data.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The yeast preregistration file was committed after the data, so it is not a prospective preregistration.
+  say_ru: Файл пререгистрации по дрожжам закоммичен после данных, это не проспективная пререгистрация.
+  ledger: C20
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:62
+- id: hyperbolic-saccharomyces.s-sac-1
+  claim: 'Cell density at 100x field, cycles 2-3: CH0 112, CH17 205 (+83 %), CH19 118, CH21 88 (-21 %); recomputed from CSV
+    and equal to the report. Preliminary; rank CH17=1, CH21=4 in both cycles with 100x data.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Yeast cell density at 100x in cycles 2-3 was +83 % for CH17; this is preliminary.
+  say_ru: 'Плотность клеток на поле 100×, циклы 2–3: CH0 112, CH17 205 (+83 %), CH19 118, CH21 88 (−21 %); пересчитано из
+    CSV, равно отчёту - Предварительно; ранг CH17=1, CH21=4 в обоих циклах с данными 100×'
+  ledger: S-SAC-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:135
+- id: hyperbolic-saccharomyces.s-sac-2
+  claim: 'Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141; the report records the flip; at least 5 cycles
+    in one imaging protocol are needed.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established.
+  say_ru: 'Цикл 1 переворачивает порядок: на occupancy CH21 0.246 против контроля 0.141 - Отчёт сам фиксирует флип; нужно
+    ≥5 циклов в одном протоколе съёмки'
+  ledger: S-SAC-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:136
+- id: hyperbolic-saccharomyces.s-sac-3
+  claim: 'Claim: primary outcome is fermentation rate, gas, FAI/FDI/FPI; LME on OD600. No fermentation, gas, OD600 or kinetics
+    are in the repo; LME was not run.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Fermentation kinetics were not measured; the study contains only cell-density data.
+  say_ru: Ни ферментации, ни газа, ни OD600, ни кинетики в репо нет; LME не запускался
+  ledger: S-SAC-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:137
+- id: hyperbolic-saccharomyces.s-sac-4
+  claim: 'Claim: ''reproducible directional effect''; CH19 accelerates division; ''CH17 in blue-whale studies''. The report
+    says ''not yet a reproducible effect''; CH19 not confirmed in this batch (area -7.6 % but all fields smaller); the ''blue
+    whales'' claim is not sourced anywhere.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The yeast result is not yet a reproducible effect; CH19 and the 'blue whales' claim are unconfirmed.
+  say_ru: 'Отчёт: «not yet a reproducible effect»; CH19 не подтверждено на этом батче (площадь −7.6 %, но все поля меньше);
+    «синие киты» нигде не источены'
+  ledger: S-SAC-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:138
+- id: hyperbolic-saccharomyces.s-sac-5
+  claim: 'Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=25-50, five groups. OSF_PREREGISTRATION.md
+    was first committed 2026-06-10 after the data (2026-04-19..22) and report of 06-09 and contains the result; registration
+    DOI ''TBD - pending''; blinding only at assessment; the CH17+CH19 group is absent from data.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The yeast preregistration file post-dates the data and contains the result; it is not a true pre-data registration.
+  say_ru: Файл `OSF_PREREGISTRATION.md` впервые закоммичен 2026-06-10, после данных (2026-04-19…22) и отчёта 06-09, и содержит
+    результат; DOI регистрации «TBD - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует
+  ledger: S-SAC-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:139
+- id: hyperbolic-saccharomyces.s-sac-6
+  claim: 'Claim: methylene-blue protocol registered. The analysed batch was unstained (confirmed by the researcher): density,
+    not viability.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The analysed yeast batch was unstained, so the data measure density not viability.
+  say_ru: 'Проанализированный батч — без окраски (подтверждено исследователем): плотность, не жизнеспособность'
+  ledger: S-SAC-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:140
+- id: hyperbolic-saccharomyces.s-sac-7
+  claim: 'Image set: 990 files (972 HEIC + 18 PNG), only 198 dated (2026-04-19..04-22), 792 undated; one sample (cycle 2,
+    control, nutrient medium, replica 1) excluded; recomputed by tools/facts.py.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The yeast image set has 990 files of which only 198 are dated.
+  say_ru: 'Набор изображений: 990 файлов (972 HEIC + 18 PNG), датированы только 198 (2026-04-19…04-22), 792 без даты; один
+    образец (цикл 2, контроль, питательная среда, реплика 1) исключён - Пересчитано `tools/facts.py`'
+  ledger: S-SAC-7
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:141
+- id: hyperbolic-saccharomyces.oq-sac-1
+  claim: 'The preregistration file contains an already-obtained result (''found: raises cell count x1.6-1.8'') and was first
+    committed 2026-06-10 after data and report; the early README made fermentation primary while the file has cell count,
+    occlusion and LLM scoring; the frozen April OSF text is needed.'
+  status: open
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Файл пререгистрации содержит уже полученный результат («found: raises cell count ×1.6–1.8») и впервые закоммичен
+    2026-06-10, после данных и отчёта; ранний README первичными ставил ферментацию, файл — счёт клеток, окклюзию и LLM-оценку;
+    нужен замороженный апрельский текст OSF'
+  ledger: SAC-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:124
+- id: hyperbolic-saccharomyces.oq-sac-2
+  claim: README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength '0.1 % MB
+    + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers are
+    software IDs, not frequencies'.
+  status: open
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: README «reproducible» против отчёта «not yet a reproducible effect» (строже отчёт); крепость окраски «0.1 % MB +
+    0.01 % цитрата» против «0.1 мг/мл в 2 % цитрата»; журнал «ускорение 19-й частоты» против «номера каналов — идентификаторы
+    ПО, не частоты»
+  ledger: SAC-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:125
+- id: hyperbolic-saccharomyces.oq-sac-3
+  claim: The CH17+CH19 group is in README/hypotheses H9-H11 but not in OSF conditions, journal mapping or data (N=25-50 for
+    five groups, data has four); data/README says 198 photos/180 HEIC and 'NOT attribute photos' vs 990 images and a mapping;
+    pilot blind runs assume a stain that was not used; OSF title vs README subtitle differ; 'randomized double-blind' without
+    a randomization record.
+  status: open
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Группа CH17+CH19 в README/гипотезах H9–H11, но не в условиях OSF, не в маппинге журнала, не в данных (N=25–50 под
+    пять групп, в данных четыре); `data/README.md` — 198 фото/180 HEIC и «NOT attribute photos», против 990 изображений и
+    маппинга; пилотные слепые прогоны предполагают окраску, которой не было; заголовок OSF («…Cell Dynamics and Morphology»)
+    против подзаголовка README («…Fermentation Dynamics»); «randomized double-blind» без записи рандомизации
+  ledger: SAC-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:126
+- id: hyperbolic-saccharomyces.oq-sac-4
+  claim: 'Status of the Kazakh application KZ 2025/1095.1 and its applicants is not established: the repo knows the number
+    and ''Substantive Exam''.'
+  status: open
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Статус казахстанской заявки KZ 2025/1095.1 и её заявителей не установлен: репо знает номер и «Substantive Exam»'
+  ledger: SAC-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:127
+- id: hyperbolic-saccharomyces.oq-sac-5
+  claim: 'Access outside the repo is needed: the OSF page (what was registered 2026-04-04, DOI ''TBD - pending''), the handwritten
+    lab journal (3 pages, only a transcription in repo), original HEIC files; the hardware lead''s statement on channels;
+    the staining recipe; the randomization log; the ''blue whales'' citation.'
+  status: open
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Нужен доступ вне репо: страница OSF (что зарегистрировано 2026-04-04, DOI «TBD - pending»), рукописный лабораторный
+    журнал (3 страницы, в репо только транскрипция), оригиналы HEIC; заявление аппаратного руководителя о каналах; рецепт
+    окраски; лог рандомизации; цитата «синие киты»'
+  ledger: SAC-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:128
+- id: hyperbolic-saccharomyces.osf-registration-2026-04-04
+  claim: Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
+  status: stated
+  source: v1:materials/chronology.md:86
+  as_of: '2026-04-04'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection.
+  say_ru: Для исследования дрожжей есть регистрация OSF от 4 апреля 2026 г., но она сделана после сбора данных.
+  supersedes: null
+  origin: v1:materials/chronology.md:86
+- id: hyperbolic-saccharomyces.imaging-2026-04-19
+  claim: Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:159
+  as_of: '2026-04-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: Yeast imaging took place 19-22 April 2026.
+  say_ru: Съёмка дрожжей проведена 19-22 апреля 2026 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:88
+- id: hyperbolic-saccharomyces.density-analysis-2026-06-09
+  claim: 2026-06-09 density-analysis report (CH17 +83%, CH21 -21% for cycles 2-3 - agent recalculation).
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
+  as_of: '2026-06-09'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures.
+  say_ru: Анализ плотности изображений дрожжей (июнь 2026 г.) показывает различия по каналам; разведочные, пересчитанные агентом
+    цифры.
+  supersedes: null
+  origin: v1:materials/chronology.md:96
+- id: hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10
+  claim: 'OSF_PREREGISTRATION.md of the yeast repo was first committed on 2026-06-10, after the data (04-19..22) and the 06-09
+    report: a post-hoc mirror, not a frozen pre-data text.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:33
+  as_of: '2026-06-10'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: 'Re-pointed: README:365 states the file was first committed 2026-06-10 and contains an already-obtained result; git
+    log in the shallow submodule could not confirm the commit date.'
+  external: caveat
+  say_en: The yeast preregistration text was committed after data collection; do not call it a pre-data preregistration.
+  say_ru: Текст пререгистрации по дрожжам закоммичен после сбора данных; не называть его пререгистрацией до данных.
+  supersedes: null
+  origin: v1:materials/chronology.md:97
+- id: hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study (public;
+    role: исследование; language Python; last push 2026-07-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study repository belongs to this project's codebase.
+  say_ru: Репозиторий ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study относится к кодовой базе проекта.
+  supersedes: null
+  origin: v1:materials/repositories.md:144
+  also:
+  - v1:materials/repositories.json:1327

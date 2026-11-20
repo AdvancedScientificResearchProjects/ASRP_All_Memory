@@ -1,0 +1,18 @@
+entity: ref-hameroff-penrose-2014-orch-or
+facts:
+- id: ref-hameroff-penrose-2014-orch-or.doi
+  claim: 'Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014 has DOI 10.1016/j.plrev.2013.08.002
+    (Crossref-verified 2026-07-14: title, author and year match); an external classic cited in the axionetic-art reference
+    DB, NOT an ASRP work. Do not confuse with the decoy 10.1016/j.plrev.2013.11.013 (''Reply'') or the 2016 book chapter.'
+  status: proven
+  source: https://doi.org/10.1016/j.plrev.2013.08.002
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: ok
+  say_en: 'External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1),
+    2014, DOI 10.1016/j.plrev.2013.08.002.'
+  say_ru: 'Внешняя работа: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014,
+    DOI 10.1016/j.plrev.2013.08.002.'
+  supersedes: null
+  origin: v1:materials/identifiers.md:108
+  verified_by: provenance-auditor

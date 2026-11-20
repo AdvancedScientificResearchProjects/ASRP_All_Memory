@@ -1,0 +1,49 @@
+entity: us-copyrights
+facts:
+- id: us-copyrights.four-registrations
+  claim: 'Four US Copyright registrations: TXu002114560 (Global Foresight System, 2018-08-27), TXu002116250 (Body Food System,
+    2018-09-08) and TXu002122428 (short tarot course for beginners, 2018-10-23) list Banchenko personally as claimant; VAu001586295
+    (painting Bearer of Souls, registered 2026-01-04) lists ASRP LLC.'
+  status: proven
+  source: sources/legal/corporate/README.md:89
+  also:
+  - sources/legal/corporate/README.md:90
+  - sources/legal/corporate/README.md:91
+  - sources/legal/corporate/README.md:92
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Three of four US copyright registrations are in the founder's personal name; one belongs to ASRP LLC.
+  say_ru: Три из четырёх US-копирайтов оформлены на основателя лично; один принадлежит ASRP LLC.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: us-copyrights.carried-as-is-note
+  claim: The corporate registry notes that the four registrations were carried as-is from a prior verification window and
+    not independently re-checked on 2026-07-09 (the register is a client-side app); TXu002114560 was later live-verified via
+    the certificate on 2026-07-14.
+  status: stated
+  source: sources/legal/corporate/README.md:94
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Registration numbers come from the corporate registry; only TXu002114560 is documented as live-checked.
+  say_ru: Номера взяты из корпоративного реестра; живая проверка задокументирована только для TXu002114560.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: us-copyrights.not-a-patent
+  claim: 'A US copyright registration is a registration of a work (text, painting, course), not a patent application; the
+    Body Food ''patent'' repository contains only TXu002116250 and the ecosystem map lists it as ''patent #7''.'
+  status: proven
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:1
+  also:
+  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:45
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: TXu002116250 is a US copyright of a work, not a patent.
+  say_ru: TXu002116250 — US-копирайт на произведение, не патент.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor

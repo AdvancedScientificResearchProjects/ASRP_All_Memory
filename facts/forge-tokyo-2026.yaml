@@ -1,0 +1,18 @@
+entity: forge-tokyo-2026
+facts:
+- id: forge-tokyo-2026.not-selected
+  claim: 'Forge Tokyo Cohort 3: the operator''s public selection list (2026-09-25, 14 companies) does not include Inspira-X
+    or ASRP (application dated 2026-07-17); the in-kind programme ceiling of 2,000,000 JPY was never an award; no applicant-specific
+    reason is archived.'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Japan-Forge-TIB/OUTCOME_2026-09-25_PUBLIC_SELECTION.md:9
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:11
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP was not selected for Forge Tokyo Cohort 3.
+  say_ru: ASRP не отобрана в набор Forge Tokyo Cohort 3.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor

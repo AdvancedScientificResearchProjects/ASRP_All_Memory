@@ -1,0 +1,17 @@
+entity: neiry-partnership-draft-2026
+facts:
+- id: neiry-partnership-draft-2026.signature-ready-not-signed
+  claim: Contract ASRP-CTR-2026-0002 (strategic partnership and research collaboration with Neiry) is signature-ready for
+    both party variants but NOT SIGNED; counsel review and counterparty acceptance are pending.
+  status: proven
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0002/README.md:11
+  also:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0002/README.md:8
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A partnership agreement with Neiry is drafted but not signed.
+  say_ru: Соглашение о партнёрстве с Neiry подготовлено, но не подписано.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor

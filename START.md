@@ -1,0 +1,61 @@
+---
+title: "START — the ASRP company brain"
+title_ru: "START — мозг компании ASRP"
+type: moc
+lang: en
+status: verified
+updated: 2026-11-20
+---
+
+# START — the ASRP company brain
+
+This repo is the memory of **ASRP (Advanced Scientific Research Projects)**: four years of research, school,
+media, journal, patents and business, as **neurons** (things), **facts** (checkable statements with sources) and
+**synapses** (links). Read this page, then answer in ≤ 3–4 reads.
+
+## How to answer a question (do this)
+1. **Whole-company / "how does X relate to Y" / "what is built on what"** → read [`company.md`](company.md), then the
+   direction page it points to (`directions/`). Or run `python3 tools/recall.py "<question>"` — it ranks the neurons,
+   pages and facts to read and shows the link path between them.
+2. **A specific number, date, ID, status** → `facts/<neuron-id>.yaml` (find the id in `entities.yaml` by name/alias,
+   or `grep -ril "<term>" facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
+3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
+   `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
+   `denisbanchenko/Kazpatent_*` for patent repos).
+
+**Search tips.** Search the brain, not the whole tree: `grep -ril "<term>" facts/ company.md directions/ ideas/
+projects/ flows/ people/ entities.yaml`. `sources/` is large — grep them only on a known path.
+Read the page/fact files recall points to; recall's output is a pointer, not the answer.
+
+## Map
+| path | what |
+|---|---|
+| `company.md` | the whole picture: 3 idea cores, entities, people, eras 2017→2026, money, directions |
+| `directions/` | hyperbolic-field · consciousness-dreams · school-media-journal · business-ip |
+| `ideas/` `projects/` `flows/` `people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
+| `entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
+| `facts/<id>.yaml` | all checkable facts, one home each |
+| `links/strong.yaml` | curated links (closed types: built_on, part_of, grew_out_of, filed_by, …) |
+| `links/weak.yaml` | **hypotheses** of links (weight, why, evidence) — hints where to look, never facts |
+| `rules/speech.yaml` | what must not be said outside, and the honest wording |
+| `decisions/` `proposals/` | owner decisions (ADRs); sensitive proposals awaiting the owner |
+| `schema/README.md` | the format of everything above |
+
+## Truth rules (non-negotiable)
+- Fact `status`: **proven** (a document shows it) · **stated** (someone says so) · **open** · **refuted**.
+  Say "stated"/"not documented" when that is the status. Weak links are never evidence.
+- Patents: **application ≠ granted**; applicants are **individuals**, not an ASRP entity; never "company patent".
+  The journal ASRP.science is **self-published** (not peer-reviewed). No clinical validation exists.
+- Consistency is by design: each number/date lives in ONE fact; pages cite it. `python3 tools/check.py --schema` checks
+  schema, fact refs and PII; `--cites` checks source lines; text mode applies `rules/speech.yaml` (granted, 'valid'
+  application, company patent, peer-reviewed, LLP holds, clinically validated, landing counters).
+- Before writing text for outside (site, article, deck, grant): `python3 tools/check.py <file>`; use `say_en/say_ru`
+  of facts with `external: ok|caveat` only.
+- Never store or repeat personal data (students, participants, biodata, counterparties' details). See `memory-policy.md`.
+
+## After your task (this is how the brain learns)
+Give the answer first. Then, **only if you are allowed to write files**, append one line to `usage/log.jsonl`
+(read-only sessions skip this silently — never end with a note about it):
+`{"ts":"YYYY-MM-DD","task":"<short>","nodes":[<neuron ids you used>],"helpful":[<ids that actually answered it>]}`.
+Found a new fact or link? Write it as `status: stated` with source + `origin: agent:<date>`; patents/money/legal/
+people → `proposals/` (see schema §8). Check: `python3 tools/check.py --schema`.

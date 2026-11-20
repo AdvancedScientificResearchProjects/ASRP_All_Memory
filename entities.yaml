@@ -1,0 +1,3156 @@
+# Neurons of the ASRP brain (schema: schema/README.md §1).
+- id: affiliate-commission
+  name: Affiliate / commission
+  kind: organization
+  v1_type: funding-source
+  direction: commerce
+  status: unknown
+  v1: maps/entities/affiliate-commission.md
+  v1_status: verified
+- id: ai-agents
+  name: ИИ-агенты — от теории к живым системам
+  name_ru: ИИ-агенты — от теории к живым системам
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/ai-agents.md
+  v1_status: draft
+- id: aleksandr-gromyko
+  name: Aleksandr Gromyko
+  aliases:
+  - Gromyko
+  - Громыко
+  kind: person
+  v1_type: person·team
+  status: unknown
+  ids:
+    orcid: 0009-0004-1664-5927
+  v1: maps/entities/aleksandr-gromyko.md
+  v1_status: verified
+- id: alexander-ovsyannikov
+  name: Alexander Ovsyannikov
+  aliases:
+  - Alexander Ovsyannikov
+  - Александр Овсянников
+  - lead patron
+  kind: person
+  status: unknown
+  v1: maps/entities/alexander-ovsyannikov.md
+  note: 'patron; name kept internal (external: no) pending owner decision on patron names'
+- id: alireza-sepehri
+  name: Alireza Sepehri
+  aliases:
+  - Sepehri
+  - Сепехри
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/alireza-sepehri.md
+  v1_status: verified
+- id: allosta-2026-screening
+  name: Allosta Partners screenings 2025 and 2026 (GFS)
+  kind: event
+  direction: business-ip
+  status: closed
+  since: 2025
+- id: allosta-partners
+  name: Allosta Partners
+  kind: organization
+  status: unknown
+  since: null
+- id: allosta-partners-screening
+  name: Allosta Partners investment screening of GFS (2025, 2026)
+  kind: grant-application
+  direction: commerce
+  status: closed
+  since: '2025'
+- id: andrii-kryliuk
+  name: Andrii Kryliuk
+  aliases:
+  - Kryliuk
+  - Крылюк
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/andrii-kryliuk.md
+  v1_status: verified
+- id: arcanum12th-bot
+  name: Arcanum12th_BOT
+  name_ru: Arcanum12th_BOT — дневник снов
+  aliases:
+  - Arcanum12th bot
+  - Arcanum12thBot
+  - Arcanum12th_BOT
+  - Telegram-бот Arcanum
+  - dream journal bot
+  kind: project
+  v1_type: project
+  direction: education
+  status: unknown
+  v1: maps/entities/arcanum12th-bot.md
+  v1_status: verified
+  home: projects/arcanum12th-bot.md
+- id: arcanum12th-education
+  name: Arcanum12th.education
+  name_ru: Arcanum12th.education — образовательная платформа
+  aliases:
+  - 12thArcanum
+  - Arcanum 12 Academy
+  - Arcanum12th
+  - Arcanum12th.education
+  - School articles — material links
+  - arcanum12th.education
+  - school
+  kind: project
+  v1_type: project
+  direction: education
+  status: unknown
+  v1: maps/entities/arcanum12th-education.md
+  v1_status: verified
+  home: projects/arcanum12th-education.md
+  folded:
+  - school
+  v1_extra:
+  - maps/articles/school.md
+- id: art-of-dreaming-first-gates-2020
+  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…
+  kind: work
+  direction: education
+  status: closed
+  since: '2020-06-27'
+  origin: sleep:B1
+- id: artifacts
+  name: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…'
+  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…'
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/artifacts.md
+  v1_status: draft
+- id: artifacts-lecture-2020-03-22
+  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively…
+  kind: work
+  direction: education
+  status: unknown
+  since: '2020-03-22'
+  origin: sleep:B1
+- id: asrp
+  name: ASRP - Advanced Scientific Research Projects (the company as a whole)
+  name_ru: ASRP - Advanced Scientific Research Projects (компания целиком)
+  aliases:
+  - ASRP
+  - Advanced Scientific Research Projects
+  - холдинг ASRP
+  kind: company
+  status: active
+  since: 2017
+  home: company.md
+- id: asrp-art
+  name: ASRP.art
+  name_ru: ASRP.art — нейрофизиологическая оценка искусства
+  aliases:
+  - ASRP Art
+  - ASRP.art
+  - Axionetic Sensing Reactions Platform
+  - SPR-сертифик
+  - Study dossier — ASRP.art — Axionetic Sensing Reactions Platform in Art
+  - axionetic-art
+  kind: project
+  v1_type: project
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/asrp-art.md
+  v1_status: verified
+  folded:
+  - axionetic-art
+  v1_extra:
+  - maps/studies/axionetic-art.md
+  - projects/axionetic-art.md
+  home: projects/axionetic-art.md
+- id: asrp-dance
+  name: ASRP.dance
+  name_ru: ASRP.dance — нейронаука движений
+  aliases:
+  - ASRP.dance
+  kind: project
+  v1_type: project
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/asrp-dance.md
+  v1_status: verified
+- id: asrp-drift
+  name: ASRP.drift (PlayOne)
+  name_ru: ASRP.drift (PlayOne) — нейроинтеграция
+  aliases:
+  - ASRP Drift
+  - ASRP.drift
+  - ASRP_Drift_Study
+  - PlayOne
+  kind: project
+  v1_type: project
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/asrp-drift.md
+  v1_status: verified
+  v1_extra:
+  - maps/studies/asrp-drift.md
+  home: projects/asrp-drift.md
+- id: asrp-ecosystem-map
+  name: ASRP Ecosystem map (self-portrait repository)
+  name_ru: Карта экосистемы ASRP
+  aliases:
+  - ecosystem-map
+  - ASRP Ecosystem
+  kind: work
+  direction: business-ip
+  status: active
+  since: 2026
+  home: projects/asrp-ecosystem-map.md
+- id: asrp-exchange
+  name: ASRP.exchange / ASRP Market
+  name_ru: ASRP.exchange / ASRP Market — биржа состояний сознания
+  aliases:
+  - ASRP Exchange
+  - ASRP Market
+  - ASRP.exchange
+  kind: project
+  v1_type: project
+  direction: commerce
+  status: unknown
+  v1: maps/entities/asrp-exchange.md
+  v1_status: verified
+- id: asrp-fashion
+  name: ASRP.fashion
+  name_ru: ASRP.fashion — живые биосовместимые ткани
+  aliases:
+  - ASRP Fashion
+  - ASRP.fashion
+  kind: project
+  v1_type: project
+  direction: commerce
+  status: unknown
+  v1: maps/entities/asrp-fashion.md
+  v1_status: verified
+- id: asrp-group-ubo
+  name: ASRP Group (UBO control)
+  kind: ip-record
+  v1_type: legal-disclosure
+  status: unknown
+  v1: maps/entities/asrp-group-ubo.md
+  v1_status: verified
+- id: asrp-journal-first-record-2026-04
+  name: First article record in the ASRP self-published journal
+  name_ru: Первая запись о статье в собственном журнале ASRP
+  kind: event
+  status: unknown
+  since: '2026-04-11'
+  desc: Key company event; dated facts live on asrp-science-journal.
+  origin: v1:materials/chronology.md:89
+- id: asrp-llc-florida
+  name: ASRP LLC (Florida)
+  aliases:
+  - ASRP LLC
+  - Advanced Scientific Research Projects LLC
+  - L17000209665
+  - АСРП ООО
+  kind: legal-entity
+  v1_type: legal-entity
+  status: unknown
+  ids:
+    registry_url: https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC
+  v1: maps/entities/asrp-llc-florida.md
+  v1_status: verified
+- id: asrp-llc-registered-2017
+  name: ASRP LLC registered in Florida
+  name_ru: ASRP LLC зарегистрирована во Флориде
+  kind: event
+  status: unknown
+  since: '2017-10-10'
+  desc: Key company event; dated facts live on asrp-llc-florida.
+  origin: v1:materials/chronology.md:23
+- id: asrp-llc-reinstated-2025
+  name: ASRP LLC reinstated in Florida
+  name_ru: ASRP LLC восстановлена во Флориде
+  kind: event
+  status: unknown
+  since: '2025-06-10'
+  desc: Key company event; dated facts live on asrp-llc-florida.
+  origin: v1:materials/chronology.md:55
+- id: asrp-media
+  name: ASRP.media
+  name_ru: ASRP.media — официальное СМИ
+  aliases:
+  - ASRP.media
+  - ASRP.media articles — material links
+  - asrp.media
+  - media
+  kind: project
+  v1_type: project
+  direction: media
+  status: unknown
+  v1: maps/entities/asrp-media.md
+  v1_status: verified
+  home: projects/asrp-media.md
+  folded:
+  - media
+  v1_extra:
+  - maps/articles/media.md
+- id: asrp-media-2023-lucid-wave
+  name: ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: '2023-03-10'
+  origin: sleep:B1
+- id: asrp-science
+  name: ASRP.science
+  name_ru: ASRP.science — журнал (self-published; peer review не задокументирован)
+  aliases:
+  - ASRP Science
+  - ASRP.science
+  - Study dossier — ASRP.science Documents / Документы ASRP.science
+  - asrp-science-journal
+  - asrp.science
+  kind: project
+  v1_type: project
+  direction: science
+  status: unknown
+  v1: maps/entities/asrp-science.md
+  v1_status: verified
+  folded:
+  - asrp-science-journal
+  v1_extra:
+  - maps/studies/asrp-science-journal.md
+  - projects/asrp-science-journal.md
+  home: projects/asrp-science-journal.md
+- id: asrp-shop
+  name: ASRPshop
+  name_ru: ASRPshop — B2C-витрина
+  aliases:
+  - ASRP shop
+  - ASRPshop
+  kind: project
+  v1_type: project
+  direction: commerce
+  status: unknown
+  v1: maps/entities/asrp-shop.md
+  v1_status: verified
+- id: asrp-tech
+  name: asrp.tech
+  name_ru: asrp.tech — портфолио проектов и патентов
+  aliases:
+  - asrp.tech
+  kind: project
+  v1_type: project
+  direction: media
+  status: unknown
+  v1: maps/entities/asrp-tech.md
+  v1_status: verified
+  home: projects/asrp-tech.md
+- id: asrp-too-pnir-kazakhstan
+  name: ASRP ТОО ПНИР (Kazakhstan)
+  aliases:
+  - '***REMOVED***'
+  - ASRP ТОО
+  - TOO PNIR
+  - Передовые научно-исследовательские разработки
+  - ТОО ПНИР
+  kind: legal-entity
+  v1_type: legal-entity
+  status: unknown
+  ids:
+    bin: '***REMOVED***'
+    registry_url: https://kyc.kz/search/bin/***REMOVED***
+  v1: maps/entities/asrp-too-pnir-kazakhstan.md
+  v1_status: verified
+- id: asrp-too-pnir-registered-2024
+  name: ASRP TOO PNIR registered in Kazakhstan
+  name_ru: ТОО ПНИР зарегистрировано в Казахстане
+  kind: event
+  status: unknown
+  since: '2024-01-27'
+  desc: Key company event; dated facts live on asrp-too-pnir-kazakhstan.
+  origin: v1:materials/chronology.md:40
+- id: asrp-trademark-kz-94456
+  name: ASRP trademark KZ certificate No. 94456
+  name_ru: Товарный знак ASRP, свидетельство РК № 94456
+  aliases:
+  - certificate No. 94456
+  - свидетельство № 94456
+  - товарный знак ASRP
+  kind: ip-record
+  v1_type: legal-disclosure
+  direction: commerce
+  status: unknown
+  v1: maps/entities/asrp-trademark-kz-94456.md
+  v1_status: draft
+- id: asrp-uk-entity
+  name: ASRP UK entity (dissolved 2019)
+  aliases:
+  - '11022831'
+  - ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD
+  kind: legal-entity
+  v1_type: legal-entity
+  status: unknown
+  ids:
+    registry_url: https://find-and-update.company-information.service.gov.uk/company/11022831
+  v1: maps/entities/asrp-uk-entity.md
+  v1_status: verified
+- id: asrpart-exp-001
+  name: ASRPART-EXP-001
+  name_ru: Эксперимент ASRPART-EXP-001
+  aliases:
+  - ASRPART-EXP-001
+  kind: event
+  v1_type: event
+  direction: media
+  status: unknown
+  v1: maps/entities/asrpart-exp-001.md
+  v1_status: draft
+- id: asrpart-interview-2024-12
+  name: ASRPART interview, 2024-12-18 (earliest located "mental object")
+  name_ru: Интервью ASRPART, 2024-12-18
+  aliases: []
+  kind: work
+  direction: media
+  status: active
+  ids: {}
+  since: '2024-12-18'
+  home: null
+  origin: sleep:B2
+  note: Media piece that cites the GMS/GFS whitepaper and describes a mental object attached to a physical carrier (canvas).
+- id: asrppromos-bot
+  name: ASRPROMOS bot
+  kind: channel
+  direction: media
+  status: unknown
+  ids: {}
+  since: null
+  origin: v1:materials/channels.md:56
+- id: assembly-point-lecture-2020
+  name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming…
+  name_ru: Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07)
+  aliases:
+  - Assemblage Point lecture
+  kind: work
+  direction: education
+  status: active
+  since: 2020-11-07
+  origin: fill:G2
+- id: association-of-sleep-research-projects
+  name: Association of Sleep Research Projects
+  name_ru: Ассоциация проектов по исследованию сна
+  aliases:
+  - Association Sleep Research Projects
+  - Association of Research Projects in Consciousness and Sleep
+  - Association of Sleep Research Projects
+  kind: organization
+  v1_type: institution
+  direction: science
+  status: unknown
+  v1: maps/entities/association-of-sleep-research-projects.md
+  v1_status: draft
+- id: astanahub-digital-bridge-2025
+  name: AstanaHub / Digital Bridge 2025 — Industry 4.0 Pitch Battle
+  aliases:
+  - AstanaHub
+  - Digital Bridge
+  kind: event
+  v1_type: event
+  direction: rnd
+  status: unknown
+  v1: maps/entities/astanahub-digital-bridge-2025.md
+  v1_status: verified
+- id: auction-house-a
+  name: Top-tier auction house A (Phase-4)
+  kind: organization
+  v1_type: institution
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/auction-house-a.md
+  v1_status: verified
+- id: auction-house-b
+  name: Top-tier auction house B (Phase-4)
+  kind: organization
+  v1_type: institution
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/auction-house-b.md
+  v1_status: verified
+- id: axionetic-national-filing-2025-06-20
+  name: ASRP.art national application 2025/0592.1 filed
+  name_ru: Подана национальная заявка ASRP.art 2025/0592.1
+  kind: event
+  status: unknown
+  since: '2025-06-20'
+  desc: Key company event; dated facts live on axionetic-patent.
+  origin: v1:materials/chronology.md:56
+- id: axionetic-patent
+  name: KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…
+  aliases:
+  - 2025/0592.1
+  - 2026/000010
+  - Axionetic
+  - Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent
+  - PCT 412362
+  - Patent dossier — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
+  - axionetic
+  - Аксионетическ
+  kind: patent-application
+  v1_type: patent
+  status: unknown
+  ids:
+    kz_patent: KZ 2025/0592.1
+    pct: PCT/KZ2026/000010
+  v1: maps/entities/axionetic-patent.md
+  v1_status: verified
+  folded:
+  - axionetic
+  v1_extra:
+  - maps/patents/axionetic.md
+  name_ru: Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
+- id: banchenko-algorithm
+  name: Banchenko Algorithm
+  name_ru: Алгоритм Банченко
+  aliases:
+  - Banchenko Algorithm
+  - Banchenko Extended Algorithm
+  - Алгоритм Банченко
+  - алгоритм Банченко
+  kind: idea
+  v1_type: theory-anchor
+  direction: science
+  status: unknown
+  v1: maps/entities/banchenko-algorithm.md
+  v1_status: draft
+- id: banchenko-dream-research
+  name: Banchenko Dream Research Study
+  name_ru: Banchenko Dream Research Study — исследование сновидений
+  aliases:
+  - Banchenko Dream Research
+  - Banchenko Dream Research Study
+  - Banchenko_Dream_Research_Study
+  kind: project
+  v1_type: project
+  direction: science
+  status: unknown
+  v1: maps/entities/banchenko-dream-research.md
+  v1_status: draft
+  v1_extra:
+  - maps/studies/banchenko-dream-research.md
+  home: projects/banchenko-dream-research.md
+- id: banchenko-market
+  name: Banchenko-Market (concept)
+  name_ru: Banchenko-Market (концепция)
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:25
+- id: banchenko-tarot-book-2018
+  name: Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN…
+  kind: work
+  direction: education
+  status: active
+  since: 2018
+  origin: sleep:B1
+- id: banchenko-tarot-copyright
+  name: Banchenko tarot book/course copyright TXu 2-122-428
+  name_ru: Авторское право US на курс/книгу по Таро (TXu 2-122-428)
+  aliases:
+  - TXu 2-122-428
+  - TXu 2–122–428
+  - TXu002122428
+  kind: ip-record
+  v1_type: legal-disclosure
+  direction: education
+  status: unknown
+  ids:
+    us_copyright: TXu002122428
+  v1: maps/entities/banchenko-tarot-copyright.md
+  v1_status: draft
+- id: banchenko-technology-patent
+  name: Banchenko-Technology Set (Kazpatent)
+  aliases:
+  - Banchenko-Technology Set
+  kind: patent-application
+  v1_type: patent
+  status: unknown
+  v1: maps/entities/banchenko-technology-patent.md
+  v1_status: verified
+- id: banchenko-technology-set
+  name: Banchenko-Technology Set
+  name_ru: Banchenko-Technology Set
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:86
+- id: big-pharma-functional-foods-cluster
+  name: Big-pharma / functional-foods cluster
+  kind: direction
+  v1_type: cluster
+  direction: commerce
+  status: unknown
+  v1: maps/entities/big-pharma-functional-foods-cluster.md
+  v1_status: verified
+- id: biophotonic-patent
+  name: KZ 2025/1097.1 — Biophotonic Neurodiagnostic System
+  aliases:
+  - 2025/1097.1
+  - Biophotonic Neurodiagnostic
+  - Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
+  - Patent dossier — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
+  - biophotonic
+  - Биофотонная
+  kind: patent-application
+  v1_type: patent
+  direction: rnd
+  status: unknown
+  ids:
+    kz_patent: KZ 2025/1097.1
+  v1: maps/entities/biophotonic-patent.md
+  v1_status: verified
+  folded:
+  - biophotonic
+  v1_extra:
+  - maps/patents/biophotonic.md
+  name_ru: Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
+- id: bioreactor-algae-cluster
+  name: Bioreactor / algae-producers cluster
+  kind: direction
+  v1_type: cluster
+  direction: commerce
+  status: unknown
+  v1: maps/entities/bioreactor-algae-cluster.md
+  v1_status: verified
+- id: blokhin-dreaming-cell
+  name: Blokhin's Dreaming Cell Concept
+  name_ru: Концепция «ячейки сновидений» Блохина
+  aliases:
+  - Blokhin Cell
+  - Blokhin Dream Network
+  - Blokhin's Dreaming Cell Concept
+  - Dream Honeycombs
+  - Dreaming Cell
+  - клетки Блохина
+  - ячейк Блохина
+  kind: idea
+  v1_type: theory-anchor
+  direction: science
+  status: unknown
+  v1: maps/entities/blokhin-dreaming-cell.md
+  v1_status: draft
+- id: bob-lazar
+  name: Bob Lazar
+  aliases:
+  - Bob Lazar
+  - Боб Лазар
+  - Боба Лазара
+  - Бобом Лазаром
+  kind: person
+  v1_type: person·external
+  direction: rnd
+  status: unknown
+  v1: maps/entities/bob-lazar.md
+  v1_status: verified
+- id: body-building
+  name: Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
+  name_ru: Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/body-building.md
+  v1_status: draft
+- id: body-food-system
+  name: Body Food System
+  name_ru: Body Food System — персональное питание по генетике
+  aliases:
+  - BFS
+  - Body Food System
+  - Kazpatent_Body_Food_System_Patent
+  - Patent dossier — Body Food System (BFS) / Система Питания Человеческого Тела
+  - TXu002116250
+  - US Copyright TXu002116250 — Body Food System
+  - alimentation based on genetic code
+  - body-food
+  - body-food-patent
+  - Система Питания Тела
+  - питание по генетическому коду
+  kind: project
+  v1_type: project
+  direction: commerce
+  status: unknown
+  v1: maps/entities/body-food-system.md
+  v1_status: verified
+  folded:
+  - body-food-patent
+  v1_extra:
+  - maps/entities/body-food-patent.md
+  ids:
+    us_copyright: TXu002116250
+- id: boeing
+  name: Boeing
+  aliases:
+  - Boeing
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/boeing.md
+  v1_status: verified
+- id: brain-h-field-antenna
+  name: Hypothesis "brain as an antenna of the H-field"
+  name_ru: Гипотеза «мозг как антенна H-поля»
+  aliases:
+  - GFS mechanism hypothesis 2
+  - hyp-hfield-antenna
+  kind: idea
+  direction: consciousness-dreams
+  status: active
+  ids: {}
+  since: 2025
+  home: ideas/brain-h-field-antenna.md
+- id: breathing-practices
+  name: Дыхательные практики (репо breathing-practices)
+  name_ru: Дыхательные практики (репо breathing-practices)
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/breathing-practices.md
+  v1_status: draft
+- id: business-ip
+  name: 'Business and IP: who owns what'
+  name_ru: 'Бизнес и IP: кто чем владеет'
+  kind: direction
+  direction: business-ip
+  status: active
+  since: 2017
+  home: directions/business-ip.md
+- id: calendar-admin-stanford
+  name: Calendar admin (Stanford)
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/calendar-admin-stanford.md
+  v1_status: verified
+- id: channel-17
+  name: CH17 (channel 17)
+  name_ru: Канал 17 (Звезда)
+  aliases:
+  - CH17
+  - CHANNEL_17
+  - Channel 17
+  - Channel 17 (The Star)
+  - канал 17
+  kind: idea
+  v1_type: theory-anchor
+  direction: rnd
+  status: unknown
+  v1: maps/entities/channel-17.md
+  v1_status: draft
+- id: channel-19-21-taxonomy
+  name: Channel-19 / Channel-21 taxonomy
+  aliases:
+  - CH17
+  - CH19
+  - CH21
+  - Channel 19
+  - Channel 21
+  - Channel-19
+  - Channel-21
+  kind: idea
+  v1_type: theory-anchor
+  direction: rnd
+  status: unknown
+  v1: maps/entities/channel-19-21-taxonomy.md
+  v1_status: verified
+  home: ideas/channel-19-21-taxonomy.md
+- id: channel19-chocolate-study
+  name: Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)
+  name_ru: Нейрокогнитивное исследование «шоколад Channel19» (протокол N-of-1)
+  aliases:
+  - Channel19 study
+  kind: study
+  direction: consciousness-dreams
+  status: active
+  ids: {}
+  since: 2026
+  home: projects/channel19-chocolate-study.md
+- id: communication-protocols
+  name: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
+  name_ru: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/communication-protocols.md
+  v1_status: draft
+- id: consciousness-dreams
+  name: Consciousness and dreams direction
+  name_ru: Направление «сознание и сновидения»
+  aliases:
+  - dream research line
+  - consciousness cluster
+  kind: direction
+  direction: null
+  status: active
+  ids: {}
+  since: 2023
+  home: directions/consciousness-dreams.md
+- id: content-to-platform
+  name: 'Flow: workspace content to the school platform (api_sync)'
+  name_ru: 'Поток: контент из рабочей папки на платформу школы'
+  kind: flow
+  direction: school-media-journal
+  status: unknown
+  since: 2026
+  home: flows/content-to-platform.md
+  origin: fill:G4
+- id: copyright-txu002114560
+  name: US Copyright TXu002114560 - Global Foresight System
+  kind: ip-record
+  direction: null
+  status: active
+  ids:
+    us_copyright: TXu002114560
+  since: '2018-08-27'
+  origin: v1:materials/identifiers.md:41
+- id: copyright-txu002116250
+  name: US Copyright TXu002116250 - Body Food System
+  kind: ip-record
+  direction: null
+  status: active
+  ids:
+    us_copyright: TXu002116250
+  since: '2018-09-08'
+  origin: v1:materials/identifiers.md:42
+- id: copyright-vau001586295
+  name: US Copyright VAu001586295 - Bearer of Souls (painting)
+  kind: ip-record
+  direction: null
+  status: active
+  ids:
+    us_copyright: VAu001586295
+  since: '2026-01-04'
+  origin: v1:materials/identifiers.md:44
+- id: cortical-labs
+  name: Cortical Labs
+  aliases:
+  - Cortical Labs
+  - DishBrain
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/cortical-labs.md
+  v1_status: verified
+- id: cortical-labs-outreach
+  name: Cortical Labs — active negotiations (2026-Q2)
+  kind: event
+  v1_type: outreach
+  direction: rnd
+  status: unknown
+  v1: maps/entities/cortical-labs-outreach.md
+  v1_status: external-unverified
+- id: crowdfunding-inspira-x
+  name: Crowdfunding (Inspira-X)
+  kind: organization
+  v1_type: funding-source
+  direction: commerce
+  status: unknown
+  v1: maps/entities/crowdfunding-inspira-x.md
+  v1_status: verified
+- id: crystals-chakras-article-2025
+  name: '"Crystals and their possible interaction with the so-called human energy centers…'
+  kind: work
+  direction: hyperbolic-field
+  status: active
+  since: '2025-09-29'
+  origin: sleep:B1
+- id: cultured-meat-cluster
+  name: Cultured-meat target cluster
+  kind: direction
+  v1_type: cluster
+  direction: commerce
+  status: unknown
+  v1: maps/entities/cultured-meat-cluster.md
+  v1_status: verified
+- id: cultured-meat-outreach
+  name: Cultured-meat outreach (private)
+  kind: event
+  v1_type: outreach
+  status: unknown
+  v1: maps/entities/cultured-meat-outreach.md
+  v1_status: verified
+- id: czech-cellular-meat-partner
+  name: Czech cellular-meat partner (name withheld)
+  kind: organization
+  v1_type: institution
+  status: unknown
+  v1: maps/entities/czech-cellular-meat-partner.md
+  v1_status: verified
+- id: daat-crystal
+  name: DAAT Crystal
+  name_ru: DAAT Crystal — премиум-устройство когнитивного усиления
+  aliases:
+  - DAAT
+  - DAAT Crystal
+  - DAAT crystal
+  - DAAT-кристалл
+  - кристалл DAAT
+  - кристаллы DAAT
+  kind: project
+  v1_type: project
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/daat-crystal.md
+  v1_status: external-unverified
+- id: darpa
+  name: DARPA
+  aliases:
+  - DARPA
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/darpa.md
+  v1_status: verified
+- id: darpa-2026-abstracts
+  name: DARPA abstracts PA-485 / PA-488 / PA-026 (2026)
+  name_ru: Абстракты DARPA PA-485 / PA-488 / PA-026 (2026)
+  kind: grant-application
+  direction: commerce
+  status: closed
+  since: '2026-07-28'
+- id: darpa-baa-access
+  name: DARPA BAA proposal-portal access
+  kind: ip-record
+  v1_type: accreditation
+  status: unknown
+  v1: maps/entities/darpa-baa-access.md
+  v1_status: verified
+- id: denis-banchenko
+  name: Denis Y. Banchenko
+  aliases:
+  - Banchenko
+  - Банченко
+  kind: person
+  v1_type: person·team
+  status: unknown
+  ids:
+    orcid: 0000-0002-1286-2981
+  v1: maps/entities/denis-banchenko.md
+  v1_status: verified
+  home: people/denis-banchenko.md
+- id: direct-sales-daat
+  name: Direct sales (DAAT crystals)
+  kind: organization
+  v1_type: funding-source
+  direction: commerce
+  status: unknown
+  v1: maps/entities/direct-sales-daat.md
+  v1_status: verified
+- id: dna-resonance-research-foundation
+  name: DNA Resonance Research Foundation
+  name_ru: DNA Resonance Research Foundation
+  aliases:
+  - DNA Resonance Research Foundation
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/dna-resonance-research-foundation.md
+  v1_status: draft
+- id: doe-los-alamos
+  name: DoE / Los Alamos — first-reader event
+  kind: event
+  v1_type: outreach
+  direction: rnd
+  status: unknown
+  v1: maps/entities/doe-los-alamos.md
+  v1_status: external-unverified
+- id: dohoo
+  name: DOHOO — multi-platform publisher class
+  kind: method
+  v1_type: tooling-class
+  direction: media
+  status: unknown
+  v1: maps/entities/dohoo.md
+  v1_status: verified
+- id: drift-filing-2026-03-24
+  name: Drift application 2026/0347.1 filed
+  name_ru: Подана заявка drift 2026/0347.1
+  kind: event
+  status: unknown
+  since: '2026-03-24'
+  desc: Key company event; dated facts live on drift-patent.
+  origin: v1:materials/chronology.md:84
+- id: drift-patent
+  name: KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration
+  aliases:
+  - 2026/0347.1
+  - KZ 413554
+  - Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
+  - Patent dossier — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ
+    (ПНИРдрифт)
+  - drift
+  kind: patent-application
+  v1_type: patent
+  direction: rnd
+  status: unknown
+  ids:
+    kz_patent: KZ 2026/0347.1
+  v1: maps/entities/drift-patent.md
+  v1_status: verified
+  folded:
+  - drift
+  v1_extra:
+  - maps/patents/drift.md
+  name_ru: Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…
+- id: ecp-2026-04-04-session
+  name: ECP-2026-04-04 session
+  kind: event
+  v1_type: event
+  direction: rnd
+  status: unknown
+  v1: maps/entities/ecp-2026-04-04-session.md
+  v1_status: external-unverified
+- id: ecp-protocol
+  name: ECP perception-session protocol
+  name_ru: Протокол сессий восприятия ECP
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:69
+- id: editorial-agents
+  name: Editorial AI agents (journalist-bot, teacher-bot)
+  name_ru: Редакторские ИИ-агенты
+  kind: method
+  direction: media
+  status: unknown
+  since: null
+  home: null
+  origin: fill:G4
+- id: embedded-systems
+  name: Программирование встроенных систем (Embedded Systems Programming)
+  name_ru: Программирование встроенных систем (Embedded Systems Programming)
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/embedded-systems.md
+  v1_status: draft
+- id: era-2017-founding
+  name: 'Era 2017-2019: founding and first copyrights'
+  name_ru: 'Эра 2017-2019: основание и первые копирайты'
+  kind: era
+  status: unknown
+  since: '2017'
+  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
+    does not show a school milestone).
+  origin: v1:materials/chronology.md:23
+- id: era-2020-school
+  name: 'Era 2020-2022: Banchenko''s courses on dreaming and artifacts; first press columns'
+  name_ru: 'Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе'
+  kind: era
+  status: closed
+  since: '2020-06-27'
+  aliases:
+  - 'Era 2020-2021: esoteric school content'
+  - era-2020-school-of-magic
+  folded:
+  - era-2020-school-of-magic
+  direction: education
+  origin: fill:G4
+- id: era-2023-dream-publications
+  name: 'Era 2023: dream research and first publications'
+  name_ru: 'Эра 2023: исследования снов и первые публикации'
+  kind: era
+  status: unknown
+  since: '2023'
+  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
+    does not show a school milestone).
+  origin: v1:materials/chronology.md:35
+- id: era-2024-kz
+  name: 'Era 2024: Kazakhstan entity, media licence, first patent filings'
+  name_ru: 'Эра 2024: казахстанское юрлицо, медиа-лицензия, первые патентные подачи'
+  kind: era
+  status: unknown
+  since: '2024'
+  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
+    does not show a school milestone).
+  origin: v1:materials/chronology.md:40
+- id: era-2025-patents
+  name: 'Era 2025: patent filings, accreditations, LLC reinstatement'
+  name_ru: 'Эра 2025: патентные подачи, аккредитации, восстановление LLC'
+  kind: era
+  status: unknown
+  since: '2025'
+  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
+    does not show a school milestone).
+  origin: v1:materials/chronology.md:51
+- id: era-2026-studies
+  name: 'Era 2026: hyperbolic-field studies, self-published journal'
+  name_ru: 'Эра 2026: исследования гиперболического поля, собственный журнал'
+  kind: era
+  status: unknown
+  since: '2026'
+  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
+    does not show a school milestone).
+  origin: v1:materials/chronology.md:76
+- id: extrasensory
+  name: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…'
+  name_ru: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…'
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/extrasensory.md
+  v1_status: draft
+- id: facebook-asrp-tech
+  name: Facebook /asrp.tech/
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/facebook-asrp-tech.md
+  v1_status: verified
+- id: fbhfs-patent
+  name: KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
+  aliases:
+  - 2025/1095.1
+  - FBHFS
+  - Fractal Biomedical Hyperbolic Field System
+  - Kazpatent_Fractal_Biomedical_System_Patent
+  - Patent dossier — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS / ФБСГП)
+  - fbhfs
+  - Фрактальная биомедицинская система гиперболических полей
+  kind: patent-application
+  v1_type: patent
+  direction: rnd
+  status: unknown
+  ids:
+    kz_patent: KZ 2025/1095.1
+  v1: maps/entities/fbhfs-patent.md
+  v1_status: verified
+  folded:
+  - fbhfs
+  v1_extra:
+  - maps/patents/fbhfs.md
+  name_ru: Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS…
+  home: projects/fbhfs-patent.md
+- id: finsler-geometry
+  name: Финслерова геометрия
+  name_ru: Финслерова геометрия
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/finsler-geometry.md
+  v1_status: draft
+- id: flow-money
+  name: 'Money flow: what is documented, what is claimed'
+  name_ru: 'Денежный поток: что подтверждено, что заявлено'
+  kind: flow
+  direction: commerce
+  status: active
+  since: 2018
+  home: flows/money.md
+- id: forge-tokyo-2026
+  name: Forge Tokyo Cohort 3 application (Inspira-X)
+  kind: grant-application
+  direction: business-ip
+  status: closed
+  since: 2026
+- id: forge-tokyo-cohort-3-2026
+  name: Forge Tokyo cohort 3 (Inspira-X)
+  kind: grant-application
+  direction: commerce
+  status: closed
+  since: 2026
+- id: forge-tokyo-programme
+  name: Forge Tokyo accelerator programme
+  kind: organization
+  direction: commerce
+  status: unknown
+  since: 2026
+- id: garry-nolan
+  name: Dr. Garry Nolan
+  aliases:
+  - Dr. Nolan
+  - Garry Nolan
+  - Nolan Lab
+  - Гарри Нолан
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/garry-nolan.md
+  v1_status: verified
+- id: gfs
+  name: GFS — Global Forecasting System
+  name_ru: GFS — Глобальная система прогнозирования
+  aliases:
+  - GFS
+  - Global Forecasting System
+  - Global Foresight System
+  - Global_Forecasting_System_Study
+  - Глобальная система прогнозирования
+  - Глобальной системы прогнозирования
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/gfs.md
+  v1_status: verified
+  v1_extra:
+  - maps/patents/gfs.md
+  home: projects/gfs.md
+- id: gfs-code-repositories
+  name: GFS code repositories (gfs-model / gfs-api / gfs-website / gfs-mcp)
+  name_ru: Репозитории кода GFS
+  aliases:
+  - gfs-api
+  - gfs-infrastructure
+  - gfs-mcp
+  - gfs-model
+  - gfs-website
+  kind: method
+  v1_type: tooling-class
+  direction: rnd
+  status: unknown
+  v1: maps/entities/gfs-code-repositories.md
+  v1_status: draft
+- id: gfs-patent
+  name: GFS — Global Forecasting System (Kazpatent)
+  aliases:
+  - 2025/1096.1
+  - KZ 412106
+  - Kazpatent_Global_Forecasting_System_Patent
+  kind: patent-application
+  v1_type: patent
+  direction: rnd
+  status: unknown
+  ids:
+    kz_patent: KZ 2025/1096.1
+  v1: maps/entities/gfs-patent.md
+  v1_status: verified
+- id: gitex-ai-central-asia-2026
+  name: GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty)
+  name_ru: GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы)
+  aliases:
+  - GITEX AI Central Asia
+  - GITEX AI Central Asia & Caucasus
+  kind: event
+  v1_type: event
+  direction: media
+  status: unknown
+  v1: maps/entities/gitex-ai-central-asia-2026.md
+  v1_status: draft
+- id: global-forecasting-system
+  name: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
+  name_ru: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
+  kind: study
+  status: unknown
+  v1: maps/studies/global-forecasting-system.md
+  v1_status: draft
+- id: gms
+  name: Global Mental System (GMS)
+  name_ru: Global Mental System (GMS) — мета-кластер
+  aliases:
+  - GMS
+  - Global Mental System
+  - Global_Mental_System_Study
+  - Глобальная ментальная система
+  - Глобальной ментальной систем
+  kind: project
+  v1_type: project
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/gms.md
+  v1_status: verified
+  v1_extra:
+  - maps/studies/gms.md
+  home: projects/gms.md
+- id: gms-patent
+  name: GMS — Global Mental System (Kazpatent)
+  aliases:
+  - GMS patent
+  - патент GMS
+  kind: patent-application
+  v1_type: patent
+  direction: rnd
+  status: unknown
+  v1: maps/entities/gms-patent.md
+  v1_status: draft
+- id: government-contracts
+  name: Government contracts
+  kind: organization
+  v1_type: funding-source
+  direction: commerce
+  status: unknown
+  v1: maps/entities/government-contracts.md
+  v1_status: verified
+- id: grants-and-programs
+  name: Grants, accelerators and investor screenings
+  name_ru: Гранты, акселераторы, инвесторские скрининги
+  aliases:
+  - funding applications
+  kind: project
+  direction: business-ip
+  status: active
+  since: 2025
+  home: projects/grants-and-programs.md
+- id: grivtsova-method
+  name: Grivtsova stress diagnosis and correction method
+  name_ru: Метод диагностики и коррекции стресса Гривцовой
+  aliases:
+  - Grivtsova method
+  - Grivtsova stress diagnosis and correction method
+  - Grivtsova stress diagnostics
+  - alpha neurotraining
+  - метод Гривцовой
+  - методик Гривцовой
+  kind: idea
+  v1_type: theory-anchor
+  direction: rnd
+  status: unknown
+  v1: maps/entities/grivtsova-method.md
+  v1_status: draft
+- id: hfas
+  name: HFAS - Hyperbolic Field Agricultural Systems (product brand)
+  name_ru: HFAS - Hyperbolic Field Agricultural Systems (продуктовый бренд)
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:34
+- id: hyperbolic-agricultural
+  name: Hyperbolic_Field_Agricultural_Study
+  name_ru: Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)
+  aliases:
+  - HFAS
+  - Hyperbolic Field Agricultural
+  - Hyperbolic_Field_Agricultural_Study
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/hyperbolic-agricultural.md
+  v1_status: verified
+  v1_extra:
+  - maps/studies/hyperbolic-agricultural.md
+  home: projects/hyperbolic-agricultural.md
+- id: hyperbolic-blood-plasma
+  name: Hyperbolic_Field_BloodPlasma_Study
+  name_ru: Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)
+  aliases:
+  - Hyperbolic_Field_BloodPlasma_Study
+  - blood plasma
+  - плазма крови
+  - плазмы крови
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/hyperbolic-blood-plasma.md
+  v1_status: verified
+  v1_extra:
+  - maps/studies/hyperbolic-blood-plasma.md
+  home: projects/hyperbolic-blood-plasma.md
+- id: hyperbolic-daat-crystal
+  name: Hyperbolic_Field_DAAT_Crystal_Study
+  name_ru: Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла
+  aliases:
+  - DAAT Crystal Study
+  - Hyperbolic_Field_DAAT_Crystal_Study
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/hyperbolic-daat-crystal.md
+  v1_status: verified
+  v1_extra:
+  - maps/studies/hyperbolic-daat-crystal.md
+  home: projects/hyperbolic-daat-crystal.md
+- id: hyperbolic-emitter-generator
+  name: ASRP Hyperbolic Field Generator (emitter hardware archive)
+  name_ru: Генератор гиперболического поля ASRP (архив аппаратуры излучателя)
+  aliases:
+  - ASRP_Hiperbolic_Emitter_Generator
+  - hyperbolic emitter
+  - emitter generator
+  kind: project
+  direction: hyperbolic-field
+  status: active
+  since: 2022
+  home: projects/hyperbolic-emitter-generator.md
+  origin: fill:G2
+- id: hyperbolic-field
+  name: Hyperbolic field (research direction)
+  name_ru: Гиперболическое поле (направление исследований)
+  aliases:
+  - H-field programme
+  - hyperbolic-field family
+  kind: direction
+  direction: null
+  status: active
+  since: 2026
+  home: directions/hyperbolic-field.md
+  origin: fill:G2
+- id: hyperbolic-field-theory
+  name: Hyperbolic field (H-field) theory
+  name_ru: Теория гиперболического поля (H-поле)
+  aliases:
+  - H-field
+  - H-field theory
+  - H-поле
+  - Hyperbolic field (H-field
+  - Pavlov–Kokarev
+  - hyperbolic fields
+  - гиперболических полей
+  - гиперболического поля
+  kind: idea
+  v1_type: theory-anchor
+  direction: rnd
+  status: unknown
+  v1: maps/entities/hyperbolic-field-theory.md
+  v1_status: draft
+  home: ideas/hyperbolic-field-theory.md
+- id: hyperbolic-fish-caviar
+  name: Hyperbolic Field Fish Caviar Study
+  name_ru: Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)
+  aliases:
+  - Hyperbolic Field Fish Caviar Study
+  - fish caviar
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/hyperbolic-fish-caviar.md
+  v1_status: verified
+- id: hyperbolic-plants
+  name: Hyperbolic Field Plants Study
+  name_ru: Hyperbolic Field Plants Study — растения (OSF)
+  aliases:
+  - Hyperbolic Field Plants Study
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/hyperbolic-plants.md
+  v1_status: verified
+- id: hyperbolic-platform
+  name: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
+  name_ru: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
+  kind: study
+  status: unknown
+  v1: maps/studies/hyperbolic-platform.md
+  v1_status: draft
+  home: projects/hyperbolic-platform.md
+  aliases:
+  - Hyperbolic Field Platform
+  - Hyperbolic Field Platform Study
+  - Hyperbolic Field Platform Study (FBHFS umbrella)
+  - Hyperbolic_Field_Platform_Study
+  - hyperbolic-field-platform
+  folded:
+  - hyperbolic-field-platform
+  v1_extra:
+  - maps/entities/hyperbolic-field-platform.md
+  v1_type: project
+  direction: rnd
+- id: hyperbolic-saccharomyces
+  name: Hyperbolic_Field_SaccharomycesCerevisiae_Study
+  name_ru: Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи
+  aliases:
+  - Hyperbolic_Field_SaccharomycesCerevisiae_Study
+  - Hyperbolic_Field_Yeast_Study
+  - Saccharomyces
+  - дрожж
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/hyperbolic-saccharomyces.md
+  v1_status: draft
+  v1_extra:
+  - maps/studies/hyperbolic-saccharomyces.md
+  home: projects/hyperbolic-saccharomyces.md
+- id: hypercomplex-hyperbolic-math
+  name: Hypercomplex numbers and hyperbolic fields (maths knowledge base)
+  name_ru: Гиперкомплексные числа и гиперболические поля (математическая база знаний)
+  aliases:
+  - ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields
+  - Kokarev-Pavlov base
+  kind: concept
+  direction: hyperbolic-field
+  status: active
+  since: 2026-11-11
+  home: ideas/hypercomplex-hyperbolic-math.md
+  origin: fill:G2
+- id: ihna-ras
+  name: Institute of Higher Nervous Activity and Neurophysiology RAS (IHNA RAS)
+  name_ru: Институт высшей нервной деятельности и нейрофизиологии РАН (ИВНД РАН)
+  aliases:
+  - IHNA RAS
+  - Institute of Higher Nervous Activity
+  - Institute of Higher Nervous Activity and Neurophysiology RAS
+  - ИВНД РАН
+  kind: organization
+  v1_type: institution
+  direction: science
+  status: unknown
+  v1: maps/entities/ihna-ras.md
+  v1_status: draft
+- id: ilya-blokhin
+  name: Ilya S. Blokhin
+  name_ru: Илья С. Блохин
+  aliases:
+  - Ilya Blokhin
+  - Ilya S. Blokhin
+  - Ilya Sergeevich Blokhin
+  - Блохин
+  - Илья Блохин
+  kind: person
+  v1_type: person·external
+  direction: science
+  status: unknown
+  v1: maps/entities/ilya-blokhin.md
+  v1_status: draft
+- id: inspira-x
+  name: Inspira-X
+  name_ru: Inspira-X — двухканальный пневмограф + ЭКГ
+  aliases:
+  - Inspira X
+  - Inspira-X
+  - Inspira-X_Study
+  - Инспира-Х
+  - пневмограф
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/inspira-x.md
+  v1_status: verified
+  v1_extra:
+  - maps/studies/inspira-x.md
+  - maps/patents/inspira-x.md
+  home: projects/inspira-x.md
+- id: inspira-x-crowdfunding
+  name: Inspira-X crowdfunding
+  name_ru: Inspira-X — краудфандинг
+  kind: project
+  v1_type: project
+  direction: commerce
+  status: unknown
+  v1: maps/entities/inspira-x-crowdfunding.md
+  v1_status: verified
+- id: inspira-x-filing-2025-09-20
+  name: Inspira-X application 2025/0914.1 filed
+  name_ru: Подана заявка Inspira-X 2025/0914.1
+  kind: event
+  status: unknown
+  since: '2025-09-20'
+  desc: Key company event; dated facts live on inspira-x-patent.
+  origin: v1:materials/chronology.md:61
+- id: inspira-x-patent
+  name: KZ 2025/0914.1 — Inspira-X Respiratory Analysis
+  aliases:
+  - 2025/0914.1
+  - '399693'
+  - Kazpatent_Inspira-X_Respiratory_Analysis_Patent
+  kind: patent-application
+  v1_type: patent
+  direction: rnd
+  status: unknown
+  ids:
+    kz_patent: KZ 2025/0914.1
+  v1: maps/entities/inspira-x-patent.md
+  v1_status: external-unverified
+- id: instagram-asrp-media
+  name: Instagram @asrp.media
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/instagram-asrp-media.md
+  v1_status: verified
+- id: investor-outreach-log
+  name: Investor outreach log — pending material
+  kind: event
+  v1_type: outreach
+  status: unknown
+  v1: maps/entities/investor-outreach-log.md
+  v1_status: verified
+- id: investor-package
+  name: Investor package (asrp.investor-package)
+  name_ru: Инвесторский пакет
+  aliases:
+  - ASRP investor package v1 (14 project bundles, private)
+  - asrp-investor-package
+  - asrp.investor-package
+  kind: work
+  direction: business-ip
+  status: active
+  since: 2026
+  home: projects/investor-package.md
+  folded:
+  - asrp-investor-package
+- id: investors-non-equity
+  name: Investors (non-equity)
+  kind: organization
+  v1_type: funding-source
+  direction: commerce
+  status: unknown
+  v1: maps/entities/investors-non-equity.md
+  v1_status: verified
+- id: ions
+  name: Institute of Noetic Sciences (IONS)
+  aliases:
+  - IONS
+  kind: organization
+  status: unknown
+  since: null
+- id: ions-2026-prize
+  name: 'IONS 2026 UAP Prize: direct letter and referral'
+  kind: grant-application
+  direction: business-ip
+  status: dormant
+  since: 2026
+- id: ions-2026-uap-prize
+  name: IONS 2026 UAP Prize (direct proposal and referral)
+  name_ru: Приз IONS 2026 UAP (прямая заявка и реферал)
+  kind: grant-application
+  direction: commerce
+  status: dormant
+  since: '2026-07-22'
+- id: irina-grivtsova
+  name: Irina V. Grivtsova
+  aliases:
+  - Grivtsova
+  - Гривцова
+  - Гривцовой
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/irina-grivtsova.md
+  v1_status: verified
+- id: ivan-savelev
+  name: Ivan V. Savelev
+  aliases:
+  - Ivan Savelev
+  - Ivan Saveliev
+  - Ivan Savelyev
+  - Ivan V. Savelev
+  - Ivan Viktorovich Savelyev
+  - Savelyev Ivan
+  - Иван Савельев
+  - Ивана Савельева
+  - Савельев Иван
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/ivan-savelev.md
+  v1_status: verified
+- id: jinr-dubna
+  name: JINR Dubna
+  aliases:
+  - Dubna
+  - JINR
+  - Joint Institute for Nuclear Research
+  - Дубна
+  - ОИЯИ
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/jinr-dubna.md
+  v1_status: verified
+- id: kapusta-money
+  name: Kapusta.money
+  name_ru: Kapusta.money — субстрат рейтинговой системы
+  aliases:
+  - Kapusta
+  - Kapusta.money
+  - Капуста
+  kind: project
+  v1_type: project
+  direction: commerce
+  status: unknown
+  v1: maps/entities/kapusta-money.md
+  v1_status: verified
+  home: projects/kapusta-qrl-exchange.md
+- id: kapustin-dream-match-search
+  name: Kapustin Dream Match Search AI Model
+  name_ru: Kapustin Dream Match Search AI Model
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:81
+- id: kapustin-markers-algorithm
+  name: Kapustin Markers Algorithm / AI Dream Matching Model
+  name_ru: Алгоритм маркеров Капустина / ИИ-модель сопоставления снов
+  aliases:
+  - AI Dream Matching Model
+  - Dream Match Search
+  - Kapustin Dream Match Search AI Model
+  - Kapustin Markers Algorithm
+  - Kapustin's AI Dream Matching Model
+  - Kapustin-Banchenko algorithm
+  kind: idea
+  v1_type: theory-anchor
+  direction: science
+  status: unknown
+  v1: maps/entities/kapustin-markers-algorithm.md
+  v1_status: draft
+- id: kazpatent
+  name: Kazpatent
+  aliases:
+  - Kazpatent
+  - Казпатент
+  kind: organization
+  v1_type: institution
+  direction: science
+  status: unknown
+  v1: maps/entities/kazpatent.md
+  v1_status: verified
+- id: kazpatent-first-filings-2024-11
+  name: First Kazpatent filings (ASRP.art 2024-11-18, GFS 2024-11-27)
+  name_ru: Первые заявки в Kazpatent (ASRP.art 18.11.2024, GFS 27.11.2024)
+  kind: event
+  status: unknown
+  since: '2024-11-18'
+  desc: Key company event; dated facts live on axionetic-patent.
+  origin: v1:materials/chronology.md:45
+- id: kazpatent-incoming-number
+  name: Kazpatent incoming number (vkh. no.)
+  name_ru: Входящий номер заявки Kazpatent
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:59
+- id: kazpatent-triple-filing-2025-11
+  name: FBHFS, GFS and Biophotonic applications filed (7-8 Nov 2025)
+  name_ru: Поданы заявки FBHFS, GFS и Biophotonic (7-8.11.2025)
+  kind: event
+  status: unknown
+  since: '2025-11-08'
+  desc: Key company event; dated facts live on fbhfs-patent.
+  origin: v1:materials/chronology.md:63
+- id: kokarev-pavlov-book
+  name: Kokarev S.S., Pavlov D.G. - Geometry and Physics of Two-Dimensional Algebras (2022-2024)
+  name_ru: Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр
+  aliases:
+  - book-pavlov
+  kind: work
+  direction: hyperbolic-field
+  status: active
+  since: 2022
+  origin: fill:G2
+- id: koniku
+  name: Koniku
+  aliases:
+  - Koniku
+  kind: organization
+  v1_type: institution
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/koniku.md
+  v1_status: verified
+- id: kyryl-zmiienko
+  name: Kyryl Zmiienko
+  aliases:
+  - Zmiienko
+  - Змиенко
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/kyryl-zmiienko.md
+  v1_status: verified
+- id: kz-media-license
+  name: KZ media license KZ20VPY00087939 (2024-02-21)
+  name_ru: Медиа-лицензия РК KZ20VPY00087939
+  aliases:
+  - KZ20VPY00087939
+  - Media License No. KZ20VPY00087939
+  - медиа-лицензия
+  kind: ip-record
+  v1_type: legal-disclosure
+  direction: commerce
+  status: unknown
+  v1: maps/entities/kz-media-license.md
+  v1_status: draft
+- id: legal-entities
+  name: ASRP legal entities and their roles
+  name_ru: Юрлица ASRP и их роли
+  aliases:
+  - ASRP group
+  - юрлица ASRP
+  kind: concept
+  direction: business-ip
+  status: active
+  since: 2017
+  home: projects/legal-entities.md
+- id: lev-shishkin
+  name: Lev Shishkin
+  aliases:
+  - Shishkin
+  - Шишкин
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/lev-shishkin.md
+  v1_status: verified
+- id: linkedin-asrp-llc
+  name: LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/linkedin-asrp-llc.md
+  v1_status: verified
+- id: linkedin-asrp-second-company
+  name: LinkedIn — ASRP (second company)
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/linkedin-asrp-second-company.md
+  v1_status: verified
+- id: linkedin-group-asrp-art
+  name: LinkedIn group — ASRP.art
+  kind: channel
+  v1_type: channel
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/linkedin-group-asrp-art.md
+  v1_status: verified
+- id: linkedin-group-asrp-science
+  name: LinkedIn group — ASRP.science
+  kind: channel
+  v1_type: channel
+  direction: science
+  status: unknown
+  v1: maps/entities/linkedin-group-asrp-science.md
+  v1_status: verified
+- id: lucid-dreams
+  name: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
+  name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/lucid-dreams.md
+  v1_status: draft
+- id: market-of-magic-lecture-2020
+  name: '"Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21)'
+  kind: work
+  direction: education
+  status: active
+  since: '2020-10-21'
+  origin: sleep:B1
+- id: media-to-journal
+  name: 'Flow: media to journal'
+  name_ru: 'Поток: медиа — журнал'
+  kind: flow
+  direction: school-media-journal
+  status: unknown
+  since: null
+  home: flows/media-to-journal.md
+  origin: fill:G4
+- id: media-to-school-to-journal
+  name: 'Flow: one account across media, school and journal (claim)'
+  name_ru: 'Поток: один аккаунт для медиа, школы и журнала (заявление)'
+  kind: flow
+  direction: school-media-journal
+  status: unknown
+  since: null
+  home: flows/media-to-school-to-journal.md
+  origin: fill:G4
+- id: medium-kapustinomm
+  name: Medium @kapustinomm
+  kind: channel
+  direction: media
+  status: active
+  ids: {}
+  since: null
+  origin: v1:materials/channels.md:45
+- id: medium-lorddenisbanchenko
+  name: Medium @lorddenisbanchenko
+  kind: channel
+  direction: media
+  status: dormant
+  ids: {}
+  since: null
+  origin: v1:materials/channels.md:45
+- id: medium-planned
+  name: Medium (planned per-project)
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/medium-planned.md
+  v1_status: verified
+- id: mental-object
+  name: Mental Object
+  name_ru: Ментальный объект (Mental Object)
+  aliases:
+  - Mental Object
+  - Mental Objects
+  - ментальный объект
+  - ментальных объектов
+  kind: idea
+  v1_type: theory-anchor
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/mental-object.md
+  v1_status: draft
+  home: ideas/mental-object.md
+- id: michael-j-fox-foundation
+  name: Michael J. Fox Foundation
+  aliases:
+  - MJFF
+  - Michael J. Fox Foundation
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/michael-j-fox-foundation.md
+  v1_status: verified
+- id: microelectronics
+  name: Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…
+  name_ru: Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/microelectronics.md
+  v1_status: draft
+- id: mjff-outreach
+  name: MJFF — neurodegenerative outreach (private)
+  kind: event
+  v1_type: outreach
+  direction: rnd
+  status: unknown
+  v1: maps/entities/mjff-outreach.md
+  v1_status: verified
+- id: mnemonic-dream-synchronization
+  name: Mnemonic Dream Synchronization Method (Banchenko)
+  name_ru: Метод мнемонической синхронизации сновидений (Банченко)
+  aliases:
+  - Mnemonic Dream Synchronization
+  - Mnemonic Dream Synchronization Method
+  - Mnemonic Synchronization
+  - мнемонической синхронизации
+  kind: idea
+  v1_type: theory-anchor
+  direction: science
+  status: unknown
+  v1: maps/entities/mnemonic-dream-synchronization.md
+  v1_status: draft
+  home: ideas/mnemonic-dream-synchronization.md
+- id: mykhailo-kapustin
+  name: Mykhailo M. Kapustin
+  aliases:
+  - Kapustin
+  - Капустин
+  kind: person
+  v1_type: person·team
+  status: unknown
+  ids:
+    orcid: 0009-0004-6680-7349
+  v1: maps/entities/mykhailo-kapustin.md
+  v1_status: verified
+  home: people/mykhailo-kapustin.md
+- id: natasha-cortical-labs-contact
+  name: Natasha (Cortical Labs contact)
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/natasha-cortical-labs-contact.md
+  v1_status: verified
+- id: nci-nih
+  name: NIH / NCI
+  aliases:
+  - 75N91025R00005
+  - NCI SBIR
+  - National Cancer Institute
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/nci-nih.md
+  v1_status: verified
+- id: nci-sbir-fy26
+  name: NCI SBIR FY26 — submission then systemic cancellation
+  kind: event
+  v1_type: outreach
+  direction: rnd
+  status: unknown
+  v1: maps/entities/nci-sbir-fy26.md
+  v1_status: verified
+- id: neiry
+  name: Neiry
+  name_ru: Neiry
+  aliases:
+  - Neiry
+  - Neiry/Waverox
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/neiry.md
+  v1_status: draft
+- id: neiry-2024-referral-payment
+  name: Neiry 2024 referral payment (15,000 RUB)
+  kind: event
+  direction: business-ip
+  status: closed
+  since: 2024
+- id: neiry-partnership-draft-2026
+  name: Neiry partnership agreement draft ASRP-CTR-2026-0002 (not signed)
+  kind: event
+  direction: commerce
+  status: unknown
+  since: 2026
+- id: neiry-referral-contract-2024
+  name: Neiry referral contract ASRP-CTR-2024-0001 (15,000 RUB)
+  name_ru: Реферальный договор с Neiry ASRP-CTR-2024-0001 (15 000 руб.)
+  kind: event
+  direction: commerce
+  status: closed
+  since: '2024-12-02'
+- id: neurable
+  name: Neurable
+  aliases:
+  - Neurable
+  kind: organization
+  v1_type: institution
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/neurable.md
+  v1_status: verified
+- id: neurointerface
+  name: Neurointerface (ASRP usage)
+  name_ru: Нейроинтерфейс (в терминологии ASRP)
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:29
+- id: neurosputnik
+  name: NeuroSputnik
+  kind: organization
+  direction: null
+  status: unknown
+  ids: {}
+  since: null
+  origin: v1:materials/partnerships-registry.md:33
+  note: Neurotechnology laboratory; cluster Rebis/NeuroSputnik/Strategy.
+- id: nih-nci-contracting-specialist
+  name: NIH/NCI Contracting Specialist
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/nih-nci-contracting-specialist.md
+  v1_status: verified
+- id: nswc-ihd
+  name: NSWC IHD / NAVSEA
+  aliases:
+  - Indian Head
+  - NAVSEA
+  - NSWC IHD
+  - Naval Surface Warfare Center
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/nswc-ihd.md
+  v1_status: verified
+- id: nswc-ihd-outreach
+  name: NSWC IHD — Cardillo LinkedIn engagement
+  kind: event
+  v1_type: outreach
+  direction: rnd
+  status: unknown
+  v1: maps/entities/nswc-ihd-outreach.md
+  v1_status: external-unverified
+- id: olena-mutsalkhanova-yushchenko
+  name: Olena Mutsalkhanova-Yushchenko
+  aliases:
+  - Mutsalkhanova
+  - Муцалханова
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/olena-mutsalkhanova-yushchenko.md
+  v1_status: verified
+- id: osf
+  name: Open Science Framework (OSF)
+  aliases:
+  - Open Science Framework
+  - osf.io
+  kind: organization
+  v1_type: institution
+  direction: science
+  status: unknown
+  v1: maps/entities/osf.md
+  v1_status: verified
+- id: osnova-gmbh
+  name: OSNOVA GmbH
+  name_ru: OSNOVA GmbH
+  aliases:
+  - OSNOVA
+  - OSNOVA GmbH
+  kind: organization
+  v1_type: institution
+  direction: commerce
+  status: unknown
+  v1: maps/entities/osnova-gmbh.md
+  v1_status: draft
+- id: ovsyannikova-banchenko-hypothesis-2026
+  name: '"The relationship between crystalline structures and biological systems: the…'
+  kind: work
+  direction: hyperbolic-field
+  status: active
+  since: '2026-01-11'
+  origin: sleep:B1
+- id: paradromics
+  name: Paradromics
+  aliases:
+  - Paradromics
+  kind: organization
+  v1_type: institution
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/paradromics.md
+  v1_status: verified
+- id: patent-portfolio
+  name: Patent portfolio (Kazpatent and PCT applications)
+  name_ru: Патентный портфель
+  aliases:
+  - patent portfolio
+  - патентный портфель
+  kind: ip-record
+  direction: business-ip
+  status: active
+  since: 2024
+  home: projects/patent-portfolio.md
+- id: patrons
+  name: Patrons (≈$165k cumulative)
+  kind: organization
+  v1_type: funding-source
+  direction: commerce
+  status: unknown
+  v1: maps/entities/patrons.md
+  v1_status: verified
+- id: pavlov-hyperbolic-fields-interview-2025
+  name: ASRP.media interview "Hyperbolic fields and the pyramids of Giza" (2025-03-12)
+  kind: work
+  direction: hyperbolic-field
+  status: active
+  since: '2025-03-12'
+  origin: sleep:B1
+- id: pavlov-kokarev-2012-h-field-article
+  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of…
+  kind: work
+  direction: hyperbolic-field
+  status: unknown
+  since: 2012
+  origin: sleep:B1
+- id: pct-kz2026-000010-filed
+  name: PCT/KZ2026/000010 filed for ASRP.art
+  name_ru: Подана PCT/KZ2026/000010 на ASRP.art
+  kind: event
+  status: unknown
+  since: '2026-03-07'
+  desc: Key company event; dated facts live on axionetic-patent.
+  origin: v1:materials/chronology.md:81
+- id: percipient
+  name: Percipient (ECP term)
+  name_ru: Перципиент (термин ECP)
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:68
+- id: pinterest-boards-planned
+  name: Pinterest boards (planned)
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/pinterest-boards-planned.md
+  v1_status: verified
+- id: pinterest-hourly-automation
+  name: Pinterest hourly-automation — SEO discovery class
+  kind: method
+  v1_type: tooling-class
+  direction: media
+  status: unknown
+  v1: maps/entities/pinterest-hourly-automation.md
+  v1_status: verified
+- id: portfolio
+  name: ASRP project portfolio (the 18 projects on asrp.tech/projects)
+  name_ru: Портфолио проектов ASRP (18 проектов на asrp.tech/projects)
+  aliases:
+  - ASRP projects
+  - project portfolio
+  - asrp.tech projects list
+  kind: project
+  direction: null
+  status: active
+  since: 2026
+  home: projects/portfolio.md
+  origin: agent:2026-11-20
+- id: pre-submission-gate
+  name: Pre-submission gate and investor first-contact ladder (since 2026-09-26)
+  kind: method
+  direction: commerce
+  status: active
+  since: '2026-09-26'
+- id: press-2021-10-07-genetic-nutrition
+  name: Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07)
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: '2021-10-07'
+  origin: sleep:B1
+- id: press-2022-01-25-fund-lucid-dream-research
+  name: Banchenko, "What motivates the wealthy and influential to fund research on lucid…
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2022-01-25'
+  origin: sleep:B1
+- id: press-2022-02-22-future-belongs-to-dreams
+  name: Kutsina, Blokhina, Banchenko, "The future belongs to dreams", AiF Samara, 2022-02-22
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2022-02-22'
+  origin: sleep:B1
+- id: press-2023-06-16-tproger-ai-lucid-dreams
+  name: Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2023-06-16'
+  origin: sleep:B1
+- id: press-2024-06-10-economy-of-dreams
+  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,…'
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2024-06-10'
+  origin: sleep:B1
+- id: pub-banchenko-business-model
+  name: Banchenko Business Model (NFT-funding)
+  name_ru: Бизнес-модель Банченко (NFT-финансирование)
+  aliases:
+  - Banchenko Business Model
+  - osf.io/3k7tn
+  kind: work
+  v1_type: publication
+  direction: science
+  status: unknown
+  ids:
+    doi: 10.31219/osf.io/3k7tn
+  v1: maps/entities/pub-banchenko-business-model.md
+  v1_status: draft
+- id: pub-banchenko-market
+  name: Banchenko-Market — Funding for Fundamental Science via Blockchain
+  name_ru: Banchenko-Market — финансирование фундаментальной науки на блокчейне
+  aliases:
+  - 10.55186/2413046X_2023_8_8_414
+  - Banchenko Market
+  - Banchenko-Market
+  - banchenko-market-nft-funding
+  - Банченко-Маркет
+  - рынок Банченко
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    doi: 10.55186/2413046X_2023_8_8_414
+    registry_url: https://www.researchgate.net/publication/378492156
+  v1: maps/entities/pub-banchenko-market.md
+  v1_status: verified
+- id: pub-bci-neural-review
+  name: BCI Systems and Neural Interfaces — ASRP Research Group Technical Review
+  name_ru: Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)
+  aliases:
+  - BCI Systems & Neural Interfaces
+  - BCI Systems and Neural Interfaces
+  - Technological Review of BCI
+  - bci-systems-and-neural-interfaces-review
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    registry_url: https://www.researchgate.net/publication/396126506
+  v1: maps/entities/pub-bci-neural-review.md
+  v1_status: verified
+- id: pub-chrono-regulatory
+  name: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants
+  name_ru: Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях
+  aliases:
+  - 10.66082/asrp-2026-003
+  - Chrono-Regulatory
+  - Chrono-regulatory effects of the hyperbolic field
+  kind: work
+  v1_type: publication
+  direction: rnd
+  status: unknown
+  ids:
+    doi: 10.66082/asrp-2026-003
+  v1: maps/entities/pub-chrono-regulatory.md
+  v1_status: draft
+- id: pub-dream-synchronisation
+  name: Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
+  name_ru: Метод мнемонической синхронизации сновидений Банченко
+  aliases:
+  - 10.33140/IIMJ.02.01.06
+  - Dream Synchronization
+  - banchenko-dream-synchronization
+  - dream-synchronisation
+  - osf.io/mgpxn
+  - синхронизации сновидений
+  - синхронизация сновидений
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    doi: 10.33140/IIMJ.02.01.06
+    registry_url: https://www.researchgate.net/publication/378492219
+  v1: maps/entities/pub-dream-synchronisation.md
+  v1_status: verified
+- id: pub-forecasting-banchenko-technology
+  name: Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
+  name_ru: Прогнозирование социально-геополитических событий — Banchenko-Technology
+  aliases:
+  - 10.33425/2690-8077.1119
+  - Banchenko Technology
+  - Banchenko-Technology
+  - forecasting-banchenko-technology
+  - Банченко-технолог
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    doi: 10.33425/2690-8077.1119
+    registry_url: https://www.researchgate.net/publication/381995064
+  v1: maps/entities/pub-forecasting-banchenko-technology.md
+  v1_status: verified
+- id: pub-gms-gfs-whitepaper
+  name: Technological Transformations — GMS / GFS architectural whitepaper
+  name_ru: Архитектурная статья GMS / GFS
+  aliases:
+  - 10.33140/JIBF.03.01.03
+  - Technological Transformations
+  - gms-gfs-architectural-whitepaper
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    doi: 10.33140/JIBF.03.01.03
+    registry_url: https://www.researchgate.net/publication/388438082
+  v1: maps/entities/pub-gms-gfs-whitepaper.md
+  v1_status: verified
+- id: pub-grivtsova-stress
+  name: Grivtsova stress diagnostics & management
+  name_ru: Гривцова — диагностика и управление стрессом
+  aliases:
+  - 10.58372/2835-6276.1206
+  - grivtsova-stress-diagnostics
+  - stress diagnostics
+  - Диагностика стресса по методу Гривцовой
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    doi: 10.58372/2835-6276.1206
+    registry_url: https://www.researchgate.net/publication/394039715
+  v1: maps/entities/pub-grivtsova-stress.md
+  v1_status: verified
+- id: pub-inspira-x-validation
+  name: Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…
+  name_ru: Inspira-X — клиническая валидация (статья)
+  aliases:
+  - 10.66082/asrp-2026-001
+  - Clinical Validation of Inspira-X
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    doi: 10.66082/asrp-2026-001
+    registry_url: https://www.researchgate.net/publication/404163473
+  v1: maps/entities/pub-inspira-x-validation.md
+  v1_status: verified
+- id: pub-lucid-dreaming-induction
+  name: Research on methods of inducing lucid dreaming (Banchenko Algorithm)
+  name_ru: Методы инициации осознанных сновидений (алгоритм Банченко)
+  aliases:
+  - 10.15761/JBN.1000134
+  - Lucid dreaming induction
+  - banchenko-lucid-dreaming-induction
+  - Индукция осознанных сновидений
+  kind: work
+  v1_type: publication
+  status: unknown
+  ids:
+    doi: 10.15761/JBN.1000134
+    registry_url: https://www.researchgate.net/publication/370913525
+  v1: maps/entities/pub-lucid-dreaming-induction.md
+  v1_status: verified
+- id: pub-reincarnation
+  name: Reincarnation as an Object of Interdisciplinary Research
+  name_ru: Реинкарнация как объект междисциплинарного исследования
+  aliases:
+  - 10.66082/asrp-2026-002
+  - Reincarnation as an Object of Interdisciplinary Research
+  kind: work
+  v1_type: publication
+  direction: science
+  status: unknown
+  ids:
+    doi: 10.66082/asrp-2026-002
+  v1: maps/entities/pub-reincarnation.md
+  v1_status: draft
+- id: qtdsa
+  name: QTDSA — Quantum-Grade Time Deviation Sensor Array
+  name_ru: QTDSA — массив датчиков отклонения времени
+  aliases:
+  - QTDSA
+  - Quantum Time Deviation Sensor Array (прежний заголовок README до 2026-07)
+  - Quantum-Grade Time Deviation Sensor Array
+  - qtdsa-quantum-time-deviation-sensor-array (прежнее планируемое имя репо)
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/qtdsa.md
+  v1_status: draft
+  v1_extra:
+  - maps/studies/qtdsa.md
+  home: projects/qtdsa.md
+- id: quantum-resistant-ledger
+  name: Quantum Resistant Ledger (QRL)
+  aliases:
+  - QRL
+  - Quantum Resistant Ledger
+  - quantum-resistant ledger
+  - квантово-устойчив
+  kind: idea
+  v1_type: theory-anchor
+  direction: rnd
+  status: unknown
+  v1: maps/entities/quantum-resistant-ledger.md
+  v1_status: verified
+- id: rebis
+  name: Rebis
+  name_ru: Rebis
+  aliases:
+  - Hermes (Rebis)
+  - Hermes interface
+  - Rebis
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/rebis.md
+  v1_status: draft
+- id: ref-hameroff-penrose-2014-orch-or
+  name: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.plrev.2013.08.002
+  since: null
+  origin: v1:materials/identifiers.md:108
+- id: ref-laberge-2000-lucid-dreaming
+  name: 'LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1017/S0140525X00574020
+  since: null
+  origin: v1:materials/identifiers.md:106
+- id: ref-tononi-2008-iit
+  name: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.2307/25470707
+  since: null
+  origin: v1:materials/identifiers.md:109
+- id: ref-voss-2009-lucid-dreaming
+  name: 'Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1093/sleep/32.9.1191
+  since: null
+  origin: v1:materials/identifiers.md:107
+- id: research-grants
+  name: Research grants
+  kind: organization
+  v1_type: funding-source
+  direction: commerce
+  status: unknown
+  v1: maps/entities/research-grants.md
+  v1_status: verified
+- id: research-to-journal
+  name: 'Flow: studies to journal articles'
+  name_ru: 'Поток: исследования — статьи журнала'
+  kind: flow
+  direction: school-media-journal
+  status: active
+  since: 2026-04-11
+  home: flows/research-to-journal.md
+  origin: fill:G4
+- id: research-to-patents-to-grants
+  name: 'Flow: research to patent applications to grants'
+  name_ru: 'Поток: исследования — заявки — гранты'
+  kind: flow
+  direction: school-media-journal
+  status: unknown
+  since: null
+  home: flows/research-to-patents-to-grants.md
+  origin: fill:G4
+- id: researchgate-lab
+  name: ResearchGate Lab
+  aliases:
+  - researchgate.net/lab
+  kind: channel
+  v1_type: channel
+  direction: science
+  status: unknown
+  v1: maps/entities/researchgate-lab.md
+  v1_status: verified
+- id: robert-cardillo
+  name: Robert Cardillo
+  aliases:
+  - Cardillo
+  - Кардилло
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/robert-cardillo.md
+  v1_status: verified
+- id: robotics
+  name: Робототехника (системное проектирование роботов)
+  name_ru: Робототехника (системное проектирование роботов)
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/robotics.md
+  v1_status: draft
+- id: rtos-embedded-os
+  name: RTOS и встраиваемые операционные системы
+  name_ru: RTOS и встраиваемые операционные системы
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/rtos-embedded-os.md
+  v1_status: draft
+- id: saatchi
+  name: Saatchi (Gallery + Art)
+  aliases:
+  - Saatchi
+  kind: organization
+  v1_type: institution
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/saatchi.md
+  v1_status: verified
+- id: school-media-journal
+  name: School, media and journal direction
+  name_ru: 'Направление: школа, медиа, журнал'
+  kind: direction
+  direction: null
+  status: active
+  since: 2020
+  home: directions/school-media-journal.md
+  origin: fill:G4
+- id: school-to-research-participants
+  name: 'Flow: school to research participants and data'
+  name_ru: 'Поток: школа — участники исследований и данные'
+  kind: flow
+  direction: school-media-journal
+  status: unknown
+  since: 2023
+  home: flows/school-to-research-participants.md
+  origin: fill:G4
+- id: security-ssh-debugging
+  name: Безопасность, SSH и отладка
+  name_ru: Безопасность, SSH и отладка
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/security-ssh-debugging.md
+  v1_status: draft
+- id: seeds-agri-inputs-cluster
+  name: Seeds & agri-inputs cluster
+  kind: direction
+  v1_type: cluster
+  direction: commerce
+  status: unknown
+  v1: maps/entities/seeds-agri-inputs-cluster.md
+  v1_status: verified
+- id: siglip-crop-score
+  name: SigLIP crop score (UAP artefact)
+  name_ru: SigLIP-скор кропа (артефакт UAP)
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:70
+- id: sports-nutrition-cluster
+  name: Sports-nutrition cluster
+  kind: direction
+  v1_type: cluster
+  direction: commerce
+  status: unknown
+  v1: maps/entities/sports-nutrition-cluster.md
+  v1_status: verified
+- id: spr-sensing-platform
+  name: SPR — Sensing Platform of Reactions
+  name_ru: SPR — платформа считывания реакций
+  aliases:
+  - SPR
+  - SPR — Sensing Platform of Reactions
+  - Sensing Platform of Reactions
+  kind: idea
+  v1_type: theory-anchor
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/spr-sensing-platform.md
+  v1_status: draft
+- id: stanford-nolan
+  name: Stanford / Nolan Lab — admin handoff (Feb 2026)
+  kind: event
+  v1_type: outreach
+  direction: rnd
+  status: unknown
+  v1: maps/entities/stanford-nolan.md
+  v1_status: external-unverified
+- id: stanford-university
+  name: Stanford University
+  aliases:
+  - Stanford
+  - Стэнфорд
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/stanford-university.md
+  v1_status: verified
+- id: stock-asrp
+  name: stock.asrp.* subdomain
+  name_ru: stock.asrp.* — БД ментальных объектов
+  aliases:
+  - Mental Objects database
+  - stock.asrp
+  - база ментальных объектов
+  kind: project
+  v1_type: project
+  direction: commerce
+  status: unknown
+  v1: maps/entities/stock-asrp.md
+  v1_status: verified
+- id: strategy-medical-center
+  name: Medical Center / Stress Relief Center «Strategy»
+  name_ru: Медицинский центр «Стратегия» (центр снятия стресса)
+  aliases:
+  - Medical Center "Strategy"
+  - Medical Center «Strategy»
+  - Strategy International Research Center
+  - Stress Relief Center "Strategy"
+  - Stress Relief Center «Strategy»
+  - Центр «Стратегия»
+  - центр «Стратегия»
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/strategy-medical-center.md
+  v1_status: draft
+- id: study-hub
+  name: study hub (memory term)
+  name_ru: study hub (термин памяти)
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:94
+- id: study-repo
+  name: study repo (memory term)
+  name_ru: study-репо (термин памяти)
+  kind: concept
+  status: unknown
+  since: null
+  origin: v1:materials/glossary.md:91
+- id: study-toolchain
+  name: Shared study toolchain (providers, figure kit, blind protocol, agent roster)
+  name_ru: Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…
+  aliases:
+  - readme-figure-toolchain
+  - llm-vision-provider-layer
+  kind: method
+  direction: hyperbolic-field
+  status: active
+  since: 2026
+  origin: fill:G2
+- id: tarot
+  name: Tarot course (12th Arcanum school)
+  kind: work
+  direction: education
+  status: unknown
+  v1: maps/courses/tarot.md
+  v1_status: draft
+- id: tatyana-burilova
+  name: Tatyana Burilova
+  aliases:
+  - Burilova
+  - Бурилова
+  - Буриловой
+  kind: person
+  v1_type: person·external
+  status: unknown
+  v1: maps/entities/tatyana-burilova.md
+  v1_status: verified
+- id: techstars
+  name: Techstars
+  kind: organization
+  status: unknown
+  since: null
+- id: techstars-2023-applications
+  name: Techstars London and New York applications (rejected 2026-01-09)
+  kind: grant-application
+  direction: commerce
+  status: closed
+  since: 2023
+- id: techstars-founder-catalyst-2026
+  name: Techstars Founder Catalyst Alabama 2026 (GFS)
+  kind: grant-application
+  direction: commerce
+  status: closed
+  since: 2026
+  aliases:
+  - Techstars Founder Catalyst Alabama 2026 application (GFS)
+  - techstars-fc-2026
+  folded:
+  - techstars-fc-2026
+- id: telegram-asrpmedia
+  name: Telegram @asrpmedia
+  kind: channel
+  direction: media
+  status: active
+  ids: {}
+  since: 2023-04
+  origin: v1:materials/channels.md:40
+- id: telegram-asrptech
+  name: Telegram @ASRPtech
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/telegram-asrptech.md
+  v1_status: verified
+- id: telegram-broadcast-2026-04-20
+  name: Telegram broadcast 2026-04-20 — Forbes-list wearers
+  kind: event
+  v1_type: event
+  status: unknown
+  v1: maps/entities/telegram-broadcast-2026-04-20.md
+  v1_status: verified
+- id: telegram-electronics-md
+  name: Telegram @electronics_MD
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/telegram-electronics-md.md
+  v1_status: verified
+- id: temporal-desynchronization
+  name: Temporal-desynchronization hypothesis
+  aliases:
+  - temporal desynchronisation
+  - temporal desynchronization
+  - временная десинхронизация
+  - темпоральная десинхронизация
+  kind: idea
+  v1_type: theory-anchor
+  direction: rnd
+  status: unknown
+  v1: maps/entities/temporal-desynchronization.md
+  v1_status: verified
+- id: tesla-business-program
+  name: Tesla Business Program accreditation
+  kind: ip-record
+  v1_type: accreditation
+  status: unknown
+  v1: maps/entities/tesla-business-program.md
+  v1_status: verified
+- id: tesla-inc
+  name: Tesla Inc.
+  aliases:
+  - Tesla Business Program
+  - Tesla for Business
+  kind: organization
+  v1_type: institution
+  status: unknown
+  v1: maps/entities/tesla-inc.md
+  v1_status: verified
+- id: theta-hackathon-berlin
+  name: Theta Network Hackathon — Berlin
+  aliases:
+  - Theta EuroCon
+  - Theta Network
+  - Theta hackathon
+  kind: event
+  v1_type: event
+  direction: rnd
+  status: unknown
+  v1: maps/entities/theta-hackathon-berlin.md
+  v1_status: verified
+- id: thg-2025-case
+  name: THG investment proposal 2025 (no deal)
+  kind: event
+  direction: business-ip
+  status: closed
+  since: 2025
+- id: thg-2025-proposal
+  name: THG intermediary investment proposal 2025 (NO_DEAL)
+  kind: event
+  direction: commerce
+  status: closed
+  since: 2025
+- id: three-dimensional-time
+  name: Three-Dimensional Time framework
+  aliases:
+  - 3D-Time
+  - Kletetschka
+  - Three-Dimensional Time
+  - three-dimensional time
+  - трёхмерное время
+  kind: idea
+  v1_type: theory-anchor
+  direction: rnd
+  status: unknown
+  ids:
+    doi: 10.1142/S2424942425500045
+  v1: maps/entities/three-dimensional-time.md
+  v1_status: verified
+- id: tiktok-arcanum12th
+  name: TikTok @arcanum12th
+  kind: channel
+  v1_type: channel
+  direction: education
+  status: unknown
+  v1: maps/entities/tiktok-arcanum12th.md
+  v1_status: verified
+- id: tiktok-asrp-art
+  name: TikTok @asrp.art
+  kind: channel
+  v1_type: channel
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/tiktok-asrp-art.md
+  v1_status: verified
+- id: tiktok-asrp-media
+  name: TikTok @asrp.media
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/tiktok-asrp-media.md
+  v1_status: verified
+- id: tiktok-asrp-science
+  name: TikTok @asrp.science
+  kind: channel
+  v1_type: channel
+  direction: science
+  status: unknown
+  v1: maps/entities/tiktok-asrp-science.md
+  v1_status: verified
+- id: tiktok-asrp-tech
+  name: TikTok @asrp.tech
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/tiktok-asrp-tech.md
+  v1_status: verified
+- id: tiktok-ovseannikova
+  name: TikTok @ovseannikova
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/tiktok-ovseannikova.md
+  v1_status: verified
+- id: time-as-medicine-article-2026
+  name: '"Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education…'
+  kind: work
+  direction: hyperbolic-field
+  status: unknown
+  since: '2026-01-26'
+  origin: sleep:B1
+- id: traktor-camp-6
+  name: Traktor CAMP 6 (5–7 June 2026, Moldova)
+  name_ru: Traktor CAMP 6 (5–7 июня 2026, Молдова)
+  aliases:
+  - Traktor CAMP
+  - Traktor CAMP 6
+  kind: event
+  v1_type: event
+  direction: media
+  status: unknown
+  v1: maps/entities/traktor-camp-6.md
+  v1_status: draft
+- id: uap-course-agent-team
+  name: UAP Course Agent Team
+  name_ru: Команда агентов курса по UAP
+  aliases:
+  - uap-reverse-engineering-course
+  kind: method
+  v1_type: tooling-class
+  direction: education
+  status: unknown
+  v1: maps/entities/uap-course-agent-team.md
+  v1_status: verified
+- id: uap-media-to-study
+  name: 'Flow: UAP interviews to the UAP study'
+  name_ru: 'Поток: интервью об НЛО — исследование UAP'
+  kind: flow
+  direction: school-media-journal
+  status: unknown
+  since: 2025-08-10
+  home: flows/uap-media-to-study.md
+  origin: fill:G4
+- id: uap-proof-of-concept-berlin-2026
+  name: UAP Proof of Concept session (21 May 2026, Berlin)
+  name_ru: Сессия UAP Proof of Concept (21 мая 2026, Берлин)
+  aliases:
+  - Proof of Concept for a New Class of Energy and Propulsion Technologies
+  - UAP Proof of Concept
+  kind: event
+  v1_type: event
+  direction: media
+  status: unknown
+  v1: maps/entities/uap-proof-of-concept-berlin-2026.md
+  v1_status: draft
+- id: uap-reverse-engineering
+  name: UAP_Reverse_Engineering_Study
+  name_ru: UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом
+  aliases:
+  - UAP Reverse Engineering
+  - UAP reverse engineering
+  - UAP_Reverse_Engineering_Study
+  - реверс-инжиниринг UAP
+  kind: project
+  v1_type: project
+  direction: rnd
+  status: unknown
+  v1: maps/entities/uap-reverse-engineering.md
+  v1_status: draft
+  v1_extra:
+  - maps/studies/uap-reverse-engineering.md
+  - maps/courses/uap-reverse-engineering.md
+  home: projects/uap-reverse-engineering.md
+- id: udemy-denis-banchenko
+  name: Udemy instructor profile denis-banchenko
+  kind: channel
+  direction: education
+  status: active
+  ids: {}
+  since: null
+  origin: v1:materials/channels.md:46
+- id: universal-operating-system
+  name: ASRP Universal Operating System (UOS)
+  name_ru: ASRP Universal Operating System
+  aliases:
+  - UOS
+  - ASRP UOS
+  kind: project
+  direction: business-ip
+  status: active
+  since: 2026
+  home: projects/universal-operating-system.md
+- id: us-copyrights
+  name: US copyright registrations
+  name_ru: US-копирайты
+  aliases:
+  - US Copyright
+  kind: ip-record
+  direction: business-ip
+  status: active
+  since: 2018
+  home: projects/us-copyrights.md
+- id: us-doe-lanl
+  name: U.S. Department of Energy / LANL
+  aliases:
+  - LANL
+  - Los Alamos
+  - Лос-Аламос
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/us-doe-lanl.md
+  v1_status: verified
+- id: uspto-copyright-office
+  name: USPTO / U.S. Copyright Office
+  aliases:
+  - U.S. Copyright Office
+  - US Copyright
+  - Бюро по авторским правам США
+  kind: organization
+  v1_type: institution
+  direction: science
+  status: unknown
+  v1: maps/entities/uspto-copyright-office.md
+  v1_status: verified
+- id: va
+  name: U.S. Department of Veterans Affairs
+  kind: organization
+  v1_type: institution
+  direction: rnd
+  status: unknown
+  v1: maps/entities/va.md
+  v1_status: verified
+- id: vadim-chernobrov
+  name: Vadim Chernobrov
+  aliases:
+  - Chernobrov
+  - Kosmopoisk
+  - Космопоиск
+  - Чернобров
+  kind: person
+  v1_type: person·external
+  direction: rnd
+  status: unknown
+  v1: maps/entities/vadim-chernobrov.md
+  v1_status: verified
+- id: valeria-ovseannicova
+  name: Valeria A. Ovseannicova
+  aliases:
+  - Ovseannicova
+  - Ovseannikova
+  - Ovsyannicova
+  - Ovsyannikova
+  - Овсянникова
+  - Овсянниковой
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/valeria-ovseannicova.md
+  v1_status: verified
+  home: people/valeria-ovseannicova.md
+- id: vidrush
+  name: Vidrush — AI production class
+  kind: method
+  v1_type: tooling-class
+  direction: media
+  status: unknown
+  v1: maps/entities/vidrush.md
+  v1_status: verified
+- id: vk-planned
+  name: VK (planned)
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/vk-planned.md
+  v1_status: verified
+- id: vlada-bilovodenko
+  name: Vlada Bilovodenko
+  aliases:
+  - Bilovodenko
+  - Биловоденко
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/vlada-bilovodenko.md
+  v1_status: verified
+- id: waverox
+  name: Waverox
+  kind: organization
+  direction: null
+  status: unknown
+  ids: {}
+  since: null
+  origin: v1:materials/partnerships-registry.md:32
+  note: Neuro-interface / cognitive analytics; co-mentioned with Neiry on the collaborations page; ingested 2026-07-14.
+- id: web-development-course
+  name: Web development basics course (description only)
+  name_ru: Основы современной веб-разработки (только описание)
+  kind: work
+  direction: education
+  status: dormant
+  since: null
+  home: projects/web-development-course.md
+  origin: fill:G4
+- id: wirebee
+  name: Wirebee
+  kind: organization
+  direction: null
+  status: unknown
+  ids: {}
+  since: null
+  origin: v1:materials/partnerships-registry.md:36
+  note: Telephony / voice-AI partner; repo docs wirebee-memory and wirebee-contract-docs; not on the public collaborations
+    page.
+- id: woolf-university
+  name: Woolf University
+  name_ru: Woolf University
+  aliases:
+  - Woolf University
+  kind: organization
+  v1_type: institution
+  direction: education
+  status: unknown
+  v1: maps/entities/woolf-university.md
+  v1_status: draft
+- id: x-asrptech
+  name: X (Twitter) @ASRPtech
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/x-asrptech.md
+  v1_status: verified
+- id: youtube-arcanum12th
+  name: YouTube @Arcanum12th
+  kind: channel
+  v1_type: channel
+  direction: education
+  status: unknown
+  v1: maps/entities/youtube-arcanum12th.md
+  v1_status: verified
+- id: youtube-asrpart
+  name: YouTube @ASRPart
+  kind: channel
+  v1_type: channel
+  direction: consciousness
+  status: unknown
+  v1: maps/entities/youtube-asrpart.md
+  v1_status: verified
+- id: youtube-asrpfashion
+  name: YouTube @ASRPfashion
+  kind: channel
+  v1_type: channel
+  direction: commerce
+  status: unknown
+  v1: maps/entities/youtube-asrpfashion.md
+  v1_status: verified
+- id: youtube-asrpmedia
+  name: YouTube @ASRPmedia
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/youtube-asrpmedia.md
+  v1_status: verified
+- id: youtube-asrptech
+  name: YouTube @ASRPtech
+  kind: channel
+  v1_type: channel
+  direction: media
+  status: unknown
+  v1: maps/entities/youtube-asrptech.md
+  v1_status: verified

@@ -1,0 +1,15 @@
+entity: school-media-journal
+facts:
+- id: school-media-journal.flows-evidence
+  claim: Of the cross-links between media, school and journal, only the media-to-bot call-to-action is shown by article text;
+    the account link, journal links from media and school-to-study biodata are claims without evidence.
+  status: open
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:149
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Say which links are shown and which are plans.
+  say_ru: Говорить, какие связи показаны, а какие — планы.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor

@@ -1,0 +1,188 @@
+entity: gms
+facts:
+- id: gms.s-gms-1
+  claim: 'GMS is a paper design: 0 code files, no dataset, measurements or GMS-only publications; only Markdown/Mermaid/YAML/PNG;
+    patent.connected is false and the number is ''NOT confirmed''.'
+  status: proven
+  source: sources/research-hub/studies/gms/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: GMS is a paper design with no code, data or patent number.
+  say_ru: 'GMS — дизайн на бумаге: 0 файлов кода, нет датасета, измерений, публикаций только по GMS - Только Markdown/Mermaid/YAML/PNG;
+    `patent.connected` false, номер «NOT confirmed»'
+  ledger: S-GMS-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:166
+- id: gms.s-gms-2
+  claim: 'Figure 4: if the user decides to store the structure the process ends and rights are transferred only on the sale
+    path; Figure 5: ASRP.exchange initiates rights transfer ''from the creator (or owner)''. Whitepaper p.14-15; the first
+    lifecycle chains were wrong and fixed 2026-08-12.'
+  status: proven
+  source: sources/research-hub/studies/gms/analysis/whitepaper-figures.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The whitepaper figures 4-5 describe rights transfer on sale only, initiated by ASRP.exchange from the creator or
+    owner.
+  say_ru: 'Фигура 4: если пользователь решает хранить структуру — процесс завершён, права передаются только на пути продажи;
+    Фигура 5: ASRP.exchange инициирует передачу прав «from the creator (or owner)» - Цитаты whitepaper p.14–15; первые цепочки
+    жизненного цикла были неверны, исправлены 2026-08-12'
+  ledger: S-GMS-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:167
+- id: gms.s-gms-3
+  claim: 'Claim: GMS and GFS share one patent holder, ASRP TOO PNIR. Only the repo''s wording; individuals are not named;
+    there is no patent number for GMS.'
+  status: stated
+  source: sources/research-hub/studies/gms/archive/README_2026-11-19_pre-showcase.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The statement that one patent holder covers GMS and GFS is unsupported; no GMS patent number exists.
+  say_ru: Только формулировка репо; физлица не названы, номера патента для GMS нет
+  ledger: S-GMS-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:168
+- id: gms.s-gms-4
+  claim: 'Claim: Kapusta.money is the rating substrate; Arcanum12th and ASRP.art feed GMS; Rebis is a GMS partner. From the
+    ecosystem map not a primary document; Rebis is a credit on an external page.'
+  status: stated
+  source: sources/research-hub/studies/gms/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Kapusta as rating substrate and Rebis as partner come from the ecosystem map, not from a primary document.
+  say_ru: Из карты экосистемы, не первичного документа; Rebis — кредит на внешней странице
+  ledger: S-GMS-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:169
+- id: gms.s-gms-5
+  claim: 'Claim: status ''Active, 2023-2026''; whitepaper DOI verified. Taken from the product page; repo metadata says Preliminary;
+    DOI verified in metadata.yaml (Crossref 2026-07-11) but ''verify on journal page'' elsewhere.'
+  status: stated
+  source: sources/research-hub/studies/gms/metadata.yaml:35
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: GMS status 'Active' is from a product page; repo metadata says Preliminary.
+  say_ru: Взято со страницы продукта; метаданные репо — Preliminary; DOI — verified в `metadata.yaml` (Crossref 2026-07-11),
+    «verify on journal page» в других файлах
+  ledger: S-GMS-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:170
+- id: gms.s-gms-6
+  claim: 'Not done: GMS code, API, dataset; ASRP.exchange prices and roadmap; Kazpatent application number for GMS (TODO:
+    owner). Not published / not confirmed.'
+  status: open
+  source: sources/research-hub/studies/gms/analysis/asrp-exchange-product.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: GMS code, API, dataset, exchange pricing and a patent number are not published or confirmed.
+  say_ru: Не опубликованы / не подтверждены
+  ledger: S-GMS-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:171
+- id: gms.oq-gms-1
+  claim: 'TODO: owner - the Kazpatent application number for GMS (not in the registry, not asserted); Russian spellings of
+    three team members'' surnames; URLs for investment enquiries; whether intake/ stays in the public repo.'
+  status: open
+  source: sources/research-hub/studies/gms/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'TODO: owner — номер заявки Kazpatent для GMS (в реестре нет, не утверждается); русские написания фамилий трёх членов
+    команды; URL запросов об инвестициях; остаётся ли `intake/` в публичном репо'
+  ledger: GMS-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:181
+- id: gms.oq-gms-2
+  claim: 'Kapusta and QRL: ecosystem-relations.md:198 ''no source states Kapusta runs on QRL'' vs :373 ''settled on the QRL
+    ledger'' and gms-whitepaper-elements.md s.3; ''Banchenko-Market'' mention count 4 files vs 8 by search; ASRP.art patent
+    number ''327274 of 18.11.2024'' (external) is not linked to KZ 2025/0592.1 + PCT 412362.'
+  status: open
+  source: sources/research-hub/studies/gms/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Kapusta и QRL: `ecosystem-relations.md:198` «no source states Kapusta runs on QRL» против `ecosystem-relations.md:373`
+    «settled on the QRL ledger» и `gms-whitepaper-elements.md` §3 (список бок о бок); счёт упоминаний «Banchenko-Market» 4
+    файла против 8 по поиску; номер патента ASRP.art «327274 от 18.11.2024» (внешний) не связан с KZ 2025/0592.1 + PCT 412362'
+  ledger: GMS-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:182
+- id: gms.oq-gms-3
+  claim: 'DOI: metadata.yaml:35 says verified (Crossref 2026-07-11) while the old front, gms-whitepaper-elements.md s.1 and
+    QA_REVIEW.md:40 say ''verify on journal page''; status label Preliminary vs ''Active, 2023-2026''; old lifecycle chains
+    remain above the correction in s.4; whitepaper-figures.md and ecosystem-relations.md are not in the old front''s index
+    or metadata.yaml.'
+  status: open
+  source: sources/research-hub/studies/gms/analysis/gms-whitepaper-elements.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'DOI: `metadata.yaml:35` — verified (Crossref 2026-07-11), прежний фронт, `gms-whitepaper-elements.md` §1 и `QA_REVIEW.md:40`
+    — «verify on journal page»; ярлык статуса Preliminary vs «Active, 2023–2026»; старые цепочки жизненного цикла остаются
+    над поправкой в `gms-whitepaper-elements.md` §4; `whitepaper-figures.md` и `ecosystem-relations.md` не в индексе прежнего
+    фронта и `metadata.yaml`'
+  ledger: GMS-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:183
+- id: gms.oq-gms-4
+  claim: The wording 'one patent holder ASRP TOO PNIR' for GMS/GFS has no named applicants; a patent number for GMS does not
+    exist.
+  status: open
+  source: sources/research-hub/studies/gms/analysis/MASTER_gms-ecosystem.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Формулировка «одного патентообладателя ASRP ТОО ПНИР» для GMS/GFS без названных заявителей; номер патента для GMS
+    не существует
+  ledger: GMS-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:184
+- id: gms.definition
+  claim: 'GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness
+    economy (inputs: dreams plus biosensors from arcanum12th).'
+  status: stated
+  source: v1:materials/glossary.md:30
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
+  say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
+  supersedes: null
+  origin: v1:materials/glossary.md:30
+- id: gms.repo-asrp-gms-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gms-core (private; role: GMS; last push 2026-08-12) belongs
+    to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.gms-core
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:110
+  also:
+  - v1:materials/repositories.json:647
+- id: gms.repo-global-mental-system-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/Global_Mental_System_Study (private; role: GMS; language Mermaid;
+    last push 2026-10-09) belongs to this entity. Connected to memory at sources/research-hub/studies/gms.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:114
+  also:
+  - v1:materials/repositories.json:2037

@@ -1,0 +1,28 @@
+entity: theta-hackathon-berlin
+facts:
+- id: theta-hackathon-berlin.c12-win
+  claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
+    shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated 2025-10-19 (EuroCon
+    was 7-11 September); the GFS study never claimed a win.'
+  status: refuted
+  source: v1:materials/claims-ledger.md:54
+  as_of: 2026-08-11
+  checked: 2026-08-11
+  external: 'no'
+  say_en: GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
+  say_ru: По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
+  ledger: C12
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:54
+  note: no primary source found
+- id: theta-hackathon-berlin.gfs-presented-2025-09-11
+  claim: GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; Medium @kapustinomm).
+  status: stated
+  source: v1:materials/chronology.md:59
+  as_of: '2025-09-11'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: GFS was presented at the Theta Network Hackathon in Berlin on 11 September 2025.
+  say_ru: GFS представлена на хакатоне Theta Network в Берлине 11 сентября 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:59

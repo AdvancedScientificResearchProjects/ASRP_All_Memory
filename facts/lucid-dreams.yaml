@@ -1,0 +1,18 @@
+entity: lucid-dreams
+facts:
+- id: lucid-dreams.lineage-sources
+  claim: 'The 2026 lucid-dreams course is built on three source layers listed in its own map: school materials of the 2020
+    course "The Art of Dreaming" (author model), twelve ASRP.media articles of 2023, and the Body Food System in its title;
+    the school course card is described by the study repo as promotional with no protocol match.'
+  status: proven
+  source: ext/lucid-dreams-course/knowledge/source-materials/school.md:4
+  also:
+  - ext/lucid-dreams-course/knowledge/source-materials/asrp-media.md:3
+  - ext/lucid-dreams-course/course.yaml:5
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The lucid-dreams course draws on the 2020 school lectures and the 2023 media articles.
+  say_ru: Курс об осознанных снах опирается на лекции школы 2020 года и статьи СМИ 2023 года.
+  supersedes: null
+  origin: sleep:B1

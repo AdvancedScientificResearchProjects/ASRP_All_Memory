@@ -1,0 +1,179 @@
+entity: banchenko-dream-research
+facts:
+- id: banchenko-dream-research.s-drm-1
+  claim: 'Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisation (+23 %); lucid dreams 62 to
+    48. The paper itself says synchronisation does not raise lucidity; authors admit small sample; no funding.'
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/raw/banchenko-dream-synchronization.pdf
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise
+    lucidity.
+  say_ru: 'Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама:
+    синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было'
+  ledger: S-DRM-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:153
+- id: banchenko-dream-research.s-drm-2
+  claim: 'Track 1: 18 volunteers, 11 remained, 7 completed; 90 %/10 % are shares of this small self-report group (in the Track
+    1 PDF).'
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/raw/banchenko-lucid-dreaming-induction.pdf
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Track 1 is a small self-report group (18 started, 7 completed).
+  say_ru: Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека
+    1
+  ledger: S-DRM-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:154
+- id: banchenko-dream-research.s-drm-3
+  claim: Three DOIs were verified against Crossref on 2026-07-11; the Arcanum12th pipeline has no corpus, dataset or code
+    (registry descriptions only).
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The three Dream Research DOIs are Crossref-verified; the Arcanum12th pipeline has no published code or data.
+  say_ru: Три DOI сверены по Crossref 2026-07-11; пайплайн Arcanum12th без корпуса, датасета и кода (только реестровые описания)
+    - Сверено
+  ledger: S-DRM-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:155
+- id: banchenko-dream-research.s-drm-4
+  claim: 'Claim: Arcanum12th is the data input of all three tracks; the same Kapustin algorithm is used in GFS; GFS forecasting
+    rests on dream synchronisation. Code not published; Track 1 does not mention Arcanum; Track 3 is a model without data;
+    diaries were kept in Telegram.'
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The links of Arcanum12th and GFS to the dream tracks are unsupported by published code or data.
+  say_ru: Код не опубликован; Трек 1 Arcanum не упоминает; Трек 3 — модель без данных; дневники велись в Telegram
+  ledger: S-DRM-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:156
+- id: banchenko-dream-research.s-drm-5
+  claim: 'Claim: the algorithm ''attracts dreams with matching markers''; synchronisation caused dream change; the Banchenko
+    Algorithm is universally effective. A capability with no evaluation; no control group (diary keeping and recall training
+    are alternatives); effectiveness possibly subjective; EEG postponed.'
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: 'The effectiveness of the dream-synchronisation algorithm is unproven: there is no control group.'
+  say_ru: Capability без оценки; нет контрольной группы (запись дневника и тренировка припоминания — альтернатива); эффективность
+    — возможно субъективна, ЭЭГ отложена
+  ledger: S-DRM-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:157
+- id: banchenko-dream-research.s-drm-6
+  claim: 'Not done: Arcanum12th corpus/code; Track 3 PDF (synthesis at abstract level); connecting the lucid-dreams-course;
+    Wikipedia mention (external, conflict of interest). Absent / not connected / not verified.'
+  status: open
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Arcanum12th code, the Track 3 PDF and the course link are still missing; the Wikipedia mention is unverified.
+  say_ru: Нет / не подключён / не верифицировано
+  ledger: S-DRM-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:158
+- id: banchenko-dream-research.oq-drm-1
+  claim: 'Lucid-dream drop: -33 % in the article and MASTER vs arithmetic 62 to 48 = -23 %; three phases give 76 days for
+    an 87-day window; period 2 is ''days 1-30 after start'' in the article (overlaps the viewing days) vs ''30 days after''
+    in README/MASTER; dream-group 21 to 55 (''2.5 times''), lucid among them 20 to 10.'
+  status: open
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Падение люцидных: −33 % в статье и MASTER против арифметики 62 → 48 = −23 %; три фазы дают 76 дней при окне 87
+    дней; период 2 — «дни 1–30 после старта» в статье (перекрывает дни просмотра), «30 дней после» в README/MASTER; группа-сны
+    21 → 55 («в 2.5 раза»), люцидные среди них 20 → 10'
+  ledger: DRM-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:158
+- id: banchenko-dream-research.oq-drm-2
+  claim: The 'cell' is defined for 7 participants, the pilot has 8; the flow diagram routes diaries via the Arcanum12th bot,
+    the article says Telegram; the only Arcanum12th reference (2020) is a general neural-network paper, hold-out not described;
+    Track 1 N=18 only in PDF; two different mechanisms are both named Banchenko-Market.
+  status: open
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: «Клетка» определена для 7 участников, в пилоте 8; диаграмма потока ведёт дневники через бота Arcanum12th, в статье
+    — Telegram; единственная ссылка на Arcanum12th (2020) — общая статья о нейросетях, hold-out не описан; Track 1 N=18 только
+    в PDF; два разных механизма названы Banchenko-Market
+  ledger: DRM-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:159
+- id: banchenko-dream-research.oq-drm-3
+  claim: 'Old README: DOI verified_against_source false vs metadata.yaml: all 3 verified in Crossref 2026-07-11; ''Last Updated
+    July 2026'' despite a later visibility change to private.'
+  status: open
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Прежний README: DOI `verified_against_source: false`, `metadata.yaml`: все 3 сверены в Crossref 2026-07-11; «Last
+    Updated July 2026» при более поздней правке visibility на private'
+  ledger: DRM-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:160
+- id: banchenko-dream-research.oq-drm-4
+  claim: The KZ application number and applicants for the 'Banchenko-Technology Set' are not recorded; the Track 3 article
+    text is missing; the original source of the press piece on Track 2 was not found; hops 2-4 'dreams to bot to GFS to forecasts'
+    are unproven (forecast action hidden in the live bot, GFS API reported unavailable 2026-11-19).
+  status: open
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Номер KZ-заявки для «Banchenko-Technology Set» и заявители не записаны; текст статьи Трека 3 отсутствует; оригинальный
+    источник пресс-публикации о Треке 2 не найден; hops 2–4 «сны → бот → GFS → прогнозы» не доказаны (действие прогноза скрыто
+    в живом боте, API GFS заявлено недоступным на 2026-11-19)
+  ledger: DRM-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:161
+- id: banchenko-dream-research.dream-sync-experiment-2023
+  claim: 'Dream-synchronisation experiment May-July 2023: 8 participants, 366 dreams (before/after 164/202); published in
+    2024 as #6.'
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:25
+  as_of: 2023-05
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams.
+  say_ru: 'В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.'
+  supersedes: null
+  origin: v1:materials/chronology.md:36
+  also: null
+- id: banchenko-dream-research.sync-viewing-dates-2023
+  claim: 'Track 2: synchronised viewing 2023-06-04..2023-06-24 (21 calendar days; the text says ''16 days''); dream collection
+    2023-05-05..2023-07-30.'
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:23
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:22
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:25
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the
+    dates.
+  say_ru: Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
+  supersedes: null
+  origin: v1:maps/studies/banchenko-dream-research.md:33 ; v1:maps/studies/banchenko-dream-research.md:109

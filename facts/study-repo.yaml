@@ -1,0 +1,37 @@
+entity: study-repo
+facts:
+- id: study-repo.definition
+  claim: 'study-repo (= study repository; ''study hub'' in maps/clusters/rnd.md): one of the 14 research repos in sources/research-hub/studies/<x>;
+    data and protocols live there, memory does not duplicate them.'
+  status: stated
+  source: v1:materials/glossary.md:91
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal term: a research repository holding one study''s data and protocols.'
+  say_ru: 'Внутренний термин: репозиторий исследования с данными и протоколами.'
+  supersedes: null
+  origin: v1:materials/glossary.md:91
+- id: study-repo.count-15-vs-14
+  claim: 'Two counts: 15 = course-repo submodules in sources/courses-hub/courses/ (all update=none, not pulled); 14 = course
+    cards in the real catalogue of arcanum12th.education.'
+  status: stated
+  source: v1:materials/glossary.md:98
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: 15 course repos versus 14 catalogue cards are different counts.'
+  say_ru: 'Внутреннее: 15 репозиториев курсов и 14 карточек каталога - разные счёты.'
+  supersedes: null
+  origin: v1:materials/glossary.md:98
+- id: study-repo.count-14
+  claim: There are 14 study repos (Coverage 14/14 study hubs).
+  status: stated
+  source: v1:materials/glossary.md:91
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: 14 study repositories.'
+  say_ru: 'Внутреннее: 14 репозиториев исследований.'
+  supersedes: null
+  origin: v1:materials/glossary.md:91

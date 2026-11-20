@@ -1,0 +1,42 @@
+entity: hyperbolic-field-theory
+facts:
+- id: hyperbolic-field-theory.definition
+  claim: 'Hyperbolic field (H-field): a non-ionising field whose action ASRP''s small experiments study (plasma, yeast, plants);
+    the effect is not proven nor independently reproduced; field parameters are not disclosed.'
+  status: stated
+  source: v1:materials/glossary.md:65
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated.
+  say_ru: «Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён.
+  supersedes: null
+  origin: v1:materials/glossary.md:65
+- id: hyperbolic-field-theory.first-appearance-asrp-text
+  claim: The earliest ASRP publication that discusses Pavlov and Kokarev hyperbolic (H) fields is the forecasting paper published
+    2024-07-04 (hypothesis 2 "brain as H-field antenna", p12; ref 48, p15); the next ASRP texts are the media interview of
+    2025-03-12 and the FBHFS filing of 2025-11-08.
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:19
+  as_of: '2024-07-04'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper.
+  say_ru: ASRP впервые написал о гиперболических полях в июле 2024 года, в статье о прогнозировании.
+  supersedes: null
+  origin: sleep:B1
+- id: hyperbolic-field-theory.first-journal-article-omits-pavlov
+  claim: The ASRP journal report on the hyperbolic field (2026-07-19, 53 references) cites no Pavlov or Kokarev work, although
+    the 2024 forecasting paper does.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:157
+  as_of: '2026-07-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The 2026 hyperbolic-field article does not cite the Pavlov-Kokarev literature.
+  say_ru: Статья 2026 года о гиперболическом поле не цитирует работы Павлова и Кокарева.
+  supersedes: null
+  origin: sleep:B1

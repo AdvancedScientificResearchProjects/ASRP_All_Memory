@@ -1,0 +1,16 @@
+entity: crowdfunding-inspira-x
+facts:
+- id: crowdfunding-inspira-x.repo-asrp-crowdfunding-research
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Crowdfunding_Research (private; role: краудфандинг; language
+    HTML; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Crowdfunding_Research
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:242
+  also:
+  - v1:materials/repositories.json:1217

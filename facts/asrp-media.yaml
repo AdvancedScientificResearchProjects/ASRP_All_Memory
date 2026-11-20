@@ -1,0 +1,475 @@
+entity: asrp-media
+facts:
+- id: asrp-media.repo-ai-journalist
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ai-journalist (private; role: ASRP.media / контент-фабрика;
+    language Vue; last push 2026-01-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ai-journalist
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:186
+  also:
+  - v1:materials/repositories.json:57
+- id: asrp-media.repo-asrp-media
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP.media (private; role: ASRP.media / контент-фабрика; last
+    push 2023-10-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP.media
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:189
+  also:
+  - v1:materials/repositories.json:697
+- id: asrp-media.repo-asrp-media-api
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-api (private; role: ASRP.media / контент-фабрика;
+    language JavaScript; last push 2026-11-03) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-api
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:190
+  also:
+  - v1:materials/repositories.json:707
+- id: asrp-media.repo-asrp-media-api-nest
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-api-nest (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-api-nest
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:191
+  also:
+  - v1:materials/repositories.json:717
+- id: asrp-media.repo-asrp-media-author-mcp
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-author-mcp (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-author-mcp
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:192
+  also:
+  - v1:materials/repositories.json:727
+- id: asrp-media.repo-asrp-media-author-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-author-web (private; role: ASRP.media / контент-фабрика;
+    language Vue; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-author-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:193
+  also:
+  - v1:materials/repositories.json:737
+- id: asrp-media.repo-asrp-media-backup
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-backup (private; role: ASRP.media / контент-фабрика;
+    last push 2026-03-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-backup
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:194
+  also:
+  - v1:materials/repositories.json:747
+- id: asrp-media.repo-asrp-media-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-core (private; role: ASRP.media / контент-фабрика;
+    language Shell; last push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-core
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:195
+  also:
+  - v1:materials/repositories.json:757
+- id: asrp-media.repo-asrp-media-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-infrastructure (private; role: ASRP.media / контент-фабрика;
+    language Shell; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:196
+  also:
+  - v1:materials/repositories.json:777
+- id: asrp-media.repo-asrp-media-mobile
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-mobile (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-10-25) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-mobile
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:197
+  also:
+  - v1:materials/repositories.json:787
+- id: asrp-media.repo-asrp-media-staff-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-staff-website (private; role: ASRP.media / контент-фабрика;
+    language TypeScript; last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:198
+  also:
+  - v1:materials/repositories.json:797
+- id: asrp-media.repo-asrp-media-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.media-website (private; role: ASRP.media / контент-фабрика;
+    language Vue; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.media-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:199
+  also:
+  - v1:materials/repositories.json:807
+- id: asrp-media.repo-asrp-marketing-engine
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_marketing_engine (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-05-31) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_marketing_engine
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:207
+  also:
+  - v1:materials/repositories.json:1367
+- id: asrp-media.repo-content-orchestrator-agentic
+  claim: 'GitHub repository AdvancedScientificResearchProjects/content-orchestrator-agentic (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-01-24) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/content-orchestrator-agentic
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:208
+  also:
+  - v1:materials/repositories.json:1697
+- id: asrp-media.repo-content-orchestrator-cursor
+  claim: 'GitHub repository AdvancedScientificResearchProjects/content-orchestrator-cursor (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-10-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/content-orchestrator-cursor
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:209
+  also:
+  - v1:materials/repositories.json:1707
+- id: asrp-media.repo-media-service
+  claim: 'GitHub repository AdvancedScientificResearchProjects/media-service (private; role: ASRP.media / контент-фабрика;
+    language JavaScript; last push 2026-10-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/media-service
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:210
+  also:
+  - v1:materials/repositories.json:2157
+- id: asrp-media.repo-presfeed-scrapper
+  claim: 'GitHub repository AdvancedScientificResearchProjects/presfeed-scrapper (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-03-08) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/presfeed-scrapper
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:211
+  also:
+  - v1:materials/repositories.json:2367
+- id: asrp-media.repo-pressfeed-scrapper
+  claim: 'GitHub repository AdvancedScientificResearchProjects/pressfeed-scrapper (private; role: ASRP.media / контент-фабрика;
+    last push 2026-01-29) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/pressfeed-scrapper
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:212
+  also:
+  - v1:materials/repositories.json:2377
+- id: asrp-media.repo-video-uploader-engine
+  claim: 'GitHub repository AdvancedScientificResearchProjects/video-uploader-engine (private; role: ASRP.media / контент-фабрика;
+    language Python; last push 2026-05-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/video-uploader-engine
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:213
+  also:
+  - v1:materials/repositories.json:2547
+- id: asrp-media.bot-cta-in-articles
+  claim: The dream-dictionary article has a 'Go to the Arcanum12th bot' step; the gadgets article says the bot (2023) was
+    built by Kapustin 'based on the research of Denis Banchenko' and links the Banchenko Algorithm article.
+  status: proven
+  source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:27
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: ok
+  say_en: Media articles lead readers to the dream-diary bot.
+  say_ru: Статьи медиа ведут читателя к боту-дневнику снов.
+  supersedes: null
+  origin: fill:G4
+  also:
+  - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+  verified_by: provenance-auditor
+- id: asrp-media.articles-2023-cluster
+  claim: 20 of 29 article folders carry publication_date in 2023 (lucid-dreams-only content); 3 are dated 2024 and 6 in 2025.
+  status: stated
+  source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Media began as a lucid-dreaming outlet in 2023 and moved to deep-tech themes from late 2024.
+  say_ru: Медиа началось как издание о ясных снах (2023) и со второй половины 2024 перешло к deep-tech.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.you-have-match-2024-10-06
+  claim: 'Article ''you-have-match'' (publication_date 2024-10-06) describes a pattern where employees'' dreams show intentions
+    before a decision: the earliest GFS-precursor idea text in media.'
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  as_of: '2024-10-06'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Early (2024) media text framed the forecasting idea before the first Kazpatent GFS filing.
+  say_ru: В статье 2024 идея прогнозирования изложена до первой подачи GFS.
+  supersedes: null
+  origin: fill:G4
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  verified_by: provenance-auditor
+- id: asrp-media.asrpart-2024-12-18
+  claim: ASRPART interview (publication_date 2024-12-18) cites the GMS/GFS whitepaper and says a large-scale study is being
+    prepared.
+  status: stated
+  source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:11
+  as_of: '2024-12-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Interview-stage statements; the study is documented separately.
+  say_ru: 'Интервью: заявления о подготовке исследования; детали — в досье исследований.'
+  supersedes: null
+  origin: fill:G4
+  also:
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:19
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
+  verified_by: provenance-auditor
+- id: asrp-media.hyperbolic-fields-2025-03-12
+  claim: Pavlov interview 'hyperbolic fields and pyramids of Giza' (publication_date 2025-03-12) is the plain-language media
+    source on the hyperbolic field.
+  status: stated
+  source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:11
+  as_of: '2025-03-12'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The hyperbolic field first reached the media in 2025-03 as an interview, before the 2026 studies.
+  say_ru: Гиперболическое поле попало в медиа в 2025-03 как интервью, до исследований 2026.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.ot-temnoj-2025-08-10
+  claim: Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10).
+  status: stated
+  source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  as_of: '2025-08-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: UAP appears in media in 2025-08 as an interview.
+  say_ru: UAP появляется в медиа в 2025-08 как интервью.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.blockjam-2025-09-10
+  claim: BlockJam 2025 interview (publication_date 2025-09-10) is the blockchain-event strand of the media archive.
+  status: stated
+  source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:11
+  as_of: '2025-09-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The media archive also covers the 2025 BlockJam event.
+  say_ru: Архив медиа включает BlockJam 2025.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.dubna-2025-12-09
+  claim: Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest dated deep-tech piece.
+  status: stated
+  source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
+  as_of: '2025-12-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Latest dated media item in the mirror is 2025-12.
+  say_ru: Последний датированный материал в зеркале — 2025-12.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.media-dates-pattern
+  claim: 24 of 29 media publication_date values share the time tail 25:06.805Z; only ot-temnoj, dubna and blockjam show real-looking
+    times, so month-level chronology is approximate.
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Media dates are real publication dates (owner); the shared time of day is a migration artefact.
+  say_ru: Даты медиа настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
+  supersedes: null
+  note: 'Owner 2026-11-20: the dates are real; only the identical time tail 25:06.805Z is bulk-assigned.'
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.journal-creator-line
+  claim: The Banchenko UAP interview introduces him as 'creator of the scientific journal ASRP.science' (a self-description
+    inside ASRP's own media).
+  status: stated
+  source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The journal is ASRP's own self-published venue.
+  say_ru: Журнал — собственное самоиздаваемое издание ASRP.
+  supersedes: null
+  origin: fill:G4
+  also:
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:7
+  verified_by: provenance-auditor
+- id: asrp-media.no-journal-links
+  claim: None of the 29 English article folders contains an asrp.science URL or a 10.66082 DOI (other than the interview's
+    journal-creator mention).
+  status: open
+  source: sources/knowledge/media-documents/documents/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: No documented media-to-journal link exists.
+  say_ru: Документированной связи медиа—журнал нет.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.journal-listed-as-channel
+  claim: The ecosystem map lists ASRP.science as a long-form text channel next to Medium, X and VK, and 'for peer-style articles'.
+  status: stated
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:58
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Say 'ASRP.science is ASRP's own journal'; no peer review is documented.
+  say_ru: ASRP.science — собственный журнал; рецензирование не задокументировано.
+  supersedes: null
+  origin: fill:G4
+  also:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:100
+  verified_by: provenance-auditor
+- id: asrp-media.uap-lineage-claims
+  claim: The UAP interview claims EG&G heirs PerkinElmer and AECOM 'continue reverse engineering UAP technologies'; unchecked
+    statements inside an interview.
+  status: stated
+  source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-264
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Interview claim; do not repeat as fact.
+  say_ru: Утверждение интервью; не повторять как факт.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-media.first-articles-2023-03-10
+  claim: The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the Schredl interview
+    is cited in the Moscow Economic Journal article of August 2023 and eight 2023 interviews are cited in the forecasting
+    paper (refs 20-27).
+  status: proven
+  source: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  as_of: '2023-03-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP.media began on 10 March 2023; its early articles are cited in later papers.
+  say_ru: ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.
+  supersedes: null
+  origin: sleep:B1
+- id: asrp-media.journal-cites-media
+  claim: 'Journal papers cite ASRP.media articles: the forecasting paper (2024) cites eight 2023 media interviews as references
+    20-27, and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note "no media-to-journal
+    link" concerns links in the other direction.'
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  as_of: '2024-07-04'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Some ASRP papers cite ASRP.media interviews as sources.
+  say_ru: Некоторые работы ASRP цитируют интервью ASRP.media как источники.
+  supersedes: null
+  origin: sleep:B1

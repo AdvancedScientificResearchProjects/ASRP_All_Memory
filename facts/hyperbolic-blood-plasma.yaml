@@ -1,0 +1,439 @@
+entity: hyperbolic-blood-plasma
+facts:
+- id: hyperbolic-blood-plasma.osf-prereg-8q42f
+  claim: The plasma registration is osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E).
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:13
+  as_of: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E).
+  say_ru: У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E).
+  supersedes: null
+  origin: v1:materials/identifiers.md:97
+- id: hyperbolic-blood-plasma.osf-gwa9e-framework-late
+  claim: osf.io/gwa9e = 10.17605/OSF.IO/GWA9E (2026-01-25) is a 'framework preregistration', not a protocol of one experiment;
+    it was dated one day after the first plasma data session (2026-01-24). Not live-checked in memory.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153
+  as_of: '2026-01-25'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: The OSF framework registration was filed one day after data collection began, so it is not a true pre-registration
+    of the plasma experiment.
+  say_ru: Рамочная регистрация на OSF подана на день позже начала сбора данных — это не настоящая предрегистрация эксперимента.
+  supersedes: null
+  origin: v1:materials/identifiers.md:99
+- id: hyperbolic-blood-plasma.c19-claim
+  claim: 'Claim: the hyperbolic field changes blood-plasma coagulation (p=0.027; -37 %/-42 %; ''Hypothesis Supported''; effect
+    ''reproduced'').'
+  status: refuted
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: 'no'
+  say_en: The plasma result is suggestive but inconclusive; it is not a demonstrated or reproduced effect.
+  say_ru: Результат по плазме - наводящий, но неубедительный; эффект не доказан и не воспроизведён.
+  ledger: C19
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.c19-data
+  claim: The data README lists 7 patients, 101 images, 33 samples, experiment period Jan 24 - Feb 7, 2026.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:21
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:22
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:23
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: 'The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026.'
+  say_ru: 'Набор данных исследования плазмы: 7 участников, 101 фотография, 33 образца, 24 января - 7 февраля 2026.'
+  ledger: C19
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.c19-detector
+  claim: The -37 %/-42 % figures come from an automatic detector with a '95 %+ false positive rate'.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: The -37%/-42% figures come from a detector with over 95% false positives.
+  say_ru: Цифры -37%/-42% получены детектором с долей ложных срабатываний свыше 95%.
+  ledger: C19
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.c19-pvalue
+  claim: p=0.027 is one run of one model (11 of 19); other models are at chance, batch 15/30 = 50 %; the exact one-sided binomial
+    for 11/19 at 1/3 is 0.024; the method for 0.027 is not given and no stats script exists; blinding labels are fixed order
+    (A control / B ch19 / C ch21), no shuffle.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024.
+  say_ru: p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024.
+  ledger: C19
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.c19-multiplicity
+  claim: In the article the authors themselves state that significance does not survive correction for multiplicity.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: The authors state the result does not survive multiplicity correction.
+  say_ru: Авторы сами пишут, что значимость не выдерживает поправки на множественность.
+  ledger: C19
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.c19-publication
+  claim: 'A planned journal publication (April-May 2026) did not happen; only the self-published article #11 exists. Cortical/Nolan/T+T0T-
+    are absent from the repo texts.'
+  status: stated
+  source: v1:materials/claims-ledger.md:61
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The plasma work is not published in a peer-reviewed journal; only a self-published article exists.
+  say_ru: Работа по плазме не опубликована в рецензируемом журнале; есть только самиздат-статья.
+  ledger: C19
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.s-blp-1
+  claim: 'The dataset exists as described: 7 patients, 101 photos; photos match logs.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:21
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The plasma dataset (7 participants, 101 photos) exists as described in its README.
+  say_ru: Набор данных по плазме (7 участников, 101 фото) существует как описан в его README.
+  ledger: S-BLP-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:115
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:22
+- id: hyperbolic-blood-plasma.s-blp-2
+  claim: One blind Gemini run chose channel 19 in 11 of 19 triplets (B=11, A=5, C=3); not separable from position preference
+    because labels are fixed order A control / B ch19 / C ch21 with no shuffle.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The 11-of-19 result is one model run and cannot be separated from position preference.
+  say_ru: 'Один слепой прогон Gemini выбрал канал 19 в 11 из 19 триплетов (B=11, A=5, C=3) - Не отделим от предпочтения позиции:
+    метки фиксированного порядка A контроль / B ch19 / C ch21, shuffle нет'
+  ledger: S-BLP-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:116
+- id: hyperbolic-blood-plasma.s-blp-3
+  claim: CV models do not reach p<0.05 on 19 triplets; the DINOv2 signal disappears when cropped to plasma (47.8 % to 34.3
+    %), so it is tube context; best CV verdict by the authors is 'suggestive but inconclusive' (p=0.1462).
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict.
+  say_ru: CV-модели не достигают p<0.05 на 19 триплетах; сигнал DINOv2 исчезает при кропе до плазмы (47.8 % → 34.3 %) - Сигнал
+    — контекст пробирки; авторский вердикт лучшего CV — «suggestive but inconclusive» (p=0.1462)
+  ledger: S-BLP-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:117
+- id: hyperbolic-blood-plasma.s-blp-4
+  claim: The study's own CV clot detector is rejected by the repo (false positives >95 %); exactly 1 of 101 photos shows lysis
+    (ch19), an n=1 observation.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis.
+  say_ru: Собственный CV-детектор сгустков отвергнут самим репо; ровно 1 фото из 101 показывает лизис (ch19) - False positives
+    >95 %; n=1 наблюдение
+  ledger: S-BLP-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:118
+- id: hyperbolic-blood-plasma.s-blp-5
+  claim: 'Claim: Issue 1 ''Hypothesis Supported''; README p=0.027 ''Significant''; Issue 8 ''statistically significant findings
+    ready for publication''. Behind them is unblinded CV/LLM with no inferential test; exact one-sided binomial for 11/19
+    at 1/3 is 0.024 (method for 0.027 not stated, no stats script); -37 %/-42 % have no test.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The claimed significance (p=0.027) is not reproducible from the repo; the exact binomial gives 0.024 and the -37%/-42%
+    have no test.
+  say_ru: За ними — неслепой CV/LLM без inferential-теста; точный односторонний биномиальный тест для 11/19 при 1/3 = 0.024
+    (метод 0.027 не указан, скрипта статистики нет); −37 %/−42 % без теста
+  ledger: S-BLP-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:119
+- id: hyperbolic-blood-plasma.s-blp-6
+  claim: 'Claim: peer-reviewed article April-May 2026; preregistration ''before data collection''; biochemistry (fibrinogen
+    r=0.72, D-dimer). No manuscript or submission record; registration dated 25.01.2026 with an earlier donor log; biochemistry
+    folders are ''planned'' with no data.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: No manuscript, submission record or biochemistry data exists; the preregistration date is later than an earlier
+    donor log.
+  say_ru: Рукописи, записи подачи и биохимических данных нет; дата регистрации позже раннего лога донора.
+  ledger: S-BLP-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:120
+- id: hyperbolic-blood-plasma.s-blp-7
+  claim: 'Claim: ''reproducible signal across different models'', ''time-lapse 1 frame/5 min'', patent ''protects technology''.
+    Most blind runs are at or below chance (GPT-5 23.6 %, Groq 33.3 %); the dataset is 101 still photos; KZ 2025/1095.1 is
+    an application not a patent.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application.
+  say_ru: Большинство слепых прогонов на/ниже шанса (GPT-5 23.6 %, Groq 33.3 %); датасет — 101 статичное фото; KZ 2025/1095.1
+    — заявка, не патент
+  ledger: S-BLP-7
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:121
+- id: hyperbolic-blood-plasma.s-blp-8
+  claim: 'Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels,
+    manuscript, 30 donors; no data, fixed A/B/C order, plans only.'
+  status: open
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Clotting time, the biochemical panel and randomized blinding are not done.
+  say_ru: Нет данных / фиксированный порядок A/B/C / планы
+  ledger: S-BLP-8
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:122
+- id: hyperbolic-blood-plasma.oq-blp-1
+  claim: 'Protocols disagree: exposure time (about 1 h 12 min / 35-40 / 30 min / 68-94 min windows in logs); tubes and centrifuge
+    (EDTA, 3000 rpm, 10 min in issue 3 vs no anticoagulant in issues 1-2 and 2000 rpm, 5 min in logs); anticoagulant type
+    NOT VERIFIED.'
+  status: open
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Протоколы расходятся: время экспозиции (≈1 ч 12 мин / 35–40 / 30 мин / окна 68–94 мин в логах); пробирки и центрифуга
+    (EDTA, 3000 об/мин, 10 мин в issue 3 против без антикоагулянта в issue 1 и 2000 об/мин, 5 мин в логах); **тип антикоагулянта
+    NOT VERIFIED**'
+  ledger: BLP-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:78
+- id: hyperbolic-blood-plasma.oq-blp-2
+  claim: 'Clocks: photo EXIF times and protocol times mismatch for several donors (photos before or within the irradiation
+    window for four; a 3 h shift would reconcile but is undocumented), so a clotting-time axis cannot be built; OSF date 25.01.2026
+    vs an earlier donor log.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/data/
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Часы: EXIF-метки фото и протокольные времена не совпадают у нескольких доноров (фото раньше/вместе с окном облучения
+    у четырёх; сдвиг ≈3 ч согласовал бы, но не задокументирован) — ось времени свёртывания построить нельзя; дата OSF 25.01.2026
+    против более раннего лога донора'
+  ledger: BLP-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:79
+- id: hyperbolic-blood-plasma.oq-blp-3
+  claim: 'Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 ''samples'', 19 triplets from 5 donors, ''41
+    unique comparison sets''; 24 vs 34 multichannel photos (24+10 reconciles, an inference); p 0.027 vs exact 0.024; the 0.027
+    method is unstated.'
+  status: open
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Счётные единицы: 7 доноров, 101 фото, 40 одноканальных, 33 «образца», 19 триплетов от 5 доноров, «41 unique comparison
+    sets»; 24 против 34 мультиканальных фото (сходятся арифметикой 24+10, это вывод); p 0.027 против точного 0.024; метод
+    0.027 не указан'
+  ledger: BLP-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:80
+- id: hyperbolic-blood-plasma.oq-blp-4
+  claim: 'Within reports: the 02-25 report says ch19 has highest lysis but its table gives ch21 higher (0.626 vs 0.595); 03-12
+    ranks ch19 > ch21 > control though Gemini''s row has control 26.3 % above ch21 15.8 %; issue 5 fibrinogen ''In Progress''
+    yet r=0.72; PT/APTT ''Complete'' with ''planned'' folders; ''8 LLM+CV models'' vs 4 provider families.'
+  status: open
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/reports/
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Внутри отчётов: 02-25 говорит ch19 высший лизис, таблица даёт ch21 выше (0.626 vs 0.595); 03-12 ставит ch19 > ch21
+    > контроль, при том что в строке Gemini контроль 26.3 % выше ch21 15.8 %; issue 5: фибриноген «In Progress», но r=0.72;
+    PT/APTT «Complete» при папках «planned»; «8 LLM+CV моделей» против 4 семейств провайдеров'
+  ledger: BLP-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:81
+- id: hyperbolic-blood-plasma.oq-blp-5
+  claim: A personal e-mail of an external collaborator remains in three mirror files (removal is for the maintainers); donor
+    consent and screening are not confirmed by any artifact; the article's publication, DOI and journal are not named (external
+    fact).
+  status: open
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Персональный e-mail внешнего коллаборатора остаётся в трёх файлах зеркала (`ISSUE_1_UPDATED.md`, `ISSUE_2_UPDATED.md`,
+    зеркальный README); удаление — решение мейнтейнеров; согласие доноров и скрининг не подтверждены артефактом; публикация
+    статьи, DOI и журнал не названы (внешний факт)
+  ledger: BLP-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:82
+- id: hyperbolic-blood-plasma.oq-blp-6
+  claim: Whether KZ 2025/1095.1 has progressed beyond 'Filed' is not recorded in the repo.
+  status: open
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Продвинулась ли KZ 2025/1095.1 дальше «Filed» — в репо не записано
+  ledger: BLP-6
+  supersedes: null
+  origin: v1:materials/open-questions.md:83
+- id: hyperbolic-blood-plasma.oq-blp-7
+  claim: The mirror README (423 lines) differs from the root README (504 in the earlier version); issues 4, 7, 9 exist only
+    as table rows.
+  status: open
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/README.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Зеркальный README (423 строки) расходится с корневым (504 в прежней версии); issues 4, 7, 9 существуют только строками
+    таблицы
+  ledger: BLP-7
+  supersedes: null
+  origin: v1:materials/open-questions.md:84
+- id: hyperbolic-blood-plasma.data-collection-2026-01-24
+  claim: 'Plasma data collection 2026-01-24..2026-02-07: 7 patients, 101 photos (data README); OSF registration osf.io/gwa9e
+    dated 2026-01-25, a day after the first session.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:21
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:22
+  as_of: '2026-01-24'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: Claim limited to what data/README shows (7 patients, 101 photos, period); the earlier '7 sessions' wording was dropped.
+  external: caveat
+  say_en: The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration
+    is dated one day after the first session.
+  say_ru: 'Исследование плазмы: данные собраны 24 января - 7 февраля 2026 (7 участников, 101 фото); регистрация OSF датирована
+    днём позже первой сессии.'
+  supersedes: null
+  origin: v1:materials/chronology.md:76
+- id: hyperbolic-blood-plasma.llm-report-2026-02-26
+  claim: 2026-02-26 LLM photo-analysis report; the repo itself rejects the CV clot detector (95%+ false positives).
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
+  as_of: '2026-02-26'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector
+    as unreliable.
+  say_ru: 26 февраля 2026 г. выполнен LLM-анализ фото плазмы; само исследование отвергает CV-детектор сгустков как ненадёжный.
+  supersedes: null
+  origin: v1:materials/chronology.md:80
+- id: hyperbolic-blood-plasma.comparative-llm-2026-03-12
+  claim: '2026-03-12/14 comparative blind LLM analysis: Gemini 11 of 19 triplets chose channel 19 (57.9%); the CV/ML report
+    states no CV model reaches p<0.05.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:169
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
+  as_of: '2026-03-12'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: 'Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory,
+    not confirmatory.'
+  say_ru: 'Слепое LLM-сравнение (март 2026 г.): 11 из 19 триплетов выбрали канал 19; ни одна CV/ML-модель не достигла p<0,05.
+    Разведочный результат.'
+  supersedes: null
+  origin: v1:materials/chronology.md:82
+- id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study (public; role: исследование;
+    language Jupyter Notebook; last push 2026-07-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The ASRP_Hyperbolic_Field_BloodPlasma_Study repository belongs to this project's codebase.
+  say_ru: Репозиторий ASRP_Hyperbolic_Field_BloodPlasma_Study относится к кодовой базе проекта.
+  supersedes: null
+  origin: v1:materials/repositories.md:140
+  also:
+  - v1:materials/repositories.json:1287
+- id: hyperbolic-blood-plasma.first-concept-text
+  claim: The earliest text that describes processing blood plasma in hyperbolically modulated fields as a medical concept
+    is "Time as Medicine" (workspace record created 2026-01-26, no publication date), two days after plasma data collection
+    began (2026-01-24).
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:9
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  as_of: '2026-01-26'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A "temporal medicine" text on plasma was written in January 2026.
+  say_ru: Текст о «временной медицине» с плазмой написан в январе 2026 года.
+  supersedes: null
+  origin: sleep:B1
+- id: hyperbolic-blood-plasma.c19-data-unlocated
+  claim: '19 triplets from 5 donors and a single operator: not located in data/README (a CV/ML report refers to ''19 sets''
+    only).'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here.
+  say_ru: Анализ использует 19 триплетов (наборов); число доноров и операторов за ними здесь не подтверждено.
+  note: 'absence in corpus: ''5 donors'' / ''one operator'' not found in data/README'
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.comparative-llm-p-exact
+  claim: The exact one-sided binomial for 11 of 19 at 1/3 is 0.024; the 0.027 quoted in reports has no stated method and no
+    statistics script exists.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024.
+  say_ru: Приведённое p=0,027 не имеет описанного метода; точный биномиальный тест для 11/19 даёт 0,024.
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:61
