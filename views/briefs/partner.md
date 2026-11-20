@@ -22,6 +22,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
 - **OSNOVA GmbH** — OSNOVA GmbH is listed as a collaboration partner on the ASRP site. ⚠️ `osnova-gmbh.partner-collaborations-page`
+- **Patrons (≈$165k cumulative)** — ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. `patrons.c4-165k`
+- **Patrons (≈$165k cumulative)** — The patron figure is the sum of the public list on the company site. `patrons.table-sums-164k`
 
 ## company
 

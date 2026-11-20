@@ -28,6 +28,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
 - **OSNOVA GmbH** — OSNOVA GmbH is listed as a collaboration partner on the ASRP site. ⚠️ `osnova-gmbh.partner-collaborations-page`
+- **Patrons (≈$165k cumulative)** — ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. `patrons.c4-165k`
+- **Patrons (≈$165k cumulative)** — The patron figure is the sum of the public list on the company site. `patrons.table-sums-164k`
 
 ## company
 
@@ -408,6 +410,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## school-media-journal
 
 - **Flow: one account across media, school and journal (claim)** — Describe these as ASRP's own picture of how the parts should connect. ⚠️ `media-to-school-to-journal.reinforce-claim`
+- **Flow: one account across media, school and journal (claim)** — Registration goes through asrp.tech, and one ASRP account is used across the projects. ⚠️ `media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20`
 - **Flow: school to research participants and data** — The only documented school-to-study flow is one small April 2026 yeast cohort. ⚠️ `school-to-research-participants.yeast-cohort-at-school`
 - **Flow: workspace content to the school platform (api_sync)** — Articles are exported from a workspace to the platform; the sync tooling itself is not in the repo. ⚠️ `content-to-platform.api-sync-110`
 

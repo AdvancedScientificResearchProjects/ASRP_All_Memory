@@ -68,4 +68,4 @@ The gate in force since 2026-09-26 addresses point 3 [f:pre-submission-gate.effe
 - Do not carry names of individual patrons [f:patrons.named-list-owner-gate].
 
 ## How to say it outside
-"ASRP is pre-revenue. It reports support from private patrons (founder-disclosed), and has applied to several programmes without success so far." Do not state patron totals as confirmed, DAAT or affiliate income, or any partnership with DARPA or national labs.
+"ASRP is pre-revenue. Its site lists about $165k of support from 22+ private patrons, and it has applied to several programmes without success so far" [f:patrons.c4-165k]. The patron total may be quoted as the company's published figure; do not present it as audited or bank-confirmed, DAAT or affiliate income, or any partnership with DARPA or national labs.

@@ -1,20 +1,5 @@
 entity: media-to-school-to-journal
 facts:
-- id: media-to-school-to-journal.one-account-not-verified
-  claim: Ecosystem map states that one registration in ASRP.media gives access to the journal, the school, the bot and the
-    marketplace; its own evidence table marks this NOT VERIFIED (no evidence on the page).
-  status: open
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Do not say 'one account for everything' as a working feature.
-  say_ru: Не говорить «один аккаунт ко всему» как о работающей функции.
-  supersedes: null
-  origin: fill:G4
-  also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:149
-  verified_by: provenance-auditor
 - id: media-to-school-to-journal.reinforce-claim
   claim: 'Ecosystem map claims all sub-products reinforce each other: the bot feeds the forecasting system, the journal links
     to project repos, the media turns research into mass content.'
@@ -28,3 +13,17 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
+- id: media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20
+  claim: 'Owner 2026-11-20: registration is central - "Register" on the school or media site sends the user to asrp.tech, and
+    the account created there works across all ASRP projects. Not checked in code (no auth repo in memory scope).'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:19
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Registration goes through asrp.tech, and one ASRP account is used across the projects.
+  say_ru: Регистрация идёт через asrp.tech, и один аккаунт ASRP работает во всех проектах.
+  supersedes: media-to-school-to-journal.one-account-not-verified@2026-11-20
+  origin: owner:2026-11-20

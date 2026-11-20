@@ -22,6 +22,8 @@
 - **Kapusta.money — субстрат рейтинговой системы** — Кода кошелька, токена или расчёта через QRL для Kapusta/GMS в организации нет. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. ⚠️ `kapusta-money.definition`
 - **OSNOVA GmbH** — OSNOVA GmbH указана как партнёр на сайте ASRP. ⚠️ `osnova-gmbh.partner-collaborations-page`
+- **Patrons (≈$165k cumulative)** — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. `patrons.c4-165k`
+- **Patrons (≈$165k cumulative)** — Цифра по патронам - сумма публичного списка. `patrons.table-sums-164k`
 
 ## company
 
