@@ -24,7 +24,7 @@ since a security fix [f:gfs.api-disabled-2026-08-06].
 ## Leads to
 - Registration: the school and media send users to asrp.tech; the account made there works across the projects
   [f:media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20].
-- Patron and investor pages (money flows, see `flows/money.md`).
+- Patron and investor pages (money flows, see `pages/flows/money.md`).
 
 ## Honest status
 - **Proven:** page and project counts at extraction [f:asrp-tech.site-18-projects]; partner count [f:asrp-tech.public-partner-count].

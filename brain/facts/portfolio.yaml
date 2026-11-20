@@ -149,5 +149,5 @@ facts:
   say_ru: Проекты ASRP в основном ранней стадии; независимой валидации нет.
   supersedes: null
   origin: agent:2026-11-20
-  note: memory synthesis (agent 2026-11-20) over the per-project facts cited on projects/portfolio.md; an interpretation,
+  note: memory synthesis (agent 2026-11-20) over the per-project facts cited on pages/projects/portfolio.md; an interpretation,
     not a source statement

@@ -601,7 +601,7 @@
    "никогда|never|нельзя|запрещ|not allowed|must not|не допуска|PII"
   ],
   "sources": [
-   "memory-policy.md",
+   "rules/memory-policy.md",
    "index.md"
   ],
   "ref": "Contracts live in the private submodule sources/legal/contracts/asrp (update=none; may be empty until initialized). Signatory names, IINs, contacts and bank details must NEVER be written to memory (memory-policy: counterparty/personal PII forbidden; sensitive-verified facts go neutral with sensitivity: internal).",

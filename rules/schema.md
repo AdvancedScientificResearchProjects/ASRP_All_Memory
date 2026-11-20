@@ -12,7 +12,7 @@ related: ["[[ADR-0005-memory-v2-brain]]"]
 
 Machine-checked by `tools/check.py --schema`. YAML everywhere; EN canon; RU only in `*_ru` / `say_ru` fields.
 
-## 1. Neurons — `entities.yaml`
+## 1. Neurons — `brain/entities.yaml`
 One list, one row per thing you can think about. `id` is stable, kebab-case, never reused.
 
 ```yaml
@@ -25,7 +25,7 @@ One list, one row per thing you can think about. `id` is stable, kebab-case, nev
   status: active                  # active | planned | dormant | closed | refuted | unknown
   ids: {kz_patent: "2025/1095.1"} # closed key list = v1 AGENTS.md ids
   since: 2025                     # first documented year (YYYY or YYYY-MM-DD), null if unknown
-  home: projects/fbhfs.md         # story page, only if one exists
+  home: pages/projects/fbhfs.md         # story page, only if one exists
 ```
 
 **`kind` (closed):** `company` · `legal-entity` · `direction` · `idea` · `concept` · `method` · `project` ·
@@ -33,7 +33,7 @@ One list, one row per thing you can think about. `id` is stable, kebab-case, nev
 (copyright, trademark, licence) · `person` · `organization` (institution, partner, funder, publisher) ·
 `grant-application` · `event` · `era` · `channel` (site, social, media outlet) · `flow`.
 
-## 2. Facts — `facts/<entity-id>.yaml`
+## 2. Facts — `brain/facts/<entity-id>.yaml`
 Everything checkable about one neuron. A fact has exactly one home (ADR-0002).
 
 ```yaml
@@ -55,9 +55,9 @@ facts:
 ```
 Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
 `refuted` keeps the false wording in `claim` and the correction in `say_*`. Students' data, biodata, counterparty
-personal data — never (memory-policy.md).
+personal data — never (rules/memory-policy.md).
 
-## 3. Strong synapses — `links/strong.yaml` (canon, curated)
+## 3. Strong synapses — `brain/links/strong.yaml` (canon, curated)
 ```yaml
 - {from: fbhfs, type: built_on, to: hyperbolic-field-theory, source: "path:line", status: proven}
 ```
@@ -91,7 +91,7 @@ personal data — never (memory-policy.md).
 | `contradicts` | documents disagree | fact/work → fact/work |
 | `during` | happened in era | event/project → era |
 
-## 4. Weak synapses — `links/weak.yaml` (hypotheses, never facts)
+## 4. Weak synapses — `brain/links/weak.yaml` (hypotheses, never facts)
 ```yaml
 - from: daat-2020
   to: hyperbolic-daat-crystal
@@ -104,16 +104,16 @@ personal data — never (memory-policy.md).
   found_at: 2026-11-20
 ```
 
-## 5. Usage — `usage/log.jsonl`
+## 5. Usage — `brain/usage/log.jsonl`
 One JSON line per finished agent task: `{"ts", "task", "nodes": [...ids], "files": [...], "helpful": [...ids]}`.
 `tools/learn.py` turns co-usefulness into weights on weak synapses (decay half-life 60 days); proposes
 weak → strong when a weak link was helpful ≥ 3 times (acceptance by verifier, owner for sensitive kinds).
 
-## 6. Story pages — `company.md`, `directions/`, `ideas/`, `projects/`, `flows/`, `people/`
+## 6. Story pages — `pages/company.md`, `pages/directions/`, `pages/ideas/`, `pages/projects/`, `pages/flows/`, `pages/people/`
 One page = one neuron that has a story (why it exists, what it is built on, where it leads). EN. Frontmatter:
 ```yaml
 ---
-id: hyperbolic-field          # = entities.yaml id (page path is that neuron's `home`)
+id: hyperbolic-field          # = brain/entities.yaml id (page path is that neuron's `home`)
 kind: direction               # company | direction | idea | project | flow | person | era
 title: "Hyperbolic field"
 status: draft                 # draft | verified
@@ -130,6 +130,6 @@ No placeholders, no TODO. Unknown → say "not documented" and add an open fact.
 `{id, pattern, unless, say, source}`; `tools/check.py FILE` flags sentences that break them (sites, articles,
 decks before publishing). New rule = new row + source.
 
-## 8. Sensitive writes — `proposals/`
+## 8. Sensitive writes — `owner/proposals/`
 New facts about patents, money, legal status, people, or anything set `external: ok` for the first time, are
-written with `external: no` and listed in `proposals/<topic>.md` (fact id + one line why) until the owner says yes.
+written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id + one line why) until the owner says yes.
