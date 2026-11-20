@@ -12,7 +12,7 @@ updated: 2026-11-20
 
 | Entity | Documented facts | Role |
 |---|---|---|
-| ASRP LLC, Florida | registry no. L17000209665, filed 2017-10-10 [f:asrp-llc-florida.sunbiz-id], [f:asrp-llc-florida.founded]; reinstated 2025-06-10 after administrative dissolution [f:asrp-llc-florida.reinstated-active]; three authorized members [f:asrp-llc-florida.authorized-members] | operating and contracting entity; applicant in every funding application [f:legal-entities.funding-applicant-is-llc]; holds one copyright [f:asrp-llc-florida.holds-1-of-4-copyrights]; own DOI prefix [f:asrp-llc-florida.crossref-prefix] |
+| ASRP LLC, Florida | registry no. L17000209665, filed 2017-10-10 [f:asrp-llc-florida.sunbiz-id], [f:asrp-llc-florida.founded]; reinstated 2025-06-10 after administrative dissolution and three authorized members — both stated via the indexed Sunbiz page, registry not opened directly [f:asrp-llc-florida.reinstated-active] [f:asrp-llc-florida.authorized-members] | operating and contracting entity; applicant in every funding application [f:legal-entities.funding-applicant-is-llc]; holds one copyright [f:asrp-llc-florida.holds-1-of-4-copyrights]; own DOI prefix [f:asrp-llc-florida.crossref-prefix] |
 | ASRP TOO PNIR (KZ LLP), Baikonur | BIN and registration 2024-01-27 [f:asrp-too-pnir-kazakhstan.bin]; live registry status not verified [f:asrp-too-pnir-kazakhstan.live-status-unverified] | correspondence address and fee payer of patent applications, not applicant [f:asrp-too-pnir-kazakhstan.not-patent-applicant] |
 | ASRP UK entity (Companies House) | incorporated 2017-10-19, dissolved 2019-03-26 [f:asrp-uk-entity.dissolved] | none today |
 
@@ -34,4 +34,4 @@ The LLC (2017) was the first vehicle [f:asrp-llc-florida.founded]; the UK entity
 - **Open:** a chain of rights LLP to LLC and an executed holding are named by the investor overview itself as still to be formalized [f:investor-package.self-disclosed-ip-risk]; owner position of 2026-11-19 keeps applicants individual [f:patent-portfolio.individual-applicants-rule].
 
 ## How to say it outside
-"ASRP LLC (Florida, active) is the operating company. A Kazakh LLP serves as the address for patent correspondence. The UK company was dissolved in 2019." Never "the LLP owns the patents" [f:asrp-too-pnir-kazakhstan.holds-portfolio-stated-not-fact].
+"ASRP LLC (Florida; active per the public registry listing) is the operating company. A Kazakh LLP serves as the address for patent correspondence. The UK company was dissolved in 2019." Never "the LLP owns the patents" [f:asrp-too-pnir-kazakhstan.holds-portfolio-stated-not-fact].

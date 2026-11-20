@@ -100,3 +100,80 @@ facts:
   supersedes: null
   origin: fill:G5
   verified_by: provenance-auditor
+- id: asrp-ecosystem-map.six-clusters
+  claim: 'The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal,
+    research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field
+    studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System,
+    ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).'
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:39
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:44
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP describes itself as six clusters.
+  say_ru: ASRP описывает себя как шесть кластеров.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-ecosystem-map.designed-data-flow
+  claim: The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed an analytical layer that produces
+    publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate;
+    its own evidence table marks both the student raw-data claim and the Kapusta mechanism NOT VERIFIED.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:56
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:60
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:154
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:155
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The data flow from school and bot into forecasts is a design, not a documented working pipeline.
+  say_ru: Поток данных из школы и бота в прогнозы — замысел, а не подтверждённый конвейер.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-ecosystem-map.inspira-in-daat-stack
+  claim: The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal stack (crystal + Inspira-X + neurointerface)
+    and as an ASRP.drift module; the DAAT study does not combine them.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:96
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:99
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built.
+  say_ru: Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: the study-side contradiction is in daat-crystal.c16-working-stack and hyperbolic-daat-crystal.c16-design
+- id: asrp-ecosystem-map.gms-meta-cluster
+  claim: The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money
+    into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:114
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:23
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:109
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GMS is the umbrella concept that ties five projects together on paper.
+  say_ru: GMS — зонтичная концепция, связывающая пять проектов на бумаге.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-ecosystem-map.one-account-claim
+  claim: The map claims one account gives access to every service (media, journal, school, bot, marketplace layer); its evidence
+    table marks this NOT VERIFIED.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:149
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A single account for all services is a claim with no evidence.
+  say_ru: Единая учётная запись для всех сервисов — заявление без доказательств.
+  supersedes: null
+  origin: agent:2026-11-20

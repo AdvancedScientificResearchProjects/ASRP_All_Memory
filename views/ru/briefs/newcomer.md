@@ -11,6 +11,10 @@
 - **ASRP Universal Operating System** — UOS не опирается на утверждения об НЛО или машине времени. `universal-operating-system.evidence-boundary`
 - **ASRP Universal Operating System** — UOS читает, но не изменяет три смежные системы экосистемы. `universal-operating-system.ecosystem-boundary`
 - **ASRP Universal Operating System** — UOS — внутренний исследовательский репозиторий; в публичный рассказ об экосистеме он не входит. `universal-operating-system.absent-from-self-portrait`
+- **Карта экосистемы ASRP** — ASRP описывает себя как шесть кластеров. ⚠️ `asrp-ecosystem-map.six-clusters`
+- **Карта экосистемы ASRP** — Поток данных из школы и бота в прогнозы — замысел, а не подтверждённый конвейер. ⚠️ `asrp-ecosystem-map.designed-data-flow`
+- **Карта экосистемы ASRP** — Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный. ⚠️ `asrp-ecosystem-map.inspira-in-daat-stack`
+- **Карта экосистемы ASRP** — GMS — зонтичная концепция, связывающая пять проектов на бумаге. ⚠️ `asrp-ecosystem-map.gms-meta-cluster`
 
 ## commerce
 
@@ -30,9 +34,9 @@
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC — компания во Флориде (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
-- **ASRP LLC (Florida)** — ASRP LLC действует во Флориде (восстановлена 2025-06-10). `asrp-llc-florida.reinstated-active`
-- **ASRP LLC (Florida)** — В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова. `asrp-llc-florida.authorized-members`
-- **ASRP LLC (Florida)** — Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис. ⚠️ `asrp-llc-florida.registered-agent-address`
+- **ASRP LLC (Florida)** — ASRP LLC действует во Флориде (восстановлена 2025-06-10) (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.reinstated-active`
+- **ASRP LLC (Florida)** — В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.authorized-members`
+- **ASRP LLC (Florida)** — Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.registered-agent-address`
 - **ASRP LLC (Florida)** — ASRP LLC — заявитель по одной из четырёх US-регистраций; остальные три — на основателя лично. ⚠️ `asrp-llc-florida.holds-1-of-4-copyrights`
 - **ASRP LLC (Florida)** — ROR-идентификатор ASRP — 03v7hjb52. `asrp-llc-florida.ror-id`
 - **ASRP LLC (Florida)** — DOI с префиксом 10.66082 — самоиздание ASRP. ⚠️ `asrp-llc-florida.crossref-prefix`
@@ -114,6 +118,15 @@
 - **Методы инициации осознанных сновидений (алгоритм Банченко)** — DOI 10.15761/JBN.1000134. `pub-lucid-dreaming-induction.doi`
 - **Методы инициации осознанных сновидений (алгоритм Банченко)** — Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023. ⚠️ `pub-lucid-dreaming-induction.submit-accept-publish-2023`
 - **Нейроинтерфейс (в терминологии ASRP)** — В терминологии ASRP «нейроинтерфейс» — перенос состояний сознания между субъектами; это концепция, не продукт. ⚠️ `neurointerface.definition`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — На странице проектов asrp.tech перечислено 18 проектов. `portfolio.site-lists-18-projects`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — Сайт сначала перечисляет 13 продуктов и платформ, затем пять исследований. `portfolio.site-order-products-then-studies`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — Сайт помечает семь программ как Active и две как Development. ⚠️ `portfolio.site-status-labels-nine`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — У девяти из 18 проектов на сайте нет ярлыка статуса. ⚠️ `portfolio.site-no-label-nine`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — Описание GFS на сайте отличается от того, что документируют репозитории. ⚠️ `portfolio.site-gfs-described-as-energy-flows`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — На сайте DAAT Crystal представлен только исследованием. ⚠️ `portfolio.daat-product-not-a-row`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — ASRP.dance — концепция без опубликованного исследования. ⚠️ `portfolio.dance-no-study`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — ASRP.fashion — продуктовая идея; прототип не задокументирован. ⚠️ `portfolio.fashion-listing-only`
+- **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — ASRP.exchange — проект-замысел; работающая биржа не задокументирована. ⚠️ `portfolio.exchange-private-repos-only`
 - **Прогнозирование социально-геополитических событий — Banchenko-Technology** — DOI 10.33425/2690-8077.1119. ⚠️ `pub-forecasting-banchenko-technology.doi`
 - **Прогнозирование социально-геополитических событий — Banchenko-Technology** — Статья Forecasting / Banchenko-Technology опубликована в 2024 г. (DOI 10.33425/2690-8077.1119). ⚠️ `pub-forecasting-banchenko-technology.published-2024`
 - **Прогнозирование социально-геополитических событий — Banchenko-Technology** — Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024. ⚠️ `pub-forecasting-banchenko-technology.submit-accept-publish-2024`
@@ -263,6 +276,7 @@
 - **GFS — Глобальная система прогнозирования** — Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, до первой патентной заявки; это высказывание идеи, а не проверенный результат. ⚠️ `gfs.idea-first-text-2024-10-06`
 - **GFS — Глобальная система прогнозирования** — Одна из четырёх гипотез механизма в исследовании GFS предполагает, что мозг принимает гиперболическое поле; гипотеза не проверена. ⚠️ `gfs.antenna-hypothesis`
 - **GFS — Глобальная система прогнозирования** — GFS v0.1.0 (MVP) датирован 12 сентября 2025; v1.0.0 помечена «Production» (14 октября 2025); v2.0.0 — план. ⚠️ `gfs.build-versions-2025`
+- **GFS — Глобальная система прогнозирования** — Каждая следующая статья линии прогнозирования цитирует предыдущие. `gfs.publication-chain-cites`
 - **Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)** — На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Plants Study — растения (OSF)** — На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. `hyperbolic-plants.osf-prereg-jgt3h`
 - **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — Репо — теория и синтез: 12 страниц, 0 собственных публикаций, сырых данных нет; суб-исследования только ссылками - Вердикт файла дерева; граф 43 узла / 54 связи, 0 сирот; 31 пометка TO VERIFY `hyperbolic-platform.s-plt-1`

@@ -394,3 +394,33 @@ facts:
   say_ru: Публичные тарифы GFS (Free $0 / Pro $29 / Enterprise $299) измерены, а конечные точки анализа не отвечали.
   supersedes: null
   origin: v1:maps/studies/global-forecasting-system.md:75
+- id: gfs.publication-chain-cites
+  claim: The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation
+    paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract
+    calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  also:
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p18
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: ok
+  say_en: Each later ASRP paper in the forecasting line cites the earlier ones.
+  say_ru: Каждая следующая статья линии прогнозирования цитирует предыдущие.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: page numbers are PDF pages; verified by text extraction 2026-11-20
+- id: gfs.chain-copyright-name-only
+  claim: No document located links the 2018 copyright 'Global Foresight System' (TXu002114560) to the 2024 forecasting paper
+    or to the patent applications beyond the shared name; the 2018 deposit is the earliest dated record of the name, not documented
+    as the origin of the 2024 design.
+  status: open
+  source: sources/legal/corporate/metadata.yaml:56
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The 2018 copyright and the later forecasting work share a name; no document shows the later work derives from it.
+  say_ru: Копирайт 2018 г. и позднее прогнозирование связаны названием; документа о происхождении нет.
+  supersedes: null
+  origin: agent:2026-11-20

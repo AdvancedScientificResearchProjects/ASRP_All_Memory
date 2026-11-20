@@ -1672,3 +1672,10 @@
   status: stated
   origin: v2:review-R2
   note: stated income stream; amounts not documented
+- from: portfolio
+  type: part_of
+  to: asrp
+  source: sources/website-content/tech/pages/projects/content.en.md:7
+  status: proven
+  note: the 18-project list shown on the company site
+  origin: agent:2026-11-20

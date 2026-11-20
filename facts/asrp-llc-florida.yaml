@@ -15,47 +15,61 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:24
 - id: asrp-llc-florida.reinstated-active
-  claim: After administrative dissolution ASRP LLC was reinstated on 2025-06-10 and is ACTIVE.
-  status: proven
+  claim: After administrative dissolution ASRP LLC was reinstated on 2025-06-10 and is ACTIVE (per the indexed Sunbiz page
+    and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked).
+  status: stated
   source: sources/legal/corporate/entities/asrp-llc-florida/record.md:13
   as_of: '2025-06-10'
-  checked: 2026-11-20
+  checked: '2026-11-20'
   verified_by: provenance-auditor
-  external: ok
-  say_en: ASRP LLC is active in Florida (reinstated 2025-06-10).
-  say_ru: ASRP LLC действует во Флориде (восстановлена 2025-06-10).
+  external: caveat
+  say_en: ASRP LLC is active in Florida (reinstated 2025-06-10) (per the indexed Sunbiz page and bizprofile.net; the Sunbiz
+    registry itself was not opened directly — bot-blocked).
+  say_ru: ASRP LLC действует во Флориде (восстановлена 2025-06-10) (по проиндексированной странице Sunbiz и bizprofile.net;
+    сам реестр Sunbiz напрямую не открыт — блокировка ботов).
   supersedes: null
   origin: v1:materials/identifiers.md:24 ; v1:materials/chronology.md:55
-  note: merged duplicate asrp-llc-florida.reinstated-2025-06-10 (one home)
+  note: 'record.md Верификация: direct Sunbiz fetch HTTP 403; data via WebSearch index + bizprofile.net (agree).'
+  also:
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:20
 - id: asrp-llc-florida.authorized-members
   claim: 'The Sunbiz record lists exactly three authorized members: Banchenko, Kapustin and Ovseannicova; ''co-founder''/''officer''
-    for other people is a title, not registry membership.'
-  status: proven
+    for other people is a title, not registry membership (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry
+    itself was not opened directly — bot-blocked).'
+  status: stated
   source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
   as_of: '2026-11-19'
-  checked: 2026-11-20
+  checked: '2026-11-20'
   verified_by: provenance-auditor
-  external: ok
-  say_en: 'The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova.'
-  say_ru: 'В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова.'
+  external: caveat
+  say_en: 'The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova (per the indexed Sunbiz page and
+    bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked).'
+  say_ru: 'В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова (по проиндексированной странице Sunbiz и bizprofile.net;
+    сам реестр Sunbiz напрямую не открыт — блокировка ботов).'
   supersedes: null
   origin: v1:materials/identifiers.md:24
+  note: 'record.md Верификация: direct Sunbiz fetch HTTP 403; data via WebSearch index + bizprofile.net (agree).'
+  also:
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:20
 - id: asrp-llc-florida.registered-agent-address
   claim: The Sunbiz record names Registered Agents Inc as registered agent and gives a registered-agent principal address
     in St. Petersburg, FL; this is a registered-agent address, not an operating office. (The 'changed 2026-02-28' detail is
-    not on the cited lines.)
-  status: proven
+    not on the cited lines.) (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly
+    — bot-blocked).
+  status: stated
   source: sources/legal/corporate/entities/asrp-llc-florida/record.md:14
   also:
   - sources/legal/corporate/entities/asrp-llc-florida/record.md:15
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:20
   as_of: '2026-07-23'
-  checked: 2026-11-20
+  checked: '2026-11-20'
   verified_by: provenance-auditor
-  note: Address and registered agent (Registered Agents Inc) verified in record.md; the "changed 2026-02-28 / live 2026-07-23"
-    details are not in the corporate files.
+  note: 'record.md Верификация: direct Sunbiz fetch HTTP 403; data via WebSearch index + bizprofile.net (agree).'
   external: caveat
-  say_en: The registered address is a registered-agent address in St. Petersburg, Florida, not an operating office.
-  say_ru: Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис.
+  say_en: The registered address is a registered-agent address in St. Petersburg, Florida, not an operating office (per the
+    indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked).
+  say_ru: Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис (по проиндексированной
+    странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов).
   supersedes: null
   origin: v1:materials/identifiers.md:24
 - id: asrp-llc-florida.holds-1-of-4-copyrights

@@ -1,11 +1,13 @@
 entity: asrp-too-pnir-kazakhstan
 facts:
 - id: asrp-too-pnir-kazakhstan.bin
-  claim: ASRP TOO PNIR has BIN 240140033296 and was registered 2024-01-27 in Kazakhstan (Baikonur).
+  claim: ASRP TOO PNIR has BIN 240140033296 and a registration date of 2024-01-27 (Kazakhstan, Baikonur) per the corporate
+    record; its live status in the state register was not verified.
   status: proven
   source: sources/legal/corporate/README.md:75
   also:
   - sources/legal/corporate/metadata.yaml:36
+  - sources/legal/corporate/entities/asrp-too-pnir-kazakhstan/record.md:1
   as_of: '2024-01-27'
   checked: 2026-11-20
   verified_by: provenance-auditor
@@ -14,8 +16,7 @@ facts:
   say_ru: ТОО ПНИР — казахстанское ТОО, зарегистрировано в январе 2024.
   supersedes: null
   origin: v1:materials/identifiers.md:25 ; v1:materials/chronology.md:40
-  note: 'BIN kept in claim only; owner has not confirmed printing the BIN externally (R1 #16).; merged duplicate asrp-too-pnir-kazakhstan.registered-2024
-    (one home)'
+  note: 'record.md: kyc.kz 410/404, adata 404 — live status not verified.'
 - id: asrp-too-pnir-kazakhstan.not-patent-applicant
   claim: 'In the application documents the LLP is the correspondence address and fee payer, not the applicant; applicants
     are individuals (FBHFS/GFS/Biophotonic: three co-founders; drift: two; Inspira-X: an individual plus an ambiguous ''Banchenko

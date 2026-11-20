@@ -21,12 +21,23 @@ repos (model, API, site, bot, infrastructure, study); the product plane does not
   [f:gfs-patent.refiled-2025-11-08]. This mirrors ASRP.art [f:asrp-art.withdraw-refile-parallel-gfs].
 - Whitepaper with GMS in 2025 [f:pub-gms-gfs-whitepaper.published-2025-01]; the only empirical test is a 2024 regression on ten rows [f:global-forecasting-system.s-gfs-3].
 
+## Publication lineage
+Each step cites the one before it [f:gfs.publication-chain-cites]; the first step is linked only by name [f:gfs.chain-copyright-name-only].
+1. **Name, 2018.** US Copyright TXu002114560 "Global Foresight System", registered 2018-08-27 to Banchenko personally [f:copyright-txu002114560.registration]. No document shows the 2024 design derives from it (hypothesis: continuity of the idea).
+2. **Methods.** Lucid-dreaming induction paper (Banchenko Algorithm), 2023-03-24, DOI 10.15761/JBN.1000134 [f:pub-lucid-dreaming-induction.doi] [f:pub-lucid-dreaming-induction.submit-accept-publish-2023]; dream-synchronisation paper, published 2024-01-29, DOI 10.33140/IIMJ.02.01.06 [f:pub-dream-synchronisation.doi] [f:pub-dream-synchronisation.submit-accept-publish-2024]. The forecasting paper cites both as its methods.
+3. **Banchenko-Market, 2023-08.** Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414 [f:pub-banchenko-market.doi] [f:pub-banchenko-market.published-2023-08]; the idea has press traces from 2022-01-25 [f:banchenko-market.first-appearance].
+4. **Forecasting paper (Banchenko-Technology), 2024-07-04.** DOI 10.33425/2690-8077.1119 (Japan Journal of Research) [f:pub-forecasting-banchenko-technology.doi] [f:pub-forecasting-banchenko-technology.submit-accept-publish-2024]; the earliest text under the name GFS [f:gfs.first-appearance].
+5. **GMS/GFS whitepaper, 2025-01.** DOI 10.33140/JIBF.03.01.03, "a logical continuation" of the 2023 market paper [f:pub-gms-gfs-whitepaper.doi] [f:pub-gms-gfs-whitepaper.published-2025-01].
+6. **Kazpatent application KZ 2025/1096.1,** filed 2025-11-08, by the three founders as individuals [f:gfs-patent.number-and-filing] [f:gfs-patent.applicants-three-cofounders]; predecessor 2024/1018.1 withdrawn [f:gfs-patent.predecessor-2024-1018-1].
+Honest reading: the chain is documented by citations (steps 2 to 5) and by dates (step 6); it is a paper trail, not evidence that forecasting works. The 2024 press interview on a "market of dreams" came 24 days before step 4 [f:gfs.media-precursor-2024-06-10] (hypothesis: a media precursor).
+
 ## Built on
+- [[pub-lucid-dreaming-induction]], [[pub-dream-synchronisation]], [[pub-banchenko-market]] (cited by the forecasting paper; see Publication lineage); [[copyright-txu002114560]] (name only, hypothesis).
 - [[banchenko-dream-research]] (lineage, hypothesis); [[kapustin-dream-match-search]] (reuse unconfirmed) [f:kapustin-dream-match-search.reuse-in-gfs-unconfirmed];
   [[brain-h-field-antenna]] (hypothesis) [f:gfs.antenna-hypothesis].
 
 ## Leads to
-- [[gfs-patent]]; [[gms]] (whitepaper umbrella); [[kapusta-money]] (named rating mechanism) [f:kapusta-money.rating-mechanism-from-gfs-patent].
+- [[pub-forecasting-banchenko-technology]] and [[pub-gms-gfs-whitepaper]] (the publication chain above); [[gfs-patent]]; [[gms]] (whitepaper umbrella); [[kapusta-money]] (named rating mechanism) [f:kapusta-money.rating-mechanism-from-gfs-patent].
 
 ## Honest status
 - Proven: no analysis or forecast route in the live API [f:gfs.c9-no-routes]; old path disabled [f:gfs.c9-410]; "Active" means billing only [f:gfs.c9-active-label];

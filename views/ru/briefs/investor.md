@@ -14,9 +14,9 @@
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC — компания во Флориде (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
-- **ASRP LLC (Florida)** — ASRP LLC действует во Флориде (восстановлена 2025-06-10). `asrp-llc-florida.reinstated-active`
-- **ASRP LLC (Florida)** — В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова. `asrp-llc-florida.authorized-members`
-- **ASRP LLC (Florida)** — Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис. ⚠️ `asrp-llc-florida.registered-agent-address`
+- **ASRP LLC (Florida)** — ASRP LLC действует во Флориде (восстановлена 2025-06-10) (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.reinstated-active`
+- **ASRP LLC (Florida)** — В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.authorized-members`
+- **ASRP LLC (Florida)** — Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.registered-agent-address`
 - **ASRP LLC (Florida)** — ASRP LLC — заявитель по одной из четырёх US-регистраций; остальные три — на основателя лично. ⚠️ `asrp-llc-florida.holds-1-of-4-copyrights`
 - **ASRP LLC (Florida)** — ROR-идентификатор ASRP — 03v7hjb52. `asrp-llc-florida.ror-id`
 - **ASRP LLC (Florida)** — DOI с префиксом 10.66082 — самоиздание ASRP. ⚠️ `asrp-llc-florida.crossref-prefix`

@@ -1,0 +1,153 @@
+entity: portfolio
+facts:
+- id: portfolio.site-lists-18-projects
+  claim: The asrp.tech /projects page lists 18 projects as one numbered list titled 'Projects List' (items 1-18).
+  status: proven
+  source: sources/website-content/tech/pages/projects/content.en.md:7
+  also:
+  - sources/website-content/tech/pages/projects/content.en.md:24
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The asrp.tech projects page lists 18 projects.
+  say_ru: На странице проектов asrp.tech перечислено 18 проектов.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: portfolio.site-order-products-then-studies
+  claim: 'The projects list has no group headings: items 1-13 are products, platforms and channels (GFS ... Inspira-X) and
+    items 14-18 are the five studies whose names end in ''Study''; the grouping is by order and name only.'
+  status: proven
+  source: sources/website-content/tech/pages/projects/content.en.md:20
+  also:
+  - sources/website-content/tech/pages/projects/content.en.md:19
+  - sources/website-content/tech/pages/projects/content.en.md:24
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The site lists 13 products or platforms first and then five research studies.
+  say_ru: Сайт сначала перечисляет 13 продуктов и платформ, затем пять исследований.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: portfolio.site-status-labels-nine
+  claim: 'The asrp.tech research-portfolio page gives a status label to nine programmes only: Active for DAAT Crystal, Blood
+    Plasma, Saccharomyces, Agriculture, UAP, GFS and ASRP.art (seven); Development for ASRP.drift (PlayOne) and Global Mental
+    System (two).'
+  status: proven
+  source: sources/website-content/tech/pages/researches/content.en.md:7
+  also:
+  - sources/website-content/tech/pages/researches/content.en.md:12
+  - sources/website-content/tech/pages/researches/content.en.md:14
+  - sources/website-content/tech/pages/researches/content.en.md:15
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The site marks seven programmes 'Active' and two 'Development'.
+  say_ru: Сайт помечает семь программ как Active и две как Development.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: portfolio.site-no-label-nine
+  claim: 'Nine of the 18 listed projects carry no status label on the research page: ASRP.media, ASRP.exchange, ASRP.fashion,
+    ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System and Inspira-X.'
+  status: proven
+  source: sources/website-content/tech/pages/researches/content.en.md:15
+  also:
+  - sources/website-content/tech/pages/projects/content.en.md:9
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Nine of the 18 projects have no status label on the site.
+  say_ru: У девяти из 18 проектов на сайте нет ярлыка статуса.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: 'derived: items of the projects list (lines 7-24) minus the nine entries of the research page (lines 7-15); GFS, GMS,
+    drift, ASRP.art and the five studies are labelled'
+- id: portfolio.site-gfs-described-as-energy-flows
+  claim: The site describes the Global Foresight (Forecasting) System as 'monitoring and optimization of energy flows for
+    sustainable development', not as forecasting from dreams.
+  status: proven
+  source: sources/website-content/tech/pages/projects/content.en.md:7
+  also:
+  - sources/website-content/tech/pages/researches/content.en.md:13
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The site's one-line description of GFS differs from what the repositories document.
+  say_ru: Описание GFS на сайте отличается от того, что документируют репозитории.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: portfolio.daat-product-not-a-row
+  claim: The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while
+    the ecosystem map lists DAAT Crystal as its own product component.
+  status: proven
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:99
+  also:
+  - sources/website-content/tech/pages/projects/content.en.md:20
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: On the site DAAT Crystal appears only as a study.
+  say_ru: На сайте DAAT Crystal представлен только исследованием.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: portfolio.dance-no-study
+  claim: ASRP.dance is described by the ecosystem map as a research-project stage with no published study; its activation
+    target is a target, not a result; the map's own evidence table marks this as stated.
+  status: stated
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:92
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:152
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP.dance is a concept with no published study.
+  say_ru: ASRP.dance — концепция без опубликованного исследования.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: stated by the project (ecosystem map); no repository or data for dance found in the memory sources
+- id: portfolio.fashion-listing-only
+  claim: ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grown ... under hyperbolic + quantum
+    field exposure' under Active Development; no experiment, prototype or product document for it is in the sources, and its
+    base is the hyperbolic platform family.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:98
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP.fashion is a product idea; no prototype is documented.
+  say_ru: ASRP.fashion — продуктовая идея; прототип не задокументирован.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
+    for asrp.fashion (platform family docs and the map only)
+- id: portfolio.exchange-private-repos-only
+  claim: For ASRP.exchange the sources hold only listings of three private repositories (core, market API, market website);
+    no study or document shows a working exchange, and a sweep of 220 manifests found no code implementing the Mental-Object/QRL/Kapusta-token
+    design.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/asrp.exchange-core
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP.exchange is a design; no working exchange is documented.
+  say_ru: ASRP.exchange — проект-замысел; работающая биржа не задокументирована.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts
+- id: portfolio.honest-status-summary
+  claim: 'Memory''s reading of the 18 listed projects: none has independent validation; five are research studies with preliminary
+    self-published or protocol-only results; six are specifications or concepts with no working code (GMS, ASRP.drift, ASRP.art,
+    ASRP.exchange, ASRP.dance, ASRP.fashion); the other seven (GFS, ASRP.media, Arcanum12th, Kapusta.money, ASRP.science,
+    Body Food System, Inspira-X) are channels, courses, a journal, a copyright record or code bases with limited function.'
+  status: stated
+  source: sources/website-content/tech/pages/researches/content.en.md:7
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP's projects are mostly early-stage; none is independently validated.
+  say_ru: Проекты ASRP в основном ранней стадии; независимой валидации нет.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: memory synthesis (agent 2026-11-20) over the per-project facts cited on projects/portfolio.md; an interpretation,
+    not a source statement

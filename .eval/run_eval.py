@@ -72,7 +72,7 @@ def run_agent(item, model, outdir):
 
 
 def parse_trace(raw):
-    files, calls, answer, res = [], [], "", {}
+    files, calls, answer, res, answers = [], [], "", {}, []
     for line in raw.splitlines():
         try:
             ev = json.loads(line)
@@ -85,12 +85,18 @@ def parse_trace(raw):
                     if b["name"] == "Read":
                         files.append(os.path.relpath((b.get("input") or {}).get("file_path") or "?", REPO))
         elif ev.get("type") == "result":
-            res, answer = ev, ev.get("result") or ""
+            res = ev  # last result carries cumulative cost/turns
+            answers.append(ev.get("result") or "")
+    # A session can emit several results (e.g. a backgrounded command finishing after the answer):
+    # the answer is the most substantive one, not blindly the last status note.
+    answer = max(answers, key=len) if answers else ""
     return files, calls, answer, res
 
 
 def judge(item, answer, outdir):
-    cache = outdir / f"{tag(item)}.judge.json"
+    import hashlib
+    h = hashlib.sha1((item["ref"] + json.dumps(item.get("traps", []), ensure_ascii=False) + answer).encode()).hexdigest()[:10]
+    cache = outdir / f"{tag(item)}.judge.{h}.json"  # re-judged when answer, ref or traps change
     if cache.exists():
         return json.loads(cache.read_text())
     if not answer.strip():
