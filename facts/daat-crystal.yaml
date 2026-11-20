@@ -26,3 +26,17 @@ facts:
   say_ru: DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт.
   supersedes: null
   origin: v1:materials/glossary.md:67
+- id: daat-crystal.flagship-daat-1
+  claim: 'The flagship crystal of the DAAT study is DAAT-1: copper sulfate pentahydrate (CuSO4·5H2O) assigned to the Anahata
+    centre (cardiac plexus + thymus), grown as a Stage A test.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:34
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:54
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The flagship DAAT-1 is a copper sulfate pentahydrate crystal (study protocol stage).
+  say_ru: Флагманский DAAT-1 — кристалл медного купороса (стадия протокола исследования).
+  supersedes: null
+  origin: v1:maps/entities/daat-crystal.md

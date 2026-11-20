@@ -42,7 +42,7 @@
 |---|---|---|---|
 | `asrp` | [ASRP - Advanced Scientific Research Projects (компания целиком)](../../company.md) | 7 | active |
 
-## concept (15)
+## concept (14)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
@@ -50,7 +50,6 @@
 | `banchenko-technology-set` | Banchenko-Technology Set | 1 | unknown |
 | `hfas` | HFAS - Hyperbolic Field Agricultural Systems (продуктовый бренд) | 3 | unknown |
 | `kapustin-dream-match-search` | Kapustin Dream Match Search AI Model | 2 | unknown |
-| `patron-lead-tier` | Lead-tier patron (unnamed) | 1 | unknown |
 | `siglip-crop-score` | SigLIP-скор кропа (артефакт UAP) | 1 | unknown |
 | `study-hub` | study hub (термин памяти) | 1 | unknown |
 | `study-repo` | study-репо (термин памяти) | 3 | unknown |
@@ -267,11 +266,12 @@
 | `axionetic-patent` | Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО | 20 | unknown |
 | `fbhfs-patent` | [Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS…](../../projects/fbhfs-patent.md) | 18 | unknown |
 
-## person (21)
+## person (22)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
 | `aleksandr-gromyko` | Aleksandr Gromyko | 1 | unknown |
+| `alexander-ovsyannikov` | Alexander Ovsyannikov | 1 | unknown |
 | `alireza-sepehri` | Alireza Sepehri | 0 | unknown |
 | `andrii-kryliuk` | Andrii Kryliuk | 0 | unknown |
 | `bob-lazar` | Bob Lazar | 0 | unknown |
@@ -287,7 +287,7 @@
 | `nih-nci-contracting-specialist` | NIH/NCI Contracting Specialist | 0 | unknown |
 | `olena-mutsalkhanova-yushchenko` | Olena Mutsalkhanova-Yushchenko | 0 | unknown |
 | `robert-cardillo` | Robert Cardillo | 0 | unknown |
-| `tatyana-burilova` | Tatyana Burilova | 0 | unknown |
+| `tatyana-burilova` | Tatyana Burilova | 2 | unknown |
 | `vadim-chernobrov` | Vadim Chernobrov | 1 | unknown |
 | `valeria-ovseannicova` | [Valeria A. Ovseannicova](../../people/valeria-ovseannicova.md) | 1 | unknown |
 | `vlada-bilovodenko` | Vlada Bilovodenko | 0 | unknown |
@@ -311,7 +311,7 @@
 | `asrp-shop` | ASRPshop — B2C-витрина | 1 | unknown |
 | `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../projects/banchenko-dream-research.md) | 12 | unknown |
 | `body-food-system` | Body Food System — персональное питание по генетике | 9 | unknown |
-| `daat-crystal` | DAAT Crystal — премиум-устройство когнитивного усиления | 2 | unknown |
+| `daat-crystal` | DAAT Crystal — премиум-устройство когнитивного усиления | 3 | unknown |
 | `gfs` | [GFS — Глобальная система прогнозирования](../../projects/gfs.md) | 28 | unknown |
 | `gms` | [Global Mental System (GMS) — мета-кластер](../../projects/gms.md) | 13 | unknown |
 | `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study — икра рыбы (OSF) | 1 | unknown |

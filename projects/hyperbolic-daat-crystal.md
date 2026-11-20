@@ -8,7 +8,7 @@ updated: 2026-11-20
 
 # DAAT crystal study
 
-**What it is.** A protocol and literature package for a future human study: does a crystal (flagship DAAT-1, copper sulphate pentahydrate) grown under the emitter and worn at a neuroendocrine centre change that centre's physiology? No human data exist [f:hyperbolic-daat-crystal.c16-no-data].
+**What it is.** A protocol and literature package for a future human study: does a crystal (flagship DAAT-1, copper sulphate pentahydrate [f:daat-crystal.flagship-daat-1]) grown under the emitter and worn at a neuroendocrine centre change that centre's physiology? No human data exist [f:hyperbolic-daat-crystal.c16-no-data].
 
 ## How it came to be (lineage 2020 -> 2026)
 - **DAAT, 2020 to 2026: what is documented and what is a hypothesis.**

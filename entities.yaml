@@ -1,3 +1,4 @@
+# Neurons of the ASRP brain (schema: schema/README.md §1).
 - id: affiliate-commission
   name: Affiliate / commission
   kind: organization
@@ -26,12 +27,16 @@
     orcid: 0009-0004-1664-5927
   v1: maps/entities/aleksandr-gromyko.md
   v1_status: verified
-- id: patron-lead-tier
-  name: Lead-tier patron (unnamed)
+- id: alexander-ovsyannikov
+  name: Alexander Ovsyannikov
   aliases:
+  - Alexander Ovsyannikov
+  - Александр Овсянников
   - lead patron
+  kind: person
   status: unknown
-  kind: concept
+  v1: maps/entities/alexander-ovsyannikov.md
+  note: 'patron; name kept internal (external: no) pending owner decision on patron names'
 - id: alireza-sepehri
   name: Alireza Sepehri
   aliases:
@@ -1158,6 +1163,12 @@
   direction: commerce
   status: closed
   since: 2026
+- id: forge-tokyo-programme
+  name: Forge Tokyo accelerator programme
+  kind: organization
+  direction: commerce
+  status: unknown
+  since: 2026
 - id: garry-nolan
   name: Dr. Garry Nolan
   aliases:
@@ -2197,6 +2208,19 @@
   status: unknown
   v1: maps/entities/pinterest-hourly-automation.md
   v1_status: verified
+- id: portfolio
+  name: ASRP project portfolio (the 18 projects on asrp.tech/projects)
+  name_ru: Портфолио проектов ASRP (18 проектов на asrp.tech/projects)
+  aliases:
+  - ASRP projects
+  - project portfolio
+  - asrp.tech projects list
+  kind: project
+  direction: null
+  status: active
+  since: 2026
+  home: projects/portfolio.md
+  origin: agent:2026-11-20
 - id: pre-submission-gate
   name: Pre-submission gate and investor first-contact ladder (since 2026-09-26)
   kind: method
@@ -3182,22 +3206,3 @@
   status: unknown
   v1: maps/entities/youtube-asrptech.md
   v1_status: verified
-- id: forge-tokyo-programme
-  name: Forge Tokyo accelerator programme
-  kind: organization
-  direction: commerce
-  status: unknown
-  since: 2026
-- id: portfolio
-  name: ASRP project portfolio (the 18 projects on asrp.tech/projects)
-  name_ru: Портфолио проектов ASRP (18 проектов на asrp.tech/projects)
-  aliases:
-  - ASRP projects
-  - project portfolio
-  - asrp.tech projects list
-  kind: project
-  direction: null
-  status: active
-  since: 2026
-  home: projects/portfolio.md
-  origin: agent:2026-11-20

@@ -77,6 +77,7 @@
 - **Mykhailo M. Kapustin** — ORCID: 0009-0004-6680-7349. `mykhailo-kapustin.orcid`
 - **Mykhailo M. Kapustin** — Михаил Капустин - сооснователь и CTO ASRP. ⚠️ `mykhailo-kapustin.role-cto`
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
+- **Tatyana Burilova** — Татьяна Бурилова — соавтор статей ASRP об исследовании снов. `tatyana-burilova.co-author`
 - **Tesla Business Program accreditation** — ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. ⚠️ `tesla-business-program.accredited-2025-08-22`
 - **Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…** — Внешняя работа: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. `ref-tononi-2008-iit.doi`
@@ -159,6 +160,7 @@
 - **ASRP.drift (PlayOne) — нейроинтеграция** — Это заявка, не патент; статус экспертизы не подтверждён (`metadata.yaml` `exam_status: TO VERIFY`) ⚠️ `asrp-drift.s-drf-4`
 - **ASRP.drift (PlayOne) — нейроинтеграция** — PDF в репо отсутствует и не открывался; контактов с партнёрами нет; возможности взяты со страницы продукта ⚠️ `asrp-drift.s-drf-5`
 - **DAAT Crystal — премиум-устройство когнитивного усиления** — DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт. ⚠️ `daat-crystal.definition`
+- **DAAT Crystal — премиум-устройство когнитивного усиления** — Флагманский DAAT-1 — кристалл медного купороса (стадия протокола исследования). `daat-crystal.flagship-daat-1`
 - **Global Mental System (GMS) — мета-кластер** — GMS — дизайн на бумаге: 0 файлов кода, нет датасета, измерений, публикаций только по GMS - Только Markdown/Mermaid/YAML/PNG; `patent.connected` false, номер «NOT confirmed» `gms.s-gms-1`
 - **Global Mental System (GMS) — мета-кластер** — Фигура 4: если пользователь решает хранить структуру — процесс завершён, права передаются только на пути продажи; Фигура 5: ASRP.exchange инициирует передачу прав «from the creator (or owner)» - Цитаты whitepaper p.14–15; первые цепочки жизненного цикла были неверны, исправлены 2026-08-12 `gms.s-gms-2`
 - **Global Mental System (GMS) — мета-кластер** — Только формулировка репо; физлица не названы, номера патента для GMS нет ⚠️ `gms.s-gms-3`

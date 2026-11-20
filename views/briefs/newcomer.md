@@ -121,6 +121,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Neurointerface (ASRP usage)** — In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not a product. ⚠️ `neurointerface.definition`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — DOI 10.15761/JBN.1000134. `pub-lucid-dreaming-induction.doi`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023. ⚠️ `pub-lucid-dreaming-induction.submit-accept-publish-2023`
+- **Tatyana Burilova** — Tatyana Burilova co-authored ASRP dream-research papers. `tatyana-burilova.co-author`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — Journal DOI 10.33140/JIBF.03.01.03. ⚠️ `pub-gms-gfs-whitepaper.doi`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). ⚠️ `pub-gms-gfs-whitepaper.published-2025-01`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. ⚠️ `pub-gms-gfs-whitepaper.submit-accept-2024-12`
@@ -159,6 +160,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.drift (PlayOne)** — KZ 413554 is a patent application whose examination status is unconfirmed. ⚠️ `asrp-drift.s-drf-4`
 - **ASRP.drift (PlayOne)** — The BCI review PDF is not in the repo and no partner contact is documented; capabilities cited are from product pages. ⚠️ `asrp-drift.s-drf-5`
 - **DAAT Crystal** — DAAT Crystal is a product concept announced on the website; it is not a verified product. ⚠️ `daat-crystal.definition`
+- **DAAT Crystal** — The flagship DAAT-1 is a copper sulfate pentahydrate crystal (study protocol stage). `daat-crystal.flagship-daat-1`
 - **Global Mental System (GMS)** — GMS is a paper design with no code, data or patent number. `gms.s-gms-1`
 - **Global Mental System (GMS)** — The whitepaper figures 4-5 describe rights transfer on sale only, initiated by ASRP.exchange from the creator or owner. `gms.s-gms-2`
 - **Global Mental System (GMS)** — The statement that one patent holder covers GMS and GFS is unsupported; no GMS patent number exists. ⚠️ `gms.s-gms-3`
