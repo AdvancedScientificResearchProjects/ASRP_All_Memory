@@ -205,3 +205,45 @@ facts:
   say_ru: Несколько заявок приходятся на одну неделю ноября 2025.
   supersedes: null
   origin: sleep:B2
+- id: kazpatent.cabinet-stage-dates-are-sync-dates
+  claim: In the 2026-07-14 cabinet snapshot the stage dates are the sync moment, not the real transition dates; only the filing
+    date column is authoritative, and real stage dates live in the official correspondence.
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:19-20
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+  say_en: Cabinet stage dates are the sync date; use office letters for real dates.
+  say_ru: Даты стадий в кабинете - момент синхронизации; реальные даты в письмах ведомства.
+- id: kazpatent.cabinet-2026-000010-row
+  claim: 'The cabinet snapshot lists KZ 2026/000010 (title: platform for noogenetic measurement of reactions to art), cabinet
+    date 08.11.2025, stage ''Registration'' (no later stage), as the fifth record next to four national applications.'
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:29
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:37
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+  say_en: The cabinet shows record 2026/000010 at stage Registration.
+  say_ru: Кабинет показывает запись 2026/000010 на стадии Регистрация.
+- id: kazpatent.cabinet-renumbering-note-refuted
+  claim: The cabinet reconciliation note says two ASRP patents changed numbers (Axionetic art became 2026/000010, drift became
+    2026/0347.1) and that the canon numbers 2025/0592.1 + PCT 412362 and KZ 413554 are 'old'. Office documents show instead
+    that 2026/000010 is the separate PCT application (filed 2026-03-07, deemed withdrawn 2026-05-12), 2025/0592.1 keeps its
+    number, and 413554 is the incoming number of 2026/0347.1.
+  status: refuted
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:53-59
+  also:
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:58
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+  say_en: Do not present 2026/000010 as a renumbering of the national Axionetic application.
+  say_ru: Не называть 2026/000010 перенумерацией национальной заявки Axionetic.

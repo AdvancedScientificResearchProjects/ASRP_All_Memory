@@ -68,3 +68,29 @@ facts:
   verified_by: provenance-auditor
   note: 'Rewritten: the cited line did not show a Moldovan address, and a personal address must not be carried. Now sourced
     to the investor overview (core team jurisdictions KZ, DE, MD).'
+- id: legal-entities.ru-llc-historical-unidentified
+  claim: A historical Russian LLC is listed in the contracts registry with legal name, INN and OGRN UNKNOWN; it is known only
+    from a user statement, with no candidate selected without evidence.
+  status: stated
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/entities/ru-llc-historical/README.md:8-14
+  also:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/COMPANIES.md:28-33
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+  say_en: A historical Russian company is mentioned but not identified by any registry.
+  say_ru: Историческое российское ООО упомянуто, но не идентифицировано.
+- id: legal-entities.self-employed-not-a-legal-entity
+  claim: The founder's self-employed (NPD) status in Russia is registered per a receipt, is not a legal entity, and is the
+    party of the 15,000 RUB referral contract ASRP-CTR-2024-0001 and one party variant of the 2026 Neiry drafts.
+  status: proven
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/entities/self-employed/README.md:8-13
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+  say_en: The founder contracts as a self-employed person in Russia; this is not a company.
+  say_ru: Основатель заключает договоры как самозанятый; это не юрлицо.

@@ -694,3 +694,42 @@ facts:
   say_ru: Главная версия курсов школы — их репозитории на GitHub.
   supersedes: arcanum12th-education.n10-fork-open@2026-09-07
   origin: owner:2026-11-20
+- id: arcanum12th-education.hero-98-satisfied-unverified
+  claim: The school landing hero block also shows 'Satisfied 98%' next to Students 250K+ and Courses 1 800+; no source for
+    the figure was found.
+  status: stated
+  source: sources/website-content/arcanum12th/migration-skipped.md:30
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Do not quote the 98% satisfaction figure; it has no source.
+  say_ru: 'Не приводить показатель удовлетворённости 98%: у него нет источника.'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+- id: arcanum12th-education.author-cards-counters-unverified
+  claim: Author cards for Kapustin and Banchenko on the school landing show '10 courses / 40K / 4.9' each; the audit did not
+    verify them, and the catalogue has 14 courses in total with at most 127 students per course.
+  status: stated
+  source: sources/website-content/arcanum12th/migration-skipped.md:49-52
+  also:
+  - sources/website-content/arcanum12th/pages/landing/content.en.md:49
+  - sources/website-content/arcanum12th/migration-skipped.md:46
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Do not quote per-author course, student or rating counters.
+  say_ru: Не приводить счётчики курсов, студентов и рейтинга по авторам.
+  supersedes: null
+  origin: agent:whole-2026-11-20
+- id: arcanum12th-education.block-d-successful-stories-100
+  claim: The landing block 'Arcanum12th Platform is' shows 5 mind-changing courses, 3 learning methods and 100 successful
+    stories; the audit lists them without verification and they do not match the 14-course catalogue.
+  status: stated
+  source: sources/website-content/arcanum12th/migration-skipped.md:68-72
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Do not quote '100 successful stories'; no documents back it.
+  say_ru: 'Не приводить «100 успешных историй»: документов нет.'
+  supersedes: null
+  origin: agent:whole-2026-11-20

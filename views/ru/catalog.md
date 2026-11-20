@@ -59,7 +59,7 @@
 | `percipient` | Перципиент (термин ECP) | 1 | unknown |
 | `progressive-aerospace-transport` | Прогрессивный аэрокосмический транспорт (ПАТ) | 4 | unknown |
 | `ecp-protocol` | Протокол сессий восприятия ECP | 1 | unknown |
-| `legal-entities` | [Юрлица ASRP и их роли](../../projects/legal-entities.md) | 4 | active |
+| `legal-entities` | [Юрлица ASRP и их роли](../../projects/legal-entities.md) | 6 | active |
 
 ## direction (9)
 
@@ -103,7 +103,7 @@
 | `mjff-outreach` | MJFF — neurodegenerative outreach (private) | 0 | unknown |
 | `nci-sbir-fy26` | NCI SBIR FY26 — submission then systemic cancellation | 4 | unknown |
 | `neiry-2024-referral-payment` | Neiry 2024 referral payment (15,000 RUB) | 1 | closed |
-| `neiry-partnership-draft-2026` | Neiry partnership agreement draft ASRP-CTR-2026-0002 (not signed) | 1 | unknown |
+| `neiry-partnership-draft-2026` | Neiry partnership agreement draft ASRP-CTR-2026-0002 (not signed) | 2 | unknown |
 | `nswc-ihd-outreach` | NSWC IHD — Cardillo LinkedIn engagement | 2 | unknown |
 | `stanford-nolan` | Stanford / Nolan Lab — admin handoff (Feb 2026) | 2 | unknown |
 | `telegram-broadcast-2026-04-20` | Telegram broadcast 2026-04-20 — Forbes-list wearers | 0 | unknown |
@@ -194,7 +194,7 @@
 |---|---|---|---|
 | `asrp-llc-florida` | ASRP LLC (Florida) | 12 | unknown |
 | `asrp-uk-entity` | ASRP UK entity (dissolved 2019) | 3 | unknown |
-| `asrp-too-pnir-kazakhstan` | ASRP ТОО ПНИР (Kazakhstan) | 9 | unknown |
+| `asrp-too-pnir-kazakhstan` | ASRP ТОО ПНИР (Kazakhstan) | 10 | unknown |
 
 ## method (8)
 
@@ -227,7 +227,7 @@
 | `ions` | Institute of Noetic Sciences (IONS) | 0 | unknown |
 | `investors-non-equity` | Investors (non-equity) | 0 | unknown |
 | `jinr-dubna` | JINR Dubna | 0 | unknown |
-| `kazpatent` | Kazpatent | 13 | unknown |
+| `kazpatent` | Kazpatent | 16 | unknown |
 | `koniku` | Koniku | 0 | unknown |
 | `michael-j-fox-foundation` | Michael J. Fox Foundation | 0 | unknown |
 | `neiry` | Neiry | 2 | unknown |
@@ -301,7 +301,7 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `arcanum12th-education` | [Arcanum12th.education — образовательная платформа](../../projects/arcanum12th-education.md) | 50 | unknown |
+| `arcanum12th-education` | [Arcanum12th.education — образовательная платформа](../../projects/arcanum12th-education.md) | 53 | unknown |
 | `arcanum12th-bot` | [Arcanum12th_BOT — дневник снов](../../projects/arcanum12th-bot.md) | 12 | unknown |
 | `universal-operating-system` | [ASRP Universal Operating System](../../projects/universal-operating-system.md) | 7 | active |
 | `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../projects/axionetic-art.md) | 41 | unknown |
@@ -309,9 +309,9 @@
 | `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../projects/asrp-drift.md) | 15 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 3 | unknown |
 | `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 0 | unknown |
-| `asrp-media` | [ASRP.media — официальное СМИ](../../projects/asrp-media.md) | 34 | unknown |
-| `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../projects/asrp-science-journal.md) | 35 | unknown |
-| `asrp-tech` | [asrp.tech — портфолио проектов и патентов](../../projects/asrp-tech.md) | 14 | unknown |
+| `asrp-media` | [ASRP.media — официальное СМИ](../../projects/asrp-media.md) | 40 | unknown |
+| `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../projects/asrp-science-journal.md) | 36 | unknown |
+| `asrp-tech` | [asrp.tech — портфолио проектов и патентов](../../projects/asrp-tech.md) | 15 | unknown |
 | `asrp-shop` | ASRPshop — B2C-витрина | 1 | unknown |
 | `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../projects/banchenko-dream-research.md) | 12 | unknown |
 | `body-food-system` | Body Food System — персональное питание по генетике | 9 | unknown |

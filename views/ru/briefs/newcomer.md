@@ -273,6 +273,11 @@
 - **ASRP.media — официальное СМИ** — ASRP.science — собственный журнал; рецензирование не задокументировано. ⚠️ `asrp-media.journal-listed-as-channel`
 - **ASRP.media — официальное СМИ** — ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах. ⚠️ `asrp-media.first-articles-2023-03-10`
 - **ASRP.media — официальное СМИ** — Некоторые работы ASRP цитируют интервью ASRP.media как источники. ⚠️ `asrp-media.journal-cites-media`
+- **ASRP.media — официальное СМИ** — На самом сайте asrp.media нет счётчика «100+ статей / 13 языков». ⚠️ `asrp-media.landing-shell-no-100-articles-claim`
+- **ASRP.media — официальное СМИ** — В медиа-архиве 29 статей на английском и русском. `asrp-media.migrated-documents-29-en-ru-only`
+- **ASRP.media — официальное СМИ** — Из 29 архивных упоминаний в прессе 24 подтверждены как доступные, 5 найти не удалось. ⚠️ `asrp-media.press-archive-24-live-5-not-found`
+- **ASRP.media — официальное СМИ** — Описывать лестницу как собственный план ASRP о совместной работе каналов. ⚠️ `asrp-media.frequency-ladder`
+- **ASRP.media — официальное СМИ** — Описывать блок как архивные упоминания третьих сторон (29 записей 2021-2024), а не как число изданий. ⚠️ `asrp-media.about-us-seven-topics-stated`
 - **Facebook /asrp.tech/** — У ASRP есть страница в Facebook для кросс-постинга. `facebook-asrp-tech.crosspost`
 - **Instagram @asrp.media** — ASRP кросс-постит в Instagram. `instagram-asrp-media.crosspost`
 - **LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC** — У ASRP есть страница компании в LinkedIn (50+ подписчиков). ⚠️ `linkedin-asrp-llc.company-page`
@@ -286,6 +291,7 @@
 - **asrp.tech — портфолио проектов и патентов** — На сайте asrp.tech 11 содержательных страниц (проекты, патенты, команда и др.). `asrp-tech.site-11-of-12-pages`
 - **asrp.tech — портфолио проектов и патентов** — На странице портфолио 18 проектов. `asrp-tech.site-18-projects`
 - **asrp.tech — портфолио проектов и патентов** — Инвесторы и партнёры могут связаться с ASRP по адресу info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
+- **asrp.tech — портфолио проектов и патентов** — GFS показывали на хакатоне в Берлине; награда не указана. `asrp-tech.events-page-gfs-hackathon-demonstration`
 
 ## rnd
 
@@ -463,6 +469,7 @@
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Данные по дрожжам собрала группа при школе; внешней лаборатории нет. ⚠️ `asrp-science.003-uses-school-cohort`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г. ⚠️ `asrp-science.header-date-2025-09-13`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — В журнале три статьи с DOI под собственным префиксом ASRP. ⚠️ `asrp-science.three-doi-articles`
+- **ASRP.science — журнал (self-published; peer review не задокументирован)** — У журнала и медиа-архива одна структура документов. `asrp-science.documents-modelled-on-media-documents`
 - **Banchenko Dream Research Study — исследование сновидений** — Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама: синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было `banchenko-dream-research.s-drm-1`
 - **Banchenko Dream Research Study — исследование сновидений** — Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека 1 `banchenko-dream-research.s-drm-2`
 - **Banchenko Dream Research Study — исследование сновидений** — Три DOI сверены по Crossref 2026-07-11; пайплайн Arcanum12th без корпуса, датасета и кода (только реестровые описания) - Сверено `banchenko-dream-research.s-drm-3`
