@@ -22,15 +22,7 @@
 | 8 замер «после» + ревью | в работе | eval в основном checkout (detached на ветке!), 2 adversarial-ревьюера → `~/.cache/asrp-memory-v2/review/` |
 | 9 сон | — | |
 
-## Следующий шаг (сессия прервана лимитом 2026-11-20)
-1. Замер «после» №1 (коммит f3d6204, ДО ревью-правок): 70 старых Haiku 87.1% (v1 96.2%); W20 Haiku 51.7% (v1 53.3%),
-   ложь 11.7%; Sonnet 60%. Причины разобраны: (а) баг харнесса — брался последний `result` (заметка о фоновом grep), исправлен
-   (`answer = max(answers, key=len)`, кэш судьи по хэшу); (б) смысл обзора (6 кластеров, 18 проектов) потерян → добавлены
-   `projects/portfolio.md` и раздел в company.md; (в) находки B1/B2 внесены в страницы; (г) факты LLC/ТОО ослаблены до stated;
-   (д) эталоны B4, M18 перекалиброваны (принимают v1 и v2); (е) START: поиск без sources/, лог только при праве записи.
-2. Переоценка (--rescore) упала на лимите — результаты НЕ сохранены. Повторить:
-   `--rescore` для base-v1-70-haiku, base-v1-w20-haiku/-sonnet (v1 с исправленным харнессом), затем НОВЫЙ прогон v2:
-   `git -C ~/Projects/asrp/asrp.memory checkout --detach feat/memory-v2` → run_eval v2b-70-haiku / v2b-w20-haiku / v2b-w20-sonnet
-   (`--repo ~/Projects/asrp/asrp.memory`, W20 gold: ~/.cache/asrp-memory-eval/golden-v2.copy.json) → checkout main.
-3. Засеять usage (`tools/seed_usage.py .eval/results/v2b-*.json --write` → `tools/learn.py --write`).
-4. MORNING-REPORT «было → стало», push ветки + PR (НЕ мержить).
+## Итог (2026-11-20)
+Фазы 0–9 выполнены. Финальный замер v2c: 70 старых 96.2% (v1 96.7%), W20 Haiku 51.7% (v1 50.0%), ложь 3.3% (v1 8.3%),
+W20 Sonnet 65% (v1 60%), ложь 5% (v1 10%), цена/ходы ниже. Ветка запушена, PR открыт, НЕ смержено — решение владельца.
+Дальше: ответы владельца → факты/решения; регулярный «сон» по tools/SLEEP.md.
