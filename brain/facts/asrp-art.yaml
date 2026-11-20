@@ -599,3 +599,138 @@ facts:
   say_ru: Репозиторий ASRP.art проверен ИИ-аудитами (октябрь 2026); за ним нет человеческой исследовательской группы.
   supersedes: null
   origin: v1:maps/studies/axionetic-art.md:34-35
+- id: asrp-art.exp-001-design
+  claim: 'ASRPART-EXP-001 (version 0.1 draft) asks one question first: does an artwork evoke a reproducible viewer response
+    beyond baseline and matched controls? Design: within-participant, randomised and counterbalanced presentation of a target
+    artwork and visually or content-matched controls with equal exposure, metadata-blinded; a digital reproduction is the
+    first stimulus (original versus copy is a separate study); the creator-viewer association is excluded from the confirmatory
+    endpoint. The primary modality (EDA, HRV or an EEG feature) is not chosen, and participant numbers, trials and viewing
+    time are deliberately unset.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:7
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:25
+  - sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:34
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'The first ASRP.art experiment is designed, not run: it would test whether a painting produces a repeatable viewer
+    response beyond matched control images.'
+  say_ru: 'Первый эксперимент ASRP.art спроектирован, но не проведён: он проверил бы, вызывает ли картина повторяемый отклик
+    зрителя сверх подобранных контрольных изображений.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-art.exp-001-single-artwork-limit
+  claim: The EXP-001 draft states that one target artwork supports only case-specific inference ('this image'), not generalisation
+    to art or creators; any wider claim needs at least k target artworks, with k derived from pilot variance and fixed when
+    the analysis plan is locked.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md:17
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: By its own design, a test on one painting would say something about that one image only.
+  say_ru: По собственному дизайну опыт на одной картине скажет что-то только об этом одном изображении.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-art.control-strategy-13-threats
+  claim: The control strategy lists 13 threats with a design control and a reporting rule for each (low-level visual properties,
+    familiarity, expectancy, order and fatigue, context and originality, device and site, researcher degrees of freedom, eye
+    movements, muscle and movement artefacts, respiration and time of day, demand characteristics, paradigm sensitivity, pseudoreplication).
+    It requires a positive-control stimulus (a known arousing image) and negative controls (scrambled or blank image), and
+    a blinding-integrity check with guess accuracy.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:9
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:22
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The ASRP.art control plan names 13 alternative explanations and how each would be ruled out, including positive
+    and negative control images.
+  say_ru: План контролей ASRP.art называет 13 альтернативных объяснений и способ исключить каждое, включая положительные и
+    отрицательные контрольные изображения.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-art.creator-protocol-17-stages
+  claim: The creator-session protocol is a 17-stage template (pseudonymous IDs, separate consent scope, baseline before creation,
+    event-marked creation intervals, synchronisation and drift measurement, raw-file SHA-256 hash, operator sign-off); its
+    status line says it is not approved for human research.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/experimental-design/CREATOR_PROTOCOL.md:7
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CREATOR_PROTOCOL.md:9
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A 17-stage protocol for recording an artist at work is written as a template and is not approved for human research.
+  say_ru: Протокол записи художника за работой из 17 этапов написан как шаблон и не одобрен для исследований на людях.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-art.project-status-register
+  claim: 'The repository''s own status register has 31 components: 10 SPECIFIED, 6 CONCEPT, 5 RESEARCHED, 4 IMPLEMENTED, 2
+    VALIDATED, 2 PARTIALLY_VERIFIED, 1 BLOCKED, 1 CONTESTED-MAPPED. ''Human research readiness'' is BLOCKED (no ethics approval,
+    no protocol freeze) and ''Biosignal acquisition'' is CONCEPT (''spec only; no devices validated''); the IMPLEMENTED and
+    VALIDATED rows are repository tooling (validators, language parity, agent routing, git state), not science or product.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/data/registries/PROJECT_STATUS.csv:25
+  also:
+  - sources/research-hub/studies/axionetic-art/data/registries/PROJECT_STATUS.csv:11
+  as_of: '2026-10-06'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'In ASRP.art''s own status list nothing scientific is implemented: human research is blocked and no sensor has been
+    validated.'
+  say_ru: 'В собственном реестре статусов ASRP.art ничего научного не реализовано: исследования на людях заблокированы, ни
+    один датчик не валидирован.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-art.demo-code-inventory
+  claim: 'Code and schema inventory of the study repository: src/asrp_art_app has 4 Python files (871 lines: registry service,
+    HTTP API, command-line entry); schemas/examples has 15 files (2 valid synthetic passports, one artist and one artwork;
+    12 deliberately invalid examples such as PII on chain, raw neurodata, a private-key field; 1 manifest); the guide counts
+    55 unit-test functions. Every record in it is synthetic: no real artwork, artist or measurement is stored.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/guide/PLATFORM.md:77
+  also:
+  - sources/research-hub/studies/axionetic-art/src/asrp_art_app/service.py:1
+  - sources/research-hub/studies/axionetic-art/schemas/examples/manifest.json:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The ASRP.art study repository holds a small synthetic registry demo and example passport schemas; it stores no real
+    artwork or measurement.
+  say_ru: В репозитории исследования ASRP.art есть небольшое синтетическое демо реестра и примеры схем паспортов; реальных
+    произведений и измерений в нём нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-art.presentation-video
+  claim: 'A presentation video sits in the study repository: 1920x1080, 1 min 20 s, with audio, about 44 MB, paper-collage
+    motion style, added on 17 Nov 2026 from the owner''s copy; original URL, channel, production date and author are marked
+    TO VERIFY, and the sensor and brain imagery are illustrations, not recordings of a working system. The memory snapshot
+    holds only the 133-byte Git LFS pointer; the full file is in the live repository.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/assets/video/README.md:5
+  also:
+  - sources/research-hub/studies/axionetic-art/assets/video/README.md:7
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: An 80-second ASRP.art concept video exists; its sensor imagery is illustration and its origin is not yet verified.
+  say_ru: Есть 80-секундный концепт-ролик ASRP.art; датчики в нём — иллюстрация, происхождение ролика не проверено.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-art.live-repo-2026-11-20
+  claim: 'The live study repository head on 2026-11-20 is commit 151b7b4 (merge of pull request 12, ''fix/accept-2026-11'');
+    against the memory snapshot 9bcf974 it changes guide wording only: the unit-test line now cites the repository''s own
+    report of ''55 tests, OK'' instead of a failed lock test, the note on an archive branch was removed, and the patent wording
+    was tightened. No experiment, data or artwork was added.'
+  status: proven
+  source: ext/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/guide/PLATFORM.md:77
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; the 20 Nov 2026 update is a wording correction only.
+  say_ru: Внутренний репозиторий; обновление 20 ноября 2026 г. — только правка формулировок.
+  supersedes: null
+  origin: agent:2026-11-20

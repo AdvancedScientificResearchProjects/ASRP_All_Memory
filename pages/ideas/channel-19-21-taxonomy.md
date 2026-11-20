@@ -11,7 +11,7 @@ updated: 2026-11-20
 **What it is.** Software identifiers of emitter program modes: CH19 "accelerating" and CH21 "decelerating" in the plasma protocol, CH17 added in yeast, CH14 in the plant design; their physical meaning (frequency, power, geometry) is not disclosed [f:channel-19-21-taxonomy.definition].
 
 ## How it came to be
-Defined as a classification inside the plasma study; the yeast study explicitly takes the meaning of channels 19 and 21 from it and treats the directional hypothesis as "a source of hypotheses, not of evidence" [f:hyperbolic-field.plasma-yeast-dependency]. The emitter audit measured the audio files and found channels practically identical, and the CH21 file used in experiments is not in the archive [f:hyperbolic-emitter-generator.programs-practically-identical].
+Defined as a classification inside the plasma study; the yeast study explicitly takes the meaning of channels 19 and 21 from it and treats the directional hypothesis as "a source of hypotheses, not of evidence" [f:hyperbolic-field.plasma-yeast-dependency]. The emitter audit measured the audio files and found channels practically identical, and the CH21 file used in experiments is not in the archive [f:hyperbolic-emitter-generator.programs-practically-identical]. The DAAT growth protocol adds that no source mechanism gives a programme a direction: only the programme-specific hypothesis predicts opposite effects for CH19 and CH21, and the test of it cannot run without a CH21 file [f:channel-19-21-taxonomy.sign-has-no-mechanism].
 
 ## Built on
 - [[hyperbolic-blood-plasma]] (definition) (strong); [[hyperbolic-emitter-generator]] (plays the programs).

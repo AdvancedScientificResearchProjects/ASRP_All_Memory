@@ -901,7 +901,7 @@
   v1_status: verified
 - id: daat-crystal
   name: DAAT Crystal
-  name_ru: DAAT Crystal — премиум-устройство когнитивного усиления
+  name_ru: DAAT Crystal — кристалл (название продукта)
   aliases:
   - DAAT
   - DAAT Crystal
@@ -1380,8 +1380,8 @@
   - Hyperbolic_Field_DAAT_Crystal_Study
   kind: project
   v1_type: project
-  direction: rnd
-  status: unknown
+  direction: hyperbolic-field
+  status: planned
   v1: maps/entities/hyperbolic-daat-crystal.md
   v1_status: verified
   v1_extra:
@@ -3216,3 +3216,458 @@
   status: unknown
   v1: maps/entities/youtube-asrptech.md
   v1_status: verified
+- id: sixth-channel-tarot-spread-article-2020
+  name: Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23)
+  name_ru: Банченко Д., «Сила притяжения или 6-й системный канал "Гения планеты Земля" и расклад в "Системе Таро", отражающий его работу» (урок школы, 2020-09-23)
+  aliases:
+  - 6th Major Arcanum spread article
+  - Power of attraction article
+  kind: work
+  direction: education
+  status: active
+  since: '2020-09-23'
+  origin: agent:2026-11-20
+- id: creative-awakening-article-2024
+  name: 'Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024)'
+  name_ru: 'Пробуждение искусства: творчество через осознанные сны и новые технологии (Русская галерея XXI век, 6/2024)'
+  aliases:
+  - Creative Awakening
+  - Пробуждение искусства
+  - Russian Gallery XXI Century 6/2024
+  kind: work
+  direction: consciousness
+  status: active
+  since: 2024
+  desc: Bilingual magazine essay by D. Banchenko in the art-market section of an art magazine; first print mention of ASRP as an evaluator of dream-made art. Not a research paper.
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-schredl
+  name: "ASRP.media interview with Prof. Michael Schredl, \"This is a real experience\" (2023-03-10)"
+  name_ru: "Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2023-03-10"
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-raduga
+  name: "ASRP.media interview with Michael Raduga, \"Connect the world of dreams and reality\" (2023-03-10)"
+  name_ru: "Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2023-03-10"
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-karkotis
+  name: "ASRP.media interview with anthropologist Alexis Karkotis, \"Anthropology of Dreams\" (Ngöbe, Panama; 2023-03-27)"
+  name_ru: "Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2023-03-27"
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-dorokhov
+  name: "ASRP.media interview with Prof. Vladimir Dorokhov, \"A chance shared dream led to a unique study of lucid dreaming\" (2023-04-18)"
+  name_ru: "Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2023-04-18"
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-blokhin
+  name: "ASRP.media interview with Ilya Blokhin, \"This is augmented reality\" (2023-04-26)"
+  name_ru: "Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2023-04-26"
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-gorelik
+  name: "ASRP.media interview with Prof. Samuil Gorelik, \"Cybernetics, space and microflora\" (2023-05-25)"
+  name_ru: "Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2023-05-25"
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-erlacher
+  name: "ASRP.media interview with Prof. Dr. Daniel Erlacher, \"Training athletes in their sleep\" (2023-11-06)"
+  name_ru: "Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2023-11-06"
+  origin: agent:2026-11-20
+- id: school-essays-magic-worldview-2020-2023
+  name: Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)
+  name_ru: Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)
+  aliases:
+  - school magic essays
+  - caste articles
+  kind: work
+  direction: education
+  status: closed
+  since: '2020-09-18'
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026
+  name: Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)
+  name_ru: Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)
+  aliases:
+  - school tech articles
+  kind: work
+  direction: education
+  status: active
+  since: '2025-08-10'
+  origin: agent:2026-11-20
+- id: press-2021-11-17-aif-keys-to-subconscious
+  name: "Kutsina, \"Keys to the Subconscious. What are Lucid Dreams and What Are They For?\", AiF Samara, 2021-11-17"
+  name_ru: "Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2021-11-17"
+  origin: agent:2026-11-20
+- id: press-2021-08-10-aif-neurorevolution
+  name: "Kutsina, \"Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis\", AiF Samara, 2021-08-10"
+  name_ru: "Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10"
+  kind: work
+  direction: rnd
+  status: active
+  since: "2021-08-10"
+  origin: agent:2026-11-20
+- id: press-2022-12-21-mospravda-insomnia
+  name: "Bodrienko, \"Sleep in a Winter Night, or How to Beat Insomnia\" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21"
+  name_ru: "Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2022-12-21"
+  origin: agent:2026-11-20
+- id: gfs-founder-catalyst-deck-2026
+  name: Global Forecasting System presentation (Techstars Founder Catalyst 2026 application deck)
+  name_ru: Презентация Global Forecasting System (заявка в Techstars Founder Catalyst 2026)
+  aliases:
+  - GFS presentation 2026
+  - 18_Global_Forecasting_System_Presentation
+  kind: work
+  direction: consciousness
+  status: active
+  since: 2026
+  desc: 17-slide EN/RU deck; the only ASRP document that lists all 13 published forecasts with a status each and states that no accuracy rate is claimed.
+  origin: agent:2026-11-20
+- id: asrp-deck-package-2026-06
+  name: ASRP presentation package of 29 June 2026 (17 generated decks, EN and RU)
+  name_ru: Пакет презентаций ASRP от 29 июня 2026 года (17 сгенерированных презентаций, EN и RU)
+  aliases:
+  - ASRP deck family 01-17
+  - ASRP Master Deck
+  - presentation package 2026-06-29
+  kind: work
+  direction: media
+  status: active
+  since: '2026-06-29'
+  desc: Script-generated family of 12 decks and 5 one-page briefs with claim-status labels on every slide; a claim-control scaffold, not finished outreach material.
+  origin: agent:2026-11-20
+- id: press-mentions-archive-2021-2024
+  name: "Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item)"
+  name_ru: "Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала)"
+  aliases:
+  - "press-mentions minor items"
+  - "They talk about us sources"
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: "2021-09-21"
+  origin: agent:2026-11-20
+- id: asrp-media-dubna-interview-2025
+  name: "ASRP.media article \"Dubna against or together with Area S4...\" (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09)"
+  name_ru: "Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09)"
+  kind: work
+  direction: rnd
+  status: active
+  since: "2025-12-09"
+  origin: agent:2026-11-20
+- id: asrp-media-you-have-match-interview-2024
+  name: "ASRP.media conversation \"You have match\" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06)"
+  name_ru: "Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2024-10-06"
+  origin: agent:2026-11-20
+- id: asrp-media-banchenko-uap-interview-2025
+  name: "ASRP.media interview with Denis Banchenko, \"From the dark side of the Force to the light of knowledge of a new time\" (2025-08-10)"
+  name_ru: "Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10)"
+  kind: work
+  direction: rnd
+  status: active
+  since: "2025-08-10"
+  origin: agent:2026-11-20
+- id: asrp-media-grivtsova-stress-interview-2024
+  name: "ASRP.media interview with Irina Grivtsova, \"Stress kills: how to bring the brain back to normal life\" (2024-12-26)"
+  name_ru: "Интервью ASRP.media с Ириной Гривцовой «Стресс убивает: как вернуть мозг к нормальной жизни» (2024-12-26)"
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: "2024-12-26"
+  origin: agent:2026-11-20
+- id: ref-escola-gascon-2025-crystal-placebo
+  name: 'Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?",
+    CNS Spectrums 30(1):e70, 2025'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1017/S1092852925100515
+  since: 2025
+  origin: agent:2026-11-20
+- id: ref-french-2001-crystal-power
+  name: French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British
+    Psychological Society Centenary Annual Conference, Glasgow, 2001
+  kind: work
+  direction: null
+  status: active
+  ids: {}
+  since: 2001
+  origin: agent:2026-11-20
+- id: ref-lai-2012-crystal-eeg
+  name: Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1109/ICSAI.2012.6223314
+  since: 2012
+  origin: agent:2026-11-20
+- id: ref-wager-atlas-2015-placebo
+  name: 'Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci.
+    16(7):403-418, 2015'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1038/nrn3976
+  since: 2015
+  origin: agent:2026-11-20
+- id: ref-kaptchuk-2010-open-label-placebo
+  name: 'Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE
+    5(12):e15591, 2010'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1371/journal.pone.0015591
+  since: 2010
+  origin: agent:2026-11-20
+- id: ref-task-force-1996-hrv
+  name: 'Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation
+    and clinical use", Circulation 93(5):1043-1065, 1996'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1161/01.CIR.93.5.1043
+  since: 1996
+  origin: agent:2026-11-20
+- id: ref-garfinkel-2015-interoception
+  name: 'Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol.
+    Psychol. 104:65-74, 2015'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.biopsycho.2014.11.004
+  since: 2015
+  origin: agent:2026-11-20
+- id: ref-button-2013-power-failure
+  name: 'Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci.
+    14(5):365-376, 2013'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1038/nrn3475
+  since: 2013
+  origin: agent:2026-11-20
+- id: ref-lakens-2017-equivalence-tests
+  name: 'Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal.
+    Sci. 8(4):355-362, 2017'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1177/1948550617697177
+  since: 2017
+  origin: agent:2026-11-20
+- id: ref-rosa-1998-therapeutic-touch
+  name: Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1001/jama.279.13.1005
+  since: 1998
+  origin: agent:2026-11-20
+- id: ref-jain-mills-2010-biofield
+  name: 'Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16,
+    2010'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1007/s12529-009-9062-4
+  since: 2010
+  origin: agent:2026-11-20
+- id: ref-beevers-lipson-1934-cuso4
+  name: Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582,
+    1934
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1098/rspa.1934.0173
+  since: 1934
+  origin: agent:2026-11-20
+- id: ref-radin-2006-water-crystals
+  name: Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation",
+    Explore 2(5):408-411, 2006
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.explore.2006.06.004
+  since: 2006
+  origin: agent:2026-11-20
+- id: ref-montagnier-2009-dna-em
+  name: Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences",
+    Interdiscip. Sci. 1(2):81-90, 2009
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1007/s12539-009-0036-7
+  since: 2009
+  origin: agent:2026-11-20
+- id: ref-tegmark-2000-decoherence
+  name: Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1103/PhysRevE.61.4194
+  since: 2000
+  origin: agent:2026-11-20
+- id: ref-derakhshani-2022-orch-or-bounds
+  name: Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation
+    and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.plrev.2022.05.004
+  since: 2022
+  origin: agent:2026-11-20
+- id: ref-babcock-2024-superradiance
+  name: Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys.
+    Chem. B 128(17):4035-4046, 2024
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1021/acs.jpcb.3c07936
+  since: 2024
+  origin: agent:2026-11-20
+- id: ref-stumbrys-2012-induction-review
+  name: 'Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious.
+    Cogn. 21(3):1456-1475, 2012'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.concog.2012.07.003
+  since: 2012
+  origin: agent:2026-11-20
+- id: ref-aspy-2020-ildis
+  name: 'Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol.
+    11:1746, 2020'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.3389/fpsyg.2020.01746
+  since: 2020
+  origin: agent:2026-11-20
+- id: ref-erlacher-stumbrys-2020-wbtb-mild
+  name: 'Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol.
+    11:1383, 2020'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.3389/fpsyg.2020.01383
+  since: 2020
+  origin: agent:2026-11-20
+- id: ref-saunders-2016-incidence
+  name: 'Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research",
+    Conscious. Cogn. 43:197-215, 2016'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.concog.2016.06.002
+  since: 2016
+  origin: agent:2026-11-20
+- id: ref-laberge-1981-volitional-communication
+  name: LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept.
+    Mot. Skills 52(3):727-732, 1981
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.2466/pms.1981.52.3.727
+  since: 1981
+  origin: agent:2026-11-20
+- id: ref-konkoly-2021-dream-dialogue
+  name: Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427,
+    2021
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.cub.2021.01.026
+  since: 2021
+  origin: agent:2026-11-20
+- id: ref-pavlov-2020-vacuum-diode
+  name: Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum
+    diode", Metafizika 2020 No. 4, pp. 115-125
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.22363/2224-7580-2020-4-115-125
+  since: 2020
+  origin: agent:2026-11-20
+- id: ref-kokarev-pavlov-2024-two-dim-algebras
+  name: Kokarev & Pavlov, "Geometry and Physics of Two-Dimensional Algebras" (Геометрия и физика двумерных алгебр), NII GSGF
+    / RNOC Logos, 2022-2024, 1038 pp.
+  kind: work
+  direction: null
+  status: active
+  ids: {}
+  since: 2024
+  origin: agent:2026-11-20
+- id: ref-jorgensen-tyers-2004-growth-division
+  name: Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1016/j.cub.2004.11.027
+  since: 2004
+  origin: agent:2026-11-20
+- id: asrp-media-blockjam-interviews-2025
+  name: "ASRP.media \"Innovating at BlockJam 2025\" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07)"
+  name_ru: "Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07)"
+  kind: work
+  direction: rnd
+  status: active
+  since: "2025-09-10"
+  origin: agent:2026-11-20

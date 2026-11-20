@@ -1,0 +1,29 @@
+entity: ref-laberge-1981-volitional-communication
+facts:
+- id: ref-laberge-1981-volitional-communication.record
+  claim: 'Crossref: Perceptual and Motor Skills 52(3):727-732, June 1981 (author spelled "La Berge" in the record); 176 citing
+    works in Crossref on 2026-11-20. The abstract was not opened in this check; the title states the finding (lucid dreaming
+    verified by volitional signals during REM sleep).'
+  status: proven
+  source: https://doi.org/10.2466/pms.1981.52.3.727
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.'
+  say_ru: 'Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-laberge-1981-volitional-communication.asrp-use
+  claim: The crowdfunding dreams dossier lists "LaBerge 1980/1981" in the course reading list (dreams-A-science.md:100). It
+    is the primary experiment behind the sentence "lucid dreaming is a state verified in the laboratory"; campaign pages currently
+    cite LaBerge 2000 and Voss 2009 for that sentence, which are a commentary and a later EEG study. The 1981 paper is the
+    better citation for the eye-signal method.
+  status: stated
+  source: https://doi.org/10.2466/pms.1981.52.3.727
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: For "verified in the laboratory", cite LaBerge et al. 1981.
+  say_ru: Для «подтверждено в лаборатории» ссылаться на LaBerge и др., 1981.
+  supersedes: null
+  origin: agent:2026-11-20

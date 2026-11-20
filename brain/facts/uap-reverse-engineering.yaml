@@ -258,3 +258,128 @@ facts:
     учёт публичных релизов).
   supersedes: null
   origin: v1:maps/studies/uap-reverse-engineering.md:30-36 ; v1:maps/studies/uap-reverse-engineering.md:101
+- id: uap-reverse-engineering.pursue-disk-counts
+  claim: 'Counted on disk on 2026-11-20 in the PURSUE archive: 222 per-document files (by prefix: DOW 131, FBI 57, NASA 21,
+    DOS 7, DOE 3, CIA 1, ODNI 1, COMETA 1), 10 thematic summaries, 8 diagram sources with 8 rendered PNG files, 284 transcript
+    files (184 text extracts and 100 metadata files) and a master synthesis of 9306 lines. The archive README still gives
+    the Release 01 figures (158 cards, 7 syntheses, 162 transcripts) and ''6 new cards'' for Release 02.'
+  status: proven
+  source: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:17
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:40
+  - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:19
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk.
+  say_ru: В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-reverse-engineering.pursue-r01-163-files-161-records
+  claim: The Release 01 manifest lists 163 raw source files (121 PDF, 28 video, 14 image) against 161 records in the index;
+    it records 3 pairs of URL-encoding duplicates among the PDFs, 4 groups of identical checksums and one PDF corrupted at
+    source and irrecoverable (the earliest record, 1944-1945). Raw files are not in git (about 16 GB); the manifest keeps
+    their SHA-256 checksums.
+  status: proven
+  source: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:26
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:71
+  as_of: '2026-05-08'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source.
+  say_ru: Первый выпуск архива — 163 исходных файла на 161 опубликованную запись; один файл 1944–45 гг. повреждён в источнике.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-reverse-engineering.pursue-r02-composition
+  claim: 'Release 02 (2026-05-22) is 64 records: 51 videos, 7 audio excerpts and 6 PDFs; by agency: Department of War 52,
+    NASA 7, Department of Energy 3, CIA 1, ODNI 1; the manifest records zero overlap of record codes with Release 01.'
+  status: proven
+  source: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest_r02.json:19
+  as_of: '2026-05-22'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Release 2 adds 64 records, mostly video, with three agencies not present in Release 1.
+  say_ru: Второй выпуск добавляет 64 записи, в основном видео, и три ведомства, которых не было в первом.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-reverse-engineering.pursue-seven-agencies
+  claim: 'The figure of 7 contributing agencies is: Department of War, FBI, NASA and State Department in Release 01, plus
+    CIA, Department of Energy and ODNI in Release 02 (COMETA-1999 is a civilian foreign source, not an agency). The archive
+    changelog says ''11 to 13 agencies'' for the same update; that count is not explained anywhere and conflicts with the
+    README.'
+  status: proven
+  source: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:6
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/CHANGELOG.md:27
+  - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest_r02.json:25
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The archive draws on records of seven US agencies across two releases (225 records).
+  say_ru: Архив опирается на записи семи ведомств США в двух выпусках (225 записей).
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-reverse-engineering.frag-photo-provenance-open
+  claim: The only picture of fragment UAP-FRAG-001 in the repository (data/raw/control-images/artifact-uap-frag-001.jpg, 720x1280)
+    is a studio-style image with a four-pointed star mark in its lower right corner; who took it, with what, and whether it
+    was processed or generated is not documented. The source file the pipeline expects (data/raw/UAP-FRAG-001.jpg) is absent
+    from the repository. All AI scores in the study were computed on this picture, not on the object.
+  status: open
+  source: sources/research-hub/studies/uap-reverse-engineering/pipeline/README.md:32
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/data/processed/preprocess_meta.json:10
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The origin of the only image of the fragment is not documented; all AI results describe that image, not the object.
+  say_ru: Происхождение единственного изображения фрагмента не задокументировано; все результаты ИИ описывают это изображение,
+    а не сам объект.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-reverse-engineering.own-experiment-inventory
+  claim: 'Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan), 3 percipient reports from one
+    group session, 3 AI reports, 14 images (13 controls and the fragment picture), 11 processed JSON outputs of the 10-stage
+    pipeline, and 1 percipient sketch that its inventory forbids reproducing outside the study without consent. The hardware
+    folder is empty; there is no laboratory measurement of the object.'
+  status: proven
+  source: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:20
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement.
+  say_ru: Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного
+    лабораторного измерения.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-reverse-engineering.control-test-numbers
+  claim: 'Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 on the ''bio/organic'' prompt;
+    the five comparable echinoid fossils score 0.4441-0.9870 (mean 0.7320, standard deviation 0.1738), which puts the fragment
+    at z = 0.916; the best negative control scores 0.2093, rusty metal 0.0001. The earlier 0.98 was obtained on a cropped
+    image.'
+  status: proven
+  source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71
+  as_of: '2026-04-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99).
+  say_ru: В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей
+    (0,44–0,99).
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-reverse-engineering.live-repo-2026-11-20
+  claim: 'The live study repository head on 2026-11-20 is commit fa7c3f4 (merge of pull request 9, ''fix/accept-2026-11'');
+    against the memory snapshot dbb3d69 it changes wording only: ''the course is not live'' became ''the repository does not
+    claim the course is live (in development, pending course-page confirmation)''. No record, experiment or measurement was
+    added.'
+  status: proven
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:48
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The 20 Nov 2026 update of the UAP study repository is a wording correction only.
+  say_ru: Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
+  supersedes: null
+  origin: agent:2026-11-20

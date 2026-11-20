@@ -1,0 +1,33 @@
+entity: ref-jorgensen-tyers-2004-growth-division
+facts:
+- id: ref-jorgensen-tyers-2004-growth-division.record
+  claim: 'Crossref: Current Biology 14(23):R1014-R1027, Dec 2004, a review; 522 citing works in Crossref on 2026-11-20. Its
+    companion in the ASRP text, Di Talia et al. 2007 (Nature 448:947-951, DOI 10.1038/nature06072, "The effects of molecular
+    noise and size control on variability in the budding yeast cell cycle"), also resolves in Crossref.'
+  status: proven
+  source: https://doi.org/10.1016/j.cub.2004.11.027
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:203
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.'
+  say_ru: 'Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  claim: 'These two papers are the only outside biology the yeast study cites for its mechanism: the density-analysis report
+    uses them to say that faster division giving smaller cells without more biomass is "biologically coherent" in budding
+    yeast. They are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite
+    no outside literature in the files read (their only DOIs are ASRP''s own OSF records).'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:203
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the
+    device causes it is the open question.
+  say_ru: То, что дрожжи могут делиться быстрее на более мелкие клетки, — обычная клеточная биология (Jorgensen & Tyers, 2004);
+    вызывает ли это устройство — открытый вопрос.
+  supersedes: null
+  origin: agent:2026-11-20

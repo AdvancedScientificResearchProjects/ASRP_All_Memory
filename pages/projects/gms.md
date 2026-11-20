@@ -9,7 +9,8 @@ updated: 2026-11-20
 # Global Mental System (GMS)
 
 ## What it is
-An architecture concept: a meta-cluster for synchronising cognitive processes through tokenised Mental Objects [f:gms.definition].
+Since the design step of 2026-08-12 GMS is defined as a rights registrar: it registers authorship of objects made in the ecosystem and grants of rights to them, and holds no content itself [f:gms.redefined-rights-registrar]. Eight module specifications exist and no code [f:gms.core-repo-specs-2026-08-12].
+The earlier definition: an architecture concept: a meta-cluster for synchronising cognitive processes through tokenised Mental Objects [f:gms.definition].
 Its only substance is the whitepaper and figures; the repo holds no code, API or dataset [f:gms.s-gms-1].
 
 ## How it came to be

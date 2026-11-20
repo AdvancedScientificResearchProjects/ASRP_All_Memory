@@ -1,0 +1,31 @@
+entity: ref-button-2013-power-failure
+facts:
+- id: ref-button-2013-power-failure.record
+  claim: 'Crossref: Nature Reviews Neuroscience 14(5):365-376, 10 April 2013; 6 611 citing works in Crossref on 2026-11-20.'
+  status: proven
+  source: https://doi.org/10.1038/nrn3475
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:226
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365.'
+  say_ru: 'Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-button-2013-power-failure.asrp-use
+  claim: 'The DAAT study cites it for "small samples inflate effects" and names the 20-person Lai study as the pattern to
+    avoid. The same paper applies to ASRP''s own small studies (yeast, plasma, plants, the dream pilots): a campaign can cite
+    it against itself.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:226
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:70
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Small studies tend to overstate effects (Button et al., 2013); ours are small, which is why we are asking for a
+    larger, blinded one.
+  say_ru: Малые исследования завышают эффекты (Button и др., 2013); наши малы, поэтому нужно большее и слепое.
+  supersedes: null
+  origin: agent:2026-11-20

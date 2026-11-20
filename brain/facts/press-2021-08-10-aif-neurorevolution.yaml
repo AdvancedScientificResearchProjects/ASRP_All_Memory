@@ -1,0 +1,61 @@
+entity: press-2021-08-10-aif-neurorevolution
+facts:
+- id: press-2021-08-10-aif-neurorevolution.what
+  claim: "AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 2026-07-10. It is the earliest item in the press archive and introduces the interviewee as head of the European office of a robotics company, before ASRP is named in the press."
+  status: proven
+  source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/meta.yaml:11
+  also:
+  - sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:7
+  as_of: "2026-07-10"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces."
+  say_ru: "Самый ранний материал пресс-архива — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2021-08-10-aif-neurorevolution.laser-lightcraft
+  claim: "The interview describes a parabolic mirror craft pushed by air micro-explosions in a ground laser beam and cites a 2008 article on the US DOE OSTI site by \"William Larson\"; the craft matches the published laser Lightcraft experiments (the interview's attribution was not checked)."
+  status: stated
+  source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:31-33
+  as_of: "2021-08-10"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The 2021 interview refers to laser-propelled \"lightcraft\" experiments as a fuel-free launch idea."
+  say_ru: "Интервью 2021 года упоминает опыты с лазерным «лайткрафтом» как идею запуска без топлива."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2021-08-10-aif-neurorevolution.uap-pat-term
+  claim: "The interview uses the term \"progressive aerospace transport (UAPTF)\" in 2021, the earliest press use of the PAT wording in this archive."
+  status: proven
+  source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:21
+  as_of: "2021-08-10"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The phrase \"progressive aerospace transport\" appears in press as early as August 2021."
+  say_ru: "Выражение «прогрессивный аэрокосмический транспорт» встречается в прессе уже в августе 2021 года."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2021-08-10-aif-neurorevolution.risky-claims
+  claim: "The interview presents as fact: an \"artifact from the time of Atlantis\" (the Crown of Upper Egypt as a wireless neurointerface), \"meta-contact\" technology with personal experience of it, a human brain consuming \"about 25 Watts per hour\", fireflies converting \"up to 98%\" of energy to light, and Mars colonisation as a race for \"trophies\" of a previous civilisation."
+  status: stated
+  source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:43-85
+  as_of: "2021-08-10"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts."
+  say_ru: "Рискованные формулировки прессы 2021 года (артефакт Атлантиды, мета-контакт, цивилизация на Марсе); в тексты кампаний не брать."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
+  claim: "The interview cites Kaznacheev & Mikhailova, \"Ultraweak Radiations in Intercellular Interactions\" (1981) and N.V. Krasnogorskaya (ed.), \"Electromagnetic Fields in the Biosphere\" (1984) for rabbit experiments of 1965-1967 on \"biological communication\"; the same references are put as a question to Blokhin in 2023, who answers that such signals do not leave the body."
+  status: stated
+  source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:51
+  also:
+  - sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+  as_of: "2021-08-10"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The Soviet \"biological communication\" references reused in ASRP texts were answered by an outside researcher in 2023: such signals are too weak to leave the body."
+  say_ru: "На советские ссылки о «биологической связи» сторонний исследователь ответил в 2023 году: такие сигналы слишком слабы, чтобы выйти за пределы тела."
+  supersedes: null
+  origin: agent:2026-11-20

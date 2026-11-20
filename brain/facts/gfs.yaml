@@ -424,3 +424,390 @@ facts:
   say_ru: Копирайт 2018 г. и позднее прогнозирование связаны названием; документа о происхождении нет.
   supersedes: null
   origin: agent:2026-11-20
+- id: gfs.engine-code-size
+  claim: The GFS engine repository gfs-model (Python/FastAPI) has 407 commits and 14 routers (analyze, backtest, betting,
+    causal, clusters, events, finance, groups, health, llm_metrics, prediction, predictions, scanner, similar); the study
+    counted 217 test files, none run in CI. Commit count and router list re-read from the live repository on 2026-11-20.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:22
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/gfs-model
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The GFS engine is a real code base of about 400 commits; its tests are not run automatically.
+  say_ru: Движок GFS — реальная кодовая база примерно из 400 коммитов; тесты автоматически не запускаются.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.engine-last-commits
+  claim: On 2026-11-20 the newest commit on gfs-model main is dated 2026-08-06 (security and CI changes tied to the API cutover);
+    the newest feature commit before it is dated 2026-02-15. No engine code commit is dated after 2026-08-06.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-model
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The GFS engine code has not changed since August 2026.
+  say_ru: Код движка GFS не менялся с августа 2026 года.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+- id: gfs.four-stage-core
+  claim: 'The engine takes free text plus a date and a language and runs a four-stage core: event extraction (semantic-role
+    labelling, up to 10 events by default, not the 3 the product page states), sphere classification, taxonomy mapping (NAICS,
+    CAMEO-ACLED, ICD-11), news verification across several providers. Stages 1-3 always run; stage 4 is on by default and
+    applies to economic-sphere events that resolve to companies. Causal reasoning, similar-dream search, granular fact-checking
+    and prediction-market execution are optional and off by default.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/guide/PRODUCT.md:50
+  as_of: '2026-08-11'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The GFS engine extracts event statements from dream text, classifies them, maps them to standard taxonomies and
+    checks them against news.
+  say_ru: Движок GFS извлекает из текста сна утверждения о событиях, классифицирует их, сопоставляет со стандартными классификаторами
+    и сверяет с новостями.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.verification-windows-code
+  claim: 'The verifier''s default ''research-based'' strategy searches evidence in discrete windows relative to the dream
+    date: T+3 +/-1 day (weight 1.0), T+21 +/-2 (1.0), T+7 +/-1 (0.8), T+1 +/-1 (0.5), T+35 +/-3 (0.6), plus a ''T-past'' window
+    of the 7 days before the dream (weight 0.3). The module docstring says predictions ''come true at discrete intervals:
+    1, 3, 7, 21, 35 days (most often 3 and 21)''.'
+  status: proven
+  source: ext/gfs-model/app/services/evidence/time_window.py:181
+  also:
+  - ext/gfs-model/app/services/evidence/time_window.py:150
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:114
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GFS checks each statement against news in fixed windows 1, 3, 7, 21 and 35 days after the dream.
+  say_ru: GFS сверяет каждое утверждение с новостями в фиксированных окнах через 1, 3, 7, 21 и 35 дней после сна.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Lines read through the GitHub API on 2026-11-20 (private repo, HEAD 25e09fd).
+- id: gfs.window-coverage-arithmetic
+  claim: 'Agent arithmetic on the default windows (2026-11-20): the five forward windows together cover days 0-4, 6-8, 19-23
+    and 32-38 after the dream, that is 20 of the 39 days from day 0 to day 38 (about half), and events of the 7 days before
+    the dream also count as evidence at weight 0.3. No document in the repositories computes a base rate for a news match
+    inside these windows.'
+  status: stated
+  source: ext/gfs-model/app/services/evidence/time_window.py:181
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal analysis note.
+  say_ru: Внутренняя аналитическая заметка.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: 'Inference by the writing agent, not a statement of the study; arithmetic: 5+3+5+7 days.'
+- id: gfs.evidence-score-formula
+  claim: 'The evidence scorer multiplies four factors: source-level weight (L1 official 1.0, L2 major outlets 0.7, L3 general
+    web 0.3) x semantic similarity to the statement (0-1) x recency decay (0.4-1.0) x window bonus (0.3-1.0).'
+  status: proven
+  source: ext/gfs-model/docs/features/scorer-window-bonus.md:8
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:114
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GFS scores each piece of news evidence by source level, similarity to the statement, and timing.
+  say_ru: GFS оценивает каждое новостное свидетельство по уровню источника, сходству с утверждением и времени.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.windows-origin-twelve-cases
+  claim: 'The verification windows trace to the 2024 forecasting paper: p. 9 counts 12 cases (day 1: 3, day 3: 5, day 7: 1,
+    day 21: 3) and p. 8 gives the interval sequence ''1, 3, 7, 21, 35 days'', called ''very close (but not identical)'' to
+    the Fibonacci numbers. The study''s source note says the origin of T+35 is unlocated; the p. 8 sentence supplies it, though
+    no case at day 35 is counted on p. 9.'
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p8
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:35
+  as_of: '2024-07-04'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The time windows used by GFS come from twelve observed cases reported in a 2024 paper; they are a starting assumption,
+    not a validated result.
+  say_ru: Временные окна GFS взяты из двенадцати наблюдений, описанных в статье 2024 года; это исходное допущение, а не проверенный
+    результат.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: 'PDF text extracted with pypdf on 2026-11-20. Fibonacci numbers are 1, 2, 3, 5, 8, 13, 21, 34: 7 and 35 are not members.'
+- id: gfs.paper-2024-dream-count-breakdown
+  claim: The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the recent
+    past and 16 to the supposed near future; the three groups sum to 136, and the paper does not classify the other 22. The
+    dream-activity observations it describes run over three years from late 2017.
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p8
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:36
+  as_of: '2024-07-04'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future.
+  say_ru: В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Arithmetic gap (136 vs 158) found by the writing agent on 2026-11-20.
+- id: gfs.paper-2024-self-critique
+  claim: 'The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-event coincidences ''are most likely
+    the result of extremely unlikely coincidences'' that ''attract attention mainly because many other predictions do not
+    come true and are simply forgotten''; its Discussion (p. 10) nevertheless says correlations ''have been demonstrated'',
+    while the regression it prints has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023 with no significant coefficient.'
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:91
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:142
+  as_of: '2024-07-04'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten.
+    Its own regression on ten rows shows no significant effect.'
+  say_ru: 'Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её
+    собственная регрессия на десяти строках значимого эффекта не показывает.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.papers-no-consent-statement
+  claim: 'A text search of the 2024 forecasting paper (15 pages) and of the 2024 dream-synchronisation paper (18 pages) finds
+    no consent or ethics statement; the 2023 lucid-dreaming induction paper has one (p. 4: all subjects consented to data
+    processing and publication of results).'
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/raw/banchenko-dream-synchronization.pdf
+  - sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/raw/banchenko-lucid-dreaming-induction.pdf:p4
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: 'Internal note: only the 2023 induction paper prints a consent statement.'
+  say_ru: 'Внутренняя заметка: заявление о согласии напечатано только в статье 2023 года об индукции.'
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Search terms consent, ethic, Helsinki over pypdf text extraction, 2026-11-20; a statement inside an image would be
+    missed.
+- id: gfs.two-mechanism-claims
+  claim: 'The published corpus asserts two different mechanisms for dream forecasting: the 2025 whitepaper argues quantum
+    intelligence and electromagnetic-field exchange during sleep, the 2024 paper a planetary superorganism (extended Gaia
+    hypothesis), plus simulation theory. Neither is referenced in the engine code or its engineering documentation.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:66
+  as_of: '2026-08-12'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The papers propose mechanisms for dream forecasting; they are untested hypotheses and the software does not depend
+    on them.
+  say_ru: Статьи предлагают механизмы прогноза по снам; это непроверенные гипотезы, и программа от них не зависит.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.engineering-admission-bar
+  claim: The engine's own design documents for an unbuilt climate-and-solar feature set an admission bar for any external
+    signal (|r| >= 0.30, p < 0.05, N >= 1000, FDR-corrected, lag 0-7 days, documented mechanism) and reject Schumann resonance
+    by name for lack of a validated biological mechanism. The dream-synchronisation paper (p. 17) proposes Schumann resonance
+    as a possible synchronisation stimulus. The bar has never been applied to the dream premise itself.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:867
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:873
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/raw/banchenko-dream-synchronization.pdf:p17
+  as_of: '2026-08-11'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GFS engineering documents set a strict statistical bar for outside signals; that bar has not yet been applied to
+    the dream premise.
+  say_ru: Инженерные документы GFS задают строгую статистическую планку для внешних сигналов; к самой предпосылке о снах её
+    пока не применяли.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.falsifiability-gate-not-built
+  claim: A 'Pass 0' quality gate that would score each dream-derived statement for falsifiability (Popper) and reject untestable
+    ones before analysis was designed in the engine documentation and never implemented; the file is archived.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:848
+  as_of: '2026-08-11'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A testability filter for statements was designed for GFS but not built.
+  say_ru: Фильтр проверяемости утверждений был спроектирован для GFS, но не построен.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.analyze-returns-no-id
+  claim: POST /analyze returns no identifier of any kind and nothing calls POST /prediction after it, so an analysis is not
+    automatically stored as a durable prediction record; a stored record needs a separate call with caller-supplied text and
+    date.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:325
+  as_of: '2026-08-11'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal engineering note.
+  say_ru: Внутренняя инженерная заметка.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.verdict-not-a-track-record
+  claim: 'The verifier returns a per-statement status (verified, partially_verified, awaiting, contested) and a separate LLM
+    verdict (confirmed, refuted, uncertain). The design step records as open: how verdicts aggregate into a track record,
+    when a statement is finally graded, and calibration: ''nothing has ever established that llm_verdict tracks reality''.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:339
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:345
+  as_of: '2026-08-12'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GFS gives a verdict per statement; no scoring rule yet turns verdicts into a measured accuracy.
+  say_ru: GFS выносит вердикт по каждому утверждению; правила, превращающего вердикты в измеренную точность, пока нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.design-step-school-loop
+  claim: 'The design step opened 2026-08-12 fixes the goal as a reproduction of the concept on a dedicated server at the scale
+    of one school (GMS + ASRP.exchange + GFS with the accuracy-credit loop closed; supply real, demand simulated). Recorded
+    decisions include R4 (v1 closes the loop without money: dream, consent, analysis, stored result, re-check at the windows,
+    accuracy, rating) and R7 (adults only in v1). These are decisions about what to build, not results.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:29
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:47
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:50
+  as_of: '2026-08-12'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: 'Internal plan: a first closed test loop for GFS at the scale of one school, without money.'
+  say_ru: 'Внутренний план: первая замкнутая проверочная петля GFS в масштабе одной школы, без денег.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.school-loop-gives-labelled-dataset
+  claim: The study's source note states that the school reproduction would be the first opportunity to produce the labelled
+    dataset the 2024 paper lacked (a closed loop over a real cohort with recorded consent), and that this should be presented
+    as the point of v1, not as a claim that the premise is established.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:177
+  as_of: '2026-08-12'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A consented, closed test loop would produce the first labelled dataset for the GFS premise.
+  say_ru: Замкнутая проверочная петля с согласием участников дала бы первый размеченный набор данных для предпосылки GFS.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.consumers-dead-2026-08-11
+  claim: 'On the check date 2026-08-11 no caller in the organisation could obtain a forecast from GFS: the legacy Telegram
+    bot''s GFS path had never worked in production (an error before the request was sent, and its entry button was never delivered),
+    its successor was switched off, and the other consumers pointed at the retired path.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:36
+  as_of: '2026-08-11'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: 'Internal note: no service was receiving GFS forecasts in August 2026.'
+  say_ru: 'Внутренняя заметка: в августе 2026 года ни один сервис не получал прогнозы GFS.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.mcp-71-tools
+  claim: The gfs-mcp repository implements exactly 71 tools (17 public + 54 admin), matching the site's figure; it has a single
+    commit (2026-03-22), is published on neither npm nor PyPI, and its default endpoint is the retired path.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:26
+  as_of: '2026-08-11'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.telegram-bot-repo-empty
+  claim: 'The repository gfs-telegram-bot is empty: size 0 and the GitHub API answers ''Git Repository is empty'' (checked
+    2026-11-20).'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:27
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/gfs-telegram-bot
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.videos-added-2026-11-17
+  claim: 'Two GFS videos are stored in the study under product-and-build/media (Git LFS; pointer files in the memory snapshot):
+    a product presentation in collage style, 1280x720, 4 min 19 s, no audio track, about 60 MB; and a recording of the stage
+    pitch, 1280x720, 12 min 19 s, with audio, about 190 MB. Production date, author and the original video URL are marked
+    TO VERIFY. The pitch recording shows a speaker on stage.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/product-and-build/media/README.md:3
+  also:
+  - sources/research-hub/studies/global-forecasting-system/product-and-build/media/README.md:9
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP holds a 4-minute GFS presentation video and a 12-minute recording of the stage pitch.
+  say_ru: У ASRP есть 4-минутное презентационное видео GFS и 12-минутная запись выступления со сцены.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.digital-bridge-2025-not-selected
+  claim: GFS was submitted to AstanaHub / Digital Bridge 2025 (Industry 4.0 Pitch Battle) and did not pass selection; the
+    study records this deliberately.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/guide/PRODUCT.md:81
+  as_of: '2025-12-31'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: GFS applied to a 2025 pitch competition and was not selected.
+  say_ru: GFS подавался на питч-конкурс 2025 года и не прошёл отбор.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: gfs.llm-market-dry-run-2026
+  claim: 'An internal research note dated 2026-02-13 reports a 21-day dry run on a prediction market in which a language model
+    scanned 5,625 markets and estimated probabilities; no real money was spent. Result: 5 positions, none winning, about -92
+    % on about 1,000 virtual USD; across 311 estimates the model produced only 6 distinct probability values; 3,587 model
+    calls cost 5.54 USD. The note concludes that a language model alone is worse calibrated than the market. The run tested
+    the language-model layer, not dream input.'
+  status: proven
+  source: ext/asrp.gfs-core/docs/research/2026-02-13-llm-betting-analysis.md:12
+  as_of: '2026-02-13'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal experiment note.
+  say_ru: Заметка о внутреннем эксперименте.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Read through the GitHub API on 2026-11-20 (commit f83a435 of 2026-09-10). Listed in the analysis file under For owner/proposals.
+- id: gfs.study-live-head-2026-11-20
+  claim: 'The live study repository Global_Forecasting_System_Study is at 20be00a (2026-11-20), two merges ahead of the memory
+    snapshot d0811a5 (2026-11-19). The 11 changed files are wording only: the note about the owner''s statement of 2026-11-19
+    on the API was removed and ''owner decision D6/D2'' became ''fork D6/D2 of the decision queue''. No new evidence was added.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+- id: gfs.window-coverage-arithmetic-verified-2026-11-20
+  claim: 'Agent arithmetic on the default windows, confirmed by a second independent run (verifier, 2026-11-20): with the
+    tolerances in the code (T+1 +/-1, T+3 +/-1, T+7 +/-1, T+21 +/-2, T+35 +/-3) the five forward windows cover days 0-4,
+    6-8, 19-23 and 32-38 after the dream, that is 5+3+5+7 = 20 of the 39 days from day 0 to day 38 (about half); events
+    of the 7 days before the dream also count as evidence at weight 0.3. No document in the repositories computes a base
+    rate for a news match inside these windows. This is arithmetic by agents on the code constants, not a statement of
+    the study.'
+  status: stated
+  source: ext/gfs-model/app/services/evidence/time_window.py:181
+  also:
+  - ext/gfs-model/app/services/evidence/time_window.py:150
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal analysis note.
+  say_ru: Внутренняя аналитическая заметка.
+  supersedes: gfs.window-coverage-arithmetic@2026-11-20
+  origin: agent:2026-11-20
+  verified_by: agent:fable-verifier
+  note: 'Second run confirms the writer: 20 of 39 days.'

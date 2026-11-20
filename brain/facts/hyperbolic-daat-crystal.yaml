@@ -149,3 +149,253 @@ facts:
   say_ru: DAAT-кристалл продолжает идею, впервые использованную основателем в 2020 году, — артефакт «Даат», связанный с каналами 17 и 15.
   supersedes: null
   origin: owner:2026-11-20
+- id: hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20
+  claim: 'Live check of the public OSF API on 2026-11-20: the identifier m9h6g resolves to an OSF user account (type ''users'',
+    created 2026-03-28), not to a registration or project; that account shows 0 public registrations and 2 public projects
+    (jgt3h, yeast; azn5k, UAP study), none about the DAAT crystal. The study repo calls osf.io/m9h6g the registered protocol
+    v1.3 on fourteen lines of four files. An embargoed or private registration cannot be excluded from outside.'
+  status: open
+  source: https://api.osf.io/v2/guids/m9h6g/
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:40
+  - sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:23
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/SAFETY_AND_ETHICS.md:53
+  - https://api.osf.io/v2/users/m9h6g/registrations/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The public OSF record does not show a DAAT crystal registration under the link the study cites; the registration
+    status needs the owner's confirmation.
+  say_ru: Публичная запись OSF не показывает регистрации исследования кристалла DAAT по ссылке, которую приводит исследование;
+    статус регистрации должен подтвердить владелец.
+  supersedes: hyperbolic-daat-crystal.osf-m9h6g@2026-11-19
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-a-no-run-records
+  claim: 'The study repository holds no record of any Stage A run: no block schedule, randomisation seed, vessel log, mass
+    table or environment log; data/baseline, data/exposure and data/post-exposure contain only .gitkeep; the pre-collection
+    checklist lists ''Stage A runs completed; per-specimen XRD/Raman, mass, photo log'' as Open and the TO CONFIRM fields
+    (emitter program, channel, distance, power) as Open.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:67
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:66
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The study repository contains the Stage A protocol but no Stage A run records or growth data yet.
+  say_ru: В репозитории исследования есть протокол этапа A, но записей прогонов и данных роста пока нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-a-block-design
+  claim: 'Stage A design (v2.0 draft): whole time blocks of type ON, CF (classical field only, recommended) or true-OFF; at
+    least 6 NEAR vessels per block (one per emitter) and at least 6 blocks per block type (12 blocks for the primary contrast,
+    18 with CF); at least 24 h washout between blocks; the block, not the vessel, is the unit; 6 blocks per type give 80 %
+    power for d of about 0.90 at intra-block correlation 0.1; at 14-28 growth days per block, 12 blocks take about 6-12 months.
+    Number of emitters, washout and growth days are marked TO CONFIRM.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:103
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:105
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:26
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The crystal-growth stage is planned as at least 12 randomised time blocks with the emitter on or fully off, which
+    takes roughly 6 to 12 months.
+  say_ru: Этап роста кристаллов запланирован как минимум из 12 рандомизированных временных блоков с включённым или полностью
+    выключенным излучателем; это примерно 6-12 месяцев.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-a-true-off-site-wide
+  claim: In a true-OFF block no amplifier runs anywhere in the building (study emitters, generator bench, any other ASRP device);
+    ACTIVE crystals for the human stage come only from NEAR vessels of ON blocks and SHAM crystals only from NEAR vessels
+    of true-OFF blocks; a vessel beside a running emitter or 10 m away is not accepted as a control.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:81
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:107
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:169
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The control crystals must be grown in periods when every emitter in the building is switched off.
+  say_ru: Контрольные кристаллы должны расти в периоды, когда все излучатели в здании выключены.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-a-primary-metric
+  claim: 'Pre-specified primary growth metric of Stage A (hypothesis H8): growth rate = (harvest mass - seed mass) / growth
+    days, in mg/day, per vessel, analysed blind; equivalence margin 10 % of the mean true-OFF growth rate (TO CONFIRM).'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:204
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:288
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The main measure of the crystal-growth stage is growth rate in milligrams per day per vessel.
+  say_ru: Главная мера этапа роста кристаллов - скорость роста в миллиграммах в сутки на сосуд.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-a-prereg-before-first-run
+  claim: The growth protocol requires the primary growth metric, exclusion rules and analysis to be registered with the v2.0
+    OSF amendment before the first Stage A run; the checklist lists the OSF amendment (protocol + SAP) as Open, so a Stage
+    A run started before that filing would not be pre-registered under the protocol's own rule.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:111
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:70
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: By its own protocol the crystal-growth test is to be registered publicly before its first run; that filing is still
+    open.
+  say_ru: По собственному протоколу тест роста кристаллов регистрируется публично до первого прогона; эта подача ещё не сделана.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-a-e4-blocked-ch21
+  claim: '''No CH21 audio'' blocks only estimand E4 of Stage A: the exploratory sign test CH19 block vs CH21 block, registered
+    separately. The primary contrast E1 (ON - true-OFF) and the secondary E2, E3 do not need the CH21 file. The generator
+    check of 2026-11-12 found only a README in the CHANNEL_21 folder.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:88
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:106
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:560
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The missing channel-21 file blocks one exploratory comparison of the crystal-growth stage, not its main test.
+  say_ru: Отсутствие файла канала 21 блокирует одно поисковое сравнение этапа роста кристаллов, а не основной тест.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-a-druse-vs-seeded
+  claim: For the H8 test the protocol prescribes seeded single crystals in small vessels (about 20 mm) at the standard position
+    about 10 mm in front of the pyramid apex; a palm-size druse needs a dish of about 80-100 mm, its centre then lies several
+    cm beyond the apex and the calculated field across the dish varies by tens of percent. The existing specimens are druses.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:179
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:137
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:135
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The study's growth test is specified for small seeded single crystals; palm-size discs grow in a dish, in a weaker
+    and less uniform calculated field.
+  say_ru: Тест роста в исследовании описан для малых затравочных монокристаллов; диски размером с ладонь растут в чаше, в
+    более слабом и менее однородном расчётном поле.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.stage-b-schedule-power
+  claim: 'Stage B (v2.0 draft): 7 d baseline + 14 d period 1 + 10 d washout + 14 d period 2 = 45 days; d = 0.5 needs 34 analysable
+    participants, enrol at least 40, 48 recommended; the registered-baseline v1.3 plan with N = 20 has power 0.56.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:562
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:565
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The human stage is planned as a 45-day crossover with at least 40 people; the earlier plan of 20 had about a 56
+    % chance of detecting a moderate effect.
+  say_ru: Этап с людьми запланирован как 45-дневное перекрёстное исследование не менее чем с 40 участниками; прежний план
+    на 20 человек давал около 56 % шанса заметить умеренный эффект.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.null-result-inconclusive
+  claim: 'The study states that a null result is expected to be inconclusive, not falsifying: with 40-48 analysable participants
+    the chance of declaring equivalence when the true effect is zero is only about 0.2-0.3; about 97 analysable would be needed
+    for 80 %.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:583
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:586
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: With 40 to 48 participants a 'no difference' outcome would most likely be inconclusive rather than a firm 'no'.
+  say_ru: При 40-48 участниках исход «разницы нет» скорее всего будет неопределённым, а не твёрдым «нет».
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.evidence-no-blinded-crystal-effect
+  claim: 'The study''s own evidence review: no blinded test has found a crystal-specific effect; real and fake crystals produced
+    the same sensations and the effect followed belief (Escola-Gascon 2025, RCT n = 138; French 2001). The review grades French
+    2001 as a conference presentation only, n = 80 taken from secondary accounts, no full paper.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:486
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:113
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:112
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Published blinded tests found no effect specific to crystals; one of the two usually cited studies exists only as
+    a conference presentation.
+  say_ru: Опубликованные слепые тесты не нашли эффекта, специфичного для кристаллов; одна из двух обычно цитируемых работ
+    существует только как доклад на конференции.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.reference-specimens-no-sham
+  claim: 'The four existing named specimens (catalogue prefix ASRP-CRYSTAL-DAAT-SPF-HF-202602: VORTEX, MOSEDEUS, MOZO, ZEURTEX)
+    have no sham counterparts and undocumented growth controls; in v2.0 they are reference / pilot specimens only and do not
+    enter the randomised comparison.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/STUDY_DESIGN.md:167
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:498
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The four earlier named crystals are reference pieces; they are not part of the controlled comparison.
+  say_ru: Четыре ранних именных кристалла - справочные образцы; в контролируемое сравнение они не входят.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.media-intake-2026-11
+  claim: 'Real media in the study repo: an owner drop of 82 photos and 9 videos received 2026-11-13, of which the repo files
+    28 specimen, 21 growth, 14 encapsulation and 2 in-use photos plus 8 videos, next to 13 earlier catalogue photos; the JPGs
+    are messenger exports with EXIF stripped, so no capture dates exist (one video has a genuine capture date, 2026-11-02).'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/data/crystals/photos/2026-11_raw/MANIFEST.md:5
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/data/crystals/photos/2026-11_raw/MANIFEST.md:14
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/FIGURES.md:73
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The study holds about 78 real photographs and 8 videos of the crystals, their growth and packaging; the photos carry
+    no capture dates.
+  say_ru: В исследовании около 78 настоящих фотографий и 8 видео кристаллов, их роста и упаковки; дат съёмки у фотографий
+    нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.manifest-screenshot-conflict
+  claim: The photo manifest says a chat screenshot was withheld for privacy (row 19), yet a file with the same checksum is
+    filed in the repo as growth/065 (row 75); the live FIGURES page (2026-11-20) flags that it shows names of private persons
+    and leaves removal and history cleanup to the owner.
+  status: open
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/data/crystals/photos/2026-11_raw/MANIFEST.md:42
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/data/crystals/photos/2026-11_raw/MANIFEST.md:98
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: One file in the study's photo folder is a chat screenshot that must not be used; its removal is an open owner decision.
+  say_ru: Один файл в папке фотографий исследования - скриншот чата, использовать его нельзя; удаление - открытое решение
+    владельца.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-daat-crystal.live-main-2026-11-20
+  claim: 'Live main of the study repo on 2026-11-20 is 733f7d5 (pull request 20), one merge ahead of the memory snapshot 92a731a:
+    it adds byte-identical archive copies of the pre-PR19 READMEs, a privacy note on the chat screenshot in FIGURES, and legacy-figure
+    captions that now read ''v1.3 is registered on OSF, v2.0 is an amendment not yet filed''. No protocol, design or data
+    file changed. All 11 GitHub issues are open, last updated 2026-04-13/14.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository state; not for outside use.
+  say_ru: Состояние внутреннего репозитория; не для внешнего использования.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Read by the agent with gh and a shallow clone on 2026-11-20.

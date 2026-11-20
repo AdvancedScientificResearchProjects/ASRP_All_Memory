@@ -209,3 +209,74 @@ facts:
   origin: v1:materials/repositories.md:113
   also:
   - v1:materials/repositories.json:1237
+- id: asrp-drift.bci-review-pdf-in-memory
+  claim: 'The BCI technical review is present in the memory sources as a PDF of 184 pages (8,943,327 bytes; page count read
+    from the file on 2026-11-20). Its metadata record: title ''A Technological Review of BCI Systems and Neural Interfaces'',
+    technical report no. 1, dated 2025-10, no DOI. The drift study itself has not summarised its content.'
+  status: proven
+  source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:18
+  also:
+  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:10
+  - sources/research-hub/studies/asrp-drift/guide/EVIDENCE.md:40
+  as_of: '2025-10-31'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP wrote a 184-page technical review of brain-computer interfaces in 2025; it is a report without a DOI.
+  say_ru: В 2025 году ASRP подготовила 184-страничный технический обзор нейроинтерфейсов; это отчёт без DOI.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-drift.product-page-cites-dream-sync-paper
+  claim: The drift product page cites a 2024 publication in the International Internal Medicine Journal; that is the dream-synchronisation
+    paper (DOI 10.33140/iimj.02.01.06) of the sibling dream study, not a drift study. Drift has no publication, dataset or
+    measurement of its own.
+  status: proven
+  source: sources/research-hub/studies/asrp-drift/guide/STUDY.md:19
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The one paper cited for ASRP.drift is the 2023 dream-synchronisation pilot; drift has no data of its own.
+  say_ru: Единственная статья, на которую ссылается ASRP.drift, — пилот по синхронизации снов 2023 года; собственных данных
+    у drift нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-drift.synchromodel-repo-empty
+  claim: 'The repository ASRP.synchromodel is empty: size 0 and the GitHub API answers ''Git Repository is empty'' (checked
+    2026-11-20).'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP.synchromodel
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+- id: asrp-drift.study-inventory
+  claim: 'The drift study snapshot holds 74 tracked files (verifier recount 2026-11-20; the writer counted 75): 11 content pages, a relations graph of 19 nodes and 20 links, one Mermaid
+    integration map with a PNG render, showcase SVG figures, and tools; no experiment, data, device description or platform
+    code.'
+  status: proven
+  source: sources/research-hub/studies/asrp-drift/guide/EVIDENCE.md:25
+  also:
+  - sources/research-hub/studies/asrp-drift/guide/STUDY.md:17
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The ASRP.drift study is a document synthesis without experiments or code.
+  say_ru: Исследование ASRP.drift — документальный синтез без экспериментов и кода.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-drift.study-live-head-2026-11-20
+  claim: The live repository ASRP_Drift_Study is at f37c6f0 (2026-11-20), one merge ahead of the memory snapshot 0e59f88 (2026-11-19).
+    The change is wording only on the showcase pages and two redrawn figures; no new evidence was added.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.

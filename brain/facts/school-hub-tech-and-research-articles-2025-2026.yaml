@@ -1,0 +1,139 @@
+entity: school-hub-tech-and-research-articles-2025-2026
+facts:
+- id: school-hub-tech-and-research-articles-2025-2026.what-it-is
+  claim: 'A collection neuron for 21 hub items of 2025-2026 outside the esoteric layer: five beginner electronics lessons
+    in Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems
+    pieces (QNX profiling with Intel SEAPI; the Japanese TRON OS), nine AI-agent and LLM articles (Google ADK, Docling,
+    LM Studio, a resume matcher, an App Store review pipeline, agent infrastructure), four programmable-telephony articles
+    (Jambonz voice AI and the "Production telephony systems" series), and one review article on neurointerfaces.'
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml:8
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/metadata.yaml:8
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony.
+  say_ru: С 2025 года сайт школы публикует и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+  claim: Articles on Google ADK, LM Studio, agent infrastructure, Jambonz and the telephony series are written in the first
+    person by Mykhailo Kapustin, who introduces himself as co-founder and CTO of ASRP; three telephony articles were added
+    to the hub directly rather than migrated from the school CMS.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:2
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:14
+  - sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1
+  - sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:5
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP's CTO publishes practical engineering articles on the school site.
+  say_ru: Технический директор ASRP публикует на сайте школы практические инженерные статьи.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
+  claim: The Docling article says the tool was explored while "automating academic submission workflows" for "a new-generation
+    academic journal named ASRP.science".
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:5
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:1
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science.
+  say_ru: ASRP делала инструменты для превращения поданных статей в структурированные данные для журнала ASRP.science.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
+  claim: '"My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects
+    and testing LLM agents in EdTech, and invites readers to the author''s course on building agents.'
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP tested LLM agents inside its own school platform.
+  say_ru: ASRP испытывала LLM-агентов на собственной школьной платформе.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
+  claim: The Jambonz article describes the author's research interests as artificial intelligence, neurointerfaces and cognitive
+    technologies, "including dream analysis and modeling human perception".
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
+  as_of: '2025-10-21'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP's engineering articles name dream analysis among its research fields.
+  say_ru: Инженерные статьи ASRP называют анализ снов среди направлений исследований.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
+  claim: '"Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids" (no publish date in
+    metadata, no author) is a literature review: implanted electrodes (Utah array, Neuropixels, Neuralink) provoke glial
+    scarring, the Utah array is said to record stably for 1-2 years with channels declining, and the article proposes biohybrid
+    interfaces based on autologous neural organoids as a future direction. It reports no ASRP experiment.'
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:3
+  - sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
+  - sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:53
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A review on the school site argues that future brain interfaces should be grown from a person's own cells rather
+    than implanted as metal.
+  say_ru: Обзор на сайте школы доказывает, что будущие интерфейсы мозга стоит выращивать из собственных клеток человека,
+    а не вживлять металл.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  claim: '"Time as medicine: prospective ASRP research in biomedicine" (hub article, 76 lines, no publish date in metadata)
+    describes "temporal medicine": carriers such as cells or blood plasma processed in "hyperbolically modulated fields"
+    to change the local rate of biological processes; it names regeneration, oncology, transplantology and physiotherapy
+    as possible uses, says "our pilot tests are striking", and also says the concept is hypothetical, "early-stage research
+    requires verification in controlled trials", and that it draws on Kozyrev and on a "purely speculative" idea of Chernobrov.
+    No data are given.'
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:21
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:36
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57
+  - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:74
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The "time as medicine" article is a statement of intent without data; its medical promises must not be used in
+    any campaign.
+  say_ru: Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать
+    ни в одной кампании.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
+  claim: The five Russian electronics lessons (four dated 2025-08-10) are short beginner texts with numbered references,
+    each attached to a different course id (microelectronics, communication protocols, embedded systems); they carry no
+    author.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:1
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:1
+  - sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:1
+  - sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/content.ru.md:3
+  as_of: '2025-08-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The school has beginner lessons on digital electronics in Russian.
+  say_ru: У школы есть уроки для начинающих по цифровой электронике на русском языке.
+  supersedes: null
+  origin: agent:2026-11-20

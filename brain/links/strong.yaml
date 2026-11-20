@@ -1716,3 +1716,38 @@
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
   status: stated
   origin: agent:bio-2026-11-20
+- from: hyperbolic-daat-crystal
+  type: tests
+  to: hyperbolic-field-theory
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:75
+  status: proven
+  note: "Stage A hypothesis H8 and the time-block design exist to test generator hypothesis G1; designed, not run"
+  origin: agent:2026-11-20
+- from: hyperbolic-platform
+  type: describes
+  to: hyperbolic-daat-crystal
+  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:26
+  status: proven
+  note: "platform family table lists the DAAT study as a sub-study"
+  origin: agent:2026-11-20
+- from: gfs
+  type: built_on
+  to: pub-forecasting-banchenko-technology
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:35
+  status: proven
+  note: "the verification windows in the engine code are taken from the twelve cases of this paper (code docstring: ext/gfs-model/app/services/evidence/time_window.py:5)"
+  origin: agent:2026-11-20
+- from: asrp-drift
+  type: cites
+  to: pub-dream-synchronisation
+  source: sources/research-hub/studies/asrp-drift/guide/STUDY.md:19
+  status: proven
+  note: "the drift product page cites the dream-synchronisation paper as its publication; it is not a drift study"
+  origin: agent:2026-11-20
+- from: crowdfunding-inspira-x
+  type: promotes
+  to: inspira-x
+  source: ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:19
+  status: stated
+  note: "campaign page draft, not submitted anywhere"
+  origin: agent:2026-11-20

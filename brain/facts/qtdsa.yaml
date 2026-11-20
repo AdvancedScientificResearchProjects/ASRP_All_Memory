@@ -180,3 +180,49 @@ facts:
   also:
   - v1:materials/repositories.json:1407
   verified_by: provenance-auditor
+- id: qtdsa.design-components
+  claim: 'The specification lists as design values: sensors (quartz resonators 32 kHz to 50 MHz, TCXO, OCXO, and MCU clocks
+    as an auxiliary experimental channel), a measurement core with FPGA and time-to-digital converter, references (GPSDO,
+    rubidium standard, OCXO fallback), and output metrics delta-f/f, phase deviation over time and Allan deviation. None is
+    built or measured.'
+  status: proven
+  source: sources/research-hub/studies/qtdsa/guide/DESIGN.md:30
+  also:
+  - sources/research-hub/studies/qtdsa/guide/DESIGN.md:52
+  - sources/research-hub/studies/qtdsa/guide/DESIGN.md:77
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: QTDSA is a written design for comparing many oscillators against a reference; nothing has been built.
+  say_ru: QTDSA — письменный проект сравнения многих осцилляторов с эталоном; ничего не построено.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: qtdsa.self-stated-limits
+  claim: 'The specification states its own limits: ''Quartz is not absolute time. MCU is not a precision time source. Wireless
+    link is not precise measurement'', and its principle: ''This system is not a clock - it is a detector of instability''.'
+  status: proven
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:207
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:71
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The QTDSA design describes a detector of oscillator instability, not a clock.
+  say_ru: Проект QTDSA описывает детектор нестабильности осцилляторов, а не часы.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: qtdsa.showcase-files-2026-11
+  claim: Since the showcase restructuring of 2026-11-19 the public QTDSA repository holds 24 tracked files (verifier recount at head 791127a; the writer counted 25) (README in two languages,
+    guide pages DESIGN, ECOSYSTEM, EVIDENCE, STUDY, four diagrams, tools, tests, the archived README) and still no hardware,
+    firmware, software or data; the live head is 791127a (2026-11-20), whose change only rewords 'holds only README.md today'
+    to refer to the pre-showcase tag.
+  status: proven
+  source: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:18
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The public QTDSA repository contains documentation only.
+  say_ru: Публичный репозиторий QTDSA содержит только документацию.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Updates qtdsa.c24-readme-only / qtdsa.s-qtd-1 ('single README'), which describe the pre-showcase tag.

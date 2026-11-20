@@ -1,0 +1,81 @@
+entity: asrp-media-you-have-match-interview-2024
+facts:
+- id: asrp-media-you-have-match-interview-2024.what
+  claim: "Long conversation piece with publication_date 2024-10-06 between Denis Banchenko and Alexandra Bernadotte, presented as founder of the neurotechnology companies Rebis and NeuroSputnik, about her team-compatibility tool (a neurointerface game that shows synchrony of brain signals as a colour), her HyperCortex project, and his idea of a database and market of \"unique states of consciousness\". The English text spells his surname several ways and embeds long tooltip biographies."
+  status: proven
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:1-157
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  as_of: "2024-10-06"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "In October 2024 ASRP.media published a conversation with neurotechnology founder Alexandra Bernadotte on brain-signal synchrony in teams."
+  say_ru: "В октябре 2024 года ASRP.media опубликовало беседу с основательницей нейротехнологических компаний Александрой Бернадотт о синхронии сигналов мозга в командах."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-you-have-match-interview-2024.outside-voice-limits
+  claim: "Asked whether recorded rhythms could be stored and matched automatically across employers, Bernadotte answers with limits: labelled data under identical conditions are needed; a repeated test \"can be learned\" so \"a moment of cheating arises\"; \"to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including external conditions\"; \"Automation is possible, but it still falls into the category of expert opinions.\""
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:63-79
+  as_of: "2024-10-06"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The outside neurotechnology founder told ASRP.media that a database of brain-state signatures would need fully labelled, repeatable data and could be gamed by learning."
+  say_ru: "Сторонняя основательница нейротехнологической компании сказала ASRP.media, что база «подписей» состояний мозга потребует полностью размеченных воспроизводимых данных и её можно обмануть обучением."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-you-have-match-interview-2024.science-repeatable-quote
+  claim: "Bernadotte: \"Science does not define the nature of the experiment; it merely asserts that the experiment must be repeatable with proper description\"; and on sharing: \"no matter how beautiful the sunset is, you still want to share that feeling of admiration with someone\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:117-153
+  as_of: "2024-10-06"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "Bernadotte, in an ASRP.media conversation: science does not restrict what you test, it requires that the experiment be repeatable and properly described. Reuse needs her permission."
+  say_ru: "Бернадотт в беседе ASRP.media: наука не ограничивает предмет опыта, она требует, чтобы опыт был воспроизводим и описан. Для цитирования нужно её разрешение."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-you-have-match-interview-2024.employee-dream-claim
+  claim: "Banchenko says that after processing \"a large array of different dreams of employees\" the group noticed that before a person consciously decides on \"resignation, transferring confidential information, or internal conflict\" the subconscious has already formed intentions that \"can be identified long before they actually occur, that is, predicted in advance\", and that on this basis the Global Forecasting System was developed as part of a Global Mental System for \"storage, exchange, purchase, and sale of various transcendental states of consciousness\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  as_of: "2024-10-06"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Risky: predicting resignations or leaks from employees' dreams is an unevidenced claim with workplace-surveillance implications; keep out of campaigns."
+  say_ru: "Риск: предсказание увольнений или утечек по снам сотрудников — ничем не подтверждённое утверждение с подтекстом слежки на работе; в кампании не брать."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-you-have-match-interview-2024.onboarding-cost
+  claim: "Bernadotte cites onboarding costs of \"up to 2 million rubles per employee\" as the motive for her compatibility tool."
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:21
+  as_of: "2024-10-06"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Third-party business figure from a conversation; not an ASRP number."
+  say_ru: "Сторонняя бизнес-цифра из беседы; не цифра ASRP."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-you-have-match-interview-2024.risky-health
+  claim: "The piece discusses \"porting the state of love\" to help mothers with postpartum depression and a claim that the outside project can induce new synapses or neurons (\"directed neuroplasticity\"), with a tooltip saying the method can \"halt or reverse neurodegeneration\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
+  as_of: "2024-10-06"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Risky health wording about depression and neurodegeneration belongs to the outside company and the conversation; never repeat."
+  say_ru: "Рискованные формулировки о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-you-have-match-interview-2024.rng-ions
+  claim: "The piece says that \"at the conference with\" the Institute of Noetic Sciences researchers discussed influencing random number generators, and Banchenko asks whether such a state can be fixed and transferred; the tooltip describes the institute incorrectly as an institute of \"noethics\" working on technology ethics."
+  status: stated
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:91-97
+  as_of: "2024-10-06"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "A conference contact with the Institute of Noetic Sciences is mentioned without date or document; the tooltip misdescribes the institute."
+  say_ru: "Контакт с Институтом ноэтических наук упомянут без даты и документа; всплывающая подсказка описывает институт неверно."
+  supersedes: null
+  origin: agent:2026-11-20

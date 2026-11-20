@@ -18,7 +18,7 @@ The device was drawn in 2022 sketches (variants with metal sheets and heavy coil
 - [[hyperbolic-field-theory]] (the hypothesis it makes computable).
 
 ## Leads to
-- The MP3 programs are what the amplifier plays; the generator's review measured 192 audio files and found them practically identical [f:hyperbolic-emitter-generator.programs-practically-identical].
+- The MP3 programs are what the amplifier plays; the generator's review measured 192 audio files, of which 138 are programme files and 54 are raw input recordings [f:hyperbolic-emitter-generator.audio-192-split], and found the left and right channels practically identical [f:hyperbolic-emitter-generator.programs-practically-identical].
 - [[hyperbolic-daat-crystal]]: crystals are to be grown "under the emitter"; the emitter configuration is not fixed in that protocol (stated).
 - The experiments on [[hyperbolic-blood-plasma]], [[hyperbolic-saccharomyces]], [[hyperbolic-agricultural]]: audited as Tier C.
 

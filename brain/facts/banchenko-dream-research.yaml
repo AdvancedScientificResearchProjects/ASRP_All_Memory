@@ -177,3 +177,75 @@ facts:
   say_ru: Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
   supersedes: null
   origin: v1:maps/studies/banchenko-dream-research.md:33 ; v1:maps/studies/banchenko-dream-research.md:109
+- id: banchenko-dream-research.sync-pilot-adherence
+  claim: In the 2023 synchronisation pilot only 4 of 8 participants kept dream journals regularly and 5 of 8 attended the
+    shared viewings regularly; dreams featuring the group rose from 21 before to 55 after.
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:20
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:61
+  as_of: '2024-01-29'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members
+    rose from 21 to 55.
+  say_ru: В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло
+    с 21 до 55.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: banchenko-dream-research.file-inventory
+  claim: 'The study snapshot holds 127 tracked files (verifier recount 2026-11-20; the writer counted 128): two paper PDFs (induction, 8 pages; synchronisation, 18 pages), 12 rendered
+    figures (5 for synchronisation, 4 for induction, 3 for the market track; several are figures taken from the published
+    papers), 12 redrawn schema SVGs in two languages, analysis pages and tools. It holds no dream texts, no dataset and no
+    model code; the Track 3 paper PDF is missing.'
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:45
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:24
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The dream study keeps the two published papers and their figures; the dream texts themselves are not in the repository.
+  say_ru: В исследовании сновидений хранятся две опубликованные статьи и их рисунки; самих текстов снов в репозитории нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: banchenko-dream-research.induction-paper-consent-line
+  claim: The 2023 induction paper states (p. 4) that all experimental procedures complied with human research standards and
+    all subjects consented to processing of their data and publication of the results; the 2024 synchronisation paper has
+    no such sentence in its extractable text.
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/raw/banchenko-lucid-dreaming-induction.pdf:p4
+  as_of: '2023-03-24'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The 2023 induction paper states that all participants consented to data processing and publication of results.
+  say_ru: В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: pypdf text search 2026-11-20 (consent, ethic, Helsinki).
+- id: banchenko-dream-research.sync-map-figure
+  claim: Figure 2 of the synchronisation paper (rendered copy in the study) is a world map with pins and local-time clocks
+    for Mexico, England, Germany, Switzerland, Cyprus and Russia and male/female icons; it shows no names or photographs.
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/diagrams/rendered/fig-02-global-synchronization-map.png
+  as_of: '2024-01-29'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The 2023 pilot linked participants in six countries across time zones.
+  say_ru: Пилот 2023 года связал участников из шести стран в разных часовых поясах.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked.
+- id: banchenko-dream-research.study-live-head-2026-11-20
+  claim: The live repository Banchenko_Dream_Research_Study is at 6e46551 (2026-11-20), one merge ahead of the memory snapshot
+    a5f7340 (2026-11-19); the only content change adds '(ResearchGate RG-IDs are reference-only)' to the DOI sentence.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
