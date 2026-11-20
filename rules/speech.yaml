@@ -11,7 +11,7 @@
   say: "Say 'patent application No. … (stage: …)'; no ASRP-related patent grant is documented."
   source: materials/identifiers.md
 - id: application-valid
-  pattern: "(заявк\\w+[^.]{0,60}действител\\w*|application[^.]{0,60}\\b(valid|in force)\\b)"
+  pattern: "(заявк\\w+(?:[^.]|\\.\\d){0,80}действител\\w*|application(?:[^.]|\\.\\d){0,80}\\b(valid|in force)\\b|\\d{4}/\\d{4}\\.\\d[^.]{0,40}\\b(is valid|действител\\w*))"
   unless: "не\\s|not\\s"
   say: "An application is not 'valid'; state its number and documented stage."
   source: scripts/check-consistency.py

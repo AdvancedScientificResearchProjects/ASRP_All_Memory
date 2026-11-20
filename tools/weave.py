@@ -19,7 +19,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 MIN_FILES, MIN_SOURCES, MAX_PER_NODE = 3, 2, 8
 EXCLUDE = {"wirebee", "osnova-gmbh"}  # client work: out of scope (ADR-0005 D5)
-SKIP_FILE = re.compile(r"(^|/)(node_modules|vendor|dist|build|\.venv|__pycache__)/|\.(min\.js|lock)$|package-lock")
+SKIP_FILE = re.compile(r"(^|/)(node_modules|vendor|dist|build|\.venv|__pycache__|backups)/|\.(min\.js|lock)$|package-lock")
 
 
 def patterns(ents):

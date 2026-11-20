@@ -19,7 +19,7 @@ from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
-OUT_OF_SCOPE = re.compile(r"(^|/)(data-dumps|partnerships/(wirebee|osnova)|\.git)(/|$)|oncolog|онколог|crowdfund|краудфанд", re.I)
+OUT_OF_SCOPE = re.compile(r"(^|/)(data-dumps|partnerships/(wirebee|osnova)|\.git|ext/documents/backups)(/|$)|oncolog|онколог|crowdfund|краудфанд", re.I)
 SENSITIVE = re.compile(
     r"eeg|\.h5$|\.edf$|\.bdf$|gsr|\bkgr\b|кгр|genet|генет|\bdna\b|dream[-_ ]?diar|дневник|сновиден.*(запис|дневн)|"
     r"student|ученик|participant|subject[-_]?\d|percipient[-_]?\d|медкарт|medical[-_ ]?(record|data|card|histor)|анализ[-_ ]?крови|"

@@ -543,7 +543,6 @@
   why: mentioned together in 29 files across 11 sources (npmi 0.74)
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:3
-  - ext/documents/backups/asrp.media/authors_202601122118.json:104
   - sources/ecosystem-map/docs/FUNDING.md:47
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1361,7 +1360,6 @@
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/tvb_longitudinal_nodes.csv:56
   - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:21
-  - ext/documents/backups/arcanum12th.education/modules_202601122102.json:368
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-bot
@@ -1815,7 +1813,6 @@
   confidence: medium
   why: mentioned together in 21 files across 7 sources (npmi 0.61)
   evidence:
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:456
   - ext/embedded-systems-programming-course/.asrp/enhanced-standard.md:28
   - ext/microelectronics-course/.asrp/context.md:13
   found_by: script:weave
@@ -2020,7 +2017,6 @@
   why: mentioned together in 51 files across 5 sources (npmi 0.60)
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/public_derived/tvb_practice_ontology.csv:27
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:719
   - ext/extrasensory-course/knowledge/ANALYSIS.md:171
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2091,7 +2087,6 @@
   confidence: medium
   why: mentioned together in 6 files across 5 sources (npmi 0.59)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:215
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
   - sources/knowledge/arcanum12th-documents/documents/README.md:100
   found_by: script:weave
@@ -2163,7 +2158,6 @@
   confidence: medium
   why: mentioned together in 9 files across 4 sources (npmi 0.59)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:510
   - ext/embedded-systems-programming-course/modules/03-peripherals-drivers/lessons/01-gpio-timers-adc-uart-i2c-spi/content.md:913
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:16
   found_by: script:weave
@@ -2259,7 +2253,6 @@
   confidence: medium
   why: mentioned together in 76 files across 17 sources (npmi 0.59)
   evidence:
-  - ext/documents/backups/arcanum12th.education/authors_202601122102.json:80
   - sources/ecosystem-map/docs/TEAM.md:27
   - sources/ecosystem-map/docs/TEAM.ru.md:27
   found_by: script:weave
@@ -2487,7 +2480,6 @@
   confidence: medium
   why: mentioned together in 9 files across 6 sources (npmi 0.57)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:510
   - ext/embedded-systems-programming-course/knowledge/research/asrp-ecosystem.md:83
   - ext/microelectronics-course/knowledge/deep-research/school-context.md:33
   found_by: script:weave
@@ -3027,7 +3019,6 @@
   confidence: medium
   why: mentioned together in 7 files across 5 sources (npmi 0.54)
   evidence:
-  - ext/documents/backups/asrp.media/banners_202601122118.json:742
   - sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:15
   - sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:43
   found_by: script:weave
@@ -3075,7 +3066,6 @@
   confidence: medium
   why: mentioned together in 8 files across 8 sources (npmi 0.54)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:673
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:108
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:76
   found_by: script:weave
@@ -3281,7 +3271,6 @@
   evidence:
   - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/darpa.json:1556
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:14
-  - ext/documents/backups/asrp.media/authors_202601122118.json:54
   found_by: script:weave
   found_at: '2026-11-20'
 - from: hyperbolic-emitter-generator
@@ -3458,7 +3447,6 @@
   confidence: medium
   why: mentioned together in 50 files across 5 sources (npmi 0.50)
   evidence:
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:35
   - ext/extrasensory-course/docs/reviews/2026-10-26/deep/04-promises.md:110
   - sources/research-hub/studies/banchenko-dream-research/SPEC.md:204
   found_by: script:weave
@@ -3914,7 +3902,6 @@
   confidence: medium
   why: mentioned together in 15 files across 10 sources (npmi 0.46)
   evidence:
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:516
   - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:51
   - sources/courses-hub/README.md:25
   found_by: script:weave
@@ -4166,7 +4153,6 @@
   confidence: medium
   why: mentioned together in 6 files across 5 sources (npmi 0.44)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:215
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
   - sources/courses-hub/docs/census/scaffold-courses.md:117
   found_by: script:weave
@@ -4178,7 +4164,6 @@
   confidence: medium
   why: mentioned together in 12 files across 7 sources (npmi 0.44)
   evidence:
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:456
   - ext/embedded-systems-programming-course/knowledge/rtos/rtos-comparative-matrix.md:60
   - ext/robotics-course/knowledge/deep-research/sources.yaml:169
   found_by: script:weave
@@ -4323,7 +4308,6 @@
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/tvb_exposure_measurement_context.md:19
   - ext/Neiry_BCI/README.md:6
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:635
   found_by: script:weave
   found_at: '2026-11-20'
 - from: aleksandr-gromyko
@@ -4335,7 +4319,6 @@
   evidence:
   - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/darpa.json:1556
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:14
-  - ext/documents/backups/asrp.media/authors_202601122118.json:54
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-media
@@ -4488,7 +4471,6 @@
   confidence: medium
   why: mentioned together in 4 files across 4 sources (npmi 0.39)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:215
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
   - sources/knowledge/arcanum12th-documents/topics/README.md:7
   found_by: script:weave
@@ -4512,7 +4494,6 @@
   confidence: medium
   why: mentioned together in 4 files across 4 sources (npmi 0.38)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:510
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:16
   - sources/website-content/arcanum12th/README.md:90
   found_by: script:weave
@@ -4548,7 +4529,6 @@
   confidence: medium
   why: mentioned together in 6 files across 4 sources (npmi 0.37)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:215
   - ext/extrasensory-course/knowledge/author-voice/activity-profile.md:24
   - sources/knowledge/arcanum12th-documents/documents/README.md:100
   found_by: script:weave
@@ -4657,7 +4637,6 @@
   why: mentioned together in 29 files across 8 sources (npmi 0.36)
   evidence:
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/screenshots/SCREENSHOTS.yaml:32
-  - ext/documents/backups/arcanum12th.education/authors_202601122102.json:11
   - ext/extrasensory-course/docs/reviews/2026-10-26/00-plan.md:84
   found_by: script:weave
   found_at: '2026-11-20'
@@ -4858,7 +4837,6 @@
   confidence: medium
   why: mentioned together in 4 files across 4 sources (npmi 0.33)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:215
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
   - sources/courses-hub/docs/census/scaffold-courses.md:117
   found_by: script:weave
@@ -4997,7 +4975,6 @@
   confidence: medium
   why: mentioned together in 16 files across 9 sources (npmi 0.31)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:593
   - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:162
   - sources/courses-hub/README.md:22
   found_by: script:weave
@@ -5010,7 +4987,6 @@
   why: mentioned together in 45 files across 12 sources (npmi 0.31)
   evidence:
   - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/architecture/SYSTEM_ARCHITECTURE.md:167
-  - ext/documents/backups/asrp.media/banners_202601122118.json:38
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:56
   found_by: script:weave
   found_at: '2026-11-20'
@@ -5023,7 +4999,6 @@
   evidence:
   - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/darpa.json:1556
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:14
-  - ext/documents/backups/asrp.media/authors_202601122118.json:54
   found_by: script:weave
   found_at: '2026-11-20'
 - from: neurointerface
@@ -5070,7 +5045,6 @@
   why: mentioned together in 12 files across 9 sources (npmi 0.31)
   evidence:
   - ext/ai-agents-course/.asrp/context.md:13
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:215
   - ext/extrasensory-course/knowledge/author-voice/activity-profile.md:24
   found_by: script:weave
   found_at: '2026-11-20'
@@ -5165,7 +5139,6 @@
   confidence: medium
   why: mentioned together in 4 files across 3 sources (npmi 0.46)
   evidence:
-  - ext/documents/backups/asrp.media/banners_202601122118.json:231
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:5
   - sources/website-content/tech/pages/collaborations/content.en.md:16
   found_by: script:weave
@@ -5201,7 +5174,6 @@
   confidence: medium
   why: mentioned together in 21 files across 12 sources (npmi 0.29)
   evidence:
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:35
   - ext/embedded-systems-programming-course/modules/01-mcu-architecture-toolchain/lessons/02-compiler-linker-script-startup-code-i-flashing/content.md:138
   - ext/microelectronics-course/.asrp/context.md:135
   found_by: script:weave
@@ -5237,7 +5209,6 @@
   confidence: medium
   why: mentioned together in 18 files across 7 sources (npmi 0.28)
   evidence:
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:35
   - ext/embedded-systems-programming-course/README.md:49
   - ext/microelectronics-course/.asrp/context.md:135
   found_by: script:weave
@@ -5321,7 +5292,6 @@
   why: mentioned together in 8 files across 6 sources (npmi 0.27)
   evidence:
   - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:2
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:591
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:57
   found_by: script:weave
   found_at: '2026-11-20'
@@ -5370,7 +5340,6 @@
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/neiry_research_workflow.md:73
   - ext/Neiry_BCI/.opencode/agent/README.md:56
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:35
   found_by: script:weave
   found_at: '2026-11-20'
 - from: artifacts
@@ -5380,7 +5349,6 @@
   confidence: medium
   why: mentioned together in 7 files across 5 sources (npmi 0.27)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:635
   - ext/embedded-systems-programming-course/modules/10-drivers-buses-distributed-systems/lessons/02-dma-cache-coherency-i-raspredelennye-uzly/content.md:615
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:50
   found_by: script:weave
@@ -5418,7 +5386,6 @@
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/agents/full_workforce_registry.yaml:171
   - ext/communication-protocols-telemetry-course/.asrp/context.md:134
-  - ext/documents/backups/arcanum12th.education/categories_202601122102.json:35
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp
@@ -5547,7 +5514,6 @@
   confidence: medium
   why: mentioned together in 12 files across 8 sources (npmi 0.21)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:593
   - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:162
   - sources/courses-hub/README.md:22
   found_by: script:weave
@@ -5852,7 +5818,6 @@
   confidence: medium
   why: mentioned together in 3 files across 3 sources (npmi 0.20)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:510
   - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:16
   - sources/website-content/arcanum12th/README.md:90
   found_by: script:weave
@@ -5897,7 +5862,6 @@
   confidence: low
   why: mentioned together in 3 files across 2 sources (npmi 0.33)
   evidence:
-  - ext/documents/backups/arcanum12th.education/courses_202601122102.json:215
   - sources/website-content/arcanum12th/README.md:99
   found_by: script:weave
   found_at: '2026-11-20'

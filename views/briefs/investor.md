@@ -13,7 +13,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — The link between dreams and the hyperbolic field is a hypothesis, not a tested result. ⚠️ `asrp.antenna-hypothesis-not-implemented`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC is a Florida limited liability company (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
 - **ASRP LLC (Florida)** — ASRP LLC was incorporated in Florida on 2017-10-10. `asrp-llc-florida.filed-date`
@@ -30,7 +29,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR is a Kazakhstan LLP (BIN ***REMOVED***). `asrp-too-pnir-kazakhstan.bin`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Patent applications are filed by the inventors as individuals; the LLP is the correspondence address and fee payer. ⚠️ `asrp-too-pnir-kazakhstan.not-patent-applicant`
 - **ASRP ТОО ПНИР (Kazakhstan)** — There is no document transferring the patent applications to the company. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
-- **ASRP ТОО ПНИР (Kazakhstan)** — The LLP's current register status was not independently re-checked. ⚠️ `asrp-too-pnir-kazakhstan.live-status-unverified`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Patent applications are filed by the inventors as individuals; ASRP TOO PNIR is only the correspondence address and fee payer. `asrp-too-pnir-kazakhstan.c15-applicants`
 - **ASRP ТОО ПНИР (Kazakhstan)** — No rights assignment to ASRP TOO PNIR has been made. `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR was registered in Kazakhstan on 27 January 2024. `asrp-too-pnir-kazakhstan.registered-2024`
