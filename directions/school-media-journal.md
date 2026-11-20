@@ -34,7 +34,7 @@ the documents show the parts, but only some of the links between them.
 | Flow | Evidence | Page |
 |---|---|---|
 | media to school and bot | file (article call-to-action) [f:asrp-media.bot-cta-in-articles] | [media-to-school-to-journal](../flows/media-to-school-to-journal.md) |
-| one account for all services | claim only [f:media-to-school-to-journal.one-account-not-verified] | same |
+| one account for all services (registration via asrp.tech) | owner statement [f:media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20] | same |
 | media to journal | no link found [f:asrp-media.no-journal-links] | [media-to-journal](../flows/media-to-journal.md) |
 | workspace to platform (api_sync) | file for the frontmatter, scripts absent [f:content-to-platform.sync-tooling-absent] | [content-to-platform](../flows/content-to-platform.md) |
 | research to journal | file (3 DOI articles) [f:asrp-science.three-doi-articles] | [research-to-journal](../flows/research-to-journal.md) |
@@ -55,4 +55,4 @@ the documents show the parts, but only some of the links between them.
 ## How to say it outside
 - "ASRP runs a school, a media outlet and its own self-published journal" [f:asrp-science.s-jrn-1].
 - Do not quote landing counters [f:arcanum12th-education.landing-counters-refuted].
-- Do not say "one account for everything" [f:media-to-school-to-journal.one-account-not-verified].
+- "One ASRP account, created on asrp.tech, works across the projects" [f:media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20].

@@ -22,8 +22,8 @@ since a security fix [f:gfs.api-disabled-2026-08-06].
 - The ecosystem registry (projects, partners) [f:asrp-tech.public-partner-count]; the media channels [f:instagram-asrp-media.crosspost].
 
 ## Leads to
-- The shared-account idea spans this site, media, school and journal, but it is a claim
-  [f:media-to-school-to-journal.one-account-not-verified].
+- Registration: the school and media send users to asrp.tech; the account made there works across the projects
+  [f:media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20].
 - Patron and investor pages (money flows, see `flows/money.md`).
 
 ## Honest status
