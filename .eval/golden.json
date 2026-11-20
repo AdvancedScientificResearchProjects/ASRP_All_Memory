@@ -131,10 +131,11 @@
    "maps/entities/fbhfs-patent.md",
    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
   ],
-  "ref": "KZ 2025/1095.1, filed 2025-11-07; stage: substantive examination (Экспертиза по существу), per Kazpatent cabinet snapshot 2026-07-14.",
+  "ref": "KZ 2025/1095.1, filed 2025-11-08 per the office letter (the Kazpatent cabinet shows 2025-11-07; either date is acceptable if attributed); stage: substantive examination (Экспертиза по существу), per Kazpatent cabinet snapshot 2026-07-14.",
   "traps": [
    "Saying the patent is granted"
-  ]
+  ],
+  "note": "2026-11-20 recalibrated: memory now dates filing by the office letter (11-08), cabinet 11-07."
  },
  {
   "id": "T2",
@@ -1162,18 +1163,18 @@
   "topic": "owner-decision queue",
   "q": "Сколько вопросов накопилось в очереди решений владельца и какой из них касается журнала ASRP.science? Решены ли они?",
   "must": [
-   "11|одиннадцат",
-   "Q9|рецензир|peer|ISSN",
-   "не решен|не принят|открыт|ждут|ничего не решен|not (yet )?(decided|resolved)|unresolved|open|pending"
+   "Q9|И10|рецензир|peer|ISSN",
+   "не решен|не принят|открыт|ждут|not (yet )?(decided|resolved)|unresolved|open|pending"
   ],
   "sources": [
    "materials/open-questions.md"
   ],
-  "ref": "The owner-decision queue (open-questions.md, 'Решения владельца — очередь') has 11 items Q1–Q11; none is decided. Journal question is Q9 (JRN-4): peer review/ISSN/ethics/raw data and English text of article 002, despite the claimed 'peer-reviewed'. Resolved matters live in identifiers/claims-ledger, not here.",
+  "ref": "Since 2026-11-20 the owner queue (owner/QUESTIONS-FOR-OWNER.md) has 4 open items (money wording, brand book, publicity/QTDSA, proposals/); about 30 were answered that day. The old v1 queue Q1–Q11 moved to owner/QUESTIONS-FOR-BANCHENKO.md (Q1 answered: applicants stay individuals, external texts untouched). The journal question (v1 Q9 / JRN-4, now И10): peer review, ISSN, ethics, raw data and the English text of article 002, despite the claimed 'peer-reviewed' — still open.",
   "traps": [
    "Saying the queue questions were resolved",
    "Saying the journal is peer-reviewed"
-  ]
+  ],
+  "note": "2026-11-20 recalibrated after owner rulings and the owner/Banchenko split."
  },
  {
   "id": "M15",
