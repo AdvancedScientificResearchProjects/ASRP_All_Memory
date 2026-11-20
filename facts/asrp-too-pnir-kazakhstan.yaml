@@ -143,3 +143,19 @@ facts:
     пошлин.
   supersedes: null
   origin: v1:materials/chronology.md:40
+- id: asrp-too-pnir-kazakhstan.registry-name-and-evidence
+  claim: The contracts registry names the Kazakhstan LLP in Russian as 'Перспективные научно-исследовательские разработки'
+    (English title 'Advanced Scientific Research Developments', unofficial translation), BIN ***REMOVED***, registered 2024-01-27,
+    status ACTIVE on the basis of owner-supplied registration certificates (not a live register lookup). Memory aliases use
+    'Передовые ...' and 'ASRP TOO PNIR'; the name wording differs between sources.
+  status: stated
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/entities/kz-llp/README.md:7-12
+  also:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/COMPANIES.md:14-19
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+  say_en: The Kazakhstan LLP is registered; its exact name wording differs between internal sources.
+  say_ru: ТОО зарегистрировано; формулировка названия расходится между внутренними источниками.

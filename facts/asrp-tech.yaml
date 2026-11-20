@@ -164,8 +164,8 @@ facts:
   origin: fill:G4
   verified_by: provenance-auditor
 - id: asrp-tech.design-reference-owner-2026-11-20
-  claim: 'Owner 2026-11-20: asrp.tech is the design reference; sub-projects try to follow a very similar design. No single brand
-    file is ratified as canon (brand-system.md is titled Arcanum12th); which of the 17 decks is canonical is not decided.'
+  claim: 'Owner 2026-11-20: asrp.tech is the design reference; sub-projects try to follow a very similar design. No single
+    brand file is ratified as canon (brand-system.md is titled Arcanum12th); which of the 17 decks is canonical is not decided.'
   status: stated
   source: owner:2026-11-20 (log.md)
   as_of: '2026-11-20'
@@ -184,8 +184,21 @@ facts:
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: ok
-  say_en: 'Investors and partners can reach ASRP at info@asrp.tech.'
-  say_ru: 'Инвесторы и партнёры могут связаться с ASRP по адресу info@asrp.tech.'
+  say_en: Investors and partners can reach ASRP at info@asrp.tech.
+  say_ru: Инвесторы и партнёры могут связаться с ASRP по адресу info@asrp.tech.
   supersedes: null
   origin: owner:2026-11-20
   note: 'self-description: the organisation''s published contact address.'
+- id: asrp-tech.events-page-gfs-hackathon-demonstration
+  claim: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at
+    the Hackathon') with six participants and no award listed; the AstanaHub Industry 4.0 Pitch Battle 2025 entry says the
+    project did not pass the selection stage.
+  status: proven
+  source: sources/website-content/tech/pages/events/content.en.md:13-22
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: ok
+  say_en: GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page.
+  say_ru: GFS показывали на хакатоне в Берлине; награда не указана.
+  supersedes: null
+  origin: agent:whole-2026-11-20

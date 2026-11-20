@@ -510,3 +510,18 @@ facts:
   say_ru: В журнале три статьи с DOI под собственным префиксом ASRP.
   supersedes: null
   origin: fill:pagefix
+- id: asrp-science.documents-modelled-on-media-documents
+  claim: 'The journal content repo asrp.science-documents is modelled on asrp.media-documents (same layout: Markdown body
+    plus provenance metadata per article, EN and RU only) and is attached to the research hub as a submodule under journal/documents/
+    since 2026-07-19.'
+  status: proven
+  source: sources/research-hub/journal/documents/guide/BUILD-SPEC.md:17
+  also:
+  - sources/research-hub/journal/documents/guide/BUILD-SPEC.md:108
+  as_of: '2026-07-19'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The journal and the media archive share one document layout.
+  say_ru: У журнала и медиа-архива одна структура документов.
+  supersedes: null
+  origin: agent:whole-2026-11-20

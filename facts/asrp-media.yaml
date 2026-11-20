@@ -473,3 +473,85 @@ facts:
   say_ru: Некоторые работы ASRP цитируют интервью ASRP.media как источники.
   supersedes: null
   origin: sleep:B1
+- id: asrp-media.landing-shell-no-100-articles-claim
+  claim: The 2026-07-09 crawl of the asrp.media landing and about pages found no '100+ articles / 13 languages' claim; it
+    appears only in the school landing's cross-promo block.
+  status: proven
+  source: sources/website-content/media/pages/landing/content.en.md:52
+  also:
+  - sources/website-content/media/README.md:40
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The asrp.media site itself does not carry the 100+ articles / 13 languages counter.
+  say_ru: На самом сайте asrp.media нет счётчика «100+ статей / 13 языков».
+  supersedes: null
+  origin: agent:whole-2026-11-20
+- id: asrp-media.migrated-documents-29-en-ru-only
+  claim: Media articles were migrated into the asrp.media-documents repo as 29 documents with content.en.md, content.ru.md
+    and metadata.yaml each, EN and RU only; the 'About us' mention pages are kept separately in asrp.press.
+  status: proven
+  source: sources/website-content/media/README.md:30-32
+  also:
+  - sources/website-content/media/migration-skipped.md:12-20
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The media archive holds 29 articles in English and Russian.
+  say_ru: В медиа-архиве 29 статей на английском и русском.
+  supersedes: null
+  origin: agent:whole-2026-11-20
+- id: asrp-media.press-archive-24-live-5-not-found
+  claim: The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full text, 6 metadata-only) and 5 not
+    found by the 2026-07-10 web-search pass; outlet names and dates come from the original articles.
+  status: stated
+  source: sources/press/README.md:77-82
+  as_of: '2026-07-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Of 29 archived press mentions, 24 were confirmed live and 5 could not be found.
+  say_ru: Из 29 архивных упоминаний в прессе 24 подтверждены как доступные, 5 найти не удалось.
+  supersedes: null
+  origin: agent:whole-2026-11-20
+- id: asrp-media.frequency-ladder
+  claim: 'The ecosystem map''s ''Frequency Ladder'' says: journal builds credibility, media translates for a general audience,
+    YouTube gives depth, short-form brings scale, bot plus school convert attention into revenue; the map''s own page states
+    these figures and statuses are unverified.'
+  status: stated
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:15-25
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Describe the ladder as ASRP's own plan for how channels should work together.
+  say_ru: Описывать лестницу как собственный план ASRP о совместной работе каналов.
+  supersedes: null
+  origin: agent:whole-2026-11-20
+- id: asrp-media.cross-promo-banners-claimed
+  claim: The map says every article, interview, video and course carries a banner to an own product or an affiliate partner
+    (media to school upsell, journal to shop); the only 'realised' example is one neurointerface banner click-through purchase
+    with an affiliate commission, with no amount or receipt.
+  status: stated
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:67-84
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Banner cross-promotion is a design; one affiliate sale is claimed without records.
+  say_ru: Перекрёстные баннеры — это замысел; одна партнёрская продажа заявлена без документов.
+  supersedes: null
+  origin: agent:whole-2026-11-20
+- id: asrp-media.about-us-seven-topics-stated
+  claim: The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence
+    table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles
+    served from the press archive.
+  status: stated
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:180
+  also:
+  - sources/website-content/tech/pages/about/content.en.md:28-30
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Describe the block as third-party mentions archived in the press repo (29 entries 2021-2024), not as a count of
+    outlets.
+  say_ru: Описывать блок как архивные упоминания третьих сторон (29 записей 2021-2024), а не как число изданий.
+  supersedes: null
+  origin: agent:whole-2026-11-20
