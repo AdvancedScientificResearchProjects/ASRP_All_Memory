@@ -61,6 +61,15 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Grivtsova stress diagnostics & management** — Journal DOI 10.58372/2835-6276.1206. ⚠️ `pub-grivtsova-stress.doi`
 - **Grivtsova stress diagnostics & management** — The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). ⚠️ `pub-grivtsova-stress.published-2024`
 - **Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…** — External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. `ref-hameroff-penrose-2014-orch-or.doi`
+- **How I found my way home (article series)** — The article series 'How I found my way home' was published in June 2021 in 11 installments. `way-home-series.publication`
+- **How I found my way home (article series)** — Photos in the series are credited to Denis Y. Banchenko. ⚠️ `way-home-series.author-byline`
+- **How I found my way home (article series)** — The series moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations. `way-home-series.parts-overview`
+- **How I found my way home (article series)** — The series was left open-ended after part ten. `way-home-series.unfinished`
+- **How I found my way home (article series)** — Part two gives the history of earlier attempts to signal other worlds. ⚠️ `way-home-series.part2-messaging-history`
+- **How I found my way home (article series)** — Part four cites government UFO/UAP records from the UK and the US. ⚠️ `way-home-series.part4-official-records`
+- **How I found my way home (article series)** — Parts six and seven cover Area 51 and the Bob Lazar story. `way-home-series.part6-7-area51`
+- **How I found my way home (article series)** — Part ten II collects background on UFO research groups and disclosure lawsuits. `way-home-series.part10ii-background`
+- **How I found my way home (article series)** — The series is public material; copyright stays with its author. ⚠️ `way-home-series.license`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. ⚠️ `pub-inspira-x-validation.doi`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — ResearchGate id 404163473. ⚠️ `pub-inspira-x-validation.rg-id`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. `pub-inspira-x-validation.c18-design`

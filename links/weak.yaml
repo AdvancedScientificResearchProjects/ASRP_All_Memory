@@ -7344,3 +7344,62 @@
   found_at: '2026-11-20'
   fired: 2
   last_fired: '2026-11-20'
+- from: way-home-series
+  to: uap-reverse-engineering
+  kind: semantic
+  weight: 0.4
+  confidence: low
+  why: The series discusses reverse engineering of recovered disc craft (Lazar) and the author's own UAP encounters; the 2025-26
+    UAP reverse-engineering study works on a similar theme. The series does not mention the study.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:23
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:29
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+  found_by: agent:bio-2026-11-20
+  found_at: '2026-11-20'
+- from: denis-banchenko
+  to: uap-reverse-engineering
+  kind: lineage
+  weight: 0.4
+  confidence: low
+  why: The author describes a lifelong personal UAP interest starting in childhood and a later 'serious scientific study';
+    this may be the personal root of the later UAP study, but no text links them.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:17
+  found_by: agent:bio-2026-11-20
+  found_at: '2026-11-20'
+- from: way-home-series
+  to: arcanum12th-education
+  kind: usage
+  weight: 0.4
+  confidence: low
+  why: The series is stored in the Arcanum12th documents export as free public material; the text itself never names the school.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:48
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:48
+  found_by: agent:bio-2026-11-20
+  found_at: '2026-11-20'
+- from: genetic-bracelet-episode
+  to: extrasensory
+  kind: semantic
+  weight: 0.4
+  confidence: low
+  why: The bracelet episode centres on psychic abilities and psychokinetic control; the extrasensory-perception course covers
+    a related theme. No text connects them.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:21
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+  found_by: agent:bio-2026-11-20
+  found_at: '2026-11-20'
+- from: way-home-series
+  to: era-2020-school
+  kind: shared-date
+  weight: 0.3
+  confidence: low
+  why: Series published June 2021 (metadata); the text never mentions the school or its 2020 era.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:8
+  found_by: agent:bio-2026-11-20
+  found_at: '2026-11-20'
