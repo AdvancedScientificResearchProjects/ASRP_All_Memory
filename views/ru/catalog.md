@@ -306,7 +306,7 @@
 | `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 0 | unknown |
 | `asrp-media` | [ASRP.media — официальное СМИ](../../projects/asrp-media.md) | 34 | unknown |
 | `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../projects/asrp-science-journal.md) | 35 | unknown |
-| `asrp-tech` | [asrp.tech — портфолио проектов и патентов](../../projects/asrp-tech.md) | 12 | unknown |
+| `asrp-tech` | [asrp.tech — портфолио проектов и патентов](../../projects/asrp-tech.md) | 14 | unknown |
 | `asrp-shop` | ASRPshop — B2C-витрина | 1 | unknown |
 | `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../projects/banchenko-dream-research.md) | 12 | unknown |
 | `body-food-system` | Body Food System — персональное питание по генетике | 9 | unknown |

@@ -50,7 +50,7 @@ the documents show the parts, but only some of the links between them.
 ## Honest status
 - **Proven:** the school catalogue has 14 courses, half with no visible lessons at extraction [f:arcanum12th-education.catalogue-14-courses] [f:arcanum12th-education.lessons-zero-8-of-14]; 15 course repos exist, all drafts [f:study-repo.count-15-vs-14] [f:arcanum12th-education.courses-13-draft]; the journal is self-published [f:asrp-science.s-jrn-1].
 - **Stated:** the integrated funnel and one account [f:media-to-school-to-journal.reinforce-claim]; media dates are metadata only [f:asrp-media.media-dates-pattern].
-- **Open:** no media-to-journal link [f:asrp-media.no-journal-links]; school metrics are partly seeded [f:arcanum12th-education.c3-metrics]; the upload path of courses (owner fork N-10) [f:arcanum12th-education.n10-fork-open].
+- **Open:** no media-to-journal link [f:asrp-media.no-journal-links]; school metrics are partly seeded [f:arcanum12th-education.c3-metrics]; courses: GitHub is canonical, upload code absent [f:arcanum12th-education.n10-github-canon-owner-2026-11-20].
 
 ## How to say it outside
 - "ASRP runs a school, a media outlet and its own self-published journal" [f:asrp-science.s-jrn-1].

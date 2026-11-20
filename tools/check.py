@@ -35,6 +35,7 @@ contradicts during""".split())
 WEAK_KINDS = {"lineage", "shared-person", "shared-term", "shared-date", "co-mention", "semantic", "usage"}
 PII = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]{2,}|\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d|\bИИН\b\s*:?\s*\d|\bIIN\b\s*:?\s*\d{6}")
 PII_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
+ORG_EMAIL = re.compile(r"^info@asrp\.tech\.?$")  # organisation contact (owner 2026-11-20), not personal data
 SRC = re.compile(r"^(sources/|ext/|https?://|v1:|decisions/|archive/|owner:)")
 
 
@@ -133,7 +134,7 @@ def schema():
                 warn.append(f"{f.name}:{fid}: no origin")
             blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru"))
             for m in PII.finditer(blob):
-                if not PII_OK.search(m.group(0)):
+                if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
                     err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
         for l in ld(ROOT / "links" / f"{name}.yaml") or []:

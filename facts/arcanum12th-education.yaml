@@ -580,19 +580,6 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
-- id: arcanum12th-education.n10-fork-open
-  claim: 'Owner note N-10: fork between an arcanum12th-native repository (automatic idempotent upload) and GitHub-as-draft
-    with manual upload on the platform; the owner calls it the main question of the whole effort; no ruling recorded.'
-  status: open
-  source: sources/courses-hub/docs/OWNER_NOTES_RECONCILIATION.md:201-218
-  as_of: '2026-09-07'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal; do not describe course upload as automated.
-  say_ru: Внутреннее; не описывать выгрузку курсов как автоматическую.
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
 - id: arcanum12th-education.courses-13-draft
   claim: 13 of the 15 course repos in courses-hub (and the PRP course repo) carry status draft in course.yaml; extrasensory
     and body-building were not matched by that field.
@@ -693,3 +680,17 @@ facts:
   also:
   - ext/uap-reverse-engineering-course/README.md:19-21
   verified_by: provenance-auditor
+- id: arcanum12th-education.n10-github-canon-owner-2026-11-20
+  claim: 'Owner ruling 2026-11-20 on fork N-10: the GitHub course repositories are the canonical version of each course; the
+    arcanum12th.education platform shows what is uploaded from them.'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - sources/courses-hub/docs/OWNER_NOTES_RECONCILIATION.md:201-218
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The course repositories on GitHub are the master copy of the school's courses.
+  say_ru: Главная версия курсов школы — их репозитории на GitHub.
+  supersedes: arcanum12th-education.n10-fork-open@2026-09-07
+  origin: owner:2026-11-20
