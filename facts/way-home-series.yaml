@@ -1,0 +1,175 @@
+entity: way-home-series
+facts:
+- id: way-home-series.publication
+  claim: The series consists of 11 documents (parts one to ten plus a separate 'part ten, part II'), published 2021-06-07
+    to 2021-06-30 according to the metadata.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:8
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml:8
+  as_of: '2021-06-30'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The article series 'How I found my way home' was published in June 2021 in 11 installments.
+  say_ru: Серия статей «Как я нашёл дорогу домой» вышла в июне 2021 года в 11 частях.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.author-byline
+  claim: The text credits the author of the articles (photo and hashtags) as 'Lord Banchenko Denis Yurievich'; the metadata
+    field author_id is empty.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:62
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:12
+  as_of: '2021-06-08'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Photos in the series are credited to Denis Y. Banchenko.
+  say_ru: Фотографии в серии подписаны Денисом Юрьевичем Банченко.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.parts-overview
+  claim: 'Overview of the arc: parts 1-3 the Arecibo message and an alleged reply; part 4 official UK/US government UFO/UAP
+    records; part 5 the author''s childhood encounter; parts 6-7 Area 51 and Bob Lazar; part 8 a 1998 sighting and Soviet-disc
+    claims; part 9 the ''genetic bracelet'' episode; part 10 silicon-based life and Mars; part 10 II background on Cosmopoisk,
+    CAUS and a Soviet popular-science publisher.'
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:55
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:43
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1
+  as_of: '2021-06-30'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The series moves from interstellar messages, through official UFO records and the author's own sightings, to the
+    author's ideas about other civilizations.
+  say_ru: Серия идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям
+    о других цивилизациях.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.unfinished
+  claim: Part ten ends with the words 'To be continued...'; no later part exists in the document set.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:67
+  as_of: '2021-06-30'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The series was left open-ended after part ten.
+  say_ru: Серия осталась незавершённой после десятой части.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.title-meaning-open
+  claim: The text of the 11 parts never explains what 'my way home' means; the title is not elaborated.
+  status: open
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:1
+  as_of: '2021-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The text does not say what 'home' refers to in the title.
+  say_ru: В тексте не объясняется, что именно значит «дорога домой» в названии.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.part2-messaging-history
+  claim: Part two recounts earlier deliberate radio and light-signal proposals (1962 Evpatoria message; an 1876 book by a
+    Russian-Finnish engineer) as precursors to the Arecibo message.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
+  as_of: '2021-06-08'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Part two gives the history of earlier attempts to signal other worlds.
+  say_ru: Вторая часть излагает историю более ранних попыток послать сигнал другим мирам.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.part4-official-records
+  claim: Part four presents UK Ministry of Defence UFO files released through 2010 and a 2020 US Department of Defense announcement
+    of a UAP task force as evidence that governments take the topic seriously.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  as_of: '2021-06-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Part four cites government UFO/UAP records from the UK and the US.
+  say_ru: Четвёртая часть приводит государственные документы об НЛО/НЯВ из Великобритании и США.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.part6-7-area51
+  claim: Parts six and seven describe the history of the Area 51 test site and the account of Bob Lazar.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11
+  as_of: '2021-06-21'
+  checked: '2026-11-20'
+  external: ok
+  say_en: Parts six and seven cover Area 51 and the Bob Lazar story.
+  say_ru: Шестая и седьмая части посвящены Зоне 51 и истории Боба Лазара.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.part10-silicon-mars
+  claim: In part ten the author argues that silicon-hydrogen life is plausible (citing a 1969 silicon-biology study) and that
+    the international race to Mars suggests Mars is not as uninhabited as many assume.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:23
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:29
+  as_of: '2021-06-30'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Part ten gives the author's view on silicon-based life and Mars.
+  say_ru: В десятой части автор излагает свой взгляд на кремниевую жизнь и Марс.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.part10ii-background
+  claim: Part ten II is mostly encyclopedic background on the Cosmopoisk association (founded 1980), the CAUS disclosure group
+    (1977) and a 1979 newspaper report on CIA UFO files, with a personal note about the author's childhood reading.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:34
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:57
+  as_of: '2021-06-30'
+  checked: '2026-11-20'
+  external: ok
+  say_en: Part ten II collects background on UFO research groups and disclosure lawsuits.
+  say_ru: Часть десятая II собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: way-home-series.license
+  claim: The metadata marks the material as free public material from the source export, with copyright belonging to the original
+    authors or right holders.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:48
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:48
+  as_of: '2025-05-12'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The series is public material; copyright stays with its author.
+  say_ru: Серия — публичный материал; авторские права остаются у автора.
+  supersedes: null
+  origin: agent:bio-2026-11-20

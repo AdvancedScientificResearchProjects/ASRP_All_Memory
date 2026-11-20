@@ -61,6 +61,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP ТОО ПНИР (Kazakhstan)** — No assignment document is known as of June 2026. ⚠️ `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **Aleksandr Gromyko** — ORCID iD: 0009-0004-1664-5927. `aleksandr-gromyko.orcid`
 - **Alexander Ovsyannikov** — Alexandr Ovsyannikov is the head hardware engineer of the yeast study. ⚠️ `alexander-ovsyannikov.yeast-head-hardware-engineer`
+- **Author's childhood UAP encounter in Jambul** — He describes a childhood encounter in Jambul one summer evening. ⚠️ `jambyl-childhood-encounter.setting`
+- **Author's childhood UAP encounter in Jambul** — He says that evening split his life into before and after. ⚠️ `jambyl-childhood-encounter.life-divider`
+- **Author's childhood UAP encounter in Jambul** — He found only broken branches afterwards and says he would now sketch it calmly. ⚠️ `jambyl-childhood-encounter.aftermath`
+- **Author's childhood UAP encounter in Jambul** — He says he looked for an earthly explanation first. ⚠️ `jambyl-childhood-encounter.rational-explanation-search`
 - **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — A technical report without a DOI. ⚠️ `pub-bci-neural-review.no-doi`
 - **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — The BCI neural review is dated October 2025. ⚠️ `pub-bci-neural-review.dated-2025-10`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — DOI 10.33140/IIMJ.02.01.06. `pub-dream-synchronisation.doi`
@@ -77,6 +81,15 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Denis Y. Banchenko** — ORCID iD: 0000-0002-1286-2981. `denis-banchenko.orcid`
 - **Denis Y. Banchenko** — Denis Banchenko is the founder and CEO of ASRP. ⚠️ `denis-banchenko.role-founder-ceo`
 - **Denis Y. Banchenko** — Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020. ⚠️ `denis-banchenko.school-author-2020`
+- **Denis Y. Banchenko** — Banchenko wrote the 2021 series 'How I found my way home'. ⚠️ `denis-banchenko.wrote-way-home-series`
+- **Denis Y. Banchenko** — In the 2021 series his name appears with the title 'Lord' in photo credits and hashtags. ⚠️ `denis-banchenko.byline-lord`
+- **Denis Y. Banchenko** — By his own account, the events of his childhood took place in Jambyl (now Taraz), Kazakhstan. ⚠️ `denis-banchenko.childhood-jambyl`
+- **Denis Y. Banchenko** — As a child he read Soviet popular-science magazines and Znanie brochures. ⚠️ `denis-banchenko.childhood-reading`
+- **Denis Y. Banchenko** — He says he spent about seven years close to wild nature and kept birds of prey. ⚠️ `denis-banchenko.wildlife-years`
+- **Denis Y. Banchenko** — In 1996 he studied in an experimental programme on non-traditional and renewable energy in Kazakhstan. ⚠️ `denis-banchenko.1996-energy-program`
+- **Denis Y. Banchenko** — He first met Kozyrev's ideas on time through an acquaintance. ⚠️ `denis-banchenko.kozyrev-introduction`
+- **Denis Y. Banchenko** — The series includes a two-part podcast about higher civilizations. ⚠️ `denis-banchenko.podcast-higher-civilizations`
+- **Denis Y. Banchenko** — He describes a decades-long personal interest in UAP. ⚠️ `denis-banchenko.long-term-uap-interest`
 - **Era 2023: dream research and first publications** — In 2023 ASRP media published a wave of lucid-dreaming articles. ⚠️ `era-2023-dream-publications.media-wave-2023`
 - **Era 2023: dream research and first publications** — ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024. `era-2023-dream-publications.media-chronology`
 - **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — DOI 10.33425/2690-8077.1119. ⚠️ `pub-forecasting-banchenko-technology.doi`
@@ -89,10 +102,20 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS 'pass' count has no consistent meaning; do not cite a pass number. ⚠️ `global-forecasting-system.s-gfs-5`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead. ⚠️ `global-forecasting-system.s-gfs-6`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis. ⚠️ `global-forecasting-system.openapi-2026-08-11`
+- **Genetic bracelet episode (author's account)** — He cites two films as helping him connect his stories. ⚠️ `genetic-bracelet-episode.films-and-hollywood`
 - **Grivtsova stress diagnostics & management** — Journal DOI 10.58372/2835-6276.1206. ⚠️ `pub-grivtsova-stress.doi`
 - **Grivtsova stress diagnostics & management** — The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). ⚠️ `pub-grivtsova-stress.published-2024`
 - **HFAS - Hyperbolic Field Agricultural Systems (product brand)** — HFAS is a planned product brand built on the FBHFS patent application; efficacy is not independently demonstrated. ⚠️ `hfas.definition`
 - **Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…** — External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. `ref-hameroff-penrose-2014-orch-or.doi`
+- **How I found my way home (article series)** — The article series 'How I found my way home' was published in June 2021 in 11 installments. `way-home-series.publication`
+- **How I found my way home (article series)** — Photos in the series are credited to Denis Y. Banchenko. ⚠️ `way-home-series.author-byline`
+- **How I found my way home (article series)** — The series moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations. `way-home-series.parts-overview`
+- **How I found my way home (article series)** — The series was left open-ended after part ten. `way-home-series.unfinished`
+- **How I found my way home (article series)** — Part two gives the history of earlier attempts to signal other worlds. ⚠️ `way-home-series.part2-messaging-history`
+- **How I found my way home (article series)** — Part four cites government UFO/UAP records from the UK and the US. ⚠️ `way-home-series.part4-official-records`
+- **How I found my way home (article series)** — Parts six and seven cover Area 51 and the Bob Lazar story. `way-home-series.part6-7-area51`
+- **How I found my way home (article series)** — Part ten II collects background on UFO research groups and disclosure lawsuits. `way-home-series.part10ii-background`
+- **How I found my way home (article series)** — The series is public material; copyright stays with its author. ⚠️ `way-home-series.license`
 - **Hyperbolic field (research direction)** — Results so far are preliminary, self-published, and not independently replicated. `hyperbolic-field.no-independent-replication`
 - **Hyperbolic field (research direction)** — The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication. ⚠️ `hyperbolic-field.zafar-doi-not-asrp`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. ⚠️ `pub-inspira-x-validation.doi`
@@ -123,8 +146,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Mykhailo M. Kapustin** — Mykhailo Kapustin is co-founder and CTO of ASRP. ⚠️ `mykhailo-kapustin.role-cto`
 - **NeuroSputnik** — NeuroSputnik is listed as a collaboration partner on the ASRP site. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Neurointerface (ASRP usage)** — In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not a product. ⚠️ `neurointerface.definition`
+- **Progressive aerospace transport (PAT)** — He uses PAT for craft of unknown origin and ancient vimanas. ⚠️ `progressive-aerospace-transport.term-usage`
+- **Progressive aerospace transport (PAT)** — He says new terms matter for finding current information. ⚠️ `progressive-aerospace-transport.terminology-matters`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — DOI 10.15761/JBN.1000134. `pub-lucid-dreaming-induction.doi`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023. ⚠️ `pub-lucid-dreaming-induction.submit-accept-publish-2023`
+- **Taraz sighting, April 1998 (author account)** — He reports a sighting over Taraz in April 1998 with a friend. ⚠️ `taraz-sighting-1998.date-place`
+- **Taraz sighting, April 1998 (author account)** — They calculated the object's size and altitude the next day. ⚠️ `taraz-sighting-1998.calculation-next-day`
 - **Tatyana Burilova** — Tatyana Burilova co-authored ASRP dream-research papers. `tatyana-burilova.co-author`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — Journal DOI 10.33140/JIBF.03.01.03. ⚠️ `pub-gms-gfs-whitepaper.doi`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). ⚠️ `pub-gms-gfs-whitepaper.published-2025-01`
@@ -262,6 +289,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## rnd
 
+- **Bob Lazar** — Lazar went public in a 1989 Las Vegas TV interview. ⚠️ `bob-lazar.1989-interview`
+- **Bob Lazar** — The author calls Lazar the turning point in the topic. ⚠️ `bob-lazar.author-turning-point`
 - **Channel-19 / Channel-21 taxonomy** — Channels 17/19/21 are software identifiers of field modes; their physical meaning is not disclosed. ⚠️ `channel-19-21-taxonomy.definition`
 - **Channel-19 / Channel-21 taxonomy** — The channel numbers used in the field studies follow the school's 2020 scheme in which channel N corresponds to Major Arcanum N. ⚠️ `channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — Self-published report (DOI 10.66082/asrp-2026-003); no peer review. ⚠️ `pub-chrono-regulatory.doi-first-hyperbolic-pub`
