@@ -16,3 +16,17 @@ facts:
   say_ru: Каналы 17/19/21 — программные идентификаторы режимов поля; физический смысл не раскрыт.
   supersedes: null
   origin: v1:materials/glossary.md:44
+- id: channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20
+  claim: 'Owner 2026-11-20: the field channels (17/19/21 in the studies) and the 22 "system channels" of the 2020 school
+    articles (channel N = Major Arcanum N) are one and the same numbering scheme.'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The channel numbers used in the field studies follow the school's 2020 scheme in which channel N corresponds to Major Arcanum N.
+  say_ru: Номера каналов в исследованиях поля следуют схеме школы 2020 года, где канал N соответствует старшему аркану N.
+  supersedes: null
+  origin: owner:2026-11-20

@@ -260,6 +260,7 @@
 ## rnd
 
 - **Channel-19 / Channel-21 taxonomy** — Каналы 17/19/21 — программные идентификаторы режимов поля; физический смысл не раскрыт. ⚠️ `channel-19-21-taxonomy.definition`
+- **Channel-19 / Channel-21 taxonomy** — Номера каналов в исследованиях поля следуют схеме школы 2020 года, где канал N соответствует старшему аркану N. ⚠️ `channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20`
 - **GFS — Global Forecasting System (Kazpatent)** — GFS — заявка KZ 2025/1096.1 (подана в ноябре 2025). `gfs-patent.number-and-filing`
 - **GFS — Global Forecasting System (Kazpatent)** — GFS по кабинету на июль 2026 — экспертиза по существу. ⚠️ `gfs-patent.stage`
 - **GFS — Global Forecasting System (Kazpatent)** — Заявители — изобретатели как физлица. `gfs-patent.applicants-three-cofounders`

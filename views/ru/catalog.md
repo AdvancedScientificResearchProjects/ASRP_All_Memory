@@ -152,7 +152,7 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `channel-19-21-taxonomy` | [Channel-19 / Channel-21 taxonomy](../../ideas/channel-19-21-taxonomy.md) | 1 | unknown |
+| `channel-19-21-taxonomy` | [Channel-19 / Channel-21 taxonomy](../../ideas/channel-19-21-taxonomy.md) | 2 | unknown |
 | `quantum-resistant-ledger` | Quantum Resistant Ledger (QRL) | 1 | unknown |
 | `spr-sensing-platform` | SPR — платформа считывания реакций | 1 | unknown |
 | `temporal-desynchronization` | Temporal-desynchronization hypothesis | 3 | unknown |

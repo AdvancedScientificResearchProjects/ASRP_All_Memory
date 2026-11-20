@@ -1635,3 +1635,10 @@
   status: proven
   note: the 18-project list shown on the company site
   origin: agent:2026-11-20
+- from: channel-19-21-taxonomy
+  type: grew_out_of
+  to: era-2020-school
+  source: owner:2026-11-20 (log.md)
+  status: stated
+  origin: owner:2026-11-20
+  note: channel N = Major Arcanum N; one numbering scheme (owner)

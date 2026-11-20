@@ -155,7 +155,7 @@
 | `banchenko-algorithm` | Banchenko Algorithm | 1 | unknown |
 | `blokhin-dreaming-cell` | Blokhin's Dreaming Cell Concept | 1 | unknown |
 | `channel-17` | CH17 (channel 17) | 0 | unknown |
-| `channel-19-21-taxonomy` | [Channel-19 / Channel-21 taxonomy](../ideas/channel-19-21-taxonomy.md) | 1 | unknown |
+| `channel-19-21-taxonomy` | [Channel-19 / Channel-21 taxonomy](../ideas/channel-19-21-taxonomy.md) | 2 | unknown |
 | `grivtsova-method` | Grivtsova stress diagnosis and correction method | 1 | unknown |
 | `hyperbolic-field-theory` | [Hyperbolic field (H-field) theory](../ideas/hyperbolic-field-theory.md) | 3 | unknown |
 | `brain-h-field-antenna` | [Hypothesis "brain as an antenna of the H-field"](../ideas/brain-h-field-antenna.md) | 0 | active |
