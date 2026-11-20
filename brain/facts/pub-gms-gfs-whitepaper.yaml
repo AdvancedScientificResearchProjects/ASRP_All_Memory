@@ -67,3 +67,18 @@ facts:
   say_ru: Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
   supersedes: null
   origin: v1:maps/studies/global-forecasting-system.md:34
+- id: pub-gms-gfs-whitepaper.one-paper-two-systems
+  claim: 'GMS and GFS are both described in this one paper; the asrp.gms-core README states that this explains most of the
+    confusion between them: in the paper GMS is the substrate layer (mental structure, GMS database, assign rights, track
+    ownership, generate a sale or licence token, sell or store) and GFS sits on top.'
+  status: proven
+  source: ext/asrp.gms-core/README.md:62
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:64
+  as_of: '2026-08-12'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'GMS and GFS come from the same 2025 paper: GMS is the registry layer and GFS the forecasting layer above it.'
+  say_ru: 'GMS и GFS описаны в одной статье 2025 года: GMS — слой реестра, GFS — слой прогнозирования над ним.'
+  supersedes: null
+  origin: agent:2026-11-20

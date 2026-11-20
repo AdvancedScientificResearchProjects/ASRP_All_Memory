@@ -1,0 +1,42 @@
+entity: ref-jain-mills-2010-biofield
+facts:
+- id: ref-jain-mills-2010-biofield.record
+  claim: 'Crossref and PubMed (PMID 19856109): International Journal of Behavioral Medicine 17(1):1-16, online 24 Oct 2009;
+    PubMed lists an erratum (Int J Behav Med 2011;18(1):79-82).'
+  status: proven
+  source: https://doi.org/10.1007/s12529-009-9062-4
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1.'
+  say_ru: 'Внешняя работа: Jain & Mills, 2010.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-jain-mills-2010-biofield.finding
+  claim: 'The abstract reports a systematic review of 66 clinical studies of biofield therapies (Reiki, therapeutic touch,
+    healing touch): studies "overall are of medium quality"; strong evidence for reduced pain intensity in pain populations,
+    moderate evidence for pain in hospitalised and cancer populations and for anxiety in hospitalised patients, equivocal
+    evidence elsewhere; conclusion: more high-quality studies are needed.'
+  status: proven
+  source: https://doi.org/10.1007/s12529-009-9062-4
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/19856109/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-jain-mills-2010-biofield.asrp-use
+  claim: The DAAT literature table summarises it as "effects mostly on pain/anxiety with weak designs". The abstract says
+    "medium quality" and "strong evidence" for pain intensity, so ASRP's summary is harsher than the source; the review is
+    about practitioner-delivered therapies and gives no evidence about crystals or devices. Do not cite it for a crystal claim
+    in either direction.
+  status: open
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-11-20

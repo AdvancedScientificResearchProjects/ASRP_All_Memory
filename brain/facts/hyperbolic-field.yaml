@@ -81,3 +81,21 @@ facts:
     не публикация ASRP.
   supersedes: null
   origin: v1:materials/identifiers.md:111
+- id: hyperbolic-field.osf-jgt3h-live-2026-11-20
+  claim: 'Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (not a registration) titled as the
+    yeast fermentation study, created 2026-03-28, with 0 registrations attached; vxkum is a registration identifier whose
+    record is not publicly readable (authentication required); m9h6g, cited as the DAAT protocol, is the user account that
+    owns jgt3h. So jgt3h belongs to the yeast study, not to plants or fish caviar, and none of the three identifiers shows
+    a publicly readable registration.'
+  status: open
+  source: https://api.osf.io/v2/nodes/jgt3h/
+  also:
+  - https://api.osf.io/v2/guids/vxkum/
+  - https://api.osf.io/v2/guids/m9h6g/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
+  say_ru: Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
+  supersedes: hyperbolic-field.osf-jgt3h-attribution@2026-11-19
+  origin: agent:2026-11-20

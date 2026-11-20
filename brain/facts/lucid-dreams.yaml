@@ -16,3 +16,48 @@ facts:
   say_ru: Курс об осознанных снах опирается на лекции школы 2020 года и статьи СМИ 2023 года.
   supersedes: null
   origin: sleep:B1
+- id: lucid-dreams.course-structure-4-modules-7-lessons
+  claim: 'The lucid-dreams course repository holds 4 modules and exactly 7 lessons: what a lucid dream is; dream diary and
+    intention; reality tests and memory; awakenings and MILD; WBTB and hypnagogia; stabilising the dream; a 30-day practice
+    plan. Other lesson counts seen elsewhere (56, 53, 33) describe older platform exports or site crawls, not this repo.'
+  status: proven
+  source: ext/lucid-dreams-course/modules/04-integratsiya-i-praktika/lessons/01-plan-praktiki-na-30-dney/lesson.yaml:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The lucid-dreams course has seven lessons in four modules; it is a Russian-language draft.
+  say_ru: В курсе об осознанных снах семь уроков в четырёх модулях; это черновик на русском языке.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: lucid-dreams.thirty-day-plan
+  claim: 'The final lesson is a 30-day practice plan built in weekly layers: days 1-7 dream diary and recall; days 8-14
+    reality checks 3-5 times a day and dream signs; days 15-21 MILD on natural awakenings; days 22-30 gentle WBTB on 1-2
+    nights a week plus stabilisation. The lesson states that no induction method works reliably and makes no promise of
+    lucidity.'
+  status: proven
+  source: ext/lucid-dreams-course/modules/04-integratsiya-i-praktika/lessons/01-plan-praktiki-na-30-dney/content.md:31-39
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The course ends with a 30-day practice plan (diary, reality checks, MILD, gentle WBTB) and promises no result.
+  say_ru: Курс заканчивается планом практики на 30 дней (дневник, проверки реальности, MILD, мягкий WBTB) и не обещает результата.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: lucid-dreams.external-review-2026-09-07
+  claim: 'A review of the seven lessons dated 2026-09-07 found that all 16 distinct citations exist in the course catalogue
+    ("a real scientific base, not folklore") but lists wrong attributions (Schredl 2025, Baird 2019, Aspy 2017) and confirms
+    the MILD figure of about 15-20 % of nights against Aspy 2020 (17.4 % in the paper). In Aspy 2020 MILD was combined with
+    an alarm awakening, while the lesson applies the figure to natural awakenings (agent reading of the paper, 2026-11-20).
+    Whether the review fixes were applied to the lessons is not checked.'
+  status: stated
+  source: ext/lucid-dreams-course/docs/reviews/2026-09-07-external-review.md:21
+  also:
+  - ext/lucid-dreams-course/docs/reviews/2026-09-07-external-review.md:30
+  - ext/lucid-dreams-course/modules/02-bazovye-navyki-osoznaniya/lessons/02-probuzhdeniya-i-mild/content.md:41-43
+  as_of: '2026-09-07'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The course lessons were reviewed in September 2026; the review found a real literature base and several citation errors.
+  say_ru: Уроки курса прошли ревью в сентябре 2026 года; оно подтвердило опору на литературу и нашло несколько ошибок в ссылках.
+  supersedes: null
+  origin: agent:2026-11-20

@@ -10,7 +10,7 @@ updated: 2026-11-20
 
 ## What it is
 A specification of a multi-channel instrument that estimates time deviation indirectly from phase and frequency instability of
-many oscillators [f:qtdsa.definition]. The repo is one README; no hardware, firmware or data [f:qtdsa.s-qtd-1].
+many oscillators [f:qtdsa.definition]. Before the showcase restructuring the repo was one README [f:qtdsa.s-qtd-1]; it now also holds guide pages, diagrams and tools, and still no hardware, firmware or data [f:qtdsa.showcase-files-2026-11].
 
 ## How it came to be
 Appears in the 2026 study wave [f:qtdsa.last-commits-2026-07-18]; the repo itself separates QTDSA from the Hyperbolic Field patents. The earlier memory wording
@@ -23,7 +23,7 @@ Appears in the 2026 study wave [f:qtdsa.last-commits-2026-07-18]; the repo itsel
 - Nothing documented: no patent, publication or course.
 
 ## Honest status
-- Proven: README only [f:qtdsa.c24-readme-only].
+- Proven: documents only; "a single README" is true of the pre-showcase state [f:qtdsa.c24-readme-only] [f:qtdsa.showcase-files-2026-11].
 - Stated: channel count, picosecond resolution, delay model [f:qtdsa.s-qtd-2]; "Quantum-Grade" is undefined [f:qtdsa.s-qtd-3].
 - Open: minimum channels disagree [f:qtdsa.oq-qtd-1]; planned files not created [f:qtdsa.oq-qtd-3].
 

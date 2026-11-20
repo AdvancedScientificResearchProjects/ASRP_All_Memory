@@ -12,6 +12,7 @@ updated: 2026-11-20
 A concept and code base for forecasting events from dream text (B2G/B2B pitch) [f:gfs.definition]. Today there are several private
 repos (model, API, site, bot, infrastructure, study); the product plane does not serve forecasts. The study repo
 (Global Forecasting System Study) is the evidence hub for it.
+What the code does: it takes free text with a date and runs a four-stage core (event extraction, sphere classification, taxonomy mapping, news verification) [f:gfs.four-stage-core]; the verifier looks for matching news in fixed windows around the dream date [f:gfs.verification-windows-code]; an analysis returns no identifier and is not stored as a prediction record, so nothing is scored later [f:gfs.analyze-returns-no-id].
 
 ## How it came to be
 - Name collision: the 2018 US copyright "Global Foresight System" is Banchenko's personally [f:gfs.us-copyright-2018-08-27];
@@ -38,11 +39,13 @@ Honest reading: the chain is documented by citations (steps 2 to 5) and by dates
 
 ## Leads to
 - [[pub-forecasting-banchenko-technology]] and [[pub-gms-gfs-whitepaper]] (the publication chain above); [[gfs-patent]]; [[gms]] (whitepaper umbrella); [[kapusta-money]] (named rating mechanism) [f:kapusta-money.rating-mechanism-from-gfs-patent].
+- Recorded next design step: a closed loop at the scale of one school, adults only, without money (a decision about what to build, not a result) [f:gfs.design-step-school-loop].
 
 ## Honest status
 - Proven: no analysis or forecast route in the live API [f:gfs.c9-no-routes]; old path disabled [f:gfs.c9-410]; "Active" means billing only [f:gfs.c9-active-label];
   code accepts free text, not biosensor data [f:gfs.c10-biosensors].
 - Stated: hackathon win, live API, patent held by the LLP [f:global-forecasting-system.s-gfs-4]; applicants are three individuals [f:gfs-patent.applicants-three-cofounders].
+- Proven (limits): the verification windows are a generalisation from twelve cases in the 2024 paper [f:gfs.windows-origin-twelve-cases]; that paper states the survivorship objection to its own idea [f:gfs.paper-2024-self-critique]; per-statement verdicts are not a track record, and calibration was never established [f:gfs.verdict-not-a-track-record].
 - Open: stage of the application [f:gfs-patent.stage]; request lifecycle and billing never built [f:global-forecasting-system.s-gfs-7].
 
 ## How to say it outside

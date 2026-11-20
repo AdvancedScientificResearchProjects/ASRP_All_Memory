@@ -314,3 +314,114 @@ facts:
     2026.
   supersedes: null
   origin: v1:maps/studies/hyperbolic-agricultural.md:36 ; v1:maps/studies/hyperbolic-agricultural.md:42-43
+- id: hyperbolic-agricultural.photo-set-labelled-pair
+  claim: The tray photo set is 23 photos (18 JPEG + 5 HEIC) of pea, chickpea and microgreen trays with no measurements; only
+    one in-frame labelled irradiated-versus-control pair exists (2026-06-04, single replicate, channel unspecified), and in
+    its control frame the tray shows heavy white mould, an uncontrolled confound. CH19 and CH21 have zero photographs.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:23
+  as_of: '2026-06-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy.
+  say_ru: Есть только одна подписанная пара фото «облучённые/контроль», и контрольный лоток в ней покрыт плесенью.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-agricultural.exp29-design
+  claim: 'Experiment 29 is a 2 x 2 germination design: seeds (irradiated dry / ordinary) x watering water (irradiated / ordinary,
+    frozen in all groups), groups 29.1-29.4, 12-hour soak, coconut substrate mixed with ordinary water for all groups; seed
+    irradiation is described as a 12-hour process. The repository holds 17 set-up files and a handwritten protocol photo;
+    no outcome.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:12
+  as_of: '2026-06-29'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Experiment 29 crosses treated or ordinary seeds with treated or ordinary water; its result was never recorded.
+  say_ru: Эксперимент 29 сочетает облучённые или обычные семена с облучённой или обычной водой; результат не записан.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-agricultural.radish-frame-design
+  claim: The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and
+    control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times
+    on the mirrored frame, mean confidence 67 of 100. The report says harvested biomass is 'tracked separately' and not used;
+    no biomass file is in the repository.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:35
+  as_of: '2026-06-16'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten
+    blind runs, but pixel measurements found no difference.
+  say_ru: На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую
+    сторону, но измерения по пикселям разницы не нашли.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-agricultural.substrate-matrix
+  claim: 'The planned design lists 8 substrates S0-S7: germination base, nutrient gauze, poor, medium, rich and stony soil,
+    Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. None has been
+    run.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:41
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet.
+  say_ru: В плане восемь субстратов, включая имитаторы марсианского и лунного грунта; ни один пока не испытан.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-agricultural.microscopy-07-03-details
+  claim: In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had median nuclear area fraction 0.146
+    against 0.094 for control (34 frames), and a negative-control classifier on brightness, zoom and colour alone scored 0.418
+    (p=0.79). The treated set is labelled 'channels 17+19 + transferred fractal'; the incoming-batch manifest records the
+    researcher's correction that the frames captioned 17+19+fractal were channel 17 only.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:55
+  as_of: '2026-07-03'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Microscope frames of treated and control broccoli leaves can be told apart by a classifier, but the report says
+    this may be a difference between samples, not a treatment effect.
+  say_ru: Кадры обработанных и контрольных листьев брокколи классификатор различает, но отчёт говорит, что это может быть
+    разница между образцами, а не эффект воздействия.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-agricultural.incoming-batch-2026-07-08
+  claim: The batch staged on 2026-07-08 holds 16 macro growth photos of 2026-06-29, one first-day tray photo of 2026-07-01
+    (a 20 MB clip is kept off the repository), and 8 extra microscopy items, two of which were supplied unlabeled by the researcher
+    as a blind test; group labels are in three inconsistent coding systems and the requested analysis is not done.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:28
+  as_of: '2026-07-08'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis.
+  say_ru: Более поздняя партия фото растений, включая два намеренно неподписанных тестовых кадра, ждёт анализа.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-agricultural.no-backer-object
+  claim: As of the 2026-11-19 snapshot the repository describes no seed kit, home protocol, consumer product or harvest; the
+    crops photographed are pea, chickpea, radish and broccoli microgreens grown in shop trays, and no seed variety, supplier
+    or batch is recorded.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:21
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Nothing in the plant study is packaged for people outside the lab yet.
+  say_ru: В исследовании растений пока нет ничего, оформленного для людей вне лаборатории.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-agricultural.live-repo-2026-11-20
+  claim: 'On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot
+    (895b26d): pull request 32 changed wording on the README and two guide pages (protocol v8.3 ''complete as the previous
+    README states; its text is not in this repository'') and build tools; no data or report changed.'
+  status: stated
+  source: ext/ASRP_Hyperbolic_Field_Agricultural_Study/guide/STUDY.md:15
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The agricultural study repository is public on GitHub.
+  say_ru: Репозиторий сельскохозяйственного исследования открыт на GitHub.
+  supersedes: null
+  origin: agent:2026-11-20

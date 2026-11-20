@@ -20,9 +20,10 @@ Second in the family. The README says it depends on the plasma study for the mea
 - [[pub-chrono-regulatory]] (yeast section), [[hyperbolic-platform]] (synthesis), and the plant design that reuses channels [[hyperbolic-agricultural]].
 
 ## Honest status
-- **Proven:** CH17 mean field density +83 % and CH21 -21 % versus control, cycles 2-3 only [f:hyperbolic-saccharomyces.s-sac-1]; cycle 1 reverses the order [f:hyperbolic-saccharomyces.s-sac-2]; the emitter audit finds dish-level p=0.064 [f:hyperbolic-emitter-generator.yeast-audit-dish-level].
+- **Proven:** CH17 mean field density +83 % and CH21 -21 % versus control, cycles 2-3 only [f:hyperbolic-saccharomyces.s-sac-1]; split by medium, the CH17 excess sits in the neutral-medium dishes and CH17 is close to control in the nutrient medium (agent recomputation, confirmed by a second run, not in the study report) [f:hyperbolic-saccharomyces.medium-split-recomputed]; cycle 1 reverses the order [f:hyperbolic-saccharomyces.s-sac-2]; the emitter audit finds dish-level p=0.064 [f:hyperbolic-emitter-generator.yeast-audit-dish-level].
 - **Refuted wording:** "CH17 +83 % effect on fermentation kinetics" [f:hyperbolic-saccharomyces.c20-claim].
 - **Stated, not shown:** fermentation, gas, OD600 outcomes; an 11-hypothesis RCT with N=25-50 [f:hyperbolic-saccharomyces.s-sac-3], [f:hyperbolic-saccharomyces.s-sac-5].
+- **Not described:** what the control dishes experienced during exposure [f:hyperbolic-saccharomyces.protocol-exposure-conditions]; the composition of the neutral and nutrient media [f:hyperbolic-saccharomyces.protocol-organism-batch].
 - **Open:** preregistration contains an already-obtained result [f:hyperbolic-saccharomyces.oq-sac-1]; osf id attribution [f:hyperbolic-field.osf-jgt3h-attribution].
 
 ## How to say it outside

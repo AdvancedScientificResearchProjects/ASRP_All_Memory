@@ -15,3 +15,42 @@ facts:
   also:
   - v1:materials/repositories.json:1447
   verified_by: provenance-auditor
+- id: uap-course-agent-team.course-structure
+  claim: 'The UAP course repository passport (live head c4e81d5, 2026-11-20) gives: 6 modules, 14 lessons, 16 lab pages, 8
+    lecture files, 14 weeks, a source registry of 21 rows and a reference table of 100 rows; bilingual EN/RU; evidence posture
+    ''source_first_no_unsupported_claims''; the platform course id is ''pending-platform-course-id'', so the course is not
+    published on the school platform.'
+  status: stated
+  source: ext/ASRP_UAP_Reverse_Engineering_Course/README.md:18
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The UAP engineering course is written as 6 modules and 14 lessons with 16 labs; it is not yet published on the school
+    platform.
+  say_ru: Инженерный курс по UAP написан в виде 6 модулей и 14 уроков с 16 лабораторными; на платформе школы он ещё не опубликован.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-course-agent-team.audience-not-stated
+  claim: The course repository states neither the audience nor the level of the UAP course; its passport lists both as 'the
+    repository does not state it'.
+  status: open
+  source: ext/ASRP_UAP_Reverse_Engineering_Course/README.md:46
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Audience and level of the UAP course are not defined.
+  say_ru: Аудитория и уровень курса по UAP не определены.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: uap-course-agent-team.live-repo-2026-11-20
+  claim: The course repository was last pushed on 2026-11-20 (head c4e81d5, merge of pull request 7, 'showcase-no-status-2026-11');
+    the earlier memory record gives 2026-11-08.
+  status: proven
+  source: ext/ASRP_UAP_Reverse_Engineering_Course/README.md:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: agent:2026-11-20

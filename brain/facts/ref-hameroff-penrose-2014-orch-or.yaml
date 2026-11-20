@@ -16,3 +16,19 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:108
   verified_by: provenance-auditor
+- id: ref-hameroff-penrose-2014-orch-or.criticism
+  claim: 'Crossref rechecked on 2026-11-20 (Phys. Life Rev. 11(1):39-78; 862 citing works). The theory is contested in the
+    published record: Tegmark 2000 (decoherence far too fast), McKemmish et al. 2009 (not biologically feasible), Derakhshani
+    et al. 2022 (simplest collapse version "highly implausible"). The ASRP DAAT bridge document lists these as evidence against.'
+  status: proven
+  source: https://doi.org/10.1016/j.plrev.2022.05.004
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/35617922/
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:103
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Orch OR is a published but contested theory of consciousness; several physics papers argue against it.
+  say_ru: Orch OR — опубликованная, но оспариваемая теория сознания; несколько работ физиков возражают против неё.
+  supersedes: null
+  origin: agent:2026-11-20

@@ -1,0 +1,59 @@
+entity: press-2022-01-25-fund-lucid-dream-research
+facts:
+- id: press-2022-01-25-fund-lucid-dream-research.what
+  claim: "Essay by Denis Banchenko published on digital-report.ru on 2022-01-25 (the archive marks the original live on 2026-07-10, found manually); it is an authored piece in an outside outlet, not independent reporting about ASRP."
+  status: proven
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:11
+  also:
+  - sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:33
+  as_of: "2026-07-10"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru."
+  say_ru: "В январе 2022 года Денис Банченко опубликовал на digital-report.ru эссе о финансировании исследований осознанных снов."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2022-01-25-fund-lucid-dream-research.ihna-joint-project
+  claim: "The essay says a joint project of the Institute of Higher Nervous Activity and Neurophysiology (RAS) and independent researcher Denis Banchenko \"is developing successfully\" and that a new study of the author's techniques \"is being launched\"; no later document in this corpus shows the joint experiment completed or published."
+  status: stated
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:3-17
+  as_of: "2022-01-25"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive."
+  say_ru: "Эссе 2022 года объявляло о совместном исследовании осознанных снов с институтом РАН; его завершение в пресс-архиве не задокументировано."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2022-01-25-fund-lucid-dream-research.nft-investor-wording
+  claim: "The essay says buyers of the NFT tokens \"become investors in the research\" and \"can expect that upon completion of the series of experiments and publication of scientific findings, the price of the token will increase significantly\"."
+  status: stated
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:17
+  as_of: "2022-01-25"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return."
+  say_ru: "Рискованная формулировка: эссе 2022 года обещало покупателям NFT рост цены. Не повторять; кампания с наградами не обещает финансовой отдачи."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2022-01-25-fund-lucid-dream-research.history-refs
+  claim: "Historical references in the essay: Hervey de Saint-Denys's 1867 French book on dreams and how to direct them (title given in translation), Freud's \"Die Traumdeutung\" (1900), Frederik van Eeden's 1913 \"A Study of Dreams\" (term \"lucid dream\", 352 dreams in the original; the essay says 52), historian Jacqueline Carroy's \"Nuits savantes\", and links to PLOS ONE 10.1371/journal.pone.0201246 (galantamine) and Current Biology 10.1016/j.cub.2021.01.026 (real-time dialogue)."
+  status: stated
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:9-17
+  as_of: "2022-01-25"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The essay leans on van Eeden 1913, Hervey de Saint-Denys 1867, LaBerge et al. 2018 (galantamine) and Konkoly et al. 2021 (dialogue with dreamers)."
+  say_ru: "Эссе опирается на ван Эдена (1913), Эрве де Сен-Дени (1867), ЛаБержа и соавт. (2018, галантамин) и Конколи и соавт. (2021, диалог со спящими)."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: press-2022-01-25-fund-lucid-dream-research.obe-claim
+  claim: "The essay says scientific articles describe subjects who after a lucid dream \"recounted with remarkable accuracy\" an adjacent room they had never entered; no reference is given."
+  status: stated
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:29
+  as_of: "2022-01-25"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Unreferenced out-of-body verification claim in the 2022 essay; do not repeat."
+  say_ru: "Утверждение о проверенном «выходе из тела» в эссе 2022 года дано без ссылки; не повторять."
+  supersedes: null
+  origin: agent:2026-11-20

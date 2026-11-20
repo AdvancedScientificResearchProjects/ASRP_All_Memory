@@ -29,6 +29,7 @@ pattern [f:asrp-art.withdraw-refile-parallel-gfs]. The same neuron is `asrp-art`
 
 ## Honest status
 - Proven: Artist Passport is specification only [f:asrp-art.artist-passport-specified]; neurodata-to-value is not supported [f:asrp-art.c17-claims-status].
+- Designed, not run: experiment EXP-001 with a control plan of 13 threats [f:asrp-art.exp-001-design] [f:asrp-art.control-strategy-13-threats]; the primary modality is not chosen [f:asrp-art.exp-001-design]; a test with one artwork supports a claim about that image only [f:asrp-art.exp-001-single-artwork-limit].
 - Stated: "patent covers the system" [f:asrp-art.s-axa-4]; expert programme and Kapusta integration [f:asrp-art.s-axa-5].
 - Open: counsel review of the rights matrix [f:asrp-art.rights-matrix-counsel]; which terminology option was adopted [f:asrp-art.terminology-adoption-open];
   rights to method RU 2848137 unknown [f:asrp-art.oq-axa-2]; human-subject studies not done [f:asrp-art.s-axa-7].

@@ -1,0 +1,59 @@
+entity: asrp-media-grivtsova-stress-interview-2024
+facts:
+- id: asrp-media-grivtsova-stress-interview-2024.what
+  claim: "Long interview with publication_date 2024-12-26 with the head of a Tomsk centre that offers \"neurotraining with alpha rhythm\" (individually selected binaural-beat tracks after EEG); bylines: authors Sergey Khanin and Oksana Golovina, translation and editing Mykhailo Kapustin. It is the media companion of the journal paper on the stress method."
+  status: proven
+  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:308-312
+  also:
+  - sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/metadata.yaml:11
+  as_of: "2024-12-26"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside the lucid-dream induction programme."
+  say_ru: "В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах, который применяется вместе с программой индукции осознанных снов."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-grivtsova-stress-interview-2024.method-described
+  claim: "Method as described: EEG diagnostics to find individual frequency characteristics; manual selection of sinusoidal binaural rhythms to raise alpha power (8-13 Hz) in occipital leads; sessions of 30 minutes, \"30 to 60 or more\" sessions; she cites R.A. Monroe (1975) as the origin of binaural stimulation and says \"A 15-year research period shows that the proposed method ... is effective in reducing anxiety and stress states\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:272-280
+  as_of: "2024-12-26"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "The stress method is individually selected binaural-beat audio after an EEG, in 30-minute sessions; its effectiveness is the author's claim from her own practice, with no controlled study cited."
+  say_ru: "Метод — индивидуально подобранное аудио с бинауральными ритмами после ЭЭГ, сеансы по 30 минут; эффективность — утверждение автора по собственной практике, контролируемых исследований не приведено."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-grivtsova-stress-interview-2024.link-to-induction
+  claim: "She says stress management is part of the extended induction programme because \"excessive tension can hinder the achievement of the necessary level of awareness during sleep\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292-294
+  as_of: "2024-12-26"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "In the extended induction programme a stress-relief stage comes first, on the reasoning that tension makes awareness in sleep harder (author's rationale)."
+  say_ru: "В расширенной программе индукции первой идёт стадия снятия стресса: напряжение мешает осознанности во сне (обоснование автора)."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-grivtsova-stress-interview-2024.risky-medical-claims
+  claim: "The interview makes strong medical claims: the method is \"effective for overcoming any types of addiction, depressive states\"; \"has no contraindications and negative consequences\"; indications in children include \"autism and cerebral palsy\"; six anonymised case stories of children (developmental delay, autism, clinical death) \"fully restored\"; \"Enhancing alpha waves leads to healing and disease prevention\"; \"our method allows to neutralize all electrical breakdowns\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:17-134
+  as_of: "2024-12-26"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Risky: cure claims for autism, cerebral palsy, depression and addiction, \"no contraindications\", and child case stories. Never repeat; a campaign may say only \"an audio relaxation exercise\"."
+  say_ru: "Риск: заявления об излечении аутизма, ДЦП, депрессии и зависимостей, «нет противопоказаний», истории детей. Не повторять; в кампании допустимо только «аудиоупражнение для расслабления»."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  claim: "The sleep-physiology passage contains errors: it calls sleep spindles \"alpha waves of 12-14 Hz\" (spindles are sigma-band activity), dates Berger's first human EEG to 1928 (recorded 1924, published 1929) and says the brain \"functions at a frequency of 20 Hz\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21-208
+  as_of: "2024-12-26"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Do not reuse the sleep-stage passage of this interview without correction."
+  say_ru: "Отрывок о стадиях сна из этого интервью без исправления не использовать."
+  supersedes: null
+  origin: agent:2026-11-20

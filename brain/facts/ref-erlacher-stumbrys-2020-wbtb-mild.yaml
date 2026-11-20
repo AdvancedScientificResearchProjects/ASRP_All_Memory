@@ -1,0 +1,45 @@
+entity: ref-erlacher-stumbrys-2020-wbtb-mild
+facts:
+- id: ref-erlacher-stumbrys-2020-wbtb-mild.record
+  claim: 'Crossref and PubMed (PMID 32670163, PMC7332853): Frontiers in Psychology 11:1383, 26 June 2020.'
+  status: proven
+  source: https://doi.org/10.3389/fpsyg.2020.01383
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383.'
+  say_ru: 'Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-erlacher-stumbrys-2020-wbtb-mild.finding
+  claim: 'The abstract reports a sleep-laboratory experiment: participants were woken after 6 h of sleep, kept awake 30 or
+    60 minutes practising MILD or a control task, then slept again. Lucid dreams were reported by 6 of 11 (54 %), 8 of 15
+    (53 %) and 5 of 14 (36 %) participants in the three MILD conditions, with eye-signal verification in 27 %, 27 % and 14
+    %; in the reading control 1 of 11 (9 %) reported one and none was verified; none in the video-game control.'
+  status: proven
+  source: https://doi.org/10.3389/fpsyg.2020.01383
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/32670163/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour
+    of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher
+    & Stumbrys, 2020).
+  say_ru: В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении,
+    около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020).
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-erlacher-stumbrys-2020-wbtb-mild.asrp-use
+  claim: 'Thirty Mornings story v3 names it "for waking in the night" (campaigns/lucid-dreams/story-and-film/story-v3.md:147,
+    crowdfunding repo) and flags that its bibliographic details had not been re-opened (:218). They are now confirmed. Small
+    groups (11 to 15), one night each, sport students: say so if a number is quoted.'
+  status: proven
+  source: https://doi.org/10.3389/fpsyg.2020.01383
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/32670163/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-11-20

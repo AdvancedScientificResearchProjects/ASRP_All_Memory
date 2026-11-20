@@ -1,0 +1,70 @@
+entity: asrp-media-interview-2023-gorelik
+facts:
+- id: asrp-media-interview-2023-gorelik.what
+  claim: "Long interview (5 questions) with Samuil Gorelik on sleep physiology, biorhythms, mathematics in science, ageing and prenosology (\"donozology\"), publication_date 2023-05-25, topic \"Health and Sleep\"; byline: author Marina Kutsina, translation and editing Mykhailo Kapustin. The interviewer credits him with more than 600 scientific publications."
+  status: proven
+  source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:105-109
+  also:
+  - sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:78
+  as_of: "2023-05-25"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "In May 2023 ASRP.media published an interview with Samuil Gorelik on sleep physiology and mathematical models."
+  say_ru: "В мае 2023 года ASRP.media опубликовало интервью с Самуилом Гореликом о физиологии сна и математических моделях."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream
+  claim: "Asked about the shared dream in the Dorokhov interview, Gorelik answers: \"A vote at the Academic Council, even of a highly respected university, is not yet proof of the phenomenon, let alone its explanation\" and \"until a hypothesis is objectively formulated, and the consequences derived from it are tested and confirmed by direct or indirect experiments, one should approach this topic with great caution\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23-24
+  as_of: "2023-05-25"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "ASRP.media printed an outside scientist's caution on shared dreams: an academic vote is not proof, and the hypothesis must first be stated and tested (Gorelik, 2023). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement."
+  say_ru: "ASRP.media напечатало осторожное мнение стороннего учёного о совместных снах: голосование учёного совета — не доказательство, гипотезу нужно сначала сформулировать и проверить (Горелик, 2023). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-gorelik.rhythms-accepted
+  claim: "Gorelik contrasts this with what he treats as established: external rhythmic influences (light, sound, temperature) affect sleep phases; light is the strongest signal for circadian rhythms; isolation experiments show a roughly 24-hour (in one experiment 25-hour) cycle; he adds his own untested ideas (gut microflora as a co-synchroniser; a \"Bermuda Triangle\" infrasound hypothesis he himself calls unconfirmed)."
+  status: stated
+  source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:25-52
+  as_of: "2023-05-25"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "Gorelik separates established circadian findings from his own unconfirmed hypotheses in the interview."
+  say_ru: "В интервью Горелик отделяет установленные данные о циркадных ритмах от собственных неподтверждённых гипотез."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-gorelik.astrology-no
+  claim: "Gorelik on astrology: \"artificially reviving it is not worth it\", although he expects that studying life cycles against astronomical rhythms could ground better forecasting methods."
+  status: stated
+  source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:40-55
+  as_of: "2023-05-25"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "Gorelik told ASRP.media that astrology should not be revived, while rhythm research may give better-grounded forecasting."
+  say_ru: "Горелик сказал ASRP.media, что возрождать астрологию не стоит, хотя изучение ритмов может дать более обоснованные методы прогноза."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-gorelik.do-not-gamble
+  claim: "In the passage on Poincaré recurrence and ergodicity Gorelik ends: \"Do not gamble and do not trade on the stock exchange - it won't work!\" The passage also gives a loose popular reading of the Poincaré conjecture (\"the world was created from a single point\") that is not the mathematical statement Perelman proved."
+  status: stated
+  source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:65-72
+  as_of: "2023-05-25"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Do not reuse the Poincaré passage as mathematics: it mixes the Poincaré conjecture with the recurrence theorem."
+  say_ru: "Отрывок о Пуанкаре нельзя использовать как математику: в нём смешаны гипотеза Пуанкаре и теорема о возвращении."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-interview-2023-gorelik.prenosology
+  claim: "Gorelik defines prenosology as the field of preventive medicine that studies unstable borderline states between health and disease, says his team predicts disease risks early from monitoring of metabolism, motor functions and gait, and adds \"We are in great need of co-investors and partners\"."
+  status: stated
+  source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:102-103
+  as_of: "2023-05-25"
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: "Disease-risk prediction wording in this interview is the interviewee's own claim about his work; not for campaign use."
+  say_ru: "Слова о предсказании рисков болезней — утверждение собеседника о своей работе; для кампаний не использовать."
+  supersedes: null
+  origin: agent:2026-11-20

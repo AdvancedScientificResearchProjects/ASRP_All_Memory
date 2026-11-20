@@ -1,0 +1,30 @@
+entity: ref-lakens-2017-equivalence-tests
+facts:
+- id: ref-lakens-2017-equivalence-tests.record
+  claim: 'Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2 226 citing works in Crossref on
+    2026-11-20. Crossref gives the short title "Equivalence Tests".'
+  status: proven
+  source: https://doi.org/10.1177/1948550617697177
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:230
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.'
+  say_ru: 'Внешняя работа: Lakens, 2017.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-lakens-2017-equivalence-tests.asrp-use
+  claim: The DAAT study plans the TOST equivalence test from this paper so that "no meaningful difference between real and
+    sham crystals" can be stated as a finding rather than as a failed test.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:230
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:70
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The plan includes an equivalence test, so "the crystal did no more than the sham" can be reported as a result.
+  say_ru: План включает тест эквивалентности, чтобы «кристалл не отличается от плацебо» можно было сообщить как результат.
+  supersedes: null
+  origin: agent:2026-11-20

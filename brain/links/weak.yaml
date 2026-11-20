@@ -7113,3 +7113,118 @@
   - sources/website-content/arcanum12th/catalog/rtos-embedded-os/card.ru.md:6
   found_by: script:weave
   found_at: '2026-11-20'
+- from: hyperbolic-daat-crystal
+  to: channel-19-21-taxonomy
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: "Stage A estimand E4 is a planned sign test of channel 19 against channel 21; blocked because no CH21 file exists."
+  evidence:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:88
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:91
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: daat-crystal
+  to: era-2020-school
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: "The 2026 README places the crystal at the crossing of channels 15 and 17, the same pair the 2020 Daat artifact text names."
+  evidence:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:81
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: hyperbolic-emitter-generator
+  to: hyperbolic-daat-crystal
+  kind: co-mention
+  weight: 0.5
+  confidence: high
+  why: "Generator photos 08-35 and videos 04-07 come from the DAAT raw-media drop of 2026-11-13 (shared media)."
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/media/MEDIA_2026-11.md:5
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: hyperbolic-agricultural
+  to: hyperbolic-saccharomyces
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: "Both pilots show a CH17 more-growth reading that depends on one uncontrolled filling or sowing step."
+  evidence:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:103
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: gms
+  to: gfs
+  kind: semantic
+  weight: 0.45
+  confidence: high
+  why: "Design decision R1/R2: GMS is a rights-registrar layer beneath the portfolio and GFS a consumer of registered dreams (reverses the older reading of GFS as a part of GMS); design, not built."
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:45
+  - ext/asrp.gms-core/README.md:62
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: arcanum12th-bot
+  to: gms
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: "Design decision R5: the existing Telegram bot is the input surface and is said to call GMS, not GFS; design, not built."
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:48
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: gfs
+  to: banchenko-dream-research
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: "Contradiction: the engine design documents reject Schumann resonance by name, the dream-synchronisation paper proposes it as a stimulus."
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:873
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: crowdfunding-inspira-x
+  to: pub-inspira-x-validation
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: "The campaign page deliberately avoids the word clinical and does not cite the pilot; the article title is Clinical Validation."
+  evidence:
+  - ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:129
+  - sources/research-hub/journal/documents/documents/inspira-x/README.md:1
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: asrp-art
+  to: inspira-x
+  kind: shared-term
+  weight: 0.4
+  confidence: medium
+  why: "Respiration is a named confound and channel in the art control plan; Inspira-X is a planned integration in the dependency register."
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:20
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: asrp-art
+  to: uap-reverse-engineering
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: "The art control strategy (blinding-integrity check, positive and negative controls) is the method the UAP perception session lacked."
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:21
+  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:22
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: uap-course-agent-team
+  to: uap-reverse-engineering
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: "The course is built from the study tracks; the study names the course as its teaching outlet."
+  evidence:
+  - sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:66
+  found_by: agent:fable
+  found_at: '2026-11-20'

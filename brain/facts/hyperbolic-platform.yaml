@@ -153,3 +153,21 @@ facts:
   ledger: PLT-5
   supersedes: null
   origin: v1:materials/open-questions.md:116
+- id: hyperbolic-platform.family-seven-substudies
+  claim: 'The platform repo links 7 sub-studies by URL: 5 active (agricultural, blood plasma, yeast, DAAT crystal, emitter
+    programs) and 2 planned without repositories (plants, fish caviar). It lists the DAAT crystal study as Active with substrate
+    ''human autonomic and cognitive state'', while the DAAT repo itself has no human data and no Stage A run records.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:26
+  also:
+  - sources/research-hub/studies/hyperbolic-platform/README.md:41
+  - sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:67
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The platform page lists seven studies, five of them active; 'active' there means a repository exists, not that results
+    exist.
+  say_ru: Страница платформы перечисляет семь исследований, пять из них активные; «активное» там значит, что есть репозиторий,
+    а не результаты.
+  supersedes: null
+  origin: agent:2026-11-20

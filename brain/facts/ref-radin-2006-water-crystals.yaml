@@ -1,0 +1,40 @@
+entity: ref-radin-2006-water-crystals
+facts:
+- id: ref-radin-2006-water-crystals.record
+  claim: 'Crossref and PubMed (PMID 16979104): Explore (NY) 2(5):408-411, Sept 2006; M. Emoto is a co-author.'
+  status: proven
+  source: https://doi.org/10.1016/j.explore.2006.06.004
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:322
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Radin et al. 2006, Explore 2:408.'
+  say_ru: 'Внешняя работа: Radin и др., 2006, Explore.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-radin-2006-water-crystals.finding
+  claim: 'The abstract calls it a pilot test: about 2 000 people in Tokyo directed intention at water samples in California;
+    ice-crystal photographs were rated for aesthetic appeal by 100 judges; treated samples scored higher (P = .001, one-tailed).'
+  status: proven
+  source: https://doi.org/10.1016/j.explore.2006.06.004
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/16979104/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-radin-2006-water-crystals.asrp-use
+  claim: The DAAT evidence base cites it accurately and rates the line L1 (single group, subjective outcome, the "replication"
+    is by the same group with Emoto as co-author). It must not be used as support for any water or crystal claim on a campaign
+    page.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:99
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:427
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-11-20

@@ -437,3 +437,83 @@ facts:
   say_ru: Приведённое p=0,027 не имеет описанного метода; точный биномиальный тест для 11/19 даёт 0,024.
   supersedes: null
   origin: v1:materials/claims-ledger.md:61
+- id: hyperbolic-blood-plasma.file-inventory-2026-11-19
+  claim: 'The repository front page counts: 101 photographs, 11 scanned protocol PDFs, 47 LLM result files, 102 per-photo
+    ML outputs, about 7290 lines of analysis code and four dated reports (2026-02-25, 02-26, 03-12, 03-14); counts are generated
+    by tools/facts.py.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:41
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports.
+  say_ru: От пилота с плазмой остались 101 фотография, 11 сканов протоколов и четыре аналитических отчёта.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-blood-plasma.consent-specified-not-held
+  claim: 'The only consent or ethics text in the repository is the protocol issue (issue 3), which lists donor screening:
+    age 18-65, no antibiotics in the last 14 days, signed informed consent, 20 ml per donor in 4 EDTA tubes. No consent form,
+    signed or blank, no ethics-committee document and no screening record is in the repository; the protocol summary says
+    two donors were on antibiotics.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:33
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The protocol requires signed informed consent, but no consent form or ethics approval is held in the repository.
+  say_ru: Протокол требует подписанного информированного согласия, но ни формы согласия, ни этического одобрения в репозитории
+    нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-blood-plasma.donor-material-classification
+  claim: The repository's own ethics page says the per-donor folder (logs with blood group and minute-level times, scanned
+    protocol PDFs, photo metadata) should be treated as RESTRICTED, that the repository is public, and that a review of the
+    donor logs, the PDFs and the git history is needed; the showcase pages carry aggregates only.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/ETHICS.md:24
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The study's own ethics page asks for a review of the per-donor files before the material is used.
+  say_ru: Страница этики самого исследования требует проверить файлы по донорам до использования материалов.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-blood-plasma.antibiotics-protocol-deviation
+  claim: The protocol summary records '2 donors on antibiotics' with 'problematic plasma (fast coagulation during centrifuging)',
+    while the protocol issue excludes donors with antibiotics in the last 14 days; which donors is not identifiable in the
+    per-donor files.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:27
+  as_of: '2026-02-07'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Two of the seven donors were on antibiotics, which the protocol's own screening rule excludes.
+  say_ru: Двое из семи доноров принимали антибиотики, что исключено правилом отбора самого протокола.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-blood-plasma.live-repo-2026-11-20
+  claim: 'On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot
+    (e6a8e69): pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools; no data
+    file or report changed.'
+  status: stated
+  source: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/guide/EVIDENCE.md:48
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The plasma study repository is public on GitHub.
+  say_ru: Репозиторий исследования плазмы открыт на GitHub.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-blood-plasma.photo-content-sample
+  claim: The tube photographs are close-ups of plasma in tubes against a light source; a sample opened on 2026-11-20 (one
+    frame of the largest donor folder) shows no person, no label and no handwriting. The photos were not all opened, and the
+    scanned protocol PDFs were not opened.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/DATA.md:13
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The plasma photographs are close-ups of tubes; they have not been reviewed one by one for labels.
+  say_ru: Фотографии плазмы — крупные планы пробирок; на наличие надписей их по одной не проверяли.
+  supersedes: null
+  origin: agent:2026-11-20

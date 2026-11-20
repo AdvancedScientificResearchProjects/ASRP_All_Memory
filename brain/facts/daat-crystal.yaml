@@ -40,3 +40,45 @@ facts:
   say_ru: Флагманский DAAT-1 — кристалл медного купороса (стадия протокола исследования).
   supersedes: null
   origin: v1:maps/entities/daat-crystal.md
+- id: daat-crystal.emitter-programme
+  claim: 'The emitter programme named for the DAAT study is the SEPHIROT / DAAT programme: 9 MP3 files, 1 h 15 m 15 s in total;
+    file hashes, volume, schedule, and which of channels 17/19/21 is used for the Anahata crystal are marked TO CONFIRM.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:125
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:126
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The crystals are grown while the emitter plays a 75-minute audio programme; its settings are not yet fixed in the
+    protocol.
+  say_ru: Кристаллы растут, пока излучатель проигрывает 75-минутную аудиопрограмму; её настройки в протоколе ещё не зафиксированы.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: daat-crystal.tree-position-15-17
+  claim: In the study's own scheme the DAAT-1 crystal sits at the crossing of channel 15 (Tiferet-Yesod) and channel 17 (Netzach-Hod)
+    of the Tree of Sephirot, the same pair of channels the 2020 'Daat' artifact text names.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:81
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In ASRP's naming scheme DAAT is the point where channels 15 and 17 cross; this is a naming scheme, not a physical
+    parameter.
+  say_ru: В схеме имён ASRP DAAT - точка пересечения каналов 15 и 17; это схема именования, а не физический параметр.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: daat-crystal.wearable-class-b
+  claim: 'The study classes copper sulfate pentahydrate as safety class B (GHS H302, H315, H319, H410): wearable only in sealed
+    encapsulation that passed a leach test; in the human stage the crystal is worn in an opaque capsule.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:66
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:63
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In the study a crystal may be worn only inside a sealed, tested capsule.
+  say_ru: В исследовании кристалл можно носить только в герметичной проверенной капсуле.
+  supersedes: null
+  origin: agent:2026-11-20

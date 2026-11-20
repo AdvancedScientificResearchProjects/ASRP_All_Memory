@@ -14,3 +14,15 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:106
   verified_by: provenance-auditor
+- id: ref-laberge-2000-lucid-dreaming.what-it-is
+  claim: Crossref rechecked on 2026-11-20. The item is a short commentary in Behavioral and Brain Sciences 23(6), not an experiment.
+    For the claim "lucid dreaming was verified in the laboratory" the primary experiment is LaBerge et al. 1981 (ref-laberge-1981-volitional-communication).
+  status: stated
+  source: https://doi.org/10.1017/S0140525X00574020
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981.
+  say_ru: LaBerge 2000 — комментарий; сам эксперимент — LaBerge и др., 1981.
+  supersedes: null
+  origin: agent:2026-11-20

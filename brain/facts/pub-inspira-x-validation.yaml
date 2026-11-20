@@ -89,3 +89,81 @@ facts:
   supersedes: null
   origin: v1:materials/chronology.md:89
   verified_by: provenance-auditor
+- id: pub-inspira-x-validation.training-protocol
+  claim: 'Protocol of the pilot as the article states it: 4 weeks, 6-7 sessions per week of 10-20 minutes; three modes (static
+    diaphragmatic breathing under visual control; slow paced diaphragmatic inhalation and exhalation; structured patterns
+    4-4-4-4 and 4-7-8); assessed before and after: SpO2, respiratory rate, heart rate, FEV1, FVC, mMRC dyspnoea scale and
+    a 0-100 quality-of-life score.'
+  status: proven
+  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:41
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:49
+  as_of: '2025-09-13'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The pilot ran 4 weeks with 6-7 short sessions a week in three breathing modes, with measurements before and after.
+  say_ru: Пилот длился 4 недели, 6–7 коротких занятий в неделю в трёх режимах дыхания, с измерениями до и после.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-inspira-x-validation.sample-composition
+  claim: 'Sample as stated: N=77 recruited outside clinical settings: 44 adults (18-64), 28 elderly (65-82) and 5 children
+    (10-14); about 48% with chronic or past respiratory conditions. The article has no ethics statement and no consent statement,
+    including for the children''s group.'
+  status: proven
+  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:33
+  as_of: '2025-09-13'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
+  say_ru: Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-inspira-x-validation.no-device-signal-in-article
+  claim: 'The article reports no output of the Inspira-X device itself: no belt trace, no chest-to-abdomen ratio, no adherence
+    or session log. Every reported outcome (SpO2, heart rate, spirometry, questionnaires) comes from other instruments, and
+    the article does not name those instruments or who measured.'
+  status: proven
+  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:49
+  as_of: '2025-09-13'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments.
+  say_ru: В статье о пилоте нет ни одной записи с самого устройства; результаты получены другими, неназванными приборами.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-inspira-x-validation.text-table-mismatches
+  claim: 'Further mismatches inside the article beyond the percentage column: the text says respiratory rate fell ''by more
+    than 25%'' while Table 1 gives -24.70%; the whole sample gains 3.8 SpO2 points (94.2 to 98.0) while the elderly group,
+    called the ''maximum effect'', gains 3.2 and the Inspira-X row of Table 4 gives +3.0; Table 2 covers n=31 with no explanation
+    of the subset; Table 4 compares five ''correction systems'' although the methods describe no comparison arms or allocation.'
+  status: proven
+  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:72
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:63
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:78
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:91
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:113
+  as_of: '2025-09-13'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The pilot article contradicts itself in several places; its comparison table has no described comparison groups.
+  say_ru: Статья о пилоте противоречит себе в нескольких местах; у сравнительной таблицы нет описанных групп сравнения.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-inspira-x-validation.pdf-copies
+  claim: The files Inspira_X_EN.pdf and Inspira_X_RU.pdf in the public documentation repository are the 4-page article 001
+    itself (title, six authors, 4 tables, 4 figures, 29 references), not a product presentation; the same article is held
+    as inspira-x.en.pdf / inspira-x.ru.pdf in the journal documents folder.
+  status: proven
+  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/DOCUMENT_INDEX_EN_RU.md:1
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/README.md:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The 'Inspira_X' PDFs in the documentation repository are copies of the pilot article, not a product presentation.
+  say_ru: PDF «Inspira_X» в репозитории документации — копии статьи о пилоте, а не презентация продукта.
+  supersedes: null
+  origin: agent:2026-11-20

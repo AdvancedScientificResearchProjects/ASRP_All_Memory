@@ -24,3 +24,30 @@ facts:
   supersedes: null
   origin: v1:materials/glossary.md:82
   verified_by: provenance-auditor
+- id: kapustin-dream-match-search.stage4-in-2024-paper
+  claim: 'In the study''s summary of the 2024 forecasting paper the Kapustin Markers Algorithm is stage 4 of the method: it
+    matches dream entities (locations, objects, people, companies, tickers) against real events, computes a similarity index
+    and notifies on a match.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:17
+  as_of: '2024-07-04'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In the 2024 paper the matching algorithm compares entities in dreams with real events and computes a similarity
+    index.
+  say_ru: В статье 2024 года алгоритм сопоставления сравнивает сущности из снов с реальными событиями и вычисляет индекс сходства.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: kapustin-dream-match-search.precursor-2023-architecture
+  claim: A 2023-06-16 press article describes a running dream-analysis architecture with Pinecone vector search, Elasticsearch
+    indexing and an OpenAI ChatGPT-3.5 analysis service; the GFS study counts it as a precursor of the similar-dreams search
+    only, with no forecasting content, and marks the source external-unverified.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/guide/PRODUCT.md:94
+  as_of: '2023-06-16'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A 2023 article describes the first dream-similarity search built on vector search and a language model.
+  say_ru: Статья 2023 года описывает первый поиск похожих снов на основе векторного поиска и языковой модели.
+  supersedes: null
+  origin: agent:2026-11-20

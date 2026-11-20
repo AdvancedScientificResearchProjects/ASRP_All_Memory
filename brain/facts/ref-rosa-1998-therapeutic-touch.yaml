@@ -1,0 +1,43 @@
+entity: ref-rosa-1998-therapeutic-touch
+facts:
+- id: ref-rosa-1998-therapeutic-touch.record
+  claim: 'Crossref and PubMed (PMID 9533499): JAMA 279(13):1005-1010, 1 April 1998. PubMed lists twelve published comments
+    and an author reply (JAMA 280(22), December 1998).'
+  status: proven
+  source: https://doi.org/10.1001/jama.279.13.1005
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:134
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Rosa et al. 1998, JAMA 279:1005.'
+  say_ru: 'Внешняя работа: Rosa и др., 1998, JAMA.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-rosa-1998-therapeutic-touch.finding
+  claim: The abstract reports that 21 Therapeutic Touch practitioners, tested blind on which of their hands was nearer the
+    investigator's unseen hand, were right in 123 of 280 trials (44 %), close to the 50 % expected by chance.
+  status: proven
+  source: https://doi.org/10.1001/jama.279.13.1005
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/9533499/
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44
+    % of 280 trials, no better than chance (Rosa et al., JAMA 1998).
+  say_ru: В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле», определил положение скрытой руки в
+    44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-rosa-1998-therapeutic-touch.asrp-use
+  claim: Cited accurately in the DAAT study as the template for a blinded detection check ("can a person tell a field-grown
+    crystal from a sham?"). PubMed lists twelve published comments on it; the criticisms usually reported (small sample, sceptic
+    authors) were not re-read in this check, and no retraction or correction is attached to the record.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:134
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-11-20

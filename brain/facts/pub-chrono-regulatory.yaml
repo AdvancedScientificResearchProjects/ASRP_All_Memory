@@ -127,3 +127,121 @@ facts:
   say_ru: Статья 003 датирована июнем 2026; подтверждена онлайн 2026-07-19.
   supersedes: null
   origin: sleep:B2
+- id: pub-chrono-regulatory.self-verdict-not-proof
+  claim: "The article's own verdict, in the abstract and again in the conclusion: 'This is a reproducible but preliminary cross-system signal, not proof' and 'This is not proof but a signal requiring an expanded sample, unified imaging protocols, an independent reference, and a fully populated RCT design'."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:13"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The authors themselves call the result 'a signal, not proof'."
+  say_ru: "Сами авторы называют результат «сигналом, а не доказательством»."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.plasma-method-as-stated
+  claim: "Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min, pooled and split into two controls (1.5 m from the emitters), one CH19 and one CH21 sample; exposure about 1 h 12 min at 17 C; smartphone time-lapse, one frame per 5 min for 24-48 h; final dataset 101 photographs. Four analysis passes, the main one a blinded panel of language models (channels renamed A/B/C, 164 verdicts). The headline 78 % / 65 % / 41 % clot frequencies come from the unblinded pass."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:47"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which."
+  say_ru: "В пилоте с плазмой фотографии пробирок оценивали модели ИИ, читающие изображения, которые не знали, какая пробирка какая."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.priming-finding
+  claim: "The article reports label priming as a finding of its own: one model 'never selected the control (0/15)' and gave '53% CH19' on identical photos in the blinded batch run 'versus 0% in the unblinded mode'; 'unblinded prompts invert the verdicts'. It concludes 'Blinding here is not a formality but a necessary condition'."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts."
+  say_ru: "Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.yeast-numbers-and-negative
+  claim: "Yeast arm as stated: 972 microscopy fields over three cycles, counted by three methods (Cellpose cyto2 at 100x on 398 fields, segmentation-free occupancy, blind language-model scoring of 920 fields; agreement Spearman 0.81-0.89). Cycles 2-3: CH17 mean 205 cells per field against 112 for control (+83 %), CH21 88 (-21 %), CH19 118 (+5 %). The predicted elongation of CH19 cells was not found ('The direct morphological test, however, did not confirm the prediction'), and cycle 1 inverts the order (CH21 densest, +74 %). The article asks for 'at least five cycles under a unified imaging protocol'."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:71", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:73", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:75"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed."
+  say_ru: "В двух из трёх прогонов с дрожжами одна настройка дала примерно на 83 % больше клеток в поле, чем контроль; третий прогон дал обратный результат, и одно предсказание не подтвердилось."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.plants-biomass-and-microscopy
+  claim: "Plant arm as stated: self-reported harvest biomass, three replicates per crop, kale about +34 % and radish about -21 % against control (no weighing documentation, units not specified; the article keeps the negative sign); epidermis microscopy of broccoli microgreens, 52 phone-through-eyepiece frames (34 control, 18 treated), classifier balanced accuracy 0.92 with permutation p = 0.001 at frame level, which the article calls inflated by pseudoreplication; a blind language-model panel was at chance (51 %)."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:95"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:97", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:101", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:103", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:105"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: "no"
+  say_en: "Not for outside use as a result: the plant part is described by its authors as preliminary and non-confirmatory."
+  say_ru: "Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.percipient-at-chance
+  claim: "A blind 'percipient' survey on the same microscopy frames gave 6 of 10 correct treated/control calls from one person (p about 0.38), and the channel named did not match; the article states that this layer 'does not distinguish treated from control above chance'."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:113"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: "no"
+  say_en: "A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this."
+  say_ru: "Человек, которого просили определить обработанные образцы по ощущению, угадал на уровне случайности (6 из 10); статья это сообщает."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.scale-gap-radical-pair
+  claim: "The article places itself against mainstream physics: the only accepted mechanism for weak-field bioeffects (radical pairs) bounds plausible effects at about 10 ppm or lower (Hore 2019, eLife 8:e44179), 'orders of magnitude below the magnitudes observed here (+83% in yeast, +55% in nuclei), and this scale gap remains unexplained'. It adds that the term 'hyperbolic field' has an established physical meaning only in hyperbolic metamaterials and that the channel names 'are software identifiers, not physics'."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:131"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution."
+  say_ru: "Авторы пишут, что известная физика не объясняет эффекты такого масштаба и что этот разрыв — повод для осторожности."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.rejects-water-memory-morphic
+  claim: "Section 7 explicitly sets aside popular notions: that intention, words or music alter freezing water, 'morphic resonance' and the 'pyramid effect' 'have no scientific confirmation and are not used here as evidence', citing Cowan et al. 2005 (hydrogen-bond correlations decay within about 50 fs), Ivanitskii and Narimanov 2002 and Maddox 1981."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:133"
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are not part of its case."
+  say_ru: "Статья прямо говорит, что «память воды» и «морфический резонанс» не имеют научного подтверждения и в её доводы не входят."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.nine-limitations
+  claim: "Section 8 lists nine limitations: small samples; pseudoreplication; no independent biological reference (no haematology, no OD600, no viability stain); imaging confounds; label priming; the plant part; the closed emitter ('independent reproduction by an external group from the published data is precluded - this is the principal structural limitation'); the reading instrument (AI models that 'change and become obsolete'); and the scale gap. The reference list has 53 entries."
+  status: proven
+  source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137"
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed."
+  say_ru: "Статья перечисляет девять ограничений собственной работы; главное — посторонние пока не могут её воспроизвести, потому что устройство не раскрыто."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: pub-chrono-regulatory.figures-seven
+  claim: "The journal mirror holds seven figures of the article as PNG files (clot frequency chart, plasma tube pair, yeast count chart, yeast microscopy pair, biomass pilot chart, epidermis pair, classifier metrics). Figures 2, 4 and 6 are captioned in the figure metadata as examples of maximal contrast, not group averages; Figure 1 shows a ninth detector bar ('Groq', 33.3 %) that the text never mentions."
+  status: proven
+  source: "sources/research-hub/journal/documents/guide/FIGURES.md:17"
+  also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/images/figures/metadata.yaml:14"]
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "The article's seven figures are ASRP's own; the photo pairs show the strongest contrast, not the average."
+  say_ru: "Семь иллюстраций статьи принадлежат ASRP; парные фото показывают самый сильный контраст, а не среднее."
+  supersedes: null
+  origin: agent:2026-11-20

@@ -1,0 +1,31 @@
+entity: ref-wager-atlas-2015-placebo
+facts:
+- id: ref-wager-atlas-2015-placebo.record
+  claim: 'Crossref: Nature Reviews Neuroscience 16(7):403-418, 19 June 2015; 821 citing works in Crossref on 2026-11-20. A
+    narrative review, outside ASRP.'
+  status: proven
+  source: https://doi.org/10.1038/nrn3976
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:234
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.'
+  say_ru: 'Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-wager-atlas-2015-placebo.asrp-use
+  claim: The DAAT study uses it for the statement that expectancy alters autonomic and EEG measures, "the very outcomes used
+    here", so that expectation must be measured and controlled. The abstract was not re-opened in this check; the bibliographic
+    record matches.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:234
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:128
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Expectation alone changes the body measures we plan to record, which is why the study needs a sham.
+  say_ru: Одно ожидание меняет те самые показатели, которые мы записываем, поэтому нужен плацебо-кристалл.
+  supersedes: null
+  origin: agent:2026-11-20

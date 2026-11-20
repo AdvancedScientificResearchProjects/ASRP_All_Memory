@@ -326,3 +326,243 @@ facts:
   origin: v1:materials/repositories.md:144
   also:
   - v1:materials/repositories.json:1327
+- id: hyperbolic-saccharomyces.protocol-organism-batch
+  claim: 'The protocol names the organism as Saccharomyces cerevisiae from a shop sachet of dry baker''s yeast (7 g, batch
+    L329 M68) and two media per condition: N ''neutral solution'' and P ''nutrient solution''; the composition of either medium
+    is not given.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:7
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The pilot used ordinary shop-bought dry baker's yeast in two media (neutral and nutrient); the media recipes are
+    not written down.
+  say_ru: В пилоте использованы обычные сухие пекарские дрожжи из магазина в двух средах (нейтральной и питательной); состав
+    сред не записан.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.protocol-exposure-conditions
+  claim: 'Protocol exposure conditions: 80 minutes per session, Petri dishes, basement (-1 floor) in complete darkness at
+    10 C, lab on the 3rd floor at 18 C; DHT11 temperature/humidity sensor next to each sample and photoresistors for light.
+    What the control dishes experienced (place, distance, device state) is not stated.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:16
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes
+    stood.
+  say_ru: Чашки облучали 80 минут в тёмном подвале при 10 C; где стояли контрольные чашки, в протоколе не сказано.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.protocol-emitter-observable
+  claim: 'The protocol''s equipment table gives the emitter only by observable parameters: 6 nodes, 60 W average / 144 W peak,
+    ''clean sine wave''; logging by a Linux microprocessor at 1 measurement per minute (about 80 per session). No sensor log
+    file is in the repository.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:87
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The protocol describes the emitter as six nodes drawing 60 W on average; the per-minute sensor logs it mentions
+    are not in the repository.
+  say_ru: Протокол описывает излучатель как шесть узлов со средней мощностью 60 Вт; упомянутых поминутных логов датчиков в
+    репозитории нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.protocol-schedule-vs-data
+  claim: The protocol's observation schedule has seven time points (before, right after about 80 min, 3 h, 6 h, 12 h, 24 h,
+    48 h, with staining at 24 and 48 h); the analysed batch is endpoint photography only, with no time point recorded per
+    photo and no stain.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:47
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time
+    point.
+  say_ru: Планировалось семь моментов наблюдения; проанализированные снимки — одиночные конечные кадры без записанного момента
+    времени.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.counts-per-cycle
+  claim: 'Mean cyto2 cell count per 100x field by cycle: cycle 2 CH0 95, CH17 226, CH19 94, CH21 64; cycle 3 CH0 128, CH17
+    191, CH19 137, CH21 109 (cycle 1 has no 100x fields). Recomputed on 2026-11-20 from results/cv_analysis/white_counts.csv
+    joined to data/photos/journal-mapping.csv: 94.7/225.6/94.3/64.4 and 127.9/191.1/137.0/109.5.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:106
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128.
+  say_ru: Во втором цикле в полях канала 17 было в среднем 226 клеток против 95 в контроле; в третьем — 191 против 128.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.field-counts-by-measure
+  claim: Of 972 eyepiece photos, cell counts exist for 398 fields at 100x (cycles 2-3; CH0 82, CH17 112, CH19 110, CH21 94);
+    389 fields are 10x; cycle 1 has 186 journal fields (182 analysed) with no magnification split; the blind LLM scored 920
+    fields; occupancy was computed on all 972. The 18 PNG digital-microscope frames are not in the channel analysis.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:36
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Cells were actually counted in 398 of the 972 photos; the other measures cover more photos.
+  say_ru: Клетки реально подсчитаны на 398 из 972 снимков; остальные показатели охватывают больше снимков.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.llm-median-crosscheck
+  claim: 'Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 %), CH19 290 (n=250), CH21 200 (n=221,
+    -35 %); per-field Spearman agreement at 100x: count vs occupancy 0.88, occupancy vs LLM 0.89, count vs LLM 0.81; at 10x
+    occupancy vs LLM 0.62. The report notes the methods share the same images, so agreement does not exclude an imaging confound.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:123
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A blind AI scoring gave the same order as the cell counter, but both looked at the same photos.
+  say_ru: Слепая оценка ИИ дала тот же порядок, что и счётчик клеток, но оба метода смотрели на одни и те же снимки.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.morphometry-area
+  claim: 'Per-cell morphometry at 100x: mean cell area is smaller than control in every exposed channel (CH17 -12.7 %, CH19
+    -7.6 %, CH21 -6.1 %), so the area change is not specific to CH19; the report says the CH19 ''faster division, thinner
+    cells'' prediction is not supported on this endpoint batch and names an OD600 growth curve as the minimum proper test.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:201
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Cells in all three exposed groups were slightly smaller than control, so cell size does not single out any channel.
+  say_ru: Клетки во всех трёх облучённых группах были чуть меньше контрольных, поэтому размер клеток не выделяет ни один канал.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.dishes-48
+  claim: 'The journal mapping (81 data rows) resolves to 48 distinct dishes: 3 cycles x 4 conditions x 2 media x 2 replicates,
+    i.e. 4 dishes per condition per cycle; one of them (cycle 2, control, nutrient, replicate 1) is the spilled sample. Counted
+    by the agent on 2026-11-20 from the set/channel/exposure/replicate columns.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
+  as_of: '2026-06-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'The pilot had 48 dishes: four per condition in each of three cycles.'
+  say_ru: 'В пилоте было 48 чашек: по четыре на условие в каждом из трёх циклов.'
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.medium-split-recomputed
+  claim: 'Agent recomputation (2026-11-20) of the 100x counts split by medium, which the 2026-06-09 report does not show:
+    in neutral medium CH0 124, CH17 279 (+125 %), CH19 137, CH21 114 (-9 %); in nutrient medium CH0 92, CH17 102 (+11 %),
+    CH19 105, CH21 60 (-35 %). Dish means for CH17: cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237
+    and 269, nutrient 121 and 71. The CH17 excess sits in the four neutral-medium dishes; the CH21 deficit sits mainly in
+    the nutrient dishes. Not in any study document.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Split by medium, the channel-17 excess appears only in the neutral medium; in the nutrient medium channel 17 is
+    close to control (agent recomputation, not in the study report).
+  say_ru: При разбивке по средам превышение у канала 17 видно только в нейтральной среде; в питательной канал 17 близок к
+    контролю (пересчёт агента, в отчёте исследования этого нет).
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.focus-covaries-recomputed
+  claim: 'Agent recomputation (2026-11-20): the focus_var column of white_counts.csv has mean 97 for CH0, 122 for CH17, 104
+    for CH19, 95 for CH21 across the 398 counted fields, and correlates with cell count per field (Spearman 0.68 overall,
+    0.53-0.74 within each channel). Sharper fields carry higher counts in every group; the data cannot say whether more cells
+    make a field sharper or sharper focus raises the count. In the 24-image pilot key (results/llm_blind/KEY.json, 6 images
+    per channel) mean focus is 15164 for CH17 against 10614 for control.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Photos of the channel-17 dishes are on average sharper, and sharper photos have higher counts in every group; the
+    existing data cannot separate the two.
+  say_ru: Снимки чашек канала 17 в среднем резче, а у более резких снимков счёт выше во всех группах; имеющиеся данные не
+    позволяют разделить эти два фактора.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
+  claim: 'Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupancy_full.csv and the journal mapping:
+    CH0 0.141 (24 fields), CH17 0.189 (62), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21
+    values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3.
+  say_ru: В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.asset-inventory-2026-11-20
+  claim: 'Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JPG (data/photos/jpg) and 990 originals
+    (972 HEIC + 18 PNG); 3 equipment photos (a yeast sachet, a second sachet view, a hand sketch of a dish with sensor layout);
+    3 microscope photos and 3 photos named ''stained'' in data/microscopy/staining although the analysed batch was unstained;
+    5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM). No chart shows
+    cycle 1, no photo shows the emitter, a dish in place, or a person.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:83
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes
+    during exposure.
+  say_ru: В репозитории 972 снимка под микроскопом и пять графиков; фото излучателя или чашек во время облучения нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.live-repo-2026-11-20
+  claim: 'On 2026-11-20 the live GitHub repository is public and its main branch is 2 commits ahead of the memory snapshot
+    (8230757): pull request 3 changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed.'
+  status: stated
+  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/tools/waivers.json:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The yeast study repository is public on GitHub.
+  say_ru: Репозиторий исследования дрожжей открыт на GitHub.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.campaign-number-check-2026-11-20
+  claim: 'Check of the crowdfunding materials against the repository (2026-11-20): the film ''The result that flipped'' v1
+    and the Experiment.com draft quote 95/226/94/64, 128/191/137/109, 112/205/118/88, cycle-1 occupancy 14 %/19 %/13 %/25
+    % and 48 dishes, all of which match the report or a recomputation; the phrase that a computer counted cells ''in nearly
+    a thousand photos'' overstates the counted set (398 of 972), and ''990 microscope fields'' includes 18 frames outside
+    the channel analysis.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:36
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The numbers in the yeast campaign film match the study report; the count was made on 398 photos, not on all of them.
+  say_ru: Числа в фильме кампании о дрожжах совпадают с отчётом исследования; подсчёт сделан на 398 снимках, а не на всех.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.medium-split-verified
+  claim: 'Second, independent recomputation (2026-11-20, separate script, standard library only) of the 100x counts split
+    by medium confirms the first: all 398 rows of white_counts.csv map to a dish through journal-mapping.csv (0 unmapped,
+    0 overlaps); per-field means in neutral medium CH0 124.3 (51 fields, 4 dishes), CH17 279.3 (65, 4), CH19 136.6 (45, 4),
+    CH21 113.7 (50, 4); in nutrient medium CH0 92.1 (31, 3 dishes: 2-0-P1 spilled), CH17 102.2 (47, 4), CH19 105.1 (65, 4),
+    CH21 59.6 (44, 4). 31 dishes carry 100x counts. CH17 dish means: neutral 286, 350, 237, 269; nutrient 104, 119, 121, 71.
+    CH0 neutral dish means 66, 107, 182, 146. CH17/CH0 ratio of dish means in neutral medium: 3.76 in cycle 2, 1.55 in
+    cycle 3; in nutrient medium 1.07 and 1.06. Within-cell SD of log dish mean 0.31 (15 dish pairs). Mean focus_var in
+    neutral medium: CH0 96, CH17 138. Exact permutation on dish means CH17 vs CH0: neutral p = 0.029 (4 vs 4), nutrient
+    p = 0.514; descriptive only (two cycles). Not in any study document.'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/yeast-replication-study/research/medium_split_recompute.py:1
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
+  - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In the yeast pilot the channel-17 excess appears only in the neutral medium (279 against 124 cells per field, four
+    dishes against four); in the nutrient medium channel 17 is level with control (102 against 92). Two independent recounts
+    of the public files agree; the cause is unknown and the evidence is two cycles.
+  say_ru: В пилоте с дрожжами превышение у канала 17 есть только в нейтральной среде (279 против 124 клеток в поле зрения,
+    четыре чашки против четырёх); в питательной среде канал 17 на уровне контроля (102 против 92). Два независимых пересчёта
+    открытых файлов совпадают; причина неизвестна, данных — два цикла.
+  supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20
+  origin: agent:2026-11-20

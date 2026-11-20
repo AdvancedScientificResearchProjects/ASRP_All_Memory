@@ -1,0 +1,28 @@
+entity: asrp-media-blockjam-interviews-2025
+facts:
+- id: asrp-media-blockjam-interviews-2025.what
+  claim: "Two short English-language interviews recorded by ASRP's CTO at the THETA EuroCon conference and BlockJam hackathon in Berlin, published 2025-09-10 (Chang Cao) and 2025-10-07 (Siamon Piazolo); both organisers answer the same three questions about the hackathon."
+  status: proven
+  source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
+  also:
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
+  as_of: "2025-10-07"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025."
+  say_ru: "Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam."
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-media-blockjam-interviews-2025.five-days-incubator
+  claim: "The organisers say the hackathon ran five days instead of the usual 24-48 hours, that this year's was the conference's first hackathon (the first conference was in Prague the year before), and that winners get six months in an incubator \"with funding and our support\". Neither interview mentions ASRP's project or result."
+  status: stated
+  source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:7-23
+  also:
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7-23
+  as_of: "2025-10-07"
+  checked: '2026-11-20'
+  external: caveat
+  say_en: "ASRP took part in a five-day hackathon in Berlin in September 2025; the organisers' interviews do not mention ASRP's result."
+  say_ru: "ASRP участвовало в пятидневном хакатоне в Берлине в сентябре 2025 года; в интервью организаторов результат ASRP не упоминается."
+  supersedes: null
+  origin: agent:2026-11-20

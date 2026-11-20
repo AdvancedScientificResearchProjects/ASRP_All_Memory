@@ -1,0 +1,55 @@
+entity: ref-french-2001-crystal-power
+facts:
+- id: ref-french-2001-crystal-power.record
+  claim: 'The work is a conference presentation, not a journal paper: the first author''s own 2021 account in The Skeptic
+    says the first study (with L. Williams) was presented at the Sixth European Congress of Psychology, Rome, July 1999, and
+    the follow-up (data collected by H. O''Donnell) at the British Psychological Society Centenary Annual Conference, Glasgow,
+    March 2001, and that these were among studies he never saw through to journal publication. It has no DOI.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:177
+  also:
+  - https://www.skeptic.org.uk/?p=40532
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: French and colleagues presented the study at the British Psychological Society conference in 2001; it was never
+    published as a journal paper.
+  say_ru: Работа French и коллег доложена на конференции Британского психологического общества в 2001 году; журнальной статьи
+    нет.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-french-2001-crystal-power.finding
+  claim: 'As described by the first author: 80 volunteers per study held a crystal for five minutes; half were primed with
+    a text naming the sensations to expect; the crystal was either genuine quartz or a glass fake identical in appearance;
+    the 2001 follow-up was double-blind and added a hypnotic-susceptibility measure. The vast majority reported at least one
+    sensation; scores did not differ between real and fake crystals; they correlated with paranormal belief and with hypnotic
+    susceptibility. Priming raised scores in the 1999 study but not in the 2001 one. Exact percentages are not given in the
+    account.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:65
+  also:
+  - https://www.skeptic.org.uk/?p=40532
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from
+    a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper).
+  say_ru: В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их
+    предсказывали вера и внушаемость (French и др., 2001, доклад на конференции).
+  supersedes: null
+  origin: agent:2026-11-20
+- id: ref-french-2001-crystal-power.asrp-use
+  claim: 'The DAAT study cites it correctly as a conference paper and as the "key sham precedent" and marks it L2. ASRP texts
+    should not call it a published or peer-reviewed study, and should not quote percentages (such as "74 %") unless a primary
+    source for them is found: none is in the author''s account.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:177
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:65
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Cite as a conference presentation, without percentages.
+  say_ru: Ссылаться как на доклад на конференции, без процентов.
+  supersedes: null
+  origin: agent:2026-11-20
