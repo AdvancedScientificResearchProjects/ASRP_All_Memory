@@ -608,3 +608,4 @@ Owner directive: convene all agents, create the army, harvest everything everywh
 - 2026-11-20 · v2 · AGENTS.md/CLAUDE.md переписаны под протокол v2 (START.md, facts/links/pages) в рамках ADR-0005; START.md создан
 - 2026-11-20 · v2 · фаза 7: v1 (maps, materials, investigations, docs, guide, graph, index, llms, старые README/ONBOARDING, scripts, showcase-tools, tests) → archive/v1/ (git mv), REDIRECTS.md 453/453; scripts → tools/; CI переписан (check/losscheck/redirects/speech/views); README на один экран
 - 2026-11-20 · v2 · фаза 9: tools/SLEEP.md (повторяемый «сон»); дополнение ADR-0005 (финализация схемы, уроки)
+- 2026-11-20 · v2 · usage засеян из eval v2b (111 строк); learn.py: 54 перевзвешены, 19 рождены, 11 кандидатов weak→strong в proposals/promote-links.yaml

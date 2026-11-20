@@ -1,0 +1,140 @@
+# weak -> strong candidates (fired >= 3). Verifier checks evidence, picks a strong `type`.
+- from: asrp-drift
+  to: drift-patent
+  kind: co-mention
+  weight: 0.714
+  confidence: medium
+  why: mentioned together in 102 files across 30 sources (npmi 0.78)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:186
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:76
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/ISSUE_1_COMPLETE.md:45
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
+- from: inspira-x
+  to: pub-inspira-x-validation
+  kind: co-mention
+  weight: 0.691
+  confidence: medium
+  why: mentioned together in 40 files across 4 sources (npmi 0.66)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:77
+  - sources/research-hub/journal/documents/README.md:42
+  - sources/research-hub/metadata.yaml:141
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
+- from: asrp-art
+  to: axionetic-patent
+  kind: co-mention
+  weight: 0.688
+  confidence: medium
+  why: mentioned together in 183 files across 35 sources (npmi 0.64)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:15
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/DOCUMENTS.yaml:6570
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:316
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
+- from: global-forecasting-system
+  to: pub-gms-gfs-whitepaper
+  kind: co-mention
+  weight: 0.679
+  confidence: medium
+  why: mentioned together in 29 files across 9 sources (npmi 0.59)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:145
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
+- from: kazpatent
+  to: patent-portfolio
+  kind: co-mention
+  weight: 0.801
+  confidence: medium
+  why: mentioned together in 48 files across 26 sources (npmi 0.57)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:72
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:12
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:79
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: asrp-llc-florida
+  to: asrp-too-pnir-kazakhstan
+  kind: co-mention
+  weight: 0.682
+  confidence: medium
+  why: mentioned together in 35 files across 11 sources (npmi 0.30)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:51
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/legal/REGULATORY_ANALYSIS.md:18
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/COMPANIES.md:7
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: kazpatent
+  to: kazpatent-incoming-number
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 6 agent tasks (usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: kazpatent-incoming-number
+  to: patent-portfolio
+  kind: usage
+  weight: 0.509
+  confidence: low
+  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
+- from: gfs
+  to: pub-gms-gfs-whitepaper
+  kind: usage
+  weight: 0.509
+  confidence: low
+  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
+- from: arcanum12th-education
+  to: flow-money
+  kind: usage
+  weight: 0.509
+  confidence: low
+  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
+- from: flow-money
+  to: patrons
+  kind: usage
+  weight: 0.509
+  confidence: low
+  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 3
+  last_fired: '2026-11-20'
