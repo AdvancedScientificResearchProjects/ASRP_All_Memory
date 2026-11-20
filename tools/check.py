@@ -165,7 +165,7 @@ def schema():
     return 1 if err else 0
 
 
-NEGATED = re.compile(r"\b(refut\w*|never|not|no|nor|false|wrong|stale)\b|опроверг\w*|никогда|\bне\b|неверн\w*|ложн\w*|заявлено", re.I)
+NEGATED = re.compile(r"\b(refut\w*|never|not|no|nor|false|wrong|stale|superseded|outdated|older)\b|устарел\w*|опроверг\w*|никогда|\bне\b|неверн\w*|ложн\w*|заявлено", re.I)
 
 
 def text(paths):
