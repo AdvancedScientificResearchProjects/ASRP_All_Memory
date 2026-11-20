@@ -46,6 +46,9 @@ Read the page/fact files recall points to; recall's output is a pointer, not the
   Say "stated"/"not documented" when that is the status. Weak links are never evidence.
 - Patents: **application ≠ granted**; applicants are **individuals**, not an ASRP entity; never "company patent".
   The journal ASRP.science is **self-published** (not peer-reviewed). No clinical validation exists.
+- Consistency is by design: each number/date lives in ONE fact; pages cite it. `python3 tools/check.py --schema` checks
+  schema, fact refs and PII; `--cites` checks source lines; text mode applies `rules/speech.yaml` (granted, 'valid'
+  application, company patent, peer-reviewed, LLP holds, clinically validated, landing counters).
 - Before writing text for outside (site, article, deck, grant): `python3 tools/check.py <file>`; use `say_en/say_ru`
   of facts with `external: ok|caveat` only.
 - Never store or repeat personal data (students, participants, biodata, counterparties' details). See `memory-policy.md`.

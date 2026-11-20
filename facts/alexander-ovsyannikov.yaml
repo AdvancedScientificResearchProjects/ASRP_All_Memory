@@ -1,0 +1,18 @@
+entity: alexander-ovsyannikov
+facts:
+- status: stated
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  id: alexander-ovsyannikov.c5-lead-patron-100k
+  claim: 'Founder-disclosed: Alexander Ovsyannikov is the lead patron (''Principal Philanthropist'', $100k); no bank statement
+    or third-party confirmation (claims-ledger C5).'
+  source: sources/ecosystem-map/docs/FUNDING.md:43
+  also:
+  - sources/ecosystem-map/graph/MONEY_FLOW.md:30
+  say_en: A lead patron contribution is founder-disclosed; the receipt is not documented.
+  say_ru: Взнос главного мецената раскрыт основателем; поступление не задокументировано.
+  ledger: C5
+  origin: v1:materials/claims-ledger.md:47
+  note: 'Name kept internal (external: no) until the owner rules on patron names (QUESTIONS-FOR-OWNER 2, 17).'

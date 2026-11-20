@@ -42,7 +42,7 @@
 |---|---|---|---|
 | `asrp` | [ASRP - Advanced Scientific Research Projects (the company as a whole)](../company.md) | 7 | active |
 
-## concept (15)
+## concept (14)
 
 | id | name | facts | status |
 |---|---|---|---|
@@ -54,7 +54,6 @@
 | `hypercomplex-hyperbolic-math` | [Hypercomplex numbers and hyperbolic fields (maths knowledge base)](../ideas/hypercomplex-hyperbolic-math.md) | 6 | active |
 | `kapustin-dream-match-search` | Kapustin Dream Match Search AI Model | 2 | unknown |
 | `kazpatent-incoming-number` | Kazpatent incoming number (vkh. no.) | 1 | unknown |
-| `patron-lead-tier` | Lead-tier patron (unnamed) | 1 | unknown |
 | `neurointerface` | Neurointerface (ASRP usage) | 1 | unknown |
 | `percipient` | Percipient (ECP term) | 1 | unknown |
 | `siglip-crop-score` | SigLIP crop score (UAP artefact) | 1 | unknown |
@@ -267,11 +266,12 @@
 | `biophotonic-patent` | KZ 2025/1097.1 — Biophotonic Neurodiagnostic System | 6 | unknown |
 | `drift-patent` | KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration | 9 | unknown |
 
-## person (21)
+## person (22)
 
 | id | name | facts | status |
 |---|---|---|---|
 | `aleksandr-gromyko` | Aleksandr Gromyko | 1 | unknown |
+| `alexander-ovsyannikov` | Alexander Ovsyannikov | 1 | unknown |
 | `alireza-sepehri` | Alireza Sepehri | 0 | unknown |
 | `andrii-kryliuk` | Andrii Kryliuk | 0 | unknown |
 | `bob-lazar` | Bob Lazar | 0 | unknown |
@@ -288,7 +288,7 @@
 | `nih-nci-contracting-specialist` | NIH/NCI Contracting Specialist | 0 | unknown |
 | `olena-mutsalkhanova-yushchenko` | Olena Mutsalkhanova-Yushchenko | 0 | unknown |
 | `robert-cardillo` | Robert Cardillo | 0 | unknown |
-| `tatyana-burilova` | Tatyana Burilova | 0 | unknown |
+| `tatyana-burilova` | Tatyana Burilova | 2 | unknown |
 | `vadim-chernobrov` | Vadim Chernobrov | 1 | unknown |
 | `valeria-ovseannicova` | [Valeria A. Ovseannicova](../people/valeria-ovseannicova.md) | 1 | unknown |
 | `vlada-bilovodenko` | Vlada Bilovodenko | 0 | unknown |
@@ -313,7 +313,7 @@
 | `asrp-shop` | ASRPshop | 1 | unknown |
 | `banchenko-dream-research` | [Banchenko Dream Research Study](../projects/banchenko-dream-research.md) | 12 | unknown |
 | `body-food-system` | Body Food System | 9 | unknown |
-| `daat-crystal` | DAAT Crystal | 2 | unknown |
+| `daat-crystal` | DAAT Crystal | 3 | unknown |
 | `gfs` | [GFS — Global Forecasting System](../projects/gfs.md) | 28 | unknown |
 | `gms` | [Global Mental System (GMS)](../projects/gms.md) | 13 | unknown |
 | `grants-and-programs` | [Grants, accelerators and investor screenings](../projects/grants-and-programs.md) | 4 | active |
