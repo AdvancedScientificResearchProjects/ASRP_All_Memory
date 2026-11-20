@@ -3,12 +3,12 @@
 
     python3 tools/merge_staging.py ~/.cache/asrp-memory-v2/migrate/M1 [...more dirs] [--write]
 
-Staging layout (see migrate BRIEF): facts/<id>.yaml, new-entities.yaml, links.yaml, unmapped.md.
+Staging layout (see migrate BRIEF): brain/facts/<id>.yaml, new-entities.yaml, links.yaml, unmapped.md.
 - new entities: added if id is new; if id exists, empty fields are filled, aliases unioned;
-- facts: appended to facts/<entity>.yaml; same fact id with a different claim → kept, suffixed, and reported
+- facts: appended to brain/facts/<entity>.yaml; same fact id with a different claim → kept, suffixed, and reported
   as CONFLICT (a verifier resolves it); identical duplicates dropped;
 - strong links: deduplicated on (from, type, to);
-- unmapped.md files are concatenated into coverage/unmapped-<dir>.md (loss audit trail).
+- unmapped.md files are concatenated into tools/coverage/unmapped-<dir>.md (loss audit trail).
 Facts/links pointing at unknown entity ids are reported (and still written — check.py flags them).
 """
 import argparse, sys
@@ -30,8 +30,8 @@ def dump(p, data, head=""):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("dirs", nargs="+"); ap.add_argument("--write", action="store_true")
     a = ap.parse_args()
-    ents = {e["id"]: e for e in ld(ROOT / "entities.yaml") or []}
-    links = ld(ROOT / "links/strong.yaml") or []
+    ents = {e["id"]: e for e in ld(ROOT / "brain/entities.yaml") or []}
+    links = ld(ROOT / "brain/links/strong.yaml") or []
     lkeys = {(l["from"], l.get("type"), l["to"]) for l in links}
     stats, conflicts, unknown = {"ent_new": 0, "ent_upd": 0, "facts": 0, "dup": 0, "links": 0}, [], set()
     facts_out = {}
@@ -55,7 +55,7 @@ def main():
             doc = ld(f) or {}
             eid = doc.get("entity", f.stem)
             if eid not in facts_out:
-                cur = ld(ROOT / "facts" / f"{eid}.yaml") or {"entity": eid, "facts": []}
+                cur = ld(ROOT / "brain/facts" / f"{eid}.yaml") or {"entity": eid, "facts": []}
                 facts_out[eid] = cur
             have = {x["id"]: x for x in facts_out[eid]["facts"] if isinstance(x, dict) and "id" in x}
             for x in doc.get("facts") or []:
@@ -75,18 +75,18 @@ def main():
             k = (l["from"], l.get("type"), l["to"])
             if k not in lkeys:
                 links.append(l); lkeys.add(k); stats["links"] += 1
-        wp = ROOT / "links/weak.yaml"
+        wp = ROOT / "brain/links/weak.yaml"
         for l in ld(d / "weak.yaml") or []:
             if isinstance(l, dict) and "from" in l:
                 weak_new.append(l); stats["weak"] = stats.get("weak", 0) + 1
         pr = d / "proposals.md"
         if pr.exists() and a.write:
-            (ROOT / "proposals").mkdir(exist_ok=True)
-            (ROOT / "proposals" / f"{d.name}.md").write_text(pr.read_text())
+            (ROOT / "owner/proposals").mkdir(exist_ok=True)
+            (ROOT / "owner/proposals" / f"{d.name}.md").write_text(pr.read_text())
         um = d / "unmapped.md"
         if um.exists() and a.write:
-            (ROOT / "coverage").mkdir(exist_ok=True)
-            (ROOT / "coverage" / f"unmapped-{d.name}.md").write_text(um.read_text())
+            (ROOT / "tools/coverage").mkdir(exist_ok=True)
+            (ROOT / "tools/coverage" / f"unmapped-{d.name}.md").write_text(um.read_text())
     for eid in facts_out:
         if eid not in ents:
             unknown.add(eid)
@@ -100,19 +100,19 @@ def main():
     if unknown:
         print("  unknown:", ", ".join(sorted(unknown)[:40]))
     if a.write:
-        dump(ROOT / "entities.yaml", sorted(ents.values(), key=lambda r: r["id"]),
-             "# Neurons of the ASRP brain (schema: schema/README.md §1).\n")
+        dump(ROOT / "brain/entities.yaml", sorted(ents.values(), key=lambda r: r["id"]),
+             "# Neurons of the ASRP brain (schema: rules/schema.md §1).\n")
         for eid, doc in facts_out.items():
-            dump(ROOT / "facts" / f"{eid}.yaml", doc)
-        dump(ROOT / "links/strong.yaml", links, "# Strong synapses — curated canon (schema/README.md §3).\n")
+            dump(ROOT / "brain/facts" / f"{eid}.yaml", doc)
+        dump(ROOT / "brain/links/strong.yaml", links, "# Strong synapses — curated canon (rules/schema.md §3).\n")
         if weak_new:
-            wp = ROOT / "links/weak.yaml"
+            wp = ROOT / "brain/links/weak.yaml"
             old = ld(wp) or []
             keys = {(l["from"], l["to"], l.get("kind")) for l in old}
             old += [l for l in weak_new if (l["from"], l["to"], l.get("kind")) not in keys]
-            dump(wp, old, "# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.\n")
+            dump(wp, old, "# Weak synapses — hypotheses, never facts (rules/schema.md §4). Weights: tools/learn.py.\n")
         if conflicts:
-            with (ROOT / "coverage/conflicts.tsv").open("a") as fh:
+            with (ROOT / "tools/coverage/conflicts.tsv").open("a") as fh:
                 for c in conflicts:
                     fh.write("\t".join(map(str, c)) + "\n")
 

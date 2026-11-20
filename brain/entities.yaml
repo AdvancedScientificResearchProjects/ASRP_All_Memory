@@ -1,4 +1,4 @@
-# Neurons of the ASRP brain (schema: schema/README.md §1).
+# Neurons of the ASRP brain (schema: rules/schema.md §1).
 - id: affiliate-commission
   name: Affiliate / commission
   kind: organization
@@ -89,7 +89,7 @@
   status: unknown
   v1: maps/entities/arcanum12th-bot.md
   v1_status: verified
-  home: projects/arcanum12th-bot.md
+  home: pages/projects/arcanum12th-bot.md
 - id: arcanum12th-education
   name: Arcanum12th.education
   name_ru: Arcanum12th.education — образовательная платформа
@@ -107,7 +107,7 @@
   status: unknown
   v1: maps/entities/arcanum12th-education.md
   v1_status: verified
-  home: projects/arcanum12th-education.md
+  home: pages/projects/arcanum12th-education.md
   folded:
   - school
   v1_extra:
@@ -153,7 +153,7 @@
   kind: company
   status: active
   since: 2017
-  home: company.md
+  home: pages/company.md
 - id: asrp-art
   name: ASRP.art
   name_ru: ASRP.art — нейрофизиологическая оценка искусства
@@ -174,8 +174,8 @@
   - axionetic-art
   v1_extra:
   - maps/studies/axionetic-art.md
-  - projects/axionetic-art.md
-  home: projects/axionetic-art.md
+  - pages/projects/axionetic-art.md
+  home: pages/projects/axionetic-art.md
 - id: asrp-dance
   name: ASRP.dance
   name_ru: ASRP.dance — нейронаука движений
@@ -203,7 +203,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/asrp-drift.md
-  home: projects/asrp-drift.md
+  home: pages/projects/asrp-drift.md
 - id: asrp-ecosystem-map
   name: ASRP Ecosystem map (self-portrait repository)
   name_ru: Карта экосистемы ASRP
@@ -214,7 +214,7 @@
   direction: business-ip
   status: active
   since: 2026
-  home: projects/asrp-ecosystem-map.md
+  home: pages/projects/asrp-ecosystem-map.md
 - id: asrp-exchange
   name: ASRP.exchange / ASRP Market
   name_ru: ASRP.exchange / ASRP Market — биржа состояний сознания
@@ -299,7 +299,7 @@
   status: unknown
   v1: maps/entities/asrp-media.md
   v1_status: verified
-  home: projects/asrp-media.md
+  home: pages/projects/asrp-media.md
   folded:
   - media
   v1_extra:
@@ -330,8 +330,8 @@
   - asrp-science-journal
   v1_extra:
   - maps/studies/asrp-science-journal.md
-  - projects/asrp-science-journal.md
-  home: projects/asrp-science-journal.md
+  - pages/projects/asrp-science-journal.md
+  home: pages/projects/asrp-science-journal.md
 - id: asrp-shop
   name: ASRPshop
   name_ru: ASRPshop — B2C-витрина
@@ -355,7 +355,7 @@
   status: unknown
   v1: maps/entities/asrp-tech.md
   v1_status: verified
-  home: projects/asrp-tech.md
+  home: pages/projects/asrp-tech.md
 - id: asrp-too-pnir-kazakhstan
   name: ASRP ТОО ПНИР (Kazakhstan)
   aliases:
@@ -547,7 +547,7 @@
   v1_status: draft
   v1_extra:
   - maps/studies/banchenko-dream-research.md
-  home: projects/banchenko-dream-research.md
+  home: pages/projects/banchenko-dream-research.md
 - id: banchenko-market
   name: Banchenko-Market (concept)
   name_ru: Banchenko-Market (концепция)
@@ -717,7 +717,7 @@
   status: active
   ids: {}
   since: 2025
-  home: ideas/brain-h-field-antenna.md
+  home: pages/ideas/brain-h-field-antenna.md
 - id: breathing-practices
   name: Дыхательные практики (репо breathing-practices)
   name_ru: Дыхательные практики (репо breathing-practices)
@@ -733,7 +733,7 @@
   direction: business-ip
   status: active
   since: 2017
-  home: directions/business-ip.md
+  home: pages/directions/business-ip.md
 - id: calendar-admin-stanford
   name: Calendar admin (Stanford)
   kind: person
@@ -772,7 +772,7 @@
   status: unknown
   v1: maps/entities/channel-19-21-taxonomy.md
   v1_status: verified
-  home: ideas/channel-19-21-taxonomy.md
+  home: pages/ideas/channel-19-21-taxonomy.md
 - id: channel19-chocolate-study
   name: Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)
   name_ru: Нейрокогнитивное исследование «шоколад Channel19» (протокол N-of-1)
@@ -783,7 +783,7 @@
   status: active
   ids: {}
   since: 2026
-  home: projects/channel19-chocolate-study.md
+  home: pages/projects/channel19-chocolate-study.md
 - id: communication-protocols
   name: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
   name_ru: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
@@ -803,7 +803,7 @@
   status: active
   ids: {}
   since: 2023
-  home: directions/consciousness-dreams.md
+  home: pages/directions/consciousness-dreams.md
 - id: content-to-platform
   name: 'Flow: workspace content to the school platform (api_sync)'
   name_ru: 'Поток: контент из рабочей папки на платформу школы'
@@ -811,7 +811,7 @@
   direction: school-media-journal
   status: unknown
   since: 2026
-  home: flows/content-to-platform.md
+  home: pages/flows/content-to-platform.md
   origin: fill:G4
 - id: copyright-txu002114560
   name: US Copyright TXu002114560 - Global Foresight System
@@ -948,7 +948,7 @@
     orcid: 0000-0002-1286-2981
   v1: maps/entities/denis-banchenko.md
   v1_status: verified
-  home: people/denis-banchenko.md
+  home: pages/people/denis-banchenko.md
 - id: direct-sales-daat
   name: Direct sales (DAAT crystals)
   kind: organization
@@ -1143,7 +1143,7 @@
   v1_extra:
   - maps/patents/fbhfs.md
   name_ru: Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS…
-  home: projects/fbhfs-patent.md
+  home: pages/projects/fbhfs-patent.md
 - id: finsler-geometry
   name: Финслерова геометрия
   name_ru: Финслерова геометрия
@@ -1159,7 +1159,7 @@
   direction: commerce
   status: active
   since: 2018
-  home: flows/money.md
+  home: pages/flows/money.md
 - id: forge-tokyo-2026
   name: Forge Tokyo Cohort 3 application (Inspira-X)
   kind: grant-application
@@ -1217,7 +1217,7 @@
   v1_status: verified
   v1_extra:
   - maps/patents/gfs.md
-  home: projects/gfs.md
+  home: pages/projects/gfs.md
 - id: gfs-code-repositories
   name: GFS code repositories (gfs-model / gfs-api / gfs-website / gfs-mcp)
   name_ru: Репозитории кода GFS
@@ -1283,7 +1283,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/gms.md
-  home: projects/gms.md
+  home: pages/projects/gms.md
 - id: gms-patent
   name: GMS — Global Mental System (Kazpatent)
   aliases:
@@ -1312,7 +1312,7 @@
   direction: business-ip
   status: active
   since: 2025
-  home: projects/grants-and-programs.md
+  home: pages/projects/grants-and-programs.md
 - id: grivtsova-method
   name: Grivtsova stress diagnosis and correction method
   name_ru: Метод диагностики и коррекции стресса Гривцовой
@@ -1351,7 +1351,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-agricultural.md
-  home: projects/hyperbolic-agricultural.md
+  home: pages/projects/hyperbolic-agricultural.md
 - id: hyperbolic-blood-plasma
   name: Hyperbolic_Field_BloodPlasma_Study
   name_ru: Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)
@@ -1368,7 +1368,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-blood-plasma.md
-  home: projects/hyperbolic-blood-plasma.md
+  home: pages/projects/hyperbolic-blood-plasma.md
 - id: hyperbolic-daat-crystal
   name: Hyperbolic_Field_DAAT_Crystal_Study
   name_ru: Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла
@@ -1383,7 +1383,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-daat-crystal.md
-  home: projects/hyperbolic-daat-crystal.md
+  home: pages/projects/hyperbolic-daat-crystal.md
 - id: hyperbolic-emitter-generator
   name: ASRP Hyperbolic Field Generator (emitter hardware archive)
   name_ru: Генератор гиперболического поля ASRP (архив аппаратуры излучателя)
@@ -1395,7 +1395,7 @@
   direction: hyperbolic-field
   status: active
   since: 2022
-  home: projects/hyperbolic-emitter-generator.md
+  home: pages/projects/hyperbolic-emitter-generator.md
   origin: fill:G2
 - id: hyperbolic-field
   name: Hyperbolic field (research direction)
@@ -1407,7 +1407,7 @@
   direction: null
   status: active
   since: 2026
-  home: directions/hyperbolic-field.md
+  home: pages/directions/hyperbolic-field.md
   origin: fill:G2
 - id: hyperbolic-field-theory
   name: Hyperbolic field (H-field) theory
@@ -1427,7 +1427,7 @@
   status: unknown
   v1: maps/entities/hyperbolic-field-theory.md
   v1_status: draft
-  home: ideas/hyperbolic-field-theory.md
+  home: pages/ideas/hyperbolic-field-theory.md
 - id: hyperbolic-fish-caviar
   name: Hyperbolic Field Fish Caviar Study
   name_ru: Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)
@@ -1458,7 +1458,7 @@
   status: unknown
   v1: maps/studies/hyperbolic-platform.md
   v1_status: draft
-  home: projects/hyperbolic-platform.md
+  home: pages/projects/hyperbolic-platform.md
   aliases:
   - Hyperbolic Field Platform
   - Hyperbolic Field Platform Study
@@ -1487,7 +1487,7 @@
   v1_status: draft
   v1_extra:
   - maps/studies/hyperbolic-saccharomyces.md
-  home: projects/hyperbolic-saccharomyces.md
+  home: pages/projects/hyperbolic-saccharomyces.md
 - id: hypercomplex-hyperbolic-math
   name: Hypercomplex numbers and hyperbolic fields (maths knowledge base)
   name_ru: Гиперкомплексные числа и гиперболические поля (математическая база знаний)
@@ -1498,7 +1498,7 @@
   direction: hyperbolic-field
   status: active
   since: 2026-11-11
-  home: ideas/hypercomplex-hyperbolic-math.md
+  home: pages/ideas/hypercomplex-hyperbolic-math.md
   origin: fill:G2
 - id: ihna-ras
   name: Institute of Higher Nervous Activity and Neurophysiology RAS (IHNA RAS)
@@ -1547,7 +1547,7 @@
   v1_extra:
   - maps/studies/inspira-x.md
   - maps/patents/inspira-x.md
-  home: projects/inspira-x.md
+  home: pages/projects/inspira-x.md
 - id: inspira-x-crowdfunding
   name: Inspira-X crowdfunding
   name_ru: Inspira-X — краудфандинг
@@ -1605,7 +1605,7 @@
   direction: business-ip
   status: active
   since: 2026
-  home: projects/investor-package.md
+  home: pages/projects/investor-package.md
   folded:
   - asrp-investor-package
 - id: investors-non-equity
@@ -1700,7 +1700,7 @@
   status: unknown
   v1: maps/entities/kapusta-money.md
   v1_status: verified
-  home: projects/kapusta-qrl-exchange.md
+  home: pages/projects/kapusta-qrl-exchange.md
 - id: kapustin-dream-match-search
   name: Kapustin Dream Match Search AI Model
   name_ru: Kapustin Dream Match Search AI Model
@@ -1811,7 +1811,7 @@
   direction: business-ip
   status: active
   since: 2017
-  home: projects/legal-entities.md
+  home: pages/projects/legal-entities.md
 - id: lev-shishkin
   name: Lev Shishkin
   aliases:
@@ -1876,7 +1876,7 @@
   direction: school-media-journal
   status: unknown
   since: null
-  home: flows/media-to-journal.md
+  home: pages/flows/media-to-journal.md
   origin: fill:G4
 - id: media-to-school-to-journal
   name: 'Flow: one account across media, school and journal (claim)'
@@ -1885,7 +1885,7 @@
   direction: school-media-journal
   status: unknown
   since: null
-  home: flows/media-to-school-to-journal.md
+  home: pages/flows/media-to-school-to-journal.md
   origin: fill:G4
 - id: medium-kapustinomm
   name: Medium @kapustinomm
@@ -1925,7 +1925,7 @@
   status: unknown
   v1: maps/entities/mental-object.md
   v1_status: draft
-  home: ideas/mental-object.md
+  home: pages/ideas/mental-object.md
 - id: michael-j-fox-foundation
   name: Michael J. Fox Foundation
   aliases:
@@ -1967,7 +1967,7 @@
   status: unknown
   v1: maps/entities/mnemonic-dream-synchronization.md
   v1_status: draft
-  home: ideas/mnemonic-dream-synchronization.md
+  home: pages/ideas/mnemonic-dream-synchronization.md
 - id: mykhailo-kapustin
   name: Mykhailo M. Kapustin
   aliases:
@@ -1980,7 +1980,7 @@
     orcid: 0009-0004-6680-7349
   v1: maps/entities/mykhailo-kapustin.md
   v1_status: verified
-  home: people/mykhailo-kapustin.md
+  home: pages/people/mykhailo-kapustin.md
 - id: natasha-cortical-labs-contact
   name: Natasha (Cortical Labs contact)
   kind: person
@@ -2153,7 +2153,7 @@
   direction: business-ip
   status: active
   since: 2024
-  home: projects/patent-portfolio.md
+  home: pages/projects/patent-portfolio.md
 - id: patrons
   name: Patrons (≈$165k cumulative)
   kind: organization
@@ -2218,7 +2218,7 @@
   direction: null
   status: active
   since: 2026
-  home: projects/portfolio.md
+  home: pages/projects/portfolio.md
   origin: agent:2026-11-20
 - id: pre-submission-gate
   name: Pre-submission gate and investor first-contact ladder (since 2026-09-26)
@@ -2464,7 +2464,7 @@
   v1_status: draft
   v1_extra:
   - maps/studies/qtdsa.md
-  home: projects/qtdsa.md
+  home: pages/projects/qtdsa.md
 - id: quantum-resistant-ledger
   name: Quantum Resistant Ledger (QRL)
   aliases:
@@ -2542,7 +2542,7 @@
   direction: school-media-journal
   status: active
   since: 2026-04-11
-  home: flows/research-to-journal.md
+  home: pages/flows/research-to-journal.md
   origin: fill:G4
 - id: research-to-patents-to-grants
   name: 'Flow: research to patent applications to grants'
@@ -2551,7 +2551,7 @@
   direction: school-media-journal
   status: unknown
   since: null
-  home: flows/research-to-patents-to-grants.md
+  home: pages/flows/research-to-patents-to-grants.md
   origin: fill:G4
 - id: researchgate-lab
   name: ResearchGate Lab
@@ -2606,7 +2606,7 @@
   direction: null
   status: active
   since: 2020
-  home: directions/school-media-journal.md
+  home: pages/directions/school-media-journal.md
   origin: fill:G4
 - id: school-to-research-participants
   name: 'Flow: school to research participants and data'
@@ -2615,7 +2615,7 @@
   direction: school-media-journal
   status: unknown
   since: 2023
-  home: flows/school-to-research-participants.md
+  home: pages/flows/school-to-research-participants.md
   origin: fill:G4
 - id: security-ssh-debugging
   name: Безопасность, SSH и отладка
@@ -2970,7 +2970,7 @@
   direction: school-media-journal
   status: unknown
   since: 2025-08-10
-  home: flows/uap-media-to-study.md
+  home: pages/flows/uap-media-to-study.md
   origin: fill:G4
 - id: uap-proof-of-concept-berlin-2026
   name: UAP Proof of Concept session (21 May 2026, Berlin)
@@ -3001,7 +3001,7 @@
   v1_extra:
   - maps/studies/uap-reverse-engineering.md
   - maps/courses/uap-reverse-engineering.md
-  home: projects/uap-reverse-engineering.md
+  home: pages/projects/uap-reverse-engineering.md
 - id: udemy-denis-banchenko
   name: Udemy instructor profile denis-banchenko
   kind: channel
@@ -3020,7 +3020,7 @@
   direction: business-ip
   status: active
   since: 2026
-  home: projects/universal-operating-system.md
+  home: pages/projects/universal-operating-system.md
 - id: us-copyrights
   name: US copyright registrations
   name_ru: US-копирайты
@@ -3030,7 +3030,7 @@
   direction: business-ip
   status: active
   since: 2018
-  home: projects/us-copyrights.md
+  home: pages/projects/us-copyrights.md
 - id: us-doe-lanl
   name: U.S. Department of Energy / LANL
   aliases:
@@ -3090,7 +3090,7 @@
   status: unknown
   v1: maps/entities/valeria-ovseannicova.md
   v1_status: verified
-  home: people/valeria-ovseannicova.md
+  home: pages/people/valeria-ovseannicova.md
 - id: vidrush
   name: Vidrush — AI production class
   kind: method
@@ -3142,7 +3142,7 @@
   direction: education
   status: dormant
   since: null
-  home: projects/web-development-course.md
+  home: pages/projects/web-development-course.md
   origin: fill:G4
 - id: wirebee
   name: Wirebee

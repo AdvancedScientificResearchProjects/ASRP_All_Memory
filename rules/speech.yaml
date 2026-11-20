@@ -1,4 +1,4 @@
-# Speech rules — how ASRP may talk outside (schema/README.md §6). Used by tools/check.py on any text.
+# Speech rules — how ASRP may talk outside (rules/schema.md §6). Used by tools/check.py on any text.
 # pattern: Python regex, case-insensitive. unless: if this regex matches the same sentence, it's fine (negation/caveat).
 - id: company-patent
   pattern: "(патент\\w*\\s+(компании|ASRP|ТОО|LLC))|((company|ASRP)['’]?s?\\s+patents?)"
@@ -19,7 +19,7 @@
   pattern: "37070"
   unless: "не\\s+(выдан|подтвержд)|not\\s+(granted|confirmed)|unconfirmed|не подтвержд"
   say: "KZ 37070: no grant document found — do not present as granted."
-  source: QUESTIONS-FOR-OWNER.md
+  source: owner/QUESTIONS-FOR-OWNER.md
 - id: peer-reviewed-journal
   pattern: "(рецензируем\\w*|peer[- ]reviewed)"
   unless: "не\\s+рецензир|not\\s+peer|self-published|самоизда"
@@ -54,9 +54,9 @@
   pattern: "(eight|8|восемь|8)\\s+(patents|патентов)|7\\s*KZ\\s*\\+\\s*1\\s*PCT"
   unless: "не\\s|not\\s|do not|never"
   say: "Six numbered Kazakh applications are documented; none is documented as granted."
-  source: facts/kazpatent.yaml
+  source: brain/facts/kazpatent.yaml
 - id: vau-gfs
   pattern: "VAu\\s?001-?625-?508"
   unless: "не\\s|not\\s|unconfirmed|false"
   say: "VAu 001-625-508 is unconfirmed; the GFS copyright on record is TXu002114560."
-  source: facts/copyright-txu002114560.yaml
+  source: brain/facts/copyright-txu002114560.yaml

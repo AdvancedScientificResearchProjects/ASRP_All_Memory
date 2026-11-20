@@ -9,7 +9,7 @@
    their learned `weight` × 0.6 (weak links never become facts — they only point where to look).
 3. Output: top neurons with score, kind, home page, facts file and the path that activated them, plus the
    top matching facts. Read those files next — usually 1–3 reads answer the question.
-After the task, append a line to usage/log.jsonl (see START.md) — that is how the brain learns.
+After the task, append a line to brain/usage/log.jsonl (see START.md) — that is how the brain learns.
 """
 import argparse, json, math, re, sys
 from collections import defaultdict
@@ -35,9 +35,9 @@ def toks(text: str):
 
 
 def load():
-    ents = {e["id"]: e for e in (yaml.safe_load((ROOT / "entities.yaml").read_text()) or [])}
+    ents = {e["id"]: e for e in (yaml.safe_load((ROOT / "brain/entities.yaml").read_text()) or [])}
     facts = defaultdict(list)
-    fdir = ROOT / "facts"
+    fdir = ROOT / "brain/facts"
     if fdir.exists():
         for f in fdir.glob("*.yaml"):
             d = yaml.safe_load(f.read_text()) or {}
@@ -45,7 +45,7 @@ def load():
                 facts[d.get("entity", f.stem)].append(x)
     edges = defaultdict(list)
     for name, w_default in (("strong", 1.0), ("weak", None)):
-        p = ROOT / "links" / f"{name}.yaml"
+        p = ROOT / "brain/links" / f"{name}.yaml"
         if p.exists():
             for l in yaml.safe_load(p.read_text()) or []:
                 w = w_default if w_default is not None else 0.6 * float(l.get("weight", 0.3))
@@ -153,7 +153,7 @@ def spread(seed, edges, hops):
     return act, via
 
 
-PAGE_DIRS = ("company.md", "directions", "ideas", "projects", "flows", "people")
+PAGE_DIRS = ("pages/company.md", "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people")
 
 
 def passages():
@@ -254,7 +254,7 @@ def main():
         e = ents.get(i, {})
         fs = sorted(facts.get(i, []), key=lambda x: -len(set(toks(str(x.get("claim", "")))) & qt))[:3]
         res.append({"id": i, "score": round(sc, 3), "kind": e.get("kind"), "name": e.get("name"),
-                    "home": e.get("home"), "facts": f"facts/{i}.yaml" if i in facts else None,
+                    "home": e.get("home"), "facts": f"brain/facts/{i}.yaml" if i in facts else None,
                     "path": " ".join(via.get(i, [i])),
                     "top_facts": [{"id": x.get("id"), "status": x.get("status"), "claim": x.get("claim"),
                                    "source": x.get("source")} for x in fs]})
@@ -265,13 +265,13 @@ def main():
                           "neurons": res}, ensure_ascii=False, indent=1))
         return
     if hits:
-        print("PAGE PASSAGES — the whole picture is usually here; [f:id] = fact in facts/<entity>.yaml:")
+        print("PAGE PASSAGES — the whole picture is usually here; [f:id] = fact in brain/facts/<entity>.yaml:")
         for x in hits:
             print(f"  {x['page']}:{x['line']} [{x['head']}]")
             print(f"     {x['text'][:2500] if chr(10) in x['text'] else x['text'][:600]}")
         print()
     if not res:
-        print("no neurons matched — try other words (EN/RU), or grep facts/ and sources/")
+        print("no neurons matched — try other words (EN/RU), or grep brain/facts/ and sources/")
     for r in res:
         print(f"{r['score']:.2f} {r['id']} [{r['kind']}] {r['name']}")
         print(f"     read: {r['home'] or '-'} | {r['facts'] or '-'}   via: {r['path']}")

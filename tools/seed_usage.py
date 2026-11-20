@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""seed_usage — turn eval runs into usage/log.jsonl lines (ADR-0005 D2: «засеять журнал прогонами eval»).
+"""seed_usage — turn eval runs into brain/usage/log.jsonl lines (ADR-0005 D2: «засеять журнал прогонами eval»).
 
     python3 tools/seed_usage.py .eval/results/v2-w20-haiku.json [...more results] [--write]
 
@@ -16,13 +16,13 @@ ROOT = Path(__file__).resolve().parent.parent
 def main(args):
     write = "--write" in args
     files = [a for a in args if a != "--write"]
-    ents = yaml.safe_load((ROOT / "entities.yaml").read_text())
+    ents = yaml.safe_load((ROOT / "brain/entities.yaml").read_text())
     by_path = {}
     for e in ents:
-        by_path[f"facts/{e['id']}.yaml"] = e["id"]
+        by_path[f"brain/facts/{e['id']}.yaml"] = e["id"]
         if e.get("home"):
             by_path[e["home"]] = e["id"]
-    log = ROOT / "usage/log.jsonl"
+    log = ROOT / "brain/usage/log.jsonl"
     have = set()
     if log.exists():
         for l in log.read_text().splitlines():

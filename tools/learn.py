@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""learn — the brain's plasticity: re-weight weak synapses from usage/log.jsonl.
+"""learn — the brain's plasticity: re-weight weak synapses from brain/usage/log.jsonl.
 
     python3 tools/learn.py            # dry run: print changes + promotion candidates
-    python3 tools/learn.py --write    # write links/weak.yaml (+ usage-born links), proposals/promote-links.yaml
+    python3 tools/learn.py --write    # write brain/links/weak.yaml (+ usage-born links), owner/proposals/promote-links.yaml
 
 Model (ADR-0005 D2):
 - every usage line names the neurons that were actually helpful together (`helpful`, fallback `nodes`);
@@ -31,13 +31,13 @@ def day(s):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--write", action="store_true"); a = ap.parse_args()
-    weak_p, strong_p = ROOT / "links/weak.yaml", ROOT / "links/strong.yaml"
+    weak_p, strong_p = ROOT / "brain/links/weak.yaml", ROOT / "brain/links/strong.yaml"
     weak = yaml.safe_load(weak_p.read_text()) or [] if weak_p.exists() else []
     strong = yaml.safe_load(strong_p.read_text()) or [] if strong_p.exists() else []
-    ents = {e["id"] for e in yaml.safe_load((ROOT / "entities.yaml").read_text()) or []}
+    ents = {e["id"] for e in yaml.safe_load((ROOT / "brain/entities.yaml").read_text()) or []}
     strong_pairs = {frozenset((l["from"], l["to"])) for l in strong}
     fires, last = defaultdict(int), {}
-    log = ROOT / "usage/log.jsonl"
+    log = ROOT / "brain/usage/log.jsonl"
     for line in (log.read_text().splitlines() if log.exists() else []):
         try:
             u = json.loads(line)
@@ -64,7 +64,7 @@ def main():
         if n >= MIN_FIRE and k not in by_pair and k not in strong_pairs:
             u, v = sorted(k)
             l = {"from": u, "to": v, "kind": "usage", "weight": round(1 - (1 - 0.2) * (1 - LR) ** n, 3),
-                 "confidence": "low", "why": f"co-helpful in {n} agent tasks (usage/log.jsonl)", "evidence": [],
+                 "confidence": "low", "why": f"co-helpful in {n} agent tasks (brain/usage/log.jsonl)", "evidence": [],
                  "found_by": "usage", "found_at": str(today), "fired": n, "last_fired": str(last[k])}
             weak.append(l); born.append(l)
     promote = [l for l in weak if int(l.get("fired", 0)) >= PROMOTE and frozenset((l["from"], l["to"])) not in strong_pairs]
@@ -73,11 +73,11 @@ def main():
         print(f"  {c[0]} ~ {c[1]}: {c[2]} -> {c[3]}")
     if a.write:
         weak_p.parent.mkdir(exist_ok=True)
-        weak_p.write_text("# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.\n"
+        weak_p.write_text("# Weak synapses — hypotheses, never facts (rules/schema.md §4). Weights: tools/learn.py.\n"
                           + yaml.safe_dump(weak, allow_unicode=True, sort_keys=False, width=120))
         if promote:
-            (ROOT / "proposals").mkdir(exist_ok=True)
-            (ROOT / "proposals/promote-links.yaml").write_text(
+            (ROOT / "owner/proposals").mkdir(exist_ok=True)
+            (ROOT / "owner/proposals/promote-links.yaml").write_text(
                 "# weak -> strong candidates (fired >= %d). Verifier checks evidence, picks a strong `type`.\n" % PROMOTE
                 + yaml.safe_dump(promote, allow_unicode=True, sort_keys=False, width=120))
 

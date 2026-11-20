@@ -14,32 +14,36 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
 **synapses** (links). Read this page, then answer in ≤ 3–4 reads.
 
 ## How to answer a question (do this)
-1. **Whole-company / "how does X relate to Y" / "what is built on what"** → read [`company.md`](company.md), then the
-   direction page it points to (`directions/`). Or run `python3 tools/recall.py "<question>"` — it ranks the neurons,
+1. **Whole-company / "how does X relate to Y" / "what is built on what"** → read [`pages/company.md`](pages/company.md), then the
+   direction page it points to (`pages/directions/`). Or run `python3 tools/recall.py "<question>"` — it ranks the neurons,
    pages and facts to read and shows the link path between them.
-2. **A specific number, date, ID, status** → `facts/<neuron-id>.yaml` (find the id in `entities.yaml` by name/alias,
-   or `grep -ril "<term>" facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
+2. **A specific number, date, ID, status** → `brain/facts/<neuron-id>.yaml` (find the id in `brain/entities.yaml` by name/alias,
+   or `grep -ril "<term>" brain/facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
 3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
    `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
    `denisbanchenko/Kazpatent_*` for patent repos).
 
-**Search tips.** Search the brain, not the whole tree: `grep -ril "<term>" facts/ company.md directions/ ideas/
-projects/ flows/ people/ entities.yaml`. `sources/` is large — grep them only on a known path.
+**Search tips.** Search the brain, not the whole tree: `grep -ril "<term>" brain/facts/ pages/company.md pages/directions/ pages/ideas/
+pages/projects/ pages/flows/ pages/people/ brain/entities.yaml`. `sources/` is large — grep them only on a known path.
 Read the page/fact files recall points to; recall's output is a pointer, not the answer.
 
 ## Map
+Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links, usage log) · `views/` (generated EN/RU) ·
+`owner/` (questions and proposals awaiting people) · `rules/` · `tools/` · `decisions/` · `sources/` (primary documents).
+
 | path | what |
 |---|---|
-| `company.md` | the whole picture: 3 idea cores, entities, people, eras 2017→2026, money, directions |
-| `directions/` | hyperbolic-field · consciousness-dreams · school-media-journal · business-ip |
-| `ideas/` `projects/` `flows/` `people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
-| `entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
-| `facts/<id>.yaml` | all checkable facts, one home each |
-| `links/strong.yaml` | curated links (closed types: built_on, part_of, grew_out_of, filed_by, …) |
-| `links/weak.yaml` | **hypotheses** of links (weight, why, evidence) — hints where to look, never facts |
+| `pages/company.md` | the whole picture: 3 idea cores, entities, people, eras 2017→2026, money, directions |
+| `pages/directions/` | hyperbolic-field · consciousness-dreams · school-media-journal · business-ip |
+| `pages/ideas/` `pages/projects/` `pages/flows/` `pages/people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
+| `brain/entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
+| `brain/facts/<id>.yaml` | all checkable facts, one home each |
+| `brain/links/strong.yaml` | curated links (closed types: built_on, part_of, grew_out_of, filed_by, …) |
+| `brain/links/weak.yaml` | **hypotheses** of links (weight, why, evidence) — hints where to look, never facts |
 | `rules/speech.yaml` | what must not be said outside, and the honest wording |
-| `decisions/` `proposals/` | owner decisions (ADRs); sensitive proposals awaiting the owner |
-| `schema/README.md` | the format of everything above |
+| `decisions/` | owner decisions (ADRs) |
+| `owner/` | questions to the owner and to Banchenko; `proposals/` = sensitive items awaiting the owner |
+| `rules/schema.md` | the format of everything above |
 
 ## Truth rules (non-negotiable)
 - Fact `status`: **proven** (a document shows it) · **stated** (someone says so) · **open** · **refuted**.
@@ -51,11 +55,11 @@ Read the page/fact files recall points to; recall's output is a pointer, not the
   application, company patent, peer-reviewed, LLP holds, clinically validated, landing counters).
 - Before writing text for outside (site, article, deck, grant): `python3 tools/check.py <file>`; use `say_en/say_ru`
   of facts with `external: ok|caveat` only.
-- Never store or repeat personal data (students, participants, biodata, counterparties' details). See `memory-policy.md`.
+- Never store or repeat personal data (students, participants, biodata, counterparties' details). See `rules/memory-policy.md`.
 
 ## After your task (this is how the brain learns)
-Give the answer first. Then, **only if you are allowed to write files**, append one line to `usage/log.jsonl`
+Give the answer first. Then, **only if you are allowed to write files**, append one line to `brain/usage/log.jsonl`
 (read-only sessions skip this silently — never end with a note about it):
 `{"ts":"YYYY-MM-DD","task":"<short>","nodes":[<neuron ids you used>],"helpful":[<ids that actually answered it>]}`.
 Found a new fact or link? Write it as `status: stated` with source + `origin: agent:<date>`; patents/money/legal/
-people → `proposals/` (see schema §8). Check: `python3 tools/check.py --schema`.
+people → `owner/proposals/` (see schema §8). Check: `python3 tools/check.py --schema`.

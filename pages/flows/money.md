@@ -8,7 +8,7 @@ updated: 2026-11-20
 
 # Money flow
 
-What this is: how ASRP says it earns money, what documents show, and why no third-party-confirmed revenue exists yet. The company's own money map lists eight streams and states that statuses are self-reported [f:flow-money.streams-self-description]. This page separates documents from claims. Company context: `company.md`.
+What this is: how ASRP says it earns money, what documents show, and why no third-party-confirmed revenue exists yet. The company's own money map lists eight streams and states that statuses are self-reported [f:flow-money.streams-self-description]. This page separates documents from claims. Company context: `pages/company.md`.
 
 ## Evidence status
 Overall: `self-report` for patrons, sales and affiliate; `file` for grants, accelerators and the one paid contract; `claim only` for B2B licensing and government contracts. No bank statement, invoice to ASRP or payment to an ASRP entity from outside is in the corpus [f:flow-money.revenue-unproven].
@@ -53,8 +53,8 @@ A referral contract with Neiry: 15,000 RUB, executed December 2024 and paid to t
 The gate in force since 2026-09-26 addresses point 3 [f:pre-submission-gate.effective-2026-09-26].
 
 ## Built on
-- Patent applications and copyrights as pitched assets [f:fbhfs-patent.applicants-three-cofounders]; see `directions/business-ip.md`.
-- Research directions as the story told to funders: `directions/hyperbolic-field.md`, `directions/consciousness-dreams.md`.
+- Patent applications and copyrights as pitched assets [f:fbhfs-patent.applicants-three-cofounders]; see `pages/directions/business-ip.md`.
+- Research directions as the story told to funders: `pages/directions/hyperbolic-field.md`, `pages/directions/consciousness-dreams.md`.
 
 ## Leads to
 - A funnel with a gate: `pre-submission-gate` neuron (2026-09-26) [f:pre-submission-gate.effective-2026-09-26].

@@ -16,10 +16,10 @@ Co-founder and Chief Biomedical Engineer (CBE) of ASRP [f:valeria-ovseannicova.r
 - The studies those protocols belong to are small and preliminary: plasma data collected from 2026-01-24, yeast registered 2026-04-04 [f:hyperbolic-blood-plasma.data-collection-2026-01-24] [f:hyperbolic-saccharomyces.osf-registration-2026-04-04].
 
 ## Built on
-- The hyperbolic-field idea (`company.md` core 2) [f:hyperbolic-field-theory.definition].
+- The hyperbolic-field idea (`pages/company.md` core 2) [f:hyperbolic-field-theory.definition].
 
 ## Leads to
-- `directions/hyperbolic-field.md` (plasma, yeast, plants, DAAT crystal).
+- `pages/directions/hyperbolic-field.md` (plasma, yeast, plants, DAAT crystal).
 
 ## Honest status
 - Proven: registry role; applicant status.

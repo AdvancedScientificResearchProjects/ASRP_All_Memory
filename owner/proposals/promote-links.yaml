@@ -32,7 +32,7 @@
   kind: usage
   weight: 0.698
   confidence: low
-  why: co-helpful in 6 agent tasks (usage/log.jsonl)
+  why: co-helpful in 6 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -43,7 +43,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -54,7 +54,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -65,7 +65,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -76,7 +76,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'

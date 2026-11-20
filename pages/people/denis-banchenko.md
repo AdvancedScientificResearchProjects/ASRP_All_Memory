@@ -29,7 +29,7 @@ The series never mentions ASRP, the school, dreaming or DAAT; its link to the la
 - The 2018 copyrights [f:copyright-txu002114560.registration] [f:body-food-system.us-copyright-2018-09-08] [f:banchenko-tarot-copyright.us-copyright-2018-10-23] and the 2020 course practice [f:era-2020-school.first-gates-course-2020].
 
 ## Leads to
-- Directions: `directions/consciousness-dreams.md`, `directions/school-media-journal.md`, `directions/business-ip.md`; company picture `company.md`.
+- Directions: `pages/directions/consciousness-dreams.md`, `pages/directions/school-media-journal.md`, `pages/directions/business-ip.md`; company picture `pages/company.md`.
 - Weak link (hypothesis, weight 0.5): the 2020 dreaming course is the practice behind the 2023 algorithm paper.
 
 ## Honest status
