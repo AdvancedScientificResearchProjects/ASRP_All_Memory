@@ -48,22 +48,6 @@ facts:
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
-- id: study-toolchain.agent-id-roster
-  claim: 11 distinct ASRP-AGENT-* IDs appear in the DAAT (20 files) and emitter-programs (4 files) repos; the emitter WORK_LOG
-    maps stages to role names and IDs and states that no autonomous-agent runtime claim is made.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
-  also:
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:43
-  - sources/research-hub/studies/hyperbolic-daat-crystal/reports/evidence/meridians.json:5
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: ok
-  say_en: Study documents credit AI agent roles by registered IDs; no claim is made that they run autonomously.
-  say_ru: Документы исследований указывают роли ИИ-агентов по зарегистрированным ID; об автономной работе агентов не заявляется.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
 - id: study-toolchain.daat-evidence-bases
   claim: DAAT reports/evidence holds six structured JSON evidence bases (meridians, chakras, biofield_water, crystals_biology,
     penrose_quantum_biology, assembly_point), generated 2026-11-17 under UNIFIED_ASRP_STANDARD v6.1 and checked via PubMed

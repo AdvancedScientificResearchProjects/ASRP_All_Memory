@@ -158,21 +158,6 @@ facts:
   supersedes: null
   origin: v1:materials/chronology.md:92
   verified_by: provenance-auditor
-- id: kazpatent.repo-atlant-patents
-  claim: 'GitHub repository AdvancedScientificResearchProjects/Atlant_Patents (private; role: патентные инструменты/портфель;
-    last push 2018-02-15) belongs to this entity. Connected to memory at sources/legal/patents-hub/patents/atlant.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Atlant_Patents
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:177
-  also:
-  - v1:materials/repositories.json:1517
-  verified_by: provenance-auditor
 - id: kazpatent.repo-kazpatent
   claim: 'GitHub repository AdvancedScientificResearchProjects/kazpatent (private; role: патентные инструменты/портфель; language
     Python; last push 2026-07-15) belongs to this entity.'

@@ -24,7 +24,7 @@ One of the engineering-leaning descriptions in the school's catalogue alongside 
 - Nothing documented.
 
 ## Honest status
-Open: whether it was launched, drafted or only planned [f:web-development-course.description-exists].
+Most likely dead: the owner says it was not launched [f:web-development-course.owner-likely-dead-2026-11-20].
 
 ## How to say it outside
-"A course description exists"; do not say the course is available [f:web-development-course.description-exists].
+Do not mention it as a course; at most "an early course description, not developed" [f:web-development-course.owner-likely-dead-2026-11-20].

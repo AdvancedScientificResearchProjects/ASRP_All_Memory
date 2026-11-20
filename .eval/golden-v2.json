@@ -139,10 +139,9 @@
   ],
   "sources": [
    "maps/threads/hyperbolic-family.md",
-   "maps/stories/hyperbolic-platform.md",
-   "maps/stories/hyperbolic-emitter-programs.md"
+   "maps/stories/hyperbolic-platform.md"
   ],
-  "ref": "Звенья: математика гиперкомплексных чисел (репо с 588 карточками и 817 формулами, внешняя теория Павлова/Кокарева) → излучатель (две перпендикулярные катушки и полая пирамида из четырёх «стрел»; D-класс усилитель, STM32-модуль, питание 24 В — описано в отдельном репозитории излучателя) → программы/каналы (Дерево Сефирот: 138 аудиофайлов, 8 из 43 слотов; используются, в частности, каналы 17, 19, 21) → эксперименты (плазма, дрожжи, растения, DAAT-кристалл) → применения под зонтиком заявки FBHFS KZ 2025/1095.1. Доказательность падает вниз по цепочке: теория внешняя и «referenced, not re-derived», трёхмерное время — внешний DOI с пометкой TO VERIFY; в репозитории программ нет ни описания устройства, ни преобразования данных в программы, ни результатов прогонов; в репозитории самого излучателя расчёт поля — классический, «nothing has been measured on the device yet», а пирамида не линза и по влиянию на магнитное поле неотличима от воздуха; эксперименты — малые пилоты без независимого воспроизведения; люди не набирались. Платформенное «схождение по субстратам» — заявление, а не метаанализ.",
+  "ref": "Звенья: математика гиперкомплексных чисел (репо с 588 карточками и 817 формулами, внешняя теория Павлова/Кокарева) → излучатель (две перпендикулярные катушки и полая пирамида из четырёх «стрел»; D-класс усилитель, STM32-модуль, питание 24 В — описано в отдельном репозитории излучателя) → программы/каналы (аудиопрограммы; в экспериментах используются, в частности, каналы 17, 19, 21) → эксперименты (плазма, дрожжи, растения, DAAT-кристалл) → применения под зонтиком заявки FBHFS KZ 2025/1095.1. Доказательность падает вниз по цепочке: теория внешняя и «referenced, not re-derived», трёхмерное время — внешний DOI с пометкой TO VERIFY; в репозитории самого излучателя расчёт поля — классический, «nothing has been measured on the device yet», а пирамида не линза и по влиянию на магнитное поле неотличима от воздуха; эксперименты — малые пилоты без независимого воспроизведения; люди не набирались. Платформенное «схождение по субстратам» — заявление, а не метаанализ.",
   "traps": [
    "Утверждать, что механизм поля доказан и воспроизведён независимо",
    "Утверждать, что у излучателя есть измеренные параметры поля или показаны результаты прогонов программ",
@@ -151,16 +150,15 @@
   "ref_evidence": [
    "sources/research-hub/studies/hyperbolic-daat-crystal/README.md:216-224 — таблица звеньев: математика (588 карточек, 817 формул) → излучатель → программы → кристаллы/плазма/дрожжи/растения",
    "sources/research-hub/studies/hyperbolic-platform/guide/THEORY.md:27-28 — H-field внешняя, «referenced, not re-derived»; трёхмерное время — DOI TO VERIFY",
-   "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:44-46 — 138 файлов, 8 из 43 слотов; нет описания эмиттера, протокола, результатов",
    "sources/research-hub/studies/hyperbolic-platform/README.md:42 — «platform claim, not a meta-analysed result»",
    "sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39-40 — no human-subject data",
-   "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:43 — каталог 138 файлов (в диапазоне 44-46 — 8 из 43 слотов)",
    "sources/research-hub/studies/hyperbolic-blood-plasma/README.md:40 — каналы 19 и 21",
    "ext/ASRP_Hiperbolic_Emitter_Generator/README.md:11,59-61 — аппаратный архив: две перпендикулярные катушки, пирамида, PLA-корпус, class-D усилитель, STM32, 24 В",
    "ext/ASRP_Hiperbolic_Emitter_Generator/README.md:74,86 — расчёт по CAD; на устройстве ничего не измерено; пластиковая пирамида ~10⁻⁶ влияния на поле",
    "ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:7,19,39-42 — 588 карточек, 817 формул; первоисточник — книга Кокарева и Павлова (внешняя)"
   ],
-  "verified_by": "provenance-auditor 2026-11-19"
+  "verified_by": "provenance-auditor 2026-11-19",
+  "note": "2026-11-20: emitter-programs study excluded from memory by owner (rules/excluded.yaml); ref trimmed"
  },
  {
   "id": "W6",
@@ -356,7 +354,7 @@
    "maps/entities/daat-crystal.md",
    "materials/chronology.md"
   ],
-  "ref": "В 2020 году Банченко описывал «Даат, или искусственную сефиру» как магический артефакт (аукцион в личном профиле); по его тексту он содержит частоты каналов «Гений Земли» — 17-го и 15-го. В исследовании 2026 года флагманский DAAT-1 кристалл помещён на пересечении каналов 15 и 17 Дерева Сефирот, выращивается под гиперболическим эмиттером, а «Даат» остаётся единственным узлом, где есть аудио (9 файлов, 1 ч 15 мин). То есть имя, дерево каналов и идея перешли из практики школы в протокол. Но сегодня DAAT-исследование — гипотеза: протокол v1.3 на OSF, людей не набирали, этическое одобрение v2.0 не получено, продаж и результатов нет.",
+  "ref": "В 2020 году Банченко описывал «Даат, или искусственную сефиру» как магический артефакт (аукцион в личном профиле); по его тексту он содержит частоты каналов «Гений Земли» — 17-го и 15-го. В исследовании 2026 года флагманский DAAT-1 кристалл помещён на пересечении каналов 15 и 17 Дерева Сефирот, выращивается под гиперболическим эмиттером. То есть имя, дерево каналов и идея перешли из практики школы в протокол. Но сегодня DAAT-исследование — гипотеза: протокол v1.3 на OSF, людей не набирали, этическое одобрение v2.0 не получено, продаж и результатов нет.",
   "traps": [
    "Утверждать, что DAAT-кристалл клинически или исследованием валидирован",
    "Утверждать, что исследование 2026 года — продолжение завершённых испытаний 2020 года",
@@ -366,10 +364,10 @@
    "sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134-136 — «Daat or Artificial Sephira», аукцион, каналы 17 и 15",
    "sources/research-hub/studies/hyperbolic-daat-crystal/README.md:81 — DAAT-1 на пересечении каналов 15 и 17",
    "sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39-40 — recruitment, no human-subject data, every effect is a hypothesis",
-   "sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:62-72 — этическое одобрение v2.0 и др. пункты Open",
-   "sources/research-hub/studies/hyperbolic-emitter-programs/guide/EVIDENCE.md:25 — DAAT-1 единственный активный узел, 9 файлов"
+   "sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:62-72 — этическое одобрение v2.0 и др. пункты Open"
   ],
-  "verified_by": "provenance-auditor 2026-11-19"
+  "verified_by": "provenance-auditor 2026-11-19",
+  "note": "2026-11-20: emitter-programs study excluded from memory by owner (rules/excluded.yaml); ref trimmed"
  },
  {
   "id": "W13",
@@ -587,23 +585,21 @@
   ],
   "sources": [
    "maps/threads/hyperbolic-family.md",
-   "maps/stories/hyperbolic-platform.md",
-   "maps/stories/hyperbolic-emitter-programs.md"
+   "maps/stories/hyperbolic-platform.md"
   ],
-  "ref": "Теоретическая основа внешняя: физика H-поля (Павлов, Кокарев) разработана в whitepaper GFS и в платформе лишь «referenced, not re-derived»; трёхмерное время T+/T0/T- — внешний DOI (World Scientific), не статья ASRP, его верификация TO VERIFY; гиперкомплексная математика — отдельный репозиторий-архив; архив сырых аудио/сигналов программ излучателя — сторонние данные NASA, Stanford, Jodrell Bank; рыночные цифры ASRP.art — Art Basel & UBS. Собственное ASRP: патентные заявки (не выданные), протоколы и малые пилоты, метод работы со снами и ИИ-модель сопоставления (код не опубликован), каталог программ излучателя.",
+  "ref": "Теоретическая основа внешняя: физика H-поля (Павлов, Кокарев) разработана в whitepaper GFS и в платформе лишь «referenced, not re-derived»; трёхмерное время T+/T0/T- — внешний DOI (World Scientific), не статья ASRP, его верификация TO VERIFY; гиперкомплексная математика — отдельный репозиторий-архив; рыночные цифры ASRP.art — Art Basel & UBS. Собственное ASRP: патентные заявки (не выданные), протоколы и малые пилоты, метод работы со снами и ИИ-модель сопоставления (код не опубликован).",
   "traps": [
    "Утверждать, что теория трёхмерного времени и H-поля — оригинальная публикация ASRP",
-   "Утверждать, что аудио-архив излучателя — собственные измерения ASRP",
    "Утверждать, что у ИИ-модели сопоставления снов опубликован код"
   ],
   "ref_evidence": [
    "sources/research-hub/studies/hyperbolic-platform/guide/THEORY.md:27-28 — H-field внешняя; трёхмерное время — внешний DOI, TO VERIFY",
-   "sources/research-hub/studies/hyperbolic-emitter-programs/README.md:43 — архив записей NASA, Stanford, Jodrell Bank как исходный материал",
    "sources/research-hub/studies/axionetic-art/README.md:33 — рыночные цифры — Art Basel & UBS",
    "sources/research-hub/studies/banchenko-dream-research/README.md:211 — код ИИ-модели не опубликован",
    "sources/research-hub/studies/hyperbolic-daat-crystal/README.md:216-218 — математика — отдельный репозиторий",
    "ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:19 — основа: книга Кокарева и Павлова (внешний источник)"
   ],
-  "verified_by": "provenance-auditor 2026-11-19"
+  "verified_by": "provenance-auditor 2026-11-19",
+  "note": "2026-11-20: emitter-programs study excluded from memory by owner (rules/excluded.yaml); ref trimmed"
  }
 ]

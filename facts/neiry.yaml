@@ -15,21 +15,6 @@ facts:
   supersedes: null
   origin: v1:materials/partnerships-registry.md:25
   verified_by: provenance-auditor
-- id: neiry.repo-neiry-bci
-  claim: 'GitHub repository AdvancedScientificResearchProjects/Neiry_BCI (private; role: SDK нейроинтерфейсов партнёров (код,
-    вне памяти); language Python; last push 2026-10-04) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Neiry_BCI
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:155
-  also:
-  - v1:materials/repositories.json:2217
-  verified_by: provenance-auditor
 - id: neiry.first-public-mention
   claim: The whitepaper (submitted 2024-12-11, published 2025-01-23) is the earliest publication naming Neiry, as a "collaboration
     with neurointerface manufacturers"; the only documented relation is the referral contract of 2024-12-02 worth 15,000 RUB.

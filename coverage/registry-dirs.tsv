@@ -95,7 +95,7 @@ ext/ASRP_Universal_Operating_System	reports	19	0	19	0	0	0	home	claim,open-questi
 ext/ASRP_Universal_Operating_System	research	2	0	2	0	0	0	home	fact	projects/universal-operating-system (literature landscape and systematic review, 21 entries)	A
 ext/ASRP_Universal_Operating_System	tools	2	0	2	0	0	0	metadata		code	A
 ext/ASRP_Universal_Operating_System	visuals	22	0	12	0	10	0	metadata		SVG diagrams	A
-ext/Atlant_Patents	.	2	0	0	0	2	0	metadata	-	metadata: 2 STL 3D bag models (bulk); no patent text in repo; Atlant has no entity page (repositories.md:177 only) - owner question	B
+ext/Atlant_Patents	.	2	0	0	0	2	0	excluded	-	excluded by owner 2026-11-20: not in memory	B
 ext/DENIS_BANCHENKO_WORKSPACE	.	5	0	4	0	1	0	home	method,flow	projects/arcanum12th-education (publishing standard and pipeline): style-guide.md, README.md:12-21 sync claims, dashboard.md; launch.sh is code	F
 ext/DENIS_BANCHENKO_WORKSPACE	.obsidian	24	6	13	0	5	0	skip		skip: Obsidian app config and community plugin files, no knowledge	F
 ext/DENIS_BANCHENKO_WORKSPACE	content	961	0	180	0	779	2	cited		v1 covers the RU originals via sources/knowledge/arcanum12th-documents (69) and media-documents (30); 110 md = ~55 article IDs (titled + Untitled draft); 847 images, media_database.json, 3 generated reports = metadata	F
@@ -151,29 +151,29 @@ ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	docs	32	4	7	13	8	0	home	prod
 ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	legal	1	0	1	0	0	0	cited	-	cited: maps/patents/inspira-x.md	B
 ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	payment-receipts	3	0	1	2	0	0	metadata	-	metadata: fee receipts; payer and bank data sensitive	B
 ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	translations	4	3	1	0	0	0	cited	-	cited: maps/patents/inspira-x.md; relations-ledger	B
-ext/Neiry_BCI	.	15	2	12	0	1	0	cited		v1 repo-level: materials/repositories.md:155 and entities/neiry.md; repo itself not opened	A
-ext/Neiry_BCI	.opencode	24	0	24	0	0	0	metadata		agent-harness config; not company knowledge	A
-ext/Neiry_BCI	INBOX-Upload_Partner_Materials_Here	1	0	1	0	0	0	metadata		sensitive: partner upload inbox; metadata only	A
-ext/Neiry_BCI	PROGRAM_REBOOT	55	0	46	0	9	0	metadata		sensitive: metadata only (not opened per brief)	A
-ext/Neiry_BCI	analysis	1	0	1	0	0	0	metadata		sensitive: metadata only (not opened)	A
-ext/Neiry_BCI	config	1	0	0	0	1	0	metadata		auto (registry); config	A
-ext/Neiry_BCI	datasets	2	0	2	0	0	0	metadata		sensitive: metadata only (participant data; never opened)	A
-ext/Neiry_BCI	deploy	5	0	0	0	5	0	metadata		auto (registry); deploy scripts	A
-ext/Neiry_BCI	docs	84	1	82	1	0	0	metadata		not opened per brief (Neiry repo = participant/EEG); 1 file v1-cited; owner decision whether to open (see gaps)	A
-ext/Neiry_BCI	integration	3	0	3	0	0	0	metadata		not opened per brief (Neiry repo); see gaps	A
-ext/Neiry_BCI	issues	8	0	8	0	0	0	metadata		not opened per brief (Neiry repo); see gaps	A
-ext/Neiry_BCI	knowledge	1	0	1	0	0	0	metadata		not opened per brief (Neiry repo); see gaps	A
-ext/Neiry_BCI	logs	6	0	5	0	1	0	metadata		sensitive: metadata only (logs; not opened)	A
-ext/Neiry_BCI	native	94	1	2	0	87	4	metadata		sensitive: metadata only (native binaries and EEG-adjacent; 1 file v1-cited)	A
-ext/Neiry_BCI	packaging	5	0	4	0	1	0	metadata		not opened per brief (Neiry repo)	A
-ext/Neiry_BCI	protocol	1	0	1	0	0	0	metadata		not opened per brief (Neiry repo); see gaps	A
-ext/Neiry_BCI	references	2	0	2	0	0	0	metadata		not opened per brief (Neiry repo)	A
-ext/Neiry_BCI	reverse_db_v3	1	0	1	0	0	0	metadata		not opened per brief (Neiry repo)	A
-ext/Neiry_BCI	spec	4	0	4	0	0	0	metadata		not opened per brief (Neiry repo); see gaps	A
-ext/Neiry_BCI	src	39	0	35	0	4	0	metadata		code (SDK); not opened	A
-ext/Neiry_BCI	tests	261	0	110	0	150	1	metadata		sensitive: metadata only (participant data in test fixtures; not opened)	A
-ext/Neiry_BCI	tools	58	0	57	0	1	0	metadata		code; not opened	A
-ext/Neiry_BCI	vendor	109	4	15	1	86	3	metadata		vendor SDK; sensitive: metadata only (3 files v1-cited)	A
+ext/Neiry_BCI	.	15	2	12	0	1	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	.opencode	24	0	24	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	INBOX-Upload_Partner_Materials_Here	1	0	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	PROGRAM_REBOOT	55	0	46	0	9	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	analysis	1	0	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	config	1	0	0	0	1	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	datasets	2	0	2	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	deploy	5	0	0	0	5	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	docs	84	1	82	1	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	integration	3	0	3	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	issues	8	0	8	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	knowledge	1	0	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	logs	6	0	5	0	1	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	native	94	1	2	0	87	4	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	packaging	5	0	4	0	1	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	protocol	1	0	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	references	2	0	2	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	reverse_db_v3	1	0	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	spec	4	0	4	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	src	39	0	35	0	4	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	tests	261	0	110	0	150	1	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	tools	58	0	57	0	1	0	excluded	-	excluded by owner 2026-11-20: not in memory	A
+ext/Neiry_BCI	vendor	109	4	15	1	86	3	excluded	-	excluded by owner 2026-11-20: not in memory	A
 ext/ai-agents-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/ai-agents.md cites README/course.yaml of this repo	C
 ext/ai-agents-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate for CourseKit .asrp (classified once here: CourseKit agent scaffolding, project.yaml bootstrap generated 2026-09-14); same tree in the other CourseKit repos	C
 ext/ai-agents-course	knowledge	12	4	8	0	0	0	cited		v1 dossier maps/courses/ai-agents.md cites knowledge refs; file-level cited 4/12	C
@@ -221,7 +221,7 @@ ext/communication-protocols-telemetry-course	knowledge	12	3	9	0	0	0	cited		v1 do
 ext/communication-protocols-telemetry-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/communication-protocols.md covers module structure; lesson-level text not in v1 (see gaps)	C
 ext/documents	.	4	0	4	0	0	0	metadata		code/config: .cursorrules orchestrator prompt, extract/process python scripts, README of article-formatting agents (editorial gap, see F-gaps)	F
 ext/documents	agents	2	2	0	0	0	0	metadata		agent prompt configs (teacher-bot, journalist-bot); not in v1; role in F-gaps	F
-ext/documents	backups	89	0	82	0	7	0	metadata		sensitive: metadata only (2026-01-12 platform DB dump; token, profile, purchase tables; file names only, never opened); platform schema in F-gaps	F
+ext/documents	backups	89	0	82	0	7	0	excluded	-	excluded by owner 2026-11-20: not in memory	F
 ext/documents	courses	28	0	28	0	0	0	cited		14 of 15 real courses already in v1 maps/courses; web-dev course is a gap (F-gaps); 13 stubs/test courses skipped	F
 ext/documents	documents	102	0	101	0	0	1	cited		RU originals of v1 sources/knowledge/arcanum12th-documents + media-documents; 1 dream-related article sensitive-flagged, not opened (v1 has EN version); 2 placeholder files skipped	F
 ext/embedded-systems-programming-course	.	13	1	12	0	0	0	cited		v1 dossier maps/courses/embedded-systems.md cites README	C
@@ -457,19 +457,19 @@ sources/research-hub/studies/hyperbolic-daat-crystal	references	4	1	3	0	0	0	cite
 sources/research-hub/studies/hyperbolic-daat-crystal	reports	14	0	14	0	0	0	home	claim,fact,method	facts/daat-evidence-bases (reports/evidence/*.json: six topic evidence bases generated 2026-11-17 by ASRP evidence agent under UNIFIED_ASRP_STANDARD v6.1 with PubMed verification; reports/qa internal UX notes skip; GAP-5)	D1
 sources/research-hub/studies/hyperbolic-daat-crystal	scripts	29	1	28	0	0	0	metadata		code: visuals/renders, randomize.py, power_analysis.py (study methods expressed as code; GAP-6)	D1
 sources/research-hub/studies/hyperbolic-daat-crystal	tools	8	0	8	0	0	0	metadata		code: crystal_agent CLI and MCP server	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	.	8	4	4	0	0	0	cited		maps/studies/hyperbolic-emitter-programs.md	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	CHAKRAS	40	1	15	0	24	0	cited		maps/studies/hyperbolic-emitter-programs.md (6 refs); 9 reserved stubs, 1 README; bulk media metadata	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	CHANNELS	136	7	41	0	88	0	cited		materials/channels.md; maps/studies/hyperbolic-emitter-programs.md (11 refs); bulk audio/LBL metadata	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	ORGANS	5	1	3	0	1	0	skip		stub index + one channel stub; not read	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	RAW_DATA	125	6	31	0	88	0	home	work,method,event	timeline (WORK_LOG.md: 2026-11-10 RAW_DATA session, 11 agent IDs and role assignments; third-party NASA/JPL/Stanford/Jodrell raw media = metadata; GAP-4)	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	REFERENCE_FIELDS	17	1	3	0	13	0	cited		maps/studies/hyperbolic-emitter-programs.md; maps/clusters/rnd.md (ADAM_KADMON set)	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	SEPHIROT	33	1	23	0	9	0	cited		maps/studies/hyperbolic-emitter-programs.md (2 refs); 10 reserved stubs	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	SYSTEMS	5	2	3	0	0	0	cited		maps/studies/hyperbolic-emitter-programs.md (SYSTEMS README read briefly); GENITOURINARY_SYSTEM stub	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	archive	2	1	1	0	0	0	cited		maps/studies/hyperbolic-emitter-programs.md (previous README with pipeline diagram; EN and RU)	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	docs	56	6	41	0	9	0	cited		maps/studies/hyperbolic-emitter-programs.md (44 refs); RU mirrors not re-read	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	guide	34	0	34	0	0	0	cited		maps/studies/hyperbolic-emitter-programs.md (13 refs)	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	tests	1	0	1	0	0	0	metadata		code	D1
-sources/research-hub/studies/hyperbolic-emitter-programs	tools	12	1	11	0	0	0	metadata		code: shared README/figure toolchain; see gaps GAP-2	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	.	8	4	4	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	CHAKRAS	40	1	15	0	24	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	CHANNELS	136	7	41	0	88	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	ORGANS	5	1	3	0	1	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	RAW_DATA	125	6	31	0	88	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	REFERENCE_FIELDS	17	1	3	0	13	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	SEPHIROT	33	1	23	0	9	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	SYSTEMS	5	2	3	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	archive	2	1	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	docs	56	6	41	0	9	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	guide	34	0	34	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	tests	1	0	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
+sources/research-hub/studies/hyperbolic-emitter-programs	tools	12	1	11	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	D1
 sources/research-hub/studies/hyperbolic-platform	.	7	4	3	0	0	0	cited		maps/studies/hyperbolic-platform.md; maps/threads/hyperbolic-family.md	D1
 sources/research-hub/studies/hyperbolic-platform	TRACK_TEMPLATE	5	0	5	0	0	0	skip		template for sub-studies	D1
 sources/research-hub/studies/hyperbolic-platform	analysis	5	5	0	0	0	0	cited		maps/studies/hyperbolic-platform.md; materials/relations-ledger.md (family-roadmap.md:50); family-roadmap plants/caviar rows = GAP-7	D1

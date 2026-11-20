@@ -1379,22 +1379,6 @@
   since: 2022
   home: projects/hyperbolic-emitter-generator.md
   origin: fill:G2
-- id: hyperbolic-emitter-programs
-  name: Hyperbolic Field Emitter Programs
-  name_ru: Программы излучателей гиперболического поля
-  aliases:
-  - Emitter Programs
-  - Hyperbolic Field Emitter Programs
-  - Hyperbolic_Field_Emitter_Programs
-  kind: project
-  v1_type: project
-  direction: rnd
-  status: unknown
-  v1: maps/entities/hyperbolic-emitter-programs.md
-  v1_status: draft
-  v1_extra:
-  - maps/studies/hyperbolic-emitter-programs.md
-  home: projects/hyperbolic-emitter-programs.md
 - id: hyperbolic-field
   name: Hyperbolic field (research direction)
   name_ru: Гиперболическое поле (направление исследований)
@@ -2015,18 +1999,6 @@
   direction: business-ip
   status: closed
   since: 2024
-- id: neiry-bci
-  name: Neiry_BCI (Linux driver and agent workbench for the Neiry Capsule EEG headband)
-  name_ru: Neiry_BCI (драйвер под Linux и рабочая среда агентов для ЭЭГ-повязки Neiry Capsule)
-  aliases:
-  - Neiry BCI
-  - neiry_bci
-  kind: project
-  direction: consciousness-dreams
-  status: active
-  ids: {}
-  since: 2025
-  home: projects/neiry-bci.md
 - id: neiry-partnership-draft-2026
   name: Neiry partnership agreement draft ASRP-CTR-2026-0002 (not signed)
   kind: event
@@ -2939,21 +2911,6 @@
   status: unknown
   v1: maps/entities/traktor-camp-6.md
   v1_status: draft
-- id: tree-of-sephirot-scheme
-  name: Tree-of-Sephirot filing scheme of the emitter programs
-  name_ru: Схема Древа Сефирот для программ эмиттера
-  aliases:
-  - 22 paths / 11 nodes
-  - path = arcanum = channel
-  kind: concept
-  direction: hyperbolic-field
-  status: active
-  ids: {}
-  since: 2026
-  home: null
-  origin: sleep:B2
-  note: 22 program channels = Tree paths = tarot arcana, 11 nodes incl. DAAT; a naming scheme, not a device description (emitter-programs
-    README:30). Same numbering logic as 2020 school texts.
 - id: uap-course-agent-team
   name: UAP Course Agent Team
   name_ru: Команда агентов курса по UAP
@@ -3133,7 +3090,7 @@
   name_ru: Основы современной веб-разработки (только описание)
   kind: work
   direction: education
-  status: unknown
+  status: dormant
   since: null
   home: projects/web-development-course.md
   origin: fill:G4

@@ -12,6 +12,7 @@
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
+- **ASRP - Advanced Scientific Research Projects (компания целиком)** — Денис Банченко - основатель и CEO ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). ⚠️ `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC — компания во Флориде (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
 - **ASRP LLC (Florida)** — ASRP LLC действует во Флориде (восстановлена 2025-06-10) (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.reinstated-active`

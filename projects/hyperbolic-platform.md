@@ -15,7 +15,7 @@ Created to stop readers rebuilding the connections between the plasma, yeast, pl
 
 ## Built on
 - [[hyperbolic-field-theory]], [[three-dimensional-time]] (external), [[temporal-desynchronization]].
-- The studies it summarises: [[hyperbolic-blood-plasma]], [[hyperbolic-saccharomyces]], [[hyperbolic-agricultural]], [[hyperbolic-daat-crystal]], [[hyperbolic-emitter-programs]].
+- The studies it summarises: [[hyperbolic-blood-plasma]], [[hyperbolic-saccharomyces]], [[hyperbolic-agricultural]], [[hyperbolic-daat-crystal]].
 
 ## Leads to
 - [[fbhfs-patent]] ("covers four applications" is the repo's claim [f:hyperbolic-platform.s-plt-5]).

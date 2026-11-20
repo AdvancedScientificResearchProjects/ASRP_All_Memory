@@ -16,6 +16,18 @@ from itertools import combinations
 from pathlib import Path
 import yaml
 
+def _excluded_re():
+    """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
+    import yaml as _y
+    items = _y.safe_load((Path(__file__).resolve().parent.parent / "rules/excluded.yaml").read_text()) or []
+    alts = [re.escape(i["prefix"]) for i in items]
+    alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
+    return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")
+
+
+EXCLUDED = _excluded_re()
+
+
 ROOT = Path(__file__).resolve().parent.parent
 MIN_FILES, MIN_SOURCES, MAX_PER_NODE = 3, 2, 8
 EXCLUDE = {"wirebee", "osnova-gmbh"}  # client work: out of scope (ADR-0005 D5)
@@ -50,7 +62,7 @@ def main():
     files_of = defaultdict(set); where = defaultdict(list); nfiles = 0
     for line in reg.read_text().splitlines()[1:]:
         src, path, size, cls = line.split("\t")
-        if cls not in ("text", "cited") or int(size) > 400_000 or SKIP_FILE.search(path):
+        if cls not in ("text", "cited") or int(size) > 400_000 or SKIP_FILE.search(path) or EXCLUDED.search(f"{src}/{path}"):
             continue
         if not path.endswith((".md", ".txt", ".yaml", ".yml", ".json", ".tex", ".html", ".csv", ".rst")):
             continue

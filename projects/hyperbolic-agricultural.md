@@ -14,7 +14,7 @@ updated: 2026-11-20
 Third in the family, built on the yeast and plasma channels; the protocol v8.3 text itself is absent from the repo [f:hyperbolic-agricultural.oq-agr-1]. Pilots: blind LLM panel on one radish frame (2026-06-16), exp29 irradiated germination set up 2026-06-29 with no result yet, pattern-embedding analysis 2026-07-03 [f:hyperbolic-agricultural.llm-blind-panel-2026-06-16], [f:hyperbolic-agricultural.exp29-laid-2026-06-29], [f:hyperbolic-agricultural.pattern-embedding-2026-07-03]. The blind protocol with a flip control is documented here only [f:study-toolchain.blind-photo-protocol]. It overlaps a planned "Plants" study in the family table [f:hyperbolic-field.plants-vs-agricultural].
 
 ## Built on
-- [[channel-19-21-taxonomy]], [[hyperbolic-emitter-programs]], [[hyperbolic-saccharomyces]] (design precedent), [[study-toolchain]].
+- [[channel-19-21-taxonomy]], [[hyperbolic-emitter-generator]], [[hyperbolic-saccharomyces]] (design precedent), [[study-toolchain]].
 
 ## Leads to
 - [[hfas]]: the commercial brand and first draft negotiations (stated; pipeline, not revenue) [f:hyperbolic-agricultural.hfas-draft-negotiations-2026-05].

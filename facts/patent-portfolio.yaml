@@ -18,19 +18,6 @@ facts:
   supersedes: null
   origin: fill:G5
   verified_by: provenance-auditor
-- id: patent-portfolio.atlant-no-patent-text
-  claim: The Atlant_Patents repository holds two large STL 3D model files and no patent text; it is not evidence of a patent
-    application.
-  status: proven
-  source: ext/Atlant_Patents/Круглые сумки.STL:1
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The Atlant repository contains 3D bag models, not a patent filing.
-  say_ru: Репозиторий Atlant содержит 3D-модели сумок, а не патентную заявку.
-  supersedes: null
-  origin: fill:G5
-  verified_by: provenance-auditor
 - id: patent-portfolio.individual-applicants-rule
   claim: 'Owner decision 2026-11-19: patent applicants stay individuals; no assignment to the KZ LLP; public texts must not
     say the applications belong to the company. Documents show no assignment or licence to any ASRP entity; in the summary
