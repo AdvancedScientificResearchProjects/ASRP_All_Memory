@@ -13,3 +13,6 @@
 - prefix: sources/research-hub/studies/hyperbolic-emitter-programs
   why: owner ruling - emitter programs repo is private and stays out of memory
   owner: '2026-11-20'
+- prefix: ext/prp-happiness-formula-course
+  why: owner ruling - PRP course stays out of memory for now
+  owner: '2026-11-20'

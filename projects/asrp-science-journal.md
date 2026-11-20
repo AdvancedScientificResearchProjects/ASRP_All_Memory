@@ -23,7 +23,6 @@ The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-0
 
 ## Leads to
 - Patent applications named in 003 [f:asrp-science.003-patent-holder-wording].
-- The PRP course draft citing 003 [f:prp-happiness-formula-course.course-cites-003].
 - External validation: none documented [f:asrp-science.s-jrn-6].
 
 ## Honest status

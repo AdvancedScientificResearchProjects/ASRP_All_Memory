@@ -2234,15 +2234,6 @@
   status: active
   since: '2024-06-10'
   origin: sleep:B1
-- id: prp-happiness-formula-course
-  name: PRP course (draft, internal)
-  name_ru: Курс PRP (черновик, внутренний)
-  kind: work
-  direction: education
-  status: dormant
-  since: 2026
-  home: projects/prp-happiness-formula-course.md
-  origin: fill:G4
 - id: pub-banchenko-business-model
   name: Banchenko Business Model (NFT-funding)
   name_ru: Бизнес-модель Банченко (NFT-финансирование)

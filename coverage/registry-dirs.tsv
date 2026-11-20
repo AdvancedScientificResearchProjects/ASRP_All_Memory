@@ -263,19 +263,19 @@ ext/microelectronics-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/microel
 ext/microelectronics-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
 ext/microelectronics-course	knowledge	12	4	8	0	0	0	cited		v1 dossier maps/courses/microelectronics.md cites knowledge refs; file-level cited 4/12	C
 ext/microelectronics-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/microelectronics.md covers module structure; lesson-level text not in v1 (see gaps)	C
-ext/prp-happiness-formula-course	.	8	0	8	0	0	0	home	project,claim,method	projects/prp-happiness-formula (README: ASRP property, author Denis Banchenko; L-PRP course + 'Happiness Formula' combined with Hyperbolic Field Protocol, README.md:126). Not in v1	C
-ext/prp-happiness-formula-course	.asrp	1	0	1	0	0	0	skip		skip: template duplicate (agent config, single file)	C
-ext/prp-happiness-formula-course	.opencode	16	0	16	0	0	0	metadata		AI-agent tooling prompts (16 text) - metadata only	C
-ext/prp-happiness-formula-course	agents	21	1	19	0	0	1	metadata		AI-agent prompts (21 files); agents/student-persona.md sensitive, not opened	C
-ext/prp-happiness-formula-course	book	2	0	2	0	0	0	home	work,method	projects/prp-happiness-formula (full_book ru/en - book manuscript; not in v1)	C
-ext/prp-happiness-formula-course	exams	2	0	2	0	0	0	home	method	projects/prp-happiness-formula (certification exam ru/en; module-end assessment)	C
-ext/prp-happiness-formula-course	knowledge	17	3	14	0	0	0	home	claim,method	projects/prp-happiness-formula (deep-research notes; 3/17 cited in v1 repositories row only)	C
-ext/prp-happiness-formula-course	lectures	24	0	24	0	0	0	home	method,claim	projects/prp-happiness-formula (EN/RU lectures L01-L11; not in v1)	C
-ext/prp-happiness-formula-course	modules	54	0	54	0	0	0	home	method,plan,claim	projects/prp-happiness-formula (6 modules L-PRP protocol; module 05 contains clinical indication list - owner/claims review before ingest)	C
-ext/prp-happiness-formula-course	practice	2	0	2	0	0	0	home	method	projects/prp-happiness-formula (practice workbook ru/en)	C
-ext/prp-happiness-formula-course	references	13	0	12	0	0	1	metadata		sensitive: metadata only (references/student_feedback.md is student feedback; other files third-party refs)	C
-ext/prp-happiness-formula-course	source-pdfs	3	0	0	3	0	0	metadata		third-party PDFs (copyrighted); not opened	C
-ext/prp-happiness-formula-course	tools	12	2	10	0	0	0	metadata		code: tools/pipeline python (research/llm/intelligence)	C
+ext/prp-happiness-formula-course	.	8	0	8	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	.asrp	1	0	1	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	.opencode	16	0	16	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	agents	21	1	19	0	0	1	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	book	2	0	2	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	exams	2	0	2	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	knowledge	17	3	14	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	lectures	24	0	24	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	modules	54	0	54	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	practice	2	0	2	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	references	13	0	12	0	0	1	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	source-pdfs	3	0	0	3	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
+ext/prp-happiness-formula-course	tools	12	2	10	0	0	0	excluded	-	excluded by owner 2026-11-20: not in memory	C
 ext/robotics-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/robotics.md cites README/course.yaml of this repo	C
 ext/robotics-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
 ext/robotics-course	knowledge	12	3	9	0	0	0	cited		v1 dossier maps/courses/robotics.md cites knowledge refs; file-level cited 3/12	C

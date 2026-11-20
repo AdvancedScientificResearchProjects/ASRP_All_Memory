@@ -31,7 +31,6 @@ and course repositories prepared outside the platform. It is the education half 
 | finsler-geometry | mathematics | no school Finsler material outside its repo |
 | uap-reverse-engineering | UAP forensics (top of the ladder) | course id pending [f:arcanum12th-education.courses-remote-id-empty] |
 | web-development | frontend basics | description only, abandoned (owner), see [web-development-course](web-development-course.md) |
-| prp-happiness-formula | internal physician course | card only, see [prp-happiness-formula-course](prp-happiness-formula-course.md) |
 
 ## Course taxonomy rulings
 - **N-9 (owner, 2026-09-07):** lesson and homework only; exams are end-of-module homework; labs, lectures, projects,

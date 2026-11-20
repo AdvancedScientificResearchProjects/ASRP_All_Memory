@@ -60,6 +60,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP ТОО ПНИР (Kazakhstan)** — For FBHFS, GFS, Biophotonic and Drift the repo tables list individuals as applicants; the Inspira-X and Axionetic applicant records are not settled. ⚠️ `asrp-too-pnir-kazakhstan.c15-applicants`
 - **ASRP ТОО ПНИР (Kazakhstan)** — No assignment document is known as of June 2026. ⚠️ `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **Aleksandr Gromyko** — ORCID iD: 0009-0004-1664-5927. `aleksandr-gromyko.orcid`
+- **Alexander Ovsyannikov** — Alexandr Ovsyannikov is the head hardware engineer of the yeast study. ⚠️ `alexander-ovsyannikov.yeast-head-hardware-engineer`
 - **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — A technical report without a DOI. ⚠️ `pub-bci-neural-review.no-doi`
 - **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — The BCI neural review is dated October 2025. ⚠️ `pub-bci-neural-review.dated-2025-10`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — DOI 10.33140/IIMJ.02.01.06. `pub-dream-synchronisation.doi`

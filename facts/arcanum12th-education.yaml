@@ -447,20 +447,6 @@ facts:
   origin: v1:materials/repositories.md:90
   also:
   - v1:materials/repositories.json:2167
-- id: arcanum12th-education.repo-prp-happiness-formula-course
-  claim: 'GitHub repository AdvancedScientificResearchProjects/prp-happiness-formula-course (private; role: курс; language
-    Python; last push 2026-09-14) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/prp-happiness-formula-course
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:91
-  also:
-  - v1:materials/repositories.json:2387
 - id: arcanum12th-education.repo-robotics-course
   claim: 'GitHub repository AdvancedScientificResearchProjects/robotics-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/robotics.'

@@ -91,7 +91,7 @@ updated: 2026-11-19
 - **Не входит:** клиентская работа (wirebee*, osnova*, moldova… — включая субмодули внутри partnerships-hub),
   форки/шаблоны, личные репо Капустина, проекты до 2020, другие «памяти» (arcanum12th-memory, Agents_Hierarchy,
   AION, Models_Vault), маркетинговые репо (кроме ecosystem-map как источника), asrp.portfolio, tender-agent,
-  patents-reverse-engineering, Funding_Correspondence_Processor, **онкология**, краудфандинг.
+  patents-reverse-engineering, Funding_Correspondence_Processor, ~~**онкология**~~ (разрешена владельцем 2026-11-20, без данных пациентов), краудфандинг.
 - `ASRP_ecosystem_marketing` — внешний автопортрет: память его читает и сверяет (`check`), не копирует.
 - Данные учеников, медданные, чужие тексты (447 МБ корпус курса) — только метаданные.
 

@@ -38,5 +38,5 @@ python3 tools/gen_views.py
 Append to `QUESTIONS-FOR-OWNER.md` (context, recommended answer, where it lives in memory) and add one line to
 `log.md`. Answers from the owner go back as facts or decisions, plus a `log.md` line.
 
-Never: personal data (memory-policy.md), `sources/legal/data-dumps`, `ext/documents/backups`, oncology, crowdfunding,
+Never: personal data (memory-policy.md), `sources/legal/data-dumps`, anything in `rules/excluded.yaml`, patient or medical data (oncology itself is allowed since 2026-11-20), crowdfunding,
 client work.

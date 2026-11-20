@@ -465,7 +465,6 @@
   why: mentioned together in 122 files across 12 sources (npmi 0.79)
   evidence:
   - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
-  - ext/prp-happiness-formula-course/book/en/full_book.md:2877
   - ext/tarot-course/knowledge/platform-snapshot/backup-export/modules/course/010-введение-в-систему-таро--a8059ec3/lessons/090-основы--af94bbfe/lesson.md:31
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1596,7 +1595,6 @@
   why: mentioned together in 37 files across 6 sources (npmi 0.63)
   evidence:
   - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
-  - ext/prp-happiness-formula-course/book/en/full_book.md:2877
   - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:13
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2799,7 +2797,6 @@
   why: mentioned together in 39 files across 6 sources (npmi 0.56)
   evidence:
   - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
-  - ext/prp-happiness-formula-course/book/en/full_book.md:2877
   - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/README.md:63
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2877,7 +2874,6 @@
   why: mentioned together in 26 files across 6 sources (npmi 0.56)
   evidence:
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
-  - ext/prp-happiness-formula-course/references/asrp_hyperbolic_field_article.md:25
   - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:324
   found_by: script:weave
   found_at: '2026-11-20'
@@ -3033,7 +3029,6 @@
   evidence:
   - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:139
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-92D07110E97D.txt:281
-  - ext/prp-happiness-formula-course/README.md:13
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -3743,7 +3738,6 @@
   why: mentioned together in 59 files across 10 sources (npmi 0.50)
   evidence:
   - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
-  - ext/prp-happiness-formula-course/book/en/full_book.md:2877
   - sources/knowledge/presentations/plans/presentation-roadmap.md:104
   found_by: script:weave
   found_at: '2026-11-20'
@@ -3926,7 +3920,6 @@
   why: mentioned together in 51 files across 16 sources (npmi 0.48)
   evidence:
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
-  - ext/prp-happiness-formula-course/references/asrp_hyperbolic_field_article.md:16
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:160
   found_by: script:weave
   found_at: '2026-11-20'
@@ -4172,7 +4165,6 @@
   why: mentioned together in 68 files across 11 sources (npmi 0.46)
   evidence:
   - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
-  - ext/prp-happiness-formula-course/book/en/full_book.md:2877
   - sources/knowledge/presentations/plans/presentation-roadmap.md:104
   found_by: script:weave
   found_at: '2026-11-20'
@@ -6986,8 +6978,8 @@
   kind: lineage
   weight: 0.618
   confidence: medium
-  why: The only implemented "Kapusta" is a points balance driven by dream-journal actions; the 2021 date of its migration is a
-    file-name timestamp only (file added 2024-09-16), so it does not predate the bot.
+  why: The only implemented "Kapusta" is a points balance driven by dream-journal actions; the 2021 date of its migration
+    is a file-name timestamp only (file added 2024-09-16), so it does not predate the bot.
   evidence:
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:96
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
