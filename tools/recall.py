@@ -153,10 +153,95 @@ def spread(seed, edges, hops):
     return act, via
 
 
+PAGE_DIRS = ("company.md", "directions", "ideas", "projects", "flows", "people")
+
+
+def passages():
+    """Story pages cut into answerable passages: a table row (with its header), a bullet, or a paragraph,
+    each prefixed by its section heading. Whole-picture answers live in these tables, not in single facts."""
+    out = []
+    for d in PAGE_DIRS:
+        p = ROOT / d
+        files = [p] if p.is_file() else sorted(p.glob("*.md")) if p.exists() else []
+        for f in files:
+            lines = f.read_text(errors="ignore").splitlines()
+            if lines and lines[0] == "---":   # skip frontmatter
+                end = next((k for k in range(1, len(lines)) if lines[k] == "---"), 0)
+            else:
+                end = -1
+            head, thead, buf, start = "", None, [], 0
+
+            def flush():
+                if buf:
+                    out.append({"page": f.relative_to(ROOT).as_posix(), "line": start + 1, "head": head,
+                                "text": " ".join(x.strip() for x in buf)})
+                buf.clear()
+            for k in range(end + 1, len(lines)):
+                s = lines[k]
+                if s.startswith("#"):
+                    flush(); head = s.lstrip("# ").strip(); thead = None; continue
+                if s.startswith("|"):
+                    flush()
+                    if re.fullmatch(r"\|[\s\-:|]+\|?", s):
+                        continue
+                    if thead is None:
+                        thead, tline = s, k + 1; continue
+                    out.append({"page": f.relative_to(ROOT).as_posix(), "line": k + 1, "head": head,
+                                "text": thead + " " + s, "row": s, "table": (f.relative_to(ROOT).as_posix(), tline),
+                                "thead": thead})
+                    continue
+                thead = None
+                if not s.strip():
+                    flush(); continue
+                if re.match(r"\s*([-*]|\d+\.)\s", s) and not s.startswith("  "):
+                    flush(); start = k
+                elif not buf:
+                    start = k
+                buf.append(s)
+            flush()
+    return out
+
+
+def page_hits(q, top_homes, n):
+    qt = set(toks(expand(q)))
+    ps = passages()
+    df = defaultdict(int)
+    for x in ps:
+        x["t"] = set(toks(x["head"] + " " + x["text"]))
+        for w in x["t"]:
+            df[w] += 1
+    N = max(1, len(ps))
+    for x in ps:
+        hit = x["t"] & qt
+        x["score"] = sum(math.log(1 + N / df[w]) for w in hit) / (1 + 0.15 * math.log(1 + len(x["t"])))
+        if x["page"] in top_homes:
+            x["score"] *= 1.5
+    best = sorted((x for x in ps if x["score"] > 0), key=lambda x: -x["score"])
+    rows = defaultdict(list)
+    for x in ps:
+        if x.get("table"):
+            rows[x["table"]].append(x["row"])
+    seen, tables, res = defaultdict(int), set(), []
+    for x in best:              # a hit table row brings its whole table; at most 3 passages per page
+        if seen[x["page"]] >= 3:
+            continue
+        if x.get("table"):
+            if x["table"] in tables:
+                continue
+            tables.add(x["table"])
+            body = rows[x["table"]][:14]
+            x = dict(x, line=x["table"][1], text="\n     ".join([x["thead"]] + body))
+        seen[x["page"]] += 1; res.append(x)
+        if len(res) >= n:
+            break
+    return res
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("q"); ap.add_argument("-n", type=int, default=12); ap.add_argument("--hops", type=int, default=2)
     ap.add_argument("--json", action="store_true"); ap.add_argument("--no-weak", action="store_true")
+    ap.add_argument("-p", type=int, default=8, help="page passages to show (0 = none)")
     a = ap.parse_args()
     ents, facts, edges = load()
     if a.no_weak:
@@ -173,9 +258,18 @@ def main():
                     "path": " ".join(via.get(i, [i])),
                     "top_facts": [{"id": x.get("id"), "status": x.get("status"), "claim": x.get("claim"),
                                    "source": x.get("source")} for x in fs]})
+    homes = {r["home"] for r in res[:5] if r["home"]}
+    hits = page_hits(a.q, homes, a.p) if a.p else []
     if a.json:
-        print(json.dumps(res, ensure_ascii=False, indent=1))
+        print(json.dumps({"passages": [{k: x[k] for k in ("page", "line", "head", "text")} for x in hits],
+                          "neurons": res}, ensure_ascii=False, indent=1))
         return
+    if hits:
+        print("PAGE PASSAGES — the whole picture is usually here; [f:id] = fact in facts/<entity>.yaml:")
+        for x in hits:
+            print(f"  {x['page']}:{x['line']} [{x['head']}]")
+            print(f"     {x['text'][:2500] if chr(10) in x['text'] else x['text'][:600]}")
+        print()
     if not res:
         print("no neurons matched — try other words (EN/RU), or grep facts/ and sources/")
     for r in res:
