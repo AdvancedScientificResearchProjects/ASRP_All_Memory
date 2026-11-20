@@ -15,7 +15,7 @@ patents and business as **neurons** (things), **facts** (checkable statements wi
 | what is still open | [`views/open-questions.md`](views/open-questions.md) |
 | format / rules | [`schema/README.md`](schema/README.md) · [`AGENTS.md`](AGENTS.md) · [`memory-policy.md`](memory-policy.md) |
 | why it is built this way | [`decisions/ADR-0005-memory-v2-brain.md`](decisions/ADR-0005-memory-v2-brain.md) |
-| the previous memory (v1) | [`archive/v1/`](archive/v1/) · old path → new home: [`REDIRECTS.md`](REDIRECTS.md) |
+| the previous memory (v1) | git history only: `git show d4e801b:<old path>` |
 
-Checks: `python3 tools/check.py --schema` · `python3 tools/check.py <text-file>` · `python3 tools/losscheck.py`.
+Checks: `python3 tools/check.py --schema` · `python3 tools/check.py <text-file>` · `python3 tools/check.py --cites`.
 Primary sources are git submodules in `sources/` (private; fetched on demand).

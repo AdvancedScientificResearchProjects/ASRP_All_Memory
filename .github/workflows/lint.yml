@@ -1,6 +1,6 @@
 name: Check brain (v2)
 
-# ADR-0005: schema of neurons/facts/links/pages, PII patterns, nothing from v1 lost, generated views up to date.
+# ADR-0005: schema of neurons/facts/links/pages, PII patterns, generated views up to date.
 # Blocking: any error fails the job. Source-line checks need submodules, so they run locally (tools/check.py --cites).
 on:
   pull_request:
@@ -20,10 +20,6 @@ jobs:
       - run: pip install pyyaml
       - name: Schema, page refs, PII
         run: python3 tools/check.py --schema
-      - name: Nothing from v1 lost
-        run: python3 tools/losscheck.py
-      - name: Every archived v1 file has a redirect
-        run: python3 tools/gen_redirects.py --check && git diff --exit-code -- REDIRECTS.md
       - name: Speech rules on story pages
         run: python3 tools/check.py company.md directions/*.md ideas/*.md projects/*.md flows/*.md people/*.md
       - name: Views are regenerated

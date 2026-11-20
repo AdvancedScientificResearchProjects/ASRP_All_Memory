@@ -18,8 +18,8 @@ judgement; verifier ≠ writer.
 python3 tools/learn.py --write                 # usage → weights, decay, promotion proposals (proposals/promote-links.yaml)
 python3 tools/weave.py --write                 # re-find co-mention synapses (needs sources/ + ~/.cache/asrp-memory-v2/ext)
 python3 tools/coverage.py                      # new files in sources → registry rows with status `todo`
-python3 tools/check.py --schema && python3 tools/check.py --cites && python3 tools/losscheck.py
-python3 tools/gen_views.py && python3 tools/gen_redirects.py --check
+python3 tools/check.py --schema && python3 tools/check.py --cites
+python3 tools/gen_views.py
 ```
 
 ## 2. Dream (Sonnet, judgement)
@@ -32,7 +32,7 @@ python3 tools/gen_views.py && python3 tools/gen_redirects.py --check
 - **Gaps:** neurons with no facts, pages whose `## Honest status` has open items, and facts with `checked` older than
   90 days on changing topics (patent stages, programmes, money). Re-check them against the source or ask the owner.
 - **Non-obvious links:** pick 3 random pairs of directions and look for lineage, shared people, shared terms and
-  shared dates (see `coverage/brain/*.md` for the style). Add weak links with a `why` and evidence on both sides.
+  shared dates (see the `why` fields in `links/weak.yaml` for the style). Add weak links with a `why` and evidence on both sides.
 
 ## 3. Report
 Append to `QUESTIONS-FOR-OWNER.md` (context, recommended answer, where it lives in memory) and add one line to

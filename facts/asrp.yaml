@@ -94,7 +94,7 @@ facts:
 - id: asrp.ceo-directive-author-order-2026-04-21
   claim: '2026-04-21 CEO directive: author order in repository tables - Ovseannicova first, Banchenko last.'
   status: stated
-  source: archive/v1/materials/chronology.md:103
+  source: v1:materials/chronology.md:103
   as_of: '2026-04-21'
   checked: '2026-11-20'
   external: 'no'
