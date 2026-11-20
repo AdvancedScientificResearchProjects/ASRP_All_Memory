@@ -55,7 +55,7 @@ def main():
     ap.add_argument("--ext", default=str(Path.home() / ".cache/asrp-memory-v2/ext"))
     ap.add_argument("--write", action="store_true")
     a = ap.parse_args()
-    ents = yaml.safe_load((ROOT / "entities.yaml").read_text())
+    ents = yaml.safe_load((ROOT / "brain/entities.yaml").read_text())
     kind = {e["id"]: e.get("kind") for e in ents}
     caps, plain = patterns(ents)
     reg = Path.home() / ".cache/asrp-memory-v2/coverage-files.tsv"
@@ -87,7 +87,7 @@ def main():
                     found[eid] = t.count("\n", 0, m.start()) + 1
         for eid, ln in found.items():
             files_of[eid].add(rel); where[(eid, rel)].append(ln)
-    strong = yaml.safe_load((ROOT / "links/strong.yaml").read_text()) or []
+    strong = yaml.safe_load((ROOT / "brain/links/strong.yaml").read_text()) or []
     linked = {frozenset((l["from"], l["to"])) for l in strong}
     pair_files = defaultdict(list)
     by_file = defaultdict(list)
@@ -128,9 +128,9 @@ def main():
     for l in keep[:15]:
         print(f"  {l['weight']:.2f} {l['from']} ~ {l['to']} ({l['why']})")
     if a.write:
-        p = ROOT / "links/weak.yaml"
+        p = ROOT / "brain/links/weak.yaml"
         old = [l for l in (yaml.safe_load(p.read_text()) or [] if p.exists() else []) if l.get("found_by") != "script:weave"]
-        p.write_text("# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.\n"
+        p.write_text("# Weak synapses — hypotheses, never facts (rules/schema.md §4). Weights: tools/learn.py.\n"
                      + yaml.safe_dump(old + keep, allow_unicode=True, sort_keys=False, width=120))
 
 

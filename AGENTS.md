@@ -1,31 +1,31 @@
 # AGENTS.md — канон для любого AI-инструмента (v2, ADR-0005)
 
 Кросс-инструментальный контракт `asrp.memory`. Минимален намеренно. Вход — `START.md`; формат всего —
-`schema/README.md`. `CLAUDE.md` наследует этот файл строкой `@AGENTS.md`.
+`rules/schema.md`. `CLAUDE.md` наследует этот файл строкой `@AGENTS.md`.
 
 ## Что где (один дом у каждого знания)
-- `entities.yaml` — нейроны: `id` (kebab-case, стабильный, = старый slug), `kind` из закрытого словаря schema §1.
-- `facts/<id>.yaml` — факты: `claim · status (proven|stated|open|refuted) · source (path:line) · as_of · checked ·
+- `brain/entities.yaml` — нейроны: `id` (kebab-case, стабильный, = старый slug), `kind` из закрытого словаря schema §1.
+- `brain/facts/<id>.yaml` — факты: `claim · status (proven|stated|open|refuted) · source (path:line) · as_of · checked ·
   external (ok|caveat|no) · say_en · say_ru · supersedes · origin`. Ключ — внешний ID там, где он есть.
-- `links/strong.yaml` — курированные связи, тип из закрытого словаря (schema §3); `links/weak.yaml` — гипотезы
+- `brain/links/strong.yaml` — курированные связи, тип из закрытого словаря (schema §3); `brain/links/weak.yaml` — гипотезы
   (вес меняет только `tools/learn.py`).
-- Страницы (`company.md`, `directions/`, `ideas/`, `projects/`, `flows/`, `people/`) — EN, frontmatter schema §6;
+- Страницы (`pages/company.md`, `pages/directions/`, `pages/ideas/`, `pages/projects/`, `pages/flows/`, `pages/people/`) — EN, frontmatter schema §6;
   каждое число/дата/статус/ID — со ссылкой `[f:<fact-id>]`. Плейсхолдеров нет.
 - `rules/speech.yaml` — правила речи наружу; `rules/lexicon.yaml` — RU→EN мост для поиска.
 - RU-тексты для людей — `views/ru/` (генерируются, не править руками).
 
 ## 3 процесса
-- **Query.** `START.md` → `company.md`/`directions/` или `tools/recall.py` → `facts/` → первоисточник.
+- **Query.** `START.md` → `pages/company.md`/`pages/directions/` или `tools/recall.py` → `brain/facts/` → первоисточник.
 - **Write (самодостраивание, ADR-0005 D3).** Новое нейтральное (работы, события, термины, связи) — сразу, `status`
   по доказательству, `origin: agent:<дата>`, источник path:line. Изменение факта — новой версией (`supersedes`).
-  Патенты, деньги, юридическое, люди, первое `external: ok` → `proposals/` до «да» владельца. Проверка партии —
+  Патенты, деньги, юридическое, люди, первое `external: ok` → `owner/proposals/` до «да» владельца. Проверка партии —
   другим агентом (verifier ≠ writer). Строка в `log.md`.
 - **Check.** Согласованность номеров/дат между файлами обеспечена устройством: каждый номер живёт в одном факте
-  (`facts/`), страницы ссылаются на него `[f:…]`. `python3 tools/check.py --schema` (схема, ссылки страниц, PII) · `python3 tools/check.py <файл>` (речь
+  (`brain/facts/`), страницы ссылаются на него `[f:…]`. `python3 tools/check.py --schema` (схема, ссылки страниц, PII) · `python3 tools/check.py <файл>` (речь
   наружу) · `python3 tools/check.py --cites` (источники существуют, строки в пределах файла).
 
 ## Законы
-- PII/секреты — никогда (`memory-policy.md`). Не читать `sources/legal/data-dumps`.
+- PII/секреты — никогда (`rules/memory-policy.md`). Не читать `sources/legal/data-dumps`.
 - Патенты: заявка ≠ выданный; заявители — физлица; «патент компании» — запрещено.
 - Мерж в main — только владелец. Изменение этого файла/схемы — только через ADR.
 

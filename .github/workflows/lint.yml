@@ -21,7 +21,7 @@ jobs:
       - name: Schema, page refs, PII
         run: python3 tools/check.py --schema
       - name: Speech rules on story pages
-        run: python3 tools/check.py company.md directions/*.md ideas/*.md projects/*.md flows/*.md people/*.md
+        run: python3 tools/check.py pages/company.md pages/directions/*.md pages/ideas/*.md pages/projects/*.md pages/flows/*.md pages/people/*.md
       - name: Views are regenerated
         run: |
           python3 tools/gen_views.py

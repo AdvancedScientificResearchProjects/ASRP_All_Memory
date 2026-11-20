@@ -6,11 +6,11 @@
 Walks every file of every in-scope source (submodules of the main checkout + shallow clones of
 external in-scope repos), and for each file decides:
   cited      — the memory (materials/, maps/, decisions/, log.md) already mentions its path or basename
-  sensitive  — matches the PII/biodata boundary (memory-policy.md): metadata only, never read
+  sensitive  — matches the PII/biodata boundary (rules/memory-policy.md): metadata only, never read
   bulk       — binary/media/data file: metadata only
   text       — readable text not yet cited → needs a home or a "skipped: reason"
 Writes:
-  coverage/registry-dirs.tsv  — one row per (source, directory): counts per class + status/home (committed)
+  tools/coverage/registry-dirs.tsv  — one row per (source, directory): counts per class + status/home (committed)
   ~/.cache/asrp-memory-v2/coverage-files.tsv — one row per file (too big for the repo)
 Out of scope roots (ADR-0005 D5) are never walked: data-dumps, client partnerships, crowdfunding (oncology allowed by owner 2026-11-20).
 """
@@ -44,7 +44,7 @@ DOC_EXT = {".pdf", ".docx", ".doc", ".pptx", ".xlsx", ".odt", ".rtf"}
 
 def memory_corpus(repo: Path) -> str:
     parts = []
-    for sub in ("facts", "entities.yaml", "company.md", "directions", "ideas", "projects", "flows", "people", "decisions", "log.md"):
+    for sub in ("brain", "pages", "decisions", "log.md"):
         p = repo / sub
         files = [p] if p.is_file() else (p.rglob("*") if p.exists() else [])
         for f in files:
@@ -122,7 +122,7 @@ def main():
                     dirs[key][c] += 1
                     dirs[key]["files"] += 1
                     total += 1
-    cov = HERE / "coverage"; cov.mkdir(exist_ok=True)
+    cov = HERE / "tools/coverage"; cov.mkdir(exist_ok=True)
     reg = cov / "registry-dirs.tsv"
     old = {}
     if reg.exists():

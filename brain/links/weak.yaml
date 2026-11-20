@@ -1,4 +1,4 @@
-# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.
+# Weak synapses — hypotheses, never facts (rules/schema.md §4). Weights: tools/learn.py.
 - from: era-2020-school
   to: hyperbolic-daat-crystal
   kind: lineage
@@ -7140,7 +7140,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7151,7 +7151,7 @@
   kind: usage
   weight: 0.698
   confidence: low
-  why: co-helpful in 6 agent tasks (usage/log.jsonl)
+  why: co-helpful in 6 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7162,7 +7162,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7173,7 +7173,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7184,7 +7184,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7195,7 +7195,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7206,7 +7206,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7217,7 +7217,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7228,7 +7228,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7239,7 +7239,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7250,7 +7250,7 @@
   kind: usage
   weight: 0.509
   confidence: low
-  why: co-helpful in 3 agent tasks (usage/log.jsonl)
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7261,7 +7261,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7272,7 +7272,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7283,7 +7283,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7294,7 +7294,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7305,7 +7305,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7316,7 +7316,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7327,7 +7327,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'
@@ -7338,7 +7338,7 @@
   kind: usage
   weight: 0.422
   confidence: low
-  why: co-helpful in 2 agent tasks (usage/log.jsonl)
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
   evidence: []
   found_by: usage
   found_at: '2026-11-20'

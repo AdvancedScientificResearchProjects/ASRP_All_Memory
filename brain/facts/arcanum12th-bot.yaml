@@ -1,7 +1,7 @@
 entity: arcanum12th-bot
 facts:
 - id: arcanum12th-bot.dream-interpretation-pii
-  claim: Bot arcanum12thbot does OpenAI-based dream interpretation and is a source of student PII (see memory-policy.md).
+  claim: Bot arcanum12thbot does OpenAI-based dream interpretation and is a source of student PII (see rules/memory-policy.md).
   status: stated
   source: v1:materials/channels.md:55
   as_of: '2026-11-19'

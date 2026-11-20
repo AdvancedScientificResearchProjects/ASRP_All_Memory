@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check — keep the brain and any text honest (ADR-0005 D1: no placeholders; discrepancies are caught, not hidden).
 
-    python3 tools/check.py --schema            # validate entities.yaml, facts/, links/, PII patterns; exit 1 on errors
+    python3 tools/check.py --schema            # validate brain/entities.yaml, brain/facts/, brain/links/, PII patterns; exit 1 on errors
     python3 tools/check.py FILE [FILE...]      # text check: speech rules + mentions of refuted/open facts
     echo "text" | python3 tools/check.py -     # same for stdin (e.g. an article before pushing it to a site)
 
@@ -62,7 +62,7 @@ def resolve(src):
 def cites():
     """--cites: every sources/ext path:line in facts exists and the line is inside the file (where checkable)."""
     bad = ok = unk = 0
-    for f in sorted((ROOT / "facts").glob("*.yaml")):
+    for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         for x in (yaml.safe_load(f.read_text()) or {}).get("facts") or []:
             for src in [x.get("source")] + list(x.get("also") or []):
                 c, line = resolve(str(src or ""))
@@ -81,7 +81,7 @@ def cites():
 
 def schema():
     err, warn = [], []
-    ents = ld(ROOT / "entities.yaml") or []
+    ents = ld(ROOT / "brain/entities.yaml") or []
     ids = set()
     for e in ents:
         i = e.get("id")
@@ -95,11 +95,11 @@ def schema():
         if e.get("home") and not (ROOT / e["home"]).exists():
             warn.append(f"entities:{i}: home {e['home']} missing")
     fids = set()
-    for f in sorted((ROOT / "facts").glob("*.yaml")):
+    for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         eid = d.get("entity", f.stem)
         if eid not in ids:
-            err.append(f"{f.name}: entity {eid} not in entities.yaml")
+            err.append(f"{f.name}: entity {eid} not in brain/entities.yaml")
         for x in d.get("facts") or []:
             fid = x.get("id")
             if fid in fids:
@@ -137,22 +137,22 @@ def schema():
                 if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
                     err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
-        for l in ld(ROOT / "links" / f"{name}.yaml") or []:
+        for l in ld(ROOT / "brain/links" / f"{name}.yaml") or []:
             for k in ("from", "to"):
                 if l.get(k) not in ids and l.get(k) not in fids:
-                    err.append(f"links/{name}: unknown {k} {l.get(k)!r}")
+                    err.append(f"brain/links/{name}: unknown {k} {l.get(k)!r}")
             if l.get(key) not in types:
-                err.append(f"links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
+                err.append(f"brain/links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
             if name == "strong" and l.get("status") == "proven" and not re.match(r"(sources|ext)/", str(l.get("source", ""))):
-                err.append(f"links/strong: proven {l.get('from')}-{l.get('type')}->{l.get('to')} needs a sources/ or ext/ source, got {str(l.get('source'))[:40]!r}")
+                err.append(f"brain/links/strong: proven {l.get('from')}-{l.get('type')}->{l.get('to')} needs a sources/ or ext/ source, got {str(l.get('source'))[:40]!r}")
             if any(EXCLUDED.search(str(s)) for s in [l.get("source", "")] + list(l.get("evidence") or [])):
-                err.append(f"links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")
+                err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")
             if re.search(r"/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
-                err.append(f"links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
+                err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
             if name == "weak" and not l.get("why"):
-                err.append(f"links/weak: {l.get('from')}→{l.get('to')} has no `why`")
+                err.append(f"brain/links/weak: {l.get('from')}→{l.get('to')} has no `why`")
     pages = 0
-    for d in ("company.md", "directions", "ideas", "projects", "flows", "people"):
+    for d in ("pages/company.md", "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
             pages += 1
@@ -168,7 +168,7 @@ def schema():
                     warn.append(f"{rel}: [[{r}]] is not a neuron")
             if re.search(r"\bTODO\b|\bTBD\b|lorem ipsum|\{\{", t):
                 err.append(f"{rel}: placeholder text")
-            if d != "people" and d != "company.md":
+            if d not in ("pages/people", "pages/company.md"):
                 for sec in ("## Built on", "## Leads to"):
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
@@ -187,9 +187,9 @@ NEGATED = re.compile(r"\b(refut\w*|never|not|no|nor|false|wrong|stale|superseded
 
 def text(paths):
     rules = ld(ROOT / "rules/speech.yaml") or []
-    ents = ld(ROOT / "entities.yaml") or []
+    ents = ld(ROOT / "brain/entities.yaml") or []
     facts = {}
-    for f in (ROOT / "facts").glob("*.yaml"):
+    for f in (ROOT / "brain/facts").glob("*.yaml"):
         d = ld(f) or {}
         facts[d.get("entity", f.stem)] = [x for x in d.get("facts") or [] if x.get("status") in ("refuted", "open")]
     names = []
