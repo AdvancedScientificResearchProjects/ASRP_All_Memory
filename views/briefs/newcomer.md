@@ -32,7 +32,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). `asrp.founders-three-members`
+- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). ⚠️ `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC is a Florida limited liability company (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
 - **ASRP LLC (Florida)** — ASRP LLC is active in Florida (reinstated 2025-06-10) (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked). ⚠️ `asrp-llc-florida.reinstated-active`
 - **ASRP LLC (Florida)** — The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked). ⚠️ `asrp-llc-florida.authorized-members`
@@ -295,6 +295,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic Field Emitter Programs** — The emitter-programs repo was reorganised on 10 Nov 2026 around a Sefirot-tree structure. `hyperbolic-emitter-programs.reorganised-2026-11-10`
 - **Hyperbolic Field Emitter Programs** — In the programs catalogue, DAAT-1 is a map position at the crossing of two paths of the tree, a naming convention. `hyperbolic-emitter-programs.daat1-crossing-paths-15-17`
 - **Hyperbolic Field Emitter Programs** — The emitter programs are filed under a symbolic naming scheme (tarot paths of the Tree of Sephirot); it is a filing scheme, not a physical description. ⚠️ `hyperbolic-emitter-programs.tree-naming`
+- **Hyperbolic Field Emitter Programs** — The emitter programme catalogue also archives third-party space-signal recordings (NASA, Stanford, Jodrell Bank) as source material; those recordings are not ASRP data. `hyperbolic-emitter-programs.third-party-audio-archive`
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Plants Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-plants.osf-prereg-jgt3h`
 - **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The hyperbolic-platform repo is a synthesis; it holds no raw data or own publications. `hyperbolic-platform.s-plt-1`

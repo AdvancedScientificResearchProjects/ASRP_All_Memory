@@ -79,17 +79,18 @@ facts:
   verified_by: provenance-auditor
 - id: asrp.founders-three-members
   claim: 'The Florida registry listing for ASRP LLC names three members with roles: Banchenko (CEO), Kapustin (CTO), Ovseannicova
-    (CBE); roles are per asrp.tech/transparency.'
-  status: proven
+    (CBE); roles are per asrp.tech/transparency (per the indexed Sunbiz page; the registry itself was not opened directly).'
+  status: stated
   source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
   as_of: '2026-11-19'
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: 'ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE).'
   say_ru: 'У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE).'
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
+  note: 'record.md Верификация: Sunbiz direct fetch blocked; WebSearch index + bizprofile.net.'
 - id: asrp.ceo-directive-author-order-2026-04-21
   claim: '2026-04-21 CEO directive: author order in repository tables - Ovseannicova first, Banchenko last.'
   status: stated

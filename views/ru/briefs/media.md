@@ -29,7 +29,7 @@
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). `asrp.founders-three-members`
+- **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). ⚠️ `asrp.founders-three-members`
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — DOI 10.55186/2413046X_2023_8_8_414. `pub-banchenko-market.doi`
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — Banchenko-Market опубликован в Moscow Economic Journal в августе 2023 г. ⚠️ `pub-banchenko-market.published-2023-08`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Продуктовый домен не отдаёт ни одного маршрута анализа: 33 операции (admin, планы, подписки, ключи API), публичный путь выведен на 410 Gone 2026-08-06; замена специфицирована, не построена - Вердикт Track 4 на 2026-08-11: «GFS is real, substantial, and currently unreachable»; ~407 коммитов движка `global-forecasting-system.s-gfs-1`
@@ -285,6 +285,7 @@
 - **Программы излучателей гиперболического поля** — Репозиторий emitter-programs реорганизован 10 ноября 2026 г. вокруг структуры Древа сефирот. `hyperbolic-emitter-programs.reorganised-2026-11-10`
 - **Программы излучателей гиперболического поля** — В каталоге программ DAAT-1 - позиция на карте на пересечении двух путей дерева, условность нумерации. `hyperbolic-emitter-programs.daat1-crossing-paths-15-17`
 - **Программы излучателей гиперболического поля** — Программы эмиттера разложены по символической схеме (пути Древа Сефирот с названиями таро); это схема каталога, а не физическое описание. ⚠️ `hyperbolic-emitter-programs.tree-naming`
+- **Программы излучателей гиперболического поля** — Каталог программ эмиттера хранит также сторонние записи космических сигналов (NASA, Stanford, Jodrell Bank) как исходный материал; это не данные ASRP. `hyperbolic-emitter-programs.third-party-audio-archive`
 - **Теория гиперболического поля (H-поле)** — «Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён. ⚠️ `hyperbolic-field-theory.definition`
 - **Теория гиперболического поля (H-поле)** — ASRP впервые написал о гиперболических полях в июле 2024 года, в статье о прогнозировании. ⚠️ `hyperbolic-field-theory.first-appearance-asrp-text`
 - **Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях** — Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет. ⚠️ `pub-chrono-regulatory.doi-first-hyperbolic-pub`

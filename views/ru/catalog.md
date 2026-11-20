@@ -330,7 +330,7 @@
 | `hyperbolic-emitter-generator` | [Генератор гиперболического поля ASRP (архив аппаратуры излучателя)](../../projects/hyperbolic-emitter-generator.md) | 13 | active |
 | `grants-and-programs` | [Гранты, акселераторы, инвесторские скрининги](../../projects/grants-and-programs.md) | 4 | active |
 | `portfolio` | [Портфолио проектов ASRP (18 проектов на asrp.tech/projects)](../../projects/portfolio.md) | 10 | active |
-| `hyperbolic-emitter-programs` | [Программы излучателей гиперболического поля](../../projects/hyperbolic-emitter-programs.md) | 15 | unknown |
+| `hyperbolic-emitter-programs` | [Программы излучателей гиперболического поля](../../projects/hyperbolic-emitter-programs.md) | 16 | unknown |
 
 ## study (3)
 
