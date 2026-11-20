@@ -11,15 +11,3 @@ facts:
   say_ru: 'ORCID: 0009-0004-1664-5927.'
   supersedes: null
   origin: v1:materials/identifiers.md:36
-- id: aleksandr-gromyko.orcid-email-initials
-  claim: The contact email shown on Gromyko's ORCID record carries initials S.N., which differ from the name on record; sanity-check
-    against the intended person.
-  status: open
-  source: https://pub.orcid.org/v3.0/0009-0004-1664-5927
-  as_of: '2026-07-14'
-  checked: '2026-07-14'
-  external: 'no'
-  say_en: Confirm the identity behind ORCID 0009-0004-1664-5927 before citing it.
-  say_ru: Перед цитированием ORCID 0009-0004-1664-5927 подтвердить личность владельца.
-  supersedes: null
-  origin: v1:materials/identifiers.md:36

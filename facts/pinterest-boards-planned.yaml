@@ -16,3 +16,4 @@ facts:
   supersedes: null
   origin: v1:materials/channels.md:50
   verified_by: provenance-auditor
+  note: self-description

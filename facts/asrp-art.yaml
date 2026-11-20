@@ -53,7 +53,7 @@ facts:
   source: v1:materials/chronology.md:47
   as_of: '2024'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69).
   say_ru: Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
   supersedes: null
@@ -220,7 +220,7 @@ facts:
     as valid; an independent skeptic review found no ASRP empirical data, device validation, ethics approval, preregistration
     or replication.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md
+  source: sources/research-hub/studies/axionetic-art/reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -236,7 +236,7 @@ facts:
   claim: A limited local synthetic demo of the registry exists as code (src/asrp_art_app/service.py); the example passports
     are placeholders.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/src/asrp_art_app/service.py
+  source: sources/research-hub/studies/axionetic-art/src/asrp_art_app/service.py
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -250,7 +250,7 @@ facts:
   claim: The 2025 market figures are external facts (Art Basel and UBS), not ASRP results; 21 Crossref-checked references
     and 4 publication PDFs with SHA-256 are registered.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/data/registries/SCIENTIFIC_REFERENCES.csv
+  source: sources/research-hub/studies/axionetic-art/data/registries/SCIENTIFIC_REFERENCES.csv
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -264,12 +264,12 @@ facts:
   claim: 'Claim: ''the patent covers the system''. The repo''s own executive summary says ''Uncertain - KZ380648 in substantive
     examination''; filing an application is not evidence of effect.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/executive/EXECUTIVE_SUMMARY.md
+  source: sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The patent application (KZ 380648) is under substantive examination; it is not a granted patent and proves no effect.
-  say_ru: «Патент покрывает систему» - «Uncertain — KZ380648 in substantive examination»; подача заявки ≠ доказательство эффекта
+  say_ru: «Uncertain — KZ380648 in substantive examination»; подача заявки ≠ доказательство эффекта
   ledger: S-AXA-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:96
@@ -278,15 +278,14 @@ facts:
     repo marks all of it design-only: nothing implemented, no certifications, prototype status none, the model is scenarios
     and not a forecast.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/product/CERTIFIED_EXPERT_EVALUATOR.md
+  source: sources/research-hub/studies/axionetic-art/docs/product/CERTIFIED_EXPERT_EVALUATOR.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: Certified-evaluator programme, biophotonic channel, KAPUSTA integration and the economic model are design-only;
     nothing is implemented.
-  say_ru: 'Программа Certified Expert Evaluator; биофотонный канал; интеграция KAPUSTA; экономическая модель - Всё design-only:
-    «nothing implemented; no certifications»; «PROTOTYPE STATUS: none»; KAPUSTA — контракт, «Nothing here may be read as live»;
-    модель — сценарии, «not a forecast»'
+  say_ru: 'Всё design-only: «nothing implemented; no certifications»; «PROTOTYPE STATUS: none»; KAPUSTA — контракт, «Nothing
+    here may be read as live»; модель — сценарии, «not a forecast»'
   ledger: S-AXA-5
   supersedes: null
   origin: v1:materials/claims-ledger.md:97
@@ -294,12 +293,12 @@ facts:
   claim: 'Claim: ASRP.art holds rights to the method RU 2848137. The repo says rights are UNKNOWN: no licence, assignment
     or partner agreement retrieved (OQ-017).'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/governance/OPEN_QUESTIONS.md
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: ASRP.art's rights to RU 2848137 are not established; no licence or assignment has been found.
-  say_ru: Права ASRP.art на метод RU 2848137 - «UNKNOWN — no license/assignment/partner agreement retrieved» (OQ-017)
+  say_ru: «UNKNOWN — no license/assignment/partner agreement retrieved» (OQ-017)
   ledger: S-AXA-6
   supersedes: null
   origin: v1:materials/claims-ledger.md:98
@@ -308,25 +307,25 @@ facts:
     ethics approval and protocol freeze; the draft is ''not a preregistration and not ethics-approved''; the metric is deliberately
     undefined.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/experimental-design/ASRPART-EXP-001.md
+  source: sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: No human-subject study has been run; EXP-001 is a draft without ethics approval or preregistration.
-  say_ru: 'Исследования людей (создатели/зрители); пререгистрация EXP-001; метрика ЭЭГ и порог эффекта - BLOCKED: нет этического
-    одобрения и заморозки протокола; черновик — «not a preregistration and not ethics-approved»; метрика намеренно не задана'
+  say_ru: 'BLOCKED: нет этического одобрения и заморозки протокола; черновик — «not a preregistration and not ethics-approved»;
+    метрика намеренно не задана'
   ledger: S-AXA-7
   supersedes: null
   origin: v1:materials/claims-ledger.md:99
 - id: asrp-art.s-axa-8
   claim: Production platform and replication are not done; only a synthetic demo exists and there are no replications.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/guide/PLATFORM.md
+  source: sources/research-hub/studies/axionetic-art/guide/PLATFORM.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: No production platform and no replication exist; only a synthetic demo.
-  say_ru: Продакшн-платформа; репликация - Не реализовано, есть только синтетическое демо; репликаций нет
+  say_ru: Не реализовано, есть только синтетическое демо; репликаций нет
   ledger: S-AXA-8
   supersedes: null
   origin: v1:materials/claims-ledger.md:100
@@ -334,7 +333,7 @@ facts:
   claim: 'Evidence layers L0-L6: L0-L1 supported by literature, L2-L3 partly, L4 not established, L5 (platform hypothesis)
     not validated, L6 (state transfer) speculative.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/guide/EVIDENCE.md
+  source: sources/research-hub/studies/axionetic-art/guide/EVIDENCE.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -349,7 +348,7 @@ facts:
   claim: Outcome of substantive examination of KZ 380648 (OQ-001) and whether the PCT can be restored after withdrawal under
     Art. 14(3) (OQ-002) are open; question for a patent attorney.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/governance/OPEN_QUESTIONS.md
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -363,7 +362,7 @@ facts:
   claim: 'ASRP.art''s rights to method RU 2848137 (OQ-017) are unknown: no licence/assignment found; founder and attorney
     decisions OQ-023..OQ-053 are open (52 of 53 OPEN-register rows).'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/governance/OPEN_QUESTIONS.md
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -377,7 +376,7 @@ facts:
   claim: 'Open attorney questions: foreign applicants and a Kazakh patent attorney (OQ-040); PCT priority basis and PCT fee
     payment months before filing (OQ-041).'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/governance/OPEN_QUESTIONS.md
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -391,7 +390,7 @@ facts:
   claim: The dependency registry calls the axionetic patent repo 'KZ 2025/1097.1 core patent' while the patent registry and
     family audit say KZ 2025/0592.1 (KZ 380648); 1097.1 is the biophotonic number.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/data/registries/ECOSYSTEM_DEPENDENCIES.csv
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -405,7 +404,7 @@ facts:
   claim: Priority date of the first Kazakh application is 2024-11-18 in one place and 2024-11-24 in another (OQ-003); a 2024-12-19
     petition adds a co-author while the registry shows three applicants at filing.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/patents/ASRP_ART_PATENT_FAMILY.md
+  source: sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -419,7 +418,7 @@ facts:
   claim: RU 2823580 is 'withdrawn' in the executive summary; claim count 5 vs 9 in an early draft (OQ-046); the BCI review
     PDF embeds date 2025-01-12 while the repo marks it 2026 (OQ-022).
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/governance/OPEN_QUESTIONS.md
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -433,7 +432,7 @@ facts:
   claim: Executive summary says there is no platform code; the old README said a limited synthetic demo is implemented; the
     raw-material registry has 9 rows for 8 corpus files (one duplicate).
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/docs/executive/EXECUTIVE_SUMMARY.md
+  source: sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -447,7 +446,7 @@ facts:
   claim: Root TECHNICAL_SPECIFICATION.md is legacy and differs from the canonical one; old README said 'Last reviewed October
     2026' while a video was added 2026-11-17; one of 55 unit tests failed in a clean checkout (self-report, not CI).
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art/blob/main/TECHNICAL_SPECIFICATION.md
+  source: sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -574,3 +573,29 @@ facts:
   say_ru: У идеи ASRP.art есть предшественник - лекция 2020 года.
   supersedes: null
   origin: sleep:B1
+- id: asrp-art.market-layer-2025
+  claim: 'Market layer cited by the ASRP.art repo: Art Basel & UBS report - 2025 market $59.6B, dealers $34.8B, auctions $20.7B,
+    online $9.2B, 41.5M transactions (external figures, not ASRP results).'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:177
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results.
+  say_ru: Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP.
+  supersedes: null
+  origin: v1:maps/studies/axionetic-art.md:58
+- id: asrp-art.audit-set-multiagent
+  claim: 33 files in reports/audits (baseline, skeptic review 2026-10-04, independent review 2026-10-10); the repo was run
+    by a multi-agent AI process (session 2026-10-06), not a human research group.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md:3
+  also:
+  - sources/research-hub/studies/axionetic-art/reports/AUTONOMOUS_CONTINUATION_STATE.md:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The ASRP.art repo was audited by AI-run reviews (October 2026); there is no human research group behind it.
+  say_ru: Репозиторий ASRP.art проверен ИИ-аудитами (октябрь 2026); за ним нет человеческой исследовательской группы.
+  supersedes: null
+  origin: v1:maps/studies/axionetic-art.md:34-35

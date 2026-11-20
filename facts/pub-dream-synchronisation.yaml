@@ -4,7 +4,7 @@ facts:
   claim: Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn;
     ResearchGate 378492219.
   status: proven
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:34
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:42
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: ok
@@ -21,7 +21,7 @@ facts:
   source: v1:materials/identifiers.md:81
   as_of: '2024'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: The dream-synchronisation article was published in 2024.
   say_ru: Статья о синхронизации снов опубликована в 2024 г.
   supersedes: null
@@ -41,3 +41,29 @@ facts:
   also:
   - v1:materials/repositories.json:1557
   verified_by: provenance-auditor
+- id: pub-dream-synchronisation.submit-accept-publish-2024
+  claim: Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; International Internal Medicine Journal
+    (Opast) vol. 2 issue 1, pp. 1-18.
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:8
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:9
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:10
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024.
+  say_ru: Статья о синхронизации снов подана 20 декабря 2023 и опубликована 29 января 2024.
+  supersedes: null
+  origin: v1:maps/studies/banchenko-dream-research.md:32-34
+- id: pub-dream-synchronisation.press-2024-01-18
+  claim: A press item dated 2024-01-18 reports the dream-synchronisation results.
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:92
+  as_of: '2024-01-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A press item of 18 January 2024 reported the dream-synchronisation results.
+  say_ru: Публикация в прессе от 18 января 2024 сообщила результаты синхронизации снов.
+  supersedes: null
+  origin: v1:materials/relations-ledger.md:1057

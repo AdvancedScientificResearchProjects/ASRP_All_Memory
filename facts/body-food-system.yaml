@@ -52,7 +52,7 @@ facts:
     in the README are ''[TBD]''. Owner ruling 2026-07-15: it exists in ''another patent place/account'', materials pending
     (public documents neither confirm nor refute).'
   status: open
-  source: https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:29
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:29
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:60
   as_of: '2026-07-15'
@@ -67,10 +67,10 @@ facts:
     documents these are is not established; they are absent from the other six repos and the cabinet and are NOT ASRP identifiers
     until checked in the Kazpatent register.
   status: open
-  source: https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:158
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:158
   also:
-  - github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:162
-  - github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:163
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:162
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:163
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
@@ -83,9 +83,9 @@ facts:
     number, applicant, correspondence or receipts; not in the cabinet nor the ~2026-06-06 covering letter. Owner ruling 2026-07-15:
     exists elsewhere/another account, materials pending.'
   status: open
-  source: https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:29
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:29
   also:
-  - github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:34
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:34
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -97,7 +97,7 @@ facts:
 - id: body-food-system.c27-numbers
   claim: The six 'Kazakh patent' numbers in the repo README are unexplained.
   status: open
-  source: https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:34
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:34
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -118,3 +118,19 @@ facts:
   say_ru: 'Не утверждать, что заявка на Body Food подана: документов нет.'
   supersedes: null
   origin: v1:materials/chronology.md:71
+- id: body-food-system.public-record-30445851
+  claim: The Body Food repo README links public-registry record no. 30445851 (copyright.gov record); the network was not used
+    to check it; README updated 2026-04-03; Body Food is absent from the ~2026-06-06 summary letter (six applications).
+  status: proven
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:171
+  also:
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:210
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A public US copyright-office record number is referenced for Body Food (30445851); no Kazakh application is documented
+    for it.
+  say_ru: Для Body Food указан номер публичной записи копирайта (30445851); казахстанская заявка не подтверждена.
+  supersedes: null
+  origin: v1:maps/patents/body-food.md:37 ; v1:maps/patents/body-food.md:55-57

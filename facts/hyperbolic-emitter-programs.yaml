@@ -4,7 +4,7 @@ facts:
   claim: 'Catalogue: 138 audio files in 8 of 43 slots (35 reserved), recounted from disk; channel 17 has 88 files (1 h 08
     m 09 s); only 3 of 22 paths carry audio; DAAT-1 is the only active node (9 files).'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/CATALOG.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -18,7 +18,7 @@ facts:
   claim: The licence is proprietary, disclaims medical or efficacy claims and grants no patent rights; RAW_DATA is an archive
     of third-party input data, not programs.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/LICENSE.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -32,13 +32,13 @@ facts:
   claim: 'Claim: raw data are mathematically transformed into solar/planetary channels, then programs, then emitter. No code,
     parameters or transformation output exist; provenance of the 8 programs is undocumented.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/RAW_DATA/WORK_LOG.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The raw-data-to-channel transformation is claimed but no code, parameters or output are in the repo.
-  say_ru: Сырые данные математически преобразуются в солнечные/планетарные каналы → программы → излучатель - Кода, параметров
-    и вывода преобразования нет; происхождение 8 программ (`audiotarot014.mp3`, `19channel.mp3`) не задокументировано
+  say_ru: Кода, параметров и вывода преобразования нет; происхождение 8 программ (`audiotarot014.mp3`, `19channel.mp3`) не
+    задокументировано
   ledger: S-EMP-3
   supersedes: null
   origin: v1:materials/claims-ledger.md:125
@@ -47,13 +47,13 @@ facts:
     is described nowhere (no hardware or firmware); session protocol/log not in repo; normalisation and verification procedures
     absent.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/PLAYBACK_GUIDE.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/PLAYBACK_GUIDE.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The emitter, session protocol and normalisation procedures are not documented in the repo.
-  say_ru: Излучатель, протокол сессий, нормировка Adam Kadmon, проверка по «системе Аваддон» - Излучатель нигде не описан
-    (ни железа, ни прошивки); протокол/лог сессий не в репо; процедуры нормировки и проверки нет
+  say_ru: Излучатель нигде не описан (ни железа, ни прошивки); протокол/лог сессий не в репо; процедуры нормировки и проверки
+    нет
   ledger: S-EMP-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:126
@@ -61,13 +61,12 @@ facts:
   claim: 'Claim: programs are for emitters and ''protected by KZ 2025/1095.1''. That is an application number, not a patent;
     the licence grants no patent rights.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/LICENSE.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: KZ 2025/1095.1 is a patent application, not a granted patent; the licence gives no patent rights.
-  say_ru: Программы предназначены для излучателей, «protected by KZ 2025/1095.1» - Номер заявки, не патент; лицензия патентных
-    прав не даёт
+  say_ru: Номер заявки, не патент; лицензия патентных прав не даёт
   ledger: S-EMP-5
   supersedes: null
   origin: v1:materials/claims-ledger.md:127
@@ -75,12 +74,12 @@ facts:
   claim: 'Not done: the transformation is pending although 8 programs already exist; emitter and session documentation absent
     (see OPEN: provenance gaps).'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/guide/OPEN.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/guide/OPEN.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: Emitter and session documentation, and provenance of the 8 existing programs, are still missing.
-  say_ru: 'Преобразование pending, но 8 программ уже существуют; эмиттерная и сессионная документация - См. OPEN: провенанс-пробелы'
+  say_ru: 'См. OPEN: провенанс-пробелы'
   ledger: S-EMP-6
   supersedes: null
   origin: v1:materials/claims-ledger.md:128
@@ -89,7 +88,7 @@ facts:
     rows sum to 139, total says 138; RAW_DATA claims 75 files / 54 audio / about 46 MB, counted 89 non-text / 68 audio (14
     pyramid audio files); pyramid folder badge 8 files vs 14 audio about 173 MiB; pure tones ''10 min'' vs 10 seconds.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/CATALOG.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -104,7 +103,7 @@ facts:
   claim: 'Dates: ''Last Updated 10 November 2026'' vs commits up to 2026-11-13; numbering of the only Channel 14 / Systems
     files ''3''; the ''Verification'' section of the UX audit is empty.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/docs/UX_REVIEW.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/UX_REVIEW.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -119,7 +118,7 @@ facts:
     (names resemble video-platform IDs); research protocol and session logs not in repo; what the 'Avaddon system' is; how
     Adam Kadmon normalises; where the emitter is described; whether channels 14/17/19/21 match other studies' channels.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/RAW_DATA/WORK_LOG.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -134,7 +133,7 @@ facts:
   claim: LICENSE.md and the old README say emitters are 'protected by patent KZ 2025/1095.1' (green badge); this is an application,
     and new pages say so; an early healing-framed wording stays in git history.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/LICENSE.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/LICENSE.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -148,7 +147,7 @@ facts:
   claim: The contact block carries a postal address and a shared ASRP corporate e-mail; the repo has no Git LFS (about 1.2
     GB, pack about 552 MiB).
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs/blob/main/README.md
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'

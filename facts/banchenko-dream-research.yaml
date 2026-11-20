@@ -4,7 +4,7 @@ facts:
   claim: 'Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisation (+23 %); lucid dreams 62 to
     48. The paper itself says synchronisation does not raise lucidity; authors admit small sample; no funding.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/dream-synchronization/raw/banchenko-dream-synchronization.pdf
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/raw/banchenko-dream-synchronization.pdf
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -19,7 +19,7 @@ facts:
   claim: 'Track 1: 18 volunteers, 11 remained, 7 completed; 90 %/10 % are shares of this small self-report group (in the Track
     1 PDF).'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/lucid-dreaming-induction/raw/banchenko-lucid-dreaming-induction.pdf
+  source: sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/raw/banchenko-lucid-dreaming-induction.pdf
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -33,7 +33,7 @@ facts:
   claim: Three DOIs were verified against Crossref on 2026-07-11; the Arcanum12th pipeline has no corpus, dataset or code
     (registry descriptions only).
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/metadata.yaml
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -48,14 +48,12 @@ facts:
     rests on dream synchronisation. Code not published; Track 1 does not mention Arcanum; Track 3 is a model without data;
     diaries were kept in Telegram.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/analysis/data-pipeline-arcanum12th.md
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The links of Arcanum12th and GFS to the dream tracks are unsupported by published code or data.
-  say_ru: Arcanum12th — вход данных всех трёх треков; тот же алгоритм Капустина используется в GFS; прогнозирование GFS стоит
-    на синхронизации снов - Код не опубликован; Трек 1 Arcanum не упоминает; Трек 3 — модель без данных; дневники велись в
-    Telegram
+  say_ru: Код не опубликован; Трек 1 Arcanum не упоминает; Трек 3 — модель без данных; дневники велись в Telegram
   ledger: S-DRM-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:156
@@ -64,14 +62,13 @@ facts:
     Algorithm is universally effective. A capability with no evaluation; no control group (diary keeping and recall training
     are alternatives); effectiveness possibly subjective; EEG postponed.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/analysis/cross-track-synthesis.md
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/cross-track-synthesis.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: 'The effectiveness of the dream-synchronisation algorithm is unproven: there is no control group.'
-  say_ru: Алгоритм «притягивает сны с совпадающими маркерами»; синхронизация вызвала изменение снов; Banchenko Algorithm универсально
-    эффективен - Capability без оценки; нет контрольной группы (запись дневника и тренировка припоминания — альтернатива);
-    эффективность — возможно субъективна, ЭЭГ отложена
+  say_ru: Capability без оценки; нет контрольной группы (запись дневника и тренировка припоминания — альтернатива); эффективность
+    — возможно субъективна, ЭЭГ отложена
   ledger: S-DRM-5
   supersedes: null
   origin: v1:materials/claims-ledger.md:157
@@ -79,13 +76,12 @@ facts:
   claim: 'Not done: Arcanum12th corpus/code; Track 3 PDF (synthesis at abstract level); connecting the lucid-dreams-course;
     Wikipedia mention (external, conflict of interest). Absent / not connected / not verified.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/analysis/ecosystem-relations.md
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: Arcanum12th code, the Track 3 PDF and the course link are still missing; the Wikipedia mention is unverified.
-  say_ru: Корпус/код Arcanum12th; PDF Трека 3 (синтез на уровне аннотации); подключение курса lucid-dreams-course; Wikipedia-упоминание
-    (внешнее, COI) - Нет / не подключён / не верифицировано
+  say_ru: Нет / не подключён / не верифицировано
   ledger: S-DRM-6
   supersedes: null
   origin: v1:materials/claims-ledger.md:158
@@ -94,7 +90,7 @@ facts:
     an 87-day window; period 2 is ''days 1-30 after start'' in the article (overlaps the viewing days) vs ''30 days after''
     in README/MASTER; dream-group 21 to 55 (''2.5 times''), lucid among them 20 to 10.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/dream-synchronization/analysis/MASTER_dream-synchronization.md
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -110,7 +106,7 @@ facts:
     the article says Telegram; the only Arcanum12th reference (2020) is a general neural-network paper, hold-out not described;
     Track 1 N=18 only in PDF; two different mechanisms are both named Banchenko-Market.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/analysis/ecosystem-relations.md
+  source: sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -125,7 +121,7 @@ facts:
   claim: 'Old README: DOI verified_against_source false vs metadata.yaml: all 3 verified in Crossref 2026-07-11; ''Last Updated
     July 2026'' despite a later visibility change to private.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/metadata.yaml
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -140,7 +136,7 @@ facts:
     text is missing; the original source of the press piece on Track 2 was not found; hops 2-4 'dreams to bot to GFS to forecasts'
     are unproven (forecast action hidden in the live bot, GFS API reported unavailable 2026-11-19).
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study/blob/main/metadata.yaml
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -155,7 +151,7 @@ facts:
   claim: 'Dream-synchronisation experiment May-July 2023: 8 participants, 366 dreams (before/after 164/202); published in
     2024 as #6.'
   status: proven
-  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:18
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:25
   as_of: 2023-05
   checked: 2026-11-20
   verified_by: provenance-auditor
@@ -164,3 +160,20 @@ facts:
   say_ru: 'В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.'
   supersedes: null
   origin: v1:materials/chronology.md:36
+  also: null
+- id: banchenko-dream-research.sync-viewing-dates-2023
+  claim: 'Track 2: synchronised viewing 2023-06-04..2023-06-24 (21 calendar days; the text says ''16 days''); dream collection
+    2023-05-05..2023-07-30.'
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:23
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:22
+  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/analysis/MASTER_dream-synchronization.md:25
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the
+    dates.
+  say_ru: Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
+  supersedes: null
+  origin: v1:maps/studies/banchenko-dream-research.md:33 ; v1:maps/studies/banchenko-dream-research.md:109

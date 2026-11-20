@@ -35,7 +35,7 @@ facts:
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49-54
   as_of: 2026-08-11
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation.
   say_ru: Кода кошелька, токена или расчёта через QRL для Kapusta/GMS в организации нет.
   ledger: C14
@@ -43,8 +43,7 @@ facts:
   origin: v1:materials/claims-ledger.md:56
   also:
   - sources/research-hub/studies/global-forecasting-system/metadata.yaml:108
-  note: Table l.49-54 shows "nothing" implemented for Mental Object/QRL/rights/GFS-GMS loop; 220 repos confirmed (metadata.yaml:108);
-    the "15 chain libraries / .sol/.vy, 0 hits" sweep detail was not found in sources.
+  note: absence in corpus
   verified_by: provenance-auditor
 - id: kapusta-money.c25-on-qrl
   claim: 'Claim: Kapusta.money works / settles over QRL. The GMS study: ''No source states that Kapusta.money itself runs

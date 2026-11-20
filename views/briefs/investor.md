@@ -7,7 +7,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **ASRP trademark KZ certificate No. 94456** — Kazakhstan trademark 94456 protects the ASRP logo, not a product. `asrp-trademark-kz-94456.logo-mark`
 - **KZ media license KZ20VPY00087939 (2024-02-21)** — ASRP holds Kazakhstan media licence KZ20VPY00087939 (issued 2024-02-21). `kz-media-license.number`
-- **KZ media license KZ20VPY00087939 (2024-02-21)** — The Kazakhstan media licence KZ20VPY00087939 was issued on 21 February 2024. `kz-media-license.issued-2024-02-21`
 - **OSNOVA GmbH** — OSNOVA GmbH is listed as a collaboration partner on the ASRP site. ⚠️ `osnova-gmbh.partner-collaborations-page`
 
 ## company
@@ -15,7 +14,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC is a Florida limited liability company (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
-- **ASRP LLC (Florida)** — ASRP LLC was incorporated in Florida on 2017-10-10. `asrp-llc-florida.filed-date`
 - **ASRP LLC (Florida)** — ASRP LLC is active in Florida (reinstated 2025-06-10). `asrp-llc-florida.reinstated-active`
 - **ASRP LLC (Florida)** — The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova. `asrp-llc-florida.authorized-members`
 - **ASRP LLC (Florida)** — The registered address is a registered-agent address in St. Petersburg, Florida, not an operating office. ⚠️ `asrp-llc-florida.registered-agent-address`
@@ -23,23 +21,20 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP LLC (Florida)** — ASRP's ROR identifier is 03v7hjb52. `asrp-llc-florida.ror-id`
 - **ASRP LLC (Florida)** — DOIs under prefix 10.66082 are ASRP self-published. ⚠️ `asrp-llc-florida.crossref-prefix`
 - **ASRP LLC (Florida)** — ASRP LLC was registered in Florida on 10 October 2017. `asrp-llc-florida.founded`
-- **ASRP LLC (Florida)** — ASRP LLC was reinstated in Florida on 10 June 2025 and is active. `asrp-llc-florida.reinstated-2025-06-10`
 - **ASRP UK entity (dissolved 2019)** — The UK company 11022831 is dissolved (2019-03-26); it is not an active entity. `asrp-uk-entity.dissolved`
-- **ASRP UK entity (dissolved 2019)** — The UK company 11022831 was dissolved on 26 March 2019 and is not a current legal entity. `asrp-uk-entity.dissolved-2019`
-- **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR is a Kazakhstan LLP (BIN 240140033296). `asrp-too-pnir-kazakhstan.bin`
+- **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR is a Kazakhstan LLP registered in January 2024. ⚠️ `asrp-too-pnir-kazakhstan.bin`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Patent applications are filed by the inventors as individuals; the LLP is the correspondence address and fee payer. ⚠️ `asrp-too-pnir-kazakhstan.not-patent-applicant`
-- **ASRP ТОО ПНИР (Kazakhstan)** — There is no document transferring the patent applications to the company. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
-- **ASRP ТОО ПНИР (Kazakhstan)** — Patent applications are filed by the inventors as individuals; ASRP TOO PNIR is only the correspondence address and fee payer. `asrp-too-pnir-kazakhstan.c15-applicants`
-- **ASRP ТОО ПНИР (Kazakhstan)** — No rights assignment to ASRP TOO PNIR has been made. `asrp-too-pnir-kazakhstan.c15-no-assignment`
-- **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR was registered in Kazakhstan on 27 January 2024. `asrp-too-pnir-kazakhstan.registered-2024`
+- **ASRP ТОО ПНИР (Kazakhstan)** — No document transferring the applications to the company is known as of June 2026. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
+- **ASRP ТОО ПНИР (Kazakhstan)** — For FBHFS, GFS, Biophotonic and Drift the repo tables list individuals as applicants; the Inspira-X and Axionetic applicant records are not settled. ⚠️ `asrp-too-pnir-kazakhstan.c15-applicants`
+- **ASRP ТОО ПНИР (Kazakhstan)** — No assignment document is known as of June 2026. ⚠️ `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **DARPA BAA proposal-portal access** — ASRP is registered to submit proposals in the DARPA BAA system; this is not an award. ⚠️ `darpa-baa-access.accreditation`
 - **DARPA BAA proposal-portal access** — ASRP registered on the DARPA BAA proposal portal on 16 September 2025; this is portal access, not an award. ⚠️ `darpa-baa-access.registered-2025-09-16`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The Axionetic national application is KZ 2025/0592.1 (filed June 2025). `axionetic-patent.number-and-filing`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — Axionetic passed formal examination in September 2025; later stages are unconfirmed. ⚠️ `axionetic-patent.stage`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The applicants are the inventors as individuals. `axionetic-patent.applicants`
+- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The inventors are three individuals and correspondence with the patent office is signed by them; the formal applicant of record is not confirmed here. ⚠️ `axionetic-patent.applicants`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The international (PCT) application for Axionetic is deemed withdrawn since May 2026. `axionetic-patent.pct-withdrawn`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — A first Axionetic application (2024/0998.1) was withdrawn in March 2025. ⚠️ `axionetic-patent.predecessor-2024-0998-1`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The ASRP.art national application KZ 2025/0592.1 is valid (a patent application, not a granted patent). `axionetic-patent.c1-national`
+- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — Application KZ 2025/0592.1 was filed on 2025-06-20 and passed formal examination on 2025-09-17; its current status is not confirmed (not in the 2026-07-14 cabinet snapshot). It is an application, not a granted patent. ⚠️ `axionetic-patent.c1-national`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The PCT application PCT/KZ2026/000010 has been withdrawn since 2026-05-12; do not describe it as active. `axionetic-patent.c1-pct`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — 412362 is an incoming number of the filing, not a PCT application number. ⚠️ `axionetic-patent.c1-pct-412362`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The first Kazakhstan application for the ASRP.art system was filed on 18 November 2024 (no. 2024/0998.1). `axionetic-patent.first-application-filed-2024-11-18`
@@ -74,13 +69,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System (Kazpatent)** — A first GFS application (2024/1018.1) was withdrawn in April 2025; the current application is 2025/1096.1. ⚠️ `gfs-patent.predecessor-2024-1018-1`
 - **GFS — Global Forecasting System (Kazpatent)** — The first GFS application was withdrawn in 2025-04 and refiled as KZ 2025/1096.1 in November 2025. `gfs-patent.c13-withdrawn`
 - **GFS — Global Forecasting System (Kazpatent)** — The first Kazakhstan application for GFS was filed on 27 November 2024. `gfs-patent.first-application-filed-2024-11-27`
-- **GFS — Global Forecasting System (Kazpatent)** — The first GFS application was withdrawn on 1 April 2025 and refiled in November 2025. `gfs-patent.first-application-withdrawn-2025-04-01`
 - **GFS — Global Forecasting System (Kazpatent)** — The current GFS application (2025/1096.1) was filed on 8 November 2025. `gfs-patent.refiled-2025-11-08`
+- **GFS — Global Forecasting System (Kazpatent)** — A reply on the author set of the first GFS application was sent on 2024-12-23. ⚠️ `gfs-patent.authors-change-reply-2024-12-23`
+- **GFS — Global Forecasting System (Kazpatent)** — The office issued a formal-examination query on 2026-01-06 with a deadline of 2026-04-06. ⚠️ `gfs-patent.formal-exam-query-2026-01-06`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X is patent application KZ 2025/0914.1 (filed September 2025); 399693 is an incoming number, not a patent. `inspira-x-patent.number-and-filing`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X passed formal examination in December 2025; substantive examination start is unconfirmed. ⚠️ `inspira-x-patent.stage`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Applicants are individuals; the entry for the second applicant is ambiguous in the file. ⚠️ `inspira-x-patent.applicants`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — The Inspira-X application (2025/0914.1) was filed on 20 September 2025. `inspira-x-patent.filed-2025-09-20`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — The Inspira-X application passed formal examination on 11 December 2025. `inspira-x-patent.formal-exam-positive-2025-12-11`
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — FBHFS is a patent application KZ 2025/1095.1 (filed November 2025), not a granted patent. `fbhfs-patent.number-and-filing`
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — FBHFS passed formal examination (March 2026) and was at substantive examination as of July 2026. ⚠️ `fbhfs-patent.stage`
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — The applicants are the inventors as individuals. `fbhfs-patent.applicants-three-cofounders`
@@ -92,6 +86,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Biophotonic was at substantive examination as of July 2026 per the cabinet. ⚠️ `biophotonic-patent.stage`
 - **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — The applicants are the inventors as individuals. `biophotonic-patent.applicants-three-cofounders`
 - **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — The Biophotonic application (2025/1097.1) was filed on 8 November 2025. `biophotonic-patent.filed-2025-11-08`
+- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Biophotonic formal examination was completed in March 2026; the substantive report is estimated by the applicants for late 2027. ⚠️ `biophotonic-patent.formal-exam-completed-2026-03-18`
 - **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Drift is patent application KZ 2026/0347.1 (filed March 2026). `drift-patent.number-and-filing`
 - **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Applicants are two individuals. `drift-patent.applicants`
 - **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Drift is one application; 413554 was the incoming number and 2026/0347.1 the registration number. ⚠️ `drift-patent.renumbering-413554`
@@ -110,7 +105,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## science
 
-- **Kazpatent** — ASRP has patent applications filed with Kazpatent; no patent has been granted. `kazpatent.no-granted-patents`
-- **Kazpatent** — Six numbered Kazakh patent applications are documented; none is granted. ⚠️ `kazpatent.documented-count`
+- **Kazpatent** — Patent applications are filed by the inventors as individuals; no grant is documented as of 2026-07-14. ⚠️ `kazpatent.no-granted-patents`
+- **Kazpatent** — Six numbered Kazakh patent applications are documented (filed by the inventors); no grant is documented as of 2026-07-14. ⚠️ `kazpatent.documented-count`
 - **Kazpatent** — Documents confirm 6 national applications; do not say 'eight patents'. ⚠️ `kazpatent.c15-count`
 - **Open Science Framework (OSF)** — osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. ⚠️ `osf.prereg-jgt3h-2026-04-22`

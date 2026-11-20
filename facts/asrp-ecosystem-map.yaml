@@ -4,10 +4,12 @@ facts:
   claim: 'Thirteen detail pages each end with an evidence-status table; 121 rows are marked NOT VERIFIED (most: TRACK_RECORD
     15, OUTREACH 14, PATHS_TO_MONEY_RESEARCH 13, ECOSYSTEM 12, PATHS_TO_MONEY_PRODUCTS 12, LEGAL_ENTITIES 10) and the pages
     carry the note ''as of 2026-Q2, stated by the project''.'
-  status: proven
+  status: stated
   source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:11
   also:
-  - sources/ecosystem-map/docs/TRACK_RECORD.md:61
+  - sources/ecosystem-map/docs/TRACK_RECORD.md
+  - sources/ecosystem-map/docs/OUTREACH.md
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
@@ -16,6 +18,9 @@ facts:
   supersedes: null
   origin: fill:G5
   verified_by: provenance-auditor
+  note: count derived by grep 'NOT VERIFIED' over the 13 English detail pages (ECOSYSTEM 12, FUNDING 8, LEGAL_ENTITIES 10,
+    MEDIA_AND_CHANNELS 7, OUTREACH 14, PARTNERSHIPS_AND_TERMS 7, PATHS_TO_MONEY_PRODUCTS 12, PATHS_TO_MONEY_RESEARCH 13, ROADMAP
+    4, RESEARCH_AND_IP 6, TEAM 4, TARGET_MARKETS 9, TRACK_RECORD 15 = 121 lines)
 - id: asrp-ecosystem-map.holder-claim
   claim: The map states the KZ entity holds the patent portfolio (6 Kazpatent filings plus 1 PCT) and marks that NOT VERIFIED;
     application documents name individuals as applicants.

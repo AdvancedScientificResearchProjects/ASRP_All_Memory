@@ -13,7 +13,7 @@ facts:
   origin: v1:materials/channels.md:55
 - id: arcanum12th-bot.last-commit-2026-11-07
   claim: Last commit of the Arcanum12th Telegram bot (grammY version) 2026-11-07; deployment and users not confirmed.
-  status: proven
+  status: stated
   source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy
   as_of: '2026-11-07'
   checked: 2026-11-20

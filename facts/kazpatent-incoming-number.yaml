@@ -12,3 +12,4 @@ facts:
   say_ru: «Входящий номер» — допрегистрационный номер заявки, не номер патента.
   supersedes: null
   origin: v1:materials/glossary.md:59
+  note: self-description

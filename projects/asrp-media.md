@@ -9,7 +9,7 @@ updated: 2026-11-20
 # ASRP.media
 
 **What it is.** ASRP's media outlet: long-form interviews and articles, plus social channels. It operates under a
-Kazakhstan media licence [f:kz-media-license.issued-2024-02-21] and carries the call-to-action that leads readers to the
+Kazakhstan media licence [f:kz-media-license.number] and carries the call-to-action that leads readers to the
 Arcanum12th bot [f:asrp-media.bot-cta-in-articles].
 
 ## How it came to be (chronology)
@@ -29,7 +29,7 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles].
 - The journal: listed as a channel [f:asrp-media.journal-listed-as-channel], no article link [f:asrp-media.no-journal-links].
 
 ## Honest status
-- **Proven:** licence [f:kz-media-license.issued-2024-02-21]; article call-to-action [f:asrp-media.bot-cta-in-articles].
+- **Proven:** licence [f:kz-media-license.number]; article call-to-action [f:asrp-media.bot-cta-in-articles].
 - **Stated:** interview claims, notably the UAP lineage [f:asrp-media.uap-lineage-claims]; asrpart's stale patent status
   [f:asrp-media.asrpart-2024-12-18].
 - **Open:** exact publication dates [f:asrp-media.media-dates-pattern]; media-to-journal link [f:asrp-media.no-journal-links].

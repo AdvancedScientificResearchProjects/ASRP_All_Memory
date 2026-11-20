@@ -4,7 +4,7 @@ facts:
   claim: KZ application 2025/1097.1, official title 'Biophotonic optical neurodiagnostic system' (note 'optical'), filed 2025-11-08
     (README and cabinet agree); no separate incoming number.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:13
+  source: ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:13
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:28
   - sources/legal/patents-hub/patents/kazpatent/documents/2025_1097.1/FormulaEEGoptichV1.docx:2
@@ -31,7 +31,7 @@ facts:
 - id: biophotonic-patent.applicants-three-cofounders
   claim: Applicants are individuals — the three co-founders; the LLP is the correspondence address.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:108
+  source: ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:108
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: ok
@@ -42,7 +42,7 @@ facts:
 - id: biophotonic-patent.filed-2025-11-08
   claim: Biophotonic application 2025/1097.1 filed 2025-11-08 (README and cabinet agree).
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:13
+  source: ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:13
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:28
   as_of: '2025-11-08'
@@ -63,3 +63,18 @@ facts:
   say_ru: 'Внутреннее: ведомство потребовало местного патентного поверенного.'
   supersedes: null
   origin: v1:materials/chronology.md:92
+- id: biophotonic-patent.formal-exam-completed-2026-03-18
+  claim: Formal examination completed 2026-03-18 (per README); substantive examination in progress, applicants estimate the
+    report in Q3-Q4 2027.
+  status: proven
+  source: ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:54
+  also:
+  - ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:55
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Biophotonic formal examination was completed in March 2026; the substantive report is estimated by the applicants
+    for late 2027.
+  say_ru: Формальная экспертиза Biophotonic завершена в марте 2026; отчёт по существу заявители ожидают в конце 2027.
+  supersedes: null
+  origin: v1:maps/patents/biophotonic.md:36-37

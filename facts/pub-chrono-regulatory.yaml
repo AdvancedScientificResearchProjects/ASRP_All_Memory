@@ -4,7 +4,7 @@ facts:
   claim: '''Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants'' (combined report on three
     experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003;
     on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
-  status: proven
+  status: stated
   source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2
   as_of: '2026-07-19'
   checked: '2026-11-20'
@@ -16,6 +16,7 @@ facts:
   also:
   - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:85
   verified_by: provenance-auditor
+  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved
 - id: pub-chrono-regulatory.caveat-no-peer-review-sql
   claim: Own ASRP prefix; the record was added by direct SQL insert into the production DB, not via the author panel; no peer-review
     information.

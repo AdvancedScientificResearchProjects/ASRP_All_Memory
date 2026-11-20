@@ -23,7 +23,7 @@ contradicts during""".split())
 WEAK_KINDS = {"lineage", "shared-person", "shared-term", "shared-date", "co-mention", "semantic", "usage"}
 PII = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]{2,}|\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d|\bИИН\b\s*:?\s*\d|\bIIN\b\s*:?\s*\d{6}")
 PII_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
-SRC = re.compile(r"^(sources/|ext/|https?://|v1:|decisions/|owner:)")
+SRC = re.compile(r"^(sources/|ext/|https?://|v1:|decisions/|archive/|owner:)")
 
 
 def ld(p):
@@ -103,6 +103,18 @@ def schema():
                 (err if x.get("status") == "proven" else warn).append(f"{f.name}:{fid}: source {src[:60]!r} not a path/URL")
             elif x.get("status") == "proven" and src.startswith("v1:"):
                 warn.append(f"{f.name}:{fid}: proven but source is only v1 memory")
+            st = x.get("status")
+            if st == "proven" and src.startswith("v1:"):
+                err.append(f"{f.name}:{fid}: proven with v1: source (use origin:)")
+            elif st == "proven" and SRC.match(src) and not re.match(r"(sources|ext)/", src) and ".repo-" not in fid \
+                    and not re.match(r"https://(doi\.org|pub\.orcid\.org|orcid\.org|osf\.io)", src):
+                err.append(f"{f.name}:{fid}: proven needs a sources/ or ext/ path:line, got {src[:50]!r}")
+            if st == "stated" and x.get("external") == "ok" and "self-description" not in str(x.get("note", "")):
+                err.append(f"{f.name}:{fid}: stated facts must be external caveat/no (or note self-description)")
+            if st == "proven" and re.search(r"not located|not found|cannot be proven", str(x.get("note", "")), re.I):
+                err.append(f"{f.name}:{fid}: proven but note says the claim is not located in the source")
+            if re.search(r"ext/documents/backups|/raw_data", src + " " + " ".join(map(str, x.get("also") or []))):
+                err.append(f"{f.name}:{fid}: source points into a data dump")
             if not x.get("origin"):
                 warn.append(f"{f.name}:{fid}: no origin")
             blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru"))
@@ -116,6 +128,10 @@ def schema():
                     err.append(f"links/{name}: unknown {k} {l.get(k)!r}")
             if l.get(key) not in types:
                 err.append(f"links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
+            if name == "strong" and l.get("status") == "proven" and not re.match(r"(sources|ext)/", str(l.get("source", ""))):
+                err.append(f"links/strong: proven {l.get('from')}-{l.get('type')}->{l.get('to')} needs a sources/ or ext/ source, got {str(l.get('source'))[:40]!r}")
+            if re.search(r"ext/documents/backups|/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
+                err.append(f"links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
             if name == "weak" and not l.get("why"):
                 err.append(f"links/weak: {l.get('from')}→{l.get('to')} has no `why`")
     pages = 0

@@ -22,7 +22,7 @@ facts:
   - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:20
   as_of: 2026-11-11
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: The base is built from a published book by Kokarev and Pavlov, a mirror of a hypercomplex-numbers journal site,
     and journal articles.
   say_ru: База собрана из опубликованной книги Кокарева и Павлова, зеркала сайта журнала по гиперкомплексным числам и журнальных
@@ -37,7 +37,7 @@ facts:
   source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:39
   as_of: 2026-11-11
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: The base holds about 588 analytical cards and 817 formulas (self-reported).
   say_ru: В базе около 588 аналитических карточек и 817 формул (самоотчёт).
   supersedes: null
@@ -72,13 +72,13 @@ facts:
   origin: fill:G2
   verified_by: provenance-auditor
 - id: hypercomplex-hyperbolic-math.conferences-2004-2019
-  claim: 'The mirrored hypercomplex.info site belongs to the journal "Hypercomplex Numbers in Geometry and Physics" and the
-    FERT conferences 2004-2019.'
+  claim: The mirrored hypercomplex.info site belongs to the journal "Hypercomplex Numbers in Geometry and Physics" and the
+    FERT conferences 2004-2019.
   status: stated
   source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:20
   as_of: 2026-11-11
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: The mirrored site covers a journal on hypercomplex numbers and conferences held from 2004 to 2019.
   say_ru: Зеркало сайта охватывает журнал по гиперкомплексным числам и конференции 2004-2019 годов.
   supersedes: null

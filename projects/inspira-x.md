@@ -14,7 +14,7 @@ clinical-validation article. The study repo is a synthesis of one data pack, wit
 
 ## How it came to be
 Applied for in KZ on 2025-09-20 [f:inspira-x-patent.filed-2025-09-20]; positive formal examination 2025-12-11
-[f:inspira-x-patent.formal-exam-positive-2025-12-11]. A pilot article appeared in ASRP's own journal [f:pub-inspira-x-validation.doi].
+[f:inspira-x-patent.stage]. A pilot article appeared in ASRP's own journal [f:pub-inspira-x-validation.doi].
 Positioned as the respiratory module of [[asrp-drift]] [f:inspira-x.s-inx-5].
 
 ## Built on
@@ -29,4 +29,4 @@ Positioned as the respiratory module of [[asrp-drift]] [f:inspira-x.s-inx-5].
 - Open: article content not extracted [f:inspira-x.oq-inx-1]; application missing from the cabinet snapshot [f:inspira-x-patent.not-in-cabinet-snapshot].
 
 ## How to say it outside
-"A prototype breathing-training system; a pilot article is published in ASRP's own journal; patent application is pending, applicants are individuals." [f:inspira-x-patent.applicants]
+"A prototype breathing-training system; a pilot article is published in ASRP's own journal; patent application is pending; the applicant record in the file is not settled (it lists the company alongside an individual)." [f:inspira-x-patent.applicants]

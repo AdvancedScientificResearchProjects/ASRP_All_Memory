@@ -4,7 +4,7 @@ facts:
   claim: Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (journal 'Brain and Nerves', OAText, vol.
     8, 2023-03-24).
   status: proven
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:25
+  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: ok
@@ -70,3 +70,16 @@ facts:
   supersedes: null
   origin: v1:materials/chronology.md:35
   verified_by: provenance-auditor
+- id: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  claim: Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:5
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:6
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023.
+  say_ru: Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023.
+  supersedes: null
+  origin: v1:maps/studies/banchenko-dream-research.md:31-34

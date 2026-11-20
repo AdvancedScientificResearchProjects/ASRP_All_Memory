@@ -7,7 +7,6 @@
 
 - **OSNOVA GmbH** — OSNOVA GmbH указана как партнёр на сайте ASRP. ⚠️ `osnova-gmbh.partner-collaborations-page`
 - **Медиа-лицензия РК KZ20VPY00087939** — Медиа-лицензия Казахстана KZ20VPY00087939 выдана 2024-02-21. `kz-media-license.number`
-- **Медиа-лицензия РК KZ20VPY00087939** — Медиа-лицензия Казахстана KZ20VPY00087939 выдана 21 февраля 2024 г. `kz-media-license.issued-2024-02-21`
 - **Товарный знак ASRP, свидетельство РК № 94456** — Товарный знак РК № 94456 защищает логотип ASRP, не продукт. `asrp-trademark-kz-94456.logo-mark`
 
 ## company
@@ -15,7 +14,6 @@
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC — компания во Флориде (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
-- **ASRP LLC (Florida)** — ASRP LLC зарегистрирована во Флориде 2017-10-10. `asrp-llc-florida.filed-date`
 - **ASRP LLC (Florida)** — ASRP LLC действует во Флориде (восстановлена 2025-06-10). `asrp-llc-florida.reinstated-active`
 - **ASRP LLC (Florida)** — В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова. `asrp-llc-florida.authorized-members`
 - **ASRP LLC (Florida)** — Юридический адрес — адрес регистрационного агента в Сент-Питерсберге, Флорида, не операционный офис. ⚠️ `asrp-llc-florida.registered-agent-address`
@@ -23,15 +21,12 @@
 - **ASRP LLC (Florida)** — ROR-идентификатор ASRP — 03v7hjb52. `asrp-llc-florida.ror-id`
 - **ASRP LLC (Florida)** — DOI с префиксом 10.66082 — самоиздание ASRP. ⚠️ `asrp-llc-florida.crossref-prefix`
 - **ASRP LLC (Florida)** — ASRP LLC зарегистрирована во Флориде 10 октября 2017 г. `asrp-llc-florida.founded`
-- **ASRP LLC (Florida)** — ASRP LLC восстановлена во Флориде 10 июня 2025 г., статус active. `asrp-llc-florida.reinstated-2025-06-10`
 - **ASRP UK entity (dissolved 2019)** — Британская компания 11022831 ликвидирована 2019-03-26; не действующее юрлицо. `asrp-uk-entity.dissolved`
-- **ASRP UK entity (dissolved 2019)** — Британская компания 11022831 распущена 26 марта 2019 г. и не является действующим юрлицом. `asrp-uk-entity.dissolved-2019`
-- **ASRP ТОО ПНИР (Kazakhstan)** — ТОО ПНИР — казахстанское ТОО (БИН 240140033296). `asrp-too-pnir-kazakhstan.bin`
+- **ASRP ТОО ПНИР (Kazakhstan)** — ТОО ПНИР — казахстанское ТОО, зарегистрировано в январе 2024. ⚠️ `asrp-too-pnir-kazakhstan.bin`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Заявки поданы изобретателями как физлицами; ТОО — адрес для переписки и плательщик пошлин. ⚠️ `asrp-too-pnir-kazakhstan.not-patent-applicant`
-- **ASRP ТОО ПНИР (Kazakhstan)** — Документа о передаче заявок компании нет. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
-- **ASRP ТОО ПНИР (Kazakhstan)** — Заявки поданы изобретателями как физлицами; ТОО - только адрес переписки и плательщик пошлин. `asrp-too-pnir-kazakhstan.c15-applicants`
-- **ASRP ТОО ПНИР (Kazakhstan)** — Передачи прав ТОО ASRP не произведено. `asrp-too-pnir-kazakhstan.c15-no-assignment`
-- **ASRP ТОО ПНИР (Kazakhstan)** — ТОО ПНИР зарегистрировано в Казахстане 27 января 2024 г. `asrp-too-pnir-kazakhstan.registered-2024`
+- **ASRP ТОО ПНИР (Kazakhstan)** — Документ о передаче заявок компании неизвестен по состоянию на июнь 2026. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
+- **ASRP ТОО ПНИР (Kazakhstan)** — Для FBHFS, GFS, Biophotonic и Drift в таблицах репозиториев заявителями указаны физические лица; записи о заявителях Inspira-X и Axionetic не подтверждены. ⚠️ `asrp-too-pnir-kazakhstan.c15-applicants`
+- **ASRP ТОО ПНИР (Kazakhstan)** — Документ о передаче прав неизвестен по состоянию на июнь 2026. ⚠️ `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **DARPA BAA proposal-portal access** — ASRP зарегистрирована для подачи заявок в системе DARPA BAA; это не грант. ⚠️ `darpa-baa-access.accreditation`
 - **DARPA BAA proposal-portal access** — ASRP зарегистрировалась на портале предложений DARPA BAA 16 сентября 2025 г.; это доступ к порталу, не грант. ⚠️ `darpa-baa-access.registered-2025-09-16`
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
@@ -44,10 +39,10 @@
 - **Waverox** — Waverox указан вместе с Neiry как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
 - **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Национальная заявка Axionetic — KZ 2025/0592.1 (июнь 2025). `axionetic-patent.number-and-filing`
 - **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Axionetic прошла формальную экспертизу в сентябре 2025; дальнейшие стадии не подтверждены. ⚠️ `axionetic-patent.stage`
-- **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Заявители — изобретатели как физлица. `axionetic-patent.applicants`
+- **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Изобретатели — три физических лица, переписка с ведомством подписана ими; формальный заявитель по документам здесь не подтверждён. ⚠️ `axionetic-patent.applicants`
 - **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Международная (PCT) заявка Axionetic считается изъятой с мая 2026. `axionetic-patent.pct-withdrawn`
 - **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Первая заявка Axionetic (2024/0998.1) отозвана в марте 2025. ⚠️ `axionetic-patent.predecessor-2024-0998-1`
-- **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Национальная заявка ASRP.art KZ 2025/0592.1 действительна (это заявка, не выданный патент). `axionetic-patent.c1-national`
+- **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Заявка KZ 2025/0592.1 подана 2025-06-20 и прошла формальную экспертизу 2025-09-17; её текущий статус не подтверждён (нет в снимке кабинета от 2026-07-14). Это заявка, а не выданный патент. ⚠️ `axionetic-patent.c1-national`
 - **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Международная заявка PCT/KZ2026/000010 считается изъятой с 2026-05-12; не называть её действующей. `axionetic-patent.c1-pct`
 - **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — 412362 - входящий номер, а не номер PCT-заявки. ⚠️ `axionetic-patent.c1-pct-412362`
 - **Досье патентной заявки — ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО** — Первая казахстанская заявка на систему ASRP.art подана 18 ноября 2024 г. (№ 2024/0998.1). `axionetic-patent.first-application-filed-2024-11-18`
@@ -74,19 +69,19 @@
 - **GFS — Global Forecasting System (Kazpatent)** — Первая заявка GFS (2024/1018.1) отозвана в апреле 2025; действует 2025/1096.1. ⚠️ `gfs-patent.predecessor-2024-1018-1`
 - **GFS — Global Forecasting System (Kazpatent)** — Первая заявка GFS отозвана в апреле 2025 и подана заново как KZ 2025/1096.1 в ноябре 2025. `gfs-patent.c13-withdrawn`
 - **GFS — Global Forecasting System (Kazpatent)** — Первая казахстанская заявка на GFS подана 27 ноября 2024 г. `gfs-patent.first-application-filed-2024-11-27`
-- **GFS — Global Forecasting System (Kazpatent)** — Первая заявка на GFS отозвана 1 апреля 2025 г. и подана заново в ноябре 2025 г. `gfs-patent.first-application-withdrawn-2025-04-01`
 - **GFS — Global Forecasting System (Kazpatent)** — Действующая заявка на GFS (2025/1096.1) подана 8 ноября 2025 г. `gfs-patent.refiled-2025-11-08`
+- **GFS — Global Forecasting System (Kazpatent)** — Ответ об изменении состава авторов по первой заявке GFS направлен 2024-12-23. ⚠️ `gfs-patent.authors-change-reply-2024-12-23`
+- **GFS — Global Forecasting System (Kazpatent)** — Ведомство направило запрос формальной экспертизы 2026-01-06 со сроком до 2026-04-06. ⚠️ `gfs-patent.formal-exam-query-2026-01-06`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X — заявка KZ 2025/0914.1 (сентябрь 2025); 399693 — входящий номер, не патент. `inspira-x-patent.number-and-filing`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X прошла формальную экспертизу в декабре 2025; начало экспертизы по существу не подтверждено. ⚠️ `inspira-x-patent.stage`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Заявители — физлица; запись о втором заявителе в деле двусмысленна. ⚠️ `inspira-x-patent.applicants`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Заявка Inspira-X (2025/0914.1) подана 20 сентября 2025 г. `inspira-x-patent.filed-2025-09-20`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Заявка Inspira-X прошла формальную экспертизу 11 декабря 2025 г. `inspira-x-patent.formal-exam-positive-2025-12-11`
 - **Neiry** — Neiry указана как партнёр на сайте ASRP. ⚠️ `neiry.partner-collaborations-page`
 - **Rebis** — Rebis указан как партнёр на сайте ASRP. ⚠️ `rebis.partner-collaborations-page`
 - **Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА** — Биофотонная нейродиагностическая система — заявка KZ 2025/1097.1 (ноябрь 2025). `biophotonic-patent.number-and-filing`
 - **Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА** — Biophotonic на июль 2026 — экспертиза по существу (по кабинету). ⚠️ `biophotonic-patent.stage`
 - **Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА** — Заявители — изобретатели как физлица. `biophotonic-patent.applicants-three-cofounders`
 - **Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА** — Заявка Biophotonic (2025/1097.1) подана 8 ноября 2025 г. `biophotonic-patent.filed-2025-11-08`
+- **Досье патентной заявки — БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА** — Формальная экспертиза Biophotonic завершена в марте 2026; отчёт по существу заявители ожидают в конце 2027. ⚠️ `biophotonic-patent.formal-exam-completed-2026-03-18`
 - **Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…** — Drift — заявка KZ 2026/0347.1 (март 2026). `drift-patent.number-and-filing`
 - **Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…** — Заявители — двое физлиц. `drift-patent.applicants`
 - **Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…** — Drift — одна заявка; 413554 — входящий номер, 2026/0347.1 — регистрационный. ⚠️ `drift-patent.renumbering-413554`
@@ -110,7 +105,7 @@
 
 ## science
 
-- **Kazpatent** — У ASRP есть заявки в Казпатент; выданных патентов нет. `kazpatent.no-granted-patents`
-- **Kazpatent** — Документально подтверждены шесть номерных заявок в Казпатент; выданных патентов нет. ⚠️ `kazpatent.documented-count`
+- **Kazpatent** — Заявки поданы изобретателями как физлицами; выдача патента по документам не подтверждена на 2026-07-14. ⚠️ `kazpatent.no-granted-patents`
+- **Kazpatent** — Документально подтверждены шесть номерных заявок в Казпатент (подали изобретатели); выдача не подтверждена на 2026-07-14. ⚠️ `kazpatent.documented-count`
 - **Kazpatent** — Документально подтверждены 6 национальных заявок; «восемь патентов» не говорить. ⚠️ `kazpatent.c15-count`
 - **Open Science Framework (OSF)** — osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. ⚠️ `osf.prereg-jgt3h-2026-04-22`

@@ -74,7 +74,7 @@ facts:
   claim: All 7 Kazpatent documentation repos live under the personal GitHub account denisbanchenko, outside the ASRP organisation
     — a single point of failure for the only pre-grant documentation.
   status: proven
-  source: https://github.com/denisbanchenko?tab=repositories
+  source: sources/legal/corporate/README.md:193
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: 'no'

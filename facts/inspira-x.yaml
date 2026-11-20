@@ -35,20 +35,21 @@ facts:
   - sources/research-hub/studies/inspira-x/guide/ETHICS.md:50
   verified_by: provenance-auditor
 - id: inspira-x.s-inx-2
-  claim: '''22 breathing methodologies'' is a number only; no list in the source; applications KZ 2025/0914.1 (main) and KZ
-    2025/1097.1 (complementary) are recorded as is; the methodology table is TO VERIFY.'
+  claim: '''22 breathing methodologies'' is a count only: the source says it does NOT enumerate them (breathing-methodologies.md:3-4);
+    the KZ 2025/0914.1 (main) and KZ 2025/1097.1 (complementary) numbers are recorded as ''pending, not granted'' (README:42).'
   status: proven
   source: sources/research-hub/studies/inspira-x/clinical-validation/analysis/breathing-methodologies.md:4
   as_of: 2026-11-19
   checked: '2026-11-20'
   external: ok
-  say_en: The '22 methodologies' figure has no list behind it; the two KZ numbers are recorded unverified.
-  say_ru: 22 методики дыхания — только число; перечня в источнике нет; заявки KZ 2025/0914.1 (основная) и KZ 2025/1097.1 (комплементарная)
-    записаны как есть - Таблица методик — TO VERIFY
+  say_en: The '22 methodologies' figure has no list behind it.
+  say_ru: За цифрой «22 методики» нет перечня.
   ledger: S-INX-2
   supersedes: null
   origin: v1:materials/claims-ledger.md:173
   verified_by: provenance-auditor
+  also:
+  - sources/research-hub/studies/inspira-x/README.md:42
 - id: inspira-x.s-inx-3
   claim: 'Claim: the article validates the device and the respiratory biosensor in the DAAT stack. The article text (abstract,
     N, results) is not in the repo; the DAAT link is declarative; verified_against_source: true contradicts the missing text.'
@@ -58,9 +59,8 @@ facts:
   checked: '2026-11-20'
   external: caveat
   say_en: The claim that the article validates Inspira-X within the DAAT stack is unsupported by the repo.
-  say_ru: 'Статья валидирует устройство и респираторный биосенсор в стеке DAAT - Текста статьи (аннотация, N, результаты)
-    в репо нет; связь с DAAT — декларативная, протокол DAAT не сверен; `verified_against_source: true` расходится с отсутствием
-    текста'
+  say_ru: 'Текста статьи (аннотация, N, результаты) в репо нет; связь с DAAT — декларативная, протокол DAAT не сверен; `verified_against_source:
+    true` расходится с отсутствием текста'
   ledger: S-INX-3
   supersedes: null
   origin: v1:materials/claims-ledger.md:174
@@ -74,8 +74,7 @@ facts:
   checked: '2026-11-20'
   external: caveat
   say_en: KZ 2025/0914.1 is not confirmed in the Kazpatent cabinet; its examination stage is unverified.
-  say_ru: Заявка KZ 2025/0914.1 прошла формальную экспертизу, содержательная ожидается - Записано как provisional; в аутентифицированном
-    кабинете не найдена, официальные материалы pending
+  say_ru: Записано как provisional; в аутентифицированном кабинете не найдена, официальные материалы pending
   ledger: S-INX-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:175
@@ -90,8 +89,7 @@ facts:
   external: caveat
   say_en: Inspira-X as a drift module, the pre-order channel and B2B plans are claims with no documented data flow or launch
     date.
-  say_ru: Inspira-X — модуль ASRP.drift; предзаказ через ASRP LLC (Florida); B2B спортивное питание - Заявлено со стороны
-    drift в другом репо, потока данных нет; плана без даты запуска
+  say_ru: Заявлено со стороны drift в другом репо, потока данных нет; плана без даты запуска
   ledger: S-INX-5
   supersedes: null
   origin: v1:materials/claims-ledger.md:176

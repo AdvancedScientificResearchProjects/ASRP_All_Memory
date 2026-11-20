@@ -17,7 +17,7 @@ repos (model, API, site, bot, infrastructure, study); the product plane does not
 - Name collision: the 2018 US copyright "Global Foresight System" is Banchenko's personally [f:gfs.us-copyright-2018-08-27];
   the title differs from "Forecasting" [f:gfs.mf59-title].
 - First public text of the idea: media interview 2024-10-06 [f:gfs.idea-first-text-2024-10-06], then the first filing
-  [f:gfs-patent.first-application-filed-2024-11-27], withdrawn [f:gfs-patent.first-application-withdrawn-2025-04-01] and refiled
+  [f:gfs-patent.first-application-filed-2024-11-27], withdrawn [f:gfs-patent.c13-withdrawn] and refiled
   [f:gfs-patent.refiled-2025-11-08]. This mirrors ASRP.art [f:asrp-art.withdraw-refile-parallel-gfs].
 - Whitepaper with GMS in 2025 [f:pub-gms-gfs-whitepaper.published-2025-01]; the only empirical test is a 2024 regression on ten rows [f:global-forecasting-system.s-gfs-3].
 

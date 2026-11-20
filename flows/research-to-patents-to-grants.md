@@ -38,4 +38,4 @@ No patent is granted and no grant is awarded [f:kazpatent.no-granted-patents]. T
 which also misnames the holder [f:asrp-science.oq-jrn-2].
 
 ## How to say it outside
-"Patent applications filed by the inventors as individuals; no grant awarded" [f:kazpatent.no-granted-patents].
+"Patent applications filed by the inventors as individuals; no grant documented as of 2026-07-14" [f:kazpatent.no-granted-patents].

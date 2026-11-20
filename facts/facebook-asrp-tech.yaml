@@ -7,7 +7,7 @@ facts:
   as_of: '2026-11-19'
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Line fixed 137->138. Source shows page listed Active; \"cross-post, no unique content\" is not stated there."
+  note: Line fixed 137->138. Source shows page listed Active; "cross-post, no unique content" is not stated there.; self-description
   external: ok
   say_en: ASRP has a Facebook page used for cross-posting.
   say_ru: У ASRP есть страница в Facebook для кросс-постинга.

@@ -22,7 +22,7 @@ the documents show the parts, but only some of the links between them.
   the Telegram bot arrives in 2023 as the dream-diary tool [f:asrp-media.bot-cta-in-articles].
 - **2024-10 to 2025-08: deep-tech turn.** Media starts carrying forecasting [f:asrp-media.you-have-match-2024-10-06],
   hyperbolic-field [f:asrp-media.hyperbolic-fields-2025-03-12] and UAP themes [f:asrp-media.ot-temnoj-2025-08-10].
-- **2024: legal base.** The Kazakhstan media licence for asrp.media was issued in 2024 [f:kz-media-license.issued-2024-02-21].
+- **2024: legal base.** The Kazakhstan media licence for asrp.media was issued in 2024 [f:kz-media-license.number].
 - **2026: journal and studies.** The first journal record is in 2026 [f:asrp-science.first-record-2026-04-11]; the school hosts one yeast cohort [f:asrp-science.003-uses-school-cohort].
 
 ## Built on

@@ -18,10 +18,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Body Food System** — Body Food System was copyright-registered in the US in 2018 (TXu002116250) by an individual author. ⚠️ `body-food-system.us-copyright-2018-09-08`
 - **Body Food System** — Body Food System dates from 2018 and was publicly described in 2021. ⚠️ `body-food-system.first-appearance`
 - **Body Food System** — Body Food System is an ASRP nutrition concept from 2018, separate from GFS. ⚠️ `body-food-system.origin-answers-open-question`
+- **Body Food System** — A public US copyright-office record number is referenced for Body Food (30445851); no Kazakh application is documented for it. ⚠️ `body-food-system.public-record-30445851`
 - **KZ media license KZ20VPY00087939 (2024-02-21)** — ASRP holds Kazakhstan media licence KZ20VPY00087939 (issued 2024-02-21). `kz-media-license.number`
-- **KZ media license KZ20VPY00087939 (2024-02-21)** — The Kazakhstan media licence KZ20VPY00087939 was issued on 21 February 2024. `kz-media-license.issued-2024-02-21`
 - **Kapusta.money** — Kapusta is a points balance in a 2021 database column, earned by posting dreams. `kapusta-money.c11-balance`
-- **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. `kapusta-money.c14-narrow`
+- **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
 - **OSNOVA GmbH** — OSNOVA GmbH is listed as a collaboration partner on the ASRP site. ⚠️ `osnova-gmbh.partner-collaborations-page`
 
@@ -30,7 +30,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC is a Florida limited liability company (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
-- **ASRP LLC (Florida)** — ASRP LLC was incorporated in Florida on 2017-10-10. `asrp-llc-florida.filed-date`
 - **ASRP LLC (Florida)** — ASRP LLC is active in Florida (reinstated 2025-06-10). `asrp-llc-florida.reinstated-active`
 - **ASRP LLC (Florida)** — The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova. `asrp-llc-florida.authorized-members`
 - **ASRP LLC (Florida)** — The registered address is a registered-agent address in St. Petersburg, Florida, not an operating office. ⚠️ `asrp-llc-florida.registered-agent-address`
@@ -38,24 +37,23 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP LLC (Florida)** — ASRP's ROR identifier is 03v7hjb52. `asrp-llc-florida.ror-id`
 - **ASRP LLC (Florida)** — DOIs under prefix 10.66082 are ASRP self-published. ⚠️ `asrp-llc-florida.crossref-prefix`
 - **ASRP LLC (Florida)** — ASRP LLC was registered in Florida on 10 October 2017. `asrp-llc-florida.founded`
-- **ASRP LLC (Florida)** — ASRP LLC was reinstated in Florida on 10 June 2025 and is active. `asrp-llc-florida.reinstated-2025-06-10`
 - **ASRP UK entity (dissolved 2019)** — The UK company 11022831 is dissolved (2019-03-26); it is not an active entity. `asrp-uk-entity.dissolved`
-- **ASRP UK entity (dissolved 2019)** — The UK company 11022831 was dissolved on 26 March 2019 and is not a current legal entity. `asrp-uk-entity.dissolved-2019`
-- **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR is a Kazakhstan LLP (BIN 240140033296). `asrp-too-pnir-kazakhstan.bin`
+- **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR is a Kazakhstan LLP registered in January 2024. ⚠️ `asrp-too-pnir-kazakhstan.bin`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Patent applications are filed by the inventors as individuals; the LLP is the correspondence address and fee payer. ⚠️ `asrp-too-pnir-kazakhstan.not-patent-applicant`
-- **ASRP ТОО ПНИР (Kazakhstan)** — There is no document transferring the patent applications to the company. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
-- **ASRP ТОО ПНИР (Kazakhstan)** — Patent applications are filed by the inventors as individuals; ASRP TOO PNIR is only the correspondence address and fee payer. `asrp-too-pnir-kazakhstan.c15-applicants`
-- **ASRP ТОО ПНИР (Kazakhstan)** — No rights assignment to ASRP TOO PNIR has been made. `asrp-too-pnir-kazakhstan.c15-no-assignment`
-- **ASRP ТОО ПНИР (Kazakhstan)** — ASRP TOO PNIR was registered in Kazakhstan on 27 January 2024. `asrp-too-pnir-kazakhstan.registered-2024`
+- **ASRP ТОО ПНИР (Kazakhstan)** — No document transferring the applications to the company is known as of June 2026. ⚠️ `asrp-too-pnir-kazakhstan.no-assignment-document`
+- **ASRP ТОО ПНИР (Kazakhstan)** — For FBHFS, GFS, Biophotonic and Drift the repo tables list individuals as applicants; the Inspira-X and Axionetic applicant records are not settled. ⚠️ `asrp-too-pnir-kazakhstan.c15-applicants`
+- **ASRP ТОО ПНИР (Kazakhstan)** — No assignment document is known as of June 2026. ⚠️ `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **Aleksandr Gromyko** — ORCID iD: 0009-0004-1664-5927. `aleksandr-gromyko.orcid`
-- **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — A technical report without a DOI. `pub-bci-neural-review.no-doi`
-- **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — The BCI neural review is dated October 2025. `pub-bci-neural-review.dated-2025-10`
+- **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — A technical report without a DOI. ⚠️ `pub-bci-neural-review.no-doi`
+- **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — The BCI neural review is dated October 2025. ⚠️ `pub-bci-neural-review.dated-2025-10`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — DOI 10.33140/IIMJ.02.01.06. `pub-dream-synchronisation.doi`
-- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — The dream-synchronisation article was published in 2024. `pub-dream-synchronisation.published-2024`
+- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — The dream-synchronisation article was published in 2024. ⚠️ `pub-dream-synchronisation.published-2024`
+- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024. ⚠️ `pub-dream-synchronisation.submit-accept-publish-2024`
+- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — A press item of 18 January 2024 reported the dream-synchronisation results. ⚠️ `pub-dream-synchronisation.press-2024-01-18`
 - **Banchenko-Market (concept)** — Banchenko-Market is ASRP's concept of a global market for lucid dreams and altered states of consciousness (concept, not an operating market). ⚠️ `banchenko-market.definition`
 - **Banchenko-Market (concept)** — The market idea has a printed trail from January 2022. ⚠️ `banchenko-market.first-appearance`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — DOI 10.55186/2413046X_2023_8_8_414. `pub-banchenko-market.doi`
-- **Banchenko-Market — Funding for Fundamental Science via Blockchain** — Banchenko-Market was published in the Moscow Economic Journal in August 2023. `pub-banchenko-market.published-2023-08`
+- **Banchenko-Market — Funding for Fundamental Science via Blockchain** — Banchenko-Market was published in the Moscow Economic Journal in August 2023. ⚠️ `pub-banchenko-market.published-2023-08`
 - **Banchenko-Technology Set** — A bundle of ASRP methods described in publications #5 and #7; its patent application has no confirmed number. ⚠️ `banchenko-technology-set.definition`
 - **DARPA BAA proposal-portal access** — ASRP is registered to submit proposals in the DARPA BAA system; this is not an award. ⚠️ `darpa-baa-access.accreditation`
 - **DARPA BAA proposal-portal access** — ASRP registered on the DARPA BAA proposal portal on 16 September 2025; this is portal access, not an award. ⚠️ `darpa-baa-access.registered-2025-09-16`
@@ -64,31 +62,33 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Denis Y. Banchenko** — Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020. ⚠️ `denis-banchenko.school-author-2020`
 - **Era 2023: dream research and first publications** — In 2023 ASRP media published a wave of lucid-dreaming articles. ⚠️ `era-2023-dream-publications.media-wave-2023`
 - **Era 2023: dream research and first publications** — ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024. `era-2023-dream-publications.media-chronology`
-- **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — DOI 10.33425/2690-8077.1119. `pub-forecasting-banchenko-technology.doi`
-- **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119). `pub-forecasting-banchenko-technology.published-2024`
+- **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — DOI 10.33425/2690-8077.1119. ⚠️ `pub-forecasting-banchenko-technology.doi`
+- **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119). ⚠️ `pub-forecasting-banchenko-technology.published-2024`
+- **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024. ⚠️ `pub-forecasting-banchenko-technology.submit-accept-publish-2024`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — GFS's product plane has been unreachable since 2026-08-06: only billing/admin routes exist and no forecast route. `global-forecasting-system.s-gfs-1`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Kapusta is a points balance, not an accuracy credit; GFS's real money-handling code is a Polymarket betting module. `global-forecasting-system.s-gfs-2`
+- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Kapusta is a points balance, not an accuracy credit; GFS's real money-handling code is a Polymarket betting module. ⚠️ `global-forecasting-system.s-gfs-2`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The only empirical test behind GFS is a 10-row regression with no significant results. `global-forecasting-system.s-gfs-3`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS hackathon win, LLP patent holding, live API and biosensor input are not supported by the cited evidence. ⚠️ `global-forecasting-system.s-gfs-4`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS 'pass' count has no consistent meaning; do not cite a pass number. ⚠️ `global-forecasting-system.s-gfs-5`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead. ⚠️ `global-forecasting-system.s-gfs-6`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis. ⚠️ `global-forecasting-system.openapi-2026-08-11`
-- **Grivtsova stress diagnostics & management** — Journal DOI 10.58372/2835-6276.1206. `pub-grivtsova-stress.doi`
-- **Grivtsova stress diagnostics & management** — The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). `pub-grivtsova-stress.published-2024`
+- **Grivtsova stress diagnostics & management** — Journal DOI 10.58372/2835-6276.1206. ⚠️ `pub-grivtsova-stress.doi`
+- **Grivtsova stress diagnostics & management** — The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). ⚠️ `pub-grivtsova-stress.published-2024`
 - **HFAS - Hyperbolic Field Agricultural Systems (product brand)** — HFAS is a planned product brand built on the FBHFS patent application; efficacy is not independently demonstrated. ⚠️ `hfas.definition`
 - **Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…** — External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. `ref-hameroff-penrose-2014-orch-or.doi`
 - **Hyperbolic field (research direction)** — Results so far are preliminary, self-published, and not independently replicated. `hyperbolic-field.no-independent-replication`
+- **Hyperbolic field (research direction)** — The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication. ⚠️ `hyperbolic-field.zafar-doi-not-asrp`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. ⚠️ `pub-inspira-x-validation.doi`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — ResearchGate id 404163473. `pub-inspira-x-validation.rg-id`
+- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — ResearchGate id 404163473. ⚠️ `pub-inspira-x-validation.rg-id`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. `pub-inspira-x-validation.c18-design`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — Several percentages in the Inspira-X article do not match its own tables. ⚠️ `pub-inspira-x-validation.c18-percent`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X validation article is dated 13 Sept 2025 in its header; the journal record was created on 11 April 2026. ⚠️ `pub-inspira-x-validation.journal-record-2026-04-11`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The Axionetic national application is KZ 2025/0592.1 (filed June 2025). `axionetic-patent.number-and-filing`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — Axionetic passed formal examination in September 2025; later stages are unconfirmed. ⚠️ `axionetic-patent.stage`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The applicants are the inventors as individuals. `axionetic-patent.applicants`
+- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The inventors are three individuals and correspondence with the patent office is signed by them; the formal applicant of record is not confirmed here. ⚠️ `axionetic-patent.applicants`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The international (PCT) application for Axionetic is deemed withdrawn since May 2026. `axionetic-patent.pct-withdrawn`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — A first Axionetic application (2024/0998.1) was withdrawn in March 2025. ⚠️ `axionetic-patent.predecessor-2024-0998-1`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The ASRP.art national application KZ 2025/0592.1 is valid (a patent application, not a granted patent). `axionetic-patent.c1-national`
+- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — Application KZ 2025/0592.1 was filed on 2025-06-20 and passed formal examination on 2025-09-17; its current status is not confirmed (not in the 2026-07-14 cabinet snapshot). It is an application, not a granted patent. ⚠️ `axionetic-patent.c1-national`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The PCT application PCT/KZ2026/000010 has been withdrawn since 2026-05-12; do not describe it as active. `axionetic-patent.c1-pct`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — 412362 is an incoming number of the filing, not a PCT application number. ⚠️ `axionetic-patent.c1-pct-412362`
 - **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The first Kazakhstan application for the ASRP.art system was filed on 18 November 2024 (no. 2024/0998.1). `axionetic-patent.first-application-filed-2024-11-18`
@@ -107,8 +107,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **NeuroSputnik** — NeuroSputnik is listed as a collaboration partner on the ASRP site. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Neurointerface (ASRP usage)** — In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not a product. ⚠️ `neurointerface.definition`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — DOI 10.15761/JBN.1000134. `pub-lucid-dreaming-induction.doi`
-- **Technological Transformations — GMS / GFS architectural whitepaper** — Journal DOI 10.33140/JIBF.03.01.03. `pub-gms-gfs-whitepaper.doi`
-- **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). `pub-gms-gfs-whitepaper.published-2025-01`
+- **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023. ⚠️ `pub-lucid-dreaming-induction.submit-accept-publish-2023`
+- **Technological Transformations — GMS / GFS architectural whitepaper** — Journal DOI 10.33140/JIBF.03.01.03. ⚠️ `pub-gms-gfs-whitepaper.doi`
+- **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). ⚠️ `pub-gms-gfs-whitepaper.published-2025-01`
+- **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. ⚠️ `pub-gms-gfs-whitepaper.submit-accept-2024-12`
 - **Tesla Business Program accreditation** — ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP reports accreditation in the Tesla Business Program in August 2025. ⚠️ `tesla-business-program.accredited-2025-08-22`
 - **Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…** — External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. `ref-tononi-2008-iit.doi`
@@ -124,7 +126,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **ASRP.art** — The ASRP.art repo itself marks neurodata valuation as unsupported and state transfer as not claimed. `asrp-art.c17-claims-status`
 - **ASRP.art** — The painting 'Bearer of Souls' (ASRP.art) is copyright-registered (VAu001586295), registration date 4 January 2026. `asrp-art.copyright-vau-2026-01-04`
-- **ASRP.art** — ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). `asrp-art.printed-mention-2024`
+- **ASRP.art** — ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). ⚠️ `asrp-art.printed-mention-2024`
 - **ASRP.art** — The Kaplan 2024 reference is a podcast episode, not a journal article. `asrp-art.kaplan-2024-not-a-paper`
 - **ASRP.art** — The platform hypothesis is unvalidated; there is no empirical data, ethics approval, preregistration or replication yet. `asrp-art.s-axa-1`
 - **ASRP.art** — Only a limited synthetic demo of the registry exists as code; passport examples are placeholders. `asrp-art.s-axa-2`
@@ -135,8 +137,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.art** — Evidence stops at literature-level support; the platform hypothesis (L5) is not validated and state transfer (L6) is speculative. `asrp-art.s-axa-9`
 - **ASRP.art** — The Artist Passport is a specification only; no part of it is built. `asrp-art.artist-passport-specified`
 - **ASRP.art** — ASRP.art grew out of the dream and blockchain-funding articles of 2023-2024, followed by the 2025 GMS/GFS paper. `asrp-art.publication-chain-2023-2026`
+- **ASRP.art** — The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results. ⚠️ `asrp-art.market-layer-2025`
+- **ASRP.art** — The ASRP.art repo was audited by AI-run reviews (October 2026); there is no human research group behind it. ⚠️ `asrp-art.audit-set-multiagent`
 - **ASRP.drift (PlayOne)** — No mechanism is documented for drift feeding DAAT or other subsystems. `asrp-drift.c23-dAAT-edge`
-- **ASRP.drift (PlayOne)** — The ASRP.drift study consists of two documents and a graph; there is no code, data or measurements. `asrp-drift.s-drf-1`
+- **ASRP.drift (PlayOne)** — The ASRP.drift study consists of two documents and a graph; there is no code, data or measurements. ⚠️ `asrp-drift.s-drf-1`
 - **ASRP.drift (PlayOne)** — The claim that drift feeds five subsystems is stated by drift only and is not confirmed from the other side. ⚠️ `asrp-drift.s-drf-2`
 - **ASRP.drift (PlayOne)** — Links of drift to Inspira-X, Kapustin Markers and DAAT are declared by drift; no technical mechanism is documented. ⚠️ `asrp-drift.s-drf-3`
 - **ASRP.drift (PlayOne)** — KZ 413554 is a patent application whose examination status is unconfirmed. ⚠️ `asrp-drift.s-drf-4`
@@ -198,11 +202,11 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter is a 3D-printed plastic body with two perpendicular coils and a pyramid, driven by an audio amplifier. `hyperbolic-emitter-generator.as-built-plastic`
 - **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter design goes back to 2022 drawings. ⚠️ `hyperbolic-emitter-generator.first-appearance`
 - **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — A knowledge base on hypercomplex numbers and Finsler geometry that the team's maths agents use. `hypercomplex-hyperbolic-math.what-it-is`
-- **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The base is built from a published book by Kokarev and Pavlov, a mirror of a hypercomplex-numbers journal site, and journal articles. `hypercomplex-hyperbolic-math.sources`
-- **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The base holds about 588 analytical cards and 817 formulas (self-reported). `hypercomplex-hyperbolic-math.size`
+- **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The base is built from a published book by Kokarev and Pavlov, a mirror of a hypercomplex-numbers journal site, and journal articles. ⚠️ `hypercomplex-hyperbolic-math.sources`
+- **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The base holds about 588 analytical cards and 817 formulas (self-reported). ⚠️ `hypercomplex-hyperbolic-math.size`
 - **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The cards are AI-written analyses of sources, not peer-reviewed work. `hypercomplex-hyperbolic-math.cards-not-peer-reviewed`
 - **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The mathematical sources describe emitter effects but give no reproducible experimental protocol. `hypercomplex-hyperbolic-math.no-emitter-protocol`
-- **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The mirrored site covers a journal on hypercomplex numbers and conferences held from 2004 to 2019. `hypercomplex-hyperbolic-math.conferences-2004-2019`
+- **Hypercomplex numbers and hyperbolic fields (maths knowledge base)** — The mirrored site covers a journal on hypercomplex numbers and conferences held from 2004 to 2019. ⚠️ `hypercomplex-hyperbolic-math.conferences-2004-2019`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — The image-scoring code of the yeast study was modelled on the plasma study's code. `study-toolchain.provider-layer-lineage`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — The README and figure tooling is copied between study repositories rather than shared. `study-toolchain.svgkit-identical`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — Only the plant study's blind image test includes a flip control for position bias. `study-toolchain.blind-photo-protocol`
@@ -219,7 +223,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — Interview-stage statements; the study is documented separately. ⚠️ `asrp-media.asrpart-2024-12-18`
 - **ASRP.media** — The hyperbolic field first reached the media in 2025-03 as an interview, before the 2026 studies. ⚠️ `asrp-media.hyperbolic-fields-2025-03-12`
 - **ASRP.media** — UAP appears in media in 2025-08 as an interview. ⚠️ `asrp-media.ot-temnoj-2025-08-10`
-- **ASRP.media** — The media archive also covers the 2025 BlockJam event. `asrp-media.blockjam-2025-09-10`
+- **ASRP.media** — The media archive also covers the 2025 BlockJam event. ⚠️ `asrp-media.blockjam-2025-09-10`
 - **ASRP.media** — Latest dated media item in the mirror is 2025-12. ⚠️ `asrp-media.dubna-2025-12-09`
 - **ASRP.media** — The journal is ASRP's own self-published venue. ⚠️ `asrp-media.journal-creator-line`
 - **ASRP.media** — Say 'ASRP.science is ASRP's own journal'; no peer review is documented. ⚠️ `asrp-media.journal-listed-as-channel`
@@ -256,14 +260,16 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System** — GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. ⚠️ `gfs.definition`
 - **GFS — Global Forecasting System** — The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent filing; this is a statement of the idea, not a validated result. ⚠️ `gfs.idea-first-text-2024-10-06`
 - **GFS — Global Forecasting System** — One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested hypothesis. ⚠️ `gfs.antenna-hypothesis`
+- **GFS — Global Forecasting System** — GFS v0.1.0 (MVP) dates from 12 September 2025; v1.0.0 is labelled 'Production' (14 October 2025); v2.0.0 is a plan. ⚠️ `gfs.build-versions-2025`
 - **GFS — Global Forecasting System (Kazpatent)** — GFS is patent application KZ 2025/1096.1 (filed November 2025). `gfs-patent.number-and-filing`
 - **GFS — Global Forecasting System (Kazpatent)** — GFS was at substantive examination as of July 2026 per the cabinet. ⚠️ `gfs-patent.stage`
 - **GFS — Global Forecasting System (Kazpatent)** — The applicants are the inventors as individuals. `gfs-patent.applicants-three-cofounders`
 - **GFS — Global Forecasting System (Kazpatent)** — A first GFS application (2024/1018.1) was withdrawn in April 2025; the current application is 2025/1096.1. ⚠️ `gfs-patent.predecessor-2024-1018-1`
 - **GFS — Global Forecasting System (Kazpatent)** — The first GFS application was withdrawn in 2025-04 and refiled as KZ 2025/1096.1 in November 2025. `gfs-patent.c13-withdrawn`
 - **GFS — Global Forecasting System (Kazpatent)** — The first Kazakhstan application for GFS was filed on 27 November 2024. `gfs-patent.first-application-filed-2024-11-27`
-- **GFS — Global Forecasting System (Kazpatent)** — The first GFS application was withdrawn on 1 April 2025 and refiled in November 2025. `gfs-patent.first-application-withdrawn-2025-04-01`
 - **GFS — Global Forecasting System (Kazpatent)** — The current GFS application (2025/1096.1) was filed on 8 November 2025. `gfs-patent.refiled-2025-11-08`
+- **GFS — Global Forecasting System (Kazpatent)** — A reply on the author set of the first GFS application was sent on 2024-12-23. ⚠️ `gfs-patent.authors-change-reply-2024-12-23`
+- **GFS — Global Forecasting System (Kazpatent)** — The office issued a formal-examination query on 2026-01-06 with a deadline of 2026-04-06. ⚠️ `gfs-patent.formal-exam-query-2026-01-06`
 - **Grivtsova stress diagnosis and correction method** — A stress diagnosis and management method by I. Grivtsova (publication #4). ⚠️ `grivtsova-method.definition`
 - **Hyperbolic Field Emitter Programs** — The emitter-programs catalogue holds 138 audio files in 8 of 43 slots; most slots are empty or reserved. `hyperbolic-emitter-programs.s-emp-1`
 - **Hyperbolic Field Emitter Programs** — The emitter-programs licence disclaims medical claims and grants no patent rights. `hyperbolic-emitter-programs.s-emp-2`
@@ -284,34 +290,37 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic field (H-field) theory** — ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper. ⚠️ `hyperbolic-field-theory.first-appearance-asrp-text`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative results and makes no separate IP claim. `hyperbolic-agricultural.c21-no-results`
 - **Hyperbolic_Field_Agricultural_Study** — Agricultural pilot reports are not proof of a treatment effect. `hyperbolic-agricultural.c21-pilot`
-- **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative RCT results; the stated target ranges are plans. `hyperbolic-agricultural.s-agr-1`
+- **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative RCT results; the stated target ranges are plans. ⚠️ `hyperbolic-agricultural.s-agr-1`
 - **Hyperbolic_Field_Agricultural_Study** — A blind-LLM preference for the treated radish side was seen in one frame; it is descriptive and not confirmed by pixel metrics. `hyperbolic-agricultural.s-agr-2`
 - **Hyperbolic_Field_Agricultural_Study** — Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect. `hyperbolic-agricultural.s-agr-3`
 - **Hyperbolic_Field_Agricultural_Study** — The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo. ⚠️ `hyperbolic-agricultural.s-agr-4`
 - **Hyperbolic_Field_Agricultural_Study** — Channel 14, regolith survival and a crystal arm are claimed without any data. ⚠️ `hyperbolic-agricultural.s-agr-5`
 - **Hyperbolic_Field_Agricultural_Study** — Percipient impressions on plant trays have no evidential value by the repo's own assessment. ⚠️ `hyperbolic-agricultural.s-agr-6`
-- **Hyperbolic_Field_Agricultural_Study** — The agro study repo gained analysis reports on 15 June 2026. `hyperbolic-agricultural.reports-commits-2026-06-15`
+- **Hyperbolic_Field_Agricultural_Study** — The agro study repo gained analysis reports on 15 June 2026. ⚠️ `hyperbolic-agricultural.reports-commits-2026-06-15`
 - **Hyperbolic_Field_Agricultural_Study** — A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it. ⚠️ `hyperbolic-agricultural.llm-blind-panel-2026-06-16`
 - **Hyperbolic_Field_Agricultural_Study** — A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated. ⚠️ `hyperbolic-agricultural.pattern-embedding-2026-07-03`
 - **Hyperbolic_Field_Agricultural_Study** — The ASRP_Hyperbolic_Field_Agricultural_Study repository belongs to this project's codebase. `hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study`
+- **Hyperbolic_Field_Agricultural_Study** — The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026. ⚠️ `hyperbolic-agricultural.photo-window-2026`
 - **Hyperbolic_Field_BloodPlasma_Study** — The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E). ⚠️ `hyperbolic-blood-plasma.osf-prereg-8q42f`
 - **Hyperbolic_Field_BloodPlasma_Study** — The OSF framework registration was filed one day after data collection began, so it is not a true pre-registration of the plasma experiment. ⚠️ `hyperbolic-blood-plasma.osf-gwa9e-framework-late`
-- **Hyperbolic_Field_BloodPlasma_Study** — The plasma study has 7 donors, 101 photos and 19 triplets from 5 donors, a single operator. `hyperbolic-blood-plasma.c19-data`
+- **Hyperbolic_Field_BloodPlasma_Study** — The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. `hyperbolic-blood-plasma.c19-data`
 - **Hyperbolic_Field_BloodPlasma_Study** — The -37%/-42% figures come from a detector with over 95% false positives. `hyperbolic-blood-plasma.c19-detector`
 - **Hyperbolic_Field_BloodPlasma_Study** — The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. `hyperbolic-blood-plasma.c19-pvalue`
 - **Hyperbolic_Field_BloodPlasma_Study** — The authors state the result does not survive multiplicity correction. `hyperbolic-blood-plasma.c19-multiplicity`
 - **Hyperbolic_Field_BloodPlasma_Study** — The plasma work is not published in a peer-reviewed journal; only a self-published article exists. ⚠️ `hyperbolic-blood-plasma.c19-publication`
-- **Hyperbolic_Field_BloodPlasma_Study** — The plasma dataset (7 donors, 101 photos) exists as described. `hyperbolic-blood-plasma.s-blp-1`
+- **Hyperbolic_Field_BloodPlasma_Study** — The plasma dataset (7 participants, 101 photos) exists as described in its README. ⚠️ `hyperbolic-blood-plasma.s-blp-1`
 - **Hyperbolic_Field_BloodPlasma_Study** — The 11-of-19 result is one model run and cannot be separated from position preference. `hyperbolic-blood-plasma.s-blp-2`
 - **Hyperbolic_Field_BloodPlasma_Study** — Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict. `hyperbolic-blood-plasma.s-blp-3`
 - **Hyperbolic_Field_BloodPlasma_Study** — The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis. `hyperbolic-blood-plasma.s-blp-4`
 - **Hyperbolic_Field_BloodPlasma_Study** — The claimed significance (p=0.027) is not reproducible from the repo; the exact binomial gives 0.024 and the -37%/-42% have no test. ⚠️ `hyperbolic-blood-plasma.s-blp-5`
 - **Hyperbolic_Field_BloodPlasma_Study** — No manuscript, submission record or biochemistry data exists; the preregistration date is later than an earlier donor log. ⚠️ `hyperbolic-blood-plasma.s-blp-6`
 - **Hyperbolic_Field_BloodPlasma_Study** — No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application. ⚠️ `hyperbolic-blood-plasma.s-blp-7`
-- **Hyperbolic_Field_BloodPlasma_Study** — The plasma study collected data in 7 sessions with 7 donors between 24 January and 7 February 2026; the OSF registration is dated one day after the first session. ⚠️ `hyperbolic-blood-plasma.data-collection-2026-01-24`
+- **Hyperbolic_Field_BloodPlasma_Study** — The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. ⚠️ `hyperbolic-blood-plasma.data-collection-2026-01-24`
 - **Hyperbolic_Field_BloodPlasma_Study** — A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector as unreliable. `hyperbolic-blood-plasma.llm-report-2026-02-26`
-- **Hyperbolic_Field_BloodPlasma_Study** — Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19 (p about 0.024); CV/ML models did not reach p<0.05. Exploratory, not confirmatory. ⚠️ `hyperbolic-blood-plasma.comparative-llm-2026-03-12`
+- **Hyperbolic_Field_BloodPlasma_Study** — Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory, not confirmatory. ⚠️ `hyperbolic-blood-plasma.comparative-llm-2026-03-12`
 - **Hyperbolic_Field_BloodPlasma_Study** — The ASRP_Hyperbolic_Field_BloodPlasma_Study repository belongs to this project's codebase. `hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study`
+- **Hyperbolic_Field_BloodPlasma_Study** — The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here. ⚠️ `hyperbolic-blood-plasma.c19-data-unlocated`
+- **Hyperbolic_Field_BloodPlasma_Study** — The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024. ⚠️ `hyperbolic-blood-plasma.comparative-llm-p-exact`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal study has collected no human data; all effects are hypotheses. `hyperbolic-daat-crystal.c16-no-data`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal protocol has no ethics approval and is not registered. `hyperbolic-daat-crystal.c16-ethics`
@@ -338,15 +347,13 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study repository belongs to this project's codebase. `hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study`
 - **Inspira-X** — Inspira-X's link to DAAT is declarative; no technical interface is documented. `inspira-x.c18-daat-link`
 - **Inspira-X** — The Inspira-X study repo is a secondary synthesis with no code, signals or results; the device is not a certified medical device. `inspira-x.s-inx-1`
-- **Inspira-X** — The '22 methodologies' figure has no list behind it; the two KZ numbers are recorded unverified. `inspira-x.s-inx-2`
+- **Inspira-X** — The '22 methodologies' figure has no list behind it. `inspira-x.s-inx-2`
 - **Inspira-X** — The claim that the article validates Inspira-X within the DAAT stack is unsupported by the repo. ⚠️ `inspira-x.s-inx-3`
 - **Inspira-X** — KZ 2025/0914.1 is not confirmed in the Kazpatent cabinet; its examination stage is unverified. ⚠️ `inspira-x.s-inx-4`
 - **Inspira-X** — Inspira-X as a drift module, the pre-order channel and B2B plans are claims with no documented data flow or launch date. ⚠️ `inspira-x.s-inx-5`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X is patent application KZ 2025/0914.1 (filed September 2025); 399693 is an incoming number, not a patent. `inspira-x-patent.number-and-filing`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X passed formal examination in December 2025; substantive examination start is unconfirmed. ⚠️ `inspira-x-patent.stage`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Applicants are individuals; the entry for the second applicant is ambiguous in the file. ⚠️ `inspira-x-patent.applicants`
 - **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — The Inspira-X application (2025/0914.1) was filed on 20 September 2025. `inspira-x-patent.filed-2025-09-20`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — The Inspira-X application passed formal examination on 11 December 2025. `inspira-x-patent.formal-exam-positive-2025-12-11`
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — FBHFS is a patent application KZ 2025/1095.1 (filed November 2025), not a granted patent. `fbhfs-patent.number-and-filing`
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — FBHFS passed formal examination (March 2026) and was at substantive examination as of July 2026. ⚠️ `fbhfs-patent.stage`
 - **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — The applicants are the inventors as individuals. `fbhfs-patent.applicants-three-cofounders`
@@ -358,6 +365,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Biophotonic was at substantive examination as of July 2026 per the cabinet. ⚠️ `biophotonic-patent.stage`
 - **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — The applicants are the inventors as individuals. `biophotonic-patent.applicants-three-cofounders`
 - **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — The Biophotonic application (2025/1097.1) was filed on 8 November 2025. `biophotonic-patent.filed-2025-11-08`
+- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Biophotonic formal examination was completed in March 2026; the substantive report is estimated by the applicants for late 2027. ⚠️ `biophotonic-patent.formal-exam-completed-2026-03-18`
 - **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Drift is patent application KZ 2026/0347.1 (filed March 2026). `drift-patent.number-and-filing`
 - **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Applicants are two individuals. `drift-patent.applicants`
 - **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Drift is one application; 413554 was the incoming number and 2026/0347.1 the registration number. ⚠️ `drift-patent.renumbering-413554`
@@ -367,20 +375,20 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a collaboration partner on the ASRP site. ⚠️ `strategy-medical-center.partner-collaborations-page`
 - **NCI SBIR FY26 — submission then systemic cancellation** — The NCI SBIR application 75N91025R00005 was cancelled in October 2025. ⚠️ `nci-sbir-fy26.application-id`
 - **NCI SBIR FY26 — submission then systemic cancellation** — ASRP submitted an application to the NCI SBIR programme in August 2025. ⚠️ `nci-sbir-fy26.application-2025-08-22`
-- **NCI SBIR FY26 — submission then systemic cancellation** — The NCI SBIR solicitation was cancelled in October 2025 because the SBIR/STTR authorization lapsed. `nci-sbir-fy26.cancelled-2025-10`
+- **NCI SBIR FY26 — submission then systemic cancellation** — The NCI SBIR solicitation was cancelled in October 2025 because the SBIR/STTR authorization lapsed. ⚠️ `nci-sbir-fy26.cancelled-2025-10`
 - **Neiry** — Neiry is listed as a collaboration partner on the ASRP site. ⚠️ `neiry.partner-collaborations-page`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA exists only as a specification; it is not tied to any ASRP patent filing. `qtdsa.c24-readme-only`
-- **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a concept document only: no hardware, firmware, data or patent application. `qtdsa.s-qtd-1`
+- **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a concept document only: no hardware, firmware, data or patent application. ⚠️ `qtdsa.s-qtd-1`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA specifications are design targets with no hardware or measurements. ⚠️ `qtdsa.s-qtd-2`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — 'Quantum-Grade' in the QTDSA name is not defined in the document. ⚠️ `qtdsa.s-qtd-3`
-- **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The QTDSA repo was last updated in July 2026. `qtdsa.last-commits-2026-07-18`
+- **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The QTDSA repo was last updated in July 2026. ⚠️ `qtdsa.last-commits-2026-07-18`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a specification for a time-deviation sensor array, not a biological sensor. ⚠️ `qtdsa.definition`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase. `qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa`
 - **Quantum Resistant Ledger (QRL)** — QRL is a planned ledger concept; ASRP has not implemented it. ⚠️ `quantum-resistant-ledger.definition`
 - **Rebis** — Rebis is listed as a collaboration partner on the ASRP site. ⚠️ `rebis.partner-collaborations-page`
-- **Theta Network Hackathon — Berlin** — GFS was presented at the Theta Network Hackathon in Berlin on 11 September 2025. `theta-hackathon-berlin.gfs-presented-2025-09-11`
+- **Theta Network Hackathon — Berlin** — GFS was presented at the Theta Network Hackathon in Berlin on 11 September 2025. ⚠️ `theta-hackathon-berlin.gfs-presented-2025-09-11`
 - **Three-Dimensional Time framework** — External reference: Kletetschka 2025, DOI 10.1142/S2424942425500045. `three-dimensional-time.kletetschka-doi`
-- **Three-Dimensional Time framework** — Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result. `three-dimensional-time.definition`
+- **Three-Dimensional Time framework** — Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result. ⚠️ `three-dimensional-time.definition`
 - **UAP_Reverse_Engineering_Study** — The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken. `uap-reverse-engineering.s-uap-1`
 - **UAP_Reverse_Engineering_Study** — The AI control test neither confirms nor excludes an anomalous origin of the artifact. `uap-reverse-engineering.s-uap-2`
 - **UAP_Reverse_Engineering_Study** — The UAP CV pipeline exists but cannot be reproduced: the source photo is missing. `uap-reverse-engineering.s-uap-3`
@@ -389,6 +397,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **UAP_Reverse_Engineering_Study** — The graph's patent anchor and course-licence loop are not supported: no patent covers the UAP study and the course is not launched. ⚠️ `uap-reverse-engineering.s-uap-6`
 - **UAP_Reverse_Engineering_Study** — An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. `uap-reverse-engineering.ai-control-2026-04-09`
 - **UAP_Reverse_Engineering_Study** — The ASRP_UAP_Reverse_Engineering_Study repository belongs to this project's codebase. `uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study`
+- **Vadim Chernobrov** — Chernobrov's RU application 2003110067 was discontinued and never granted. ⚠️ `vadim-chernobrov.ru-patent-2003110067`
 
 ## school-media-journal
 
@@ -412,7 +421,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.science** — The article header carries the date 13 Sept 2025; the journal record was created in April 2026. ⚠️ `asrp-science.header-date-2025-09-13`
 - **ASRP.science** — The journal has three articles with DOIs under ASRP's own prefix. ⚠️ `asrp-science.three-doi-articles`
 - **Banchenko Algorithm** — The Banchenko Algorithm was published in March 2023. ⚠️ `banchenko-algorithm.first-appearance`
-- **Banchenko Business Model (NFT-funding)** — An OSF preprint (10.31219/osf.io/3k7tn). `pub-banchenko-business-model.osf-doi`
+- **Banchenko Business Model (NFT-funding)** — An OSF preprint (10.31219/osf.io/3k7tn). ⚠️ `pub-banchenko-business-model.osf-doi`
 - **Banchenko Business Model (NFT-funding)** — The Banchenko Business Model text is an OSF preprint, not a journal article. ⚠️ `pub-banchenko-business-model.osf-2024`
 - **Banchenko Dream Research Study** — Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. `banchenko-dream-research.s-drm-1`
 - **Banchenko Dream Research Study** — Track 1 is a small self-report group (18 started, 7 completed). `banchenko-dream-research.s-drm-2`
@@ -420,9 +429,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko Dream Research Study** — The links of Arcanum12th and GFS to the dream tracks are unsupported by published code or data. ⚠️ `banchenko-dream-research.s-drm-4`
 - **Banchenko Dream Research Study** — The effectiveness of the dream-synchronisation algorithm is unproven: there is no control group. ⚠️ `banchenko-dream-research.s-drm-5`
 - **Banchenko Dream Research Study** — A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. `banchenko-dream-research.dream-sync-experiment-2023`
+- **Banchenko Dream Research Study** — The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the dates. ⚠️ `banchenko-dream-research.sync-viewing-dates-2023`
 - **Blokhin's Dreaming Cell Concept** — The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina. ⚠️ `blokhin-dreaming-cell.definition`
-- **Kazpatent** — ASRP has patent applications filed with Kazpatent; no patent has been granted. `kazpatent.no-granted-patents`
-- **Kazpatent** — Six numbered Kazakh patent applications are documented; none is granted. ⚠️ `kazpatent.documented-count`
+- **Kazpatent** — Patent applications are filed by the inventors as individuals; no grant is documented as of 2026-07-14. ⚠️ `kazpatent.no-granted-patents`
+- **Kazpatent** — Six numbered Kazakh patent applications are documented (filed by the inventors); no grant is documented as of 2026-07-14. ⚠️ `kazpatent.documented-count`
 - **Kazpatent** — Documents confirm 6 national applications; do not say 'eight patents'. ⚠️ `kazpatent.c15-count`
 - **Mnemonic Dream Synchronization Method (Banchenko)** — A mnemonic method for synchronising dreams between participants, described in publication #6. ⚠️ `mnemonic-dream-synchronization.definition`
 - **Open Science Framework (OSF)** — osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. ⚠️ `osf.prereg-jgt3h-2026-04-22`
