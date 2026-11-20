@@ -26,7 +26,7 @@
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). `asrp.founders-three-members`
+- **ASRP - Advanced Scientific Research Projects (компания целиком)** — У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE). ⚠️ `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC — компания во Флориде (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
 - **ASRP LLC (Florida)** — ASRP LLC действует во Флориде (восстановлена 2025-06-10) (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.reinstated-active`
 - **ASRP LLC (Florida)** — В реестре у ASRP LLC три члена: Банченко, Капустин, Овсянникова (по проиндексированной странице Sunbiz и bizprofile.net; сам реестр Sunbiz напрямую не открыт — блокировка ботов). ⚠️ `asrp-llc-florida.authorized-members`
@@ -300,6 +300,7 @@
 - **Программы излучателей гиперболического поля** — Репозиторий emitter-programs реорганизован 10 ноября 2026 г. вокруг структуры Древа сефирот. `hyperbolic-emitter-programs.reorganised-2026-11-10`
 - **Программы излучателей гиперболического поля** — В каталоге программ DAAT-1 - позиция на карте на пересечении двух путей дерева, условность нумерации. `hyperbolic-emitter-programs.daat1-crossing-paths-15-17`
 - **Программы излучателей гиперболического поля** — Программы эмиттера разложены по символической схеме (пути Древа Сефирот с названиями таро); это схема каталога, а не физическое описание. ⚠️ `hyperbolic-emitter-programs.tree-naming`
+- **Программы излучателей гиперболического поля** — Каталог программ эмиттера хранит также сторонние записи космических сигналов (NASA, Stanford, Jodrell Bank) как исходный материал; это не данные ASRP. `hyperbolic-emitter-programs.third-party-audio-archive`
 
 ## science
 

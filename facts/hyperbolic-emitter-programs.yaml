@@ -221,3 +221,19 @@ facts:
   say_ru: DAAT - имя узла в символическом Древе эмиттера.
   supersedes: null
   origin: sleep:B2
+- id: hyperbolic-emitter-programs.third-party-audio-archive
+  claim: Besides 138 own audio field programs, the repository keeps an archive of third-party space-signal recordings (NASA,
+    Stanford, Jodrell Bank) as source material — not ASRP-made data.
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md:43
+  also:
+  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:157
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The emitter programme catalogue also archives third-party space-signal recordings (NASA, Stanford, Jodrell Bank)
+    as source material; those recordings are not ASRP data.
+  say_ru: Каталог программ эмиттера хранит также сторонние записи космических сигналов (NASA, Stanford, Jodrell Bank) как
+    исходный материал; это не данные ASRP.
+  supersedes: null
+  origin: eval:W20

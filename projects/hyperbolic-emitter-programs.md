@@ -22,6 +22,7 @@ The programs predate the repo's structure: the 2026-11-10 reorganisation set the
 - [[fbhfs-patent]]: the README says programs are "for emitters protected by" the application; that is an application number, not a patent [f:hyperbolic-emitter-programs.oq-emp-4].
 
 ## Honest status
+- The space-signal recordings in the repo (NASA, Stanford, Jodrell Bank) are third-party source material, not ASRP data [f:hyperbolic-emitter-programs.third-party-audio-archive].
 - **Proven:** catalogue of 138 files in 8 of 43 slots [f:hyperbolic-emitter-programs.s-emp-1]; the licence disclaims medical claims and grants no patent rights [f:hyperbolic-emitter-programs.s-emp-2].
 - **Stated:** the signal transformation, the normalisation and verification procedures [f:hyperbolic-emitter-programs.s-emp-4].
 - **Open:** counts differ between catalogue and recount [f:hyperbolic-emitter-programs.oq-emp-1]; provenance of the 8 programs [f:hyperbolic-emitter-programs.oq-emp-3]; the CH21 file is absent from the archive [f:hyperbolic-emitter-generator.programs-practically-identical]; repo visibility is described both as private and as public [f:hyperbolic-field.emitter-repo-visibility].
