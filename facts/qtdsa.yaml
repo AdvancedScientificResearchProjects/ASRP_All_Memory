@@ -35,11 +35,11 @@ facts:
 - id: qtdsa.s-qtd-1
   claim: The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself
     says hardware is not built, firmware not written, data not collected.
-  status: proven
+  status: stated
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
   as_of: 2026-11-19
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: 'QTDSA is a concept document only: no hardware, firmware, data or patent application.'
   say_ru: 'Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ сам:
     железо не построено, прошивка не написана, данные не собраны'
@@ -49,6 +49,7 @@ facts:
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
   verified_by: provenance-auditor
+  note: absence in corpus
 - id: qtdsa.s-qtd-2
   claim: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks
     last. Design targets without hardware or measurements; formula not validated; no phase started.'
@@ -58,8 +59,7 @@ facts:
   checked: '2026-11-20'
   external: caveat
   say_en: QTDSA specifications are design targets with no hardware or measurements.
-  say_ru: Минимум 8 каналов (цель 16–64); разрешение 10–50 пс; модель задержек T_corrected; 4 фазы, атомные часы последними
-    - Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата
+  say_ru: Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата
   ledger: S-QTD-2
   supersedes: null
   origin: v1:materials/claims-ledger.md:143
@@ -72,7 +72,7 @@ facts:
   checked: '2026-11-20'
   external: caveat
   say_en: '''Quantum-Grade'' in the QTDSA name is not defined in the document.'
-  say_ru: Термин «Quantum-Grade» в названии - В тексте не определён
+  say_ru: В тексте не определён
   ledger: S-QTD-3
   supersedes: null
   origin: v1:materials/claims-ledger.md:144
@@ -86,8 +86,7 @@ facts:
   checked: '2026-11-20'
   external: caveat
   say_en: QTDSA is at concept stage; planned repo structure and team composition are not published.
-  say_ru: Статус «concept and design stage»; планируемая структура (hardware/firmware/software/docs) не создана; состав команды
-    не опубликован - Собственные статус-строки README
+  say_ru: Собственные статус-строки README
   ledger: S-QTD-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:145
@@ -149,7 +148,7 @@ facts:
   source: v1:maps/stories/qtdsa.md
   as_of: '2026-07-18'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: The QTDSA repo was last updated in July 2026.
   say_ru: Репозиторий QTDSA последний раз обновлялся в июле 2026 г.
   supersedes: null

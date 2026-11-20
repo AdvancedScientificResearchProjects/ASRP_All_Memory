@@ -4,7 +4,7 @@ facts:
   claim: 'The only documented executed payment chain is the 2024 Neiry referral: 15,000 RUB, invoice 2024-12-02, act 2024-12-10,
     payment order of 2024-12-12, receipt 2024-12-18, paid by the Neiry company to Banchenko as a self-employed person, not
     to an ASRP entity; the 2026 draft commission contract was not executed and no payments were made.'
-  status: proven
+  status: stated
   source: ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:6
   also:
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:21
@@ -17,3 +17,4 @@ facts:
   supersedes: null
   origin: fill:G5
   verified_by: provenance-auditor
+  note: Registry self-record; no bank statement or receipt on file in the corpus.

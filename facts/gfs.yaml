@@ -94,19 +94,20 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:52
 - id: gfs.c14-broad
-  claim: 'The broad reading ''there is no wallet/trading code in the organisation'' is false: gfs-model/app/services/betting/
-    (40+ files) signs orders with a real private key (py_clob_client, EOA/Gnosis-Safe, chain_id=137) and settles against Polymarket;
-    a dream_bets table exists; no overlap with Kapusta/GMS branding.'
+  claim: There is no wallet/trading code in the organisation (broad reading).
   status: refuted
   source: v1:materials/claims-ledger.md:56
   as_of: 2026-08-11
   checked: 2026-08-11
   external: 'no'
-  say_en: GFS code does include a real Polymarket betting module signing orders with a private key; it is unrelated to Kapusta/GMS.
-  say_ru: В коде GFS есть реальный модуль ставок на Polymarket с подписью ордеров приватным ключом; к Kapusta/GMS он не относится.
+  say_en: GFS code does include a Polymarket betting module (gfs-model/app/services/betting); it is unrelated to Kapusta/GMS.
+    Security details are kept out of the memory.
+  say_ru: В коде GFS есть модуль ставок на Polymarket (gfs-model/app/services/betting); к Kapusta/GMS он не относится. Детали
+    безопасности в память не вносятся.
   ledger: C14
   supersedes: null
   origin: v1:materials/claims-ledger.md:56
+  note: Refuted claim kept in `claim`; the true statement is in say_*.
 - id: gfs.mf59-title
   claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System'
     (identifiers.md).
@@ -363,3 +364,33 @@ facts:
   say_ru: Интервью июня 2024 года уже связывало сны с мировыми рынками.
   supersedes: null
   origin: sleep:B1
+- id: gfs.build-versions-2025
+  claim: GFS built at Theta EuroCon Berlin 2025-09-07..11; v0.1.0 MVP 2025-09-12; v1.0.0 'Production' 2025-10-14; v2.0.0 only
+    planned (Q4 2025 - Q3 2026).
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/version-history.md:9
+  also:
+  - sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/version-history.md:25
+  - sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GFS v0.1.0 (MVP) dates from 12 September 2025; v1.0.0 is labelled 'Production' (14 October 2025); v2.0.0 is a plan.
+  say_ru: GFS v0.1.0 (MVP) датирован 12 сентября 2025; v1.0.0 помечена «Production» (14 октября 2025); v2.0.0 — план.
+  supersedes: null
+  origin: v1:maps/studies/global-forecasting-system.md:35-36
+- id: gfs.public-plans-prices-measured
+  claim: 'Measured: /gfs-api returned 410 Gone; /api/public/forecast-requests and /api/analyze returned 404; the public plans
+    endpoint returned 200 with Free $0 / Pro $29 / Enterprise $299.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:48
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:52
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The GFS public plans (Free $0 / Pro $29 / Enterprise $299) were measured as listed, while the analysis endpoints
+    did not respond.
+  say_ru: Публичные тарифы GFS (Free $0 / Pro $29 / Enterprise $299) измерены, а конечные точки анализа не отвечали.
+  supersedes: null
+  origin: v1:maps/studies/global-forecasting-system.md:75

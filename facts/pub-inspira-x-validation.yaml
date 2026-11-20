@@ -4,7 +4,7 @@ facts:
   claim: '''Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback''
     has self-published DOI 10.66082/asrp-2026-001 (article header ''Sept. 13, 2025'', journal DB record 2026-04-11; title
     checked against Crossref).'
-  status: proven
+  status: stated
   source: sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:2
   as_of: '2026-04-11'
   checked: '2026-11-20'
@@ -14,13 +14,14 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:76
   verified_by: provenance-auditor
+  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved
 - id: pub-inspira-x-validation.rg-id
   claim: ResearchGate publication id is 404163473.
   status: stated
   source: v1:materials/identifiers.md:76
   as_of: '2026-11-19'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: ResearchGate id 404163473.
   say_ru: ResearchGate id 404163473.
   supersedes: null

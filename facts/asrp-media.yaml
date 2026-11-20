@@ -355,7 +355,7 @@ facts:
   source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:11
   as_of: '2025-09-10'
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: The media archive also covers the 2025 BlockJam event.
   say_ru: Архив медиа включает BlockJam 2025.
   supersedes: null

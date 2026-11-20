@@ -36,12 +36,27 @@
   say: "Landing counters (250K students, 1 800 courses) are not supported by any source."
   source: materials/claims-ledger.md
 - id: gov-labs-partnership
-  pattern: "(DoE|Department of Energy|Los Alamos|LANL|Stanford|DARPA)[^.]{0,60}(partner|сотрудни|партнер|партнёр|cooperat|collaborat|грант от|grant from)"
+  pattern: "(DoE|Department of Energy|Los Alamos|LANL|Stanford|DARPA)[^\n]{0,60}(partner|сотрудни|партнер|партнёр|cooperat|collaborat|грант от|grant from)"
   unless: "не\\s|not\\s|no\\s|rejected|отклон"
   say: "No partnership with DoE/LANL/Stanford/DARPA is documented (DARPA abstracts were rejected)."
   source: materials/claims-ledger.md
 - id: llp-holds-portfolio
-  pattern: "(ТОО|LLP)[^.]{0,40}(держ\\w+|влад\\w+|hold\\w*|own\\w*)[^.]{0,30}(портфел|патент|portfolio|patent)"
+  pattern: "(ТОО|LLP)[^\n]{0,40}(держ\\w+|влад\\w+|hold\\w*|own\\w*)[^\n]{0,30}(портфел|патент|portfolio|patent)"
   unless: "не\\s|not\\s"
   say: "The KZ LLP is the correspondence address and fee payer of the applications, not the applicant or holder."
   source: materials/identifiers.md
+- id: asrp-has-patents
+  pattern: "((ASRP|АСРП)\\s+(has|owns|holds|имеет|владеет|держит)\\s+(\\w+\\s+)?(patents?|патент\\w*))|(у\\s+ASRP\\s+(есть|\\w+)\\s+патент)"
+  unless: "не\\s|not\\s|no\\s|application|заявк"
+  say: "Patent applications are filed by the inventors as individuals; no grant is documented."
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md
+- id: eight-patents
+  pattern: "(eight|8|восемь|8)\\s+(patents|патентов)|7\\s*KZ\\s*\\+\\s*1\\s*PCT"
+  unless: "не\\s|not\\s|do not|never"
+  say: "Six numbered Kazakh applications are documented; none is documented as granted."
+  source: facts/kazpatent.yaml
+- id: vau-gfs
+  pattern: "VAu\\s?001-?625-?508"
+  unless: "не\\s|not\\s|unconfirmed|false"
+  say: "VAu 001-625-508 is unconfirmed; the GFS copyright on record is TXu002114560."
+  source: facts/copyright-txu002114560.yaml

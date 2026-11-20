@@ -73,7 +73,7 @@ facts:
     contains the obtained result; registration DOI 'TBD - pending'; README 'reproducible' vs the report's 'not yet a reproducible
     effect'; the CH17+CH19 group is absent from data.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/guide/EVIDENCE.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -86,7 +86,7 @@ facts:
   claim: 'Cell density at 100x field, cycles 2-3: CH0 112, CH17 205 (+83 %), CH19 118, CH21 88 (-21 %); recomputed from CSV
     and equal to the report. Preliminary; rank CH17=1, CH21=4 in both cycles with 100x data.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/reports/2026-06-09_density-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -100,7 +100,7 @@ facts:
   claim: 'Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141; the report records the flip; at least 5 cycles
     in one imaging protocol are needed.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/reports/2026-06-09_density-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -114,13 +114,12 @@ facts:
   claim: 'Claim: primary outcome is fermentation rate, gas, FAI/FDI/FPI; LME on OD600. No fermentation, gas, OD600 or kinetics
     are in the repo; LME was not run.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/reports/experiment_protocol_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: Fermentation kinetics were not measured; the study contains only cell-density data.
-  say_ru: Первичный исход — скорость ферментации, газ, FAI/FDI/FPI; LME по OD600 - Ни ферментации, ни газа, ни OD600, ни кинетики
-    в репо нет; LME не запускался
+  say_ru: Ни ферментации, ни газа, ни OD600, ни кинетики в репо нет; LME не запускался
   ledger: S-SAC-3
   supersedes: null
   origin: v1:materials/claims-ledger.md:137
@@ -129,14 +128,13 @@ facts:
     says ''not yet a reproducible effect''; CH19 not confirmed in this batch (area -7.6 % but all fields smaller); the ''blue
     whales'' claim is not sourced anywhere.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/reports/2026-06-09_density-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The yeast result is not yet a reproducible effect; CH19 and the 'blue whales' claim are unconfirmed.
-  say_ru: '«Reproducible directional effect»; CH19 ускоряет деление; «CH17 в исследованиях синих китов» - Отчёт: «not yet
-    a reproducible effect»; CH19 не подтверждено на этом батче (площадь −7.6 %, но все поля меньше); «синие киты» нигде не
-    источены'
+  say_ru: 'Отчёт: «not yet a reproducible effect»; CH19 не подтверждено на этом батче (площадь −7.6 %, но все поля меньше);
+    «синие киты» нигде не источены'
   ledger: S-SAC-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:138
@@ -145,14 +143,13 @@ facts:
     was first committed 2026-06-10 after the data (2026-04-19..22) and report of 06-09 and contains the result; registration
     DOI ''TBD - pending''; blinding only at assessment; the CH17+CH19 group is absent from data.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/OSF_PREREGISTRATION.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The yeast preregistration file post-dates the data and contains the result; it is not a true pre-data registration.
-  say_ru: 11 гипотез пререгистрированы до сбора данных; RCT, двойное слепое, N=25–50, пять групп - Файл `OSF_PREREGISTRATION.md`
-    впервые закоммичен 2026-06-10, после данных (2026-04-19…22) и отчёта 06-09, и содержит результат; DOI регистрации «TBD
-    - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует
+  say_ru: Файл `OSF_PREREGISTRATION.md` впервые закоммичен 2026-06-10, после данных (2026-04-19…22) и отчёта 06-09, и содержит
+    результат; DOI регистрации «TBD - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует
   ledger: S-SAC-5
   supersedes: null
   origin: v1:materials/claims-ledger.md:139
@@ -160,13 +157,12 @@ facts:
   claim: 'Claim: methylene-blue protocol registered. The analysed batch was unstained (confirmed by the researcher): density,
     not viability.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/reports/experiment_protocol_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The analysed yeast batch was unstained, so the data measure density not viability.
-  say_ru: 'Протокол метиленового синего зарегистрирован - Проанализированный батч — без окраски (подтверждено исследователем):
-    плотность, не жизнеспособность'
+  say_ru: 'Проанализированный батч — без окраски (подтверждено исследователем): плотность, не жизнеспособность'
   ledger: S-SAC-6
   supersedes: null
   origin: v1:materials/claims-ledger.md:140
@@ -174,7 +170,7 @@ facts:
   claim: 'Image set: 990 files (972 HEIC + 18 PNG), only 198 dated (2026-04-19..04-22), 792 undated; one sample (cycle 2,
     control, nutrient medium, replica 1) excluded; recomputed by tools/facts.py.'
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/reports/2026-06-09_density-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: ok
@@ -189,7 +185,7 @@ facts:
     committed 2026-06-10 after data and report; the early README made fermentation primary while the file has cell count,
     occlusion and LLM scoring; the frozen April OSF text is needed.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/OSF_PREREGISTRATION.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -205,7 +201,7 @@ facts:
     + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers are
     software IDs, not frequencies'.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/reports/2026-06-09_density-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -222,7 +218,7 @@ facts:
     pilot blind runs assume a stain that was not used; OSF title vs README subtitle differ; 'randomized double-blind' without
     a randomization record.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/README.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -238,7 +234,7 @@ facts:
   claim: 'Status of the Kazakh application KZ 2025/1095.1 and its applicants is not established: the repo knows the number
     and ''Substantive Exam''.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/README.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -252,7 +248,7 @@ facts:
     lab journal (3 pages, only a transcription in repo), original HEIC files; the hardware lead''s statement on channels;
     the staining recipe; the randomization log; the ''blue whales'' citation.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/OSF_PREREGISTRATION.md
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'

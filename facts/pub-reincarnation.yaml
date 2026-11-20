@@ -3,7 +3,7 @@ facts:
 - id: pub-reincarnation.doi
   claim: '''Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications...''
     is a theoretical article by 7 authors dated 2026-05-17 with self-published DOI 10.66082/asrp-2026-002.'
-  status: proven
+  status: stated
   source: sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2
   as_of: '2026-05-17'
   checked: '2026-11-20'
@@ -15,6 +15,7 @@ facts:
   also:
   - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/README.md:18
   verified_by: provenance-auditor
+  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved
 - id: pub-reincarnation.published-2026-05-17
   claim: 'Publication #9 ''Reincarnation...'' DOI 10.66082/asrp-2026-002, 2026-05-17; self-published, theoretical.'
   status: stated

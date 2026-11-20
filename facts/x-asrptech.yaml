@@ -12,3 +12,4 @@ facts:
   supersedes: null
   origin: v1:materials/channels.md:43
   verified_by: provenance-auditor
+  note: self-description

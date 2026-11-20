@@ -4,7 +4,7 @@ facts:
   claim: 'KZ application 2025/1096.1 (incoming no. KZ 412106), GFS / Global Foresight (Forecasting) System, filed 2025-11-08
     per correspondence (cabinet: 2025-11-07).'
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:17
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/correspondence/outgoing/2026-04-04_Outgoing_KZ412106_ResponseToFormalExamQuery_Iskh33.docx:17
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:27
   as_of: '2025-11-08'
@@ -30,7 +30,7 @@ facts:
 - id: gfs-patent.applicants-three-cofounders
   claim: Applicants are individuals — the three co-founders; the LLP is the correspondence address.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:37
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: ok
@@ -43,9 +43,9 @@ facts:
     for a missed response deadline on the 2024-12-30 formal-exam query; priority from it is claimed in the README but not
     confirmed by an office document.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:77
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:77
   also:
-  - github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:76
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:76
   as_of: '2025-04-01'
   checked: '2026-11-19'
   external: caveat
@@ -57,7 +57,7 @@ facts:
   claim: 'Claim: the GFS patent is held by ASRP TOO PNIR. The application names three individuals as applicants; the TOO appears
     only as correspondence address; no assignment document was found.'
   status: refuted
-  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md
   as_of: 2026-08-11
   checked: 2026-11-19
   external: 'no'
@@ -80,13 +80,14 @@ facts:
   say_ru: Первая заявка GFS отозвана в апреле 2025 и подана заново как KZ 2025/1096.1 в ноябре 2025.
   ledger: C13
   supersedes: null
-  origin: v1:materials/claims-ledger.md:55
+  origin: v1:materials/claims-ledger.md:55 ; v1:materials/chronology.md:53
+  note: merged duplicate gfs-patent.first-application-withdrawn-2025-04-01 (one home)
 - id: gfs-patent.first-application-filed-2024-11-27
   claim: First Kazpatent GFS application KZ 329742 (2024/1018.1) filed 2024-11-27.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:75
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:75
   also:
-  - github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:76
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:76
   as_of: '2024-11-27'
   checked: '2026-11-19'
   external: ok
@@ -94,28 +95,13 @@ facts:
   say_ru: Первая казахстанская заявка на GFS подана 27 ноября 2024 г.
   supersedes: null
   origin: v1:materials/chronology.md:46
-- id: gfs-patent.first-application-withdrawn-2025-04-01
-  claim: First GFS application KZ 329742 withdrawn 2025-04-01 (formal-examination reply deadline missed); refiled as KZ 412106
-    (2025/1096.1).
-  status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:77
-  also:
-  - github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:78
-  - github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/correspondence/CORRESPONDENCE_FLOW_EN_RU.md:218
-  as_of: '2025-04-01'
-  checked: '2026-11-19'
-  external: ok
-  say_en: The first GFS application was withdrawn on 1 April 2025 and refiled in November 2025.
-  say_ru: Первая заявка на GFS отозвана 1 апреля 2025 г. и подана заново в ноябре 2025 г.
-  supersedes: null
-  origin: v1:materials/chronology.md:53
 - id: gfs-patent.refiled-2025-11-08
   claim: GFS application KZ 412106 = 2025/1096.1 filed 2025-11-08 per office letters and applicant correspondence; the cabinet
     shows 2025-11-07 (office letter is more authoritative).
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:33
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:33
   also:
-  - github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md:34
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:34
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:27
   as_of: '2025-11-08'
   checked: '2026-11-19'
@@ -135,3 +121,29 @@ facts:
   say_ru: 'Внутреннее: ведомство потребовало местного патентного поверенного.'
   supersedes: null
   origin: v1:materials/chronology.md:92
+- id: gfs-patent.authors-change-reply-2024-12-23
+  claim: On the first GFS application a reply about a change of the author set was sent 2024-12-23 (out. 2024-80679).
+  status: proven
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:179
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: A reply on the author set of the first GFS application was sent on 2024-12-23.
+  say_ru: Ответ об изменении состава авторов по первой заявке GFS направлен 2024-12-23.
+  supersedes: null
+  origin: v1:maps/patents/gfs.md:50
+- id: gfs-patent.formal-exam-query-2026-01-06
+  claim: '2026-01-06: formal-examination query (out. 2026-460, barcode 3805221), response deadline 2026-04-06.'
+  status: proven
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:377
+  also:
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:378
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:77
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:78
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The office issued a formal-examination query on 2026-01-06 with a deadline of 2026-04-06.
+  say_ru: Ведомство направило запрос формальной экспертизы 2026-01-06 со сроком до 2026-04-06.
+  supersedes: null
+  origin: v1:maps/patents/gfs.md:59 ; v1:maps/patents/gfs.md:35

@@ -24,7 +24,7 @@ updated: 2026-11-20
 | Theory -> emitter | geometry exact from CAD; field calculated, nothing measured on the device | calculation only [f:hyperbolic-emitter-generator.field-calculated-not-measured] |
 | Emitter -> hyperbolic wave | six hypotheses H1-H6 | Tier D, unconfirmed; speed never measured [f:hyperbolic-emitter-generator.hyperbolic-wave-unconfirmed], [f:hyperbolic-emitter-generator.wave-speed-unmeasured] |
 | Emitter -> programs/channels | 8 of 43 slots filled; programs differ little; CH21 file missing from archive | catalogue, not a transform [f:hyperbolic-emitter-programs.s-emp-1], [f:hyperbolic-emitter-generator.programs-practically-identical] |
-| Programs -> plasma | 7 donors, one operator; blind result at chance over all verdicts | exploratory [f:hyperbolic-blood-plasma.c19-data], [f:hyperbolic-emitter-generator.plasma-audit-recount] |
+| Programs -> plasma | 7 participants, 101 photos (operator count not confirmed); blind result at chance over all verdicts | exploratory [f:hyperbolic-blood-plasma.c19-data], [f:hyperbolic-emitter-generator.plasma-audit-recount] |
 | Plasma -> yeast | CH17 +83 % cell count, 2 cycles; third cycle flips | not confirmed at dish level [f:hyperbolic-saccharomyces.c20-n2], [f:hyperbolic-emitter-generator.yeast-audit-dish-level] |
 | Yeast -> plants | no quantitative RCT; pilot proxies; session confound in frames | no result [f:hyperbolic-agricultural.s-agr-1], [f:hyperbolic-emitter-generator.plants-audit-session-confound] |
 | -> Human (DAAT) | protocol, no participants, no ethics approval | design only [f:hyperbolic-daat-crystal.c16-no-data] |

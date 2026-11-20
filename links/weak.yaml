@@ -1,4 +1,3 @@
-# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.
 - from: era-2020-school
   to: hyperbolic-daat-crystal
   kind: lineage
@@ -38,7 +37,7 @@
   to: forge-tokyo-cohort-3-2026
   kind: shared-date
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: Techstars (announced 2026-09-17), Allosta (decision 2026-09-18) and Forge (announced 2026-09-25) outcomes fall in one
     nine-day window, after IONS declined on 2026-08-07; the repo draws its gate rules from this cluster.
   evidence:
@@ -63,7 +62,7 @@
   to: neiry-partnership-draft-2026
   kind: lineage
   weight: 0.55
-  confidence: high
+  confidence: medium
   why: The 2026 partnership draft follows the 2024 paid referral with the same counterparty family (AO Neyrorevolyutsiya,
     OOO Neiry); the 2026 draft is the unsigned next step.
   evidence:
@@ -75,7 +74,7 @@
   to: darpa-2026-abstracts
   kind: lineage
   weight: 0.6
-  confidence: high
+  confidence: medium
   why: The gate was written from the post-mortem of three DARPA abstracts filed in four days without a second reviewer; its
     first checklist rows name PA-485, PA-488 and PA-026 as the cases that taught them.
   evidence:
@@ -145,7 +144,7 @@
   to: hyperbolic-emitter-programs
   kind: co-mention
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: Generator audit measured 192 audio files while the programs catalogue counts 138 in 8 of 43 slots; the two repos describe
     one library at different dates.
   evidence:
@@ -168,7 +167,7 @@
   to: gfs-patent
   kind: shared-date
   weight: 0.4
-  confidence: high
+  confidence: medium
   why: First filings nine days apart (2024-11-18 and 2024-11-27), both withdrawn in spring 2025 and refiled; likely one filing
     workflow (same applicants, same formal-examination deadline problem), not documented as such.
   evidence:
@@ -304,7 +303,7 @@
   to: patent-portfolio
   kind: semantic
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: 'The 2026 funding applications reuse the patent-application themes: DARPA PA-485 is FBHFS, PA-026 and the Techstars
     entry are GFS, the Forge entry is Inspira-X; the patents are the only IP behind the asks, yet applicants differ (LLC for
     grants, individuals for patents).'
@@ -2186,18 +2185,6 @@
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
   found_by: script:weave
   found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: patrons
-  kind: shared-person
-  weight: 0.477
-  confidence: medium
-  why: mentioned together in 11 files across 7 sources (npmi 0.59)
-  evidence:
-  - sources/ecosystem-map/docs/FUNDING.md:43
-  - sources/ecosystem-map/docs/FUNDING.ru.md:43
-  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
-  found_by: script:weave
-  found_at: '2026-11-20'
 - from: banchenko-dream-research
   to: study-repo
   kind: co-mention
@@ -2279,18 +2266,6 @@
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
   - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:313
   - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:271
-  found_by: script:weave
-  found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: ivan-savelev
-  kind: shared-person
-  weight: 0.474
-  confidence: medium
-  why: mentioned together in 10 files across 4 sources (npmi 0.58)
-  evidence:
-  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
-  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
   found_by: script:weave
   found_at: '2026-11-20'
 - from: daat-crystal
@@ -2506,18 +2481,6 @@
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:31
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:31
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:19
-  found_by: script:weave
-  found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: hyperbolic-daat-crystal
-  kind: shared-person
-  weight: 0.471
-  confidence: medium
-  why: mentioned together in 8 files across 4 sources (npmi 0.57)
-  evidence:
-  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
-  - sources/research-hub/studies/hyperbolic-blood-plasma/README.ru.md:479
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
   found_by: script:weave
   found_at: '2026-11-20'
 - from: andrii-kryliuk
@@ -3727,18 +3690,6 @@
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:3
   found_by: script:weave
   found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: channel-17
-  kind: shared-person
-  weight: 0.444
-  confidence: medium
-  why: mentioned together in 8 files across 4 sources (npmi 0.48)
-  evidence:
-  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
-  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
-  found_by: script:weave
-  found_at: '2026-11-20'
 - from: denis-banchenko
   to: valeria-ovseannicova
   kind: shared-person
@@ -4427,18 +4378,6 @@
   evidence:
   - sources/website-content/tech/README.md:81
   - sources/website-content/tech/pages/collaborations/content.en.md:20
-  found_by: script:weave
-  found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: channel-19-21-taxonomy
-  kind: shared-person
-  weight: 0.418
-  confidence: medium
-  why: mentioned together in 7 files across 4 sources (npmi 0.39)
-  evidence:
-  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
-  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
   found_by: script:weave
   found_at: '2026-11-20'
 - from: nci-nih
@@ -5225,18 +5164,6 @@
   - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:24
   found_by: script:weave
   found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: hyperbolic-field-theory
-  kind: shared-person
-  weight: 0.385
-  confidence: medium
-  why: mentioned together in 10 files across 4 sources (npmi 0.28)
-  evidence:
-  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
-  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
-  found_by: script:weave
-  found_at: '2026-11-20'
 - from: asrp-trademark-kz-94456
   to: lev-shishkin
   kind: shared-person
@@ -5293,18 +5220,6 @@
   evidence:
   - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:2
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:57
-  found_by: script:weave
-  found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: hyperbolic-field
-  kind: shared-person
-  weight: 0.382
-  confidence: medium
-  why: mentioned together in 6 files across 4 sources (npmi 0.27)
-  evidence:
-  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
-  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
   found_by: script:weave
   found_at: '2026-11-20'
 - from: kapustin-dream-match-search
@@ -5469,18 +5384,6 @@
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/audit/dream_synchronization_publication_verification_20260910.md:57
   - sources/research-hub/studies/asrp-drift/README.md:98
   - sources/research-hub/studies/banchenko-dream-research/README.ru.md:43
-  found_by: script:weave
-  found_at: '2026-11-20'
-- from: alexander-ovsyannikov
-  to: tatyana-burilova
-  kind: shared-person
-  weight: 0.369
-  confidence: medium
-  why: mentioned together in 4 files across 3 sources (npmi 0.40)
-  evidence:
-  - sources/ecosystem-map/docs/FUNDING.md:43
-  - sources/ecosystem-map/docs/FUNDING.ru.md:43
-  - sources/website-content/tech/pages/patrons/content.en.md:17
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-education
@@ -5979,7 +5882,7 @@
   to: hyperbolic-daat-crystal
   kind: shared-term
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: In the emitter catalogue DAAT is a Sephira node of the Tree (DAAT-1, 9 files, the only node that holds audio). The
     crystal study uses the name DAAT for a worn crystal and never says it is that node; memory could not find an expansion
     of the word, and this is one.
@@ -6051,7 +5954,7 @@
   to: ecp-protocol
   kind: semantic
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: 'The percipient (ECP) method of the UAP artefact study is also used on plant trays in the agricultural study: four
     ''censors'' give impressions, flagged as the ASRP model layer, not measurement. The UAP side lists a percipient roster
     with a moderator. A method born in the UAP line is now applied to a hyperbolic-field experiment.'
@@ -6105,7 +6008,7 @@
   to: hyperbolic-daat-crystal
   kind: shared-term
   weight: 0.4
-  confidence: high
+  confidence: medium
   why: The ASRP.art reference database lists Penrose and Hameroff (Orch OR) as section 5.1; the DAAT study has a whole page
     on Penrose, Orch OR and quantum biology. One external theory bridges the art and crystal lines; neither project cites
     the other for it.
@@ -6225,7 +6128,7 @@
   to: pub-forecasting-banchenko-technology
   kind: shared-term
   weight: 0.4
-  confidence: high
+  confidence: medium
   why: 'OSF identifiers get attached to the wrong thing in several directions: the yeast registration id is attributed to
     different studies in different files, and the forecasting article cites the dream-sync paper by an OSF id that belongs
     to nothing else. Same error class, different lines.'
@@ -6239,7 +6142,7 @@
   to: pub-grivtsova-stress
   kind: shared-term
   weight: 0.4
-  confidence: high
+  confidence: medium
   why: 'Two journal-era papers had a wrong identifier in internal files: an OSF project id passed off as the GMS/GFS article
     DOI, and an OSF DOI for the Grivtsova paper that returns 404. Both were found in the identifier audit, in different directions
     (forecasting versus diagnostics).'
@@ -6266,7 +6169,7 @@
   to: hyperbolic-blood-plasma
   kind: shared-date
   weight: 0.55
-  confidence: high
+  confidence: medium
   why: 'FBHFS was filed on 2025-11-08 (cabinet: 11-07). The first plasma session was 2026-01-24, about 11 weeks (77 days)
     later, and the OSF framework a day after that. So the application cannot rest on the plasma experiments; the experiments
     came after the claim.'
@@ -6306,7 +6209,7 @@
   to: darpa-2026-abstracts
   kind: shared-date
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: The examiner's reply deadline on the Drift application expired on 2026-08-18. The Drift abstract (PA-488, submitted
     2026-07-28) was rejected on 2026-08-19, the next day. A funder pitch rested on an application with an open query.
   evidence:
@@ -6373,7 +6276,7 @@
   to: hyperbolic-agricultural
   kind: semantic
   weight: 0.55
-  confidence: high
+  confidence: medium
   why: HFAS calls the agricultural study its 'commercial basis'. The study's own repo says no quantitative results exist,
     does not mention HFAS and claims no IP. The product rests on a study that does not know about it.
   evidence:
@@ -6385,7 +6288,7 @@
   to: hyperbolic-agricultural
   kind: semantic
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: The package has an asrp.agro bundle (memo, model, agreement). The agricultural study has no quantitative results and
     its blind photo panel is at chance. The agreement is ahead of the evidence.
   evidence:
@@ -6397,7 +6300,7 @@
   to: hyperbolic-daat-crystal
   kind: semantic
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: The package has a daat-crystal bundle. The DAAT repo says no human-subject data exists and ethics approval is not received.
   evidence:
   - ext/asrp.investor-package/README.md:26
@@ -6408,7 +6311,7 @@
   to: gms
   kind: semantic
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: The package has a global-mental-system bundle. The GMS study found no code for the Mental Object / QRL / Kapusta design
     (0 hits in 220 manifests).
   evidence:
@@ -6420,7 +6323,7 @@
   to: gfs
   kind: semantic
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: The package has a gfs bundle. The GFS API was disabled on 2026-08-06 and has no forecast route; the fund screened it
     twice and declined.
   evidence:
@@ -6433,7 +6336,7 @@
   to: uap-reverse-engineering
   kind: semantic
   weight: 0.45
-  confidence: high
+  confidence: medium
   why: The package has a uap-reverse-engineering bundle. The UAP study has one ECP session with broken blinding, no lab analysis,
     no OSF and no patent.
   evidence:
@@ -6445,7 +6348,7 @@
   to: asrp-drift
   kind: semantic
   weight: 0.45
-  confidence: high
+  confidence: medium
   why: The package has an asrp.drift bundle. The drift study has two documents, no code, data or measurement; its application
     is awaiting a reply that was due 2026-08-18.
   evidence:
@@ -6458,7 +6361,7 @@
   to: hyperbolic-daat-crystal
   kind: semantic
   weight: 0.45
-  confidence: high
+  confidence: medium
   why: Drift calls itself the AI layer of the DAAT stack; the DAAT protocol keeps Drift only as a patent line and says Inspira-X
     is not operated in its sessions. The upstream is claimed from one side only.
   evidence:
@@ -6471,7 +6374,7 @@
   to: hyperbolic-daat-crystal
   kind: semantic
   weight: 0.55
-  confidence: high
+  confidence: medium
   why: Money map marks DAAT crystal sales as 'realised' (founder-disclosed, no names). The DAAT study says no human-subject
     data exists. The sale of the object came before any test of what the object does.
   evidence:
@@ -6519,7 +6422,7 @@
   to: uap-reverse-engineering
   kind: shared-person
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: The Chief AI Engineer moderated and analysed the UAP ECP session. The same person is author on the hyperbolic article
     and on the reincarnation article. One engineer connects the UAP, hyperbolic and consciousness lines.
   evidence:
@@ -6531,7 +6434,7 @@
   to: pub-reincarnation
   kind: shared-person
   weight: 0.4
-  confidence: high
+  confidence: medium
   why: He is a listed author of the reincarnation paper (consciousness line) and of the plasma article (hyperbolic line);
     the UAP session is the third.
   evidence:
@@ -6583,7 +6486,7 @@
   to: hyperbolic-field-theory
   kind: lineage
   weight: 0.5
-  confidence: high
+  confidence: medium
   why: The July 2024 forecasting paper (mechanism hypothesis 2, "brain as H-field antenna") is the earliest ASRP text that
     cites Pavlov/Kokarev hyperbolic-field work, 16 months before the FBHFS filing; the 2026 H-field programme rests on the
     same authors.
@@ -6688,7 +6591,7 @@
   to: banchenko-tarot-book-2018
   kind: lineage
   weight: 0.6
-  confidence: high
+  confidence: medium
   why: US copyright TXu002122428 (2018-10-23) and the 2018 Litres book cited in the 2023 market article have the same title
     ("short/brief course on tarot for beginners") and year.
   evidence:

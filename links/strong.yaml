@@ -12,12 +12,12 @@
   status: proven
   origin: v1:materials/identifiers.md:44
 - from: copyright-vau001586295
-  type: protects
+  type: describes
   to: asrp-art
   source: sources/legal/corporate/README.md:92
-  status: proven
+  status: stated
   origin: v1:materials/identifiers.md:44
-  note: painting 'Bearer of Souls', project ASRP.art
+  note: painting 'Bearer of Souls', project ASRP.art; registration of a work (text/title/image), not protection of the system
 - from: copyright-txu002114560
   type: filed_by
   to: denis-banchenko
@@ -25,11 +25,12 @@
   status: proven
   origin: v1:materials/identifiers.md:41
 - from: copyright-txu002114560
-  type: protects
+  type: describes
   to: gfs
   source: sources/legal/corporate/README.md:89
-  status: proven
+  status: stated
   origin: v1:materials/identifiers.md:41
+  note: registration of a work (text/title/image), not protection of the system
 - from: copyright-txu002116250
   type: filed_by
   to: denis-banchenko
@@ -37,11 +38,12 @@
   status: proven
   origin: v1:materials/identifiers.md:42
 - from: copyright-txu002116250
-  type: protects
+  type: describes
   to: body-food-system
   source: sources/legal/corporate/README.md:90
-  status: proven
+  status: stated
   origin: v1:materials/identifiers.md:42
+  note: registration of a work (text/title/image), not protection of the system
 - from: banchenko-tarot-copyright
   type: filed_by
   to: denis-banchenko
@@ -51,37 +53,37 @@
 - from: drift-patent
   type: filed_by
   to: denis-banchenko
-  source: github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:160
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:139
   status: proven
   origin: v1:materials/identifiers.md:64
 - from: drift-patent
   type: filed_by
   to: mykhailo-kapustin
-  source: github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:160
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:140
   status: proven
   origin: v1:materials/identifiers.md:64
 - from: kz-media-license
-  type: protects
+  type: describes
   to: asrp-media
   source: sources/legal/corporate/README.md:106
   status: proven
   origin: v1:materials/identifiers.md:30
   note: licence relates to asrp.media
-- from: pub-inspira-x-validation
-  type: published_in
-  to: asrp-science
+- from: asrp-science
+  type: produces
+  to: pub-inspira-x-validation
   source: sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6
   status: proven
   origin: v1:materials/identifiers.md:32
-- from: pub-reincarnation
-  type: published_in
-  to: asrp-science
+- from: asrp-science
+  type: produces
+  to: pub-reincarnation
   source: v1:materials/identifiers.md:84
   status: stated
   origin: v1:materials/identifiers.md:84
-- from: pub-chrono-regulatory
-  type: published_in
-  to: asrp-science
+- from: asrp-science
+  type: produces
+  to: pub-chrono-regulatory
   source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:6
   status: proven
   origin: v1:materials/identifiers.md:86
@@ -132,14 +134,14 @@
 - from: pub-forecasting-banchenko-technology
   type: cites
   to: pub-dream-synchronisation
-  source: materials/relations-ledger.md:1321
-  status: proven
+  source: archive/v1/materials/relations-ledger.md:1321
+  status: stated
   origin: v1:materials/identifiers.md:97
   note: cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX
 - from: axionetic-patent.c1-readme-pct-active
   type: contradicts
   to: axionetic-patent.c1-pct
-  source: github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:69
+  source: ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:69
   status: proven
   origin: v1:materials/claims-ledger.md:43
 - from: gfs.c9-working-product
@@ -157,68 +159,68 @@
 - from: gfs-patent.c13-holder
   type: contradicts
   to: asrp-too-pnir-kazakhstan.c15-applicants
-  source: github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent/README.md
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md
   status: proven
   origin: v1:materials/claims-ledger.md:55
 - from: asrp-llc-registered-2017
   type: during
   to: era-2017-founding
   source: v1:materials/chronology.md:23
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:23
 - from: asrp-llc-reinstated-2025
   type: during
   to: era-2025-patents
   source: v1:materials/chronology.md:55
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:55
 - from: asrp-too-pnir-registered-2024
   type: during
   to: era-2024-kz
   source: v1:materials/chronology.md:40
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:40
 - from: kazpatent-first-filings-2024-11
   type: during
   to: era-2024-kz
   source: v1:materials/chronology.md:45
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:45
 - from: axionetic-national-filing-2025-06-20
   type: during
   to: era-2025-patents
   source: v1:materials/chronology.md:56
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:56
 - from: inspira-x-filing-2025-09-20
   type: during
   to: era-2025-patents
   source: v1:materials/chronology.md:61
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:61
 - from: kazpatent-triple-filing-2025-11
   type: during
   to: era-2025-patents
   source: v1:materials/chronology.md:63
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:63
 - from: pct-kz2026-000010-filed
   type: during
   to: era-2026-studies
   source: v1:materials/chronology.md:81
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:81
 - from: drift-filing-2026-03-24
   type: during
   to: era-2026-studies
   source: v1:materials/chronology.md:84
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:84
 - from: asrp-journal-first-record-2026-04
   type: during
   to: era-2026-studies
   source: v1:materials/chronology.md:89
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:89
 - from: theta-hackathon-berlin
   type: during
@@ -243,13 +245,13 @@
   type: built_on
   to: fbhfs-patent
   source: v1:materials/glossary.md:34
-  status: proven
+  status: stated
   origin: v1:materials/glossary.md:34
 - from: banchenko-dream-research
   type: produces
   to: pub-dream-synchronisation
   source: v1:materials/chronology.md:36
-  status: proven
+  status: stated
   origin: v1:materials/chronology.md:36
 - from: banchenko-technology-set
   type: describes
@@ -277,25 +279,12 @@
   status: stated
   origin: v1:materials/glossary.md:27
   note: design only, not implemented (C14)
-- from: asrp-science
-  type: operates
-  to: asrp-science
-  source: v1:materials/glossary.md:73
-  status: stated
-  origin: v1:materials/glossary.md:73
 - from: gfs-patent
   type: protects
   to: gfs
   source: v1:materials/glossary.md:32
   status: stated
   origin: v1:materials/glossary.md:32
-- from: asrp-art
-  type: filed_by
-  to: asrp-llc-florida
-  source: sources/legal/corporate/metadata.yaml:74
-  status: proven
-  origin: v1:materials/chronology.md:95
-  note: VAu001586295 claimant ASRP LLC
 - from: denis-banchenko
   type: role
   to: asrp
@@ -353,6 +342,8 @@
   source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/DARPA/README.md:3
   status: proven
   origin: fill:G1
+  note: about project fbhfs-patent; abstract PA-485 described FBHFS; about project asrp-drift; abstract PA-488 described ASRP.drift;
+    about project gfs; abstract PA-026 described GFS
 - from: darpa-2026-abstracts
   type: during
   to: era-2026-studies
@@ -416,46 +407,25 @@
   note: 15,000 RUB paid to the founder as self-employed, not to an ASRP entity
 - from: forge-tokyo-cohort-3-2026
   type: applied_to
-  to: inspira-x
+  to: forge-tokyo-programme
   source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Japan-Forge-TIB/OUTCOME_2026-09-25_PUBLIC_SELECTION.md:9
   status: proven
   origin: fill:G1
-  note: 'application concerned this project (link direction: application about project)'
+  note: 'about project inspira-x; application concerned this project (link direction: application about project)'
 - from: techstars-founder-catalyst-2026
   type: applied_to
-  to: gfs
+  to: techstars
   source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Techstars/OUTCOME_2026-09-17_PUBLIC_COHORT.md:9
   status: proven
   origin: fill:G1
-  note: application concerned this project
+  note: about project gfs; application concerned this project
 - from: allosta-partners-screening
   type: applied_to
-  to: gfs
+  to: allosta-partners
   source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
   status: proven
   origin: fill:G1
-  note: screening concerned this project
-- from: darpa-2026-abstracts
-  type: applied_to
-  to: fbhfs-patent
-  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/FINANCIAL_LEDGER.csv:2
-  status: proven
-  origin: fill:G1
-  note: abstract PA-485 described FBHFS
-- from: darpa-2026-abstracts
-  type: applied_to
-  to: asrp-drift
-  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/FINANCIAL_LEDGER.csv:3
-  status: proven
-  origin: fill:G1
-  note: abstract PA-488 described ASRP.drift
-- from: darpa-2026-abstracts
-  type: applied_to
-  to: gfs
-  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/FINANCIAL_LEDGER.csv:4
-  status: proven
-  origin: fill:G1
-  note: abstract PA-026 described GFS
+  note: about project gfs; screening concerned this project
 - from: hyperbolic-emitter-generator
   type: built_on
   to: kokarev-pavlov-book
@@ -550,9 +520,9 @@
   to: assembly-point-lecture-2020
   source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/ASSEMBLY_POINT.md:71
   status: proven
-- from: assembly-point-lecture-2020
-  type: published_in
-  to: arcanum12th-education
+- from: arcanum12th-education
+  type: produces
+  to: assembly-point-lecture-2020
   source: sources/research-hub/studies/hyperbolic-daat-crystal/references/sources.json:110
   status: proven
 - from: assembly-point-lecture-2020
@@ -562,7 +532,7 @@
   status: proven
 - from: fbhfs-patent
   type: protects
-  to: hyperbolic-field
+  to: hyperbolic-field-theory
   source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:1
   status: stated
   note: application, not granted; scope claimed by the platform repo is not shown in the application text (fbhfs-patent.plasma-crystal-link-claimed)
@@ -573,10 +543,11 @@
   status: stated
 - from: hyperbolic-field
   type: flows_to
-  to: asrp-science
+  to: school-media-journal
   via: article 003 (DOI 10.66082/asrp-2026-003)
   source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:6
   status: proven
+  note: lands in the journal via article 003 (asrp-science)
 - from: arcanum12th-bot
   type: built_on
   to: banchenko-dream-research
@@ -590,13 +561,6 @@
   status: stated
   origin: fill:G3
   note: publication chain 2023 dream/blockchain articles to 2024 art-through-lucid-dreams
-- from: kapusta-money
-  type: built_on
-  to: gfs-patent
-  source: ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:44
-  status: stated
-  origin: fill:G3
-  note: rating mechanism named as a reason
 - from: neiry-bci
   type: built_on
   to: neiry
@@ -733,80 +697,87 @@
 - from: patent-portfolio
   type: part_of
   to: business-ip
-  source: fill:G5 page assignment (brief)
+  source: directions/business-ip.md
   status: stated
   origin: fill:G5
+  note: page assignment per the brief
 - from: us-copyrights
   type: part_of
   to: business-ip
-  source: fill:G5 page assignment (brief)
+  source: directions/business-ip.md
   status: stated
   origin: fill:G5
+  note: page assignment per the brief
 - from: legal-entities
   type: part_of
   to: business-ip
-  source: fill:G5 page assignment (brief)
+  source: directions/business-ip.md
   status: stated
   origin: fill:G5
+  note: page assignment per the brief
 - from: investor-package
   type: part_of
   to: business-ip
-  source: fill:G5 page assignment (brief)
+  source: directions/business-ip.md
   status: stated
   origin: fill:G5
+  note: page assignment per the brief
 - from: grants-and-programs
   type: part_of
   to: business-ip
-  source: fill:G5 page assignment (brief)
+  source: directions/business-ip.md
   status: stated
   origin: fill:G5
+  note: page assignment per the brief
 - from: universal-operating-system
   type: part_of
   to: business-ip
-  source: fill:G5 page assignment (brief)
+  source: directions/business-ip.md
   status: stated
   origin: fill:G5
+  note: page assignment per the brief
 - from: asrp-ecosystem-map
   type: part_of
   to: business-ip
-  source: fill:G5 page assignment (brief)
+  source: directions/business-ip.md
   status: stated
   origin: fill:G5
+  note: page assignment per the brief
 - from: fbhfs-patent
   type: part_of
   to: patent-portfolio
   source: 'facts/kazpatent.yaml: kazpatent.documented-count'
-  status: proven
+  status: stated
   origin: fill:G5
 - from: gfs-patent
   type: part_of
   to: patent-portfolio
   source: 'facts/kazpatent.yaml: kazpatent.documented-count'
-  status: proven
+  status: stated
   origin: fill:G5
 - from: biophotonic-patent
   type: part_of
   to: patent-portfolio
   source: 'facts/kazpatent.yaml: kazpatent.documented-count'
-  status: proven
+  status: stated
   origin: fill:G5
 - from: axionetic-patent
   type: part_of
   to: patent-portfolio
   source: 'facts/kazpatent.yaml: kazpatent.documented-count'
-  status: proven
+  status: stated
   origin: fill:G5
 - from: inspira-x-patent
   type: part_of
   to: patent-portfolio
   source: 'facts/kazpatent.yaml: kazpatent.documented-count'
-  status: proven
+  status: stated
   origin: fill:G5
 - from: drift-patent
   type: part_of
   to: patent-portfolio
   source: 'facts/kazpatent.yaml: kazpatent.documented-count'
-  status: proven
+  status: stated
   origin: fill:G5
 - from: copyright-txu002114560
   type: part_of
@@ -835,7 +806,7 @@
 - from: fbhfs-patent
   type: filed_by
   to: denis-banchenko
-  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:78
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:77
   status: proven
   origin: fill:G5
 - from: fbhfs-patent
@@ -847,67 +818,70 @@
 - from: fbhfs-patent
   type: filed_by
   to: valeria-ovseannicova
-  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:78
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:76
   status: proven
   origin: fill:G5
 - from: gfs-patent
   type: filed_by
   to: denis-banchenko
-  source: 'facts/gfs-patent.yaml: gfs-patent.applicants-three-cofounders'
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37
   status: proven
   origin: fill:G5
 - from: gfs-patent
   type: filed_by
   to: mykhailo-kapustin
-  source: 'facts/gfs-patent.yaml: gfs-patent.applicants-three-cofounders'
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37
   status: proven
   origin: fill:G5
 - from: gfs-patent
   type: filed_by
   to: valeria-ovseannicova
-  source: 'facts/gfs-patent.yaml: gfs-patent.applicants-three-cofounders'
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37
   status: proven
   origin: fill:G5
 - from: biophotonic-patent
   type: filed_by
   to: denis-banchenko
-  source: 'facts/biophotonic-patent.yaml: biophotonic-patent.applicants-three-cofounders'
+  source: ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:109
   status: proven
   origin: fill:G5
 - from: biophotonic-patent
   type: filed_by
   to: mykhailo-kapustin
-  source: 'facts/biophotonic-patent.yaml: biophotonic-patent.applicants-three-cofounders'
+  source: ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:110
   status: proven
   origin: fill:G5
 - from: biophotonic-patent
   type: filed_by
   to: valeria-ovseannicova
-  source: 'facts/biophotonic-patent.yaml: biophotonic-patent.applicants-three-cofounders'
+  source: ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:108
   status: proven
   origin: fill:G5
 - from: axionetic-patent
   type: filed_by
   to: denis-banchenko
-  source: 'facts/axionetic-patent.yaml: axionetic-patent.applicants'
-  status: proven
+  source: ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:148
+  status: stated
   origin: fill:G5
+  note: correspondence is sent by the three inventors; applicant of record not shown in documents
 - from: axionetic-patent
   type: filed_by
   to: mykhailo-kapustin
-  source: 'facts/axionetic-patent.yaml: axionetic-patent.applicants'
-  status: proven
+  source: ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:148
+  status: stated
   origin: fill:G5
+  note: correspondence is sent by the three inventors; applicant of record not shown in documents
 - from: axionetic-patent
   type: filed_by
   to: valeria-ovseannicova
-  source: 'facts/axionetic-patent.yaml: axionetic-patent.applicants'
-  status: proven
+  source: ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:148
+  status: stated
   origin: fill:G5
+  note: correspondence is sent by the three inventors; applicant of record not shown in documents
 - from: inspira-x-patent
   type: filed_by
   to: valeria-ovseannicova
-  source: 'facts/inspira-x-patent.yaml: inspira-x-patent.applicants'
+  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:61
   status: stated
   origin: fill:G5
 - from: denis-banchenko
@@ -917,12 +891,6 @@
   status: proven
   origin: fill:G5
   note: director of the KZ LLP (nominal founder per the ecosystem map)
-- from: techstars-founder-catalyst-2026
-  type: applied_to
-  to: techstars
-  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:12
-  status: proven
-  origin: fill:G5
 - from: ions-2026-prize
   type: applied_to
   to: ions
@@ -1262,11 +1230,11 @@
   status: proven
   note: First published description of the "Kapusta" reward cryptocurrency.
 - from: pub-chrono-regulatory
-  type: cites
-  to: fbhfs-patent
+  type: describes
+  to: hyperbolic-field-theory
   source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:157
-  status: proven
-  note: Ref [3]; also line 27.
+  status: stated
+  note: Ref [3] of the article is the FBHFS application; the article is about the hyperbolic-field idea
 - from: hyperbolic-daat-crystal
   type: built_on
   to: crystals-chakras-article-2025
@@ -1399,284 +1367,284 @@
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: bioreactor-algae-cluster
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: business-ip
   type: part_of
   to: asrp
   source: directions/business-ip.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: consciousness-dreams
   type: part_of
   to: asrp
   source: directions/consciousness-dreams.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: content-to-platform
   type: part_of
   to: school-media-journal
   source: flows/content-to-platform.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: cultured-meat-cluster
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: era-2017-founding
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2020-school
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2023-dream-publications
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2024-kz
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2025-patents
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2026-studies
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: flow-money
   type: part_of
   to: asrp
   source: flows/money.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: hyperbolic-field
   type: part_of
   to: asrp
   source: directions/hyperbolic-field.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: media-to-journal
   type: part_of
   to: school-media-journal
   source: flows/media-to-journal.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: media-to-school-to-journal
   type: part_of
   to: school-media-journal
   source: flows/media-to-school-to-journal.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: research-to-journal
   type: part_of
   to: school-media-journal
   source: flows/research-to-journal.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: research-to-patents-to-grants
   type: part_of
   to: school-media-journal
   source: flows/research-to-patents-to-grants.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: school-media-journal
   type: part_of
   to: asrp
   source: directions/school-media-journal.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: school-to-research-participants
   type: part_of
   to: school-media-journal
   source: flows/school-to-research-participants.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: seeds-agri-inputs-cluster
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: sports-nutrition-cluster
   type: part_of
   to: asrp
   source: company.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: uap-media-to-study
   type: part_of
   to: school-media-journal
   source: flows/uap-media-to-study.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
 - from: facebook-asrp-tech
   type: promotes
   to: asrp-tech
   source: v1:maps/entities/facebook-asrp-tech.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: instagram-asrp-media
   type: promotes
   to: asrp-media
   source: v1:maps/entities/instagram-asrp-media.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: linkedin-asrp-llc
   type: promotes
   to: asrp-llc-florida
   source: v1:maps/entities/linkedin-asrp-llc.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: linkedin-group-asrp-art
   type: promotes
   to: asrp-art
   source: v1:maps/entities/linkedin-group-asrp-art.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: linkedin-group-asrp-science
   type: promotes
   to: asrp-science
   source: v1:maps/entities/linkedin-group-asrp-science.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: medium-lorddenisbanchenko
   type: part_of
   to: denis-banchenko
   source: v1:materials/channels.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: telegram-asrpmedia
   type: promotes
   to: asrp-media
   source: v1:materials/channels.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: telegram-asrptech
   type: promotes
   to: asrp-tech
   source: v1:maps/entities/telegram-asrptech.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-arcanum12th
   type: promotes
   to: arcanum12th-education
   source: v1:maps/entities/tiktok-arcanum12th.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-art
   type: promotes
   to: asrp-art
   source: v1:maps/entities/tiktok-asrp-art.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-media
   type: promotes
   to: asrp-media
   source: v1:maps/entities/tiktok-asrp-media.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-science
   type: promotes
   to: asrp-science
   source: v1:maps/entities/tiktok-asrp-science.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-tech
   type: promotes
   to: asrp-tech
   source: v1:maps/entities/tiktok-asrp-tech.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-ovseannikova
   type: part_of
   to: valeria-ovseannicova
   source: v1:maps/entities/tiktok-ovseannikova.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: udemy-denis-banchenko
   type: part_of
   to: denis-banchenko
   source: v1:materials/channels.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: x-asrptech
   type: promotes
   to: asrp-tech
   source: v1:maps/entities/x-asrptech.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-arcanum12th
   type: promotes
   to: arcanum12th-education
   source: v1:maps/entities/youtube-arcanum12th.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-asrpart
   type: promotes
   to: asrp-art
   source: v1:maps/entities/youtube-asrpart.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-asrpmedia
   type: promotes
   to: asrp-media
   source: v1:maps/entities/youtube-asrpmedia.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-asrptech
   type: promotes
   to: asrp-tech
   source: v1:maps/entities/youtube-asrptech.md
-  status: proven
+  status: stated
   origin: v2:orphan-link
   note: channel of
 - from: qtdsa

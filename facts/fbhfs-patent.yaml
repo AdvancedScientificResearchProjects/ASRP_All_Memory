@@ -4,7 +4,7 @@ facts:
   claim: 'KZ application 2025/1095.1 (FBHFS) was filed 2025-11-08 per the office letter (cabinet: 2025-11-07); no separate
     incoming number in the corpus.'
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:68
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:68
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
   as_of: '2025-11-08'
@@ -18,7 +18,7 @@ facts:
   claim: Formal examination passed 2026-03-18 (out. 2026-22270); substantive examination per cabinet 2026-07-14; attorney
     requirement 2026-05-18.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-03-18_PositiveResult_EN_RU.md:15
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-03-18_PositiveResult_EN_RU.md:15
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:34
   as_of: '2026-07-14'
@@ -31,7 +31,7 @@ facts:
 - id: fbhfs-patent.applicants-three-cofounders
   claim: Applicants are individuals — the three co-founders; the LLP is the correspondence address.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:98
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:98
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: ok
@@ -43,7 +43,7 @@ facts:
   claim: 'STATED: the FBHFS base is ''DAAT Crystal + fashion + blood plasma''. The application text mentions none of DAAT,
     clothing or blood plasma; the link is asserted only in the repo README/issue.'
   status: stated
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:87
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:87
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
@@ -56,9 +56,9 @@ facts:
   claim: FBHFS application 2025/1095.1 filed 2025-11-08 per office documents; the cabinet shows 2025-11-07 (office letter
     is more authoritative).
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:68
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:68
   also:
-  - github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:17
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:17
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
   as_of: '2025-11-08'
   checked: '2026-11-19'
@@ -70,10 +70,10 @@ facts:
 - id: fbhfs-patent.formal-exam-positive-2026-03-18
   claim: '2025/1095.1: positive formal-examination result (no. 2026-22270) on 2026-03-18, then examination on the merits.'
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-03-18_PositiveResult_EN_RU.md:15
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-03-18_PositiveResult_EN_RU.md:15
   also:
-  - github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:113
-  - github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/README.md:114
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:113
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:114
   as_of: '2026-03-18'
   checked: '2026-11-19'
   external: ok
@@ -85,9 +85,9 @@ facts:
   claim: '2026-05-18: Kazpatent notice requiring a Kazakhstan patent attorney be appointed (two of three applicants are foreign);
     no deadline stated in the translation.'
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:14
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:14
   also:
-  - github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87
   as_of: '2026-05-18'
   checked: '2026-11-19'
   external: 'no'
@@ -99,7 +99,7 @@ facts:
   claim: About 2026-06-06 the applicant sent a summary letter on six applications (objection plus a question about transferring
     rights to the TOO); no office reply in the corpus.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_R
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88
   as_of: '2026-06-06'
   checked: '2026-11-19'
   external: 'no'
@@ -217,6 +217,7 @@ facts:
   say_ru: FBHFS — название патентной заявки, не выданного патента.
   supersedes: null
   origin: v1:materials/glossary.md:64
+  note: self-description
 - id: fbhfs-patent.filed-before-plasma-data
   claim: FBHFS was filed 2025-11-08 (cabinet 2025-11-07), about 77 days before the first plasma session (2026-01-24), so the
     application text predates all hyperbolic-field experiments.
@@ -231,3 +232,16 @@ facts:
   say_ru: Заявка FBHFS подана до начала экспериментов с плазмой.
   supersedes: null
   origin: sleep:B2
+- id: fbhfs-patent.substantive-fee-2026-03-18
+  claim: '2026-03-18: substantive-examination fee 20,805.18 KZT paid (barcode 3901740).'
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:140
+  also:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/correspondence/CORRESPONDENCE_FLOW_EN_RU.md:156
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The FBHFS substantive-examination fee was paid on 2026-03-18.
+  say_ru: Пошлина за экспертизу по существу FBHFS уплачена 2026-03-18.
+  supersedes: null
+  origin: v1:maps/patents/fbhfs.md:58

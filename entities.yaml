@@ -1,4 +1,3 @@
-# Neurons of the ASRP brain (schema: schema/README.md §1).
 - id: affiliate-commission
   name: Affiliate / commission
   kind: organization
@@ -27,16 +26,12 @@
     orcid: 0009-0004-1664-5927
   v1: maps/entities/aleksandr-gromyko.md
   v1_status: verified
-- id: alexander-ovsyannikov
-  name: Alexander Ovsyannikov
+- id: patron-lead-tier
+  name: Lead-tier patron (unnamed)
   aliases:
-  - Alexander Ovsyannikov
-  - Александр Овсянников
-  kind: person
-  v1_type: person·external
+  - lead patron
   status: unknown
-  v1: maps/entities/alexander-ovsyannikov.md
-  v1_status: verified
+  kind: concept
 - id: alireza-sepehri
   name: Alireza Sepehri
   aliases:
@@ -3187,3 +3182,9 @@
   status: unknown
   v1: maps/entities/youtube-asrptech.md
   v1_status: verified
+- id: forge-tokyo-programme
+  name: Forge Tokyo accelerator programme
+  kind: organization
+  direction: commerce
+  status: unknown
+  since: 2026

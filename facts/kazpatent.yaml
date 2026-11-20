@@ -1,19 +1,18 @@
 entity: kazpatent
 facts:
 - id: kazpatent.no-granted-patents
-  claim: 'All portfolio rows are applications; zero patents are granted; trust order for numbers/dates: office letter > cabinet
-    > repo README; incoming (''вх.'') numbers are not patent numbers.'
-  status: proven
+  claim: 'No document in the corpus shows a grant: the 2026-07-14 cabinet snapshot (l.26-30) lists only applications at examination/registration
+    stages; 2025/0592.1 and 2025/0914.1 are not in it.'
+  status: stated
   source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-30
-  as_of: '2026-11-19'
+  as_of: '2026-07-14'
   checked: '2026-11-20'
-  external: ok
-  say_en: ASRP has patent applications filed with Kazpatent; no patent has been granted.
-  say_ru: У ASRP есть заявки в Казпатент; выданных патентов нет.
+  external: caveat
+  say_en: Patent applications are filed by the inventors as individuals; no grant is documented as of 2026-07-14.
+  say_ru: Заявки поданы изобретателями как физлицами; выдача патента по документам не подтверждена на 2026-07-14.
   supersedes: null
   origin: v1:materials/identifiers.md:52
-  note: 'Snapshot-scoped: table l.26-30 lists only applications at examination/registration stages; trust-order wording is
-    not in this file (only l.19-20: cabinet stage dates = sync date, only Дата подачи authoritative).'
+  note: absence in corpus
   verified_by: provenance-auditor
 - id: kazpatent.documented-count
   claim: 'Documented count (2026-11-19): 6 numbered national Kazpatent applications (2025/1095.1, 2025/0914.1, 2025/1096.1,
@@ -28,8 +27,8 @@ facts:
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
-  say_en: Six numbered Kazakh patent applications are documented; none is granted.
-  say_ru: Документально подтверждены шесть номерных заявок в Казпатент; выданных патентов нет.
+  say_en: Six numbered Kazakh patent applications are documented (filed by the inventors); no grant is documented as of 2026-07-14.
+  say_ru: Документально подтверждены шесть номерных заявок в Казпатент (подали изобретатели); выдача не подтверждена на 2026-07-14.
   supersedes: null
   origin: v1:materials/identifiers.md:67
   note: 'Aggregate count is derived: cabinet l.26-30 shows 4 national + PCT record; 2024/0998.1 withdrawn confirmed (Axionetic
@@ -75,11 +74,11 @@ facts:
     LLP; no office reply or attorney appointment is in the corpus. OPEN: current status of all six applications must be checked
     in the cabinet.'
   status: open
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87
   also:
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:62
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:62
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
   as_of: '2026-06-06'
   checked: '2026-11-20'
   external: 'no'
@@ -117,15 +116,16 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:57
 - id: kazpatent.mf14-8patents
-  claim: MONEY_FLOW:14 says '8 patents'; the canon corrected this to '7 KZ + 1 PCT' (double-count fix 2026-07-13) and on 2026-11-19
-    to a documented 6 national applications + 2 withdrawn predecessors + 1 withdrawn PCT with individual applicants.
+  claim: There are eight patents (MONEY_FLOW:14 says '8 patents'; earlier canon '7 KZ + 1 PCT').
   status: refuted
   source: sources/ecosystem-map/graph/MONEY_FLOW.md:22
   as_of: 2026-11-19
   checked: '2026-11-20'
   external: 'no'
-  say_en: Do not say 'eight patents'; ASRP has patent applications, 6 of them documented as national filings.
-  say_ru: 'Не говорить «восемь патентов»: у ASRP заявки, из них документированы 6 национальных.'
+  say_en: 'Do not say ''eight patents'': six numbered Kazakh applications are documented, filed by the inventors; none is
+    documented as granted.'
+  say_ru: 'Не говорить «восемь патентов»: документированы шесть номерных заявок в Казпатент, поданных изобретателями; выдача
+    не подтверждена.'
   ledger: MF-stale
   supersedes: null
   origin: v1:materials/claims-ledger.md:81
@@ -147,9 +147,9 @@ facts:
     2025/1097.1 and a request on 2026/0347.1 (deadline 2026-08-18); the ~2026-06-06 summary letter on six applications has
     no documented reply.'
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:14
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:14
   also:
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:13
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:13
   as_of: '2026-05-18'
   checked: '2026-11-20'
   external: 'no'

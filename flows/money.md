@@ -43,11 +43,11 @@ The 2020 school sold courses priced in gold-equivalent units and auctioned an ar
 The DARPA outcomes [f:darpa-2026-abstracts.three-rejected], the IONS direct decline [f:ions-2026-uap-prize.direct-declined-2026-08-07] and the Techstars Founder Catalyst, Allosta (second) and Forge results [f:techstars-founder-catalyst-2026.not-selected-2026-09-17] [f:allosta-partners-screening.rejected-2025-and-2026] [f:forge-tokyo-cohort-3-2026.not-selected-2026-09-25] fall in 2026-08 to 2026-09. DARPA's written reasons concern the applications themselves [f:darpa-2026-abstracts.pa485-reasons].
 
 ## The only paid contract
-A referral contract with Neiry: 15,000 RUB, executed December 2024, paid to the founder as self-employed [f:neiry-referral-contract-2024.executed-paid]. A 2026 partnership agreement with Neiry is drafted and not signed [f:neiry-partnership-draft-2026.signature-ready-not-signed].
+A referral contract with Neiry: 15,000 RUB, executed December 2024 and paid to the founder as self-employed (registry self-record, no receipt on file) [f:neiry-referral-contract-2024.executed-paid]. A 2026 partnership agreement with Neiry is drafted and not signed [f:neiry-partnership-draft-2026.signature-ready-not-signed].
 
 ## Why there is no revenue yet
 1. Research outputs are preliminary and self-published, so there is nothing for a buyer to verify [f:asrp-science.self-published-journal].
-2. The patent applications are not granted and the applicants are individuals, so there is no assignable asset [f:asrp-too-pnir-kazakhstan.not-patent-applicant].
+2. No grant is documented and the applicants are mostly individuals, so no assignable asset is documented [f:asrp-too-pnir-kazakhstan.c15-applicants] [f:kazpatent.no-granted-patents].
 3. Funding process: seven filings in 14 days, no second reviewer, pitching before qualifying [f:flow-money.dd-diagnosis].
 4. Products named in pitches are not working: GFS API disabled, GMS paper-only [f:gfs.api-disabled-2026-08-06] [f:gms.s-gms-1].
 The gate in force since 2026-09-26 addresses point 3 [f:pre-submission-gate.effective-2026-09-26].

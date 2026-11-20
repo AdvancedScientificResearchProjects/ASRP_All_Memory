@@ -90,3 +90,14 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
+- id: asrp.ceo-directive-author-order-2026-04-21
+  claim: '2026-04-21 CEO directive: author order in repository tables - Ovseannicova first, Banchenko last.'
+  status: stated
+  source: archive/v1/materials/chronology.md:103
+  as_of: '2026-04-21'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A CEO directive of 21 April 2026 sets the author order in repository tables.
+  say_ru: Директива CEO от 21 апреля 2026 задаёт порядок авторов в таблицах репозиториев.
+  supersedes: null
+  origin: v1:materials/chronology.md:103

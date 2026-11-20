@@ -21,7 +21,7 @@ facts:
   source: v1:materials/chronology.md:59
   as_of: '2025-09-11'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: GFS was presented at the Theta Network Hackathon in Berlin on 11 September 2025.
   say_ru: GFS представлена на хакатоне Theta Network в Берлине 11 сентября 2025 г.
   supersedes: null

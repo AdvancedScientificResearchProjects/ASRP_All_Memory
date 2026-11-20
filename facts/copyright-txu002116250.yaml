@@ -15,7 +15,7 @@ facts:
 - id: copyright-txu002116250.readme-says-2024
   claim: The Body Food patent repo README dates TXu002116250 to '2024' without naming a source (false wording).
   status: refuted
-  source: https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent/README.md:30
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:30
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

@@ -6,7 +6,7 @@ facts:
   source: v1:materials/identifiers.md:85
   as_of: '2026-11-19'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: An OSF preprint (10.31219/osf.io/3k7tn).
   say_ru: Препринт на OSF (10.31219/osf.io/3k7tn).
   supersedes: null

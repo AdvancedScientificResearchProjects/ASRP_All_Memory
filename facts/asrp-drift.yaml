@@ -30,28 +30,29 @@ facts:
 - id: asrp-drift.s-drf-1
   claim: The drift study corpus is two primary documents (application KZ 413554 and a 184-page BCI review); there is no code,
     data or measurement. The graph has 19 nodes, 20 links, 0 orphans.
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/MASTER_asrp-drift.md
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md
   as_of: 2026-11-19
   checked: 2026-11-19
-  external: ok
+  external: caveat
   say_en: The ASRP.drift study consists of two documents and a graph; there is no code, data or measurements.
   say_ru: Корпус исследования — два первичных документа (заявка KZ 413554 и 184-страничный BCI-обзор); кода, данных и измерений
     нет - Репо показывает только структуру, граф (19 узлов, 20 связей, 0 сирот) и два документа; код/API/roadmap/demo не опубликованы
   ledger: S-DRF-1
   supersedes: null
   origin: v1:materials/claims-ledger.md:102
+  note: absence in corpus
 - id: asrp-drift.s-drf-2
   claim: 'Claim: drift feeds five subsystems (Inspira-X, FBHFS, Biophotonic, GFS, ASRP.art). This is one-directional and stated
     by drift itself; GFS''s own reconciliation names no narrative, data flow or entry that mentions drift.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  source: sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The claim that drift feeds five subsystems is stated by drift only and is not confirmed from the other side.
-  say_ru: drift питает пять подсистем (Inspira-X, FBHFS, Biophotonic, GFS, ASRP.art) - Однонаправлено и заявлено самим drift;
-    со стороны GFS в собственной сверке нет ни одного нарратива, потока данных или входа, называющих drift
+  say_ru: Однонаправлено и заявлено самим drift; со стороны GFS в собственной сверке нет ни одного нарратива, потока данных
+    или входа, называющих drift
   ledger: S-DRF-2
   supersedes: null
   origin: v1:materials/claims-ledger.md:103
@@ -60,14 +61,13 @@ facts:
     GFS; DAAT Crystal is drift''s AI layer. First is cross-consistent but from one authoring pipeline; second is three-way
     only from drift''s side; third is ''genuine but thin'' with no mechanism.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  source: sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: Links of drift to Inspira-X, Kapustin Markers and DAAT are declared by drift; no technical mechanism is documented.
-  say_ru: Inspira-X — респираторный модуль drift; слой Kapustin Markers общий для drift, dream research и GFS; DAAT Crystal
-    — ИИ-слой drift - Первое — cross-consistent, но из одного авторского конвейера; второе — трёхстороннее только со стороны
-    drift (другие подтверждают двустороннее); третье — «genuine but thin», механизма нет
+  say_ru: Первое — cross-consistent, но из одного авторского конвейера; второе — трёхстороннее только со стороны drift (другие
+    подтверждают двустороннее); третье — «genuine but thin», механизма нет
   ledger: S-DRF-3
   supersedes: null
   origin: v1:materials/claims-ledger.md:104
@@ -75,13 +75,12 @@ facts:
   claim: 'Claim: application KZ 413554 is ''under examination''. It is an application, not a patent; examination status is
     unconfirmed (metadata.yaml exam_status: TO VERIFY).'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/patent-kz-413554.md
+  source: sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: KZ 413554 is a patent application whose examination status is unconfirmed.
-  say_ru: 'Заявка KZ 413554 «под экспертизой» - Это заявка, не патент; статус экспертизы не подтверждён (`metadata.yaml` `exam_status:
-    TO VERIFY`)'
+  say_ru: 'Это заявка, не патент; статус экспертизы не подтверждён (`metadata.yaml` `exam_status: TO VERIFY`)'
   ledger: S-DRF-4
   supersedes: null
   origin: v1:materials/claims-ledger.md:105
@@ -89,14 +88,13 @@ facts:
   claim: 'Claim: BCI review of 184 pages / 8.9 MB, partner targets Neurable/Paradromics, multi-human neuro-coordination. The
     PDF is absent from the repo and was not opened; no partner contact exists; capabilities come from a product page.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/bci-technical-review.md
+  source: sources/research-hub/studies/asrp-drift/analysis/bci-technical-review.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: The BCI review PDF is not in the repo and no partner contact is documented; capabilities cited are from product
     pages.
-  say_ru: 'BCI-обзор: 184 стр., 8.9 МБ; цели партнёров Neurable/Paradromics; мультичеловеческая нейро-координация - PDF в
-    репо отсутствует и не открывался; контактов с партнёрами нет; возможности взяты со страницы продукта'
+  say_ru: PDF в репо отсутствует и не открывался; контактов с партнёрами нет; возможности взяты со страницы продукта
   ledger: S-DRF-5
   supersedes: null
   origin: v1:materials/claims-ledger.md:106
@@ -104,13 +102,12 @@ facts:
   claim: 'Not done: BCI review summary, EEG hardware models, FBHFS and Biophotonic repo URLs, PDF checksums, application formula
     text (in progress / TO VERIFY / TODO).'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/MASTER_asrp-drift.md
+  source: sources/research-hub/studies/asrp-drift/analysis/MASTER_asrp-drift.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
   say_en: 'Several drift-study items remain open: BCI summary, EEG hardware models, PDF checksums, application formula text.'
-  say_ru: Конспект BCI-обзора; модели EEG-железа; URL репо FBHFS и Biophotonic; контрольные суммы PDF; тексты формулы заявки
-    - В работе / TO VERIFY / TODO; формула заявки не включена в intake
+  say_ru: В работе / TO VERIFY / TODO; формула заявки не включена в intake
   ledger: S-DRF-6
   supersedes: null
   origin: v1:materials/claims-ledger.md:107
@@ -118,7 +115,7 @@ facts:
   claim: 'Examination status of application KZ 413554 is unconfirmed (exam_status: TO VERIFY); the site shows KZ 413554 while
     the cabinet gave the same application a working number.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/patent-kz-413554.md
+  source: sources/research-hub/studies/asrp-drift/analysis/patent-kz-413554.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -132,7 +129,7 @@ facts:
   claim: Owner must align the 'holder = TOO' wording (the application has applicants not a holder; individuals unnamed), the
     Russian spelling and graph id of the third team member, FBHFS and Biophotonic repo URLs and PDF checksums.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/metadata.yaml
+  source: sources/research-hub/studies/asrp-drift/metadata.yaml
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -146,7 +143,7 @@ facts:
   claim: metadata.yaml says visibility 'public' but the repo is private on GitHub (checked 2026-11-19); the patent card says
     'examination is ongoing' versus TO VERIFY; three different graph ids for the shared Kapustin Markers layer.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/metadata.yaml
+  source: sources/research-hub/studies/asrp-drift/metadata.yaml
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -160,7 +157,7 @@ facts:
   claim: Line references to MASTER_asrp-drift.md in ecosystem-relations.md are stale (feeds list is now on p.116); STYLE_GUIDE
     and build_blueprint.py still say 'track-hub'; 'PNG not yet rendered' notes while the PNG is committed.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  source: sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -174,7 +171,7 @@ facts:
   claim: What GFS actually consumes from drift, if a flow exists, is documented on neither side; EEG hardware models are TO
     VERIFY; the content of the 184-page BCI review (PDF must be read) is unknown.
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study/blob/main/analysis/ecosystem-relations.md
+  source: sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'

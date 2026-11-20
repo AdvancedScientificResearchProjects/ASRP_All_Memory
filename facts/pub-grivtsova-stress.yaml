@@ -3,11 +3,11 @@ facts:
 - id: pub-grivtsova-stress.doi
   claim: Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD;
     ResearchGate 394039715.
-  status: proven
+  status: stated
   source: sources/research-hub/studies/asrp-drift/metadata.yaml:63
   as_of: '2026-07-14'
   checked: '2026-11-20'
-  external: ok
+  external: caveat
   say_en: Journal DOI 10.58372/2835-6276.1206.
   say_ru: DOI журнала 10.58372/2835-6276.1206.
   supersedes: null
@@ -15,6 +15,8 @@ facts:
   also:
   - sources/research-hub/studies/asrp-drift/metadata.yaml:66
   verified_by: provenance-auditor
+  note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
+    resolved
 - id: pub-grivtsova-stress.osf-trbq5-dead
   claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returns 404 on doi.org and DataCite, verified
     2026-07-14).'
@@ -34,7 +36,7 @@ facts:
   source: v1:materials/identifiers.md:79
   as_of: '2024'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
   say_ru: Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
   supersedes: null

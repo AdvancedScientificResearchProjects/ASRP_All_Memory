@@ -31,7 +31,7 @@ facts:
   source: v1:materials/identifiers.md:33
   as_of: 2025-10
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: The NCI SBIR solicitation was cancelled in October 2025 because the SBIR/STTR authorization lapsed.
   say_ru: Конкурс NCI SBIR отменён в октябре 2025 г. из-за истечения законодательных полномочий SBIR/STTR.
   supersedes: null

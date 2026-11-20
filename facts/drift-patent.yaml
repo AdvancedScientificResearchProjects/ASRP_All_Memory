@@ -4,10 +4,10 @@ facts:
   claim: KZ application 2026/0347.1 (incoming KZ 413554, in. 2026-20523; short title 'PNIRdrift', no 'ASRP.drift' in the text)
     was filed 2026-03-24 per the office query; cabinet date 2025-11-12 is the filing-fee payment date.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:337
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:337
   - sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:4
   as_of: '2026-03-24'
   checked: '2026-11-19'
@@ -22,7 +22,7 @@ facts:
   status: open
   source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
   also:
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
   as_of: '2026-07-14'
   checked: 2026-11-20
   verified_by: provenance-auditor
@@ -35,7 +35,7 @@ facts:
   claim: Applicants are two individuals (Banchenko, Kapustin); Ovsyannikova is inventor only; correspondence address is personal;
     the LLP does not appear.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:160
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:160
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: ok
@@ -49,7 +49,7 @@ facts:
     registration after filing 2026-03-24; identity is inferred from date, title and byte-equal texts, no document shows both
     numbers together.'
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:174
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:174
   as_of: '2026-07-14'
   checked: '2026-11-19'
   external: caveat
@@ -84,25 +84,27 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:65
 - id: drift-patent.cabinet-date-is-fee-payment
-  claim: Cabinet 'filing date' 2025-11-12 for 2026/0347.1 is the filing-fee payment date, not the filing date.
+  claim: The cabinet date 2025-11-12 for 2026/0347.1 is the Drift application's filing date.
   status: refuted
-  source: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:337
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:337
   also:
   - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
   as_of: '2025-11-12'
   checked: '2026-11-19'
   external: 'no'
-  say_en: The drift application was filed on 24 March 2026, not 12 November 2025.
-  say_ru: Заявка drift подана 24 марта 2026 г., а не 12 ноября 2025 г.
+  say_en: The 2025-11-12 cabinet date for 2026/0347.1 is the filing-fee payment date, not the filing date; the Drift application
+    was filed on 24 March 2026.
+  say_ru: Дата кабинета 2025-11-12 для 2026/0347.1 — это дата оплаты пошлины, а не дата подачи; заявка Drift подана 24 марта
+    2026 г.
   supersedes: null
   origin: v1:materials/chronology.md:67
 - id: drift-patent.filed-2026-03-24
   claim: Drift application 2026/0347.1 (KZ 413554) filed 2026-03-24; office request of 2026-05-18.
   status: proven
-  source: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:20
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:20
   also:
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:21
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:21
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42
   as_of: '2026-03-24'
   checked: '2026-11-19'
   external: ok
@@ -114,9 +116,9 @@ facts:
   claim: Office request of 2026-05-18 set a reply deadline of 2026-08-18; without a reply the application is considered withdrawn.
     The deadline expired; outcome not documented in the corpus.
   status: open
-  source: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
   also:
-  - github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:13
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:13
   as_of: '2026-08-18'
   checked: '2026-11-19'
   external: 'no'

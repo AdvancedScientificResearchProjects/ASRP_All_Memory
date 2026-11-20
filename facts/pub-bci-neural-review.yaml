@@ -6,7 +6,7 @@ facts:
   source: v1:materials/identifiers.md:77
   as_of: '2026-11-19'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: A technical report without a DOI.
   say_ru: Технический отчёт без DOI.
   supersedes: null
@@ -17,7 +17,7 @@ facts:
   source: v1:materials/chronology.md:95
   as_of: 2025-10
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: The BCI neural review is dated October 2025.
   say_ru: Обзор по BCI датирован октябрём 2025 г.
   supersedes: null

@@ -20,7 +20,7 @@ facts:
   source: v1:materials/glossary.md:42
   as_of: '2026-11-19'
   checked: '2026-11-19'
-  external: ok
+  external: caveat
   say_en: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
   say_ru: Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
   supersedes: null
