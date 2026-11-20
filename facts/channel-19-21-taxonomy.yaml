@@ -3,7 +3,7 @@ facts:
 - id: channel-19-21-taxonomy.definition
   claim: 'Channel taxonomy (H-field 17/19/21 plus ch14 ''mutagenic''): applied in blood plasma, binned in agri-RCT (direct/water/crystal/combined).
     2026-11-19: the channel set differs by repo (plasma 0/19/21; yeast 0/17/19/21 (+17+19); agro 17/19/21 without meaning,
-    14=''mutagenic''; emitter-programs: channels = Sefirot-tree paths, 21 reserved without audio). In article 10.66082/asrp-2026-003
+    14=''mutagenic''). In article 10.66082/asrp-2026-003
     channels are ''software identifiers'', not physical parameters; field parameters are not disclosed.'
   status: stated
   source: v1:materials/glossary.md:44

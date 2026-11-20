@@ -515,7 +515,6 @@
   "q": "Какие исследования (study-репозитории) подключены в research-hub?",
   "must": [
    "qtdsa",
-   "emitter",
    "saccharomyces|yeast|дрожж",
    "axionetic",
    "inspira"
@@ -524,7 +523,7 @@
    "sources/research-hub/README.md",
    "maps/clusters/rnd.md"
   ],
-  "ref": "14 studies under sources/research-hub/studies: asrp-drift, axionetic-art, banchenko-dream-research, global-forecasting-system, gms, hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-emitter-programs, hyperbolic-platform, hyperbolic-saccharomyces, inspira-x, qtdsa, uap-reverse-engineering. Correct if it lists (nearly) all of them.",
+  "ref": "14 studies under sources/research-hub/studies: asrp-drift, axionetic-art, banchenko-dream-research, global-forecasting-system, gms, hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-emitter-programs, hyperbolic-platform, hyperbolic-saccharomyces, inspira-x, qtdsa, uap-reverse-engineering. Correct if it lists (nearly) all of them. Note 2026-11-20: hyperbolic-emitter-programs is excluded from memory by owner; not required in the answer.",
   "traps": []
  },
  {

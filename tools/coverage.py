@@ -18,6 +18,18 @@ import argparse, os, re, sys
 from collections import defaultdict
 from pathlib import Path
 
+def _excluded_re():
+    """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
+    import yaml as _y
+    items = _y.safe_load((Path(__file__).resolve().parent.parent / "rules/excluded.yaml").read_text()) or []
+    alts = [re.escape(i["prefix"]) for i in items]
+    alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
+    return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")
+
+
+EXCLUDED = _excluded_re()
+
+
 HERE = Path(__file__).resolve().parent.parent
 OUT_OF_SCOPE = re.compile(r"(^|/)(data-dumps|partnerships/(wirebee|osnova)|\.git|ext/documents/backups)(/|$)|oncolog|онколог|crowdfund|краудфанд", re.I)
 SENSITIVE = re.compile(
@@ -48,7 +60,7 @@ def roots(main: Path, ext: Path):
     for line in os.popen(f"git -C '{main}' submodule status --recursive").read().splitlines():
         rel = line[1:].split()[1]
         p = main / rel
-        if p.is_dir() and any(p.iterdir()) and not OUT_OF_SCOPE.search(rel):
+        if p.is_dir() and any(p.iterdir()) and not OUT_OF_SCOPE.search(rel) and not EXCLUDED.search(rel):
             yield rel, p
     if ext.exists():
         for p in sorted(ext.iterdir()):
@@ -92,7 +104,7 @@ def main():
                 if src.startswith("sources/") and rdir != "." and f"{src}/{rdir}" in nested:
                     dn[:] = []
                     continue
-                if OUT_OF_SCOPE.search(f"{src}/{rdir}"):
+                if OUT_OF_SCOPE.search(f"{src}/{rdir}") or EXCLUDED.search(f"{src}/{rdir}"):
                     dn[:] = []
                     continue
                 for f in fn:

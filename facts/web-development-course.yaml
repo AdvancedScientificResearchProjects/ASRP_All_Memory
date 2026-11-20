@@ -13,3 +13,14 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
+- id: web-development-course.owner-likely-dead-2026-11-20
+  claim: 'Owner 2026-11-20: the web-development course is most likely dead (not launched, not planned).'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The web-development course description was never turned into a course; treat it as abandoned.
+  say_ru: Курс по веб-разработке так и не был запущен; считать заброшенным.
+  supersedes: null
+  origin: owner:2026-11-20

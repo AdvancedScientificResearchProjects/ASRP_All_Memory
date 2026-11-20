@@ -24,8 +24,8 @@ Kapusta) that is much larger than the code behind it.
   before the first GFS filing [f:gfs-patent.first-application-filed-2024-11-27].
 - 2025: GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01]; both patent families are withdrawn and refiled
   [f:asrp-art.withdraw-refile-parallel-gfs].
-- 2026: hardware and protocol work (EEG headband driver, N-of-1 protocol) begins to appear, still without results
-  [f:neiry-bci.blocked-pairing] [f:channel19-chocolate-study.design-and-phase].
+- 2026: protocol work (N-of-1 protocol) begins to appear, still without results
+  [f:channel19-chocolate-study.design-and-phase].
 
 ## Chain: dreams to bot to forecast
 | Link | Evidence |
@@ -40,7 +40,7 @@ Kapusta) that is much larger than the code behind it.
 - [[banchenko-dream-research]] (method and the only dataset), [[hyperbolic-field-theory]] (hypothesis, weak); [[kapusta-money]] (the 2021 points balance predates the concept, hypothesis lineage to [[arcanum12th-bot]]).
 
 ## Leads to
-- [[arcanum12th-bot]], [[gfs]], [[gms]], [[asrp-art]], [[kapusta-money]], [[asrp-drift]], [[neiry-bci]],
+- [[arcanum12th-bot]], [[gfs]], [[gms]], [[asrp-art]], [[kapusta-money]], [[asrp-drift]],
   [[channel19-chocolate-study]]; ideas [[mnemonic-dream-synchronization]], [[mental-object]], [[brain-h-field-antenna]].
 
 ## Honest status

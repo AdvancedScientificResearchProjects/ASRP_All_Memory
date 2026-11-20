@@ -47,6 +47,8 @@ facts:
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
+  note: 'Owner asked 2026-11-20: does not know either. Stays open; ask the study authors.'
+
 - id: hyperbolic-field.osf-jgt3h-attribution
   claim: osf.io/Jgt3h is labelled 'preregistration of the yeast study' in ecosystem-map README.ru.md, while the yeast repo
     itself gives osf.io/vxkum and v1 memory assigned Jgt3h to the plants and fish-caviar studies; the 2026-04-22 announcement
@@ -63,21 +65,6 @@ facts:
   external: 'no'
   say_en: Which OSF registration belongs to which study is being verified.
   say_ru: Какая регистрация OSF относится к какому исследованию - сверяется.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
-- id: hyperbolic-field.emitter-repo-visibility
-  claim: 'Emitter-programs repo visibility is inconsistent: platform FAMILY.md says PRIVATE with link TO VERIFY; yeast README
-    lists the same repo with a public View link.'
-  status: open
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:27
-  also:
-  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:246
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The emitter programs are proprietary.
-  say_ru: Программы излучателя проприетарны.
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor

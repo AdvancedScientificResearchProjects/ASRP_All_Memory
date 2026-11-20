@@ -15,10 +15,10 @@ measurements or personal results belong here.
 
 ## How it came to be
 Channel 19 is a term from the H-field channel taxonomy (17/19/21) used in other hyperbolic studies [f:channel-19-21-taxonomy.definition]. This repo turns
-it into a blinded pre-registered design, with electrophysiology to run on the Neiry headband [f:neiry-bci.purpose].
+it into a blinded pre-registered design, with electrophysiology planned on a commercial EEG headband.
 
 ## Built on
-- [[channel-19-21-taxonomy]]; [[neiry-bci]]; [[hyperbolic-field-theory]] (weak, through the taxonomy).
+- [[channel-19-21-taxonomy]]; [[hyperbolic-field-theory]] (weak, through the taxonomy).
 
 ## Leads to
 - Nothing yet: the intervention has not started [f:channel19-chocolate-study.design-and-phase].

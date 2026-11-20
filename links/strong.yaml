@@ -452,17 +452,6 @@
   to: hyperbolic-field
   source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:1
   status: proven
-- from: hyperbolic-emitter-programs
-  type: part_of
-  to: hyperbolic-field
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:27
-  status: proven
-- from: hyperbolic-emitter-programs
-  type: built_on
-  to: hyperbolic-emitter-generator
-  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:61
-  status: proven
-  note: programs are the MP3 files the generator's amplifier plays
 - from: hyperbolic-blood-plasma
   type: part_of
   to: hyperbolic-field
@@ -561,30 +550,10 @@
   status: stated
   origin: fill:G3
   note: publication chain 2023 dream/blockchain articles to 2024 art-through-lucid-dreams
-- from: neiry-bci
-  type: built_on
-  to: neiry
-  source: ext/Neiry_BCI/AGENTS.md:10
-  status: proven
-  origin: fill:G3
-  note: targets the partner's Capsule headband
 - from: channel19-chocolate-study
   type: built_on
   to: channel-19-21-taxonomy
   source: ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:14
-  status: stated
-  origin: fill:G3
-- from: channel19-chocolate-study
-  type: built_on
-  to: neiry-bci
-  source: ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:16
-  status: stated
-  origin: fill:G3
-  note: electrophysiology integration in progress, no recording yet
-- from: neiry-bci
-  type: part_of
-  to: consciousness-dreams
-  source: ext/Neiry_BCI/AGENTS.md:10
   status: stated
   origin: fill:G3
 - from: channel19-chocolate-study
@@ -1088,19 +1057,6 @@
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
   status: proven
   note: earliest located use of the term, as a Tibetan-practice idea of a mental object attached to a physical carrier
-  origin: sleep:B2
-- from: hyperbolic-emitter-programs
-  type: applies
-  to: tree-of-sephirot-scheme
-  source: sources/research-hub/studies/hyperbolic-emitter-programs/README.md:30
-  status: proven
-  origin: sleep:B2
-- from: channel-19-21-taxonomy
-  type: built_on
-  to: tree-of-sephirot-scheme
-  source: sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
-  status: stated
-  note: paths 14, 17, 19 are named by tree position in the catalogue
   origin: sleep:B2
 - from: pub-gms-gfs-whitepaper
   type: built_on

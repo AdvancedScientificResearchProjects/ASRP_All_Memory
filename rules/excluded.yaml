@@ -1,0 +1,15 @@
+# Sources that must never enter the memory (owner rulings). Tools read this list:
+# coverage.py and weave.py never walk them, check.py fails on any fact/link that cites them.
+# A path matches when it equals a prefix or starts with "<prefix>/" or "<prefix>:".
+- prefix: ext/documents/backups
+  why: platform DB dump with token/profile tables (secrets)
+  owner: '2026-11-20'
+- prefix: ext/Neiry_BCI
+  why: owner ruling - not in memory
+  owner: '2026-11-20'
+- prefix: ext/Atlant_Patents
+  why: owner ruling - not in memory (two STL models, no patent text)
+  owner: '2026-11-20'
+- prefix: sources/research-hub/studies/hyperbolic-emitter-programs
+  why: owner ruling - emitter programs repo is private and stays out of memory
+  owner: '2026-11-20'

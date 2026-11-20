@@ -155,18 +155,6 @@
   found_by: fill:G2
   found_at: 2026-11-20
   fired: 0
-- from: hyperbolic-emitter-generator
-  to: hyperbolic-emitter-programs
-  kind: co-mention
-  weight: 0.5
-  confidence: medium
-  why: Generator audit measured 192 audio files while the programs catalogue counts 138 in 8 of 43 slots; the two repos describe
-    one library at different dates.
-  evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:301
-  found_by: fill:G2
-  found_at: 2026-11-20
-  fired: 0
 - from: gfs
   to: hyperbolic-field-theory
   kind: semantic
@@ -215,18 +203,6 @@
   why: Drift names Banchenko dream-sync and Kapustin Markers as product layers; only drift states this.
   evidence:
   - sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:85
-  found_by: fill:G3
-  found_at: 2026-11-20
-  fired: 0
-- from: neiry-bci
-  to: asrp-drift
-  kind: semantic
-  weight: 0.3
-  confidence: low
-  why: Drift needs EEG hardware but its repo names no device models; Neiry headband driver is the only EEG hardware work in
-    the ecosystem. No document links them.
-  evidence:
-  - ext/Neiry_BCI/AGENTS.md:10
   found_by: fill:G3
   found_at: 2026-11-20
   fired: 0
@@ -721,19 +697,6 @@
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
-- from: hyperbolic-daat-crystal
-  to: hyperbolic-emitter-programs
-  kind: co-mention
-  weight: 0.51
-  confidence: medium
-  why: mentioned together in 30 files across 8 sources (npmi 0.70)
-  evidence:
-  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:327
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:23
-  - sources/research-hub/metadata.yaml:90
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
 - from: kapustin-markers-algorithm
   to: pub-dream-synchronisation
   kind: co-mention
@@ -1156,19 +1119,6 @@
   found_at: '2026-11-20'
   fired: 2
   last_fired: '2026-11-20'
-- from: channel-17
-  to: hyperbolic-emitter-programs
-  kind: co-mention
-  weight: 0.5
-  confidence: medium
-  why: mentioned together in 40 files across 6 sources (npmi 0.67)
-  evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
-  - sources/research-hub/studies/hyperbolic-blood-plasma/README.md:361
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:81
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
 - from: blokhin-dreaming-cell
   to: ilya-blokhin
   kind: shared-person
@@ -1587,19 +1537,6 @@
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
-- from: daat-crystal
-  to: hyperbolic-emitter-programs
-  kind: co-mention
-  weight: 0.489
-  confidence: medium
-  why: mentioned together in 48 files across 8 sources (npmi 0.63)
-  evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/BOM.md:56
-  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:327
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:59
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
 - from: pub-banchenko-market
   to: pub-forecasting-banchenko-technology
   kind: co-mention
@@ -1633,7 +1570,6 @@
   confidence: medium
   why: mentioned together in 94 files across 22 sources (npmi 0.63)
   evidence:
-  - ext/Neiry_BCI/README.md:17
   - sources/ecosystem-map/docs/FUNDING.md:21
   - sources/ecosystem-map/docs/FUNDING.ru.md:21
   found_by: script:weave
@@ -1992,19 +1928,6 @@
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
-- from: hyperbolic-emitter-programs
-  to: hyperbolic-saccharomyces
-  kind: co-mention
-  weight: 0.482
-  confidence: medium
-  why: mentioned together in 28 files across 7 sources (npmi 0.61)
-  evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/SPECIFICATION.md:94
-  - sources/research-hub/metadata.yaml:115
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/research-portfolio.md:176
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
 - from: stanford-university
   to: temporal-desynchronization
   kind: co-mention
@@ -2228,19 +2151,6 @@
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
-- from: hyperbolic-agricultural
-  to: hyperbolic-emitter-programs
-  kind: co-mention
-  weight: 0.479
-  confidence: medium
-  why: mentioned together in 29 files across 8 sources (npmi 0.60)
-  evidence:
-  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:328
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:73
-  - sources/research-hub/metadata.yaml:70
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
 - from: garry-nolan
   to: temporal-desynchronization
   kind: shared-person
@@ -2328,19 +2238,6 @@
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/audit/dream_synchronization_publication_verification_20260910.md:91
   - sources/research-hub/metadata.yaml:154
   - sources/research-hub/studies/asrp-drift/README.md:40
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
-- from: hyperbolic-emitter-programs
-  to: hyperbolic-platform
-  kind: co-mention
-  weight: 0.478
-  confidence: medium
-  why: mentioned together in 14 files across 4 sources (npmi 0.59)
-  evidence:
-  - sources/research-hub/metadata.yaml:115
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/capability-inventory.md:340
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:220
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -2743,7 +2640,6 @@
   evidence:
   - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/grants.json:247
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-26C999B15C6E.txt:6
-  - ext/Neiry_BCI/README.md:269
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -2785,19 +2681,6 @@
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:111
   - sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:27
   - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:16
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
-- from: channel-19-21-taxonomy
-  to: hyperbolic-emitter-programs
-  kind: co-mention
-  weight: 0.47
-  confidence: medium
-  why: mentioned together in 37 files across 5 sources (npmi 0.57)
-  evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
-  - sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/README.md:59
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:224
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -2888,7 +2771,6 @@
   confidence: medium
   why: mentioned together in 42 files across 20 sources (npmi 0.56)
   evidence:
-  - ext/Neiry_BCI/README.md:75
   - sources/ecosystem-map/docs/FUNDING.md:3
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:3
   found_by: script:weave
@@ -3046,7 +2928,6 @@
   confidence: medium
   why: mentioned together in 50 files across 13 sources (npmi 0.55)
   evidence:
-  - ext/Neiry_BCI/README.md:269
   - sources/research-hub/journal/documents/README.md:81
   - sources/research-hub/studies/asrp-drift/README.md:127
   found_by: script:weave
@@ -3140,19 +3021,6 @@
   - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
   - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:78
   - ext/documents/documents/asrp.media/files/“У Вас - match!” Будущее HR и синхронизация состояний.md:40
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
-- from: fbhfs-patent
-  to: hyperbolic-emitter-programs
-  kind: co-mention
-  weight: 0.464
-  confidence: medium
-  why: mentioned together in 42 files across 7 sources (npmi 0.55)
-  evidence:
-  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:313
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:14
-  - sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md:79
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -3421,7 +3289,6 @@
   confidence: medium
   why: mentioned together in 64 files across 27 sources (npmi 0.53)
   evidence:
-  - ext/Neiry_BCI/README.md:75
   - ext/embedded-systems-programming-course/.asrp/enhanced-standard.md:69
   - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:691
   found_by: script:weave
@@ -4653,7 +4520,6 @@
   why: mentioned together in 101 files across 17 sources (npmi 0.41)
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/tvb_exposure_measurement_context.md:19
-  - ext/Neiry_BCI/README.md:6
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -5450,19 +5316,6 @@
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
-- from: denis-banchenko
-  to: neiry-bci
-  kind: shared-person
-  weight: 0.392
-  confidence: medium
-  why: mentioned together in 111 files across 4 sources (npmi 0.31)
-  evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/publication_graph_nodes.csv:6
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/reports/INITIAL_REPOSITORY_AUDIT.md:35
-  - ext/Neiry_BCI/.opencode/agent/README.md:3
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
 - from: neurointerface
   to: pub-bci-neural-review
   kind: co-mention
@@ -5740,7 +5593,6 @@
   why: mentioned together in 28 files across 10 sources (npmi 0.27)
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/neiry_research_workflow.md:73
-  - ext/Neiry_BCI/.opencode/agent/README.md:56
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -5791,19 +5643,6 @@
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/agents/full_workforce_registry.yaml:171
   - ext/communication-protocols-telemetry-course/.asrp/context.md:134
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
-- from: asrp
-  to: neiry-bci
-  kind: co-mention
-  weight: 0.375
-  confidence: medium
-  why: mentioned together in 126 files across 4 sources (npmi 0.25)
-  evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:3
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/reports/INITIAL_REPOSITORY_AUDIT.md:1
-  - ext/Neiry_BCI/.opencode/agent/README.md:3
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
@@ -6351,18 +6190,6 @@
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
-- from: neiry-bci
-  to: uap-course-agent-team
-  kind: co-mention
-  weight: 0.26
-  confidence: low
-  why: mentioned together in 3 files across 2 sources (npmi 0.20)
-  evidence:
-  - ext/ASRP_Legal_Entities_and_Contracts_Registry/reports/INDEPENDENT_REVIEW_BOARD.md:17
-  - ext/Neiry_BCI/.opencode/agent/README.md:1
-  found_by: script:weave
-  found_at: '2026-11-20'
-  fired: 0
 - from: hyperbolic-emitter-generator
   to: three-dimensional-time
   kind: co-mention
@@ -6375,22 +6202,6 @@
   found_by: script:weave
   found_at: '2026-11-20'
   fired: 0
-- from: hyperbolic-emitter-programs
-  to: era-2020-school
-  kind: shared-term
-  weight: 0.55
-  confidence: medium
-  why: The 2026 emitter catalogue files its 22 programs as tarot arcana and Tree-of-Life paths ('path number = tarot arcanum
-    number = channel folder number'). The 2020 school articles already describe 22 'system channels' of the Earth, each one
-    a Major Arcanum. Same numbering scheme six years apart; no 2026 document cites the 2020 one.
-  evidence:
-  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:30
-  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
-  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
-  found_by: sleep:B2
-  found_at: '2026-11-20'
-  fired: 0
 - from: channel-19-21-taxonomy
   to: era-2020-school
   kind: shared-term
@@ -6400,8 +6211,6 @@
     14 Temperance, 17 The Star, 19 The Sun), and the 2020 school texts use the same 'channel N = arcanum N' rule, so the label
     has a documented origin in school vocabulary.
   evidence:
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
   found_by: sleep:B2
   found_at: '2026-11-20'
@@ -6416,23 +6225,7 @@
     the texts do not say it is the same channel.
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:33
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:45
-  found_by: sleep:B2
-  found_at: '2026-11-20'
-  fired: 0
-- from: hyperbolic-emitter-programs
-  to: hyperbolic-daat-crystal
-  kind: shared-term
-  weight: 0.5
-  confidence: medium
-  why: In the emitter catalogue DAAT is a Sephira node of the Tree (DAAT-1, 9 files, the only node that holds audio). The
-    crystal study uses the name DAAT for a worn crystal and never says it is that node; memory could not find an expansion
-    of the word, and this is one.
-  evidence:
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:35
-  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:129
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -6447,9 +6240,6 @@
   evidence:
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:8
   - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:150
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:33
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -6594,8 +6384,6 @@
     UAP course repo ships a physicist agent and others in its own agent team. The same role vocabulary is used for research
     work and for course production.
   evidence:
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:23
   - ext/uap-reverse-engineering-course/AGENTS.md:6
   found_by: sleep:B2
   found_at: '2026-11-20'
@@ -6608,7 +6396,6 @@
   why: Research repos credit work to registered agent IDs; the media archive has a prompt-file agent (journalist-bot) meant
     to format all future articles. Same practice of agent-as-staff in the science and media lines, with separate rosters.
   evidence:
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
   - ext/documents/README.md:125
   - ext/documents/README.md:127
   found_by: sleep:B2
@@ -6624,7 +6411,6 @@
     the studies.
   evidence:
   - ext/ASRP_Universal_Operating_System/integration/README.md:5
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -6638,7 +6424,6 @@
     one place: the GFS agent inventory.'
   evidence:
   - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/agents/README.md:3
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:110
   found_by: sleep:B2
   found_at: '2026-11-20'
@@ -6654,7 +6439,6 @@
   evidence:
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:3
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:110
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:43
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -6669,7 +6453,6 @@
   evidence:
   - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
   - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:66
-  - sources/research-hub/studies/hyperbolic-emitter-programs/RAW_DATA/WORK_LOG.md:21
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -6994,19 +6777,6 @@
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
-- from: neiry-partnership-draft-2026
-  to: neiry-bci
-  kind: semantic
-  weight: 0.45
-  confidence: medium
-  why: The only prospective money event (the unsigned Neiry partnership) depends on the headband working with ASRP's stack.
-    The driver project reports pairing denied in 976 of 976 attempts.
-  evidence:
-  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0002/README.md:11
-  - ext/Neiry_BCI/STATE.md:6
-  found_by: sleep:B2
-  found_at: '2026-11-20'
-  fired: 0
 - from: kyryl-zmiienko
   to: uap-reverse-engineering
   kind: shared-person
@@ -7043,36 +6813,6 @@
   evidence:
   - sources/research-hub/studies/asrp-drift/metadata.yaml:63
   - sources/research-hub/studies/asrp-drift/metadata.yaml:66
-  found_by: sleep:B2
-  found_at: '2026-11-20'
-  fired: 0
-- from: tree-of-sephirot-scheme
-  to: era-2020-school
-  kind: lineage
-  weight: 0.5
-  confidence: medium
-  why: The Tree-of-Sephirot filing scheme (22 paths = tarot arcana, 11 nodes incl. DAAT) that organises the 2026 emitter programs
-    repeats the 2020 school logic 'system channel N = Major Arcanum N'. The 2026 repo presents it as a naming scheme, not
-    a device description.
-  evidence:
-  - sources/research-hub/studies/hyperbolic-emitter-programs/README.md:30
-  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
-  found_by: sleep:B2
-  found_at: '2026-11-20'
-  fired: 0
-- from: tree-of-sephirot-scheme
-  to: channel19-chocolate-study
-  kind: shared-term
-  weight: 0.45
-  confidence: medium
-  why: Netzach, Channel 19 and Ajna appear as ASRP-model terms in the chocolate repo; in the Tree scheme Netzach is the node
-    from which paths 14, 17 and 19 leave. The consciousness-line study and the hyperbolic-line catalogue share one symbolic
-    address book.
-  evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/evidence/epistemic_framework.md:31
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:32
-  - sources/research-hub/studies/hyperbolic-emitter-programs/docs/CATALOG.md:34
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0

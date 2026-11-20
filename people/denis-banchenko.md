@@ -8,7 +8,7 @@ updated: 2026-11-20
 
 # Denis Banchenko
 
-Founder and CEO of ASRP [f:denis-banchenko.role-founder-ceo]; one title conflict is open [f:asrp.banchenko-title-conflict]. Public professional role only.
+Founder and CEO of ASRP [f:denis-banchenko.role-founder-ceo]; title confirmed by the owner; one study file still carries an older title [f:asrp.banchenko-title-owner-2026-11-20]. Public professional role only.
 
 ## What he is behind
 - The dreaming method (the "Banchenko Algorithm", paper dated 2023-03-24) and the 2023 dream-synchronisation pilot [f:pub-lucid-dreaming-induction.published-2023] [f:banchenko-dream-research.dream-sync-experiment-2023].

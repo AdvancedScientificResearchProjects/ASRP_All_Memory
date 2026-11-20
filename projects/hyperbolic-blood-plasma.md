@@ -14,7 +14,7 @@ updated: 2026-11-20
 It is the earliest of the three sample studies and defines the channel taxonomy later reused by yeast. Registered on OSF as a framework preregistration dated after the first donor session, not a protocol for one experiment [f:hyperbolic-blood-plasma.osf-gwa9e-framework-late]. Analysis went from a built-in clot detector (rejected by the repo itself, >95 % false positives [f:hyperbolic-blood-plasma.s-blp-4]) to blind multi-provider LLM scoring (2026-02-26, 2026-03-12/14) [f:hyperbolic-blood-plasma.comparative-llm-2026-03-12]. Its LLM provider layer was adapted from the asrp.science-llm app and later copied to yeast [f:study-toolchain.provider-layer-lineage].
 
 ## Built on
-- [[hyperbolic-field-theory]] and the emitter ([[hyperbolic-emitter-generator]], [[hyperbolic-emitter-programs]]) as treatment source.
+- [[hyperbolic-field-theory]] and the emitter ([[hyperbolic-emitter-generator]]) as treatment source.
 - [[channel-19-21-taxonomy]] (defined here).
 - [[study-toolchain]] (strong).
 

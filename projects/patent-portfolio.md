@@ -25,7 +25,7 @@ First filings were made in November 2024: Axionetic 2024/0998.1 on 2024-11-18 [f
 | PCT/KZ2026/000010 | same invention as Axionetic | 2026-03-07 [f:axionetic-patent.pct-filed-2026-03-07] | deemed withdrawn since 2026-05-12, fees not paid [f:axionetic-patent.pct-withdrawn-2026-05-12] | same as Axionetic |
 | 2024/0998.1 and 2024/1018.1 | withdrawn predecessors | see above | withdrawn 2025-03-14 [f:axionetic-patent.first-application-withdrawn-2025-03-14] and 2025-04-01 [f:gfs-patent.c13-withdrawn] | individuals |
 
-Not applications: GMS and the Banchenko-Technology set have no application number [f:gms-patent.no-number], [f:banchenko-technology-patent.no-number]; Body Food has only a US copyright [f:body-food-system.filing-undocumented]; the Atlant repository is two 3D models [f:patent-portfolio.atlant-no-patent-text]. Incoming numbers are not patent numbers [f:kazpatent-incoming-number.definition].
+Not applications: GMS and the Banchenko-Technology set have no application number [f:gms-patent.no-number], [f:banchenko-technology-patent.no-number]; Body Food has only a US copyright [f:body-food-system.filing-undocumented]; Incoming numbers are not patent numbers [f:kazpatent-incoming-number.definition].
 
 ## Built on
 - The inventions and studies behind each row (see the project pages linked in the table); applicants are [[denis-banchenko]], [[mykhailo-kapustin]], [[valeria-ovseannicova]].

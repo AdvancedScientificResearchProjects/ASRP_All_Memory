@@ -30,7 +30,7 @@ Core 3 is joined to cores 1 and 2 by one hypothesis, "the brain as an antenna of
 Holder wording for the Kazakh LLP is refuted: the repo applicant tables list the founders as individuals for most applications (Inspira-X and Axionetic are not settled) and no assignment document is known [f:asrp-too-pnir-kazakhstan.c15-holds-portfolio] [f:asrp-too-pnir-kazakhstan.c15-applicants]. Most IP records sit under the founder's personal name [f:asrp-llc-florida.ip-personal-accounts].
 
 ## People (public professional roles only)
-- **Denis Banchenko** — founder and CEO; author of the dreaming method and of the school; see `people/denis-banchenko.md` [f:denis-banchenko.role-founder-ceo]. His title differs in one study file [f:asrp.banchenko-title-conflict].
+- **Denis Banchenko** — founder and CEO; author of the dreaming method and of the school; see `people/denis-banchenko.md` [f:denis-banchenko.role-founder-ceo]. The owner confirmed the CEO title; one study file still carries an older title [f:asrp.banchenko-title-owner-2026-11-20].
 - **Mykhailo Kapustin** — co-founder and CTO; `people/mykhailo-kapustin.md` [f:mykhailo-kapustin.role-cto].
 - **Valeria Ovseannicova** — co-founder and Chief Biomedical Engineer; `people/valeria-ovseannicova.md` [f:valeria-ovseannicova.role-cbe].
 - The three are the listed members of the Florida LLC [f:asrp.founders-three-members] and the applicants of the patent applications [f:fbhfs-patent.applicants-three-cofounders].
@@ -89,7 +89,7 @@ The company's own map (self-portrait: 121 evidence rows are unverified [f:asrp-e
 ## Honest status
 - Proven: legal registrations and dates above; all grant and accelerator outcomes; patent applications exist; no grant is documented as of 2026-07-14 (stated, absence in corpus) [f:kazpatent.no-granted-patents].
 - Stated: the three cores as a unity; patrons; DAAT sales; affiliate sale; partners on the site [f:asrp-tech.public-partner-count].
-- Open: who the third-party payers are; Banchenko's canonical title [f:asrp.banchenko-title-conflict]; the Kazakh LLP's live status.
+- Open: who the third-party payers are; the Kazakh LLP's live status.
 - Refuted: LLP-as-holder wording [f:asrp-too-pnir-kazakhstan.c15-holds-portfolio]; a review label for the journal [f:asrp-science.c26-peer-reviewed]; a working GFS API [f:gfs.c9-working-product].
 
 ## How to say it outside

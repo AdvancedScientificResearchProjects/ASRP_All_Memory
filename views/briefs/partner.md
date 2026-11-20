@@ -26,6 +26,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
+- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — Denis Banchenko is the founder and CEO of ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). ⚠️ `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC is a Florida limited liability company (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
 - **ASRP LLC (Florida)** — ASRP LLC is active in Florida (reinstated 2025-06-10) (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked). ⚠️ `asrp-llc-florida.reinstated-active`
@@ -112,8 +113,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)** — The Channel19 chocolate study is a single-person protocol still at baseline; the intervention has not started and there are no results. ⚠️ `channel19-chocolate-study.design-and-phase`
 - **Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)** — The study keeps measured evidence apart from ASRP model terms. `channel19-chocolate-study.three-claim-kinds`
-- **Neiry_BCI (Linux driver and agent workbench for the Neiry Capsule EEG headband)** — ASRP is building a Linux driver for a commercial EEG headband (Neiry Capsule); it is engineering work, not a product. ⚠️ `neiry-bci.purpose`
-- **Neiry_BCI (Linux driver and agent workbench for the Neiry Capsule EEG headband)** — The headband driver is in development; a stable live EEG session had not been achieved as of the last recorded state. ⚠️ `neiry-bci.blocked-pairing`
 
 ## education
 
@@ -183,15 +182,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System (Kazpatent)** — The current GFS application (2025/1096.1) was filed on 8 November 2025. `gfs-patent.refiled-2025-11-08`
 - **GFS — Global Forecasting System (Kazpatent)** — A reply on the author set of the first GFS application was sent on 2024-12-23. ⚠️ `gfs-patent.authors-change-reply-2024-12-23`
 - **GFS — Global Forecasting System (Kazpatent)** — The office issued a formal-examination query on 2026-01-06 with a deadline of 2026-04-06. ⚠️ `gfs-patent.formal-exam-query-2026-01-06`
-- **Hyperbolic Field Emitter Programs** — The emitter-programs catalogue holds 138 audio files in 8 of 43 slots; most slots are empty or reserved. `hyperbolic-emitter-programs.s-emp-1`
-- **Hyperbolic Field Emitter Programs** — The emitter-programs licence disclaims medical claims and grants no patent rights. `hyperbolic-emitter-programs.s-emp-2`
-- **Hyperbolic Field Emitter Programs** — The raw-data-to-channel transformation is claimed but no code, parameters or output are in the repo. ⚠️ `hyperbolic-emitter-programs.s-emp-3`
-- **Hyperbolic Field Emitter Programs** — The emitter, session protocol and normalisation procedures are not documented in the repo. ⚠️ `hyperbolic-emitter-programs.s-emp-4`
-- **Hyperbolic Field Emitter Programs** — KZ 2025/1095.1 is a patent application, not a granted patent; the licence gives no patent rights. ⚠️ `hyperbolic-emitter-programs.s-emp-5`
-- **Hyperbolic Field Emitter Programs** — The emitter-programs repo was reorganised on 10 Nov 2026 around a Sefirot-tree structure. `hyperbolic-emitter-programs.reorganised-2026-11-10`
-- **Hyperbolic Field Emitter Programs** — In the programs catalogue, DAAT-1 is a map position at the crossing of two paths of the tree, a naming convention. `hyperbolic-emitter-programs.daat1-crossing-paths-15-17`
-- **Hyperbolic Field Emitter Programs** — The emitter programs are filed under a symbolic naming scheme (tarot paths of the Tree of Sephirot); it is a filing scheme, not a physical description. ⚠️ `hyperbolic-emitter-programs.tree-naming`
-- **Hyperbolic Field Emitter Programs** — The emitter programme catalogue also archives third-party space-signal recordings (NASA, Stanford, Jodrell Bank) as source material; those recordings are not ASRP data. `hyperbolic-emitter-programs.third-party-audio-archive`
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Plants Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-plants.osf-prereg-jgt3h`
 - **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The hyperbolic-platform repo is a synthesis; it holds no raw data or own publications. `hyperbolic-platform.s-plt-1`

@@ -14,7 +14,7 @@ updated: 2026-11-20
 Second in the family. The README says it depends on the plasma study for the meaning of channels 19 and 21; its scorer code was modelled on the plasma provider layer, with only one model active [f:hyperbolic-field.plasma-yeast-dependency], [f:study-toolchain.provider-layer-lineage]. Registered on OSF 2026-04-04 (not publicly viewable) [f:hyperbolic-saccharomyces.osf-vxkum]; imaged 2026-04-19..22 [f:hyperbolic-saccharomyces.imaging-2026-04-19]; the density report followed 2026-06-09 and the preregistration file was committed afterwards [f:hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10]. A late edit replaced "group-2 superiority" by the CH17 cell-count result [f:hyperbolic-saccharomyces.group2-correction].
 
 ## Built on
-- [[hyperbolic-blood-plasma]] (grew out of it) (strong); [[channel-19-21-taxonomy]]; [[hyperbolic-emitter-programs]] (hardware control); [[study-toolchain]].
+- [[hyperbolic-blood-plasma]] (grew out of it) (strong); [[channel-19-21-taxonomy]]; [[hyperbolic-emitter-generator]] (hardware); [[study-toolchain]].
 
 ## Leads to
 - [[pub-chrono-regulatory]] (yeast section), [[hyperbolic-platform]] (synthesis), and the plant design that reuses channels [[hyperbolic-agricultural]].

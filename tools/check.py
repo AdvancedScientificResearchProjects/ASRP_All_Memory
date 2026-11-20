@@ -12,6 +12,18 @@ import re, sys
 from pathlib import Path
 import yaml
 
+def _excluded_re():
+    """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
+    import yaml as _y
+    items = _y.safe_load((Path(__file__).resolve().parent.parent / "rules/excluded.yaml").read_text()) or []
+    alts = [re.escape(i["prefix"]) for i in items]
+    alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
+    return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")
+
+
+EXCLUDED = _excluded_re()
+
+
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = set("""company legal-entity direction idea concept method project product study work patent-application
 ip-record person organization grant-application event era channel flow""".split())
@@ -113,7 +125,9 @@ def schema():
                 err.append(f"{f.name}:{fid}: stated facts must be external caveat/no (or note self-description)")
             if st == "proven" and re.search(r"not located|not found|cannot be proven", str(x.get("note", "")), re.I):
                 err.append(f"{f.name}:{fid}: proven but note says the claim is not located in the source")
-            if re.search(r"ext/documents/backups|/raw_data", src + " " + " ".join(map(str, x.get("also") or []))):
+            if any(EXCLUDED.search(str(s)) for s in [src] + list(x.get("also") or [])):
+                err.append(f"{f.name}:{fid}: source is excluded by owner (rules/excluded.yaml)")
+            if re.search(r"/raw_data", src + " " + " ".join(map(str, x.get("also") or []))):
                 err.append(f"{f.name}:{fid}: source points into a data dump")
             if not x.get("origin"):
                 warn.append(f"{f.name}:{fid}: no origin")
@@ -130,7 +144,9 @@ def schema():
                 err.append(f"links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
             if name == "strong" and l.get("status") == "proven" and not re.match(r"(sources|ext)/", str(l.get("source", ""))):
                 err.append(f"links/strong: proven {l.get('from')}-{l.get('type')}->{l.get('to')} needs a sources/ or ext/ source, got {str(l.get('source'))[:40]!r}")
-            if re.search(r"ext/documents/backups|/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
+            if any(EXCLUDED.search(str(s)) for s in [l.get("source", "")] + list(l.get("evidence") or [])):
+                err.append(f"links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")
+            if re.search(r"/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
                 err.append(f"links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
             if name == "weak" and not l.get("why"):
                 err.append(f"links/weak: {l.get('from')}→{l.get('to')} has no `why`")
