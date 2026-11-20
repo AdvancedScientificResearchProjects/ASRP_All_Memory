@@ -177,6 +177,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## rnd
 
 - **Channel-19 / Channel-21 taxonomy** — Channels 17/19/21 are software identifiers of field modes; their physical meaning is not disclosed. ⚠️ `channel-19-21-taxonomy.definition`
+- **Channel-19 / Channel-21 taxonomy** — The channel numbers used in the field studies follow the school's 2020 scheme in which channel N corresponds to Major Arcanum N. ⚠️ `channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — Self-published report (DOI 10.66082/asrp-2026-003); no peer review. ⚠️ `pub-chrono-regulatory.doi-first-hyperbolic-pub`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The report was self-published without peer review. ⚠️ `pub-chrono-regulatory.caveat-no-peer-review-sql`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The authors are affiliated with the patent applicants; independent replication is not possible. ⚠️ `pub-chrono-regulatory.caveat-affiliation-proprietary`
