@@ -46,7 +46,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `legal-entities` | [ASRP legal entities and their roles](../projects/legal-entities.md) | 4 | active |
+| `legal-entities` | [ASRP legal entities and their roles](../projects/legal-entities.md) | 6 | active |
 | `banchenko-market` | Banchenko-Market (concept) | 2 | unknown |
 | `banchenko-technology-set` | Banchenko-Technology Set | 1 | unknown |
 | `ecp-protocol` | ECP perception-session protocol | 1 | unknown |
@@ -113,7 +113,7 @@
 | `mjff-outreach` | MJFF — neurodegenerative outreach (private) | 0 | unknown |
 | `nci-sbir-fy26` | NCI SBIR FY26 — submission then systemic cancellation | 4 | unknown |
 | `neiry-2024-referral-payment` | Neiry 2024 referral payment (15,000 RUB) | 1 | closed |
-| `neiry-partnership-draft-2026` | Neiry partnership agreement draft ASRP-CTR-2026-0002 (not signed) | 1 | unknown |
+| `neiry-partnership-draft-2026` | Neiry partnership agreement draft ASRP-CTR-2026-0002 (not signed) | 2 | unknown |
 | `neiry-referral-contract-2024` | Neiry referral contract ASRP-CTR-2024-0001 (15,000 RUB) | 1 | closed |
 | `nswc-ihd-outreach` | NSWC IHD — Cardillo LinkedIn engagement | 2 | unknown |
 | `pct-kz2026-000010-filed` | PCT/KZ2026/000010 filed for ASRP.art | 0 | unknown |
@@ -194,7 +194,7 @@
 |---|---|---|---|
 | `asrp-llc-florida` | ASRP LLC (Florida) | 12 | unknown |
 | `asrp-uk-entity` | ASRP UK entity (dissolved 2019) | 3 | unknown |
-| `asrp-too-pnir-kazakhstan` | ASRP ТОО ПНИР (Kazakhstan) | 9 | unknown |
+| `asrp-too-pnir-kazakhstan` | ASRP ТОО ПНИР (Kazakhstan) | 10 | unknown |
 
 ## method (8)
 
@@ -229,7 +229,7 @@
 | `ions` | Institute of Noetic Sciences (IONS) | 0 | unknown |
 | `investors-non-equity` | Investors (non-equity) | 0 | unknown |
 | `jinr-dubna` | JINR Dubna | 0 | unknown |
-| `kazpatent` | Kazpatent | 13 | unknown |
+| `kazpatent` | Kazpatent | 16 | unknown |
 | `koniku` | Koniku | 0 | unknown |
 | `strategy-medical-center` | Medical Center / Stress Relief Center «Strategy» | 1 | unknown |
 | `michael-j-fox-foundation` | Michael J. Fox Foundation | 0 | unknown |
@@ -301,7 +301,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `arcanum12th-education` | [Arcanum12th.education](../projects/arcanum12th-education.md) | 50 | unknown |
+| `arcanum12th-education` | [Arcanum12th.education](../projects/arcanum12th-education.md) | 53 | unknown |
 | `arcanum12th-bot` | [Arcanum12th_BOT](../projects/arcanum12th-bot.md) | 12 | unknown |
 | `hyperbolic-emitter-generator` | [ASRP Hyperbolic Field Generator (emitter hardware archive)](../projects/hyperbolic-emitter-generator.md) | 13 | active |
 | `portfolio` | [ASRP project portfolio (the 18 projects on asrp.tech/projects)](../projects/portfolio.md) | 10 | active |
@@ -311,9 +311,9 @@
 | `asrp-drift` | [ASRP.drift (PlayOne)](../projects/asrp-drift.md) | 15 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 3 | unknown |
 | `asrp-fashion` | ASRP.fashion | 0 | unknown |
-| `asrp-media` | [ASRP.media](../projects/asrp-media.md) | 34 | unknown |
-| `asrp-science` | [ASRP.science](../projects/asrp-science-journal.md) | 35 | unknown |
-| `asrp-tech` | [asrp.tech](../projects/asrp-tech.md) | 14 | unknown |
+| `asrp-media` | [ASRP.media](../projects/asrp-media.md) | 40 | unknown |
+| `asrp-science` | [ASRP.science](../projects/asrp-science-journal.md) | 36 | unknown |
+| `asrp-tech` | [asrp.tech](../projects/asrp-tech.md) | 15 | unknown |
 | `asrp-shop` | ASRPshop | 1 | unknown |
 | `banchenko-dream-research` | [Banchenko Dream Research Study](../projects/banchenko-dream-research.md) | 12 | unknown |
 | `body-food-system` | Body Food System | 9 | unknown |

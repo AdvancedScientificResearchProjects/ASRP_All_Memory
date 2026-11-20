@@ -15,3 +15,19 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
+- id: neiry-partnership-draft-2026.party-variants-not-us-llc
+  claim: Both prepared Neiry contracts (ASRP-CTR-2026-0001 Mind Tracker agency, ASRP-CTR-2026-0002 cooperation) offer two
+    ASRP-side party variants, the founder as self-employed person or the Kazakhstan LLP; the US LLC is not a variant. Both
+    are signature-ready and NOT SIGNED, counsel and counterparty acceptance pending.
+  status: proven
+  source: ext/ASRP_Legal_Entities_and_Contracts_Registry/CONTRACTS.md:11-25
+  also:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0001/README.md:11
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0002/README.md:11
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  supersedes: null
+  origin: agent:whole-2026-11-20
+  say_en: Neiry drafts name the founder as self-employed or the KZ LLP as the ASRP party; none is signed.
+  say_ru: В проектах договоров с Neiry стороной ASRP указан самозанятый основатель или ТОО; ни один не подписан.

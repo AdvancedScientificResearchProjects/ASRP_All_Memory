@@ -160,10 +160,16 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — Say 'ASRP.science is ASRP's own journal'; no peer review is documented. ⚠️ `asrp-media.journal-listed-as-channel`
 - **ASRP.media** — ASRP.media began on 10 March 2023; its early articles are cited in later papers. ⚠️ `asrp-media.first-articles-2023-03-10`
 - **ASRP.media** — Some ASRP papers cite ASRP.media interviews as sources. ⚠️ `asrp-media.journal-cites-media`
+- **ASRP.media** — The asrp.media site itself does not carry the 100+ articles / 13 languages counter. ⚠️ `asrp-media.landing-shell-no-100-articles-claim`
+- **ASRP.media** — The media archive holds 29 articles in English and Russian. `asrp-media.migrated-documents-29-en-ru-only`
+- **ASRP.media** — Of 29 archived press mentions, 24 were confirmed live and 5 could not be found. ⚠️ `asrp-media.press-archive-24-live-5-not-found`
+- **ASRP.media** — Describe the ladder as ASRP's own plan for how channels should work together. ⚠️ `asrp-media.frequency-ladder`
+- **ASRP.media** — Describe the block as third-party mentions archived in the press repo (29 entries 2021-2024), not as a count of outlets. ⚠️ `asrp-media.about-us-seven-topics-stated`
 - **asrp.tech** — ASRP lists nine public partners on its collaborations page. `asrp-tech.public-partner-count`
 - **asrp.tech** — The asrp.tech portfolio site has 11 content pages (projects, patents, team, partners, patrons and others). `asrp-tech.site-11-of-12-pages`
 - **asrp.tech** — The portfolio page lists 18 projects. `asrp-tech.site-18-projects`
 - **asrp.tech** — Investors and partners can reach ASRP at info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
+- **asrp.tech** — GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. `asrp-tech.events-page-gfs-hackathon-demonstration`
 
 ## rnd
 
@@ -312,6 +318,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.science** — The yeast data were collected by a school-affiliated group; no external lab. ⚠️ `asrp-science.003-uses-school-cohort`
 - **ASRP.science** — The article header carries the date 13 Sept 2025; the journal record was created in April 2026. ⚠️ `asrp-science.header-date-2025-09-13`
 - **ASRP.science** — The journal has three articles with DOIs under ASRP's own prefix. ⚠️ `asrp-science.three-doi-articles`
+- **ASRP.science** — The journal and the media archive share one document layout. `asrp-science.documents-modelled-on-media-documents`
 - **Banchenko Dream Research Study** — Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. `banchenko-dream-research.s-drm-1`
 - **Banchenko Dream Research Study** — Track 1 is a small self-report group (18 started, 7 completed). `banchenko-dream-research.s-drm-2`
 - **Banchenko Dream Research Study** — The three Dream Research DOIs are Crossref-verified; the Arcanum12th pipeline has no published code or data. `banchenko-dream-research.s-drm-3`
