@@ -292,7 +292,7 @@
 | `nih-nci-contracting-specialist` | NIH/NCI Contracting Specialist | 0 | unknown |
 | `olena-mutsalkhanova-yushchenko` | Olena Mutsalkhanova-Yushchenko | 0 | unknown |
 | `robert-cardillo` | Robert Cardillo | 0 | unknown |
-| `tatyana-burilova` | Tatyana Burilova | 2 | unknown |
+| `tatyana-burilova` | Tatyana Burilova | 1 | unknown |
 | `vadim-chernobrov` | Vadim Chernobrov | 1 | unknown |
 | `valeria-ovseannicova` | [Valeria A. Ovseannicova](../pages/people/valeria-ovseannicova.md) | 1 | unknown |
 | `vlada-bilovodenko` | Vlada Bilovodenko | 0 | unknown |

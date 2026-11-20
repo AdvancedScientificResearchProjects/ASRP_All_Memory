@@ -1,17 +1,5 @@
 entity: tatyana-burilova
 facts:
-- status: stated
-  as_of: '2026-07-14'
-  checked: '2026-11-20'
-  external: 'no'
-  supersedes: null
-  id: tatyana-burilova.patron-5k
-  claim: 'Founder-disclosed: Tatyana Burilova is listed as a Supporting Donor ($5k) on the ecosystem funding page; not confirmed
-    by payment records.'
-  source: sources/ecosystem-map/docs/FUNDING.md:46
-  say_en: Listed as a supporting donor on the funding page (founder-disclosed).
-  say_ru: Указана как поддерживающий донор на странице финансирования (со слов основателя).
-  origin: v1:maps/entities/tatyana-burilova.md
 - status: proven
   as_of: '2026-07-14'
   checked: '2026-11-20'
