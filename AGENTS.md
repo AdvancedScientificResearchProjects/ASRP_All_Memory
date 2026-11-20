@@ -22,7 +22,7 @@
   другим агентом (verifier ≠ writer). Строка в `log.md`.
 - **Check.** Согласованность номеров/дат между файлами обеспечена устройством: каждый номер живёт в одном факте
   (`facts/`), страницы ссылаются на него `[f:…]`. `python3 tools/check.py --schema` (схема, ссылки страниц, PII) · `python3 tools/check.py <файл>` (речь
-  наружу) · `python3 tools/losscheck.py` (ничего из v1 не потеряно) · `python3 tools/check.py --cites` (источники существуют, строки в пределах файла).
+  наружу) · `python3 tools/check.py --cites` (источники существуют, строки в пределах файла).
 
 ## Законы
 - PII/секреты — никогда (`memory-policy.md`). Не читать `sources/legal/data-dumps`.

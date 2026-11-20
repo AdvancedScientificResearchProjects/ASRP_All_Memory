@@ -24,7 +24,7 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
    `denisbanchenko/Kazpatent_*` for patent repos).
 
 **Search tips.** Search the brain, not the whole tree: `grep -ril "<term>" facts/ company.md directions/ ideas/
-projects/ flows/ people/ entities.yaml`. `sources/` and `archive/` are large — grep them only on a known path.
+projects/ flows/ people/ entities.yaml`. `sources/` is large — grep them only on a known path.
 Read the page/fact files recall points to; recall's output is a pointer, not the answer.
 
 ## Map

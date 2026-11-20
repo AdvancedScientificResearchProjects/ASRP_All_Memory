@@ -134,7 +134,7 @@
 - from: pub-forecasting-banchenko-technology
   type: cites
   to: pub-dream-synchronisation
-  source: archive/v1/materials/relations-ledger.md:1321
+  source: v1:materials/relations-ledger.md:1321
   status: stated
   origin: v1:materials/identifiers.md:97
   note: cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX

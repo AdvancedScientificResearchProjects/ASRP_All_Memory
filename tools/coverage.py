@@ -32,7 +32,7 @@ DOC_EXT = {".pdf", ".docx", ".doc", ".pptx", ".xlsx", ".odt", ".rtf"}
 
 def memory_corpus(repo: Path) -> str:
     parts = []
-    for sub in ("facts", "entities.yaml", "company.md", "directions", "ideas", "projects", "flows", "people", "decisions", "log.md", "archive/v1/materials", "archive/v1/maps", "archive/v1/investigations"):
+    for sub in ("facts", "entities.yaml", "company.md", "directions", "ideas", "projects", "flows", "people", "decisions", "log.md"):
         p = repo / sub
         files = [p] if p.is_file() else (p.rglob("*") if p.exists() else [])
         for f in files:

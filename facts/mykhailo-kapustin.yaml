@@ -32,7 +32,7 @@ facts:
   claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); some PRIME item dates differ between index.json
     and metadata.
   status: stated
-  source: archive/v1/materials/relations-ledger.md:1362
+  source: v1:materials/relations-ledger.md:1362
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
