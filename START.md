@@ -23,6 +23,10 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
    `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
    `denisbanchenko/Kazpatent_*` for patent repos).
 
+**Search tips.** Search the brain, not the whole tree: `grep -ril "<term>" facts/ company.md directions/ ideas/
+projects/ flows/ people/ entities.yaml`. `sources/` and `archive/` are large — grep them only on a known path.
+Read the page/fact files recall points to; recall's output is a pointer, not the answer.
+
 ## Map
 | path | what |
 |---|---|
@@ -47,7 +51,8 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
 - Never store or repeat personal data (students, participants, biodata, counterparties' details). See `memory-policy.md`.
 
 ## After your task (this is how the brain learns)
-Append one line to `usage/log.jsonl`:
+Give the answer first. Then, **only if you are allowed to write files**, append one line to `usage/log.jsonl`
+(read-only sessions skip this silently — never end with a note about it):
 `{"ts":"YYYY-MM-DD","task":"<short>","nodes":[<neuron ids you used>],"helpful":[<ids that actually answered it>]}`.
 Found a new fact or link? Write it as `status: stated` with source + `origin: agent:<date>`; patents/money/legal/
 people → `proposals/` (see schema §8). Check: `python3 tools/check.py --schema`.

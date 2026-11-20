@@ -5,6 +5,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## business-ip
 
+- **ASRP Ecosystem map (self-portrait repository)** — ASRP describes itself as six clusters. ⚠️ `asrp-ecosystem-map.six-clusters`
+- **ASRP Ecosystem map (self-portrait repository)** — The data flow from school and bot into forecasts is a design, not a documented working pipeline. ⚠️ `asrp-ecosystem-map.designed-data-flow`
+- **ASRP Ecosystem map (self-portrait repository)** — Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built. ⚠️ `asrp-ecosystem-map.inspira-in-daat-stack`
+- **ASRP Ecosystem map (self-portrait repository)** — GMS is the umbrella concept that ties five projects together on paper. ⚠️ `asrp-ecosystem-map.gms-meta-cluster`
 - **ASRP Universal Operating System (UOS)** — UOS is a research and specification program, not a working operating system. `universal-operating-system.phase0-status`
 - **ASRP Universal Operating System (UOS)** — UOS has proposed requirements and an interface contract draft but no kernel. `universal-operating-system.state-table`
 - **ASRP Universal Operating System (UOS)** — Phase 0 is only partly complete; no implementation has started. `universal-operating-system.phase0-verdict`
@@ -26,6 +30,15 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). `asrp.founders-three-members`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The asrp.tech projects page lists 18 projects. `portfolio.site-lists-18-projects`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The site lists 13 products or platforms first and then five research studies. `portfolio.site-order-products-then-studies`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The site marks seven programmes 'Active' and two 'Development'. ⚠️ `portfolio.site-status-labels-nine`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — Nine of the 18 projects have no status label on the site. ⚠️ `portfolio.site-no-label-nine`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The site's one-line description of GFS differs from what the repositories document. ⚠️ `portfolio.site-gfs-described-as-energy-flows`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — On the site DAAT Crystal appears only as a study. ⚠️ `portfolio.daat-product-not-a-row`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — ASRP.dance is a concept with no published study. ⚠️ `portfolio.dance-no-study`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — ASRP.fashion is a product idea; no prototype is documented. ⚠️ `portfolio.fashion-listing-only`
+- **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — ASRP.exchange is a design; no working exchange is documented. ⚠️ `portfolio.exchange-private-repos-only`
 - **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — A technical report without a DOI. ⚠️ `pub-bci-neural-review.no-doi`
 - **BCI Systems and Neural Interfaces — ASRP Research Group Technical Review** — The BCI neural review is dated October 2025. ⚠️ `pub-bci-neural-review.dated-2025-10`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — DOI 10.33140/IIMJ.02.01.06. `pub-dream-synchronisation.doi`
@@ -180,6 +193,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System** — The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent filing; this is a statement of the idea, not a validated result. ⚠️ `gfs.idea-first-text-2024-10-06`
 - **GFS — Global Forecasting System** — One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested hypothesis. ⚠️ `gfs.antenna-hypothesis`
 - **GFS — Global Forecasting System** — GFS v0.1.0 (MVP) dates from 12 September 2025; v1.0.0 is labelled 'Production' (14 October 2025); v2.0.0 is a plan. ⚠️ `gfs.build-versions-2025`
+- **GFS — Global Forecasting System** — Each later ASRP paper in the forecasting line cites the earlier ones. `gfs.publication-chain-cites`
 - **Grivtsova stress diagnosis and correction method** — A stress diagnosis and management method by I. Grivtsova (publication #4). ⚠️ `grivtsova-method.definition`
 - **Hyperbolic Field Emitter Programs** — The emitter-programs catalogue holds 138 audio files in 8 of 43 slots; most slots are empty or reserved. `hyperbolic-emitter-programs.s-emp-1`
 - **Hyperbolic Field Emitter Programs** — The emitter-programs licence disclaims medical claims and grants no patent rights. `hyperbolic-emitter-programs.s-emp-2`

@@ -14,9 +14,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). `asrp.founders-three-members`
 - **ASRP LLC (Florida)** — ASRP LLC is a Florida limited liability company (Sunbiz L17000209665). `asrp-llc-florida.sunbiz-id`
-- **ASRP LLC (Florida)** — ASRP LLC is active in Florida (reinstated 2025-06-10). `asrp-llc-florida.reinstated-active`
-- **ASRP LLC (Florida)** — The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova. `asrp-llc-florida.authorized-members`
-- **ASRP LLC (Florida)** — The registered address is a registered-agent address in St. Petersburg, Florida, not an operating office. ⚠️ `asrp-llc-florida.registered-agent-address`
+- **ASRP LLC (Florida)** — ASRP LLC is active in Florida (reinstated 2025-06-10) (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked). ⚠️ `asrp-llc-florida.reinstated-active`
+- **ASRP LLC (Florida)** — The registry lists three members of ASRP LLC: Banchenko, Kapustin, Ovseannicova (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked). ⚠️ `asrp-llc-florida.authorized-members`
+- **ASRP LLC (Florida)** — The registered address is a registered-agent address in St. Petersburg, Florida, not an operating office (per the indexed Sunbiz page and bizprofile.net; the Sunbiz registry itself was not opened directly — bot-blocked). ⚠️ `asrp-llc-florida.registered-agent-address`
 - **ASRP LLC (Florida)** — ASRP LLC is claimant on one of the four US copyright registrations; the other three are in the founder's personal name. ⚠️ `asrp-llc-florida.holds-1-of-4-copyrights`
 - **ASRP LLC (Florida)** — ASRP's ROR identifier is 03v7hjb52. `asrp-llc-florida.ror-id`
 - **ASRP LLC (Florida)** — DOIs under prefix 10.66082 are ASRP self-published. ⚠️ `asrp-llc-florida.crossref-prefix`

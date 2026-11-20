@@ -126,3 +126,36 @@ facts:
   say_ru: 'Год выхода бота-дневника снов открыт: СМИ пишут про 2023, следы в коде указывают на 2021.'
   supersedes: null
   origin: sleep:B1
+- id: arcanum12th-bot.first-commit-2023-07-18
+  claim: In the full history of the original bot repository (12thArcanumBot) the first commit is 'Init project' dated 2023-07-18
+    and the last is 2023-10-23 (191 commits); a shallow clone shows only the last one, which is why an earlier note took 2023-10-23
+    for the first commit.
+  status: proven
+  source: ext/12thArcanumBot/package.json:1
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/12thArcanumBot
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The original bot code was started in July 2023.
+  say_ru: Код исходного бота начат в июле 2023 г.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: git log after fetch --unshallow of the ext cache clone, 2026-11-20; supersedes the B1 report statement of a first
+    commit on 2023-10-23
+- id: arcanum12th-bot.kapusta-balance-predates-bot-code
+  claim: The Kapusta points balance (migration 2021-06-23) is two years older than the first dated commit of the original
+    bot repository (2023-07-18) and of the 2023 media statement that the bot was released; whether a dream-journal bot ran
+    in 2021 is not documented (the study repo ties the balance to a dream-journal bot stack).
+  status: open
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53
+  - ext/12thArcanumBot/package.json:1
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Whether a dream-journal bot existed in 2021 is not documented.
+  say_ru: Существовал ли бот-дневник снов в 2021 г., не задокументировано.
+  supersedes: null
+  origin: agent:2026-11-20

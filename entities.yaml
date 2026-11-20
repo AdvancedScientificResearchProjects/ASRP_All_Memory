@@ -3188,3 +3188,16 @@
   direction: commerce
   status: unknown
   since: 2026
+- id: portfolio
+  name: ASRP project portfolio (the 18 projects on asrp.tech/projects)
+  name_ru: Портфолио проектов ASRP (18 проектов на asrp.tech/projects)
+  aliases:
+  - ASRP projects
+  - project portfolio
+  - asrp.tech projects list
+  kind: project
+  direction: null
+  status: active
+  since: 2026
+  home: projects/portfolio.md
+  origin: agent:2026-11-20
