@@ -30,7 +30,6 @@ so the self-published article is the only one [f:hyperbolic-blood-plasma.c19-pub
 
 ## Leads to
 - Patent-application wording in article 003 [f:asrp-science.003-patent-holder-wording].
-- Citation by the PRP course card [f:prp-happiness-formula-course.course-cites-003].
 
 ## Honest status
 Article claims are stronger than their own tables: 001 percentages do not recompute [f:asrp-science.oq-jrn-1];

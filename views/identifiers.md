@@ -86,7 +86,6 @@
 - `hyperbolic-plants.osf-prereg-jgt3h` — OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22) is a pre-registration, not a publication; its existence is confirmed (resolves 200, direct-verify 2026-07-14).
 - `inspira-x.oq-inx-1` — Content of article 10.66082/asrp-2026-001 (abstract, N, results - extract only from the DOI page); the list of 22 methodologies; roadmap dates; crowdfunding date; check of the DAAT protocol against Inspira-X channels; which signal Inspira-X passes to drift - all unknown.
 - `mykhailo-kapustin.orcid` — Kapustin (CTO)'s ORCID iD is 0009-0004-6680-7349. name-on-record 'Mykhailo Kapustin' verified at pub.orcid.org 2026-07-14; no public affiliation.
-- `prp-happiness-formula-course.course-cites-003` — The PRP course README states its hyperbolic-field lectures cite the journal article 003 (DOI 10.66082/asrp-2026-003) as primary source.
 - `pub-banchenko-business-model.osf-doi` — Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn and no other DOI.
 - `pub-banchenko-market.doi` — Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal, VAK); ResearchGate 378492156.
 - `pub-banchenko-market.published-2023-08` — Publication #7 'Banchenko-Market', Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414, 2023-08.

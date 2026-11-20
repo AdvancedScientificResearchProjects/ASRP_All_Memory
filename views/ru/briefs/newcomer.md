@@ -51,6 +51,7 @@
 - **ASRP ТОО ПНИР (Kazakhstan)** — Для FBHFS, GFS, Biophotonic и Drift в таблицах репозиториев заявителями указаны физические лица; записи о заявителях Inspira-X и Axionetic не подтверждены. ⚠️ `asrp-too-pnir-kazakhstan.c15-applicants`
 - **ASRP ТОО ПНИР (Kazakhstan)** — Документ о передаче прав неизвестен по состоянию на июнь 2026. ⚠️ `asrp-too-pnir-kazakhstan.c15-no-assignment`
 - **Aleksandr Gromyko** — ORCID: 0009-0004-1664-5927. `aleksandr-gromyko.orcid`
+- **Alexander Ovsyannikov** — Александр Овсянников — главный инженер по аппаратному обеспечению исследования дрожжей. ⚠️ `alexander-ovsyannikov.yeast-head-hardware-engineer`
 - **Banchenko-Market (концепция)** — Banchenko-Market — концепция ASRP глобального рынка осознанных сновидений и изменённых состояний сознания (концепция, не работающий рынок). ⚠️ `banchenko-market.definition`
 - **Banchenko-Market (концепция)** — У идеи рынка есть печатный след с января 2022 года. ⚠️ `banchenko-market.first-appearance`
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — DOI 10.55186/2413046X_2023_8_8_414. `pub-banchenko-market.doi`

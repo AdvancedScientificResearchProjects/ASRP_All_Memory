@@ -12,7 +12,7 @@ external in-scope repos), and for each file decides:
 Writes:
   coverage/registry-dirs.tsv  — one row per (source, directory): counts per class + status/home (committed)
   ~/.cache/asrp-memory-v2/coverage-files.tsv — one row per file (too big for the repo)
-Out of scope roots (ADR-0005 D5) are never walked: data-dumps, client partnerships, oncology, crowdfunding.
+Out of scope roots (ADR-0005 D5) are never walked: data-dumps, client partnerships, crowdfunding (oncology allowed by owner 2026-11-20).
 """
 import argparse, os, re, sys
 from collections import defaultdict
@@ -31,7 +31,7 @@ EXCLUDED = _excluded_re()
 
 
 HERE = Path(__file__).resolve().parent.parent
-OUT_OF_SCOPE = re.compile(r"(^|/)(data-dumps|partnerships/(wirebee|osnova)|\.git|ext/documents/backups)(/|$)|oncolog|онколог|crowdfund|краудфанд", re.I)
+OUT_OF_SCOPE = re.compile(r"(^|/)(data-dumps|partnerships/(wirebee|osnova)|\.git|ext/documents/backups)(/|$)|crowdfund|краудфанд", re.I)
 SENSITIVE = re.compile(
     r"eeg|\.h5$|\.edf$|\.bdf$|gsr|\bkgr\b|кгр|genet|генет|\bdna\b|dream[-_ ]?diar|дневник|сновиден.*(запис|дневн)|"
     r"student|ученик|participant|subject[-_]?\d|percipient[-_]?\d|медкарт|medical[-_ ]?(record|data|card|histor)|анализ[-_ ]?крови|"

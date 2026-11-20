@@ -1609,12 +1609,6 @@
   source: projects/qtdsa.md
   status: stated
   origin: v2:orphan-link
-- from: prp-happiness-formula-course
-  type: part_of
-  to: arcanum12th-education
-  source: projects/prp-happiness-formula-course.md
-  status: stated
-  origin: v2:orphan-link
 - from: hyperbolic-daat-crystal
   type: tests
   to: daat-crystal
@@ -1649,3 +1643,10 @@
   status: stated
   origin: owner:2026-11-20
   note: the 2020 "Daat or Artificial Sephira" artifact and the 2026 crystal are one line (owner)
+- from: alexander-ovsyannikov
+  type: role
+  to: hyperbolic-saccharomyces
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:312
+  status: proven
+  origin: owner:2026-11-20
+  note: Head Hardware Engineer (electrical systems); same person as the lead patron (owner)
