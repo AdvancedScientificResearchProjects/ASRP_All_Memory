@@ -1,4 +1,4 @@
-# Strong synapses — curated canon (schema/README.md §3).
+# Strong synapses — curated canon (rules/schema.md §3).
 - from: asrp-llc-florida
   type: holds
   to: copyright-vau001586295
@@ -666,86 +666,86 @@
 - from: patent-portfolio
   type: part_of
   to: business-ip
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: fill:G5
   note: page assignment per the brief
 - from: us-copyrights
   type: part_of
   to: business-ip
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: fill:G5
   note: page assignment per the brief
 - from: legal-entities
   type: part_of
   to: business-ip
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: fill:G5
   note: page assignment per the brief
 - from: investor-package
   type: part_of
   to: business-ip
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: fill:G5
   note: page assignment per the brief
 - from: grants-and-programs
   type: part_of
   to: business-ip
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: fill:G5
   note: page assignment per the brief
 - from: universal-operating-system
   type: part_of
   to: business-ip
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: fill:G5
   note: page assignment per the brief
 - from: asrp-ecosystem-map
   type: part_of
   to: business-ip
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: fill:G5
   note: page assignment per the brief
 - from: fbhfs-patent
   type: part_of
   to: patent-portfolio
-  source: 'facts/kazpatent.yaml: kazpatent.documented-count'
+  source: 'brain/facts/kazpatent.yaml: kazpatent.documented-count'
   status: stated
   origin: fill:G5
 - from: gfs-patent
   type: part_of
   to: patent-portfolio
-  source: 'facts/kazpatent.yaml: kazpatent.documented-count'
+  source: 'brain/facts/kazpatent.yaml: kazpatent.documented-count'
   status: stated
   origin: fill:G5
 - from: biophotonic-patent
   type: part_of
   to: patent-portfolio
-  source: 'facts/kazpatent.yaml: kazpatent.documented-count'
+  source: 'brain/facts/kazpatent.yaml: kazpatent.documented-count'
   status: stated
   origin: fill:G5
 - from: axionetic-patent
   type: part_of
   to: patent-portfolio
-  source: 'facts/kazpatent.yaml: kazpatent.documented-count'
+  source: 'brain/facts/kazpatent.yaml: kazpatent.documented-count'
   status: stated
   origin: fill:G5
 - from: inspira-x-patent
   type: part_of
   to: patent-portfolio
-  source: 'facts/kazpatent.yaml: kazpatent.documented-count'
+  source: 'brain/facts/kazpatent.yaml: kazpatent.documented-count'
   status: stated
   origin: fill:G5
 - from: drift-patent
   type: part_of
   to: patent-portfolio
-  source: 'facts/kazpatent.yaml: kazpatent.documented-count'
+  source: 'brain/facts/kazpatent.yaml: kazpatent.documented-count'
   status: stated
   origin: fill:G5
 - from: copyright-txu002114560
@@ -1322,145 +1322,145 @@
 - from: big-pharma-functional-foods-cluster
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
 - from: bioreactor-algae-cluster
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
 - from: business-ip
   type: part_of
   to: asrp
-  source: directions/business-ip.md
+  source: pages/directions/business-ip.md
   status: stated
   origin: v2:orphan-link
 - from: consciousness-dreams
   type: part_of
   to: asrp
-  source: directions/consciousness-dreams.md
+  source: pages/directions/consciousness-dreams.md
   status: stated
   origin: v2:orphan-link
 - from: content-to-platform
   type: part_of
   to: school-media-journal
-  source: flows/content-to-platform.md
+  source: pages/flows/content-to-platform.md
   status: stated
   origin: v2:orphan-link
 - from: cultured-meat-cluster
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
 - from: era-2017-founding
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2020-school
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2023-dream-publications
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2024-kz
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2025-patents
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: era-2026-studies
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
   note: era of the company
 - from: flow-money
   type: part_of
   to: asrp
-  source: flows/money.md
+  source: pages/flows/money.md
   status: stated
   origin: v2:orphan-link
 - from: hyperbolic-field
   type: part_of
   to: asrp
-  source: directions/hyperbolic-field.md
+  source: pages/directions/hyperbolic-field.md
   status: stated
   origin: v2:orphan-link
 - from: media-to-journal
   type: part_of
   to: school-media-journal
-  source: flows/media-to-journal.md
+  source: pages/flows/media-to-journal.md
   status: stated
   origin: v2:orphan-link
 - from: media-to-school-to-journal
   type: part_of
   to: school-media-journal
-  source: flows/media-to-school-to-journal.md
+  source: pages/flows/media-to-school-to-journal.md
   status: stated
   origin: v2:orphan-link
 - from: research-to-journal
   type: part_of
   to: school-media-journal
-  source: flows/research-to-journal.md
+  source: pages/flows/research-to-journal.md
   status: stated
   origin: v2:orphan-link
 - from: research-to-patents-to-grants
   type: part_of
   to: school-media-journal
-  source: flows/research-to-patents-to-grants.md
+  source: pages/flows/research-to-patents-to-grants.md
   status: stated
   origin: v2:orphan-link
 - from: school-media-journal
   type: part_of
   to: asrp
-  source: directions/school-media-journal.md
+  source: pages/directions/school-media-journal.md
   status: stated
   origin: v2:orphan-link
 - from: school-to-research-participants
   type: part_of
   to: school-media-journal
-  source: flows/school-to-research-participants.md
+  source: pages/flows/school-to-research-participants.md
   status: stated
   origin: v2:orphan-link
 - from: seeds-agri-inputs-cluster
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
 - from: sports-nutrition-cluster
   type: part_of
   to: asrp
-  source: company.md
+  source: pages/company.md
   status: stated
   origin: v2:orphan-link
 - from: uap-media-to-study
   type: part_of
   to: school-media-journal
-  source: flows/uap-media-to-study.md
+  source: pages/flows/uap-media-to-study.md
   status: stated
   origin: v2:orphan-link
 - from: facebook-asrp-tech
@@ -1606,13 +1606,13 @@
 - from: qtdsa
   type: part_of
   to: consciousness-dreams
-  source: projects/qtdsa.md
+  source: pages/projects/qtdsa.md
   status: stated
   origin: v2:orphan-link
 - from: hyperbolic-daat-crystal
   type: tests
   to: daat-crystal
-  source: projects/hyperbolic-daat-crystal.md
+  source: pages/projects/hyperbolic-daat-crystal.md
   status: stated
   origin: v2:review-R2
 - from: asrp
@@ -1655,25 +1655,25 @@
   to: asrp-drift
   source: sources/research-hub/studies/asrp-drift/README.md:41
   status: proven
-  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+  origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
 - from: pub-inspira-x-validation
   type: describes
   to: inspira-x
   source: sources/research-hub/studies/inspira-x/README.md:117
   status: proven
-  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+  origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
 - from: axionetic-patent
   type: protects
   to: asrp-art
   source: sources/research-hub/studies/axionetic-art/README.md:32
   status: proven
-  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+  origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
 - from: pub-gms-gfs-whitepaper
   type: describes
   to: global-forecasting-system
   source: sources/research-hub/studies/global-forecasting-system/README.md:149
   status: proven
-  origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+  origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
 - from: way-home-series
   type: authored_by
   to: denis-banchenko

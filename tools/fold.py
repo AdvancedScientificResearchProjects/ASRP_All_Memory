@@ -18,9 +18,9 @@ def dump(p, d, head=""):
 
 
 def main(pairs):
-    ents = yaml.safe_load((ROOT / "entities.yaml").read_text())
+    ents = yaml.safe_load((ROOT / "brain/entities.yaml").read_text())
     by = {e["id"]: e for e in ents}
-    links = yaml.safe_load((ROOT / "links/strong.yaml").read_text()) or []
+    links = yaml.safe_load((ROOT / "brain/links/strong.yaml").read_text()) or []
     for pair in pairs:
         old, canon = pair.split(":")
         o, c = by.get(old), by.get(canon)
@@ -34,7 +34,7 @@ def main(pairs):
         for k, v in o.items():
             if c.get(k) in (None, [], {}, "unknown") and v not in (None, [], {}):
                 c[k] = v
-        fo, fc = ROOT / "facts" / f"{old}.yaml", ROOT / "facts" / f"{canon}.yaml"
+        fo, fc = ROOT / "brain/facts" / f"{old}.yaml", ROOT / "brain/facts" / f"{canon}.yaml"
         if fo.exists():
             do = yaml.safe_load(fo.read_text())
             dc = yaml.safe_load(fc.read_text()) if fc.exists() else {"entity": canon, "facts": []}
@@ -58,7 +58,7 @@ def main(pairs):
         k = (l["from"], l["type"], l["to"])
         if k not in seen:
             seen.add(k); uniq.append(l)
-    wp = ROOT / "links/weak.yaml"
+    wp = ROOT / "brain/links/weak.yaml"
     if wp.exists():
         fold_map = {pr.split(":")[0]: pr.split(":")[1] for pr in pairs}
         weak = yaml.safe_load(wp.read_text()) or []
@@ -66,9 +66,9 @@ def main(pairs):
             for k in ("from", "to"):
                 l[k] = fold_map.get(l[k], l[k])
         weak = [l for l in weak if l["from"] != l["to"]]
-        dump(wp, weak, "# Weak synapses — hypotheses, never facts (schema/README.md §4). Weights: tools/learn.py.\n")
-    dump(ROOT / "entities.yaml", ents, "# Neurons of the ASRP brain (schema: schema/README.md §1).\n")
-    dump(ROOT / "links/strong.yaml", uniq, "# Strong synapses — curated canon (schema/README.md §3).\n")
+        dump(wp, weak, "# Weak synapses — hypotheses, never facts (rules/schema.md §4). Weights: tools/learn.py.\n")
+    dump(ROOT / "brain/entities.yaml", ents, "# Neurons of the ASRP brain (schema: rules/schema.md §1).\n")
+    dump(ROOT / "brain/links/strong.yaml", uniq, "# Strong synapses — curated canon (rules/schema.md §3).\n")
 
 
 if __name__ == "__main__":

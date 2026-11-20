@@ -36,15 +36,15 @@ The company site's list of what ASRP builds and studies: 18 projects [f:portfoli
 DAAT Crystal as a product has no row of its own on the site: it appears only as study 14 [f:portfolio.daat-product-not-a-row].
 
 ## How it came to be
-The list is a showcase page, not a registry of work: it mixes products, concepts, channels and studies, and it was never reconciled with the repositories (the GFS description and the status labels show the drift). The ecosystem map groups the same items into six clusters instead [f:asrp-ecosystem-map.six-clusters]; see `company.md`, section "How ASRP describes itself".
+The list is a showcase page, not a registry of work: it mixes products, concepts, channels and studies, and it was never reconciled with the repositories (the GFS description and the status labels show the drift). The ecosystem map groups the same items into six clusters instead [f:asrp-ecosystem-map.six-clusters]; see `pages/company.md`, section "How ASRP describes itself".
 
 ## Built on
 - The company-level ecosystem self-description [[asrp-ecosystem-map]] and the site [[asrp-tech]].
-- The project neurons above; each is the place to go for facts (`facts/<id>.yaml`).
+- The project neurons above; each is the place to go for facts (`brain/facts/<id>.yaml`).
 
 ## Leads to
-- [[asrp]] (`company.md`) for the picture of how the parts are meant to work together.
-- Directions: `directions/hyperbolic-field.md` (items 14-17), `directions/consciousness-dreams.md` (1-4, 6, 10), `directions/school-media-journal.md` (5, 9, 11), `directions/business-ip.md` (12).
+- [[asrp]] (`pages/company.md`) for the picture of how the parts are meant to work together.
+- Directions: `pages/directions/hyperbolic-field.md` (items 14-17), `pages/directions/consciousness-dreams.md` (1-4, 6, 10), `pages/directions/school-media-journal.md` (5, 9, 11), `pages/directions/business-ip.md` (12).
 
 ## Honest status
 - Proven: the site lists 18 projects and labels only nine [f:portfolio.site-lists-18-projects] [f:portfolio.site-status-labels-nine].

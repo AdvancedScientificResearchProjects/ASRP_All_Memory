@@ -17,10 +17,10 @@ Co-founder and CTO of ASRP [f:mykhailo-kapustin.role-cto]. Public professional r
 - GFS was shown at a Berlin hackathon 2025-09-11; the claim of a win is refuted [f:theta-hackathon-berlin.gfs-presented-2025-09-11] [f:theta-hackathon-berlin.c12-win].
 
 ## Built on
-- The 2018–2023 dream and GFS ideas of the other founders [f:gfs.us-copyright-2018-08-27] [f:banchenko-dream-research.dream-sync-experiment-2023]; `company.md` core 1 and core 3.
+- The 2018–2023 dream and GFS ideas of the other founders [f:gfs.us-copyright-2018-08-27] [f:banchenko-dream-research.dream-sync-experiment-2023]; `pages/company.md` core 1 and core 3.
 
 ## Leads to
-- `directions/consciousness-dreams.md` (GFS, dream matching) and `directions/school-media-journal.md` (platform code).
+- `pages/directions/consciousness-dreams.md` (GFS, dream matching) and `pages/directions/school-media-journal.md` (platform code).
 
 ## Honest status
 - Proven: registry role; applicant status.
