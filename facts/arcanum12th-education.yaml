@@ -641,14 +641,15 @@ facts:
 - id: arcanum12th-education.era-dates-pattern
   claim: 44 of the 54 dated workspace articles share the time tail 25:06.805Z (exactly 20 in 2020 and 20 in 2021), which looks
     like bulk-assigned timestamps rather than real publication moments.
-  status: open
+  status: stated
   source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:15
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
-  say_en: Treat 2020-2021 dates as approximate until the platform history is checked.
-  say_ru: Даты 2020-2021 считать приблизительными до проверки истории платформы.
+  say_en: The 2020-2021 dates are real (owner); the shared time of day is a migration artefact.
+  say_ru: Даты 2020-2021 настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
   supersedes: null
+  note: 'Owner 2026-11-20: the dates are real; only the identical time tail 25:06.805Z is bulk-assigned.'
   origin: fill:G4
   verified_by: provenance-auditor
 - id: arcanum12th-education.school-of-magic-framing

@@ -376,14 +376,15 @@ facts:
 - id: asrp-media.media-dates-pattern
   claim: 24 of 29 media publication_date values share the time tail 25:06.805Z; only ot-temnoj, dubna and blockjam show real-looking
     times, so month-level chronology is approximate.
-  status: open
+  status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
-  say_en: Cite media dates as 'dated in metadata', not as press dates.
-  say_ru: Даты медиа — «по метаданным», не дата выхода.
+  say_en: Media dates are real publication dates (owner); the shared time of day is a migration artefact.
+  say_ru: Даты медиа настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
   supersedes: null
+  note: 'Owner 2026-11-20: the dates are real; only the identical time tail 25:06.805Z is bulk-assigned.'
   origin: fill:G4
   verified_by: provenance-auditor
 - id: asrp-media.journal-creator-line
