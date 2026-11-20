@@ -1674,3 +1674,45 @@
   source: sources/research-hub/studies/global-forecasting-system/README.md:149
   status: proven
   origin: owner:2026-11-20 (promoted from weak, proposals/promote-links.yaml)
+- from: way-home-series
+  type: authored_by
+  to: denis-banchenko
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
+  status: stated
+  origin: agent:bio-2026-11-20
+- from: way-home-series
+  type: describes
+  to: arecibo-response-claim
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:49
+  status: stated
+  origin: agent:bio-2026-11-20
+- from: way-home-series
+  type: describes
+  to: jambyl-childhood-encounter
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+  status: stated
+  origin: agent:bio-2026-11-20
+- from: way-home-series
+  type: describes
+  to: taraz-sighting-1998
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+  status: stated
+  origin: agent:bio-2026-11-20
+- from: way-home-series
+  type: describes
+  to: genetic-bracelet-episode
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+  status: stated
+  origin: agent:bio-2026-11-20
+- from: way-home-series
+  type: describes
+  to: progressive-aerospace-transport
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+  status: stated
+  origin: agent:bio-2026-11-20
+- from: way-home-series
+  type: describes
+  to: bob-lazar
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+  status: stated
+  origin: agent:bio-2026-11-20

@@ -1,0 +1,57 @@
+entity: progressive-aerospace-transport
+facts:
+- id: progressive-aerospace-transport.term-usage
+  claim: The author uses 'progressive aerospace transport' (PAT, ПАТ) for craft of unknown origin, including reported UFOs/UAP
+    and ancient 'vimanas'.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  as_of: '2021-06-23'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: He uses PAT for craft of unknown origin and ancient vimanas.
+  say_ru: Он использует ПАТ для аппаратов неизвестного происхождения и древних вимана.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: progressive-aerospace-transport.dod-terms-claim
+  claim: Part four states that from 4 August 2020 the US DoD recognises UAP and also introduces the terms PAT and AVF; the
+    quoted DoD text (lines 57-64) mentions only UAP.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
+  as_of: '2021-06-10'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The article attributes PAT/AVF terms to the DoD; the quoted DoD text only contains UAP.
+  say_ru: Статья приписывает термины ПАТ/АВФ Минобороны США; в приведённой цитате только НВЯ.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: progressive-aerospace-transport.terminology-matters
+  claim: The author argues that the change of official names is important because searching with old terms will not find current
+    objective information.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  as_of: '2021-06-10'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: He says new terms matter for finding current information.
+  say_ru: Он считает смену терминов важной для поиска актуальной информации.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: progressive-aerospace-transport.vimana-archaeological
+  claim: The author says Lazar's account implies at least one disc craft came from archaeological excavations, so it is an
+    ancient artifact (vimana).
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:23
+  as_of: '2021-06-23'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: He treats such craft as ancient artifacts.
+  say_ru: Он считает такие аппараты древними артефактами.
+  supersedes: null
+  origin: agent:bio-2026-11-20

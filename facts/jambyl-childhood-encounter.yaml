@@ -1,0 +1,86 @@
+entity: jambyl-childhood-encounter
+facts:
+- id: jambyl-childhood-encounter.setting
+  claim: The author says the event happened on one summer evening in the city of Jambul (now Taraz); the year is not stated.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+  as_of: '2021-06-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: He describes a childhood encounter in Jambul one summer evening.
+  say_ru: Он описывает детскую встречу в Джамбуле одним летним вечером.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: jambyl-childhood-encounter.life-divider
+  claim: The author says the roughly 15-minute event divided his life into before and after.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:21
+  as_of: '2021-06-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: He says that evening split his life into before and after.
+  say_ru: Он говорит, что тот вечер разделил его жизнь на до и после.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: jambyl-childhood-encounter.object-description
+  claim: He describes a silent silvery object from a few stepped discs, about four metres across and one metre high, that
+    passed within arm's reach, first looking like a low-flying An-2 aircraft and then like a giant bird.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+  as_of: '2021-06-18'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: He describes a silent silver disc-stack object seen at arm's length.
+  say_ru: Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: jambyl-childhood-encounter.classification-p1
+  claim: The author matches the object to type 'P1' in a witness-based classifier of reported UFO shapes.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+  as_of: '2021-06-18'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: He classifies the object as type P1 in a published UFO shape chart.
+  say_ru: Он относит объект к типу P1 в опубликованной классификации форм НЛО.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: jambyl-childhood-encounter.aftermath
+  claim: Afterwards he ran into the house shouting, found only broken branches in the poplars where the object left, and says
+    he later regretted not observing and sketching it calmly.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+  as_of: '2021-06-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: He found only broken branches afterwards and says he would now sketch it calmly.
+  say_ru: Он нашёл лишь сломанные ветки и говорит, что сегодня спокойно бы зарисовал объект.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: jambyl-childhood-encounter.lazar-caption
+  claim: A figure caption in part five says the object in the photo is identical to the one that flew close to the author
+    and was part of Bob Lazar's project.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3
+  as_of: '2021-06-18'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The article equates the childhood object with the craft Lazar describes.
+  say_ru: Статья отождествляет детский объект с аппаратом, о котором говорит Лазар.
+  supersedes: null
+  origin: agent:bio-2026-11-20
+- id: jambyl-childhood-encounter.rational-explanation-search
+  claim: The author says that while writing he tried to find the most rational earthly origin of the object, promising the
+    result in the next part.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+  as_of: '2021-06-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: He says he looked for an earthly explanation first.
+  say_ru: Он говорит, что сначала искал земное объяснение.
+  supersedes: null
+  origin: agent:bio-2026-11-20

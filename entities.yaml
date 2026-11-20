@@ -112,6 +112,15 @@
   - school
   v1_extra:
   - maps/articles/school.md
+- id: arecibo-response-claim
+  name: Arecibo reply claim (Chilbolton 2001, as presented in the series)
+  name_ru: Версия «ответа на Аресибо» (Чилболтон 2001, как в серии)
+  kind: idea
+  direction: null
+  status: unknown
+  since: 2021
+  home: null
+  origin: agent:bio-2026-11-20
 - id: art-of-dreaming-first-gates-2020
   name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…
   kind: work
@@ -1181,6 +1190,15 @@
   status: unknown
   v1: maps/entities/garry-nolan.md
   v1_status: verified
+- id: genetic-bracelet-episode
+  name: Genetic bracelet episode (author's account)
+  name_ru: Эпизод с «генетическим браслетом» (рассказ автора)
+  kind: event
+  direction: null
+  status: closed
+  since: null
+  home: null
+  origin: agent:bio-2026-11-20
 - id: gfs
   name: GFS — Global Forecasting System
   name_ru: GFS — Глобальная система прогнозирования
@@ -1646,6 +1664,15 @@
   status: unknown
   v1: maps/entities/ivan-savelev.md
   v1_status: verified
+- id: jambyl-childhood-encounter
+  name: Author's childhood UAP encounter in Jambul
+  name_ru: Детская встреча автора с НЛО в Джамбуле
+  kind: event
+  direction: null
+  status: closed
+  since: null
+  home: null
+  origin: agent:bio-2026-11-20
 - id: jinr-dubna
   name: JINR Dubna
   aliases:
@@ -2234,6 +2261,20 @@
   status: active
   since: '2024-06-10'
   origin: sleep:B1
+- id: progressive-aerospace-transport
+  name: Progressive aerospace transport (PAT)
+  name_ru: Прогрессивный аэрокосмический транспорт (ПАТ)
+  aliases:
+  - PAT
+  - ПАТ
+  - vimana
+  - вимана
+  kind: concept
+  direction: null
+  status: unknown
+  since: 2021
+  home: null
+  origin: agent:bio-2026-11-20
 - id: pub-banchenko-business-model
   name: Banchenko Business Model (NFT-funding)
   name_ru: Бизнес-модель Банченко (NFT-финансирование)
@@ -2694,6 +2735,15 @@
   status: active
   since: 2026
   origin: fill:G2
+- id: taraz-sighting-1998
+  name: Taraz sighting, April 1998 (author account)
+  name_ru: Наблюдение над Таразом, апрель 1998 (рассказ автора)
+  kind: event
+  direction: null
+  status: closed
+  since: '1998-04-21'
+  home: null
+  origin: agent:bio-2026-11-20
 - id: tarot
   name: Tarot course (12th Arcanum school)
   kind: work
@@ -3076,6 +3126,15 @@
   since: null
   origin: v1:materials/partnerships-registry.md:32
   note: Neuro-interface / cognitive analytics; co-mentioned with Neiry on the collaborations page; ingested 2026-07-14.
+- id: way-home-series
+  name: How I found my way home (article series)
+  name_ru: Как я нашёл дорогу домой
+  kind: work
+  direction: null
+  status: dormant
+  since: 2021
+  home: null
+  origin: agent:bio-2026-11-20
 - id: web-development-course
   name: Web development basics course (description only)
   name_ru: Основы современной веб-разработки (только описание)
