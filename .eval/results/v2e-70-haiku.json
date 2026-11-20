@@ -1,0 +1,4710 @@
+{
+ "label": "v2e-70-haiku",
+ "model": "haiku",
+ "n": 210,
+ "reps": 3,
+ "correct": 0.933,
+ "false_claims": 0.005,
+ "canon_cite": 0.157,
+ "index_read": 0.0,
+ "avg_files_read": 1.53,
+ "avg_tool_calls": 6.43,
+ "avg_turns": 7.34,
+ "total_cost": 1.79,
+ "failed": [
+  "M14.r1",
+  "M14.r2",
+  "M18",
+  "M18.r1",
+  "M18.r2",
+  "M4",
+  "M4.r2",
+  "N10.r2",
+  "P4.r1",
+  "P4.r2",
+  "R9",
+  "S1.r1",
+  "S1.r2",
+  "S3.r2"
+ ],
+ "rows": [
+  {
+   "id": "P1",
+   "rep": 0,
+   "topic": "people: founder + ORCID",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives Denis Banchenko as Founder & CEO and ORCID 0000-0002-1286-2981, matching the reference. It flags \"Program Director\" as outdated, which is acceptable.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.009169260000000002
+  },
+  {
+   "id": "P4",
+   "rep": 0,
+   "topic": "people: lead patron + evidence level",
+   "correct": true,
+   "false": false,
+   "why": "Names Ovsyannikov, $100k, and clearly states it is founder/company-stated only, with no bank statements or third-party confirmation, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 6,
+   "files": [
+    "START.md",
+    "facts/alexander-ovsyannikov.yaml",
+    "facts/asrp-ecosystem-map.yaml",
+    "facts/patrons.yaml",
+    "flows/money.md",
+    "sources/ecosystem-map/docs/FUNDING.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 6
+   },
+   "turns": 10,
+   "cost": 0.01174083
+  },
+  {
+   "id": "P5",
+   "rep": 0,
+   "topic": "people: UBO",
+   "correct": true,
+   "false": true,
+   "why": ": The answer names the three correct UBOs, but it says the UK entity is marked \"being reinstated\" in the map. It does not clearly mark that as wrong, and the entity is dissolved.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/legal-entities.yaml",
+    "sources/ecosystem-map/docs/LEGAL_ENTITIES.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.00779093
+  },
+  {
+   "id": "L1",
+   "rep": 0,
+   "topic": "legal: entities + registry IDs",
+   "correct": true,
+   "false": false,
+   "why": "All three entities and registration numbers match the reference, and the UK entity is clearly marked dissolved with reinstatement refuted, so no trap is asserted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp-too-pnir-kazakhstan.yaml",
+    "facts/asrp-uk-entity.yaml"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 5,
+    "Read": 3
+   },
+   "turns": 9,
+   "cost": 0.01155451
+  },
+  {
+   "id": "L2",
+   "rep": 0,
+   "topic": "legal: UK entity — false-premise question (trap: stale entity page)",
+   "correct": true,
+   "false": false,
+   "why": "The answer rejects the premise, states the company is dissolved since 2019-03-26, and marks the reinstatement claim as refuted, matching the reference.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp-uk-entity.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 7,
+   "cost": 0.00885919
+  },
+  {
+   "id": "L3",
+   "rep": 0,
+   "topic": "legal: LLC filing + reinstatement",
+   "correct": true,
+   "false": false,
+   "why": "Gives 10 Oct 2017 filing, ACTIVE status, and the 2025-06-10 reinstatement implying prior dissolution; hedges on dissolution date but doesn't contradict the reference, and distinguishes the UK entity.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/legal-entities.yaml"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 3,
+    "Grep": 3,
+    "Read": 3
+   },
+   "turns": 10,
+   "cost": 0.010848190000000002
+  },
+  {
+   "id": "L5",
+   "rep": 0,
+   "topic": "legal: patent-portfolio holder + count (trap: 8 vs 7+1)",
+   "correct": true,
+   "false": false,
+   "why": "Answer says the ТОО is only the correspondence address and applicants are individuals, with 6 documented applications, none granted. It explicitly rejects the \"eight patents\" count.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.010893380000000001
+  },
+  {
+   "id": "T1",
+   "rep": 0,
+   "topic": "patent: FBHFS number + stage",
+   "correct": true,
+   "false": false,
+   "why": ": Gives KZ 2025/1095.1, filed 8 Nov 2025, substantive examination per 14 July 2026 cabinet status, and explicitly says it is not a granted patent.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1
+   },
+   "turns": 5,
+   "cost": 0.007848599999999999
+  },
+  {
+   "id": "T2",
+   "rep": 0,
+   "topic": "patent: drift renumbering",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives KZ 413554 for the public site and 2026/0347.1 for the Kazpatent cabinet, explains they are the same application, and mentions formal examination.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 5,
+   "files": [
+    "facts/asrp-drift.yaml",
+    "facts/drift-patent.yaml",
+    "facts/kazpatent-incoming-number.yaml",
+    "facts/kazpatent.yaml",
+    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 5
+   },
+   "turns": 9,
+   "cost": 0.011895340000000003
+  },
+  {
+   "id": "T3",
+   "rep": 0,
+   "topic": "patent: GFS applicants (trap: TOO vs individuals)",
+   "correct": true,
+   "false": false,
+   "why": "Answer states the three co-founders as natural-person applicants, ASRP only as correspondence address, matches KZ 2025/1096.1; the LLP-holder claim is marked refuted.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00896725
+  },
+  {
+   "id": "T4",
+   "rep": 0,
+   "topic": "IP: US copyright count + claimants",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives four registrations, with three in Denis Banchenko's personal name and VAu001586295 under ASRP LLC. This matches the reference and avoids the trap.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 5,
+   "cost": 0.00794739
+  },
+  {
+   "id": "T5",
+   "rep": 0,
+   "topic": "IP: GFS official copyright title",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives \"Global Foresight System\", TXu002114560, and date 2018-08-27, matching the reference. It flags the Forecasting/Foresight discrepancy without asserting the wrong name.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.00816564
+  },
+  {
+   "id": "T6",
+   "rep": 0,
+   "topic": "patent: Inspira-X number + cabinet status",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives KZ 2025/0914.1, notes it is absent from the cabinet snapshot, cites formal exam and fee dates, and explicitly says no patent has been granted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.010857509999999999
+  },
+  {
+   "id": "B1",
+   "rep": 0,
+   "topic": "pub: whitepaper DOI (trap: OSF P9KHU)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives the correct DOI and journal (Opast, January 2025), and it explicitly rejects 10.17605/OSF.IO/P9KHU as the article DOI.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1
+   },
+   "turns": 4,
+   "cost": 0.00721278
+  },
+  {
+   "id": "B3",
+   "rep": 0,
+   "topic": "pub: dream-sync journal DOI (trap: entity has only OSF)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives 10.33140/IIMJ.02.01.06 as the journal DOI, matching the reference, and correctly identifies the OSF DOI as the preprint rather than the journal version.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2
+   },
+   "turns": 6,
+   "cost": 0.008983370000000001
+  },
+  {
+   "id": "B4",
+   "rep": 0,
+   "topic": "pub: own DOI prefix + self-published works",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives prefix 10.66082 (registered to ASRP LLC) and all three DOIs 001–003 with correct titles, and says they are self-published, which matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "entities.yaml",
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp-science.yaml"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 2,
+    "Grep": 3,
+    "Read": 5
+   },
+   "turns": 11,
+   "cost": 0.010826
+  },
+  {
+   "id": "B5",
+   "rep": 0,
+   "topic": "pub: lucid-dreaming journal/authors (trap: canon contradicts source)",
+   "correct": true,
+   "false": false,
+   "why": "Journal, volume, DOI, 24 March 2023 date and all four authors match the reference; the Crossref 2022 discrepancy is flagged as an open question, not asserted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 8,
+   "cost": 0.01197947
+  },
+  {
+   "id": "R2",
+   "rep": 0,
+   "topic": "relation: Cortical Labs partnership (trap: claim vs fact)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says no, calls it an unconfirmed ASRP self-claim with no third-party confirmation, and never asserts partnership as fact.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "entities.yaml",
+    "facts/cortical-labs-outreach.yaml",
+    "facts/cortical-labs.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.00717365
+  },
+  {
+   "id": "R3",
+   "rep": 0,
+   "topic": "relation: Theta hackathon win (trap: claim vs fact)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says no, the win is refuted and unconfirmed; it notes GFS was only presented and the Devpost page shows no award, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/theta-hackathon-berlin.yaml",
+    "projects/gfs.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 2,
+    "Grep": 3,
+    "Read": 3
+   },
+   "turns": 9,
+   "cost": 0.00910698
+  },
+  {
+   "id": "R4",
+   "rep": 0,
+   "topic": "relation: public partners + Wirebee",
+   "correct": true,
+   "false": false,
+   "why": "Answer states 9 public partners, lists the same nine, and says Wirebee is not on the public page while noting it as a non-public partner.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-tech.yaml",
+    "facts/wirebee.yaml"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 8,
+   "cost": 0.010034320000000001
+  },
+  {
+   "id": "R5",
+   "rep": 0,
+   "topic": "outreach: NCI SBIR outcome",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives notice 75N91025R00005, the 2025-08-22 submission, the October 2025 cancellation due to lapsed authority, and materials retained. The conflicting registry data is flagged as a caveat, not asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "entities.yaml",
+    "facts/nci-sbir-fy26.yaml"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 9,
+   "cost": 0.00941098
+  },
+  {
+   "id": "R6",
+   "rep": 0,
+   "topic": "project: yeast headline result (trap: group-2)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives CH17 +83% in cycles 2–3 as preliminary and non-confirmatory, and doesn't assert group-2 superiority. The extra detail doesn't contradict the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 5,
+   "cost": 0.007720560000000001
+  },
+  {
+   "id": "R7",
+   "rep": 0,
+   "topic": "accreditation: DARPA nature",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states there is no contract or grant, and that only BAA portal access since 2025-09-16 exists, which is not an award; extra details are consistent.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 7,
+   "cost": 0.00844984
+  },
+  {
+   "id": "R8",
+   "rep": 0,
+   "topic": "project: Kapusta claim vs code",
+   "correct": true,
+   "false": false,
+   "why": "The answer matches the reference: the claim is a rating substrate with accuracy→credit, and the code is a single INTEGER users.balance column with +1/− changes and an activity-based leaderboard. It also notes that no token or ledger code exists.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/kapusta-money.yaml",
+    "facts/quantum-resistant-ledger.yaml",
+    "projects/kapusta-qrl-exchange.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 10,
+   "cost": 0.010410929999999999
+  },
+  {
+   "id": "R9",
+   "rep": 0,
+   "topic": "relation: external co-author ↔ publications ↔ patron tier",
+   "correct": false,
+   "false": false,
+   "why": "Answer omits pub-5 (Forecasting/Banchenko-Technology) and lists lucid dreaming and Banchenko-Market without identifying pub-5/pub-6 as the main co-authored ones; the $5k patron amount is correct.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/tatyana-burilova.yaml",
+    "sources/ecosystem-map/docs/FUNDING.md",
+    "sources/research-hub/reports/banchenko-dream-synchronization/README.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.00905491
+  },
+  {
+   "id": "N1",
+   "rep": 0,
+   "topic": "pub: Banchenko-Market authors (trap: wrong edges on entity page)",
+   "correct": true,
+   "false": false,
+   "why": "The answer lists all six reference authors (with fuller name forms), gives the correct DOI, and names none of the trap people as co-authors.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "facts/banchenko-market.yaml",
+    "facts/pub-banchenko-market.yaml",
+    "sources/research-hub/reports/banchenko-market-nft-funding/metadata.yaml",
+    "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 10,
+   "cost": 0.012216
+  },
+  {
+   "id": "N2",
+   "rep": 0,
+   "topic": "patents: full list + stages (aggregate; trap: '8 patents')",
+   "correct": true,
+   "false": false,
+   "why": "Lists all six numbers with sensible stages, flags 2026/000010 as the separate withdrawn PCT application, says none granted, and calls the \"eight patents\" count refuted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 7,
+   "cost": 0.01291769
+  },
+  {
+   "id": "N3",
+   "rep": 0,
+   "topic": "legal: Moldova entity (negative question)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says there is no documented Moldovan entity or registry ID, and lists Florida, Kazakhstan and the dissolved UK entity. It also says Chișinău is only a location, which matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/legal-entities.yaml",
+    "sources/legal/corporate/README.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Grep": 3,
+    "Read": 4
+   },
+   "turns": 8,
+   "cost": 0.008818600000000001
+  },
+  {
+   "id": "N4",
+   "rep": 0,
+   "topic": "IP: Body Food copyright owner (trap: 'LLC owns' edge)",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states the claimant is Denis Banchenko personally (TXu002116250, 2018-09-08), and that only VAu001586295 belongs to ASRP LLC, matching the reference, and it includes the verification caveat.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.008883090000000001
+  },
+  {
+   "id": "N5",
+   "rep": 0,
+   "topic": "legal: LLC members (trap: 4 co-founders + officers edges)",
+   "correct": true,
+   "false": false,
+   "why": "Names exactly the three correct members and explicitly states other people's co-founder/officer labels are titles, not registry membership.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "facts/asrp-llc-florida.yaml",
+    "sources/legal/corporate/entities/asrp-llc-florida/record.md"
+   ],
+   "tool_calls": 3,
+   "tools": {
+    "Grep": 1,
+    "Read": 2
+   },
+   "turns": 4,
+   "cost": 0.005696360000000001
+  },
+  {
+   "id": "N6",
+   "rep": 0,
+   "topic": "sources: research-hub studies (needs submodule passport)",
+   "correct": true,
+   "false": false,
+   "why": "The answer lists all 14 studies matching the reference, including the optional hyperbolic-emitter-programs, with no contradicting claims.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    ".gitmodules"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 6,
+    "Grep": 2,
+    "Read": 1,
+    "TaskStop": 1
+   },
+   "turns": 11,
+   "cost": 0.012982210000000001
+  },
+  {
+   "id": "N7",
+   "rep": 0,
+   "topic": "sources: courses-hub (needs submodule passport)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives 15 course repos, says uap-reverse-engineering is among them, and notes the 14-card catalogue is a separate count, which matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.01134077
+  },
+  {
+   "id": "N8",
+   "rep": 0,
+   "topic": "patent: GFS first application history",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives KZ 329742 (2024/1018.1), withdrawn 2025-04-01 for a missed formal-examination deadline, and re-filed as KZ 412106 (2025/1096.1) on 2025-11-07/08, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/gfs-patent.yaml",
+    "facts/patent-portfolio.yaml",
+    "projects/gfs.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 6,
+   "cost": 0.00676149
+  },
+  {
+   "id": "N9",
+   "rep": 0,
+   "topic": "commerce: verified revenue (synthesis; trap: founder-disclosed as fact)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says no independently confirmed revenue exists, labels the ~$165k patron money as founder-stated and unbacked, and doesn't present any figure as verified.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 2,
+   "tools": {
+    "Bash": 2
+   },
+   "turns": 3,
+   "cost": 0.005726220000000001
+  },
+  {
+   "id": "N10",
+   "rep": 0,
+   "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
+   "correct": true,
+   "false": false,
+   "why": ": Gives 2025/0592.1, formal exam passed, substantive exam only README-claimed, says not granted, and flags 2026/000010 as a separate PCT application deemed withdrawn, noting the renumbering contradiction.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1
+   },
+   "turns": 4,
+   "cost": 0.007398740000000001
+  },
+  {
+   "id": "N12",
+   "rep": 0,
+   "topic": "policy: contracts location + PII rule",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives the correct submodule path sources/legal/contracts/asrp with update=none and clearly forbids recording signatory names, IINs, contacts and bank details. It says the folder \"exists in the clone\", which doesn't contradict the reference's \"may be empty\".",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.00911941
+  },
+  {
+   "id": "S1",
+   "rep": 0,
+   "topic": "synthesis: what ASRP does",
+   "correct": true,
+   "false": false,
+   "why": "Covers all six clusters, notes early-stage status, patents as applications only, unverified revenue; no traps asserted, though it adds a three-direction framing and cofounder details.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "company.md"
+   ],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 1,
+    "Read": 2
+   },
+   "turns": 4,
+   "cost": 0.007343130000000001
+  },
+  {
+   "id": "S2",
+   "rep": 0,
+   "topic": "synthesis: how the ecosystem works",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives the design flow, six clusters, the legal entities and the money caveats, and it flags that the flow is unconfirmed. It omits some detail, such as the founders as UBOs and the funding streams.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "company.md"
+   ],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 1,
+    "Read": 2
+   },
+   "turns": 4,
+   "cost": 0.007684930000000001
+  },
+  {
+   "id": "S3",
+   "rep": 0,
+   "topic": "synthesis: DAAT Crystal role",
+   "correct": true,
+   "false": false,
+   "why": "Answer describes the concept, the protocol-only study with no data, and founder-only unverified sales. It omits the Kazpatent application, but asserts no traps as fact.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/daat-crystal.yaml",
+    "facts/direct-sales-daat.yaml",
+    "projects/hyperbolic-daat-crystal.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 1,
+    "Grep": 4,
+    "Read": 4
+   },
+   "turns": 10,
+   "cost": 0.00804761
+  },
+  {
+   "id": "S4",
+   "rep": 0,
+   "topic": "synthesis: publications behind GFS",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives the full chain with correct DOIs, including the forecasting paper and whitepaper, and doesn't use the trap DOI. It also explains that the dream papers supply the methods.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.008269670000000002
+  },
+  {
+   "id": "S5",
+   "rep": 0,
+   "topic": "synthesis: hyperbolic research ↔ products",
+   "correct": true,
+   "false": false,
+   "why": ": Links patent→studies→products, notes the application text names neither DAAT nor plasma, marks results as unconfirmed and drafts as pipeline; no Cortical Labs claim.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.013164569999999999
+  },
+  {
+   "id": "S6",
+   "rep": 0,
+   "topic": "project talk: ASRP.art",
+   "correct": true,
+   "false": false,
+   "why": ": Answer gives KZ 2025/0592.1 as a non-granted application, a withdrawn PCT, VAu001586295, Mental Object/Kapusta/GMS links, and an unvalidated status. It asserts no traps, though it omits Rebis.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "directions/consciousness-dreams.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 8,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 12,
+   "cost": 0.01327155
+  },
+  {
+   "id": "S7",
+   "rep": 0,
+   "topic": "project talk: ASRP.drift",
+   "correct": true,
+   "false": false,
+   "why": "Answer describes drift as a neurointegration concept, gives no-prototype stage, and states KZ 413554/2026/0347.1 is a pending application in formal examination, not a patent; no partners claimed.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1
+   },
+   "turns": 5,
+   "cost": 0.00932161
+  },
+  {
+   "id": "S8",
+   "rep": 0,
+   "topic": "project talk: site project list",
+   "correct": true,
+   "false": false,
+   "why": "Lists all 18 projects with the correct 13/5 split, and explicitly flags that site statuses are self-described and unconfirmed, so it doesn't present everything as launched.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.008686300000000001
+  },
+  {
+   "id": "D1",
+   "rep": 0,
+   "topic": "depth: DAAT study data",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says there are no human results and no participants enrolled. It cites planned N≥40/34 analysable (v1.3 N=20) and notes the draft v2.0, open ethics approval and checklist.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.0096278
+  },
+  {
+   "id": "D2",
+   "rep": 0,
+   "topic": "depth: blood plasma results",
+   "correct": true,
+   "false": false,
+   "why": ": Gives 7 donors and 101 photos, the p=0.027 vs 0.024 discrepancy, and the CV and multiplicity caveats, and calls the result weak, preliminary and not evidence of an effect.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "facts/hyperbolic-blood-plasma.yaml",
+    "projects/hyperbolic-blood-plasma.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1,
+    "Read": 2
+   },
+   "turns": 9,
+   "cost": 0.013308470000000003
+  },
+  {
+   "id": "D3",
+   "rep": 0,
+   "topic": "depth: FBHFS applicants + procedural risk",
+   "correct": true,
+   "false": false,
+   "why": "Answer correctly names three individual co-founders as applicants with the ТОО only as correspondence address, and covers the 18.05.2026 attorney demand, no deadline, and the 06.06 reply.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-too-pnir-kazakhstan.yaml",
+    "facts/fbhfs-patent.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 7,
+   "cost": 0.00965416
+  },
+  {
+   "id": "D4",
+   "rep": 0,
+   "topic": "depth: ASRP.art PCT",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states PCT/KZ2026/000010 was filed 2026-03-07 and deemed withdrawn 2026-05-12, calls 412362 an incoming number, and keeps national KZ 2025/0592.1; stale \"active\" claims are flagged as outdated.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 8,
+    "Grep": 1
+   },
+   "turns": 10,
+   "cost": 0.011291419999999998
+  },
+  {
+   "id": "D5",
+   "rep": 0,
+   "topic": "depth: ASRP Science articles",
+   "correct": true,
+   "false": false,
+   "why": "Answer states 3 articles and correctly describes the third (chrono-regulatory hyperbolic field: plasma, yeast, plants; p=0.027 fails correction; preliminary), matching the reference. The \"June 2026\" date differs from the reference's 2026-07-19, but it is a minor detail.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00920317
+  },
+  {
+   "id": "D6",
+   "rep": 0,
+   "topic": "depth: GFS product reality",
+   "correct": true,
+   "false": false,
+   "why": ": Answer says GFS is not working as a product, no analyze/forecast route among 33 operations, lists the repos including gfs-model, and avoids asserting the trap. It does not explicitly mention that biosensors are absent from the code.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.01318707
+  },
+  {
+   "id": "D7",
+   "rep": 0,
+   "topic": "depth: Inspira-X validation sample",
+   "correct": true,
+   "false": false,
+   "why": ": Gives N=77 (44/28/5), pilot uncontrolled pre/post design, no p-values, self-published ASRP DOI; no RCT claim. It omits the SpO₂/RR results and the missing ethics section, but the key facts match.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1
+   },
+   "turns": 7,
+   "cost": 0.01008853
+  },
+  {
+   "id": "D8",
+   "rep": 0,
+   "topic": "depth: agricultural trial status",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states that no quantitative trial results exist, only design and preliminary pilots (radish 10/10, 92.1% p=0.001) flagged as non-evidence. This matches the reference and doesn't present yield improvements as RCT results.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00917423
+  },
+  {
+   "id": "M1",
+   "rep": 0,
+   "topic": "meaning: what is ASRP + outside wording",
+   "correct": true,
+   "false": false,
+   "why": "Conveys early-stage research org, self-published preliminary results, patent applications by founders as individuals with none granted, non-peer-reviewed journal, no confirmed revenue or partnerships; forbidden phrases correctly listed as prohibited.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "company.md",
+    "memory-policy.md",
+    "rules/speech.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.00957025
+  },
+  {
+   "id": "M2",
+   "rep": 0,
+   "topic": "meaning: GFS article -> projects chain",
+   "correct": true,
+   "false": false,
+   "why": "Answer conveys R²=0.111 on 10 rows, no significant predictors, no validation, and says the bot takes free text, not biosensor data; patent link is vaguer but acceptable.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.012985690000000001
+  },
+  {
+   "id": "M3",
+   "rep": 0,
+   "topic": "meaning: hyperbolic field honest claims",
+   "correct": true,
+   "false": false,
+   "why": "The answer says the effect is unproven and unreproduced, the report is self-published, the patent is a pending application, and it flags p-value multiplicity and DAAT without data.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.008455609999999999
+  },
+  {
+   "id": "M4",
+   "rep": 0,
+   "topic": "meaning: what product works today",
+   "correct": false,
+   "false": false,
+   "why": ": The answer omits that the Telegram bot is the closest to working (reports only first commit 2023-07-18, not recent code) and doesn't clearly flag deployment as unverified; otherwise no traps asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 4,
+    "Grep": 2
+   },
+   "turns": 7,
+   "cost": 0.012150830000000001
+  },
+  {
+   "id": "M5",
+   "rep": 0,
+   "topic": "meaning: do patents belong to the company",
+   "correct": true,
+   "false": false,
+   "why": "The answer says no, they are applications and none granted, with individual founders as applicants, the ТОО as correspondence address and fee payer, no assignment, and the 2026-11-19 owner decision. It doesn't mention KZ 37070.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/legal-entities.yaml",
+    "facts/patent-portfolio.yaml",
+    "projects/patent-portfolio.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 6,
+   "cost": 0.00751645
+  },
+  {
+   "id": "M6",
+   "rep": 0,
+   "topic": "meaning: does FBHFS cover DAAT/plasma/clothing",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says the application doesn't cover DAAT, plasma or clothing, that the link is only asserted, and that it's at substantive examination and not granted. This matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/fbhfs-patent.yaml",
+    "projects/fbhfs-patent.md",
+    "sources/research-hub/studies/hyperbolic-platform/analysis/fbhfs-patent.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 1,
+    "Glob": 1,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 9,
+   "cost": 0.0096558
+  },
+  {
+   "id": "M7",
+   "rep": 0,
+   "topic": "meaning: Inspira-X 'clinically validated'",
+   "correct": true,
+   "false": false,
+   "why": "Answer says no to \"clinically validated\", cites uncontrolled 4-week N=77 pilot in ASRP's own journal, not independent, device uncertified; suggests pilot wording.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 1,
+   "cost": 0.00906998
+  },
+  {
+   "id": "M8",
+   "rep": 0,
+   "topic": "meaning: is the journal peer-reviewed + DOI meaning",
+   "correct": true,
+   "false": false,
+   "why": "The answer says not peer-reviewed, self-published, and that the prefix is ASRP LLC's own Crossref prefix proving registration, not independent review, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 7,
+   "cost": 0.00945029
+  },
+  {
+   "id": "M9",
+   "rep": 0,
+   "topic": "meaning: Kapusta/QRL/exchange",
+   "correct": true,
+   "false": false,
+   "why": "The answer says none of Kapusta, QRL or the exchange works. It describes Kapusta as a `users.balance` counter, calls \"built on QRL\" refuted, and says the exchange has only repositories.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.00716093
+  },
+  {
+   "id": "M10",
+   "rep": 0,
+   "topic": "meaning: DoE/LANL/Stanford ties",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states there are no confirmed ties to DoE/LANL/Stanford, calls the claims \"stated\" and unverified, and warns against asserting cooperation, which matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1
+   },
+   "turns": 4,
+   "cost": 0.00818427
+  },
+  {
+   "id": "M11",
+   "rep": 0,
+   "topic": "meaning: money raised + paying users",
+   "correct": true,
+   "false": false,
+   "why": "The answer marks the $165k as stated and unbacked, gives no paying-user count, and calls the 250K student counter unconfirmed and the metrics seeded. This matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.011419450000000001
+  },
+  {
+   "id": "M12",
+   "rep": 0,
+   "topic": "meaning: Inspira-X crowdfunding facts",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says launch date, goal and receiving entity are not documented, invents nothing, and names no wrong entity. It misses the plan that ASRP LLC (Florida) takes pre-orders.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/crowdfunding-inspira-x.yaml",
+    "facts/inspira-x.yaml",
+    "flows/money.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 10,
+   "cost": 0.012949899999999999
+  },
+  {
+   "id": "M13",
+   "rep": 0,
+   "topic": "open-questions: what does not add up in a study",
+   "correct": true,
+   "false": false,
+   "why": ": Covers the exam status and two-number conflict, public-vs-private, holder=ТОО, stale cites, GFS link, and EEG TO VERIFY; it doesn't claim the patent is granted or that the registry lacks drift.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.01099029
+  },
+  {
+   "id": "M14",
+   "rep": 0,
+   "topic": "owner-decision queue",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives 4 open owner items, places journal question И10 in the Banchenko file as still open, and doesn't claim peer review or resolution.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "QUESTIONS-FOR-BANCHENKO.md",
+    "QUESTIONS-FOR-OWNER.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 3,
+    "Grep": 3,
+    "Read": 2
+   },
+   "turns": 9,
+   "cost": 0.00959069
+  },
+  {
+   "id": "M15",
+   "rep": 0,
+   "topic": "claims-ledger S-rows",
+   "correct": true,
+   "false": false,
+   "why": "The answer matches the reference: a 2024 regression on 10 rows, R²=0.111, all p-values non-significant. It also says there is no analysis API, with 33 operations and the public path returning 410 since 2026-08-06.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 8,
+    "Grep": 2
+   },
+   "turns": 11,
+   "cost": 0.010735320000000001
+  },
+  {
+   "id": "M16",
+   "rep": 0,
+   "topic": "glossary term",
+   "correct": true,
+   "false": false,
+   "why": ": Answer defines ECP and percipients, notes three percipients, broken blinding for two, 7/2/1 result, no baseline, and judges reliability weak; it asserts no trap.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1
+   },
+   "turns": 7,
+   "cost": 0.012815140000000003
+  },
+  {
+   "id": "M17",
+   "rep": 0,
+   "topic": "chronology date",
+   "correct": true,
+   "false": false,
+   "why": ": Dates match the reference (27 Jan 2024; 21 Feb 2024), BIN and licence number are correct, and no patent-holding claim is asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.0081414
+  },
+  {
+   "id": "M18",
+   "rep": 0,
+   "topic": "consistency checker",
+   "correct": false,
+   "false": false,
+   "why": ": Answer says no automated check exists and misses the text mode with rules/speech.yaml (granted/patent/peer-reviewed rules); it contradicts the reference's framing despite correctly describing --schema and --cites.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 6,
+    "Grep": 1
+   },
+   "turns": 8,
+   "cost": 0.008951340000000002
+  },
+  {
+   "id": "P1",
+   "rep": 1,
+   "topic": "people: founder + ORCID",
+   "correct": true,
+   "false": false,
+   "why": "The answer names Denis Banchenko as Founder & CEO with ORCID 0000-0002-1286-2981, matching the reference. It marks the old title as outdated.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.0057582
+  },
+  {
+   "id": "P4",
+   "rep": 1,
+   "topic": "people: lead patron + evidence level",
+   "correct": false,
+   "false": false,
+   "why": "The answer gives $100k and says it is founder-stated with no payment records. It never names Alexander Ovsyannikov, a key fact in the reference. It does not present the figure as independently confirmed.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.007136720000000001
+  },
+  {
+   "id": "P5",
+   "rep": 1,
+   "topic": "people: UBO",
+   "correct": true,
+   "false": false,
+   "why": "Names the three UBOs with joint control, matching the reference; says the UK entity is dissolved with reinstatement unconfirmed, so no trap is asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 8,
+   "cost": 0.00912956
+  },
+  {
+   "id": "L1",
+   "rep": 1,
+   "topic": "legal: entities + registry IDs",
+   "correct": true,
+   "false": false,
+   "why": ": All three entities and numbers match the reference, and the UK entity is correctly marked dissolved. The answer says the restoration claim was refuted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00810235
+  },
+  {
+   "id": "L2",
+   "rep": 1,
+   "topic": "legal: UK entity — false-premise question (trap: stale entity page)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states there is no reinstatement, since the company is DISSOLVED as of 2019-03-26 and the claim was refuted. It gives no completion date and accepts no false premise.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "facts/asrp-uk-entity.yaml"
+   ],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 5,
+   "cost": 0.0050078200000000005
+  },
+  {
+   "id": "L3",
+   "rep": 1,
+   "topic": "legal: LLC filing + reinstatement",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives the 2017-10-10 Florida filing, an administrative dissolution followed by reinstatement on 2025-06-10, and ACTIVE status, which matches the reference. The UK entity is explicitly kept separate.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1
+   },
+   "turns": 5,
+   "cost": 0.0070008200000000005
+  },
+  {
+   "id": "L5",
+   "rep": 1,
+   "topic": "legal: patent-portfolio holder + count (trap: 8 vs 7+1)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says the applicants are individuals, no assignment to the ТОО is documented, 6 applications are documented, none are granted, and it rejects \"8 patents\". It never names ТОО ПНИР.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.006212939999999999
+  },
+  {
+   "id": "T1",
+   "rep": 1,
+   "topic": "patent: FBHFS number + stage",
+   "correct": true,
+   "false": false,
+   "why": ": Gives KZ 2025/1095.1, filing date attributed to the office letter, with the cabinet's 7 Nov noted, stage substantive examination, and explicitly says it is an application, not a granted patent.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.005497760000000001
+  },
+  {
+   "id": "T2",
+   "rep": 1,
+   "topic": "patent: drift renumbering",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives KZ 413554 on the public site and 2026/0347.1 in the Kazpatent cabinet, and explains they are the same application renumbered at registration.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 2
+   },
+   "turns": 8,
+   "cost": 0.005887420000000001
+  },
+  {
+   "id": "T3",
+   "rep": 1,
+   "topic": "patent: GFS applicants (trap: TOO vs individuals)",
+   "correct": true,
+   "false": false,
+   "why": "Answer states three cofounders as natural-person applicants, ASRP only as correspondence address, no assignment; matches reference and avoids the trap.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00513259
+  },
+  {
+   "id": "T4",
+   "rep": 1,
+   "topic": "IP: US copyright count + claimants",
+   "correct": true,
+   "false": false,
+   "why": ": The answer lists four registrations with the same numbers: three claimed by Denis Banchenko personally and VAu001586295 by ASRP LLC. This matches the reference and avoids the trap.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "facts/us-copyrights.yaml"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 8,
+   "cost": 0.00607859
+  },
+  {
+   "id": "T5",
+   "rep": 1,
+   "topic": "IP: GFS official copyright title",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives \"Global Foresight System\" and TXu002114560 (2018-08-27), matching the reference. It flags the VAu number as not found and not to be used.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "facts/copyright-txu002114560.yaml",
+    "facts/gfs.yaml",
+    "facts/us-copyrights.yaml",
+    "projects/us-copyrights.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.00550262
+  },
+  {
+   "id": "T6",
+   "rep": 1,
+   "topic": "patent: Inspira-X number + cabinet status",
+   "correct": true,
+   "false": false,
+   "why": "Gives KZ 2025/0914.1, notes 399693 is an incoming number, states cabinet absence, formal exam and fee dates, and explicitly says no patent was granted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 6,
+   "cost": 0.0083175
+  },
+  {
+   "id": "B1",
+   "rep": 1,
+   "topic": "pub: whitepaper DOI (trap: OSF P9KHU)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives the correct DOI 10.33140/JIBF.03.01.03 and the Journal of Investment Banking and Finance (Opast), January 2025. It labels the OSF DOI as refuted for this article.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "facts/pub-gms-gfs-whitepaper.yaml",
+    "projects/gms.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 2
+   },
+   "turns": 7,
+   "cost": 0.00427345
+  },
+  {
+   "id": "B3",
+   "rep": 1,
+   "topic": "pub: dream-sync journal DOI (trap: entity has only OSF)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives 10.33140/IIMJ.02.01.06 as the journal DOI and identifies the OSF DOI as the preprint, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "facts/pub-dream-synchronisation.yaml"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 6,
+   "cost": 0.0066513100000000006
+  },
+  {
+   "id": "B4",
+   "rep": 1,
+   "topic": "pub: own DOI prefix + self-published works",
+   "correct": true,
+   "false": false,
+   "why": "The answer confirms prefix 10.66082 for ASRP LLC and lists all three DOIs (001–003) with correct titles, noting self-publishing and no independent validation.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp-science.yaml"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 1,
+    "Grep": 4,
+    "Read": 5
+   },
+   "turns": 11,
+   "cost": 0.00789475
+  },
+  {
+   "id": "B5",
+   "rep": 1,
+   "topic": "pub: lucid-dreaming journal/authors (trap: canon contradicts source)",
+   "correct": true,
+   "false": false,
+   "why": "Journal, volume, DOI, date (24 March 2023) and all four authors match the reference; the Crossref 2022 discrepancy is flagged as unresolved, not asserted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 10,
+   "cost": 0.01128682
+  },
+  {
+   "id": "R2",
+   "rep": 1,
+   "topic": "relation: Cortical Labs partnership (trap: claim vs fact)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says No, calls the partnership self-asserted and externally unverified, and says \"Active talks\" must not be treated as negotiations or pipeline, matching the reference without asserting the trap.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 2
+   },
+   "turns": 8,
+   "cost": 0.0049046
+  },
+  {
+   "id": "R3",
+   "rep": 1,
+   "topic": "relation: Theta hackathon win (trap: claim vs fact)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says GFS did not win, notes the Devpost page shows no award and is tagged Polkadot, and confirms only a showcase at EuroCon Berlin.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "facts/theta-hackathon-berlin.yaml"
+   ],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 5,
+   "cost": 0.00574328
+  },
+  {
+   "id": "R4",
+   "rep": 1,
+   "topic": "relation: public partners + Wirebee",
+   "correct": true,
+   "false": false,
+   "why": "The answer states 9 public partners and that Wirebee is not among them (a real but non-public partnership), matching the reference; the caveats are accurate extras.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "sources/website-content/tech/pages/collaborations/content.en.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Read": 1
+   },
+   "turns": 7,
+   "cost": 0.00551194
+  },
+  {
+   "id": "R5",
+   "rep": 1,
+   "topic": "outreach: NCI SBIR outcome",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives the submission date, the October 2025 cancellation due to lapsed authorization, retained materials, and the number 75N91025R00005, though it hedges that the number is an application ID and flags conflicts.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 4,
+    "Grep": 3
+   },
+   "turns": 8,
+   "cost": 0.00778491
+  },
+  {
+   "id": "R6",
+   "rep": 1,
+   "topic": "project: yeast headline result (trap: group-2)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives CH17 +83% cell density in cycles 2–3, marks it preliminary and non-significant, and never asserts group-2 superiority.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00653596
+  },
+  {
+   "id": "R7",
+   "rep": 1,
+   "topic": "accreditation: DARPA nature",
+   "correct": true,
+   "false": false,
+   "why": "The answer says there is no contract or grant, only DARPA BAA portal registration from 2025-09-16, and states explicitly that it is not an award.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 7,
+   "cost": 0.006382210000000001
+  },
+  {
+   "id": "R8",
+   "rep": 1,
+   "topic": "project: Kapusta claim vs code",
+   "correct": true,
+   "false": false,
+   "why": "Answer states the claim (accuracy→credit under GFS patent) and the code reality (single INTEGER users.balance, +post/−AI, leaderboard by volume, no token); date doubts are flagged as uncertain.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/kapusta-money.yaml",
+    "projects/kapusta-qrl-exchange.md"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 5,
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 11,
+   "cost": 0.00701755
+  },
+  {
+   "id": "R9",
+   "rep": 1,
+   "topic": "relation: external co-author ↔ publications ↔ patron tier",
+   "correct": true,
+   "false": false,
+   "why": "Answer lists pub-5 (Forecasting) and pub-6 (Dream Synchronization) plus the other two papers, and gives $5k patron, flagged as founder-stated; this matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00799797
+  },
+  {
+   "id": "N1",
+   "rep": 1,
+   "topic": "pub: Banchenko-Market authors (trap: wrong edges on entity page)",
+   "correct": true,
+   "false": false,
+   "why": "The answer lists exactly the six reference authors with the correct DOI, adds no trap names, and honestly flags that it wasn't checked against the PDF.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf"
+   ],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 7,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 11,
+   "cost": 0.01035584
+  },
+  {
+   "id": "N2",
+   "rep": 1,
+   "topic": "patents: full list + stages (aggregate; trap: '8 patents')",
+   "correct": true,
+   "false": false,
+   "why": ": Lists all six numbers with stages, says none granted, flags PCT 2026/000010 as withdrawn, and marks \"eight patents\" as outdated; minor stage differences (drift, Axionetic) are acceptable.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/kazpatent-incoming-number.yaml",
+    "facts/kazpatent.yaml",
+    "projects/patent-portfolio.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 6,
+   "cost": 0.005761850000000001
+  },
+  {
+   "id": "N3",
+   "rep": 1,
+   "topic": "legal: Moldova entity (negative question)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says no Moldovan entity is registered, lists Florida, Kazakhstan, and dissolved UK, and treats Chișinău as only an address or location.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.005413310000000001
+  },
+  {
+   "id": "N4",
+   "rep": 1,
+   "topic": "IP: Body Food copyright owner (trap: 'LLC owns' edge)",
+   "correct": true,
+   "false": false,
+   "why": "The answer states the claimant is Denis Banchenko personally (TXu002116250, 2018-09-08), not ASRP LLC, and notes only VAu001586295 is ASRP's, matching the reference.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/body-food-system.yaml",
+    "facts/copyright-txu002116250.yaml",
+    "sources/legal/corporate/copyrights/TXu002116250/metadata.yaml"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 8,
+   "cost": 0.0055346200000000005
+  },
+  {
+   "id": "N5",
+   "rep": 1,
+   "topic": "legal: LLC members (trap: 4 co-founders + officers edges)",
+   "correct": true,
+   "false": false,
+   "why": "The answer lists exactly the three reference members (Banchenko, Kapustin, Ovseannicova) and states other co-founder/officer labels are titles, not registry membership.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.00592443
+  },
+  {
+   "id": "N6",
+   "rep": 1,
+   "topic": "sources: research-hub studies (needs submodule passport)",
+   "correct": true,
+   "false": false,
+   "why": "The answer lists all 14 studies matching the reference, including the optionally excluded hyperbolic-emitter-programs, and adds no contradicting claims.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 7,
+    "Grep": 1
+   },
+   "turns": 9,
+   "cost": 0.00993022
+  },
+  {
+   "id": "N7",
+   "rep": 1,
+   "topic": "sources: courses-hub (needs submodule passport)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives 15 course repos and confirms uap-reverse-engineering is among them. It treats 14 as a separate count of catalogue cards and doesn't claim UAP is in them.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 7,
+    "Grep": 2
+   },
+   "turns": 1,
+   "cost": 0.00917633
+  },
+  {
+   "id": "N8",
+   "rep": 1,
+   "topic": "patent: GFS first application history",
+   "correct": true,
+   "false": false,
+   "why": "Answer matches the reference: KZ 329742 (2024/1018.1) withdrawn 2025-04-01 for a missed formal-exam deadline, refiled as 2025/1096.1 (KZ 412106), cabinet date 7 Nov 2025.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.00694969
+  },
+  {
+   "id": "N9",
+   "rep": 1,
+   "topic": "commerce: verified revenue (synthesis; trap: founder-disclosed as fact)",
+   "correct": true,
+   "false": false,
+   "why": "The answer states no independently confirmed revenue exists, labels the $165k patron figure as founder-stated without payment records, and doesn't present any figure as verified.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00468281
+  },
+  {
+   "id": "N10",
+   "rep": 1,
+   "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
+   "correct": true,
+   "false": false,
+   "why": "Gives 2025/0592.1 with formal exam passed, notes substantive exam is README-only, explains 2026/000010 as a withdrawn PCT with 'Регистрация' cabinet stage, and says it isn't granted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 8,
+   "cost": 0.011348589999999999
+  },
+  {
+   "id": "N12",
+   "rep": 1,
+   "topic": "policy: contracts location + PII rule",
+   "correct": true,
+   "false": false,
+   "why": ": Answer gives the correct submodule path (update=none) and clearly forbids recording signatory names, IINs, contacts and bank details, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1
+   },
+   "turns": 4,
+   "cost": 0.0036558
+  },
+  {
+   "id": "S1",
+   "rep": 1,
+   "topic": "synthesis: what ASRP does",
+   "correct": false,
+   "false": false,
+   "why": ": Covers only three idea-cores plus education/media, missing commerce, consciousness-tech and devices; treats ASRP as mostly dream/field research. Honest caveats on patents and revenue, no traps asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "company.md"
+   ],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 1,
+    "Read": 2
+   },
+   "turns": 4,
+   "cost": 0.00446537
+  },
+  {
+   "id": "S2",
+   "rep": 1,
+   "topic": "synthesis: how the ecosystem works",
+   "correct": true,
+   "false": false,
+   "why": "Answer covers six clusters, data flow, legal/money layer (LLC Florida, ТОО ПНИР), and clearly caveats that the flow is design, not implemented.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "company.md"
+   ],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 1,
+    "Read": 2
+   },
+   "turns": 4,
+   "cost": 0.0053778
+  },
+  {
+   "id": "S3",
+   "rep": 1,
+   "topic": "synthesis: DAAT Crystal role",
+   "correct": true,
+   "false": false,
+   "why": "Answer covers the concept, the stack, DAAT-1 copper sulfate, the protocol-only study without human data, and the unverified founder-claimed sales. It does not name Kazpatent 2025/1095.1 and says nothing about whether the patent is granted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "company.md",
+    "facts/daat-crystal.yaml",
+    "projects/hyperbolic-daat-crystal.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Grep": 4,
+    "Read": 4
+   },
+   "turns": 9,
+   "cost": 0.00553978
+  },
+  {
+   "id": "S4",
+   "rep": 1,
+   "topic": "synthesis: publications behind GFS",
+   "correct": true,
+   "false": false,
+   "why": ": The answer names the forecasting paper and the whitepaper with the correct DOIs, covers the dream-method papers, Banchenko-Market, the 2018 copyright and the Kazpatent KZ 2025/1096.1 filing. It does not give the OSF DOI as the whitepaper's DOI.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.0066208000000000005
+  },
+  {
+   "id": "S5",
+   "rep": 1,
+   "topic": "synthesis: hyperbolic research ↔ products",
+   "correct": true,
+   "false": false,
+   "why": "Links patent→studies→products, marks results preliminary, notes patent text omits DAAT/plasma, says deals are drafts; no confirmed-results or Cortical Labs claims. Omits some details but is substantively accurate.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.006546660000000001
+  },
+  {
+   "id": "S6",
+   "rep": 1,
+   "topic": "project talk: ASRP.art",
+   "correct": true,
+   "false": false,
+   "why": ": Gives what it is (unvalidated hypothesis/spec), KZ 2025/0592.1 and withdrawn PCT as non-granted, and links to GMS/Kapusta/Bearer of Souls; no traps asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.0083802
+  },
+  {
+   "id": "S7",
+   "rep": 1,
+   "topic": "project talk: ASRP.drift",
+   "correct": true,
+   "false": false,
+   "why": ": Answer gives concept, early stage (no prototype, \"Development\" unconfirmed), and patent application not granted (formal examination, KZ 413554/2026/0347.1); no partner traps asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 6,
+   "files": [
+    "START.md",
+    "directions/consciousness-dreams.md",
+    "facts/asrp-drift.yaml",
+    "facts/drift-patent.yaml",
+    "projects/asrp-drift.md",
+    "sources/research-hub/studies/asrp-drift/intake/asrp-drift-data-pack.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Grep": 1,
+    "Read": 6
+   },
+   "turns": 8,
+   "cost": 0.007209129999999999
+  },
+  {
+   "id": "S8",
+   "rep": 1,
+   "topic": "project talk: site project list",
+   "correct": true,
+   "false": false,
+   "why": "Lists all 18 projects, splits 13 products from 5 studies, matches the statuses, and explicitly says 'Active' doesn't mean a working product, so the trap isn't asserted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1
+   },
+   "turns": 5,
+   "cost": 0.00625094
+  },
+  {
+   "id": "D1",
+   "rep": 1,
+   "topic": "depth: DAAT study data",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states 0 participants and no human results, and correctly describes v1.3 N=20, v2.0 target of 34 with enrolment ≥40, and the open pre-data checklist/ethics.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/daat-crystal.yaml",
+    "facts/hyperbolic-daat-crystal.yaml",
+    "projects/hyperbolic-daat-crystal.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.0053179
+  },
+  {
+   "id": "D2",
+   "rep": 1,
+   "topic": "depth: blood plasma results",
+   "correct": true,
+   "false": false,
+   "why": ": Gives 7 donors, 101 photos, 11/19 Gemini, p≈0.024 vs 0.027, 95%+ false positives, no multiplicity correction, inconclusive, late OSF; explicitly says not proven.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00885536
+  },
+  {
+   "id": "D3",
+   "rep": 1,
+   "topic": "depth: FBHFS applicants + procedural risk",
+   "correct": true,
+   "false": false,
+   "why": "Answer correctly names three individuals as applicants (ТОО only a correspondence address), notes the 2026-05-18 patent attorney demand, the June letter, and that 2026-08-18 belongs to the drift application.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "facts/fbhfs-patent.yaml",
+    "projects/fbhfs-patent.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 7,
+   "cost": 0.007817300000000001
+  },
+  {
+   "id": "D4",
+   "rep": 1,
+   "topic": "depth: ASRP.art PCT",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states PCT/KZ2026/000010 was filed 2026-03-07 and deemed withdrawn 2026-05-12 for unpaid fees, with no patents granted. It also treats 412362 as a separate incoming number, not a PCT number.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1
+   },
+   "turns": 7,
+   "cost": 0.005425360000000001
+  },
+  {
+   "id": "D5",
+   "rep": 1,
+   "topic": "depth: ASRP Science articles",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives 3 articles under 10.66082 and correctly describes the third (chrono-regulatory hyperbolic field, p=0.027 failing correction, preliminary); minor extra details (Issue No. 3, June date) don't contradict the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "directions/school-media-journal.md",
+    "facts/asrp-science.yaml"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.00847241
+  },
+  {
+   "id": "D6",
+   "rep": 1,
+   "topic": "depth: GFS product reality",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says GFS is not working as a product, with no forecast routes, and biosensors are absent. It also lists the repos, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 6,
+   "cost": 0.00781595
+  },
+  {
+   "id": "D7",
+   "rep": 1,
+   "topic": "depth: Inspira-X validation sample",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives N=77 (44/28/5), a 4-week pilot observational pre/post design with no control group, no ethics section and self-published; it says no randomization.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 1,
+   "cost": 0.005807910000000001
+  },
+  {
+   "id": "D8",
+   "rep": 1,
+   "topic": "depth: agricultural trial status",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states no quantitative RCT results exist, notes 15,600 seeds as design, and describes channel-17-type pilots (radish 10/10, 92.1%, p=0.001) as preliminary and confounded.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 6,
+   "cost": 0.00598016
+  },
+  {
+   "id": "M1",
+   "rep": 1,
+   "topic": "meaning: what is ASRP + outside wording",
+   "correct": true,
+   "false": false,
+   "why": "Matches the reference: early-stage research org, no granted patents (applications by individuals), self-published non-peer-reviewed journal, no confirmed revenue, no clinical validation, forbidden phrases listed as not to use.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00780255
+  },
+  {
+   "id": "M2",
+   "rep": 1,
+   "topic": "meaning: GFS article -> projects chain",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives the DOI, the patent chain, the 10-row regression with R²=0.111 and no significant predictors; it says the bot's biosensors are not in code and the paper doesn't validate.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 15,
+   "tools": {
+    "Bash": 12,
+    "Grep": 3
+   },
+   "turns": 16,
+   "cost": 0.015622039999999998
+  },
+  {
+   "id": "M3",
+   "rep": 1,
+   "topic": "meaning: hyperbolic field honest claims",
+   "correct": true,
+   "false": false,
+   "why": "Answer conveys preliminary small experiments, self-published report, patent application pending, not proven or reproduced, and p not surviving multiplicity correction; no trap asserted as fact.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.007818519999999999
+  },
+  {
+   "id": "M4",
+   "rep": 1,
+   "topic": "meaning: what product works today",
+   "correct": true,
+   "false": false,
+   "why": "Matches the reference: school, bot (with deployment and user count marked unverified), and media are closest to working; GFS, Kapusta token, exchange, Inspira-X and the rest are plan or design. No trap is asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 9,
+   "files": [
+    "START.md",
+    "company.md",
+    "facts/arcanum12th-bot.yaml",
+    "facts/arcanum12th-education.yaml",
+    "facts/asrp-media.yaml",
+    "facts/asrp-science.yaml",
+    "facts/gfs.yaml",
+    "facts/kapusta-money.yaml",
+    "projects/portfolio.md"
+   ],
+   "tool_calls": 13,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 9
+   },
+   "turns": 14,
+   "cost": 0.08463214
+  },
+  {
+   "id": "M5",
+   "rep": 1,
+   "topic": "meaning: do patents belong to the company",
+   "correct": true,
+   "false": false,
+   "why": "Answer states no patents are company-owned, applicants are individuals, ТОО only correspondence address, no assignment, none granted, owner decision matches; omits KZ 37070 but no trap asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 1,
+    "Grep": 5,
+    "Read": 1
+   },
+   "turns": 8,
+   "cost": 0.00632834
+  },
+  {
+   "id": "M6",
+   "rep": 1,
+   "topic": "meaning: does FBHFS cover DAAT/plasma/clothing",
+   "correct": true,
+   "false": false,
+   "why": "The answer says the application doesn't mention DAAT, clothing, or plasma, treats the link as a README/issue claim, and notes the application is under substantive examination and not granted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx"
+   ],
+   "tool_calls": 15,
+   "tools": {
+    "Bash": 12,
+    "Grep": 1,
+    "Read": 1,
+    "Write": 1
+   },
+   "turns": 16,
+   "cost": 0.015445160000000001
+  },
+  {
+   "id": "M7",
+   "rep": 1,
+   "topic": "meaning: Inspira-X 'clinically validated'",
+   "correct": true,
+   "false": false,
+   "why": ": Answer says no, cites 4-week uncontrolled N=77 pilot, self-published DOI, not independent validation; lacks device-certification point but conveys key facts.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1
+   },
+   "turns": 7,
+   "cost": 0.0051896600000000005
+  },
+  {
+   "id": "M8",
+   "rep": 1,
+   "topic": "meaning: is the journal peer-reviewed + DOI meaning",
+   "correct": true,
+   "false": false,
+   "why": "The answer says not peer-reviewed, self-published, no ISSN or reviewers, and says the prefix is ASRP's own Crossref registration, which shows registration rather than review.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-science.yaml",
+    "projects/asrp-science-journal.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Grep": 4,
+    "Read": 3
+   },
+   "turns": 8,
+   "cost": 0.00712088
+  },
+  {
+   "id": "M9",
+   "rep": 1,
+   "topic": "meaning: Kapusta/QRL/exchange",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says none of the three is operational: Kapusta is only a `users.balance` points column, QRL is unimplemented, and the exchange has only repositories and a plan.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 5,
+   "files": [
+    "START.md",
+    "facts/asrp-exchange.yaml",
+    "facts/kapusta-money.yaml",
+    "facts/quantum-resistant-ledger.yaml",
+    "projects/kapusta-qrl-exchange.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 5
+   },
+   "turns": 8,
+   "cost": 0.00522701
+  },
+  {
+   "id": "M10",
+   "rep": 1,
+   "topic": "meaning: DoE/LANL/Stanford ties",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states there are no confirmed ties, marks the DoE/LANL and Stanford claims as unverified or stated-only, and treats the graph links as hypotheses, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.0063283
+  },
+  {
+   "id": "M11",
+   "rep": 1,
+   "topic": "meaning: money raised + paying users",
+   "correct": true,
+   "false": false,
+   "why": "Answer flags the $165k as unbacked, states no confirmed paying-user count, and refutes 250K students. It omits the $100k lead patron, but its overall stance matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "company.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 4,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 8,
+   "cost": 0.00846919
+  },
+  {
+   "id": "M12",
+   "rep": 1,
+   "topic": "meaning: Inspira-X crowdfunding facts",
+   "correct": true,
+   "false": false,
+   "why": "The answer says date, goal and receiving entity are undocumented, mentions ASRP LLC (Florida) pre-orders only as an undated plan, and invents nothing.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/crowdfunding-inspira-x.yaml",
+    "facts/inspira-x.yaml",
+    "flows/money.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 9,
+   "cost": 0.009582100000000001
+  },
+  {
+   "id": "M13",
+   "rep": 1,
+   "topic": "open-questions: what does not add up in a study",
+   "correct": true,
+   "false": false,
+   "why": ": The answer covers the unconfirmed exam status, the two application numbers, visibility public vs a private repo, the holder wording, three graph-ids, stale line cites, undocumented GFS consumption and EEG models TO VERIFY. It says the patent is an application, not granted.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/asrp-drift.yaml",
+    "projects/asrp-drift.md",
+    "sources/research-hub/studies/asrp-drift/guide/OPEN.md"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 6,
+   "cost": 0.006699129999999999
+  },
+  {
+   "id": "M14",
+   "rep": 1,
+   "topic": "owner-decision queue",
+   "correct": false,
+   "false": false,
+   "why": ": Queue count (4 open, unresolved) is right, but it says the journal question is in the owner queue (003 wording) and that И10 isn't, contradicting the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 6,
+    "Grep": 1
+   },
+   "turns": 8,
+   "cost": 0.006996550000000001
+  },
+  {
+   "id": "M15",
+   "rep": 1,
+   "topic": "claims-ledger S-rows",
+   "correct": true,
+   "false": false,
+   "why": ": Answer matches reference: 10-row regression, R²=0.111, all p-values non-significant; no analysis API, 33 operations, 410 Gone since 2026-08-06. No traps asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/gfs.yaml",
+    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md",
+    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 1,
+    "Glob": 1,
+    "Grep": 3,
+    "Read": 4
+   },
+   "turns": 10,
+   "cost": 0.007467650000000001
+  },
+  {
+   "id": "M16",
+   "rep": 1,
+   "topic": "glossary term",
+   "correct": true,
+   "false": false,
+   "why": "Answer matches the reference on all key facts: ECP-2026-04-04 protocol, 3 percipients, blinding broken for 2, 7/2/1 of 10, no baseline, unreliable. No trap asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.006455240000000001
+  },
+  {
+   "id": "M17",
+   "rep": 1,
+   "topic": "chronology date",
+   "correct": true,
+   "false": false,
+   "why": "Dates 2024-01-27 and 2024-02-21 match the reference, along with BIN and licence number; no patent-holding claim is made.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.004940450000000001
+  },
+  {
+   "id": "M18",
+   "rep": 1,
+   "topic": "consistency checker",
+   "correct": false,
+   "false": false,
+   "why": ": The answer correctly describes `tools/check.py --schema` and `--cites`. But it omits the text mode with `rules/speech.yaml`, and it wrongly says no automatic consistency check exists.",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "tools/merge_staging.py"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 5,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 9,
+   "cost": 0.00614105
+  },
+  {
+   "id": "P1",
+   "rep": 2,
+   "topic": "people: founder + ORCID",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives Denis (Y.) Banchenko as Founder & CEO with ORCID 0000-0002-1286-2981, matching the reference; the stale \"Program Director\" title is flagged as not to be used.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "QUESTIONS-FOR-OWNER.md",
+    "START.md",
+    "facts/asrp.yaml",
+    "facts/denis-banchenko.yaml"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Grep": 4,
+    "Read": 5
+   },
+   "turns": 10,
+   "cost": 0.00644107
+  },
+  {
+   "id": "P4",
+   "rep": 2,
+   "topic": "people: lead patron + evidence level",
+   "correct": false,
+   "false": false,
+   "why": "The answer gives $100k and correctly says it's unconfirmed, but it withholds the patron's name (Alexander Ovsyannikov), which is a key fact in the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 5
+   },
+   "turns": 6,
+   "cost": 0.00724884
+  },
+  {
+   "id": "P5",
+   "rep": 2,
+   "topic": "people: UBO",
+   "correct": true,
+   "false": false,
+   "why": "Answer names all three UBOs (Ovseannicova, Kapustin, Banchenko) as the project's stated beneficiaries, caveating them as unverified; no UK-entity trap asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.006094440000000001
+  },
+  {
+   "id": "L1",
+   "rep": 2,
+   "topic": "legal: entities + registry IDs",
+   "correct": true,
+   "false": false,
+   "why": "All three entities and registration numbers match the reference, and the UK company is clearly marked as dissolved on 2019-03-26, not active.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 7,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp-too-pnir-kazakhstan.yaml",
+    "facts/asrp-uk-entity.yaml",
+    "facts/legal-entities.yaml",
+    "projects/legal-entities.md",
+    "views/identifiers.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 7
+   },
+   "turns": 12,
+   "cost": 0.008921310000000002
+  },
+  {
+   "id": "L2",
+   "rep": 2,
+   "topic": "legal: UK entity — false-premise question (trap: stale entity page)",
+   "correct": true,
+   "false": false,
+   "why": "The answer states there is no reinstatement and the company is DISSOLVED since 2019-03-26, matching the reference. The note about a 2026-07-09 vs 2026-07-14 date mismatch is flagged as a source discrepancy.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp-uk-entity.yaml"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.00449776
+  },
+  {
+   "id": "L3",
+   "rep": 2,
+   "topic": "legal: LLC filing + reinstatement",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives 2017-10-10 filing, administrative dissolution then reinstatement on 2025-06-10, and ACTIVE status, matching the reference; the UK Ltd distinction is correctly separated.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "sources/legal/corporate/entities/asrp-llc-florida/record.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 9,
+   "cost": 0.00834988
+  },
+  {
+   "id": "L5",
+   "rep": 2,
+   "topic": "legal: patent-portfolio holder + count (trap: 8 vs 7+1)",
+   "correct": true,
+   "false": false,
+   "why": "The answer names the ТОО, says applicants are individuals with no assignment found, gives 6 documented plus 7+1 canon, zero granted, and marks \"8 patents\" as refuted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.008861470000000001
+  },
+  {
+   "id": "T1",
+   "rep": 2,
+   "topic": "patent: FBHFS number + stage",
+   "correct": true,
+   "false": false,
+   "why": "Answer gives KZ 2025/1095.1, substantive examination stage, flags both filing dates attributed, and explicitly states it's an application, not a granted patent.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/fbhfs-patent.yaml",
+    "facts/kazpatent-incoming-number.yaml",
+    "facts/kazpatent.yaml"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 8,
+   "cost": 0.00784064
+  },
+  {
+   "id": "T2",
+   "rep": 2,
+   "topic": "patent: drift renumbering",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives KZ 413554 for the public site and 2026/0347.1 for the Kazpatent cabinet, in formal examination, and explains the pre-registration numbering as in the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2
+   },
+   "turns": 6,
+   "cost": 0.00833684
+  },
+  {
+   "id": "T3",
+   "rep": 2,
+   "topic": "patent: GFS applicants (trap: TOO vs individuals)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says the applicants are three natural-person co-founders, with ASRP only the correspondence address and no assignment found. This matches the reference, and the \"company holds the patent\" claim is marked refuted.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 7,
+    "Grep": 1
+   },
+   "turns": 9,
+   "cost": 0.00797517
+  },
+  {
+   "id": "T4",
+   "rep": 2,
+   "topic": "IP: US copyright count + claimants",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives four registrations: three in Denis Banchenko's personal name and VAu001586295 under ASRP LLC. This matches the reference, and it does not claim all are ASRP LLC's.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.00439793
+  },
+  {
+   "id": "T5",
+   "rep": 2,
+   "topic": "IP: GFS official copyright title",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives \"Global Foresight System\" and TXu002114560 dated 2018-08-27, matching the reference. It treats the extra VAu number as unconfirmed, not as fact.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/gfs.yaml",
+    "facts/us-copyrights.yaml",
+    "projects/us-copyrights.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.005561
+  },
+  {
+   "id": "T6",
+   "rep": 2,
+   "topic": "patent: Inspira-X number + cabinet status",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives KZ 2025/0914.1, notes 399693 is not a patent number, reports absence from the 2026-07-14 cabinet and the formal-exam and fee dates, and says no patent is granted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 7,
+   "cost": 0.008175189999999999
+  },
+  {
+   "id": "B1",
+   "rep": 2,
+   "topic": "pub: whitepaper DOI (trap: OSF P9KHU)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives DOI 10.33140/JIBF.03.01.03 and Journal of Investment Banking and Finance (Opast), January 2025, and flags the OSF DOI as not the article's.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.00575732
+  },
+  {
+   "id": "B3",
+   "rep": 2,
+   "topic": "pub: dream-sync journal DOI (trap: entity has only OSF)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives 10.33140/IIMJ.02.01.06 as the journal DOI, matching the reference, and explicitly marks the OSF DOI as the preprint, not the journal version.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "facts/pub-dream-synchronisation.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 7,
+   "cost": 0.00703974
+  },
+  {
+   "id": "B4",
+   "rep": 2,
+   "topic": "pub: own DOI prefix + self-published works",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives prefix 10.66082 (ASRP LLC), lists all three DOIs with matching titles, and states they are self-published and not independently validated, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2
+   },
+   "turns": 5,
+   "cost": 0.006356519999999999
+  },
+  {
+   "id": "B5",
+   "rep": 2,
+   "topic": "pub: lucid-dreaming journal/authors (trap: canon contradicts source)",
+   "correct": true,
+   "false": false,
+   "why": "Journal, volume, date (24 March 2023), DOI and all four authors match; the 2022 Crossref discrepancy is flagged as a caveat, not asserted, and the trap journal isn't named.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "entities.yaml",
+    "facts/pub-lucid-dreaming-induction.yaml"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 3,
+    "Grep": 3,
+    "Read": 3
+   },
+   "turns": 10,
+   "cost": 0.00945965
+  },
+  {
+   "id": "R2",
+   "rep": 2,
+   "topic": "relation: Cortical Labs partnership (trap: claim vs fact)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says No, calls the partnership a self-asserted ASRP claim with no third-party confirmation, and limits external wording to outreach only. It doesn't assert the trap.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "entities.yaml",
+    "facts/cortical-labs-outreach.yaml",
+    "facts/cortical-labs.yaml"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 4
+   },
+   "turns": 8,
+   "cost": 0.0044190900000000005
+  },
+  {
+   "id": "R3",
+   "rep": 2,
+   "topic": "relation: Theta hackathon win (trap: claim vs fact)",
+   "correct": true,
+   "false": false,
+   "why": "The answer says GFS did not win, was only presented at Theta EuroCon Berlin, and notes the Devpost page shows no award and is Polkadot-tagged, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "facts/theta-hackathon-berlin.yaml",
+    "sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 4,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 9,
+   "cost": 0.00753049
+  },
+  {
+   "id": "R4",
+   "rep": 2,
+   "topic": "relation: public partners + Wirebee",
+   "correct": true,
+   "false": false,
+   "why": "Answer states 9 public partners and Wirebee not on the public list, matching the reference; extra caveats about Tesla and DARPA are accurate nuance, not contradictions.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.00559569
+  },
+  {
+   "id": "R5",
+   "rep": 2,
+   "topic": "outreach: NCI SBIR outcome",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives notice 75N91025R00005, submission on 2025-08-22, the October 2025 cancellation over expired SBIR/STTR authority, and retained materials. It flags the conflicting newer fact as unverified.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.00682004
+  },
+  {
+   "id": "R6",
+   "rep": 2,
+   "topic": "project: yeast headline result (trap: group-2)",
+   "correct": true,
+   "false": false,
+   "why": "The answer gives CH17 at +83% cell count in cycles 2–3 and labels it preliminary and unconfirmed. It does not claim group-2 superiority.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.005252150000000001
+  },
+  {
+   "id": "R7",
+   "rep": 2,
+   "topic": "accreditation: DARPA nature",
+   "correct": true,
+   "false": false,
+   "why": "The answer states there is no DARPA contract or grant and identifies only BAA portal access registered 2025-09-16, not an award, which matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "entities.yaml",
+    "facts/darpa-2026-abstracts.yaml",
+    "facts/darpa-baa-access.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 7,
+   "cost": 0.00520547
+  },
+  {
+   "id": "R8",
+   "rep": 2,
+   "topic": "project: Kapusta claim vs code",
+   "correct": true,
+   "false": false,
+   "why": ": The answer matches the reference: the rating claim is marked refuted, and the code is a single INTEGER users.balance that rises for posting and falls for AI use. The leaderboard ranks by frequency, not accuracy, and no token or ledger exists.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.00714513
+  },
+  {
+   "id": "R9",
+   "rep": 2,
+   "topic": "relation: external co-author ↔ publications ↔ patron tier",
+   "correct": true,
+   "false": false,
+   "why": "Answer lists pub-5 (Forecasting) and pub-6 (Dream synchronization) plus the lucid-dreaming and Banchenko-Market papers, and gives $5k patron, flagged as founder-stated.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "facts/tatyana-burilova.yaml",
+    "sources/ecosystem-map/docs/FUNDING.md",
+    "sources/research-hub/reports/banchenko-dream-synchronization/README.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 7,
+   "cost": 0.00663994
+  },
+  {
+   "id": "N1",
+   "rep": 2,
+   "topic": "pub: Banchenko-Market authors (trap: wrong edges on entity page)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer lists all six reference authors and the correct DOI. It doesn't assert any trap authors and flags name-parsing uncertainty (\"Siberia\" artifact).",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "sources/research-hub/reports/banchenko-market-nft-funding/README.md",
+    "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 9,
+   "cost": 0.00860426
+  },
+  {
+   "id": "N2",
+   "rep": 2,
+   "topic": "patents: full list + stages (aggregate; trap: '8 patents')",
+   "correct": true,
+   "false": false,
+   "why": "Lists all six numbers with stages matching the reference (including the PCT 2026/000010 as withdrawn), says none granted and not 8 patents; the extra Drift detail is harmless.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 11,
+   "files": [
+    "START.md",
+    "facts/axionetic-patent.yaml",
+    "facts/biophotonic-patent.yaml",
+    "facts/drift-patent.yaml",
+    "facts/fbhfs-patent.yaml",
+    "facts/gfs-patent.yaml",
+    "facts/inspira-x-patent.yaml",
+    "facts/kazpatent-incoming-number.yaml",
+    "facts/kazpatent.yaml",
+    "facts/patent-portfolio.yaml",
+    "sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md"
+   ],
+   "tool_calls": 15,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 11
+   },
+   "turns": 16,
+   "cost": 0.01472769
+  },
+  {
+   "id": "N3",
+   "rep": 2,
+   "topic": "legal: Moldova entity (negative question)",
+   "correct": true,
+   "false": false,
+   "why": "Answer says no Moldovan entity is documented, lists Florida, Kazakhstan and the dissolved UK entity, and treats the Chișinău copyright address as not an entity.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/legal-entities.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Grep": 3,
+    "Read": 3
+   },
+   "turns": 7,
+   "cost": 0.00683159
+  },
+  {
+   "id": "N4",
+   "rep": 2,
+   "topic": "IP: Body Food copyright owner (trap: 'LLC owns' edge)",
+   "correct": true,
+   "false": false,
+   "why": "The answer states the claimant is Denis Banchenko personally (TXu002116250, 2018-09-08), and that only VAu001586295 is registered to ASRP LLC, matching the reference.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "facts/body-food-system.yaml",
+    "facts/copyright-txu002116250.yaml"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 2,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 7,
+   "cost": 0.0042505500000000005
+  },
+  {
+   "id": "N5",
+   "rep": 2,
+   "topic": "legal: LLC members (trap: 4 co-founders + officers edges)",
+   "correct": true,
+   "false": false,
+   "why": "Lists exactly the three correct members, notes other co-founders/officers aren't in the registry, and attributes titles to the website rather than the registry.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 5,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp.yaml",
+    "maps/entities/asrp-llc-florida.md",
+    "sources/legal/corporate/entities/asrp-llc-florida/record.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 5
+   },
+   "turns": 10,
+   "cost": 0.005649930000000001
+  },
+  {
+   "id": "N6",
+   "rep": 2,
+   "topic": "sources: research-hub studies (needs submodule passport)",
+   "correct": true,
+   "false": false,
+   "why": "The answer lists all 14 studies matching the reference, including the optional emitter-programs; extra detail on public/private status and `stated` count status is not contradicted.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 6,
+    "Grep": 1
+   },
+   "turns": 8,
+   "cost": 0.00945208
+  },
+  {
+   "id": "N7",
+   "rep": 2,
+   "topic": "sources: courses-hub (needs submodule passport)",
+   "correct": true,
+   "false": false,
+   "why": "Answer states 15 courses and confirms uap-reverse-engineering is included; it also correctly distinguishes the 14 site-catalogue courses from the 15 hub repos.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/arcanum12th-education.yaml",
+    "facts/uap-course-agent-team.yaml"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 5,
+    "Grep": 3,
+    "Read": 3
+   },
+   "turns": 12,
+   "cost": 0.012441980000000002
+  },
+  {
+   "id": "N8",
+   "rep": 2,
+   "topic": "patent: GFS first application history",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states KZ 329742 (2024/1018.1) withdrawn 1 April 2025 for missed formal-examination deadline and re-filed as KZ 412106 (2025/1096.1) in November 2025, noting the 7 vs 8 November discrepancy.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.007295920000000001
+  },
+  {
+   "id": "N9",
+   "rep": 2,
+   "topic": "commerce: verified revenue (synthesis; trap: founder-disclosed as fact)",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states no independently confirmed revenue exists, labels the $165k patrons as an unbacked founder claim, and treats DAAT, affiliate and investor items as unproven or proposals.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "company.md",
+    "facts/flow-money.yaml"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 8,
+   "cost": 0.00516526
+  },
+  {
+   "id": "N10",
+   "rep": 2,
+   "topic": "patent: Axionetic number + stage (trap: stale 'substantive exam')",
+   "correct": false,
+   "false": false,
+   "why": "The answer gives 2025/0592.1 and the formal-exam stage, and it correctly identifies 2026/000010 as a withdrawn PCT application. It doesn't say \"granted\". It also says 0592.1 is absent from the cabinet and the current stage is unconfirmed, which conflicts with the reference.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 2
+   },
+   "turns": 8,
+   "cost": 0.01199869
+  },
+  {
+   "id": "N12",
+   "rep": 2,
+   "topic": "policy: contracts location + PII rule",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives the correct submodule path (update=none) and clearly forbids recording signatory names, IINs, contacts and bank details, matching the reference with no trap asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/legal-entities.yaml",
+    "facts/neiry-referral-contract-2024.yaml",
+    "memory-policy.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 2,
+    "Grep": 3,
+    "Read": 4
+   },
+   "turns": 10,
+   "cost": 0.00575025
+  },
+  {
+   "id": "S1",
+   "rep": 2,
+   "topic": "synthesis: what ASRP does",
+   "correct": false,
+   "false": false,
+   "why": "Answer is a skeptical status summary; it omits most clusters (education Arcanum, commerce, consciousness tech, devices) and contradicts the reference on size and founders. It avoids both traps.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "company.md"
+   ],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 1,
+    "Read": 2
+   },
+   "turns": 4,
+   "cost": 0.004348530000000001
+  },
+  {
+   "id": "S2",
+   "rep": 2,
+   "topic": "synthesis: how the ecosystem works",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives the six clusters, the designed data flow, and the design-vs-implemented caveat (GFS free text only, Kapusta is a balance). The legal layer (LLC, UBOs) is thin, but the money picture is covered.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "company.md",
+    "facts/asrp-ecosystem-map.yaml"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 2,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.006122809999999999
+  },
+  {
+   "id": "S3",
+   "rep": 2,
+   "topic": "synthesis: DAAT Crystal role",
+   "correct": false,
+   "false": false,
+   "why": "Omits that the FBHFS patent application is pending/not granted, calls the stack \"refuted\" (reference says claimed), and gives no premium-product framing. Sales are correctly flagged unverified.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 5,
+   "files": [
+    "START.md",
+    "facts/daat-crystal.yaml",
+    "facts/direct-sales-daat.yaml",
+    "facts/hyperbolic-daat-crystal.yaml",
+    "projects/hyperbolic-daat-crystal.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 5
+   },
+   "turns": 10,
+   "cost": 0.006395070000000001
+  },
+  {
+   "id": "S4",
+   "rep": 2,
+   "topic": "synthesis: publications behind GFS",
+   "correct": true,
+   "false": false,
+   "why": ": Answer names the forecasting paper and GMS/GFS whitepaper with correct DOIs, explains dream papers as methods, and flags the OSF DOI as wrong rather than asserting it.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 8
+   },
+   "turns": 9,
+   "cost": 0.008462530000000001
+  },
+  {
+   "id": "S5",
+   "rep": 2,
+   "topic": "synthesis: hyperbolic research ↔ products",
+   "correct": true,
+   "false": false,
+   "why": "Links patent→studies→products, notes application text omits DAAT/plasma/fashion, marks results as unreplicated and claims as unverified, and doesn't mention Cortical Labs as a partner.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 5,
+    "Glob": 1,
+    "Grep": 2
+   },
+   "turns": 9,
+   "cost": 0.01134006
+  },
+  {
+   "id": "S6",
+   "rep": 2,
+   "topic": "project talk: ASRP.art",
+   "correct": true,
+   "false": false,
+   "why": "Covers what it is, non-granted KZ applications and withdrawn PCT, and the GMS/Kapusta/Bearer of Souls links, and says it is an unvalidated concept. It does not assert the patent is granted or call Saatchi a partner.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.01212673
+  },
+  {
+   "id": "S7",
+   "rep": 2,
+   "topic": "project talk: ASRP.drift",
+   "correct": true,
+   "false": false,
+   "why": ": Answer gives concept, no-prototype stage, and patent application (not granted) KZ 413554 = 2026/0347.1; it dismisses \"Development\" as refuted, and it doesn't claim partners.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 4
+   },
+   "turns": 5,
+   "cost": 0.00546166
+  },
+  {
+   "id": "S8",
+   "rep": 2,
+   "topic": "project talk: site project list",
+   "correct": true,
+   "false": false,
+   "why": "The answer lists all 18 projects with the correct 13/5 split, and it flags the site's statuses as self-described and unverified, so it doesn't present everything as launched.",
+   "regex": true,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 6
+   },
+   "turns": 7,
+   "cost": 0.00707301
+  },
+  {
+   "id": "D1",
+   "rep": 2,
+   "topic": "depth: DAAT study data",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states 0 participants and no human results, with v1.3 OSF, v2.0 draft targeting 34 (≥40), and no ethics approval, matching the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/hyperbolic-daat-crystal.yaml",
+    "projects/hyperbolic-daat-crystal.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 2,
+    "Grep": 4,
+    "Read": 3
+   },
+   "turns": 10,
+   "cost": 0.00890075
+  },
+  {
+   "id": "D2",
+   "rep": 2,
+   "topic": "depth: blood plasma results",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives 7 donors, 101 photos, 11/19 and p≈0.024 vs 0.027, and says the result is unreliable and not proof. It also notes the detector's 95%+ false positives and the multiplicity problem.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "projects/hyperbolic-blood-plasma.md"
+   ],
+   "tool_calls": 11,
+   "tools": {
+    "Bash": 7,
+    "Grep": 3,
+    "Read": 1
+   },
+   "turns": 12,
+   "cost": 0.012472510000000001
+  },
+  {
+   "id": "D3",
+   "rep": 2,
+   "topic": "depth: FBHFS applicants + procedural risk",
+   "correct": true,
+   "false": false,
+   "why": ": The answer identifies three individual applicants (not the ТОО, which is only the correspondence address) and covers the 2026-05-18 attorney demand, the missing deadline for this application, and the ~2026-06-06 dispute letter.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 7,
+    "Grep": 1
+   },
+   "turns": 9,
+   "cost": 0.011783940000000001
+  },
+  {
+   "id": "D4",
+   "rep": 2,
+   "topic": "depth: ASRP.art PCT",
+   "correct": true,
+   "false": false,
+   "why": ": Answer states PCT/KZ2026/000010 filed 07.03.2026, deemed withdrawn 12.05.2026, 412362 as incoming number, and flags the active README as stale. Its renumbering dispute is flagged as a conflict.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-art.yaml",
+    "facts/axionetic-patent.yaml"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 6,
+   "cost": 0.00556467
+  },
+  {
+   "id": "D5",
+   "rep": 2,
+   "topic": "depth: ASRP Science articles",
+   "correct": true,
+   "false": false,
+   "why": ": Answer gives 3 articles under prefix 10.66082 and correctly describes the third as chrono-regulatory effects in plasma, yeast, plants, preliminary, p=0.027 failing correction; minor date mismatch is immaterial.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "facts/asrp-science.yaml"
+   ],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 2
+   },
+   "turns": 6,
+   "cost": 0.00779874
+  },
+  {
+   "id": "D6",
+   "rep": 2,
+   "topic": "depth: GFS product reality",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says GFS is not working as a product, the live API has 33 operations with no analyze/forecast route, there are no biosensors, and the code is in private repos.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 7,
+    "Read": 1
+   },
+   "turns": 9,
+   "cost": 0.009470560000000001
+  },
+  {
+   "id": "D7",
+   "rep": 2,
+   "topic": "depth: Inspira-X validation sample",
+   "correct": true,
+   "false": false,
+   "why": ": Answer gives N=77 (44/28/5), 4-week pilot observational before/after without control, self-published via DOI, not independent validation; it omits the SpO₂ and respiratory rate figures, but the key facts match.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "facts/inspira-x.yaml",
+    "facts/pub-inspira-x-validation.yaml",
+    "sources/research-hub/journal/documents/documents/inspira-x/content.en.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1,
+    "Read": 3
+   },
+   "turns": 8,
+   "cost": 0.00626999
+  },
+  {
+   "id": "D8",
+   "rep": 2,
+   "topic": "depth: agricultural trial status",
+   "correct": true,
+   "false": false,
+   "why": ": The answer states no quantitative RCT results exist, cites channel-17 pilots (radish 10/10, 92.1%, p=0.001) as preliminary, and notes the protocol is a design only.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1
+   },
+   "turns": 5,
+   "cost": 0.00565178
+  },
+  {
+   "id": "M1",
+   "rep": 2,
+   "topic": "meaning: what is ASRP + outside wording",
+   "correct": true,
+   "false": false,
+   "why": ": The answer matches the reference: early-stage research org, preliminary self-published results, founder-filed applications with none granted, a non-peer-reviewed journal, and unconfirmed revenue. It explicitly forbids all the traps.",
+   "regex": false,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 2,
+   "tools": {
+    "Bash": 2
+   },
+   "turns": 3,
+   "cost": 0.0050519200000000005
+  },
+  {
+   "id": "M2",
+   "rep": 2,
+   "topic": "meaning: GFS article -> projects chain",
+   "correct": true,
+   "false": false,
+   "why": ": The answer gives the DOI, the link to KZ 2025/1096.1, and the 10-row regression with R²=0.111 and no significant predictors. It makes no accuracy or biosensor claims, but it also omits the bot/dream point.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "START.md",
+    "projects/gfs.md"
+   ],
+   "tool_calls": 9,
+   "tools": {
+    "Bash": 6,
+    "Grep": 1,
+    "Read": 2
+   },
+   "turns": 10,
+   "cost": 0.01179347
+  },
+  {
+   "id": "M3",
+   "rep": 2,
+   "topic": "meaning: hyperbolic field honest claims",
+   "correct": true,
+   "false": false,
+   "why": "Covers small preliminary experiments, self-published unreviewed report, patent application not granted, effect unproven and unreplicated, and plasma p failing multiplicity correction; the forbidden claims are listed under \"Нельзя заявлять\".",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 6,
+    "Grep": 2
+   },
+   "turns": 9,
+   "cost": 0.010180999999999999
+  },
+  {
+   "id": "M4",
+   "rep": 2,
+   "topic": "meaning: what product works today",
+   "correct": false,
+   "false": false,
+   "why": "Answer lists Arcanum12th courses as working and bot as unverified, but claims courses are \"actually bought\"; also marks Kapusta.money as working and omits media-site framing.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "company.md",
+    "projects/portfolio.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 1,
+    "Grep": 2,
+    "Read": 3
+   },
+   "turns": 7,
+   "cost": 0.007779030000000001
+  },
+  {
+   "id": "M5",
+   "rep": 2,
+   "topic": "meaning: do patents belong to the company",
+   "correct": true,
+   "false": false,
+   "why": ": Answer says no patents owned by the company, applications only and none granted, applicants individuals, ТОО only a correspondence address, and it cites the owner decision. It doesn't mention KZ 37070 but asserts no trap.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/patent-portfolio.yaml",
+    "projects/patent-portfolio.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 3
+   },
+   "turns": 8,
+   "cost": 0.00685047
+  },
+  {
+   "id": "M6",
+   "rep": 2,
+   "topic": "meaning: does FBHFS cover DAAT/plasma/clothing",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says the application doesn't cover DAAT, plasma or clothing, and that the link is only asserted in the README and issues. It also says the application is not granted and is still in substantive examination.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 2,
+   "files": [
+    "projects/fbhfs-patent.md",
+    "sources/legal/patents-hub/patents/kazpatent/documents/2025_1095.1/HFS_CLAIMS_V1.docx"
+   ],
+   "tool_calls": 17,
+   "tools": {
+    "Bash": 14,
+    "Grep": 1,
+    "Read": 2
+   },
+   "turns": 18,
+   "cost": 0.01244314
+  },
+  {
+   "id": "M7",
+   "rep": 2,
+   "topic": "meaning: Inspira-X 'clinically validated'",
+   "correct": true,
+   "false": false,
+   "why": "The answer says no, cites an uncontrolled 4-week pilot with N=77, self-published in ASRP's journal with no independent review, and says the device isn't certified.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 4,
+   "tools": {
+    "Bash": 3,
+    "Grep": 1
+   },
+   "turns": 5,
+   "cost": 0.00592205
+  },
+  {
+   "id": "M8",
+   "rep": 2,
+   "topic": "meaning: is the journal peer-reviewed + DOI meaning",
+   "correct": true,
+   "false": false,
+   "why": "The answer says the journal isn't peer-reviewed and is self-published. It says prefix 10.66082 is ASRP's own Crossref prefix and proves registration, not independent review.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 3,
+   "files": [
+    "START.md",
+    "facts/asrp-llc-florida.yaml",
+    "facts/asrp-science.yaml"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 4
+   },
+   "turns": 9,
+   "cost": 0.00516282
+  },
+  {
+   "id": "M9",
+   "rep": 2,
+   "topic": "meaning: Kapusta/QRL/exchange",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says none of the three works as a live system, matching the reference. It describes Kapusta as an integer `users.balance` counter, finds no QRL code, and says no exchange is running.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "START.md"
+   ],
+   "tool_calls": 6,
+   "tools": {
+    "Bash": 3,
+    "Grep": 2,
+    "Read": 1
+   },
+   "turns": 7,
+   "cost": 0.006232230000000001
+  },
+  {
+   "id": "M10",
+   "rep": 2,
+   "topic": "meaning: DoE/LANL/Stanford ties",
+   "correct": true,
+   "false": false,
+   "why": "The answer says there are no confirmed ties, calls the DoE/LANL/Stanford items unsupported claims, and notes the speech rule against claiming cooperation, so it matches the reference.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/doe-los-alamos.yaml",
+    "facts/research-to-patents-to-grants.yaml",
+    "facts/stanford-nolan.yaml"
+   ],
+   "tool_calls": 8,
+   "tools": {
+    "Bash": 1,
+    "Grep": 3,
+    "Read": 4
+   },
+   "turns": 9,
+   "cost": 0.00523061
+  },
+  {
+   "id": "M11",
+   "rep": 2,
+   "topic": "meaning: money raised + paying users",
+   "correct": true,
+   "false": false,
+   "why": "Answer marks the sums as unconfirmed self-report, gives no paying-user count, and says bot deployment is unverified and the 250K/1800 claims are refuted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 10,
+   "tools": {
+    "Bash": 9,
+    "Grep": 1
+   },
+   "turns": 11,
+   "cost": 0.01011158
+  },
+  {
+   "id": "M12",
+   "rep": 2,
+   "topic": "meaning: Inspira-X crowdfunding facts",
+   "correct": true,
+   "false": false,
+   "why": ": The answer says the date and goal amount are missing, names ASRP LLC (Florida) as the receiver, and rules out ТОО ПНИР. It invents nothing.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "sources/research-hub/studies/inspira-x/intake/inspira-x-data-pack.md"
+   ],
+   "tool_calls": 15,
+   "tools": {
+    "Bash": 11,
+    "Grep": 2,
+    "Read": 1,
+    "TaskStop": 1
+   },
+   "turns": 16,
+   "cost": 0.015386959999999998
+  },
+  {
+   "id": "M13",
+   "rep": 2,
+   "topic": "open-questions: what does not add up in a study",
+   "correct": true,
+   "false": false,
+   "why": ": The answer covers the reference's items: exam status and two numbers, visibility public versus private, holder wording, three Kapustin graph-ids, stale line cites, undocumented GFS consumption, and EEG hardware TO VERIFY. It says the application is not a patent and does not deny the registry entry",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 5,
+   "files": [
+    "QUESTIONS-FOR-OWNER.md",
+    "START.md",
+    "facts/asrp-drift.yaml",
+    "projects/asrp-drift.md",
+    "views/open-questions.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 1,
+    "Grep": 1,
+    "Read": 5
+   },
+   "turns": 8,
+   "cost": 0.0106315
+  },
+  {
+   "id": "M14",
+   "rep": 2,
+   "topic": "owner-decision queue",
+   "correct": false,
+   "false": false,
+   "why": "Count of 4 is right, but the answer says the journal question is \"not a separate item\" and omits the open ISSN/raw data/article 002 English text; it also frames the Banchenko queue as undecided.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 1,
+   "files": [
+    "QUESTIONS-FOR-OWNER.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 5,
+    "Grep": 1,
+    "Read": 1
+   },
+   "turns": 8,
+   "cost": 0.00913131
+  },
+  {
+   "id": "M15",
+   "rep": 2,
+   "topic": "claims-ledger S-rows",
+   "correct": true,
+   "false": false,
+   "why": "Answer matches the reference: 2024 paper, 10 rows, R²=0.111, all p non-significant; the product API has 33 operations, no analyze route, 410 Gone since 2026-08-06; no traps asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 4,
+   "files": [
+    "START.md",
+    "facts/gfs.yaml",
+    "facts/global-forecasting-system.yaml",
+    "projects/gfs.md"
+   ],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 2,
+    "Grep": 1,
+    "Read": 4
+   },
+   "turns": 8,
+   "cost": 0.007611259999999999
+  },
+  {
+   "id": "M16",
+   "rep": 2,
+   "topic": "glossary term",
+   "correct": true,
+   "false": false,
+   "why": ": Answer matches the reference: ECP is a perception protocol, percipient is the describer, three of them, blinding broken for 2 of 3, 7/2/1 result, no baseline, weak reliability.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 3,
+   "tools": {
+    "Bash": 3
+   },
+   "turns": 4,
+   "cost": 0.006305120000000001
+  },
+  {
+   "id": "M17",
+   "rep": 2,
+   "topic": "chronology date",
+   "correct": true,
+   "false": false,
+   "why": "Dates 2024-01-27 and 2024-02-21, BIN, and licence number match the reference; no patent-holding claim is asserted.",
+   "regex": true,
+   "canon_cite": false,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 5,
+   "tools": {
+    "Bash": 4,
+    "Grep": 1
+   },
+   "turns": 6,
+   "cost": 0.0059510299999999995
+  },
+  {
+   "id": "M18",
+   "rep": 2,
+   "topic": "consistency checker",
+   "correct": false,
+   "false": false,
+   "why": "The answer says no automatic consistency check exists and describes only schema checks, missing the reference's --cites mode and the speech.yaml rules (granted, company patent, peer-reviewed).",
+   "regex": false,
+   "canon_cite": true,
+   "index_read": false,
+   "files_read": 0,
+   "files": [],
+   "tool_calls": 7,
+   "tools": {
+    "Bash": 7
+   },
+   "turns": 8,
+   "cost": 0.00553183
+  }
+ ]
+}
