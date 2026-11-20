@@ -1,0 +1,69 @@
+entity: pub-gms-gfs-whitepaper
+facts:
+- id: pub-gms-gfs-whitepaper.doi
+  claim: GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF 10.31219/osf.io/yq5wt; ResearchGate 388438082.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/metadata.yaml:42
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Journal DOI 10.33140/JIBF.03.01.03.
+  say_ru: DOI журнала 10.33140/JIBF.03.01.03.
+  supersedes: null
+  origin: v1:materials/identifiers.md:78
+  also:
+  - sources/research-hub/studies/gms/metadata.yaml:28
+  verified_by: provenance-auditor
+  note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
+    resolved
+- id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
+  claim: 'Internal READMEs claimed DOI 10.17605/OSF.IO/P9KHU as the GMS/GFS article DOI (false wording): it is an OSF-project
+    DOI, not a Crossref article.'
+  status: refuted
+  source: sources/research-hub/journal/documents/guide/ARTICLES.md:50
+  also:
+  - sources/research-hub/studies/global-forecasting-system/metadata.yaml:41
+  - v1:materials/identifiers.md:151
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The article DOI is 10.33140/JIBF.03.01.03.
+  say_ru: DOI статьи — 10.33140/JIBF.03.01.03.
+  supersedes: null
+  origin: v1:materials/identifiers.md:90
+  verified_by: provenance-auditor
+- id: pub-gms-gfs-whitepaper.seed-correction-p9khu
+  claim: The entity was corrected from deprecated 10.17605/OSF.IO/P9KHU to 10.33140/JIBF.03.01.03, but seed:81 and the kumu
+    status field still hold the old DOI (regen-protection).
+  status: stated
+  source: v1:materials/identifiers.md:151
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal regen-safety note.
+  say_ru: Внутренняя заметка о защите от регенерации.
+  supersedes: null
+  origin: v1:materials/identifiers.md:151
+  note: no primary source found
+- id: pub-gms-gfs-whitepaper.published-2025-01
+  claim: 'Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.'
+  status: stated
+  source: v1:materials/identifiers.md:78
+  as_of: 2025-01
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03).
+  say_ru: Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
+  supersedes: null
+  origin: v1:materials/chronology.md:51
+- id: pub-gms-gfs-whitepaper.submit-accept-2024-12
+  claim: Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:10
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
+  say_ru: Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
+  supersedes: null
+  origin: v1:maps/studies/global-forecasting-system.md:34

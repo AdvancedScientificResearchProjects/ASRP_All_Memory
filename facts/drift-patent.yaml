@@ -1,0 +1,128 @@
+entity: drift-patent
+facts:
+- id: drift-patent.number-and-filing
+  claim: KZ application 2026/0347.1 (incoming KZ 413554, in. 2026-20523; short title 'PNIRdrift', no 'ASRP.drift' in the text)
+    was filed 2026-03-24 per the office query; cabinet date 2025-11-12 is the filing-fee payment date.
+  status: proven
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:337
+  - sources/legal/patents-hub/patents/kazpatent/documents/2026_0347.1/FormulaSynchroV1.docx:4
+  as_of: '2026-03-24'
+  checked: '2026-11-19'
+  external: ok
+  say_en: Drift is patent application KZ 2026/0347.1 (filed March 2026).
+  say_ru: Drift — заявка KZ 2026/0347.1 (март 2026).
+  supersedes: null
+  origin: v1:materials/identifiers.md:64
+- id: drift-patent.stage-and-deadline
+  claim: 'Cabinet 2026-07-14: formal examination; office query 2026-05-18 with response deadline 2026-08-18 — outcome unknown
+    (without response or extension request the application is deemed withdrawn).'
+  status: open
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  also:
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
+  as_of: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: 'no'
+  say_en: The status of the drift application after the August 2026 deadline is not confirmed.
+  say_ru: Статус заявки drift после срока августа 2026 не подтверждён.
+  supersedes: null
+  origin: v1:materials/identifiers.md:64
+- id: drift-patent.applicants
+  claim: Applicants are two individuals (Banchenko, Kapustin); Ovsyannikova is inventor only; correspondence address is personal;
+    the LLP does not appear.
+  status: proven
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:160
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: Applicants are two individuals.
+  say_ru: Заявители — двое физлиц.
+  supersedes: null
+  origin: v1:materials/identifiers.md:64
+- id: drift-patent.renumbering-413554
+  claim: 'Ruling 2026-07-14 says 413554 to 2026/0347.1 is a renumbering of one application. Documents agree on ''one application''
+    but with a different mechanism: 413554 is the pre-registration (incoming) number and 2026/0347.1 the number assigned at
+    registration after filing 2026-03-24; identity is inferred from date, title and byte-equal texts, no document shows both
+    numbers together.'
+  status: proven
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:174
+  as_of: '2026-07-14'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Drift is one application; 413554 was the incoming number and 2026/0347.1 the registration number.
+  say_ru: Drift — одна заявка; 413554 — входящий номер, 2026/0347.1 — регистрационный.
+  supersedes: null
+  origin: v1:materials/identifiers.md:188
+- id: drift-patent.c1-413554
+  claim: Number 413554 shown on the site is the incoming (pre-registration) number of application 2026/0347.1; the cabinet
+    number is 2026/0347.1.
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:58
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: The drift application is KZ 2026/0347.1; 413554 is its earlier incoming number.
+  say_ru: Заявка drift - KZ 2026/0347.1; 413554 - её допрегистрационный входящий номер.
+  ledger: C1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:43
+- id: drift-patent.c23-deadline
+  claim: Application 2026/0347.1 has a response deadline that expired on 2026-08-18.
+  status: stated
+  source: v1:materials/claims-ledger.md:65
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The reply deadline on the drift application passed on 2026-08-18; its current status is unconfirmed.
+  say_ru: Срок ответа по заявке drift истёк 2026-08-18; текущий статус не подтверждён.
+  ledger: C23
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:65
+- id: drift-patent.cabinet-date-is-fee-payment
+  claim: The cabinet date 2025-11-12 for 2026/0347.1 is the Drift application's filing date.
+  status: refuted
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:337
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
+  as_of: '2025-11-12'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: The 2025-11-12 cabinet date for 2026/0347.1 is the filing-fee payment date, not the filing date; the Drift application
+    was filed on 24 March 2026.
+  say_ru: Дата кабинета 2025-11-12 для 2026/0347.1 — это дата оплаты пошлины, а не дата подачи; заявка Drift подана 24 марта
+    2026 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:67
+- id: drift-patent.filed-2026-03-24
+  claim: Drift application 2026/0347.1 (KZ 413554) filed 2026-03-24; office request of 2026-05-18.
+  status: proven
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:20
+  also:
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:21
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:42
+  as_of: '2026-03-24'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The drift application (2026/0347.1) was filed on 24 March 2026.
+  say_ru: Заявка drift (2026/0347.1) подана 24 марта 2026 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:84
+- id: drift-patent.reply-deadline-2026-08-18
+  claim: Office request of 2026-05-18 set a reply deadline of 2026-08-18; without a reply the application is considered withdrawn.
+    The deadline expired; outcome not documented in the corpus.
+  status: open
+  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
+  also:
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:13
+  as_of: '2026-08-18'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: the status of the drift application after 18 August 2026 must be checked in the cabinet.'
+  say_ru: 'Внутреннее: статус заявки drift после 18 августа 2026 г. нужно проверить в кабинете.'
+  supersedes: null
+  origin: v1:materials/chronology.md:110

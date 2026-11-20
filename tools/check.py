@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""check — keep the brain and any text honest (ADR-0005 D1: no placeholders; discrepancies are caught, not hidden).
+
+    python3 tools/check.py --schema            # validate entities.yaml, facts/, links/, PII patterns; exit 1 on errors
+    python3 tools/check.py FILE [FILE...]      # text check: speech rules + mentions of refuted/open facts
+    echo "text" | python3 tools/check.py -     # same for stdin (e.g. an article before pushing it to a site)
+
+Text check prints, per sentence: violated speech rules (rules/speech.yaml) with the honest wording, and for every
+neuron mentioned, its refuted/open facts whose wording overlaps the sentence (so the writer can verify).
+"""
+import re, sys
+from pathlib import Path
+import yaml
+
+def _excluded_re():
+    """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
+    import yaml as _y
+    items = _y.safe_load((Path(__file__).resolve().parent.parent / "rules/excluded.yaml").read_text()) or []
+    alts = [re.escape(i["prefix"]) for i in items]
+    alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
+    return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")
+
+
+EXCLUDED = _excluded_re()
+
+
+ROOT = Path(__file__).resolve().parent.parent
+KINDS = set("""company legal-entity direction idea concept method project product study work patent-application
+ip-record person organization grant-application event era channel flow""".split())
+STATUS = {"proven", "stated", "open", "refuted"}
+EXTERNAL = {"ok", "caveat", "no"}
+LINK_TYPES = set("""part_of built_on grew_out_of applies tests produces describes cites published_in authored_by role
+member_of protects filed_by holds operates funded_by applied_to promotes teaches flows_to supersedes same_as
+contradicts during""".split())
+WEAK_KINDS = {"lineage", "shared-person", "shared-term", "shared-date", "co-mention", "semantic", "usage"}
+PII = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]{2,}|\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d|\bИИН\b\s*:?\s*\d|\bIIN\b\s*:?\s*\d{6}")
+PII_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
+ORG_EMAIL = re.compile(r"^info@asrp\.tech\.?$")  # organisation contact (owner 2026-11-20), not personal data
+SRC = re.compile(r"^(sources/|ext/|https?://|v1:|decisions/|archive/|owner:)")
+
+
+def ld(p):
+    return yaml.safe_load(p.read_text()) if p.exists() else None
+
+
+def resolve(src):
+    """sources/... → submodule file (this checkout, else main checkout); ext/<repo>/... → local clone cache."""
+    m = re.match(r"(sources/[^:]+|ext/[^:]+)(?::(\d+))?", src)
+    if not m:
+        return None, None
+    path, line = m.group(1), m.group(2)
+    if path.startswith("ext/"):
+        cands = [Path.home() / ".cache/asrp-memory-v2" / path]
+    else:
+        cands = [ROOT / path, Path.home() / "Projects/asrp/asrp.memory" / path]
+    for c in cands:
+        if c.exists():
+            return c, int(line) if line else None
+    return False, None
+
+
+def cites():
+    """--cites: every sources/ext path:line in facts exists and the line is inside the file (where checkable)."""
+    bad = ok = unk = 0
+    for f in sorted((ROOT / "facts").glob("*.yaml")):
+        for x in (yaml.safe_load(f.read_text()) or {}).get("facts") or []:
+            for src in [x.get("source")] + list(x.get("also") or []):
+                c, line = resolve(str(src or ""))
+                if c is None:
+                    continue
+                if c is False:
+                    unk += 1; continue
+                if line and c.suffix not in (".pdf",) and c.is_file():
+                    n = sum(1 for _ in c.open(errors="ignore"))
+                    if line > n:
+                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines)"); continue
+                ok += 1
+    print(f"cites: {ok} ok, {bad} line beyond file, {unk} not resolvable locally (submodule not checked out / repo not cloned)")
+    return 1 if bad else 0
+
+
+def schema():
+    err, warn = [], []
+    ents = ld(ROOT / "entities.yaml") or []
+    ids = set()
+    for e in ents:
+        i = e.get("id")
+        if not i or not re.fullmatch(r"[a-z0-9][a-z0-9\-\.]*", str(i)):
+            err.append(f"entities: bad id {i!r}")
+        if i in ids:
+            err.append(f"entities: duplicate id {i}")
+        ids.add(i)
+        if e.get("kind") not in KINDS:
+            err.append(f"entities:{i}: kind {e.get('kind')!r} not in schema")
+        if e.get("home") and not (ROOT / e["home"]).exists():
+            warn.append(f"entities:{i}: home {e['home']} missing")
+    fids = set()
+    for f in sorted((ROOT / "facts").glob("*.yaml")):
+        d = ld(f) or {}
+        eid = d.get("entity", f.stem)
+        if eid not in ids:
+            err.append(f"{f.name}: entity {eid} not in entities.yaml")
+        for x in d.get("facts") or []:
+            fid = x.get("id")
+            if fid in fids:
+                err.append(f"{f.name}: duplicate fact id {fid}")
+            fids.add(fid)
+            if x.get("status") not in STATUS:
+                err.append(f"{f.name}:{fid}: status {x.get('status')!r}")
+            if x.get("external") not in EXTERNAL:
+                err.append(f"{f.name}:{fid}: external {x.get('external')!r}")
+            if not x.get("claim"):
+                err.append(f"{f.name}:{fid}: empty claim")
+            src = str(x.get("source") or "")
+            if not SRC.match(src):
+                (err if x.get("status") == "proven" else warn).append(f"{f.name}:{fid}: source {src[:60]!r} not a path/URL")
+            elif x.get("status") == "proven" and src.startswith("v1:"):
+                warn.append(f"{f.name}:{fid}: proven but source is only v1 memory")
+            st = x.get("status")
+            if st == "proven" and src.startswith("v1:"):
+                err.append(f"{f.name}:{fid}: proven with v1: source (use origin:)")
+            elif st == "proven" and SRC.match(src) and not re.match(r"(sources|ext)/", src) and ".repo-" not in fid \
+                    and not re.match(r"https://(doi\.org|pub\.orcid\.org|orcid\.org|osf\.io)", src):
+                err.append(f"{f.name}:{fid}: proven needs a sources/ or ext/ path:line, got {src[:50]!r}")
+            if st == "stated" and x.get("external") == "ok" and "self-description" not in str(x.get("note", "")):
+                err.append(f"{f.name}:{fid}: stated facts must be external caveat/no (or note self-description)")
+            if st == "proven" and re.search(r"not located|not found|cannot be proven", str(x.get("note", "")), re.I):
+                err.append(f"{f.name}:{fid}: proven but note says the claim is not located in the source")
+            if any(EXCLUDED.search(str(s)) for s in [src] + list(x.get("also") or [])):
+                err.append(f"{f.name}:{fid}: source is excluded by owner (rules/excluded.yaml)")
+            if re.search(r"/raw_data", src + " " + " ".join(map(str, x.get("also") or []))):
+                err.append(f"{f.name}:{fid}: source points into a data dump")
+            if not x.get("origin"):
+                warn.append(f"{f.name}:{fid}: no origin")
+            blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru"))
+            for m in PII.finditer(blob):
+                if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
+                    err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
+    for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
+        for l in ld(ROOT / "links" / f"{name}.yaml") or []:
+            for k in ("from", "to"):
+                if l.get(k) not in ids and l.get(k) not in fids:
+                    err.append(f"links/{name}: unknown {k} {l.get(k)!r}")
+            if l.get(key) not in types:
+                err.append(f"links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
+            if name == "strong" and l.get("status") == "proven" and not re.match(r"(sources|ext)/", str(l.get("source", ""))):
+                err.append(f"links/strong: proven {l.get('from')}-{l.get('type')}->{l.get('to')} needs a sources/ or ext/ source, got {str(l.get('source'))[:40]!r}")
+            if any(EXCLUDED.search(str(s)) for s in [l.get("source", "")] + list(l.get("evidence") or [])):
+                err.append(f"links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")
+            if re.search(r"/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
+                err.append(f"links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
+            if name == "weak" and not l.get("why"):
+                err.append(f"links/weak: {l.get('from')}→{l.get('to')} has no `why`")
+    pages = 0
+    for d in ("company.md", "directions", "ideas", "projects", "flows", "people"):
+        q = ROOT / d
+        for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
+            pages += 1
+            t = f.read_text(); rel = f.relative_to(ROOT)
+            m = re.search(r"^id:\s*(\S+)", t, re.M)
+            if not m or m.group(1) not in ids:
+                err.append(f"{rel}: frontmatter id missing or unknown")
+            for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
+                if r not in fids:
+                    err.append(f"{rel}: fact ref [f:{r}] does not exist")
+            for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
+                if r not in ids:
+                    warn.append(f"{rel}: [[{r}]] is not a neuron")
+            if re.search(r"\bTODO\b|\bTBD\b|lorem ipsum|\{\{", t):
+                err.append(f"{rel}: placeholder text")
+            if d != "people" and d != "company.md":
+                for sec in ("## Built on", "## Leads to"):
+                    if sec not in t:
+                        warn.append(f"{rel}: missing section {sec}")
+    print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages — {len(err)} errors, {len(warn)} warnings")
+    for e in err[:60]:
+        print("  ERROR", e)
+    for w in warn[:15]:
+        print("  warn ", w)
+    if len(warn) > 15:
+        print(f"  … {len(warn) - 15} more warnings")
+    return 1 if err else 0
+
+
+NEGATED = re.compile(r"\b(refut\w*|never|not|no|nor|false|wrong|stale|superseded|outdated|older)\b|устарел\w*|опроверг\w*|никогда|\bне\b|неверн\w*|ложн\w*|заявлено", re.I)
+
+
+def text(paths):
+    rules = ld(ROOT / "rules/speech.yaml") or []
+    ents = ld(ROOT / "entities.yaml") or []
+    facts = {}
+    for f in (ROOT / "facts").glob("*.yaml"):
+        d = ld(f) or {}
+        facts[d.get("entity", f.stem)] = [x for x in d.get("facts") or [] if x.get("status") in ("refuted", "open")]
+    names = []
+    for e in ents:
+        for n in [e.get("name")] + list(e.get("aliases") or []):
+            if n and len(str(n)) >= 4:
+                names.append((str(n), e["id"]))
+    hits = 0
+    for p in paths:
+        t = sys.stdin.read() if p == "-" else Path(p).read_text(errors="ignore")
+        paras, cur, start = [], [], 1
+        for i, line in enumerate(t.splitlines() + [""], 1):
+            if line.strip() and not re.match(r"\s*([-*|#]|\d+\.)\s", line) or (cur and line.startswith("  ") and line.strip()):
+                if not cur:
+                    start = i
+                cur.append(line.strip())
+                continue
+            if cur:
+                paras.append((start, " ".join(cur))); cur = []
+            if line.strip():
+                start = i; cur = [line.strip()]
+        for ln, line in paras:
+            for sent in re.split(r"(?<=[.!?])\s+", line):
+                for r in rules:
+                    if re.search(r["pattern"], sent, re.I) and not (r.get("unless") and re.search(r["unless"], sent, re.I)) \
+                            and not NEGATED.search(sent):
+                        hits += 1
+                        print(f"{p}:{ln}: [{r['id']}] {sent.strip()[:160]}\n    → {r['say']}")
+                low = sent.lower()
+                for n, eid in names:
+                    if n.lower() in low:
+                        words = set(re.findall(r"\w{5,}", low))
+                        for x in facts.get(eid, []):
+                            if len(words & set(re.findall(r"\w{5,}", str(x.get("claim", "")).lower()))) >= 2:
+                                print(f"{p}:{ln}: [{x['status']} fact {x['id']}] {str(x.get('claim'))[:140]}\n    → {x.get('say_en', '')}")
+                        break
+    print(f"{hits} speech-rule violations")
+    return 1 if hits else 0
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    sys.exit(schema() if not a or a == ["--schema"] else cites() if a == ["--cites"] else text(a))

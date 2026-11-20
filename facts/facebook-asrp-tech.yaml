@@ -1,0 +1,15 @@
+entity: facebook-asrp-tech
+facts:
+- id: facebook-asrp-tech.crosspost
+  claim: Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.
+  status: stated
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:138
+  as_of: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: Line fixed 137->138. Source shows page listed Active; "cross-post, no unique content" is not stated there.; self-description
+  external: ok
+  say_en: ASRP has a Facebook page used for cross-posting.
+  say_ru: У ASRP есть страница в Facebook для кросс-постинга.
+  supersedes: null
+  origin: v1:materials/channels.md:42

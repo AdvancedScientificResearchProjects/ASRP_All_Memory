@@ -1,0 +1,55 @@
+entity: nci-sbir-fy26
+facts:
+- id: nci-sbir-fy26.application-id
+  claim: The NCI SBIR grant application number is 75N91025R00005; the application was cancelled in 10.2025.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/NEXT.md:36
+  as_of: 2025-10
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The NCI SBIR application 75N91025R00005 was cancelled in October 2025.
+  say_ru: Заявка NCI SBIR 75N91025R00005 отменена в октябре 2025.
+  supersedes: null
+  origin: v1:materials/identifiers.md:33
+  verified_by: provenance-auditor
+- id: nci-sbir-fy26.application-2025-08-22
+  claim: NCI SBIR 75N91025R00005 application submitted 2025-08-22.
+  status: stated
+  source: v1:materials/chronology.md:58
+  also:
+  - v1:materials/identifiers.md:33
+  as_of: '2025-08-22'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: ASRP submitted an application to the NCI SBIR programme in August 2025.
+  say_ru: ASRP подала заявку на NCI SBIR в августе 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:58
+- id: nci-sbir-fy26.cancelled-2025-10
+  claim: NCI SBIR solicitation cancelled in 2025-10 (SBIR/STTR statutory authorization lapsed); materials kept for resubmission.
+  status: stated
+  source: v1:materials/identifiers.md:33
+  as_of: 2025-10
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The NCI SBIR solicitation was cancelled in October 2025 because the SBIR/STTR authorization lapsed.
+  say_ru: Конкурс NCI SBIR отменён в октябре 2025 г. из-за истечения законодательных полномочий SBIR/STTR.
+  supersedes: null
+  origin: v1:materials/chronology.md:62
+- id: nci-sbir-fy26.nothing-received
+  claim: 'NCI SBIR applications existed: two FY2026 applications (2025-10-16, 2025-10-17) were cancelled with the solicitation
+    after the SBIR authorization lapsed on 2025-10-01; one FY2027 application was submitted 2026-07-19 and is under review;
+    no award or receipt.'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:6
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:7
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:8
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: NCI SBIR applications existed; nothing has been received.
+  say_ru: Заявки NCI SBIR существовали; ничего не получено.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor

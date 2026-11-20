@@ -1,0 +1,17 @@
+entity: rebis
+facts:
+- id: rebis.partner-collaborations-page
+  claim: Rebis (rebis.site; neurointerface / consciousness research) is listed as a partner on the collaborations page; non-invasive
+    intelligent neurointerfaces; projects ASRP.art and GMS; no repo docs.
+  status: stated
+  source: sources/website-content/tech/pages/collaborations/content.en.md:25
+  also:
+  - sources/website-content/tech/pages/collaborations/content.en.md:45
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Rebis is listed as a collaboration partner on the ASRP site.
+  say_ru: Rebis указан как партнёр на сайте ASRP.
+  supersedes: null
+  origin: v1:materials/partnerships-registry.md:27
+  verified_by: provenance-auditor

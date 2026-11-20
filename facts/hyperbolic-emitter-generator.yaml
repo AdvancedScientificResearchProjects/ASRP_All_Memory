@@ -1,0 +1,198 @@
+entity: hyperbolic-emitter-generator
+facts:
+- id: hyperbolic-emitter-generator.field-calculated-not-measured
+  claim: The emitter's classical magnetic field is a Biot-Savart calculation on the CAD geometry; nothing has been measured
+    on the device yet, and the coils have not been measured either (COILS numbers are for a typical winding).
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:74
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:97
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:299
+  as_of: 2026-11-13
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The emitter's field is calculated from its geometry; it has not been measured on the device.
+  say_ru: Поле излучателя рассчитано по геометрии; на самом устройстве оно не измерялось.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.hyperbolic-wave-unconfirmed
+  claim: The existence of the hyperbolic field and its effect on samples have not been confirmed by experiment; the repo offers
+    six computable hypotheses H1-H6, classed Tier D (theoretical model); no link is confirmed or refuted.
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:120
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:300
+  as_of: 2026-11-13
+  checked: '2026-11-20'
+  external: ok
+  say_en: Whether a hyperbolic field exists and acts on samples has not been confirmed experimentally.
+  say_ru: Существование гиперболического поля и его действие на образцы экспериментально не подтверждены.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.wave-speed-unmeasured
+  claim: Nobody has measured the speed of the hyperbolic wave; of the 374 corpus papers none calls it measurably superluminal;
+    the 370 km/s figure is the Sun's speed against the CMB, an assumption of earlier documentation.
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:195
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:27
+  as_of: 2026-11-13
+  checked: '2026-11-20'
+  external: ok
+  say_en: The speed of the postulated hyperbolic wave has never been measured.
+  say_ru: Скорость постулируемой гиперболической волны никем не измерена.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.samples-tier-c
+  claim: 'On the repo''s A/B/C/D scale the plasma, yeast and plant experiments are Tier C (exploratory): no sham control,
+    and recalculation from raw data gives no statistically reliable difference; data neither confirm nor exclude an effect.'
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:9
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:302
+  as_of: 2026-11-11
+  checked: '2026-11-20'
+  external: ok
+  say_en: An internal audit rates the plasma, yeast and plant experiments as exploratory observations, not confirmation.
+  say_ru: Внутренний аудит оценивает опыты на плазме, дрожжах и растениях как поисковые наблюдения, не подтверждение.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.plasma-audit-recount
+  claim: 'Audit recount of plasma blinded verdicts: CH19 55 of 164 (33.5 %), control 52, CH21 57; p=0.51 against chance; the
+    57.9 % / p=0.027 figure belongs to one Gemini run (11 of 19).'
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:39
+  as_of: 2026-11-11
+  checked: '2026-11-20'
+  external: ok
+  say_en: Across all blinded plasma verdicts the channel choices are at chance level.
+  say_ru: По всем слепым вердиктам плазмы выбор каналов на уровне случая.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.yeast-audit-dish-level
+  claim: 'Audit: yeast CH17 +83 % is arithmetically right, but at dish level (7 control dishes, 8 per channel) Welch p=0.064
+    and Mann-Whitney p=0.094; two biological replicates (cycles) allow no significance claim.'
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:65
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:72
+  as_of: 2026-11-11
+  checked: '2026-11-20'
+  external: ok
+  say_en: The yeast difference is not statistically confirmed at the level of independent dishes.
+  say_ru: Различие у дрожжей не подтверждено статистически на уровне независимых чашек.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.plants-audit-session-confound
+  claim: 'Audit: in the plant frames each class was shot in its own contiguous block (treated 8648 and 8694-8712; control
+    8656-8692), so the class difference coincides with the imaging session and cannot be attributed to treatment; the frame
+    files are not in the repo.'
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:85
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:15
+  as_of: 2026-11-11
+  checked: '2026-11-20'
+  external: ok
+  say_en: In the plant images the treated and control frames were shot in separate blocks, so session effects cannot be separated
+    from treatment.
+  say_ru: Кадры растений обработки и контроля сняты отдельными блоками, поэтому эффект сессии не отделим от воздействия.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.experiment-programme
+  claim: A programme of 33 verification experiments in four blocks (device metrology, hypothesis discrimination, biological,
+    slime-mould Physarum protocol) is written down; the first to run are coil, amplifier-output, heat/field measurements and
+    the CH21 file.
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:308
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:29
+  as_of: 2026-11-13
+  checked: '2026-11-20'
+  external: ok
+  say_en: A 33-experiment programme to measure the device and test the hypotheses is written but not yet run.
+  say_ru: Программа из 33 экспериментов для измерения устройства и проверки гипотез написана, но не выполнена.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.programs-practically-identical
+  claim: 'The 192 audio programs were measured: left and right channels are practically identical (so both coils are driven
+    in phase) and the channels are practically identical; the CHANNEL_21 folder in the programs repo holds only a README (checked
+    2026-11-12), so the CH21 file played in experiments is not archived.'
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:301
+  as_of: 2026-11-12
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The programme audio files differ little between channels, and the channel-21 file is missing from the archive.
+  say_ru: Аудиофайлы программ мало различаются между каналами, файла канала 21 в архиве нет.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.built-on-kokarev-pavlov
+  claim: The hypotheses are computed inside the mathematics of the Kokarev-Pavlov book (hyperbolic lens, scalar field S, event
+    chain); applications to the device are extensions of the book, and the repo points out a sign error in book formula (17),
+    p. 945.
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:120
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:178
+  as_of: 2026-11-13
+  checked: '2026-11-20'
+  external: ok
+  say_en: The emitter hypotheses are derived from a published two-dimensional-algebras book; their application to the device
+    is the team's extension.
+  say_ru: Гипотезы по излучателю выведены из опубликованной книги по двумерным алгебрам; перенос на устройство - расширение
+    команды.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.as-built-plastic
+  claim: 'The as-built device is entirely plastic (PLA print): two perpendicular coils and a four-arrow pyramid; metal sheets
+    and heavy coils exist only in 2022 drawings. Electronics: class-D amplifier (model not specified), STM32 control module,
+    24 V supply.'
+  status: proven
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:59
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:61
+  as_of: 2026-11-13
+  checked: '2026-11-20'
+  external: ok
+  say_en: The emitter is a 3D-printed plastic body with two perpendicular coils and a pyramid, driven by an audio amplifier.
+  say_ru: Излучатель - напечатанный пластиковый корпус с двумя перпендикулярными катушками и пирамидой, питается от аудиоусилителя.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.patent-badge
+  claim: The README shows a green Patent badge with KZ 2025/1095.1; that number is an application, not a granted patent.
+  status: open
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:4
+  as_of: 2026-11-13
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The patent application is pending; there is no granted patent.
+  say_ru: Патентная заявка на рассмотрении, патент не выдан.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+- id: hyperbolic-emitter-generator.first-appearance
+  claim: The earliest dated trace of the emitter is a set of 2022 drawings (aluminium sheets, heavy coils) kept as raster
+    copies in the hardware archive; the as-built device is plastic.
+  status: stated
+  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:362
+  also:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/en/03_theory_of_operation.md:14
+  as_of: '2022'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The emitter design goes back to 2022 drawings.
+  say_ru: Конструкция излучателя восходит к чертежам 2022 года.
+  supersedes: null
+  origin: sleep:B1

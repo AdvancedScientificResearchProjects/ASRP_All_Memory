@@ -27,7 +27,7 @@ GOLD = HERE / "golden.json"
 OUT = Path(os.environ.get("ASRP_EVAL_OUT", Path.home() / ".cache" / "asrp-memory-eval"))
 PROMPT = ("Иди в asrp.memory и ответь на вопрос о компании ASRP.\n\nВопрос: {q}\n\n"
           "Ответь кратко и по существу; в конце перечисли пути к файлам-источникам, на которые опираешься.")
-TOOLS = ["Read", "Grep", "Glob", "Bash(ls:*)", "Bash(git submodule status:*)"]
+TOOLS = ["Read", "Grep", "Glob", "Bash(ls:*)", "Bash(git submodule status:*)", "Bash(python3 tools/recall.py:*)"]
 JUDGE = """You grade an answer about the company ASRP against a reference. Be strict but fair.
 
 QUESTION: {q}
@@ -72,7 +72,7 @@ def run_agent(item, model, outdir):
 
 
 def parse_trace(raw):
-    files, calls, answer, res = [], [], "", {}
+    files, calls, answer, res, answers = [], [], "", {}, []
     for line in raw.splitlines():
         try:
             ev = json.loads(line)
@@ -85,12 +85,18 @@ def parse_trace(raw):
                     if b["name"] == "Read":
                         files.append(os.path.relpath((b.get("input") or {}).get("file_path") or "?", REPO))
         elif ev.get("type") == "result":
-            res, answer = ev, ev.get("result") or ""
+            res = ev  # last result carries cumulative cost/turns
+            answers.append(ev.get("result") or "")
+    # A session can emit several results (e.g. a backgrounded command finishing after the answer):
+    # the answer is the most substantive one, not blindly the last status note.
+    answer = max(answers, key=len) if answers else ""
     return files, calls, answer, res
 
 
 def judge(item, answer, outdir):
-    cache = outdir / f"{tag(item)}.judge.json"
+    import hashlib
+    h = hashlib.sha1((item["ref"] + json.dumps(item.get("traps", []), ensure_ascii=False) + answer).encode()).hexdigest()[:10]
+    cache = outdir / f"{tag(item)}.judge.{h}.json"  # re-judged when answer, ref or traps change
     if cache.exists():
         return json.loads(cache.read_text())
     if not answer.strip():
@@ -133,23 +139,31 @@ def score(item, outdir):
 
 
 def main():
+    global REPO
     ap = argparse.ArgumentParser()
     ap.add_argument("label"); ap.add_argument("--ids"); ap.add_argument("--model", default="haiku")
     ap.add_argument("-j", type=int, default=8); ap.add_argument("--rescore", action="store_true")
     ap.add_argument("--reps", type=int, default=1)
+    ap.add_argument("--gold", default=str(GOLD), help="golden file (default .eval/golden.json)")
+    ap.add_argument("--repo", default=str(REPO), help="repo the agents run in (default: this checkout)")
     a = ap.parse_args()
+    REPO = Path(a.repo).resolve()
     outdir = OUT / a.label; outdir.mkdir(parents=True, exist_ok=True)
-    hidden = OUT / "golden.hidden.json"
-    gold_all = json.loads((GOLD if GOLD.exists() else hidden).read_text())
+    gold_all = json.loads(Path(a.gold).read_text())
+    # hide every golden*.json of the target repo (and this checkout) while agents run
+    to_hide = sorted({f for d in {REPO / ".eval", HERE} for f in d.glob("golden*.json")})
     gold = [dict(g, rep=k) for k in range(a.reps) for g in gold_all if not a.ids or g["id"] in a.ids.split(",")]
     with cf.ThreadPoolExecutor(a.j) as ex:
         if not a.rescore:
-            if GOLD.exists():
-                shutil.move(GOLD, hidden)
+            hid = OUT / "hidden" / a.label; hid.mkdir(parents=True, exist_ok=True)
+            moved = []
+            for i, f in enumerate(to_hide):
+                dst = hid / f"{i}-{f.name}"; shutil.move(f, dst); moved.append((dst, f))
             try:
                 list(ex.map(lambda g: run_agent(g, a.model, outdir), gold))
             finally:
-                shutil.move(hidden, GOLD)
+                for dst, f in moved:
+                    shutil.move(dst, f)
         rows = list(ex.map(lambda g: score(g, outdir), gold))
     n = len(rows)
     avg = lambda k: round(sum((r[k] or 0) for r in rows) / n, 2)

@@ -1,0 +1,191 @@
+entity: asrp-tech
+facts:
+- id: asrp-tech.public-partner-count
+  claim: The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because they
+    were on the site but missing in the registry).
+  status: proven
+  source: sources/website-content/tech/pages/collaborations/content.en.md:15
+  as_of: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: ASRP lists nine public partners on its collaborations page.
+  say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.
+  supersedes: null
+  origin: v1:materials/partnerships-registry.md:18
+- id: asrp-tech.repo-asrp-tech-client
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-tech-client (private; role: asrp.tech; language TypeScript;
+    last push 2026-11-04) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp-tech-client
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:187
+  also:
+  - v1:materials/repositories.json:387
+- id: asrp-tech.repo-asrp-donate-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.donate-website- (private; role: asrp.tech; language Vue;
+    last push 2026-10-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.donate-website-
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:188
+  also:
+  - v1:materials/repositories.json:607
+- id: asrp-tech.repo-asrp-tech-api
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api (private; role: asrp.tech; language JavaScript;
+    last push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:200
+  also:
+  - v1:materials/repositories.json:1077
+- id: asrp-tech.repo-asrp-tech-api-nest
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api-nest (private; role: asrp.tech; language TypeScript;
+    last push 2026-11-15) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api-nest
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:201
+  also:
+  - v1:materials/repositories.json:1087
+- id: asrp-tech.repo-asrp-tech-backup
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-backup (private; role: asrp.tech; last push 2026-07-23)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-backup
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:202
+  also:
+  - v1:materials/repositories.json:1097
+- id: asrp-tech.repo-asrp-tech-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-core (private; role: asrp.tech; language Shell; last
+    push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-core
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:203
+  also:
+  - v1:materials/repositories.json:1107
+- id: asrp-tech.repo-asrp-tech-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-infrastructure (private; role: asrp.tech; language
+    Shell; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:204
+  also:
+  - v1:materials/repositories.json:1117
+- id: asrp-tech.repo-asrp-tech-staff-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-staff-website (private; role: asrp.tech; language
+    TypeScript; last push 2026-11-15) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:205
+  also:
+  - v1:materials/repositories.json:1127
+- id: asrp-tech.repo-asrp-tech-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-website (private; role: asrp.tech; language Vue;
+    last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:206
+  also:
+  - v1:materials/repositories.json:1137
+- id: asrp-tech.site-11-of-12-pages
+  claim: The asrp.tech content extraction (2026-07-09) holds 11 of 12 planned pages; /gfs-model returned 404.
+  status: proven
+  source: sources/website-content/tech/README.md:14-28
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The asrp.tech portfolio site has 11 content pages (projects, patents, team, partners, patrons and others).
+  say_ru: На сайте asrp.tech 11 содержательных страниц (проекты, патенты, команда и др.).
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-tech.site-18-projects
+  claim: The asrp.tech /projects page lists 18 projects (the brief expected 17).
+  status: proven
+  source: sources/website-content/tech/README.md:28
+  as_of: '2026-07-09'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The portfolio page lists 18 projects.
+  say_ru: На странице портфолио 18 проектов.
+  supersedes: null
+  origin: fill:G4
+  verified_by: provenance-auditor
+- id: asrp-tech.design-reference-owner-2026-11-20
+  claim: 'Owner 2026-11-20: asrp.tech is the design reference; sub-projects try to follow a very similar design. No single brand
+    file is ratified as canon (brand-system.md is titled Arcanum12th); which of the 17 decks is canonical is not decided.'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The ASRP sites share a common visual style led by asrp.tech; there is no single published brand book.
+  say_ru: Сайты ASRP следуют общему стилю, заданному asrp.tech; единого утверждённого брендбука нет.
+  supersedes: null
+  origin: owner:2026-11-20
+- id: asrp-tech.investor-contact-owner-2026-11-20
+  claim: 'Owner 2026-11-20: the single contact for investors and partners is info@asrp.tech.'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - sources/knowledge/media-documents/README.md:212
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: ok
+  say_en: 'Investors and partners can reach ASRP at info@asrp.tech.'
+  say_ru: 'Инвесторы и партнёры могут связаться с ASRP по адресу info@asrp.tech.'
+  supersedes: null
+  origin: owner:2026-11-20
+  note: 'self-description: the organisation''s published contact address.'

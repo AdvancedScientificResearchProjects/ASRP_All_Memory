@@ -1,0 +1,115 @@
+entity: denis-banchenko
+facts:
+- id: denis-banchenko.orcid
+  claim: Banchenko's ORCID iD is 0000-0002-1286-2981.
+  status: proven
+  source: https://pub.orcid.org/v3.0/0000-0002-1286-2981
+  as_of: '2026-07-14'
+  checked: '2026-07-14'
+  external: ok
+  say_en: 'ORCID iD: 0000-0002-1286-2981.'
+  say_ru: 'ORCID: 0000-0002-1286-2981.'
+  supersedes: null
+  origin: v1:materials/identifiers.md:34
+- id: denis-banchenko.repo-denis-banchenko-workspace
+  claim: 'GitHub repository AdvancedScientificResearchProjects/DENIS_BANCHENKO_WORKSPACE (private; role: личное рабочее пространство;
+    language Shell; last push 2026-02-05) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/DENIS_BANCHENKO_WORKSPACE
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:312
+  also:
+  - v1:materials/repositories.json:1747
+- id: denis-banchenko.repo-personal-lord-guardian
+  claim: 'GitHub repository AdvancedScientificResearchProjects/PERSONAL_LORD_GUARDIAN (private; role: личное рабочее пространство;
+    language Python; last push 2026-02-06) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/PERSONAL_LORD_GUARDIAN
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:313
+  also:
+  - v1:materials/repositories.json:2307
+- id: denis-banchenko.repo-taro
+  claim: 'GitHub repository AdvancedScientificResearchProjects/TARO (private; role: личное рабочее пространство; language
+    Java; last push 2026-01-14) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/TARO
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:314
+  also:
+  - v1:materials/repositories.json:2497
+- id: denis-banchenko.holds-3-of-4-us-copyrights
+  claim: 3 of 4 US Copyright registrations (TXu002114560, TXu002116250, TXu002122428) list Denis Banchenko personally as claimant,
+    not ASRP LLC; only VAu001586295 is registered to ASRP LLC.
+  status: proven
+  source: sources/legal/corporate/README.md:89
+  also:
+  - sources/legal/corporate/README.md:90
+  - sources/legal/corporate/README.md:91
+  - sources/legal/corporate/README.md:92
+  as_of: '2026-07-14'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: 'no'
+  say_en: Some ASRP-related works are registered to the founder personally.
+  say_ru: Часть работ ASRP зарегистрирована на основателя лично.
+  supersedes: null
+  origin: v1:materials/identifiers.md:126-127
+- id: denis-banchenko.kazpatent-repos-personal-account
+  claim: All 7 Kazpatent documentation repos live under the personal GitHub account denisbanchenko, outside the ASRP organisation
+    — a single point of failure for the only pre-grant documentation.
+  status: proven
+  source: sources/legal/corporate/README.md:193
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ''
+  say_ru: ''
+  supersedes: null
+  origin: v1:materials/identifiers.md:128-130
+- id: denis-banchenko.role-founder-ceo
+  claim: Banchenko is founder and CEO of ASRP per the team table and the Florida registry listing; his title differs in one
+    study metadata file (see asrp.banchenko-title-conflict).
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:31
+  also:
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Denis Banchenko is the founder and CEO of ASRP.
+  say_ru: Денис Банченко - основатель и CEO ASRP.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: denis-banchenko.school-author-2020
+  claim: In 2020 Banchenko personally ran an online course "The Art of Dreaming - The First Gates" and a course "Artifacts
+    | Amulets", announced on his personal Facebook and Medium profiles; this is his personal teaching activity before the
+    ASRP platform existed.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:162
+  as_of: '2020-10-09'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020.
+  say_ru: До платформы школы ASRP Банченко вёл собственные онлайн-курсы по сновидениям и артефактам в 2020 году.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor

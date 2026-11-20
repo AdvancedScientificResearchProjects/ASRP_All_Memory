@@ -1,0 +1,26 @@
+entity: darpa-baa-access
+facts:
+- id: darpa-baa-access.accreditation
+  claim: ASRP is registered in the DARPA BAA proposal portal (access 2025-09-16); this is NOT a merit award; listed as DARPA
+    on the collaborations page.
+  status: stated
+  source: sources/website-content/tech/pages/collaborations/content.en.md:40
+  as_of: '2025-09-16'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: ASRP is registered to submit proposals in the DARPA BAA system; this is not an award.
+  say_ru: ASRP зарегистрирована для подачи заявок в системе DARPA BAA; это не грант.
+  supersedes: null
+  origin: v1:materials/partnerships-registry.md:31
+- id: darpa-baa-access.registered-2025-09-16
+  claim: DARPA BAA proposal-portal registration on 2025-09-16 (access, not a merit award).
+  status: stated
+  source: v1:materials/chronology.md:60
+  as_of: '2025-09-16'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: ASRP registered on the DARPA BAA proposal portal on 16 September 2025; this is portal access, not an award.
+  say_ru: ASRP зарегистрировалась на портале предложений DARPA BAA 16 сентября 2025 г.; это доступ к порталу, не грант.
+  supersedes: null
+  origin: v1:materials/chronology.md:60

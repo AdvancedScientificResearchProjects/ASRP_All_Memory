@@ -1,0 +1,17 @@
+entity: valeria-ovseannicova
+facts:
+- id: valeria-ovseannicova.role-cbe
+  claim: Ovseannicova is co-founder and Chief Biomedical Engineer (CBE) of ASRP per the team table and the Florida registry
+    listing; the team table also credits her with authoring the plasma, agri and yeast protocols (not verified).
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:25
+  also:
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Valeria Ovseannicova is co-founder and Chief Biomedical Engineer of ASRP.
+  say_ru: Валерия Овсянникова - сооснователь и главный биомедицинский инженер ASRP.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor

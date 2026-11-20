@@ -1,0 +1,17 @@
+entity: uap-course-agent-team
+facts:
+- id: uap-course-agent-team.repo-asrp-uap-reverse-engineering-course
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Course (private; role: курс (флагман);
+    language Python; last push 2026-11-08) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Course
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:82
+  also:
+  - v1:materials/repositories.json:1447
+  verified_by: provenance-auditor

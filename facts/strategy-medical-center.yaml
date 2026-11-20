@@ -1,0 +1,15 @@
+entity: strategy-medical-center
+facts:
+- id: strategy-medical-center.partner-collaborations-page
+  claim: Medical Center 'Strategy' (biomedical / stress diagnostics) is listed as a partner on asrp.tech/collaborations; Grivtsova
+    is team member, co-author and partner; ties to publication pub-grivtsova-stress (10.58372/2835-6276.1206).
+  status: stated
+  source: sources/website-content/tech/pages/collaborations/content.en.md:20
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Medical Center 'Strategy' is listed as a collaboration partner on the ASRP site.
+  say_ru: Медицинский центр «Стратегия» указан как партнёр на сайте ASRP.
+  supersedes: null
+  origin: v1:materials/partnerships-registry.md:26
+  verified_by: provenance-auditor

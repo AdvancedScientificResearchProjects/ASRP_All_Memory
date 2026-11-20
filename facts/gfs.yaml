@@ -1,0 +1,426 @@
+entity: gfs
+facts:
+- id: gfs.c9-working-product
+  claim: 'Claim: GFS is a working product with a public API (site plans Free/Pro/Enterprise, /api/public/plans returns 200).'
+  status: refuted
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
+  as_of: 2026-08-11
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: 'no'
+  say_en: GFS currently has a billing/storefront plane but no reachable forecast or analysis API.
+  say_ru: У GFS сейчас есть биллинг/витрина, но нет доступного API прогнозов или анализа.
+  ledger: C9
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:51
+- id: gfs.c9-no-routes
+  claim: The live API publishes 24 paths / 33 operations on /api/docs-json with no analyze, forecast or predict route; the
+    forecast-requests module is specified but not built.
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
+  as_of: 2026-08-11
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: The live GFS API exposes only admin/billing routes (24 paths, 33 operations); no forecast route.
+  say_ru: Живой API GFS отдаёт только админ/биллинг-маршруты (24 пути, 33 операции); маршрута прогноза нет.
+  ledger: C9
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:51
+- id: gfs.c9-410
+  claim: The historical /gfs-api path returns 410 Gone, disabled 2026-08-06 as a security fix (unauthenticated proxy, about
+    77 routes, a private key in env).
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:76
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:48
+  as_of: 2026-08-06
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: Line fixed 73-74->76 (410 Gone, retired 2026-08-06 as security fix). The details "about 77 routes, private key in
+    env" were not checked.
+  external: caveat
+  say_en: The old GFS API path was switched off on 2026-08-06 for security reasons.
+  say_ru: Старый путь API GFS отключён 2026-08-06 из соображений безопасности.
+  ledger: C9
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:51
+- id: gfs.c9-active-label
+  claim: The site label 'Active' applies to billing/storefront, not to forecasts; the product plane has been unavailable since
+    2026-08-06.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:122
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: 'Downgraded: source shows a billing control plane without a product plane (call-graph:122); the site label "Active"
+    itself was not located in the memory-accessible sources (MONEY_FLOW:44 uses "active-dev" for GFS).'
+  external: caveat
+  say_en: The 'Active' label refers to billing and storefront, not to forecasting.
+  say_ru: Ярлык «Active» относится к биллингу и витрине, а не к прогнозированию.
+  ledger: C9
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:51
+- id: gfs.c9-graphql
+  claim: The second entry asrp.tech/public-graphql is 'probably dead' but 'still undetermined without server access'; not
+    checked.
+  status: open
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/README.md:203-207
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: A second GFS entry point (GraphQL on the corporate site) is probably dead; this is not verified.
+  say_ru: Второй вход GFS (GraphQL на корпоративном сайте), вероятно, не работает; не проверено.
+  ledger: C9
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:51
+- id: gfs.c10-biosensors
+  claim: 'Claim: GFS analyses biosensor data (EEG, GSR, ANS). Code accepts only free-text dream_text + date + language; repo-wide
+    grep for biosensor/eeg/gsr/galvanic/astrolog/natal gives 0 code hits.'
+  status: refuted
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:543
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:24
+  as_of: 2026-08-11
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: 'Re-pointed: gfs-website is not in ext cache; DECISIONS:543 states no biosensor ingestion path exists, MASTER_reconciliation:24
+    records the homepage claim. The 0-hits grep count was not re-run.'
+  external: 'no'
+  say_en: GFS does not analyse biosensor data; it processes free-text dream descriptions.
+  say_ru: GFS не анализирует данные биосенсоров; обрабатывается свободный текст описаний снов.
+  ledger: C10
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:52
+- id: gfs.c14-broad
+  claim: There is no wallet/trading code in the organisation (broad reading).
+  status: refuted
+  source: v1:materials/claims-ledger.md:56
+  as_of: 2026-08-11
+  checked: 2026-08-11
+  external: 'no'
+  say_en: GFS code does include a Polymarket betting module (gfs-model/app/services/betting); it is unrelated to Kapusta/GMS.
+    Security details are kept out of the memory.
+  say_ru: В коде GFS есть модуль ставок на Polymarket (gfs-model/app/services/betting); к Kapusta/GMS он не относится. Детали
+    безопасности в память не вносятся.
+  ledger: C14
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:56
+  note: Refuted claim kept in `claim`; the true statement is in say_*.
+- id: gfs.mf59-title
+  claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System'
+    (identifiers.md).
+  status: refuted
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:67
+  also:
+  - sources/ecosystem-map/graph/MONEY_FLOW.md:44
+  as_of: 2026-07-14
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: Line fixed 59->67 (also 44). external set to no (refuted wording).
+  external: 'no'
+  say_en: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
+  say_ru: Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
+  ledger: MF-stale
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:83
+- id: gfs.us-copyright-2018-08-27
+  claim: US Copyright TXu002114560 'Global Foresight System' registered 2018-08-27 (claimant Banchenko personally); GFS was
+    recorded 7 years before the product.
+  status: proven
+  source: sources/legal/corporate/metadata.yaml:56
+  also:
+  - sources/legal/corporate/metadata.yaml:57
+  as_of: '2018-08-27'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: GFS was registered with the US Copyright Office in 2018 (TXu002114560, title 'Global Foresight System'), by an individual
+    author, not the company.
+  say_ru: GFS зарегистрирована в US Copyright Office в 2018 г. (TXu002114560, название 'Global Foresight System') на физлицо,
+    не на компанию.
+  supersedes: null
+  origin: v1:materials/chronology.md:26
+- id: gfs.api-disabled-2026-08-06
+  claim: GFS /gfs-api disabled 2026-08-06 (410 Gone, security fix); product plane unavailable (claims-ledger C9).
+  status: stated
+  source: v1:materials/chronology.md:108
+  as_of: '2026-08-06'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The GFS API endpoint was switched off on 6 August 2026 for a security fix.
+  say_ru: API-эндпоинт GFS отключён 6 августа 2026 г. из-за исправления безопасности.
+  supersedes: null
+  origin: v1:materials/chronology.md:108
+- id: gfs.definition
+  claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Official US Copyright
+    title is ''Foresight'', not ''Forecasting'' (TXu002114560); Kazpatent application KZ 2025/1096.1; rating substrate Kapusta.money
+    is [design]; biosensor input and forecast API routes - C9/C10.'
+  status: stated
+  source: v1:materials/glossary.md:32
+  also:
+  - v1:materials/glossary.md:33
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available
+    in the product.
+  say_ru: GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны.
+  supersedes: null
+  origin: v1:materials/glossary.md:32
+- id: gfs.repo-asrp-gfs-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gfs-core (private; role: GFS; language Shell; last push
+    2026-11-07) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-core
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:120
+  also:
+  - v1:materials/repositories.json:627
+- id: gfs.repo-asrp-gfs-staff-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gfs-staff-website (private; role: GFS; last push 2026-09-29)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-staff-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:121
+  also:
+  - v1:materials/repositories.json:637
+- id: gfs.repo-gfs-api
+  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-api (private; role: GFS; language TypeScript; last push
+    2026-11-08) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-api
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:124
+  also:
+  - v1:materials/repositories.json:1957
+- id: gfs.repo-gfs-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-infrastructure (private; role: GFS; language Shell; last
+    push 2026-11-08) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:125
+  also:
+  - v1:materials/repositories.json:1967
+- id: gfs.repo-gfs-mcp
+  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-mcp (private; role: GFS; language TypeScript; last push
+    2026-03-22) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-mcp
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:126
+  also:
+  - v1:materials/repositories.json:1977
+- id: gfs.repo-gfs-model
+  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-model (private; role: GFS; language Python; last push 2026-10-09)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-model
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:127
+  also:
+  - v1:materials/repositories.json:1987
+- id: gfs.repo-gfs-telegram-bot
+  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-telegram-bot (private; role: GFS; last push 2026-01-09)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-telegram-bot
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:128
+  also:
+  - v1:materials/repositories.json:1997
+- id: gfs.repo-gfs-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-website (private; role: GFS; language Vue; last push 2026-11-08)
+    belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/gfs-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:129
+  also:
+  - v1:materials/repositories.json:2007
+- id: gfs.repo-global-forecasting-system-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/Global_Forecasting_System_Study (private; role: GFS; language
+    HTML; last push 2026-11-17) belongs to this entity. Connected to memory at sources/research-hub/studies/global-forecasting-system.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:130
+  also:
+  - v1:materials/repositories.json:2027
+- id: gfs.idea-first-text-2024-10-06
+  claim: 'The earliest GFS-precursor text in ASRP media is the interview "You have - match!" (publication_date 2024-10-06):
+    Banchenko says that when processing employees'' dreams "before a person consciously makes a decision ... their subconscious
+    has already formed certain intentions", which can be "predicted in advance". It predates the first GFS Kazpatent filing
+    of 2024-11-27 by 52 days.'
+  status: proven
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  as_of: 2024-10-06
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent
+    filing; this is a statement of the idea, not a validated result.
+  say_ru: Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, до первой патентной заявки; это
+    высказывание идеи, а не проверенный результат.
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor
+- id: gfs.antenna-hypothesis
+  claim: GFS repo lists "The brain as an antenna of the H-field" as mechanism hypothesis 2 (hyperbolic fields of Pavlov/Kokarev,
+    Kazakov "Time Beacons"), calling it "the direct link" to the ASRP Hyperbolic Field studies. It is a stated hypothesis;
+    the repo gives no experiment for it.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:17
+  also:
+  - sources/research-hub/studies/global-forecasting-system/guide/ECOSYSTEM.md:50
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: caveat
+  say_en: One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested
+    hypothesis.
+  say_ru: Одна из четырёх гипотез механизма в исследовании GFS предполагает, что мозг принимает гиперболическое поле; гипотеза
+    не проверена.
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor
+- id: gfs.first-appearance
+  claim: Earliest dated record of the GFS idea is the US copyright TXu002114560 "Global Foresight System" registered 2018-08-27;
+    the earliest text of the forecasting system under the name GFS is the forecasting paper of 2024-07-04 (abstract and p11,
+    "Global Event Forecasting System (GFS)").
+  status: proven
+  source: sources/legal/corporate/metadata.yaml:56
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:7
+  as_of: '2018-08-27'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The name Global Foresight System was registered as a copyright in 2018; the forecasting paper of July 2024 is the
+    first article to describe GFS.
+  say_ru: Название Global Foresight System зарегистрировано как авторское право в 2018 году; статья о прогнозировании от июля
+    2024 года первой описывает GFS.
+  supersedes: null
+  origin: sleep:B1
+- id: gfs.media-precursor-2024-06-10
+  claim: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states"
+    and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match"
+    (2024-10-06) that the memory counts as the first predict-from-dreams statement.
+  status: stated
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5
+  as_of: '2024-06-10'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A June 2024 interview already tied dreams to global markets.
+  say_ru: Интервью июня 2024 года уже связывало сны с мировыми рынками.
+  supersedes: null
+  origin: sleep:B1
+- id: gfs.build-versions-2025
+  claim: GFS built at Theta EuroCon Berlin 2025-09-07..11; v0.1.0 MVP 2025-09-12; v1.0.0 'Production' 2025-10-14; v2.0.0 only
+    planned (Q4 2025 - Q3 2026).
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/version-history.md:9
+  also:
+  - sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/version-history.md:25
+  - sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GFS v0.1.0 (MVP) dates from 12 September 2025; v1.0.0 is labelled 'Production' (14 October 2025); v2.0.0 is a plan.
+  say_ru: GFS v0.1.0 (MVP) датирован 12 сентября 2025; v1.0.0 помечена «Production» (14 октября 2025); v2.0.0 — план.
+  supersedes: null
+  origin: v1:maps/studies/global-forecasting-system.md:35-36
+- id: gfs.public-plans-prices-measured
+  claim: 'Measured: /gfs-api returned 410 Gone; /api/public/forecast-requests and /api/analyze returned 404; the public plans
+    endpoint returned 200 with Free $0 / Pro $29 / Enterprise $299.'
+  status: proven
+  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:48
+  also:
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:52
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The GFS public plans (Free $0 / Pro $29 / Enterprise $299) were measured as listed, while the analysis endpoints
+    did not respond.
+  say_ru: Публичные тарифы GFS (Free $0 / Pro $29 / Enterprise $299) измерены, а конечные точки анализа не отвечали.
+  supersedes: null
+  origin: v1:maps/studies/global-forecasting-system.md:75
+- id: gfs.publication-chain-cites
+  claim: The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation
+    paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract
+    calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.
+  status: proven
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  also:
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p18
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: ok
+  say_en: Each later ASRP paper in the forecasting line cites the earlier ones.
+  say_ru: Каждая следующая статья линии прогнозирования цитирует предыдущие.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: page numbers are PDF pages; verified by text extraction 2026-11-20
+- id: gfs.chain-copyright-name-only
+  claim: No document located links the 2018 copyright 'Global Foresight System' (TXu002114560) to the 2024 forecasting paper
+    or to the patent applications beyond the shared name; the 2018 deposit is the earliest dated record of the name, not documented
+    as the origin of the 2024 design.
+  status: open
+  source: sources/legal/corporate/metadata.yaml:56
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The 2018 copyright and the later forecasting work share a name; no document shows the later work derives from it.
+  say_ru: Копирайт 2018 г. и позднее прогнозирование связаны названием; документа о происхождении нет.
+  supersedes: null
+  origin: agent:2026-11-20

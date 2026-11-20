@@ -1,0 +1,31 @@
+entity: era-2023-dream-publications
+facts:
+- id: era-2023-dream-publications.media-wave-2023
+  claim: 20 of 29 media-document folders carry a 2023 publication_date (metadata.yaml line 11); the 2023 media wave is dream
+    and lucid-dreaming content.
+  status: proven
+  source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: In 2023 ASRP media published a wave of lucid-dreaming articles.
+  say_ru: В 2023 году медиа ASRP опубликовало волну статей об осознанных сновидениях.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+  note: Source line pointed at a 2024 article; replaced by a 2023 one. Count 20 of 29 re-counted from all metadata.yaml files.
+- id: era-2023-dream-publications.media-chronology
+  claim: Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming topics), 3 are 2024 and 6 are 2025;
+    the deep-tech items (you-have-match, asrpart, hyperbolic fields, UAP interview, Blockjam, Dubna) fall in 2024-10 to 2025-12.
+  status: proven
+  source: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11:11
+  also:
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml
+  as_of: 2026-11-20
+  checked: '2026-11-20'
+  external: ok
+  say_en: ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024.
+  say_ru: Медиа ASRP начинались с тем осознанных снов в 2023 году и перешли к deep-tech темам с конца 2024 года.
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor

@@ -1,0 +1,47 @@
+entity: ecp-2026-04-04-session
+facts:
+- id: ecp-2026-04-04-session.c28-dataset
+  claim: 'Claim: the ECP-2026-04-04 session produced the plasma-study dataset. The plasma repo collected data 2026-01-24..02-07
+    (101 photos) with no ''ECP'' label, so it cannot come from a 2026-04-04 session; the UAP repo describes ECP-2026-04-04
+    as a completed ECP session (protocol v2.0) on artifact UAP-FRAG-001. One label is used for two different things; not reconciled,
+    owner question.'
+  status: open
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:148
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+  - sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:42
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: 'no'
+  say_en: The label 'ECP-2026-04-04' is used both for a UAP percipient session and for the plasma dataset; do not cite it
+    as the plasma data source.
+  say_ru: Метка «ECP-2026-04-04» названа и сессией UAP-перципиентов, и датасетом плазмы; как источник данных плазмы не цитировать.
+  ledger: C28
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:70
+- id: ecp-2026-04-04-session.session-2026-04-04
+  claim: 'ECP-2026-04-04: per the UAP repo a completed ECP session on artefact UAP-FRAG-001; publication #11 uses the same
+    label for a plasma dataset collected Jan-Feb - discrepancy (claims-ledger C28).'
+  status: open
+  source: v1:materials/chronology.md:85
+  as_of: '2026-04-04'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: the ECP-2026-04-04 label is used inconsistently across sources.'
+  say_ru: 'Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.'
+  supersedes: null
+  origin: v1:materials/chronology.md:85
+- id: ecp-2026-04-04-session.definition
+  claim: 'ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article
+    10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).'
+  status: stated
+  source: v1:materials/glossary.md:55
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: the label is used inconsistently.'
+  say_ru: 'Внутреннее: метка используется непоследовательно.'
+  supersedes: null
+  origin: v1:materials/glossary.md:55

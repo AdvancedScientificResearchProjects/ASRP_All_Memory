@@ -1,0 +1,106 @@
+entity: asrp
+facts:
+- id: asrp.three-cores
+  claim: 'Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP work rests on three idea cores - (1)
+    consciousness and dreams (lucid-dream induction, dream synchronisation, dream matching), (2) the hyperbolic field with
+    three-dimensional time, (3) dreams as a signal of the future (GFS/GMS); the GFS publication guide lists "the brain as
+    an antenna of the H-field" as a mechanism hypothesis that joins cores 1 and 2.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
+  also:
+  - 'owner: 2026-11-19 overview review (overall picture confirmed)'
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible
+    signal about the future; all are research hypotheses.'
+  say_ru: 'ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал
+    о будущем; всё это исследовательские гипотезы.'
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: asrp.antenna-hypothesis-not-implemented
+  claim: The mechanism hypothesis "the brain as an antenna of the H-field" is a stated hypothesis in the GFS publication guide;
+    no code or data in the corpus implements or tests it.
+  status: open
+  source: sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The link between dreams and the hyperbolic field is a hypothesis, not a tested result.
+  say_ru: Связь снов и гиперболического поля - гипотеза, не проверенный результат.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: asrp.team-roles-stated
+  claim: 'The ecosystem map lists seven leaders: Ovseannicova (CBE, co-founder), Kapustin (CTO, co-founder), Savelyev (CSO),
+    Zmiienko (Senior AI Engineer), Kryliuk (Lead Front-End Developer), Gromyko (Lead Backend Developer), Banchenko (CEO, founder);
+    the table is a copy of the asrp.tech team page and was not compared with it.'
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:25
+  also:
+  - sources/ecosystem-map/docs/TEAM.md:42
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The public team page names founders and five lead engineers and scientists.
+  say_ru: Публичная страница команды называет основателей и пятерых ведущих специалистов.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: asrp.banchenko-title-owner-2026-11-20
+  claim: 'Owner ruling 2026-11-20: Denis Banchenko is the CEO of ASRP. Earlier conflict: team table "CEO, Founder" and Florida
+    registry "CEO" vs "Program Director, Author of Research Methodology & Technology" in the hyperbolic-platform study metadata;
+    the study metadata title is outdated.'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - sources/ecosystem-map/docs/TEAM.md:31
+  - sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  - sources/research-hub/studies/hyperbolic-platform/metadata.yaml:116
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Denis Banchenko is the founder and CEO of ASRP.
+  say_ru: Денис Банченко - основатель и CEO ASRP.
+  supersedes: asrp.banchenko-title-conflict@2026-11-19
+  origin: owner:2026-11-20
+  note: The hyperbolic-platform metadata.yaml:116 title should be corrected in that repo (not done here).
+- id: asrp.whitepaper-seven-coauthors
+  claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per
+    preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:21
+  as_of: '2026-11-17'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The flagship whitepaper has seven credited authors, not only the founders.
+  say_ru: У флагманского whitepaper семь указанных авторов, не только основатели.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+- id: asrp.founders-three-members
+  claim: 'The Florida registry listing for ASRP LLC names three members with roles: Banchenko (CEO), Kapustin (CTO), Ovseannicova
+    (CBE); roles are per asrp.tech/transparency (per the indexed Sunbiz page; the registry itself was not opened directly).'
+  status: stated
+  source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE).'
+  say_ru: 'У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE).'
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+  note: 'record.md Верификация: Sunbiz direct fetch blocked; WebSearch index + bizprofile.net.'
+- id: asrp.ceo-directive-author-order-2026-04-21
+  claim: '2026-04-21 CEO directive: author order in repository tables - Ovseannicova first, Banchenko last.'
+  status: stated
+  source: v1:materials/chronology.md:103
+  as_of: '2026-04-21'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A CEO directive of 21 April 2026 sets the author order in repository tables.
+  say_ru: Директива CEO от 21 апреля 2026 задаёт порядок авторов в таблицах репозиториев.
+  supersedes: null
+  origin: v1:materials/chronology.md:103

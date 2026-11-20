@@ -1,0 +1,16 @@
+entity: blokhin-dreaming-cell
+facts:
+- id: blokhin-dreaming-cell.definition
+  claim: 'Blokhin Dream Network Concept: the ''Blokhin cell'' / network model of dreams (within publication #6); author Ilya
+    S. Blokhin (Sleep Cube / Dreaming-Cell / Dream-Network = one person, co-author Dorokhov); NOT Tatyana Blokhina (IHNA RAS,
+    a different person).'
+  status: stated
+  source: v1:materials/glossary.md:78
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana
+    Blokhina.
+  say_ru: Концепция сети снов Блохина — модель Ильи С. Блохина; не путать с Татьяной Блохиной.
+  supersedes: null
+  origin: v1:materials/glossary.md:78

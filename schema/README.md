@@ -1,0 +1,135 @@
+---
+title: "Memory v2 schema — neurons, facts, synapses"
+title_ru: "Схема памяти v2 — нейроны, факты, синапсы"
+type: moc
+lang: en
+status: draft
+updated: 2026-11-20
+related: ["[[ADR-0005-memory-v2-brain]]"]
+---
+
+# Memory v2 schema (ADR-0005 D1–D2; phase 2 — finalised after the coverage inventory)
+
+Machine-checked by `tools/check.py --schema`. YAML everywhere; EN canon; RU only in `*_ru` / `say_ru` fields.
+
+## 1. Neurons — `entities.yaml`
+One list, one row per thing you can think about. `id` is stable, kebab-case, never reused.
+
+```yaml
+- id: fbhfs                       # stable key; old v1 slug if there was one
+  name: Fractal Biomedical Hyperbolic Field System
+  name_ru: Фрактальная биомедицинская система гиперболических полей
+  aliases: [FBHFS, ФБСГП]
+  kind: patent-application        # closed list below
+  direction: hyperbolic-field     # id of a `direction` neuron (or null)
+  status: active                  # active | planned | dormant | closed | refuted | unknown
+  ids: {kz_patent: "2025/1095.1"} # closed key list = v1 AGENTS.md ids
+  since: 2025                     # first documented year (YYYY or YYYY-MM-DD), null if unknown
+  home: projects/fbhfs.md         # story page, only if one exists
+```
+
+**`kind` (closed):** `company` · `legal-entity` · `direction` · `idea` · `concept` · `method` · `project` ·
+`product` · `study` · `work` (article, course, book, talk, video, whitepaper) · `patent-application` · `ip-record`
+(copyright, trademark, licence) · `person` · `organization` (institution, partner, funder, publisher) ·
+`grant-application` · `event` · `era` · `channel` (site, social, media outlet) · `flow`.
+
+## 2. Facts — `facts/<entity-id>.yaml`
+Everything checkable about one neuron. A fact has exactly one home (ADR-0002).
+
+```yaml
+entity: fbhfs
+facts:
+  - id: fbhfs.applicants                 # <entity>.<short-key>, unique
+    claim: "Applicants are individuals; the KZ LLP is only correspondence address and fee payer."
+    status: proven                       # proven (document shows it) | stated (someone says so) |
+                                         # open (unclear/contested) | refuted (documents contradict)
+    source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:41
+    also: [ext/Kazpatent_Global_Forecasting_System_Patent/README.md:57]
+    as_of: 2026-06-06                    # date the claim is true for
+    checked: 2026-11-19                  # last check against the source
+    external: caveat                     # ok | caveat | no   — may it be said outside
+    say_en: "Patent applications are filed by the inventors as individuals."
+    say_ru: "Заявки поданы изобретателями как физическими лицами."
+    supersedes: null                     # id@date of the replaced version (history kept)
+    origin: v1:materials/identifiers.md  # where the fact came from (migration audit)
+```
+Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
+`refuted` keeps the false wording in `claim` and the correction in `say_*`. Students' data, biodata, counterparty
+personal data — never (memory-policy.md).
+
+## 3. Strong synapses — `links/strong.yaml` (canon, curated)
+```yaml
+- {from: fbhfs, type: built_on, to: hyperbolic-field-theory, source: "path:line", status: proven}
+```
+**`type` (closed, 24):**
+
+| type | meaning | typical from → to |
+|---|---|---|
+| `part_of` | belongs to | project → direction, study → project |
+| `built_on` | depends on idea/result | project → idea, idea → idea |
+| `grew_out_of` | historically emerged from | project → earlier project/era |
+| `applies` | applies a method/concept | study → method |
+| `tests` | is an experiment of | study → idea |
+| `produces` | output | project → work/product |
+| `describes` | text about | work → project/idea |
+| `cites` | cites | work → work |
+| `published_in` | venue | work → organization/channel |
+| `authored_by` | author | work → person |
+| `role` | person's role (role in `note`) | person → company/project |
+| `member_of` | belongs to organisation | person → organization |
+| `protects` | IP covers | patent-application → project/idea |
+| `filed_by` | applicant/claimant | patent-application/ip-record → person/legal-entity |
+| `holds` | holds asset/right/licence | legal-entity → ip-record |
+| `operates` | runs | legal-entity → product/channel |
+| `funded_by` | money came from | project/company → organization/person |
+| `applied_to` | application to funder | grant-application → organization |
+| `promotes` | channel/work advertises | channel/work → product/project |
+| `teaches` | course teaches | work → concept/method |
+| `flows_to` | knowledge/people/money move | direction → direction (flow id in `via`) |
+| `supersedes` | replaces | anything → older same-kind |
+| `same_as` | identity across names | entity → entity (merge candidate) |
+| `contradicts` | documents disagree | fact/work → fact/work |
+| `during` | happened in era | event/project → era |
+
+## 4. Weak synapses — `links/weak.yaml` (hypotheses, never facts)
+```yaml
+- from: daat-2020
+  to: hyperbolic-daat-crystal
+  kind: lineage            # lineage | shared-person | shared-term | shared-date | co-mention | semantic | usage
+  weight: 0.42             # 0..1, changed only by tools/learn.py
+  confidence: medium       # low | medium | high — how sure the finder is
+  why: "Same name and crystal concept in 2020 school materials and the 2026 study protocol."
+  evidence: ["sources/...:12", "ext/...:30"]
+  found_by: sleep:sonnet   # script:<name> | sleep:<model> | usage
+  found_at: 2026-11-20
+```
+
+## 5. Usage — `usage/log.jsonl`
+One JSON line per finished agent task: `{"ts", "task", "nodes": [...ids], "files": [...], "helpful": [...ids]}`.
+`tools/learn.py` turns co-usefulness into weights on weak synapses (decay half-life 60 days); proposes
+weak → strong when a weak link was helpful ≥ 3 times (acceptance by verifier, owner for sensitive kinds).
+
+## 6. Story pages — `company.md`, `directions/`, `ideas/`, `projects/`, `flows/`, `people/`
+One page = one neuron that has a story (why it exists, what it is built on, where it leads). EN. Frontmatter:
+```yaml
+---
+id: hyperbolic-field          # = entities.yaml id (page path is that neuron's `home`)
+kind: direction               # company | direction | idea | project | flow | person | era
+title: "Hyperbolic field"
+status: draft                 # draft | verified
+updated: 2026-11-20
+---
+```
+Rules: pages explain and connect; **every number, date, status or ID in a page cites a fact id** in the form
+`[f:fbhfs-patent.applicants]` (check.py verifies the id exists and flags numbers without a nearby fact ref).
+Every page has a `## Built on` and `## Leads to` section (strong links, plus weak ones marked "(hypothesis)").
+Flows also have `## Evidence status`: `file` (a document shows the flow) / `self-report` / `claim only`.
+No placeholders, no TODO. Unknown → say "not documented" and add an open fact.
+
+## 7. Speech rules — `rules/speech.yaml`
+`{id, pattern, unless, say, source}`; `tools/check.py FILE` flags sentences that break them (sites, articles,
+decks before publishing). New rule = new row + source.
+
+## 8. Sensitive writes — `proposals/`
+New facts about patents, money, legal status, people, or anything set `external: ok` for the first time, are
+written with `external: no` and listed in `proposals/<topic>.md` (fact id + one line why) until the owner says yes.

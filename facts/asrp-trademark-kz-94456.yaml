@@ -1,0 +1,16 @@
+entity: asrp-trademark-kz-94456
+facts:
+- id: asrp-trademark-kz-94456.logo-mark
+  claim: KZ trademark No. 94456 (RGP National Institute of Intellectual Property, Ministry of Justice of KZ, 2024-09-30) covers
+    the ASRP logo, not a product (verified media-documents/asrpart 2026-07-14).
+  status: proven
+  source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:43
+  as_of: '2024-09-30'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Primary: article reproduces certificate No. 94456 of 30.09.2024 (logo). The registry text index lists the holder as the individual Banchenko, not ASRP LLC."
+  external: ok
+  say_en: Kazakhstan trademark 94456 protects the ASRP logo, not a product.
+  say_ru: Товарный знак РК № 94456 защищает логотип ASRP, не продукт.
+  supersedes: null
+  origin: v1:materials/identifiers.md:31

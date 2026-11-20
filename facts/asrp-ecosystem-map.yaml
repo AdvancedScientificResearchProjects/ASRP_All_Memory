@@ -1,0 +1,179 @@
+entity: asrp-ecosystem-map
+facts:
+- id: asrp-ecosystem-map.claims-vs-evidence-count
+  claim: 'Thirteen detail pages each end with an evidence-status table; 121 rows are marked NOT VERIFIED (most: TRACK_RECORD
+    15, OUTREACH 14, PATHS_TO_MONEY_RESEARCH 13, ECOSYSTEM 12, PATHS_TO_MONEY_PRODUCTS 12, LEGAL_ENTITIES 10) and the pages
+    carry the note ''as of 2026-Q2, stated by the project''.'
+  status: stated
+  source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:11
+  also:
+  - sources/ecosystem-map/docs/TRACK_RECORD.md
+  - sources/ecosystem-map/docs/OUTREACH.md
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The ecosystem map is a self-portrait; 121 of its evidence rows are not verified.
+  say_ru: Карта экосистемы — автопортрет; 121 строка её таблиц доказательств не подтверждена.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+  note: count derived by grep 'NOT VERIFIED' over the 13 English detail pages (ECOSYSTEM 12, FUNDING 8, LEGAL_ENTITIES 10,
+    MEDIA_AND_CHANNELS 7, OUTREACH 14, PARTNERSHIPS_AND_TERMS 7, PATHS_TO_MONEY_PRODUCTS 12, PATHS_TO_MONEY_RESEARCH 13, ROADMAP
+    4, RESEARCH_AND_IP 6, TEAM 4, TARGET_MARKETS 9, TRACK_RECORD 15 = 121 lines)
+- id: asrp-ecosystem-map.holder-claim
+  claim: The map states the KZ entity holds the patent portfolio (6 Kazpatent filings plus 1 PCT) and marks that NOT VERIFIED;
+    application documents name individuals as applicants.
+  status: refuted
+  source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:53
+  also:
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:91
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The patent applications are filed by the inventors as individuals.
+  say_ru: Патентные заявки поданы изобретателями как физлицами.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: asrp-ecosystem-map.uk-reinstatement-claim
+  claim: The map says a UK entity is under corporate-status reinstatement (NOT VERIFIED on the page); Companies House shows
+    the entity dissolved on 2019-03-26.
+  status: refuted
+  source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17
+  also:
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:90
+  - sources/legal/corporate/entities/asrp-uk-entity/record.md:13
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The UK entity is dissolved; no reinstatement is documented.
+  say_ru: Британское юрлицо ликвидировано; восстановление не документировано.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: asrp-ecosystem-map.patent-table-stale
+  claim: The map's patent table shows drift as 'KZ 413554, registration pending' (413554 is an incoming number), Axionetic
+    as 'KZ 2025/0592.1 + PCT 412362, substantive exam' (the PCT is deemed withdrawn), and Body Food as patent no. 7 (it is
+    a US copyright).
+  status: proven
+  source: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:40
+  also:
+  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:41
+  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:45
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Use the registry numbers and stages, not the ecosystem map patent table.
+  say_ru: Использовать номера и стадии из реестра, а не таблицу патентов карты экосистемы.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: asrp-ecosystem-map.patron-figure
+  claim: The map's 22 named patron amounts re-add to about 164.1 thousand USD (rounded to about 165 thousand); that the patrons
+    actually paid is STATED only, with no payment records in the repository.
+  status: stated
+  source: sources/ecosystem-map/docs/FUNDING.md:21
+  also:
+  - sources/ecosystem-map/docs/FUNDING.md:74
+  - sources/ecosystem-map/docs/FUNDING.md:75
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: About 165 thousand USD from patrons is the project's own figure, not independently confirmed.
+  say_ru: Около 165 тыс. USD от патронов — собственная цифра проекта, независимо не подтверждена.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: asrp-ecosystem-map.accreditation-framing
+  claim: The map lists DARPA BAA proposal-portal access (2025-09-16) under 'Accreditations & Credentials'; it is submission
+    access, and ASRP's three 2026 DARPA abstracts were rejected.
+  status: proven
+  source: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:59
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: DARPA portal access is registration for submitting proposals, not a credential of partnership.
+  say_ru: Доступ к порталу DARPA — регистрация для подачи заявок, а не партнёрство.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: asrp-ecosystem-map.six-clusters
+  claim: 'The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal,
+    research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field
+    studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System,
+    ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).'
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:39
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:44
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: ASRP describes itself as six clusters.
+  say_ru: ASRP описывает себя как шесть кластеров.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-ecosystem-map.designed-data-flow
+  claim: The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed an analytical layer that produces
+    publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate;
+    its own evidence table marks both the student raw-data claim and the Kapusta mechanism NOT VERIFIED.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:56
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:60
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:154
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:155
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The data flow from school and bot into forecasts is a design, not a documented working pipeline.
+  say_ru: Поток данных из школы и бота в прогнозы — замысел, а не подтверждённый конвейер.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-ecosystem-map.inspira-in-daat-stack
+  claim: The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal stack (crystal + Inspira-X + neurointerface)
+    and as an ASRP.drift module; the DAAT study does not combine them.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:96
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:99
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built.
+  say_ru: Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: the study-side contradiction is in daat-crystal.c16-working-stack and hyperbolic-daat-crystal.c16-design
+- id: asrp-ecosystem-map.gms-meta-cluster
+  claim: The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money
+    into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:114
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:23
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:109
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: GMS is the umbrella concept that ties five projects together on paper.
+  say_ru: GMS — зонтичная концепция, связывающая пять проектов на бумаге.
+  supersedes: null
+  origin: agent:2026-11-20
+- id: asrp-ecosystem-map.one-account-claim
+  claim: The map claims one account gives access to every service (media, journal, school, bot, marketplace layer); its evidence
+    table marks this NOT VERIFIED.
+  status: stated
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:149
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A single account for all services is a claim with no evidence.
+  say_ru: Единая учётная запись для всех сервисов — заявление без доказательств.
+  supersedes: null
+  origin: agent:2026-11-20

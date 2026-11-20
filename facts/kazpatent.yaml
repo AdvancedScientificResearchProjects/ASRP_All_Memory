@@ -1,0 +1,207 @@
+entity: kazpatent
+facts:
+- id: kazpatent.no-granted-patents
+  claim: 'No document in the corpus shows a grant: the 2026-07-14 cabinet snapshot (l.26-30) lists only applications at examination/registration
+    stages; 2025/0592.1 and 2025/0914.1 are not in it.'
+  status: stated
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-30
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Patent applications are filed by the inventors as individuals; no grant is documented as of 2026-07-14.
+  say_ru: Заявки поданы изобретателями как физлицами; выдача патента по документам не подтверждена на 2026-07-14.
+  supersedes: null
+  origin: v1:materials/identifiers.md:52
+  note: absence in corpus
+  verified_by: provenance-auditor
+- id: kazpatent.documented-count
+  claim: 'Documented count (2026-11-19): 6 numbered national Kazpatent applications (2025/1095.1, 2025/0914.1, 2025/1096.1,
+    2025/1097.1, 2025/0592.1, 2026/0347.1) + 2 withdrawn predecessors (2024/0998.1 Axionetic, 2024/1018.1 GFS) + 1 PCT application
+    deemed withdrawn (PCT/KZ2026/000010); a Body Food application is not documented; 0 granted. The older formula ''7 KZ +
+    1 PCT'' survives only by owner decision (caveat h).'
+  status: stated
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-30
+  also:
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:38-39
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:37
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Six numbered Kazakh patent applications are documented (filed by the inventors); no grant is documented as of 2026-07-14.
+  say_ru: Документально подтверждены шесть номерных заявок в Казпатент (подали изобретатели); выдача не подтверждена на 2026-07-14.
+  supersedes: null
+  origin: v1:materials/identifiers.md:67
+  note: 'Aggregate count is derived: cabinet l.26-30 shows 4 national + PCT record; 2024/0998.1 withdrawn confirmed (Axionetic
+    README:38-39); 2024/1018.1 GFS withdrawn and PCT deemed withdrawn not re-found at a line.'
+  verified_by: provenance-auditor
+- id: kazpatent.cabinet-snapshot
+  claim: Authenticated cabinet newcab.kazpatent.kz (2026-07-14) shows four national applications (1095.1, 1096.1, 1097.1,
+    0347.1) plus the PCT record 2026/000010; national 2025/0592.1 and 2025/0914.1 are absent from the snapshot.
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:60
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The cabinet snapshot of 2026-07-14 does not show every application.
+  say_ru: Снимок кабинета на 2026-07-14 показывает не все заявки.
+  supersedes: null
+  origin: v1:materials/identifiers.md:175
+  verified_by: provenance-auditor
+- id: kazpatent.filing-dates-cabinet-vs-office
+  claim: 'Filing dates differ between cabinet and office letters: FBHFS and GFS cabinet 2025-11-07 vs office 2025-11-08; drift
+    cabinet 2025-11-12 (fee payment date) vs office 2026-03-24; PCT cabinet 2025-11-08 vs office 2026-03-07.'
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:112
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-29
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:74
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
+  as_of: '2026-07-14'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Cabinet and office filing dates differ; the office letter prevails.
+  say_ru: Даты подачи в кабинете и письмах ведомства различаются; приоритет у письма ведомства.
+  supersedes: null
+  origin: v1:materials/identifiers.md:191
+  verified_by: provenance-auditor
+- id: kazpatent.foreign-applicant-attorney-requirement
+  claim: 'On 2026-05-18 the office required a KZ patent attorney because applicants include foreign individuals (notices for
+    2025/1095.1, 2025/1096.1, 2025/1097.1; query for 2026/0347.1 with response deadline 2026-08-18, otherwise deemed withdrawn
+    per art. 22(3)). ~2026-06-06 a summary letter on six applications objected and asked about replacing applicants with the
+    LLP; no office reply or attorney appointment is in the corpus. OPEN: current status of all six applications must be checked
+    in the cabinet.'
+  status: open
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87
+  also:
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:62
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
+  as_of: '2026-06-06'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The current status of the six applications is not confirmed; an attorney requirement from May 2026 is unresolved
+    in our records.
+  say_ru: Текущий статус шести заявок не подтверждён; требование о патентном поверенном от мая 2026 в наших данных не закрыто.
+  supersedes: null
+  origin: v1:materials/identifiers.md:69
+  verified_by: provenance-auditor
+- id: kazpatent.kumu-migration-blocked
+  claim: 'Kumu migration (ADR-0002 phase 1) must not run before prerequisites: kumu carries the same upstream errors (saccharomyces
+    group-2, OSF DOI, patent count ''8''); order: port fixes to this registry (done), fix upstream build_blueprint.py, unblock
+    CI submodule access, then migrate.'
+  status: open
+  source: v1:materials/identifiers.md:194
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal process note.
+  say_ru: Внутренняя заметка о процессе.
+  supersedes: null
+  origin: v1:materials/identifiers.md:194
+- id: kazpatent.c15-count
+  claim: 'Documented count: 6 national applications + 2 withdrawn predecessors + 1 PCT considered withdrawn since 2026-05-12;
+    the Body Food application is not confirmed by documents. ''7 KZ + 1 PCT'' is a count by owner ruling (identifiers caveat
+    h).'
+  status: stated
+  source: v1:materials/claims-ledger.md:57
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Documents confirm 6 national applications; do not say 'eight patents'.
+  say_ru: Документально подтверждены 6 национальных заявок; «восемь патентов» не говорить.
+  ledger: C15
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:57
+- id: kazpatent.mf14-8patents
+  claim: There are eight patents (MONEY_FLOW:14 says '8 patents'; earlier canon '7 KZ + 1 PCT').
+  status: refuted
+  source: sources/ecosystem-map/graph/MONEY_FLOW.md:22
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: 'Do not say ''eight patents'': six numbered Kazakh applications are documented, filed by the inventors; none is
+    documented as granted.'
+  say_ru: 'Не говорить «восемь патентов»: документированы шесть номерных заявок в Казпатент, поданных изобретателями; выдача
+    не подтверждена.'
+  ledger: MF-stale
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:81
+  verified_by: provenance-auditor
+- id: kazpatent.applicants-individuals-owner-decision-2026-11-19
+  claim: 'Owner decision 2026-11-19: patent applicants stay individuals, no assignment to the TOO; public texts must not say
+    the patents belong to the company.'
+  status: stated
+  source: v1:maps/threads/applicants-vs-too.md
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Patent applications are filed by individuals; do not describe them as company patents.
+  say_ru: Заявки поданы физлицами; не называть их патентами компании.
+  supersedes: null
+  origin: v1:materials/chronology.md:114
+- id: kazpatent.attorney-requirement-2026-05-18
+  claim: '2026-05-18 Kazpatent requires a Kazakhstan patent attorney for foreign applicants: notices on 2025/1095.1, 2025/1096.1,
+    2025/1097.1 and a request on 2026/0347.1 (deadline 2026-08-18); the ~2026-06-06 summary letter on six applications has
+    no documented reply.'
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:14
+  also:
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:13
+  as_of: '2026-05-18'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: 'Internal: foreign applicants must appoint a local patent attorney.'
+  say_ru: 'Внутреннее: иностранным заявителям нужно назначить местного патентного поверенного.'
+  supersedes: null
+  origin: v1:materials/chronology.md:92
+  verified_by: provenance-auditor
+- id: kazpatent.repo-kazpatent
+  claim: 'GitHub repository AdvancedScientificResearchProjects/kazpatent (private; role: патентные инструменты/портфель; language
+    Python; last push 2026-07-15) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/kazpatent
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:179
+  also:
+  - v1:materials/repositories.json:2107
+  verified_by: provenance-auditor
+- id: kazpatent.repo-patents-reverse-engineering
+  claim: 'GitHub repository AdvancedScientificResearchProjects/patents-reverse-engineering (private; role: патентные инструменты/портфель;
+    last push 2026-05-05) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/patents-reverse-engineering
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:180
+  also:
+  - v1:materials/repositories.json:2297
+  verified_by: provenance-auditor
+- id: kazpatent.nov-2025-batch
+  claim: The 2026-07-14 cabinet lists five applications dated 7-12 November 2025 (FBHFS and GFS 07.11, Biophotonic and the
+    ASRP.art PCT entry 08.11, Drift 12.11; the last two cabinet dates are fee-payment dates, not filings).
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:27
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:28
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:29
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
+  as_of: '2025-11-12'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Several applications cluster in one week of November 2025.
+  say_ru: Несколько заявок приходятся на одну неделю ноября 2025.
+  supersedes: null
+  origin: sleep:B2

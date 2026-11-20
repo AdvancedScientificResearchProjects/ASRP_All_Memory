@@ -1,0 +1,46 @@
+entity: mental-object
+facts:
+- id: mental-object.definition
+  claim: 'Mental Object: a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised on
+    a quantum-resistant ledger (QRL); substrate of ASRP.exchange / stock.asrp. [design] - not implemented in code (claims-ledger
+    C14).'
+  status: stated
+  source: v1:materials/glossary.md:27
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.
+  say_ru: Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
+  supersedes: null
+  origin: v1:materials/glossary.md:27
+- id: mental-object.first-appearance
+  claim: 'Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-18, describing a mental object attached
+    to a physical carrier (a mandala, a canvas); the same interview cites the GMS/GFS whitepaper (dated 2025-01 elsewhere),
+    so their order is open. Earlier 2023 texts are not in the pinned sources.'
+  status: proven
+  source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+  also:
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:11
+  as_of: '2024-12-18'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The Mental Object idea is first met in a December 2024 interview about ASRP.art.
+  say_ru: Идея Mental Object впервые встречается в интервью про ASRP.art в декабре 2024.
+  supersedes: null
+  origin: sleep:B2
+- id: mental-object.first-in-papers
+  claim: The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), published 2025-01-23; the three earlier
+    papers (2023 market, 2024 forecasting, 2024 dream synchronisation) and the 2024 stress paper contain no occurrence of
+    "mental object" or QRL.
+  status: proven
+  source: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p2
+  also:
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:13
+  as_of: '2025-01-23'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Mental Object is a 2025 whitepaper concept.
+  say_ru: Mental Object - понятие white paper 2025 года.
+  supersedes: null
+  origin: sleep:B1

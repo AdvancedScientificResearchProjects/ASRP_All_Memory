@@ -1,0 +1,53 @@
+entity: pub-forecasting-banchenko-technology
+facts:
+- id: pub-forecasting-banchenko-technology.doi
+  claim: Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal of Research); ResearchGate 381995064.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/metadata.yaml:50
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: DOI 10.33425/2690-8077.1119.
+  say_ru: DOI 10.33425/2690-8077.1119.
+  supersedes: null
+  origin: v1:materials/identifiers.md:80
+  verified_by: provenance-auditor
+  note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
+    resolved
+- id: pub-forecasting-banchenko-technology.bkfhx-citation-error
+  claim: The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI 10.17605/OSF.IO/BKFHX instead of
+    10.33140/iimj.02.01.06 (a citation error, not a separate publication).
+  status: stated
+  source: sources/research-hub/journal/documents/guide/STUDIES.md:21
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
+  say_ru: DOI работы о синхронизации сновидений — 10.33140/IIMJ.02.01.06.
+  supersedes: null
+  origin: v1:materials/identifiers.md:97
+  note: STUDIES.md:21 shows article 002 (reincarnation) citing OSF BKFHX for dream synchronization; that the forecasting article
+    itself does so is not confirmed by a primary source.
+  verified_by: provenance-auditor
+- id: pub-forecasting-banchenko-technology.published-2024
+  claim: 'Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.'
+  status: stated
+  source: v1:materials/identifiers.md:80
+  as_of: '2024'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119).
+  say_ru: Статья Forecasting / Banchenko-Technology опубликована в 2024 г. (DOI 10.33425/2690-8077.1119).
+  supersedes: null
+  origin: v1:materials/chronology.md:42
+- id: pub-forecasting-banchenko-technology.submit-accept-publish-2024
+  claim: 'Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, published 2024-07-04.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:7
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024.
+  say_ru: Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024.
+  supersedes: null
+  origin: v1:maps/studies/global-forecasting-system.md:32

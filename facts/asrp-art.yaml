@@ -1,0 +1,601 @@
+entity: asrp-art
+facts:
+- id: asrp-art.c17-operational
+  claim: 'Claim: ASRP.art is an operating platform of neurophysiological art valuation (SPR) with ''SPR-certified'' states.'
+  status: refuted
+  source: sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:7
+  also:
+  - sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:40-41
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: 'no'
+  say_en: ASRP.art is a specification and audit; the platform is not implemented and no certifications exist.
+  say_ru: ASRP.art - спецификация и аудит; платформа не реализована, сертификаций нет.
+  ledger: C17
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:59
+- id: asrp-art.c17-claims-status
+  claim: 'Executive summary: ''Neurodata to objective value'' is NOT SUPPORTED (excluded from MVP); ''State-of-consciousness
+    transfer'' NOT CLAIMED as fact; ''Patent covers the system'' Uncertain. The hypothesis is unvalidated, no experiments
+    exist; the abbreviation ''SPR'' occurs 0 times in the repo; the UAP target is a ''LEGACY CONCEPT, out of scope''.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md:18-20
+  also:
+  - sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:30-34
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: The ASRP.art repo itself marks neurodata valuation as unsupported and state transfer as not claimed.
+  say_ru: Сам репо ASRP.art отмечает оценку по нейроданным как неподтверждённую, перенос состояния - как не заявленный.
+  ledger: C17
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:59
+- id: asrp-art.copyright-vau-2026-01-04
+  claim: US Copyright VAu001586295 (painting 'Bearer of Souls', claimant ASRP LLC) registered 2026-01-04.
+  status: proven
+  source: sources/legal/corporate/metadata.yaml:73
+  also:
+  - sources/legal/corporate/metadata.yaml:74
+  as_of: '2026-01-04'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: ok
+  say_en: The painting 'Bearer of Souls' (ASRP.art) is copyright-registered (VAu001586295), registration date 4 January 2026.
+  say_ru: Картина 'Bearer of Souls' (ASRP.art) зарегистрирована в Copyright Office (VAu001586295), дата 4 января 2026 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:95
+- id: asrp-art.printed-mention-2024
+  claim: 'First print mention of ASRP.art: article ''Awakening of art: creativity through lucid dreams...'' in the magazine
+    ''Russkaya Galereya XXI'' no. 6/2024, pp. 67-69 (panor.ru).'
+  status: stated
+  source: v1:materials/chronology.md:47
+  as_of: '2024'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69).
+  say_ru: Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
+  supersedes: null
+  origin: v1:materials/chronology.md:47
+- id: asrp-art.repo-asrp-art-api-nest
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-api-nest (private; role: ASRP.art; language TypeScript;
+    last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-api-nest
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:101
+  also:
+  - v1:materials/repositories.json:417
+- id: asrp-art.repo-asrp-art-author-mcp
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-author-mcp (private; role: ASRP.art; language TypeScript;
+    last push 2026-11-16) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-author-mcp
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:102
+  also:
+  - v1:materials/repositories.json:427
+- id: asrp-art.repo-asrp-art-author-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-author-web (private; role: ASRP.art; language TypeScript;
+    last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-author-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:103
+  also:
+  - v1:materials/repositories.json:437
+- id: asrp-art.repo-asrp-art-core
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-core (private; role: ASRP.art; language Shell; last
+    push 2026-11-09) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-core
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:104
+  also:
+  - v1:materials/repositories.json:447
+- id: asrp-art.repo-asrp-art-expert-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-expert-web (private; role: ASRP.art; language TypeScript;
+    last push 2026-11-14) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-expert-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:105
+  also:
+  - v1:materials/repositories.json:457
+- id: asrp-art.repo-asrp-art-infrastructure
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-infrastructure (private; role: ASRP.art; language
+    Shell; last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-infrastructure
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:106
+  also:
+  - v1:materials/repositories.json:467
+- id: asrp-art.repo-asrp-art-staff-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-staff-web (private; role: ASRP.art; language TypeScript;
+    last push 2026-11-14) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-staff-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:107
+  also:
+  - v1:materials/repositories.json:477
+- id: asrp-art.repo-asrp-art-web
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-web (private; role: ASRP.art; language TypeScript;
+    last push 2026-11-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-web
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:108
+  also:
+  - v1:materials/repositories.json:487
+- id: asrp-art.repo-asrp-art-website
+  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.art-website (private; role: ASRP.art; language JavaScript;
+    last push 2026-01-13) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/asrp.art-website
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:109
+  also:
+  - v1:materials/repositories.json:497
+- id: asrp-art.repo-asrp-axionetic-sensing-reactions-platform-in-art
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art (private;
+    role: ASRP.art; language Python; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:112
+  also:
+  - v1:materials/repositories.json:1197
+- id: asrp-art.kaplan-2024-not-a-paper
+  claim: Kaplan 2024 in the axionetic-art reference DB is not a scientific paper but the YouTube podcast 'Flow' (2024), 'Kaplan,
+    A. — What game are we playing?'; it has no DOI and none should be assigned (earlier 'not found' note withdrawn; candidate
+    10.1016/j.neubiorev.2024.105621 about birds' social play is unrelated).
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:206
+  also:
+  - v1:materials/identifiers.md:114
+  as_of: '2026-11-19'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: Path re-pointed (file moved under docs/scientific-references/).
+  external: ok
+  say_en: The Kaplan 2024 reference is a podcast episode, not a journal article.
+  say_ru: Ссылка Kaplan 2024 — подкаст, а не журнальная статья.
+  supersedes: null
+  origin: v1:materials/identifiers.md:113
+- id: asrp-art.s-axa-1
+  claim: The ASRP.art platform hypothesis is an 'unvalidated research hypothesis'; null or confounded outcomes are accepted
+    as valid; an independent skeptic review found no ASRP empirical data, device validation, ethics approval, preregistration
+    or replication.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: The platform hypothesis is unvalidated; there is no empirical data, ethics approval, preregistration or replication
+    yet.
+  say_ru: 'Гипотеза платформы — «unvalidated research hypothesis»; null/confounded исходы признаны валидными - Так сказано
+    в самом репо; независимое skeptic-review: «No ASRP empirical data, device-validation evidence, ethics approval, preregistration,
+    independent replication»'
+  ledger: S-AXA-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:93
+- id: asrp-art.s-axa-2
+  claim: A limited local synthetic demo of the registry exists as code (src/asrp_art_app/service.py); the example passports
+    are placeholders.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/src/asrp_art_app/service.py
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Only a limited synthetic demo of the registry exists as code; passport examples are placeholders.
+  say_ru: Ограниченное локальное синтетическое демо реестра существует как код - `src/asrp_art_app/service.py`; примеры паспортов
+    — плейсхолдеры (`docs/product/PASSPORT_EXAMPLES.md`)
+  ledger: S-AXA-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:94
+- id: asrp-art.s-axa-3
+  claim: The 2025 market figures are external facts (Art Basel and UBS), not ASRP results; 21 Crossref-checked references
+    and 4 publication PDFs with SHA-256 are registered.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/data/registries/SCIENTIFIC_REFERENCES.csv
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Market figures cited are third-party data (Art Basel/UBS), not ASRP results.
+  say_ru: Рыночные цифры 2025 — внешние факты (Art Basel & UBS), не результаты ASRP; 21 Crossref-проверенных ссылок; 4 PDF
+    публикаций с SHA-256 - Реестры `MARKET_METRICS.csv`, `SCIENTIFIC_REFERENCES.csv`, `PUBLICATION_ARCHIVE.csv`
+  ledger: S-AXA-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:95
+- id: asrp-art.s-axa-4
+  claim: 'Claim: ''the patent covers the system''. The repo''s own executive summary says ''Uncertain - KZ380648 in substantive
+    examination''; filing an application is not evidence of effect.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: The patent application (KZ 380648) is under substantive examination; it is not a granted patent and proves no effect.
+  say_ru: «Uncertain — KZ380648 in substantive examination»; подача заявки ≠ доказательство эффекта
+  ledger: S-AXA-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:96
+- id: asrp-art.s-axa-5
+  claim: 'Claim: Certified Expert Evaluator programme, biophotonic channel, KAPUSTA integration and an economic model. The
+    repo marks all of it design-only: nothing implemented, no certifications, prototype status none, the model is scenarios
+    and not a forecast.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/docs/product/CERTIFIED_EXPERT_EVALUATOR.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: Certified-evaluator programme, biophotonic channel, KAPUSTA integration and the economic model are design-only;
+    nothing is implemented.
+  say_ru: 'Всё design-only: «nothing implemented; no certifications»; «PROTOTYPE STATUS: none»; KAPUSTA — контракт, «Nothing
+    here may be read as live»; модель — сценарии, «not a forecast»'
+  ledger: S-AXA-5
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:97
+- id: asrp-art.s-axa-6
+  claim: 'Claim: ASRP.art holds rights to the method RU 2848137. The repo says rights are UNKNOWN: no licence, assignment
+    or partner agreement retrieved (OQ-017).'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: ASRP.art's rights to RU 2848137 are not established; no licence or assignment has been found.
+  say_ru: «UNKNOWN — no license/assignment/partner agreement retrieved» (OQ-017)
+  ledger: S-AXA-6
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:98
+- id: asrp-art.s-axa-7
+  claim: 'Human-subject studies, EXP-001 preregistration, EEG metric and effect threshold are not done: blocked by missing
+    ethics approval and protocol freeze; the draft is ''not a preregistration and not ethics-approved''; the metric is deliberately
+    undefined.'
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/experimental-design/ASRPART-EXP-001.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: No human-subject study has been run; EXP-001 is a draft without ethics approval or preregistration.
+  say_ru: 'BLOCKED: нет этического одобрения и заморозки протокола; черновик — «not a preregistration and not ethics-approved»;
+    метрика намеренно не задана'
+  ledger: S-AXA-7
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:99
+- id: asrp-art.s-axa-8
+  claim: Production platform and replication are not done; only a synthetic demo exists and there are no replications.
+  status: open
+  source: sources/research-hub/studies/axionetic-art/guide/PLATFORM.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: caveat
+  say_en: No production platform and no replication exist; only a synthetic demo.
+  say_ru: Не реализовано, есть только синтетическое демо; репликаций нет
+  ledger: S-AXA-8
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:100
+- id: asrp-art.s-axa-9
+  claim: 'Evidence layers L0-L6: L0-L1 supported by literature, L2-L3 partly, L4 not established, L5 (platform hypothesis)
+    not validated, L6 (state transfer) speculative.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/guide/EVIDENCE.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: ok
+  say_en: Evidence stops at literature-level support; the platform hypothesis (L5) is not validated and state transfer (L6)
+    is speculative.
+  say_ru: Слои доказательности L0–L6 - L0–L1 поддержаны литературой; L2–L3 частично; L4 не установлен; L5 (гипотеза платформы)
+    не валидирована; L6 (перенос состояния) спекулятивен
+  ledger: S-AXA-9
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:101
+- id: asrp-art.oq-axa-1
+  claim: Outcome of substantive examination of KZ 380648 (OQ-001) and whether the PCT can be restored after withdrawal under
+    Art. 14(3) (OQ-002) are open; question for a patent attorney.
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Исход содержательной экспертизы KZ 380648 (OQ-001); восстановимость PCT после отзыва по ст. 14(3) (OQ-002) — вопрос
+    для патентного поверенного
+  ledger: AXA-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:39
+- id: asrp-art.oq-axa-2
+  claim: 'ASRP.art''s rights to method RU 2848137 (OQ-017) are unknown: no licence/assignment found; founder and attorney
+    decisions OQ-023..OQ-053 are open (52 of 53 OPEN-register rows).'
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Права ASRP.art на метод RU 2848137 (OQ-017): лицензии/уступки/соглашения не найдено; решения основателя и поверенных
+    OQ-023…OQ-053 открыты (52 из 53 строк реестра OPEN)'
+  ledger: AXA-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:40
+- id: asrp-art.oq-axa-3
+  claim: 'Open attorney questions: foreign applicants and a Kazakh patent attorney (OQ-040); PCT priority basis and PCT fee
+    payment months before filing (OQ-041).'
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Вопросы поверенному: иностранные заявители и казахстанский патентный поверенный (OQ-040); основание приоритета
+    PCT и оплата пошлины PCT за месяцы до подачи (OQ-041)'
+  ledger: AXA-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:41
+- id: asrp-art.oq-axa-4
+  claim: The dependency registry calls the axionetic patent repo 'KZ 2025/1097.1 core patent' while the patent registry and
+    family audit say KZ 2025/0592.1 (KZ 380648); 1097.1 is the biophotonic number.
+  status: open
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Реестр зависимостей называет патент-репо axionetic «KZ 2025/1097.1 core patent», тогда как реестр патентов и аудит
+    семьи — KZ 2025/0592.1 (KZ 380648); 1097.1 — номер biophotonic
+  ledger: AXA-4
+  supersedes: null
+  origin: v1:materials/open-questions.md:42
+- id: asrp-art.oq-axa-5
+  claim: Priority date of the first Kazakh application is 2024-11-18 in one place and 2024-11-24 in another (OQ-003); a 2024-12-19
+    petition adds a co-author while the registry shows three applicants at filing.
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/patents/ASRP_ART_PATENT_FAMILY.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Дата приоритета первой казахстанской заявки: 2024-11-18 против 2024-11-24 (OQ-003); петиция 2024-12-19 о добавлении
+    соавтора против реестра с тремя заявителями при подаче'
+  ledger: AXA-5
+  supersedes: null
+  origin: v1:materials/open-questions.md:43
+- id: asrp-art.oq-axa-6
+  claim: RU 2823580 is 'withdrawn' in the executive summary; claim count 5 vs 9 in an early draft (OQ-046); the BCI review
+    PDF embeds date 2025-01-12 while the repo marks it 2026 (OQ-022).
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/governance/OPEN_QUESTIONS.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'RU 2823580: «withdrawn» в executive summary; число пунктов формулы 5 против 9 в раннем черновике (OQ-046); PDF
+    BCI-обзора встраивает дату 2025-01-12, репо маркирует 2026 (OQ-022)'
+  ledger: AXA-6
+  supersedes: null
+  origin: v1:materials/open-questions.md:44
+- id: asrp-art.oq-axa-7
+  claim: Executive summary says there is no platform code; the old README said a limited synthetic demo is implemented; the
+    raw-material registry has 9 rows for 8 corpus files (one duplicate).
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Executive summary: кода платформы нет; прежний README: реализовано ограниченное синтетическое демо; реестр сырья
+    — 9 строк при 8 файлах корпуса (один дубликат)'
+  ledger: AXA-7
+  supersedes: null
+  origin: v1:materials/open-questions.md:45
+- id: asrp-art.oq-axa-8
+  claim: Root TECHNICAL_SPECIFICATION.md is legacy and differs from the canonical one; old README said 'Last reviewed October
+    2026' while a video was added 2026-11-17; one of 55 unit tests failed in a clean checkout (self-report, not CI).
+  status: open
+  source: sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Корневой `TECHNICAL_SPECIFICATION.md` — легаси, отличается от канонического; прежний README «Last reviewed: October
+    2026», а видео добавлено 2026-11-17; один из 55 юнит-тестов упал в чистом срезе (самоотчёт, не CI)'
+  ledger: AXA-8
+  supersedes: null
+  origin: v1:materials/open-questions.md:46
+- id: asrp-art.artist-passport-specified
+  claim: 'Artist Passport (person-level record: identity, biography, catalogue, market history, rights, research participation)
+    is SPECIFIED as a schema v2 draft; nothing is implemented. Its identity model includes a RESEARCH_PARTICIPANT_ID role.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/product/ARTIST_PASSPORT.md:7
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/product/ARTIST_PASSPORT.md:16
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: ok
+  say_en: The Artist Passport is a specification only; no part of it is built.
+  say_ru: Паспорт художника — только спецификация; ничего не реализовано.
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor
+- id: asrp-art.rights-matrix-counsel
+  claim: The ASRP.art rights matrix is a design framework, not legal advice; "COUNSEL REVIEW REQUIRED" applies to the whole
+    document. No record in the repo that counsel reviewed it.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/ip/RIGHTS_MATRIX.md:7
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/ip/RIGHTS_MATRIX.md:10
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The rights model for ASRP.art is a draft framework that has not been reviewed by counsel.
+  say_ru: Модель прав для ASRP.art — черновая рамка, не проверенная юристом.
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor
+- id: asrp-art.terminology-adoption-open
+  claim: The terminology-refinement file gives the current definition ("Objective Art Evaluation System Through Consciousness
+    State Imprinting") and two options (Material and Immaterial Carriers; Physical and Digital Media) but does not record
+    which was adopted.
+  status: open
+  source: sources/research-hub/studies/axionetic-art/docs/SCIENTIFIC_TERMINOLOGY_REFINEMENT_EN_RU.md:20
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/SCIENTIFIC_TERMINOLOGY_REFINEMENT_EN_RU.md:34
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: null
+  say_ru: null
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor
+- id: asrp-art.publication-chain-2023-2026
+  claim: 'Project history (Phase 2) lists the public chain: 2023 Moscow Economic Journal No. 8 (blockchain funding of science,
+    lucid dreams); 2024 Russian Gallery XXI Century No. 6 (art through lucid dreams); 2025 GMS/GFS paper in the Journal of
+    Investments, Banks and Finance; 2026 ASRP technological review of BCI.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:22
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:35
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: ok
+  say_en: ASRP.art grew out of the dream and blockchain-funding articles of 2023-2024, followed by the 2025 GMS/GFS paper.
+  say_ru: ASRP.art выросла из статей о осознанных снах и блокчейн-финансировании 2023-2024 годов, затем последовала статья
+    GMS/GFS 2025 года.
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor
+- id: asrp-art.withdraw-refile-parallel-gfs
+  claim: 'The same withdraw-and-refile pattern occurs in two families in 2024-2025: ASRP.art KZ 2024/0998.1 (2024-11-18) withdrawn
+    2025-03-14 and refiled as KZ 2025/0592.1 on 2025-06-20; GFS KZ 2024/1018.1 (2024-11-27) withdrawn 2025-04-01 and refiled
+    as KZ 2025/1096.1 on 2025-11-08. The two first filings are nine days apart.'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:36
+  also:
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:39
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Both applications were first filed in November 2024, withdrawn in spring 2025 and filed again; neither is a granted
+    patent.
+  say_ru: Обе заявки были поданы впервые в ноябре 2024 года, отозваны весной 2025 года и поданы заново; ни одна не является
+    выданным патентом.
+  supersedes: null
+  origin: fill:G3
+  verified_by: provenance-auditor
+  note: Axionetic withdrawal 2025-03-14 confirmed in patent repo; refile 2025-06-20 and PROJECT_HISTORY line only show the
+    Phase 3 heading.
+- id: asrp-art.planned-dependencies-register
+  claim: The ASRP.art dependency register lists planned integrations with the Biophotonic, ASRP.drift and Inspira-X application
+    families, with the note 'family rights assumption undocumented', plus the Kapusta ledger as planned settlement/rating
+    layer and the RU 2848137 algorithm.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:4
+  also:
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:5
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:6
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:7
+  - sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:3
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP.art plans to use three other application families; rights to do so are not documented.
+  say_ru: ASRP.art планирует использовать три другие заявочные семьи; права на это не задокументированы.
+  supersedes: null
+  origin: sleep:B2
+- id: asrp-art.first-appearance
+  claim: The earliest located record of the ASRP.art concept is a Telegra.ph lecture dated 2020-03-22 on artworks as artifacts
+    with thought-forms (author not conclusively verified); first dated publication 2023 (Moscow Economic Journal); first filing
+    2024-11-18.
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:16
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:60
+  as_of: '2020-03-22'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The ASRP.art idea has a 2020 lecture precursor.
+  say_ru: У идеи ASRP.art есть предшественник - лекция 2020 года.
+  supersedes: null
+  origin: sleep:B1
+- id: asrp-art.market-layer-2025
+  claim: 'Market layer cited by the ASRP.art repo: Art Basel & UBS report - 2025 market $59.6B, dealers $34.8B, auctions $20.7B,
+    online $9.2B, 41.5M transactions (external figures, not ASRP results).'
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/archive/README_2026-11-19_pre-showcase.md:177
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results.
+  say_ru: Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP.
+  supersedes: null
+  origin: v1:maps/studies/axionetic-art.md:58
+- id: asrp-art.audit-set-multiagent
+  claim: 33 files in reports/audits (baseline, skeptic review 2026-10-04, independent review 2026-10-10); the repo was run
+    by a multi-agent AI process (session 2026-10-06), not a human research group.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/reports/audits/SCIENTIFIC_SKEPTIC_REVIEW.md:3
+  also:
+  - sources/research-hub/studies/axionetic-art/reports/AUTONOMOUS_CONTINUATION_STATE.md:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The ASRP.art repo was audited by AI-run reviews (October 2026); there is no human research group behind it.
+  say_ru: Репозиторий ASRP.art проверен ИИ-аудитами (октябрь 2026); за ним нет человеческой исследовательской группы.
+  supersedes: null
+  origin: v1:maps/studies/axionetic-art.md:34-35

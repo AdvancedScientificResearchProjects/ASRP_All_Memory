@@ -1,0 +1,24 @@
+entity: pub-bci-neural-review
+facts:
+- id: pub-bci-neural-review.no-doi
+  claim: The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGate id 396126506.
+  status: stated
+  source: v1:materials/identifiers.md:77
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: A technical report without a DOI.
+  say_ru: Технический отчёт без DOI.
+  supersedes: null
+  origin: v1:materials/identifiers.md:77
+- id: pub-bci-neural-review.dated-2025-10
+  claim: BCI report is dated 2025-10 (see maps/publication-lineage.md).
+  status: stated
+  source: v1:materials/chronology.md:95
+  as_of: 2025-10
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The BCI neural review is dated October 2025.
+  say_ru: Обзор по BCI датирован октябрём 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:95

@@ -1,0 +1,13 @@
+entity: vadim-chernobrov
+facts:
+- id: vadim-chernobrov.ru-patent-2003110067
+  claim: Chernobrov RU patent application 2003110067 was discontinued (2005) and not granted; this is an archive statement.
+  status: proven
+  source: sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Chernobrov's RU application 2003110067 was discontinued and never granted.
+  say_ru: Заявка Черноброва RU 2003110067 прекращена и не выдана.
+  supersedes: null
+  origin: v1:materials/relations-ledger.md:943 ; v1:maps/studies/uap-reverse-engineering.md:73

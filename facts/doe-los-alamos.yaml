@@ -1,0 +1,18 @@
+entity: doe-los-alamos
+facts:
+- id: doe-los-alamos.c22-first-reader
+  claim: 'Claim: DoE/LANL was the first federal reader of the repo within hours of publication. The UAP corpus has no letters,
+    replies or dates; DoE/LANL appears only as PURSUE records; ''first reader'' is not found anywhere; absence is not refutation
+    (LinkedIn correspondence possible).'
+  status: stated
+  source: sources/research-hub/studies/uap-reverse-engineering/README.md:112
+  as_of: 2026-11-19
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  note: "Re-pointed: graph/README:81 was unrelated; README:112 lists DOE among PURSUE declassified record issuers. Absence claim (\"first reader\" not found) cannot be proven by a single line."
+  external: 'no'
+  say_en: No evidence supports the claim that DoE/LANL was a first reader of the repo.
+  say_ru: Подтверждений того, что DoE/LANL был первым читателем репо, нет.
+  ledger: C22
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:64

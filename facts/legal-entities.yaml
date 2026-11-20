@@ -1,0 +1,70 @@
+entity: legal-entities
+facts:
+- id: legal-entities.roles-summary
+  claim: 'Roles differ by entity: ASRP LLC (Florida) is the operating and contracting entity and the applicant named in the
+    funding and accelerator programme registry; the KZ LLP is the correspondence address and fee payer of patent applications,
+    not applicant; the UK entity was dissolved in 2019.'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  also:
+  - sources/legal/corporate/README.md:74
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:41
+  - sources/legal/corporate/entities/asrp-uk-entity/record.md:13
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP LLC is the operating and contracting entity; the KZ LLP is a correspondence address for patent filings; the
+    UK entity no longer exists.
+  say_ru: ASRP LLC — операционное юрлицо и сторона договоров; ТОО — адрес для переписки по заявкам; британское юрлицо ликвидировано.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: legal-entities.funding-applicant-is-llc
+  claim: In every funding, accelerator and screening row of the programme registry the applicant entity is ASRP LLC (DARPA,
+    NCI, IONS, Forge, Techstars, Allosta, THG), while patent applicants are individuals.
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:6
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:12
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:15
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Funding applications go out in the name of ASRP LLC; patent applications are in the names of the inventors.
+  say_ru: Заявки на финансирование подаются от ASRP LLC; патентные заявки — от изобретателей.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: legal-entities.ubo-disclaimer-stated
+  claim: The ecosystem map states that the KZ LLP is formally registered on Banchenko as nominal director for legal-technical
+    reasons and that the actual beneficial owners are the three co-founders (Ovseannicova, Kapustin, Banchenko); the same
+    page marks this NOT VERIFIED.
+  status: stated
+  source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:61
+  also:
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:65
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:93
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:94
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The three co-founders are described as beneficial owners of the group; this is the project's own statement.
+  say_ru: Три сооснователя названы бенефициарами группы; это заявление самого проекта.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+- id: legal-entities.moldova-not-an-entity
+  claim: No Moldovan legal-entity registry id is documented; Moldova appears only as a team and contractor jurisdiction (MD).
+  status: open
+  source: ext/asrp.investor-package/00-overview/overview.en.pdf:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Moldova is a presence location, not a documented registered entity.
+  say_ru: Молдова — место присутствия, а не документированное юрлицо.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+  note: 'Rewritten: the cited line did not show a Moldovan address, and a personal address must not be carried. Now sourced
+    to the investor overview (core team jurisdictions KZ, DE, MD).'

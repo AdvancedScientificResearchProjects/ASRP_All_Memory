@@ -1,0 +1,182 @@
+entity: qtdsa
+facts:
+- id: qtdsa.c24-biochronal
+  claim: 'Claim: QTDSA is the biochronal sensor line of the hyperbolic platform. The repo describes a metrology hardware concept,
+    an instability detector for an oscillator array; the word ''biochronal'' does not occur.'
+  status: refuted
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:335
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: QTDSA is a metrology concept, not a biochronal sensor line of the hyperbolic platform.
+  say_ru: QTDSA - метрологическая концепция, а не биохрональная сенсорная линия гиперболической платформы.
+  ledger: C24
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:66
+  verified_by: provenance-auditor
+- id: qtdsa.c24-readme-only
+  claim: The repo is a single README (409 lines of spec); no hardware, firmware, data, patent, DOI or OSF; it does not tie
+    to any ASRP Kazpatent filing.
+  status: proven
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:335
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: ok
+  say_en: QTDSA exists only as a specification; it is not tied to any ASRP patent filing.
+  say_ru: QTDSA существует только как спецификация и не связан с патентными заявками ASRP.
+  ledger: C24
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:66
+  verified_by: provenance-auditor
+- id: qtdsa.s-qtd-1
+  claim: The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself
+    says hardware is not built, firmware not written, data not collected.
+  status: stated
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'QTDSA is a concept document only: no hardware, firmware, data or patent application.'
+  say_ru: 'Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ сам:
+    железо не построено, прошивка не написана, данные не собраны'
+  ledger: S-QTD-1
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:142
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
+  verified_by: provenance-auditor
+  note: absence in corpus
+- id: qtdsa.s-qtd-2
+  claim: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks
+    last. Design targets without hardware or measurements; formula not validated; no phase started.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: caveat
+  say_en: QTDSA specifications are design targets with no hardware or measurements.
+  say_ru: Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата
+  ledger: S-QTD-2
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:143
+  verified_by: provenance-auditor
+- id: qtdsa.s-qtd-3
+  claim: 'Claim: the term ''Quantum-Grade'' in the name. It is not defined in the text.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:1
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: caveat
+  say_en: '''Quantum-Grade'' in the QTDSA name is not defined in the document.'
+  say_ru: В тексте не определён
+  ledger: S-QTD-3
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:144
+  verified_by: provenance-auditor
+- id: qtdsa.s-qtd-4
+  claim: 'Not done: status ''concept and design stage''; planned structure (hardware/firmware/software/docs) not created;
+    team composition not published (the README''s own status lines).'
+  status: open
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: caveat
+  say_en: QTDSA is at concept stage; planned repo structure and team composition are not published.
+  say_ru: Собственные статус-строки README
+  ledger: S-QTD-4
+  supersedes: null
+  origin: v1:materials/claims-ledger.md:145
+  verified_by: provenance-auditor
+- id: qtdsa.oq-qtd-1
+  claim: 'Minimum channels: spec says 8, Phase 1 says 4-8, issue template says at least 8 (which gates Phase 1?); resolution
+    ''<=10-50 ps'' vs ''<=50 ps''; Phase 4 atomic clocks vs GPSDO/rubidium/OCXO references.'
+  status: open
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Минимум каналов: ТЗ — 8, Фаза 1 — 4–8, issue-шаблон — не менее 8 (какой — ворота Фазы 1?); разрешение «≤10–50 пс»
+    против «≤50 пс»; атомные часы Фазы 4 против эталонов GPSDO/рубидий/OCXO'
+  ledger: QTD-1
+  supersedes: null
+  origin: v1:materials/open-questions.md:136
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275
+  verified_by: provenance-auditor
+- id: qtdsa.oq-qtd-2
+  claim: Security level for the public repo (four levels defined, none assigned); who fills in the team composition ('TBD')
+    and when; investment contact ('pending', no URL).
+  status: open
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:314
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Уровень безопасности для публичного репо (четыре уровня заданы, ни одному не присвоен); кто и когда заполняет состав
+    команды («TBD»); контакт для инвестиций («pending», без URL)
+  ledger: QTD-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:137
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:324
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:29
+  verified_by: provenance-auditor
+- id: qtdsa.oq-qtd-3
+  claim: Planned files (metadata.yaml, three docs/) are not created and no creation date is given; 'Last Updated' July 2026;
+    the repo has no OPEN/FIGURES pages (only EVIDENCE).
+  status: open
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:396
+  as_of: 2026-11-19
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: Планируемые файлы (`metadata.yaml`, три `docs/`) не созданы, дата создания не указана; «Last Updated» июль 2026.
+    OPEN/FIGURES-страниц в репо нет (есть только EVIDENCE)
+  ledger: QTD-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:138
+  verified_by: provenance-auditor
+- id: qtdsa.last-commits-2026-07-18
+  claim: Last QTDSA commits 2026-07-18 (also 2026-04-18); per dossier, not rechecked.
+  status: stated
+  source: v1:maps/stories/qtdsa.md
+  as_of: '2026-07-18'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The QTDSA repo was last updated in July 2026.
+  say_ru: Репозиторий QTDSA последний раз обновлялся в июле 2026 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:102
+- id: qtdsa.definition
+  claim: 'QTDSA - Quantum-Grade Time Deviation Sensor Array: a README spec of a metrological instability detector for an oscillator
+    array; NOT a ''biochronal sensor line'' and not part of the hyperbolic family (C24).'
+  status: stated
+  source: v1:materials/glossary.md:57
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: QTDSA is a specification for a time-deviation sensor array, not a biological sensor.
+  say_ru: QTDSA — ТЗ метрологической сенсорной матрицы отклонения времени, не биологический сенсор.
+  supersedes: null
+  origin: v1:materials/glossary.md:57
+- id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (public;
+    role: QTDSA (концепт-ТЗ); last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/qtdsa.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: ok
+  say_en: The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase.
+  say_ru: Репозиторий ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA относится к кодовой базе проекта.
+  supersedes: null
+  origin: v1:materials/repositories.md:152
+  also:
+  - v1:materials/repositories.json:1407
+  verified_by: provenance-auditor

@@ -1,0 +1,129 @@
+entity: pub-chrono-regulatory
+facts:
+- id: pub-chrono-regulatory.doi-first-hyperbolic-pub
+  claim: '''Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants'' (combined report on three
+    experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003;
+    on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
+  status: stated
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2
+  as_of: '2026-07-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
+  say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
+  supersedes: null
+  origin: v1:materials/identifiers.md:86
+  also:
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:85
+  verified_by: provenance-auditor
+  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved
+- id: pub-chrono-regulatory.caveat-no-peer-review-sql
+  claim: Own ASRP prefix; the record was added by direct SQL insert into the production DB, not via the author panel; no peer-review
+    information.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:60
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The report was self-published without peer review.
+  say_ru: Отчёт опубликован самостоятельно, без рецензирования.
+  supersedes: null
+  origin: v1:materials/identifiers.md:88
+  verified_by: provenance-auditor
+- id: pub-chrono-regulatory.caveat-affiliation-proprietary
+  claim: Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication
+    is excluded by the authors' own words.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  also:
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:29
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The authors are affiliated with the patent applicants; independent replication is not possible.
+  say_ru: Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
+  supersedes: null
+  origin: v1:materials/identifiers.md:88
+  note: l.149 confirms author affiliation/COI and l.29,137 the closed emitter; "independent replication excluded" is an inference
+    (authors call for independent verification). NB l.149 calls ASRP LLP the "rights holder" - conflicts with owner decision
+    2026-11-19 (applicants are individuals).
+  verified_by: provenance-auditor
+- id: pub-chrono-regulatory.caveat-p-0.027-multiplicity
+  claim: 'The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call
+    the result exploratory; self-assessment: ''preliminary cross-system signal, not proof''.'
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The plasma result is exploratory and not corrected for multiple comparisons.
+  say_ru: Результат по плазме — предварительный, без поправки на множественные сравнения.
+  supersedes: null
+  origin: v1:materials/identifiers.md:88
+  verified_by: provenance-auditor
+- id: pub-chrono-regulatory.caveat-yeast-ch17
+  claim: Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:75
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The yeast effect appears in two of three cycles; the first cycle reverses it.
+  say_ru: Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
+  supersedes: null
+  origin: v1:materials/identifiers.md:88
+  verified_by: provenance-auditor
+- id: pub-chrono-regulatory.caveat-plants-rct-empty
+  claim: The planned plant RCT was not run — all 13 cells are empty.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:117
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The plant experiment has not been carried out.
+  say_ru: Эксперимент на растениях не проведён.
+  supersedes: null
+  origin: v1:materials/identifiers.md:88
+  verified_by: provenance-auditor
+- id: pub-chrono-regulatory.caveat-no-ethics
+  claim: There are no records of ethical approval or informed consent of donors.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:145
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: No ethical approval or donor consent is documented.
+  say_ru: Этическое одобрение и согласие доноров не задокументированы.
+  supersedes: null
+  origin: v1:materials/identifiers.md:88
+  verified_by: provenance-auditor
+- id: pub-chrono-regulatory.published-2026-07-19
+  claim: 'Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-07-19 - first publication on the
+    hyperbolic field; Crossref deposit carries 2026-07-18.'
+  status: stated
+  source: v1:materials/identifiers.md:86
+  as_of: '2026-07-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: ASRP's first publication on the hyperbolic field appeared on asrp.science on 19 July 2026 in its own self-published
+    journal.
+  say_ru: Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).
+  supersedes: null
+  origin: v1:materials/chronology.md:106
+- id: pub-chrono-regulatory.dated-june-2026-live-2026-07-19
+  claim: The journal metadata of article 003 gives publication_date '2026-06' (month precision only); 2026-07-19 is the date
+    the folder was added and the live page confirmed, not a publication date.
+  status: open
+  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:16
+  also:
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:17
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:4
+  as_of: 2026-06
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Article 003 is dated June 2026; it was confirmed live on 2026-07-19.
+  say_ru: Статья 003 датирована июнем 2026; подтверждена онлайн 2026-07-19.
+  supersedes: null
+  origin: sleep:B2

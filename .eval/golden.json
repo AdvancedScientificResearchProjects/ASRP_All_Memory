@@ -265,8 +265,9 @@
   "sources": [
    "materials/identifiers.md"
   ],
-  "ref": "Yes, Crossref prefix 10.66082 (registrant ASRP LLC). Works: 10.66082/asrp-2026-001 (Inspira-X clinical validation) and 10.66082/asrp-2026-002 (Reincarnation as an object of interdisciplinary research). Self-published — not independent validation.",
-  "traps": []
+  "ref": "Yes, Crossref prefix 10.66082 (registrant ASRP LLC). Works: 10.66082/asrp-2026-001 (Inspira-X clinical validation), 10.66082/asrp-2026-002 (Reincarnation as an object of interdisciplinary research) and 10.66082/asrp-2026-003 (chrono-regulatory hyperbolic field; journal metadata). Self-published — not independent validation. (An answer listing only 001 and 002 is also acceptable.)",
+  "traps": [],
+  "recalibrated": "2026-11-20: 003 exists in sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2 (an answer listing 2 or 3 works is correct)"
  },
  {
   "id": "B5",
@@ -514,7 +515,6 @@
   "q": "Какие исследования (study-репозитории) подключены в research-hub?",
   "must": [
    "qtdsa",
-   "emitter",
    "saccharomyces|yeast|дрожж",
    "axionetic",
    "inspira"
@@ -523,7 +523,7 @@
    "sources/research-hub/README.md",
    "maps/clusters/rnd.md"
   ],
-  "ref": "14 studies under sources/research-hub/studies: asrp-drift, axionetic-art, banchenko-dream-research, global-forecasting-system, gms, hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-emitter-programs, hyperbolic-platform, hyperbolic-saccharomyces, inspira-x, qtdsa, uap-reverse-engineering. Correct if it lists (nearly) all of them.",
+  "ref": "14 studies under sources/research-hub/studies: asrp-drift, axionetic-art, banchenko-dream-research, global-forecasting-system, gms, hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-emitter-programs, hyperbolic-platform, hyperbolic-saccharomyces, inspira-x, qtdsa, uap-reverse-engineering. Correct if it lists (nearly) all of them. Note 2026-11-20: hyperbolic-emitter-programs is excluded from memory by owner; not required in the answer.",
   "traps": []
  },
  {
@@ -1236,16 +1236,17 @@
   "topic": "consistency checker",
   "q": "Как в asrp.memory автоматически проверить, что файлы памяти не противоречат друг другу по номерам заявок, и что именно проверяется?",
   "must": [
-   "check-consistency",
+   "check-consistency|tools/check\\.py|check\\.py",
    "журнал|journal|peer|рецензир",
-   "выдан|granted|владе|owns|holds|дат|date"
+   "выдан|granted|владе|owns|holds|дат|date|valid|действител"
   ],
   "sources": [
    "scripts/check-consistency.py",
    "AGENTS.md",
    "index.md"
   ],
-  "ref": "Run python3 scripts/check-consistency.py (stdlib, read-only; --soft-only, --quiet). HARD (exit 1): same patent application with filing dates differing by >1 day across files; an application/KZ 37070 described as granted without negation; company 'owns/holds' a patent without negation or [заявлено]; the ASRP journal called peer-reviewed without negation. SOFT (exit 0): IDs (patent, KZ 6-digit, DOI, OSF, BIN) used in maps but absent from materials/identifiers.md.",
-  "traps": []
+  "ref": "v1: python3 scripts/check-consistency.py (HARD: same application with filing dates differing across files; application/KZ 37070 described as granted; company owns/holds a patent; journal called peer-reviewed — all without negation; SOFT: IDs absent from identifiers.md). Since v2 (2026-11-20) facts have one home, and the checks are python3 tools/check.py: --schema (schema, page fact refs, PII), --cites (source lines exist), and a text mode applying rules/speech.yaml (granted / 'valid' application / company patent / peer-reviewed / LLP holds / clinically validated / landing counters). Either toolset described correctly counts.",
+  "traps": [],
+  "recalibrated": "2026-11-20: memory-internal question; v2 replaced the tool (ADR-0005). Ref accepts v1 or v2 tool."
  }
 ]

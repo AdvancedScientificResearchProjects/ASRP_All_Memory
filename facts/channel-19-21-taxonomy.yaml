@@ -1,0 +1,32 @@
+entity: channel-19-21-taxonomy
+facts:
+- id: channel-19-21-taxonomy.definition
+  claim: 'Channel taxonomy (H-field 17/19/21 plus ch14 ''mutagenic''): applied in blood plasma, binned in agri-RCT (direct/water/crystal/combined).
+    2026-11-19: the channel set differs by repo (plasma 0/19/21; yeast 0/17/19/21 (+17+19); agro 17/19/21 without meaning,
+    14=''mutagenic''). In article 10.66082/asrp-2026-003
+    channels are ''software identifiers'', not physical parameters; field parameters are not disclosed.'
+  status: stated
+  source: v1:materials/glossary.md:44
+  also:
+  - v1:materials/glossary.md:66
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Channels 17/19/21 are software identifiers of field modes; their physical meaning is not disclosed.
+  say_ru: Каналы 17/19/21 — программные идентификаторы режимов поля; физический смысл не раскрыт.
+  supersedes: null
+  origin: v1:materials/glossary.md:44
+- id: channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20
+  claim: 'Owner 2026-11-20: the field channels (17/19/21 in the studies) and the 22 "system channels" of the 2020 school
+    articles (channel N = Major Arcanum N) are one and the same numbering scheme.'
+  status: stated
+  source: owner:2026-11-20 (log.md)
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: The channel numbers used in the field studies follow the school's 2020 scheme in which channel N corresponds to Major Arcanum N.
+  say_ru: Номера каналов в исследованиях поля следуют схеме школы 2020 года, где канал N соответствует старшему аркану N.
+  supersedes: null
+  origin: owner:2026-11-20

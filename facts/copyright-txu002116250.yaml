@@ -1,0 +1,25 @@
+entity: copyright-txu002116250
+facts:
+- id: copyright-txu002116250.registration
+  claim: US Copyright TXu002116250 registers Body Food System (BFS), dated 2018-09-08, claimant Banchenko personally.
+  status: proven
+  source: sources/legal/corporate/README.md:90
+  as_of: '2018-09-08'
+  checked: 2026-11-20
+  verified_by: provenance-auditor
+  external: caveat
+  say_en: TXu002116250 (2018-09-08) is a US copyright for Body Food System registered to the founder personally.
+  say_ru: TXu002116250 (2018-09-08) — US-копирайт на Body Food System, на основателя лично.
+  supersedes: null
+  origin: v1:materials/identifiers.md:42
+- id: copyright-txu002116250.readme-says-2024
+  claim: The Body Food patent repo README dates TXu002116250 to '2024' without naming a source (false wording).
+  status: refuted
+  source: ext/Kazpatent_Body_Food_System_Patent/README.md:30
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: The registration date is 2018-09-08 per the Copyright Office certificate.
+  say_ru: Дата регистрации — 2018-09-08 по сертификату Copyright Office.
+  supersedes: null
+  origin: v1:materials/identifiers.md:46

@@ -1,0 +1,13 @@
+entity: udemy-denis-banchenko
+facts:
+- id: udemy-denis-banchenko.profile
+  claim: 'Udemy udemy.com/user/denis-banchenko: 180 students, 2 courses, rating 4.7 (35 reviews); an external course platform.'
+  status: stated
+  source: v1:materials/channels.md:46
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: Banchenko has two courses on Udemy (self-reported figures).
+  say_ru: У Банченко два курса на Udemy (самоотчёт).
+  supersedes: null
+  origin: v1:materials/channels.md:46
