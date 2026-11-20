@@ -35,8 +35,8 @@ and course repositories prepared outside the platform. It is the education half 
 ## Course taxonomy rulings
 - **N-9 (owner, 2026-09-07):** lesson and homework only; exams are end-of-module homework; labs, lectures, projects,
   readings, assignments are not shipped [f:arcanum12th-education.n9-taxonomy-ruling].
-- **N-10 (open):** native repo with automatic upload versus GitHub as draft with manual upload
-  [f:arcanum12th-education.n10-fork-open].
+- **N-10 (owner, 2026-11-20):** the GitHub course repositories are the canonical version; the platform shows what is
+  uploaded from them [f:arcanum12th-education.n10-github-canon-owner-2026-11-20].
 
 ## Built on
 - Banchenko's dream research and the bot [f:asrp-media.bot-cta-in-articles]; the course repos [f:arcanum12th-education.courses-13-draft].
@@ -51,7 +51,7 @@ and course repositories prepared outside the platform. It is the education half 
   [f:arcanum12th-education.lessons-zero-8-of-14].
 - **Stated / refuted:** landing counters [f:arcanum12th-education.landing-counters-refuted]; instructor block
   [f:arcanum12th-education.instructor-block-counters-refuted]; metrics partly seeded [f:arcanum12th-education.c3-metrics].
-- **Open:** upload path [f:arcanum12th-education.n10-fork-open]; students' data never stored here.
+- **Open:** how uploads to the platform are done (the code is not in the repositories); students' data never stored here.
 
 ## How to say it outside
 "The school's catalogue has 14 courses, several still in preparation" [f:arcanum12th-education.catalogue-14-courses]. Not:

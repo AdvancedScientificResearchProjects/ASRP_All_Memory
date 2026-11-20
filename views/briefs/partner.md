@@ -163,6 +163,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **asrp.tech** — ASRP lists nine public partners on its collaborations page. `asrp-tech.public-partner-count`
 - **asrp.tech** — The asrp.tech portfolio site has 11 content pages (projects, patents, team, partners, patrons and others). `asrp-tech.site-11-of-12-pages`
 - **asrp.tech** — The portfolio page lists 18 projects. `asrp-tech.site-18-projects`
+- **asrp.tech** — Investors and partners can reach ASRP at info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
 
 ## rnd
 

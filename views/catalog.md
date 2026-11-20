@@ -308,7 +308,7 @@
 | `asrp-fashion` | ASRP.fashion | 0 | unknown |
 | `asrp-media` | [ASRP.media](../projects/asrp-media.md) | 34 | unknown |
 | `asrp-science` | [ASRP.science](../projects/asrp-science-journal.md) | 35 | unknown |
-| `asrp-tech` | [asrp.tech](../projects/asrp-tech.md) | 12 | unknown |
+| `asrp-tech` | [asrp.tech](../projects/asrp-tech.md) | 14 | unknown |
 | `asrp-shop` | ASRPshop | 1 | unknown |
 | `banchenko-dream-research` | [Banchenko Dream Research Study](../projects/banchenko-dream-research.md) | 12 | unknown |
 | `body-food-system` | Body Food System | 9 | unknown |

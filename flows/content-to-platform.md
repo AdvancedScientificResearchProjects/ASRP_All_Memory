@@ -18,7 +18,7 @@ editorial AI that would format future articles.
   orchestrator [f:content-to-platform.launch-cursor-orchestrator].
 - **claim only:** a working automated pipeline. The named script and orchestrator are absent from the repository
   [f:content-to-platform.sync-tooling-absent]. The same gap exists for courses: no course repo records a platform id
-  [f:arcanum12th-education.courses-remote-id-empty], and the owner has not ruled on the upload path [f:arcanum12th-education.n10-fork-open].
+  [f:arcanum12th-education.courses-remote-id-empty], and the owner has ruled that GitHub is the canonical copy [f:arcanum12th-education.n10-github-canon-owner-2026-11-20].
 
 ## How it came to be
 The workspace holds the author's Russian articles; the frontmatter shows they were pushed to the platform once with a
@@ -31,7 +31,7 @@ articles automatically [f:content-to-platform.editorial-agents-intent].
 
 ## Leads to
 - (hypothesis) the same editorial agents formatting ASRP.media articles, as the README examples suggest [f:content-to-platform.editorial-agents-intent].
-- Course upload, blocked on the owner fork [f:arcanum12th-education.n10-fork-open].
+- Course upload from the canonical GitHub repositories [f:arcanum12th-education.n10-github-canon-owner-2026-11-20].
 
 ## Honest status
 Proven: past sync of 110 articles [f:content-to-platform.api-sync-110]. Open: tooling, live sync, production use of editorial agents.

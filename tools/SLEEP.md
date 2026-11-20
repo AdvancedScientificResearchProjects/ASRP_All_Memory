@@ -35,7 +35,7 @@ python3 tools/gen_views.py
   shared dates (see the `why` fields in `links/weak.yaml` for the style). Add weak links with a `why` and evidence on both sides.
 
 ## 3. Report
-Append to `QUESTIONS-FOR-OWNER.md` (context, recommended answer, where it lives in memory) and add one line to
+Append to `QUESTIONS-FOR-OWNER.md` (patents and science: `QUESTIONS-FOR-BANCHENKO.md`) (context, recommended answer, where it lives in memory) and add one line to
 `log.md`. Answers from the owner go back as facts or decisions, plus a `log.md` line.
 
 Never: personal data (memory-policy.md), `sources/legal/data-dumps`, anything in `rules/excluded.yaml`, patient or medical data (oncology itself is allowed since 2026-11-20), crowdfunding,

@@ -34,3 +34,5 @@ since a security fix [f:gfs.api-disabled-2026-08-06].
 ## How to say it outside
 "asrp.tech is ASRP's portfolio site"; use its pages as ASRP's self-description, not as third-party proof
 [f:media-to-school-to-journal.reinforce-claim].
+Contact for investors and partners: info@asrp.tech [f:asrp-tech.investor-contact-owner-2026-11-20]. Visual style: asrp.tech
+leads, sub-projects follow it; no ratified brand book [f:asrp-tech.design-reference-owner-2026-11-20].
