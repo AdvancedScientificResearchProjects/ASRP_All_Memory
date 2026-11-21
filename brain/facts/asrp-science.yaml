@@ -576,3 +576,18 @@ facts:
   say_ru: "В ASRP.science на сегодня опубликовано три текста."
   supersedes: null
   origin: agent:2026-11-20
+- id: asrp-science.site-counters-2026-11-21
+  claim: 'Live asrp.science (2026-11-21) lists the three DOI texts with three unlabeled counters each: 0, 0, 71221 (reincarnation,
+    2026-05-17); 0, 0, 70321 (chrono-regulatory report, 2026-07-19); 0, 0, 71748 (Inspira-X, 2026-04-11). What the third counter
+    measures is not stated; the site does not call itself peer-reviewed.'
+  status: open
+  source: https://asrp.science/
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: Do not quote the journal's view counters until their meaning and origin are known.
+  say_ru: Не цитировать счётчики журнала, пока не ясно, что они считают.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: web page (fetched 2026-11-21)
+  note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not known

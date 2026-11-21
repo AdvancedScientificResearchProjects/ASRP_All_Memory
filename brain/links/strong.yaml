@@ -2383,3 +2383,73 @@
   status: stated
   note: "not a direct contradiction: shows what a material claim needs (two laboratories, terrestrial reference ranges); the site wording has no measurement behind it"
   origin: agent:2026-11-21
+- from: public-claims
+  type: part_of
+  to: school-media-journal
+  source: sources/press/press-mentions/README.md:5
+  status: stated
+  origin: agent:2026-11-21
+- from: public-claims
+  type: built_on
+  to: press-mentions-archive-2021-2024
+  source: sources/press/press-mentions/README.md:5
+  status: stated
+  origin: agent:2026-11-21
+- from: public-claims
+  type: built_on
+  to: asrp-media
+  source: sources/website-content/media/pages/landing/content.en.md:9-18
+  status: stated
+  origin: agent:2026-11-21
+- from: press-2024-12-05-tproger-hr-neurointerfaces
+  type: cites
+  to: asrp-media-you-have-match-interview-2024
+  source: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
+  status: stated
+  origin: agent:2026-11-21
+- from: press-2024-12-09-tproger-vr-lucid-athletes
+  type: cites
+  to: asrp-media-interview-2023-erlacher
+  source: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
+  status: stated
+  origin: agent:2026-11-21
+- from: press-2025-09-17-habr-gfs-hackathon
+  type: describes
+  to: gfs
+  source: https://habr.com/ru/articles/947040/
+  status: stated
+  origin: agent:2026-11-21
+- from: press-2025-09-17-habr-gfs-hackathon
+  type: describes
+  to: theta-hackathon-berlin
+  source: https://habr.com/ru/articles/947040/
+  status: stated
+  origin: agent:2026-11-21
+- from: press-2025-09-17-habr-gfs-hackathon
+  type: cites
+  to: pub-forecasting-banchenko-technology
+  source: https://habr.com/ru/articles/947040/
+  status: stated
+  origin: agent:2026-11-21
+- from: astanahub-asrp-blog-posts
+  type: describes
+  to: pub-bci-neural-review
+  source: https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir
+  status: stated
+  note: title only; page 403
+  origin: agent:2026-11-21
+- from: astanahub-asrp-blog-posts
+  type: describes
+  to: pub-dream-synchronisation
+  source: https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
+  status: stated
+  note: title only; page 403
+  origin: agent:2026-11-21
+- from: press-mentions-archive-2021-2024
+  type: contradicts
+  to: pub-dream-synchronisation
+  source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:4-37
+  status: proven
+  note: 2023 guest article says synchronisation incl. lucid dreams confirmed; paper p.9 says lucid dreams did not rise (fact
+    public-claims.dream-sync-confirmed-2023)
+  origin: agent:2026-11-21
