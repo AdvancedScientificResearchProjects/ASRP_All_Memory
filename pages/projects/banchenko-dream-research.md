@@ -3,7 +3,7 @@ id: banchenko-dream-research
 kind: project
 title: "Banchenko dream research"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # Banchenko dream research
@@ -26,7 +26,7 @@ publication of the synchronisation paper in 2024 [f:pub-dream-synchronisation.pu
   [[gfs]] (idea lineage, hypothesis).
 
 ## Honest status
-- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1]; in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence]; the study stores no dream texts and no dataset [f:banchenko-dream-research.file-inventory]; Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2].
+- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1]; in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence]; the study stores no dream texts and no dataset [f:banchenko-dream-research.file-inventory]; Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2]: 18 started, 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout], the paper calls the dropouts its control group [f:pub-lucid-dreaming-induction.control-group-is-dropouts], no EEG was used [f:pub-lucid-dreaming-induction.no-eeg-self-report], and its tables print participants' names, so they are never reproduced [f:pub-lucid-dreaming-induction.participant-table-names]. In Track 2 lucid dreams did not rise [f:pub-dream-synchronisation.lucid-dreams-did-not-rise] and the authors name journal practice as an alternative explanation [f:pub-dream-synchronisation.own-alternative-explanation].
 - Stated: that the algorithm causes dream matching and the same algorithm runs in GFS [f:banchenko-dream-research.s-drm-4] [f:banchenko-dream-research.s-drm-5].
 - Open: lucid-dream drop does not match arithmetic [f:banchenko-dream-research.oq-drm-1]; no Arcanum12th corpus or code in the study [f:banchenko-dream-research.s-drm-6].
 

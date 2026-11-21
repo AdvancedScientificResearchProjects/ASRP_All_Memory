@@ -418,7 +418,8 @@ facts:
   status: open
   source: sources/legal/corporate/metadata.yaml:56
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2018 copyright and the later forecasting work share a name; no document shows the later work derives from it.
   say_ru: Копирайт 2018 г. и позднее прогнозирование связаны названием; документа о происхождении нет.
@@ -445,7 +446,8 @@ facts:
   status: stated
   source: https://github.com/AdvancedScientificResearchProjects/gfs-model
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The GFS engine code has not changed since August 2026.
   say_ru: Код движка GFS не менялся с августа 2026 года.
@@ -495,7 +497,8 @@ facts:
   status: stated
   source: ext/gfs-model/app/services/evidence/time_window.py:181
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Internal analysis note.
   say_ru: Внутренняя аналитическая заметка.
@@ -778,19 +781,22 @@ facts:
   origin: agent:2026-11-20
   note: Read through the GitHub API on 2026-11-20 (commit f83a435 of 2026-09-10). Listed in the analysis file under For owner/proposals.
 - id: gfs.study-live-head-2026-11-20
-  claim: 'The live study repository Global_Forecasting_System_Study is at 20be00a (2026-11-20), two merges ahead of the memory
-    snapshot d0811a5 (2026-11-19). The 11 changed files are wording only: the note about the owner''s statement of 2026-11-19
-    on the API was removed and ''owner decision D6/D2'' became ''fork D6/D2 of the decision queue''. No new evidence was added.'
+  claim: 'The live study repository Global_Forecasting_System_Study is at 20be00a (2026-11-20), three commits (two edits and
+    the merge of pull request 6) ahead of the memory snapshot d0811a5 (2026-11-19). The 11 changed files are wording only: the
+    note about the owner''s statement of 2026-11-19 on the API was removed and ''owner decision D6/D2'' became ''fork D6/D2
+    of the decision queue''. No new evidence was added.'
   status: stated
   source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Internal repository detail.
   say_ru: Деталь внутреннего репозитория.
   supersedes: null
   origin: agent:2026-11-20
-  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+  note: 'Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite. Verifier 2026-11-21:
+    "two merges ahead" corrected: gh compare d0811a5...20be00a shows 3 commits, of which one merge (PR 6); 11 files confirmed.'
 - id: gfs.window-coverage-arithmetic-verified-2026-11-20
   claim: 'Agent arithmetic on the default windows, confirmed by a second independent run (verifier, 2026-11-20): with the
     tolerances in the code (T+1 +/-1, T+3 +/-1, T+7 +/-1, T+21 +/-2, T+35 +/-3) the five forward windows cover days 0-4,
@@ -803,11 +809,11 @@ facts:
   also:
   - ext/gfs-model/app/services/evidence/time_window.py:150
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
   external: 'no'
   say_en: Internal analysis note.
   say_ru: Внутренняя аналитическая заметка.
   supersedes: gfs.window-coverage-arithmetic@2026-11-20
   origin: agent:2026-11-20
-  verified_by: agent:fable-verifier
+  verified_by: agent:memory-verify-2026-11-21
   note: 'Second run confirms the writer: 20 of 39 days.'

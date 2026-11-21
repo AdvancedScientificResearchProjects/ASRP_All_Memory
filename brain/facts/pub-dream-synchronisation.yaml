@@ -73,7 +73,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
   also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10", "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4."
   say_ru: "После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери в 10 снах вместо 5, деревья в 8 вместо 4."
@@ -84,7 +85,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before."
   say_ru: "Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего семь снов против одного раньше."
@@ -96,7 +98,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
   also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group."
   say_ru: "Авторы сами пишут, что часть изменений может объясняться более долгим ведением дневника; группы сравнения не было."
@@ -108,7 +111,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
   also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly."
   say_ru: "Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо."
@@ -120,7 +124,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
   also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy figure."
   say_ru: "Программа 2023 года считала предметы в текстах снов, люди проверяли результат вручную; показателя точности в статье нет."
@@ -132,7 +137,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16"
   also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6", "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding."
   say_ru: "В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат."
@@ -144,7 +150,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p5"
   also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p18"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP."
   say_ru: "Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP."
@@ -155,7 +162,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The paper states that it received no funding and that its main limit is the small number of participants."
   say_ru: "В статье указано, что финансирования не было и что главное ограничение — малое число участников."
@@ -166,7 +174,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p18"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2024 paper is open access under a Creative Commons Attribution licence."
   say_ru: "Статья 2024 года опубликована в открытом доступе по лицензии Creative Commons Attribution."
@@ -177,7 +186,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p12"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams."
   say_ru: "Не всё изменилось в одну сторону: после начала просмотра в отчётах стало меньше эмоций, а у двоих стало больше негативных снов."
@@ -189,7 +199,8 @@ facts:
   source: "https://doi.org/10.33140/IIMJ.02.01.06"
   also: ["https://api.crossref.org/works/10.33140/IIMJ.02.01.06", "https://predatory-publishing.com/checking-out-opast-publishing-group/", "https://api.openalex.org/sources/issn:2837-4835", "https://api.crossref.org/works/10.31219/osf.io/mgpxn"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF."
   say_ru: "Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом в PubMed и DOAJ; препринт размещён на OSF."

@@ -23,7 +23,8 @@ facts:
   status: proven
   source: https://doi.org/10.2307/25470707
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Integrated information theory (Tononi, 2008) is a theory, and a disputed one.
   say_ru: Теория интегрированной информации (Tononi, 2008) — теория, и спорная.

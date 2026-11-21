@@ -110,7 +110,8 @@ facts:
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:44
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP describes itself as six clusters.
   say_ru: ASRP описывает себя как шесть кластеров.
@@ -127,7 +128,8 @@ facts:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:154
   - sources/ecosystem-map/docs/ECOSYSTEM.md:155
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The data flow from school and bot into forecasts is a design, not a documented working pipeline.
   say_ru: Поток данных из школы и бота в прогнозы — замысел, а не подтверждённый конвейер.
@@ -141,7 +143,8 @@ facts:
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:99
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built.
   say_ru: Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный.
@@ -157,7 +160,8 @@ facts:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:23
   - sources/ecosystem-map/docs/ECOSYSTEM.md:109
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: GMS is the umbrella concept that ties five projects together on paper.
   say_ru: GMS — зонтичная концепция, связывающая пять проектов на бумаге.
@@ -171,7 +175,8 @@ facts:
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:149
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: A single account for all services is a claim with no evidence.
   say_ru: Единая учётная запись для всех сервисов — заявление без доказательств.

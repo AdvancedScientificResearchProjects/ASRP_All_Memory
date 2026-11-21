@@ -89,7 +89,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4"
   also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it."
   say_ru: "Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца."
@@ -100,7 +101,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The study had no real control group; the paper calls the people who dropped out its control group."
   say_ru: "Настоящей контрольной группы не было: «контрольной» в статье названы выбывшие участники."
@@ -111,7 +113,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended."
   say_ru: "Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них случились сразу после курса."
@@ -123,7 +126,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1"
   also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective."
   say_ru: "Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы называют результаты субъективными."
@@ -134,7 +138,8 @@ facts:
   status: open
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Do not quote the 90 %/10 % figures: the paper gives no base for them."
   say_ru: "Цифры 90 %/10 % не цитировать: в статье нет базы расчёта."
@@ -146,7 +151,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3"
   also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4", "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones."
   say_ru: "В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась."
@@ -158,7 +164,8 @@ facts:
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3"
   also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p6"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks."
   say_ru: "Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, рукописный дневник снов и ежечасные проверки реальности."
@@ -169,7 +176,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The paper makes no supported health claim; never present the routine as improving blood values or health."
   say_ru: "Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье."
@@ -180,7 +188,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Do not reproduce Tables 1-3 of the paper: they contain participants' names."
   say_ru: "Таблицы 1-3 статьи не воспроизводить: в них имена участников."
@@ -191,7 +200,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p8"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2023 paper is open access under a Creative Commons Attribution licence."
   say_ru: "Статья 2023 года опубликована в открытом доступе по лицензии Creative Commons Attribution."
@@ -202,7 +212,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The paper reports no statistical test; do not say its results were statistically significant."
   say_ru: "Статистических тестов в статье нет; не говорить о статистической значимости её результатов."
@@ -214,7 +225,8 @@ facts:
   source: "https://doi.org/10.15761/JBN.1000134"
   also: ["https://api.crossref.org/works/10.15761/JBN.1000134", "https://oatext.com/Brain-and-Nerves-JBN.php", "https://api.openalex.org/sources/issn:2515-012X"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed in PubMed or DOAJ."
   say_ru: "Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию, не индексируемом в PubMed и DOAJ."

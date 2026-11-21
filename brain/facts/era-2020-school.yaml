@@ -114,7 +114,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:67
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:192
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020-2021 school texts are an archive of the founder's earlier teaching; they contain medical and conspiracy
     claims ASRP does not make today, so campaigns quote them only line by line and never link to them wholesale.
@@ -132,7 +133,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:8
   as_of: '2020-11-14'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site.
   say_ru: Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы.
@@ -153,7 +155,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:118
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'ASRP''s crystal study did not appear from nowhere: its ideas were taught as doctrine in 2020 and rewritten as
     testable hypotheses in 2025-2026.'

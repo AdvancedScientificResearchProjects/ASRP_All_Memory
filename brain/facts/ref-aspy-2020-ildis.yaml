@@ -7,7 +7,8 @@ facts:
   status: proven
   source: https://doi.org/10.3389/fpsyg.2020.01746
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746.'
   say_ru: 'Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746.'
@@ -24,7 +25,8 @@ facts:
   also:
   - https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In a study of 355 volunteers, people practising MILD after an alarm set five hours into the night reported a lucid
     dream on about one night in six during the practice week (Aspy, 2020); it relied on self-report and had no control group.
@@ -42,7 +44,8 @@ facts:
   also:
   - https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Always give the Aspy figure together with the alarm condition.
   say_ru: Число из Aspy всегда приводить вместе с условием будильника.

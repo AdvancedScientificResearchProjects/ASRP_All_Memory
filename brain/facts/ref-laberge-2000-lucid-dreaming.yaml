@@ -20,7 +20,8 @@ facts:
   status: stated
   source: https://doi.org/10.1017/S0140525X00574020
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981.
   say_ru: LaBerge 2000 — комментарий; сам эксперимент — LaBerge и др., 1981.

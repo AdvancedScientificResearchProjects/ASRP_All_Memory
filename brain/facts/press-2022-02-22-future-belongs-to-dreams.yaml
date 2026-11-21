@@ -5,7 +5,8 @@ facts:
   status: proven
   source: sources/press/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml:11
   as_of: "2026-07-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "AiF Samara ran an article on lucid-dream research in February 2022, co-bylined by Denis Banchenko."
   say_ru: "В феврале 2022 года «АиФ-Самара» опубликовала статью об исследованиях осознанных снов, соавтор — Денис Банченко."
@@ -18,7 +19,8 @@ facts:
   also:
   - sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:11
   as_of: "2022-01-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "A January 2022 item announced a privately funded joint experiment with a RAS laboratory; outcome not documented, original URL only a probable match."
   say_ru: "Заметка января 2022 года объявляла о совместном эксперименте с лабораторией РАН на личные средства; результат не задокументирован, исходный URL — лишь вероятное совпадение."

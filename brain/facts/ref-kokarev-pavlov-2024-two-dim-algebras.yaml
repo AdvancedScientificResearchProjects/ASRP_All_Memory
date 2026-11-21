@@ -10,7 +10,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:100
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The mathematical base is a 1038-page monograph by S. S. Kokarev and D. G. Pavlov (2022-2024), issued by the authors'
     own research institute.
@@ -30,7 +31,8 @@ facts:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:100
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:106
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The geometry is real mathematics; that it describes a physical field is a hypothesis, and the book contains no experiment
     that shows it.
@@ -52,7 +54,8 @@ facts:
   also:
   - https://arxiv.org/abs/0910.3818
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The Berwald-Moor geometry was developed from the 2000s by D. G. Pavlov, G. I. Garas'ko and S. S. Kokarev and taken
     up by geometers in Romania; most of it appeared in the group's own journal.

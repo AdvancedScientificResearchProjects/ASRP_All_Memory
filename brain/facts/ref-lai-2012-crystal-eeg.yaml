@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:176
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Lai et al. 2012, IEEE ICSAI conference paper.'
   say_ru: 'Внешняя работа: Lai и др., 2012, доклад конференции IEEE ICSAI.'
@@ -26,7 +27,8 @@ facts:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:289
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:114
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: One uncontrolled conference study (20 men, no sham crystal) reported EEG changes after touching a crystal; it cannot
     show a crystal effect.

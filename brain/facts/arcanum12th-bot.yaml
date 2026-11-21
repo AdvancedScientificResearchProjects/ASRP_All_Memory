@@ -157,7 +157,8 @@ facts:
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53
   - ext/12thArcanumBot/package.json:1
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The points balance is not older than the bot; its migration file was added to the API in 2024.
   say_ru: 'Баланс баллов не старше бота: файл миграции добавлен в API в 2024 году.'

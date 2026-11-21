@@ -6,7 +6,8 @@ facts:
   status: proven
   source: https://doi.org/10.1016/j.cub.2021.01.026
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.'
   say_ru: 'Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417.'
@@ -21,7 +22,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/33607035/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye
     signals (Konkoly et al., 2021, 36 participants).
@@ -36,7 +38,8 @@ facts:
   status: stated
   source: https://pubmed.ncbi.nlm.nih.gov/33607035/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact.
   say_ru: Показана связь спящего с экспериментатором, а не двух спящих между собой.

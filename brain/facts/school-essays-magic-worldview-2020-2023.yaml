@@ -1,20 +1,24 @@
 entity: school-essays-magic-worldview-2020-2023
 facts:
 - id: school-essays-magic-worldview-2020-2023.what-it-is
-  claim: 'A collection neuron for 21 essays of the 2020-2023 school layer on the hub that are neither course lessons with
-    their own neuron nor the "way home" series: worldview essays, the caste series, service descriptions and memoir pieces,
-    all signed or attributable to Denis Banchenko by byline or first-person voice. They were first posted on Facebook/Medium;
-    hub dates run 2020-09-18 to 2023-06-30.'
+  claim: 'A collection neuron for the essays of the 2020-2023 school layer on the hub that are neither course lessons with their
+    own neuron nor the "way home" series: worldview essays, the caste series, service descriptions and memoir pieces, all signed
+    or attributable to Denis Banchenko by byline or first-person voice. The corpus digest files about 22 hub articles here (19
+    in its essay table, counting the two parts of "For the chosen ones" separately, plus "Totem", "Know your caste" and "You
+    have the right"); the writer''s count was 21. They were first posted on Facebook/Medium; hub dates run 2020-09-18 to 2023-06-30.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8
   also:
   - sources/knowledge/arcanum12th-documents/documents/hard-in-learning-easy-in-space/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/metadata.yaml:8
   as_of: '2023-06-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: About twenty essays from the 2020-2023 school years are kept on the school site as an archive.
   say_ru: Около двадцати эссе школьных лет 2020-2023 хранятся на сайте школы как архив.
+  note: 'Verifier 2026-11-21: the count "21 essays" does not match the digest inventory (school-articles.md, section 1), which
+    files 22 hub articles under this neuron; now given as "about 22" with the breakdown.'
   supersedes: null
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
@@ -32,7 +36,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
   - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:13
   as_of: '2023-02-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope.
   say_ru: Основатель писал в 2023 году, что эзотерической практике нужны приборы так же, как микробиологии был нужен микроскоп.
@@ -54,7 +59,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:140
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:156
   as_of: '2021-10-19'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The "single network of sleepers" idea is restated in a 2021 essay; it remains an untested claim.
   say_ru: Идея «единой сети спящих» повторена в эссе 2021 года; она остаётся непроверенным утверждением.
@@ -73,7 +79,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:109
   - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:105
   as_of: '2021-04-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The school taught that a dream diary is not only a record: rereading it brings back the state of the dream.'
   say_ru: 'Школа учила, что дневник снов - не только запись: перечитывание возвращает состояние сна.'
@@ -92,7 +99,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:102
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:138
   as_of: '2021-03-13'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how
     a made object relates to a state.
@@ -114,7 +122,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:135
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:249
   as_of: '2020-11-03'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Two 2020-2021 essays survey fringe "technologies" (electronic voices, behaviour-control towers); they are archive
     only.
@@ -135,7 +144,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:45
   - sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:85
   as_of: '2020-11-03'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The caste doctrine of the 2020 essays ranks people and must not appear in any campaign.
   say_ru: Доктрина каст из эссе 2020 года ранжирует людей и не должна появляться ни в одной кампании.
@@ -150,7 +160,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:57
   as_of: '2020-11-03'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument,
     the reader does the work.
@@ -169,7 +180,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
   as_of: '2020-10-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used
     in the crystals campaign.
@@ -189,7 +201,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:53
   - sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:13
   as_of: '2020-12-03'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Two 2020 essays on reincarnation and "vision" are mythology of the school era.
   say_ru: Два эссе 2020 года о реинкарнации и «видении» - мифология школьной эпохи.
@@ -209,7 +222,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
   - sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/content.en.md:7
   as_of: '2023-06-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself.
   say_ru: Интерес основателя к сновидениям начался с книги Кастанеды «Искусство сновидения», как он сам рассказывает.
@@ -226,7 +240,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/content.ru.md:9
   - sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:7
   as_of: '2021-01-22'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Some 2020-2021 hub texts are paid-service and donation pages of the founder's former practice.
   say_ru: Часть текстов хаба 2020-2021 годов - страницы платных услуг и пожертвований прежней практики основателя.

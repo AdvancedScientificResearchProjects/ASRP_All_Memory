@@ -57,7 +57,8 @@ facts:
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9", "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The paper's only statistics, a regression on ten cases, found no significant link between dreams and share prices (R² = 0.111)."
   say_ru: "Единственная статистика статьи, регрессия на десяти случаях, не показала значимой связи снов с ценами акций (R² = 0,111)."
@@ -68,7 +69,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The paper's sentence about inflation and 'black swans' influencing dream forecasts is not supported by its own table."
   say_ru: "Фраза статьи о влиянии инфляции и «чёрных лебедей» на прогнозы по снам не подтверждается её собственной таблицей."
@@ -80,7 +82,8 @@ facts:
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p8"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "An earlier three-year diary series from a group of 15 is described in the paper; the claim that its peaks cannot be chance is not tested there."
   say_ru: "В статье описана более ранняя трёхлетняя серия дневников группы из 15 человек; утверждение, что её пики не случайны, там не проверено."
@@ -92,7 +95,8 @@ facts:
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2024 paper describes the design of a system that compares dream diaries with news and prices; it reports no results from that system."
   say_ru: "Статья 2024 года описывает устройство системы, сопоставляющей дневники снов с новостями и ценами; результатов работы системы в ней нет."
@@ -104,7 +108,8 @@ facts:
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5", "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Never quote the paper's passages on token prices, market effects or beating BlackRock's Aladdin."
   say_ru: "Не цитировать фрагменты статьи о цене токена, влиянии на рынки и превосходстве над BlackRock Aladdin."
@@ -116,7 +121,8 @@ facts:
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12", "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The paper proposes four untested ideas about how dreams could carry information about the future."
   say_ru: "Статья предлагает четыре непроверенные идеи о том, как сны могли бы нести информацию о будущем."
@@ -128,7 +134,8 @@ facts:
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15", "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023."
   say_ru: "Статья 2024 года ссылается на десять интервью, которые собственное медиа ASRP записало с исследователями сна в 2023 году."
@@ -140,7 +147,8 @@ facts:
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p3"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4", "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very small pooled effect (g = 0.09)."
   say_ru: "Довод статьи о том, что предвидение стоит проверять, опирается на три опубликованных обзора других авторов с очень малым суммарным эффектом (g = 0,09)."
@@ -151,7 +159,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2024 forecasting paper is open access under CC BY 4.0."
   say_ru: "Статья 2024 года о прогнозировании опубликована в открытом доступе по лицензии CC BY 4.0."
@@ -163,7 +172,8 @@ facts:
   source: "https://doi.org/10.33425/2690-8077.1119"
   also: ["https://api.crossref.org/works/10.33425/2690-8077.1119", "https://portal.issn.org/resource/ISSN/2690-8077", "https://api.openalex.org/sources/issn:2690-8077"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed in PubMed or DOAJ."
   say_ru: "Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers) — журнале открытого доступа, не индексируемом в PubMed и DOAJ."

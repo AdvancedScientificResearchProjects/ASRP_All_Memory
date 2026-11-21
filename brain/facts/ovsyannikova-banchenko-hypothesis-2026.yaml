@@ -11,7 +11,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:1
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:1
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The Ovsyannikova-Banchenko hypothesis was published in two parts in January 2026 as a theoretical text without
     experimental data.
@@ -30,7 +31,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:11
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:13
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Part I argues that the body is regulated through connected functional nodes and that subjective reports must be
     tied to objective measurement.
@@ -45,7 +47,8 @@ facts:
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:17
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The hypothesis says such states need long personal preparation, so they are not universal.
   say_ru: Гипотеза говорит, что такие состояния требуют долгой личной подготовки и потому не универсальны.
@@ -59,7 +62,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:21
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: 'Do not quote the clause that missing reproducibility is not evidence against the effect; a campaign must say
     the opposite: the test is preregistered and a null result will be published.'
@@ -75,7 +79,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:15
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the founders' hypothesis a crystal matters as an ordered form, not as a chemical.
   say_ru: В гипотезе основателей кристалл важен как упорядоченная форма, а не как вещество.
@@ -88,7 +93,8 @@ facts:
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:5
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The hypothesis says form acts passively, through geometry, not by emitting anything.
   say_ru: Гипотеза говорит, что форма действует пассивно, через геометрию, ничего не излучая.
@@ -100,7 +106,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:7
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The hypothesis describes the crystal as a form that holds a regime, not as a source of influence.
   say_ru: Гипотеза описывает кристалл как форму, удерживающую режим, а не как источник воздействия.
@@ -116,7 +123,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:9
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The hypothesis: a grown crystal is a structural mediator that may help a state align; it is not claimed to act
     on the body as an agent.'
@@ -132,7 +140,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The hypothesis links crystal and person through alignment of rhythms, and says the effect would depend on the
     individual and their preparation.
@@ -149,7 +158,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:19
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The hypothesis text itself says the mechanisms are debated and experimental confirmation is limited.
   say_ru: Сам текст гипотезы говорит, что механизмы спорны, а экспериментальных подтверждений мало.
@@ -163,7 +173,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:7
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Morphogenetic fields and water structures in the hypothesis are unreferenced speculation and should stay off campaign
     pages.
@@ -181,7 +192,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:83
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:97
   as_of: '2026-01-11'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP's thinking moved from a frequency-and-piezoelectric picture (2025) to a form-and-alignment picture (2026).
   say_ru: Мысль ASRP сместилась от картины частот и пьезоэффекта (2025) к картине формы и согласования (2026).
@@ -195,7 +207,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md:28
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The spelling of the hypothesis name in Russian is inconsistent in the hub and needs the owner's decision.
   say_ru: Написание названия гипотезы по-русски в хабе непоследовательно и требует решения владельца.

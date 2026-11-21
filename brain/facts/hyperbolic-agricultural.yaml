@@ -406,7 +406,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:21
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Nothing in the plant study is packaged for people outside the lab yet.
   say_ru: В исследовании растений пока нет ничего, оформленного для людей вне лаборатории.
@@ -419,7 +420,8 @@ facts:
   status: stated
   source: ext/ASRP_Hyperbolic_Field_Agricultural_Study/guide/STUDY.md:15
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The agricultural study repository is public on GitHub.
   say_ru: Репозиторий сельскохозяйственного исследования открыт на GitHub.

@@ -7228,3 +7228,48 @@
   - sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:66
   found_by: agent:fable
   found_at: '2026-11-20'
+- from: sixth-channel-tarot-spread-article-2020
+  to: channel-19-21-taxonomy
+  kind: shared-term
+  weight: 0.3
+  confidence: medium
+  why: The 2020 article numbers "system channels" by Major Arcana; the later field studies number their channels the same
+    way.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:230
+  found_by: agent:memory-verify
+  found_at: '2026-11-21'
+- from: school-essays-magic-worldview-2020-2023
+  to: art-of-dreaming-first-gates-2020
+  kind: semantic
+  weight: 0.3
+  confidence: medium
+  why: The 2021 essay explains why rereading a dream diary eases mastery of the art of dreaming, the practice the 2020 course
+    teaches.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:249
+  found_by: agent:memory-verify
+  found_at: '2026-11-21'
+- from: art-of-dreaming-first-gates-2020
+  to: pub-dream-synchronisation
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The 2020 lecture claims sleepers form one network in REM; the 2023-2024 synchronisation study tests whether shared
+    daytime material shows up in a group's dreams.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:9
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16
+  found_by: agent:memory-verify
+  found_at: '2026-11-21'
+- from: pub-reincarnation
+  to: tarot
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: Section 7.5 of article 002 reads tarot as a symbolic system, the subject of the school's tarot course; no claim of
+    predictive power.
+  evidence:
+  - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p21
+  found_by: agent:memory-verify
+  found_at: '2026-11-21'

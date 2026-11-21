@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:234
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.'
   say_ru: 'Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.'
@@ -23,7 +24,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:128
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Expectation alone changes the body measures we plan to record, which is why the study needs a sham.
   say_ru: Одно ожидание меняет те самые показатели, которые мы записываем, поэтому нужен плацебо-кристалл.
