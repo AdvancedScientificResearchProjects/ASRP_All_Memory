@@ -330,7 +330,8 @@ facts:
   also:
   - sources/research-hub/studies/uap-reverse-engineering/data/processed/preprocess_meta.json:10
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The origin of the only image of the fragment is not documented; all AI results describe that image, not the object.
   say_ru: Происхождение единственного изображения фрагмента не задокументировано; все результаты ИИ описывают это изображение,

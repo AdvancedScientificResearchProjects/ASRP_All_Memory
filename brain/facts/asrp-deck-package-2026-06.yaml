@@ -6,7 +6,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/asrp_presentation_package_manifest.json:2"
   also: ["sources/knowledge/presentations/README.md:1"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In June 2026 ASRP generated a family of 17 short presentations in English and Russian."
   say_ru: "В июне 2026 года ASRP сгенерировала семейство из 17 коротких презентаций на английском и русском."
@@ -18,7 +19,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/01_ASRP_Master_Deck_EN.pptx.inspect.ndjson:1"
   also: ["sources/knowledge/presentations/outputs/11_Team_Credibility_Deck_EN.pptx.inspect.ndjson:1", "sources/knowledge/presentations/outputs/03_ASRP_Investor_Strategic_Partner_Deck_EN.pptx.inspect.ndjson:1"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The June 2026 decks are a claim-control scaffold; they are not finished outreach material."
   say_ru: "Презентации июня 2026 года — каркас с контролем утверждений, а не готовые материалы для рассылки."
@@ -30,7 +32,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/13_One_Page_ASRP_Overview_EN.pptx.inspect.ndjson:1"
   also: ["sources/knowledge/presentations/outputs/07_UAP_Reverse_Engineering_Study_Deck_EN.pptx.inspect.ndjson:1", "sources/knowledge/presentations/outputs/08_ASRP_Ecosystem_Marketing_Monetization_Deck_EN.pptx.inspect.ndjson:1"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP's own presentation rules forbid the words 'breakthrough', 'cure' and 'guaranteed return'."
   say_ru: "Собственные правила презентаций ASRP запрещают слова «прорыв», «излечивает» и «гарантированный доход»."
@@ -42,7 +45,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/05_Blood_Plasma_Study_Deck_EN.pptx.inspect.ndjson:1"
   also: ["sources/knowledge/presentations/outputs/06_Saccharomyces_Cerevisiae_Study_Deck_EN.pptx.inspect.ndjson:1"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The June 2026 study decks repeat the pilots' numbers and label them preliminary."
   say_ru: "Презентации исследований июня 2026 года повторяют числа пилотов с пометкой «предварительно»."
@@ -54,7 +58,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/04_Hyperbolic_Field_Platform_Deck_EN.pptx.inspect.ndjson:1"
   also: ["sources/knowledge/presentations/outputs/03_ASRP_Investor_Strategic_Partner_Deck_EN.pptx.inspect.ndjson:1"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP's stated order of work: reproduce the conditions, blind and randomise, have outsiders run the statistics, then replicate in an independent laboratory."
   say_ru: "Заявленный ASRP порядок работы: воспроизвести условия, ослепить и рандомизировать, отдать статистику внешним аналитикам, затем повторить в независимой лаборатории."
@@ -66,7 +71,8 @@ facts:
   source: "sources/knowledge/presentations/plans/presentation-roadmap.md:39"
   also: ["sources/knowledge/presentations/outputs/asrp_presentation_package_manifest.json:2"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The forecasting deck is a separate document from the June 2026 deck family."
   say_ru: "Презентация о прогнозировании — отдельный документ, не входящий в семейство презентаций июня 2026 года."

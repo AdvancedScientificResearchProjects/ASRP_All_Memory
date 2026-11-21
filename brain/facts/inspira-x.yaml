@@ -216,7 +216,8 @@ facts:
   status: stated
   source: sources/research-hub/journal/documents/documents/inspira-x/images/cover/metadata.yaml:9
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Four more photos attached to the Inspira-X article exist in the journal's raw media and have not been reviewed.
   say_ru: К статье об Inspira-X в сырых медиа журнала есть ещё четыре фото; они не просмотрены.
@@ -256,7 +257,8 @@ facts:
   - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:103
   - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:85
   as_of: '2026-01-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The RevA documents specify a battery-powered Bluetooth unit with one central module, ECG and a mobile app; these
     are design-document values with no test reports.
@@ -274,7 +276,8 @@ facts:
   also:
   - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:136
   as_of: '2026-01-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 'N=250, sensitivity 94.2%' line in the RevA pack has no study behind it and must not be used.
   say_ru: Строка «N=250, чувствительность 94,2 %» в пакете RevA не подкреплена никаким исследованием; использовать нельзя.
@@ -293,7 +296,8 @@ facts:
   - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:67
   - ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:53
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: It is not documented which Inspira-X build actually exists; four descriptions of the hardware disagree.
   say_ru: Не задокументировано, какая сборка Inspira-X реально существует; четыре описания железа расходятся.

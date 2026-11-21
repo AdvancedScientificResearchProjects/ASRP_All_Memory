@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:363
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Tegmark 2000, Phys. Rev. E 61:4194.'
   say_ru: 'Внешняя работа: Tegmark, 2000, Phys. Rev. E.'
@@ -23,7 +24,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/11088215/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast
     to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers.
@@ -39,7 +41,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:364
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

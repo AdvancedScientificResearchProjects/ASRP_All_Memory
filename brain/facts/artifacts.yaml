@@ -13,7 +13,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:229
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
   say_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
@@ -29,7 +30,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:15
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the
     word "registrable" is what the 2026 study takes literally.
@@ -45,7 +47,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:109
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition.
   say_ru: Курс «Артефакты» 2020 года - четырёхнедельный курс выходного дня в западной эзотерической традиции.
@@ -64,7 +67,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:45
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:71
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious
     Earth.
@@ -77,7 +81,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted
     to measurement.
@@ -97,7 +102,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:169
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:141
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server.'
   say_ru: 'Школа объясняла свои нумерованные каналы инженерными метафорами: линии передачи данных, дата-центр, резервный
@@ -115,7 +121,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:179
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:195
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The lecture's example artifact is a funerary coin; its claim about pain is not usable outside.
   say_ru: Пример артефакта в лекции - погребальная монета; утверждение о боли наружу не выносится.
@@ -130,7 +137,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:195
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the
     physical world.
@@ -150,7 +158,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:141
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:225
   as_of: '2020-09-30'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Material claims of the 2020 lecture (copper, silver, ether) are school doctrine, not science.
   say_ru: Утверждения лекции 2020 года о материалах (медь, серебро, эфир) - доктрина школы, не наука.
@@ -168,7 +177,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:148
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:184
   as_of: '2020-10-21'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
   say_ru: Лекция 2020 года описывает трёхуровневый «рынок магии»; это доктрина той эпохи, в кампаниях не используется.
@@ -186,7 +196,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:144
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:146
   as_of: '2020-10-21'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals
     bought in Mount Shasta, grown in a device the author called a "magic machine".'
@@ -200,7 +211,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:86
   as_of: '2020-10-21'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy.
   say_ru: В учении школы 2020 года артефакт - инструмент удержания состояния внимания, а не лекарство.
@@ -218,7 +230,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:226
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
   as_of: '2020-10-21'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel.
   say_ru: Школа читает каждый Старший аркан как рисунок-инструкцию для настройки внимания на один нумерованный канал.
@@ -239,7 +252,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:200
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:266
   as_of: '2020-10-21'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 market lecture is not quotable outside except for the DAAT origin line.
   say_ru: Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT.
@@ -254,7 +268,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:116
   as_of: '2020-10-21'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts.
   say_ru: В программе школы 2020 года было семь базовых курсов, среди них сновидения, таро и артефакты.
@@ -275,7 +290,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:59
   - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:106
   as_of: '2024-03-03'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The society-of-magi fragment is internal doctrine; only its link between tarot arcana, channels and dreaming is
     useful as background.

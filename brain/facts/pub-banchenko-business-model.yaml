@@ -28,7 +28,8 @@ facts:
   source: "https://doi.org/10.31219/osf.io/3k7tn"
   also: ["https://api.crossref.org/works/10.31219/osf.io/3k7tn"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A 2024 preprint on OSF; it has not been through peer review."
   say_ru: "Препринт 2024 года на OSF; рецензирования не проходил."

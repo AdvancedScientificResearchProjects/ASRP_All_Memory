@@ -444,7 +444,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
   as_of: '2026-06-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The pilot had 48 dishes: four per condition in each of three cycles.'
   say_ru: 'В пилоте было 48 чашек: по четыре на условие в каждом из трёх циклов.'
@@ -459,7 +460,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Split by medium, the channel-17 excess appears only in the neutral medium; in the nutrient medium channel 17 is
     close to control (agent recomputation, not in the study report).
@@ -476,7 +478,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Photos of the channel-17 dishes are on average sharper, and sharper photos have higher counts in every group; the
     existing data cannot separate the two.
@@ -491,7 +494,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:1
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3.
   say_ru: В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3.
@@ -506,7 +510,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:83
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes
     during exposure.
@@ -519,7 +524,8 @@ facts:
   status: stated
   source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/tools/waivers.json:1
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The yeast study repository is public on GitHub.
   say_ru: Репозиторий исследования дрожжей открыт на GitHub.
@@ -534,7 +540,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:36
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The numbers in the yeast campaign film match the study report; the count was made on 398 photos, not on all of them.
   say_ru: Числа в фильме кампании о дрожжах совпадают с отчётом исследования; подсчёт сделан на 398 снимках, а не на всех.
@@ -556,7 +563,8 @@ facts:
   - sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
   - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the yeast pilot the channel-17 excess appears only in the neutral medium (279 against 124 cells per field, four
     dishes against four); in the nutrient medium channel 17 is level with control (102 against 92). Two independent recounts

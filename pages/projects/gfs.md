@@ -3,7 +3,7 @@ id: gfs
 kind: project
 title: "Global Forecasting System (GFS)"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # Global Forecasting System (GFS)
@@ -30,7 +30,7 @@ Each step cites the one before it [f:gfs.publication-chain-cites]; the first ste
 4. **Forecasting paper (Banchenko-Technology), 2024-07-04.** DOI 10.33425/2690-8077.1119 (Japan Journal of Research) [f:pub-forecasting-banchenko-technology.doi] [f:pub-forecasting-banchenko-technology.submit-accept-publish-2024]; the earliest text under the name GFS [f:gfs.first-appearance].
 5. **GMS/GFS whitepaper, 2025-01.** DOI 10.33140/JIBF.03.01.03, "a logical continuation" of the 2023 market paper [f:pub-gms-gfs-whitepaper.doi] [f:pub-gms-gfs-whitepaper.published-2025-01].
 6. **Kazpatent application KZ 2025/1096.1,** filed 2025-11-08, by the three founders as individuals [f:gfs-patent.number-and-filing] [f:gfs-patent.applicants-three-cofounders]; predecessor 2024/1018.1 withdrawn [f:gfs-patent.predecessor-2024-1018-1].
-Honest reading: the chain is documented by citations (steps 2 to 5) and by dates (step 6); it is a paper trail, not evidence that forecasting works. The 2024 press interview on a "market of dreams" came 24 days before step 4 [f:gfs.media-precursor-2024-06-10] (hypothesis: a media precursor).
+Honest reading: the chain is documented by citations (steps 2 to 5) and by dates (step 6); it is a paper trail, not evidence that forecasting works. The forecasting paper's regression tables are extractable text: ten cases, no significant coefficient, R2 = 0.111 [f:pub-forecasting-banchenko-technology.regression-tables-values]. The 2026 founder deck lists all 13 published forecasts with ASRP's own status grading and claims no accuracy rate [f:gfs-founder-catalyst-deck-2026.thirteen-forecasts-status-table] [f:gfs-founder-catalyst-deck-2026.no-accuracy-claimed]. The 2024 press interview on a "market of dreams" came 24 days before step 4 [f:gfs.media-precursor-2024-06-10] (hypothesis: a media precursor).
 
 ## Built on
 - [[pub-lucid-dreaming-induction]], [[pub-dream-synchronisation]], [[pub-banchenko-market]] (cited by the forecasting paper; see Publication lineage); [[copyright-txu002114560]] (name only, hypothesis).

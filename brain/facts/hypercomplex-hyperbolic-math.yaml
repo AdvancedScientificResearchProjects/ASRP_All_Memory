@@ -90,7 +90,8 @@ facts:
   status: stated
   source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/guide/OPEN.md:11
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The maths base holds 588 cards: 13 on the Kokarev-Pavlov book, 573 on the mirrored site corpus and 2 on local articles.'
   say_ru: 'В математической базе 588 карточек: 13 по книге Кокарева-Павлова, 573 по корпусу сайта и 2 по локальным статьям.'
@@ -106,7 +107,8 @@ facts:
   also:
   - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/guide/OPEN.md:23
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: More than half of the maths cards were written from abstracts, and none records a controlled or replicated physical
     result.

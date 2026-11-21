@@ -37,7 +37,8 @@ facts:
   status: open
   source: ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:5
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Which Inspira-X build the campaign would offer is undecided.
   say_ru: Какая сборка Inspira-X пойдёт в кампанию, не решено.

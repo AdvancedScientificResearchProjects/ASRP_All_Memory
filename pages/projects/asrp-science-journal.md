@@ -3,7 +3,7 @@ id: asrp-science
 kind: study
 title: "ASRP.science journal (self-published)"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # ASRP.science journal
@@ -29,6 +29,7 @@ The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-0
 - **Proven:** self-published; thin DB with placeholders [f:asrp-science.s-jrn-1]; no editorial pages on the site
   [f:asrp-science.site-no-editorial-pages].
 - **Stated:** "peer-reviewed" (refuted as stated [f:asrp-science.c26-peer-reviewed]), DOIs checked by owners [f:asrp-science.s-jrn-2].
+- **Proven (Crossref, 2026-11-20):** the three DOIs are typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset]; the six ASRP papers in outside journals are in no DOAJ or NLM Catalog listing, only the Moscow Economic Journal has a national listing [f:asrp-science.external-venues-summary-2026-11-20].
 - **Open:** review records, ISSN, raw data [f:asrp-science.s-jrn-6]; table errors in 001 [f:asrp-science.oq-jrn-1];
   003 holder wording [f:asrp-science.oq-jrn-2].
 

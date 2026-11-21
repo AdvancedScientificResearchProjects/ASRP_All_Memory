@@ -50,7 +50,8 @@ facts:
   status: open
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:536
   as_of: '2026-08-12'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Whether a written dream counts as a Mental Object is an open design question.
   say_ru: Считается ли записанный сон ментальным объектом — открытый проектный вопрос.

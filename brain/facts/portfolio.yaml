@@ -97,7 +97,8 @@ facts:
   also:
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:152
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP.dance is a concept with no published study.
   say_ru: ASRP.dance — концепция без опубликованного исследования.
@@ -111,7 +112,8 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:98
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP.fashion is a product idea; no prototype is documented.
   say_ru: ASRP.fashion — продуктовая идея; прототип не задокументирован.
@@ -121,20 +123,24 @@ facts:
     for asrp.fashion (platform family docs and the map only)
 - id: portfolio.exchange-private-repos-only
   claim: For ASRP.exchange the sources hold only listings of three private repositories (core, market API, market website);
-    no study or document shows a working exchange, and a sweep of 220 manifests found no code implementing the Mental-Object/QRL/Kapusta-token
-    design.
+    no study or document shows a working exchange, and the reconciliation study, which surveyed 220 repositories of the organisation,
+    found no code implementing the Mental-Object/QRL/Kapusta-token design.
   status: stated
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49
   also:
   - https://github.com/AdvancedScientificResearchProjects/asrp.exchange-core
+  - sources/research-hub/studies/global-forecasting-system/metadata.yaml:108
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP.exchange is a design; no working exchange is documented.
   say_ru: ASRP.exchange — проект-замысел; работающая биржа не задокументирована.
   supersedes: null
   origin: agent:2026-11-20
-  note: stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts
+  note: 'stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts Verifier 2026-11-21: "a sweep of 220
+    manifests" corrected to "a survey of 220 repositories" (study metadata.yaml:108, README badge); MASTER_reconciliation.md:49
+    confirms "nothing" implemented for Mental Object.'
 - id: portfolio.honest-status-summary
   claim: 'Memory''s reading of the 18 listed projects: none has independent validation; five are research studies with preliminary
     self-published or protocol-only results; six are specifications or concepts with no working code (GMS, ASRP.drift, ASRP.art,
@@ -143,7 +149,8 @@ facts:
   status: stated
   source: sources/website-content/tech/pages/researches/content.en.md:7
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: ASRP's projects are mostly early-stage; none is independently validated.
   say_ru: Проекты ASRP в основном ранней стадии; независимой валидации нет.

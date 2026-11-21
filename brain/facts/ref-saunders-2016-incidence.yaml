@@ -5,7 +5,8 @@ facts:
   status: proven
   source: https://doi.org/10.1016/j.concog.2016.06.002
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.'
   say_ru: 'Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197.'
@@ -20,7 +21,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/27337287/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: About half of people report at least one lucid dream in their life, and roughly a quarter report one a month or
     more (Saunders et al., 2016, a meta-analysis of 50 years of surveys).
@@ -35,7 +37,8 @@ facts:
   status: stated
   source: https://pubmed.ncbi.nlm.nih.gov/27337287/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

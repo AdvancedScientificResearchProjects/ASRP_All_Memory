@@ -14,7 +14,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:237
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:3
   as_of: '2020-11-14'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.
   say_ru: Курс по сновидениям 2020 года шёл шесть недель по выходным, с лекциями и практикой, в четыре цикла.
@@ -32,7 +33,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:130
   as_of: '2021-03-15'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Six lecture fragments of the 2020 dreaming course are published on the school site.
   say_ru: На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
@@ -47,7 +49,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:7
   as_of: '2020-11-14'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In 2020 the school's founder taught that sleeping minds may form one network; ASRP's dream studies test whether
     any trace of that can be measured.
@@ -70,7 +73,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:108
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:124
   as_of: '2020-11-14'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 lecture leans on Soviet animal experiments reported in popular books; they are history of the idea, not
     evidence ASRP can vouch for.
@@ -95,7 +99,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:25
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
   as_of: '2020-11-14'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The lecture's sources are popular and parapsychology books of the 1970s-80s.
   say_ru: Источники лекции - популярные и парапсихологические книги 1970-80-х годов.
@@ -112,7 +117,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:5
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:215
   as_of: '2020-11-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The school''s lecture explains the "assembly point" with a camera obscura: we see only the part of the world
     our viewpoint lets through.'
@@ -135,7 +141,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:127
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:132
   as_of: '2020-11-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The lecture treats everyday changes of viewpoint and altered states as one scale of "shift".
   say_ru: Лекция рассматривает повседневную смену точки зрения и изменённые состояния как одну шкалу «сдвига».
@@ -151,7 +158,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:235
   as_of: '2020-11-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 lecture already says dream memory is lost unless memory is trained - the reason a dream journal has to
     be written at once.
@@ -170,7 +178,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:101
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:111
   as_of: '2020-11-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Drug passages of the assembly-point lecture must not be used in any campaign.
   say_ru: Фрагменты лекции о веществах нельзя использовать ни в одной кампании.
@@ -189,7 +198,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:155
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:183
   as_of: '2020-11-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The lecture uses optics and extra-dimension physics as analogies for perception.
   say_ru: Лекция использует оптику и физику дополнительных измерений как аналогии восприятия.
@@ -206,7 +216,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:59
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:133
   as_of: '2020-11-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The dreaming course borrows its key terms from Castaneda's books.
   say_ru: Ключевые термины курса по сновидениям взяты из книг Кастанеды.
@@ -221,7 +232,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
   as_of: '2021-03-15'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an
     object by having a movable point of perception.
@@ -241,7 +253,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:47
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:33
   as_of: '2021-03-15'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The dreaming course shares its model of the person with the school's tarot course.
   say_ru: Модель человека в курсе по сновидениям общая с курсом школы по таро.
@@ -256,7 +269,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
   as_of: '2021-03-15'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: In the school's teaching each of 22 numbered channels corresponds to one Major Arcanum.
   say_ru: В учении школы каждый из 22 нумерованных каналов соответствует одному Старшему аркану.
@@ -275,7 +289,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:468
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:11
   as_of: '2020-09-28'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A 2020 dreaming lecture links dreams to the pineal gland and to brain-network mathematics; the brain-network paper
     it cites is about connectivity, not about extra dimensions of space.
@@ -295,7 +310,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:381
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:389
   as_of: '2020-09-28'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom
     dark.
@@ -319,7 +335,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:303
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:447
   as_of: '2020-09-28'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The pineal "cleansing" section of the 2020 lecture is medical misinformation by today's standard and is excluded
     from all campaigns.
@@ -339,7 +356,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:524
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:538
   as_of: '2020-09-28'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: DMT passages of the 2020 lecture are not usable outside.
   say_ru: Фрагменты лекции 2020 года о ДМТ наружу не выносятся.
@@ -357,7 +375,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
   - sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
   as_of: '2020-09-25'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The course taught four states - waking, sleep, lucid dream and a fourth "magical" state; its adrenochrome biochemistry
     is unsupported and not used.
@@ -372,7 +391,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
   as_of: '2020-09-25'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: One 2020 lecture on the school hub repeats a child-blood conspiracy story; campaigns must never link to it, and
     the owner should decide whether it stays published.
@@ -394,7 +414,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
   - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
   as_of: '2020-12-06'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 course cited a real PNAS study showing that trained breathing and cold exposure changed an immune response
     in volunteers.
