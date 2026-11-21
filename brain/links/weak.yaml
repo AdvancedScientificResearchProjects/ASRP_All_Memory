@@ -7228,3 +7228,30 @@
   - sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:66
   found_by: agent:fable
   found_at: '2026-11-20'
+- from: uap
+  to: consciousness-dreams
+  kind: shared-term
+  weight: 0.35
+  confidence: medium
+  why: "The percipient / perception-session protocol used in the UAP session is also used in the plant and plasma studies; the shared element is the method, not data."
+  evidence: ["sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111"]
+  found_by: agent:uap-dossier
+  found_at: 2026-11-21
+- from: uap
+  to: hyperbolic-field
+  kind: co-mention
+  weight: 0.25
+  confidence: low
+  why: "Only the study graph links the FBHFS patent application to 'UAP-adjacent oncology'; the README says no patent exists under the study."
+  evidence: ["sources/research-hub/studies/uap-reverse-engineering/README.md:48"]
+  found_by: agent:uap-dossier
+  found_at: 2026-11-21
+- from: crowdfunding-uap-archive-book
+  to: asrp-art
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: "The ASRP.art experiment's control strategy (blinding check, positive and negative controls, no group sessions) is what the UAP perception session lacked; proposed as the book's method page."
+  evidence: ["ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/devices-art-uap.md:365"]
+  found_by: agent:uap-dossier
+  found_at: 2026-11-21

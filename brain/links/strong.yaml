@@ -1751,3 +1751,107 @@
   status: stated
   note: "campaign page draft, not submitted anywhere"
   origin: agent:2026-11-20
+- from: uap-reverse-engineering
+  type: part_of
+  to: uap
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:44
+  status: proven
+  note: "the study hub is the core of the UAP direction"
+  origin: agent:2026-11-21
+- from: ecp-2026-04-04-session
+  type: part_of
+  to: uap-reverse-engineering
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:45
+  status: proven
+  note: "the only experiment of the study (Track 1)"
+  origin: agent:2026-11-21
+- from: uap-literature-base
+  type: part_of
+  to: uap-reverse-engineering
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:7
+  status: proven
+  note: "uncommitted on branch agent/references-graph-2026-11-20"
+  origin: agent:2026-11-21
+- from: crowdfunding-uap-archive-book
+  type: part_of
+  to: uap
+  source: ext/ASRP_Crowdfunding_Research/campaigns/uap-archive-book/README.md:4
+  status: stated
+  note: "campaign draft, nothing submitted"
+  origin: agent:2026-11-21
+- from: crowdfunding-uap-archive-book
+  type: built_on
+  to: uap-reverse-engineering
+  source: ext/ASRP_Crowdfunding_Research/campaigns/uap-archive-book/assets/sample/chapter-11-our-own-test.md:3
+  status: proven
+  note: "the book's sample chapters are written from the study files (PURSUE archive and Track 1)"
+  origin: agent:2026-11-21
+- from: uap-course-agent-team
+  type: part_of
+  to: uap
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:218
+  status: stated
+  note: "course in development, not live"
+  origin: agent:2026-11-21
+- from: way-home-series
+  type: describes
+  to: uap
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:55
+  status: proven
+  note: "2021 school article series: official UAP records, sightings, Area 51, Lazar"
+  origin: agent:2026-11-21
+- from: asrp-media-banchenko-uap-interview-2025
+  type: describes
+  to: uap
+  source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:1
+  status: stated
+  note: "interview statements are unverified"
+  origin: agent:2026-11-21
+- from: asrp-media-dubna-interview-2025
+  type: describes
+  to: uap
+  source: sources/knowledge/media-documents/topics/uap-and-cosmology.md:5
+  status: proven
+  note: "filed under the media topic UAP and Cosmology"
+  origin: agent:2026-11-21
+- from: asrp-media-dubna-interview-2025
+  type: describes
+  to: jinr-dubna
+  source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21
+  status: stated
+  note: "interviewee is unnamed; not an institute position"
+  origin: agent:2026-11-21
+- from: ions-2026-uap-prize
+  type: part_of
+  to: uap
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/IONS/OUTCOME_2026_REFERRAL.md:5
+  status: stated
+  note: "UAP prize application: direct proposal declined, referral outcome unknown"
+  origin: agent:2026-11-21
+- from: uap-proof-of-concept-berlin-2026
+  type: part_of
+  to: uap
+  source: sources/website-content/tech/pages/events/content.en.md:31
+  status: stated
+  note: "listed on asrp.tech events page"
+  origin: agent:2026-11-21
+- from: uap-media-to-study
+  type: part_of
+  to: uap
+  source: pages/flows/uap-media-to-study.md
+  status: stated
+  origin: agent:2026-11-21
+- from: uap-literature-base.moscovium-half-lives
+  type: contradicts
+  to: bob-lazar.stable-115-claim
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17
+  status: proven
+  note: "measured half-lives under about one second against a claimed stable isotope"
+  origin: agent:2026-11-21
+- from: uap-literature-base.ubatuba-precedent
+  type: contradicts
+  to: uap-reverse-engineering.site-hybrid-materials-wording
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:15
+  status: stated
+  note: "not a direct contradiction: shows what a material claim needs (two laboratories, terrestrial reference ranges); the site wording has no measurement behind it"
+  origin: agent:2026-11-21

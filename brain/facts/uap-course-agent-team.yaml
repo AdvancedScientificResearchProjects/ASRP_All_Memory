@@ -54,3 +54,21 @@ facts:
   say_ru: Внутренний репозиторий; не публичный.
   supersedes: null
   origin: agent:2026-11-20
+- id: uap-course-agent-team.readiness-2026-09-07
+  claim: 'The computed course-readiness review of 2026-09-07 scores the UAP course 64.5 (teaching) and 21.2 (export), status
+    draft: 6 modules and 14 lessons, no homework in any lesson, 16 lab files of which 2 have a full bibliography, and 39 of
+    84 checked relative links broken. A copyright audit of the same day found one third-party PDF (a 2018 talk, 2.4 MB) copied
+    without a reuse licence, so the course may not be published before that is settled.'
+  status: proven
+  basis: ASRP document
+  source: sources/courses-hub/docs/COURSE_READINESS.md:236
+  also:
+  - sources/courses-hub/docs/COURSE_READINESS.md:29
+  - sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md:74
+  as_of: '2026-09-07'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The UAP course is a draft with no homework and one third-party PDF whose reuse licence is unsettled.
+  say_ru: Курс по UAP — черновик без домашних заданий и с одним сторонним PDF без выясненной лицензии.
+  supersedes: null
+  origin: agent:2026-11-21
