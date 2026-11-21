@@ -12,8 +12,8 @@
     "Inspira-X_Study/graph/inspira-x_kumu.json",
     "ASRP_UAP_Reverse_Engineering_Study/graph/uap_kumu.json",
     "ASRP_UAP_Reverse_Engineering_Study/graph/uap_references_kumu.json",
-    "asrp.memory/sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
-    "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json"
+    "sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
+    "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json"
    ],
    "campaigns": "ASRP_Crowdfunding_Research/campaigns/*/README.md, owner/SUBMISSION-BOARD.ru.md"
   },
@@ -441,9 +441,9 @@
     "hub": "topic:crystals-field",
     "layer": "source",
     "topic": "crystals-field",
-    "count": 20,
-    "label": "Sources and papers · Crystals and field (20)",
-    "labelRu": "Источник / статья · Кристаллы и поле (20)"
+    "count": 25,
+    "label": "Sources and papers · Crystals and field (25)",
+    "labelRu": "Источник / статья · Кристаллы и поле (25)"
    },
    {
     "id": "cluster:topic:dreams|media",
@@ -486,18 +486,18 @@
     "hub": "topic:dreams",
     "layer": "source",
     "topic": "dreams",
-    "count": 15,
-    "label": "Sources and papers · Dreams (15)",
-    "labelRu": "Источник / статья · Сновидения (15)"
+    "count": 16,
+    "label": "Sources and papers · Dreams (16)",
+    "labelRu": "Источник / статья · Сновидения (16)"
    },
    {
     "id": "cluster:topic:forecasting|memory",
     "hub": "topic:forecasting",
     "layer": "memory",
     "topic": "forecasting",
-    "count": 16,
-    "label": "Memory neurons · Forecasting (16)",
-    "labelRu": "Нейрон памяти · Прогнозирование (16)"
+    "count": 17,
+    "label": "Memory neurons · Forecasting (17)",
+    "labelRu": "Нейрон памяти · Прогнозирование (17)"
    },
    {
     "id": "cluster:topic:forecasting|person-role",
@@ -513,9 +513,9 @@
     "hub": "topic:forecasting",
     "layer": "source",
     "topic": "forecasting",
-    "count": 7,
-    "label": "Sources and papers · Forecasting (7)",
-    "labelRu": "Источник / статья · Прогнозирование (7)"
+    "count": 8,
+    "label": "Sources and papers · Forecasting (8)",
+    "labelRu": "Источник / статья · Прогнозирование (8)"
    },
    {
     "id": "cluster:topic:other|memory",
@@ -540,9 +540,9 @@
     "hub": "topic:other",
     "layer": "source",
     "topic": "other",
-    "count": 7,
-    "label": "Sources and papers · Other (7)",
-    "labelRu": "Источник / статья · Другое (7)"
+    "count": 2,
+    "label": "Sources and papers · Other (2)",
+    "labelRu": "Источник / статья · Другое (2)"
    },
    {
     "id": "cluster:topic:school-media|media",
@@ -558,9 +558,9 @@
     "hub": "topic:school-media",
     "layer": "memory",
     "topic": "school-media",
-    "count": 23,
-    "label": "Memory neurons · School and media (23)",
-    "labelRu": "Нейрон памяти · Школа и медиа (23)"
+    "count": 25,
+    "label": "Memory neurons · School and media (25)",
+    "labelRu": "Нейрон памяти · Школа и медиа (25)"
    },
    {
     "id": "cluster:topic:school-media|school",
@@ -576,9 +576,9 @@
     "hub": "topic:school-media",
     "layer": "source",
     "topic": "school-media",
-    "count": 5,
-    "label": "Sources and papers · School and media (5)",
-    "labelRu": "Источник / статья · Школа и медиа (5)"
+    "count": 7,
+    "label": "Sources and papers · School and media (7)",
+    "labelRu": "Источник / статья · Школа и медиа (7)"
    },
    {
     "id": "cluster:topic:uap|media",
@@ -594,9 +594,9 @@
     "hub": "topic:uap",
     "layer": "memory",
     "topic": "uap",
-    "count": 32,
-    "label": "Memory neurons · UAP (32)",
-    "labelRu": "Нейрон памяти · НЛО / UAP (32)"
+    "count": 33,
+    "label": "Memory neurons · UAP (33)",
+    "labelRu": "Нейрон памяти · НЛО / UAP (33)"
    },
    {
     "id": "cluster:topic:uap|person-role",
@@ -606,6 +606,15 @@
     "count": 4,
     "label": "People and roles · UAP (4)",
     "labelRu": "Человек / роль · НЛО / UAP (4)"
+   },
+   {
+    "id": "cluster:topic:uap|source",
+    "hub": "topic:uap",
+    "layer": "source",
+    "topic": "uap",
+    "count": 2,
+    "label": "Sources and papers · UAP (2)",
+    "labelRu": "Источник / статья · НЛО / UAP (2)"
    },
    {
     "id": "cluster:uap-reverse-engineering|claim",
@@ -654,64 +663,64 @@
    }
   ],
   "counts": {
-   "nodes": 2238,
-   "edges": 5650,
+   "nodes": 2248,
+   "edges": 5771,
    "nodes_by_layer": {
-    "source": 1256,
-    "memory": 435,
+    "source": 1261,
+    "memory": 443,
     "claim": 286,
     "person-role": 99,
     "study": 62,
     "media": 43,
     "school": 30,
-    "campaign": 18,
+    "campaign": 15,
     "device": 9
    },
    "nodes_by_topic": {
-    "crystals-field": 919,
-    "uap": 608,
-    "dreams": 207,
-    "forecasting": 175,
+    "crystals-field": 924,
+    "uap": 611,
+    "dreams": 208,
+    "forecasting": 177,
     "breathing": 132,
-    "school-media": 86,
+    "school-media": 90,
     "business": 62,
-    "other": 35,
+    "other": 30,
     "art": 14
    },
    "edges_by_origin": {
-    "study": 4689,
-    "memory-weak": 594,
-    "memory-strong": 280,
-    "derived": 63,
+    "study": 4676,
+    "memory-weak": 603,
+    "memory-strong": 407,
+    "derived": 61,
     "campaign": 24
    },
-   "memory_facts": 1511,
+   "memory_facts": 1695,
    "edges_by_from_layer": {
-    "source": 2422,
-    "memory": 1129,
-    "study": 1064,
+    "source": 2460,
+    "memory": 1175,
+    "study": 1078,
     "person-role": 416,
     "claim": 378,
-    "school": 102,
-    "campaign": 75,
-    "media": 36,
+    "school": 123,
+    "media": 62,
+    "campaign": 51,
     "device": 28
    },
    "edges_by_from_topic": {
-    "crystals-field": 2770,
-    "uap": 1209,
-    "forecasting": 459,
-    "dreams": 442,
+    "crystals-field": 2787,
+    "uap": 1229,
+    "forecasting": 475,
+    "dreams": 468,
     "breathing": 281,
-    "business": 165,
-    "school-media": 151,
+    "school-media": 190,
+    "business": 168,
     "other": 116,
     "art": 57
    }
   },
   "invariants": {
    "dangling": 0,
-   "orphans": 63,
+   "orphans": 43,
    "unstyled": 0,
    "input_edges_dropped_unknown_endpoint": {}
   },
@@ -982,10 +991,10 @@
     "Telegram-бот Arcanum",
     "dream journal bot"
    ],
-   "facts": 12,
+   "facts": 14,
    "factStatus": {
     "stated": 4,
-    "proven": 6,
+    "proven": 8,
     "refuted": 2
    },
    "page": "pages/projects/arcanum12th-bot.md",
@@ -997,7 +1006,7 @@
    "studyTopic": "dreams",
    "topic": "forecasting",
    "hub": "topic:forecasting",
-   "degree": 26
+   "degree": 27
   },
   {
    "id": "arcanum12th-education",
@@ -1040,7 +1049,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 31
+   "degree": 34
   },
   {
    "id": "arecibo-response-claim",
@@ -1126,7 +1135,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|school",
-   "degree": 2
+   "degree": 6
   },
   {
    "id": "artifacts",
@@ -1245,7 +1254,7 @@
    "topic": "art",
    "hub": "topic:art",
    "cluster": "cluster:topic:art|memory",
-   "degree": 32
+   "degree": 33
   },
   {
    "id": "asrp-dance",
@@ -1295,7 +1304,7 @@
    "topic": "business",
    "hub": "topic:business",
    "cluster": "cluster:topic:business|media",
-   "degree": 0
+   "degree": 3
   },
   {
    "id": "asrp-drift",
@@ -1386,9 +1395,9 @@
     "ASRP Market",
     "ASRP.exchange"
    ],
-   "facts": 3,
+   "facts": 4,
    "factStatus": {
-    "proven": 3
+    "proven": 4
    },
    "source": "brain/entities.yaml",
    "factsFile": "brain/facts/asrp-exchange.yaml",
@@ -1554,10 +1563,10 @@
     "asrp.media",
     "media"
    ],
-   "facts": 57,
+   "facts": 64,
    "factStatus": {
     "proven": 28,
-    "stated": 28,
+    "stated": 35,
     "open": 1
    },
    "page": "pages/projects/asrp-media.md",
@@ -1568,7 +1577,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|memory",
-   "degree": 34
+   "degree": 42
   },
   {
    "id": "asrp-media-2023-lucid-wave",
@@ -1593,7 +1602,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|media",
-   "degree": 6
+   "degree": 13
   },
   {
    "id": "asrp-media-banchenko-uap-interview-2025",
@@ -1617,7 +1626,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|media",
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "asrp-media-blockjam-interviews-2025",
@@ -1653,10 +1662,10 @@
    "status": "active",
    "since": "2025-12-09",
    "direction": "rnd",
-   "facts": 5,
+   "facts": 6,
    "factStatus": {
     "proven": 1,
-    "stated": 4
+    "stated": 5
    },
    "source": "brain/entities.yaml",
    "factsFile": "brain/facts/asrp-media-dubna-interview-2025.yaml",
@@ -1665,7 +1674,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|media",
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "asrp-media-grivtsova-stress-interview-2024",
@@ -1689,7 +1698,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|media",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "asrp-media-interview-2023-blokhin",
@@ -1713,7 +1722,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|media",
-   "degree": 1
+   "degree": 5
   },
   {
    "id": "asrp-media-interview-2023-dorokhov",
@@ -1737,7 +1746,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|media",
-   "degree": 1
+   "degree": 4
   },
   {
    "id": "asrp-media-interview-2023-erlacher",
@@ -1761,7 +1770,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|media",
-   "degree": 1
+   "degree": 4
   },
   {
    "id": "asrp-media-interview-2023-gorelik",
@@ -1785,7 +1794,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|media",
-   "degree": 1
+   "degree": 4
   },
   {
    "id": "asrp-media-interview-2023-karkotis",
@@ -1809,7 +1818,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|media",
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "asrp-media-interview-2023-raduga",
@@ -1833,7 +1842,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|media",
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "asrp-media-interview-2023-schredl",
@@ -1857,7 +1866,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|media",
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "asrp-media-you-have-match-interview-2024",
@@ -1881,7 +1890,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|media",
-   "degree": 1
+   "degree": 4
   },
   {
    "id": "asrp-science",
@@ -1899,12 +1908,12 @@
     "asrp-science-journal",
     "asrp.science"
    ],
-   "facts": 40,
+   "facts": 41,
    "factStatus": {
     "refuted": 1,
     "stated": 7,
     "proven": 26,
-    "open": 6
+    "open": 7
    },
    "page": "pages/projects/asrp-science-journal.md",
    "source": "pages/projects/asrp-science-journal.md",
@@ -1954,10 +1963,10 @@
    "aliases": [
     "asrp.tech"
    ],
-   "facts": 20,
+   "facts": 21,
    "factStatus": {
     "proven": 17,
-    "stated": 3
+    "stated": 4
    },
    "page": "pages/projects/asrp-tech.md",
    "source": "pages/projects/asrp-tech.md",
@@ -2159,7 +2168,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|school",
-   "degree": 5
+   "degree": 7
   },
   {
    "id": "association-of-sleep-research-projects",
@@ -2183,6 +2192,28 @@
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|memory",
    "degree": 7
+  },
+  {
+   "id": "astanahub-asrp-blog-posts",
+   "label": "Astana Hub blog posts by ASRP (BCI overview; \"From pet project to scientific research\")",
+   "labelRu": "Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)",
+   "type": "work",
+   "kind": "work",
+   "layer": "source",
+   "status": "unknown",
+   "direction": "school-media-journal",
+   "facts": 1,
+   "factStatus": {
+    "open": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/astanahub-asrp-blog-posts.yaml",
+   "memory_id": "astanahub-asrp-blog-posts",
+   "origin": "memory",
+   "topic": "school-media",
+   "hub": "topic:school-media",
+   "cluster": "cluster:topic:school-media|source",
+   "degree": 2
   },
   {
    "id": "astanahub-digital-bridge-2025",
@@ -2347,9 +2378,9 @@
     "Banchenko Dream Research Study",
     "Banchenko_Dream_Research_Study"
    ],
-   "facts": 17,
+   "facts": 18,
    "factStatus": {
-    "proven": 9,
+    "proven": 10,
     "stated": 3,
     "open": 5
    },
@@ -2364,7 +2395,7 @@
    "studyTopic": "dreams",
    "topic": "dreams",
    "anchor": true,
-   "degree": 27
+   "degree": 29
   },
   {
    "id": "banchenko-market",
@@ -2405,7 +2436,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "banchenko-tarot-copyright",
@@ -2592,7 +2623,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|memory",
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "bob-lazar",
@@ -2613,9 +2644,10 @@
     "Боба Лазара",
     "Бобом Лазаром"
    ],
-   "facts": 4,
+   "facts": 5,
    "factStatus": {
-    "stated": 4
+    "stated": 4,
+    "refuted": 1
    },
    "source": "brain/entities.yaml",
    "factsFile": "brain/facts/bob-lazar.yaml",
@@ -2626,7 +2658,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|person-role",
-   "degree": 40
+   "degree": 41
   },
   {
    "id": "body-building",
@@ -2895,40 +2927,67 @@
    "studies": [
     "dreams"
    ],
-   "label": "The Shared Week",
-   "labelRu": "«The Shared Week»: повтор эксперимента 2023 года по синхронизации снов",
-   "type": "campaign",
-   "layer": "campaign",
-   "topic": "dreams",
-   "status": "on the board (20 Nov 2026); main blocker: этический комитет и статистик; film: «Two Skies», 89 с",
-   "statusRu": "на доске (20 Nov 2026); главный блокер: этический комитет и статистик",
+   "label": "Crowdfunding campaign \"The Shared Week\" (controlled repeat of the 2023 dream-synchronisation pilot; draft)",
+   "labelRu": "Краудфандинговая кампания «The Shared Week» (повтор пилота синхронизации снов 2023 года с контролем; черновик)",
+   "type": "project",
+   "kind": "project",
+   "layer": "memory",
    "description": "Crowdfunding campaign folder. Nothing registered, submitted or paid (board, 20 Nov 2026).",
+   "status": "planned",
+   "since": "2026-11-20",
+   "direction": "consciousness-dreams",
+   "aliases": [
+    "The Shared Week"
+   ],
+   "facts": 2,
+   "factStatus": {
+    "proven": 1,
+    "stated": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/campaign-dream-shared-week.yaml",
+   "memory_id": "campaign-dream-shared-week",
+   "origin": "memory",
+   "topic": "dreams",
+   "statusRu": "на доске (20 Nov 2026); главный блокер: этический комитет и статистик",
    "descriptionRu": "Папка кампании краудфандинга. Ничего не зарегистрировано, не подано и не оплачено (доска, 20 Nov 2026).",
-   "source": "ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md · ASRP_Crowdfunding_Research/owner/SUBMISSION-BOARD.ru.md",
-   "origin": "campaign",
    "anchor": true,
    "studyTopic": "dreams",
-   "degree": 30
+   "degree": 31
   },
   {
    "id": "campaign-dream-twins-bot",
    "studies": [
     "dreams"
    ],
-   "label": "Same Night (dream diary bot)",
-   "labelRu": "Бот-дневник снов: «Same Night»",
-   "type": "campaign",
-   "layer": "campaign",
-   "topic": "dreams",
-   "status": "on the board (20 Nov 2026); main blocker: работает ли бот; котировка разработки; политика приватности; film: 73 с",
-   "statusRu": "на доске (20 Nov 2026); главный блокер: работает ли бот; котировка разработки; политика приватности",
+   "label": "Crowdfunding campaign \"Same Night\" (public release of the dream-journal bot with opt-in dream-twin matching; draft)",
+   "labelRu": "Краудфандинговая кампания «Same Night» (публичный выпуск бота-дневника снов с поиском «двойника» по согласию; черновик)",
+   "type": "project",
+   "kind": "project",
+   "layer": "memory",
    "description": "Crowdfunding campaign folder. Nothing registered, submitted or paid (board, 20 Nov 2026).",
+   "status": "planned",
+   "since": "2026-11-20",
+   "direction": "consciousness-dreams",
+   "aliases": [
+    "Same Night",
+    "Dream Twins"
+   ],
+   "facts": 3,
+   "factStatus": {
+    "proven": 1,
+    "stated": 2
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/campaign-dream-twins-bot.yaml",
+   "memory_id": "campaign-dream-twins-bot",
+   "origin": "memory",
+   "topic": "dreams",
+   "statusRu": "на доске (20 Nov 2026); главный блокер: работает ли бот; котировка разработки; политика приватности",
    "descriptionRu": "Папка кампании краудфандинга. Ничего не зарегистрировано, не подано и не оплачено (доска, 20 Nov 2026).",
-   "source": "ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md · ASRP_Crowdfunding_Research/owner/SUBMISSION-BOARD.ru.md",
-   "origin": "campaign",
    "anchor": true,
    "studyTopic": "dreams",
-   "degree": 20
+   "degree": 22
   },
   {
    "id": "campaign-gfs",
@@ -2971,20 +3030,34 @@
    "studies": [
     "dreams"
    ],
-   "label": "Thirty Mornings (lucid dreams)",
-   "labelRu": "Осознанные сновидения: «Thirty Mornings»",
-   "type": "campaign",
-   "layer": "campaign",
-   "topic": "dreams",
-   "status": "on the board (20 Nov 2026); main blocker: печатный макет и котировка; читатель для предостережений; film: **не готов**: сценарий, субтитры и скрипты есть, рендер прерван",
-   "statusRu": "на доске (20 Nov 2026); главный блокер: печатный макет и котировка; читатель для предостережений",
+   "label": "Crowdfunding campaign \"Thirty Mornings\" (printed 30-morning dream journal; draft)",
+   "labelRu": "Краудфандинговая кампания «Thirty Mornings» (печатный дневник снов на 30 утр; черновик)",
+   "type": "project",
+   "kind": "project",
+   "layer": "memory",
    "description": "Crowdfunding campaign folder. Nothing registered, submitted or paid (board, 20 Nov 2026).",
+   "status": "planned",
+   "since": "2026-11-12",
+   "direction": "consciousness-dreams",
+   "aliases": [
+    "Thirty Mornings",
+    "Тридцать утр"
+   ],
+   "facts": 2,
+   "factStatus": {
+    "proven": 1,
+    "stated": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/campaign-lucid-dreams.yaml",
+   "memory_id": "campaign-lucid-dreams",
+   "origin": "memory",
+   "topic": "dreams",
+   "statusRu": "на доске (20 Nov 2026); главный блокер: печатный макет и котировка; читатель для предостережений",
    "descriptionRu": "Папка кампании краудфандинга. Ничего не зарегистрировано, не подано и не оплачено (доска, 20 Nov 2026).",
-   "source": "ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md · ASRP_Crowdfunding_Research/owner/SUBMISSION-BOARD.ru.md",
-   "origin": "campaign",
    "anchor": true,
    "studyTopic": "dreams",
-   "degree": 39
+   "degree": 41
   },
   {
    "id": "campaign-math-study-cards",
@@ -3174,7 +3247,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|memory",
-   "degree": 18
+   "degree": 22
   },
   {
    "id": "channel19-chocolate-study",
@@ -3189,9 +3262,9 @@
    "aliases": [
     "Channel19 study"
    ],
-   "facts": 3,
+   "facts": 6,
    "factStatus": {
-    "proven": 3
+    "proven": 6
    },
    "page": "pages/projects/channel19-chocolate-study.md",
    "source": "pages/projects/channel19-chocolate-study.md",
@@ -3200,7 +3273,7 @@
    "origin": "memory",
    "topic": "dreams",
    "anchor": true,
-   "degree": 9
+   "degree": 10
   },
   {
    "id": "claim-113-118-none-over-1s",
@@ -3913,14 +3986,19 @@
     "dream research line",
     "consciousness cluster"
    ],
-   "facts": 0,
+   "facts": 3,
+   "factStatus": {
+    "open": 1,
+    "stated": 2
+   },
    "page": "pages/directions/consciousness-dreams.md",
    "source": "pages/directions/consciousness-dreams.md",
+   "factsFile": "brain/facts/consciousness-dreams.yaml",
    "memory_id": "consciousness-dreams",
    "origin": "memory",
    "topic": "dreams",
    "anchor": true,
-   "degree": 10
+   "degree": 15
   },
   {
    "id": "content-to-platform",
@@ -4113,7 +4191,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 0
+   "degree": 3
   },
   {
    "id": "crowdfunding-inspira-x",
@@ -4137,6 +4215,35 @@
    "hub": "topic:breathing",
    "cluster": "cluster:topic:breathing|memory",
    "degree": 2
+  },
+  {
+   "id": "crowdfunding-uap-archive-book",
+   "label": "UAP archive book crowdfunding campaign (\"Eleven Files\", draft)",
+   "labelRu": "Краудфандинговая кампания «Книга-архив по UAP» («Eleven Files», черновик)",
+   "type": "project",
+   "kind": "project",
+   "layer": "memory",
+   "status": "planned",
+   "since": "2026-11-11",
+   "direction": "uap",
+   "aliases": [
+    "uap-archive-book",
+    "Eleven Files",
+    "Exhibit A"
+   ],
+   "facts": 7,
+   "factStatus": {
+    "proven": 6,
+    "stated": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/crowdfunding-uap-archive-book.yaml",
+   "memory_id": "crowdfunding-uap-archive-book",
+   "origin": "memory",
+   "topic": "uap",
+   "hub": "topic:uap",
+   "cluster": "cluster:topic:uap|memory",
+   "degree": 3
   },
   {
    "id": "crystals-chakras-article-2025",
@@ -4170,7 +4277,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 13
+   "degree": 15
   },
   {
    "id": "cultured-meat-cluster",
@@ -4247,11 +4354,11 @@
     "кристалл DAAT",
     "кристаллы DAAT"
    ],
-   "facts": 6,
+   "facts": 9,
    "factStatus": {
     "refuted": 1,
-    "stated": 1,
-    "proven": 4
+    "stated": 2,
+    "proven": 6
    },
    "source": "brain/entities.yaml",
    "factsFile": "brain/facts/daat-crystal.yaml",
@@ -4377,7 +4484,7 @@
    "topic": "other",
    "hub": "topic:other",
    "cluster": "cluster:topic:other|person-role",
-   "degree": 56
+   "degree": 57
   },
   {
    "id": "dev-balance-camera",
@@ -5183,7 +5290,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|memory",
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "ecp-protocol",
@@ -5285,7 +5392,7 @@
    "origin": "memory",
    "topic": "dreams",
    "anchor": true,
-   "degree": 17
+   "degree": 19
   },
   {
    "id": "era-2023-dream-publications",
@@ -7571,14 +7678,18 @@
    "layer": "school",
    "status": "unknown",
    "direction": "education",
-   "facts": 0,
+   "facts": 3,
+   "factStatus": {
+    "proven": 3
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/extrasensory.yaml",
    "memory_id": "extrasensory",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "f-158-dreams",
@@ -8571,7 +8682,7 @@
    "layer": "claim",
    "description": "Effect reproduced by V. Ovseannicova; reproduction is single-operator, not yet independent multi-lab",
    "descriptionRu": "Эффект воспроизведён В. Овсянниковой; воспроизведение одним оператором, пока не независимое многолабораторное",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -9413,7 +9524,7 @@
    "layer": "claim",
    "description": "Platform's core synthesis claim: the same mechanism acts across biologically unrelated substrates. Not independently meta-analysed",
    "descriptionRu": "Ключевое синтез-заявление платформы: один механизм действует на биологически несвязанных субстратах. Независимо не мета-проанализировано",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -10953,7 +11064,7 @@
    "layer": "claim",
    "description": "TO VERIFY — OSF pre-registration of plants + fish-caviar (announced 2026-04-22) not confirmed as registered",
    "descriptionRu": "TO VERIFY — пре-регистрация OSF растений + рыбной икры (заявлена 2026-04-22) не подтверждена как зарегистрированная",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -11053,7 +11164,7 @@
    "layer": "claim",
    "description": "TO VERIFY — formal vs substantive exam stage of KZ 2025/1095.1 is not confirmed; not asserted as fact",
    "descriptionRu": "TO VERIFY — формальная или по существу стадия экспертизы KZ 2025/1095.1 не подтверждена; не утверждается как факт",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -11233,7 +11344,7 @@
    "layer": "claim",
    "description": "Preliminary, non-confirmatory: CH17 sample showed +83% cell count (cycles 2–3). NOTE: the earlier 'group-2 superiority' framing was wrong — group-2 was a failed/spilled sample, not a result.",
    "descriptionRu": "Предварительно, неподтверждённо: образец CH17 показал +83% клеточной массы (циклы 2–3). ПРИМЕЧАНИЕ: прежняя формулировка «превосходство группы 2» ошибочна — группа-2 была провальным/пролитым сэмплом, не результатом.",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -11493,7 +11604,7 @@
    "layer": "claim",
    "description": "The platform's central hypothesis was communicated to Nolan/Stanford as its key idea",
    "descriptionRu": "Центральная гипотеза платформы была коммуницирована Нолану/Стэнфорду как ключевая идея",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json · src-data-pack",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -12009,12 +12120,12 @@
     "Глобальная система прогнозирования",
     "Глобальной системы прогнозирования"
    ],
-   "facts": 53,
+   "facts": 57,
    "factStatus": {
     "refuted": 4,
-    "proven": 38,
-    "stated": 9,
-    "open": 2
+    "proven": 39,
+    "stated": 10,
+    "open": 4
    },
    "page": "pages/projects/gfs.md",
    "source": "pages/projects/gfs.md",
@@ -12026,7 +12137,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|memory",
-   "degree": 63
+   "degree": 68
   },
   {
    "id": "gfs-code-repositories",
@@ -12080,7 +12191,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|source",
-   "degree": 0
+   "degree": 5
   },
   {
    "id": "gfs-patent",
@@ -12110,6 +12221,35 @@
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|memory",
    "degree": 18
+  },
+  {
+   "id": "gfs-sealed-log-campaign",
+   "label": "GFS \"Sealed Log\" crowdfunding campaign (draft)",
+   "labelRu": "Краудфандинговая кампания GFS «Sealed Log» (черновик)",
+   "type": "project",
+   "kind": "project",
+   "layer": "memory",
+   "status": "planned",
+   "direction": "consciousness-dreams",
+   "aliases": [
+    "GFS campaign",
+    "campaigns/gfs",
+    "Kickstarter draft 1930095567"
+   ],
+   "facts": 12,
+   "factStatus": {
+    "proven": 8,
+    "refuted": 1,
+    "stated": 3
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/gfs-sealed-log-campaign.yaml",
+   "memory_id": "gfs-sealed-log-campaign",
+   "origin": "memory",
+   "topic": "forecasting",
+   "hub": "topic:forecasting",
+   "cluster": "cluster:topic:forecasting|memory",
+   "degree": 5
   },
   {
    "id": "gitex-ai-central-asia-2026",
@@ -12145,9 +12285,9 @@
    "layer": "study",
    "description": "The study hub: four tracks, two ASRP papers, one patent application, a literature base in references/. Memory entity id global-forecasting-system; the product itself is proj-gfs (memory id gfs).",
    "status": "unknown",
-   "facts": 13,
+   "facts": 17,
    "factStatus": {
-    "proven": 3,
+    "proven": 7,
     "stated": 4,
     "open": 6
    },
@@ -12161,7 +12301,7 @@
    "studyTopic": "forecasting",
    "topic": "forecasting",
    "anchor": true,
-   "degree": 24
+   "degree": 25
   },
   {
    "id": "gms",
@@ -12199,7 +12339,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|memory",
-   "degree": 15
+   "degree": 16
   },
   {
    "id": "gms-patent",
@@ -12298,10 +12438,10 @@
    "factsFile": "brain/facts/grivtsova-method.yaml",
    "memory_id": "grivtsova-method",
    "origin": "memory",
-   "topic": "forecasting",
-   "hub": "topic:forecasting",
-   "cluster": "cluster:topic:forecasting|memory",
-   "degree": 1
+   "topic": "school-media",
+   "hub": "topic:school-media",
+   "cluster": "cluster:topic:school-media|memory",
+   "degree": 2
   },
   {
    "id": "hfas",
@@ -13411,7 +13551,7 @@
    "studyTopic": "crystals-field",
    "topic": "crystals-field",
    "anchor": true,
-   "degree": 23
+   "degree": 24
   },
   {
    "id": "hyperbolic-blood-plasma",
@@ -13435,9 +13575,9 @@
     "плазма крови",
     "плазмы крови"
    ],
-   "facts": 36,
+   "facts": 37,
    "factStatus": {
-    "proven": 20,
+    "proven": 21,
     "refuted": 1,
     "stated": 7,
     "open": 8
@@ -13452,7 +13592,7 @@
    "studyTopic": "crystals-field",
    "topic": "crystals-field",
    "anchor": true,
-   "degree": 29
+   "degree": 32
   },
   {
    "id": "hyperbolic-daat-crystal",
@@ -13472,11 +13612,11 @@
     "DAAT Crystal Study",
     "Hyperbolic_Field_DAAT_Crystal_Study"
    ],
-   "facts": 25,
+   "facts": 36,
    "factStatus": {
-    "stated": 4,
-    "proven": 18,
-    "open": 3
+    "stated": 5,
+    "proven": 27,
+    "open": 4
    },
    "page": "pages/projects/hyperbolic-daat-crystal.md",
    "source": "pages/projects/hyperbolic-daat-crystal.md",
@@ -13490,7 +13630,7 @@
    "studyTopic": "crystals-field",
    "topic": "crystals-field",
    "anchor": true,
-   "degree": 794
+   "degree": 799
   },
   {
    "id": "hyperbolic-emitter-generator",
@@ -13547,10 +13687,10 @@
     "H-field programme",
     "hyperbolic-field family"
    ],
-   "facts": 6,
+   "facts": 7,
    "factStatus": {
     "proven": 1,
-    "open": 4,
+    "open": 5,
     "stated": 1
    },
    "page": "pages/directions/hyperbolic-field.md",
@@ -13562,7 +13702,7 @@
    "studyTopic": "crystals-field",
    "topic": "crystals-field",
    "anchor": true,
-   "degree": 23
+   "degree": 24
   },
   {
    "id": "hyperbolic-field-theory",
@@ -13602,7 +13742,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|memory",
-   "degree": 23
+   "degree": 26
   },
   {
    "id": "hyperbolic-fish-caviar",
@@ -13720,11 +13860,11 @@
     "Saccharomyces",
     "дрожж"
    ],
-   "facts": 39,
+   "facts": 42,
    "factStatus": {
-    "proven": 20,
+    "proven": 22,
     "refuted": 1,
-    "stated": 13,
+    "stated": 14,
     "open": 5
    },
    "page": "pages/projects/hyperbolic-saccharomyces.md",
@@ -13739,7 +13879,7 @@
    "studyLabel": "Yeast study",
    "topic": "crystals-field",
    "anchor": true,
-   "degree": 80
+   "degree": 84
   },
   {
    "id": "hypercomplex-hyperbolic-math",
@@ -15442,7 +15582,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|memory",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "irina-grivtsova",
@@ -15561,7 +15701,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|memory",
-   "degree": 16
+   "degree": 17
   },
   {
    "id": "kapusta-money",
@@ -15756,7 +15896,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "koniku",
@@ -16037,10 +16177,10 @@
    "layer": "school",
    "status": "unknown",
    "direction": "education",
-   "facts": 4,
+   "facts": 10,
    "factStatus": {
-    "proven": 3,
-    "stated": 1
+    "proven": 8,
+    "stated": 2
    },
    "source": "brain/entities.yaml",
    "factsFile": "brain/facts/lucid-dreams.yaml",
@@ -16049,7 +16189,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|school",
-   "degree": 12
+   "degree": 19
   },
   {
    "id": "market-of-magic-lecture-2020",
@@ -16557,7 +16697,7 @@
    "description": "Dream Synchronization layer. Lives in sibling Banchenko_Dream_Research_Study, DOI 10.33140/iimj.02.01.06 (the 'IIMJ 2024' paper cited on the product page). NOT re-analyzed here.",
    "descriptionRu": "Слой Dream Synchronization. Живёт в соседнем Banchenko_Dream_Research_Study, DOI 10.33140/iimj.02.01.06 (статья «IIMJ 2024» со страницы продукта). Здесь не разбирается.",
    "doi": "10.33140/iimj.02.01.06",
-   "source": "asrp.memory/sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
+   "source": "sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
    "origin": "study:mem-asrp-drift",
    "studyHub": "asrp-drift",
    "studyTopic": "other",
@@ -16578,7 +16718,7 @@
    "description": "Non-pharmacological stress correction via EEG alpha-rhythm analysis. Signal Acquisition layer. DOI 10.58372/2835-6276.1206 — primary material in asrp.research-hub, NOT re-analyzed here.",
    "descriptionRu": "Немедикаментозная коррекция стресса через анализ альфа-ритма EEG. Слой Signal Acquisition. DOI 10.58372/2835-6276.1206 — первичный материал в asrp.research-hub, здесь не разбирается.",
    "doi": "10.58372/2835-6276.1206",
-   "source": "asrp.memory/sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
+   "source": "sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
    "origin": "study:mem-asrp-drift",
    "studyHub": "asrp-drift",
    "studyTopic": "other",
@@ -16598,7 +16738,7 @@
    "layer": "memory",
    "description": "AI Prediction layer. Shared analytical layer (also used by Banchenko dream research and GFS). Arcanum12th is the AI model.",
    "descriptionRu": "Слой AI Prediction. Общий аналитический слой (используется также в исследовании снов Banchenko и в GFS). Arcanum12th — AI-модель.",
-   "source": "asrp.memory/sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
+   "source": "sources/research-hub/studies/asrp-drift/graph/asrp-drift-study_kumu.json",
    "origin": "study:mem-asrp-drift",
    "studyHub": "asrp-drift",
    "studyTopic": "other",
@@ -16730,7 +16870,7 @@
    "topic": "other",
    "hub": "topic:other",
    "cluster": "cluster:topic:other|person-role",
-   "degree": 24
+   "degree": 25
   },
   {
    "id": "nci-nih",
@@ -16926,7 +17066,7 @@
    "topic": "other",
    "hub": "topic:other",
    "cluster": "cluster:topic:other|memory",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "neurosputnik",
@@ -17130,7 +17270,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "p-abd",
@@ -17582,7 +17722,7 @@
    "layer": "person-role",
    "description": "Contributed the 'Time Beacons' construct within H-field theory",
    "descriptionRu": "Автор конструкции «Time Beacons» в теории H-поля",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -17682,7 +17822,7 @@
    "layer": "person-role",
    "description": "Co-author of the hyperbolic-field (H-field) physics",
    "descriptionRu": "Соавтор физики гиперболических полей (H-поля)",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -17922,7 +18062,7 @@
    "layer": "person-role",
    "description": "Co-author of the hyperbolic-field (H-field) physics",
    "descriptionRu": "Соавтор физики гиперболических полей (H-поля)",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -18109,7 +18249,7 @@
    "layer": "memory",
    "description": "Related family patent (context only — not owned/described here)",
    "descriptionRu": "Смежный патент семьи (только контекст — не принадлежит/не описывается здесь)",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -18249,7 +18389,7 @@
    "layer": "memory",
    "description": "Related family patent (context only — not owned/described here)",
    "descriptionRu": "Смежный патент семьи (только контекст — не принадлежит/не описывается здесь)",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -19082,7 +19222,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|source",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "press-2021-10-07-genetic-nutrition",
@@ -19245,7 +19385,76 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 2
+   "degree": 5
+  },
+  {
+   "id": "press-2024-12-05-tproger-hr-neurointerfaces",
+   "label": "\"Neurointerfaces in HR: how technology changes recruitment\", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author)",
+   "labelRu": "«Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05",
+   "type": "work",
+   "kind": "work",
+   "layer": "source",
+   "status": "active",
+   "since": "2024-12-05",
+   "direction": "school-media-journal",
+   "facts": 2,
+   "factStatus": {
+    "stated": 2
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/press-2024-12-05-tproger-hr-neurointerfaces.yaml",
+   "memory_id": "press-2024-12-05-tproger-hr-neurointerfaces",
+   "origin": "memory",
+   "topic": "school-media",
+   "hub": "topic:school-media",
+   "cluster": "cluster:topic:school-media|source",
+   "degree": 1
+  },
+  {
+   "id": "press-2024-12-09-tproger-vr-lucid-athletes",
+   "label": "\"Lucid dreams and VR: training the Swiss Olympic team in their sleep\", tproger.ru, 2024-12-09 (ASRP CTO)",
+   "labelRu": "«Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09",
+   "type": "work",
+   "kind": "work",
+   "layer": "source",
+   "status": "active",
+   "since": "2024-12-09",
+   "direction": "consciousness-dreams",
+   "facts": 1,
+   "factStatus": {
+    "stated": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/press-2024-12-09-tproger-vr-lucid-athletes.yaml",
+   "memory_id": "press-2024-12-09-tproger-vr-lucid-athletes",
+   "origin": "memory",
+   "topic": "dreams",
+   "hub": "topic:dreams",
+   "cluster": "cluster:topic:dreams|source",
+   "degree": 1
+  },
+  {
+   "id": "press-2025-09-17-habr-gfs-hackathon",
+   "label": "\"My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin\", Habr, 2025-09-17 (ASRP CTO)",
+   "labelRu": "«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17",
+   "type": "work",
+   "kind": "work",
+   "layer": "source",
+   "status": "active",
+   "since": "2025-09-17",
+   "direction": "consciousness-dreams",
+   "facts": 1,
+   "factStatus": {
+    "stated": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/press-2025-09-17-habr-gfs-hackathon.yaml",
+   "memory_id": "press-2025-09-17-habr-gfs-hackathon",
+   "origin": "memory",
+   "topic": "forecasting",
+   "hub": "topic:forecasting",
+   "cluster": "cluster:topic:forecasting|source",
+   "degree": 3
   },
   {
    "id": "press-mentions-archive-2021-2024",
@@ -19261,10 +19470,11 @@
     "press-mentions minor items",
     "They talk about us sources"
    ],
-   "facts": 21,
+   "facts": 22,
    "factStatus": {
     "proven": 7,
-    "stated": 14
+    "stated": 14,
+    "open": 1
    },
    "source": "brain/entities.yaml",
    "factsFile": "brain/facts/press-mentions-archive-2021-2024.yaml",
@@ -19273,7 +19483,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|source",
-   "degree": 0
+   "degree": 3
   },
   {
    "id": "progressive-aerospace-transport",
@@ -19301,7 +19511,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|memory",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "proj-research-hub",
@@ -19314,7 +19524,7 @@
    "layer": "memory",
    "description": "Canonical ASRP study registry + provenance + submodule host (NOT this repo)",
    "descriptionRu": "Канонический реестр исследований ASRP + провенанс + хост субмодулей (не этот репо)",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -19386,7 +19596,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|source",
-   "degree": 23
+   "degree": 27
   },
   {
    "id": "pub-bci-neural-review",
@@ -19420,7 +19630,7 @@
    "topic": "other",
    "hub": "topic:other",
    "cluster": "cluster:topic:other|source",
-   "degree": 12
+   "degree": 13
   },
   {
    "id": "pub-campaign-prereg-draft",
@@ -19470,7 +19680,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 12
+   "degree": 13
   },
   {
    "id": "pub-dream-synchronisation",
@@ -19493,9 +19703,9 @@
     "синхронизации сновидений",
     "синхронизация сновидений"
    ],
-   "facts": 16,
+   "facts": 17,
    "factStatus": {
-    "proven": 13,
+    "proven": 14,
     "stated": 3
    },
    "source": "brain/entities.yaml",
@@ -19509,7 +19719,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 86
+   "degree": 92
   },
   {
    "id": "pub-forecasting-banchenko-technology",
@@ -19538,7 +19748,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|source",
-   "degree": 20
+   "degree": 26
   },
   {
    "id": "pub-gms-gfs-whitepaper",
@@ -19574,7 +19784,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|source",
-   "degree": 51
+   "degree": 54
   },
   {
    "id": "pub-grivtsova-stress",
@@ -19681,9 +19891,9 @@
     "banchenko-lucid-dreaming-induction",
     "Индукция осознанных сновидений"
    ],
-   "facts": 18,
+   "facts": 19,
    "factStatus": {
-    "proven": 12,
+    "proven": 13,
     "open": 4,
     "stated": 2
    },
@@ -19698,7 +19908,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 67
+   "degree": 68
   },
   {
    "id": "pub-mej",
@@ -19747,7 +19957,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|source",
-   "degree": 3
+   "degree": 8
   },
   {
    "id": "pub-yeast-density-report",
@@ -19810,6 +20020,37 @@
    "hub": "hyperbolic-saccharomyces",
    "cluster": "cluster:hyperbolic-saccharomyces|source",
    "degree": 2
+  },
+  {
+   "id": "public-claims",
+   "label": "Flow: ASRP's public claims to outside audiences (register)",
+   "labelRu": "Поток: публичные заявления ASRP (реестр)",
+   "type": "flow",
+   "kind": "flow",
+   "layer": "memory",
+   "status": "active",
+   "since": "2021-08-10",
+   "direction": "school-media-journal",
+   "aliases": [
+    "public claims register",
+    "реестр публичных заявлений"
+   ],
+   "facts": 58,
+   "factStatus": {
+    "open": 30,
+    "stated": 11,
+    "refuted": 13,
+    "proven": 4
+   },
+   "page": "pages/flows/public-claims.md",
+   "source": "pages/flows/public-claims.md",
+   "factsFile": "brain/facts/public-claims.yaml",
+   "memory_id": "public-claims",
+   "origin": "memory",
+   "topic": "school-media",
+   "hub": "topic:school-media",
+   "cluster": "cluster:topic:school-media|memory",
+   "degree": 3
   },
   {
    "id": "qtdsa",
@@ -20238,7 +20479,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "ref-asrpmedia-2025-dubna-against-or",
@@ -20278,10 +20519,10 @@
    "factsFile": "brain/facts/ref-babcock-2024-superradiance.yaml",
    "memory_id": "ref-babcock-2024-superradiance",
    "origin": "memory",
-   "topic": "other",
-   "hub": "topic:other",
-   "cluster": "cluster:topic:other|source",
-   "degree": 0
+   "topic": "crystals-field",
+   "hub": "topic:crystals-field",
+   "cluster": "cluster:topic:crystals-field|source",
+   "degree": 1
   },
   {
    "id": "ref-babiloni-2007-cortical-activity-connectivity",
@@ -21382,10 +21623,10 @@
    "factsFile": "brain/facts/ref-derakhshani-2022-orch-or-bounds.yaml",
    "memory_id": "ref-derakhshani-2022-orch-or-bounds",
    "origin": "memory",
-   "topic": "other",
-   "hub": "topic:other",
-   "cluster": "cluster:topic:other|source",
-   "degree": 0
+   "topic": "crystals-field",
+   "hub": "topic:crystals-field",
+   "cluster": "cluster:topic:crystals-field|source",
+   "degree": 2
   },
   {
    "id": "ref-dmochowski-2012-correlated-components-ongoing",
@@ -21681,7 +21922,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "ref-escola-gascon-2025-crystal-placebo",
@@ -21696,9 +21937,9 @@
    "description": "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?. CNS Spectrums — RCT (n = 138): rose quartz vs matched placebo crystal for 14 days; anxiety fell only in believers, regardless of crystal. Strongest current design template; measure belief at baseline.",
    "status": "active",
    "since": "2025",
-   "facts": 4,
+   "facts": 5,
    "factStatus": {
-    "proven": 3,
+    "proven": 4,
     "open": 1
    },
    "source": "brain/entities.yaml",
@@ -22398,7 +22639,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|source",
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "ref-hammer-2009-assessment-of-thoraco-abdominal",
@@ -22829,10 +23070,10 @@
    "factsFile": "brain/facts/ref-jorgensen-tyers-2004-growth-division.yaml",
    "memory_id": "ref-jorgensen-tyers-2004-growth-division",
    "origin": "memory",
-   "topic": "other",
-   "hub": "topic:other",
-   "cluster": "cluster:topic:other|source",
-   "degree": 0
+   "topic": "crystals-field",
+   "hub": "topic:crystals-field",
+   "cluster": "cluster:topic:crystals-field|source",
+   "degree": 1
   },
   {
    "id": "ref-jubran-2015-pulse-oximetry",
@@ -23261,7 +23502,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "ref-kondev-2021-nubase2020-evaluation-nuclear",
@@ -23308,7 +23549,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "ref-konkoly-2021-real-time-dialogue-between",
@@ -23637,7 +23878,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "ref-laberge-1990-exploring-world-lucid",
@@ -23742,7 +23983,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "ref-lakens-2017-equivalence-tests",
@@ -24450,10 +24691,10 @@
    "factsFile": "brain/facts/ref-montagnier-2009-dna-em.yaml",
    "memory_id": "ref-montagnier-2009-dna-em",
    "origin": "memory",
-   "topic": "other",
-   "hub": "topic:other",
-   "cluster": "cluster:topic:other|source",
-   "degree": 0
+   "topic": "crystals-field",
+   "hub": "topic:crystals-field",
+   "cluster": "cluster:topic:crystals-field|source",
+   "degree": 1
   },
   {
    "id": "ref-montague-2002-hyperscanning-simultaneous-fmri",
@@ -25532,7 +25773,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "ref-raduga-2022-i-love-you",
@@ -25951,7 +26192,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|source",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "ref-saunders-2016-lucid-dreaming-incidence",
@@ -26430,7 +26671,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|source",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "ref-sturrock-2001-composition-analysis-brazil",
@@ -26612,10 +26853,10 @@
    "factsFile": "brain/facts/ref-tegmark-2000-decoherence.yaml",
    "memory_id": "ref-tegmark-2000-decoherence",
    "origin": "memory",
-   "topic": "other",
-   "hub": "topic:other",
-   "cluster": "cluster:topic:other|source",
-   "degree": 0
+   "topic": "crystals-field",
+   "hub": "topic:crystals-field",
+   "cluster": "cluster:topic:crystals-field|source",
+   "degree": 2
   },
   {
    "id": "ref-terman-2005-light-therapy-seasonal",
@@ -28536,7 +28777,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 0
+   "degree": 3
   },
   {
    "id": "school-hub-tech-and-research-articles-2025-2026",
@@ -28563,7 +28804,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 0
+   "degree": 3
   },
   {
    "id": "school-media-journal",
@@ -28585,7 +28826,7 @@
    "origin": "memory",
    "topic": "school-media",
    "anchor": true,
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "school-to-research-participants",
@@ -28611,6 +28852,36 @@
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|memory",
    "degree": 1
+  },
+  {
+   "id": "sealed-log",
+   "label": "Sealed Log (sealed, pre-scored forecast test)",
+   "labelRu": "Sealed Log (запечатанный тест прогнозов с заранее заданным правилом счёта)",
+   "type": "idea",
+   "kind": "idea",
+   "layer": "memory",
+   "status": "planned",
+   "since": "2026-11-17",
+   "direction": "consciousness-dreams",
+   "aliases": [
+    "Sealed Log",
+    "Sealed today, scored in public"
+   ],
+   "facts": 9,
+   "factStatus": {
+    "proven": 6,
+    "refuted": 1,
+    "stated": 2
+   },
+   "page": "pages/ideas/sealed-log.md",
+   "source": "pages/ideas/sealed-log.md",
+   "factsFile": "brain/facts/sealed-log.yaml",
+   "memory_id": "sealed-log",
+   "origin": "memory",
+   "topic": "forecasting",
+   "hub": "topic:forecasting",
+   "cluster": "cluster:topic:forecasting|memory",
+   "degree": 2
   },
   {
    "id": "security-ssh-debugging",
@@ -28694,7 +28965,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 0
+   "degree": 5
   },
   {
    "id": "sports-nutrition-cluster",
@@ -28771,7 +29042,7 @@
    "layer": "source",
    "description": "External three-dimensional-time paper; DOI verification against journal page TO VERIFY",
    "descriptionRu": "Внешняя статья о трёхмерном времени; проверка DOI по странице журнала TO VERIFY",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -32914,7 +33185,7 @@
    "layer": "source",
    "description": "Internal data-pack that seeded this study; single internal source",
    "descriptionRu": "Внутренний data-pack, из которого собрано исследование; единственный внутренний источник",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -33330,7 +33601,7 @@
    "layer": "source",
    "description": "External peer-reviewed supporting article; DOI TODO — locate + verify",
    "descriptionRu": "Внешняя рецензируемая подтверждающая статья; DOI TODO — найти + проверить",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -34195,7 +34466,7 @@
    "layer": "source",
    "description": "denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent — patent documentation",
    "descriptionRu": "denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent — документация патента",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -35059,7 +35330,7 @@
    "layer": "source",
    "description": "Canonical home of the H-field physics derivation (Global Forecasting System study)",
    "descriptionRu": "Каноническое место вывода физики H-поля (исследование Global Forecasting System)",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -47827,7 +48098,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 3
+   "degree": 5
   },
   {
    "id": "tatyana-burilova",
@@ -47926,7 +48197,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|memory",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "telegram-asrpmedia",
@@ -48113,7 +48384,7 @@
    "layer": "source",
    "description": "Channel classification applied in the blood-plasma sub-study",
    "descriptionRu": "Классификация каналов, применяемая в под-исследовании плазмы крови",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -48133,7 +48404,7 @@
    "layer": "source",
    "description": "External peer-reviewed supporting article (hyperbolic-fields × oncology); DOI TODO",
    "descriptionRu": "Внешняя рецензируемая подтверждающая статья (гиперболические поля × онкология); DOI TODO",
-   "source": "asrp.memory/sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
+   "source": "sources/research-hub/studies/hyperbolic-platform/graph/hyperbolic-field-platform_kumu.json",
    "origin": "study:mem-hyperbolic-platform",
    "studyHub": "hyperbolic-platform",
    "studyTopic": "crystals-field",
@@ -48548,7 +48819,7 @@
    "topic": "forecasting",
    "hub": "topic:forecasting",
    "cluster": "cluster:topic:forecasting|memory",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "thg-2025-case",
@@ -49117,7 +49388,7 @@
    "description": "Topic hub: everything tagged 'Dreams'.",
    "descriptionRu": "Узел темы: всё с меткой «Сновидения».",
    "source": "graph/build_activity_graph.py (TOPICS)",
-   "degree": 8
+   "degree": 5
   },
   {
    "id": "topic:forecasting",
@@ -49173,7 +49444,7 @@
    "description": "Topic hub: everything tagged 'UAP'.",
    "descriptionRu": "Узел темы: всё с меткой «НЛО / UAP».",
    "source": "graph/build_activity_graph.py (TOPICS)",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "track-banchenko-market-economics",
@@ -49378,6 +49649,34 @@
    "degree": 0
   },
   {
+   "id": "uap",
+   "label": "UAP direction (unidentified aerial phenomena)",
+   "labelRu": "Направление UAP (неопознанные аномальные явления)",
+   "type": "direction",
+   "kind": "direction",
+   "layer": "memory",
+   "status": "active",
+   "since": "2021",
+   "aliases": [
+    "UAP",
+    "НЛО",
+    "НАЯ",
+    "UFO line"
+   ],
+   "facts": 1,
+   "factStatus": {
+    "proven": 1
+   },
+   "page": "pages/directions/uap.md",
+   "source": "pages/directions/uap.md",
+   "factsFile": "brain/facts/uap.yaml",
+   "memory_id": "uap",
+   "origin": "memory",
+   "topic": "uap",
+   "anchor": true,
+   "degree": 12
+  },
+  {
    "id": "uap-course-agent-team",
    "label": "UAP Course Agent Team",
    "labelRu": "Команда агентов курса по UAP",
@@ -49389,9 +49688,9 @@
    "aliases": [
     "uap-reverse-engineering-course"
    ],
-   "facts": 4,
+   "facts": 5,
    "factStatus": {
-    "proven": 2,
+    "proven": 3,
     "stated": 1,
     "open": 1
    },
@@ -49401,7 +49700,33 @@
    "origin": "memory",
    "topic": "uap",
    "hub": "topic:uap",
-   "degree": 7
+   "degree": 8
+  },
+  {
+   "id": "uap-literature-base",
+   "label": "UAP study literature base and references graph layer (references/, 20 Nov 2026)",
+   "labelRu": "Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)",
+   "type": "work",
+   "kind": "work",
+   "layer": "source",
+   "status": "active",
+   "since": "2026-11-20",
+   "direction": "uap",
+   "facts": 14,
+   "factStatus": {
+    "proven": 8,
+    "refuted": 3,
+    "open": 2,
+    "stated": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/uap-literature-base.yaml",
+   "memory_id": "uap-literature-base",
+   "origin": "memory",
+   "topic": "uap",
+   "hub": "topic:uap",
+   "cluster": "cluster:topic:uap|source",
+   "degree": 3
   },
   {
    "id": "uap-media-to-study",
@@ -49421,7 +49746,7 @@
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|memory",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "uap-proof-of-concept-berlin-2026",
@@ -49436,14 +49761,18 @@
     "Proof of Concept for a New Class of Energy and Propulsion Technologies",
     "UAP Proof of Concept"
    ],
-   "facts": 0,
+   "facts": 1,
+   "factStatus": {
+    "stated": 1
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/uap-proof-of-concept-berlin-2026.yaml",
    "memory_id": "uap-proof-of-concept-berlin-2026",
    "origin": "memory",
    "topic": "uap",
    "hub": "topic:uap",
    "cluster": "cluster:topic:uap|memory",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "uap-reverse-engineering",
@@ -49464,10 +49793,10 @@
     "UAP_Reverse_Engineering_Study",
     "реверс-инжиниринг UAP"
    ],
-   "facts": 23,
+   "facts": 31,
    "factStatus": {
-    "proven": 12,
-    "stated": 4,
+    "proven": 18,
+    "stated": 6,
     "open": 7
    },
    "page": "pages/projects/uap-reverse-engineering.md",
@@ -49482,7 +49811,7 @@
    "studyTopic": "uap",
    "topic": "uap",
    "anchor": true,
-   "degree": 61
+   "degree": 68
   },
   {
    "id": "udemy-denis-banchenko",
@@ -49815,7 +50144,8 @@
    "origin": "memory",
    "topic": "uap",
    "hub": "topic:uap",
-   "degree": 10
+   "cluster": "cluster:topic:uap|source",
+   "degree": 11
   },
   {
    "id": "web-development-course",
@@ -52654,6 +52984,1204 @@
    "status": "stated",
    "note": "campaign page draft, not submitted anywhere",
    "source": "ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:19"
+  },
+  {
+   "from": "sixth-channel-tarot-spread-article-2020",
+   "to": "tarot",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course_id a20f38d9 = tarot course card (website-content/arcanum12th/catalog/tarot/metadata.yaml:4)",
+   "source": "sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml:13"
+  },
+  {
+   "from": "sixth-channel-tarot-spread-article-2020",
+   "to": "era-2020-school",
+   "type": "during",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml:8"
+  },
+  {
+   "from": "sixth-channel-tarot-spread-article-2020",
+   "to": "banchenko-tarot-book-2018",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:100"
+  },
+  {
+   "from": "sixth-channel-tarot-spread-article-2020",
+   "to": "assembly-point-lecture-2020",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "links the Facebook version of the lecture",
+   "source": "sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:132"
+  },
+  {
+   "from": "school-essays-magic-worldview-2020-2023",
+   "to": "era-2020-school",
+   "type": "during",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "hub dates 2020-09-18 to 2023-06-30; most items 2020-2021",
+   "source": "sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8"
+  },
+  {
+   "from": "arcanum12th-education",
+   "to": "school-essays-magic-worldview-2020-2023",
+   "type": "produces",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8"
+  },
+  {
+   "from": "arcanum12th-education",
+   "to": "school-hub-tech-and-research-articles-2025-2026",
+   "type": "produces",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml:8"
+  },
+  {
+   "from": "school-hub-tech-and-research-articles-2025-2026",
+   "to": "mykhailo-kapustin",
+   "type": "authored_by",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "first-person byline on part of the collection (ADK, LM Studio, agent infrastructure, Jambonz, telephony); other items carry no author",
+   "source": "sources/knowledge/arcanum12th-documents/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:2"
+  },
+  {
+   "from": "school-hub-tech-and-research-articles-2025-2026",
+   "to": "neurointerface",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35"
+  },
+  {
+   "from": "ovsyannikova-banchenko-hypothesis-2026",
+   "to": "crystals-chakras-article-2025",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "in part: 2026 says resonance is not frequency coincidence; 2025 explains coupling by frequency resonance and piezoelectricity (content.ru.md:83)",
+   "source": "sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23"
+  },
+  {
+   "from": "assembly-point-lecture-2020",
+   "to": "art-of-dreaming-first-gates-2020",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "same course id aac1c47f as the other dreaming-course fragments",
+   "source": "sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:13"
+  },
+  {
+   "from": "crystals-chakras-article-2025",
+   "to": "ref-lai-2012-crystal-eeg",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "the article misreports the result (18 of 20); see fact crystals-chakras-article-2025.lai-2012-checked-against-primary",
+   "source": "sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:121"
+  },
+  {
+   "from": "asrp-media-interview-2023-schredl",
+   "to": "asrp-media-2023-lucid-wave",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-schredl",
+   "to": "asrp-media",
+   "type": "published_in",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-raduga",
+   "to": "asrp-media-2023-lucid-wave",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-raduga",
+   "to": "asrp-media",
+   "type": "published_in",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-karkotis",
+   "to": "asrp-media-2023-lucid-wave",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-karkotis",
+   "to": "asrp-media",
+   "type": "published_in",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-dorokhov",
+   "to": "asrp-media-2023-lucid-wave",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-dorokhov",
+   "to": "asrp-media",
+   "type": "published_in",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-blokhin",
+   "to": "asrp-media-2023-lucid-wave",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-blokhin",
+   "to": "asrp-media",
+   "type": "published_in",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-gorelik",
+   "to": "asrp-media-2023-lucid-wave",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-gorelik",
+   "to": "asrp-media",
+   "type": "published_in",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-erlacher",
+   "to": "asrp-media-2023-lucid-wave",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-erlacher",
+   "to": "asrp-media",
+   "type": "published_in",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/metadata.yaml:11"
+  },
+  {
+   "from": "asrp-media-interview-2023-blokhin",
+   "to": "blokhin-dreaming-cell",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "Blokhin calls his model hypothetical and untestable so far",
+   "source": "sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33"
+  },
+  {
+   "from": "asrp-media-interview-2023-gorelik",
+   "to": "asrp-media-interview-2023-dorokhov",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "Gorelik: an academic-council vote is not proof of shared dreams",
+   "source": "sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23"
+  },
+  {
+   "from": "press-mentions-archive-2021-2024",
+   "to": "pub-dream-synchronisation",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "2024-01-18 digest of the preprint; the 2023-09-05 tproger item describes the same study as confirmed",
+   "source": "sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:3"
+  },
+  {
+   "from": "press-2024-06-10-economy-of-dreams",
+   "to": "pub-banchenko-market",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:11"
+  },
+  {
+   "from": "press-2024-06-10-economy-of-dreams",
+   "to": "pub-dream-synchronisation",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:109"
+  },
+  {
+   "from": "press-2024-06-10-economy-of-dreams",
+   "to": "asrp-media-interview-2023-blokhin",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "dual-use framing of the dream cube vs Blokhin \"more likely no than yes\" (this-is-augmented…/content.en.md:19)",
+   "source": "sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:111"
+  },
+  {
+   "from": "asrp-media-grivtsova-stress-interview-2024",
+   "to": "grivtsova-method",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:274"
+  },
+  {
+   "from": "asrp-media-you-have-match-interview-2024",
+   "to": "gfs",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "founder claims GFS grew out of employee-dream processing; unevidenced (fact asrp-media-you-have-match-interview-2024.employee-dream-claim)",
+   "source": "sources/knowledge/media-documents/documents/you-have-match/content.en.md:7"
+  },
+  {
+   "from": "asrp-media-you-have-match-interview-2024",
+   "to": "gms",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/you-have-match/content.en.md:7"
+  },
+  {
+   "from": "asrp-media-banchenko-uap-interview-2025",
+   "to": "uap-reverse-engineering",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258"
+  },
+  {
+   "from": "asrp-media-dubna-interview-2025",
+   "to": "jinr-dubna",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:1"
+  },
+  {
+   "from": "press-2021-08-10-aif-neurorevolution",
+   "to": "progressive-aerospace-transport",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "earliest press use of the term in the archive",
+   "source": "sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:21"
+  },
+  {
+   "from": "creative-awakening-article-2024",
+   "to": "denis-banchenko",
+   "type": "authored_by",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p1"
+  },
+  {
+   "from": "creative-awakening-article-2024",
+   "to": "pub-banchenko-market",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p2"
+  },
+  {
+   "from": "creative-awakening-article-2024",
+   "to": "pub-gms-gfs-whitepaper",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "cites the OSF preprint \"Technological Transformations, the Formation of the Global Mental System (GMS) and the Global Forecasting System (GFS)\"",
+   "source": "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p4"
+  },
+  {
+   "from": "gfs-founder-catalyst-deck-2026",
+   "to": "gfs",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p1"
+  },
+  {
+   "from": "gfs-founder-catalyst-deck-2026",
+   "to": "techstars-founder-catalyst-2026",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "title page: \"Founder Application - Techstars Founder Catalyst 2026\"",
+   "source": "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p1"
+  },
+  {
+   "from": "gfs-founder-catalyst-deck-2026",
+   "to": "pub-forecasting-banchenko-technology",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p6"
+  },
+  {
+   "from": "gfs-founder-catalyst-deck-2026",
+   "to": "pub-gms-gfs-whitepaper",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p6"
+  },
+  {
+   "from": "gfs-founder-catalyst-deck-2026",
+   "to": "pub-banchenko-market",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p6"
+  },
+  {
+   "from": "asrp-deck-package-2026-06",
+   "to": "hyperbolic-blood-plasma",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/presentations/outputs/05_Blood_Plasma_Study_Deck_EN.pptx.inspect.ndjson:1"
+  },
+  {
+   "from": "asrp-deck-package-2026-06",
+   "to": "hyperbolic-saccharomyces",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/presentations/outputs/06_Saccharomyces_Cerevisiae_Study_Deck_EN.pptx.inspect.ndjson:1"
+  },
+  {
+   "from": "asrp-deck-package-2026-06",
+   "to": "uap-reverse-engineering",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/knowledge/presentations/outputs/07_UAP_Reverse_Engineering_Study_Deck_EN.pptx.inspect.ndjson:1"
+  },
+  {
+   "from": "pub-forecasting-banchenko-technology",
+   "to": "art-of-dreaming-first-gates-2020",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "reference 56: the \"Eleven or all twelve dimensions\" fragment of the course",
+   "source": "sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15"
+  },
+  {
+   "from": "pub-banchenko-market",
+   "to": "arcanum12th-education",
+   "type": "promotes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "the authors' own school listed first among market players, no conflict-of-interest note",
+   "source": "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17"
+  },
+  {
+   "from": "pub-reincarnation",
+   "to": "pub-lucid-dreaming-induction",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/journal/documents/guide/STUDIES.md:21"
+  },
+  {
+   "from": "pub-reincarnation",
+   "to": "pub-dream-synchronisation",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/journal/documents/guide/STUDIES.md:21"
+  },
+  {
+   "from": "pub-reincarnation",
+   "to": "pub-forecasting-banchenko-technology",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/journal/documents/guide/STUDIES.md:21"
+  },
+  {
+   "from": "pub-chrono-regulatory",
+   "to": "pub-reincarnation",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "002 cites empirical correlates in germination and plasma; 003 says the plant photographs carry no evidential weight",
+   "source": "sources/research-hub/journal/documents/guide/OPEN.md:30"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-babcock-2024-superradiance",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:111"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-beevers-lipson-1934-cuso4",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:64"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-button-2013-power-failure",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:226"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-derakhshani-2022-orch-or-bounds",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:109"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-escola-gascon-2025-crystal-placebo",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:65"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-french-2001-crystal-power",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:177"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-garfinkel-2015-interoception",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:195"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-jain-mills-2010-biofield",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-kaptchuk-2010-open-label-placebo",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:233"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-lai-2012-crystal-eeg",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:317"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-lakens-2017-equivalence-tests",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:230"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-montagnier-2009-dna-em",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:93"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-pavlov-2020-vacuum-diode",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:101"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-radin-2006-water-crystals",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:99"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-rosa-1998-therapeutic-touch",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:134"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-task-force-1996-hrv",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:185"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-tegmark-2000-decoherence",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:103"
+  },
+  {
+   "from": "hyperbolic-daat-crystal",
+   "to": "ref-wager-atlas-2015-placebo",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:234"
+  },
+  {
+   "from": "lucid-dreams",
+   "to": "ref-aspy-2020-ildis",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course source catalogue row (checked via gh 2026-11-21)",
+   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:10"
+  },
+  {
+   "from": "lucid-dreams",
+   "to": "ref-stumbrys-2012-induction-review",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course source catalogue row (checked via gh 2026-11-21)",
+   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:8"
+  },
+  {
+   "from": "lucid-dreams",
+   "to": "ref-erlacher-stumbrys-2020-wbtb-mild",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course source catalogue row (checked via gh 2026-11-21)",
+   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:12"
+  },
+  {
+   "from": "lucid-dreams",
+   "to": "ref-saunders-2016-incidence",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course source catalogue row (checked via gh 2026-11-21)",
+   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:16"
+  },
+  {
+   "from": "lucid-dreams",
+   "to": "ref-laberge-1981-volitional-communication",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course source catalogue row (checked via gh 2026-11-21)",
+   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:2"
+  },
+  {
+   "from": "lucid-dreams",
+   "to": "ref-konkoly-2021-dream-dialogue",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course source catalogue row (checked via gh 2026-11-21)",
+   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:28"
+  },
+  {
+   "from": "hyperbolic-saccharomyces",
+   "to": "ref-jorgensen-tyers-2004-growth-division",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:203"
+  },
+  {
+   "from": "ref-tegmark-2000-decoherence",
+   "to": "ref-hameroff-penrose-2014-orch-or",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "the bridge also lists the published reply (Hagan, Hameroff & Tuszynski 2002)",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:103"
+  },
+  {
+   "from": "ref-derakhshani-2022-orch-or-bounds",
+   "to": "ref-hameroff-penrose-2014-orch-or",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "only the simplest Diosi-Penrose version is excluded",
+   "source": "sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:109"
+  },
+  {
+   "from": "ref-kokarev-pavlov-2024-two-dim-algebras",
+   "to": "kokarev-pavlov-book",
+   "type": "same_as",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "two neurons for the same 1038-page book; merge candidate",
+   "source": "ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:45"
+  },
+  {
+   "from": "uap-reverse-engineering",
+   "to": "uap",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "the study hub is the core of the UAP direction",
+   "source": "ext/ASRP_UAP_Reverse_Engineering_Study/README.md:44"
+  },
+  {
+   "from": "ecp-2026-04-04-session",
+   "to": "uap-reverse-engineering",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "the only experiment of the study (Track 1)",
+   "source": "ext/ASRP_UAP_Reverse_Engineering_Study/README.md:45"
+  },
+  {
+   "from": "uap-literature-base",
+   "to": "uap-reverse-engineering",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "uncommitted on branch agent/references-graph-2026-11-20",
+   "source": "ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:7"
+  },
+  {
+   "from": "crowdfunding-uap-archive-book",
+   "to": "uap",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "campaign draft, nothing submitted",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/uap-archive-book/README.md:4"
+  },
+  {
+   "from": "crowdfunding-uap-archive-book",
+   "to": "uap-reverse-engineering",
+   "type": "built_on",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "the book's sample chapters are written from the study files (PURSUE archive and Track 1)",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/uap-archive-book/assets/sample/chapter-11-our-own-test.md:3"
+  },
+  {
+   "from": "uap-course-agent-team",
+   "to": "uap",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "course in development, not live",
+   "source": "ext/ASRP_UAP_Reverse_Engineering_Study/README.md:218"
+  },
+  {
+   "from": "way-home-series",
+   "to": "uap",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "2021 school article series: official UAP records, sightings, Area 51, Lazar",
+   "source": "sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:55"
+  },
+  {
+   "from": "asrp-media-banchenko-uap-interview-2025",
+   "to": "uap",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "interview statements are unverified",
+   "source": "sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:1"
+  },
+  {
+   "from": "asrp-media-dubna-interview-2025",
+   "to": "uap",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "filed under the media topic UAP and Cosmology",
+   "source": "sources/knowledge/media-documents/topics/uap-and-cosmology.md:5"
+  },
+  {
+   "from": "ions-2026-uap-prize",
+   "to": "uap",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "UAP prize application: direct proposal declined, referral outcome unknown",
+   "source": "ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/IONS/OUTCOME_2026_REFERRAL.md:5"
+  },
+  {
+   "from": "uap-proof-of-concept-berlin-2026",
+   "to": "uap",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "listed on asrp.tech events page",
+   "source": "sources/website-content/tech/pages/events/content.en.md:31"
+  },
+  {
+   "from": "uap-media-to-study",
+   "to": "uap",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "pages/flows/uap-media-to-study.md"
+  },
+  {
+   "from": "uap-literature-base",
+   "to": "bob-lazar",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "measured half-lives under about one second against a claimed stable isotope",
+   "source": "ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17"
+  },
+  {
+   "from": "uap-literature-base",
+   "to": "uap-reverse-engineering",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "not a direct contradiction: shows what a material claim needs (two laboratories, terrestrial reference ranges); the site wording has no measurement behind it",
+   "source": "ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:15"
+  },
+  {
+   "from": "public-claims",
+   "to": "school-media-journal",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "sources/press/press-mentions/README.md:5"
+  },
+  {
+   "from": "public-claims",
+   "to": "press-mentions-archive-2021-2024",
+   "type": "built_on",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "sources/press/press-mentions/README.md:5"
+  },
+  {
+   "from": "public-claims",
+   "to": "asrp-media",
+   "type": "built_on",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "sources/website-content/media/pages/landing/content.en.md:9-18"
+  },
+  {
+   "from": "press-2024-12-05-tproger-hr-neurointerfaces",
+   "to": "asrp-media-you-have-match-interview-2024",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij"
+  },
+  {
+   "from": "press-2024-12-09-tproger-vr-lucid-athletes",
+   "to": "asrp-media-interview-2023-erlacher",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne"
+  },
+  {
+   "from": "press-2025-09-17-habr-gfs-hackathon",
+   "to": "gfs",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "https://habr.com/ru/articles/947040/"
+  },
+  {
+   "from": "press-2025-09-17-habr-gfs-hackathon",
+   "to": "theta-hackathon-berlin",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "https://habr.com/ru/articles/947040/"
+  },
+  {
+   "from": "press-2025-09-17-habr-gfs-hackathon",
+   "to": "pub-forecasting-banchenko-technology",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "source": "https://habr.com/ru/articles/947040/"
+  },
+  {
+   "from": "astanahub-asrp-blog-posts",
+   "to": "pub-bci-neural-review",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "title only; page 403",
+   "source": "https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir"
+  },
+  {
+   "from": "astanahub-asrp-blog-posts",
+   "to": "pub-dream-synchronisation",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "title only; page 403",
+   "source": "https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii"
+  },
+  {
+   "from": "press-mentions-archive-2021-2024",
+   "to": "pub-dream-synchronisation",
+   "type": "contradicts",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "2023 guest article says synchronisation incl. lucid dreams confirmed; paper p.9 says lucid dreams did not rise (fact public-claims.dream-sync-confirmed-2023)",
+   "source": "sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:4-37"
+  },
+  {
+   "from": "campaign-lucid-dreams",
+   "to": "consciousness-dreams",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:4"
+  },
+  {
+   "from": "campaign-lucid-dreams",
+   "to": "lucid-dreams",
+   "type": "promotes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "draft page; the journal's how-to pages mirror the seven-lesson course; nothing submitted",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:4"
+  },
+  {
+   "from": "campaign-lucid-dreams",
+   "to": "banchenko-dream-research",
+   "type": "built_on",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "page v3 opens with the 2023 pilot counts",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:18"
+  },
+  {
+   "from": "campaign-dream-shared-week",
+   "to": "consciousness-dreams",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md:5"
+  },
+  {
+   "from": "campaign-dream-shared-week",
+   "to": "banchenko-dream-research",
+   "type": "built_on",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "planned controlled repeat of the 2023 synchronisation pilot; draft",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md:5"
+  },
+  {
+   "from": "campaign-dream-twins-bot",
+   "to": "consciousness-dreams",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:4"
+  },
+  {
+   "from": "campaign-dream-twins-bot",
+   "to": "arcanum12th-bot",
+   "type": "promotes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "draft page; bot deployment not confirmed",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:4"
+  },
+  {
+   "from": "gfs-sealed-log-campaign",
+   "to": "gfs",
+   "type": "tests",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "draft campaign that would pay for the first sealed, pre-scored test of GFS output; nothing run yet",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:17"
+  },
+  {
+   "from": "gfs-sealed-log-campaign",
+   "to": "sealed-log",
+   "type": "applies",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:6"
+  },
+  {
+   "from": "gfs-sealed-log-campaign",
+   "to": "pub-forecasting-banchenko-technology",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "named as 'published, not replicated', explicitly not a forecast test",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:65"
+  },
+  {
+   "from": "gfs-sealed-log-campaign",
+   "to": "pub-gms-gfs-whitepaper",
+   "type": "cites",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:65"
+  },
+  {
+   "from": "sealed-log",
+   "to": "consciousness-dreams",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "placed with GFS in the dream direction by this dossier",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:6"
+  },
+  {
+   "from": "global-forecasting-system",
+   "to": "gfs-sealed-log-campaign",
+   "type": "describes",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "the study's reading notes check the campaign page sentences against outside sources",
+   "source": "ext/Global_Forecasting_System_Study/references/notes/haber1991.md:29"
+  },
+  {
+   "from": "hyperbolic-blood-plasma",
+   "to": "channel-19-21-taxonomy",
+   "type": "tests",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "channels 19 and 21 against control on donor plasma; blind result at chance over all verdicts",
+   "source": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:169"
+  },
+  {
+   "from": "hyperbolic-blood-plasma",
+   "to": "hyperbolic-field-theory",
+   "type": "tests",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:21"
+  },
+  {
+   "from": "hyperbolic-saccharomyces",
+   "to": "channel-19-21-taxonomy",
+   "type": "tests",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "CH17, CH19, CH21 against control; the CH19/CH21 predictions are attributed to a plasma precedent that the OSF record does not contain",
+   "source": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:19"
+  },
+  {
+   "from": "hyperbolic-saccharomyces",
+   "to": "hyperbolic-field-theory",
+   "type": "tests",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "source": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:19"
+  },
+  {
+   "from": "hyperbolic-agricultural",
+   "to": "hyperbolic-field-theory",
+   "type": "tests",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "pilot proxies only (CH17 trays and frames); the RCT that would test it is empty",
+   "source": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:35"
+  },
+  {
+   "from": "channel19-chocolate-study",
+   "to": "channel-19-21-taxonomy",
+   "type": "tests",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "design only; the treated condition has not started",
+   "source": "ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:25"
   },
   {
    "from": "era-2020-school",
@@ -58577,6 +60105,96 @@
    "source": "sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:66"
   },
   {
+   "from": "sixth-channel-tarot-spread-article-2020",
+   "to": "channel-19-21-taxonomy",
+   "type": "shared-term",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "The 2020 article numbers \"system channels\" by Major Arcana; the later field studies number their channels the same way.",
+   "source": "sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:230"
+  },
+  {
+   "from": "school-essays-magic-worldview-2020-2023",
+   "to": "art-of-dreaming-first-gates-2020",
+   "type": "semantic",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "The 2021 essay explains why rereading a dream diary eases mastery of the art of dreaming, the practice the 2020 course teaches.",
+   "source": "sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:249"
+  },
+  {
+   "from": "art-of-dreaming-first-gates-2020",
+   "to": "pub-dream-synchronisation",
+   "type": "lineage",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.4,
+   "note": "The 2020 lecture claims sleepers form one network in REM; the 2023-2024 synchronisation study tests whether shared daytime material shows up in a group's dreams.",
+   "source": "sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:9"
+  },
+  {
+   "from": "pub-reincarnation",
+   "to": "tarot",
+   "type": "shared-term",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "Section 7.5 of article 002 reads tarot as a symbolic system, the subject of the school's tarot course; no claim of predictive power.",
+   "source": "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p21"
+  },
+  {
+   "from": "uap",
+   "to": "consciousness-dreams",
+   "type": "shared-term",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.35,
+   "note": "The percipient / perception-session protocol used in the UAP session is also used in the plant and plasma studies; the shared element is the method, not data.",
+   "source": "sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87"
+  },
+  {
+   "from": "uap",
+   "to": "hyperbolic-field",
+   "type": "co-mention",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.25,
+   "note": "Only the study graph links the FBHFS patent application to 'UAP-adjacent oncology'; the README says no patent exists under the study.",
+   "source": "sources/research-hub/studies/uap-reverse-engineering/README.md:48"
+  },
+  {
+   "from": "crowdfunding-uap-archive-book",
+   "to": "asrp-art",
+   "type": "semantic",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "The ASRP.art experiment's control strategy (blinding check, positive and negative controls, no group sessions) is what the UAP perception session lacked; proposed as the book's method page.",
+   "source": "ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/devices-art-uap.md:365"
+  },
+  {
+   "from": "extrasensory",
+   "to": "gfs",
+   "type": "semantic",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "Lesson 7.1 of the extrasensory course teaches that sleepers form one network and 'can see the future in a dream'; GFS proposes forecasting events from dream text. Same premise, no document links them.",
+   "source": "ext/extrasensory-course/modules/07-integratsiya-i-praktika/lessons/01-final-teorii/contents/en.md:56"
+  },
+  {
+   "from": "pub-forecasting-banchenko-technology",
+   "to": "campaign-dream-twins-bot",
+   "type": "semantic",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.2,
+   "note": "The 2024 forecasting paper describes group dream observations (15 people, 2017-2020) and the bot code has a GFS 'tickers' button; the Same Night page excludes forecasting. Shared idea only.",
+   "source": "ext/arcanum12th-telegram-bot/docs/diagrams/DREAMS.md:38"
+  },
+  {
    "from": "asrp-media-banchenko-uap-interview-2025",
    "to": "asrp-media",
    "type": "part_of",
@@ -59263,13 +60881,6 @@
    "origin": "study:daat"
   },
   {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-pavlov-2020-vacuum-diode",
-   "type": "cites",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
    "from": "src-pavlov2012hfield",
    "to": "theme-math-base",
    "type": "in-theme",
@@ -59389,13 +61000,6 @@
    "origin": "study:daat"
   },
   {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-jain-mills-2010-biofield",
-   "type": "cites",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
    "from": "ref-rosa-1998-therapeutic-touch",
    "to": "theme-biofield",
    "type": "in-theme",
@@ -59406,13 +61010,6 @@
    "from": "ref-rosa-1998-therapeutic-touch",
    "to": "level-l3",
    "type": "rated",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-rosa-1998-therapeutic-touch",
-   "type": "cites",
    "direction": "directed",
    "origin": "study:daat"
   },
@@ -59616,13 +61213,6 @@
    "from": "ref-beevers-lipson-1934-cuso4",
    "to": "level-l3",
    "type": "rated",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-beevers-lipson-1934-cuso4",
-   "type": "cites",
    "direction": "directed",
    "origin": "study:daat"
   },
@@ -60040,13 +61630,6 @@
    "origin": "study:daat"
   },
   {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-lai-2012-crystal-eeg",
-   "type": "cites",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
    "from": "ref-french-2001-crystal-power",
    "to": "theme-crystal-sham",
    "type": "in-theme",
@@ -60061,13 +61644,6 @@
    "origin": "study:daat"
   },
   {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-french-2001-crystal-power",
-   "type": "cites",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
    "from": "ref-escola-gascon-2025-crystal-placebo",
    "to": "theme-crystal-sham",
    "type": "in-theme",
@@ -60078,13 +61654,6 @@
    "from": "ref-escola-gascon-2025-crystal-placebo",
    "to": "level-l3",
    "type": "rated",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-escola-gascon-2025-crystal-placebo",
-   "type": "cites",
    "direction": "directed",
    "origin": "study:daat"
   },
@@ -60120,13 +61689,6 @@
    "from": "ref-task-force-1996-hrv",
    "to": "level-l3",
    "type": "rated",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-task-force-1996-hrv",
-   "type": "cites",
    "direction": "directed",
    "origin": "study:daat"
   },
@@ -60330,13 +61892,6 @@
    "from": "ref-garfinkel-2015-interoception",
    "to": "level-l3",
    "type": "rated",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-garfinkel-2015-interoception",
-   "type": "cites",
    "direction": "directed",
    "origin": "study:daat"
   },
@@ -60775,13 +62330,6 @@
    "origin": "study:daat"
   },
   {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-button-2013-power-failure",
-   "type": "cites",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
    "from": "src-ioannidis2005",
    "to": "theme-methods",
    "type": "in-theme",
@@ -60859,13 +62407,6 @@
    "origin": "study:daat"
   },
   {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-lakens-2017-equivalence-tests",
-   "type": "cites",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
    "from": "src-bates2015",
    "to": "theme-methods",
    "type": "in-theme",
@@ -60922,13 +62463,6 @@
    "origin": "study:daat"
   },
   {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-kaptchuk-2010-open-label-placebo",
-   "type": "cites",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
    "from": "ref-wager-atlas-2015-placebo",
    "to": "theme-methods",
    "type": "in-theme",
@@ -60939,13 +62473,6 @@
    "from": "ref-wager-atlas-2015-placebo",
    "to": "level-l3",
    "type": "rated",
-   "direction": "directed",
-   "origin": "study:daat"
-  },
-  {
-   "from": "hyperbolic-daat-crystal",
-   "to": "ref-wager-atlas-2015-placebo",
-   "type": "cites",
    "direction": "directed",
    "origin": "study:daat"
   },
@@ -92870,6 +94397,13 @@
    "origin": "derived"
   },
   {
+   "from": "topic:uap",
+   "to": "uap",
+   "type": "covers",
+   "direction": "directed",
+   "origin": "derived"
+  },
+  {
    "from": "topic:art",
    "to": "campaign-asrp-art",
    "type": "covers",
@@ -92912,20 +94446,6 @@
    "origin": "derived"
   },
   {
-   "from": "topic:dreams",
-   "to": "campaign-dream-shared-week",
-   "type": "covers",
-   "direction": "directed",
-   "origin": "derived"
-  },
-  {
-   "from": "topic:dreams",
-   "to": "campaign-dream-twins-bot",
-   "type": "covers",
-   "direction": "directed",
-   "origin": "derived"
-  },
-  {
    "from": "topic:forecasting",
    "to": "campaign-gfs",
    "type": "covers",
@@ -92935,13 +94455,6 @@
   {
    "from": "topic:breathing",
    "to": "campaign-inspira-x",
-   "type": "covers",
-   "direction": "directed",
-   "origin": "derived"
-  },
-  {
-   "from": "topic:dreams",
-   "to": "campaign-lucid-dreams",
    "type": "covers",
    "direction": "directed",
    "origin": "derived"
