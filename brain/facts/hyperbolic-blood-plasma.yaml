@@ -517,3 +517,23 @@ facts:
   say_ru: Фотографии плазмы — крупные планы пробирок; на наличие надписей их по одной не проверяли.
   supersedes: null
   origin: agent:2026-11-20
+- id: hyperbolic-blood-plasma.gwa9e-timing-field
+  claim: The public registration text behind DOI 10.17605/OSF.IO/GWA9E (registered 2026-01-25, DOI minted 2026-01-28) answers
+    the timing question with 'Registration prior to creation of data', while the plasma data README dates the first session
+    2026-01-24; the two records disagree by one day. One answer field still holds the unedited OSF template example (cane
+    sugar, 'brownie enjoyment index').
+  status: proven
+  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:14
+  also:
+  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:12
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The plasma OSF framework registration and the first data session are one day apart; it is not a pre-registration
+    of the results reported later.
+  say_ru: Рамочная регистрация OSF по плазме и первая сессия сбора данных разнесены на один день; это не предрегистрация позднее
+    описанных результатов.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: registration text (public OSF API)

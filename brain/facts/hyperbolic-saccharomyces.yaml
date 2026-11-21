@@ -566,3 +566,58 @@ facts:
     открытых файлов совпадают; причина неизвестна, данных — два цикла.
   supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20
   origin: agent:2026-11-20
+- id: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
+  claim: The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)'
+    to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on
+    2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic
+    irradiation 'system A' and 'system B' and describes work still to be done. The reading note's verdict is misreported.
+    Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
+  status: proven
+  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:27
+  also:
+  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:12
+  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:23
+  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:25
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
+  say_ru: Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: registration text (public OSF API) plus ASRP documents
+- id: hyperbolic-saccharomyces.literature-base-40
+  claim: 'The yeast study''s literature base (references/sources.json, 2026-11-20) has 40 sources, 38 verified against Crossref,
+    PubMed or DataCite; only 7 are named by the study itself, whose texts cite four outside papers in one paragraph of the
+    density report and have no reference list. Verdicts in the reading notes: the plasma precedent misreported; Schmidt-Glenewinkel
+    and Barkai 2014, August 2019 and Cellpose3 overstated; the method sources behind the campaign''s corrections match.'
+  status: proven
+  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/sources.json:17
+  also:
+  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/reports/2026-06-09_density-analysis/report_en.md:203
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The yeast pilot cited almost no literature; a literature base was built afterwards.
+  say_ru: Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (literature base and reading notes)
+- id: hyperbolic-saccharomyces.kickstarter-campaign-2026-11-20
+  claim: 'Owner, 2026-11-20: the yeast repeat moves to Kickstarter as ''The Result That Flipped: an open lab notebook'' (Publishing
+    > Academic): backers fund a blinded repeat and receive a lab notebook printed after the key is opened, with a blind-scorer
+    seat as a reward role; the unit-economics file sets a goal of USD 4,000. Nothing is submitted; the main blocker is three
+    people outside ASRP (key holder, outside counter, statistician).'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/yeast-replication-study/README.md:5
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/yeast-replication-study/README.md:17
+  - ext/ASRP_Crowdfunding_Research/owner/SUBMISSION-BOARD.ru.md:17
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: A crowdfunding page for a blinded repeat of the yeast pilot is drafted; nothing is launched.
+  say_ru: Черновик страницы краудфандинга для слепого повтора опыта с дрожжами готов; ничего не запущено.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (campaign card, owner decision)
