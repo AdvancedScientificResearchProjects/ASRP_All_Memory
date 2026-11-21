@@ -1,0 +1,99 @@
+entity: breathing-practices
+facts:
+- id: breathing-practices.repo-card-2026-11-20
+  claim: 'Course repo breathing-practices-course (private, CourseKit layout): RU title "Дыхательные практики"; 5 modules and
+    10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework (0 of 10
+    lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first commit 2026-06-28;
+    all 10 lessons were written in one pull request on 2026-06-28 (commit 49efca1); last change 2026-11-20 (passport README).
+    Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching / export): 61.4
+    / 55.0.'
+  status: proven
+  source: ext/breathing-practices-course/course.yaml:5
+  also:
+  - ext/breathing-practices-course/README.md:25
+  - https://github.com/AdvancedScientificResearchProjects/breathing-practices-course/commit/49efca1
+  - sources/courses-hub/docs/COURSE_READINESS.md:21
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
+  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
+- id: breathing-practices.teaches
+  claim: 'The course teaches physiology of breathing, self-observation, slow breathing practices, HRV biofeedback and integration
+    into learning, without medical promises. Its own boundary: no breath holds, hyperventilation or intensive practice in
+    risk groups or without medical clearance; slow breathing and HRV biofeedback are called promising tools whose quality
+    depends on population, protocol and supervision.'
+  status: proven
+  source: ext/breathing-practices-course/README.md:24
+  also:
+  - ext/breathing-practices-course/README.md:27
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The course covers physiology of breathing.
+  say_ru: 'Курс о теме: физиология дыхания, самонаблюдение, медленное дыхание, HRV-биообратная связь, без медицинских обещаний.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+- id: breathing-practices.catalogue-card-2026-07-09
+  claim: The public catalogue of arcanum12th.education showed a card "Breathing Practices" for this course on 2026-07-09 with
+    1 lessons and 127 students visible through the public API.
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/breathing-practices/metadata.yaml:12
+  also:
+  - sources/website-content/arcanum12th/catalog/breathing-practices/metadata.yaml:13
+  - sources/website-content/arcanum12th/catalog/breathing-practices/card.en.md:1
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The course has a card in the school catalogue.
+  say_ru: У курса есть карточка в каталоге школы.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
+    so the student number is not traction.
+- id: breathing-practices.physiology-numbers
+  claim: 'Lesson texts state: resting breathing rate of an adult ''about 12-20 per minute'' (lesson 1.2) and ''about 12-18
+    times a minute'' (lesson 3.2); ''slow'' breathing is under about 10 breaths per minute and the most studied range is about
+    6 per minute (about 0.1 Hz); the HRV-biofeedback resonance rate usually lies at about 4.5-6.5 per minute; the breathing
+    drive is set mainly by CO2, not by lack of O2; these effects are ''described in healthy volunteers and not a treatment
+    protocol'', and for asthma breathing exercises are only an add-on under a doctor.'
+  status: proven
+  source: ext/breathing-practices-course/modules/03-slow-breathing/lessons/02-paced-breathing-cadence-comfort-adaptation/content.md:9
+  also:
+  - ext/breathing-practices-course/modules/03-slow-breathing/lessons/02-paced-breathing-cadence-comfort-adaptation/content.md:13
+  - ext/breathing-practices-course/modules/01-physiology-baseline/lessons/02-baseline-journal-chastota-samochuvstvie-kontekst/content.md:11
+  - ext/breathing-practices-course/modules/02-safety-screening/lessons/01-red-flags-stop-rules-i-myagkiy-start/content.md:13
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The breathing course teaches slow breathing near six breaths a minute as a self-observation practice, not a treatment.
+  say_ru: Курс дыхания учит медленному дыханию около шести вдохов в минуту как практике самонаблюдения, а не лечению.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: 'Agent reading: the figures match standard physiology and the HRV-biofeedback literature (consistent); the cited REF
+    papers were not opened. Two resting ranges (12-20 and 12-18) differ slightly between lessons. The course text does not
+    mention Inspira-X or its "22 validated techniques".'
+- id: breathing-practices.catalogue-card-wellbeing
+  claim: The public catalogue card says the course 'will enable you to learn deep control over breathing, which will help
+    improve physical and emotional well-being'; it showed 1 lesson and 127 students. The repo course describes itself as 'without
+    medical promises'.
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/breathing-practices/card.en.md:3
+  also:
+  - sources/website-content/arcanum12th/catalog/breathing-practices/metadata.yaml:12
+  - ext/breathing-practices-course/course.yaml:6
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: 'Internal: the catalogue card promises well-being effects that the course text avoids.'
+  say_ru: 'Внутреннее: карточка каталога обещает улучшение самочувствия, которого текст курса избегает.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
