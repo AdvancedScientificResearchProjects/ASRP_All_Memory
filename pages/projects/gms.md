@@ -3,7 +3,7 @@ id: gms
 kind: project
 title: "Global Mental System (GMS)"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # Global Mental System (GMS)
@@ -17,11 +17,19 @@ Its only substance is the whitepaper and figures; the repo holds no code, API or
 Whitepaper with GFS, January 2025 [f:pub-gms-gfs-whitepaper.published-2025-01], built on the dream and "Banchenko-Market" articles
 (2023) and the dream-sync experiment. Rights flow: transfer only on sale [f:gms.s-gms-2].
 
+## Collective mind and forecasting: what GMS is meant to add
+- In the shared whitepaper GMS is the substrate and market, GFS the forecasting layer on top; the paper describing both explains most of the confusion between them [f:pub-gms-gfs-whitepaper.one-paper-two-systems].
+- The planned market, ASRP.exchange, lists "predictions (tarot, astrology, clairvoyance)" among six tradable content classes, next to dreams and lucid dreams [f:asrp-exchange.traded-classes-include-predictions]. Nothing of it is built [f:gms.s-gms-1].
+- The design step of 2026-08-12 turns GMS into a registry of authorship and consent [f:gms.redefined-rights-registrar] and assigns rights at registration, departing from the whitepaper [f:gms.rights-at-registration-departure]. An append-only, hash-chained registry of objects and consents is the same kind of record a fair forecast test needs: see [[sealed-log]] (hypothesis). The accuracy-to-credit loop the patent describes has no code [f:kapusta-money.c11-rating].
+- Measured: no GMS object, consent record or forecast exists in any repository; GMS has no track record of any kind [f:gms.core-repo-specs-2026-08-12].
+- Public claims about the GMS/GFS line that ASRP's own evidence contradicts are kept in [public claims](../flows/public-claims.md).
+
 ## Built on
 - [[mental-object]] (stated); [[mnemonic-dream-synchronization]] (hypothesis); [[quantum-resistant-ledger]] and [[kapusta-money]] (planned substrate).
 
 ## Leads to
 - [[asrp-exchange]] (planned market) (hypothesis); [[gfs]] as a sub-part (stated) [f:gms.s-gms-4].
+- [[sealed-log]]: the registry core could hold the sealed forecast records and consents of a GFS test (hypothesis).
 
 ## Honest status
 - Proven: paper design only [f:gms.s-gms-1].

@@ -1751,3 +1751,43 @@
   status: stated
   note: "campaign page draft, not submitted anywhere"
   origin: agent:2026-11-20
+- from: gfs-sealed-log-campaign
+  type: tests
+  to: gfs
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:17
+  status: stated
+  note: "draft campaign that would pay for the first sealed, pre-scored test of GFS output; nothing run yet"
+  origin: agent:2026-11-21
+- from: gfs-sealed-log-campaign
+  type: applies
+  to: sealed-log
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:6
+  status: proven
+  origin: agent:2026-11-21
+- from: gfs-sealed-log-campaign
+  type: cites
+  to: pub-forecasting-banchenko-technology
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:65
+  status: proven
+  note: "named as 'published, not replicated', explicitly not a forecast test"
+  origin: agent:2026-11-21
+- from: gfs-sealed-log-campaign
+  type: cites
+  to: pub-gms-gfs-whitepaper
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:65
+  status: proven
+  origin: agent:2026-11-21
+- from: sealed-log
+  type: part_of
+  to: consciousness-dreams
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:6
+  status: stated
+  note: "placed with GFS in the dream direction by this dossier"
+  origin: agent:2026-11-21
+- from: global-forecasting-system
+  type: describes
+  to: gfs-sealed-log-campaign
+  source: ext/Global_Forecasting_System_Study/references/notes/haber1991.md:29
+  status: proven
+  note: "the study's reading notes check the campaign page sentences against outside sources"
+  origin: agent:2026-11-21
