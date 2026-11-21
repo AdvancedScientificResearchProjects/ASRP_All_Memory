@@ -31,7 +31,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:17
   as_of: '2024-07-04'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the 2024 paper the matching algorithm compares entities in dreams with real events and computes a similarity
     index.
@@ -45,7 +46,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/global-forecasting-system/guide/PRODUCT.md:94
   as_of: '2023-06-16'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A 2023 article describes the first dream-similarity search built on vector search and a language model.
   say_ru: Статья 2023 года описывает первый поиск похожих снов на основе векторного поиска и языковой модели.

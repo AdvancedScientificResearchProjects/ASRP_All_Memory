@@ -13,7 +13,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/metadata.yaml:8
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony.
   say_ru: С 2025 года сайт школы публикует и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии.
@@ -30,7 +31,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1
   - sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:5
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP's CTO publishes practical engineering articles on the school site.
   say_ru: Технический директор ASRP публикует на сайте школы практические инженерные статьи.
@@ -44,7 +46,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:1
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science.
   say_ru: ASRP делала инструменты для превращения поданных статей в структурированные данные для журнала ASRP.science.
@@ -58,7 +61,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP tested LLM agents inside its own school platform.
   say_ru: ASRP испытывала LLM-агентов на собственной школьной платформе.
@@ -70,7 +74,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
   as_of: '2025-10-21'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP's engineering articles name dream analysis among its research fields.
   say_ru: Инженерные статьи ASRP называют анализ снов среди направлений исследований.
@@ -88,7 +93,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
   - sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:53
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A review on the school site argues that future brain interfaces should be grown from a person's own cells rather
     than implanted as metal.
@@ -112,7 +118,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57
   - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:74
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The "time as medicine" article is a statement of intent without data; its medical promises must not be used in
     any campaign.
@@ -131,7 +138,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:1
   - sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/content.ru.md:3
   as_of: '2025-08-10'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The school has beginner lessons on digital electronics in Russian.
   say_ru: У школы есть уроки для начинающих по цифровой электронике на русском языке.

@@ -3,7 +3,7 @@ id: asrp-art
 kind: project
 title: "ASRP.art (Axionetic art platform)"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # ASRP.art
@@ -14,8 +14,8 @@ matrix, registry). Only a synthetic local demo exists as code [f:asrp-art.s-axa-
 
 ## How it came to be
 Precursor: the earliest located record of the concept is a Telegra.ph lecture dated 2020-03-22 on artworks as artifacts with thought-forms; its author is not conclusively verified, so the link to ASRP is medium confidence [f:asrp-art.first-appearance]. It sits in the same 2020 school layer as the Artifacts course ([[artifacts-lecture-2020-03-22]], [[era-2020-school]]); the first dated publication is 2023 and the first filing 2024-11-18 [f:asrp-art.first-appearance]. The Mental Object term enters through a 2024-12-18 interview about art [f:mental-object.first-appearance] (hypothesis: the carrier idea of the canvas as origin).
-Public chain: 2023 and 2024 dream and blockchain-funding articles, then the 2025 GMS/GFS paper, then the 2026 BCI review
-[f:asrp-art.publication-chain-2023-2026]. Patent: first KZ filing 2024-11-18, withdrawn, refiled 2025-06-20 [f:asrp-art.withdraw-refile-parallel-gfs], PCT filed and deemed withdrawn
+Public chain: 2023 and 2024 dream and blockchain-funding articles, then the 2025 GMS/GFS paper, then the BCI technology review
+[f:asrp-art.publication-chain-2023-2026] (the review is filed under a 2026 name but its report metadata dates it October 2025, and it is a slide overview of other makers' devices and patents with no ASRP experiment [f:pub-bci-neural-review.duplicate-copy-art-study] [f:pub-bci-neural-review.no-own-experiment]). Patent: first KZ filing 2024-11-18, withdrawn, refiled 2025-06-20 [f:asrp-art.withdraw-refile-parallel-gfs], PCT filed and deemed withdrawn
 [f:axionetic-patent.first-application-filed-2024-11-18] [f:axionetic-patent.first-application-withdrawn-2025-03-14]
 [f:axionetic-patent.national-application-filed-2025-06-20] [f:axionetic-patent.pct-withdrawn-2026-05-12]. GFS repeated the same
 pattern [f:asrp-art.withdraw-refile-parallel-gfs]. The same neuron is `asrp-art` in the project list.

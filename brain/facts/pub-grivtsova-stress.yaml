@@ -47,7 +47,8 @@ facts:
   source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6"
   also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p7", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A 2024 paper describes 25 clients of a stress-relief centre who listened for a month to audio tracks derived from their own EEG; there was no control group."
   say_ru: "Статья 2024 года описывает 25 клиентов центра снятия стресса, которые месяц слушали аудиодорожки, полученные из собственной ЭЭГ; контрольной группы не было."
@@ -59,7 +60,8 @@ facts:
   source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"
   also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The paper reports selected individual EEG readings and no statistics; it does not establish that the method works."
   say_ru: "В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает."
@@ -71,7 +73,8 @@ facts:
   source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"
   also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p11"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Never repeat the paper's wording about replacing medication, having no contraindications, blood pressure or hair growth."
   say_ru: "Не повторять формулировки статьи о замене лекарств, отсутствии противопоказаний, давлении и росте волос."
@@ -83,7 +86,8 @@ facts:
   source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12"
   also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p5"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound."
   say_ru: "Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук."
@@ -94,7 +98,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9."
   say_ru: "Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9."
@@ -105,7 +110,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Do not reproduce the paper's client table or individual cases."
   say_ru: "Не воспроизводить таблицу клиентов и отдельные случаи из статьи."
@@ -116,7 +122,8 @@ facts:
   status: stated
   source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p11"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Not for outside use: an unquantified observation about clients' dreams."
   say_ru: "Не для внешнего использования: наблюдение о снах клиентов без чисел."
@@ -128,7 +135,8 @@ facts:
   source: "https://doi.org/10.58372/2835-6276.1206"
   also: ["https://api.crossref.org/works/10.58372/2835-6276.1206", "https://ajmcrr.com/", "https://portal.issn.org/resource/ISSN/2835-6276", "https://api.openalex.org/sources/issn:2835-6276"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ."
   say_ru: "Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ."

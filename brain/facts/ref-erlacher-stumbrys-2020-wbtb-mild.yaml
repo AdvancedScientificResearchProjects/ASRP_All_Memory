@@ -5,7 +5,8 @@ facts:
   status: proven
   source: https://doi.org/10.3389/fpsyg.2020.01383
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383.'
   say_ru: 'Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383.'
@@ -21,7 +22,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/32670163/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour
     of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher
@@ -39,7 +41,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/32670163/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

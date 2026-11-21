@@ -9,7 +9,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:281
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020.
   say_ru: Школа опубликовала свой метод одного расклада таро - расклада 6-го Старшего аркана - в 2020 году.
@@ -26,7 +27,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:88
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor
     of the school.
@@ -42,7 +44,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:263
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed;
     the 15th is for bonds already formed.
@@ -61,7 +64,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:249
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:255
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The spread is laid out after the picture on the Lovers card: one side of the table for each person.'
   say_ru: 'Расклад выкладывается по рисунку карты «Влюблённые»: по одной стороне стола на каждого человека.'
@@ -77,7 +81,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:222
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The school teaches attraction (6th arcanum) and bond (15th arcanum) as two different stages.
   say_ru: Школа учит, что притяжение (6-й аркан) и связь (15-й аркан) - две разные стадии.
@@ -93,7 +98,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:226
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's map the dream state has its own place on the Tree, in the column of the future.
   say_ru: На карте школы у состояния сна своё место на Древе - в столбце будущего.
@@ -109,7 +115,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:130
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:134
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A 2020 school text compares chakras to ports on a computer.
   say_ru: Текст школы 2020 года сравнивает чакры с портами компьютера.
@@ -125,7 +132,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:184
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:206
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The ether and "falsified table" passage is a conspiracy claim and must stay out of campaigns.
   say_ru: Фрагмент об эфире и «фальсификации таблицы» - конспирологическое утверждение, в кампании не выносить.
@@ -139,7 +147,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:36
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 text places magic above science; this framing is not used outside.
   say_ru: Текст 2020 года ставит магию выше науки; наружу эта рамка не используется.
@@ -151,7 +160,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:279
   as_of: '2020-09-23'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: In 2020 the spread was also offered as a paid reading.
   say_ru: В 2020 году расклад предлагался и как платная услуга.

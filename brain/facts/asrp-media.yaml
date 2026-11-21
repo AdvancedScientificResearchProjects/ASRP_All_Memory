@@ -560,7 +560,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7-15
   as_of: "2024-12-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP.art was first described in an article in the art magazine \"Russian Gallery XXI\" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024."
   say_ru: "ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media в декабре 2024 года."
@@ -571,7 +572,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:65-111
   as_of: "2024-12-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream and the state she tried to carry into the canvas."
   say_ru: "ASRP.art начался с трёх картин, которые художница-инженер написала по собственным снам; каждая опубликована вместе со сном и состоянием, которое она старалась перенести на холст."
@@ -582,7 +584,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53-59
   as_of: "2024-12-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview."
   say_ru: "Дизайн исследования ASRP.art (объявлен в декабре 2024): записать сон художника и активность мозга во время работы, затем — активность мозга зрителей перед холстом. Результатов в интервью нет."
@@ -593,7 +596,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-123
   as_of: "2024-12-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Risky: quantum-entanglement language, objective pricing by brain response, own cryptocurrency, and stated valuations of the canvases. Keep all of it out of a reward campaign."
   say_ru: "Риск: язык «квантовой запутанности», объективное ценообразование по реакции мозга, собственная криптовалюта и заявленные оценки стоимости холстов. В кампанию с наградами не брать."
@@ -604,7 +608,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-31
   as_of: "2024-12-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators."
   say_ru: "Интервью ссылается на существующих художников, работающих со снами (например, Дэйв Грин в Великобритании); это ссылки, а не партнёры."
@@ -615,7 +620,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41
   as_of: "2024-12-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Do not claim a partnership with a neurointerface maker on a campaign page without a signed document."
   say_ru: "Не заявлять партнёрство с производителем нейроинтерфейсов на странице кампании без подписанного документа."
@@ -626,21 +632,28 @@ facts:
   status: proven
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:133
   as_of: "2024-12-18"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "\"Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years.\" (ASRP.media, December 2024)"
   say_ru: "«Вы замечали, что сны забываются после пробуждения? Лишь некоторые видения помнятся годами». (ASRP.media, декабрь 2024)"
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.giza-what
-  claim: "Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 188): the Giza interview (2025-03-12, topic \"UAP and Cosmology\") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry and Physics, \"the only private research institute in Russia studying the physics of space-time\". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel."
+  claim: 'Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12,
+    topic "UAP and Cosmology") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences,
+    director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute
+    in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and dreams,
+    UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3-9
   as_of: "2025-03-12"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time."
   say_ru: "В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института, работающего над финслеровыми моделями пространства-времени."
+  note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines.'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.giza-theory-unfinished
@@ -648,7 +661,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31-139
   as_of: "2025-03-12"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission."
   say_ru: "Автор идеи гиперболического поля сам говорит в интервью, что теория не завершена, аналога уравнений Максвелла пока нет, а выводы получены на двумерной игрушечной модели. Для цитирования нужно его разрешение."
@@ -659,7 +673,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37-53
   as_of: "2025-03-12"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered \"I do not know\" and said prophetic dreams would need experiments. Reuse of his words needs his permission."
   say_ru: "На вопрос ASRP, связывают ли кристаллы в мозге сны с его полем, автор теории ответил «не знаю», а о вещих снах — что нужны эксперименты. Для цитирования нужно его разрешение."
@@ -670,7 +685,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-67
   as_of: "2025-03-12"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation."
   say_ru: "Сторонний физик в интервью ASRP.media открыто скептичен к сообщениям об НЛО, но придерживается собственного недоказанного взгляда, что пирамиды построила более ранняя развитая цивилизация."
@@ -681,7 +697,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-161
   as_of: "2025-03-12"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal pages must not borrow them as fact."
   say_ru: "Утверждения о гиперболическом поле в интервью — незавершённая теория одного автора; ни одно не является принятой физикой. Страницы о кристаллах не должны брать их как факт."
@@ -692,7 +709,8 @@ facts:
   status: proven
   source: sources/website-content/media/pages/landing/content.en.md:9-18
   as_of: "2026-07-09"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Page correction: the asrp.media title promises \"medical\" brain research; the content is interviews and popular science. Do not call ASRP.media a medical publication."
   say_ru: "Правка страницы: заголовок asrp.media обещает «медицинские» исследования мозга; содержание — интервью и научпоп. Не называть ASRP.media медицинским изданием."
@@ -703,7 +721,8 @@ facts:
   status: proven
   source: sources/website-content/media/pages/about/content.en.md:20-35
   as_of: "2026-07-09"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP.media describes itself as an independent platform for interdisciplinary research; \"collaborates with leading scientists\" should be said as \"has interviewed researchers such as ...\"."
   say_ru: "ASRP.media называет себя независимой платформой междисциплинарных исследований; «сотрудничает с ведущими учёными» лучше говорить как «брало интервью у исследователей, таких как…»."
@@ -714,7 +733,8 @@ facts:
   status: proven
   source: sources/website-content/media/pages/landing/content.en.md:38-42
   as_of: "2026-07-09"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "ASRP.media already asks readers for support to fund interviews; the internal-currency reward is not a crowdfunding reward."
   say_ru: "ASRP.media уже просит читателей о поддержке ради интервью; внутренняя валюта — не награда краудфандинга."
@@ -729,7 +749,8 @@ facts:
   - sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
   - sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73-75
   as_of: "2025-12-09"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of the interviews is an endorsement of ASRP's methods."
   say_ru: "С 2023 года ASRP.media взяло интервью примерно у десятка сторонних исследователей; они говорили о своих областях, и ни одно интервью не является одобрением методов ASRP."
@@ -740,7 +761,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/metadata.yaml:1
   as_of: "2026-11-20"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Internal note: one media document is not covered."
   say_ru: "Внутренняя заметка: один документ медиа не охвачен."

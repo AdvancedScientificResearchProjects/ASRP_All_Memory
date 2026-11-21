@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:369
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Babcock et al. 2024, J. Phys. Chem. B 128:4035.'
   say_ru: 'Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B.'
@@ -23,7 +24,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/38641327/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A 2024 experiment found a collective quantum optical effect in protein networks at body-like temperatures (Babcock
     et al.); it shows such effects can survive in warm biology, and nothing about minds or crystals.
@@ -36,7 +38,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:111
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

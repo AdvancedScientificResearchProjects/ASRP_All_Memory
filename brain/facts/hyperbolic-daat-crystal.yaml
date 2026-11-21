@@ -162,7 +162,8 @@ facts:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/SAFETY_AND_ETHICS.md:53
   - https://api.osf.io/v2/users/m9h6g/registrations/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The public OSF record does not show a DAAT crystal registration under the link the study cites; the registration
     status needs the owner's confirmation.
@@ -377,7 +378,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/data/crystals/photos/2026-11_raw/MANIFEST.md:98
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: One file in the study's photo folder is a chat screenshot that must not be used; its removal is an open owner decision.
   say_ru: Один файл в папке фотографий исследования - скриншот чата, использовать его нельзя; удаление - открытое решение
@@ -392,7 +394,8 @@ facts:
   status: stated
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Internal repository state; not for outside use.
   say_ru: Состояние внутреннего репозитория; не для внешнего использования.

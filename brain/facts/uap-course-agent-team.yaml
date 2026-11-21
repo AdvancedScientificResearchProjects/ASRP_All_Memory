@@ -23,7 +23,8 @@ facts:
   status: stated
   source: ext/ASRP_UAP_Reverse_Engineering_Course/README.md:18
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The UAP engineering course is written as 6 modules and 14 lessons with 16 labs; it is not yet published on the school
     platform.
@@ -36,7 +37,8 @@ facts:
   status: open
   source: ext/ASRP_UAP_Reverse_Engineering_Course/README.md:46
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Audience and level of the UAP course are not defined.
   say_ru: Аудитория и уровень курса по UAP не определены.

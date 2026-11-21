@@ -133,7 +133,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:13"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The authors themselves call the result 'a signal, not proof'."
   say_ru: "Сами авторы называют результат «сигналом, а не доказательством»."
@@ -145,7 +146,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:47"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which."
   say_ru: "В пилоте с плазмой фотографии пробирок оценивали модели ИИ, читающие изображения, которые не знали, какая пробирка какая."
@@ -157,7 +159,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts."
   say_ru: "Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка."
@@ -169,7 +172,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:71", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:73", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:75"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed."
   say_ru: "В двух из трёх прогонов с дрожжами одна настройка дала примерно на 83 % больше клеток в поле, чем контроль; третий прогон дал обратный результат, и одно предсказание не подтвердилось."
@@ -181,7 +185,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:95"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:97", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:101", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:103", "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:105"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Not for outside use as a result: the plant part is described by its authors as preliminary and non-confirmatory."
   say_ru: "Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей."
@@ -193,7 +198,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:113"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this."
   say_ru: "Человек, которого просили определить обработанные образцы по ощущению, угадал на уровне случайности (6 из 10); статья это сообщает."
@@ -205,7 +211,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:131"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution."
   say_ru: "Авторы пишут, что известная физика не объясняет эффекты такого масштаба и что этот разрыв — повод для осторожности."
@@ -216,7 +223,8 @@ facts:
   status: proven
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:133"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are not part of its case."
   say_ru: "Статья прямо говорит, что «память воды» и «морфический резонанс» не имеют научного подтверждения и в её доводы не входят."
@@ -227,7 +235,8 @@ facts:
   status: proven
   source: "sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed."
   say_ru: "Статья перечисляет девять ограничений собственной работы; главное — посторонние пока не могут её воспроизвести, потому что устройство не раскрыто."
@@ -239,7 +248,8 @@ facts:
   source: "sources/research-hub/journal/documents/guide/FIGURES.md:17"
   also: ["sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/images/figures/metadata.yaml:14"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The article's seven figures are ASRP's own; the photo pairs show the strongest contrast, not the average."
   say_ru: "Семь иллюстраций статьи принадлежат ASRP; парные фото показывают самый сильный контраст, а не среднее."

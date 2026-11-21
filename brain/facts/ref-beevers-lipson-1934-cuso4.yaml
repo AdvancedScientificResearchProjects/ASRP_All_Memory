@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:151
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570.'
   say_ru: 'Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A.'
@@ -25,7 +26,8 @@ facts:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:151
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:153
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Copper sulfate crystals have a centrosymmetric structure known since 1934, so they cannot generate a piezoelectric
     voltage; we do not claim one.

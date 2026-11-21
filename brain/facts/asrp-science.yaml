@@ -531,7 +531,8 @@ facts:
   source: "https://doi.org/10.66082/asrp-2026-003"
   also: ["https://api.crossref.org/works/10.66082/asrp-2026-003", "https://api.crossref.org/prefixes/10.66082", "https://api.crossref.org/works/10.66082/asrp-2026-001", "https://api.crossref.org/works/10.66082/asrp-2026-002"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed."
   say_ru: "ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования."
@@ -543,7 +544,8 @@ facts:
   source: "https://doi.org/10.33140/JIBF.03.01.03"
   also: ["https://api.crossref.org/works/10.33140/JIBF.03.01.03", "https://api.openalex.org/sources/issn:2997-2256", "https://qje.su/"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'."
   say_ru: "Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале»."
@@ -555,7 +557,8 @@ facts:
   source: "sources/research-hub/journal/documents/migration-skipped.md:25"
   also: ["sources/research-hub/journal/documents/migration-skipped.md:16"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Not for outside use: seven journal article titles existed only as empty placeholders."
   say_ru: "Не для внешнего использования: семь названий статей журнала существовали только как пустые заготовки."
@@ -566,7 +569,8 @@ facts:
   status: proven
   source: "sources/research-hub/journal/documents/guide/JOURNAL.md:37"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP.science has published three texts so far."
   say_ru: "В ASRP.science на сегодня опубликовано три текста."

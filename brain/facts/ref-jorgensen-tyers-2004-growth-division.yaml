@@ -9,7 +9,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:203
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.'
   say_ru: 'Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol.'
@@ -23,7 +24,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:203
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the
     device causes it is the open question.

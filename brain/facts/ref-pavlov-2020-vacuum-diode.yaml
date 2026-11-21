@@ -9,7 +9,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:101
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.'
   say_ru: 'Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125.'
@@ -26,7 +27,8 @@ facts:
   also:
   - https://journals.rudn.ru/metaphysics/article/view/26242
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its
     results preliminary and the mechanism open, and Crossref lists no work citing it.
@@ -41,7 +43,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:101
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'Not a confirmation of the field: a search experiment by the theory''s own authors.'
   say_ru: 'Это не подтверждение поля: поисковый эксперимент самих авторов теории.'

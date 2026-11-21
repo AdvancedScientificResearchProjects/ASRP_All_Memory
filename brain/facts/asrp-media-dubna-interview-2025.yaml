@@ -7,7 +7,8 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
   as_of: "2025-12-09"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In December 2025 ASRP.media published a 2021 interview with an unnamed JINR Dubna representative about superheavy elements."
   say_ru: "В декабре 2025 года ASRP.media опубликовало интервью 2021 года с неназванным представителем ОИЯИ (Дубна) о сверхтяжёлых элементах."
@@ -18,7 +19,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21-152
   as_of: "2021-09-28"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A JINR representative told ASRP.media in 2021 that the Superheavy Element Factory produced about 70 moscovium atoms in 40 days in its first run (his figure)."
   say_ru: "Представитель ОИЯИ сказал ASRP.media в 2021 году, что Фабрика сверхтяжёлых элементов в первом сеансе получила около 70 атомов московия за 40 дней (его цифра)."
@@ -29,7 +31,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73-115
   as_of: "2021-09-28"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The physicist interviewed by ASRP.media said element 115 has no practical use: only single atoms are made and they live for fractions of a second."
   say_ru: "Физик в интервью ASRP.media сказал, что у 115-го элемента нет практического применения: получают единичные атомы, живущие доли секунды."
@@ -40,7 +43,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:99-109
   as_of: "2025-12-09"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Do not reuse: the editorial note reads a pause as confirmation of secret work and contradicts the interviewee's own answer. It is an insinuation about a named institute."
   say_ru: "Не использовать: редакционная вставка трактует паузу как подтверждение секретных работ и противоречит ответу собеседника. Это намёк в адрес названного института."
@@ -51,7 +55,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5-33
   as_of: "2025-12-09"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Page correction: element 115 was first synthesised in 2003 (reported 2004), not 2010; \"155th element\" is a typo for 115th."
   say_ru: "Правка страницы: 115-й элемент впервые синтезирован в 2003 году (публикация 2004), а не в 2010; «155-й элемент» — опечатка."

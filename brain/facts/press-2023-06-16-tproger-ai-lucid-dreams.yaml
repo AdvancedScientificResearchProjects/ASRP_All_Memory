@@ -7,7 +7,8 @@ facts:
   also:
   - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:93
   as_of: "2026-07-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports."
   say_ru: "В июне 2023 года технический директор ASRP опубликовал на tproger.ru статью об ИИ-модели для поиска и сравнения описаний снов."
@@ -18,7 +19,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:21-37
   as_of: "2023-06-16"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language model, built as TypeScript microservices."
   say_ru: "Система сопоставления снов 2023 года публично описана как Elasticsearch + векторный поиск Pinecone + языковая модель OpenAI на микросервисах TypeScript."
@@ -29,7 +31,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:45-52
   as_of: "2023-06-16"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated."
   say_ru: "Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов не указан."
@@ -40,7 +43,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:65-79
   as_of: "2023-06-16"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market."
   say_ru: "Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок."

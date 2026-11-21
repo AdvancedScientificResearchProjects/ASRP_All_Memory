@@ -10,7 +10,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:12
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP's school published an article on crystals and the body's "energy centres" in September 2025.
   say_ru: Школа ASRP опубликовала статью о кристаллах и «энергетических центрах» тела в сентябре 2025 года.
@@ -24,7 +25,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:1
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2025 crystals article exists only in Russian; an English version would have to be translated.
   say_ru: Статья о кристаллах 2025 года существует только на русском; английскую версию нужно переводить.
@@ -42,7 +44,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:45
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:7
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The article proposes reading "energy centres" as nerve-and-gland nodes and asks whether a crystal's ordered lattice
     could couple to them through known physics; it is a hypothesis, not a result.
@@ -61,7 +64,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:67
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The article maps the seven traditional centres onto nerve plexuses and glands and calls that mapping a hypothesis.
   say_ru: Статья сопоставляет семь традиционных центров с нервными сплетениями и железами и называет это сопоставление гипотезой.
@@ -77,7 +81,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:89
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'Two crystal properties in the article are textbook physics: piezoelectricity in quartz and tourmaline, and the
     sharp resonance used in quartz microbalance sensors.'
@@ -96,7 +101,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:99
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:101
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The article proposes four mechanisms and presents them as things to test, not as findings.
   say_ru: Статья предлагает четыре механизма и подаёт их как предмет проверки, а не как выводы.
@@ -109,7 +115,8 @@ facts:
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:103
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The article says in its own words that the evidence is small-sample and does not allow firm conclusions.
   say_ru: Статья сама говорит, что данные получены на малых выборках и не позволяют делать однозначные выводы.
@@ -123,7 +130,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:105
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP's own 2025 article says hyperbolic fields have no stable experimental support yet and must be called hypothetical.
   say_ru: Собственная статья ASRP 2025 года говорит, что у гиперболических полей пока нет устойчивой экспериментальной поддержки
@@ -140,7 +148,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:119
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:123
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow
     and alpha activity; no control condition is described.
@@ -158,7 +167,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:129
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:139
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Do not use the Vukovic preprint as evidence; the article itself calls it speculative.
   say_ru: Препринт Вуковича нельзя приводить как доказательство; сама статья называет его спекулятивным.
@@ -170,7 +180,8 @@ facts:
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:111
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Tourmaline claims in the article come from outside papers and are not ASRP results.
   say_ru: Утверждения о турмалине взяты из сторонних работ и не являются результатами ASRP.
@@ -186,7 +197,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:11
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:111
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Some sentences of the article are stronger than its evidence and should not be quoted on a campaign page.
   say_ru: Некоторые фразы статьи сильнее её доказательств, и цитировать их на странице кампании не следует.
@@ -208,7 +220,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:119
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:17
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The article builds on published biofield-physiology and piezoelectricity literature plus one small EEG study.
   say_ru: Статья опирается на опубликованную литературу по физиологии биополей и пьезоэлектричеству и на одно небольшое
@@ -221,7 +234,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:139
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2025 article is a literature-based argument; it reports no ASRP experiment and names no product.
   say_ru: Статья 2025 года - рассуждение на основе литературы; собственных экспериментов ASRP в ней нет, продукт не назван.
@@ -239,7 +253,8 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:119
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:125
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave
     power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test
@@ -257,7 +272,8 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:105
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors
     say the meaning for health is unknown.
@@ -275,7 +291,8 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:51
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework.
   say_ru: Работа по физиологии биополей, на которую опирается статья, - реальный обзор 2015 года, предлагающий исследовательскую
