@@ -57,3 +57,19 @@ facts:
   say_ru: "Правка страницы: 115-й элемент впервые синтезирован в 2003 году (публикация 2004), а не в 2010; «155-й элемент» — опечатка."
   supersedes: null
   origin: agent:2026-11-20
+- id: asrp-media-dubna-interview-2025.seventy-atoms-figure
+  claim: 'The study repeats the interviewee''s figure "approximately 70 atoms in 40 days" for the first Superheavy Element
+    Factory run. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to
+    289Mc; the 40 days could not be checked from the abstract.'
+  status: stated
+  basis: testimony (2021 interview) compared with an abstract
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/superheavy-factory-2020.md:37
+  also:
+  - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/oganessian2022a.md:14
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: Give the interview figure as the interviewee's, or use the published 55 plus 6 decay chains.
+  say_ru: Приводить цифру из интервью как слова собеседника либо опубликованные 55 + 6 цепочек распада.
+  supersedes: null
+  origin: agent:2026-11-21

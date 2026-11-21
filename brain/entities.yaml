@@ -1500,7 +1500,7 @@
   kind: concept
   direction: hyperbolic-field
   status: active
-  since: 2026-11-11
+  since: '2026-11-11'
   home: pages/ideas/hypercomplex-hyperbolic-math.md
   origin: fill:G2
 - id: ihna-ras
@@ -3671,3 +3671,40 @@
   status: active
   since: "2025-09-10"
   origin: agent:2026-11-20
+- id: uap
+  name: UAP direction (unidentified aerial phenomena)
+  name_ru: Направление UAP (неопознанные аномальные явления)
+  aliases:
+  - UAP
+  - НЛО
+  - НАЯ
+  - UFO line
+  kind: direction
+  direction: null
+  status: active
+  ids: {}
+  since: 2021
+  home: pages/directions/uap.md
+  origin: agent:2026-11-21
+- id: uap-literature-base
+  name: UAP study literature base and references graph layer (references/, 20 Nov 2026)
+  name_ru: Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)
+  kind: work
+  direction: uap
+  status: active
+  ids: {}
+  since: '2026-11-20'
+  origin: agent:2026-11-21
+- id: crowdfunding-uap-archive-book
+  name: UAP archive book crowdfunding campaign ("Eleven Files", draft)
+  name_ru: Краудфандинговая кампания «Книга-архив по UAP» («Eleven Files», черновик)
+  aliases:
+  - uap-archive-book
+  - Eleven Files
+  - Exhibit A
+  kind: project
+  direction: uap
+  status: planned
+  ids: {}
+  since: '2026-11-11'
+  origin: agent:2026-11-21
