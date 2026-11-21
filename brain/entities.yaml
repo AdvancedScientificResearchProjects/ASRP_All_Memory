@@ -3671,3 +3671,27 @@
   status: active
   since: "2025-09-10"
   origin: agent:2026-11-20
+- id: sealed-log
+  name: Sealed Log (sealed, pre-scored forecast test)
+  name_ru: Sealed Log (запечатанный тест прогнозов с заранее заданным правилом счёта)
+  aliases:
+  - Sealed Log
+  - Sealed today, scored in public
+  kind: idea
+  direction: consciousness-dreams
+  status: planned
+  since: '2026-11-17'
+  home: pages/ideas/sealed-log.md
+  origin: agent:2026-11-21
+- id: gfs-sealed-log-campaign
+  name: GFS "Sealed Log" crowdfunding campaign (draft)
+  name_ru: Краудфандинговая кампания GFS «Sealed Log» (черновик)
+  aliases:
+  - GFS campaign
+  - campaigns/gfs
+  - Kickstarter draft 1930095567
+  kind: project
+  direction: consciousness-dreams
+  status: planned
+  since: null
+  origin: agent:2026-11-21
