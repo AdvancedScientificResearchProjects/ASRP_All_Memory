@@ -6,7 +6,8 @@ facts:
   status: proven
   source: https://doi.org/10.1016/j.concog.2012.07.003
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.'
   say_ru: 'Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456.'
@@ -21,7 +22,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/22841958/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and
     consistently, although some looked promising (Stumbrys et al., 2012).
@@ -39,7 +41,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/22841958/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Say "a 2012 review" and keep "although some looked promising".
   say_ru: Писать «обзор 2012 года» и сохранять «хотя некоторые выглядят перспективно».

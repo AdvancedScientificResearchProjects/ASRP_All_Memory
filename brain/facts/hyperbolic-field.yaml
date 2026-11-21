@@ -93,7 +93,8 @@ facts:
   - https://api.osf.io/v2/guids/vxkum/
   - https://api.osf.io/v2/guids/m9h6g/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
   say_ru: Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.

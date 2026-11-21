@@ -35,7 +35,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p1"
   also: ["sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p25", "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p26"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it contains no experiment."
   say_ru: "Теоретический обзор на 34 страницах о том, как разные дисциплины обсуждают реинкарнацию; экспериментов в нём нет."
@@ -47,7 +48,8 @@ facts:
   source: "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p13"
   also: ["sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p15"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The article marks its metaphysical model as speculative and says it has no experimental verification."
   say_ru: "Статья помечает свою метафизическую модель как спекулятивную и не имеющую экспериментальной проверки."
@@ -58,7 +60,8 @@ facts:
   status: proven
   source: "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p21"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In its 2026 theory article ASRP treats tarot as a symbolic system for thinking, and states that it makes no claim of predictive power."
   say_ru: "В теоретической статье 2026 года ASRP рассматривает Таро как символическую систему для размышления и прямо пишет, что не утверждает его предсказательной силы."
@@ -69,7 +72,8 @@ facts:
   status: proven
   source: "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p13"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The article separates documented material from speculation and says which claims have no academic support."
   say_ru: "Статья отделяет задокументированное от спекулятивного и указывает, какие утверждения не имеют академической поддержки."
@@ -80,7 +84,8 @@ facts:
   status: proven
   source: "sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p25"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The article proposes experiments that could test parts of its argument; none has been carried out."
   say_ru: "Статья предлагает эксперименты, которые могли бы проверить части её доводов; ни один не проведён."
@@ -92,7 +97,8 @@ facts:
   source: "sources/research-hub/journal/documents/guide/STUDIES.md:21"
   also: ["sources/research-hub/journal/documents/guide/STUDIES.md:20", "sources/research-hub/journal/documents/guide/STUDIES.md:22"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2026 theory article builds on ASRP's three earlier dream papers."
   say_ru: "Теоретическая статья 2026 года опирается на три более ранние статьи ASRP о сновидениях."

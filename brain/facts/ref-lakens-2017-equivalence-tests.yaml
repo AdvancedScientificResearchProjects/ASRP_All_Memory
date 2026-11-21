@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:230
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.'
   say_ru: 'Внешняя работа: Lakens, 2017.'
@@ -22,7 +23,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:70
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The plan includes an equivalence test, so "the crystal did no more than the sham" can be reported as a result.
   say_ru: План включает тест эквивалентности, чтобы «кристалл не отличается от плацебо» можно было сообщить как результат.

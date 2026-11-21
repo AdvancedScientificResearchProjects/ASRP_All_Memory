@@ -7,7 +7,8 @@ facts:
   also:
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:3
   as_of: "2026-07-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "AiF Samara published an interview with Denis Banchenko on the \"economy of dreams\" in June 2024; the page was live in July 2026."
   say_ru: "В июне 2024 года «АиФ-Самара» опубликовала интервью с Денисом Банченко об «экономике сновидений»; страница была доступна в июле 2026 года."
@@ -18,7 +19,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:11-25
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "By the author's own account the dream-market paper was declined elsewhere before a Russian economics journal printed it in August 2023."
   say_ru: "По словам автора, статью о рынке снов отклонили в других странах, прежде чем её напечатал российский экономический журнал в августе 2023 года."
@@ -29,7 +31,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:33-65
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Risky: the 2024 interview links a share-price rise and cocoa futures to ASRP's article and says cocoa induces lucid dreams. Unsupported; never repeat."
   say_ru: "Риск: интервью 2024 года связывает рост акций и фьючерсов на какао со статьёй ASRP и говорит, что какао вызывает осознанные сны. Не подтверждено; не повторять."
@@ -40,7 +43,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:39
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The interview refers to the 2021 open letter of sleep researchers warning against dream-incubation advertising (5 of 18 participants in one brand test)."
   say_ru: "Интервью ссылается на открытое письмо сомнологов 2021 года против рекламы через инкубацию снов (5 из 18 участников в одном тесте бренда)."
@@ -51,7 +55,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:109
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Say only: in a seven-person self-published study, an AI text model found shared elements in dream reports after shared daytime activities; no control group is described in the press text."
   say_ru: "Говорить только так: в самоизданном исследовании с семью участниками ИИ-модель нашла общие элементы в описаниях снов после общих дневных занятий; контрольная группа в тексте прессы не описана."
@@ -64,7 +69,8 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Dual-use and \"combat parapsychology\" framing contradicts the outside researcher's own 2023 answer and should stay out of campaigns."
   say_ru: "Рамка «двойного назначения» и «боевой парапсихологии» противоречит ответу самого стороннего исследователя (2023) и в кампании не идёт."
@@ -75,7 +81,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat."
   say_ru: "Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять."
@@ -86,7 +93,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Contact with a University of Padova group is stated by one side only; not a partnership."
   say_ru: "Контакт с группой Университета Падуи заявлен одной стороной; это не партнёрство."
@@ -97,7 +105,8 @@ facts:
   status: stated
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
   as_of: "2024-06-10"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Stress-and-dreams result is announced in the interview, not shown; cite the published paper instead if needed."
   say_ru: "Результат о стрессе и снах в интервью лишь анонсирован; при необходимости ссылаться на опубликованную работу."

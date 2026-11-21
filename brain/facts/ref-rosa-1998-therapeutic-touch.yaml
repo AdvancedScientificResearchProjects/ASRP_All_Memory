@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:134
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Rosa et al. 1998, JAMA 279:1005.'
   say_ru: 'Внешняя работа: Rosa и др., 1998, JAMA.'
@@ -22,7 +23,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/9533499/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44
     % of 280 trials, no better than chance (Rosa et al., JAMA 1998).
@@ -37,7 +39,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:134
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

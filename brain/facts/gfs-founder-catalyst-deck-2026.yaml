@@ -5,7 +5,8 @@ facts:
   status: proven
   source: "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p1"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A 2026 deck presents the Global Forecasting System as an attempt to test whether dream reports add anything to event forecasting."
   say_ru: "Презентация 2026 года представляет Global Forecasting System как попытку проверить, добавляют ли отчёты о снах что-либо к прогнозированию событий."
@@ -16,7 +17,8 @@ facts:
   status: stated
   source: "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p10"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP has published 13 dated forecasts since 2021 and grades two of them as realised, four as partial, four as open and three as not confirmed; it claims no accuracy rate."
   say_ru: "С 2021 года ASRP опубликовала 13 датированных прогнозов и сама оценивает два как сбывшиеся, четыре как частично сбывшиеся, четыре как открытые и три как неподтверждённые; о точности не заявляет."
@@ -28,7 +30,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p11"
   also: ["sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p6", "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p17"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "ASRP states that it claims no forecast accuracy, and that in its system 'verified' means 'matched against published evidence', not 'came true'."
   say_ru: "ASRP заявляет, что не утверждает точности прогнозов и что «проверено» в её системе означает «сопоставлено с опубликованными данными», а не «сбылось»."
@@ -39,7 +42,8 @@ facts:
   status: stated
   source: "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p11"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The planned test compares the same forecasting pipeline with and without dream input, with every forecast logged before the outcome is known."
   say_ru: "Запланированная проверка сравнивает один и тот же прогнозный конвейер с данными снов и без них; каждый прогноз фиксируется до того, как известен исход."
@@ -51,7 +55,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p6"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The 2024 paper describes the method the software now implements; it does not show that the method works."
   say_ru: "Статья 2024 года описывает метод, который теперь реализован в программе; она не показывает, что метод работает."
@@ -63,7 +68,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p13"
   also: ["sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The 2026 design rewards accurate contributors with a reputation score only: no token and no payout."
   say_ru: "В версии 2026 года точных участников поощряет только репутационный балл: без токена и без выплат."
@@ -75,7 +81,8 @@ facts:
   source: "sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p9"
   also: ["sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p7"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The forecasting software was built between September 2025 and March 2026; its code is private."
   say_ru: "Программа прогнозирования создавалась с сентября 2025 по март 2026 года; её код закрыт."

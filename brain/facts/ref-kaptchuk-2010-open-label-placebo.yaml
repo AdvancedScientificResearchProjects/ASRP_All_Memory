@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:233
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591.'
   say_ru: 'Внешняя работа: Kaptchuk и др., 2010, PLoS ONE.'
@@ -23,7 +24,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/21203519/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk
     et al., 2010).
@@ -40,7 +42,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:129
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1.'
   say_ru: 'Внешняя работа: Jain & Mills, 2010.'
@@ -24,7 +25,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/19856109/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20
@@ -36,7 +38,8 @@ facts:
   status: open
   source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

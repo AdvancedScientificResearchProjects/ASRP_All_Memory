@@ -7,7 +7,8 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   as_of: "2024-10-06"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In October 2024 ASRP.media published a conversation with neurotechnology founder Alexandra Bernadotte on brain-signal synchrony in teams."
   say_ru: "В октябре 2024 года ASRP.media опубликовало беседу с основательницей нейротехнологических компаний Александрой Бернадотт о синхронии сигналов мозга в командах."
@@ -18,7 +19,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:63-79
   as_of: "2024-10-06"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The outside neurotechnology founder told ASRP.media that a database of brain-state signatures would need fully labelled, repeatable data and could be gamed by learning."
   say_ru: "Сторонняя основательница нейротехнологической компании сказала ASRP.media, что база «подписей» состояний мозга потребует полностью размеченных воспроизводимых данных и её можно обмануть обучением."
@@ -29,7 +31,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:117-153
   as_of: "2024-10-06"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Bernadotte, in an ASRP.media conversation: science does not restrict what you test, it requires that the experiment be repeatable and properly described. Reuse needs her permission."
   say_ru: "Бернадотт в беседе ASRP.media: наука не ограничивает предмет опыта, она требует, чтобы опыт был воспроизводим и описан. Для цитирования нужно её разрешение."
@@ -40,7 +43,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   as_of: "2024-10-06"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Risky: predicting resignations or leaks from employees' dreams is an unevidenced claim with workplace-surveillance implications; keep out of campaigns."
   say_ru: "Риск: предсказание увольнений или утечек по снам сотрудников — ничем не подтверждённое утверждение с подтекстом слежки на работе; в кампании не брать."
@@ -51,7 +55,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:21
   as_of: "2024-10-06"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Third-party business figure from a conversation; not an ASRP number."
   say_ru: "Сторонняя бизнес-цифра из беседы; не цифра ASRP."
@@ -62,7 +67,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
   as_of: "2024-10-06"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "Risky health wording about depression and neurodegeneration belongs to the outside company and the conversation; never repeat."
   say_ru: "Рискованные формулировки о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять."
@@ -73,7 +79,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:91-97
   as_of: "2024-10-06"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: "A conference contact with the Institute of Noetic Sciences is mentioned without date or document; the tooltip misdescribes the institute."
   say_ru: "Контакт с Институтом ноэтических наук упомянут без даты и документа; всплывающая подсказка описывает институт неверно."

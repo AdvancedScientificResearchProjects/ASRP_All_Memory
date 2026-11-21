@@ -55,7 +55,8 @@ facts:
   - ext/lucid-dreams-course/docs/reviews/2026-09-07-external-review.md:30
   - ext/lucid-dreams-course/modules/02-bazovye-navyki-osoznaniya/lessons/02-probuzhdeniya-i-mild/content.md:41-43
   as_of: '2026-09-07'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The course lessons were reviewed in September 2026; the review found a real literature base and several citation errors.
   say_ru: Уроки курса прошли ревью в сентябре 2026 года; оно подтвердило опору на литературу и нашло несколько ошибок в ссылках.

@@ -7,7 +7,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:322
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Radin et al. 2006, Explore 2:408.'
   say_ru: 'Внешняя работа: Radin и др., 2006, Explore.'
@@ -21,7 +22,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/16979104/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20
@@ -34,7 +36,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:427
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

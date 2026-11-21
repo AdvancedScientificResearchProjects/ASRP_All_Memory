@@ -7,7 +7,8 @@ facts:
   status: proven
   source: https://doi.org/10.2466/pms.1981.52.3.727
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.'
   say_ru: 'Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727.'
@@ -21,7 +22,8 @@ facts:
   status: stated
   source: https://doi.org/10.2466/pms.1981.52.3.727
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: For "verified in the laboratory", cite LaBerge et al. 1981.
   say_ru: Для «подтверждено в лаборатории» ссылаться на LaBerge и др., 1981.

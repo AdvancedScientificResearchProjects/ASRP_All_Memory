@@ -8,7 +8,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:371
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8.'
   say_ru: 'Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev.'
@@ -23,7 +24,8 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/35617922/
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model
     "highly implausible" (Derakhshani et al., 2022); other versions remain untested.
@@ -36,7 +38,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:109
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20

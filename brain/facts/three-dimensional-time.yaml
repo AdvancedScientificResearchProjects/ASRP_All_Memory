@@ -32,7 +32,8 @@ facts:
   status: proven
   source: https://doi.org/10.1142/S2424942425500045
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'External reference: Kletetschka 2025, Rep. Adv. Phys. Sci. 9:2550004.'
   say_ru: 'Внешняя работа: Kletetschka, 2025, Rep. Adv. Phys. Sci. 9:2550004.'
@@ -49,7 +50,8 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:112
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it.
   say_ru: Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил.

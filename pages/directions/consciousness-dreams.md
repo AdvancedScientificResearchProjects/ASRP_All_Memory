@@ -3,7 +3,7 @@ id: consciousness-dreams
 kind: direction
 title: "Consciousness and dreams"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # Consciousness and dreams
@@ -47,7 +47,7 @@ Companion to the all-lines table in [[hyperbolic-field]]. Only the first row hol
 | GMS | none | paper design: Markdown/Mermaid/YAML only [f:gms.s-gms-1] | 0 code files, no dataset, no patent number [f:gms-patent.no-number] |
 | Kapusta | an integer balance column in the platform database [f:kapusta-money.c11-balance] | spec repo: ledger and bridge are a simulation prototype [f:kapusta-money.spec-repo-status] | no token sale, no mainnet [f:kapusta-money.no-sale-no-mainnet]; no chain code found in 220 manifests [f:kapusta-money.c14-narrow] |
 | ASRP.art | a limited local synthetic demo; 21 Crossref-checked references [f:asrp-art.s-axa-2] [f:asrp-art.s-axa-3] | design-only: certified evaluators, passport schema, rights matrix [f:asrp-art.s-axa-5] [f:asrp-art.artist-passport-specified] | no human-subject studies, no ethics approval, no replication [f:asrp-art.s-axa-7] [f:asrp-art.s-axa-8] |
-| ASRP.drift | two primary documents: an application and a BCI review [f:asrp-drift.s-drf-1] | | no code, data or measurement; the PDF review is not in the repo [f:asrp-drift.s-drf-5] |
+| ASRP.drift | two primary documents: an application and a BCI review [f:asrp-drift.s-drf-1] | | no code, data or measurement; the PDF review is not in the repo (it is in the memory sources: a technology overview with no ASRP experiment [f:pub-bci-neural-review.no-own-experiment]) [f:asrp-drift.s-drf-5] |
 | Channel19 chocolate | baseline stage only [f:channel19-chocolate-study.design-and-phase] | N-of-1 pre/post protocol | nothing in the repo is a Channel19 result; no electrophysiology recorded |
 
 ## Where the dreams -> journal -> patent -> money chain breaks

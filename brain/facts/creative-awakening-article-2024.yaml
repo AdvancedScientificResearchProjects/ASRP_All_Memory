@@ -6,7 +6,8 @@ facts:
   source: "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p1"
   also: ["sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p4"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A 2024 essay in the art magazine Russian Gallery XXI Century on art made from lucid dreams."
   say_ru: "Эссе 2024 года в журнале «Русская галерея XXI век» об искусстве, созданном по осознанным сновидениям."
@@ -18,7 +19,8 @@ facts:
   source: "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p1"
   also: ["sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p4"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "Cite as Russian Gallery XXI Century, no. 6/2024, pp. 66-69."
   say_ru: "Ссылаться: «Русская галерея XXI век», № 6/2024, с. 66-69."
@@ -30,7 +32,8 @@ facts:
   source: "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p3"
   also: ["sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p1", "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p2"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "In 2024 ASRP described in an art magazine its idea of a marketplace and an evaluation method for art that comes from dreams; no such method had been published."
   say_ru: "В 2024 году ASRP описала в художественном журнале идею площадки и метода оценки искусства, пришедшего из снов; сам метод опубликован не был."
@@ -42,7 +45,8 @@ facts:
   source: "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p2"
   also: ["sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p3", "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p4"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "The essay places ASRP's idea next to artists who already work from their dreams, such as Dave Green in the UK."
   say_ru: "Эссе ставит идею ASRP рядом с художниками, которые уже работают по своим снам, например Дейвом Грином из Великобритании."
@@ -53,7 +57,8 @@ facts:
   status: stated
   source: "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p4"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The illustrations were commissioned by ASRP; reuse rights are not documented."
   say_ru: "Иллюстрации выполнены по заказу ASRP; права на повторное использование не задокументированы."
@@ -64,7 +69,8 @@ facts:
   status: proven
   source: "sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p2"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The 2023 article appeared in Moscow Economic Journal no. 8, 2023 (21 August 2023)."
   say_ru: "Статья 2023 года вышла в «Московском экономическом журнале» № 8 за 2023 год (21 августа 2023)."

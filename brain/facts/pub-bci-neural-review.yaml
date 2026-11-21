@@ -28,7 +28,8 @@ facts:
   source: "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1"
   also: ["sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p15", "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p35", "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p46", "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p184"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies."
   say_ru: "Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей."
@@ -39,7 +40,8 @@ facts:
   status: proven
   source: "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2"
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The BCI review is a technology overview; it contains no ASRP experiment."
   say_ru: "Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет."
@@ -51,7 +53,8 @@ facts:
   source: "sources/research-hub/studies/axionetic-art/docs/2026-ASRP_Technological-Review-BCI-Neural-Interfaces_Report-EN_RU.pdf:p1"
   also: ["sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md:1"]
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: "no"
   say_en: "The BCI review is dated October 2025."
   say_ru: "Обзор BCI датирован октябрём 2025 года."

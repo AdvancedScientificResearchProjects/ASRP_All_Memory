@@ -242,7 +242,8 @@ facts:
   status: stated
   source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Internal repository detail.
   say_ru: Деталь внутреннего репозитория.

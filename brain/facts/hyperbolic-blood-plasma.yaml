@@ -498,7 +498,8 @@ facts:
   status: stated
   source: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/guide/EVIDENCE.md:48
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The plasma study repository is public on GitHub.
   say_ru: Репозиторий исследования плазмы открыт на GitHub.
@@ -511,7 +512,8 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/DATA.md:13
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The plasma photographs are close-ups of tubes; they have not been reviewed one by one for labels.
   say_ru: Фотографии плазмы — крупные планы пробирок; на наличие надписей их по одной не проверяли.

@@ -7,7 +7,8 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:50
   as_of: "2023-03-27"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In March 2023 ASRP.media published an interview with anthropologist Alexis Karkotis on dreams among the Ngöbe of Panama."
   say_ru: "В марте 2023 года ASRP.media опубликовало интервью с антропологом Алексисом Каркотисом о сновидениях у народа нгобе (Панама)."
@@ -18,7 +19,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:35
   as_of: "2023-03-27"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Anthropologist Alexis Karkotis told ASRP.media that the Ngöbe greet each other in the morning with \"What did you dream last night?\". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement."
   say_ru: "Антрополог Алексис Каркотис рассказал ASRP.media, что нгобе по утрам здороваются вопросом «Что тебе снилось этой ночью?». Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта."
@@ -29,7 +31,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:36-37
   as_of: "2023-03-27"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Karkotis: among the Ngöbe a bad dream changes the next day's work, for example a woman will not weave her bag (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement."
   say_ru: "Каркотис: у нгобе дурной сон меняет следующий день — например, женщина не будет плести сумку (его полевой рассказ). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта."
@@ -40,7 +43,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:45-46
   as_of: "2023-03-27"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Karkotis describes segmented sleep among the Ngöbe: 6-8 hours a day in several pieces (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement."
   say_ru: "Каркотис описывает сегментированный сон нгобе: 6–8 часов в сутки несколькими отрезками (его полевой рассказ). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта."
@@ -51,7 +55,8 @@ facts:
   status: stated
   source: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:18-19
   as_of: "2023-03-27"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "Population and area figures for the Ngöbe-Buglé comarca in this interview are the interviewee's and are not checked against a census."
   say_ru: "Цифры населения и площади комарки — со слов собеседника, по переписи не проверены."
@@ -62,7 +67,8 @@ facts:
   status: proven
   source: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:31
   as_of: "2023-03-27"
-  checked: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: "In 2023 ASRP also styled itself \"Advanced Scientific Research Projects & Association of Sleep Research Projects\"."
   say_ru: "В 2023 году ASRP также называло себя «Advanced Scientific Research Projects & Association of Sleep Research Projects»."

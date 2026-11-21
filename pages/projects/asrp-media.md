@@ -3,7 +3,7 @@ id: asrp-media
 kind: project
 title: "ASRP.media"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # ASRP.media
@@ -30,6 +30,7 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles].
 
 ## Honest status
 - **Proven:** licence [f:kz-media-license.number]; article call-to-action [f:asrp-media.bot-cta-in-articles].
+- **Proven:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register].
 - **Stated:** interview claims, notably the UAP lineage [f:asrp-media.uap-lineage-claims]; asrpart's stale patent status
   [f:asrp-media.asrpart-2024-12-18].
 - **Open:** exact publication dates [f:asrp-media.media-dates-pattern]; media-to-journal link [f:asrp-media.no-journal-links].
