@@ -195,3 +195,17 @@ facts:
   say_ru: "Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом в PubMed и DOAJ; препринт размещён на OSF."
   supersedes: null
   origin: agent:2026-11-20
+- id: pub-dream-synchronisation.literature-check-3-sources
+  claim: 'Basis: abstracts (duane1965 also through the full text of liu2018). The 2026-11-20 literature check marks 3 references of this Track 2 paper as misreported: duane1965 (alpha rhythm in identical twins, described as EEG correlation "during sleep while engaged in joint activities"), voss2014 (its abstract reused in first person and the method renamed PEMF) and kox2014 (cited for parasympathetic stimulation; the source reports sympathetic activation). Its counts (366 dreams, before and after) are not affected.'
+  status: proven
+  source: ext/Banchenko_Dream_Research_Study/references/sources.json:1473
+  also:
+  - ext/Banchenko_Dream_Research_Study/references/sources.json:1855
+  - ext/Banchenko_Dream_Research_Study/references/sources.json:788
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "Quote only the pilot's counts; the paper's literature review misdescribes some sources."
+  say_ru: "Цитировать только подсчёты пилота; обзор литературы в статье неверно описывает часть источников."
+  supersedes: null
+  origin: agent:2026-11-21

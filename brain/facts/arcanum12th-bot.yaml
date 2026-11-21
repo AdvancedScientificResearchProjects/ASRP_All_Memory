@@ -178,3 +178,33 @@ facts:
   say_ru: Бот-дневник снов разрабатывается с 2023 года.
   supersedes: arcanum12th-bot.dream-journal-2021-hint@2026-11-20
   origin: owner:2026-11-20
+- id: arcanum12th-bot.dream-details-survey-2023
+  claim: 'ASRP document (2023 bot code). The original bot defines a "Dream details" survey in RU/UK/EN: seven yes/no items (location awareness and moving in the dream world; making choices and controlling events; immersion; self-awareness; awareness of environment details; "a dream can carry important information"; awareness of previous actions in the dream) and three low/medium/high scales (narrative; detail and colour; sleep duration).'
+  status: proven
+  source: ext/12thArcanumBot/src/orm/migrations/config/surveys.ts:8
+  also:
+  - ext/12thArcanumBot/src/orm/migrations/config/surveys.ts:22
+  - ext/12thArcanumBot/src/orm/migrations/config/surveys.ts:243
+  as_of: '2023-10-23'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "The 2023 bot asked ten self-rating questions about each dream (lucidity, vividness, detail)."
+  say_ru: "Бот 2023 года задавал десять вопросов самооценки о каждом сне (осознанность, яркость, детали)."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Self-rating scale written by ASRP; not validated against any published lucidity scale (no validation document found). Answers given by users are student data and are never stored in memory."
+- id: arcanum12th-bot.gfs-tickers-button
+  claim: 'ASRP document (current bot flow diagram). After a dream is recorded (+2 kapusta) the bot offers three paid actions at -1 kapusta each: interpretation, visualisation and a "GFS" button described as "Прогнозирование сна. Влияние сна. Паттерны. Тикеры." (dream forecasting, influence, patterns, tickers).'
+  status: proven
+  source: ext/arcanum12th-telegram-bot/docs/diagrams/DREAMS.md:38
+  also:
+  - ext/arcanum12th-telegram-bot/docs/diagrams/DREAMS.md:78
+  - ext/arcanum12th-telegram-bot/docs/diagrams/DREAMS.md:85
+  as_of: '2026-10-25'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: "Do not say the bot forecasts markets; the GFS button is a design, and no forecasting route is live."
+  say_ru: "Не говорить, что бот прогнозирует рынки; кнопка GFS — замысел, маршрута прогноза в живом API нет."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Diagram read through gh api from repo arcanum12th-telegram-bot (last push 2026-10-25). Whether the button is reachable in a deployed bot is not confirmed (see arcanum12th-bot.last-commit-2026-11-07; gfs.c9-no-routes)."

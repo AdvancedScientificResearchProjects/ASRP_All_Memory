@@ -220,3 +220,19 @@ facts:
   say_ru: "Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию, не индексируемом в PubMed и DOAJ."
   supersedes: null
   origin: agent:2026-11-20
+- id: pub-lucid-dreaming-induction.literature-check-15-sources
+  claim: 'Basis: abstracts for 12 sources, full text for 3 (holzinger2020, figueiro2010, kline2014). The 2026-11-20 literature check of the study repo marks 15 references of this Track 1 paper as not supporting the sentence that cites them: 7 overstated (holzinger2020 seven criteria; zhao2012 and murphy2019 red light; nakashima2009 algae; colantuoni2001 sugar; wang2022 finger exercises; kline2014 exercise and REM) and 8 misreported (kox2014 breathing and DMT; tan2023 authors; luke2001 fluoride and pineal; santos2014 algae and mercury; burr1987 choline in rats; terman2005 and figueiro2010 red light and melatonin; markofski2019 walking and grey matter).'
+  status: proven
+  source: ext/Banchenko_Dream_Research_Study/references/sources.json:752
+  also:
+  - ext/Banchenko_Dream_Research_Study/references/sources.json:904
+  - ext/Banchenko_Dream_Research_Study/references/sources.json:1402
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:63
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "A 2026 check of the induction paper's references found that several of its biological claims are not supported by the sources it cites; do not quote those claims."
+  say_ru: "Проверка ссылок статьи об индукции (2026) показала, что ряд её биологических утверждений не подтверждается цитируемыми источниками; эти утверждения не цитировать."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Verdicts per source in references/sources.json field verdict (study repo main d9d48a4). Most verdicts rest on abstracts; the digest lists manual steps to read the paywalled full texts."

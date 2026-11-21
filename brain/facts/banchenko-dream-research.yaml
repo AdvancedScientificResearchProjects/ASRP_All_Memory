@@ -249,3 +249,17 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+- id: banchenko-dream-research.literature-base-2026-11-20
+  claim: 'ASRP document (study repo). The dream study literature base holds 108 sources, 93 verified against Crossref, PubMed, DataCite or Open Library; 37 reading notes; verdicts on ASRP claims: 11 matches, 7 overstated, 10 misreported, 4 not checked, 5 context only. All 17 overstated or misreported cases sit in ASRP''s two published dream papers (15 in the Track 1 induction paper, 3 in the Track 2 synchronisation paper; Kox 2014 in both); none is on the three campaign pages.'
+  status: proven
+  source: ext/Banchenko_Dream_Research_Study/references/sources.json:23
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:17
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "Our dream study keeps a checked literature base; it found errors in how our own two papers cite sources."
+  say_ru: "У исследования снов есть проверенная база литературы; она нашла ошибки в том, как наши две статьи цитируют источники."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Counts recomputed from sources.json on 2026-11-21 (17 = 7 overstated + 10 misreported sources)."
