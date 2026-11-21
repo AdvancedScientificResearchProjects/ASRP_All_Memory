@@ -558,9 +558,9 @@
     "hub": "topic:school-media",
     "layer": "memory",
     "topic": "school-media",
-    "count": 25,
-    "label": "Memory neurons · School and media (25)",
-    "labelRu": "Нейрон памяти · Школа и медиа (25)"
+    "count": 26,
+    "label": "Memory neurons · School and media (26)",
+    "labelRu": "Нейрон памяти · Школа и медиа (26)"
    },
    {
     "id": "cluster:topic:school-media|school",
@@ -663,11 +663,11 @@
    }
   ],
   "counts": {
-   "nodes": 2248,
-   "edges": 5771,
+   "nodes": 2249,
+   "edges": 5794,
    "nodes_by_layer": {
     "source": 1261,
-    "memory": 443,
+    "memory": 444,
     "claim": 286,
     "person-role": 99,
     "study": 62,
@@ -682,37 +682,37 @@
     "dreams": 208,
     "forecasting": 177,
     "breathing": 132,
-    "school-media": 90,
+    "school-media": 91,
     "business": 62,
     "other": 30,
     "art": 14
    },
    "edges_by_origin": {
     "study": 4676,
-    "memory-weak": 603,
-    "memory-strong": 407,
+    "memory-weak": 609,
+    "memory-strong": 424,
     "derived": 61,
     "campaign": 24
    },
-   "memory_facts": 1695,
+   "memory_facts": 1755,
    "edges_by_from_layer": {
     "source": 2460,
-    "memory": 1175,
+    "memory": 1177,
     "study": 1078,
     "person-role": 416,
     "claim": 378,
-    "school": 123,
+    "school": 144,
     "media": 62,
     "campaign": 51,
     "device": 28
    },
    "edges_by_from_topic": {
     "crystals-field": 2787,
-    "uap": 1229,
+    "uap": 1230,
     "forecasting": 475,
-    "dreams": 468,
-    "breathing": 281,
-    "school-media": 190,
+    "dreams": 470,
+    "breathing": 284,
+    "school-media": 207,
     "business": 168,
     "other": 116,
     "art": 57
@@ -720,7 +720,7 @@
   },
   "invariants": {
    "dangling": 0,
-   "orphans": 43,
+   "orphans": 42,
    "unstyled": 0,
    "input_edges_dropped_unknown_endpoint": {}
   },
@@ -770,21 +770,29 @@
   },
   {
    "id": "ai-agents",
-   "label": "ИИ-агенты — от теории к живым системам",
+   "label": "AI agents: from theory to living systems (course repo ai-agents-course, draft)",
    "labelRu": "ИИ-агенты — от теории к живым системам",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "ai-agents-course"
+   ],
+   "facts": 3,
+   "factStatus": {
+    "proven": 3
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/ai-agents.yaml",
    "memory_id": "ai-agents",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "aleksandr-gromyko",
@@ -1033,10 +1041,10 @@
     "arcanum12th.education",
     "school"
    ],
-   "facts": 59,
+   "facts": 63,
    "factStatus": {
     "stated": 10,
-    "proven": 47,
+    "proven": 51,
     "refuted": 2
    },
    "page": "pages/projects/arcanum12th-education.md",
@@ -1049,7 +1057,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 34
+   "degree": 50
   },
   {
    "id": "arecibo-response-claim",
@@ -1139,16 +1147,20 @@
   },
   {
    "id": "artifacts",
-   "label": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…",
-   "labelRu": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…",
+   "label": "Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)",
+   "labelRu": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2020-09-30",
    "direction": "education",
-   "facts": 16,
+   "aliases": [
+    "artifacts-course"
+   ],
+   "facts": 21,
    "factStatus": {
-    "proven": 11,
+    "proven": 16,
     "refuted": 1,
     "stated": 4
    },
@@ -1159,7 +1171,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 12
+   "degree": 13
   },
   {
    "id": "artifacts-lecture-2020-03-22",
@@ -2436,7 +2448,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "banchenko-tarot-copyright",
@@ -2662,21 +2674,30 @@
   },
   {
    "id": "body-building",
-   "label": "Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)",
-   "labelRu": "Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)",
+   "label": "Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')",
+   "labelRu": "Бодибилдинг: биомеханика, техника и тренировочный процесс",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-27",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "body-building-course",
+    "Bodybuilding for Women"
+   ],
+   "facts": 5,
+   "factStatus": {
+    "proven": 5
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/body-building.yaml",
    "memory_id": "body-building",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "body-food-system",
@@ -2767,20 +2788,28 @@
   },
   {
    "id": "breathing-practices",
-   "label": "Дыхательные практики (репо breathing-practices)",
-   "labelRu": "Дыхательные практики (репо breathing-practices)",
+   "label": "Breathing practices (course repo breathing-practices-course, draft)",
+   "labelRu": "Дыхательные практики",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "breathing-practices-course"
+   ],
+   "facts": 5,
+   "factStatus": {
+    "proven": 5
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/breathing-practices.yaml",
    "memory_id": "breathing-practices",
    "origin": "memory",
    "topic": "breathing",
    "hub": "topic:breathing",
-   "degree": 8
+   "degree": 11
   },
   {
    "id": "business-ip",
@@ -3957,21 +3986,29 @@
   },
   {
    "id": "communication-protocols",
-   "label": "Протоколы связи и телеметрия (Communication Protocols & Telemetry)",
-   "labelRu": "Протоколы связи и телеметрия (Communication Protocols & Telemetry)",
+   "label": "Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)",
+   "labelRu": "Протоколы связи и телеметрия",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "communication-protocols-telemetry-course"
+   ],
+   "facts": 3,
+   "factStatus": {
+    "proven": 3
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/communication-protocols.yaml",
    "memory_id": "communication-protocols",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "consciousness-dreams",
@@ -4484,7 +4521,7 @@
    "topic": "other",
    "hub": "topic:other",
    "cluster": "cluster:topic:other|person-role",
-   "degree": 57
+   "degree": 58
   },
   {
    "id": "dev-balance-camera",
@@ -5333,21 +5370,29 @@
   },
   {
    "id": "embedded-systems",
-   "label": "Программирование встроенных систем (Embedded Systems Programming)",
-   "labelRu": "Программирование встроенных систем (Embedded Systems Programming)",
+   "label": "Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)",
+   "labelRu": "Программирование встроенных систем",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "embedded-systems-programming-course"
+   ],
+   "facts": 4,
+   "factStatus": {
+    "proven": 4
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/embedded-systems.yaml",
    "memory_id": "embedded-systems",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 7
+   "degree": 8
   },
   {
    "id": "era-2017-founding",
@@ -7671,16 +7716,21 @@
   },
   {
    "id": "extrasensory",
-   "label": "Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…",
-   "labelRu": "Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…",
+   "label": "Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)",
+   "labelRu": "Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-23",
    "direction": "education",
-   "facts": 3,
+   "aliases": [
+    "extrasensory-course",
+    "ASRP_Arcanum12th_Extrasensory_Course"
+   ],
+   "facts": 10,
    "factStatus": {
-    "proven": 3
+    "proven": 10
    },
    "source": "brain/entities.yaml",
    "factsFile": "brain/facts/extrasensory.yaml",
@@ -7689,7 +7739,7 @@
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 12
+   "degree": 15
   },
   {
    "id": "f-158-dreams",
@@ -11939,21 +11989,29 @@
   },
   {
    "id": "finsler-geometry",
-   "label": "Финслерова геометрия",
+   "label": "Finsler geometry (course repo finsler-geometry-course, draft)",
    "labelRu": "Финслерова геометрия",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "finsler-geometry-course"
+   ],
+   "facts": 4,
+   "factStatus": {
+    "proven": 4
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/finsler-geometry.yaml",
    "memory_id": "finsler-geometry",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 3
+   "degree": 6
   },
   {
    "id": "flow-money",
@@ -13914,7 +13972,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|memory",
-   "degree": 19
+   "degree": 20
   },
   {
    "id": "ihna-ras",
@@ -14009,7 +14067,7 @@
    "studyTopic": "breathing",
    "topic": "breathing",
    "anchor": true,
-   "degree": 30
+   "degree": 31
   },
   {
    "id": "inspira-x-crowdfunding",
@@ -15896,7 +15954,7 @@
    "topic": "crystals-field",
    "hub": "topic:crystals-field",
    "cluster": "cluster:topic:crystals-field|source",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "koniku",
@@ -16189,7 +16247,7 @@
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|school",
-   "degree": 19
+   "degree": 20
   },
   {
    "id": "market-of-magic-lecture-2020",
@@ -16771,21 +16829,29 @@
   },
   {
    "id": "microelectronics",
-   "label": "Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…",
-   "labelRu": "Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…",
+   "label": "Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)",
+   "labelRu": "Основы микроэлектроники и цифровой логики",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-27",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "microelectronics-course"
+   ],
+   "facts": 4,
+   "factStatus": {
+    "proven": 4
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/microelectronics.yaml",
    "memory_id": "microelectronics",
    "origin": "memory",
    "topic": "dreams",
    "hub": "topic:dreams",
    "cluster": "cluster:topic:dreams|school",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "mjff-outreach",
@@ -28115,21 +28181,29 @@
   },
   {
    "id": "robotics",
-   "label": "Робототехника (системное проектирование роботов)",
-   "labelRu": "Робототехника (системное проектирование роботов)",
+   "label": "Robotics: systems design of robots (course repo robotics-course, draft)",
+   "labelRu": "Робототехника",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "robotics-course"
+   ],
+   "facts": 3,
+   "factStatus": {
+    "proven": 3
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/robotics.yaml",
    "memory_id": "robotics",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "role-backer-scorers",
@@ -28714,21 +28788,29 @@
   },
   {
    "id": "rtos-embedded-os",
-   "label": "RTOS и встраиваемые операционные системы",
+   "label": "RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)",
    "labelRu": "RTOS и встраиваемые операционные системы",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "rtos-embedded-os-course"
+   ],
+   "facts": 3,
+   "factStatus": {
+    "proven": 3
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/rtos-embedded-os.yaml",
    "memory_id": "rtos-embedded-os",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "saatchi",
@@ -28885,21 +28967,29 @@
   },
   {
    "id": "security-ssh-debugging",
-   "label": "Безопасность, SSH и отладка",
+   "label": "Security, SSH and debugging (course repo security-ssh-debugging-course, draft)",
    "labelRu": "Безопасность, SSH и отладка",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
+   "since": "2026-06-28",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "security-ssh-debugging-course"
+   ],
+   "facts": 3,
+   "factStatus": {
+    "proven": 3
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/security-ssh-debugging.yaml",
    "memory_id": "security-ssh-debugging",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "seeds-agri-inputs-cluster",
@@ -48083,22 +48173,56 @@
    "degree": 1
   },
   {
+   "id": "taro-app",
+   "label": "TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)",
+   "labelRu": "TARO — справочник по картам Таро, приложение для Android",
+   "type": "product",
+   "kind": "product",
+   "layer": "memory",
+   "status": "active",
+   "since": "2018-04-05",
+   "direction": "education",
+   "aliases": [
+    "TARO",
+    "tech.asrp.tarot"
+   ],
+   "facts": 1,
+   "factStatus": {
+    "proven": 1
+   },
+   "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/taro-app.yaml",
+   "memory_id": "taro-app",
+   "origin": "memory",
+   "topic": "school-media",
+   "hub": "topic:school-media",
+   "cluster": "cluster:topic:school-media|memory",
+   "degree": 2
+  },
+  {
    "id": "tarot",
-   "label": "Tarot course (12th Arcanum school)",
-   "labelRu": "Tarot course (12th Arcanum school)",
+   "label": "Tarot course (12th Arcanum school; platform course and repo tarot-course)",
+   "labelRu": "Курс по технологии взаимодействия и синергии в системе Таро как области исследования",
    "type": "work",
    "kind": "work",
    "layer": "school",
-   "status": "unknown",
+   "status": "active",
    "direction": "education",
-   "facts": 0,
+   "aliases": [
+    "tarot-course"
+   ],
+   "facts": 6,
+   "factStatus": {
+    "proven": 6
+   },
    "source": "brain/entities.yaml",
+   "factsFile": "brain/facts/tarot.yaml",
    "memory_id": "tarot",
    "origin": "memory",
    "topic": "school-media",
    "hub": "topic:school-media",
    "cluster": "cluster:topic:school-media|school",
-   "degree": 5
+   "degree": 8
   },
   {
    "id": "tatyana-burilova",
@@ -49700,7 +49824,7 @@
    "origin": "memory",
    "topic": "uap",
    "hub": "topic:uap",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "uap-literature-base",
@@ -52180,6 +52304,176 @@
    "status": "proven",
    "note": "Heading: \"Closed Market of Artifacts - Fragment of the Course Artifacts\".",
    "source": "sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:2"
+  },
+  {
+   "from": "ai-agents",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:16"
+  },
+  {
+   "from": "artifacts",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:17"
+  },
+  {
+   "from": "body-building",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:18"
+  },
+  {
+   "from": "breathing-practices",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:19"
+  },
+  {
+   "from": "communication-protocols",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:20"
+  },
+  {
+   "from": "embedded-systems",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:21"
+  },
+  {
+   "from": "extrasensory",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:22"
+  },
+  {
+   "from": "finsler-geometry",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:23"
+  },
+  {
+   "from": "lucid-dreams",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:24"
+  },
+  {
+   "from": "microelectronics",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:25"
+  },
+  {
+   "from": "robotics",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:26"
+  },
+  {
+   "from": "rtos-embedded-os",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:27"
+  },
+  {
+   "from": "security-ssh-debugging",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:28"
+  },
+  {
+   "from": "tarot",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:29"
+  },
+  {
+   "from": "uap-course-agent-team",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "proven",
+   "note": "course repository aggregated in the school course hub",
+   "source": "sources/courses-hub/README.md:30"
+  },
+  {
+   "from": "taro-app",
+   "to": "arcanum12th-education",
+   "type": "part_of",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "school tarot product line; package tech.asrp.tarot (commit 7096bec); no platform link documented",
+   "source": "ext/TARO/README.md:2"
+  },
+  {
+   "from": "extrasensory",
+   "to": "denis-banchenko",
+   "type": "authored_by",
+   "direction": "directed",
+   "origin": "memory-strong",
+   "status": "stated",
+   "note": "author voice derived from his documents; lessons call the system his model; course.yaml names no authors",
+   "source": "ext/extrasensory-course/knowledge/author-voice/README.md:3"
   },
   {
    "from": "crystals-chakras-article-2025",
@@ -60093,6 +60387,66 @@
    "weight": 0.4,
    "note": "The art control strategy (blinding-integrity check, positive and negative controls) is the method the UAP perception session lacked.",
    "source": "sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:21"
+  },
+  {
+   "from": "tarot",
+   "to": "banchenko-tarot-book-2018",
+   "type": "lineage",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.4,
+   "note": "The platform tarot course has a thread named 'Stream I: Tarot as a science, a brief course on Tarot card reading for beginners', the title of the 2018 book.",
+   "source": "ext/tarot-course/knowledge/platform-snapshot/backup-export/threads/005-поток-i-таро-как-наука-краткий-курс-по-гаданию-на-картах-таро-для-начина--ec878a2c"
+  },
+  {
+   "from": "taro-app",
+   "to": "tarot",
+   "type": "shared-term",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "Both are the school tarot line; the app is a card reference book, the course teaches the cards.",
+   "source": "ext/TARO/README.md:2"
+  },
+  {
+   "from": "finsler-geometry",
+   "to": "kokarev-pavlov-book",
+   "type": "shared-term",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.35,
+   "note": "The old catalogue card says the course is based on Pavlov's research with hypercomplex numbers; the repo course does not cite it.",
+   "source": "sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:5"
+  },
+  {
+   "from": "finsler-geometry",
+   "to": "hypercomplex-hyperbolic-math",
+   "type": "semantic",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "Finsler and hypercomplex geometry are the maths behind the hyperbolic-field line; the course could be its teaching outlet, but no text links them.",
+   "source": "sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:6"
+  },
+  {
+   "from": "breathing-practices",
+   "to": "extrasensory",
+   "type": "lineage",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.3,
+   "note": "A 2026-07-04 commit adds a breathing supplement taken from the extrasensory course's fixation 4.1 lesson.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/breathing-practices-course/commit/0b59ece"
+  },
+  {
+   "from": "breathing-practices",
+   "to": "inspira-x",
+   "type": "semantic",
+   "direction": "directed",
+   "origin": "memory-weak",
+   "weight": 0.25,
+   "note": "Same subject (slow breathing); the course is the careful mainstream counterpart and does not mention Inspira-X or its 22 techniques.",
+   "source": "ext/breathing-practices-course/modules/03-slow-breathing/lessons/02-paced-breathing-cadence-comfort-adaptation/content.md:9"
   },
   {
    "from": "uap-course-agent-team",
