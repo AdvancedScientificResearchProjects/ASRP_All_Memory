@@ -7300,3 +7300,24 @@
   evidence: ["ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/devices-art-uap.md:365"]
   found_by: agent:uap-dossier
   found_at: 2026-11-21
+- from: extrasensory
+  to: gfs
+  kind: semantic
+  weight: 0.3
+  confidence: medium
+  why: "Lesson 7.1 of the extrasensory course teaches that sleepers form one network and 'can see the future in a dream'; GFS proposes forecasting events from dream text. Same premise, no document links them."
+  evidence:
+  - ext/extrasensory-course/modules/07-integratsiya-i-praktika/lessons/01-final-teorii/contents/en.md:56
+  - sources/research-hub/studies/global-forecasting-system/README.md
+  found_by: agent:dreams-dossier
+  found_at: '2026-11-21'
+- from: pub-forecasting-banchenko-technology
+  to: campaign-dream-twins-bot
+  kind: semantic
+  weight: 0.2
+  confidence: low
+  why: "The 2024 forecasting paper describes group dream observations (15 people, 2017-2020) and the bot code has a GFS 'tickers' button; the Same Night page excludes forecasting. Shared idea only."
+  evidence:
+  - ext/arcanum12th-telegram-bot/docs/diagrams/DREAMS.md:38
+  found_by: agent:dreams-dossier
+  found_at: '2026-11-21'

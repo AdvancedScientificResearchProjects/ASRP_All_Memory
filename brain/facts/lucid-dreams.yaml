@@ -62,3 +62,82 @@ facts:
   say_ru: Уроки курса прошли ревью в сентябре 2026 года; оно подтвердило опору на литературу и нашло несколько ошибок в ссылках.
   supersedes: null
   origin: agent:2026-11-20
+- id: lucid-dreams.lessons-written-2026-06-26
+  claim: 'ASRP document (git history of the course repo). The seven lessons were written in one commit on 2026-06-26 ("write 7 lucid-dream lessons from briefs+transcripts+research", PR #3); the last commit touching modules/ is 2026-06-28 (LaBerge 1981 citation fix, PR #4). No commit touches the lessons after the 2026-09-07 review, so the review fixes are not applied.'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/lucid-dreams-course/commits/main/modules
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "The seven-lesson course was drafted in June 2026; corrections from its September review are still to be applied."
+  say_ru: "Курс из семи уроков написан в июне 2026 года; правки по сентябрьскому ревью ещё не внесены."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Basis: GitHub commit list read with gh api (path=modules) on 2026-11-21; stated because the source is a registry URL, not a file line."
+- id: lucid-dreams.draft-not-uploaded-long-title
+  claim: 'ASRP document (course.yaml). The course repo is status draft with an empty remote_id (never uploaded); its title still promises "Neurotraining (including Virtual Reality ...)", the "Body Food System" and "genetic analysis of a human and their microbiome and/or individual biometric data".'
+  status: proven
+  source: ext/lucid-dreams-course/course.yaml:5
+  also:
+  - ext/lucid-dreams-course/course.yaml:3
+  - ext/lucid-dreams-course/course.yaml:9
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "The short course is a draft and not yet on the platform; its working title will change."
+  say_ru: "Короткий курс — черновик, на платформу не выгружен; рабочее название будет изменено."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Read at HEAD bf6e9a5 (2026-11-20)."
+- id: lucid-dreams.platform-snapshot-counts
+  claim: 'ASRP document (platform snapshot inside the course repo). The school platform backup export of the older lucid-dreams course counts 9 course modules, 10 thread modules, 1 thread, 53 lessons of which 28 have content, 118 homework rows and 2 course videos. The public catalogue showed 33 lessons (one live thread).'
+  status: proven
+  source: ext/lucid-dreams-course/knowledge/platform-snapshot/README.md:18
+  also:
+  - sources/website-content/arcanum12th/catalog/lucid-dreams/metadata.yaml
+  as_of: '2026-03-09'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "The older platform course is mostly a video archive; the seven-lesson draft replaces it."
+  say_ru: "Старый курс на платформе — в основном видеоархив; черновик из семи уроков его заменяет."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "The 09.03.2026 backup date and the 33 live lessons are from dossier B (campaigns/lucid-dreams/research/dreams-dossier-2026-11-20/dreams-B-media-school.md:20-21). The raw tables in backup-export/_raw/ were not opened (may hold platform user data)."
+- id: lucid-dreams.study-recordings-23-parts
+  claim: 'ASRP document (course repo video list). The course repo lists 28 videos: an intro with a Russian Academy of Sciences institute, the series "Искусство сновиденья" Parts I-XXIV without Part IX (23 parts), guest lectures and a trailer. The campaign workup elsewhere says "21 recorded sessions (2022)"; count and year (2022 or 2023) are not reconciled.'
+  status: proven
+  source: ext/lucid-dreams-course/knowledge/videos.tsv:2
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: "Recordings of the 2023 study sessions exist; they show participants and are not for reuse without consent."
+  say_ru: "Записи сессий исследования 2023 года существуют; на них участники, без согласия не использовать."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Recordings and transcripts (knowledge/transcripts/, 29 files) address participants by first name: personal data, path only. External no until consents exist."
+- id: lucid-dreams.safety-text-generic
+  claim: 'ASRP document (course repo). The course safety file says practices are not treatment, forbids sleep deprivation as a standing method, says stop if sleep, work or mood worsen, asks to consult a specialist for psychosis, epilepsy, severe insomnia or anxiety, and says no guaranteed entry into a lucid dream. It does not name sleep paralysis, dissociation, nightmares inside lucid dreams or false awakenings.'
+  status: proven
+  source: ext/lucid-dreams-course/knowledge/practices/SAFETY-sleep-practices.md:3
+  also:
+  - ext/lucid-dreams-course/knowledge/practices/SAFETY-sleep-practices.md:16
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "The course carries a basic safety note; a qualified reader still has to approve it."
+  say_ru: "В курсе есть базовая памятка по безопасности; её ещё должен одобрить квалифицированный читатель."
+  supersedes: null
+  origin: agent:2026-11-21
+- id: lucid-dreams.platform-course-created-2024-02-16
+  claim: 'ASRP document (platform author export inside the course repo). The platform course record was created 2024-02-16, is published, and was last updated 2026-06-01.'
+  status: proven
+  source: ext/lucid-dreams-course/knowledge/platform-snapshot/author-export/course.md:16
+  also:
+  - ext/lucid-dreams-course/knowledge/platform-snapshot/author-export/course.md:17
+  as_of: '2026-06-28'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "The school's lucid-dream course has been on the platform since February 2024."
+  say_ru: "Курс об осознанных снах на платформе школы с февраля 2024 года."
+  supersedes: null
+  origin: agent:2026-11-21

@@ -2453,3 +2453,49 @@
   note: 2023 guest article says synchronisation incl. lucid dreams confirmed; paper p.9 says lucid dreams did not rise (fact
     public-claims.dream-sync-confirmed-2023)
   origin: agent:2026-11-21
+- from: campaign-lucid-dreams
+  type: part_of
+  to: consciousness-dreams
+  source: ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:4
+  status: proven
+  origin: agent:2026-11-21
+- from: campaign-lucid-dreams
+  type: promotes
+  to: lucid-dreams
+  source: ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:4
+  status: stated
+  note: "draft page; the journal's how-to pages mirror the seven-lesson course; nothing submitted"
+  origin: agent:2026-11-21
+- from: campaign-lucid-dreams
+  type: built_on
+  to: banchenko-dream-research
+  source: ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:18
+  status: stated
+  note: "page v3 opens with the 2023 pilot counts"
+  origin: agent:2026-11-21
+- from: campaign-dream-shared-week
+  type: part_of
+  to: consciousness-dreams
+  source: ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md:5
+  status: proven
+  origin: agent:2026-11-21
+- from: campaign-dream-shared-week
+  type: built_on
+  to: banchenko-dream-research
+  source: ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md:5
+  status: stated
+  note: "planned controlled repeat of the 2023 synchronisation pilot; draft"
+  origin: agent:2026-11-21
+- from: campaign-dream-twins-bot
+  type: part_of
+  to: consciousness-dreams
+  source: ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:4
+  status: proven
+  origin: agent:2026-11-21
+- from: campaign-dream-twins-bot
+  type: promotes
+  to: arcanum12th-bot
+  source: ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:4
+  status: stated
+  note: "draft page; bot deployment not confirmed"
+  origin: agent:2026-11-21
