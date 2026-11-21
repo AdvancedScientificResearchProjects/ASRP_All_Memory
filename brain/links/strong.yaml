@@ -2539,3 +2539,100 @@
   status: proven
   note: "the study's reading notes check the campaign page sentences against outside sources"
   origin: agent:2026-11-21
+- from: hyperbolic-blood-plasma
+  type: tests
+  to: channel-19-21-taxonomy
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:169
+  status: proven
+  origin: agent:2026-11-21
+  note: channels 19 and 21 against control on donor plasma; blind result at chance over all verdicts
+- from: hyperbolic-blood-plasma
+  type: tests
+  to: hyperbolic-field-theory
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:21
+  status: proven
+  origin: agent:2026-11-21
+- from: hyperbolic-saccharomyces
+  type: tests
+  to: channel-19-21-taxonomy
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:19
+  status: proven
+  origin: agent:2026-11-21
+  note: CH17, CH19, CH21 against control; the CH19/CH21 predictions are attributed to a plasma precedent that the OSF record does not contain
+- from: hyperbolic-saccharomyces
+  type: tests
+  to: hyperbolic-field-theory
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:19
+  status: proven
+  origin: agent:2026-11-21
+- from: hyperbolic-agricultural
+  type: tests
+  to: hyperbolic-field-theory
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:35
+  status: stated
+  origin: agent:2026-11-21
+  note: pilot proxies only (CH17 trays and frames); the RCT that would test it is empty
+- from: channel19-chocolate-study
+  type: tests
+  to: channel-19-21-taxonomy
+  source: ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:25
+  status: stated
+  origin: agent:2026-11-21
+  note: design only; the treated condition has not started
+- from: hyperbolic-blood-plasma.gwa9e-timing-field
+  type: contradicts
+  to: hyperbolic-blood-plasma.data-collection-2026-01-24
+  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:14
+  status: proven
+  origin: agent:2026-11-21
+  note: registration says "prior to creation of data"; data README dates the first session a day before registration
+- from: hyperbolic-daat-crystal.campaign-stage-a-running-unsupported
+  type: contradicts
+  to: hyperbolic-daat-crystal.stage-a-no-run-records
+  source: ext/ASRP_Crowdfunding_Research/campaigns/crystals/story-and-film/stories/story-v7.md:52
+  status: proven
+  origin: agent:2026-11-21
+  note: campaign says "running now"; study repository has no run record
+- from: hyperbolic-daat-crystal
+  type: cites
+  to: ref-escola-gascon-2025-crystal-placebo
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:178
+  status: proven
+  origin: agent:2026-11-21
+- from: hyperbolic-daat-crystal
+  type: cites
+  to: ref-lai-2012-crystal-eeg
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:176
+  status: proven
+  origin: agent:2026-11-21
+  note: cited as "18/20" without direction (overstated)
+- from: hyperbolic-daat-crystal
+  type: cites
+  to: ref-pavlov-2020-vacuum-diode
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:101
+  status: proven
+  origin: agent:2026-11-21
+- from: hyperbolic-daat-crystal
+  type: cites
+  to: ref-jain-mills-2010-biofield
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:133
+  status: proven
+  origin: agent:2026-11-21
+- from: hyperbolic-daat-crystal
+  type: cites
+  to: ref-radin-2006-water-crystals
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/EVIDENCE_BIOFIELD_WATER.md:322
+  status: proven
+  origin: agent:2026-11-21
+- from: hyperbolic-daat-crystal
+  type: cites
+  to: ref-montagnier-2009-dna-em
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/EVIDENCE_BIOFIELD_WATER.md:275
+  status: proven
+  origin: agent:2026-11-21
+- from: hyperbolic-daat-crystal
+  type: cites
+  to: ref-french-2001-crystal-power
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:177
+  status: proven
+  origin: agent:2026-11-21

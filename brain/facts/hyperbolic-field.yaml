@@ -100,3 +100,17 @@ facts:
   say_ru: Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
   supersedes: hyperbolic-field.osf-jgt3h-attribution@2026-11-19
   origin: agent:2026-11-20
+- id: hyperbolic-field.honey-not-found
+  claim: No ASRP document found in memory, the study repositories or the crowdfunding repository describes a honey study or
+    honey treated with a field channel; the campaign card records honey facts as NOT FOUND and the own-apiary question (Q-17)
+    as open. Whether a honey line exists is not documented.
+  status: open
+  source: ext/ASRP_Crowdfunding_Research/campaigns/chocolate-honey/README.md:5
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: There is no documented honey study.
+  say_ru: Документированного исследования мёда нет.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (campaign card); absence after search
