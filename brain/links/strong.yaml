@@ -1215,6 +1215,179 @@
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:2
   status: proven
   note: 'Heading: "Closed Market of Artifacts - Fragment of the Course Artifacts".'
+- from: ai-agents
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:16
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: artifacts
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:17
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: body-building
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:18
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: breathing-practices
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:19
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: communication-protocols
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:20
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: embedded-systems
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:21
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: extrasensory
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:22
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: finsler-geometry
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:23
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: lucid-dreams
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:24
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: microelectronics
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:25
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: robotics
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:26
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: rtos-embedded-os
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:27
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: security-ssh-debugging
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:28
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: tarot
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:29
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: uap-course-agent-team
+  type: part_of
+  to: arcanum12th-education
+  source: sources/courses-hub/README.md:30
+  status: proven
+  origin: agent:2026-11-21
+  note: course repository aggregated in the school course hub
+- from: taro-app
+  type: part_of
+  to: arcanum12th-education
+  source: ext/TARO/README.md:2
+  status: stated
+  origin: agent:2026-11-21
+  note: school tarot product line; package tech.asrp.tarot (commit 7096bec); no platform link documented
+- from: extrasensory
+  type: authored_by
+  to: denis-banchenko
+  source: ext/extrasensory-course/knowledge/author-voice/README.md:3
+  status: stated
+  origin: agent:2026-11-21
+  note: author voice derived from his documents; lessons call the system his model; course.yaml names no authors
+- from: extrasensory.catalogue-card-predict-events
+  type: contradicts
+  to: extrasensory.claims-register-16
+  source: sources/website-content/arcanum12th/catalog/extrasensory/card.en.md:3
+  status: proven
+  origin: agent:2026-11-21
+- from: extrasensory.title-vs-own-register
+  type: contradicts
+  to: extrasensory.claims-register-16
+  source: ext/extrasensory-course/course.yaml:6
+  status: proven
+  origin: agent:2026-11-21
+- from: tarot.platform-why-tarot-works
+  type: contradicts
+  to: tarot.teaches
+  source: ext/tarot-course/knowledge/safety/tarot-course-safety.md:3
+  status: proven
+  origin: agent:2026-11-21
+- from: artifacts.catalogue-card-goals-claim
+  type: contradicts
+  to: artifacts.teaches
+  source: sources/website-content/arcanum12th/catalog/artifacts/card.en.md:3
+  status: proven
+  origin: agent:2026-11-21
+- from: artifacts.repo-2026-reverses-2020-framing
+  type: contradicts
+  to: artifacts.artifact-definition-2020
+  source: ext/artifacts-course/modules/01-artifact-as-system/lessons/01-obekt-polzovatel-kontekst-i-protocol-of-use/content.md:21
+  status: proven
+  origin: agent:2026-11-21
+- from: breathing-practices.catalogue-card-wellbeing
+  type: contradicts
+  to: breathing-practices.teaches
+  source: sources/website-content/arcanum12th/catalog/breathing-practices/card.en.md:3
+  status: proven
+  origin: agent:2026-11-21
+- from: body-building.catalogue-card-health-hormones
+  type: contradicts
+  to: body-building.teaches
+  source: sources/website-content/arcanum12th/catalog/body-building/card.en.md:3
+  status: proven
+  origin: agent:2026-11-21
+- from: finsler-geometry.catalogue-card-pavlov-physics
+  type: contradicts
+  to: finsler-geometry.teaches
+  source: sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:5
+  status: proven
+  origin: agent:2026-11-21
+- from: microelectronics.catalogue-card-biomedical-scope
+  type: contradicts
+  to: microelectronics.teaches
+  source: sources/website-content/arcanum12th/catalog/microelectronics/card.en.md:3
+  status: proven
+  origin: agent:2026-11-21
 - from: crystals-chakras-article-2025
   type: cites
   to: pavlov-hyperbolic-fields-interview-2025

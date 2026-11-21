@@ -849,3 +849,81 @@ facts:
   say_ru: Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных.
   supersedes: null
   origin: agent:2026-11-20
+- id: arcanum12th-education.course-repos-lessons-2026-11-21
+  claim: 'Course content in the 15 hub repos on 2026-11-21: 223 lessons, all with text (11 repos with 10 lessons each, embedded-systems
+    52, extrasensory 40, UAP 14, lucid-dreams 7). In 11 repos all 10 lessons were written in one pull request each on 2026-06-28/29
+    from CourseKit scaffolds and reference lists; only extrasensory (from 2026-06-23 transcripts), embedded-systems, UAP and
+    lucid-dreams grew beyond that. Homework exists only in extrasensory (40) and embedded-systems (52). No repo names lesson
+    authors; none has a remote_id, so none is uploaded from GitHub.'
+  status: proven
+  source: sources/courses-hub/docs/COURSE_READINESS.md:21
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/breathing-practices-course/commit/49efca1
+  - sources/courses-hub/docs/COURSE_READINESS.md:389
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The school has 15 course repositories with 223 draft lessons; none is published from them yet.
+  say_ru: У школы 15 курс-репозиториев с 223 черновыми уроками; ни один пока не опубликован из них.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: Counts made on full clones at HEAD 2026-11-21 (lesson.yaml files; a lesson counts as written when its text has more
+    than 250 words). The extrasensory clone was sparse.
+- id: arcanum12th-education.catalogue-lessons-62-of-14
+  claim: 'The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: lucid-dreams 33, tarot 25, and 1 each
+    for artifacts, breathing-practices, extrasensory and microelectronics; the other 8 showed 0. The UAP course has no card.'
+  status: proven
+  source: sources/website-content/arcanum12th/migration-skipped.md:88
+  also:
+  - sources/website-content/arcanum12th/catalog/lucid-dreams/metadata.yaml:12
+  - sources/website-content/arcanum12th/catalog/tarot/metadata.yaml:12
+  - sources/website-content/arcanum12th/migration-skipped.md:109
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: On the live platform two courses (lucid dreams, tarot) carry most of the lessons.
+  say_ru: На живой платформе почти все уроки — в двух курсах (осознанные сны, Таро).
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
+- id: arcanum12th-education.asrp-courses-predecessor-hub
+  claim: 'The repository asrp-courses (created 2026-03-08) was the first hub for course materials: course covers, a legacy
+    Whisper/ChatGPT video-processing script, a transcription pipeline (2026-06-29) and, from 2026-06-28, 13 course repos as
+    submodules with an index (all hub courses except body-building and finsler-geometry). asrp.courses-hub (created 2026-07-09)
+    replaced it as the hub mounted in memory.'
+  status: proven
+  source: ext/asrp-courses/README.md:7
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/asrp-courses/commit/59e344f
+  - sources/courses-hub/README.md:7
+  as_of: '2026-06-29'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: Internal history of the course repositories.
+  say_ru: Внутренняя история курс-репозиториев.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: The repo also holds personal folders and a portrait file; recorded as a path class only (owner proposal courses-2026-11-21).
+- id: arcanum12th-education.course-personal-data-paths
+  claim: 'Course repositories hold folders with personal data that must stay out of memory and out of any public mirror: tarot-course
+    knowledge/platform-snapshot/backup-export/_raw/ (36 platform table files) and threads/ (group-thread exports); extrasensory-course
+    knowledge/transcripts/ (16 lecture transcripts), knowledge/videos/ (80 files) and docs/reviews/2026-10-26/09-student-journey.md
+    (not opened); lucid-dreams-course knowledge/transcripts/ and knowledge/platform-snapshot/backup-export/_raw/tables/ (per
+    the dreams dossier); asrp-courses personal folders and a portrait image. The PRP course repo is excluded by owner ruling.
+    None of these were read in this pass; paths only.'
+  status: proven
+  source: ext/tarot-course/knowledge/platform-snapshot/backup-export/content-index.tsv:1
+  also:
+  - sources/courses-hub/docs/census/content-courses.md:342
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: 'Internal: course repos contain platform exports and transcripts; keep them private.'
+  say_ru: 'Внутреннее: в курс-репозиториях лежат выгрузки платформы и транскрипты; держать закрытыми.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: Only directory listings (git ls-tree) were used; file contents under these paths were not opened, except the tarot
+    content index (lesson titles and sizes, no personal data).
