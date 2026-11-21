@@ -261,3 +261,18 @@ facts:
   say_ru: "ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года и публично указывает, что заявка на питч-баттл 2025 года не прошла отбор."
   supersedes: null
   origin: agent:2026-11-20
+- id: asrp-tech.about-podcast-embed-2026-11-21
+  claim: The live asrp.tech about page (2026-11-21) carries an embedded audio player titled "Podcast about ASRP" with no episode
+    title, outlet or date visible; no "They talk about us" press block is rendered on the page.
+  status: stated
+  source: https://asrp.tech/en/about
+  also:
+  - sources/website-content/tech/pages/about/content.en.md:28-32
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The about page has a podcast player about ASRP; its source and date are not shown.
+  say_ru: На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: web page (fetched 2026-11-21)

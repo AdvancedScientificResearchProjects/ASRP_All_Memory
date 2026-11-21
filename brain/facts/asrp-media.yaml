@@ -746,3 +746,137 @@ facts:
   say_ru: "Внутренняя заметка: один документ медиа не охвачен."
   supersedes: null
   origin: agent:2026-11-20
+- id: asrp-media.site-live-2026-11-21
+  claim: 'Live asrp.media landing, 2026-11-21: title still "Scientific Articles on the Latest Medical Brain Research"; header
+    counter "All time: 31 articles, 12 writers" (the migrated archive holds 29); language selector shows English only; contributors
+    labelled "Independent science journalists"; latest dated items Dubna 2025-12-09, two BlockJam interviews 2025-10-07 and
+    2025-09-10, founder UAP interview 2025-08-10, "The Path of Knowledge..." 2025-07-09, Giza 2025-03-12; per-article view
+    counters inconsistent (one item shows 2,212 views in one place and 0 reads in the listing); footer credits Advanced Scientific
+    Research Projects LLC and a media licence. No item dated after 2025-12-09 is visible.'
+  status: stated
+  source: https://asrp.media/
+  also:
+  - https://asrp.media/en/researches
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025.
+  say_ru: ASRP.media показывает 31 статью 12 авторов (счётчик сайта, ноябрь 2026); последняя — декабрь 2025.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: web page (fetched 2026-11-21)
+- id: asrp-media.activity-by-year-2026-11-21
+  claim: 'Agent count over the press archive (29 items) and the media archive (29 documents) plus four items found on the
+    web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17, the Astana Hub posts undated):
+    outside-outlet items by year 2021: 7, 2022: 7, 2023: 12, 2024: 5 (3 archived plus the 2 tproger articles found on the
+    web), 2025: 1, 2026: 0; ASRP.media items by year 2023: 20, 2024: 3, 2025: 6, 2026: 0. All outside items found are in Russian-language
+    outlets; ASRP.media is EN/RU. No outside item after 2025-09-17 was found.'
+  status: stated
+  source: sources/press/press-mentions/README.md:5
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/corpus-mining-2026-11-20/media-press.md:19-85
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: ASRP's outside media activity peaked in 2023 and has been almost silent since 2025.
+  say_ru: Внешняя медиаактивность ASRP была максимальной в 2023 году и почти прекратилась с 2025.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: agent count over ASRP archives and web search
+- id: asrp-media.no-independent-coverage-2026-11-21
+  claim: Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th,
+    Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian)
+    found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger,
+    Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The acronym
+    ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
+  status: stated
+  source: https://habr.com/ru/articles/947040/
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: We found no independent press coverage of ASRP since 2024; say "ASRP's people have written for" rather than "covered
+    by".
+  say_ru: Независимых публикаций об ASRP с 2024 года не найдено; говорить «сотрудники ASRP писали для», а не «о нас писали».
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: web search (agent, 2026-11-21)
+- id: asrp-media.repetition-pattern-2026-11-21
+  claim: 'Repetition between items (agent reading): the 2023-09-05 tproger pet-project article reappears as an Astana Hub
+    post with the same title; the 2024-12-09 tproger article retells the 2023 Erlacher interview; the 2024-12-05 tproger article
+    grows out of the 2024-10-06 ASRP.media conversation; the 2023-02-28 insomnia item repeats the 2022-12-21 Moskovskaya Pravda
+    explainer; the 2022-01-18 announcement and the 2022-01-25 and 2022-02-22 texts tell the same RAS-laboratory project; the
+    2024-06-10 AiF interview restates the 2023 market paper and the shared-dream preprint.'
+  status: stated
+  source: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
+  also:
+  - sources/press/press-mentions/README.md:5
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: Much of ASRP's outside media is its own material re-told in new outlets.
+  say_ru: Значительная часть внешних публикаций ASRP — пересказ собственных материалов в новых изданиях.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: agent reading of press and web items
+- id: asrp-media.outlets-tally-2026-11-21
+  claim: 'Agent tally of outside items 2021-2025 (29 archived plus 5 found on the web 2026-11-21) by outlet: AiF Samara 7
+    (one a probable match), tproger.ru 6 (all by ASRP''s CTO), digital-report.ru 2 (both by the founder), Moskovskaya Pravda
+    2, PRIME / 1prime.ru 2, Astana Hub 2 (ASRP''s own posts), and one each for Komsomolskaya Pravda, Argumenty Nedeli, RZD-Partner,
+    SeverPost, get-investor.ru, postnews.ru (probable), a phasetoday.com mirror and Habr; 4 archived items have no outside
+    original found and 1 is self-hosted. By format: about half guest articles or co-bylines by ASRP people, 8 expert comments
+    among other experts, 4 interviews with the founder (AiF Samara x3, Moskovskaya Pravda), no broadcast, and one unidentified
+    podcast embed on asrp.tech.'
+  status: stated
+  source: sources/press/press-mentions/README.md:5
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/corpus-mining-2026-11-20/media-press.md:53-85
+  - https://habr.com/ru/articles/947040/
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF Samara
+    and tproger.ru.
+  say_ru: Внешние публикации ASRP — в основном региональные и IT-издания на русском; чаще всего АиФ-Самара и tproger.ru.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: agent count over ASRP archives and web search
+- id: asrp-media.coverage-gaps-2026-11-21
+  claim: 'Agent comparison of topics: research with no outside coverage found - the DAAT crystal study, the hyperbolic-field
+    yeast, plasma and plant experiments (2026), Inspira-X, the UAP study and its perception session, the ASRP.science journal
+    itself; GFS appears only in ASRP''s own Habr report. Coverage with no ASRP research behind it - health advice on LED lamps,
+    melatonin pills and pineal calcification, expert comments on the lunar programme, FacePay, AI and religion, IQ decline,
+    crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial statements. Covered and
+    researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.'
+  status: stated
+  source: sources/press/press-mentions/README.md:5
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/corpus-mining-2026-11-20/media-press.md:154-176
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/BRIEF.md:1
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research
+    has been covered by others.
+  say_ru: Внешние публикации закончились до исследований 2026 года; ни гиперболическое поле, ни DAAT, ни Inspira-X, ни UAP
+    никто не освещал.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: agent count over ASRP archives and web search
+- id: asrp-media.tone-2026-11-21
+  claim: 'Agent reading of tone: in 2021-2022 the founder appears as a mystic or psychokinetician next to cautious independent
+    experts (AiF Samara, kp.ru, Argumenty Nedeli); 2023 is the CTO''s enthusiastic technology writing and the founder''s expert
+    comments on sleep, finance and AI; 2024 adds market and dual-use framing (AiF Samara 2024-06-10); ASRP.media moves from
+    careful researcher interviews (2023) to assertive programme statements (2025 UAP and Dubna pieces). The only critical
+    outside texts are two short digests of ASRP papers kept in ASRP''s own archive.'
+  status: stated
+  source: sources/press/press-mentions/README.md:5
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/corpus-mining-2026-11-20/media-press.md:13
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious.
+  say_ru: Голос ASRP в медиа со временем стал категоричнее, а цитируемые внешние эксперты остаются осторожными.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: agent count over ASRP archives and web search

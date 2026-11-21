@@ -1,0 +1,36 @@
+entity: press-2024-12-05-tproger-hr-neurointerfaces
+facts:
+- id: press-2024-12-05-tproger-hr-neurointerfaces.what
+  claim: 'tproger.ru article "Нейроинтерфейсы в HR: как технологии меняют подбор персонала", 2024-12-05, Russian, bylined
+    by ASRP''s CTO ("CTO, Advanced Scientific Research Projects & Association of Sleep Research Projects") with the outside
+    neurotech founder from the 2024-10-06 ASRP.media conversation as co-author; says it was inspired by that ASRP.media interview;
+    no advertising or partner label on the page; ASRP described as an international research group "Перспективные Научно-Исследовательские
+    Разработки". Live 2026-11-21.'
+  status: stated
+  source: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
+  as_of: '2024-12-05'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: A December 2024 tproger.ru article by ASRP's CTO and an outside co-author discusses neurointerfaces in recruitment.
+  say_ru: Статья на tproger.ru (декабрь 2024) CTO ASRP с внешним соавтором о нейроинтерфейсах в найме.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: press (fetched 2026-11-21)
+  format: article
+  language: ru
+  paid: no label
+- id: press-2024-12-05-tproger-hr-neurointerfaces.claims
+  claim: 'Claims in the article: onboarding cost "up to 2 million rubles per employee" (co-author); a rejected candidate could
+    be matched to another employer by AI without retesting (founder); the founder''s systems are used in HR, military, psychology
+    and consciousness research and can "transplant" states of consciousness and value artworks from neuroactivity; no sample
+    size, validation or error rate is given.'
+  status: stated
+  source: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
+  as_of: '2024-12-05'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: 'Not for citing: unvalidated HR-matching and state-transfer claims.'
+  say_ru: 'Не цитировать: непроверенные заявления о подборе персонала и переносе состояний.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: press (fetched 2026-11-21)

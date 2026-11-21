@@ -3671,3 +3671,48 @@
   status: active
   since: "2025-09-10"
   origin: agent:2026-11-20
+- id: public-claims
+  name: 'Flow: ASRP''s public claims to outside audiences (register)'
+  name_ru: 'Поток: публичные заявления ASRP (реестр)'
+  aliases:
+  - public claims register
+  - реестр публичных заявлений
+  kind: flow
+  direction: school-media-journal
+  status: active
+  since: '2021-08-10'
+  home: pages/flows/public-claims.md
+  origin: agent:2026-11-21
+- id: press-2024-12-05-tproger-hr-neurointerfaces
+  name: '"Neurointerfaces in HR: how technology changes recruitment", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author)'
+  name_ru: '«Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05'
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: '2024-12-05'
+  origin: agent:2026-11-21
+- id: press-2024-12-09-tproger-vr-lucid-athletes
+  name: '"Lucid dreams and VR: training the Swiss Olympic team in their sleep", tproger.ru, 2024-12-09 (ASRP CTO)'
+  name_ru: '«Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09'
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2024-12-09'
+  origin: agent:2026-11-21
+- id: press-2025-09-17-habr-gfs-hackathon
+  name: '"My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin", Habr, 2025-09-17
+    (ASRP CTO)'
+  name_ru: '«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17'
+  kind: work
+  direction: consciousness-dreams
+  status: active
+  since: '2025-09-17'
+  origin: agent:2026-11-21
+- id: astanahub-asrp-blog-posts
+  name: Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")
+  name_ru: Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)
+  kind: work
+  direction: school-media-journal
+  status: unknown
+  since: null
+  origin: agent:2026-11-21
