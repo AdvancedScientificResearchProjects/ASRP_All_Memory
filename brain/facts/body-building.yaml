@@ -1,0 +1,101 @@
+entity: body-building
+facts:
+- id: body-building.repo-card-2026-11-20
+  claim: 'Course repo body-building-course (private, CourseKit layout): RU title "Body Building: biomechanics, technique and
+    the training process (README title, no course.yaml)"; 5 modules and 10 lessons, all 10 with authored lesson text in Russian
+    (English pages are marked translations); no homework (0 of 10 lessons, 0 of 5 modules); there is no course.yaml, so no
+    status or remote_id at all; first commit 2026-06-27; all 10 lessons were written in one pull request on 2026-06-28 (commit
+    b00d212); last change 2026-11-20 (passport README). Audience, level, prerequisites and lesson authors are not stated.
+    Computed readiness 2026-09-07 (teaching / export): 71.4 / 55.0.'
+  status: proven
+  source: ext/body-building-course/README.md:7
+  also:
+  - ext/body-building-course/README.md:25
+  - https://github.com/AdvancedScientificResearchProjects/body-building-course/commit/b00d212
+  - sources/courses-hub/docs/COURSE_READINESS.md:21
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
+  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: body-building has no course.yaml; the title comes from the README. Lesson counts and dates read from a full clone
+    at HEAD on 2026-11-21.
+- id: body-building.teaches
+  claim: 'The course teaches technique of basic movements, muscle activation, load progression, hypertrophy, recovery and
+    individualisation (lesson 1 addresses women). Its own boundary: not a medical, physiotherapy or rehabilitation service;
+    the cited science does not support universal result promises.'
+  status: proven
+  source: ext/body-building-course/README.md:24
+  also:
+  - ext/body-building-course/README.md:27
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The course covers technique of basic movements.
+  say_ru: 'Курс о теме: техника базовых движений, мышечная активация, прогрессия нагрузки, гипертрофия, восстановление, индивидуализация.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+- id: body-building.catalogue-card-2026-07-09
+  claim: 'The public catalogue of arcanum12th.education showed a card "Bodybuilding for Women: A Comprehensive Approach" for
+    this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.'
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/body-building/metadata.yaml:12
+  also:
+  - sources/website-content/arcanum12th/catalog/body-building/metadata.yaml:13
+  - sources/website-content/arcanum12th/catalog/body-building/card.en.md:1
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The course has a card in the school catalogue.
+  say_ru: У курса есть карточка в каталоге школы.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
+    so the student number is not traction.
+- id: body-building.training-claims
+  claim: 'Lesson texts state: ''From weights I will become bulky is a myth; the female hormonal profile and the training volume
+    of the base course do not lead to bulk'' (lesson 1.1); regular strength training of the main muscle groups several times
+    a week is the WHO health baseline (lesson 1.1); at equal weekly volume, strength gains from lower and higher frequency
+    are about the same (meta-analysis, lesson 4.1); start with full body 2-3 times a week, 2-3 working sets per exercise with
+    2-3 reps in reserve (lesson 4.1).'
+  status: proven
+  source: ext/body-building-course/modules/01-vvedenie-i-bezopasnost/lessons/01-karta-kursa-i-tseli/content.md:10
+  also:
+  - ext/body-building-course/modules/01-vvedenie-i-bezopasnost/lessons/01-karta-kursa-i-tseli/content.md:20
+  - ext/body-building-course/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:16
+  - ext/body-building-course/modules/04-programmirovanie-trenirovok/lessons/01-split-chastota-vosstanovlenie/content.md:23
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The body-building course gives standard beginner programming (full body two to three times a week) with cited sports-science
+    sources.
+  say_ru: Курс бодибилдинга даёт стандартную программу для начинающих (всё тело два-три раза в неделю) со ссылками на спортивную
+    науку.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: 'Agent reading: consistent with ACSM/WHO guidance and the frequency meta-analyses as commonly cited; the REF papers
+    were not opened.'
+- id: body-building.catalogue-card-health-hormones
+  claim: 'The public catalogue card ''Bodybuilding for Women: A Comprehensive Approach'' promises to ''enhance overall health''
+    and focuses on ''hormone balance''; the repo course says it is not a medical, physiotherapy or rehabilitation service
+    and that the science it cites does not support universal result promises; no repo lesson teaches hormone balance.'
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/body-building/card.en.md:3
+  also:
+  - ext/body-building-course/README.md:27
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: 'Internal: the catalogue card makes health and hormone promises the course does not make.'
+  say_ru: 'Внутреннее: карточка каталога обещает здоровье и гормональный баланс, чего курс не обещает.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
+  note: '"No repo lesson teaches hormone balance": lesson titles and a grep of the 10 lesson texts; hormones appear only in
+    the bulk-myth sentence.'

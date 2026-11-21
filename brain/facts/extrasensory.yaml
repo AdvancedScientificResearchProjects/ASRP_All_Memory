@@ -45,3 +45,154 @@ facts:
   say_ru: "Практика дневника снов в школе всегда идёт с правилом не жертвовать сном."
   supersedes: null
   origin: agent:2026-11-21
+- id: extrasensory.repo-card-2026-11-20
+  claim: 'Course repo ASRP_Arcanum12th_Extrasensory_Course (private; course.yaml schema 2, slug extrasensory-course): 9 modules
+    and 40 lessons, every lesson with Russian and English text (contents/ru.md, contents/en.md) and a homework entry; 160
+    rows in the research registry and 16 source videos. The repo was created on 2026-06-23 from lecture transcripts and normalised
+    content; module 08 (Minor Arcana practicum, 12 lessons) was added from 2026-07-11 and module 09 from 2026-07-28; the last
+    lesson-tree change is 2026-11-13 and HEAD is 2026-11-20 (158 commits). course.yaml names no authors; knowledge/author-voice
+    says the editorial voice is derived from D. Y. Banchenko''s documents, and lessons call the worldview "Denis Banchenko''s
+    model". Computed readiness 2026-09-07: 81.9 teaching / 67.9 export, the highest of the 15 course repos.'
+  status: proven
+  source: ext/extrasensory-course/README.md:15
+  also:
+  - ext/extrasensory-course/README.md:20
+  - ext/extrasensory-course/course.yaml:3
+  - ext/extrasensory-course/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/01-gipoteza-gei/contents/en.md:32
+  - sources/courses-hub/docs/COURSE_READINESS.md:23
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: 'The extrasensory course is the most complete course repository of the school: 40 bilingual lessons in nine modules,
+    still a draft.'
+  say_ru: 'Курс экстрасенсорики — самый полный курс-репозиторий школы: 40 двуязычных уроков в девяти модулях, всё ещё черновик.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: Read at HEAD 0e75376 (2026-11-20) from a sparse clone; transcripts, videos and homework folders were not opened.
+- id: extrasensory.teaches
+  claim: 'The course teaches the author''s esoteric system of perception development (castes as stages of consciousness, the
+    assemblage point, chakras and subtle bodies, Tarot as a ''skills code'', group practice, the Minor Arcana practicum, the
+    multidimensional world) in three explicitly separated layers: author''s model, researched-but-contested, and mainstream.
+    It states that it is not a medical, diagnostic, healing or scientific-certainty system; practice is voluntary with stop
+    conditions; altered states are ''not safe for everyone by default'' and the course does not replace a physician, psychotherapist
+    or psychiatrist.'
+  status: proven
+  source: ext/extrasensory-course/modules/01-vstuplenie/lessons/01-vstuplenie/contents/en.md:55
+  also:
+  - ext/extrasensory-course/README.md:82
+  - ext/extrasensory-course/README.md:114
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The school's extrasensory course teaches its author's esoteric model and labels each claim as author's model, contested
+    research or mainstream science.
+  say_ru: 'Курс экстрасенсорики излагает эзотерическую модель автора и помечает каждое утверждение: модель автора, спорные
+    исследования или общепринятая наука.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+- id: extrasensory.claims-register-16
+  claim: 'The course keeps its own claims register of 16 claims, each with type, risk, evidence status, allowed and forbidden
+    wording. Examples: ''humans use only 10% of the brain'' is a myth (CLAIM-011, forbidden); presentiment is contested (CLAIM-009,
+    forbidden: ''foresight of the future is proven''); ''giving up meat or alcohol opens extrasensory abilities'' is unsupported
+    and high risk (CLAIM-012); ''meditation and altered states are safe for everyone'' is unsupported and high risk (CLAIM-013);
+    government remote-viewing programmes and laboratory ESP research since the 1930s are research history (CLAIM-001, CLAIM-002);
+    healing by biofield is unsupported (CLAIM-004).'
+  status: proven
+  source: ext/extrasensory-course/knowledge/claims/claims.tsv:1
+  also:
+  - ext/extrasensory-course/knowledge/claims/claims.tsv:10
+  - ext/extrasensory-course/knowledge/claims/claims.tsv:12
+  - ext/extrasensory-course/knowledge/claims/claims.tsv:13
+  - ext/extrasensory-course/knowledge/claims/claims.tsv:14
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The course keeps a register of its own claims with allowed and forbidden wording.
+  say_ru: Курс ведёт реестр собственных утверждений с допустимыми и запрещёнными формулировками.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+- id: extrasensory.esp-not-proven-lesson
+  claim: 'Lesson 1.1 says that at the level of practical extrasensory perception ''almost nothing'' is proven by the mainstream:
+    the 1995 AIR review of government remote-viewing programmes found practical effectiveness not proven and Cardeña''s 2018
+    review shows the field contested and poorly reproducible; ''in this course you will never hear that science has proven
+    telepathy or clairvoyance''. The same lesson: ''No medical promises... This course does not replace medical care.'''
+  status: proven
+  source: ext/extrasensory-course/modules/01-vstuplenie/lessons/01-vstuplenie/contents/en.md:61
+  also:
+  - ext/extrasensory-course/modules/01-vstuplenie/lessons/01-vstuplenie/contents/en.md:63
+  - ext/extrasensory-course/modules/01-vstuplenie/lessons/01-vstuplenie/contents/en.md:69
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The course says plainly that science has not proven telepathy or clairvoyance.
+  say_ru: Курс прямо говорит, что наука не доказала телепатию и ясновидение.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: 'Agent reading: the AIR 1995 and Cardeña 2018 characterisations match the published reviews as commonly cited; the
+    cited PDFs were not opened in this pass.'
+- id: extrasensory.title-vs-own-register
+  claim: The course title (course.yaml, RU) promises 'activation of extrasensory perception by unlocking low-activity brain
+    areas' with 'breath deviation', Tarot, high technology and 'individual features including genetics and microbiome within
+    the Body Food System'. The course's own register calls the 10%-of-the-brain idea a myth (CLAIM-011) and 'diet opens abilities'
+    unsupported (CLAIM-012); lesson 1.1 says diet does not unlock abilities, lesson 2.1 says castes are not genetics, lesson
+    4.5 says body and spine 'don't unlock anything'. No lesson treats genetics or the microbiome as a factor. The title is
+    contradicted by the course's own text.
+  status: proven
+  source: ext/extrasensory-course/course.yaml:6
+  also:
+  - ext/extrasensory-course/knowledge/claims/claims.tsv:12
+  - ext/extrasensory-course/knowledge/claims/claims.tsv:13
+  - ext/extrasensory-course/modules/01-vstuplenie/lessons/01-vstuplenie/contents/en.md:72
+  - ext/extrasensory-course/modules/02-kasty-i-evolyutsiya-soznaniya/lessons/01-gipoteza-gei/contents/en.md:66
+  - ext/extrasensory-course/modules/04-probuzhdenie-sensitivnosti/lessons/05-energetika-fiksatsii-4-1/contents/en.md:206
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: Do not use the long course title outside; it promises brain unlocking, genetics and microbiome effects that the
+    course itself denies.
+  say_ru: 'Не использовать длинное название курса вовне: оно обещает «разблокировку» мозга, генетику и микробиом, что сам
+    курс отрицает.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: 'Grep of all 40 en.md lesson files for genetic/microbiom found only denials (castes are not genetics). Proposal: owner/proposals/courses-2026-11-21.md.'
+- id: extrasensory.catalogue-card-predict-events
+  claim: The public catalogue card (crawl 2026-07-09) says the course 'will open up amazing possibilities for expanding your
+    consciousness and intuition. You will learn to perceive the subtlest energetic vibrations, read auras, and predict events';
+    it showed 1 lesson and 5 students. The course's own register forbids 'foresight of the future is proven' (CLAIM-009) and
+    lesson 1.1 says practical ESP is not proven.
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/extrasensory/card.en.md:3
+  also:
+  - sources/website-content/arcanum12th/catalog/extrasensory/metadata.yaml:12
+  - ext/extrasensory-course/knowledge/claims/claims.tsv:10
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The live catalogue card promises aura reading and predicting events; the course itself does not support that wording.
+  say_ru: Карточка в каталоге обещает чтение ауры и предсказание событий; сам курс такую формулировку не поддерживает.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl and ASRP document (course repo)
+- id: extrasensory.heart-stop-initiation-retelling
+  claim: 'Lesson 6.2 retells, as the author''s presentation, an initiation in which ''a circle of forty mages'' conducts the
+    13th arcana (death) so that ''the heart stops for a time'' and the 17th channel reanimates the person; the lesson follows
+    it with a warning: ''This is a retelling of tradition, not a procedure. Heart stoppage is mortally dangerous and is not
+    reproduced under any conditions.'''
+  status: proven
+  source: ext/extrasensory-course/modules/06-taro-i-stikhii/lessons/02-vremya-voda-kanaly-sefirot/contents/en.md:71
+  also:
+  - ext/extrasensory-course/modules/06-taro-i-stikhii/lessons/02-vremya-voda-kanaly-sefirot/contents/en.md:73
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: 'Internal: one lesson retells a dangerous initiation story with a warning; review before any public excerpt.'
+  say_ru: 'Внутреннее: один урок пересказывает опасную легенду об инициации с предупреждением; проверить перед любой публичной
+    цитатой.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)

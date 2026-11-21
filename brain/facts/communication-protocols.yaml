@@ -1,0 +1,58 @@
+entity: communication-protocols
+facts:
+- id: communication-protocols.repo-card-2026-11-20
+  claim: 'Course repo communication-protocols-telemetry-course (private, CourseKit layout): RU title "Протоколы связи и телеметрия";
+    5 modules and 10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework
+    (0 of 10 lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first
+    commit 2026-06-28; all 10 lessons were written in one pull request on 2026-06-28 (commit cb1b6e7); last change 2026-11-20
+    (passport README). Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching
+    / export): 61.4 / 55.0.'
+  status: proven
+  source: ext/communication-protocols-telemetry-course/course.yaml:5
+  also:
+  - ext/communication-protocols-telemetry-course/README.md:25
+  - https://github.com/AdvancedScientificResearchProjects/communication-protocols-telemetry-course/commit/cb1b6e7
+  - sources/courses-hub/docs/COURSE_READINESS.md:21
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
+  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
+- id: communication-protocols.teaches
+  claim: 'The course teaches reliable data exchange from UART/CAN/I2C/SPI and field buses to MQTT/CoAP/DDS, telemetry schemas
+    and observability. Its own boundary: devices are not connected to industrial or public networks without segmentation,
+    the owner''s permission and a rollback plan.'
+  status: proven
+  source: ext/communication-protocols-telemetry-course/README.md:24
+  also:
+  - ext/communication-protocols-telemetry-course/README.md:27
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The course covers reliable data exchange from UART/CAN/I2C/SPI and field buses to MQTT/CoAP/DDS.
+  say_ru: 'Курс о теме: надёжный обмен данными: от UART/CAN/I2C/SPI и полевых шин до MQTT/CoAP/DDS, схемы телеметрии и наблюдаемость.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+- id: communication-protocols.catalogue-card-2026-07-09
+  claim: The public catalogue of arcanum12th.education showed a card "Communication Protocols and Telemetry" for this course
+    on 2026-07-09 with 0 lessons and 0 students visible through the public API.
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/communication-protocols-telemetry/metadata.yaml:12
+  also:
+  - sources/website-content/arcanum12th/catalog/communication-protocols-telemetry/metadata.yaml:13
+  - sources/website-content/arcanum12th/catalog/communication-protocols-telemetry/card.en.md:1
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The course has a card in the school catalogue.
+  say_ru: У курса есть карточка в каталоге школы.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
+    so the student number is not traction.

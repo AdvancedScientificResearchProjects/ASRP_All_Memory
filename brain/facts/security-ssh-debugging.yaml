@@ -1,0 +1,59 @@
+entity: security-ssh-debugging
+facts:
+- id: security-ssh-debugging.repo-card-2026-11-20
+  claim: 'Course repo security-ssh-debugging-course (private, CourseKit layout): RU title "Безопасность, SSH и отладка"; 5
+    modules and 10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework
+    (0 of 10 lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first
+    commit 2026-06-28; all 10 lessons were written in one pull request on 2026-06-28 (commit 56fe573); last change 2026-11-20
+    (passport README). Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching
+    / export): 61.4 / 55.0.'
+  status: proven
+  source: ext/security-ssh-debugging-course/course.yaml:5
+  also:
+  - ext/security-ssh-debugging-course/README.md:26
+  - https://github.com/AdvancedScientificResearchProjects/security-ssh-debugging-course/commit/56fe573
+  - sources/courses-hub/docs/COURSE_READINESS.md:21
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
+  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
+- id: security-ssh-debugging.teaches
+  claim: 'The course teaches safe remote access, diagnostics and debugging of Linux/embedded systems without destroying the
+    state of the device. Its own boundary: techniques are not used on other people''s systems without written permission;
+    all practice is done on the training lab.'
+  status: proven
+  source: ext/security-ssh-debugging-course/README.md:25
+  also:
+  - ext/security-ssh-debugging-course/README.md:29
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The course covers safe remote access.
+  say_ru: 'Курс о теме: безопасный удалённый доступ, диагностика и отладка Linux- и embedded-систем без разрушения состояния
+    устройства.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+- id: security-ssh-debugging.catalogue-card-2026-07-09
+  claim: The public catalogue of arcanum12th.education showed a card "Security, SSH and Debugging" for this course on 2026-07-09
+    with 0 lessons and 0 students visible through the public API.
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/security-ssh-debugging/metadata.yaml:12
+  also:
+  - sources/website-content/arcanum12th/catalog/security-ssh-debugging/metadata.yaml:13
+  - sources/website-content/arcanum12th/catalog/security-ssh-debugging/card.en.md:1
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The course has a card in the school catalogue.
+  say_ru: У курса есть карточка в каталоге школы.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
+    so the student number is not traction.
