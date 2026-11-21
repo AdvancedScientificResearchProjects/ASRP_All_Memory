@@ -3,7 +3,7 @@ id: hyperbolic-field
 kind: direction
 title: "Hyperbolic field"
 status: draft
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # Hyperbolic field (H-field programme)
@@ -87,6 +87,85 @@ Patent filed [f:fbhfs-patent.filed-2025-11-08] -> plasma data collected and OSF 
 - **DAAT lineage, 2020 to 2026.** Documented: the name DAAT in a 2020 artifact auction with channels 17 and 15 [f:era-2020-school.channels-17-15-daat-artifact]; the crystals-and-chakras article (2025-09-29) and the 2026-01-11 hypothesis texts [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras]; the assembly-point idea from a 2020 lecture [f:hyperbolic-daat-crystal.assembly-point-2020-lecture]. The owner confirms the 2020 artifact and the 2026 crystal are one line [f:hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20]. See [[hyperbolic-daat-crystal]].
 - **The field idea is older than the patent.** ASRP texts discuss Pavlov-Kokarev H-fields from 2024-07-04, 16 months before the FBHFS filing [f:hyperbolic-field-theory.first-appearance-asrp-text]; the 2026 journal report cites none of that work [f:hyperbolic-field-theory.first-journal-article-omits-pavlov]. See [[hyperbolic-field-theory]].
 
+## What ASRP claims (the theory, claim by claim)
+The claims are numbered so the result table below can point at them. Wording is ASRP's; the status is the documents'.
+
+| # | Claim | Who states it, where | Status |
+|---|---|---|---|
+| C1 | Besides its ordinary magnetic field, the emitter produces a second, "hyperbolic" component derived from the Kokarev-Pavlov mathematics | generator repo and DAAT study; the study itself grades the whole field L1, a model of unknown amplitude [f:hyperbolic-field-theory.l1-model-in-daat-study] | model; not confirmed by any experiment [f:hyperbolic-emitter-generator.hyperbolic-wave-unconfirmed] |
+| C2 | The ordinary field at the sample is about 150 µT | generator calculation for typical coils [f:hyperbolic-emitter-generator.field-at-sample-calculated] | calculated; nothing measured on the device [f:hyperbolic-emitter-generator.no-measurement-on-device] |
+| C3 | The hyperbolic component is uniform over a building, so a control must be a different time, not a different room | team model, hypothesis G1 [f:hyperbolic-field-theory.g1-uniform-no-concurrent-control] | model; it shapes the DAAT design (whole-building OFF blocks) [f:hyperbolic-daat-crystal.stage-a-true-off-site-wide] |
+| C4 | Channels have directions: CH19 accelerates and CH21 decelerates a process; channel numbers follow the 22 arcana of the 2020 school | yeast protocol, citing a plasma precedent [f:hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e]; owner on the numbering [f:channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20] | stated; the DAAT protocol notes that no source mechanism gives a programme a sign [f:channel-19-21-taxonomy.sign-has-no-mechanism] |
+| C5 | The field shifts the pace of living processes ("chrono-regulation") in plasma, yeast and plants | the 2026 journal report [f:pub-chrono-regulatory.doi-first-hyperbolic-pub]; definition [f:hyperbolic-field-theory.definition] | the report's own verdict: "a signal, not proof" [f:pub-chrono-regulatory.self-verdict-not-proof] |
+| C6 | A crystal grown in the field grows differently, and the difference stays in it | DAAT Stage A hypothesis H8 [f:hyperbolic-daat-crystal.stage-a-primary-metric]; campaign step 2 and 3 wording [f:daat-crystal.hypothesis-wording-2026-11-20] | not run [f:hyperbolic-daat-crystal.stage-a-no-run-records] |
+| C7 | A field-grown crystal worn at the heart centre changes a person's autonomic and cognitive state | DAAT central hypothesis [f:hyperbolic-daat-crystal.central-hypothesis]; the owner says he observes an effect [f:hyperbolic-daat-crystal.owner-observes-effect] | not run; no human data, no ethics approval [f:hyperbolic-daat-crystal.c16-no-data] [f:hyperbolic-daat-crystal.c16-ethics] |
+| C8 | Chocolate treated with "Channel 19" changes markers in a person | chocolate N-of-1 protocol [f:channel19-chocolate-study.design-and-phase] | not started [f:channel19-chocolate-study.not-started-blockers] |
+| C9 | The FBHFS application covers four applications (DAAT crystal, fashion, plasma, agro) | platform repo [f:hyperbolic-platform.s-plt-5] | stated; the application text names none of them [f:fbhfs-patent.plasma-crystal-link-claimed] |
+
+## Measured versus stated
+| Measured (a number exists in a file the lab produced) | Stated or designed only (no observation behind it) |
+|---|---|
+| Plasma: blinded model verdicts on tube photos; over all 164 verdicts CH19 is at chance [f:hyperbolic-emitter-generator.plasma-audit-recount] | Plasma clotting time, the predeclared outcome; biochemistry panel [f:hyperbolic-blood-plasma.s-blp-8] |
+| Yeast: cell counts on 398 fields at 100x [f:hyperbolic-saccharomyces.field-counts-by-measure] | Yeast fermentation, gas, OD600, viability; the CH17+CH19 group [f:hyperbolic-saccharomyces.s-sac-3] [f:hyperbolic-saccharomyces.oq-sac-3] |
+| Plants: one radish frame scored by a model; 52 microscopy frames classified [f:hyperbolic-agricultural.s-agr-2] [f:hyperbolic-agricultural.s-agr-3] | Plant RCT with seed counts; Mars and Moon substrates; channel 14 [f:hyperbolic-agricultural.s-agr-4] [f:hyperbolic-agricultural.s-agr-5] |
+| Emitter: CAD geometry; the audio programmes' left and right channels [f:hyperbolic-emitter-generator.programs-practically-identical] | Field strength, coil turns, current, wave speed [f:hyperbolic-emitter-generator.no-measurement-on-device] [f:hyperbolic-emitter-generator.wave-speed-unmeasured] |
+| Crystal: the structure of copper sulfate pentahydrate (textbook) [f:daat-crystal.flagship-daat-1] | Any growth difference under the emitter; any effect on people (C6, C7) |
+| | Any effect of the treated chocolate (C8); any honey study [f:hyperbolic-field.honey-not-found] |
+
+The measured column holds proxies scored by software or models, not the biological endpoints the protocols named. No measured row shows a reliable difference after the team's own re-check [f:hyperbolic-emitter-generator.samples-tier-c].
+
+## Result per study: which claim, which channel, what came out
+| Study | Claim tested | Channel or programme | What came out | Kind |
+|---|---|---|---|---|
+| Blood plasma (Jan-Feb 2026) | C4, C5 | CH19, CH21 against control [f:hyperbolic-blood-plasma.c19-data] | one blind run of one model picked CH19 in 11 of 19 sets; other models and the full recount at chance; clotting time never measured [f:hyperbolic-blood-plasma.s-blp-2] [f:hyperbolic-emitter-generator.plasma-audit-recount] | measured, null over all verdicts; earlier "significant" wording refuted [f:hyperbolic-blood-plasma.c19-claim] |
+| Yeast (Apr 2026) | C5; C4 for CH19/CH21 | CH17, CH19, CH21 against control | CH17 +83 % cells in cycles 2-3 [f:hyperbolic-saccharomyces.s-sac-1]; cycle 1 reversed [f:hyperbolic-saccharomyces.c20-flip]; dish level not significant [f:hyperbolic-emitter-generator.yeast-audit-dish-level]; the excess sits in the neutral medium only [f:hyperbolic-saccharomyces.medium-split-verified]; CH19 hypothesis not supported [f:hyperbolic-saccharomyces.c20-n2] | measured, not significant, not repeated |
+| Agricultural pilot (May-Jul 2026) | C5 | CH17; CH19 and CH21 have no photos [f:hyperbolic-agricultural.s-agr-1] | radish frame 10 of 10 model picks, pixel measures null [f:hyperbolic-agricultural.s-agr-2]; microscopy classes shot in separate blocks [f:hyperbolic-emitter-generator.plants-audit-session-confound]; RCT empty [f:pub-chrono-regulatory.caveat-plants-rct-empty]; experiment 29 never recorded [f:hyperbolic-agricultural.exp29-laid-2026-06-29] | pilot proxies, no outcome measured |
+| DAAT crystal, Stage A | C6 (and C4 through estimand E4) | SEPHIROT / DAAT programme [f:daat-crystal.emitter-programme]; E4 needs CH21 audio that is not archived [f:hyperbolic-daat-crystal.stage-a-e4-blocked-ch21] | no run record [f:hyperbolic-daat-crystal.stage-a-no-run-records] | not run |
+| DAAT crystal, Stage B | C7 | crystals grown with the set-up on against off | protocol only; a null with 40-48 people would be inconclusive [f:hyperbolic-daat-crystal.null-result-inconclusive] | not run |
+| Emitter generator | C1, C2, C3 | all | calculations and six hypotheses; 33 experiments written down [f:hyperbolic-emitter-generator.experiment-programme] | not run |
+| Emitter programmes | C4 | the programme catalogue (owner excluded it from memory) | audio exists only for channels 14, 17, 19 [f:channel-19-21-taxonomy.audio-only-14-17-19] | inventory, no result |
+| Platform study | C5, C9 | none of its own | synthesis without data [f:hyperbolic-platform.s-plt-1] | stated |
+| Channel 19 chocolate | C8 | Channel 19 | baseline phase; treated chocolate not started [f:channel19-chocolate-study.not-started-blockers] | not run |
+| Honey | none documented | none | not documented [f:hyperbolic-field.honey-not-found] | absent |
+| Fish caviar; separate plants study | C5 | none | roadmap rows, no repository [f:hyperbolic-fish-caviar.roadmap-planned-no-repo] [f:hyperbolic-plants.roadmap-planned-no-repo] | absent |
+
+## Outside literature and verdicts
+**Crystals.** The DAAT literature base now holds 719 sources (713 marked verified), with six evidence bases merged in November 2026 [f:hyperbolic-daat-crystal.literature-base-719]. Their own conclusions point one way: no blinded test has found a crystal-specific effect [f:hyperbolic-daat-crystal.evidence-crystals-biology-verdict]; no chakra structure and no controlled crystals-on-chakras study exist [f:hyperbolic-daat-crystal.evidence-chakras-verdict]; no tested gemstone-meridian link [f:hyperbolic-daat-crystal.evidence-meridians-verdict]; no crystal effect on the body's measurable fields beyond sham [f:hyperbolic-daat-crystal.evidence-biofield-water-verdict]; no measured "assembly point" [f:hyperbolic-daat-crystal.evidence-assembly-point-verdict]; Penrose is not support for crystal or emitter effects [f:hyperbolic-daat-crystal.evidence-penrose-verdict].
+
+| Source | How ASRP uses it | Verdict |
+|---|---|---|
+| Escolà-Gascón 2025 (138 adults, rose quartz against a look-alike) | the reason a matched sham is needed [f:ref-escola-gascon-2025-crystal-placebo.asrp-use] | matches; the article does not call itself blinded [f:ref-escola-gascon-2025-crystal-placebo.not-described-blinded] |
+| French 2001 (conference talk, 80 volunteers) | key sham precedent [f:ref-french-2001-crystal-power.asrp-use] | matches, as a conference paper [f:ref-french-2001-crystal-power.record] |
+| Lai 2012 (20 men, crystal touch, EEG) | 2025 chakra article: "90 % (18 of 20) significant increase"; study table: "18/20" | article misreported [f:crystals-chakras-article-2025.lai-2012-checked-against-primary]; study overstated (11 up, 7 down, 2 unchanged, no control) [f:hyperbolic-daat-crystal.lai-2012-count-in-study] |
+| Miraglia 2025 (philosophy journal) | source of the "chakras as neuroendocrine centres" reading | misattributed: the journal version contains no such model [f:hyperbolic-daat-crystal.miraglia-2025-misattributed] |
+| Jain and Mills 2010 (biofield review) | "effects mostly on pain/anxiety with weak designs" | open: the abstract says medium quality and strong evidence for pain [f:ref-jain-mills-2010-biofield.asrp-use] |
+| Pavlov et al. 2020 (vacuum diode) | the only field experiment with a DOI | accelerator experiment the authors call preliminary; no biology [f:ref-pavlov-2020-vacuum-diode.finding] |
+| Radin 2006; Montagnier 2009 | listed in the biofield base | graded L1, rated accurately [f:ref-radin-2006-water-crystals.asrp-use] [f:ref-montagnier-2009-dna-em.asrp-use] |
+
+**Yeast and plasma.** The yeast pilot cited almost no literature; a 40-source base was built afterwards [f:hyperbolic-saccharomyces.literature-base-40]. Its one mechanism citation pair is real cell-biology review work [f:ref-jorgensen-tyers-2004-growth-division.asrp-use]. The "plasma precedent" for what CH19 and CH21 mean is not in the OSF registration the yeast texts cite: that record has no channel numbers and no results [f:hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e]. The same registration says it came before the data, while the data README dates the first session a day earlier [f:hyperbolic-blood-plasma.gwa9e-timing-field]. The journal report itself states that known weak-field physics bounds effects far below what it reports [f:pub-chrono-regulatory.scale-gap-radical-pair].
+
+## Open questions
+- Does the emitter produce the calculated ordinary field at the place where samples actually sit? The cheapest first measurements are written down and not done [f:hyperbolic-emitter-generator.experiment-programme].
+- Where are the observations behind "CH19 fast clot, CH21 slow clot" recorded, if anywhere [f:hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e]? What was played on "CH21" in plasma and yeast, when no CH21 file is archived [f:channel-19-21-taxonomy.audio-only-14-17-19]?
+- Is the yeast CH17 excess an effect or a filling and sampling artefact of the neutral medium [f:hyperbolic-saccharomyces.medium-split-verified]?
+- Is any DAAT Stage A block running, and how can whole-building OFF blocks coexist with disc production [f:hyperbolic-daat-crystal.campaign-stage-a-running-unsupported] [f:hyperbolic-daat-crystal.stage-a-true-off-site-wide]?
+- Where is the DAAT v1.3 OSF registration [f:hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20]?
+- Do signed donor consents exist for the plasma study [f:hyperbolic-blood-plasma.consent-specified-not-held]?
+- What the owner's observed crystal effects were, and whether any was recorded [f:hyperbolic-daat-crystal.owner-observes-effect].
+- Whether a honey line exists at all [f:hyperbolic-field.honey-not-found].
+
+## What the crystals and yeast campaigns can safely say
+**Crystals (DAAT discs; Kickstarter in preparation, nothing launched [f:daat-crystal.kickstarter-campaign-2026-11-21]).**
+- Safe: what the crystal is (copper sulfate pentahydrate, triclinic, not piezoelectric) [f:daat-crystal.flagship-daat-1]; that the field is "our model, calculated, not measured", and the crystal and human steps are hypotheses not yet tested [f:daat-crystal.hypothesis-wording-2026-11-20]; that no blinded test we found shows a crystal-specific effect [f:hyperbolic-daat-crystal.evidence-no-blinded-crystal-effect]; that a null result with forty people may be "we cannot tell yet" [f:hyperbolic-daat-crystal.null-result-inconclusive].
+- Change: "Stage A running now" to "starting" until a dated block record exists [f:hyperbolic-daat-crystal.campaign-stage-a-running-unsupported]; never call Escolà-Gascón 2025 blinded [f:ref-escola-gascon-2025-crystal-placebo.not-described-blinded]; never give Lai 2012 any number but 11 up, 7 down, 2 unchanged, no control [f:hyperbolic-daat-crystal.lai-2012-count-in-study].
+- Never: an effect of the disc on body, mind, sleep or health; "proven"; "patented" (nothing is granted [f:kazpatent.no-granted-patents]); a link to OSF m9h6g as a registration [f:hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20].
+
+**Yeast ("The Result That Flipped"; drafted, nothing launched [f:hyperbolic-saccharomyces.kickstarter-campaign-2026-11-20]).**
+- Safe: two cycles showed more cells for CH17, the first showed the opposite [f:hyperbolic-saccharomyces.c20-flip]; the plan was written after the counts [f:hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10]; cells were counted in about 400 of the photographed fields [f:hyperbolic-saccharomyces.field-counts-by-measure]; the excess sits in one of the two liquids [f:hyperbolic-saccharomyces.medium-split-verified].
+- Never: cite the plasma study or its DOI as the source of what settings 19 and 21 mean [f:hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e]; "+83 % fermentation" [f:hyperbolic-saccharomyces.c20-claim].
+
+**Chocolate.** The food page keeps "Channel 19" and every effect word off [f:channel19-chocolate-study.campaign-keeps-channel19-off].
+
 ## Built on
 - [[hypercomplex-hyperbolic-math]] and [[kokarev-pavlov-book]] (strong).
 - Three-Dimensional Time, an external theory (Kletetschka), as the platform's formal backbone [f:three-dimensional-time.definition]; [[temporal-desynchronization]].
@@ -94,7 +173,7 @@ Patent filed [f:fbhfs-patent.filed-2025-11-08] -> plasma data collected and OSF 
 - [[pavlov-kokarev-2012-h-field-article]] and the 2024 forecasting paper as the first ASRP use of the H-field [f:hyperbolic-field-theory.first-appearance-asrp-text].
 
 ## Leads to
-[[hyperbolic-platform]] (synthesis) · [[hyperbolic-blood-plasma]] -> [[hyperbolic-saccharomyces]] -> [[hyperbolic-agricultural]] · [[hyperbolic-daat-crystal]] · [[fbhfs-patent]] · the journal article [[pub-chrono-regulatory]] via [[asrp-science]] · HFAS [[hfas]].
+[[hyperbolic-platform]] (synthesis) · [[hyperbolic-blood-plasma]] -> [[hyperbolic-saccharomyces]] -> [[hyperbolic-agricultural]] · [[hyperbolic-daat-crystal]] · [[fbhfs-patent]] · the journal article [[pub-chrono-regulatory]] via [[asrp-science]] · HFAS [[hfas]] · the DAAT disc product [[daat-crystal]] · the Channel 19 chocolate protocol [[channel19-chocolate-study]] (through the channel taxonomy).
 
 ## Honest status
 - **Proven:** the artifacts exist (data, reports, repos); the studies' own caveats are strong [f:hyperbolic-field.no-independent-replication].

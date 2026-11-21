@@ -67,3 +67,22 @@ facts:
   say_ru: Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения.
   supersedes: null
   origin: agent:2026-11-20
+- id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded
+  claim: 'Full-text reading (2026-11-20): the article does not call itself blinded. Design: 138 non-clinical adults (70 believers,
+    68 non-believers), within each group randomly assigned to rose quartz or a glass look-alike, 14 days; anxiety fell only
+    in believers, regardless of stone. ASRP texts should not call this trial blinded or double-blind; the word ''blinded''
+    in ''no blinded test has found a crystal effect'' rests on French 2001.'
+  status: proven
+  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/references/notes/escola2025.md:36
+  also:
+  - ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/references/notes/escola2025.md:21
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: 'A 2025 randomised study of 138 adults: anxiety fell only in people who believed in crystals, with real and fake
+    stones alike.'
+  say_ru: 'Рандомизированное исследование 2025 года, 138 взрослых: тревога снизилась только у веривших в кристаллы, одинаково
+    с настоящим и поддельным камнем.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: full text (Europe PMC open text, claim-bearing sections)

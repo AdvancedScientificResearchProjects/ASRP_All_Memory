@@ -82,3 +82,65 @@ facts:
   say_ru: В исследовании кристалл можно носить только в герметичной проверенной капсуле.
   supersedes: null
   origin: agent:2026-11-20
+- id: daat-crystal.kickstarter-campaign-2026-11-21
+  claim: 'Locked facts of the DAAT crystals Kickstarter (owner decisions 14-18 Nov 2026): a series of 32 palm-size copper
+    sulfate pentahydrate discs (10 growing, 22 after the campaign), USD 3,500 per disc, goal USD 49,999, 45 days, launch planned
+    2027-01-12 with submission for review by 2026-12-14 (the owner submits), delivery April 2027; final film 06 ''One of a
+    kind'' v5. Nothing is submitted or launched.'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/crystals/LOCKED-FACTS.md:15
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/crystals/LOCKED-FACTS.md:14
+  - ext/ASRP_Crowdfunding_Research/campaigns/crystals/LOCKED-FACTS.md:16
+  - ext/ASRP_Crowdfunding_Research/campaigns/crystals/LOCKED-FACTS.md:18
+  - ext/ASRP_Crowdfunding_Research/campaigns/crystals/LOCKED-FACTS.md:19
+  - ext/ASRP_Crowdfunding_Research/campaigns/crystals/LOCKED-FACTS.md:24
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: A crowdfunding campaign for a numbered series of lab-grown copper sulfate discs is in preparation; nothing is launched.
+  say_ru: Готовится краудфандинг нумерованной серии выращенных в лаборатории дисков из медного купороса; ничего не запущено.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (campaign locked facts, owner decisions)
+- id: daat-crystal.hypothesis-wording-2026-11-20
+  claim: 'Owner, 2026-11-20: the crystals page may present the hyperbolic field only as ''our model'', always ''calculated,
+    not measured''; a growth difference only as a hypothesis ''being tested now'' (step 2) and its persistence as ''not tested
+    yet'' (step 3); the crystal-heart-vagus-attention chain and the ''heart chakra'' only as the founders'' hypothesis with
+    ''not tested yet, no data from people'', next to the line that no blinded test has found a crystal-specific effect. Any
+    statement that the disc does change body, mind, sleep or health, ''proven'', ''the study showed'', and wearing the sold
+    disc stay forbidden. Before this date the emitter was excluded from the campaign (owner, 13 Nov 2026).'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/knowledge/daat-study/claims-register.md:69
+  also:
+  - ext/ASRP_Crowdfunding_Research/knowledge/daat-study/claims-register.md:72
+  - ext/ASRP_Crowdfunding_Research/knowledge/daat-study/claims-register.md:74
+  - ext/ASRP_Crowdfunding_Research/knowledge/daat-study/claims-register.md:75
+  - ext/ASRP_Crowdfunding_Research/knowledge/daat-study/README.md:30
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: We describe our model as a hypothesis that is calculated, not measured; the disc is a display object with no promised
+    effect.
+  say_ru: 'Нашу модель описываем как гипотезу: рассчитана, не измерена; диск — предмет для экспозиции без обещанного эффекта.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (campaign claims register, owner rulings)
+- id: daat-crystal.films-registered
+  claim: The crowdfunding film registry holds four DAAT crystal film entries (01 'No right angles', 06 'One of a kind', experiment
+    E5 'only real', an archived first draft) and one yeast film ('The result that flipped').
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/generation/films/films.json:974
+  also:
+  - ext/ASRP_Crowdfunding_Research/generation/films/films.json:5
+  - ext/ASRP_Crowdfunding_Research/generation/films/films.json:544
+  - ext/ASRP_Crowdfunding_Research/generation/films/films.json:693
+  - ext/ASRP_Crowdfunding_Research/generation/films/films.json:1177
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The crystal campaign film uses real footage of the discs; the voice is synthetic and disclosed.
+  say_ru: В фильме кампании кристаллов настоящие съёмки дисков; голос синтетический, это раскрыто.
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (film registry)
