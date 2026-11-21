@@ -8,11 +8,13 @@
   v1: maps/entities/affiliate-commission.md
   v1_status: verified
 - id: ai-agents
-  name: ИИ-агенты — от теории к живым системам
-  name_ru: ИИ-агенты — от теории к живым системам
+  name: 'AI agents: from theory to living systems (course repo ai-agents-course, draft)'
+  name_ru: 'ИИ-агенты — от теории к живым системам'
+  aliases: ['ai-agents-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/ai-agents.md
   v1_status: draft
 - id: aleksandr-gromyko
@@ -132,11 +134,13 @@
   since: '2020-06-27'
   origin: sleep:B1
 - id: artifacts
-  name: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…'
-  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины -…'
+  name: 'Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)'
+  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование'
+  aliases: ['artifacts-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2020-09-30
   v1: maps/courses/artifacts.md
   v1_status: draft
 - id: artifacts-lecture-2020-03-22
@@ -665,11 +669,13 @@
   v1: maps/entities/bob-lazar.md
   v1_status: verified
 - id: body-building
-  name: Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
-  name_ru: Body Building / Биомеханика, техника и тренировочный процесс (репо body-building)
+  name: 'Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card ''Bodybuilding for Women'')'
+  name_ru: 'Бодибилдинг: биомеханика, техника и тренировочный процесс'
+  aliases: ['body-building-course', 'Bodybuilding for Women']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-27
   v1: maps/courses/body-building.md
   v1_status: draft
 - id: body-food-system
@@ -722,11 +728,13 @@
   since: 2025
   home: pages/ideas/brain-h-field-antenna.md
 - id: breathing-practices
-  name: Дыхательные практики (репо breathing-practices)
-  name_ru: Дыхательные практики (репо breathing-practices)
+  name: 'Breathing practices (course repo breathing-practices-course, draft)'
+  name_ru: 'Дыхательные практики'
+  aliases: ['breathing-practices-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/breathing-practices.md
   v1_status: draft
 - id: business-ip
@@ -788,11 +796,13 @@
   since: 2026
   home: pages/projects/channel19-chocolate-study.md
 - id: communication-protocols
-  name: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
-  name_ru: Протоколы связи и телеметрия (Communication Protocols & Telemetry)
+  name: 'Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)'
+  name_ru: 'Протоколы связи и телеметрия'
+  aliases: ['communication-protocols-telemetry-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/communication-protocols.md
   v1_status: draft
 - id: consciousness-dreams
@@ -1042,11 +1052,13 @@
   home: null
   origin: fill:G4
 - id: embedded-systems
-  name: Программирование встроенных систем (Embedded Systems Programming)
-  name_ru: Программирование встроенных систем (Embedded Systems Programming)
+  name: 'Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)'
+  name_ru: 'Программирование встроенных систем'
+  aliases: ['embedded-systems-programming-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/embedded-systems.md
   v1_status: draft
 - id: era-2017-founding
@@ -1108,11 +1120,13 @@
     does not show a school milestone).
   origin: v1:materials/chronology.md:76
 - id: extrasensory
-  name: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…'
-  name_ru: 'Нейроинженерия: Метафизическая активация экстрасенсорного восприятия путем разблокировки…'
+  name: 'Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)'
+  name_ru: 'Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга'
+  aliases: ['extrasensory-course', 'ASRP_Arcanum12th_Extrasensory_Course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-23
   v1: maps/courses/extrasensory.md
   v1_status: draft
 - id: facebook-asrp-tech
@@ -1148,11 +1162,13 @@
   name_ru: Досье патентной заявки — ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS…
   home: pages/projects/fbhfs-patent.md
 - id: finsler-geometry
-  name: Финслерова геометрия
-  name_ru: Финслерова геометрия
+  name: 'Finsler geometry (course repo finsler-geometry-course, draft)'
+  name_ru: 'Финслерова геометрия'
+  aliases: ['finsler-geometry-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/finsler-geometry.md
   v1_status: draft
 - id: flow-money
@@ -1941,11 +1957,13 @@
   v1: maps/entities/michael-j-fox-foundation.md
   v1_status: verified
 - id: microelectronics
-  name: Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…
-  name_ru: Основы микроэлектроники и цифровой логики (Electronics and Microelectronics / Электроника…
+  name: 'Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)'
+  name_ru: 'Основы микроэлектроники и цифровой логики'
+  aliases: ['microelectronics-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-27
   v1: maps/courses/microelectronics.md
   v1_status: draft
 - id: mjff-outreach
@@ -2577,19 +2595,23 @@
   v1: maps/entities/robert-cardillo.md
   v1_status: verified
 - id: robotics
-  name: Робототехника (системное проектирование роботов)
-  name_ru: Робототехника (системное проектирование роботов)
+  name: 'Robotics: systems design of robots (course repo robotics-course, draft)'
+  name_ru: 'Робототехника'
+  aliases: ['robotics-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/robotics.md
   v1_status: draft
 - id: rtos-embedded-os
-  name: RTOS и встраиваемые операционные системы
-  name_ru: RTOS и встраиваемые операционные системы
+  name: 'RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)'
+  name_ru: 'RTOS и встраиваемые операционные системы'
+  aliases: ['rtos-embedded-os-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/rtos-embedded-os.md
   v1_status: draft
 - id: saatchi
@@ -2621,11 +2643,13 @@
   home: pages/flows/school-to-research-participants.md
   origin: fill:G4
 - id: security-ssh-debugging
-  name: Безопасность, SSH и отладка
-  name_ru: Безопасность, SSH и отладка
+  name: 'Security, SSH and debugging (course repo security-ssh-debugging-course, draft)'
+  name_ru: 'Безопасность, SSH и отладка'
+  aliases: ['security-ssh-debugging-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
+  since: 2026-06-28
   v1: maps/courses/security-ssh-debugging.md
   v1_status: draft
 - id: seeds-agri-inputs-cluster
@@ -2748,12 +2772,23 @@
   home: null
   origin: agent:bio-2026-11-20
 - id: tarot
-  name: Tarot course (12th Arcanum school)
+  name: 'Tarot course (12th Arcanum school; platform course and repo tarot-course)'
+  name_ru: 'Курс по технологии взаимодействия и синергии в системе Таро как области исследования'
+  aliases: ['tarot-course']
   kind: work
   direction: education
-  status: unknown
+  status: active
   v1: maps/courses/tarot.md
   v1_status: draft
+- id: taro-app
+  name: TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)
+  name_ru: TARO — справочник по картам Таро, приложение для Android
+  aliases: [TARO, tech.asrp.tarot]
+  kind: product
+  direction: education
+  status: active
+  since: 2018-04-05
+  origin: agent:2026-11-21
 - id: tatyana-burilova
   name: Tatyana Burilova
   aliases:

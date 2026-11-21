@@ -7218,6 +7218,78 @@
   - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:22
   found_by: agent:fable
   found_at: '2026-11-20'
+- from: tarot
+  to: banchenko-tarot-book-2018
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: 'The platform tarot course has a thread named ''Stream I: Tarot as a science, a brief course on Tarot card reading for beginners'', the
+    title of the 2018 book.'
+  evidence:
+  - ext/tarot-course/knowledge/platform-snapshot/backup-export/threads/005-поток-i-таро-как-наука-краткий-курс-по-гаданию-на-картах-таро-для-начина--ec878a2c
+  found_by: agent:courses-mining
+  found_at: '2026-11-21'
+- from: taro-app
+  to: tarot
+  kind: shared-term
+  weight: 0.3
+  confidence: medium
+  why: Both are the school tarot line; the app is a card reference book, the course teaches the cards.
+  evidence:
+  - ext/TARO/README.md:2
+  found_by: agent:courses-mining
+  found_at: '2026-11-21'
+- from: finsler-geometry
+  to: kokarev-pavlov-book
+  kind: shared-term
+  weight: 0.35
+  confidence: medium
+  why: The old catalogue card says the course is based on Pavlov's research with hypercomplex numbers; the repo course does not cite it.
+  evidence:
+  - sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:5
+  found_by: agent:courses-mining
+  found_at: '2026-11-21'
+- from: finsler-geometry
+  to: hypercomplex-hyperbolic-math
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: Finsler and hypercomplex geometry are the maths behind the hyperbolic-field line; the course could be its teaching outlet, but no text
+    links them.
+  evidence:
+  - sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:6
+  found_by: agent:courses-mining
+  found_at: '2026-11-21'
+- from: breathing-practices
+  to: extrasensory
+  kind: lineage
+  weight: 0.3
+  confidence: medium
+  why: A 2026-07-04 commit adds a breathing supplement taken from the extrasensory course's fixation 4.1 lesson.
+  evidence:
+  - https://github.com/AdvancedScientificResearchProjects/breathing-practices-course/commit/0b59ece
+  found_by: agent:courses-mining
+  found_at: '2026-11-21'
+- from: breathing-practices
+  to: inspira-x
+  kind: semantic
+  weight: 0.25
+  confidence: low
+  why: Same subject (slow breathing); the course is the careful mainstream counterpart and does not mention Inspira-X or its 22 techniques.
+  evidence:
+  - ext/breathing-practices-course/modules/03-slow-breathing/lessons/02-paced-breathing-cadence-comfort-adaptation/content.md:9
+  found_by: agent:courses-mining
+  found_at: '2026-11-21'
+- from: artifacts
+  to: hyperbolic-daat-crystal
+  kind: lineage
+  weight: 0.3
+  confidence: low
+  why: Artifacts lectures (2020) carry the DAAT ver. 2 origin story; the 2026 course treats crystals only as study objects.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:76
+  found_by: agent:courses-mining
+  found_at: '2026-11-21'
 - from: uap-course-agent-team
   to: uap-reverse-engineering
   kind: lineage
