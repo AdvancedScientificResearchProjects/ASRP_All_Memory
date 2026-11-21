@@ -817,3 +817,73 @@ facts:
   origin: agent:2026-11-20
   verified_by: agent:memory-verify-2026-11-21
   note: 'Second run confirms the writer: 20 of 39 days.'
+- id: gfs.prediction-log-site-2026-11-11
+  claim: 'The GFS product page on asrp.tech carries a prediction log ("Validated Predictions and Key Future Forecasts"):
+    13 dated entries 2021-2025 as parsed on 2026-11-11, 2 "Verified", 4 "Not realized", 7 "Pending"; earlier notes count 12
+    (2/3/7) and the difference is unresolved. The entries have no question text, resolution rule, probability, baseline or
+    time-stamp archive.'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/research/asrp/projects/global-forecasting-system.md:17
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/launch/package.md:43
+  - https://asrp.tech/en/projects/global_foresight_system
+  as_of: '2026-11-11'
+  checked: '2026-11-21'
+  external: caveat
+  note: 'basis: ASRP document (agent parse of the live page on 2026-11-11, not re-counted in a browser). Stated by the
+    page; the labels are ASRP''s own.'
+  say_en: The site lists 13 dated dream-based forecasts with ASRP's own labels; there is no scoring rule behind them.
+  say_ru: На сайте 13 датированных прогнозов по снам с метками самой ASRP; правила подсчёта за ними нет.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: gfs.prediction-log-labels-disagree
+  claim: 'The same set of published forecasts is labelled differently on two ASRP surfaces: the site parse gives 2 verified,
+    4 not realized, 7 pending (13), while the 2026 Techstars deck grades 13 forecasts as 2 realized, 4 partial, 4 open, 3
+    not confirmed; an older note counts 12 entries.'
+  status: open
+  source: ext/ASRP_Crowdfunding_Research/research/asrp/projects/global-forecasting-system.md:17
+  also:
+  - sources/knowledge/presentations/outputs/18_Global_Forecasting_System_Presentation_EN.pdf:p10
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP documents compared by an agent; the deck fact is gfs-founder-catalyst-deck-2026.thirteen-forecasts-status-table.
+    Which labelling is current is not settled.'
+  say_en: ASRP's own grading of its published forecasts is not consistent between the site and the deck.
+  say_ru: Собственная оценка опубликованных прогнозов у ASRP не совпадает между сайтом и презентацией.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: gfs.nuclear-flag-contradiction
+  claim: 'The study README says an early flag "matched tactical nuclear use", while the site log lists "Limited Nuclear Use
+    in Europe: Not realized".'
+  status: open
+  source: ext/ASRP_Crowdfunding_Research/research/asrp/projects/global-forecasting-system.md:67
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/launch/package.md:45
+  as_of: '2026-11-11'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP documents compared by an agent on 2026-11-11 (README read at study commit b7817f8).'
+  say_en: Do not cite the nuclear-use forecast either way; ASRP's own sources contradict each other.
+  say_ru: "Прогноз о ядерном применении не цитировать ни в какую сторону: источники ASRP противоречат друг другу."
+  supersedes: null
+  origin: agent:2026-11-21
+- id: gfs.no-scored-track-record
+  claim: 'No GFS forecast is documented as sealed or independently time-stamped before its outcome, settled by a question
+    and source fixed in advance, or scored by a rule announced in advance: the engine stores no prediction record after an
+    analysis, the site log has no scoring rule, the 2026 deck claims no accuracy rate, and ASRP''s own campaign draft says
+    no accuracy figure exists.'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:69
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:73
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:325
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  note: 'basis: ASRP documents (campaign draft, study code analysis); absence across the documents read in this dossier.
+    Related: gfs.analyze-returns-no-id, gfs-founder-catalyst-deck-2026.no-accuracy-claimed.'
+  say_en: GFS has no scored track record; ASRP plans a sealed test to create one.
+  say_ru: У GFS нет оценённой истории прогнозов; ASRP планирует запечатанный тест, чтобы её создать.
+  supersedes: null
+  origin: agent:2026-11-21
