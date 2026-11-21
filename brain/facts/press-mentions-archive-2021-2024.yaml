@@ -257,3 +257,16 @@ facts:
   say_ru: "Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново."
   supersedes: null
   origin: agent:2026-11-20
+- id: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found
+  claim: 'Press (archive metadata). "Insomnia is not a sentence. What to do if you can''t fall asleep?", dated 2023-02-28: outlet not found (self-hosted copy only); the only lead is a secondary bibliography.'
+  status: open
+  source: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:6
+  also:
+  - sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:11
+  as_of: '2026-07-10'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: "Do not cite the 2023 insomnia piece; its outlet is not found."
+  say_ru: "Не ссылаться на материал 2023 года о бессоннице: издание не найдено."
+  supersedes: null
+  origin: agent:2026-11-21

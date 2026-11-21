@@ -3671,3 +3671,30 @@
   status: active
   since: "2025-09-10"
   origin: agent:2026-11-20
+- id: campaign-lucid-dreams
+  name: "Crowdfunding campaign \"Thirty Mornings\" (printed 30-morning dream journal; draft)"
+  name_ru: "Краудфандинговая кампания «Thirty Mornings» (печатный дневник снов на 30 утр; черновик)"
+  aliases: [Thirty Mornings, Тридцать утр]
+  kind: project
+  direction: consciousness-dreams
+  status: planned
+  since: "2026-11-12"
+  origin: agent:2026-11-21
+- id: campaign-dream-shared-week
+  name: "Crowdfunding campaign \"The Shared Week\" (controlled repeat of the 2023 dream-synchronisation pilot; draft)"
+  name_ru: "Краудфандинговая кампания «The Shared Week» (повтор пилота синхронизации снов 2023 года с контролем; черновик)"
+  aliases: [The Shared Week]
+  kind: project
+  direction: consciousness-dreams
+  status: planned
+  since: "2026-11-20"
+  origin: agent:2026-11-21
+- id: campaign-dream-twins-bot
+  name: "Crowdfunding campaign \"Same Night\" (public release of the dream-journal bot with opt-in dream-twin matching; draft)"
+  name_ru: "Краудфандинговая кампания «Same Night» (публичный выпуск бота-дневника снов с поиском «двойника» по согласию; черновик)"
+  aliases: [Same Night, Dream Twins]
+  kind: project
+  direction: consciousness-dreams
+  status: planned
+  since: "2026-11-20"
+  origin: agent:2026-11-21

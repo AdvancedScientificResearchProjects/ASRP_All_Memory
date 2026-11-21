@@ -1,0 +1,30 @@
+entity: campaign-dream-shared-week
+facts:
+- id: campaign-dream-shared-week.stage-2026-11-20
+  claim: 'ASRP document (campaign card). "The Shared Week" is a public repeat of the 2023 dream-synchronisation pilot in which backers become participants, with a control arm, a plan filed publicly before the first night, a blind outside rater and publication of any result; stage: worked up, page in draft, no date; nothing registered, submitted, published or paid. ASRP has no ethics approval for any human study.'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md:5
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md:6
+  - ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/README.md:3
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "We plan a controlled public repeat of our 2023 dream pilot; it needs ethics review first."
+  say_ru: "Мы планируем публичный повтор пилота 2023 года с контрольной группой; сначала нужно этическое одобрение."
+  supersedes: null
+  origin: agent:2026-11-21
+- id: campaign-dream-shared-week.safe-claims
+  claim: 'Agent reading of memory facts. What "The Shared Week" can safely say: in 2023 eight people kept dream diaries and watched one series; reports featuring the group rose from 21 to 55 and lucid dreams fell from 62 to 48; only 4 of 8 kept journals regularly; there was no control group, so the cause is unknown. Ordinary incorporation of shared waking events (continuity hypothesis, day-residue and dream-lag effects) is the mainstream explanation to test against. It should not cite dream-telepathy studies as support, nor the paper''s mechanism sections (electromagnetic linkage, PEMF, cell of seven).'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:136
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/dream-shared-week/story-and-film/story-v1.md:40
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: "In 2023 our dreams changed and we cannot tell you why; this repeat has a control arm."
+  say_ru: "В 2023 году наши сны изменились, и мы не можем сказать почему; в повторе есть контрольная группа."
+  supersedes: null
+  origin: agent:2026-11-21
+  note: "Stated by the dreams-dossier agent from facts banchenko-dream-research.sync-pilot-adherence, pub-dream-synchronisation.lucid-dreams-did-not-rise, pub-dream-synchronisation.literature-check-3-sources."
