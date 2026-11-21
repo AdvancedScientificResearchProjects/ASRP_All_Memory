@@ -384,3 +384,160 @@ facts:
   say_ru: Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
   supersedes: null
   origin: agent:2026-11-20
+- id: uap-reverse-engineering.repo-build-history
+  claim: 'Build history of the public study repository (main, 100 commits on 29 distinct days): initial structure 2026-04-01;
+    10-stage image pipeline and first AI report 2026-04-07; control images and control-test report 2026-04-10; Lazar interview
+    archive 2026-04-14; Chernobrov archive 2026-04-19; Dubna / element 115 archive 2026-04-24; OSINT and people layers 2026-04-26;
+    facts-and-events graph 2026-04-27; corporate / economic layer 2026-04-29; publications catalogue and patrons banner 2026-04-30;
+    privacy hardening 2026-05-03; Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested 2026-05-23;
+    house-template README 2026-07-18; showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.'
+  status: proven
+  basis: ASRP document (git history)
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commits/main
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/12180a4
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/a0ceeaf
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/4e3bc2a
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/4995b46
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/20eb7b5
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/2acd7c1
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/3282656
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/1f21ef3
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/f5c7b4b
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/ab217f1
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/860907e
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/ae0002d
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/f7c3cbc
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/7a538b3
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/321c178
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/4b5823b
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/fa7c3f4
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The UAP study repository was built between April and May 2026 and rewritten as a plain-language showcase in November
+    2026.
+  say_ru: Репозиторий исследования UAP построен в апреле–мае 2026 года и переписан простым языком в ноябре 2026 года.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: uap-reverse-engineering.tracks-eleven
+  claim: 'The front page lists 11 tracks and 1517 tracked files: 1 artefact investigation (the only experiment); archives
+    of outside material on Bob Lazar (interviews 1989-2026), Vadim Chernobrov (Kosmopoisk 1988-2017), Dubna / element 115
+    (ASRP.media JINR interview), Mikhail Gershtein (about 62 interviews) and the PURSUE declassified records; analysis layers
+    for OSINT method, people (an 11-scientists cluster), corporate genealogy (EG&G to Amentum) and cross-archive synthesis;
+    and a catalogue of UAP scientific publications.'
+  status: proven
+  basis: ASRP document
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:100
+  also:
+  - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:44
+  - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:114
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The UAP study is a hub of 11 tracks; one is ASRP's own small experiment, ten collect and analyse public material.
+  say_ru: Исследование UAP — хаб из 11 треков; один — собственный небольшой эксперимент ASRP, десять собирают и разбирают
+    публичные материалы.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: uap-reverse-engineering.patrons-and-course-loop
+  claim: 'The front page carries a patrons banner (asrp.tech/en/patrons, "7 patron tiers"; investment link "pending") and
+    states a commercialisation loop: research, repository, a UAP reverse-engineering course on the Arcanum-12 platform (in
+    development, pending course-page confirmation), an engineering-education licence, then patron and investment income.
+    The page itself calls the loop a stated model, not a result.'
+  status: stated
+  basis: ASRP document
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:218
+  also:
+  - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:32
+  - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:229
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The UAP study asks for patron support and plans a course; neither income nor a live course is documented.
+  say_ru: Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: uap-reverse-engineering.site-listing
+  claim: 'asrp.tech (crawl 2026-07-09) lists the "UAP Reverse Engineering Study" as Active, a "multidisciplinary research framework
+    for analysis and theoretical reconstruction of UAP technologies", with a GitHub link under the old repository name UAP_Reverse_Engineering_Study.'
+  status: proven
+  basis: ASRP document (website)
+  source: sources/website-content/tech/pages/researches/content.en.md:11
+  also:
+  - sources/website-content/tech/pages/projects/content.en.md:24
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: The ASRP site lists the UAP study as an active research framework.
+  say_ru: Сайт ASRP показывает исследование UAP как активную исследовательскую программу.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: uap-reverse-engineering.site-hybrid-materials-wording
+  claim: 'The asrp.tech research page, as read by the funding dossier on 11 Nov 2026, says "Preliminary results indicate complex
+    hybrid materials ... biotechnological integration". No material measurement of the object exists, and the study''s own
+    control test places the picture inside the range of echinoid fossils.'
+  status: stated
+  basis: ASRP document (website, as quoted by the funding dossier)
+  source: ext/ASRP_Crowdfunding_Research/research/asrp/projects/uap-reverse-engineering.md:57
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/uap-archive-book/launch/package.md:33
+  as_of: '2026-11-11'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: Do not repeat the site's "hybrid materials" wording; no material has been measured.
+  say_ru: Не повторять формулировку сайта о «гибридных материалах»; материал никто не измерял.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: uap-reverse-engineering.personal-data-paths
+  claim: 'Personal data in the public repository (names not copied here): the names of the three session participants appear
+    in analysis/ecp_validation_report.md, analysis/cross_comparison.md, experiments/protocol_ecp.md, the three file names
+    and texts in reports/percipient_reports/, charts/ecp_reference_validation_matrix.svg, charts/ecp_response_agreement_matrix.svg,
+    charts/mermaid/retry_1.mmd and .svg, mermaid/charts-root/retry_1.mmd and .svg, graph/fragments/agentD_track1.py, graph/fragments/agentC_osint_people.py,
+    graph/build_blueprint.py, graph/uap_kumu.json, graph/README.md and archive/README_2026-11-19_pre-showcase.md; one percipient
+    sketch (data/raw/percipient-sketches/) may not be reproduced without consent; bob-lazar-archive/analysis/FINAL_REVIEW.md:74
+    holds a personal commit-author address. The memory mirror sources/research-hub/studies/uap-reverse-engineering/ holds
+    the same files.'
+  status: proven
+  basis: ASRP document (counted 2026-11-21, paths only)
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/data/raw/percipient-sketches/INVENTORY.md:20
+  also:
+  - ext/ASRP_UAP_Reverse_Engineering_Study/analysis/ecp_validation_report.md:36
+  - ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/FINAL_REVIEW.md:74
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: The public UAP repository still names session participants; consent or pseudonyms are needed.
+  say_ru: Публичный репозиторий UAP всё ещё называет участников сессии; нужны согласия или псевдонимы.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: uap-reverse-engineering.repo-privacy-hardening-2026-05-03
+  claim: 'Commit 860907e (2026-05-03, "v7 privacy hardening") deleted a team member''s raw notes, redacted a home address
+    and renamed a classification tier across 18 files; the git history was not rewritten, so earlier commits of the public
+    repository still contain the removed text.'
+  status: proven
+  basis: ASRP document (git history)
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/860907e
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: Earlier privacy fixes in the UAP repository left the removed text in git history.
+  say_ru: Прежние правки приватности в репозитории UAP оставили удалённый текст в истории git.
+  supersedes: null
+  origin: agent:2026-11-21
+- id: uap-reverse-engineering.executive-scans
+  claim: 'Track 7 (corporate / economic analysis) includes perception-protocol ("HSP") scans of two named executives of a
+    listed US defence contractor, under a written corporate-scan protocol; these are percipient impressions about living
+    people, not documents.'
+  status: proven
+  basis: ASRP document
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:108
+  also:
+  - ext/ASRP_UAP_Reverse_Engineering_Study/experiments/protocol_corporate_scan.md:1
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: Never cite the executive "scans" outside; they are impressions about living people.
+  say_ru: Никогда не цитировать «сканы» руководителей вовне; это впечатления о живых людях.
+  supersedes: null
+  origin: agent:2026-11-21

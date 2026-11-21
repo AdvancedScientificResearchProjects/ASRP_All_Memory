@@ -1,0 +1,18 @@
+entity: uap-proof-of-concept-berlin-2026
+facts:
+- id: uap-proof-of-concept-berlin-2026.site-listing
+  claim: 'The asrp.tech events page (crawl 2026-07-09) lists "Unidentified Aerial Phenomena: Proof of Concept for a New Class
+    of Energy and Propulsion Technologies", Berlin, 21 May 2026, with one outside speaker, and names four ASRP team members
+    as participants. What ASRP did there (talk, attendance) is not documented.'
+  status: stated
+  basis: ASRP document (website)
+  source: sources/website-content/tech/pages/events/content.en.md:31
+  also:
+  - sources/website-content/tech/pages/events/content.en.md:35
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: ASRP team members are listed as participants of a UAP session in Berlin on 21 May 2026.
+  say_ru: Члены команды ASRP указаны участниками сессии по UAP в Берлине 21 мая 2026 года.
+  supersedes: null
+  origin: agent:2026-11-21
