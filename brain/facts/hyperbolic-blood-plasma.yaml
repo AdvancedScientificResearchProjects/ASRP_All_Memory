@@ -569,16 +569,16 @@ facts:
   origin: corner:hyperbolic-blood-plasma:t-main
 - id: hyperbolic-blood-plasma.k-evidence
   claim: 'Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises, 5
-    of them rest only on E0–E1; core 74 (67 on the source''s own text); 20 failed the strict check.'
+    of them rest only on E0–E1; core 74 (67 on the source''s own text); 23 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1; core 74 (67 on the source''s own text); 20 failed the strict check.'
+    5 of them rest only on E0–E1; core 74 (67 on the source''s own text); 23 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-blood-plasma: 291 выводов (E0 87, E1 204, E2 0, E3 0, E4 0); критичных посылок 5, из них
-    5 держатся только на E0–E1; ядро 74 (на тексте источника 67); строгую проверку не прошли 20.'
+    5 держатся только на E0–E1; ядро 74 (на тексте источника 67); строгую проверку не прошли 23.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-blood-plasma

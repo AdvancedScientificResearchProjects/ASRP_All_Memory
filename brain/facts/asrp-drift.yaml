@@ -306,16 +306,16 @@ facts:
   origin: corner:asrp-drift:t-main
 - id: asrp-drift.k-evidence
   claim: 'Knowledge corner asrp-drift: 148 findings (E0 109, E1 39, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
-    only on E0–E1; core 24 (3 on the source''s own text); 8 failed the strict check.'
+    only on E0–E1; core 24 (3 on the source''s own text); 10 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/asrp-drift/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner asrp-drift: 148 findings (E0 109, E1 39, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
-    only on E0–E1; core 24 (3 on the source''s own text); 8 failed the strict check.'
+    only on E0–E1; core 24 (3 on the source''s own text); 10 failed the strict check.'
   say_ru: 'Уголок знаний asrp-drift: 148 выводов (E0 109, E1 39, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся
-    только на E0–E1; ядро 24 (на тексте источника 3); строгую проверку не прошли 8.'
+    только на E0–E1; ядро 24 (на тексте источника 3); строгую проверку не прошли 10.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:asrp-drift

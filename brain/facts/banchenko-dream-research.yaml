@@ -290,16 +290,16 @@ facts:
   origin: corner:banchenko-dream-research:t-main
 - id: banchenko-dream-research.k-evidence
   claim: 'Knowledge corner banchenko-dream-research: 263 findings (E0 64, E1 199, E2 0, E3 0, E4 0); 4 critical premises,
-    4 of them rest only on E0–E1; core 19 (12 on the source''s own text); 4 failed the strict check.'
+    4 of them rest only on E0–E1; core 19 (12 on the source''s own text); 9 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/banchenko-dream-research/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner banchenko-dream-research: 263 findings (E0 64, E1 199, E2 0, E3 0, E4 0); 4 critical premises,
-    4 of them rest only on E0–E1; core 19 (12 on the source''s own text); 4 failed the strict check.'
+    4 of them rest only on E0–E1; core 19 (12 on the source''s own text); 9 failed the strict check.'
   say_ru: 'Уголок знаний banchenko-dream-research: 263 выводов (E0 64, E1 199, E2 0, E3 0, E4 0); критичных посылок 4, из
-    них 4 держатся только на E0–E1; ядро 19 (на тексте источника 12); строгую проверку не прошли 4.'
+    них 4 держатся только на E0–E1; ядро 19 (на тексте источника 12); строгую проверку не прошли 9.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:banchenko-dream-research

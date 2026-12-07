@@ -294,16 +294,16 @@ facts:
   origin: corner:global-forecasting-system:t-main
 - id: global-forecasting-system.k-evidence
   claim: 'Knowledge corner global-forecasting-system: 702 findings (E0 26, E1 676, E2 0, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1; core 71 (5 on the source''s own text); 3 failed the strict check.'
+    5 of them rest only on E0–E1; core 71 (5 on the source''s own text); 5 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/global-forecasting-system/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner global-forecasting-system: 702 findings (E0 26, E1 676, E2 0, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1; core 71 (5 on the source''s own text); 3 failed the strict check.'
+    5 of them rest only on E0–E1; core 71 (5 on the source''s own text); 5 failed the strict check.'
   say_ru: 'Уголок знаний global-forecasting-system: 702 выводов (E0 26, E1 676, E2 0, E3 0, E4 0); критичных посылок 5, из
-    них 5 держатся только на E0–E1; ядро 71 (на тексте источника 5); строгую проверку не прошли 3.'
+    них 5 держатся только на E0–E1; ядро 71 (на тексте источника 5); строгую проверку не прошли 5.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:global-forecasting-system
