@@ -1,0 +1,22 @@
+standard: asrp-knowledge/1.0
+corner: demo-corner
+thesis:
+  id: t-main
+  claim_en: "Demo thesis."
+  claim_ru: "Демо-тезис."
+premises:
+  - id: p-1
+    claim_en: "Alpha rises."
+    claim_ru: "Альфа растёт."
+    role: premise
+    critical: true
+    rests_on:
+      - {finding: f-alpha, relation: supports}
+      - {finding: "other-corner:f-x", relation: hypothesis_source}
+  - id: p-2
+    claim_en: "Own work agrees."
+    claim_ru: "Своя работа согласна."
+    role: context
+    critical: false
+    rests_on:
+      - {finding: f-own, relation: supports}
