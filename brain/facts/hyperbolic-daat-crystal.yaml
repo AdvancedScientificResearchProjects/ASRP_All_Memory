@@ -719,19 +719,19 @@ facts:
   supersedes: null
   origin: corner:hyperbolic-daat-crystal:p-5-centre-to-assembly-point
 - id: hyperbolic-daat-crystal.k-sources
-  claim: 'Core of hyperbolic-daat-crystal rests on 34 sources, 8 of them ASRP''s own; appraised 34 (read: abstract 14, full-text
-    15, metadata 5; source level: E0 13, E1 15, E2 6; citation fidelity: matches 22, misreported 1, not-checked 9, overstated
+  claim: 'Core of hyperbolic-daat-crystal rests on 34 sources, 8 of them ASRP''s own; appraised 34 (read: abstract 13, full-text
+    16, metadata 5; source level: E0 13, E1 15, E2 6; citation fidelity: matches 22, misreported 1, not-checked 9, overstated
     2); follow-up: contested 5, failed-replication 1, not-tested 13, replicated 1, unknown 6.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Core of hyperbolic-daat-crystal rests on 34 sources, 8 of them ASRP''s own; appraised 34 (read: abstract 14, full-text
-    15, metadata 5; source level: E0 13, E1 15, E2 6; citation fidelity: matches 22, misreported 1, not-checked 9, overstated
+  say_en: 'Core of hyperbolic-daat-crystal rests on 34 sources, 8 of them ASRP''s own; appraised 34 (read: abstract 13, full-text
+    16, metadata 5; source level: E0 13, E1 15, E2 6; citation fidelity: matches 22, misreported 1, not-checked 9, overstated
     2); follow-up: contested 5, failed-replication 1, not-tested 13, replicated 1, unknown 6.'
   say_ru: 'Ядро hyperbolic-daat-crystal опирается на 34 источников, из них собственных ASRP 8; оценено 34 (прочитано: abstract
-    14, full-text 15, metadata 5; уровень источников: E0 13, E1 15, E2 6; верность цитирования: matches 22, misreported 1,
+    13, full-text 16, metadata 5; уровень источников: E0 13, E1 15, E2 6; верность цитирования: matches 22, misreported 1,
     not-checked 9, overstated 2); судьба источников: contested 5, failed-replication 1, not-tested 13, replicated 1, unknown
     6.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.

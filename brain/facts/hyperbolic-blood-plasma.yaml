@@ -674,17 +674,17 @@ facts:
   origin: corner:hyperbolic-blood-plasma:p-image-metrics-not-a-test
 - id: hyperbolic-blood-plasma.k-sources
   claim: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text
-    19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: none.'
+    19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text
-    19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: none.'
+    19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
   say_ru: 'Ядро hyperbolic-blood-plasma опирается на 20 источников, из них собственных ASRP 20; оценено 20 (прочитано: abstract
     1, full-text 19; уровень источников: E0 19, E1 1; верность цитирования: matches 19, not-checked 1); судьба источников:
-    none.'
+    unknown 1.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
   supersedes: null
   origin: corner:hyperbolic-blood-plasma

@@ -268,16 +268,16 @@ facts:
   origin: corner:gms:t-main
 - id: gms.k-evidence
   claim: 'Knowledge corner gms: 99 findings (E0 13, E1 86, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
-    E0–E1; core 54 (6 on the source''s own text); 8 failed the strict check.'
+    E0–E1; core 54 (10 on the source''s own text); 8 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/gms/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner gms: 99 findings (E0 13, E1 86, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
-    E0–E1; core 54 (6 on the source''s own text); 8 failed the strict check.'
+    E0–E1; core 54 (10 on the source''s own text); 8 failed the strict check.'
   say_ru: 'Уголок знаний gms: 99 выводов (E0 13, E1 86, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только на
-    E0–E1; ядро 54 (на тексте источника 6); строгую проверку не прошли 8.'
+    E0–E1; ядро 54 (на тексте источника 10); строгую проверку не прошли 8.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:gms
@@ -359,18 +359,18 @@ facts:
   supersedes: null
   origin: corner:gms:p-5-claimed-vs-proven
 - id: gms.k-sources
-  claim: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: abstract 1, full-text 7, metadata 2;
-    source level: E0 2, E1 8; citation fidelity: matches 7, not-checked 3); follow-up: not-tested 1, unknown 2.'
+  claim: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: full-text 8, metadata 2; source level:
+    E0 2, E1 8; citation fidelity: matches 7, not-checked 2, overstated 1); follow-up: not-tested 1, unknown 9.'
   status: stated
   source: sources/research-hub/studies/gms/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: abstract 1, full-text 7, metadata
-    2; source level: E0 2, E1 8; citation fidelity: matches 7, not-checked 3); follow-up: not-tested 1, unknown 2.'
-  say_ru: 'Ядро gms опирается на 10 источников, из них собственных ASRP 10; оценено 10 (прочитано: abstract 1, full-text 7,
-    metadata 2; уровень источников: E0 2, E1 8; верность цитирования: matches 7, not-checked 3); судьба источников: not-tested
-    1, unknown 2.'
+  say_en: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: full-text 8, metadata 2; source level:
+    E0 2, E1 8; citation fidelity: matches 7, not-checked 2, overstated 1); follow-up: not-tested 1, unknown 9.'
+  say_ru: 'Ядро gms опирается на 10 источников, из них собственных ASRP 10; оценено 10 (прочитано: full-text 8, metadata 2;
+    уровень источников: E0 2, E1 8; верность цитирования: matches 7, not-checked 2, overstated 1); судьба источников: not-tested
+    1, unknown 9.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
   supersedes: null
   origin: corner:gms

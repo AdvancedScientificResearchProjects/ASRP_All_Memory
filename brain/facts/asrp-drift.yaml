@@ -390,18 +390,18 @@ facts:
   supersedes: null
   origin: corner:asrp-drift:p-nothing-shown
 - id: asrp-drift.k-sources
-  claim: 'Core of asrp-drift rests on 5 sources, 5 of them ASRP''s own; appraised 5 (read: abstract 1, full-text 1, metadata
-    3; source level: E0 4, E1 1; citation fidelity: matches 2, not-checked 3); follow-up: not-tested 1.'
+  claim: 'Core of asrp-drift rests on 5 sources, 5 of them ASRP''s own; appraised 5 (read: full-text 2, metadata 3; source
+    level: E0 4, E1 1; citation fidelity: matches 2, not-checked 3); follow-up: not-tested 1, unknown 3.'
   status: stated
   source: sources/research-hub/studies/asrp-drift/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Core of asrp-drift rests on 5 sources, 5 of them ASRP''s own; appraised 5 (read: abstract 1, full-text 1, metadata
-    3; source level: E0 4, E1 1; citation fidelity: matches 2, not-checked 3); follow-up: not-tested 1.'
-  say_ru: 'Ядро asrp-drift опирается на 5 источников, из них собственных ASRP 5; оценено 5 (прочитано: abstract 1, full-text
-    1, metadata 3; уровень источников: E0 4, E1 1; верность цитирования: matches 2, not-checked 3); судьба источников: not-tested
-    1.'
+  say_en: 'Core of asrp-drift rests on 5 sources, 5 of them ASRP''s own; appraised 5 (read: full-text 2, metadata 3; source
+    level: E0 4, E1 1; citation fidelity: matches 2, not-checked 3); follow-up: not-tested 1, unknown 3.'
+  say_ru: 'Ядро asrp-drift опирается на 5 источников, из них собственных ASRP 5; оценено 5 (прочитано: full-text 2, metadata
+    3; уровень источников: E0 4, E1 1; верность цитирования: matches 2, not-checked 3); судьба источников: not-tested 1, unknown
+    3.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
   supersedes: null
   origin: corner:asrp-drift
