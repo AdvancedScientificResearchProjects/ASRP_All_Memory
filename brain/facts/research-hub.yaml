@@ -149,3 +149,1575 @@ facts:
   note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:research-hub:t-hub-reports
+- id: research-hub.kc-hfield-shifts-kinetics-across-substrates
+  claim: One H-field (hyperbolic emitter) mechanism shifts the kinetics of unrelated biological systems (seeds, blood plasma,
+    yeast, human autonomic state), and this convergence is hard to explain by substrate-specific artefacts.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 5 studies): One H-field (hyperbolic emitter) mechanism shifts the kinetics of unrelated
+    biological systems (seeds, blood plasma, yeast, human autonomic state), and this convergence is hard to explain by substrate-specific
+    artefacts. — agree: hyperbolic-platform, hyperbolic-saccharomyces; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma,
+    hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 5): Одно и то же H-поле (гиперболический эмиттер) смещает
+    кинетику несвязанных биологических систем (семена, плазма крови, дрожжи, вегетативное состояние человека), и такую сходимость
+    трудно объяснить артефактами конкретного субстрата. — согласны: hyperbolic-platform, hyperbolic-saccharomyces; подрывают:
+    hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-hfield-shifts-kinetics-across-substrates (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-hfield-shifts-kinetics-across-substrates
+- id: research-hub.kc-channel19-accelerates-channel21-decelerates
+  claim: Emitter channel 19 accelerates and channel 21 decelerates biological process time (earlier or faster change under
+    CH19, delayed or slower under CH21).
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:71
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): Emitter channel 19 accelerates and channel 21 decelerates biological
+    process time (earlier or faster change under CH19, delayed or slower under CH21). — agree: hyperbolic-blood-plasma, hyperbolic-daat-crystal,
+    hyperbolic-saccharomyces; undermine: hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Канал 19 эмиттера ускоряет, а канал 21 замедляет
+    время биологических процессов (быстрее при CH19, медленнее при CH21). — согласны: hyperbolic-blood-plasma, hyperbolic-daat-crystal,
+    hyperbolic-saccharomyces; подрывают: hyperbolic-saccharomyces.'
+  note: Hub claim registry c-channel19-accelerates-channel21-decelerates (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-channel19-accelerates-channel21-decelerates
+- id: research-hub.kc-channel-meaning-undefined
+  claim: 'The channel numbers (17, 19, 21) have no stated physical specification: they are labels whose direction of effect
+    comes from one internal source, not from a documented physical parameter.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:111
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): The channel numbers (17, 19, 21) have no stated physical specification:
+    they are labels whose direction of effect comes from one internal source, not from a documented physical parameter. —
+    agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): У номеров каналов (17, 19, 21) нет заявленной
+    физической спецификации: это метки, направление эффекта которых взято из одного внутреннего источника, а не из документированного
+    физического параметра. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform,
+    hyperbolic-saccharomyces.'
+  note: Hub claim registry c-channel-meaning-undefined (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-channel-meaning-undefined
+- id: research-hub.kc-yeast-ch17-more-cells
+  claim: Under emitter channel 17, S. cerevisiae shows about 83% more cells than control (205 against 112 per field) in cycles
+    2-3, and channel 21 about 21% fewer.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:139
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 4 studies): Under emitter channel 17, S. cerevisiae shows about 83% more cells than
+    control (205 against 112 per field) in cycles 2-3, and channel 21 about 21% fewer. — agree: hyperbolic-agricultural, hyperbolic-daat-crystal,
+    hyperbolic-platform, hyperbolic-saccharomyces; undermine: hyperbolic-daat-crystal, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 4): При канале 17 эмиттера у S. cerevisiae примерно
+    на 83% больше клеток, чем в контроле (205 против 112 на поле) в циклах 2-3, а при канале 21 - примерно на 21% меньше.
+    — согласны: hyperbolic-agricultural, hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces; подрывают:
+    hyperbolic-daat-crystal, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-yeast-ch17-more-cells (ADR-0007 D3); members are findings in the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-yeast-ch17-more-cells
+- id: research-hub.kc-plasma-ch19-more-clotting
+  claim: Blood plasma exposed to emitter channel 19 clots more or faster than control (78% against 65%), and channel 21 less
+    (41%), as detected by blinded image classification.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:195
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 4 studies): Blood plasma exposed to emitter channel 19 clots more or faster than
+    control (78% against 65%), and channel 21 less (41%), as detected by blinded image classification. — agree: hyperbolic-blood-plasma,
+    hyperbolic-daat-crystal, hyperbolic-platform; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal,
+    hyperbolic-platform.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 4): Плазма крови при канале 19 эмиттера сворачивается
+    больше или быстрее контроля (78% против 65%), а при канале 21 - меньше (41%), что выявлено слепой классификацией изображений.
+    — согласны: hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform; подрывают: hyperbolic-agricultural,
+    hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform.'
+  note: Hub claim registry c-plasma-ch19-more-clotting (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-plasma-ch19-more-clotting
+- id: research-hub.kc-ch17-raises-plant-growth
+  claim: Emitter channel 17 (with CH19) raises plant growth or tissue-structure measures in treated seedlings and leaves against
+    control.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:241
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): Emitter channel 17 (with CH19) raises plant growth or tissue-structure
+    measures in treated seedlings and leaves against control. — agree: hyperbolic-agricultural, hyperbolic-daat-crystal; undermine:
+    hyperbolic-agricultural.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Канал 17 (вместе с CH19) повышает показатели роста
+    или структуры тканей у обработанных проростков и листьев по сравнению с контролем. — согласны: hyperbolic-agricultural,
+    hyperbolic-daat-crystal; подрывают: hyperbolic-agricultural.'
+  note: Hub claim registry c-ch17-raises-plant-growth (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-ch17-raises-plant-growth
+- id: research-hub.kc-no-direct-primary-endpoint-measured
+  claim: None of the hyperbolic-field studies has measured its direct primary endpoint under the emitter (clotting time and
+    fibrinogen, fermentation and viability, growth and yield in the trial, HRV in humans); only proxy or image-based signals
+    exist.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:279
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): None of the hyperbolic-field studies has measured its direct primary
+    endpoint under the emitter (clotting time and fibrinogen, fermentation and viability, growth and yield in the trial, HRV
+    in humans); only proxy or image-based signals exist. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal,
+    hyperbolic-platform, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): Ни в одном из исследований гиперболического
+    поля не измерена прямая первичная конечная точка под эмиттером (время свёртывания и фибриноген, брожение и жизнеспособность,
+    рост и урожай в испытании, ВСР у людей); есть лишь косвенные сигналы по изображениям. — согласны: hyperbolic-agricultural,
+    hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-no-direct-primary-endpoint-measured (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-no-direct-primary-endpoint-measured
+- id: research-hub.kc-all-asrp-results-preliminary-not-confirmatory
+  claim: All ASRP hyperbolic-field results (plasma, yeast, plants, human) are preliminary or exploratory (tier C); none is
+    confirmatory.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:313
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): All ASRP hyperbolic-field results (plasma, yeast, plants, human) are
+    preliminary or exploratory (tier C); none is confirmatory. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma,
+    hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): Все результаты ASRP по гиперболическому полю
+    (плазма, дрожжи, растения, человек) предварительные или поисковые (уровень C); подтверждающих нет. — согласны: hyperbolic-agricultural,
+    hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-all-asrp-results-preliminary-not-confirmatory (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-all-asrp-results-preliminary-not-confirmatory
+- id: research-hub.kc-preregistration-before-data-not-established
+  claim: The hyperbolic-field studies were preregistered on OSF before data collection and their registered primary outcomes
+    were then tested.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:339
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 5 studies): The hyperbolic-field studies were preregistered on OSF before data collection
+    and their registered primary outcomes were then tested. — agree: hyperbolic-blood-plasma, hyperbolic-saccharomyces; undermine:
+    hyperbolic-blood-plasma, hyperbolic-saccharomyces; qualify: hyperbolic-agricultural, hyperbolic-daat-crystal, hyperbolic-platform.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 5): Исследования гиперболического поля были предварительно
+    зарегистрированы на OSF до сбора данных, и затем проверялись зарегистрированные первичные исходы. — согласны: hyperbolic-blood-plasma,
+    hyperbolic-saccharomyces; подрывают: hyperbolic-blood-plasma, hyperbolic-saccharomyces; уточняют: hyperbolic-agricultural,
+    hyperbolic-daat-crystal, hyperbolic-platform.'
+  note: Hub claim registry c-preregistration-before-data-not-established (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-preregistration-before-data-not-established
+- id: research-hub.kc-patent-exam-stage-substantive-examination
+  claim: Patent application KZ 2025/1095.1 is in substantive examination.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:379
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 5 studies): Patent application KZ 2025/1095.1 is in substantive examination. — agree:
+    hyperbolic-daat-crystal, hyperbolic-saccharomyces; undermine: hyperbolic-agricultural, hyperbolic-platform; qualify: hyperbolic-blood-plasma.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 5): Заявка KZ 2025/1095.1 находится на стадии экспертизы
+    по существу. — согласны: hyperbolic-daat-crystal, hyperbolic-saccharomyces; подрывают: hyperbolic-agricultural, hyperbolic-platform;
+    уточняют: hyperbolic-blood-plasma.'
+  note: Hub claim registry c-patent-exam-stage-substantive-examination (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-patent-exam-stage-substantive-examination
+- id: research-hub.kc-no-independent-replication-all-in-house
+  claim: All evidence for the hyperbolic emitter effects comes from one ASRP group chain (overlapping authors, self-registered
+    DOI); no independent laboratory has replicated any effect.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:407
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): All evidence for the hyperbolic emitter effects comes from one ASRP group
+    chain (overlapping authors, self-registered DOI); no independent laboratory has replicated any effect. — agree: hyperbolic-agricultural,
+    hyperbolic-daat-crystal, hyperbolic-platform.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Все свидетельства эффектов гиперболического
+    эмиттера происходят из одной цепочки группы ASRP (пересекающиеся авторы, собственные DOI); ни одна независимая лаборатория
+    не воспроизвела эффект. — согласны: hyperbolic-agricultural, hyperbolic-daat-crystal, hyperbolic-platform.'
+  note: Hub claim registry c-no-independent-replication-all-in-house (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-no-independent-replication-all-in-house
+- id: research-hub.kc-hyperbolic-field-theory-supports-biological-effect
+  claim: The Pavlov-Kokarev hyperbolic-field theory gives an independent physical basis for the emitter's effect on living
+    systems.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:427
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): The Pavlov-Kokarev hyperbolic-field theory gives an independent physical
+    basis for the emitter''s effect on living systems. — agree: hyperbolic-platform; undermine: hyperbolic-daat-crystal.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Теория гиперболических полей Павлова-Кокарева даёт
+    независимую физическую основу для действия эмиттера на живые системы. — согласны: hyperbolic-platform; подрывают: hyperbolic-daat-crystal.'
+  note: Hub claim registry c-hyperbolic-field-theory-supports-biological-effect (ADR-0007 D3); members are findings in the
+    study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-hyperbolic-field-theory-supports-biological-effect
+- id: research-hub.kc-dream-sync-changes-dream-content
+  claim: In the 8-person pilot, waking-state group synchronisation (co-viewing a series) was followed by more group-featuring
+    dreams (21 to 55) and more recorded dreams (164 to 202).
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:457
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): In the 8-person pilot, waking-state group synchronisation (co-viewing
+    a series) was followed by more group-featuring dreams (21 to 55) and more recorded dreams (164 to 202). — agree: banchenko-dream-research,
+    research-hub; undermine: banchenko-dream-research.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): В пилоте на 8 участников после синхронизации в бодрствовании
+    (совместный просмотр сериала) выросло число снов с участием группы (с 21 до 55) и общее число записанных снов (со 164
+    до 202). — согласны: banchenko-dream-research, research-hub; подрывают: banchenko-dream-research.'
+  note: Hub claim registry c-dream-sync-changes-dream-content (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-dream-sync-changes-dream-content
+- id: research-hub.kc-dream-sync-pilot-confounded-no-control
+  claim: The dream-synchronisation pilot has no control group, and diary training, growing journaling discipline and partial
+    attendance (5 of 8 attended, 4 kept diaries regularly) could explain the rise in dream counts and content, so causation
+    by synchronisation is not shown.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:496
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): The dream-synchronisation pilot has no control group, and diary training,
+    growing journaling discipline and partial attendance (5 of 8 attended, 4 kept diaries regularly) could explain the rise
+    in dream counts and content, so causation by synchronisation is not shown. — agree: banchenko-dream-research, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): В пилоте синхронизации снов нет контрольной
+    группы; тренировка запоминания снов, растущая дисциплина дневника и неполная посещаемость (5 из 8 ходили на просмотры,
+    4 регулярно вели дневник) могут объяснить рост числа и содержания снов, так что причинность синхронизации не показана.
+    — согласны: banchenko-dream-research, research-hub.'
+  note: Hub claim registry c-dream-sync-pilot-confounded-no-control (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-dream-sync-pilot-confounded-no-control
+- id: research-hub.kc-sync-pilot-measured-no-brain-signal
+  claim: The dream-sync pilot measured no brain, EM or physiological signal; "synchronisation" means doing the same activity
+    at the same time and results are diary counts, so it does not show inter-brain synchrony, and inter-person synchrony in
+    general does not prove a shared subjective state.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:527
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The dream-sync pilot measured no brain, EM or physiological signal; "synchronisation"
+    means doing the same activity at the same time and results are diary counts, so it does not show inter-brain synchrony,
+    and inter-person synchrony in general does not prove a shared subjective state. — agree: axionetic-art, banchenko-dream-research,
+    research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): В пилоте синхронизации снов не измерялся ни
+    мозговой, ни ЭМ, ни физиологический сигнал; «синхронизация» — это одновременное одинаковое действие, а результаты — подсчёты
+    по дневникам, так что межмозговая синхронность не показана; и вообще синхронность между людьми не доказывает общего субъективного
+    состояния. — согласны: axionetic-art, banchenko-dream-research, research-hub.'
+  note: Hub claim registry c-sync-pilot-measured-no-brain-signal (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-sync-pilot-measured-no-brain-signal
+- id: research-hub.kc-em-schumann-mechanism-is-hypothesis
+  claim: The proposed mechanism of dream synchronisation (shared electromagnetic or Schumann-resonance channel, optical signalling,
+    dreaming cells) is a hypothesis taken from outside literature; no study here tests it, and the whitepaper theory built
+    on it (quantum intelligences) is also untested.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:553
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The proposed mechanism of dream synchronisation (shared electromagnetic
+    or Schumann-resonance channel, optical signalling, dreaming cells) is a hypothesis taken from outside literature; no study
+    here tests it, and the whitepaper theory built on it (quantum intelligences) is also untested. — agree: banchenko-dream-research,
+    gms, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Предложенный механизм синхронизации снов (общий
+    электромагнитный канал или резонанс Шумана, оптическая сигнализация, «клетки сновидцев») — гипотеза из внешней литературы;
+    ни одно исследование здесь его не проверяет, а построенная на нём теория белой книги (квантовые интеллекты) тоже не проверена.
+    — согласны: banchenko-dream-research, gms, research-hub.'
+  note: Hub claim registry c-em-schumann-mechanism-is-hypothesis (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-em-schumann-mechanism-is-hypothesis
+- id: research-hub.kc-banchenko-algorithm-induces-lucid-dreams
+  claim: 'The Banchenko algorithm induces lucid dreams with high probability and works for anyone: reported from 18 volunteers,
+    of whom 11 dropped out and 7 completed, with success judged by self-report.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:588
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): The Banchenko algorithm induces lucid dreams with high probability and
+    works for anyone: reported from 18 volunteers, of whom 11 dropped out and 7 completed, with success judged by self-report.
+    — agree: asrp-drift, axionetic-art, banchenko-dream-research, global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): Алгоритм Банченко с высокой вероятностью вызывает
+    осознанные сны и работает для всех: заявлено по 18 добровольцам, из которых 11 выбыли и 7 завершили, а успех оценён по
+    самоотчётам. — согласны: asrp-drift, axionetic-art, banchenko-dream-research, global-forecasting-system, research-hub.'
+  note: Hub claim registry c-banchenko-algorithm-induces-lucid-dreams (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-banchenko-algorithm-induces-lucid-dreams
+- id: research-hub.kc-lucid-dreams-judged-without-eeg
+  claim: Lucid dreams in the ASRP studies are judged by self-report (Tholey criteria, diaries) without EEG or other physiological
+    confirmation; the authors themselves say EEG is needed to confirm.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:639
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): Lucid dreams in the ASRP studies are judged by self-report (Tholey criteria,
+    diaries) without EEG or other physiological confirmation; the authors themselves say EEG is needed to confirm. — agree:
+    banchenko-dream-research, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Осознанные сны в исследованиях ASRP определяются
+    по самоотчёту (критерии Толея, дневники) без ЭЭГ и иного физиологического подтверждения; сами авторы говорят, что для
+    подтверждения нужна ЭЭГ. — согласны: banchenko-dream-research, research-hub.'
+  note: Hub claim registry c-lucid-dreams-judged-without-eeg (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-lucid-dreams-judged-without-eeg
+- id: research-hub.kc-eeg-states-of-consciousness-measurable
+  claim: EEG features can characterise and objectify states of consciousness (lucid dream, meditation, "spiritual state")
+    so that they can be tokenised and transferred; the EEG-methods literature says EEG alone does not directly measure consciousness.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:662
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): EEG features can characterise and objectify states of consciousness (lucid
+    dream, meditation, "spiritual state") so that they can be tokenised and transferred; the EEG-methods literature says EEG
+    alone does not directly measure consciousness. — agree: gms, research-hub; undermine: axionetic-art.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Признаки ЭЭГ позволяют характеризовать и объективировать
+    состояния сознания (осознанный сон, медитация, «духовное состояние»), так что их можно токенизировать и передавать; методическая
+    литература говорит, что ЭЭГ сама по себе напрямую сознание не измеряет. — согласны: gms, research-hub; подрывают: axionetic-art.'
+  note: Hub claim registry c-eeg-states-of-consciousness-measurable (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-eeg-states-of-consciousness-measurable
+- id: research-hub.kc-grivtsova-alpha-method-weak-design
+  claim: The Grivtsova EEG-to-audio alpha-correction method rests on one single-centre, uncontrolled study of 25 mixed patients
+    with showcased subsets and attrition; the paper itself says a larger group and rigorous lab studies are needed.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:698
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): The Grivtsova EEG-to-audio alpha-correction method rests on one single-centre,
+    uncontrolled study of 25 mixed patients with showcased subsets and attrition; the paper itself says a larger group and
+    rigorous lab studies are needed. — agree: asrp-drift, research-hub; undermine: research-hub.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Метод коррекции альфа-ритма Гривцовой (ЭЭГ в аудио)
+    опирается на одно одноцентровое неконтролируемое исследование 25 разнородных пациентов с показанными подгруппами и выбыванием;
+    сама статья говорит, что нужны большая группа и строгие лабораторные исследования. — согласны: asrp-drift, research-hub;
+    подрывают: research-hub.'
+  note: Hub claim registry c-grivtsova-alpha-method-weak-design (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-grivtsova-alpha-method-weak-design
+- id: research-hub.kc-alpha-eeg-audio-normalises-stress
+  claim: Listening for one month to audio generated from the patient's own EEG normalises EEG indicators, lowers stress and
+    improves clinical state (including blood pressure and dream content), as reported by Grivtsova.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:739
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): Listening for one month to audio generated from the patient''s own EEG
+    normalises EEG indicators, lowers stress and improves clinical state (including blood pressure and dream content), as
+    reported by Grivtsova. — agree: asrp-drift, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Месячное прослушивание аудио, созданного из
+    собственной ЭЭГ пациента, нормализует показатели ЭЭГ, снижает стресс и улучшает клиническое состояние (включая давление
+    и содержание снов) — по данным Гривцовой. — согласны: asrp-drift, research-hub.'
+  note: Hub claim registry c-alpha-eeg-audio-normalises-stress (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-alpha-eeg-audio-normalises-stress
+- id: research-hub.kc-alpha-mechanism-no-unified-theory
+  claim: Alpha-rhythm mechanisms and functions do not converge into one theory, and hypotheses that alpha replays visual images
+    are unproven, so the theoretical basis of alpha-based correction is open.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:766
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): Alpha-rhythm mechanisms and functions do not converge into one theory,
+    and hypotheses that alpha replays visual images are unproven, so the theoretical basis of alpha-based correction is open.
+    — agree: asrp-drift, axionetic-art, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Механизмы и функции альфа-ритма не сходятся
+    в единую теорию, а гипотезы о «проигрывании» зрительных образов альфа-ритмом не доказаны, поэтому теоретическая база альфа-коррекции
+    остаётся открытой. — согласны: asrp-drift, axionetic-art, research-hub.'
+  note: Hub claim registry c-alpha-mechanism-no-unified-theory (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-alpha-mechanism-no-unified-theory
+- id: research-hub.kc-stress-correction-prerequisite-for-lucid-dreaming
+  claim: Stress under high-beta activity impedes lucid-dream induction, so alpha/stress correction must precede it and alpha
+    balance raises the likelihood of lucid dreams.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:789
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): Stress under high-beta activity impedes lucid-dream induction, so alpha/stress
+    correction must precede it and alpha balance raises the likelihood of lucid dreams. — agree: asrp-drift, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Стресс с высокобета-активностью мешает индукции
+    осознанных снов, поэтому коррекция стресса и альфа-ритма должна ей предшествовать, а баланс альфа повышает вероятность
+    осознанных снов. — согласны: asrp-drift, research-hub.'
+  note: Hub claim registry c-stress-correction-prerequisite-for-lucid-dreaming (ADR-0007 D3); members are findings in the
+    study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-stress-correction-prerequisite-for-lucid-dreaming
+- id: research-hub.kc-ai-dream-matching-unpublished
+  claim: The AI model (Kapustin markers / Arcanum12th) that matches dream elements is reported to work well, but its code,
+    training data and hold-out check are unpublished, so the accuracy is not shown.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:814
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): The AI model (Kapustin markers / Arcanum12th) that matches dream elements
+    is reported to work well, but its code, training data and hold-out check are unpublished, so the accuracy is not shown.
+    — agree: banchenko-dream-research, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): ИИ-модель (маркеры Капустина / Arcanum12th),
+    сопоставляющая элементы снов, по заявлениям работает хорошо, но её код, обучающие данные и проверка на отложенной выборке
+    не опубликованы, поэтому точность не показана. — согласны: banchenko-dream-research, research-hub.'
+  note: Hub claim registry c-ai-dream-matching-unpublished (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-ai-dream-matching-unpublished
+- id: research-hub.kc-ecosystem-dataflows-asserted-not-documented
+  claim: Data flows between ASRP ecosystem parts (Arcanum12th to GMS, drift to GFS, dream study to GFS) are asserted from
+    one side only; the receiving studies document neither content nor existence.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:839
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): Data flows between ASRP ecosystem parts (Arcanum12th to GMS, drift to
+    GFS, dream study to GFS) are asserted from one side only; the receiving studies document neither content nor existence.
+    — agree: asrp-drift, banchenko-dream-research, gms.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Потоки данных между частями экосистемы ASRP
+    (Arcanum12th в GMS, drift в GFS, исследование снов в GFS) заявлены только с одной стороны; принимающие исследования не
+    документируют ни содержание, ни сам факт. — согласны: asrp-drift, banchenko-dream-research, gms.'
+  note: Hub claim registry c-ecosystem-dataflows-asserted-not-documented (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-ecosystem-dataflows-asserted-not-documented
+- id: research-hub.kc-dreams-forecast-events-unproven
+  claim: Dreams carry usable information about future events and markets (forecasting); the only data shown are tiny, a null
+    second regression and the authors' own admission of coincidence, and the forecast function is off.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:872
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): Dreams carry usable information about future events and markets (forecasting);
+    the only data shown are tiny, a null second regression and the authors'' own admission of coincidence, and the forecast
+    function is off. — agree: asrp-drift, research-hub; undermine: banchenko-dream-research, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Сны несут пригодную для прогноза информацию о будущих
+    событиях и рынках; показанные данные ничтожны, вторая регрессия нулевая, авторы сами допускают совпадения, а функция прогноза
+    отключена. — согласны: asrp-drift, research-hub; подрывают: banchenko-dream-research, research-hub.'
+  note: Hub claim registry c-dreams-forecast-events-unproven (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-dreams-forecast-events-unproven
+- id: research-hub.kc-dream-market-not-deployed
+  claim: The dream and consciousness-state exchange (Banchenko-Market, ASRP.exchange, GMS) is a conceptual proposal, not an
+    operating market, although the whitepaper says such exchanges already exist.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:907
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): The dream and consciousness-state exchange (Banchenko-Market, ASRP.exchange,
+    GMS) is a conceptual proposal, not an operating market, although the whitepaper says such exchanges already exist. — agree:
+    banchenko-dream-research, gms, research-hub; undermine: research-hub.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Биржа снов и состояний сознания (Banchenko-Market,
+    ASRP.exchange, GMS) — концептуальное предложение, а не работающий рынок, хотя белая книга утверждает, что такие биржи
+    уже существуют. — согласны: banchenko-dream-research, gms, research-hub; подрывают: research-hub.'
+  note: Hub claim registry c-dream-market-not-deployed (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-dream-market-not-deployed
+- id: research-hub.kc-patent-application-is-not-validation
+  claim: A patent application or filing is an intellectual-property claim, not a granted patent and not scientific validation
+    of the described effect.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:934
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 11 studies): A patent application or filing is an intellectual-property claim, not
+    a granted patent and not scientific validation of the described effect. — agree: asrp-drift, axionetic-art, banchenko-dream-research,
+    gms, hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces,
+    inspira-x, qtdsa; undermine: hyperbolic-blood-plasma.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 11): Патентная заявка — это заявление прав, а не выданный
+    патент и не научное подтверждение описанного эффекта. — согласны: asrp-drift, axionetic-art, banchenko-dream-research,
+    gms, hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-platform, hyperbolic-saccharomyces,
+    inspira-x, qtdsa; подрывают: hyperbolic-blood-plasma.'
+  note: Hub claim registry c-patent-application-is-not-validation (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-patent-application-is-not-validation
+- id: research-hub.kc-uncontrolled-pilots-cannot-attribute-effect
+  claim: Before/after pilots without control group, randomisation or blinding (dream-sync, 77-person breathing pilot, 25-patient
+    alpha study, ECP session) cannot attribute the observed change to the intervention.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1002
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 7 studies): Before/after pilots without control group, randomisation or blinding
+    (dream-sync, 77-person breathing pilot, 25-patient alpha study, ECP session) cannot attribute the observed change to the
+    intervention. — agree: asrp-drift, banchenko-dream-research, hyperbolic-agricultural, hyperbolic-daat-crystal, inspira-x,
+    research-hub, uap-reverse-engineering.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 7): Пилоты «до/после» без контрольной группы,
+    рандомизации и ослепления (синхронизация снов, пилот дыхания на 77 человек, исследование альфа на 25 пациентах, сессия
+    ECP) не позволяют приписать наблюдаемое изменение вмешательству. — согласны: asrp-drift, banchenko-dream-research, hyperbolic-agricultural,
+    hyperbolic-daat-crystal, inspira-x, research-hub, uap-reverse-engineering.'
+  note: Hub claim registry c-uncontrolled-pilots-cannot-attribute-effect (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-uncontrolled-pilots-cannot-attribute-effect
+- id: research-hub.kc-no-preregistration-or-ethics
+  claim: The programme's experiments are not preregistered and have no confirmed ethics approval or raw data, so confirmatory
+    status is not available.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1041
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): The programme''s experiments are not preregistered and have no confirmed
+    ethics approval or raw data, so confirmatory status is not available. — agree: axionetic-art, inspira-x, uap-reverse-engineering;
+    qualify: asrp-drift, banchenko-dream-research.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): Эксперименты программы не предзарегистрированы,
+    подтверждённого одобрения этики и сырых данных нет, поэтому статус подтверждающих им недоступен. — согласны: axionetic-art,
+    inspira-x, uap-reverse-engineering; уточняют: asrp-drift, banchenko-dream-research.'
+  note: Hub claim registry c-no-preregistration-or-ethics (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-no-preregistration-or-ethics
+- id: research-hub.kc-bci-review-vendor-specs-not-measured
+  claim: The ASRP BCI technical review compiles vendor-stated specifications (with internal conflicts), not author measurements,
+    and the drift study has not read its content.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1070
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The ASRP BCI technical review compiles vendor-stated specifications (with
+    internal conflicts), not author measurements, and the drift study has not read its content. — agree: asrp-drift, axionetic-art,
+    research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Технический обзор BCI от ASRP — это сводка
+    заявленных производителями характеристик (с внутренними противоречиями), а не собственные измерения авторов; исследование
+    drift его содержание не читало. — согласны: asrp-drift, axionetic-art, research-hub.'
+  note: Hub claim registry c-bci-review-vendor-specs-not-measured (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-bci-review-vendor-specs-not-measured
+- id: research-hub.kc-asrp-citations-misreport-sources
+  claim: 'References in ASRP papers do not match the sources: reference lists copied from other reviews and mostly uncited,
+    mismatched citation numbers, and sources overstated (red light, chlorella).'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1113
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): References in ASRP papers do not match the sources: reference lists copied
+    from other reviews and mostly uncited, mismatched citation numbers, and sources overstated (red light, chlorella). — agree:
+    banchenko-dream-research, inspira-x, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Ссылки в статьях ASRP не соответствуют источникам:
+    списки литературы скопированы из других обзоров и в основном не цитируются, номера ссылок не совпадают, источники преувеличены
+    (красный свет, хлорелла). — согласны: banchenko-dream-research, inspira-x, research-hub.'
+  note: Hub claim registry c-asrp-citations-misreport-sources (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-asrp-citations-misreport-sources
+- id: research-hub.kc-percipient-and-psi-style-reports-unestablished
+  claim: 'Percipient/remote-viewing-style reports (ECP sessions, ESP neuroimaging, ganzfeld, state transfer) are hypothesis
+    generation only: blinding was compromised in the ECP session, and the outside literature is mixed or contested.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1138
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): Percipient/remote-viewing-style reports (ECP sessions, ESP neuroimaging,
+    ganzfeld, state transfer) are hypothesis generation only: blinding was compromised in the ECP session, and the outside
+    literature is mixed or contested. — agree: axionetic-art, uap-reverse-engineering; undermine: research-hub.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Отчёты перципиентов в духе удалённого наблюдения
+    (сессии ECP, нейровизуализация ESP, ганцфельд, передача состояний) пригодны только для порождения гипотез: ослепление
+    в сессии ECP нарушено, а внешняя литература неоднозначна или спорна. — согласны: axionetic-art, uap-reverse-engineering;
+    подрывают: research-hub.'
+  note: Hub claim registry c-percipient-and-psi-style-reports-unestablished (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-percipient-and-psi-style-reports-unestablished
+- id: research-hub.kc-gfs-no-forecast-accuracy-shown
+  claim: 'No aggregate forecast accuracy (hit rate, Brier score, calibration) exists for dream-based forecasting by GFS: the
+    ability to forecast events from dreams is claimed, not shown.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1164
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): No aggregate forecast accuracy (hit rate, Brier score, calibration) exists
+    for dream-based forecasting by GFS: the ability to forecast events from dreams is claimed, not shown. — agree: banchenko-dream-research,
+    global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Для прогнозирования событий по снам в GFS
+    нет ни одной итоговой метрики точности (доля попаданий, Brier, калибровка): способность прогнозировать по снам заявлена,
+    но не показана. — согласны: banchenko-dream-research, global-forecasting-system, research-hub.'
+  note: Hub claim registry c-gfs-no-forecast-accuracy-shown (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-gfs-no-forecast-accuracy-shown
+- id: research-hub.kc-forecasting-paper-regression-null
+  claim: The only empirical test in the 2024 forecasting paper is a ten-row regression (R2 = 0.111) in which no predictor
+    is significant at 0.05.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1197
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): The only empirical test in the 2024 forecasting paper is a ten-row regression
+    (R2 = 0.111) in which no predictor is significant at 0.05. — agree: global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Единственная эмпирическая проверка в статье
+    о прогнозировании 2024 года — регрессия на десяти строках (R2 = 0,111), где ни один предиктор не значим на уровне 0,05.
+    — согласны: global-forecasting-system, research-hub.'
+  note: Hub claim registry c-forecasting-paper-regression-null (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-forecasting-paper-regression-null
+- id: research-hub.kc-forecasting-paper-conclusion-overstated
+  claim: The forecasting paper concludes that dream-event correlation 'has been demonstrated' although its own regression
+    tables show no significant predictor; ASRP materials then cite the paper as evidence.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1222
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): The forecasting paper concludes that dream-event correlation ''has been
+    demonstrated'' although its own regression tables show no significant predictor; ASRP materials then cite the paper as
+    evidence. — agree: global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Статья о прогнозировании заключает, что корреляция
+    снов и событий «продемонстрирована», хотя её собственные таблицы не показывают значимых предикторов; затем материалы ASRP
+    ссылаются на неё как на доказательство. — согласны: global-forecasting-system, research-hub.'
+  note: Hub claim registry c-forecasting-paper-conclusion-overstated (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-forecasting-paper-conclusion-overstated
+- id: research-hub.kc-dream-event-intervals-few-cases
+  claim: The 1, 3, 7, 21 and 35 day 'Fibonacci-like' dream-to-event intervals rest on about a dozen cases and are not independently
+    replicated, yet GFS verification windows are built on them.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1249
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): The 1, 3, 7, 21 and 35 day ''Fibonacci-like'' dream-to-event intervals
+    rest on about a dozen cases and are not independently replicated, yet GFS verification windows are built on them. — agree:
+    global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): «Фибоначчиевые» интервалы между сном и событием
+    (1, 3, 7, 21, 35 дней) опираются примерно на дюжину случаев и независимо не воспроизведены, но окна проверки в GFS построены
+    на них. — согласны: global-forecasting-system, research-hub.'
+  note: Hub claim registry c-dream-event-intervals-few-cases (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-dream-event-intervals-few-cases
+- id: research-hub.kc-asrp-papers-number-mismatches
+  claim: Several ASRP papers contain figures that do not match their own counts, tables or abstracts (158 dreams split as
+    136; lucid-dream drop called 33% but 22.6%; 'stable' lucid frequency while counts fell; '100%' while ratios rose from
+    1/6 to 8/30; percent cells that do not recompute).
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1276
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 4 studies): Several ASRP papers contain figures that do not match their own counts,
+    tables or abstracts (158 dreams split as 136; lucid-dream drop called 33% but 22.6%; ''stable'' lucid frequency while
+    counts fell; ''100%'' while ratios rose from 1/6 to 8/30; percent cells that do not recompute). — agree: banchenko-dream-research,
+    global-forecasting-system, inspira-x, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 4): В нескольких работах ASRP цифры не сходятся
+    с собственными подсчётами, таблицами или аннотацией (158 снов делятся как 136; падение осознанных снов названо 33%, а
+    на деле 22,6%; частота осознанных «осталась стабильной», хотя число упало; «100%» при росте доли с 1/6 до 8/30; проценты
+    в таблицах не пересчитываются). — согласны: banchenko-dream-research, global-forecasting-system, inspira-x, research-hub.'
+  note: Hub claim registry c-asrp-papers-number-mismatches (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-asrp-papers-number-mismatches
+- id: research-hub.kc-dream-sync-lucid-not-raised
+  claim: 'In the dream-synchronisation pilot, synchronisation did not raise lucid dreaming: the lucid count fell from 62 to
+    48 (the paper says minus 33 percent, the counts give minus 22.6 percent) and lucid dreams among group-featuring dreams
+    fell from 20 of 21 to 10 of 55, although the abstract says lucid frequency stayed stable.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1311
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): In the dream-synchronisation pilot, synchronisation did not raise lucid
+    dreaming: the lucid count fell from 62 to 48 (the paper says minus 33 percent, the counts give minus 22.6 percent) and
+    lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55, although the abstract says lucid frequency stayed
+    stable. — agree: banchenko-dream-research, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): В пилоте по синхронизации снов синхронизация
+    не повысила осознанность: число осознанных снов упало с 62 до 48, а среди снов о группе — с 20 из 21 до 10 из 55 (по статье
+    минус 33 процента, по подсчётам минус 22,6 процента); в аннотации частота названа стабильной. — согласны: banchenko-dream-research,
+    research-hub.'
+  note: Hub claim registry c-dream-sync-lucid-not-raised (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-dream-sync-lucid-not-raised
+- id: research-hub.kc-gms-design-only-no-code
+  claim: 'GMS (the marketplace of tokenised consciousness states, Mental Objects, QRL ledger) exists only as a design: no
+    code, API, dataset, live marketplace or operating funding mechanism has been found.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1348
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): GMS (the marketplace of tokenised consciousness states, Mental Objects,
+    QRL ledger) exists only as a design: no code, API, dataset, live marketplace or operating funding mechanism has been found.
+    — agree: global-forecasting-system, gms, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): GMS (рынок токенизированных состояний сознания,
+    Mental Objects, реестр QRL) существует только как проект: кода, API, данных, работающего рынка и работающего механизма
+    финансирования не найдено. — согласны: global-forecasting-system, gms, research-hub.'
+  note: Hub claim registry c-gms-design-only-no-code (ADR-0007 D3); members are findings in the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-gms-design-only-no-code
+- id: research-hub.kc-whitepaper-implementation-claims-vs-no-code
+  claim: The GMS/GFS whitepaper says its modules are 'already partially implemented' and demonstrate technical feasibility,
+    but audits find no code implementing the GMS part; only the GFS text-analysis engine exists.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1382
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The GMS/GFS whitepaper says its modules are ''already partially implemented''
+    and demonstrate technical feasibility, but audits find no code implementing the GMS part; only the GFS text-analysis engine
+    exists. — agree: global-forecasting-system, gms, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Белая книга GMS/GFS утверждает, что её модули
+    «уже частично реализованы» и доказывают техническую осуществимость, но аудиты не находят кода GMS-части: существует лишь
+    движок анализа текста GFS. — согласны: global-forecasting-system, gms, research-hub.'
+  note: Hub claim registry c-whitepaper-implementation-claims-vs-no-code (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-whitepaper-implementation-claims-vs-no-code
+- id: research-hub.kc-gms-gfs-single-shared-whitepaper
+  claim: GMS and GFS rest on one shared whitepaper (DOI 10.33140/JIBF.03.01.03) written by ASRP founders and affiliates; no
+    GMS-only or independent publication supports GMS.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1411
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): GMS and GFS rest on one shared whitepaper (DOI 10.33140/JIBF.03.01.03)
+    written by ASRP founders and affiliates; no GMS-only or independent publication supports GMS. — agree: global-forecasting-system,
+    gms.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): GMS и GFS опираются на одну общую белую книгу
+    (DOI 10.33140/JIBF.03.01.03), написанную основателями и аффилированными лицами ASRP; ни одной отдельной или независимой
+    публикации по GMS нет. — согласны: global-forecasting-system, gms.'
+  note: Hub claim registry c-gms-gfs-single-shared-whitepaper (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-gms-gfs-single-shared-whitepaper
+- id: research-hub.kc-precognition-literature-contested
+  claim: 'The anticipation/precognition literature that ASRP forecasting papers lean on is contested: positive meta-analyses
+    coexist with large pre-registered replications at chance level, which the ASRP papers do not cite.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1436
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): The anticipation/precognition literature that ASRP forecasting papers
+    lean on is contested: positive meta-analyses coexist with large pre-registered replications at chance level, which the
+    ASRP papers do not cite. — agree: global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Литература по антиципации и предвидению, на
+    которую опираются работы ASRP о прогнозировании, спорна: положительные метаанализы соседствуют с крупными предрегистрированными
+    репликациями на уровне случайности, и работы ASRP их не цитируют. — согласны: global-forecasting-system, research-hub.'
+  note: Hub claim registry c-precognition-literature-contested (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-precognition-literature-contested
+- id: research-hub.kc-gfs-patent-applicants-individuals-not-llp
+  claim: Patent application KZ 2025/1096.1 (GFS) names three individuals as applicants, not ASRP LLP; ASRP wording that the
+    LLP holds it, and holder statements for other ASRP applications, are unverified.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1467
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 8 studies): Patent application KZ 2025/1096.1 (GFS) names three individuals as applicants,
+    not ASRP LLP; ASRP wording that the LLP holds it, and holder statements for other ASRP applications, are unverified. —
+    agree: axionetic-art, global-forecasting-system; undermine: asrp-drift, gms, hyperbolic-platform, inspira-x; qualify:
+    hyperbolic-agricultural, qtdsa.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 8): В заявке KZ 2025/1096.1 (GFS) заявителями названы
+    три физических лица, а не ТОО ASRP; утверждения ASRP, что патентом владеет ТОО, и указания правообладателя по другим заявкам
+    ASRP не проверены. — согласны: axionetic-art, global-forecasting-system; подрывают: asrp-drift, gms, hyperbolic-platform,
+    inspira-x; уточняют: hyperbolic-agricultural, qtdsa.'
+  note: Hub claim registry c-gfs-patent-applicants-individuals-not-llp (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-gfs-patent-applicants-individuals-not-llp
+- id: research-hub.kc-ecosystem-patents-applications-not-granted
+  claim: Every ASRP ecosystem patent item recorded in these studies (GFS, drift, Inspira-X, ASRP.art, biophotonic) is a pending
+    or lapsed application, not a granted patent, so none counts as validation.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1512
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 8 studies): Every ASRP ecosystem patent item recorded in these studies (GFS, drift,
+    Inspira-X, ASRP.art, biophotonic) is a pending or lapsed application, not a granted patent, so none counts as validation.
+    — agree: asrp-drift, axionetic-art, global-forecasting-system, gms, inspira-x, qtdsa; qualify: banchenko-dream-research,
+    hyperbolic-agricultural.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 8): Все патентные позиции ASRP, учтённые в этих
+    исследованиях (GFS, drift, Inspira-X, ASRP.art, биофотоника), — поданные или утратившие силу заявки, а не выданные патенты,
+    поэтому ни одна не служит валидацией. — согласны: asrp-drift, axionetic-art, global-forecasting-system, gms, inspira-x,
+    qtdsa; уточняют: banchenko-dream-research, hyperbolic-agricultural.'
+  note: Hub claim registry c-ecosystem-patents-applications-not-granted (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-ecosystem-patents-applications-not-granted
+- id: research-hub.kc-gfs-patent-depends-on-gms-without-gms-patent
+  claim: The GFS patent claims an accuracy-to-credit mechanism that depends on the GMS substrate, yet GMS has no confirmed
+    Kazpatent number and the GFS patent is not shown to cover GMS.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1551
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The GFS patent claims an accuracy-to-credit mechanism that depends on
+    the GMS substrate, yet GMS has no confirmed Kazpatent number and the GFS patent is not shown to cover GMS. — agree: global-forecasting-system,
+    gms; qualify: banchenko-dream-research.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Патент GFS защищает механизм «точность прогноза
+    — кредит», зависящий от подложки GMS, но у GMS нет подтверждённого номера Казпатента, и не показано, что патент GFS покрывает
+    GMS. — согласны: global-forecasting-system, gms; уточняют: banchenko-dream-research.'
+  note: Hub claim registry c-gfs-patent-depends-on-gms-without-gms-patent (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-gfs-patent-depends-on-gms-without-gms-patent
+- id: research-hub.kc-gfs-patent-row-is-template-boilerplate
+  claim: The GFS patent row (and the four-item ecosystem patent table) in other studies' READMEs is copied template text,
+    so it is not independent evidence of a relation to GFS or of the study's own IP.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1582
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): The GFS patent row (and the four-item ecosystem patent table) in other
+    studies'' READMEs is copied template text, so it is not independent evidence of a relation to GFS or of the study''s own
+    IP. — agree: asrp-drift, global-forecasting-system, hyperbolic-agricultural, hyperbolic-platform, qtdsa.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): Строка о патенте GFS (и таблица из четырёх
+    патентных позиций) в README других исследований — скопированный шаблон, а не независимое свидетельство связи с GFS или
+    собственной интеллектуальной собственности исследования. — согласны: asrp-drift, global-forecasting-system, hyperbolic-agricultural,
+    hyperbolic-platform, qtdsa.'
+  note: Hub claim registry c-gfs-patent-row-is-template-boilerplate (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-gfs-patent-row-is-template-boilerplate
+- id: research-hub.kc-biosensor-input-to-gfs-not-implemented
+  claim: 'The narrative that biosensor data (EEG, GSR, ANS, genetics) from drift or Arcanum12th feeds GFS has no implementation:
+    GFS accepts free text only, the bot sends dream text only, and no study documents the data flow from its own side.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1613
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The narrative that biosensor data (EEG, GSR, ANS, genetics) from drift
+    or Arcanum12th feeds GFS has no implementation: GFS accepts free text only, the bot sends dream text only, and no study
+    documents the data flow from its own side. — agree: asrp-drift, banchenko-dream-research, global-forecasting-system.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Рассказ о том, что биосенсорные данные (ЭЭГ,
+    КГР, ВНС, генетика) из drift или Arcanum12th питают GFS, ничем не реализован: GFS принимает только свободный текст, бот
+    шлёт только текст снов, ни одно исследование не документирует поток данных со своей стороны. — согласны: asrp-drift, banchenko-dream-research,
+    global-forecasting-system.'
+  note: Hub claim registry c-biosensor-input-to-gfs-not-implemented (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-biosensor-input-to-gfs-not-implemented
+- id: research-hub.kc-kapusta-rating-substrate-not-implemented
+  claim: 'Kapusta as a rating substrate (forecast accuracy raises or lowers credit, protected by the GFS patent) is only described:
+    in code Kapusta is a 2021 integer points balance unrelated to accuracy, and the sources give three unreconciled specifications.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1655
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): Kapusta as a rating substrate (forecast accuracy raises or lowers credit,
+    protected by the GFS patent) is only described: in code Kapusta is a 2021 integer points balance unrelated to accuracy,
+    and the sources give three unreconciled specifications. — agree: global-forecasting-system, gms; qualify: axionetic-art.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Kapusta как рейтинговая подложка (точность
+    прогноза повышает или снижает кредит, защищено патентом GFS) только описана: в коде Kapusta — целочисленный баланс баллов
+    2021 года, не связанный с точностью, а источники дают три несогласованные спецификации. — согласны: global-forecasting-system,
+    gms; уточняют: axionetic-art.'
+  note: Hub claim registry c-kapusta-rating-substrate-not-implemented (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-kapusta-rating-substrate-not-implemented
+- id: research-hub.kc-asrp-names-reused-for-different-things
+  claim: ASRP studies use the same names for different things (Banchenko-Market for an NFT research-funding model and for
+    a consciousness-state marketplace; Banchenko-Technology for the dream bundle and for the forecasting method; Foresight
+    vs Forecasting System), so cross-study references are ambiguous.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1690
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): ASRP studies use the same names for different things (Banchenko-Market
+    for an NFT research-funding model and for a consciousness-state marketplace; Banchenko-Technology for the dream bundle
+    and for the forecasting method; Foresight vs Forecasting System), so cross-study references are ambiguous. — agree: banchenko-dream-research,
+    global-forecasting-system, gms.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): В исследованиях ASRP одни и те же названия
+    обозначают разные вещи (Banchenko-Market — модель NFT-финансирования науки и рынок состояний сознания; Banchenko-Technology
+    — пакет снов и метод прогнозирования; Foresight и Forecasting System), поэтому перекрёстные ссылки неоднозначны. — согласны:
+    banchenko-dream-research, global-forecasting-system, gms.'
+  note: Hub claim registry c-asrp-names-reused-for-different-things (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-asrp-names-reused-for-different-things
+- id: research-hub.kc-asrp-doi-misattribution-recurring
+  claim: ASRP materials repeatedly attach the wrong DOI or leave DOI verification inconsistent (IIMJ DOI belongs to the dream
+    paper, not GFS or drift; OSF project DOI cited as the whitepaper DOI; Inspira-X and GFS DOIs confused).
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1717
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 6 studies): ASRP materials repeatedly attach the wrong DOI or leave DOI verification
+    inconsistent (IIMJ DOI belongs to the dream paper, not GFS or drift; OSF project DOI cited as the whitepaper DOI; Inspira-X
+    and GFS DOIs confused). — agree: asrp-drift, banchenko-dream-research, global-forecasting-system, gms, hyperbolic-platform,
+    inspira-x.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 6): В материалах ASRP неоднократно указан не тот
+    DOI или проверка DOI ведётся непоследовательно (DOI IIMJ принадлежит статье о снах, а не GFS и не drift; DOI проекта OSF
+    выдан за DOI белой книги; DOI Inspira-X и GFS перепутаны). — согласны: asrp-drift, banchenko-dream-research, global-forecasting-system,
+    gms, hyperbolic-platform, inspira-x.'
+  note: Hub claim registry c-asrp-doi-misattribution-recurring (ADR-0007 D3); members are findings in the study corners, by
+    global id.
+  supersedes: null
+  origin: hub-claim:c-asrp-doi-misattribution-recurring
+- id: research-hub.kc-kapustin-matching-algorithm-unverifiable
+  claim: 'The performance of the Kapustin Markers / Arcanum12th dream-matching model is claimed (detects objects well, ''ensures
+    accuracy'', forecasting algorithm ''has been created'') but cannot be checked: code, corpus and hold-out evaluation are
+    unpublished, and its reuse in GFS is not shown.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1746
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The performance of the Kapustin Markers / Arcanum12th dream-matching
+    model is claimed (detects objects well, ''ensures accuracy'', forecasting algorithm ''has been created'') but cannot be
+    checked: code, corpus and hold-out evaluation are unpublished, and its reuse in GFS is not shown. — agree: banchenko-dream-research;
+    qualify: global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Качество модели сопоставления снов Kapustin
+    Markers / Arcanum12th заявлено (хорошо находит объекты, «обеспечивает точность», алгоритм прогнозирования «создан»), но
+    проверить его нельзя: код, корпус и проверка на отложенной выборке не опубликованы, а повторное использование в GFS не
+    показано. — согласны: banchenko-dream-research; уточняют: global-forecasting-system, research-hub.'
+  note: Hub claim registry c-kapustin-matching-algorithm-unverifiable (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-kapustin-matching-algorithm-unverifiable
+- id: research-hub.kc-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+  claim: A blinded LLM run that picks the treated condition above chance is not evidence of a field effect while label position,
+    image orientation or prompt content can carry the answer.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1781
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): A blinded LLM run that picks the treated condition above chance is not
+    evidence of a field effect while label position, image orientation or prompt content can carry the answer. — agree: hyperbolic-agricultural,
+    hyperbolic-blood-plasma.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Слепой прогон LLM, выбравший обработанный
+    вариант чаще случайного, не доказывает эффект поля, пока позиция метки, ориентация кадра или текст промпта могут подсказывать
+    ответ. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma.'
+  note: Hub claim registry c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues (ADR-0007 D3); members are findings
+    in the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+- id: research-hub.kc-blind-llm-panels-near-chance-on-field-images
+  claim: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
+    above-chance results are single runs or single frames.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1810
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from
+    control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural,
+    hyperbolic-blood-plasma; undermine: hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Слепые панели LLM, различающие изображения под гиперболическим
+    полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны или один кадр. —
+    согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; подрывают: hyperbolic-saccharomyces.'
+  note: Hub claim registry c-blind-llm-panels-near-chance-on-field-images (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-blind-llm-panels-near-chance-on-field-images
+- id: research-hub.kc-unblinded-llm-image-analysis-label-primed
+  claim: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
+    direction, so only blinded runs carry any weight.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1845
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): LLM image analysis done with labels or the hypothesis visible is biased
+    by that information, in an unpredictable direction, so only blinded runs carry any weight. — agree: hyperbolic-agricultural,
+    hyperbolic-blood-plasma.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Анализ изображений LLM при видимых метках
+    или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому вес имеют только слепые прогоны. — согласны:
+    hyperbolic-agricultural, hyperbolic-blood-plasma.'
+  note: Hub claim registry c-unblinded-llm-image-analysis-label-primed (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-unblinded-llm-image-analysis-label-primed
+- id: research-hub.kc-plasma-channel-precedent-carried-to-other-systems
+  claim: The blood-plasma pilot is used as the precedent for channel direction (CH19 faster, CH21 slower) in yeast and the
+    crystal model, although the plasma study itself does not show an effect.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1865
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): The blood-plasma pilot is used as the precedent for channel direction
+    (CH19 faster, CH21 slower) in yeast and the crystal model, although the plasma study itself does not show an effect. —
+    agree: hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Пилот по плазме крови используется как прецедент
+    направления каналов (CH19 быстрее, CH21 медленнее) для дрожжей и модели кристалла, хотя само исследование плазмы эффект
+    не показывает. — согласны: hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-plasma-channel-precedent-carried-to-other-systems (ADR-0007 D3); members are findings in the
+    study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-plasma-channel-precedent-carried-to-other-systems
+- id: research-hub.kc-pseudoreplication-inflates-pilot-statistics
+  claim: Frames, fields or triplets from the same sample or donor are pseudoreplicates, so per-frame statistics in the ASRP
+    pilots overstate evidence; the independent unit is the plant, cycle or donor.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1888
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 4 studies): Frames, fields or triplets from the same sample or donor are pseudoreplicates,
+    so per-frame statistics in the ASRP pilots overstate evidence; the independent unit is the plant, cycle or donor. — agree:
+    hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 4): Кадры, поля или триплеты одного образца или
+    донора - псевдореплики, поэтому статистика по кадрам в пилотах ASRP завышает доказательность; независимая единица - растение,
+    цикл или донор. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-pseudoreplication-inflates-pilot-statistics (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-pseudoreplication-inflates-pilot-statistics
+- id: research-hub.kc-preregistration-did-not-fix-analysis-before-data
+  claim: 'Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before
+    the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists.'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1922
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 4 studies): Where ASRP studies cite preregistration, the registration does not show
+    that outcomes and analysis were fixed before the data: dates follow data, registered outcomes were not measured or differ
+    from those analysed, or no registration exists. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces,
+    uap-reverse-engineering.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 4): Там, где исследования ASRP ссылаются на пререгистрацию,
+    она не показывает, что исходы и анализ были заданы до данных: даты позже данных, зарегистрированные исходы не измерены
+    или отличаются от анализируемых, либо регистрации нет. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces,
+    uap-reverse-engineering.'
+  note: Hub claim registry c-preregistration-did-not-fix-analysis-before-data (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-preregistration-did-not-fix-analysis-before-data
+- id: research-hub.kc-pilot-sample-sizes-too-small-to-detect-hypothesised-effects
+  claim: Sample sizes in the ASRP pilots and registered plans are too small to detect or exclude the hypothesised effects.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1946
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 4 studies): Sample sizes in the ASRP pilots and registered plans are too small to
+    detect or exclude the hypothesised effects. — agree: hyperbolic-blood-plasma, hyperbolic-daat-crystal, hyperbolic-saccharomyces,
+    research-hub.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 4): Размеры выборок в пилотах и зарегистрированных
+    планах ASRP слишком малы, чтобы обнаружить или исключить предполагаемые эффекты. — согласны: hyperbolic-blood-plasma,
+    hyperbolic-daat-crystal, hyperbolic-saccharomyces, research-hub.'
+  note: Hub claim registry c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects (ADR-0007 D3); members are findings
+    in the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects
+- id: research-hub.kc-asrp-self-published-work-is-not-independent-validation
+  claim: ASRP's own papers, reviews and reports (own DOI prefix, shared authors, self-citation) do not count as independent
+    validation of its methods or devices.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:1971
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 8 studies): ASRP''s own papers, reviews and reports (own DOI prefix, shared authors,
+    self-citation) do not count as independent validation of its methods or devices. — agree: asrp-drift, axionetic-art, banchenko-dream-research,
+    gms, hyperbolic-daat-crystal, inspira-x, research-hub, uap-reverse-engineering.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 8): Собственные статьи, обзоры и отчёты ASRP (собственный
+    префикс DOI, общие авторы, самоцитирование) не являются независимой валидацией её методов и устройств. — согласны: asrp-drift,
+    axionetic-art, banchenko-dream-research, gms, hyperbolic-daat-crystal, inspira-x, research-hub, uap-reverse-engineering.'
+  note: Hub claim registry c-asrp-self-published-work-is-not-independent-validation (ADR-0007 D3); members are findings in
+    the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-asrp-self-published-work-is-not-independent-validation
+- id: research-hub.kc-asrp-texts-misreport-or-overstate-cited-literature
+  claim: ASRP texts often misreport, overstate or misattribute the sources they cite; independent reading notes grade a large
+    share of cited items as overstated or misreported.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2015
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): ASRP texts often misreport, overstate or misattribute the sources they
+    cite; independent reading notes grade a large share of cited items as overstated or misreported. — agree: banchenko-dream-research,
+    global-forecasting-system, hyperbolic-daat-crystal, hyperbolic-saccharomyces, inspira-x.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): Тексты ASRP часто искажают, преувеличивают
+    или неверно атрибутируют цитируемые источники; независимые заметки о чтении относят заметную долю ссылок к преувеличенным
+    или искажённым. — согласны: banchenko-dream-research, global-forecasting-system, hyperbolic-daat-crystal, hyperbolic-saccharomyces,
+    inspira-x.'
+  note: Hub claim registry c-asrp-texts-misreport-or-overstate-cited-literature (ADR-0007 D3); members are findings in the
+    study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-asrp-texts-misreport-or-overstate-cited-literature
+- id: research-hub.kc-ai-agent-reviews-are-not-independent-review
+  claim: Reviews, audits and critiques run by the same project's AI agents or assistants are not independent review and do
+    not replace a human sceptic or external expert.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2057
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): Reviews, audits and critiques run by the same project''s AI agents or
+    assistants are not independent review and do not replace a human sceptic or external expert. — agree: axionetic-art, hyperbolic-agricultural.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Рецензии, аудиты и критика, выполненные ИИ-агентами
+    или ассистентами того же проекта, не являются независимой проверкой и не заменяют живого скептика или внешнего эксперта.
+    — согласны: axionetic-art, hyperbolic-agricultural.'
+  note: Hub claim registry c-ai-agent-reviews-are-not-independent-review (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-ai-agent-reviews-are-not-independent-review
+- id: research-hub.kc-smartphone-photo-capture-not-standardised
+  claim: Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle, scale,
+    timing), so image differences can come from capture rather than treatment.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2081
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): Smartphone or eyepiece photographs used as outcome data are not standardised
+    (white balance, exposure, angle, scale, timing), so image differences can come from capture rather than treatment. — agree:
+    hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Фотографии со смартфона или через окуляр,
+    используемые как данные об исходе, не стандартизированы (баланс белого, экспозиция, ракурс, масштаб, время), поэтому различия
+    на снимках могут отражать съёмку, а не воздействие. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-smartphone-photo-capture-not-standardised (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-smartphone-photo-capture-not-standardised
+- id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline
+  claim: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
+    baseline, so they can only generate hypotheses.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2110
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 2 studies): Percipient (ECP) sessions in ASRP studies are single, partly unblinded
+    sessions with post-hoc scoring and no chance baseline, so they can only generate hypotheses. — agree: hyperbolic-agricultural,
+    uap-reverse-engineering.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Сессии с перципиентами (ECP) в исследованиях
+    ASRP - единичные, частично не слепые, со скорингом после раскрытия и без базовой вероятности, поэтому годятся лишь для
+    генерации гипотез. — согласны: hyperbolic-agricultural, uap-reverse-engineering.'
+  note: Hub claim registry c-percipient-sessions-lack-blinding-and-baseline (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-percipient-sessions-lack-blinding-and-baseline
+- id: research-hub.kc-classifier-validation-leaks-or-lacks-holdout
+  claim: Machine-vision and ML results in ASRP studies are validated at frame level, on crops or without a held-out set, so
+    reported accuracy overstates discrimination.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2131
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): Machine-vision and ML results in ASRP studies are validated at frame
+    level, on crops or without a held-out set, so reported accuracy overstates discrimination. — agree: banchenko-dream-research,
+    hyperbolic-agricultural, uap-reverse-engineering.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Результаты машинного зрения и ML в исследованиях
+    ASRP проверены на уровне кадров, на кропах или без отложенной выборки, поэтому заявленная точность завышает различающую
+    способность. — согласны: banchenko-dream-research, hyperbolic-agricultural, uap-reverse-engineering.'
+  note: Hub claim registry c-classifier-validation-leaks-or-lacks-holdout (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-classifier-validation-leaks-or-lacks-holdout
+- id: research-hub.kc-anomalous-anticipation-psi-effects-contested
+  claim: Anomalous anticipation and dream-ESP effects are real and cumulatively supported; the evidence from preregistered
+    replications points the other way.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2153
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 4 studies): Anomalous anticipation and dream-ESP effects are real and cumulatively
+    supported; the evidence from preregistered replications points the other way. — agree: global-forecasting-system, research-hub;
+    undermine: global-forecasting-system; qualify: axionetic-art, banchenko-dream-research.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 4): Эффекты аномального предвосхищения и ESP во сне
+    реальны и кумулятивно подтверждены; данные предрегистрированных репликаций говорят обратное. — согласны: global-forecasting-system,
+    research-hub; подрывают: global-forecasting-system; уточняют: axionetic-art, banchenko-dream-research.'
+  note: Hub claim registry c-anomalous-anticipation-psi-effects-contested (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-anomalous-anticipation-psi-effects-contested
+- id: research-hub.kc-studies-are-specifications-without-experimental-data
+  claim: Many ASRP study repositories hold specifications, inventories or plans only, with no experiment, measurement, dataset
+    or protocol results behind their stated claims.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2188
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 6 studies): Many ASRP study repositories hold specifications, inventories or plans
+    only, with no experiment, measurement, dataset or protocol results behind their stated claims. — agree: asrp-drift, axionetic-art,
+    gms, hyperbolic-daat-crystal, hyperbolic-platform, qtdsa.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 6): Многие репозитории исследований ASRP содержат
+    только спецификации, инвентари или планы, без экспериментов, измерений, наборов данных и результатов протоколов за заявленными
+    утверждениями. — согласны: asrp-drift, axionetic-art, gms, hyperbolic-daat-crystal, hyperbolic-platform, qtdsa.'
+  note: Hub claim registry c-studies-are-specifications-without-experimental-data (ADR-0007 D3); members are findings in the
+    study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-studies-are-specifications-without-experimental-data
+- id: research-hub.kc-expectancy-and-placebo-explain-crystal-and-biofield-effects
+  claim: Reported effects of crystals, biofield and device interventions on subjective outcomes follow belief and expectation,
+    and blinding is needed to separate them from specific effects.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2214
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): Reported effects of crystals, biofield and device interventions on subjective
+    outcomes follow belief and expectation, and blinding is needed to separate them from specific effects. — agree: hyperbolic-daat-crystal,
+    inspira-x; qualify: axionetic-art.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Заявленные эффекты кристаллов, биополя и устройств
+    на субъективные исходы следуют за верой и ожиданием, а отделить их от специфического действия можно только слепым дизайном.
+    — согласны: hyperbolic-daat-crystal, inspira-x; уточняют: axionetic-art.'
+  note: Hub claim registry c-expectancy-and-placebo-explain-crystal-and-biofield-effects (ADR-0007 D3); members are findings
+    in the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+- id: research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+  claim: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and
+    cannot be read as inferential tests.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2237
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 3 studies): Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive,
+    or based on non-independent units, and cannot be read as inferential tests. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma,
+    hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Номинальные p-значения в пилотах ASRP не скорректированы,
+    описательны или посчитаны по зависимым единицам и не могут читаться как проверка гипотез. — согласны: hyperbolic-agricultural,
+    hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive (ADR-0007 D3); members are findings
+    in the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+- id: research-hub.kc-asrp-science-self-published-not-independent-validation
+  claim: ASRP Science papers and reports (DOI prefix 10.66082, ASRP's own Crossref prefix) are published by ASRP itself and
+    are neither peer-reviewed nor independent validation, yet several studies use them as their evidence anchor.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2263
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 7 studies): ASRP Science papers and reports (DOI prefix 10.66082, ASRP''s own Crossref
+    prefix) are published by ASRP itself and are neither peer-reviewed nor independent validation, yet several studies use
+    them as their evidence anchor. — agree: asrp-drift, banchenko-dream-research, global-forecasting-system, hyperbolic-daat-crystal,
+    hyperbolic-platform, inspira-x; qualify: hyperbolic-blood-plasma.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 7): Статьи и отчёты ASRP Science (префикс DOI
+    10.66082, собственный префикс Crossref у ASRP) издаёт сам ASRP; они не проходят независимое рецензирование и не являются
+    независимой проверкой, но несколько исследований используют их как опорное доказательство. — согласны: asrp-drift, banchenko-dream-research,
+    global-forecasting-system, hyperbolic-daat-crystal, hyperbolic-platform, inspira-x; уточняют: hyperbolic-blood-plasma.'
+  note: Hub claim registry c-asrp-science-self-published-not-independent-validation (ADR-0007 D3); members are findings in
+    the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-asrp-science-self-published-not-independent-validation
+- id: research-hub.kc-asrp-ecosystem-cross-references-not-independent
+  claim: Agreement between ASRP repositories about each other (module-of, feeds, shared layers, shared whitepaper) comes from
+    one authoring pipeline with overlapping authors, so it is cross-consistency and not independent confirmation.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2295
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 5 studies): Agreement between ASRP repositories about each other (module-of, feeds,
+    shared layers, shared whitepaper) comes from one authoring pipeline with overlapping authors, so it is cross-consistency
+    and not independent confirmation. — agree: asrp-drift, banchenko-dream-research, hyperbolic-daat-crystal, hyperbolic-platform;
+    qualify: global-forecasting-system.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 5): Согласие репозиториев ASRP друг о друге (модуль,
+    питает, общие слои, общий whitepaper) исходит из одного авторского конвейера с пересекающимися авторами; это перекрёстная
+    согласованность, а не независимое подтверждение. — согласны: asrp-drift, banchenko-dream-research, hyperbolic-daat-crystal,
+    hyperbolic-platform; уточняют: global-forecasting-system.'
+  note: Hub claim registry c-asrp-ecosystem-cross-references-not-independent (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-asrp-ecosystem-cross-references-not-independent
+- id: research-hub.kc-plasma-clotting-ch19-ch21-blinded-gemini
+  claim: Blood plasma clots more under CH19 and less under CH21 than control (clot rate 78 / 65 / 41 percent), confirmed by
+    a blinded Gemini run (57.9 percent, p = 0.027).
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2320
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): Blood plasma clots more under CH19 and less under CH21 than control (clot
+    rate 78 / 65 / 41 percent), confirmed by a blinded Gemini run (57.9 percent, p = 0.027). — agree: hyperbolic-blood-plasma,
+    hyperbolic-daat-crystal; undermine: hyperbolic-blood-plasma, hyperbolic-platform.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Плазма крови сворачивается сильнее под CH19 и слабее
+    под CH21, чем в контроле (доля сгустков 78 / 65 / 41 процент), что подтверждено слепым прогоном Gemini (57,9 процента,
+    p = 0,027). — согласны: hyperbolic-blood-plasma, hyperbolic-daat-crystal; подрывают: hyperbolic-blood-plasma, hyperbolic-platform.'
+  note: Hub claim registry c-plasma-clotting-ch19-ch21-blinded-gemini (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-plasma-clotting-ch19-ch21-blinded-gemini
+- id: research-hub.kc-plant-classifier-92-percent-pseudoreplicated
+  claim: A DINOv2 classifier separates broccoli epidermis frames of treated and control plants with balanced accuracy 92 percent
+    (p = 0.001), showing a field effect on plant tissue.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2356
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): A DINOv2 classifier separates broccoli epidermis frames of treated and
+    control plants with balanced accuracy 92 percent (p = 0.001), showing a field effect on plant tissue. — agree: hyperbolic-agricultural,
+    hyperbolic-daat-crystal; undermine: hyperbolic-agricultural.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Классификатор DINOv2 разделяет кадры эпидермиса
+    брокколи обработанных и контрольных растений с точностью 92 процента (p = 0,001), что показывает действие поля на ткань
+    растения. — согласны: hyperbolic-agricultural, hyperbolic-daat-crystal; подрывают: hyperbolic-agricultural.'
+  note: Hub claim registry c-plant-classifier-92-percent-pseudoreplicated (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-plant-classifier-92-percent-pseudoreplicated
+- id: research-hub.kc-ch19-faster-ch21-slower-direction-transfers-across-studies
+  claim: CH19 speeds and CH21 slows biological process rates (programme sign +1 / -1), a direction established in plasma and
+    yeast and transferable to other substrates.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2387
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): CH19 speeds and CH21 slows biological process rates (programme sign +1
+    / -1), a direction established in plasma and yeast and transferable to other substrates. — agree: hyperbolic-daat-crystal,
+    hyperbolic-saccharomyces; undermine: hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): CH19 ускоряет, а CH21 замедляет скорость биологических
+    процессов (знак программы +1 / -1); направление установлено на плазме и дрожжах и переносится на другие субстраты. — согласны:
+    hyperbolic-daat-crystal, hyperbolic-saccharomyces; подрывают: hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-ch19-faster-ch21-slower-direction-transfers-across-studies (ADR-0007 D3); members are findings
+    in the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-ch19-faster-ch21-slower-direction-transfers-across-studies
+- id: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound
+  claim: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2417
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control
+    images show a field effect. — agree: hyperbolic-agricultural, hyperbolic-saccharomyces; undermine: hyperbolic-agricultural,
+    hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Выше-случайные вердикты слепой vision-LLM по снимкам
+    обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural, hyperbolic-saccharomyces;
+    подрывают: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  note: Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings in
+    the study corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-blinded-llm-scoring-position-and-orientation-confound
+- id: research-hub.kc-dream-event-forecasting-shown-by-asrp-paper
+  claim: 'Dream-based forecasting is demonstrated: dreams predict stock-market and socio-political events (regression R-squared
+    0.111, called ''verified predictions'').'
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2452
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): Dream-based forecasting is demonstrated: dreams predict stock-market
+    and socio-political events (regression R-squared 0.111, called ''verified predictions''). — agree: global-forecasting-system,
+    research-hub; undermine: global-forecasting-system, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Прогнозирование по снам показано: сны предсказывают
+    события фондового рынка и общественно-политические события (регрессия R-квадрат 0,111, названная ''проверенными прогнозами'').
+    — согласны: global-forecasting-system, research-hub; подрывают: global-forecasting-system, research-hub.'
+  note: Hub claim registry c-dream-event-forecasting-shown-by-asrp-paper (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-dream-event-forecasting-shown-by-asrp-paper
+- id: research-hub.kc-paper2-fibonacci-beacons-dream-patterns
+  claim: Dream-to-event intervals cluster near Fibonacci numbers (1, 3, 7, 21, 35 days), and people perceive historical epochs
+    at discrete 'beacons' of about 30, 70-80 and 100 years.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2487
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): Dream-to-event intervals cluster near Fibonacci numbers (1, 3, 7, 21,
+    35 days), and people perceive historical epochs at discrete ''beacons'' of about 30, 70-80 and 100 years. — agree: global-forecasting-system,
+    research-hub; undermine: global-forecasting-system.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Интервалы между сном и событием группируются около
+    чисел Фибоначчи (1, 3, 7, 21, 35 дней), а люди воспринимают исторические эпохи на дискретных ''маяках'' около 30, 70-80
+    и 100 лет. — согласны: global-forecasting-system, research-hub; подрывают: global-forecasting-system.'
+  note: Hub claim registry c-paper2-fibonacci-beacons-dream-patterns (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-paper2-fibonacci-beacons-dream-patterns
+- id: research-hub.kc-precognition-literature-cited-one-sidedly
+  claim: The psi and precognition literature supports a real effect of future events on present dreams or physiology (Bem
+    meta-analysis, Mossbridge, Cardena).
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2523
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): The psi and precognition literature supports a real effect of future
+    events on present dreams or physiology (Bem meta-analysis, Mossbridge, Cardena). — agree: research-hub; undermine: global-forecasting-system.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Литература по пси и предвидению подтверждает реальное
+    влияние будущих событий на нынешние сны или физиологию (метаанализ Бема, Моссбридж, Карденья). — согласны: research-hub;
+    подрывают: global-forecasting-system.'
+  note: Hub claim registry c-precognition-literature-cited-one-sidedly (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-precognition-literature-cited-one-sidedly
+- id: research-hub.kc-dream-forecasting-mechanism-hypotheses-untested
+  claim: The mechanism hypotheses of the shared ASRP whitepaper and Paper 2 (Gaia superorganism, brain as H-field antenna,
+    simulation, 11+1 dimensions, Orch-OR) explain a dream-based forecasting signal and are supported by the cited literature.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2555
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 3 studies): The mechanism hypotheses of the shared ASRP whitepaper and Paper 2 (Gaia
+    superorganism, brain as H-field antenna, simulation, 11+1 dimensions, Orch-OR) explain a dream-based forecasting signal
+    and are supported by the cited literature. — agree: research-hub; undermine: global-forecasting-system, research-hub;
+    qualify: gms.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Механизмы из общего whitepaper и Paper 2 ASRP (Гайя-сверхорганизм,
+    мозг как антенна H-поля, симуляция, 11+1 измерений, Orch-OR) объясняют прогностический сигнал снов и подкреплены цитируемой
+    литературой. — согласны: research-hub; подрывают: global-forecasting-system, research-hub; уточняют: gms.'
+  note: Hub claim registry c-dream-forecasting-mechanism-hypotheses-untested (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-dream-forecasting-mechanism-hypotheses-untested
+- id: research-hub.kc-kletetschka-3d-time-as-asrp-theoretical-support
+  claim: The three-dimensional time framework (Kletetschka 2025, DOI 10.1142/S2424942425500045, T+/T0/T-) is theoretical support
+    for ASRP mechanisms (forecasting substrate; H-field kinetic shift).
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2587
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): The three-dimensional time framework (Kletetschka 2025, DOI 10.1142/S2424942425500045,
+    T+/T0/T-) is theoretical support for ASRP mechanisms (forecasting substrate; H-field kinetic shift). — agree: global-forecasting-system,
+    hyperbolic-platform; undermine: global-forecasting-system.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Формализм трёхмерного времени (Клетечка 2025, DOI
+    10.1142/S2424942425500045, T+/T0/T-) служит теоретической опорой механизмов ASRP (временная подложка прогнозирования;
+    сдвиг кинетики H-полем). — согласны: global-forecasting-system, hyperbolic-platform; подрывают: global-forecasting-system.'
+  note: Hub claim registry c-kletetschka-3d-time-as-asrp-theoretical-support (ADR-0007 D3); members are findings in the study
+    corners, by global id.
+  supersedes: null
+  origin: hub-claim:c-kletetschka-3d-time-as-asrp-theoretical-support
+- id: research-hub.kc-red-light-restores-pineal-melatonin
+  claim: Evening red light restores pineal function and raises melatonin and serotonin, improving sleep and enabling lucid-dream
+    induction.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2611
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): Evening red light restores pineal function and raises melatonin and serotonin,
+    improving sleep and enabling lucid-dream induction. — agree: banchenko-dream-research, research-hub; undermine: banchenko-dream-research.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Красный свет по вечерам восстанавливает функцию
+    шишковидной железы и повышает мелатонин и серотонин, улучшая сон и помогая вызывать осознанные сны. — согласны: banchenko-dream-research,
+    research-hub; подрывают: banchenko-dream-research.'
+  note: Hub claim registry c-red-light-restores-pineal-melatonin (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-red-light-restores-pineal-melatonin
+- id: research-hub.kc-banchenko-papers-misstate-duane-kline-kox
+  claim: Duane and Behrendt 1965 recorded EEG of two sleepers in joint activity; Kline 2014 shows exercise increases REM sleep;
+    Kox 2014 supports breathing-induced catecholamines linked to pineal DMT; Colantuoni 2001 supports total sugar abstinence.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2640
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): Duane and Behrendt 1965 recorded EEG of two sleepers in joint activity;
+    Kline 2014 shows exercise increases REM sleep; Kox 2014 supports breathing-induced catecholamines linked to pineal DMT;
+    Colantuoni 2001 supports total sugar abstinence. — agree: banchenko-dream-research, research-hub; undermine: banchenko-dream-research.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Дуэйн и Беренд (1965) записали ЭЭГ двух спящих при
+    совместной деятельности; Клайн (2014) показал, что упражнения увеличивают фазу REM; Кокс (2014) подтверждает связь дыхательных
+    техник с катехоламинами и ДМТ шишковидной железы; Колантуони (2001) обосновывает полный отказ от сахара. — согласны: banchenko-dream-research,
+    research-hub; подрывают: banchenko-dream-research.'
+  note: Hub claim registry c-banchenko-papers-misstate-duane-kline-kox (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-banchenko-papers-misstate-duane-kline-kox
+- id: research-hub.kc-grivtsova-alpha-method-evidence-weak
+  claim: The Grivtsova alpha-rhythm stress-correction method is demonstrated by a 25-patient study (indicators normalised
+    in one month) and is a sound basis for later platform layers.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2675
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 2 studies): The Grivtsova alpha-rhythm stress-correction method is demonstrated by
+    a 25-patient study (indicators normalised in one month) and is a sound basis for later platform layers. — agree: asrp-drift,
+    research-hub; undermine: asrp-drift, research-hub.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 2): Метод Гривцовой коррекции стресса через альфа-ритм
+    подтверждён исследованием на 25 пациентах (показатели нормализовались за месяц) и служит надёжной основой для последующих
+    слоёв платформы. — согласны: asrp-drift, research-hub; подрывают: asrp-drift, research-hub.'
+  note: Hub claim registry c-grivtsova-alpha-method-evidence-weak (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-grivtsova-alpha-method-evidence-weak
+- id: research-hub.kc-gms-rests-on-single-shared-whitepaper
+  claim: GMS (tokenised consciousness states) is supported by the shared GMS/GFS whitepaper (DOI 10.33140/JIBF.03.01.03),
+    which establishes a working mechanism for storing and trading mental objects.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2713
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (contested, 4 studies): GMS (tokenised consciousness states) is supported by the shared GMS/GFS
+    whitepaper (DOI 10.33140/JIBF.03.01.03), which establishes a working mechanism for storing and trading mental objects.
+    — agree: global-forecasting-system, gms, research-hub; undermine: research-hub; qualify: axionetic-art.'
+  say_ru: 'Утверждение нескольких исследований (спорное, исследований 4): GMS (токенизированные состояния сознания) подкреплена
+    общим whitepaper GMS/GFS (DOI 10.33140/JIBF.03.01.03), который устанавливает рабочий механизм хранения и обмена ментальными
+    объектами. — согласны: global-forecasting-system, gms, research-hub; подрывают: research-hub; уточняют: axionetic-art.'
+  note: Hub claim registry c-gms-rests-on-single-shared-whitepaper (ADR-0007 D3); members are findings in the study corners,
+    by global id.
+  supersedes: null
+  origin: hub-claim:c-gms-rests-on-single-shared-whitepaper
+- id: research-hub.kc-gfs-paper2-doi-and-attribution
+  claim: DOI 10.33425/2690-8077.1119 identifies the GFS Forecasting paper (Japan Journal of Research, 2024) and no other ASRP
+    paper; ASRP has a documented history of misattributed DOIs.
+  status: stated
+  source: sources/research-hub/knowledge/claims.yaml:2743
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Cross-study claim (supported, 4 studies): DOI 10.33425/2690-8077.1119 identifies the GFS Forecasting paper (Japan
+    Journal of Research, 2024) and no other ASRP paper; ASRP has a documented history of misattributed DOIs. — agree: banchenko-dream-research,
+    global-forecasting-system, hyperbolic-platform, inspira-x.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 4): DOI 10.33425/2690-8077.1119 принадлежит статье
+    по прогнозированию GFS (Japan Journal of Research, 2024) и никакой другой статье ASRP; у ASRP есть задокументированная
+    история неверно приписанных DOI. — согласны: banchenko-dream-research, global-forecasting-system, hyperbolic-platform,
+    inspira-x.'
+  note: Hub claim registry c-gfs-paper2-doi-and-attribution (ADR-0007 D3); members are findings in the study corners, by global
+    id.
+  supersedes: null
+  origin: hub-claim:c-gfs-paper2-doi-and-attribution

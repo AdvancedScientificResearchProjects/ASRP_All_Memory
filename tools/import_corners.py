@@ -11,7 +11,9 @@ Memory reads corners; it never copies them. For each corner (the hub's own `know
 Findings stay in the corner; facts point to them by global id (`<corner>:<id>`) in `origin` and `note`.
 Every fact is `stated` / `external: no` — the corners are agent-verified only (ADR-0006 D8).
 Corners under an owner exclusion (rules/excluded.yaml) are skipped.
-Re-running replaces all `<entity>.k-*` facts (idempotent). Sources are paths under sources/research-hub/;
+Hub claims (knowledge/claims.yaml, ADR-0007 D3): every claim → fact `research-hub.kc-<claim>`; corner pairs that agree
+or disagree on a claim → one strong link each (`supports` / `contradicts`, stated) in brain/links/strong.yaml.
+Re-running replaces all `<entity>.k-*` / `kc-*` facts and the generated link block (idempotent). Sources are paths under sources/research-hub/;
 they resolve once the hub pin is bumped to a commit that contains the corners.
 """
 from __future__ import annotations
@@ -127,6 +129,60 @@ def corner_facts(slug: str, rel: str, kdir: Path, ent: str) -> list[dict]:
     return out
 
 
+LINK_MARK = "# --- knowledge-claims import (tools/import_corners.py, ADR-0007 D3): generated below, do not edit ---\n"
+AGREE, DISAGREE = ("same", "supports"), ("undermines",)
+
+
+def claims_import(hub: Path, ent_of: dict[str, str]) -> tuple[list[dict], list[dict]]:
+    """Hub claim registry → facts on `research-hub` + strong links between study neurons.
+
+    A claim joins findings of several corners. Two corners AGREE on a claim when both have members with relation
+    same/supports; they DISAGREE when one supports it and the other undermines it. One link per corner pair and
+    relation (`supports` for agreement, `contradicts` for disagreement), listing the claim ids in `note`.
+    Everything is stated: the registry is agent-made (ADR-0006 D8)."""
+    cp = hub / "knowledge" / "claims.yaml"
+    if not cp.exists():
+        return [], []
+    claims = yaml.load(cp.read_text(encoding="utf-8"), Loader=Y12)["claims"]
+    src = lambda cid: f"sources/research-hub/knowledge/claims.yaml:{line_of(cp, cid)}"
+    facts, pairs = [], {}
+    for cl in claims:
+        rel = {}
+        for m in cl.get("members") or []:
+            corner = m["finding"].split(":", 1)[0]
+            rel.setdefault(corner, set()).add(m.get("relation", "same"))
+        corners = sorted(c for c in rel if c in ent_of)
+        pro = [c for c in corners if rel[c] & set(AGREE)]
+        con = [c for c in corners if rel[c] & set(DISAGREE)]
+        qual = [c for c in corners if c not in pro and c not in con]
+        verdict = "contested" if con and pro else ("supported" if pro else "qualified")
+        lv = "; ".join(x for x in [f"agree: {', '.join(pro)}" if pro else "", f"undermine: {', '.join(con)}" if con else "",
+                                   f"qualify: {', '.join(qual)}" if qual else ""] if x)
+        lv_ru = "; ".join(x for x in [f"согласны: {', '.join(pro)}" if pro else "", f"подрывают: {', '.join(con)}" if con else "",
+                                      f"уточняют: {', '.join(qual)}" if qual else ""] if x)
+        facts.append({
+            "id": f"research-hub.kc-{cl['id'].removeprefix('c-')}"[:120], "claim": cl["claim_en"], "status": "stated",
+            "source": src(cl["id"]), "as_of": TODAY, "checked": TODAY, "external": "no",
+            "say_en": f"Cross-study claim ({verdict}, {len(corners)} studies): {cl['claim_en']} — {lv}.",
+            "say_ru": f"Утверждение нескольких исследований ({ {'contested': 'спорное', 'supported': 'согласованное', 'qualified': 'уточнённое'}[verdict]}, "
+                      f"исследований {len(corners)}): {cl['claim_ru']} — {lv_ru}.",
+            "note": f"Hub claim registry {cl['id']} (ADR-0007 D3); members are findings in the study corners, by global id.",
+            "supersedes": None, "origin": f"hub-claim:{cl['id']}"})
+        for i, a in enumerate(corners):
+            for b in corners[i + 1:]:
+                if a in pro and b in pro:
+                    pairs.setdefault((a, b, "supports"), []).append(cl["id"])
+                if (a in pro and b in con) or (a in con and b in pro):
+                    pairs.setdefault((a, b, "contradicts"), []).append(cl["id"])
+    links = []
+    for (a, b, typ), ids in sorted(pairs.items()):
+        links.append({"from": ent_of[a], "type": typ, "to": ent_of[b], "source": src(ids[0]), "status": "stated",
+                      "origin": "hub-claims:" + TODAY,
+                      "note": (f"{'agree' if typ == 'supports' else 'disagree'} on {len(ids)} hub claim(s): "
+                               + ", ".join(ids[:8]) + (" …" if len(ids) > 8 else ""))})
+    return facts, links
+
+
 def main() -> int:
     if len(sys.argv) < 2:
         print(__doc__); return 2
@@ -136,7 +192,7 @@ def main() -> int:
     ents_path = ROOT / "brain" / "entities.yaml"
     ents = yaml.safe_load(ents_path.read_text(encoding="utf-8"))
     ids = {e["id"] for e in ents}
-    added_ents, n_facts = [], 0
+    added_ents, n_facts, ent_of, hub_facts = [], 0, {}, None
     excluded = [x["prefix"] for x in yaml.safe_load((ROOT / "rules" / "excluded.yaml").read_text(encoding="utf-8"))]
     for slug, rel, kdir in corners:
         path = f"sources/research-hub/{rel}".rstrip("/")
@@ -154,9 +210,24 @@ def main() -> int:
         fp = ROOT / "brain" / "facts" / f"{ent}.yaml"
         text = fp.read_text(encoding="utf-8") if fp.exists() else f"entity: {ent}\nfacts:\n"
         text = text.split(MARK)[0].rstrip("\n") + "\n"   # drop the previous import block; other facts stay byte-identical
+        ent_of[slug] = ent
         new = corner_facts(slug, rel, kdir, ent); n_facts += len(new)
+        if slug == "research-hub":
+            hub_facts = (fp, text, new)
         fp.write_text(text + MARK + yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
         yaml.safe_load(fp.read_text(encoding="utf-8"))  # must still parse
+    cfacts, links = claims_import(hub, ent_of)
+    if hub_facts and cfacts:
+        fp, text, new = hub_facts
+        fp.write_text(text + MARK + yaml.safe_dump(new + cfacts, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+        yaml.safe_load(fp.read_text(encoding="utf-8")); n_facts += len(cfacts)
+    lp = ROOT / "brain" / "links" / "strong.yaml"
+    ltext = lp.read_text(encoding="utf-8").split(LINK_MARK)[0].rstrip("\n") + "\n"
+    lp.write_text(ltext + (LINK_MARK + yaml.safe_dump(links, allow_unicode=True, sort_keys=False, width=120) if links else ""),
+                  encoding="utf-8")
+    yaml.safe_load(lp.read_text(encoding="utf-8"))
+    print(f"hub claims: {len(cfacts)} facts on research-hub, {len(links)} strong links between studies "
+          f"({sum(l['type'] == 'supports' for l in links)} supports, {sum(l['type'] == 'contradicts' for l in links)} contradicts)")
     if added_ents:
         with ents_path.open("a", encoding="utf-8") as fh:
             fh.write(yaml.safe_dump([e for e in ents if e["id"] in added_ents], allow_unicode=True, sort_keys=False, width=120))
