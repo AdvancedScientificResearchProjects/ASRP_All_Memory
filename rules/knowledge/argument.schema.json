@@ -1,0 +1,137 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "asrp-knowledge/1.0/argument",
+ "title": "ASRP knowledge — argument.yaml",
+ "type": "object",
+ "required": [
+  "standard",
+  "corner",
+  "thesis",
+  "premises"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "standard": {
+   "const": "asrp-knowledge/1.0"
+  },
+  "corner": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9-]*$"
+  },
+  "thesis": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "claim_en",
+    "claim_ru"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "claim_en": {
+     "type": "string"
+    },
+    "claim_ru": {
+     "type": "string"
+    },
+    "source_locator": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "premises": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "claim_en",
+     "claim_ru",
+     "role",
+     "critical",
+     "rests_on"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+     },
+     "claim_en": {
+      "type": "string"
+     },
+     "claim_ru": {
+      "type": "string"
+     },
+     "role": {
+      "enum": [
+       "premise",
+       "support",
+       "analogy",
+       "context",
+       "motivation"
+      ]
+     },
+     "critical": {
+      "type": "boolean"
+     },
+     "rests_on": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "finding",
+        "relation"
+       ],
+       "properties": {
+        "finding": {
+         "type": "string",
+         "pattern": "^([a-z0-9][a-z0-9.-]*:)?[a-z0-9][a-z0-9-]*$"
+        },
+        "relation": {
+         "enum": [
+          "supports",
+          "undermines",
+          "qualifies",
+          "hypothesis_source"
+         ]
+        }
+       }
+      }
+     },
+     "falsifiable_by_en": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "falsifiable_by_ru": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "assumptions_en": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "assumptions_ru": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

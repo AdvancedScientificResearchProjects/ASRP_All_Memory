@@ -1,0 +1,35 @@
+standard: asrp-knowledge/1.0
+corner: demo-corner
+sources:
+  - id: demo-2020
+    kind: article
+    title: "Demo paper"
+    authors: ["Doe, J."]
+    year: 2020
+    venue: "Demo Journal"
+    ids: {doi: "10.0000/demo", url: null}
+    peer_review: yes
+    publisher_affiliation: independent
+    retracted: no
+    access: open
+    license: CC-BY-4.0
+    file: knowledge/files/demo-2020/paper.txt
+    sha256: "b595b17624e0df15204616934be7487e7951b9e2ab0406e7fa2455d861314211"
+    cited_in: ["README.md:1"]
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-0001"
+  - id: asrp-own-2025
+    kind: own-publication
+    title: "Own article"
+    year: 2025
+    ids: {doi: "10.66082/demo"}
+    peer_review: unknown
+    publisher_affiliation: asrp-affiliated
+    access: closed
+    license: unknown
+    file: null
+    sha256: null
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-0001"
