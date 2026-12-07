@@ -622,3 +622,99 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP documents (campaign draft against study repository)
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: hyperbolic-daat-crystal.k-thesis
+  claim: 'A DAAT crystal grown under the ASRP hyperbolic emitter and worn at its matching neuroendocrine centre (flagship:
+    CuSO4.5H2O at Anahata) feeds that centre and may raise the assembly point; the study tests this in a randomised Stage
+    A (crystal growth) and a double-blind sham-controlled Stage B (ln RMSSD), and no human data exist yet.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'A DAAT crystal grown under the ASRP hyperbolic emitter and worn at its matching neuroendocrine centre (flagship:
+    CuSO4.5H2O at Anahata) feeds that centre and may raise the assembly point; the study tests this in a randomised Stage
+    A (crystal growth) and a double-blind sham-controlled Stage B (ln RMSSD), and no human data exist yet.'
+  say_ru: 'Кристалл DAAT, выращенный под гиперболическим эмиттером ASRP и носимый у «своего» нейроэндокринного центра (флагман:
+    CuSO4.5H2O у Анахаты), питает этот центр и может поднимать точку сборки; исследование проверяет это в рандомизированном
+    этапе A (рост кристаллов) и двойном слепом этапе B с плацебо (ln RMSSD); данных на людях пока нет.'
+  note: Thesis of knowledge corner hyperbolic-daat-crystal (asrp-knowledge/1.0), global id hyperbolic-daat-crystal:t-main.
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal:t-main
+- id: hyperbolic-daat-crystal.k-evidence
+  claim: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 775, E2 11, E3 0, E4 0); 5 critical premises,
+    5 of them rest only on E0–E1.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 775, E2 11, E3 0, E4 0); 5 critical premises,
+    5 of them rest only on E0–E1.'
+  say_ru: 'Уголок знаний hyperbolic-daat-crystal: 921 выводов (E0 135, E1 775, E2 11, E3 0, E4 0); критичных посылок 5, из
+    них 5 держатся только на E0–E1.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal
+- id: hyperbolic-daat-crystal.k-1-emitter-changes-crystal
+  claim: The hyperbolic emitter changes crystal growth or structure (chain link 1, L2).
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:9
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 5 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 5 выводов).
+  note: 'Global id hyperbolic-daat-crystal:p-1-emitter-changes-crystal; supports: '
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal:p-1-emitter-changes-crystal
+- id: hyperbolic-daat-crystal.k-2-crystal-acts-on-body
+  claim: A worn crystal acts on the body specifically, beyond placebo and ordinary physical channels (chain link 2, L1-L2).
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:43
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 7 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 7 выводов).
+  note: 'Global id hyperbolic-daat-crystal:p-2-crystal-acts-on-body; supports: '
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal:p-2-crystal-acts-on-body
+- id: hyperbolic-daat-crystal.k-3-centre-feeding-is-autonomic-shift
+  claim: '"Feeding" a centre can be operationalised as a shift in autonomic balance measured by ln RMSSD (chain link 3, L2).'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:83
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (3 supporting, 3 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 3 выводов).
+  note: 'Global id hyperbolic-daat-crystal:p-3-centre-feeding-is-autonomic-shift; supports: hyperbolic-daat-crystal:f-p2-design-protocols-primary-endpoint-choice-lnrmssd,
+    hyperbolic-daat-crystal:f-p2-design-protocols-rmssd-reflects-vagal-tone, hyperbolic-daat-crystal:f-p6-meridians-notes-qa-shaffer2014-little-brain'
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal:p-3-centre-feeding-is-autonomic-shift
+- id: hyperbolic-daat-crystal.k-4-centre-specificity
+  claim: The effect is stronger when the crystal sits at its own centre than at a non-matching site (chain link 4, L1).
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:113
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 3 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 3 выводов).
+  note: 'Global id hyperbolic-daat-crystal:p-4-centre-specificity; supports: '
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal:p-4-centre-specificity
+- id: hyperbolic-daat-crystal.k-5-centre-to-assembly-point
+  claim: Through interoceptive transmission the centre widens perceptual aperture, i.e. raises the assembly point (chain links
+    5 and 6, L1).
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:137
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 4 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 4 выводов).
+  note: 'Global id hyperbolic-daat-crystal:p-5-centre-to-assembly-point; supports: '
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal:p-5-centre-to-assembly-point

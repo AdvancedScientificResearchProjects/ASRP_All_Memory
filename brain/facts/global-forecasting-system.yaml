@@ -264,3 +264,129 @@ facts:
   say_ru: Ряд внешних источников процитирован в статьях ASRP о прогнозировании ради того, чего в них нет.
   supersedes: null
   origin: agent:2026-11-21
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: global-forecasting-system.k-thesis
+  claim: 'The Global Forecasting System Study is a hub that studies the Global Forecasting System as an object. It records
+    what ASRP published (two papers, a pending patent application, a 2018 US copyright) and what code and live servers showed
+    on 2026-08-11: a real engine, but no route that can run an analysis. No aggregate forecast accuracy is stated anywhere;
+    the only empirical test is a ten-row regression in the 2024 paper with no significant predictor; the mechanism hypotheses
+    and the paper findings are not independently replicated; and every adversarial pass narrowed or partly refuted a headline
+    finding.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'The Global Forecasting System Study is a hub that studies the Global Forecasting System as an object. It records
+    what ASRP published (two papers, a pending patent application, a 2018 US copyright) and what code and live servers showed
+    on 2026-08-11: a real engine, but no route that can run an analysis. No aggregate forecast accuracy is stated anywhere;
+    the only empirical test is a ten-row regression in the 2024 paper with no significant predictor; the mechanism hypotheses
+    and the paper findings are not independently replicated; and every adversarial pass narrowed or partly refuted a headline
+    finding.'
+  say_ru: 'Исследование Global Forecasting System — это хаб, который изучает Global Forecasting System как объект. Он фиксирует,
+    что опубликовала ASRP (две статьи, заявку на патент в рассмотрении, американское авторское свидетельство 2018 года), и
+    что показали код и живые серверы 2026-08-11: настоящий движок, но ни одного маршрута, способного запустить анализ. Нигде
+    не заявлена агрегированная точность прогнозов; единственная эмпирическая проверка — регрессия на десяти строках в статье
+    2024 года без значимого предиктора; гипотезы механизма и выводы статей независимо не воспроизведены; а каждый из состязательных
+    проходов сузил или частично опроверг ведущий вывод.'
+  note: Thesis of knowledge corner global-forecasting-system (asrp-knowledge/1.0), global id global-forecasting-system:t-main.
+  supersedes: null
+  origin: corner:global-forecasting-system:t-main
+- id: global-forecasting-system.k-evidence
+  claim: 'Knowledge corner global-forecasting-system: 702 findings (E0 26, E1 676, E2 0, E3 0, E4 0); 5 critical premises,
+    5 of them rest only on E0–E1.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner global-forecasting-system: 702 findings (E0 26, E1 676, E2 0, E3 0, E4 0); 5 critical premises,
+    5 of them rest only on E0–E1.'
+  say_ru: 'Уголок знаний global-forecasting-system: 702 выводов (E0 26, E1 676, E2 0, E3 0, E4 0); критичных посылок 5, из
+    них 5 держатся только на E0–E1.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:global-forecasting-system
+- id: global-forecasting-system.k-no-accuracy
+  claim: No aggregate forecast accuracy (hit rate, Brier score or calibration table) is stated for GFS in the repository,
+    in the audited sources or in the investor material the study read.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:20
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (8 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 8, подрывают 0 выводов).
+  note: 'Global id global-forecasting-system:p-no-accuracy; supports: global-forecasting-system:f-p1-hub-guide-tracks-no-aggregate-accuracy,
+    global-forecasting-system:f-p6-track4-raw-design-g-techstars-deck-13-forecasts-no-aggregate-accuracy, global-forecasting-system:f-p1-hub-guide-tracks-accuracy-aggregation-formula-not-specified,
+    global-forecasting-system:f-p5-track4-analysis-gt-accuracy-scoring-never-specified, global-forecasting-system:f-p6-track4-raw-design-dec-no-stated-probability-to-score,
+    global-forecasting-system:f-p6-track4-raw-design-dec-calibration-tracker-never-fed, global-forecasting-system:f-p6-track4-raw-design-adv3-no-balance-to-forecast-accuracy-link,
+    global-forecasting-system:f-p6-track4-raw-design-c-kapusta-league-ranks-by-balance-not-accuracy'
+  supersedes: null
+  origin: corner:global-forecasting-system:p-no-accuracy
+- id: global-forecasting-system.k-only-test-null
+  claim: The only empirical test of the dream-to-event premise recorded anywhere in the corpus is a ten-row regression in
+    the 2024 paper, and it shows no significant predictor.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:65
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (10 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 10, подрывают 0 выводов).
+  note: 'Global id global-forecasting-system:p-only-test-null; supports: global-forecasting-system:f-p1-hub-guide-tracks-paper2-ten-row-regression,
+    global-forecasting-system:f-p6-track4-raw-design-sn-only-document-with-empirical-test, global-forecasting-system:f-p6-track4-raw-design-sn-regression-dataset-ten-rows,
+    global-forecasting-system:f-p6-track4-raw-design-sn-reported-r2-0111-on-n10, global-forecasting-system:f-p6-track4-raw-design-sn-no-predictor-significant-ci-spans-zero,
+    global-forecasting-system:f-p1-hub-guide-tracks-paper2-all-p-nonsignificant, global-forecasting-system:f-p6-track4-raw-design-sn-conclusion-not-supported-by-own-tables,
+    global-forecasting-system:f-p6-track4-raw-design-sn-paper-cited-as-evidence-contradicted-by-own-tables, global-forecasting-system:f-p1-hub-guide-tracks-paper2-states-demonstrated-despite-null,
+    global-forecasting-system:f-p6-track4-raw-design-sn-paper-concludes-correlation-demonstrated'
+  supersedes: null
+  origin: corner:global-forecasting-system:p-only-test-null
+- id: global-forecasting-system.k-no-replication
+  claim: The empirical claims of the two ASRP papers (Fibonacci intervals, Beacons of Time, synchronous dream peaks, the 158-dream
+    analysis) are published but not independently replicated.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:125
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  note: 'Global id global-forecasting-system:p-no-replication; supports: global-forecasting-system:f-p1-hub-guide-tracks-paper-claims-not-independently-replicated,
+    global-forecasting-system:f-p1-hub-guide-tracks-paper2-synchronous-dream-peaks, global-forecasting-system:f-p1-hub-guide-tracks-paper2-fibonacci-intervals,
+    global-forecasting-system:f-p1-hub-guide-tracks-paper2-beacons-of-time, global-forecasting-system:f-p1-hub-guide-tracks-paper2-158-dreams-split'
+  supersedes: null
+  origin: corner:global-forecasting-system:p-no-replication
+- id: global-forecasting-system.k-mechanisms-speculative
+  claim: 'The mechanism hypotheses offered for a dream-based forecasting signal are speculative: they are stated in the papers,
+    are not implemented or tested anywhere in the GFS code, and the supporting literature is theory or concerns other phenomena.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:163
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  note: 'Global id global-forecasting-system:p-mechanisms-speculative; supports: global-forecasting-system:f-p1-hub-guide-tracks-paper2-four-mechanism-hypotheses-speculative,
+    global-forecasting-system:f-p1-hub-guide-tracks-no-code-implements-or-tests-mechanism-hypotheses, global-forecasting-system:f-p5-track4-analysis-to-mechanism-not-implemented-or-tested,
+    global-forecasting-system:f-p5-track4-analysis-to-no-stated-mechanism-in-gfs-model-docs, global-forecasting-system:f-p5-track4-analysis-to-h-field-whitepaper-not-found-in-gfs-model'
+  supersedes: null
+  origin: corner:global-forecasting-system:p-mechanisms-speculative
+- id: global-forecasting-system.k-engine-no-route
+  claim: As of 2026-08-11 GFS has a real forecasting engine in code but the product domain exposes no route that can run an
+    analysis, so the engine cannot be reached from outside.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:223
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (10 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 10, подрывают 0 выводов).
+  note: 'Global id global-forecasting-system:p-engine-no-route; supports: global-forecasting-system:f-p1-hub-guide-tracks-gfs-engine-real-four-stage-core,
+    global-forecasting-system:f-p1-hub-guide-tracks-no-route-that-runs-an-analysis, global-forecasting-system:f-p5-track4-analysis-gfs-api-live-33-operations-no-analyze,
+    global-forecasting-system:f-p6-track4-raw-design-b-no-live-public-endpoint-can-run-analysis, global-forecasting-system:f-p6-track4-raw-design-adv1-no-analyze-route-on-store-domain,
+    global-forecasting-system:f-p5-track4-analysis-live-analyze-paths-404-not-401, global-forecasting-system:f-p5-track4-analysis-gfs-api-path-410-gone,
+    global-forecasting-system:f-p6-track4-raw-design-adv1-live-openapi-33-operations, global-forecasting-system:f-p5-track4-analysis-gfs-api-model-client-health-only,
+    global-forecasting-system:f-p5-track4-analysis-gfs-api-unbuilt-specs'
+  supersedes: null
+  origin: corner:global-forecasting-system:p-engine-no-route

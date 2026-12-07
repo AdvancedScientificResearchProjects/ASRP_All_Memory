@@ -171,3 +171,65 @@ facts:
     а не результаты.
   supersedes: null
   origin: agent:2026-11-20
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: hyperbolic-platform.k-thesis
+  claim: One H-field intervention, described in the T+/T0/T- three-dimensional-time formalism, shifts the kinetics of biological
+    processes, and the same mechanism acts across seeds, blood plasma, yeast and human autonomic state. The study states this
+    as a platform claim, not a shown result.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-platform/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: One H-field intervention, described in the T+/T0/T- three-dimensional-time formalism, shifts the kinetics of biological
+    processes, and the same mechanism acts across seeds, blood plasma, yeast and human autonomic state. The study states this
+    as a platform claim, not a shown result.
+  say_ru: Одно воздействие H-полем, описанное в формализме трёхмерного времени T+/T0/T-, смещает кинетику биологических процессов,
+    и один и тот же механизм действует на семенах, плазме крови, дрожжах и автономном состоянии человека. Исследование подаёт
+    это как платформенное утверждение, а не показанный результат.
+  note: Thesis of knowledge corner hyperbolic-platform (asrp-knowledge/1.0), global id hyperbolic-platform:t-main.
+  supersedes: null
+  origin: corner:hyperbolic-platform:t-main
+- id: hyperbolic-platform.k-evidence
+  claim: 'Knowledge corner hyperbolic-platform: 119 findings (E0 40, E1 79, E2 0, E3 0, E4 0); 2 critical premises, 2 of them
+    rest only on E0–E1.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-platform/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner hyperbolic-platform: 119 findings (E0 40, E1 79, E2 0, E3 0, E4 0); 2 critical premises, 2 of
+    them rest only on E0–E1.'
+  say_ru: 'Уголок знаний hyperbolic-platform: 119 выводов (E0 40, E1 79, E2 0, E3 0, E4 0); критичных посылок 2, из них 2
+    держатся только на E0–E1.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:hyperbolic-platform
+- id: hyperbolic-platform.k-1
+  claim: A hyperbolic-field (H-field) intervention shifts the kinetics of biological processes at all. The study itself holds
+    no data for this; the sub-studies hold it.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-platform/knowledge/argument.yaml:13
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (1 supporting, 3 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 1, подрывают 3 выводов).
+  note: 'Global id hyperbolic-platform:p-1; supports: hyperbolic-platform:f-core-thesis-platform-hypothesis-hfield-shifts-kinetics'
+  supersedes: null
+  origin: corner:hyperbolic-platform:p-1
+- id: hyperbolic-platform.k-2
+  claim: One and the same H-field mechanism acts across biologically unrelated substrates (seeds, blood plasma, yeast, human
+    autonomic state), and this convergence is hard to explain by substrate-specific artefacts.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-platform/knowledge/argument.yaml:44
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (5 supporting, 1 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 5, подрывают 1 выводов).
+  note: 'Global id hyperbolic-platform:p-2; supports: hyperbolic-platform:f-core-thesis-single-mechanism-covers-unrelated-domains,
+    hyperbolic-platform:f-core-thesis-substudies-are-independent-tests-of-one-mechanism, hyperbolic-platform:f-core-thesis-sub-studies-target-cross-substrate-kinetic-shift,
+    hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts, hyperbolic-platform:f-guide-evidence-convergence-central-argument-theory'
+  supersedes: null
+  origin: corner:hyperbolic-platform:p-2

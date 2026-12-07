@@ -331,3 +331,105 @@ facts:
   say_ru: Внутренний репозиторий; обновление 20 ноября 2026 г. — только правка формулировок.
   supersedes: null
   origin: agent:2026-11-20
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: inspira-x.k-thesis
+  claim: Inspira-X Study is a secondary synthesis hub about a respiratory-biofeedback device (two-belt pneumograph, ECG sync,
+    AI); it holds no primary evidence, the only paper said to validate the device is ASRP's own self-published pilot, which
+    does not show it, both patent items are applications, and no source supports any medical number about the device.
+  status: stated
+  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Inspira-X Study is a secondary synthesis hub about a respiratory-biofeedback device (two-belt pneumograph, ECG sync,
+    AI); it holds no primary evidence, the only paper said to validate the device is ASRP's own self-published pilot, which
+    does not show it, both patent items are applications, and no source supports any medical number about the device.
+  say_ru: Inspira-X Study — вторичный обзорный хаб об устройстве дыхательной биообратной связи (двухремневой пневмограф, синхронизация
+    ЭКГ, ИИ); первичных данных в нём нет, единственная статья, якобы валидирующая устройство, — собственный самоизданный пилот
+    ASRP, который этого не показывает; обе патентные позиции — заявки, и никакой источник не подтверждает медицинских чисел
+    об устройстве.
+  note: Thesis of knowledge corner inspira-x (asrp-knowledge/1.0), global id inspira-x:t-main.
+  supersedes: null
+  origin: corner:inspira-x:t-main
+- id: inspira-x.k-evidence
+  claim: 'Knowledge corner inspira-x: 207 findings (E0 46, E1 161, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
+    only on E0–E1.'
+  status: stated
+  source: sources/research-hub/studies/inspira-x/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner inspira-x: 207 findings (E0 46, E1 161, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
+    only on E0–E1.'
+  say_ru: 'Уголок знаний inspira-x: 207 выводов (E0 46, E1 161, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся
+    только на E0–E1.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:inspira-x
+- id: inspira-x.k-1
+  claim: The hub holds no primary device material (no code, demo, API, raw signal data, protocol or results); every device
+    fact comes from one data pack and the product page.
+  status: stated
+  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:15
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (3 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 0 выводов).
+  note: 'Global id inspira-x:p-1; supports: inspira-x:f-p2-product-no-code-demo-api, inspira-x:f-p2-product-no-raw-data, inspira-x:f-p2-product-data-pack-sole-provenance'
+  supersedes: null
+  origin: corner:inspira-x:p-1
+- id: inspira-x.k-2
+  claim: The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001).
+  status: stated
+  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:37
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+  note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
+    inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat'
+  supersedes: null
+  origin: corner:inspira-x:p-2
+- id: inspira-x.k-3
+  claim: The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that
+    the device works; the hub judges the validation claim overstated.
+  status: stated
+  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:58
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  note: 'Global id inspira-x:p-3; supports: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding, inspira-x:f-p1-clinical-no-device-output-reported,
+    inspira-x:f-p1-clinical-no-statistical-test-yet-significance-claimed, inspira-x:f-p1-clinical-sample-77-age-groups, inspira-x:f-p4-overview-references-verdict-article-validates-device-overstated'
+  supersedes: null
+  origin: corner:inspira-x:p-3
+- id: inspira-x.k-4
+  claim: Both patent items are applications, not granted patents; the primary status is provisional and unchecked.
+  status: stated
+  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:90
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (3 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 0 выводов).
+  note: 'Global id inspira-x:p-4; supports: inspira-x:f-p2-product-patents-not-granted, inspira-x:f-p2-product-patent-status-unverified,
+    inspira-x:f-p2-product-patent-complementary-application'
+  supersedes: null
+  origin: corner:inspira-x:p-4
+- id: inspira-x.k-5
+  claim: No outside source and no ASRP file supports any medical number about the device itself; the literature on breathing
+    exercises in general does not fill that gap.
+  status: stated
+  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:114
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (4 supporting, 2 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 4, подрывают 2 выводов).
+  note: 'Global id inspira-x:p-5; supports: inspira-x:f-p4-overview-references-no-source-supports-medical-number, inspira-x:f-p4-overview-references-device-no-airflow-literature-not-applicable,
+    inspira-x:f-p1-clinical-none-of-29-studies-belt-or-spirometry, inspira-x:f-p1-clinical-reference-list-identical-to-mitsea2024'
+  supersedes: null
+  origin: corner:inspira-x:p-5

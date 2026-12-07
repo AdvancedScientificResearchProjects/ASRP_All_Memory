@@ -734,3 +734,79 @@ facts:
   say_ru: Внутренний репозиторий; обновление 20 ноября 2026 г. — только правка формулировок.
   supersedes: null
   origin: agent:2026-11-20
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: asrp-art.k-thesis
+  claim: An artwork can induce, or correlate in independent viewers with, a partial reproduction of measurable parameters
+    of the creator's state recorded during creation; this is a research hypothesis that is not validated, split into Question
+    A (a reproducible artwork-specific viewer response) and Question B (association of creator-state and viewer-response features,
+    only after A).
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: An artwork can induce, or correlate in independent viewers with, a partial reproduction of measurable parameters
+    of the creator's state recorded during creation; this is a research hypothesis that is not validated, split into Question
+    A (a reproducible artwork-specific viewer response) and Question B (association of creator-state and viewer-response features,
+    only after A).
+  say_ru: Произведение может вызывать у независимых зрителей частичное воспроизведение измеримых параметров состояния создателя,
+    записанных во время создания, или коррелировать с ним; это исследовательская гипотеза, не подтверждённая, и она делится
+    на вопрос A (воспроизводимая реакция зрителя на конкретное произведение) и вопрос B (связь признаков состояния создателя
+    и реакции зрителя, только после A).
+  note: Thesis of knowledge corner axionetic-art (asrp-knowledge/1.0), global id axionetic-art:t-main.
+  supersedes: null
+  origin: corner:axionetic-art:t-main
+- id: asrp-art.k-evidence
+  claim: 'Knowledge corner axionetic-art: 536 findings (E0 96, E1 440, E2 0, E3 0, E4 0); 3 critical premises, 3 of them rest
+    only on E0–E1.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner axionetic-art: 536 findings (E0 96, E1 440, E2 0, E3 0, E4 0); 3 critical premises, 3 of them
+    rest only on E0–E1.'
+  say_ru: 'Уголок знаний axionetic-art: 536 выводов (E0 96, E1 440, E2 0, E3 0, E4 0); критичных посылок 3, из них 3 держатся
+    только на E0–E1.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:axionetic-art
+- id: asrp-art.k-3
+  claim: 'Question A: independent viewers show a reproducible response to a specific artwork beyond baseline and matched controls.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:77
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 7 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 7 выводов).
+  note: 'Global id axionetic-art:p-3; supports: '
+  supersedes: null
+  origin: corner:axionetic-art:p-3
+- id: asrp-art.k-5
+  claim: 'Question B: viewer-response features are associated with creator-state features recorded around creation, beyond
+    content, context and expectancy factors.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:156
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 6 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 6 выводов).
+  note: 'Global id axionetic-art:p-5; supports: '
+  supersedes: null
+  origin: corner:axionetic-art:p-5
+- id: asrp-art.k-6
+  claim: Response similarity between viewers and creator is read only as a correspondence of measurable parameters, not as
+    transfer or reproduction of a state of consciousness.
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:201
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (3 supporting, 5 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 5 выводов).
+  note: 'Global id axionetic-art:p-6; supports: axionetic-art:f-science-similarity-not-reproduction, axionetic-art:f-science-interpretation-boundary-association-only,
+    axionetic-art:f-platform-viewer-no-transfer-claims'
+  supersedes: null
+  origin: corner:axionetic-art:p-6

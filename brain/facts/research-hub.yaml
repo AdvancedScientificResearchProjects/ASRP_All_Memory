@@ -1,0 +1,105 @@
+entity: research-hub
+facts:
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: research-hub.k-thesis
+  claim: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
+    and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
+    any claim above E1.
+  status: stated
+  source: sources/research-hub/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
+    and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
+    any claim above E1.
+  say_ru: Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; они в основном изданы и цитируются
+    самими авторами, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные данные не
+    поднимают ни одно утверждение выше E1.
+  note: Thesis of knowledge corner research-hub (asrp-knowledge/1.0), global id research-hub:t-hub-reports.
+  supersedes: null
+  origin: corner:research-hub:t-hub-reports
+- id: research-hub.k-evidence
+  claim: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest
+    only on E0–E1.'
+  status: stated
+  source: sources/research-hub/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them
+    rest only on E0–E1.'
+  say_ru: 'Уголок знаний research-hub: 344 выводов (E0 179, E1 165, E2 0, E3 0, E4 0); критичных посылок 4, из них 4 держатся
+    только на E0–E1.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:research-hub
+- id: research-hub.k-pr-programme-claims
+  claim: 'The hub''s reports state the Banchenko programme''s own claims: dream synchronisation changes dream content, the
+    Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture
+    is feasible, and EEG-derived audio corrects stress states.'
+  status: stated
+  source: sources/research-hub/knowledge/argument.yaml:13
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (9 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 0 выводов).
+  note: 'Global id research-hub:pr-programme-claims; supports: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content,
+    research-hub:f-p1-dream-sync-nft-banchenko-algorithm-effective, research-hub:f-p2-lucid-stress-lucid-universal-effectiveness-claim,
+    research-hub:f-p2-lucid-stress-lucid-hypothesis-xii-algorithm-induces-ld, research-hub:f-p2-lucid-stress-griv-alternative-to-medication-claim,
+    research-hub:f-p3-forecasting-gfs-dominance, research-hub:f-p3-forecasting-reg-claim-direct-impact, research-hub:f-p4-gms-gfs-feasibility-demonstrated,
+    research-hub:f-p4-gms-gfs-results-possibility-demonstrated'
+  supersedes: null
+  origin: corner:research-hub:pr-programme-claims
+- id: research-hub.k-pr-self-published
+  claim: 'The reports are ASRP''s own publications: the study states that they are produced by ASRP, share authors with the
+    programme, and cite prior ASRP work as their basis, so none of them counts as independent validation.'
+  status: stated
+  source: sources/research-hub/knowledge/argument.yaml:53
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  note: 'Global id research-hub:pr-self-published; supports: research-hub:f-p3-forecasting-asrp-self-citation-16-of-57, research-hub:f-p3-forecasting-purpose-hypothetical-asrp-basis,
+    research-hub:f-p5-bci-review-self-independent-group, research-hub:f-p4-gms-gfs-existing-dream-exchanges, research-hub:f-p2-lucid-stress-griv-algorithm-validated-claim'
+  supersedes: null
+  origin: corner:research-hub:pr-self-published
+- id: research-hub.k-pr-literature-adjacent
+  claim: The literature the reports cite is mostly adjacent (hyperscanning, dream neuroscience, consciousness theories, psi
+    reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier
+    study examined the co-presence question it asks.
+  status: stated
+  source: sources/research-hub/knowledge/argument.yaml:81
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (10 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 10, подрывают 0 выводов).
+  note: 'Global id research-hub:pr-literature-adjacent; supports: research-hub:f-p1-dream-sync-nft-literature-gap-co-presence,
+    research-hub:f-p1-dream-sync-nft-literature-pilots-synchrony, research-hub:f-p1-dream-sync-nft-literature-teacher-student,
+    research-hub:f-p1-dream-sync-nft-duane-first-eeg, research-hub:f-p1-dream-sync-nft-voss-gamma-stimulation, research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune,
+    research-hub:f-p1-dream-sync-nft-laberge-nagel-occipital, research-hub:f-p3-forecasting-cardena-report, research-hub:f-p3-forecasting-mossbridge-report,
+    research-hub:f-p4-gms-gfs-autoencoders-gans-reconstruct'
+  supersedes: null
+  origin: corner:research-hub:pr-literature-adjacent
+- id: research-hub.k-pr-no-data-above-e1
+  claim: 'No report shows data that lift a programme claim above E1: the dream-synchronisation, lucid-induction and forecasting
+    results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement,
+    questionnaire or verification.'
+  status: stated
+  source: sources/research-hub/knowledge/argument.yaml:137
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (17 supporting, 8 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 17, подрывают 8 выводов).
+  note: 'Global id research-hub:pr-no-data-above-e1; supports: research-hub:f-p1-dream-sync-nft-no-field-measurement, research-hub:f-p1-dream-sync-nft-limitation-subjects,
+    research-hub:f-p1-dream-sync-nft-caveat-recall-training, research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract,
+    research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell, research-hub:f-p2-lucid-stress-lucid-no-eeg-limitation,
+    research-hub:f-p2-lucid-stress-lucid-pwb-questionnaire-unreported, research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18,
+    research-hub:f-p2-lucid-stress-lucid-blood-tests-did-not-reflect-results, research-hub:f-p3-forecasting-reg1-null, research-hub:f-p3-forecasting-reg2-null,
+    research-hub:f-p3-forecasting-table1-n10 …'
+  supersedes: null
+  origin: corner:research-hub:pr-no-data-above-e1
