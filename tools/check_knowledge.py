@@ -20,6 +20,9 @@ Checks (rule ids are quoted in every message):
   K9 bilingual        every *_en text has a non-empty *_ru twin (same list length for lists)
   K10 affiliation     a finding resting on an asrp-affiliated source has independence.asrp_affiliated: yes
   K11 files           stored file exists, sha256 matches, and access is open
+  K12 core tier       tier: core needs basis, K8 fields, mechanical + semantic pass (ADR-0007 D1); > 50 core → warning
+  K13 basis           proven is not allowed with basis: study-text (ADR-0007 D2)
+  K14 claims          hub claims.yaml members resolve and come from ≥ 2 corners (ADR-0007 D3)
 YAML: only `true`/`false` are booleans (YAML 1.2 style); `yes`/`no` stay strings.
 """
 from __future__ import annotations
@@ -36,7 +39,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMAS = {n: json.loads((ROOT / "rules" / "knowledge" / f"{n}.schema.json").read_text(encoding="utf-8"))
-           for n in ("sources", "findings", "argument", "run")}
+           for n in ("sources", "findings", "argument", "run", "claims")}
 SIGNERS = {"kapustin", "banchenko"}
 KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
@@ -89,8 +92,19 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
         return {"corner": corner_dir.name, "errors": ["K1: knowledge/ folder missing"], "warnings": [], "stats": stats}
 
     docs = {}
+    split = sorted((kdir / "findings").glob("*.yaml")) if (kdir / "findings").is_dir() else []
     for name, fname in (("sources", "sources.yaml"), ("findings", "findings.yaml"), ("argument", "argument.yaml")):
         p = kdir / fname
+        if name == "findings" and split:   # ADR-0007 D4: findings split by document
+            merged = {"findings": []}
+            for sp in ([p] if p.exists() else []) + split:
+                doc = load(sp) or {}
+                for e in jsonschema.Draft202012Validator(SCHEMAS[name]).iter_errors(doc):
+                    err("K1", f"{sp.relative_to(kdir)} {'/'.join(map(str, e.path)) or '<root>'}: {e.message}")
+                merged.setdefault("corner", doc.get("corner"))
+                merged["findings"] += doc.get("findings") or []
+            docs[name] = merged
+            continue
         if not p.exists():
             err("K1", f"knowledge/{fname} missing")
             continue
@@ -180,6 +194,17 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
         if LEVEL.get(level, 0) >= 3 or f.get("external") == "ok":
             if not SIGNERS <= set(v.get("signed_by") or []):
                 err("K7", f"{where}: {level}/external={f.get('external')} needs signed_by kapustin and banchenko")
+        if status == "proven" and f.get("basis") == "study-text":
+            err("K13", f"{where}: proven needs basis source-text or own-data (basis is study-text)")
+        if f.get("tier") == "core":
+            miss = [k for k in ("basis", "falsifiable_by_en", "falsifiable_by_ru") if not f.get(k)]
+            miss += [k for k in ("alternatives_en", "assumptions_en") if not f.get(k)]
+            if v.get("mechanical") != "pass":
+                miss.append("verification.mechanical=pass")
+            if v.get("semantic") != "pass":
+                miss.append("verification.semantic=pass")
+            if miss:
+                err("K12", f"{where}: tier core needs {', '.join(miss)}")
         if fid in critical_findings:
             missing = [k for k in ("design", "falsifiable_by_en", "falsifiable_by_ru") if not f.get(k)]
             missing += [k for k in ("alternatives_en", "assumptions_en") if not f.get(k)]
@@ -217,20 +242,45 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
         elif s.get("sha256") and hashlib.sha256(p.read_bytes()).hexdigest() != s["sha256"]:
             err("K11", f"source {sid}: sha256 mismatch for {fp}")
 
+    core = sum(1 for f in findings.values() if f.get("tier") == "core")
+    stats["core"] = core
+    if core > 50:
+        warn("K12", f"{core} core findings — ADR-0007 recommends 20–50 per corner")
+    cp = kdir / "claims.yaml"   # ADR-0007 D3: hub claim registry
+    if cp.exists():
+        cd = load(cp) or {}
+        for e in jsonschema.Draft202012Validator(SCHEMAS["claims"]).iter_errors(cd):
+            err("K1", f"claims.yaml {'/'.join(map(str, e.path)) or '<root>'}: {e.message}")
+        cache: dict[str, set] = {}
+        for c in cd.get("claims") or []:
+            owners = set()
+            for m in c.get("members") or []:
+                g = str(m.get("finding", "")); co, _, local = g.partition(":")
+                owners.add(co)
+                if co == corner:
+                    ok = local in findings
+                elif corners and co in corners:
+                    ok = local in cache.setdefault(co, check_ids(corners[co], "findings"))
+                else:
+                    warn("K14", f"claim {c.get('id')}: corner {co} not given with --corners — member not resolved"); continue
+                if not ok:
+                    err("K14", f"claim {c.get('id')}: member {g} not found")
+            if len(owners) < 2:
+                err("K14", f"claim {c.get('id')}: members must come from at least two corners")
+        stats["claims"] = len(cd.get("claims") or [])
     return {"corner": corner or corner_dir.name, "errors": errors, "warnings": warnings, "stats": stats}
 
 
 def check_ids(corner_dir: Path, which: str) -> set:
-    p = corner_dir / "knowledge" / f"{which}.yaml"
-    if not p.exists():
-        return set()
-    return {x.get("id") for x in (load(p) or {}).get(which, []) or [] if isinstance(x, dict)}
+    k = corner_dir / "knowledge"
+    files = [k / f"{which}.yaml"] + (sorted((k / which).glob("*.yaml")) if (k / which).is_dir() else [])
+    return {x.get("id") for p in files if p.exists() for x in (load(p) or {}).get(which, []) or [] if isinstance(x, dict)}
 
 
 def selftest() -> int:
     fx = ROOT / "tools" / "fixtures" / "knowledge"
     good, bad = check(fx / "good"), check(fx / "bad")
-    expect = ["K3", "K4", "K5", "K7", "K8", "K9", "K10"]
+    expect = ["K3", "K4", "K5", "K7", "K8", "K9", "K10", "K12", "K13"]
     ok = not good["errors"] and all(any(e.startswith(r + ":") for e in bad["errors"]) for r in expect)
     print("good:", "PASS" if not good["errors"] else good["errors"])
     print("bad: ", "PASS" if ok else f"missing rules {[r for r in expect if not any(e.startswith(r + ':') for e in bad['errors'])]}")
@@ -238,7 +288,7 @@ def selftest() -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Check a knowledge corner (ASRP knowledge standard 1.0).")
+    ap = argparse.ArgumentParser(description="Check a knowledge corner (ASRP knowledge standard 1.1).")
     ap.add_argument("corner", nargs="?")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--selftest", action="store_true")
