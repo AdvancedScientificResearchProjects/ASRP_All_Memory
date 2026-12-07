@@ -241,3 +241,31 @@ claims:
 
 **Index.** The hub builds a SQLite index from all corners (`tools/build_knowledge_index.py` in the hub); it is
 generated, not committed. YAML in the corners stays the canon.
+
+**Source appraisal (level 1, ADR-0007 D7)** — on a source used by a core finding:
+
+```yaml
+    appraisal:
+      basis: full-text            # full-text | abstract | metadata
+      design: rct                 # finding design list + meta-analysis
+      n: 48
+      control: yes                # yes | no | unknown | n/a
+      blinding: double            # none | single | double | unknown | n/a
+      preregistered: no
+      coi: unknown                # conflict of interest
+      effect: {size: "d = 0.41", ci: "0.02–0.80", p: 0.04}
+      level: E2                   # strength of the SOURCE itself
+      citation_fidelity: overstated   # matches | overstated | misreported | not-checked
+      notes_en: "…"
+      notes_ru: "…"
+      appraised_by: "agent:sonnet:run-…"
+      appraised_at: 2026-12-07
+```
+
+**Follow-up (level 2, D8)** — on a source under a critical premise: `followup: {status, items: [{title, doi, year,
+relation}], notes_en/ru, checked_by, checked_at}`; `status`: replicated · failed-replication · contested · retracted ·
+not-tested · unknown; item `relation`: replicates · fails-to-replicate · critiques · meta-analysis · supports ·
+retraction-notice.
+
+**Thesis context (D8)** — `thesis.context: {for: [...], against: [...], summary_en/ru, checked_by, checked_at}`:
+independent literature for and against the thesis.
