@@ -247,16 +247,16 @@ facts:
   origin: corner:qtdsa:t-main
 - id: qtdsa.k-evidence
   claim: 'Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
-    E0–E1.'
+    E0–E1; core 20 (15 on the source''s own text); 8 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/qtdsa/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only
-    on E0–E1.'
+    on E0–E1; core 20 (15 on the source''s own text); 8 failed the strict check.'
   say_ru: 'Уголок знаний qtdsa: 49 выводов (E0 17, E1 32, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только
-    на E0–E1.'
+    на E0–E1; ядро 20 (на тексте источника 15); строгую проверку не прошли 8.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:qtdsa
@@ -264,7 +264,7 @@ facts:
   claim: Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators,
     so the instrument is an instability detector and not a clock.
   status: stated
-  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:9
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:24
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -277,7 +277,7 @@ facts:
   claim: A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and
     a 16-64 channel target, gives independent instability data from which time deviation can be inferred.
   status: stated
-  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:33
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:48
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -290,7 +290,7 @@ facts:
   claim: Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator
     instability.
   status: stated
-  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:61
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:76
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -303,7 +303,7 @@ facts:
   claim: An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution
     of 10-50 ps and report standard stability metrics.
   status: stated
-  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:85
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:100
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -317,7 +317,7 @@ facts:
   claim: 'QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification
     is a design target and not a result.'
   status: stated
-  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:115
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:130
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -328,3 +328,48 @@ facts:
     qtdsa:f-guides-roadmap-four-phases-plan'
   supersedes: null
   origin: corner:qtdsa:p-concept-stage
+- id: qtdsa.k-sources
+  claim: 'Core of qtdsa rests on 3 sources, 3 of them ASRP''s own; appraised 3 (read: full-text 3; source level: E0 3; citation
+    fidelity: matches 3); follow-up: none.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of qtdsa rests on 3 sources, 3 of them ASRP''s own; appraised 3 (read: full-text 3; source level: E0 3; citation
+    fidelity: matches 3); follow-up: none.'
+  say_ru: 'Ядро qtdsa опирается на 3 источников, из них собственных ASRP 3; оценено 3 (прочитано: full-text 3; уровень источников:
+    E0 3; верность цитирования: matches 3); судьба источников: none.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:qtdsa
+- id: qtdsa.k-context
+  claim: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
+    work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
+    and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
+    is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long
+    integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute
+    the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget
+    was used up), so it is a sample of preprints, not a systematic review.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
+    work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
+    and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
+    is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long
+    integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute
+    the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget
+    was used up), so it is a sample of preprints, not a systematic review.'
+  say_ru: 'Независимой литературы, проверяющей сам QTDSA или его утверждения, нет: это концепция без оборудования. Независимые
+    работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе, а также
+    TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными слабыми
+    местами этих блоков (нет строгих доверительных интервалов метода «трёх шапок» на больших временах усреднения, расходимость
+    ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают. Литература найдена по ключевым
+    словам в arXiv (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов, а не систематический
+    обзор.'
+  note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:qtdsa:t-main

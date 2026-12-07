@@ -642,24 +642,24 @@ facts:
   supersedes: null
   origin: corner:hyperbolic-daat-crystal:t-main
 - id: hyperbolic-daat-crystal.k-evidence
-  claim: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 775, E2 11, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1.'
+  claim: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 776, E2 10, E3 0, E4 0); 5 critical premises,
+    5 of them rest only on E0–E1; core 50 (6 on the source''s own text); 6 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 775, E2 11, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1.'
-  say_ru: 'Уголок знаний hyperbolic-daat-crystal: 921 выводов (E0 135, E1 775, E2 11, E3 0, E4 0); критичных посылок 5, из
-    них 5 держатся только на E0–E1.'
+  say_en: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 776, E2 10, E3 0, E4 0); 5 critical premises,
+    5 of them rest only on E0–E1; core 50 (6 on the source''s own text); 6 failed the strict check.'
+  say_ru: 'Уголок знаний hyperbolic-daat-crystal: 921 выводов (E0 135, E1 776, E2 10, E3 0, E4 0); критичных посылок 5, из
+    них 5 держатся только на E0–E1; ядро 50 (на тексте источника 6); строгую проверку не прошли 6.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-daat-crystal
 - id: hyperbolic-daat-crystal.k-1-emitter-changes-crystal
   claim: The hyperbolic emitter changes crystal growth or structure (chain link 1, L2).
   status: stated
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:9
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:76
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -671,7 +671,7 @@ facts:
 - id: hyperbolic-daat-crystal.k-2-crystal-acts-on-body
   claim: A worn crystal acts on the body specifically, beyond placebo and ordinary physical channels (chain link 2, L1-L2).
   status: stated
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:43
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:110
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -683,7 +683,7 @@ facts:
 - id: hyperbolic-daat-crystal.k-3-centre-feeding-is-autonomic-shift
   claim: '"Feeding" a centre can be operationalised as a shift in autonomic balance measured by ln RMSSD (chain link 3, L2).'
   status: stated
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:83
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:150
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -696,7 +696,7 @@ facts:
 - id: hyperbolic-daat-crystal.k-4-centre-specificity
   claim: The effect is stronger when the crystal sits at its own centre than at a non-matching site (chain link 4, L1).
   status: stated
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:113
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:180
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -709,7 +709,7 @@ facts:
   claim: Through interoceptive transmission the centre widens perceptual aperture, i.e. raises the assembly point (chain links
     5 and 6, L1).
   status: stated
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:137
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:204
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -718,3 +718,49 @@ facts:
   note: 'Global id hyperbolic-daat-crystal:p-5-centre-to-assembly-point; supports: '
   supersedes: null
   origin: corner:hyperbolic-daat-crystal:p-5-centre-to-assembly-point
+- id: hyperbolic-daat-crystal.k-sources
+  claim: 'Core of hyperbolic-daat-crystal rests on 34 sources, 8 of them ASRP''s own; appraised 34 (read: abstract 14, full-text
+    15, metadata 5; source level: E0 13, E1 15, E2 6; citation fidelity: matches 22, misreported 1, not-checked 9, overstated
+    2); follow-up: contested 5, failed-replication 1, not-tested 13, replicated 1, unknown 6.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of hyperbolic-daat-crystal rests on 34 sources, 8 of them ASRP''s own; appraised 34 (read: abstract 14, full-text
+    15, metadata 5; source level: E0 13, E1 15, E2 6; citation fidelity: matches 22, misreported 1, not-checked 9, overstated
+    2); follow-up: contested 5, failed-replication 1, not-tested 13, replicated 1, unknown 6.'
+  say_ru: 'Ядро hyperbolic-daat-crystal опирается на 34 источников, из них собственных ASRP 8; оценено 34 (прочитано: abstract
+    14, full-text 15, metadata 5; уровень источников: E0 13, E1 15, E2 6; верность цитирования: matches 22, misreported 1,
+    not-checked 9, overstated 2); судьба источников: contested 5, failed-replication 1, not-tested 13, replicated 1, unknown
+    6.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal
+- id: hyperbolic-daat-crystal.k-context
+  claim: 'No independent work tests the thesis itself: nothing was found on a crystal grown under a hyperbolic emitter and
+    worn at a neuroendocrine centre, and the hyperbolic-field physics has only same-group publications. The works that bear
+    on parts of it split: practitioner-delivered biofield therapies (Reiki and similar) show small to moderate benefits in
+    several meta-analyses of low to moderate certainty, while the only controlled crystal trial (rose quartz) and the copper-bracelet
+    trials found no effect beyond placebo. HRV biofeedback supports HRV as a trainable outcome, but caveats about RMSSD as
+    a pure vagal index apply to the Stage B endpoint.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'No independent work tests the thesis itself: nothing was found on a crystal grown under a hyperbolic emitter and
+    worn at a neuroendocrine centre, and the hyperbolic-field physics has only same-group publications. The works that bear
+    on parts of it split: practitioner-delivered biofield therapies (Reiki and similar) show small to moderate benefits in
+    several meta-analyses of low to moderate certainty, while the only controlled crystal trial (rose quartz) and the copper-bracelet
+    trials found no effect beyond placebo. HRV biofeedback supports HRV as a trainable outcome, but caveats about RMSSD as
+    a pure vagal index apply to the Stage B endpoint.'
+  say_ru: 'Независимых работ, проверяющих сам тезис, нет: не найдено ничего про кристалл, выращенный под гиперболическим эмиттером
+    и носимый у нейроэндокринного центра, а физика гиперболического поля представлена только публикациями той же группы. Работы
+    по отдельным частям расходятся: биополевые методы с практиком (Рэйки и подобные) дают в нескольких метаанализах малый
+    или умеренный эффект при низкой или умеренной достоверности, тогда как единственное контролируемое испытание кристаллов
+    (розовый кварц) и испытания медных браслетов не нашли эффекта сверх плацебо. Биоуправление по ВСР подтверждает ВСР как
+    тренируемый исход, но оговорки об RMSSD как чистом вагальном индексе относятся к конечной точке этапа B.'
+  note: 'Independent literature for the thesis: 6 for, 6 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:hyperbolic-daat-crystal:t-main

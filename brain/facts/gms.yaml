@@ -268,16 +268,16 @@ facts:
   origin: corner:gms:t-main
 - id: gms.k-evidence
   claim: 'Knowledge corner gms: 99 findings (E0 13, E1 86, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
-    E0–E1.'
+    E0–E1; core 54 (6 on the source''s own text); 6 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/gms/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner gms: 99 findings (E0 13, E1 86, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
-    E0–E1.'
+    E0–E1; core 54 (6 on the source''s own text); 6 failed the strict check.'
   say_ru: 'Уголок знаний gms: 99 выводов (E0 13, E1 86, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только на
-    E0–E1.'
+    E0–E1; ядро 54 (на тексте источника 6); строгую проверку не прошли 6.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:gms
@@ -285,7 +285,7 @@ facts:
   claim: 'GMS exists only as a design: the repository and the sources it reviews hold no GMS code, API, dataset, measurement
     or deployed marketplace.'
   status: stated
-  source: sources/research-hub/studies/gms/knowledge/argument.yaml:15
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:43
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -300,7 +300,7 @@ facts:
   claim: In the ASRP ecosystem GMS is the substrate and marketplace layer for tokenized consciousness states (Mental Objects);
     GFS forecasting and ASRP.exchange sit on or beside it.
   status: stated
-  source: sources/research-hub/studies/gms/knowledge/argument.yaml:53
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:81
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -316,7 +316,7 @@ facts:
     or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal
     and market terms undefined.
   status: stated
-  source: sources/research-hub/studies/gms/knowledge/argument.yaml:101
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:129
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -332,7 +332,7 @@ facts:
   claim: GMS rests on one shared GMS/GFS whitepaper written by ASRP founders and affiliates; no GMS-only or independent publication
     supports it.
   status: stated
-  source: sources/research-hub/studies/gms/knowledge/argument.yaml:163
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:191
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -347,7 +347,7 @@ facts:
   claim: Patent status, the Kapusta token role, data inflows and market figures are claimed only; the study does not treat
     them as shown.
   status: stated
-  source: sources/research-hub/studies/gms/knowledge/argument.yaml:202
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:230
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -358,3 +358,46 @@ facts:
     gms:f-p2-ecosystem-asrp-art-patent-number-mismatch, gms:f-p3-front-guide-en-market-figures-conceptual'
   supersedes: null
   origin: corner:gms:p-5-claimed-vs-proven
+- id: gms.k-sources
+  claim: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: abstract 1, full-text 7, metadata 2;
+    source level: E0 2, E1 8; citation fidelity: matches 7, not-checked 3); follow-up: not-tested 1, unknown 2.'
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: abstract 1, full-text 7, metadata
+    2; source level: E0 2, E1 8; citation fidelity: matches 7, not-checked 3); follow-up: not-tested 1, unknown 2.'
+  say_ru: 'Ядро gms опирается на 10 источников, из них собственных ASRP 10; оценено 10 (прочитано: abstract 1, full-text 7,
+    metadata 2; уровень источников: E0 2, E1 8; верность цитирования: matches 7, not-checked 3); судьба источников: not-tested
+    1, unknown 2.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:gms
+- id: gms.k-context
+  claim: No independent work evaluates GMS or the Banchenko-Market; OpenAlex, Crossref and Europe PMC return only the whitepaper
+    and earlier papers of the same group. One indirect work was kept (a neurorights paper whose abstract calls the link between
+    mind reading and neurotechnology partial and ambiguous); it does not test the thesis. Three other candidates (a consciousness-theory
+    database, a brain-data governance paper, a built health-data marketplace) were removed in the second-pass check because
+    their abstracts do not bear on the thesis. No work found refutes it. The OpenAlex quota ended during the search, so the
+    search is shallow and no review of tokenized mental states was found.
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: No independent work evaluates GMS or the Banchenko-Market; OpenAlex, Crossref and Europe PMC return only the whitepaper
+    and earlier papers of the same group. One indirect work was kept (a neurorights paper whose abstract calls the link between
+    mind reading and neurotechnology partial and ambiguous); it does not test the thesis. Three other candidates (a consciousness-theory
+    database, a brain-data governance paper, a built health-data marketplace) were removed in the second-pass check because
+    their abstracts do not bear on the thesis. No work found refutes it. The OpenAlex quota ended during the search, so the
+    search is shallow and no review of tokenized mental states was found.
+  say_ru: 'Независимых работ, оценивающих GMS или Banchenko-Market, нет; OpenAlex, Crossref и Europe PMC возвращают только
+    whitepaper и более ранние работы той же группы. Оставлена одна косвенная работа (статья о нейроправах, где в аннотации
+    связь между чтением мыслей и нейротехнологиями названа частичной и неоднозначной); тезис она не проверяет. Три других
+    кандидата (база теорий сознания, статья об управлении данными мозга, построенный маркетплейс медицинских данных) убраны
+    при повторной проверке: их аннотации к тезису не относятся. Опровергающих работ не найдено. Лимит OpenAlex закончился
+    во время поиска, поэтому поиск неглубокий и обзора токенизации ментальных состояний не найдено.'
+  note: 'Independent literature for the thesis: 1 for, 0 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:gms:t-main

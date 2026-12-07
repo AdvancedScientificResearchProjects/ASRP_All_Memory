@@ -294,16 +294,16 @@ facts:
   origin: corner:global-forecasting-system:t-main
 - id: global-forecasting-system.k-evidence
   claim: 'Knowledge corner global-forecasting-system: 702 findings (E0 26, E1 676, E2 0, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1.'
+    5 of them rest only on E0–E1; core 71 (5 on the source''s own text); 3 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/global-forecasting-system/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner global-forecasting-system: 702 findings (E0 26, E1 676, E2 0, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1.'
+    5 of them rest only on E0–E1; core 71 (5 on the source''s own text); 3 failed the strict check.'
   say_ru: 'Уголок знаний global-forecasting-system: 702 выводов (E0 26, E1 676, E2 0, E3 0, E4 0); критичных посылок 5, из
-    них 5 держатся только на E0–E1.'
+    них 5 держатся только на E0–E1; ядро 71 (на тексте источника 5); строгую проверку не прошли 3.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:global-forecasting-system
@@ -311,7 +311,7 @@ facts:
   claim: No aggregate forecast accuracy (hit rate, Brier score or calibration table) is stated for GFS in the repository,
     in the audited sources or in the investor material the study read.
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:20
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:133
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -328,7 +328,7 @@ facts:
   claim: The only empirical test of the dream-to-event premise recorded anywhere in the corpus is a ten-row regression in
     the 2024 paper, and it shows no significant predictor.
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:65
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:178
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -346,7 +346,7 @@ facts:
   claim: The empirical claims of the two ASRP papers (Fibonacci intervals, Beacons of Time, synchronous dream peaks, the 158-dream
     analysis) are published but not independently replicated.
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:125
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:238
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -361,7 +361,7 @@ facts:
   claim: 'The mechanism hypotheses offered for a dream-based forecasting signal are speculative: they are stated in the papers,
     are not implemented or tested anywhere in the GFS code, and the supporting literature is theory or concerns other phenomena.'
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:163
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:276
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -376,7 +376,7 @@ facts:
   claim: As of 2026-08-11 GFS has a real forecasting engine in code but the product domain exposes no route that can run an
     analysis, so the engine cannot be reached from outside.
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:223
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:336
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -390,3 +390,48 @@ facts:
     global-forecasting-system:f-p5-track4-analysis-gfs-api-unbuilt-specs'
   supersedes: null
   origin: corner:global-forecasting-system:p-engine-no-route
+- id: global-forecasting-system.k-sources
+  claim: 'Core of global-forecasting-system rests on 25 sources, 17 of them ASRP''s own; appraised 25 (read: abstract 6, full-text
+    19; source level: E0 7, E1 14, E2 4; citation fidelity: matches 22, not-checked 3); follow-up: contested 2, not-tested
+    4, unknown 4.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of global-forecasting-system rests on 25 sources, 17 of them ASRP''s own; appraised 25 (read: abstract 6,
+    full-text 19; source level: E0 7, E1 14, E2 4; citation fidelity: matches 22, not-checked 3); follow-up: contested 2,
+    not-tested 4, unknown 4.'
+  say_ru: 'Ядро global-forecasting-system опирается на 25 источников, из них собственных ASRP 17; оценено 25 (прочитано: abstract
+    6, full-text 19; уровень источников: E0 7, E1 14, E2 4; верность цитирования: matches 22, not-checked 3); судьба источников:
+    contested 2, not-tested 4, unknown 4.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:global-forecasting-system
+- id: global-forecasting-system.k-context
+  claim: No independent work tests the GFS premise itself, that dream narratives forecast real events and markets; the literature
+    found concerns related anticipation claims (precognition experiments, presentiment, ganzfeld telepathy). Preregistered
+    independent replications of single precognition experiments mostly found nothing, and studies of precognitive dreams point
+    to ordinary explanations, which fits the thesis. Against it stand pooled meta-analyses reporting small effects (g about
+    0.06 to 0.21) from proponents, but none concerns dreams or market forecasts, so the thesis about GFS evidence is not contradicted
+    by them.
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: No independent work tests the GFS premise itself, that dream narratives forecast real events and markets; the literature
+    found concerns related anticipation claims (precognition experiments, presentiment, ganzfeld telepathy). Preregistered
+    independent replications of single precognition experiments mostly found nothing, and studies of precognitive dreams point
+    to ordinary explanations, which fits the thesis. Against it stand pooled meta-analyses reporting small effects (g about
+    0.06 to 0.21) from proponents, but none concerns dreams or market forecasts, so the thesis about GFS evidence is not contradicted
+    by them.
+  say_ru: Независимых работ, которые проверяют саму посылку GFS (что сны предсказывают реальные события и рынки), нет; найденная
+    литература касается родственных утверждений о предвосхищении (опыты по предвидению, предчувствие, телепатия в ганцфельде).
+    Предзарегистрированные независимые повторы отдельных опытов по предвидению в основном ничего не нашли, а работы о вещих
+    снах указывают на обычные объяснения, что согласуется с тезисом. Против него — объединённые мета-анализы со слабыми эффектами
+    (g примерно от 0,06 до 0,21) от сторонников, но ни один не касается снов или прогнозов рынка, поэтому тезис о доказательствах
+    GFS они не опровергают.
+  note: 'Independent literature for the thesis: 6 for, 5 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:global-forecasting-system:t-main
