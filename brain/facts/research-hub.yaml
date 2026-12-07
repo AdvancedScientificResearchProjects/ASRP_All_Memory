@@ -104,20 +104,20 @@ facts:
   supersedes: null
   origin: corner:research-hub:pr-no-data-above-e1
 - id: research-hub.k-sources
-  claim: 'Core of research-hub rests on 10 sources, 6 of them ASRP''s own; appraised 10 (read: abstract 3, full-text 6, metadata
-    1; source level: E0 3, E1 7; citation fidelity: matches 8, misreported 1, not-checked 1); follow-up: contested 3, unknown
-    1.'
+  claim: 'Core of research-hub rests on 10 sources, 6 of them ASRP''s own; appraised 10 (read: abstract 2, full-text 7, metadata
+    1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3,
+    unknown 2.'
   status: stated
   source: sources/research-hub/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Core of research-hub rests on 10 sources, 6 of them ASRP''s own; appraised 10 (read: abstract 3, full-text 6, metadata
-    1; source level: E0 3, E1 7; citation fidelity: matches 8, misreported 1, not-checked 1); follow-up: contested 3, unknown
-    1.'
-  say_ru: 'Ядро research-hub опирается на 10 источников, из них собственных ASRP 6; оценено 10 (прочитано: abstract 3, full-text
-    6, metadata 1; уровень источников: E0 3, E1 7; верность цитирования: matches 8, misreported 1, not-checked 1); судьба
-    источников: contested 3, unknown 1.'
+  say_en: 'Core of research-hub rests on 10 sources, 6 of them ASRP''s own; appraised 10 (read: abstract 2, full-text 7, metadata
+    1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3,
+    unknown 2.'
+  say_ru: 'Ядро research-hub опирается на 10 источников, из них собственных ASRP 6; оценено 10 (прочитано: abstract 2, full-text
+    7, metadata 1; уровень источников: E0 3, E1 6, E2 1; верность цитирования: matches 7, misreported 2, not-checked 1); судьба
+    источников: contested 3, unknown 2.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
   supersedes: null
   origin: corner:research-hub

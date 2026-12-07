@@ -642,18 +642,18 @@ facts:
   supersedes: null
   origin: corner:uap-reverse-engineering:p-archives-record-not-validate
 - id: uap-reverse-engineering.k-sources
-  claim: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: abstract 1, full-text
-    18; source level: E0 13, E1 3, E2 3; citation fidelity: matches 18, not-checked 1); follow-up: replicated 1.'
+  claim: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: full-text 19; source
+    level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.'
   status: stated
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: abstract 1, full-text
-    18; source level: E0 13, E1 3, E2 3; citation fidelity: matches 18, not-checked 1); follow-up: replicated 1.'
-  say_ru: 'Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: abstract
-    1, full-text 18; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 18, not-checked 1); судьба источников:
-    replicated 1.'
+  say_en: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: full-text 19;
+    source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.'
+  say_ru: 'Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: full-text
+    19; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 19); судьба источников: replicated 1, unknown
+    1.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
   supersedes: null
   origin: corner:uap-reverse-engineering

@@ -361,17 +361,17 @@ facts:
   origin: corner:banchenko-dream-research:p-ai-matching
 - id: banchenko-dream-research.k-sources
   claim: 'Core of banchenko-dream-research rests on 6 sources, 5 of them ASRP''s own; appraised 6 (read: abstract 2, full-text
-    4; source level: E1 6; citation fidelity: matches 3, overstated 3); follow-up: not-tested 1.'
+    4; source level: E1 6; citation fidelity: matches 3, overstated 3); follow-up: not-tested 1, unknown 4.'
   status: stated
   source: sources/research-hub/studies/banchenko-dream-research/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Core of banchenko-dream-research rests on 6 sources, 5 of them ASRP''s own; appraised 6 (read: abstract 2, full-text
-    4; source level: E1 6; citation fidelity: matches 3, overstated 3); follow-up: not-tested 1.'
+    4; source level: E1 6; citation fidelity: matches 3, overstated 3); follow-up: not-tested 1, unknown 4.'
   say_ru: 'Ядро banchenko-dream-research опирается на 6 источников, из них собственных ASRP 5; оценено 6 (прочитано: abstract
     2, full-text 4; уровень источников: E1 6; верность цитирования: matches 3, overstated 3); судьба источников: not-tested
-    1.'
+    1, unknown 4.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
   supersedes: null
   origin: corner:banchenko-dream-research

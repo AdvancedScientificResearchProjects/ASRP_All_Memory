@@ -435,17 +435,17 @@ facts:
   origin: corner:inspira-x:p-5
 - id: inspira-x.k-sources
   claim: 'Core of inspira-x rests on 11 sources, 8 of them ASRP''s own; appraised 11 (read: full-text 8, metadata 3; source
-    level: E0 7, E1 3, E2 1; citation fidelity: matches 8, not-checked 3); follow-up: not-tested 3.'
+    level: E0 7, E1 3, E2 1; citation fidelity: matches 8, not-checked 3); follow-up: not-tested 3, unknown 3.'
   status: stated
   source: sources/research-hub/studies/inspira-x/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Core of inspira-x rests on 11 sources, 8 of them ASRP''s own; appraised 11 (read: full-text 8, metadata 3; source
-    level: E0 7, E1 3, E2 1; citation fidelity: matches 8, not-checked 3); follow-up: not-tested 3.'
+    level: E0 7, E1 3, E2 1; citation fidelity: matches 8, not-checked 3); follow-up: not-tested 3, unknown 3.'
   say_ru: 'Ядро inspira-x опирается на 11 источников, из них собственных ASRP 8; оценено 11 (прочитано: full-text 8, metadata
     3; уровень источников: E0 7, E1 3, E2 1; верность цитирования: matches 8, not-checked 3); судьба источников: not-tested
-    3.'
+    3, unknown 3.'
   note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
   supersedes: null
   origin: corner:inspira-x
