@@ -25,11 +25,13 @@ findings:
     checked: 2026-12-07
     origin: "agent:2026-12-07:run-0001"
   - id: f-own
+    tier: core
+    basis: study-text
     claim_en: "The own article claims an effect."
     claim_ru: "Собственная статья заявляет эффект."
     type: review-statement
     polarity: positive
-    record_status: stated
+    record_status: proven
     evidence_level: E0
     evidence:
       - source: asrp-own-2025

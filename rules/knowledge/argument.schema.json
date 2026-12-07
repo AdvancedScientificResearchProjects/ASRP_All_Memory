@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "asrp-knowledge/1.0/argument",
+ "$id": "asrp-knowledge/1.1/argument",
  "title": "ASRP knowledge — argument.yaml",
  "type": "object",
  "required": [
@@ -12,7 +12,10 @@
  "additionalProperties": false,
  "properties": {
   "standard": {
-   "const": "asrp-knowledge/1.0"
+   "enum": [
+    "asrp-knowledge/1.0",
+    "asrp-knowledge/1.1"
+   ]
   },
   "corner": {
    "type": "string",
