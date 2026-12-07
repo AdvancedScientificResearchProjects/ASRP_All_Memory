@@ -22,6 +22,8 @@ Checks (rule ids are quoted in every message):
   K11 files           stored file exists, sha256 matches, and access is open
   K12 core tier       tier: core needs basis, K8 fields, mechanical + semantic pass (ADR-0007 D1); > 50 core → warning
   K13 basis           proven is not allowed with basis: study-text (ADR-0007 D2)
+  K15 appraisal       a source used by a core finding has `appraisal` (design, N, blinding, level, citation fidelity)
+  K16 follow-up       a source under a critical premise has `followup` (replications, critiques) — warning
   K14 claims          hub claims.yaml members resolve and come from ≥ 2 corners (ADR-0007 D3)
 YAML: only `true`/`false` are booleans (YAML 1.2 style); `yes`/`no` stay strings.
 """
@@ -242,6 +244,19 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
         elif s.get("sha256") and hashlib.sha256(p.read_bytes()).hexdigest() != s["sha256"]:
             err("K11", f"source {sid}: sha256 mismatch for {fp}")
 
+    # ADR-0007 D7–D8: sources under core findings are appraised; sources under critical premises get a follow-up
+    core_src = {ev.get("source") for f in findings.values() if f.get("tier") == "core" for ev in f.get("evidence") or []}
+    crit_src = {ev.get("source") for fid in critical_findings for ev in (findings.get(fid) or {}).get("evidence") or []}
+    for sid in sorted(x for x in core_src if x in sources):
+        s_ = sources[sid]
+        if s_.get("kind") in ("internal-experiment", "own-publication") and not s_.get("appraisal"):
+            warn("K15", f"source {sid}: own work under a core finding has no appraisal")
+        elif not s_.get("appraisal"):
+            err("K15", f"source {sid}: used by a core finding but has no appraisal")
+    if any(f.get("tier") == "core" for f in findings.values()):
+        for sid in sorted(x for x in crit_src if x in sources):
+            if not sources[sid].get("followup"):
+                warn("K16", f"source {sid}: holds up a critical premise but has no follow-up (replications / critiques)")
     core = sum(1 for f in findings.values() if f.get("tier") == "core")
     stats["core"] = core
     if core > 50:
