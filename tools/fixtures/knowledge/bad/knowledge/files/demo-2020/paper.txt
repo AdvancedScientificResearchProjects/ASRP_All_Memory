@@ -1,0 +1,4 @@
+Line one of the paper.
+We observed a stable alpha increase
+in all twelve participants.
+End of text.
