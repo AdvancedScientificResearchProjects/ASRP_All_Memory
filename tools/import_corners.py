@@ -53,6 +53,8 @@ def line_of(path: Path, needle: str) -> int:
 def corner_facts(slug: str, rel: str, kdir: Path, ent: str) -> list[dict]:
     arg = yaml.load((kdir / "argument.yaml").read_text(encoding="utf-8"), Loader=Y12)
     fnd = {f["id"]: f for f in yaml.load((kdir / "findings.yaml").read_text(encoding="utf-8"), Loader=Y12)["findings"]}
+    srcs = {x["id"]: x for x in yaml.load((kdir / "sources.yaml").read_text(encoding="utf-8"), Loader=Y12)["sources"]}
+    failed = lambda f: (f.get("verification") or {}).get("semantic") == "fail"
     src = lambda key: f"sources/research-hub/{rel}knowledge/argument.yaml:{line_of(kdir / 'argument.yaml', key)}"
     th = arg["thesis"]
     out = [{
@@ -69,7 +71,7 @@ def corner_facts(slug: str, rel: str, kdir: Path, ent: str) -> list[dict]:
     for p in crit:
         sup = [r["finding"] for r in p.get("rests_on", []) if r.get("relation") == "supports"]
         und = [r["finding"] for r in p.get("rests_on", []) if r.get("relation") == "undermines"]
-        levels = [fnd[x].get("evidence_level", "E0") for x in sup if x in fnd]
+        levels = [fnd[x].get("evidence_level", "E0") for x in sup if x in fnd and not failed(fnd[x])]
         best = max(levels, key=LEVELS.index) if levels else "none"
         weak += best in ("E0", "E1", "none")
         out.append({
@@ -80,16 +82,48 @@ def corner_facts(slug: str, rel: str, kdir: Path, ent: str) -> list[dict]:
             "note": f"Global id {slug}:{p['id']}; supports: " + ", ".join(f"{slug}:{x}" for x in sup[:12])
                     + (" …" if len(sup) > 12 else ""),
             "supersedes": None, "origin": f"corner:{slug}:{p['id']}"})
+    core = [f for f in fnd.values() if f.get("tier") == "core"]
+    core_src = sum(1 for f in core if f.get("basis") == "source-text")
+    nfail = sum(1 for f in fnd.values() if failed(f))
     summary = (f"Knowledge corner {slug}: {len(fnd)} findings (" + ", ".join(f"{k} {v}" for k, v in lv.items())
-               + f"); {len(crit)} critical premises, {weak} of them rest only on E0–E1.")
+               + f"); {len(crit)} critical premises, {weak} of them rest only on E0–E1; core {len(core)} "
+               f"({core_src} on the source's own text); {nfail} failed the strict check.")
     out.insert(1, {
         "id": f"{ent}.k-evidence", "claim": summary, "status": "stated",
         "source": f"sources/research-hub/{rel}knowledge/findings.yaml:1", "as_of": TODAY, "checked": TODAY,
         "external": "no", "say_en": summary,
         "say_ru": f"Уголок знаний {slug}: {len(fnd)} выводов (" + ", ".join(f"{k} {v}" for k, v in lv.items())
-                  + f"); критичных посылок {len(crit)}, из них {weak} держатся только на E0–E1.",
+                  + f"); критичных посылок {len(crit)}, из них {weak} держатся только на E0–E1; ядро {len(core)} "
+                  f"(на тексте источника {core_src}); строгую проверку не прошли {nfail}.",
         "note": "All semantic checks are agent-made; human spot check pending (ADR-0006 D8).",
         "supersedes": None, "origin": f"corner:{slug}"})
+    used = {e.get("source") for f in core for e in f.get("evidence") or []} & set(srcs)
+    if used:
+        own = sum(1 for x in used if srcs[x].get("kind") in ("internal-experiment", "own-publication")
+                  or srcs[x].get("publisher_affiliation") == "asrp-affiliated")
+        ap = [srcs[x]["appraisal"] for x in used if srcs[x].get("appraisal")]
+        cnt = lambda key: ", ".join(f"{k} {v}" for k, v in sorted(__import__("collections").Counter(a.get(key) for a in ap).items()))
+        fu = [srcs[x]["followup"]["status"] for x in used if srcs[x].get("followup")]
+        fus = ", ".join(f"{k} {v}" for k, v in sorted(__import__("collections").Counter(fu).items())) or "none"
+        txt = (f"Core of {slug} rests on {len(used)} sources, {own} of them ASRP's own; appraised {len(ap)} "
+               f"(read: {cnt('basis')}; source level: {cnt('level')}; citation fidelity: {cnt('citation_fidelity')}); "
+               f"follow-up: {fus}.")
+        out.append({"id": f"{ent}.k-sources", "claim": txt, "status": "stated",
+                    "source": f"sources/research-hub/{rel}knowledge/sources.yaml:1", "as_of": TODAY, "checked": TODAY,
+                    "external": "no", "say_en": txt,
+                    "say_ru": f"Ядро {slug} опирается на {len(used)} источников, из них собственных ASRP {own}; оценено {len(ap)} "
+                              f"(прочитано: {cnt('basis')}; уровень источников: {cnt('level')}; верность цитирования: "
+                              f"{cnt('citation_fidelity')}); судьба источников: {fus}.",
+                    "note": "ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.",
+                    "supersedes": None, "origin": f"corner:{slug}"})
+    ctx = th.get("context") or {}
+    if ctx.get("summary_en"):
+        out.append({"id": f"{ent}.k-context", "claim": ctx["summary_en"], "status": "stated",
+                    "source": src(th["id"]), "as_of": TODAY, "checked": TODAY, "external": "no",
+                    "say_en": ctx["summary_en"], "say_ru": ctx.get("summary_ru") or ctx["summary_en"],
+                    "note": f"Independent literature for the thesis: {len(ctx.get('for') or [])} for, "
+                            f"{len(ctx.get('against') or [])} against (ADR-0007 D8; a sample, not a full review).",
+                    "supersedes": None, "origin": f"corner:{slug}:{th['id']}"})
     return out
 
 

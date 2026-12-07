@@ -653,16 +653,16 @@ facts:
   origin: corner:hyperbolic-saccharomyces:t-main
 - id: hyperbolic-saccharomyces.k-evidence
   claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
-    2 of them rest only on E0–E1.'
+    2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 4 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
-    2 of them rest only on E0–E1.'
+    2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 4 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 выводов (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из
-    них 2 держатся только на E0–E1.'
+    них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 4.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-saccharomyces
@@ -670,7 +670,7 @@ facts:
   claim: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control
     (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method.
   status: stated
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:17
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -686,7 +686,7 @@ facts:
   claim: The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session
     or analysis artefact.
   status: stated
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:70
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:145
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -699,7 +699,7 @@ facts:
 - id: hyperbolic-saccharomyces.k-ch19-division-not-supported
   claim: The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch.
   status: stated
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:118
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -715,7 +715,7 @@ facts:
   claim: The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are
     untested, and the registered programme has not yet produced data.
   status: stated
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:158
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:233
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -728,3 +728,43 @@ facts:
     hyperbolic-saccharomyces:f-p1-thesis-readme-analysed-data-single-batch'
   supersedes: null
   origin: corner:hyperbolic-saccharomyces:p-status-preliminary
+- id: hyperbolic-saccharomyces.k-sources
+  claim: 'Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP''s own; appraised 9 (read: abstract 2, full-text
+    7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP''s own; appraised 9 (read: abstract 2, full-text
+    7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.'
+  say_ru: 'Ядро hyperbolic-saccharomyces опирается на 9 источников, из них собственных ASRP 5; оценено 9 (прочитано: abstract
+    2, full-text 7; уровень источников: E0 1, E1 6, E2 2; верность цитирования: matches 8, not-checked 1); судьба источников:
+    not-tested 2, replicated 2.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces
+- id: hyperbolic-saccharomyces.k-context
+  claim: 'No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests
+    the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other
+    fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5
+    T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis
+    for this emitter, and the studies differ in field type, dose and endpoint.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests
+    the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other
+    fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5
+    T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis
+    for this emitter, and the studies differ in field type, dose and endpoint.'
+  say_ru: 'Независимых работ по излучателю гиперболического поля ASRP и его каналам не найдено, поэтому ни одно внешнее исследование
+    не проверяет тезис напрямую; обзоров и метаанализов о влиянии полей на рост дрожжей тоже не найдено. Работы по другим
+    полям неоднозначны: сильные статические, 50 Гц и гипомагнитные воздействия дают изменения роста, жизнеспособности или
+    выхода этанола у дрожжей, а статические 1,5 Тл и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не
+    опровергает тезис для данного излучателя, а работы различаются типом поля, дозой и исходом.'
+  note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces:t-main

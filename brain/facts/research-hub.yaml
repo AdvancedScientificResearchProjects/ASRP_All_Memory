@@ -21,16 +21,16 @@ facts:
   origin: corner:research-hub:t-hub-reports
 - id: research-hub.k-evidence
   claim: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest
-    only on E0–E1.'
+    only on E0–E1; core 57 (57 on the source''s own text); 0 failed the strict check.'
   status: stated
   source: sources/research-hub/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them
-    rest only on E0–E1.'
+    rest only on E0–E1; core 57 (57 on the source''s own text); 0 failed the strict check.'
   say_ru: 'Уголок знаний research-hub: 344 выводов (E0 179, E1 165, E2 0, E3 0, E4 0); критичных посылок 4, из них 4 держатся
-    только на E0–E1.'
+    только на E0–E1; ядро 57 (на тексте источника 57); строгую проверку не прошли 0.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:research-hub
@@ -39,7 +39,7 @@ facts:
     Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture
     is feasible, and EEG-derived audio corrects stress states.'
   status: stated
-  source: sources/research-hub/knowledge/argument.yaml:13
+  source: sources/research-hub/knowledge/argument.yaml:87
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -56,7 +56,7 @@ facts:
   claim: 'The reports are ASRP''s own publications: the study states that they are produced by ASRP, share authors with the
     programme, and cite prior ASRP work as their basis, so none of them counts as independent validation.'
   status: stated
-  source: sources/research-hub/knowledge/argument.yaml:53
+  source: sources/research-hub/knowledge/argument.yaml:127
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -71,7 +71,7 @@ facts:
     reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier
     study examined the co-presence question it asks.
   status: stated
-  source: sources/research-hub/knowledge/argument.yaml:81
+  source: sources/research-hub/knowledge/argument.yaml:155
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -89,7 +89,7 @@ facts:
     results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement,
     questionnaire or verification.'
   status: stated
-  source: sources/research-hub/knowledge/argument.yaml:137
+  source: sources/research-hub/knowledge/argument.yaml:211
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -103,3 +103,49 @@ facts:
     research-hub:f-p3-forecasting-table1-n10 …'
   supersedes: null
   origin: corner:research-hub:pr-no-data-above-e1
+- id: research-hub.k-sources
+  claim: 'Core of research-hub rests on 10 sources, 6 of them ASRP''s own; appraised 10 (read: abstract 3, full-text 6, metadata
+    1; source level: E0 3, E1 7; citation fidelity: matches 8, misreported 1, not-checked 1); follow-up: contested 3, unknown
+    1.'
+  status: stated
+  source: sources/research-hub/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of research-hub rests on 10 sources, 6 of them ASRP''s own; appraised 10 (read: abstract 3, full-text 6, metadata
+    1; source level: E0 3, E1 7; citation fidelity: matches 8, misreported 1, not-checked 1); follow-up: contested 3, unknown
+    1.'
+  say_ru: 'Ядро research-hub опирается на 10 источников, из них собственных ASRP 6; оценено 10 (прочитано: abstract 3, full-text
+    6, metadata 1; уровень источников: E0 3, E1 7; верность цитирования: matches 8, misreported 1, not-checked 1); судьба
+    источников: contested 3, unknown 1.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:research-hub
+- id: research-hub.k-context
+  claim: 'Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream
+    induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered
+    replications of a related precognition experiment failed. Works that speak against the thesis are reviews and meta-analyses
+    of psi anticipation and hyperscanning studies; they are by authors in their own fields and none tests dream synchronisation,
+    the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme''s
+    own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.'
+  status: stated
+  source: sources/research-hub/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream
+    induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered
+    replications of a related precognition experiment failed. Works that speak against the thesis are reviews and meta-analyses
+    of psi anticipation and hyperscanning studies; they are by authors in their own fields and none tests dream synchronisation,
+    the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme''s
+    own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.'
+  say_ru: 'Независимая литература поддерживает первую часть тезиса: обзоры находят низкое методологическое качество исследований
+    вызывания осознанных снов и отсутствие проверенной методики, критики считают исследования межмозговой синхронизации слишком
+    гибкими, а предрегистрированные репликации родственного эксперимента на предвидение не удались. Работы против тезиса -
+    обзоры и метаанализы по предвидению psi и гиперсканинговые исследования; их авторы работают в своих областях, и ни одна
+    не проверяет синхронизацию снов, алгоритм Банченко, прогнозирование рынков по снам или обмен состояниями сознания. Независимых
+    исследований собственных утверждений программы не найдено; поиск частичный, так как у OpenAlex закончился дневной лимит
+    и использовался Europe PMC.'
+  note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:research-hub:t-hub-reports

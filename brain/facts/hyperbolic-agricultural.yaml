@@ -448,16 +448,16 @@ facts:
   origin: corner:hyperbolic-agricultural:t-main
 - id: hyperbolic-agricultural.k-evidence
   claim: 'Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises, 2
-    of them rest only on E0–E1.'
+    of them rest only on E0–E1; core 35 (7 on the source''s own text); 3 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises,
-    2 of them rest only on E0–E1.'
+    2 of them rest only on E0–E1; core 35 (7 on the source''s own text); 3 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-agricultural: 213 выводов (E0 22, E1 183, E2 8, E3 0, E4 0); критичных посылок 3, из них
-    2 держатся только на E0–E1.'
+    2 держатся только на E0–E1; ядро 35 (на тексте источника 7); строгую проверку не прошли 3.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-agricultural
@@ -466,7 +466,7 @@ facts:
     6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter description and the
     identity of the crystal are not in the repository.'
   status: stated
-  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:13
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:107
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -480,7 +480,7 @@ facts:
   claim: 'No randomized-trial data exist: all 13 group bins are empty, none of the planned measurements has been taken, and
     no claim in the repository is confirmatory. Exp29, the one laid-down germination experiment, has no growth-stage result.'
   status: stated
-  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:48
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:142
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -496,7 +496,7 @@ facts:
     a 10 of 10 blind LLM preference on one radish frame; the study itself rejects both as proof of a treatment effect, and
     its earlier greenness signal did not replicate.'
   status: stated
-  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:85
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:179
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -506,3 +506,47 @@ facts:
     hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni, hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten'
   supersedes: null
   origin: corner:hyperbolic-agricultural:p-pilot-preliminary
+- id: hyperbolic-agricultural.k-sources
+  claim: 'Core of hyperbolic-agricultural rests on 15 sources, 15 of them ASRP''s own; appraised 15 (read: full-text 15; source
+    level: E0 1, E1 13, E2 1; citation fidelity: matches 14, not-checked 1); follow-up: none.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of hyperbolic-agricultural rests on 15 sources, 15 of them ASRP''s own; appraised 15 (read: full-text 15;
+    source level: E0 1, E1 13, E2 1; citation fidelity: matches 14, not-checked 1); follow-up: none.'
+  say_ru: 'Ядро hyperbolic-agricultural опирается на 15 источников, из них собственных ASRP 15; оценено 15 (прочитано: full-text
+    15; уровень источников: E0 1, E1 13, E2 1; верность цитирования: matches 14, not-checked 1); судьба источников: none.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:hyperbolic-agricultural
+- id: hyperbolic-agricultural.k-context
+  claim: Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none was found, so the thesis
+    (a planned, unexecuted trial plus preliminary pilot signals) rests on general methodology works. Works on pseudoreplication
+    and on data leakage in machine-learning studies support the reading that frame-level pilot results cannot establish an
+    effect; the works against only soften how strictly pseudoreplication is judged, and none of them tests the ASRP emitter
+    or defends the pilot results. Two magnetic-field reviews found earlier (2014, 2020) were removed in the semantic check,
+    because they do not argue against the thesis. The against list is thin and not exhaustive. All items were judged from
+    titles and abstracts only.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none was found, so the thesis
+    (a planned, unexecuted trial plus preliminary pilot signals) rests on general methodology works. Works on pseudoreplication
+    and on data leakage in machine-learning studies support the reading that frame-level pilot results cannot establish an
+    effect; the works against only soften how strictly pseudoreplication is judged, and none of them tests the ASRP emitter
+    or defends the pilot results. Two magnetic-field reviews found earlier (2014, 2020) were removed in the semantic check,
+    because they do not argue against the thesis. The against list is thin and not exhaustive. All items were judged from
+    titles and abstracts only.
+  say_ru: Независимая литература о «гиперболическом поле» и растениях искалась в OpenAlex и не найдена, поэтому тезис (запланированное
+    невыполненное испытание и предварительные пилотные сигналы) опирается на общие методологические работы. Работы о псевдорепликации
+    и об утечке данных в ML-исследованиях поддерживают вывод, что результаты пилотов на уровне кадров не устанавливают эффект;
+    работы «против» лишь смягчают строгость оценки псевдорепликации, и ни одна не проверяет излучатель ASRP и не защищает
+    результаты пилотов. Два обзора о магнитных полях (2014, 2020) удалены при смысловой проверке, так как не опровергают тезис.
+    Список «против» скуден и не исчерпывающ. Все пункты оценены только по заголовкам и рефератам.
+  note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:hyperbolic-agricultural:t-main

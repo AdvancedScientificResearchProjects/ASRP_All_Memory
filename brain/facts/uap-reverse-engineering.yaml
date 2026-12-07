@@ -568,16 +568,16 @@ facts:
   origin: corner:uap-reverse-engineering:t-main
 - id: uap-reverse-engineering.k-evidence
   claim: 'Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises,
-    4 of them rest only on E0–E1.'
+    4 of them rest only on E0–E1; core 23 (6 on the source''s own text); 4 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises,
-    4 of them rest only on E0–E1.'
+    4 of them rest only on E0–E1; core 23 (6 on the source''s own text); 4 failed the strict check.'
   say_ru: 'Уголок знаний uap-reverse-engineering: 534 выводов (E0 216, E1 312, E2 6, E3 0, E4 0); критичных посылок 4, из
-    них 4 держатся только на E0–E1.'
+    них 4 держатся только на E0–E1; ядро 23 (на тексте источника 6); строгую проверку не прошли 4.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:uap-reverse-engineering
@@ -586,7 +586,7 @@ facts:
     the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised
     for two of three percipients.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:19
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:86
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -600,7 +600,7 @@ facts:
     of 0.98 is a crop score, the full photograph scores 0.89, inside the range of real fossils, and the control test neither
     confirms nor excludes anomalous origin.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:53
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:120
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -614,7 +614,7 @@ facts:
   claim: 'The study results are descriptive, not validation: no preregistration, no patent filing, no laboratory analysis,
     and the study itself limits ECP to hypothesis generation.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:83
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:150
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -630,7 +630,7 @@ facts:
     validating them: central testimony is unfalsifiable with public evidence, independent replication of its mechanisms is
     absent, and the released documents give no sensor data or hardware.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:109
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:176
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -641,3 +641,43 @@ facts:
     uap-reverse-engineering:f-pursue-archive-r01-no-sensor-data-no-hardware, uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed'
   supersedes: null
   origin: corner:uap-reverse-engineering:p-archives-record-not-validate
+- id: uap-reverse-engineering.k-sources
+  claim: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: abstract 1, full-text
+    18; source level: E0 13, E1 3, E2 3; citation fidelity: matches 18, not-checked 1); follow-up: replicated 1.'
+  status: stated
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: abstract 1, full-text
+    18; source level: E0 13, E1 3, E2 3; citation fidelity: matches 18, not-checked 1); follow-up: replicated 1.'
+  say_ru: 'Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: abstract
+    1, full-text 18; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 18, not-checked 1); судьба источников:
+    replicated 1.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:uap-reverse-engineering
+- id: uap-reverse-engineering.k-context
+  claim: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general methods
+    and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science),
+    and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers
+    of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring
+    against a late-disclosed reference, or SigLIP2 on this object was found.'
+  status: stated
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general methods
+    and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science),
+    and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers
+    of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring
+    against a late-disclosed reference, or SigLIP2 on this object was found.'
+  say_ru: 'Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие работы
+    по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука о НАЯ),
+    и ни одна не проверяет этот объект. Противоположные работы — метаанализы дистанционного видения и пси, в основном авторов
+    из самой области, которые придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001,
+    об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.'
+  note: 'Independent literature for the thesis: 5 for, 5 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:uap-reverse-engineering:t-main
