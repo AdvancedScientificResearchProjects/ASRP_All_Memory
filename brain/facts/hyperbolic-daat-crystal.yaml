@@ -643,16 +643,16 @@ facts:
   origin: corner:hyperbolic-daat-crystal:t-main
 - id: hyperbolic-daat-crystal.k-evidence
   claim: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 776, E2 10, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1; core 50 (6 on the source''s own text); 6 failed the strict check.'
+    5 of them rest only on E0–E1; core 50 (6 on the source''s own text); 7 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-daat-crystal: 921 findings (E0 135, E1 776, E2 10, E3 0, E4 0); 5 critical premises,
-    5 of them rest only on E0–E1; core 50 (6 on the source''s own text); 6 failed the strict check.'
+    5 of them rest only on E0–E1; core 50 (6 on the source''s own text); 7 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-daat-crystal: 921 выводов (E0 135, E1 776, E2 10, E3 0, E4 0); критичных посылок 5, из
-    них 5 держатся только на E0–E1; ядро 50 (на тексте источника 6); строгую проверку не прошли 6.'
+    них 5 держатся только на E0–E1; ядро 50 (на тексте источника 6); строгую проверку не прошли 7.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-daat-crystal

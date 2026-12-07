@@ -353,16 +353,16 @@ facts:
   origin: corner:inspira-x:t-main
 - id: inspira-x.k-evidence
   claim: 'Knowledge corner inspira-x: 207 findings (E0 46, E1 161, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
-    only on E0–E1; core 22 (3 on the source''s own text); 5 failed the strict check.'
+    only on E0–E1; core 22 (3 on the source''s own text); 6 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/inspira-x/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner inspira-x: 207 findings (E0 46, E1 161, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
-    only on E0–E1; core 22 (3 on the source''s own text); 5 failed the strict check.'
+    only on E0–E1; core 22 (3 on the source''s own text); 6 failed the strict check.'
   say_ru: 'Уголок знаний inspira-x: 207 выводов (E0 46, E1 161, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся
-    только на E0–E1; ядро 22 (на тексте источника 3); строгую проверку не прошли 5.'
+    только на E0–E1; ядро 22 (на тексте источника 3); строгую проверку не прошли 6.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:inspira-x

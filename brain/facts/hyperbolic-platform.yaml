@@ -192,16 +192,16 @@ facts:
   origin: corner:hyperbolic-platform:t-main
 - id: hyperbolic-platform.k-evidence
   claim: 'Knowledge corner hyperbolic-platform: 119 findings (E0 40, E1 79, E2 0, E3 0, E4 0); 2 critical premises, 2 of them
-    rest only on E0–E1; core 9 (9 on the source''s own text); 2 failed the strict check.'
+    rest only on E0–E1; core 9 (9 on the source''s own text); 3 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-platform/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-platform: 119 findings (E0 40, E1 79, E2 0, E3 0, E4 0); 2 critical premises, 2 of
-    them rest only on E0–E1; core 9 (9 on the source''s own text); 2 failed the strict check.'
+    them rest only on E0–E1; core 9 (9 on the source''s own text); 3 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-platform: 119 выводов (E0 40, E1 79, E2 0, E3 0, E4 0); критичных посылок 2, из них 2
-    держатся только на E0–E1; ядро 9 (на тексте источника 9); строгую проверку не прошли 2.'
+    держатся только на E0–E1; ядро 9 (на тексте источника 9); строгую проверку не прошли 3.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-platform

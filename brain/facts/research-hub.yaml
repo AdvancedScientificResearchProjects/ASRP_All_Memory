@@ -21,16 +21,16 @@ facts:
   origin: corner:research-hub:t-hub-reports
 - id: research-hub.k-evidence
   claim: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest
-    only on E0–E1; core 57 (57 on the source''s own text); 0 failed the strict check.'
+    only on E0–E1; core 57 (57 on the source''s own text); 4 failed the strict check.'
   status: stated
   source: sources/research-hub/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them
-    rest only on E0–E1; core 57 (57 on the source''s own text); 0 failed the strict check.'
+    rest only on E0–E1; core 57 (57 on the source''s own text); 4 failed the strict check.'
   say_ru: 'Уголок знаний research-hub: 344 выводов (E0 179, E1 165, E2 0, E3 0, E4 0); критичных посылок 4, из них 4 держатся
-    только на E0–E1; ядро 57 (на тексте источника 57); строгую проверку не прошли 0.'
+    только на E0–E1; ядро 57 (на тексте источника 57); строгую проверку не прошли 4.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:research-hub

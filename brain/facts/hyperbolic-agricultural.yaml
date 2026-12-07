@@ -448,16 +448,16 @@ facts:
   origin: corner:hyperbolic-agricultural:t-main
 - id: hyperbolic-agricultural.k-evidence
   claim: 'Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises, 2
-    of them rest only on E0–E1; core 35 (7 on the source''s own text); 3 failed the strict check.'
+    of them rest only on E0–E1; core 35 (7 on the source''s own text); 5 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises,
-    2 of them rest only on E0–E1; core 35 (7 on the source''s own text); 3 failed the strict check.'
+    2 of them rest only on E0–E1; core 35 (7 on the source''s own text); 5 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-agricultural: 213 выводов (E0 22, E1 183, E2 8, E3 0, E4 0); критичных посылок 3, из них
-    2 держатся только на E0–E1; ядро 35 (на тексте источника 7); строгую проверку не прошли 3.'
+    2 держатся только на E0–E1; ядро 35 (на тексте источника 7); строгую проверку не прошли 5.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-agricultural

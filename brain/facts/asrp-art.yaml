@@ -758,16 +758,16 @@ facts:
   origin: corner:axionetic-art:t-main
 - id: asrp-art.k-evidence
   claim: 'Knowledge corner axionetic-art: 536 findings (E0 96, E1 440, E2 0, E3 0, E4 0); 3 critical premises, 3 of them rest
-    only on E0–E1; core 30 (2 on the source''s own text); 2 failed the strict check.'
+    only on E0–E1; core 30 (2 on the source''s own text); 4 failed the strict check.'
   status: stated
   source: sources/research-hub/studies/axionetic-art/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: 'Knowledge corner axionetic-art: 536 findings (E0 96, E1 440, E2 0, E3 0, E4 0); 3 critical premises, 3 of them
-    rest only on E0–E1; core 30 (2 on the source''s own text); 2 failed the strict check.'
+    rest only on E0–E1; core 30 (2 on the source''s own text); 4 failed the strict check.'
   say_ru: 'Уголок знаний axionetic-art: 536 выводов (E0 96, E1 440, E2 0, E3 0, E4 0); критичных посылок 3, из них 3 держатся
-    только на E0–E1; ядро 30 (на тексте источника 2); строгую проверку не прошли 2.'
+    только на E0–E1; ядро 30 (на тексте источника 2); строгую проверку не прошли 4.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:axionetic-art
