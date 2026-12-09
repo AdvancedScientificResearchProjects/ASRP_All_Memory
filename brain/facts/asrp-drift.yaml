@@ -282,3 +282,153 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: asrp-drift.k-thesis
+  claim: 'ASRP.drift is described as the central neurointegration platform of the ASRP ecosystem (EEG neurofeedback plus AI
+    analytics): it feeds five subsystems while borrowing its three methods from sibling studies. The study owns only two primary
+    documents (patent application KZ 413554, examination status not confirmed, and a 184-page BCI technical review with no
+    DOI) and holds no experiments, data or platform code, so most of its claims are asserted, not shown.'
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'ASRP.drift is described as the central neurointegration platform of the ASRP ecosystem (EEG neurofeedback plus
+    AI analytics): it feeds five subsystems while borrowing its three methods from sibling studies. The study owns only two
+    primary documents (patent application KZ 413554, examination status not confirmed, and a 184-page BCI technical review
+    with no DOI) and holds no experiments, data or platform code, so most of its claims are asserted, not shown.'
+  say_ru: 'ASRP.drift описывается как центральная нейроинтеграционная платформа экосистемы ASRP (ЭЭГ-нейробиоуправление плюс
+    ИИ-аналитика): она питает пять подсистем, а три своих метода заимствует из соседних исследований. Собственных первичных
+    документов у исследования два (патентная заявка KZ 413554 со статусом экспертизы без подтверждения и 184-страничный технический
+    обзор BCI без DOI), экспериментов, данных и кода платформы нет, поэтому большинство утверждений заявлено, а не показано.'
+  note: Thesis of knowledge corner asrp-drift (asrp-knowledge/1.0), global id asrp-drift:t-main.
+  supersedes: null
+  origin: corner:asrp-drift:t-main
+- id: asrp-drift.k-evidence
+  claim: 'Knowledge corner asrp-drift: 148 findings (E0 109, E1 39, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
+    only on E0–E1; core 24 (3 on the source''s own text); 10 failed the strict check.'
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner asrp-drift: 148 findings (E0 109, E1 39, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
+    only on E0–E1; core 24 (3 on the source''s own text); 10 failed the strict check.'
+  say_ru: 'Уголок знаний asrp-drift: 148 выводов (E0 109, E1 39, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся
+    только на E0–E1; ядро 24 (на тексте источника 3); строгую проверку не прошли 10.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:asrp-drift
+- id: asrp-drift.k-central-role
+  claim: The study presents ASRP.drift as the central neurointegration platform of the ASRP ecosystem (EEG neurofeedback plus
+    AI analytics); this is a role the product page and the study assign to it, not a measured property.
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/argument.yaml:63
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (2 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 2, подрывают 0 выводов).
+  note: 'Global id asrp-drift:p-central-role; supports: asrp-drift:f-p1-master-cards-identity-core-platform, asrp-drift:f-p1-master-cards-identity-eeg-ai-purpose'
+  supersedes: null
+  origin: corner:asrp-drift:p-central-role
+- id: asrp-drift.k-feeds-five-subsystems
+  claim: The study states that drift feeds five subsystems (Inspira-X, FBHFS, Biophotonic, GFS, ASRP.art); the feed is one-directional
+    and asserted by drift, and no subsystem documents it from its own side.
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/argument.yaml:87
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (3 supporting, 1 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 1 выводов).
+  note: 'Global id asrp-drift:p-feeds-five-subsystems; supports: asrp-drift:f-p1-master-cards-hub-feeds-five-subsystems, asrp-drift:f-p2-ecosystem-relations-drift-claims-feeds-gfs,
+    asrp-drift:f-p2-ecosystem-relations-inspira-x-module-of'
+  supersedes: null
+  origin: corner:asrp-drift:p-feeds-five-subsystems
+- id: asrp-drift.k-borrows-three-methods
+  claim: The three drift layers (Signal Acquisition, Dream Synchronization, AI Prediction) are borrowed from sibling studies
+    and are not an independent corpus of this study; the third layer is claimed as shared three ways by drift alone.
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/argument.yaml:121
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (4 supporting, 1 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 4, подрывают 1 выводов).
+  note: 'Global id asrp-drift:p-borrows-three-methods; supports: asrp-drift:f-p1-master-cards-layers-not-independent-corpus,
+    asrp-drift:f-p1-master-cards-layer1-grivtsova-alpha, asrp-drift:f-p1-master-cards-layer2-dream-sync-method, asrp-drift:f-p4-spec-catalog-ai-prediction-layer-kapustin'
+  supersedes: null
+  origin: corner:asrp-drift:p-borrows-three-methods
+- id: asrp-drift.k-two-primary-documents
+  claim: 'The study owns only two primary documents: patent application KZ 413554 (examination status not confirmed) and a
+    184-page BCI technical review that has no DOI and whose content the study has not summarized.'
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/argument.yaml:151
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (2 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 2, подрывают 0 выводов).
+  note: 'Global id asrp-drift:p-two-primary-documents; supports: asrp-drift:f-p1-master-cards-corpus-two-primary-documents,
+    asrp-drift:f-p1-master-cards-patent-application-number'
+  supersedes: null
+  origin: corner:asrp-drift:p-two-primary-documents
+- id: asrp-drift.k-nothing-shown
+  claim: The study holds no experiments, measurements, data or platform code, and drift publishes no code, API, roadmap, demo
+    or EEG hardware list; its capability and integration claims are therefore asserted, not shown.
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/argument.yaml:183
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (5 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 5, подрывают 0 выводов).
+  note: 'Global id asrp-drift:p-nothing-shown; supports: asrp-drift:f-p3-readme-layers-repo-no-data-no-code, asrp-drift:f-p1-master-cards-software-status-api-roadmap-unpublished,
+    asrp-drift:f-p1-master-cards-hardware-eeg-models-unpublished, asrp-drift:f-p3-readme-layers-capabilities-not-evidenced,
+    asrp-drift:f-p1-master-cards-drift-bci-integration-no-evidence-in-corpus'
+  supersedes: null
+  origin: corner:asrp-drift:p-nothing-shown
+- id: asrp-drift.k-sources
+  claim: 'Core of asrp-drift rests on 5 sources, 5 of them ASRP''s own; appraised 5 (read: full-text 2, metadata 3; source
+    level: E0 4, E1 1; citation fidelity: matches 2, not-checked 3); follow-up: not-tested 1, unknown 3.'
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of asrp-drift rests on 5 sources, 5 of them ASRP''s own; appraised 5 (read: full-text 2, metadata 3; source
+    level: E0 4, E1 1; citation fidelity: matches 2, not-checked 3); follow-up: not-tested 1, unknown 3.'
+  say_ru: 'Ядро asrp-drift опирается на 5 источников, из них собственных ASRP 5; оценено 5 (прочитано: full-text 2, metadata
+    3; уровень источников: E0 4, E1 1; верность цитирования: matches 2, not-checked 3); судьба источников: not-tested 1, unknown
+    3.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:asrp-drift
+- id: asrp-drift.k-context
+  claim: 'Independent literature is thin for this thesis: it concerns the study''s own structure, and no independent work
+    was found on ASRP.drift as a platform or on group dream synchronization with EEG. Reviews of EEG neurofeedback (mostly
+    for PTSD, plus alpha training in healthy adults) show moderate pooled effects but very low certainty, poor review quality
+    and unclear mechanisms, which supports reading platform-level claims as not yet shown. Several meta-analyses report consistent
+    benefit for neurofeedback, so the core idea of the platform is plausible; this does not test drift or its three borrowed
+    methods.'
+  status: stated
+  source: sources/research-hub/studies/asrp-drift/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Independent literature is thin for this thesis: it concerns the study''s own structure, and no independent work
+    was found on ASRP.drift as a platform or on group dream synchronization with EEG. Reviews of EEG neurofeedback (mostly
+    for PTSD, plus alpha training in healthy adults) show moderate pooled effects but very low certainty, poor review quality
+    and unclear mechanisms, which supports reading platform-level claims as not yet shown. Several meta-analyses report consistent
+    benefit for neurofeedback, so the core idea of the platform is plausible; this does not test drift or its three borrowed
+    methods.'
+  say_ru: 'Независимой литературы по этому тезису немного: он касается структуры самого исследования, и независимых работ
+    о ASRP.drift как платформе или о групповой синхронизации снов с ЭЭГ не найдено. Обзоры EEG-нейрофидбека (в основном при
+    ПТСР, плюс альфа-тренинг у здоровых) показывают умеренные суммарные эффекты, но очень низкую достоверность, плохое качество
+    обзоров и неясные механизмы, что поддерживает прочтение утверждений уровня платформы как ещё не показанных. Несколько
+    метаанализов сообщают о стабильной пользе нейрофидбека, поэтому основная идея платформы правдоподобна; это не проверяет
+    drift и три заимствованных метода.'
+  note: 'Independent literature for the thesis: 3 for, 4 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:asrp-drift:t-main

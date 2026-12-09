@@ -539,3 +539,179 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: registration text (public OSF API)
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: hyperbolic-blood-plasma.k-thesis
+  claim: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel
+    19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best
+    blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel
+    19), the other LLM providers and every CV/ML model are at or below chance (best CV result "suggestive but inconclusive",
+    p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes
+    (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel
+    19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best
+    blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel
+    19), the other LLM providers and every CV/ML model are at or below chance (best CV result "suggestive but inconclusive",
+    p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes
+    (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.'
+  say_ru: 'Исследовательский пилот (7 доноров, 101 фотография плазмы на смартфон: контроль, гиперболический излучатель канал
+    19 и канал 21) спрашивает, меняет ли поле свёртывание плазмы. Собственные отчёты исследования этого не показывают: лучший
+    слепой запуск LLM выбрал канал 19 в 11 из 19 триплетов (точное одностороннее p около 0,024, но буква B всегда означает
+    канал 19), остальные LLM-провайдеры и все модели CV/ML на уровне случайного или ниже (лучший результат CV — «наводящий,
+    но неубедительный», p=0,1462), а измерений времени свёртывания, фибриногена, D-димера, ПВ и АЧТВ нет. Предрегистрированные
+    первичные исходы (OSF, 25.01.2026) так и не были измерены. Патентная ссылка — поданная заявка, а не выданный патент.'
+  note: Thesis of knowledge corner hyperbolic-blood-plasma (asrp-knowledge/1.0), global id hyperbolic-blood-plasma:t-main.
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma:t-main
+- id: hyperbolic-blood-plasma.k-evidence
+  claim: 'Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises, 5
+    of them rest only on E0–E1; core 74 (67 on the source''s own text); 23 failed the strict check.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises,
+    5 of them rest only on E0–E1; core 74 (67 on the source''s own text); 23 failed the strict check.'
+  say_ru: 'Уголок знаний hyperbolic-blood-plasma: 291 выводов (E0 87, E1 204, E2 0, E3 0, E4 0); критичных посылок 5, из них
+    5 держатся только на E0–E1; ядро 74 (на тексте источника 67); строгую проверку не прошли 23.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma
+- id: hyperbolic-blood-plasma.k-direct-measurement-absent
+  claim: No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect
+    is judged only from photographs.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:46
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (6 supporting, 2 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 6, подрывают 2 выводов).
+  note: 'Global id hyperbolic-blood-plasma:p-direct-measurement-absent; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-coagulation-measurement,
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-fibrinogen-r072-no-data,
+    hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-visual-only-no-biochem, hyperbolic-blood-plasma:f-donor-sessions-i3-coagulation-assays-planned,
+    hyperbolic-blood-plasma:f-early-reports-and-planned-work-no-biochemical-data-in-early-report'
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma:p-direct-measurement-absent
+- id: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured
+  claim: The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were
+    never measured, and the registration was made after the first donor session.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:76
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (6 supporting, 1 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 6, подрывают 1 выводов).
+  note: 'Global id hyperbolic-blood-plasma:p-prereg-outcomes-unmeasured; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-primary-outcomes-clot-time-degradation,
+    hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-date-2026-01-25, hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured,
+    hyperbolic-blood-plasma:f-design-protocol-prereg-refuted-prereg-before-data-collection, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-prereg-after-first-session,
+    hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-statistical-criteria'
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma:p-prereg-outcomes-unmeasured
+- id: hyperbolic-blood-plasma.k-best-llm-run-confounded
+  claim: 'The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show
+    an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel selection,
+    and it is a single run mixing model variants.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:108
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (9 supporting, 5 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 5 выводов).
+  note: 'Global id hyperbolic-blood-plasma:p-best-llm-run-confounded; supports: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position,
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024, hyperbolic-blood-plasma:f-design-protocol-prereg-obs-blind-map-fixed-letter-b-is-ch19,
+    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blind-mapping-fixed,
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-blinding-labels-fixed-order, hyperbolic-blood-plasma:f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024,
+    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-model-split, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-per-run-spread'
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma:p-best-llm-run-confounded
+- id: hyperbolic-blood-plasma.k-other-models-at-chance
+  claim: 'The other blinded LLM providers and every CV/ML model are at or below chance (best CV result: DINOv2 probe 9 of
+    19, "suggestive but inconclusive", p = 0.1462); apparent above-chance results rest on one provider at reduced resolution
+    or on tube-context cues.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:152
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (14 supporting, 11 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 14, подрывают 11 выводов).
+  note: 'Global id hyperbolic-blood-plasma:p-other-models-at-chance; supports: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4,
+    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias,
+    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-multitube-others-near-chance, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-not-significant,
+    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-zero-shot-models-at-chance, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-multichain-sam2-degrades,
+    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-cv-p05-anomaly, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant,
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context, hyperbolic-blood-plasma:f-design-protocol-prereg-review-best-cv-result-inconclusive,
+    hyperbolic-blood-plasma:f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant …'
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma:p-other-models-at-chance
+- id: hyperbolic-blood-plasma.k-image-metrics-not-a-test
+  claim: 'The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one photograph) are not a test of an
+    effect: the donor is the independent unit (7), there is no significance test, no segmentation validation (the study rejects
+    its own detector), photo angles are not standardised, and the LLM rater was not blinded.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:224
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (16 supporting, 12 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 16, подрывают 12 выводов).
+  note: 'Global id hyperbolic-blood-plasma:p-image-metrics-not-a-test; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-obs-independent-unit-is-donor,
+    hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-small-sample-significance, hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-photo-angles-noise,
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-cv-clot-detector-rejected, hyperbolic-blood-plasma:f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive,
+    hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-not-blinded-context-given, hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-single-model-no-interrater,
+    hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-small-sample-no-significance-test, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-one-lysis-photo-n1,
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-dataset-is-101-stills, hyperbolic-blood-plasma:f-design-protocol-prereg-review-issue8-significance-unsupported,
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test …'
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma:p-image-metrics-not-a-test
+- id: hyperbolic-blood-plasma.k-sources
+  claim: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text
+    19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text
+    19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
+  say_ru: 'Ядро hyperbolic-blood-plasma опирается на 20 источников, из них собственных ASRP 20; оценено 20 (прочитано: abstract
+    1, full-text 19; уровень источников: E0 19, E1 1; верность цитирования: matches 19, not-checked 1); судьба источников:
+    unknown 1.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma
+- id: hyperbolic-blood-plasma.k-context
+  claim: 'No independent literature exists on hyperbolic-field emitters, "time acceleration" or their effect on plasma; the
+    OSF registration and the patent application are by the same group. The supporting works are general: LLM option-order
+    bias and false-positive risk from small, flexible analyses back the corner''s reading that a fixed A/B/C map and one uncorrected
+    p = 0.027 do not show an effect. No work against the thesis is listed: studies of other fields and exposures on coagulation
+    or fibrinolysis (occupational, static magnetic) do not bear on whether this study shows an effect and were removed on
+    review. OpenAlex was unavailable (daily budget used), so the search used PubMed, arXiv and DataCite only.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'No independent literature exists on hyperbolic-field emitters, "time acceleration" or their effect on plasma; the
+    OSF registration and the patent application are by the same group. The supporting works are general: LLM option-order
+    bias and false-positive risk from small, flexible analyses back the corner''s reading that a fixed A/B/C map and one uncorrected
+    p = 0.027 do not show an effect. No work against the thesis is listed: studies of other fields and exposures on coagulation
+    or fibrinolysis (occupational, static magnetic) do not bear on whether this study shows an effect and were removed on
+    review. OpenAlex was unavailable (daily budget used), so the search used PubMed, arXiv and DataCite only.'
+  say_ru: 'Независимой литературы о гиперболических излучателях, «ускорении времени» и их влиянии на плазму нет; регистрация
+    OSF и патентная заявка принадлежат той же группе. Поддерживающие работы общие: смещение LLM по порядку вариантов и риск
+    ложных срабатываний при малых гибких анализах подтверждают вывод корпуса, что фиксированная карта A/B/C и одно нескорректированное
+    p = 0,027 не показывают эффекта. Работ против тезиса нет: исследования других полей и экспозиций на свёртывание или фибринолиз
+    (профессиональные, статическое магнитное поле) не относятся к вопросу, показывает ли это исследование эффект, и убраны
+    при проверке. OpenAlex был недоступен (дневной лимит исчерпан), поэтому поиск шёл только по PubMed, arXiv и DataCite.'
+  note: 'Independent literature for the thesis: 5 for, 0 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:hyperbolic-blood-plasma:t-main

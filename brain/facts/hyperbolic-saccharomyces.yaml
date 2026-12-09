@@ -629,3 +629,142 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document (campaign card, owner decision)
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: hyperbolic-saccharomyces.k-thesis
+  claim: Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae
+    divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control
+    in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and
+    the CH19 division-rate hypothesis is not supported.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S.
+    cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells
+    than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible
+    effect, and the CH19 division-rate hypothesis is not supported.
+  say_ru: Воздействие гиперболического поля излучателя ASRP (каналы CH17, CH19, CH21 против контроля CH0) может менять деление
+    и брожение Saccharomyces cerevisiae; на единственной проанализированной партии статических снимков в двух циклах из трёх
+    при CH17 клеток больше, а при CH21 меньше, чем в контроле; само исследование называет это предварительным направленным
+    сигналом, а не воспроизводимым эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
+  note: Thesis of knowledge corner hyperbolic-saccharomyces (asrp-knowledge/1.0), global id hyperbolic-saccharomyces:t-main.
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces:t-main
+- id: hyperbolic-saccharomyces.k-evidence
+  claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
+    2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
+    2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
+  say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 выводов (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из
+    них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces
+- id: hyperbolic-saccharomyces.k-density-order
+  claim: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control
+    (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E2 (7 supporting, 3 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E2 (поддерживают 7, подрывают 3 выводов).
+  note: 'Global id hyperbolic-saccharomyces:p-density-order; supports: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83,
+    hyperbolic-saccharomyces:f-p2-density-results-count-ch21-minus21, hyperbolic-saccharomyces:f-p2-density-results-count-order,
+    hyperbolic-saccharomyces:f-p2-density-results-percycle-rank, hyperbolic-saccharomyces:f-p2-density-results-order-all-methods,
+    hyperbolic-saccharomyces:f-p2-density-results-llm-order, hyperbolic-saccharomyces:f-p2-density-results-agreement-100x'
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces:p-density-order
+- id: hyperbolic-saccharomyces.k-order-reflects-channel
+  claim: The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session
+    or analysis artefact.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:145
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (2 supporting, 9 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 2, подрывают 9 выводов).
+  note: 'Global id hyperbolic-saccharomyces:p-order-reflects-channel; supports: hyperbolic-saccharomyces:f-p1-thesis-readme-numbers-reproduce-report,
+    hyperbolic-saccharomyces:f-p2-density-results-journal-mapping-coverage'
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces:p-order-reflects-channel
+- id: hyperbolic-saccharomyces.k-ch19-division-not-supported
+  claim: The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E2 (6 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E2 (поддерживают 6, подрывают 0 выводов).
+  note: 'Global id hyperbolic-saccharomyces:p-ch19-division-not-supported; supports: hyperbolic-saccharomyces:f-p2-density-results-ch19-verdict-unsupported,
+    hyperbolic-saccharomyces:f-p2-density-results-count-ch19-equals-control, hyperbolic-saccharomyces:f-p2-density-results-ch19-budding-flat,
+    hyperbolic-saccharomyces:f-p2-density-results-ch19-not-elongated, hyperbolic-saccharomyces:f-p2-density-results-area-all-channels-smaller,
+    hyperbolic-saccharomyces:f-p2-density-results-area-not-diagnostic'
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces:p-ch19-division-not-supported
+- id: hyperbolic-saccharomyces.k-status-preliminary
+  claim: The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are
+    untested, and the registered programme has not yet produced data.
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:233
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (8 supporting, 2 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 8, подрывают 2 выводов).
+  note: 'Global id hyperbolic-saccharomyces:p-status-preliminary; supports: hyperbolic-saccharomyces:f-p2-density-results-combined-evidence-verdict,
+    hyperbolic-saccharomyces:f-p2-density-results-confirmation-needs-5, hyperbolic-saccharomyces:f-p1-thesis-readme-results-do-not-establish-effect,
+    hyperbolic-saccharomyces:f-p1-thesis-readme-only-density-signal-shown, hyperbolic-saccharomyces:f-p1-thesis-readme-fermentation-viability-untested,
+    hyperbolic-saccharomyces:f-p2-density-results-no-fermentation-data, hyperbolic-saccharomyces:f-p2-density-results-no-viability,
+    hyperbolic-saccharomyces:f-p1-thesis-readme-analysed-data-single-batch'
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces:p-status-preliminary
+- id: hyperbolic-saccharomyces.k-sources
+  claim: 'Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP''s own; appraised 9 (read: abstract 2, full-text
+    7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP''s own; appraised 9 (read: abstract 2, full-text
+    7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.'
+  say_ru: 'Ядро hyperbolic-saccharomyces опирается на 9 источников, из них собственных ASRP 5; оценено 9 (прочитано: abstract
+    2, full-text 7; уровень источников: E0 1, E1 6, E2 2; верность цитирования: matches 8, not-checked 1); судьба источников:
+    not-tested 2, replicated 2.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces
+- id: hyperbolic-saccharomyces.k-context
+  claim: 'No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests
+    the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other
+    fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5
+    T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis
+    for this emitter, and the studies differ in field type, dose and endpoint.'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests
+    the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other
+    fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5
+    T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis
+    for this emitter, and the studies differ in field type, dose and endpoint.'
+  say_ru: 'Независимых работ по излучателю гиперболического поля ASRP и его каналам не найдено, поэтому ни одно внешнее исследование
+    не проверяет тезис напрямую; обзоров и метаанализов о влиянии полей на рост дрожжей тоже не найдено. Работы по другим
+    полям неоднозначны: сильные статические, 50 Гц и гипомагнитные воздействия дают изменения роста, жизнеспособности или
+    выхода этанола у дрожжей, а статические 1,5 Тл и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не
+    опровергает тезис для данного излучателя, а работы различаются типом поля, дозой и исходом.'
+  note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:hyperbolic-saccharomyces:t-main

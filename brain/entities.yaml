@@ -3839,3 +3839,10 @@
   status: planned
   since: null
   origin: agent:2026-11-21
+- id: research-hub
+  name: ASRP research hub (studies + reports)
+  name_ru: Хаб исследований ASRP (исследования + отчёты)
+  kind: project
+  direction: null
+  status: active
+  since: null

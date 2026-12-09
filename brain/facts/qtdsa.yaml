@@ -226,3 +226,150 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: Updates qtdsa.c24-readme-only / qtdsa.s-qtd-1 ('single README'), which describe the pre-showcase tag.
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: qtdsa.k-thesis
+  claim: 'QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation
+    from phase and frequency instability across a heterogeneous oscillator array with delay compensation. It is a detector
+    of instability, not a clock, and all its numbers are design targets, not results.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation
+    from phase and frequency instability across a heterogeneous oscillator array with delay compensation. It is a detector
+    of instability, not a clock, and all its numbers are design targets, not results.'
+  say_ru: 'QTDSA — только концепция и спецификация, без оборудования, прошивки и данных: прибор, выводящий отклонение времени
+    из нестабильности фазы и частоты разнородного массива генераторов с компенсацией задержек. Это детектор нестабильности,
+    а не часы, и все его числа — проектные цели, а не результаты.'
+  note: Thesis of knowledge corner qtdsa (asrp-knowledge/1.0), global id qtdsa:t-main.
+  supersedes: null
+  origin: corner:qtdsa:t-main
+- id: qtdsa.k-evidence
+  claim: 'Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
+    E0–E1; core 20 (15 on the source''s own text); 10 failed the strict check.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only
+    on E0–E1; core 20 (15 on the source''s own text); 10 failed the strict check.'
+  say_ru: 'Уголок знаний qtdsa: 49 выводов (E0 17, E1 32, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только
+    на E0–E1; ядро 20 (на тексте источника 15); строгую проверку не прошли 10.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:qtdsa
+- id: qtdsa.k-principle
+  claim: Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators,
+    so the instrument is an instability detector and not a clock.
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:24
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (2 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 2, подрывают 0 выводов).
+  note: 'Global id qtdsa:p-principle; supports: qtdsa:f-spec-principle-indirect, qtdsa:f-spec-not-a-clock'
+  supersedes: null
+  origin: corner:qtdsa:p-principle
+- id: qtdsa.k-heterogeneous-array
+  claim: A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and
+    a 16-64 channel target, gives independent instability data from which time deviation can be inferred.
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:48
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (3 supporting, 1 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 1 выводов).
+  note: 'Global id qtdsa:p-heterogeneous-array; supports: qtdsa:f-spec-heterogeneous-array, qtdsa:f-spec-quartz-range, qtdsa:f-spec-channels-min8-target16-64'
+  supersedes: null
+  origin: corner:qtdsa:p-heterogeneous-array
+- id: qtdsa.k-delay-compensation
+  claim: Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator
+    instability.
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:76
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (1 supporting, 1 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 1, подрывают 1 выводов).
+  note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model'
+  supersedes: null
+  origin: corner:qtdsa:p-delay-compensation
+- id: qtdsa.k-measurement-core
+  claim: An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution
+    of 10-50 ps and report standard stability metrics.
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:100
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (4 supporting, 2 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 4, подрывают 2 выводов).
+  note: 'Global id qtdsa:p-measurement-core; supports: qtdsa:f-spec-fpga-tdc-core, qtdsa:f-spec-resolution-10-50ps, qtdsa:f-spec-metrics-allan,
+    qtdsa:f-guides-validation-by-identical-signal'
+  supersedes: null
+  origin: corner:qtdsa:p-measurement-core
+- id: qtdsa.k-concept-stage
+  claim: 'QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification
+    is a design target and not a result.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:130
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (7 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 7, подрывают 0 выводов).
+  note: 'Global id qtdsa:p-concept-stage; supports: qtdsa:f-spec-concept-stage-no-hardware, qtdsa:f-spec-structure-only-readme,
+    qtdsa:f-spec-no-validated-result, qtdsa:f-guides-not-a-measured-result, qtdsa:f-spec-roadmap-none-started, qtdsa:f-guides-no-binary-files-in-history,
+    qtdsa:f-guides-roadmap-four-phases-plan'
+  supersedes: null
+  origin: corner:qtdsa:p-concept-stage
+- id: qtdsa.k-sources
+  claim: 'Core of qtdsa rests on 3 sources, 3 of them ASRP''s own; appraised 3 (read: full-text 3; source level: E0 3; citation
+    fidelity: matches 3); follow-up: none.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of qtdsa rests on 3 sources, 3 of them ASRP''s own; appraised 3 (read: full-text 3; source level: E0 3; citation
+    fidelity: matches 3); follow-up: none.'
+  say_ru: 'Ядро qtdsa опирается на 3 источников, из них собственных ASRP 3; оценено 3 (прочитано: full-text 3; уровень источников:
+    E0 3; верность цитирования: matches 3); судьба источников: none.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:qtdsa
+- id: qtdsa.k-context
+  claim: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
+    work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
+    and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
+    is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long
+    integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute
+    the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget
+    was used up), so it is a sample of preprints, not a systematic review.'
+  status: stated
+  source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
+    work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
+    and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
+    is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long
+    integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute
+    the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget
+    was used up), so it is a sample of preprints, not a systematic review.'
+  say_ru: 'Независимой литературы, проверяющей сам QTDSA или его утверждения, нет: это концепция без оборудования. Независимые
+    работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе, а также
+    TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными слабыми
+    местами этих блоков (нет строгих доверительных интервалов метода «трёх шапок» на больших временах усреднения, расходимость
+    ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают. Литература найдена по ключевым
+    словам в arXiv (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов, а не систематический
+    обзор.'
+  note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:qtdsa:t-main
