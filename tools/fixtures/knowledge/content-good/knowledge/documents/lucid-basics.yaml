@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+document:
+  id: d-lucid-basics
+  path: documents/lucid-basics
+  title_en: "Lucid dreaming basics"
+  title_ru: "Основы осознанных сновидений"
+  genre: practice-guide
+  topic: lucid-dreaming
+  thesis_en: "An hourly reality check is the core habit for lucid dreaming."
+  thesis_ru: "Ежечасная проверка реальности — главная привычка для осознанных сновидений."
+  rests_on:
+    - {finding: f-lb-reality-check, relation: supports}
+    - {finding: f-lb-laberge-skill, relation: supports}
+  source_base_en: "Own teaching and opinion; one author named without a reference; one ASRP study retold."
+  source_base_ru: "Собственное учение и мнение; один автор назван без ссылки; пересказано одно исследование ASRP."
+  links_internal:
+    - {document: documents/lucid-advanced, relation: continues, note_en: "Next step.", note_ru: "Следующий шаг.", evidence: "content.en.md:7"}
+  links_research:
+    - {target: "demo-corner:p-1", relation: explains, strength: direct, finding: f-lb-field-alpha,
+       note_en: "Retells the alpha result.", note_ru: "Пересказывает результат по альфе."}
+  links_other_hubs:
+    - {target: "course: Lucid Dreams", relation: promotes, note_en: null, note_ru: null}
+  open_questions_en: ["Which LaBerge work is meant?"]
+  open_questions_ru: ["Какая работа Лаберджа имеется в виду?"]
+  verification: {semantic: pass, verified_by: "agent:sonnet:run-school-0002", verified_at: 2026-12-09}
+  as_of: 2026-12-09
+  origin: "agent:2026-12-09:run-school-0001"

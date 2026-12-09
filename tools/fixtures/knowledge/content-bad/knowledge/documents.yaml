@@ -1,0 +1,34 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+documents:
+  - id: d-lucid-basics
+    path: documents/lucid-basics
+    title_en: "Lucid dreaming basics"
+    title_ru: "Основы осознанных сновидений"
+    genre: practice-guide
+    thesis_en: "Reality checks work."
+    thesis_ru: "Проверки реальности работают."
+    rests_on:
+      - {finding: f-missing, relation: supports}
+    source_base_en: "Own teaching."
+    source_base_ru: "Собственное учение."
+    links_internal:
+      - {document: documents/no-such-article, relation: continues, evidence: thematic}
+      - {document: documents/lucid-basics, relation: repeats_idea, evidence: "content.en.md:99"}
+    links_research:
+      - {target: "demo-school:f-lb-field-own", relation: same_topic, strength: thematic}
+      - {target: "demo-corner:p-missing", relation: explains, strength: direct}
+      - {target: "demo-corner:p-1", relation: supports, strength: direct, finding: f-lb-field-own, note_en: "Counts the retelling as support."}
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: d-ghost
+    path: documents/ghost
+    title_en: "Ghost"
+    title_ru: "Призрак"
+    genre: news
+    thesis_en: "Not here."
+    thesis_ru: "Нет здесь."
+    rests_on:
+      - {finding: f-lb-self-retold, relation: supports}
+    source_base_en: "None."
+    source_base_ru: "Нет."
+    origin: "agent:2026-12-09:run-school-0001"
