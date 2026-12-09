@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+corner: demo-pages
+document:
+  id: d-overview
+  path: pages/overview.md
+  title_en: "Overview"
+  title_ru: "Обзор"
+  genre: reference
+  topic: null
+  author_en: null
+  author_ru: null
+  series: {id: demo-pages, part: 1, of: 2}
+  thesis_en: "The page checks repository claims against registers and does not rate the project."
+  thesis_ru: "Страница сверяет утверждения репозитория с реестрами и не оценивает проект."
+  shielding_en: "The page says a check does not rate the project."
+  shielding_ru: "Страница говорит, что проверка не оценивает проект."
+  rests_on:
+    - {finding: f-ov-check-not-rating, relation: supports}
+  source_base_en: "Own text and one register."
+  source_base_ru: "Собственный текст и один реестр."
+  links_internal:
+    - {document: pages/claims.md, relation: related, note_en: "Names the claims page.", note_ru: "Называет страницу утверждений.", evidence: "pages/overview.md:5", debate: {id: "X", at: 2026-12-09}}
+  links_research:
+    - {target: "demo-corner:f-alpha", relation: disputed_by, strength: thematic, finding: null, note_en: "Same topic, opposite reading.", note_ru: "Та же тема, противоположное прочтение."}
+  links_code:
+    - {target: "demo-code:cap-register", relation: confirmed_by, note_en: "The register exists in code.", note_ru: "Реестр есть в коде."}
+  links_other_hubs: []
+  open_questions_en: []
+  open_questions_ru: []
+  verification: {semantic: pass, mechanical: pass, verified_by: "agent:sonnet:run-pages-0002", verified_at: 2026-12-09}
+  as_of: 2026-12-09
+  origin: "agent:2026-12-09:run-pages-0001"
