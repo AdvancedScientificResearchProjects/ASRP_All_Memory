@@ -1,0 +1,12 @@
+standard: asrp-knowledge/1.2
+run_id: run-pages-0002
+date: 2026-12-09
+corner: demo-pages
+step: semantic
+models: {verifier: sonnet}
+prompt_version: "knowledge-verify/1.2"
+inputs: [{path: "knowledge/findings/overview.yaml", sha256: null}]
+outputs: [{path: "knowledge/findings/overview.yaml", sha256: null}]
+counts: {findings_checked: 3, passed: 1, failed: 0}
+documents:
+  - {path: pages/overview.md, findings_checked: 3, passed: 1, failed: 0, failed_ids: [], promoted_core: 1, notes_en: "Own-text pass set to proven.", notes_ru: "Прошедший own-text отмечен proven."}

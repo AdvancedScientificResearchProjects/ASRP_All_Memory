@@ -69,7 +69,10 @@
        "teaching",
        "opinion",
        "personal-account",
-       "hypothesis"
+       "hypothesis",
+       "epistemic-stance",
+       "internal-inconsistency",
+       "claim-check"
       ]
      },
      "polarity": {
@@ -319,10 +322,9 @@
       ]
      },
      "as_of": {
-      "type": [
-       "string"
-      ],
-      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      "type": "string",
+      "pattern": "^\\d{4}(-Q[1-4]|-\\d{2}(-\\d{2})?)$",
+      "description": "date of the state described: YYYY-MM-DD, or coarser as printed: YYYY-MM or YYYY-Qn (1.2 amendment)"
      },
      "checked": {
       "type": [
@@ -360,6 +362,202 @@
        "null"
       ],
       "description": "1.2: who says it inside the document (interviewee, quoted person); null = the document's author"
+     },
+     "voice": {
+      "enum": [
+       "author",
+       "speaker",
+       "editor",
+       null
+      ],
+      "description": "1.2: whose voice the quoted text is — the author, a speaker in the piece, or the editor (retelling of unclear origin)"
+     },
+     "repo_check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "status"
+      ],
+      "description": "1.2 amendment (ecosystem pages): the page's own check of a statement, as printed",
+      "properties": {
+       "status": {
+        "type": "string",
+        "minLength": 1
+       },
+       "how_en": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "how_ru": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "checked_on": {
+        "anyOf": [
+         {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      }
+     },
+     "quantity": {
+      "description": "1.2 amendment: number(s) the finding states, machine-readable",
+      "anyOf": [
+       {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "value",
+         "unit"
+        ],
+        "properties": {
+         "value": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "unit": {
+          "type": "string"
+         },
+         "period": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "basis_as_printed": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "text": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       },
+       {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "value",
+          "unit"
+         ],
+         "properties": {
+          "value": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "unit": {
+           "type": "string"
+          },
+          "period": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "basis_as_printed": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "text": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         }
+        }
+       }
+      ]
+     },
+     "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "result"
+      ],
+      "description": "1.2 amendment (type claim-check): a repository claim set against an external value",
+      "properties": {
+       "repo_statement_en": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "repo_statement_ru": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "external_value": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "ratio": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "result": {
+        "enum": [
+         "consistent",
+         "contradicted",
+         "unconfirmed",
+         "not_checked",
+         "not_comparable"
+        ]
+       }
+      }
+     },
+     "debate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "at"
+      ],
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1
+       },
+       "at": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       },
+       "note": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "description": "1.2 amendment: the entry was changed after a recorded arbiter debate (run/hierarchy/debate-<id>.md)"
      }
     }
    }
