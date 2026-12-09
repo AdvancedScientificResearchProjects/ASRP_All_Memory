@@ -59,3 +59,35 @@ facts:
   say_ru: ASRP.exchange — проект торговли снами и подобным контентом; он не построен.
   supersedes: null
   origin: agent:2026-11-21
+- id: asrp-exchange.code-docs-only
+  claim: asrp.exchange-core holds a README and a manifest with no submodules; no exchange code (listings, offers, transfers, escrow) exists there
+    or in the GFS repositories.
+  status: proven
+  source: ext/asrp.exchange-core/README.md:17
+  also:
+  - ext/asrp.exchange-core/manifest.json:3
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: ASRP.exchange has no code; it exists as a plan.
+  say_ru: У ASRP.exchange нет кода; биржа существует как план.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-exchange-venue, st-exchange-only-plan; verified by run-code-gfs-gms-exchange-0201
+- id: asrp-exchange.code-gfs-site-trading-text
+  claim: 'Claim (GFS website exchange page): ASRP.Exchange is a platform on which GFS predictions can trigger automated trades. The page carries
+    a ''research concept'' status notice and a matching meta description, but its body is in the present tense; no exchange code and no GFS integration
+    exist (the Polymarket module trades on an outside venue).'
+  status: refuted
+  source: ext/gfs-website/pages/exchange.vue:210
+  also:
+  - ext/gfs-website/pages/exchange.vue:509
+  - ext/gfs-website/pages/exchange.vue:23
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS forecasts do not trade on any ASRP exchange; the exchange page describes a concept.
+  say_ru: Прогнозы GFS ни на какой бирже ASRP не торгуются; страница биржи описывает концепцию.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: st-site-exchange-gfs-trading (partly), cap-gfs-exchange-link; verified by run-code-gfs-gms-exchange-0201. Listed in owner/proposals.
