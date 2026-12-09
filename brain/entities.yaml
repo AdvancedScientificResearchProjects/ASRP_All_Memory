@@ -3839,3 +3839,16 @@
   status: planned
   since: null
   origin: agent:2026-11-21
+- id: product-code-reality
+  name: ASRP product code reality (what the product repositories build, read 2026-12-09)
+  name_ru: Реальность кода продуктов ASRP (что построено в репозиториях, прочитано 2026-12-09)
+  aliases:
+  - code reality
+  - product code reality
+  - реальность кода
+  kind: project
+  direction: null
+  status: active
+  since: 2026
+  home: pages/projects/product-code-reality.md
+  origin: agent:2026-12-09

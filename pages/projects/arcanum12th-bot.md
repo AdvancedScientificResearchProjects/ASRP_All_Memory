@@ -9,8 +9,9 @@ updated: 2026-11-20
 # Arcanum12th bot
 
 ## What it is (product card)
-A Telegram dream journal: it records dreams, interprets them with an AI model and looks for similarities between users' dreams
-[f:arcanum12th-bot.origin-2023-media]. Several private repos (original, grammY rewrite, web app). Dream content and user
+A Telegram dream journal: it records dreams and interprets them with an AI model [f:arcanum12th-bot.origin-2023-media].
+Matching similar dreams between users is stated in the media but not built: no matching code or trained model exists
+[f:arcanum12th-bot.code-interpretation-no-matching] [f:arcanum12th-bot.code-no-trained-model]. Several private repos (original, grammY rewrite, web app). Dream content and user
 data are PII-class and not in memory [f:arcanum12th-bot.dream-interpretation-pii].
 
 ## How it came to be
@@ -25,7 +26,8 @@ route readers from the method to the dictionary article to the bot [f:arcanum12t
 - [[gfs]] and [[gms]] as claimed data source [f:banchenko-dream-research.s-drm-4] (claim only); [[arcanum12th-education]] (school).
 
 ## Honest status
-- Proven: grammY version has a commit on 2026-11-07; deployment and users not confirmed [f:arcanum12th-bot.last-commit-2026-11-07].
+- Stated: grammY version's latest commit is 2026-12-01; deployment and users not confirmed [f:arcanum12th-bot.code-grammy-head-2026-12-01].
+- Proven (code): only dream text goes to GFS, one dream at a time [f:arcanum12th-bot.code-gfs-text-only].
 - Stated: it is the data input of the studies [f:banchenko-dream-research.s-drm-4].
 - Settled: no bot in 2021 [f:arcanum12th-bot.dream-journal-2021-hint]; no corpus or code in the research study [f:banchenko-dream-research.s-drm-6]; no checked link from bot data to GFS [f:gfs.c10-biosensors].
 

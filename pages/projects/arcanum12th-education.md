@@ -122,7 +122,9 @@ lists in the extrasensory repo, the same classes in the lucid-dreams repo, perso
   [f:arcanum12th-education.lessons-zero-8-of-14].
 - **Stated / refuted:** landing counters [f:arcanum12th-education.landing-counters-refuted]; instructor block
   [f:arcanum12th-education.instructor-block-counters-refuted]; metrics partly seeded [f:arcanum12th-education.c3-metrics].
-- **Open:** how uploads to the platform are done (the code is not in the repositories); students' data never stored here.
+- **Proven (code, 2026-12-09):** uploads go through an author tool that writes drafts from the course repositories;
+  staff publish; no repository is linked to a platform course yet [f:arcanum12th-education.code-upload-path].
+- **Open:** whether the live courses were uploaded that way; students' data never stored here.
 
 ## How to say it outside
 "The school's catalogue has 14 courses, several still in preparation" [f:arcanum12th-education.catalogue-14-courses]. Not:
