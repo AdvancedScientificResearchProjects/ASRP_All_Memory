@@ -281,3 +281,40 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
+- id: asrp-tech.code-account-and-commerce-hub
+  claim: 'Product code shows asrp.tech is more than a portfolio site: the School, journal and media back ends sign users in through Tech OIDC
+    (RS256 tokens, via the asrp-tech-client package); the journal and media check author accreditation in Tech; the journal checks paid-access
+    entitlements in Tech; and the School takes no money itself: a signed (HMAC) Tech payment callback grants course access. Tech''s own repositories
+    were not part of a verified check.'
+  status: proven
+  source: ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:143
+  also:
+  - ext/asrp.science-api-nest/package.json:44
+  - ext/asrp.media-api-nest/package.json:50
+  - ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
+  - ext/arcanum12th-core/README.md:37
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: asrp.tech provides sign-in, author accreditation and payments for the school, the journal and the media.
+  say_ru: asrp.tech обеспечивает вход, аккредитацию авторов и платежи для школы, журнала и медиа.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-shared-tech-oidc-identity, cap-science-publication-accreditation-gate (verified by run-code-media-science-0201); cap-school-auth-oidc,
+    cap-school-payments-one-time, st-school-payments-school-side (verified by run-code-school-0201). Corrects pages/projects/asrp-tech.md 'not
+    a product with its own users' (page line, no earlier fact). Payment details are in owner/proposals.
+- id: asrp-tech.code-forwards-dreams-to-gfs
+  claim: The Tech API's dreams service forwards free dream text to the GFS /analyze service; in the School's current bot the forecast action is
+    switched off. Only text is sent.
+  status: proven
+  source: ext/asrp.tech-api-nest/src/modules/dreams/dreams.service.ts:263
+  also:
+  - ext/arcanum12th-telegram-bot-grammy/src/handlers/dreams.ts:16
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: Dream text reaches GFS through the asrp.tech API, as plain text only.
+  say_ru: Текст сна попадает в GFS через API asrp.tech, только в виде текста.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-school-gfs-link (evidence added by the verifier); verified by run-code-school-0201
