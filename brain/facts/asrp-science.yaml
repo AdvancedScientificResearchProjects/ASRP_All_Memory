@@ -628,7 +628,7 @@ facts:
   claim: 'The journal''s review in code is an internal staff workflow: a reviewer claims a document and can only return it to the author (with
     a reason) or forward it; a chief editor, who must differ from the reviewer, approves, returns or publishes. Statuses run moderation, moderation-in-progress,
     moderation-chief-review, moderation-chief-accept, published. Every action writes an append-only review event, and authors cannot review their
-    own document.'
+    own document. Whether the three DOI articles went through this workflow is not recorded.'
   status: proven
   source: ext/asrp.science-api-nest/src/modules/documents/document-review.service.ts:207-300
   also:
