@@ -1012,7 +1012,7 @@ facts:
 - id: gfs.code-no-outcome-validation
   claim: 'No outcome-based validation of dream-to-event predictions exists in the code: no hit rate, Brier score, base rate or control run (shuffled
     or random text). What exists is validation of the news-retrieval step (benchmarks grade article relevance against hand labels), calibration_set.jsonl
-    with 24 invented example hypotheses labelled with an expected status, and predictions_analyzed.json with 13 hypotheses run through the pipeline
+    with 24 placeholder hypotheses labelled with an expected verifier status, and predictions_analyzed.json with 13 hypotheses run through the pipeline
     without resolved outcomes. Brier/ECE calibration with recorded outcomes appears in the market-betting module, not for dream predictions.'
   status: proven
   source: ext/gfs-model/benchmarks/README.md:1

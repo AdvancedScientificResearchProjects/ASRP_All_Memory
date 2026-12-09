@@ -972,7 +972,9 @@ facts:
   claim: The public site is Nuxt 4 with a BFF and 14 UI locale files (ar, de, en, es, fa, fr, he, it, ko, kz, pl, ru, ua, zh). This neither confirms
     nor contradicts '13 content languages'; content languages and article counts are data, not code.
   status: proven
-  source: ext/ASRP_ASRP.media_Website/README.md:10
+  source: ext/ASRP_ASRP.media_Website/README.md:103
+  also:
+  - ext/ASRP_ASRP.media_Website/README.md:10
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
