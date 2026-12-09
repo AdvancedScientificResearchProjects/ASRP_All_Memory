@@ -65,7 +65,7 @@
     "path": {
      "type": "string",
      "pattern": "^[^/\\s][^\\s]*[^/\\s]$",
-     "description": "folder of the document inside the corner, e.g. documents/<slug>"
+     "description": "the document inside the corner: a folder (documents/<slug>) or, for a corner whose documents are files, the file path"
     },
     "title_en": {
      "type": "string",
@@ -150,7 +150,8 @@
       ],
       "properties": {
        "document": {
-        "type": "string"
+        "type": "string",
+        "description": "path of a document of this corner (folder or file), or its document id"
        },
        "relation": {
         "enum": [
@@ -159,7 +160,8 @@
          "cites",
          "repeats_idea",
          "contradicts",
-         "expands"
+         "expands",
+         "related"
         ]
        },
        "note_en": {
@@ -176,7 +178,32 @@
        },
        "evidence": {
         "type": "string",
-        "description": "<file>:<line> where the article names the other one, or 'thematic'"
+        "description": "'thematic' (optionally 'thematic: <why>' / 'thematic (<why>)'), or <file>:<line> in this document's folder, or a corner-relative <path>:<line> inside this document or the linked one"
+       },
+       "debate": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "id",
+         "at"
+        ],
+        "properties": {
+         "id": {
+          "type": "string",
+          "minLength": 1
+         },
+         "at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+         },
+         "note": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        },
+        "description": "1.2 amendment: the entry was changed after a recorded arbiter debate (run/hierarchy/debate-<id>.md)"
        }
       }
      }
@@ -203,7 +230,8 @@
          "supports",
          "undermines",
          "qualifies",
-         "same_topic"
+         "same_topic",
+         "disputed_by"
         ]
        },
        "strength": {
@@ -323,6 +351,13 @@
         "string",
         "null"
        ]
+      },
+      "mechanical": {
+       "enum": [
+        "pass",
+        "fail",
+        "pending"
+       ]
       }
      }
     },
@@ -333,6 +368,172 @@
     "origin": {
      "type": "string",
      "minLength": 3
+    },
+    "author_en": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "author as printed in the text or metadata (a name, not translated text); null if not printed"
+    },
+    "author_ru": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "series": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "id"
+       ],
+       "properties": {
+        "id": {
+         "type": "string",
+         "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "part": {
+         "type": [
+          "integer",
+          "string",
+          "null"
+         ]
+        },
+        "of": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "shielding_en": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "one sentence if the document protects its thesis from testing, else null"
+    },
+    "shielding_ru": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "outlet": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "press: the publishing outlet"
+    },
+    "published": {
+     "anyOf": [
+      {
+       "type": "string",
+       "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "url": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "byline_asrp": {
+     "enum": [
+      "yes",
+      "no",
+      "unknown"
+     ],
+     "description": "press: the piece is bylined by an ASRP person"
+    },
+    "asrp_role_en": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "press: what part ASRP plays in the piece"
+    },
+    "asrp_role_ru": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "links_code": {
+     "type": "array",
+     "description": "1.2 amendment: code-reality corners (capabilities, statements) that confirm or contradict the page",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "target",
+       "relation"
+      ],
+      "properties": {
+       "target": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$"
+       },
+       "relation": {
+        "enum": [
+         "confirmed_by",
+         "contradicted_by",
+         "undecided"
+        ]
+       },
+       "note_en": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "note_ru": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    },
+    "debate": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "id",
+      "at"
+     ],
+     "properties": {
+      "id": {
+       "type": "string",
+       "minLength": 1
+      },
+      "at": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "note": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     },
+     "description": "1.2 amendment: the entry was changed after a recorded arbiter debate (run/hierarchy/debate-<id>.md)"
     }
    }
   }

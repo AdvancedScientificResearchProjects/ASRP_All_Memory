@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.2
+corner: demo-pages
+document:
+  id: d-claims
+  path: pages/claims.md
+  title_en: "Claims"
+  title_ru: "Утверждения"
+  genre: reference
+  topic: null
+  thesis_en: "One repository claim is set against the register."
+  thesis_ru: "Одно утверждение репозитория сопоставлено с реестром."
+  rests_on:
+    - {finding: f-ov-art-market-register, relation: supports}
+  source_base_en: "Register rows."
+  source_base_ru: "Строки реестра."
+  links_internal:
+    - {document: d-overview, relation: part_of_series, note_en: "Part 1.", note_ru: "Часть 1.", evidence: "thematic: same series id"}
+  origin: "agent:2026-12-09:run-pages-0001"
