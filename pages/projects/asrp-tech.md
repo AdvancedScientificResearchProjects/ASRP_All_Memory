@@ -9,7 +9,9 @@ updated: 2026-11-20
 # asrp.tech
 
 **What it is.** The portfolio site that carries ASRP's shared identity: projects, patents, team, partners, patrons,
-events. The media and school point readers here; it is not a product with its own users. Content extraction found
+events. The media and school point readers here. It is more than a portfolio site: the school, journal and media
+back ends sign users in, check author accreditation and take payments through Tech
+[f:asrp-tech.code-account-and-commerce-hub] (see [product code reality](product-code-reality.md)). Content extraction found
 11 of 12 planned pages [f:asrp-tech.site-11-of-12-pages] and 18 projects listed [f:asrp-tech.site-18-projects].
 
 ## How it came to be
