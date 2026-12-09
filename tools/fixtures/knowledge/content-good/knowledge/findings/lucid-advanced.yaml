@@ -1,0 +1,19 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+findings:
+  - id: f-la-reality-check
+    claim_en: "Keep the hourly hand-based reality check."
+    claim_ru: "Сохраняйте ежечасную проверку реальности по рукам."
+    type: teaching
+    polarity: positive
+    basis: own-text
+    record_status: stated
+    evidence_level: E0
+    evidence:
+      - {source: self, locator: "documents/lucid-advanced/content.en.md:3", quote: "look at your hands and ask whether you are dreaming", relation: supports}
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check a knowledge corner against the ASRP knowledge standard (rules/knowledge-standard.md, ADR-0006).
+"""Check a knowledge corner against the ASRP knowledge standard (rules/knowledge-standard.md, ADR-0006/0007/0008).
 
     python3 tools/check_knowledge.py <corner-repo>              # report, exit 1 on errors
     python3 tools/check_knowledge.py <corner-repo> --json       # machine-readable report
@@ -24,7 +24,21 @@ Checks (rule ids are quoted in every message):
   K13 basis           proven is not allowed with basis: study-text (ADR-0007 D2)
   K15 appraisal       a source used by a core finding has `appraisal` (design, N, blinding, level, citation fidelity)
   K16 follow-up       a source under a critical premise has `followup` (replications, critiques) — warning
-  K14 claims          hub claims.yaml members resolve and come from ≥ 2 corners (ADR-0007 D3)
+  K14 claims          claims.yaml members resolve and come from ≥ 2 corners (ADR-0007 D3); in a content-hub
+                      from ≥ 2 documents or corners (ADR-0008 D6)
+  --- 1.2 (ADR-0008): content hubs (school, media) — knowledge/documents.yaml or knowledge/documents/*.yaml ---
+  K17 documents       document path exists; rests_on findings resolve; ids and paths unique
+  K18 links-internal  links_internal point to an existing document folder of this corner (not itself); a
+                      `<file>:<line>` evidence exists in the document folder
+  K19 links-research  links_research targets (and claims same_as) are global ids of another corner, resolved with
+                      --corners; strength: direct names a local finding
+  K20 own-text        basis own-text rests on `self` (or a personal-experience source) with independent_sources 0;
+                      `self` only with own-text / own-data; proven needs mechanical + semantic pass
+  K21 levels          teaching / opinion / hypothesis stay E0; personal-account and own-text at most E1
+  K22 chain           a finding resting on ASRP research (asrp_ref, kind asrp-study) is not own-text and has
+                      asrp_affiliated: yes; it enters claims and links_research as `explains`, never as support
+  K23 attribution     content-hub sources have attribution + resolution; unresolved sources carry no DOI/PMID/arXiv;
+                      kind asrp-study has asrp_ref
 YAML: only `true`/`false` are booleans (YAML 1.2 style); `yes`/`no` stay strings.
 """
 from __future__ import annotations
@@ -41,11 +55,15 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMAS = {n: json.loads((ROOT / "rules" / "knowledge" / f"{n}.schema.json").read_text(encoding="utf-8"))
-           for n in ("sources", "findings", "argument", "run", "claims")}
+           for n in ("sources", "findings", "argument", "run", "claims", "documents")}
 SIGNERS = {"kapustin", "banchenko"}
 KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
 STATUS_RANK = {"open": 0, "refuted": 0, "stated": 1, "proven": 2}
+GID = re.compile(r"^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$")
+E0_TYPES = {"teaching", "opinion", "hypothesis"}            # ADR-0008 D4: no empirical claim → E0
+NON_EMPIRICAL_KINDS = {"tradition", "personal-experience", "oral-teaching", "unspecified"}
+SUPPORT_RELATIONS = {"supports", "replicates", "same"}
 
 
 class Yaml12Loader(yaml.SafeLoader):
@@ -93,51 +111,91 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
     if not kdir.is_dir():
         return {"corner": corner_dir.name, "errors": ["K1: knowledge/ folder missing"], "warnings": [], "stats": stats}
 
-    docs = {}
-    split = sorted((kdir / "findings").glob("*.yaml")) if (kdir / "findings").is_dir() else []
-    for name, fname in (("sources", "sources.yaml"), ("findings", "findings.yaml"), ("argument", "argument.yaml")):
-        p = kdir / fname
-        if name == "findings" and split:   # ADR-0007 D4: findings split by document
-            merged = {"findings": []}
-            for sp in ([p] if p.exists() else []) + split:
-                doc = load(sp) or {}
-                for e in jsonschema.Draft202012Validator(SCHEMAS[name]).iter_errors(doc):
-                    err("K1", f"{sp.relative_to(kdir)} {'/'.join(map(str, e.path)) or '<root>'}: {e.message}")
-                merged.setdefault("corner", doc.get("corner"))
-                merged["findings"] += doc.get("findings") or []
-            docs[name] = merged
+    docs: dict = {}
+
+    def validate(doc, schema, label):
+        for e in sorted(jsonschema.Draft202012Validator(SCHEMAS[schema]).iter_errors(doc), key=lambda e: list(e.path)):
+            err("K1", f"{label} {'/'.join(map(str, e.path)) or '<root>'}: {e.message}")
+
+    # sources, findings, documents: one file and/or split files knowledge/<name>/*.yaml (ADR-0007 D4, ADR-0008 D2)
+    for name in ("sources", "findings", "documents"):
+        files = ([kdir / f"{name}.yaml"] if (kdir / f"{name}.yaml").exists() else []) + \
+                (sorted((kdir / name).glob("*.yaml")) if (kdir / name).is_dir() else [])
+        if not files:
+            if name != "documents":
+                err("K1", f"knowledge/{name}.yaml missing")
             continue
-        if not p.exists():
-            err("K1", f"knowledge/{fname} missing")
-            continue
-        doc = load(p) or {}
-        for e in sorted(jsonschema.Draft202012Validator(SCHEMAS[name]).iter_errors(doc), key=lambda e: list(e.path)):
-            err("K1", f"{fname} {'/'.join(map(str, e.path)) or '<root>'}: {e.message}")
-        docs[name] = doc
+        merged: dict = {name: []}
+        for fp in files:
+            doc = load(fp) or {}
+            validate(doc, name, str(fp.relative_to(kdir)))
+            merged.setdefault("corner", doc.get("corner"))
+            if doc.get("corner") not in (None, merged.get("corner")):
+                err("K2", f"{fp.relative_to(kdir)} corner {doc.get('corner')!r} differs from {merged.get('corner')!r}")
+            items = doc.get(name) or []
+            if name == "documents" and isinstance(doc.get("document"), dict):
+                items = [doc["document"]]
+            merged[name] += [x for x in items if isinstance(x, dict)]
+        docs[name] = merged
+    content_hub = bool((docs.get("documents") or {}).get("documents"))   # ADR-0008 D1
+    ap = kdir / "argument.yaml"
+    if ap.exists():
+        docs["argument"] = load(ap) or {}
+        validate(docs["argument"], "argument", "argument.yaml")
+    elif not content_hub:
+        err("K1", "knowledge/argument.yaml missing")
     for rp in sorted((kdir / "runs").glob("*.yaml")) if (kdir / "runs").is_dir() else []:
         stats["runs"] += 1
-        for e in jsonschema.Draft202012Validator(SCHEMAS["run"]).iter_errors(load(rp) or {}):
-            err("K1", f"runs/{rp.name} {'/'.join(map(str, e.path)) or '<root>'}: {e.message}")
+        validate(load(rp) or {}, "run", f"runs/{rp.name}")
 
     corner = next((d.get("corner") for d in docs.values() if isinstance(d, dict) and d.get("corner")), None)
     for name, d in docs.items():
         if isinstance(d, dict) and d.get("corner") not in (None, corner):
             err("K2", f"{name}.yaml corner {d.get('corner')!r} differs from {corner!r}")
 
+    stats["type"] = "content-hub" if content_hub else ("research-hub" if (kdir / "claims.yaml").exists() else "study")
     sources = {s.get("id"): s for s in (docs.get("sources") or {}).get("sources", []) or [] if isinstance(s, dict)}
+    documents = (docs.get("documents") or {}).get("documents", []) or []
+    doc_by_path = {str(d.get("path", "")).rstrip("/"): d for d in documents}
+
+    def doc_of_locator(loc: str):
+        m = re.match(r"^(.+?):(\d+)$", loc or "")
+        p_ = m.group(1) if m else ""
+        return next((dp for dp in doc_by_path if dp and p_.startswith(dp + "/")), None)
+
+    def doc_of(f: dict):
+        return next((d for d in (doc_of_locator(str(ev.get("locator", ""))) for ev in f.get("evidence") or []) if d), None)
+
+    def rests_on_asrp(f: dict) -> bool:
+        return any((sources.get(ev.get("source")) or {}).get("asrp_ref") or
+                   (sources.get(ev.get("source")) or {}).get("kind") == "asrp-study" for ev in f.get("evidence") or [])
     findings = {f.get("id"): f for f in (docs.get("findings") or {}).get("findings", []) or [] if isinstance(f, dict)}
     arg = docs.get("argument") or {}
     premises = arg.get("premises", []) or []
     stats.update(sources=len(sources), findings=len(findings), premises=len(premises))
+    if content_hub:
+        stats["documents"] = len(documents)
 
     for kind, items in (("source", (docs.get("sources") or {}).get("sources", []) or []),
-                        ("finding", (docs.get("findings") or {}).get("findings", []) or []), ("premise", premises)):
+                        ("finding", (docs.get("findings") or {}).get("findings", []) or []), ("premise", premises),
+                        ("document", documents)):
         seen = set()
         for it in items:
             i = it.get("id") if isinstance(it, dict) else None
             if i in seen:
                 err("K2", f"duplicate {kind} id {i!r}")
             seen.add(i)
+    for dp in [x for x in doc_by_path if [str(d.get("path", "")).rstrip("/") for d in documents].count(x) > 1]:
+        err("K2", f"two document records for path {dp!r}")
+
+    other_ids: dict[str, set] = {}
+
+    def foreign(ref: str):
+        """True/False when the other corner is given with --corners, None when it cannot be resolved."""
+        c, local = ref.split(":", 1)
+        if not corners or c not in corners:
+            return None
+        return local in other_ids.setdefault(c, corner_ids(corners[c]))
 
     def resolve(ref: str, table: dict, what: str, where: str):
         if ":" in ref:
@@ -165,8 +223,15 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
         where = f"finding {fid}"
         v = f.get("verification") or {}
         origin = str(f.get("origin", ""))
+        basis = f.get("basis")
         for ev in f.get("evidence", []) or []:
-            resolve(str(ev.get("source", "")), sources, "source", where)
+            if ev.get("source") == "self":   # ADR-0008 D3: the document is its own source
+                if not doc_of_locator(str(ev.get("locator", ""))):
+                    err("K3", f"{where}: source 'self' needs a locator inside a document of this content hub")
+                if basis not in ("own-text", "own-data"):
+                    err("K20", f"{where}: source 'self' is allowed only with basis own-text or own-data (basis is {basis})")
+            else:
+                resolve(str(ev.get("source", "")), sources, "source", where)
             loc, quote = str(ev.get("locator", "")), str(ev.get("quote", ""))
             m = re.match(r"^(.+?):(\d+)$", loc)
             if m and not loc.startswith("http"):
@@ -196,8 +261,28 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
         if LEVEL.get(level, 0) >= 3 or f.get("external") == "ok":
             if not SIGNERS <= set(v.get("signed_by") or []):
                 err("K7", f"{where}: {level}/external={f.get('external')} needs signed_by kapustin and banchenko")
-        if status == "proven" and f.get("basis") == "study-text":
-            err("K13", f"{where}: proven needs basis source-text or own-data (basis is study-text)")
+        if status == "proven" and basis == "study-text":
+            err("K13", f"{where}: proven needs basis source-text, own-data or own-text (basis is study-text)")
+        # ADR-0008 D4: own-text — the document's own words; the record can be proven, the claim stays as weak as it is
+        if basis == "own-text":
+            bad = [ev.get("source") for ev in f.get("evidence") or [] if ev.get("source") != "self" and
+                   (sources.get(ev.get("source")) or {}).get("kind") != "personal-experience"]
+            if bad:
+                err("K20", f"{where}: basis own-text rests on the document itself ('self'), not on {bad}")
+            if (f.get("independence") or {}).get("independent_sources", 0) != 0:
+                err("K20", f"{where}: basis own-text needs independent_sources 0 (a document does not support itself)")
+            if status == "proven" and (v.get("mechanical") != "pass" or v.get("semantic") != "pass"):
+                err("K20", f"{where}: proven with own-text needs mechanical and semantic pass")
+        if f.get("type") in E0_TYPES and level != "E0":
+            err("K21", f"{where}: type {f.get('type')} makes no empirical claim — evidence_level E0 (is {level})")
+        elif (f.get("type") == "personal-account" or basis == "own-text") and LEVEL.get(level, 0) > 1:
+            err("K21", f"{where}: {f.get('type')}/{basis} is at most E1 (is {level})")
+        # ADR-0008 D5: chain of support — retelling ASRP research is not independent support
+        if rests_on_asrp(f):
+            if basis == "own-text":
+                err("K22", f"{where}: rests on ASRP research — basis is study-text (or source-text), not own-text")
+            if (f.get("independence") or {}).get("asrp_affiliated") != "yes":
+                err("K22", f"{where}: rests on ASRP research but independence.asrp_affiliated is not yes")
         if f.get("tier") == "core":
             miss = [k for k in ("basis", "falsifiable_by_en", "falsifiable_by_ru") if not f.get(k)]
             miss += [k for k in ("alternatives_en", "assumptions_en") if not f.get(k)]
@@ -249,7 +334,13 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
     crit_src = {ev.get("source") for fid in critical_findings for ev in (findings.get(fid) or {}).get("evidence") or []}
     for sid in sorted(x for x in core_src if x in sources):
         s_ = sources[sid]
-        if s_.get("kind") in ("internal-experiment", "own-publication") and not s_.get("appraisal"):
+        if s_.get("asrp_ref"):
+            continue   # ADR-0008 D5: appraised in the research corner it points to
+        if s_.get("appraisal"):
+            continue
+        if s_.get("kind") in NON_EMPIRICAL_KINDS or s_.get("resolution") in ("probable", "unresolved"):
+            warn("K15", f"source {sid}: {s_.get('kind')}/{s_.get('resolution')} under a core finding — no appraisal")
+        elif s_.get("kind") in ("internal-experiment", "own-publication") and not s_.get("appraisal"):
             warn("K15", f"source {sid}: own work under a core finding has no appraisal")
         elif not s_.get("appraisal"):
             err("K15", f"source {sid}: used by a core finding but has no appraisal")
@@ -259,30 +350,120 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
                 warn("K16", f"source {sid}: holds up a critical premise but has no follow-up (replications / critiques)")
     core = sum(1 for f in findings.values() if f.get("tier") == "core")
     stats["core"] = core
-    if core > 50:
+    if content_hub:
+        per_doc: dict = {}
+        for f in findings.values():
+            if f.get("tier") == "core":
+                per_doc[doc_of(f)] = per_doc.get(doc_of(f), 0) + 1
+        for dp, n in sorted(per_doc.items(), key=lambda x: str(x[0])):
+            if n > 12:
+                warn("K12", f"{dp}: {n} core findings — ADR-0008 recommends 5–12 per document")
+    elif core > 50:
         warn("K12", f"{core} core findings — ADR-0007 recommends 20–50 per corner")
-    cp = kdir / "claims.yaml"   # ADR-0007 D3: hub claim registry
+    cp = kdir / "claims.yaml"   # ADR-0007 D3 (hub), ADR-0008 D6 (content hub)
     if cp.exists():
         cd = load(cp) or {}
-        for e in jsonschema.Draft202012Validator(SCHEMAS["claims"]).iter_errors(cd):
-            err("K1", f"claims.yaml {'/'.join(map(str, e.path)) or '<root>'}: {e.message}")
-        cache: dict[str, set] = {}
+        validate(cd, "claims", "claims.yaml")
         for c in cd.get("claims") or []:
             owners = set()
             for m in c.get("members") or []:
                 g = str(m.get("finding", "")); co, _, local = g.partition(":")
-                owners.add(co)
                 if co == corner:
                     ok = local in findings
-                elif corners and co in corners:
-                    ok = local in cache.setdefault(co, check_ids(corners[co], "findings"))
+                    owners.add(f"{co}/{doc_of(findings[local])}" if content_hub and ok else co)
+                    if ok and m.get("relation") in SUPPORT_RELATIONS and rests_on_asrp(findings[local]):
+                        err("K22", f"claim {c.get('id')}: member {g} retells ASRP research — relation explains, not {m.get('relation')}")
                 else:
-                    warn("K14", f"claim {c.get('id')}: corner {co} not given with --corners — member not resolved"); continue
+                    owners.add(co)
+                    ok = foreign(g)
+                    if ok is None:
+                        warn("K14", f"claim {c.get('id')}: corner {co} not given with --corners — member not resolved"); continue
                 if not ok:
                     err("K14", f"claim {c.get('id')}: member {g} not found")
             if len(owners) < 2:
-                err("K14", f"claim {c.get('id')}: members must come from at least two corners")
+                err("K14", f"claim {c.get('id')}: members must come from at least two "
+                           f"{'documents or corners' if content_hub else 'corners'}")
+            sa = c.get("same_as")
+            if sa and foreign(sa) is False:
+                err("K19", f"claim {c.get('id')}: same_as {sa} not found")
         stats["claims"] = len(cd.get("claims") or [])
+
+    # ADR-0008 D2: document records of a content hub
+    unresolved_links = 0
+    for d in documents:
+        where = f"document {d.get('id')}"
+        own = str(d.get("path", "")).rstrip("/")
+        if not (corner_dir / own).is_dir():
+            err("K17", f"{where}: path {own} is not a folder of this corner")
+        for r in d.get("rests_on") or []:
+            ref = str(r.get("finding", ""))
+            if ":" in ref and not ref.startswith(corner + ":"):
+                if foreign(ref) is False:
+                    err("K17", f"{where}: rests_on {ref} not found")
+                continue
+            local = ref.split(":", 1)[-1]
+            if local not in findings:
+                err("K17", f"{where}: rests_on finding {ref!r} not found")
+            elif doc_of(findings[local]) != own:
+                warn("K17", f"{where}: rests_on {local} is quoted from another document ({doc_of(findings[local])})")
+        for li in d.get("links_internal") or []:
+            tgt = str(li.get("document", "")).rstrip("/")
+            if tgt == own:
+                err("K18", f"{where}: links_internal points to itself")
+            elif not (corner_dir / tgt).is_dir():
+                err("K18", f"{where}: links_internal {tgt} is not a document folder of this corner")
+            elif tgt not in doc_by_path:
+                warn("K18", f"{where}: links_internal {tgt} has no document record yet")
+            ev = str(li.get("evidence", ""))
+            m = re.match(r"^(.+?):(\d+)$", ev)
+            if ev != "thematic":
+                fp = corner_dir / own / m.group(1) if m else None
+                if not m or not fp.is_file():
+                    err("K18", f"{where}: links_internal evidence {ev!r} is neither 'thematic' nor <file>:<line> in {own}")
+                elif int(m.group(2)) > len(fp.read_text(encoding="utf-8", errors="replace").splitlines()):
+                    err("K18", f"{where}: links_internal evidence {ev} is past the end of the file")
+        for lr in d.get("links_research") or []:
+            tgt = str(lr.get("target", ""))
+            if not GID.match(tgt) or tgt.split(":", 1)[0] == corner:
+                err("K19", f"{where}: links_research target {tgt!r} must be a global id of another corner")
+                continue
+            ok = foreign(tgt)
+            if ok is None:
+                unresolved_links += 1
+            elif not ok:
+                err("K19", f"{where}: links_research target {tgt} not found")
+            fid = lr.get("finding")
+            if lr.get("strength") == "direct" and (not fid or fid not in findings):
+                err("K19", f"{where}: direct link to {tgt} needs a local finding that names it (finding: {fid!r})")
+            elif fid and fid in findings and lr.get("relation") in SUPPORT_RELATIONS \
+                    and rests_on_asrp(findings[fid]):
+                err("K22", f"{where}: {fid} retells ASRP research — link to {tgt} is explains, not {lr.get('relation')}")
+        vd = d.get("verification") or {}
+        vb, origin = str(vd.get("verified_by") or ""), str(d.get("origin", ""))
+        run_in_origin = origin.rsplit(":", 1)[-1] if origin.startswith("agent:") else None
+        if vd.get("semantic") == "pass" and (not vb or (run_in_origin and run_in_origin in vb)):
+            err("K6", f"{where}: semantic pass needs a verifier different from the writer ({origin})")
+        bilingual(d, where)
+        for key in ("links_internal", "links_research", "links_other_hubs"):
+            for i, li in enumerate(d.get(key) or []):
+                bilingual(li, f"{where} {key}[{i}]")
+    if unresolved_links:
+        warn("K19", f"{unresolved_links} links_research target(s) not resolved — pass --corners to resolve")
+
+    # ADR-0008 D3: source attribution in a content hub; asrp-study names its corner
+    for sid, s_ in sources.items():
+        if s_.get("kind") == "asrp-study" and not s_.get("asrp_ref"):
+            err("K23", f"source {sid}: kind asrp-study needs asrp_ref (research corner or global id)")
+        if not content_hub:
+            continue
+        miss = [k for k in ("attribution", "resolution") if not s_.get(k)]
+        if miss:
+            err("K23", f"source {sid}: content-hub source needs {', '.join(miss)}")
+        ids_ = {k: v for k, v in (s_.get("ids") or {}).items() if v and k in ("doi", "pmid", "arxiv")}
+        if s_.get("resolution") == "unresolved" and ids_:
+            err("K23", f"source {sid}: unresolved source carries {sorted(ids_)} — an identifier means it is resolved; never guess one")
+        if s_.get("asrp_ref") and ":" in s_["asrp_ref"] and foreign(s_["asrp_ref"]) is False:
+            err("K23", f"source {sid}: asrp_ref {s_['asrp_ref']} not found")
     return {"corner": corner or corner_dir.name, "errors": errors, "warnings": warnings, "stats": stats}
 
 
@@ -292,18 +473,39 @@ def check_ids(corner_dir: Path, which: str) -> set:
     return {x.get("id") for p in files if p.exists() for x in (load(p) or {}).get(which, []) or [] if isinstance(x, dict)}
 
 
+def corner_ids(corner_dir: Path) -> set:
+    """Every id a global id may name in a corner: findings, sources, thesis, premises, claims, documents."""
+    k = corner_dir / "knowledge"
+    ids = check_ids(corner_dir, "findings") | check_ids(corner_dir, "sources")
+    arg = load(k / "argument.yaml") if (k / "argument.yaml").exists() else {}
+    arg = arg or {}
+    ids |= {(arg.get("thesis") or {}).get("id")} | {p.get("id") for p in arg.get("premises") or [] if isinstance(p, dict)}
+    cl = (load(k / "claims.yaml") or {}) if (k / "claims.yaml").exists() else {}
+    ids |= {c.get("id") for c in cl.get("claims") or [] if isinstance(c, dict)}
+    for p in ([k / "documents.yaml"] if (k / "documents.yaml").exists() else []) + \
+            (sorted((k / "documents").glob("*.yaml")) if (k / "documents").is_dir() else []):
+        d = load(p) or {}
+        ids |= {x.get("id") for x in (d.get("documents") or ([d["document"]] if d.get("document") else []))}
+    return ids - {None}
+
+
 def selftest() -> int:
     fx = ROOT / "tools" / "fixtures" / "knowledge"
-    good, bad = check(fx / "good"), check(fx / "bad")
-    expect = ["K3", "K4", "K5", "K7", "K8", "K9", "K10", "K12", "K13"]
-    ok = not good["errors"] and all(any(e.startswith(r + ":") for e in bad["errors"]) for r in expect)
-    print("good:", "PASS" if not good["errors"] else good["errors"])
-    print("bad: ", "PASS" if ok else f"missing rules {[r for r in expect if not any(e.startswith(r + ':') for e in bad['errors'])]}")
-    return 0 if ok else 1
+    linked = {"demo-corner": fx / "good"}
+    cases = [("good", check(fx / "good"), ["K3", "K4", "K5", "K7", "K8", "K9", "K10", "K12", "K13"], check(fx / "bad")),
+             ("content-good", check(fx / "content-good", linked),
+              ["K5", "K9", "K14", "K17", "K18", "K19", "K20", "K21", "K22", "K23"], check(fx / "content-bad", linked))]
+    rc = 0
+    for name, good, expect, bad in cases:
+        missing = [r for r in expect if not any(e.startswith(r + ":") for e in bad["errors"])]
+        print(f"{name}:".ljust(14), "PASS" if not good["errors"] else good["errors"])
+        print(f"{name.replace('good', 'bad')}:".ljust(14), "PASS" if not missing else f"missing rules {missing}")
+        rc |= bool(good["errors"] or missing)
+    return rc
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Check a knowledge corner (ASRP knowledge standard 1.1).")
+    ap = argparse.ArgumentParser(description="Check a knowledge corner (ASRP knowledge standard 1.2).")
     ap.add_argument("corner", nargs="?")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--selftest", action="store_true")

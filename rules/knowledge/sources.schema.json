@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "asrp-knowledge/1.1/sources",
+ "$id": "asrp-knowledge/1.2/sources",
  "title": "ASRP knowledge — sources.yaml",
  "type": "object",
  "required": [
@@ -13,7 +13,8 @@
   "standard": {
    "enum": [
     "asrp-knowledge/1.0",
-    "asrp-knowledge/1.1"
+    "asrp-knowledge/1.1",
+    "asrp-knowledge/1.2"
    ]
   },
   "corner": {
@@ -58,7 +59,16 @@
        "web",
        "internal-experiment",
        "own-publication",
-       "other"
+       "other",
+       "tradition",
+       "personal-experience",
+       "oral-teaching",
+       "course",
+       "media-article",
+       "video",
+       "interview",
+       "asrp-study",
+       "unspecified"
       ]
      },
      "title": {
@@ -375,6 +385,40 @@
         "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
        }
       }
+     },
+     "attribution": {
+      "enum": [
+       "explicit",
+       "named",
+       "implicit",
+       "none"
+      ]
+     },
+     "resolution": {
+      "enum": [
+       "resolved",
+       "probable",
+       "unresolved"
+      ]
+     },
+     "resolution_note_en": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "resolution_note_ru": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "asrp_ref": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^[a-z0-9][a-z0-9.-]*(:[a-z0-9][a-z0-9-]*)?$"
      }
     }
    }

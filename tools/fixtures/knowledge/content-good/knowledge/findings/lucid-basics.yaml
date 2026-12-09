@@ -1,0 +1,72 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+findings:
+  - id: f-lb-reality-check
+    claim_en: "Do a reality check every hour by looking at your hands."
+    claim_ru: "Каждый час проверяйте реальность, глядя на свои руки."
+    type: teaching
+    polarity: positive
+    tier: raw
+    basis: own-text
+    record_status: stated
+    evidence_level: E0
+    evidence:
+      - {source: self, locator: "documents/lucid-basics/content.en.md:3", quote: "Do a reality check every hour: look at your hands", relation: supports}
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: f-lb-habit-over-device
+    claim_en: "The author holds that the reality-check habit matters more than any device."
+    claim_ru: "Автор считает, что привычка проверять реальность важнее любого устройства."
+    type: opinion
+    polarity: positive
+    tier: raw
+    basis: own-text
+    record_status: proven
+    evidence_level: E0
+    evidence:
+      - {source: self, locator: "documents/lucid-basics/content.en.md:4", quote: "this habit matters more than any device", relation: supports}
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pass, verified_by: "agent:sonnet:run-school-0002", verified_at: 2026-12-09, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: f-lb-laberge-skill
+    claim_en: "Lucid dreaming is a learnable skill (attributed to LaBerge)."
+    claim_ru: "Осознанные сновидения — навык, которому можно научиться (со ссылкой на Лаберджа)."
+    type: review-statement
+    polarity: positive
+    tier: raw
+    basis: study-text
+    record_status: stated
+    evidence_level: E0
+    speaker: null
+    evidence:
+      - {source: laberge-lucid-dreaming, locator: "documents/lucid-basics/content.en.md:5", quote: "lucid dreaming is a learnable skill", relation: supports}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: no, circular: no}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: f-lb-field-alpha
+    claim_en: "The article retells the ASRP field study: alpha rose in all twelve participants."
+    claim_ru: "Статья пересказывает исследование поля ASRP: альфа выросла у всех двенадцати участников."
+    type: review-statement
+    polarity: positive
+    tier: raw
+    basis: study-text
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: asrp-field-study, locator: "documents/lucid-basics/content.en.md:6", quote: "alpha rose in all twelve participants", relation: supports}
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: yes, circular: yes}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
