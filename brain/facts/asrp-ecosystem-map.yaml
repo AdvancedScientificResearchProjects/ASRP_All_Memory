@@ -182,3 +182,78 @@ facts:
   say_ru: Единая учётная запись для всех сервисов — заявление без доказательств.
   supersedes: null
   origin: agent:2026-11-20
+# --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- id: asrp-ecosystem-map.k-corpus
+  claim: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169;
+    record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable
+    34, unresolved 1; 52 before merging duplicates), 4 run records.'
+  source: sources/ecosystem-map/knowledge/manifest.yaml:4
+  say_en: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169;
+    record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable
+    34, unresolved 1; 52 before merging duplicates), 4 run records.'
+  say_ru: 'Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб): записей документов 9, выводов 235 (ядро 66, сырьё 169;
+    статус записи proven 120, stated 100, open 15; основа own-text 135, study-text 100), источников 50 (опознано 15, вероятно
+    34, не опознано 1; до слияния дублей 52), записей прогонов 4.'
+  note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
+    and agent-verified (ADR-0006 D8).
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: asrp-ecosystem-map.k-evidence
+  claim: 'Findings of ecosystem-map by evidence level: E0 107, E1 128; core 66 by level E0 30, E1 36, by basis own-text 39,
+    study-text 27. In a content hub `proven` on own-text means only that the document says it.'
+  source: sources/ecosystem-map/knowledge/README.md:1
+  say_en: 'Findings of ecosystem-map by evidence level: E0 107, E1 128; core 66 by level E0 30, E1 36, by basis own-text 39,
+    study-text 27. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы ecosystem-map по уровню опоры: E0 107, E1 128; ядро 66 по уровню E0 30, E1 36, по основе own-text 39, study-text
+    27. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: asrp-ecosystem-map.k-bridges
+  claim: 'Document records of ecosystem-map hold 60 links to research from 9 documents (relation qualifies 30, disputed_by
+    19, same_topic 6, explains 4, supports 1; strength direct 48, thematic 12; target corners research-hub 46, banchenko-dream-research
+    2, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, inspira-x 2, uap-reverse-engineering
+    2, asrp-drift 1, hyperbolic-saccharomyces 1); document records verified: pending 9.'
+  source: sources/ecosystem-map/knowledge/documents/claim-checks-and-scenarios.yaml:1
+  say_en: 'Document records of ecosystem-map hold 60 links to research from 9 documents (relation qualifies 30, disputed_by
+    19, same_topic 6, explains 4, supports 1; strength direct 48, thematic 12; target corners research-hub 46, banchenko-dream-research
+    2, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, inspira-x 2, uap-reverse-engineering
+    2, asrp-drift 1, hyperbolic-saccharomyces 1); document records verified: pending 9.'
+  say_ru: 'Записи документов ecosystem-map содержат связей с исследованиями 60 из 9 документов (отношение qualifies 30, disputed_by
+    19, same_topic 6, explains 4, supports 1; сила direct 48, thematic 12; уголки-цели research-hub 46, banchenko-dream-research
+    2, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, inspira-x 2, uap-reverse-engineering
+    2, asrp-drift 1, hyperbolic-saccharomyces 1); проверка записей документов: pending 9.'
+  note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+    these record-level links stay in the corner.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: asrp-ecosystem-map.k-checks
+  claim: 'ecosystem-map checks the repository''s own statements against outside sources in 39 findings: unconfirmed 16, contradicted
+    13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository
+    are not recorded.'
+  source: sources/ecosystem-map/knowledge/README.md:1
+  say_en: 'ecosystem-map checks the repository''s own statements against outside sources in 39 findings: unconfirmed 16, contradicted
+    13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository
+    are not recorded.'
+  say_ru: 'ecosystem-map сверяет собственные утверждения репозитория с внешними источниками в 39 выводах: unconfirmed 16,
+    contradicted 13, not_comparable 4, consistent 3, not_checked 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не
+    записаны.'
+  note: 'Results: consistent · contradicted · unconfirmed · not_checked · not_comparable.'
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09

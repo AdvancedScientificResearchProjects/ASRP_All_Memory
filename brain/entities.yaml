@@ -3846,3 +3846,41 @@
   direction: null
   status: active
   since: null
+- id: arcanum12th-documents
+  name: Arcanum12th school documents (texts of the school; knowledge corner)
+  name_ru: Документы школы Arcanum12th (тексты школы; уголок знаний)
+  aliases:
+  - school documents
+  - arcanum12th-documents
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: null
+  home: pages/projects/arcanum12th-documents.md
+  origin: agent:2026-12-09
+- id: media-documents
+  name: ASRP.media documents (articles and interviews; knowledge corner)
+  name_ru: Документы ASRP.media (статьи и интервью; уголок знаний)
+  aliases:
+  - ASRP.media documents
+  - media-documents
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: null
+  home: pages/projects/media-documents.md
+  origin: agent:2026-12-09
+- id: asrp-press
+  name: 'Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)'
+  name_ru: 'Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)'
+  aliases:
+  - asrp.press
+  - press corner
+  - press mentions
+  - press
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: null
+  home: pages/projects/asrp-press.md
+  origin: agent:2026-12-09
