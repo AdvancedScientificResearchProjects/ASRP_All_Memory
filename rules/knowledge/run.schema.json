@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "asrp-knowledge/1.1/run",
+ "$id": "asrp-knowledge/1.2/run",
  "title": "ASRP knowledge — runs/<run-id>.yaml",
  "type": "object",
  "required": [
@@ -18,7 +18,8 @@
   "standard": {
    "enum": [
     "asrp-knowledge/1.0",
-    "asrp-knowledge/1.1"
+    "asrp-knowledge/1.1",
+    "asrp-knowledge/1.2"
    ]
   },
   "run_id": {
