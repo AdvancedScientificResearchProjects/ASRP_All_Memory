@@ -38,6 +38,7 @@ knowledge/
   documents.yaml      # content hub only: one record per document             (or documents/<slug>.yaml, 1.2)
   claims.yaml         # hub claim registry (research hub, 1.1; content hub, 1.2)
   runs/<run-id>.yaml  # one file per agent batch
+  manifest.yaml       # content hub, optional (1.2 A8): type, counts, source aliases, not-extracted documents
   files/<source-id>/  # downloaded full texts (Git LFS), only where the licence allows
 ```
 
@@ -180,11 +181,17 @@ premises:
   web · internal-experiment · own-publication · other · *(1.2)* tradition · personal-experience · oral-teaching ·
   course · media-article · video · interview · asrp-study · unspecified
 - `finding.type`: observation · correlation · causal · mechanism · prediction · definition · method ·
-  null-result · review-statement · *(1.2)* teaching · opinion · personal-account · hypothesis
+  null-result · review-statement · *(1.2)* teaching · opinion · personal-account · hypothesis ·
+  *(1.2 A2)* epistemic-stance · internal-inconsistency · claim-check
+- `finding.voice` *(1.2 A1)*: author · speaker · editor (null = author)
 - `finding.basis`: source-text · study-text · own-data · *(1.2)* own-text
-- `source.attribution` *(1.2)*: explicit · named · implicit · none; `source.resolution`: resolved · probable · unresolved
+- `source.attribution` *(1.2)*: explicit · named · implicit · none · *(A1)* speaker; `source.resolution`: resolved · probable · unresolved
 - `document.genre` *(1.2)*: explainer · research-report · hypothesis-essay · interview · memoir · practice-guide ·
   news · review · course-fragment · reference · opinion
+- `links_internal.relation` *(1.2)*: continues · part_of_series · cites · repeats_idea · contradicts · expands ·
+  *(A6)* related; `links_research.relation`: explains · hypothesis_source · supports · undermines · qualifies ·
+  same_topic · *(A6)* disputed_by; `links_code.relation` *(A6)*: confirmed_by · contradicted_by · undecided
+- `check.result` *(1.2 A11)*: consistent · contradicted · unconfirmed · not_checked · not_comparable
 - `design`: rct · cohort · case-control · case-series · case · observational · simulation ·
   literature-review · expert-opinion · theoretical · n/a
 
@@ -194,13 +201,15 @@ premises:
 run_id: run-0001
 date: 2026-12-07
 corner: hyperbolic-daat-crystal
-step: extract             # sources | extract | mechanical | semantic | adversarial | spot-check
+step: extract             # sources | extract | mechanical | semantic | adversarial | spot-check | argument
 models: {main: claude-sonnet-5-5}
 prompt_version: knowledge-extract/1.0
 inputs:  [{path: "docs/LITERATURE.md", sha256: "…"}]
 outputs: [{path: "knowledge/findings.yaml", sha256: "…"}]
 counts: {sources: 0, findings: 41}
 notes: "…"
+documents:                # 1.2 A12, optional: per-document results of a verify run
+  - {path: documents/<slug>, findings_checked: 40, passed: 37, failed: 3, failed_ids: [f-…], promoted_core: 8}
 ```
 
 ## 10. Rules for AI-produced records (ADR-0006 D8)
@@ -211,6 +220,8 @@ notes: "…"
 3. Contested semantic checks go to an adversarial pass (Opus) before `pass`.
 4. 10 % of `pass` findings get a human spot check; the error rate goes in the run file.
 5. Patents, money, legal status, people, and first `external: ok` → `owner/proposals/` (memory schema §8).
+6. *(1.2 A10)* `proven` on `own-text` is set by the semantic verifier, never by the writer: `verified_by` names a run
+   other than the one in `origin` (K20). It says only that the document really says this.
 
 ## 11. What memory does with a corner (later, ADR-0006 D12)
 
@@ -366,4 +377,46 @@ the name stands at the locator; for `resolution: resolved` that the identified w
 
 **Checker rules 1.2:** K17 documents (path, `rests_on`) · K18 `links_internal` · K19 `links_research` and `same_as`
 (resolved with `--corners`; `direct` needs a local `finding`) · K20 `own-text` and `self` · K21 levels of
-non-empirical types · K22 chain (ASRP research enters as `explains`) · K23 attribution and resolution.
+non-empirical types · K22 chain (ASRP research enters as `explains`) · K23 attribution and resolution · K24 manifest.
+
+### 13.1 Amendments after first use (2026-12-09, ADR-0008 §Amendments)
+
+The first full use on school, media, press and the ecosystem map showed gaps between the agent brief and the schema.
+They are closed here; numbering follows the ADR.
+
+- **A1 voice and speaker.** A finding may carry `voice: author | speaker | editor` (who says it in the document) and
+  `speaker: <source id>` (an interview source); K3 resolves `speaker`. `source.attribution: speaker` — the work is
+  the interviewee's own speech.
+- **A2 finding types.** `epistemic-stance` (how sure the text says it is), `internal-inconsistency` (the text
+  contradicts itself; the quote shows both places), `claim-check` (a statement of a corner set against an outside
+  source). All three are non-empirical for K12.
+- **A3 K12 in a content hub.** `falsifiable_by`, `alternatives`, `assumptions` are required on core findings only for
+  empirical-claim types (causal, mechanism, correlation, prediction, hypothesis). Other core findings still need basis
+  and mechanical + semantic pass.
+- **A4 file documents.** A document may be a file (`pages/x.md`, `docs/X.md`); its language twin (`docs/X.ru.md`)
+  is the same document. `links_internal.document` may be a folder, a document-record path or a document id. Evidence
+  is `thematic…`, `<file>:<line>` in the document's folder, or a corner-relative `<path>:<line>` inside this or the
+  linked document; the line must exist (K18).
+- **A5 names.** `author_en` is a name as printed; it needs no `author_ru` twin (K9 skips it).
+- **A6 document fields of the brief.** Optional: `author_en/ru`, `series: {id, part, of}`, `shielding_en/ru` (what the
+  text says to shield itself), `outlet`, `published` (`YYYY`, `YYYY-MM` or a date), `url`, `byline_asrp`,
+  `asrp_role_en/ru` (press), `links_code` (`<repo-corner>:<id>`, confirmed_by · contradicted_by · undecided);
+  `links_research.relation: disputed_by`; `links_internal.relation: related` (topic only, no claim of support).
+- **A7 K15 is a warning in a content hub.** A content hub retells; appraisal of the works it names is research-corner
+  work. Unappraised sources under core findings are listed, not failed.
+- **A8 manifest.** `knowledge/manifest.yaml` (schema `manifest.schema.json`): `type`, `counts` (documents,
+  findings, core, sources, runs), `source_aliases` (old id → canonical id after merging duplicates),
+  `not_extracted` (path + reason), `assembled: {at, by, tool}`. It is a summary, never a second truth: K24 fails when
+  the type or a count differs from the files.
+- **A9 identification.** `source.identification: {by: manual | script, via, note, checked, record}` records how a
+  source was identified (DOI, PMID, catalogue) and where the run record is. The same work is one record; merges are
+  kept in `source_aliases`. Two different DOIs are never merged.
+- **A10 `self` and `proven`.** `evidence.source: self` is allowed beside a recorded source in a `study-text` finding
+  (the document's own sentence plus the work it retells). `proven` on `own-text` needs a verifier who is not the
+  writer (§10 rule 6).
+- **A11 repository checks (ecosystem map).** `repo_check: {status, how_en/ru, checked_on}` — what a repository was
+  checked for; `quantity: {value, unit, period, basis_as_printed, text}` (one or a list) — a number as printed;
+  `check: {repo_statement_en/ru, external_value, ratio, result}` — a repository statement against an outside value.
+  Finding `as_of` may be `YYYY`, `YYYY-MM`, `YYYY-Qn` or a date (the precision of the source).
+- **A12 debate tag and run documents.** A record changed after a recorded debate carries `debate: {id, at, note}`
+  (finding, document, or one `links_internal` entry). A verify run may list per-document results in `documents`.

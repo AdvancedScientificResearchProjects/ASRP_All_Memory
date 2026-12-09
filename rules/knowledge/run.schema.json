@@ -107,6 +107,59 @@
     "string",
     "null"
    ]
+  },
+  "documents": {
+   "type": "array",
+   "description": "1.2 amendment: per-document results of a semantic run in a content hub",
+   "items": {
+    "type": "object",
+    "required": [
+     "path"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "findings_checked": {
+      "type": "integer"
+     },
+     "passed": {
+      "type": "integer"
+     },
+     "failed": {
+      "type": "integer"
+     },
+     "failed_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "promoted_core": {
+      "type": "integer"
+     },
+     "sources_added": {
+      "type": "integer"
+     },
+     "links_removed": {
+      "type": "integer"
+     },
+     "normalised_fields": {},
+     "notes_en": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "notes_ru": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
   }
  }
 }
