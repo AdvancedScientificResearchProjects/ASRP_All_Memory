@@ -3697,3 +3697,128 @@
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation'
+# --- content-corner links (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- from: arcanum12th-documents
+  type: part_of
+  to: arcanum12th-education
+  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: media-documents
+  type: part_of
+  to: asrp-media
+  source: sources/knowledge/media-documents/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: asrp-press
+  type: describes
+  to: asrp
+  source: sources/press/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: banchenko-dream-research
+  type: qualifies
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:722
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result'
+- from: banchenko-dream-research
+  type: undermines
+  to: asrp-press
+  source: sources/press/knowledge/claims.yaml:1019
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-dream-sync-retold-stronger'
+- from: hyperbolic-daat-crystal
+  type: qualifies
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2174
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-chakra-gland-map'
+- from: hyperbolic-daat-crystal
+  type: undermines
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2110
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-chakra-gland-map, c-crystal-eeg-two-works-overstated'
+- from: hyperbolic-platform
+  type: qualifies
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2036
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-time-as-medicine-stronger-than-studies'
+- from: media-documents
+  type: describes
+  to: research-hub
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:722
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result, c-grivtsova-method-retold-without-limits — a retelling
+    of the study, not support'
+- from: research-hub
+  type: qualifies
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:136
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-crystal-eeg-two-works-overstated, c-gaia-conscious-planet, c-planet-wide-brain-sync'
+- from: research-hub
+  type: qualifies
+  to: asrp-press
+  source: sources/press/knowledge/claims.yaml:396
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dreams-carry-hidden-information,
+    c-lucid-dreaming-learnable-skill'
+- from: research-hub
+  type: qualifies
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:512
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-algorithm-articles-stronger-than-study, c-arcanum12th-presented-as-research-product,
+    c-banchenko-algorithm-presented-as-working-method, c-dream-sync-retold-as-aim-not-result, c-grivtsova-method-retold-without-limits,
+    c-predictive-dreams-recur-without-accuracy'
+- from: research-hub
+  type: undermines
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2036
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-time-as-medicine-stronger-than-studies'
+- from: research-hub
+  type: undermines
+  to: asrp-press
+  source: sources/press/knowledge/claims.yaml:1019
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dream-ai-model-accuracy-claimed,
+    c-dream-sync-retold-stronger'
+- from: research-hub
+  type: undermines
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:759
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-sync-brain-rhythms-stronger-than-pilot'
+- from: uap-reverse-engineering
+  type: qualifies
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1732
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-lazar-reference-point'
+- from: uap-reverse-engineering
+  type: qualifies
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1339
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-lazar-element-115-shared-frame'
