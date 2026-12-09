@@ -4,19 +4,19 @@ title_ru: "Стандарт знаний ASRP — источники, вывод
 type: moc
 lang: en
 status: draft
-version: 1.1.0
-updated: 2026-12-07
-related: ["[[ADR-0007-knowledge-standard-1-1]]", "[[ADR-0006-knowledge-corners]]", "[[ADR-0005-memory-v2-brain]]", "[[ADR-0003-research-method]]"]
+version: 1.2.0
+updated: 2026-12-09
+related: ["[[ADR-0008-knowledge-standard-1-2]]", "[[ADR-0007-knowledge-standard-1-1]]", "[[ADR-0006-knowledge-corners]]", "[[ADR-0005-memory-v2-brain]]", "[[ADR-0003-research-method]]"]
 ---
 
-# ASRP knowledge standard v1.1.0
+# ASRP knowledge standard v1.2.0
 
 Decided by [ADR-0006](../decisions/ADR-0006-knowledge-corners.md). This file is the single place that
 states the format. Machine form: JSON Schemas in [`rules/knowledge/`](knowledge/). Checker:
 `python3 tools/check_knowledge.py <corner-repo>`.
 
 **Scope.** A *knowledge corner* is a repository that keeps its own knowledge: a study repository, the
-research hub; later media and school. asrp.memory reads corners. It never writes to them (ADR-0006 D1).
+research hub, and content hubs — school and media (§13, ADR-0008). asrp.memory reads corners. It never writes to them (ADR-0006 D1).
 
 ## 1. Terms
 
@@ -32,16 +32,19 @@ research hub; later media and school. asrp.memory reads corners. It never writes
 
 ```
 knowledge/
-  sources.yaml        # every cited work and every work a finding rests on
-  findings.yaml       # findings, both axes, evidence with quotes
-  argument.yaml       # thesis → premises → findings
+  sources.yaml        # every cited work and every work a finding rests on   (or sources/<part>.yaml, 1.2)
+  findings.yaml       # findings, both axes, evidence with quotes             (or findings/<part>.yaml, 1.1)
+  argument.yaml       # thesis → premises → findings                          (study, research hub)
+  documents.yaml      # content hub only: one record per document             (or documents/<slug>.yaml, 1.2)
+  claims.yaml         # hub claim registry (research hub, 1.1; content hub, 1.2)
   runs/<run-id>.yaml  # one file per agent batch
   files/<source-id>/  # downloaded full texts (Git LFS), only where the licence allows
 ```
 
-Every YAML file starts with `standard: asrp-knowledge/1.1` (1.0 is still accepted) and `corner: <corner>`.
+Every YAML file starts with `standard: asrp-knowledge/1.2` (1.0 and 1.1 are still accepted) and `corner: <corner>`.
 Findings may be split by document into `knowledge/findings/<part>.yaml` (ADR-0007 D4); ids stay unique in the corner.
-The hub corner may add `knowledge/claims.yaml` (§12).
+Sources may be split the same way into `knowledge/sources/<part>.yaml` (1.2). The hub corner may add
+`knowledge/claims.yaml` (§12); a content hub may too (§13). A content hub has no `argument.yaml`; it has document records.
 `.gitattributes` in the corner tracks `knowledge/files/**` with Git LFS.
 
 ## 3. Sources — `knowledge/sources.yaml`
@@ -174,9 +177,14 @@ premises:
 ## 8. Closed lists
 
 - `source.kind`: article · preprint · book · chapter · dataset · patent-application · report · thesis ·
-  web · internal-experiment · own-publication · other
+  web · internal-experiment · own-publication · other · *(1.2)* tradition · personal-experience · oral-teaching ·
+  course · media-article · video · interview · asrp-study · unspecified
 - `finding.type`: observation · correlation · causal · mechanism · prediction · definition · method ·
-  null-result · review-statement
+  null-result · review-statement · *(1.2)* teaching · opinion · personal-account · hypothesis
+- `finding.basis`: source-text · study-text · own-data · *(1.2)* own-text
+- `source.attribution` *(1.2)*: explicit · named · implicit · none; `source.resolution`: resolved · probable · unresolved
+- `document.genre` *(1.2)*: explainer · research-report · hypothesis-essay · interview · memoir · practice-guide ·
+  news · review · course-fragment · reference · opinion
 - `design`: rct · cohort · case-control · case-series · case · observational · simulation ·
   literature-review · expert-opinion · theoretical · n/a
 
@@ -221,7 +229,7 @@ raw is for search and audit. Checker rule K12 (more than 50 core findings → wa
 retelling a source; `own-data` — the study's own data and analysis. `record_status: proven` is not allowed with
 `study-text` (K13).
 
-**Claim registry (hub only)** — `knowledge/claims.yaml`:
+**Claim registry (hub; since 1.2 also a content hub, §13)** — `knowledge/claims.yaml`:
 
 ```yaml
 standard: asrp-knowledge/1.1
@@ -269,3 +277,93 @@ retraction-notice.
 
 **Thesis context (D8)** — `thesis.context: {for: [...], against: [...], summary_en/ru, checked_by, checked_at}`:
 independent literature for and against the thesis.
+
+## 13. Version 1.2 — content hubs: school and media (ADR-0008)
+
+**Corner types** (D1, inferred by the checker): `study` (one argument, `argument.yaml`) · `research-hub`
+(`argument.yaml` + `claims.yaml`) · `content-hub` (many documents; `documents.yaml` or `documents/<slug>.yaml`, no
+`argument.yaml`). Content hubs: school (`arcanum12th-documents`) and media (`media-documents`). 1.0/1.1 corners are
+unchanged and still pass.
+
+**Document record** (D2) — one per document, in `knowledge/documents/<slug>.yaml` (key `document:`) or as a list in
+`knowledge/documents.yaml` (key `documents:`). Schema: `rules/knowledge/documents.schema.json`.
+
+```yaml
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-time-as-medicine                  # d-<slug, at most 60 chars>
+  path: documents/time-as-medicine-prospective-asrp-research-in-biomedicine
+  title_en: "…"
+  title_ru: "…"
+  genre: hypothesis-essay                 # §8
+  topic: asrp-research                    # topics/<file> without .md
+  thesis_en: "The one main idea, one or two sentences."
+  thesis_ru: "…"
+  rests_on:                               # what the thesis stands on, strongest first (core candidates)
+    - {finding: f-time-med-…, relation: supports}   # supports | undermines | qualifies | hypothesis_source
+  source_base_en: "What carries the article: own experience, tradition, named science, ASRP studies; what is unsupported."
+  source_base_ru: "…"
+  links_internal:                         # documents of the same corner
+    - {document: documents/<other-slug>, relation: continues, note_en: "…", note_ru: "…", evidence: "content.en.md:42"}
+      # continues | part_of_series | cites | repeats_idea | contradicts | expands
+      # evidence: <file>:<line> in this document's folder where it names the other one, or "thematic"
+  links_research:                         # research corners, by global id
+    - {target: "research-hub:c-…", relation: explains, strength: direct, finding: f-time-med-…, note_en: "…", note_ru: "…"}
+      # relation: explains | hypothesis_source | supports | undermines | qualifies | same_topic
+      # strength: direct (the article names the study, device or result; `finding` quotes that) | thematic
+  links_other_hubs:                       # courses, media, products: global id if a corner, else "<kind>: <name>"
+    - {target: "course: Lucid Dreams", relation: promotes, note_en: "…", note_ru: "…"}
+      # promotes | mentions | part_of | cites | same_topic
+  open_questions_en: ["…"]
+  open_questions_ru: ["…"]
+  verification: {semantic: pending, verified_by: null, verified_at: null}
+  as_of: 2026-12-09
+  origin: "agent:2026-12-09:run-…"
+```
+
+**Sources** (D3) gain `attribution: explicit | named | implicit | none` (how the document points to it),
+`resolution: resolved | probable | unresolved` (did we identify the exact work), `resolution_note_en/ru` and
+`asrp_ref` (research corner slug or global id when the source is ASRP research; else null). `attribution` and
+`resolution` are required in a content hub. An `unresolved` source carries no DOI, PMID or arXiv id — never guess one.
+`kind: asrp-study` needs `asrp_ref`. Evidence `source: self` means "the document under the locator is its own source";
+it is used only with `own-text` and `own-data`. The same work cited by several documents is **one** source record
+(ids unique in the corner; merge `cited_in`).
+
+**Findings** (D4) gain `basis: own-text`, types `teaching · opinion · personal-account · hypothesis`, and optional
+`speaker` (who says it inside the document, e.g. the interviewee; null = the author). Which basis:
+- `own-text` — the document says it in its own voice and leans on no recorded source → `evidence.source: self`,
+  `independence.independent_sources: 0`;
+- `study-text` — the document retells something: a paper, a book, a tradition, a teacher, an ASRP study, **or an idea
+  it leans on without naming it** (then its source has `attribution: implicit`);
+- `source-text` — a later run opened the source itself and quotes it; `own-data` — the author's own collected data.
+
+**What `proven` means here.** Axis 1 is about the record, axis 2 about the claim. `proven` is allowed with
+`source-text`, `own-data` and `own-text` (the quote is the source's own text), never with `study-text` (K13). With
+`own-text`, `proven` says only "the document really says this" and needs mechanical **and** semantic pass (K20).
+`teaching`, `opinion` and `hypothesis` stay `E0`; `personal-account` and any `own-text` stay ≤ `E1` (K21). An E0
+teaching is not a defect: E-levels measure empirical support, and a teaching makes no empirical claim. Views always
+show both axes together.
+
+**Chain of support** (D5): external source → research finding → school/media statement. A content-hub statement that
+retells ASRP research is `study-text`, its source has `asrp_ref`, the finding has `independence.asrp_affiliated: yes`,
+and it enters `links_research` and `claims.yaml` as `explains` — never as `supports`, `same` or `replicates` (K22).
+That source is appraised in the research corner, not again here (K15 skips `asrp_ref`).
+
+**Claim registry of a content hub** (D6): `knowledge/claims.yaml` as in §12. Members are global ids from this hub's
+documents and from research corners; relations add `explains` (retells a research result; not evidence) and
+`hypothesis_source`; optional `same_as: <global id of the same claim in another registry>`. Members come from at least
+two documents or two corners (K14). Cross-hub views are generated by the hub index (§12); memory only reads.
+
+**Core in a content hub.** 5–12 core findings per document (K12 warns above 12). Writers list core candidates in
+the document's `rests_on` and leave `tier: raw`; the strict verifier promotes them to `core` (K12 needs semantic pass).
+For a teaching or opinion, `falsifiable_by_en/ru` says what would show the **record** wrong, or "none — normative".
+
+**Verification of links** (D7): for `strength: direct` the verifier checks that the quote of `finding` really names
+the target (study, author, device, channel, number) and that the relation is right (`explains` vs `hypothesis_source`
+by date order); for `links_internal` that the evidence line names the other document; for `attribution: named` that
+the name stands at the locator; for `resolution: resolved` that the identified work matches (author, title, year).
+
+**Checker rules 1.2:** K17 documents (path, `rests_on`) · K18 `links_internal` · K19 `links_research` and `same_as`
+(resolved with `--corners`; `direct` needs a local `finding`) · K20 `own-text` and `self` · K21 levels of
+non-empirical types · K22 chain (ASRP research enters as `explains`) · K23 attribution and resolution.

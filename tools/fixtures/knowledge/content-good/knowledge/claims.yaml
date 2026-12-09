@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+claims:
+  - id: c-hourly-reality-check
+    claim_en: "An hourly hand-based reality check is the basic lucid-dreaming practice."
+    claim_ru: "Ежечасная проверка реальности по рукам — базовая практика осознанных сновидений."
+    members:
+      - {finding: "demo-school:f-lb-reality-check", relation: same}
+      - {finding: "demo-school:f-la-reality-check", relation: same}
+    as_of: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0003"
+  - id: c-alpha-rises
+    claim_en: "Alpha rose in all twelve participants of the field study."
+    claim_ru: "Альфа выросла у всех двенадцати участников исследования поля."
+    same_as: null
+    members:
+      - {finding: "demo-corner:f-alpha", relation: supports}
+      - {finding: "demo-school:f-lb-field-alpha", relation: explains}
+    as_of: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0003"
