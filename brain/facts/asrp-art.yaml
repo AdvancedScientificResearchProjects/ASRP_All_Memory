@@ -734,3 +734,121 @@ facts:
   say_ru: Внутренний репозиторий; обновление 20 ноября 2026 г. — только правка формулировок.
   supersedes: null
   origin: agent:2026-11-20
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: asrp-art.k-thesis
+  claim: An artwork can induce, or correlate in independent viewers with, a partial reproduction of measurable parameters
+    of the creator's state recorded during creation; this is a research hypothesis that is not validated, split into Question
+    A (a reproducible artwork-specific viewer response) and Question B (association of creator-state and viewer-response features,
+    only after A).
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: An artwork can induce, or correlate in independent viewers with, a partial reproduction of measurable parameters
+    of the creator's state recorded during creation; this is a research hypothesis that is not validated, split into Question
+    A (a reproducible artwork-specific viewer response) and Question B (association of creator-state and viewer-response features,
+    only after A).
+  say_ru: Произведение может вызывать у независимых зрителей частичное воспроизведение измеримых параметров состояния создателя,
+    записанных во время создания, или коррелировать с ним; это исследовательская гипотеза, не подтверждённая, и она делится
+    на вопрос A (воспроизводимая реакция зрителя на конкретное произведение) и вопрос B (связь признаков состояния создателя
+    и реакции зрителя, только после A).
+  note: Thesis of knowledge corner axionetic-art (asrp-knowledge/1.0), global id axionetic-art:t-main.
+  supersedes: null
+  origin: corner:axionetic-art:t-main
+- id: asrp-art.k-evidence
+  claim: 'Knowledge corner axionetic-art: 536 findings (E0 96, E1 440, E2 0, E3 0, E4 0); 3 critical premises, 3 of them rest
+    only on E0–E1; core 30 (2 on the source''s own text); 4 failed the strict check.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner axionetic-art: 536 findings (E0 96, E1 440, E2 0, E3 0, E4 0); 3 critical premises, 3 of them
+    rest only on E0–E1; core 30 (2 on the source''s own text); 4 failed the strict check.'
+  say_ru: 'Уголок знаний axionetic-art: 536 выводов (E0 96, E1 440, E2 0, E3 0, E4 0); критичных посылок 3, из них 3 держатся
+    только на E0–E1; ядро 30 (на тексте источника 2); строгую проверку не прошли 4.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:axionetic-art
+- id: asrp-art.k-3
+  claim: 'Question A: independent viewers show a reproducible response to a specific artwork beyond baseline and matched controls.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:184
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 7 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 7 выводов).
+  note: 'Global id axionetic-art:p-3; supports: '
+  supersedes: null
+  origin: corner:axionetic-art:p-3
+- id: asrp-art.k-5
+  claim: 'Question B: viewer-response features are associated with creator-state features recorded around creation, beyond
+    content, context and expectancy factors.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:263
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support none (0 supporting, 6 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора none (поддерживают 0, подрывают 6 выводов).
+  note: 'Global id axionetic-art:p-5; supports: '
+  supersedes: null
+  origin: corner:axionetic-art:p-5
+- id: asrp-art.k-6
+  claim: Response similarity between viewers and creator is read only as a correspondence of measurable parameters, not as
+    transfer or reproduction of a state of consciousness.
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:308
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (3 supporting, 5 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 5 выводов).
+  note: 'Global id axionetic-art:p-6; supports: axionetic-art:f-science-similarity-not-reproduction, axionetic-art:f-science-interpretation-boundary-association-only,
+    axionetic-art:f-platform-viewer-no-transfer-claims'
+  supersedes: null
+  origin: corner:axionetic-art:p-6
+- id: asrp-art.k-sources
+  claim: 'Core of axionetic-art rests on 12 sources, 11 of them ASRP''s own; appraised 12 (read: full-text 12; source level:
+    E0 10, E1 2; citation fidelity: matches 12); follow-up: replicated 1.'
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of axionetic-art rests on 12 sources, 11 of them ASRP''s own; appraised 12 (read: full-text 12; source level:
+    E0 10, E1 2; citation fidelity: matches 12); follow-up: replicated 1.'
+  say_ru: 'Ядро axionetic-art опирается на 12 источников, из них собственных ASRP 11; оценено 12 (прочитано: full-text 12;
+    уровень источников: E0 10, E1 2; верность цитирования: matches 12); судьба источников: replicated 1.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:axionetic-art
+- id: asrp-art.k-context
+  claim: No independent study tests the thesis itself (artwork-mediated correspondence of a creator's recorded state in viewers);
+    the work for it is embodied-simulation theory and early emotion-decoding and hyperscanning work (one preprint) that show
+    intended emotion can be read from a work, which is not transfer of a measured state. The work against is evidence that
+    viewer responses to the same artwork differ strongly between people and are largely private, which limits any work-specific
+    shared response. The literature screened here (abstracts, plus the Vessel full text) neither supports nor refutes the
+    thesis, which stays an unvalidated hypothesis.
+  status: stated
+  source: sources/research-hub/studies/axionetic-art/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: No independent study tests the thesis itself (artwork-mediated correspondence of a creator's recorded state in viewers);
+    the work for it is embodied-simulation theory and early emotion-decoding and hyperscanning work (one preprint) that show
+    intended emotion can be read from a work, which is not transfer of a measured state. The work against is evidence that
+    viewer responses to the same artwork differ strongly between people and are largely private, which limits any work-specific
+    shared response. The literature screened here (abstracts, plus the Vessel full text) neither supports nor refutes the
+    thesis, which stays an unvalidated hypothesis.
+  say_ru: Независимых исследований самого тезиса (опосредованное произведением соответствие записанного состояния создателя
+    у зрителей) нет; в его пользу - теория воплощённой симуляции и ранние работы по считыванию эмоций и гиперсканированию
+    (один препринт), показывающие, что намеренную эмоцию можно считать с работы, но это не перенос измеренного состояния.
+    Против - данные, что реакции разных людей на одно произведение сильно различаются и в основном частные, что ограничивает
+    общий отклик на конкретную работу. Просмотренная литература (аннотации и полный текст Vessel) тезис ни подтверждает, ни
+    опровергает, он остаётся непроверенной гипотезой.
+  note: 'Independent literature for the thesis: 5 for, 5 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:axionetic-art:t-main

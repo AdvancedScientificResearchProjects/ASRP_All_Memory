@@ -26,12 +26,12 @@ EXCLUDED = _excluded_re()
 
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = set("""company legal-entity direction idea concept method project product study work patent-application
-ip-record person organization grant-application event era channel flow""".split())
+ip-record person organization grant-application event era channel flow finding""".split())
 STATUS = {"proven", "stated", "open", "refuted"}
 EXTERNAL = {"ok", "caveat", "no"}
 LINK_TYPES = set("""part_of built_on grew_out_of applies tests produces describes cites published_in authored_by role
 member_of protects filed_by holds operates funded_by applied_to promotes teaches flows_to supersedes same_as
-contradicts during""".split())
+contradicts during supports undermines qualifies hypothesis_source replicates""".split())
 WEAK_KINDS = {"lineage", "shared-person", "shared-term", "shared-date", "co-mention", "semantic", "usage"}
 PII = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]{2,}|\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d|\bИИН\b\s*:?\s*\d|\bIIN\b\s*:?\s*\d{6}")
 PII_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
