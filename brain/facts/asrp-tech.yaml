@@ -347,7 +347,7 @@ facts:
   source: ext/asrp.tech-api-nest/src/modules/identity/oidc/tokens/access-token.service.ts:8
   also:
   - ext/asrp.art-api-nest/src/modules/auth/auth.service.ts:183
-  - ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:143
+  - ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:29
   - ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
   - ext/asrp.media-api-nest/package.json:50
   as_of: '2026-12-09'
