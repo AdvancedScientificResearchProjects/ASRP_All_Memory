@@ -3,17 +3,17 @@ id: product-code-reality
 kind: project
 title: "Product code reality: what ASRP's product repositories build (read 2026-12-09)"
 status: draft
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Product code reality (read 2026-12-09)
 
 ## What it is
 A reading of the default branches of ASRP's product repositories, one report per product family, each checked by a
-second agent (verifier ≠ writer). Nothing was run; statuses come from reading code. Three families passed
-verification and are summarised here: GFS/GMS/exchange, journal and media, and the school with its bot. The fourth
-report (ASRP.art, the Tech repositories, the top umbrella and the AION command centre) has no verifier pass yet, so
-nothing from it is in memory (see "Not covered"). All facts below are internal (`external: no`).
+second agent (verifier ≠ writer). Nothing was run; statuses come from reading code. All four families passed
+verification and are summarised here: GFS/GMS/exchange, journal and media, the school with its bot, and (verified
+2026-12-11) ASRP.art, the Tech repositories, the top umbrella and the AION command centre. All facts below are
+internal (`external: no`).
 
 Three words are used strictly: **built** = code present and wired end to end; **partial / off** = code present but
 switched off, unconnected or incomplete; **absent** = searched for and not found.
@@ -101,27 +101,86 @@ the current bot's deployment is not confirmed [f:arcanum12th-bot.code-grammy-hea
 no biosensor data [f:arcanum12th-education.code-no-biosensor-data]. Only dream text goes to GFS, one dream at a time
 [f:arcanum12th-bot.code-gfs-text-only] [f:asrp-tech.code-forwards-dreams-to-gfs].
 
-## asrp.tech, seen from the products
-The school, journal and media sign users in, check accreditation and take payments through Tech
-[f:asrp-tech.code-account-and-commerce-hub]. Tech's own repositories await a verified reading.
+## ASRP.art
+**Built.** One API, four web apps, an author MCP server and infrastructure; the separate Markdown website repository
+is an empty stub [f:asrp-art.code-repo-map]. The code builds an art marketplace: sign-in through Tech, artwork
+passports with hashed versions, a round of three expert reports closed by majority, certificates, catalogue and
+purchase, a staff panel [f:asrp-art.code-marketplace-built]. Evaluation is by human experts judging conformity, not
+value; "blind evaluation" is experts rating blind, not viewer measurement [f:asrp-art.code-evaluation-is-human]. An AI
+assistant can draft for an author, never publish [f:asrp-art.code-author-mcp].
+
+**Partial or off.** The creation-session record (17 stages, consent, erasure) stores what a client sends and computes
+nothing [f:asrp-art.code-creation-session-record]. Payment through Tech is coded and off by default (details in
+`owner/proposals/code-reality-2026-12-09.md`).
+
+**Simulated or absent.** The only "capture" of EEG, skin response and heart rate is a random-number demo, kept off the
+public catalogue [f:asrp-art.code-synthetic-capture]. No real capture, signal processing or model inference exists
+[f:asrp-art.code-no-real-capture]; no viewer measurement and no research contour [f:asrp-art.code-no-viewer-sensing];
+no expert certification programme [f:asrp-art.code-expert-programme-not-built]; no link to GMS or Kapusta
+[f:asrp-art.code-no-gms-link]. So the "operating neuro platform" claim stays refuted, while a marketplace is built
+[f:asrp-art.code-operating-platform]. Nothing in the code could test the study's thesis, which stays an unvalidated
+hypothesis [f:asrp-art.s-axa-1].
+
+**Stated outside, contradicted by code.** The asrp.tech research page says ASRP.art replaces expert opinion with
+objective neurophysiological data and captures viewers with neurointerfaces [f:asrp-art.code-tech-site-neuro-evaluation].
+The product's own repositories are the honest source; the site text is an owner item.
+
+## asrp.tech
+**Built.** One hub API with a corporate website, a staff panel and a shared client package; the old payments service
+is archived [f:asrp-tech.code-repo-map]. Tech is the identity provider, accreditation authority and commerce hub of
+the school, journal, media and ASRP.art [f:asrp-tech.code-hub-for-products]; its OIDC sign-in is implemented
+[f:asrp-tech.code-oidc-identity-provider]. Donate pages are built; the older standalone donate site is a stub
+[f:asrp-tech.code-donate-pages]. The corporate projects and research pages are static self-description
+[f:asrp-tech.code-site-projects-static].
+
+**Partial or off.** No e-mail can be sent [f:asrp-tech.code-no-email-delivery], so accreditation submission is
+blocked [f:asrp-tech.code-accreditation]. Two staff panels are not built [f:asrp-tech.code-staff-panel]; profile
+achievements and dreams are placeholders [f:asrp-tech.code-profile-placeholders]. Card payments, the revenue journal
+and payouts are money items in `owner/proposals/code-reality-2026-12-09.md`. Automatic builds do not run
+[f:asrp-tech.code-maturity].
+
+**Not a market.** The asrp.market-* repositories are a frozen copy of the old payments backend and an unfinished
+interface, not an exchange [f:asrp-exchange.code-market-repos-legacy].
+
+## Top umbrella (asrp-core) and shared code
+asrp-core pins six product cores and connects them through Tech; GMS, the exchange and AION are not in it
+[f:asrp.code-umbrella-six-cores]. Shared code lives in separate repositories, and token verification is still
+copied between products [f:asrp.code-shared-code-outside-umbrella]. Small services exist; the mail service is not
+connected, and crossref-service is the journal's DOI deposit service [f:asrp.code-small-services].
+
+## AION command centre
+A desktop AI command centre at prototype stage, not certified [f:aion-command-center.code-what-it-is]. Its own
+registry counts 858 requirements, 153 not implemented, and two status pages disagree
+[f:aion-command-center.code-requirement-registry]. The engineering design cycle that its README names as the main
+purpose is not built [f:aion-command-center.code-design-cycle-not-built]; federation and the privacy gateway are
+mostly not built [f:aion-command-center.code-federation-privacy]. Linux is the reference platform
+[f:aion-command-center.code-platforms]; the codebase is large and tested [f:aion-command-center.code-maturity].
+
+## Inventory corrections
+wirebee-phone-platform is a telephony product for freight companies [f:wirebee.code-phone-platform-logisticall] with
+no ASRP reference [f:wirebee.code-no-asrp-reference]; it is not ASRP product code.
 
 ## Not covered
-- ASRP.art (marketplace, sensing pipeline), the Tech repositories themselves, the top umbrella and the AION command
-  centre: the report exists but its verifier failed, so no fact, page correction or neuron was written from it.
+- asrp-kit, asrp-mcp-kit and asrp.exchange-core were not read in the art-tech-core report.
+- Whether asrp.art is live with real works, experts or sales; which payment switches are on.
 - Production data (users, live courses, which switches are on) is not in code.
 
 ## Built on
 - [[gfs]], [[gms]], [[asrp-exchange]], [[kapusta-money]], [[asrp-science]], [[asrp-media]], [[arcanum12th-education]],
-  [[arcanum12th-bot]], [[asrp-tech]] (the products read); [[gfs-code-repositories]].
+  [[arcanum12th-bot]], [[asrp-tech]], [[asrp-art]], [[aion-command-center]], [[asrp]], [[wirebee]] (the products
+  read); [[gfs-code-repositories]].
 
 ## Leads to
 - Corrections on the product pages: [asrp.tech](asrp-tech.md), [school](arcanum12th-education.md),
-  [bot](arcanum12th-bot.md), [journal](asrp-science-journal.md).
+  [bot](arcanum12th-bot.md), [journal](asrp-science-journal.md), [ASRP.art](axionetic-art.md),
+  [portfolio](portfolio.md), [GMS](gms.md), [UOS](universal-operating-system.md).
 - Owner decisions: `owner/proposals/code-reality-2026-12-09.md` (secrets, personal-data paths, money, public-site text).
 
 ## Honest status
 - **Proven:** code locations confirmed by a second agent; see each fact's `note` for the report entry and verifier run.
-- **Stated:** maturity counts and absence searches marked `stated` [f:gfs.code-maturity] [f:arcanum12th-education.code-no-biosensor-data].
+- **Stated:** maturity counts and absence searches marked `stated` [f:gfs.code-maturity] [f:arcanum12th-education.code-no-biosensor-data]
+  [f:asrp-art.code-no-real-capture] [f:aion-command-center.code-maturity].
+- **Refuted:** site and memory claims the code contradicts [f:asrp-art.code-tech-site-neuro-evaluation] [f:asrp-art.code-operating-platform].
 - **Open:** anything about live hosts, production data or users.
 
 ## How to say it outside

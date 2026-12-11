@@ -3,7 +3,7 @@ id: gms
 kind: project
 title: "Global Mental System (GMS)"
 status: draft
-updated: 2026-11-21
+updated: 2026-12-11
 ---
 
 # Global Mental System (GMS)
@@ -33,7 +33,7 @@ Whitepaper with GFS, January 2025 [f:pub-gms-gfs-whitepaper.published-2025-01], 
 
 ## Honest status
 - Proven: paper design only [f:gms.s-gms-1].
-- Stated: shared patent holder with GFS [f:gms.s-gms-3]; Kapusta as rating substrate, ASRP.art and Arcanum12th feeding it [f:gms.s-gms-4]; "Active 2023-2026" [f:gms.s-gms-5].
+- Stated: shared patent holder with GFS [f:gms.s-gms-3]; Kapusta as rating substrate, ASRP.art and Arcanum12th feeding it [f:gms.s-gms-4] (no ASRP.art code links to GMS [f:asrp-art.code-no-gms-link]); "Active 2023-2026" [f:gms.s-gms-5].
 - Open: no application number for GMS [f:gms-patent.no-number]; whether Kapusta runs on QRL [f:gms.oq-gms-2].
 
 ## How to say it outside
