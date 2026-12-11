@@ -52,8 +52,7 @@ updated: 2026-12-09
 - 2.10 Утверждения хабов школы и СМИ «сильнее исследования» уже в памяти фактами (`stated`, `external: no`):
   `arcanum12th-documents.kc-time-as-medicine-stronger-than-studies`, `…kc-crystal-eeg-two-works-overstated`,
   `media-documents.kc-algorithm-articles-stronger-than-study`, `…kc-sync-brain-rhythms-stronger-than-pilot`,
-  `…kc-grivtsova-method-retold-without-limits`, `asrp-press.kc-dream-sync-retold-stronger`,
-  `…kc-dream-ai-model-accuracy-claimed`. Решить: править ли сами статьи.
+  `…kc-grivtsova-method-retold-without-limits`, `asrp-press.kc-dream-ai-model-accuracy-claimed`. Решить: править ли сами статьи.
 
 ## 3. Чувствительное (только пути и id)
 
@@ -73,6 +72,10 @@ updated: 2026-12-09
 | пресса | `c-banchenko-titles-vary` | `sources/press/knowledge/claims.yaml:1383` | люди: как издания титулуют названное лицо |
 | пресса | `c-banchenko-credited-as-author-of-interviews` | `sources/press/knowledge/claims.yaml:1550` | люди: авторство материалов |
 | пресса | `c-ras-joint-experiment-announced-only` | `sources/press/knowledge/claims.yaml:1668` | юридическое: объявленное соглашение с институтом |
+| пресса | `c-dream-sync-retold-stronger` | `sources/press/knowledge/claims.yaml:1019` | люди: пересказчики названы по ролям (CTO, руководитель) |
+| пресса | `c-sync-caveats-only-outside-asrp` | `sources/press/knowledge/claims.yaml:1249` | люди: говорящие названы по ролям |
+| пресса | `c-asrp-name-expanded-differently` | `sources/press/knowledge/claims.yaml:1512` | люди: подписи и роль названного лица |
+| пресса | `c-insomnia-explainer-reused` | `sources/press/knowledge/claims.yaml:215` | люди: материал с подписью названного лица |
 | пресса | `c-nft-role-drifts` | `sources/press/knowledge/claims.yaml:1716` | деньги: NFT и финансирование исследований |
 | пресса | `c-cautious-investing-advice` | `sources/press/knowledge/claims.yaml:1758` | деньги: советы об инвестициях |
 

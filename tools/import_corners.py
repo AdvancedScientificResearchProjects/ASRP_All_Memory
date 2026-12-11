@@ -209,6 +209,7 @@ def put_block(path: Path, mark: str, items: list[dict]) -> None:
         text = text[:i] + body + (text[nxt.start():] if nxt else "")
     else:
         text = text.rstrip("\n") + "\n" + body
+    path.write_text(text, encoding="utf-8")
     yaml.safe_load(path.read_text(encoding="utf-8"))  # must still parse
 
 
@@ -252,6 +253,10 @@ ROUTE = {
         "c-bfs-copyright-record-shared": "IP: a copyright record",
         "c-nft-role-drifts": "money: NFT financing of research",
         "c-cautious-investing-advice": "money: investing advice",
+        "c-dream-sync-retold-stronger": "people: the retellers are identified by their roles (CTO, PI) of named persons",
+        "c-sync-caveats-only-outside-asrp": "people: the speakers are identified by their roles (CTO, PI)",
+        "c-asrp-name-expanded-differently": "people: bylines and roles of a named person (CTO)",
+        "c-insomnia-explainer-reused": "people: a piece bylined to a named person",
         "c-ras-joint-experiment-announced-only": "legal: an announced agreement with an institute",
     },
 }
