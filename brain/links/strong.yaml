@@ -3726,13 +3726,6 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result'
-- from: banchenko-dream-research
-  type: undermines
-  to: asrp-press
-  source: sources/press/knowledge/claims.yaml:1019
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-dream-sync-retold-stronger'
 - from: hyperbolic-daat-crystal
   type: qualifies
   to: arcanum12th-documents
@@ -3796,11 +3789,10 @@
 - from: research-hub
   type: undermines
   to: asrp-press
-  source: sources/press/knowledge/claims.yaml:1019
+  source: sources/press/knowledge/claims.yaml:1146
   status: stated
   origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dream-ai-model-accuracy-claimed,
-    c-dream-sync-retold-stronger'
+  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dream-ai-model-accuracy-claimed'
 - from: research-hub
   type: undermines
   to: media-documents

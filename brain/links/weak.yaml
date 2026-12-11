@@ -7447,9 +7447,9 @@
   kind: semantic
   weight: 0.3
   confidence: low
-  why: 'Passing hub claims of both corpora meet the same research claim(s): banchenko-dream-research:p-pilot-small-uncontrolled,
-    research-hub:c-ai-dream-matching-unpublished, research-hub:c-banchenko-algorithm-induces-lucid-dreams, research-hub:c-dream-sync-lucid-not-raised,
-    research-hub:c-dreams-forecast-events-unproven, research-hub:c-kapustin-matching-algorithm-unverifiable, research-hub:c-lucid-dreams-judged-without-eeg.'
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-ai-dream-matching-unpublished,
+    research-hub:c-banchenko-algorithm-induces-lucid-dreams, research-hub:c-dream-sync-lucid-not-raised, research-hub:c-dreams-forecast-events-unproven,
+    research-hub:c-kapustin-matching-algorithm-unverifiable, research-hub:c-lucid-dreams-judged-without-eeg.'
   evidence:
   - sources/knowledge/media-documents/knowledge/claims.yaml:1
   - sources/press/knowledge/claims.yaml:1

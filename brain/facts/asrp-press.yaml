@@ -56,12 +56,12 @@ facts:
   origin: agent:2026-12-09
 - id: asrp-press.k-claims
   claim: 'Hub claim registry of press: 48 claims; 29 passed the semantic check by a second agent, 19 failed and stay open;
-    memory holds 21 passing claims as facts and routes 8 to the owner (commerce, money, IP, legal, people).'
+    memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal, people).'
   source: sources/press/knowledge/claims.yaml:1
   say_en: 'Hub claim registry of press: 48 claims; 29 passed the semantic check by a second agent, 19 failed and stay open;
-    memory holds 21 passing claims as facts and routes 8 to the owner (commerce, money, IP, legal, people).'
+    memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal, people).'
   say_ru: 'Реестр утверждений хаба press: утверждений 48; смысловую проверку вторым агентом прошли 29, не прошли 19 (остаются
-    open); в памяти фактами — 21, владельцу — 8 (коммерция, деньги, ИС, юридическое, люди).'
+    open); в памяти фактами — 17, владельцу — 12 (коммерция, деньги, ИС, юридическое, люди).'
   note: Open (failed) claims are leads, not findings; they are never imported.
   status: stated
   as_of: '2026-12-09'
@@ -123,27 +123,6 @@ facts:
     с вольфрамовой нитью — единственный искусственный свет с ровным, близким к солнечному спектром, в 2022 году подано как
     общее знание, а в 2024 — как результат исследований Банченко и коллег; исследования не названы ни там, ни там.'
   note: Hub claim press:c-incandescent-lamp-basis-shifts (2 member findings; verified by agent:sonnet:run-press-0702). A statement
-    about what the corpus says, not about whether it is true.
-  status: stated
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-12-09
-- id: asrp-press.kc-insomnia-explainer-reused
-  claim: 'The same insomnia explainer (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing,
-    apnoea, risk groups) appears in two documents: as an unattributed block in the Moskovskaya Pravda interview (2022-12-21)
-    and as the body of the piece bylined to Banchenko (2023-02-28).'
-  source: sources/press/knowledge/claims.yaml:215
-  say_en: 'Statement about the press corpus (shared-text; written by one agent, passed by another): The same insomnia explainer
-    (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing, apnoea, risk groups) appears in two
-    documents: as an unattributed block in the Moskovskaya Pravda interview (2022-12-21) and as the body of the piece bylined
-    to Banchenko (2023-02-28).'
-  say_ru: 'Утверждение о корпусе press (общий текст; записал один агент, подтвердил другой): Одна и та же справка о бессоннице
-    (три типа, слишком короткая фаза медленного сна, «трюк с туалетом», дыхание анапанасати, апноэ, группы риска) есть в двух
-    документах: как блок без автора в интервью «Московской правде» (2022-12-21) и как основной текст материала за подписью
-    Банченко (2023-02-28).'
-  note: Hub claim press:c-insomnia-explainer-reused (10 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
   as_of: '2026-12-09'
@@ -340,30 +319,6 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
-- id: asrp-press.kc-dream-sync-retold-stronger
-  claim: 'Three press pieces retell ASRP''s dream-synchronisation pilot: the CTO''s 2023 column states more than the study
-    concludes (hypothesis ''confirmed'', including lucid dreams, ''a discovery''); the 2024 interview matches the study''s
-    own conclusion (''learned to partially synchronise dreams'') but drops its caveats; the January 2024 news item keeps ''according
-    to the authors''. The research corners record the study as an 8-person uncontrolled pilot that cannot show causation.'
-  source: sources/press/knowledge/claims.yaml:1019
-  say_en: 'Statement about the press corpus (chain-stronger-than-study; written by one agent, passed by another): Three press
-    pieces retell ASRP''s dream-synchronisation pilot: the CTO''s 2023 column states more than the study concludes (hypothesis
-    ''confirmed'', including lucid dreams, ''a discovery''); the 2024 interview matches the study''s own conclusion (''learned
-    to partially synchronise dreams'') but drops its caveats; the January 2024 news item keeps ''according to the authors''.
-    The research corners record the study as an 8-person uncontrolled pilot that cannot show causation.'
-  say_ru: 'Утверждение о корпусе press (цепочка сильнее исследования; записал один агент, подтвердил другой): Три материала
-    пересказывают пилот ASRP по синхронизации снов: колонка CTO 2023 года говорит больше, чем заключает исследование (гипотеза
-    «подтвердилась», включая осознанные сны, «открытие»); интервью 2024 года совпадает с собственным выводом исследования
-    («научились частично синхронизировать сны»), но без его оговорок; новость января 2024 года сохраняет «по словам авторов».
-    Исследовательские уголки фиксируют исследование как неконтролируемый пилот на 8 человек, который не может показать причинность.'
-  note: Hub claim press:c-dream-sync-retold-stronger (7 member findings; verified by agent:sonnet:run-press-0702). A statement
-    about what the corpus says, not about whether it is true.
-  status: stated
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-12-09
 - id: asrp-press.kc-dream-sync-lucid-result-diverges
   claim: 'On lucid dreams the retellings diverge: the 2023 column says dreams synchronised ''including lucid dreams'', while
     the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements
@@ -407,27 +362,6 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
-- id: asrp-press.kc-sync-caveats-only-outside-asrp
-  claim: Among pieces retelling the synchronisation study, only the January 2024 news item — authorship unknown, no ASRP person
-    quoted — says the work has not passed peer review and the method has no confirmation; the ASRP CTO's column calls the
-    result a discovery and the PI's interview states it without limits.
-  source: sources/press/knowledge/claims.yaml:1249
-  say_en: 'Statement about the press corpus (presentation; written by one agent, passed by another): Among pieces retelling
-    the synchronisation study, only the January 2024 news item — authorship unknown, no ASRP person quoted — says the work
-    has not passed peer review and the method has no confirmation; the ASRP CTO''s column calls the result a discovery and
-    the PI''s interview states it without limits.'
-  say_ru: 'Утверждение о корпусе press (подача; записал один агент, подтвердил другой): Из материалов, пересказывающих исследование
-    синхронизации, только новость января 2024 года — автор неизвестен, никто из ASRP не цитируется — говорит, что работа не
-    проходила рецензирование, а метод не имеет подтверждений; колонка CTO ASRP называет результат открытием, а интервью руководителя
-    излагает его без оговорок.'
-  note: Hub claim press:c-sync-caveats-only-outside-asrp (4 member findings; verified by agent:sonnet:run-press-0702). A statement
-    about what the corpus says, not about whether it is true.
-  status: stated
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-12-09
 - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
   claim: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
     different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
@@ -447,27 +381,6 @@ facts:
     с самоотчётом.'
   note: Hub claim press:c-banchenko-algorithm-paper-cited-for-different-things (8 member findings; verified by agent:sonnet:run-press-0702).
     A statement about what the corpus says, not about whether it is true.
-  status: stated
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-12-09
-- id: asrp-press.kc-asrp-name-expanded-differently
-  claim: 'ASRP is expanded in three ways: ''Advanced Scientific Research Projects & Association of Sleep Research Projects''
-    in the CTO''s bylines, ''Перспективные научно-исследовательские разработки'' with an association of Sleep Research Projects
-    in Banchenko''s pieces, and a misspelt ''Advaced Scientific Reserch Projects'' in one agency piece.'
-  source: sources/press/knowledge/claims.yaml:1512
-  say_en: 'Statement about the press corpus (presentation; written by one agent, passed by another): ASRP is expanded in three
-    ways: ''Advanced Scientific Research Projects & Association of Sleep Research Projects'' in the CTO''s bylines, ''Перспективные
-    научно-исследовательские разработки'' with an association of Sleep Research Projects in Banchenko''s pieces, and a misspelt
-    ''Advaced Scientific Reserch Projects'' in one agency piece.'
-  say_ru: 'Утверждение о корпусе press (подача; записал один агент, подтвердил другой): ASRP расшифровывается тремя способами:
-    «Advanced Scientific Research Projects & Association of Sleep Research Projects» в подписях CTO, «Перспективные научно-исследовательские
-    разработки» с ассоциацией Sleep Research Projects в материалах Банченко и с ошибкой «Advaced Scientific Reserch Projects»
-    в одном материале агентства.'
-  note: Hub claim press:c-asrp-name-expanded-differently (6 member findings; verified by agent:sonnet:run-press-0702). A statement
-    about what the corpus says, not about whether it is true.
   status: stated
   as_of: '2026-12-09'
   checked: '2026-12-09'
