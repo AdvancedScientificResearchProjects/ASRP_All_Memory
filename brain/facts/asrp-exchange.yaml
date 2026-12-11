@@ -91,3 +91,22 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
   note: st-site-exchange-gfs-trading (partly), cap-gfs-exchange-link; verified by run-code-gfs-gms-exchange-0201. Listed in owner/proposals.
+- id: asrp-exchange.code-market-repos-legacy
+  claim: 'The asrp.market-* repositories are not a market product: asrp.market-api has the same README as the archived asrp.tech-api (''Recurrent Payment'')
+    with a different frozen Apollo / Sequelize tree (62 migration files, seeders); asrp.market-website is a Nuxt + Apollo UI scaffold (about 232 .vue components,
+    pages such as center and analytics, no tests) that needs that legacy backend. Both were last changed 2026-01-07. The market role is covered by Tech
+    commerce and the ASRP.art marketplace.'
+  status: proven
+  source: ext/asrp.market-api/README.md:1
+  also:
+  - ext/asrp.tech-api/README.md:1
+  - ext/asrp.market-website/package.json:13
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: The 'market' repositories are a frozen copy of an old payments backend and an unfinished interface, not an exchange.
+  say_ru: Репозитории «market» — замороженная копия старого платёжного бэкенда и незаконченный интерфейс, а не биржа.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: 'cap-tech-market-storefront (stub, confirmed), cap-tech-legacy-recurrent-payments (corrected: code present, unverified); repos asrp.market-api,
+    asrp.market-website. Seeders path: owner/proposals; verified by code-verify-art-tech-core (2026-12-11)'

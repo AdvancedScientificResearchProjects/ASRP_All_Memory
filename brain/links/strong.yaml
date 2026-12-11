@@ -2879,3 +2879,31 @@
   status: stated
   origin: agent:2026-12-09
   note: page built from the verified code reports of 2026-12-09
+- from: asrp-art
+  type: built_on
+  to: asrp-tech
+  source: ext/asrp.art-api-nest/src/modules/auth/auth.service.ts:183
+  status: proven
+  origin: agent:2026-12-11
+  note: ASRP.art signs in through Tech OIDC (PKCE S256); payment through Tech is coded but off by default; verified by code-verify-art-tech-core
+- from: product-code-reality
+  type: describes
+  to: asrp-art
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-11
+  note: section added from the verified art-tech-core code report (2026-12-11)
+- from: product-code-reality
+  type: describes
+  to: aion-command-center
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-11
+  note: section added from the verified art-tech-core code report (2026-12-11)
+- from: product-code-reality
+  type: describes
+  to: asrp
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-11
+  note: top umbrella asrp-core section added from the verified art-tech-core code report (2026-12-11)

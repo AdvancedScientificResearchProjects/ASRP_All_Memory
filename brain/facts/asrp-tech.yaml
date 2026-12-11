@@ -318,3 +318,166 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
   note: cap-school-gfs-link (evidence added by the verifier); verified by run-code-school-0201
+- id: asrp-tech.code-repo-map
+  claim: 'Tech product code (read 2026-12-09): asrp.tech-core is an umbrella with four submodules (website, api-nest, infrastructure, staff panel); asrp.tech-api-nest
+    is the hub back end (NestJS, Prisma schema with 120 models and 86 migrations, plus Kysely), which also carries the legacy dream-journal domain used
+    by the School bot; asrp.tech-website is the corporate site, account, accreditation wizard and hosted login; asrp.tech-staff-website is the staff panel;
+    asrp-tech-client is a shared npm client for product APIs. asrp.tech-api is the archived legacy ''Recurrent Payment'' service (RabbitMQ), superseded
+    by asrp.tech-api-nest.'
+  status: proven
+  source: ext/asrp.tech-core/.gitmodules:5
+  also:
+  - ext/asrp.tech-core/.gitmodules:2
+  - ext/asrp.tech-core/.gitmodules:11
+  - ext/asrp.tech-api/README.md:1
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: asrp.tech is built as one hub API with a corporate website, a staff panel and a shared client package.
+  say_ru: asrp.tech построен как один API-хаб с корпоративным сайтом, панелью сотрудников и общим клиентским пакетом.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: 'repos group 2 (recounts by the verifier: 86 Prisma migrations, ~77k non-spec lines); verified by code-verify-art-tech-core (2026-12-11)'
+- id: asrp-tech.code-hub-for-products
+  claim: 'Product code shows asrp.tech is more than a portfolio site: it is the OIDC identity provider, author accreditation authority and commerce hub
+    of the ecosystem. The School, journal, media and ASRP.art back ends sign users in through Tech OIDC (PKCE S256, RS256 user tokens); the journal and
+    media check author accreditation in Tech; the journal checks paid-access entitlements in Tech; the School takes no money itself (a signed Tech payment
+    callback grants course access). Tech''s own API holds users, orders, payments, a revenue journal and a staff panel (362 spec files).'
+  status: proven
+  source: ext/asrp.tech-api-nest/src/modules/identity/oidc/tokens/access-token.service.ts:8
+  also:
+  - ext/asrp.art-api-nest/src/modules/auth/auth.service.ts:183
+  - ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:143
+  - ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
+  - ext/asrp.media-api-nest/package.json:50
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: asrp.tech provides sign-in, author accreditation and payments for the school, the journal, the media and ASRP.art.
+  say_ru: asrp.tech обеспечивает вход, аккредитацию авторов и платежи для школы, журнала, медиа и ASRP.art.
+  supersedes: asrp-tech.code-account-and-commerce-hub@2026-12-09
+  origin: agent:2026-12-11
+  note: 'st-tech-portfolio-site-only (contradicted, confirmed), cap-tech-oidc-idp, cap-tech-commerce-orders (confirmed). New version: adds Tech''s own repositories
+    and ASRP.art, now verified. Payment details are in owner/proposals; verified by code-verify-art-tech-core (2026-12-11)'
+- id: asrp-tech.code-oidc-identity-provider
+  claim: 'Tech''s identity provider is implemented: OIDC authorization code with PKCE S256 verification, RS256 user tokens with refresh and an SSO session,
+    Telegram login and a hosted login page on the website. The repository''s gap list names two defects: UserInfo omits e-mail, and the website session
+    uses HS256 with a shared secret.'
+  status: proven
+  source: ext/asrp.tech-api-nest/src/modules/identity/oidc/pkce.ts:12
+  also:
+  - ext/asrp.tech-api-nest/src/modules/identity/oidc/tokens/access-token.service.ts:8
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: One ASRP account signs in to the products through asrp.tech.
+  say_ru: Единая учётная запись ASRP входит в продукты через asrp.tech.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: 'cap-tech-oidc-idp (confirmed); st-tech-one-account (partly: SSO implemented for Art; production per product not decidable from code); verified
+    by code-verify-art-tech-core (2026-12-11)'
+- id: asrp-tech.code-no-email-delivery
+  claim: 'Tech sends no e-mail: MAIL_TRANSPORT is bound to UnconfiguredMailTransport, which refuses every send. Per the API''s own gap list, no e-mail can
+    be verified, so accreditation submission fails with email_not_verified and password reset sends nothing. A separate email-service repository (RabbitMQ,
+    Mailgun / ESputnik, no tests, last commit 2026-05) exists but is not wired in.'
+  status: proven
+  source: ext/asrp.tech-api-nest/src/modules/email-verification/mail-transport.ts:22
+  also:
+  - ext/asrp.tech-api-nest/docs/known-gaps.md:16
+  - ext/asrp.tech-api-nest/docs/known-gaps.md:17
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: asrp.tech cannot send e-mail yet, so author accreditation cannot be submitted.
+  say_ru: asrp.tech пока не отправляет письма, поэтому подать заявку на аккредитацию автора нельзя.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: cap-tech-email-delivery (stub, confirmed), st-tech-email (partly); live host not checked; verified by code-verify-art-tech-core (2026-12-11)
+- id: asrp-tech.code-accreditation
+  claim: Author and censor accreditation per (product, kind) is coded in the API, the website wizard, the staff panel and the asrp-tech-client package,
+    but submission is blocked by the e-mail gap. The audience map that lets a product's audience apply lists school, science and media only, so ASRP.art
+    applications go through the Tech website alone.
+  status: proven
+  source: ext/asrp.tech-api-nest/src/modules/accreditations/accreditation.service.ts:38
+  also:
+  - ext/asrp.tech-api-nest/docs/known-gaps.md:17
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: Author accreditation is built in asrp.tech but blocked until e-mail works.
+  say_ru: Аккредитация авторов в asrp.tech построена, но заблокирована, пока не работает почта.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: cap-tech-accreditation (partial, confirmed); verified by code-verify-art-tech-core (2026-12-11)
+- id: asrp-tech.code-staff-panel
+  claim: The Tech staff panel (asrp.tech-staff-website, on asrp-kit) builds 19 menu items (sales, refunds, promotions, accreditation, employments, users,
+    support, donate-page moderation and others); its README says two panels are not built. Keys decide visibility and the API re-checks.
+  status: proven
+  source: ext/asrp.tech-staff-website/README.md:9
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: asrp.tech has a working staff panel; two of its sections are not built.
+  say_ru: У asrp.tech есть рабочая панель сотрудников; два раздела не построены.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: 'cap-tech-staff-panel (partial, confirmed: nav.ts builds exactly 19 items); verified by code-verify-art-tech-core (2026-12-11)'
+- id: asrp-tech.code-site-projects-static
+  claim: In the asrp.tech-website code (read 2026-12-09) the projects index lists 19 projects (ids 1-19), pages/projects holds 20 folders and pages/researches
+    7; project and research pages are static text in 14 locale files, not backed by an API. The 2026-07-09 extraction counted 18 projects; the code now
+    lists 19.
+  status: proven
+  source: ext/asrp.tech-website/prod/pages/projects/index.vue:379
+  also:
+  - sources/website-content/tech/README.md:28
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: The asrp.tech projects page now lists 19 projects; the pages are the site's own description.
+  say_ru: На странице проектов asrp.tech теперь 19 проектов; страницы — самоописание сайта.
+  supersedes: asrp-tech.site-18-projects@2026-07-09
+  origin: agent:2026-12-11
+  note: cap-tech-corporate-site (confirmed), st-tech-18-projects-site (partly, corrected counts). New version of the project count; '11 of 12 planned pages'
+    is not decidable from code; verified by code-verify-art-tech-core (2026-12-11)
+- id: asrp-tech.code-donate-pages
+  claim: 'Donate pages of accredited authors are built in Tech (API module, website page, staff moderation). The older asrp.donate-website- repository is
+    a stub: one Nuxt page with a donation modal over hard-coded data and no backend; the asrp.author-profile-website app (Apollo clients, last commit 2025-09)
+    is likewise superseded by the Tech profile.'
+  status: proven
+  source: ext/asrp.tech-website/prod/pages/donate/[name]/index.vue:1
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: Author donation pages live on asrp.tech; the older standalone donation site is a stub.
+  say_ru: Страницы пожертвований авторам работают на asrp.tech; старый отдельный сайт пожертвований — заглушка.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: 'cap-tech-donate-pages (confirmed), cap-core-legacy-small-sites (stub, confirmed). The donate site''s data file is a personal-data path: owner/proposals;
+    verified by code-verify-art-tech-core (2026-12-11)'
+- id: asrp-tech.code-profile-placeholders
+  claim: The website's profile achievements page shows progress values fixed in the page, and the profile dreams page has empty sections and no sign-in
+    guard (the website's own gap list).
+  status: proven
+  source: ext/asrp.tech-website/docs/known-gaps.md:24
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: The achievements and dreams sections of the asrp.tech profile are placeholders.
+  say_ru: Разделы достижений и снов в профиле asrp.tech — заглушки.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: cap-tech-profile-achievements (stub, confirmed); verified by code-verify-art-tech-core (2026-12-11)
+- id: asrp-tech.code-maturity
+  claim: 'Tech maturity from the repositories (not executed): test files api-nest 362, staff website about 133, website 59, asrp-tech-client 3; the infrastructure
+    compose file declares 11 services; GitHub Actions workflows exist but per the website''s gap list the latest runs did not start (account billing limit)
+    and images are built by hand. Tech repositories were pushed 2026-12-04..09.'
+  status: stated
+  source: ext/asrp.tech-website/docs/known-gaps.md:39
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: asrp.tech has a large test suite, but its automatic builds do not run.
+  say_ru: У asrp.tech большой набор тестов, но автоматические сборки не запускаются.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: maturity block, cap-tech-infrastructure (confirmed); counts by the writer and verifier; verified by code-verify-art-tech-core (2026-12-11)
