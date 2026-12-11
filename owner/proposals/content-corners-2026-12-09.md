@@ -124,3 +124,13 @@ updated: 2026-12-09
 ## Что не записано в память по удержаниям (`run/hierarchy/memory-holds.md`)
 Ничего из списков A, B, C. В частности: статья о кристаллах и «Время как лекарство» не противопоставлены ни фактом,
 ни связью (B); прогнозная точность GFS упомянута только в рамке «по снам» (A).
+
+## Addendum 2026-12-11 — external references cited by asrp.tech (registry check)
+
+Checked through public registry APIs only (Crossref, DataCite, OSF, GitHub); 14 references; detail outside the repo in the run folder (`run/live/asrp.tech-links.yaml`). Not checked: patent and copyright numbers, partners, accreditations.
+
+- Decide: two references shown as publications (own DOI prefix, items 002 and 003) are registered as type "dataset" by the publisher itself, with no issue date — not journal articles.
+- Decide: a "preregistered" label for the DAAT crystal study points to a registry page that does not open (404); for the yeast study the registration is not public (401); one "protocol registered" link is an ordinary project page, not a registration.
+- Confirmed: the blood-plasma study has a registration record dated 2026-01-28 (project page created 2026-01-25); three older DOIs are journal articles with matching journal and date.
+- Fix: one page gives two different dates for the same filing ("registered on" vs "filed").
+- Note: a journal-list label printed next to one article is not present in its registry record.
