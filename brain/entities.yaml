@@ -3852,3 +3852,16 @@
   since: 2026
   home: pages/projects/product-code-reality.md
   origin: agent:2026-12-09
+- id: aion-command-center
+  name: ASRP AION Command Center
+  name_ru: ASRP AION — командный центр ИИ
+  aliases:
+  - AION
+  - ASRP_AION_Command_Center
+  - AION Command Center
+  kind: product
+  direction: business-ip
+  status: active
+  since: 2026
+  origin: agent:2026-12-11
+  note: Native desktop AI command centre (C17, assembly, SDL3), self-declared prototype, not certified; one of the three systems UOS reads from.
