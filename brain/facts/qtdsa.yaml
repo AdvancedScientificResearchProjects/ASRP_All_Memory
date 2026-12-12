@@ -226,6 +226,23 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: Updates qtdsa.c24-readme-only / qtdsa.s-qtd-1 ('single README'), which describe the pre-showcase tag.
+- id: qtdsa.delay-model-three-terms-four-sources
+  claim: The archived specification's delay model subtracts three terms (T_corrected = T_measured - T_cable - T_hw - T_comm)
+    while its list of delay sources has four (cables, connectors, FPGA latency, communication); connectors have no term of
+    their own.
+  status: proven
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:148
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:153
+  as_of: '2026-11-19'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The QTDSA delay formula leaves connector delay without its own term.
+  say_ru: В формуле задержек QTDSA у разъёмов нет своего слагаемого.
+  note: Lines read at research-hub 6a51575. Deep study 2026-12-12, numbers group, verified. Concept stage only, no hardware
+    (see qtdsa facts).
+  supersedes: null
+  origin: agent:2026-12-12
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: qtdsa.k-thesis
   claim: 'QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation

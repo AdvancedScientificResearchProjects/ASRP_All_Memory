@@ -25,6 +25,7 @@ Third in the family, built on the yeast and plasma channels; the protocol v8.3 t
 - **Refuted wording:** "live field trials, Day-4+ measurements, double-blind; commercial basis of HFAS" [f:hyperbolic-agricultural.c21-claim].
 - **Stated:** channel 14, Mars/Moon regolith survival, crystal arm: no data [f:hyperbolic-agricultural.s-agr-5]; percipient impressions are subjective [f:hyperbolic-agricultural.s-agr-6].
 - **Open:** growth result for exp29 [f:hyperbolic-agricultural.s-agr-7]; patent stage wording [f:hyperbolic-agricultural.oq-agr-4].
+- **Proven (provenance):** the ASRP article on these plant experiments is the study's own write-up, yet the findings read from it are marked not circular [f:hyperbolic-agricultural.own-article-read-as-not-circular].
 
 ## How to say it outside
 "An agricultural trial is designed and pilot image analyses exist, but there are no quantitative trial results yet; pilot signals are proxies and confounded by imaging session."

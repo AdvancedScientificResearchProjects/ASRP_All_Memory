@@ -26,6 +26,7 @@ Appears in the 2026 study wave [f:qtdsa.last-commits-2026-07-18]; the repo itsel
 - Proven: documents only; "a single README" is true of the pre-showcase state [f:qtdsa.c24-readme-only] [f:qtdsa.showcase-files-2026-11].
 - Stated: channel count, picosecond resolution, delay model [f:qtdsa.s-qtd-2]; "Quantum-Grade" is undefined [f:qtdsa.s-qtd-3].
 - Open: minimum channels disagree [f:qtdsa.oq-qtd-1]; planned files not created [f:qtdsa.oq-qtd-3].
+- Proven (spec text): the delay formula has three correction terms for four listed delay sources; connectors have no term [f:qtdsa.delay-model-three-terms-four-sources].
 
 ## How to say it outside
 "A concept-stage specification; no hardware built, no measurements." Not part of the patent applications.

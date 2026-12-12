@@ -1,0 +1,16 @@
+entity: ref-kekecs-2023-transparent-psi
+facts:
+- id: ref-kekecs-2023-transparent-psi.result
+  claim: 'Kekecs et al. 2023, Transparent Psi Project (R. Soc. Open Sci. 10:191375, DOI 10.1098/rsos.191375), a registered
+    multi-lab replication of a Bem-type guessing task: 49.89% successful guesses in 37,836 trials against a chance level of
+    50%. It tests a laboratory guessing task, not dreams.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/files/kekecs2023/paper.txt:859
+  as_of: '2023'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: A large registered 2023 replication found guessing at chance level (49.89% against 50%).
+  say_ru: Крупная зарегистрированная репликация 2023 года показала угадывание на уровне случайности (49,89% против 50%).
+  note: Read from the copy stored in the GFS study corner at research-hub 6a51575.
+  supersedes: null
+  origin: agent:2026-12-12

@@ -16,6 +16,8 @@ Some press items have no text of record and were not extracted (listed in the co
 ## The corpus in numbers
 - Document records, findings, record status, basis, sources and runs: [f:asrp-press.k-corpus].
 - Evidence levels: [f:asrp-press.k-evidence] - nothing above E1.
+- Newer counts (2026-12-12, after the corner grew): [f:asrp-press.k-corpus-2026-12-12], evidence levels
+  [f:asrp-press.k-evidence-2026-12-12]; the corner's own hub text still shows the older total.
 - Hub claims passed, failed and routed to the owner: [f:asrp-press.k-claims].
 
 ## Main themes (passing hub claims only)

@@ -30,6 +30,7 @@ since a security fix [f:gfs.api-disabled-2026-08-06].
 - **Proven:** page and project counts at extraction [f:asrp-tech.site-18-projects]; partner count [f:asrp-tech.public-partner-count].
 - **Stated:** the site's statuses are the project's own [f:media-to-school-to-journal.reinforce-claim].
 - **Open:** login, account and traffic behaviour (not documented).
+- **Stated (site README):** accreditation requests cannot be submitted yet, because the platform cannot send confirmation e-mail [f:asrp-tech.accreditation-submit-blocked-no-mail].
 
 ## How to say it outside
 "asrp.tech is ASRP's portfolio site"; use its pages as ASRP's self-description, not as third-party proof

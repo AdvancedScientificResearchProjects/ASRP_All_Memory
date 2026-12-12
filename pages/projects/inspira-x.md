@@ -26,6 +26,7 @@ Positioned as the respiratory module of [[asrp-drift]] [f:inspira-x.s-inx-5].
 ## Honest status
 - Proven: no code, 22 methodologies is a number only [f:inspira-x.s-inx-2]; DAAT Crystal and ECG are not in the article [f:inspira-x.c18-daat-link].
 - Proven (limits): the article reports no output of the device itself; every outcome comes from other instruments [f:pub-inspira-x-validation.no-device-signal-in-article]; the RevA documentation pack is a generated template with placeholder certificate numbers [f:inspira-x.reva-pack-generated].
+- Proven (arithmetic): the article's two outcome tables compute percent change in two different ways [f:pub-inspira-x-validation.percent-columns-two-formulas].
 - Stated: the article validates the device [f:inspira-x.s-inx-3].
 - Open: which build exists and works [f:inspira-x.build-descriptions-conflict]; the article text is now extracted (protocol and sample are facts) [f:pub-inspira-x-validation.training-protocol] [f:pub-inspira-x-validation.sample-composition], which closes the earlier gap [f:inspira-x.oq-inx-1]; application missing from the cabinet snapshot [f:inspira-x-patent.not-in-cabinet-snapshot].
 

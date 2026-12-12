@@ -1,5 +1,119 @@
 entity: arcanum12th-documents
 facts:
+- id: arcanum12th-documents.k-corpus-2026-12-12
+  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2504 findings (core 618,
+    raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources
+    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2504 findings (core 618,
+    raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources
+    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2504 (ядро 618,
+    сырьё 1886; статус записи proven 920, stated 1389, open 195; основа study-text 1449, own-text 1040, own-data 15), источников
+    799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.'
+  note: 'New version: the corner grew after the 2026-12-09 import (old: Knowledge corner arcanum12th-documents (standard 1.2,
+    content hub): 68 document records, 2...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at 52d1e4f; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8). The corner hub text still shows 2235 findings (knowledge/hub.md:24).'
+  supersedes: arcanum12th-documents.k-corpus@2026-12-09
+  origin: agent:2026-12-12
+- id: arcanum12th-documents.k-evidence-2026-12-12
+  claim: 'Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis
+    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: 'Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis
+    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1331, E1 1173; ядро 618 по уровню E0 380, E1 238, по основе study-text
+    308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'New version: the corner grew after the 2026-12-09 import (old: Findings of arcanum12th-documents by evidence level:
+    E0 1331, E1 904; core 618 by level E0...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at 52d1e4f; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: arcanum12th-documents.k-evidence@2026-12-09
+  origin: agent:2026-12-12
+- id: arcanum12th-documents.society-of-magi-en-truncated
+  claim: The English file of the school text 'The society of magi (a fragment of the artifacts course)' has 50 lines against
+    116 in the Russian file and ends with the sentence 'The content provided does not match the required format.', a machine-translation
+    refusal, not part of the text.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:50
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The English version of this school text is cut short and ends with a translation-tool error line; use the Russian
+    text.
+  say_ru: Английская версия этого текста школы обрезана и заканчивается строкой-ошибкой переводчика; опираться на русский
+    текст.
+  note: Line counts by wc at corner commit 52d1e4f (branch feat/knowledge-corner). Deep study 2026-12-12, chains group, verified.
+  supersedes: null
+  origin: agent:2026-12-12
+- id: arcanum12th-documents.gaia-proven-vs-cited-page
+  claim: The school text on adrenochrome (a fragment of the course 'The Art of Dreaming, the First Gate') says the Gaia hypothesis
+    'is currently proven'; the Wikipedia page it relies on calls it a supposition from 1970 that many scientists find weakly
+    supported and does not say it is proven.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:9
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The Gaia hypothesis is not proven; the school text overstates it.
+  say_ru: Гипотеза Геи не доказана; текст школы преувеличивает.
+  note: School line re-read at 52d1e4f; the outside page was read by a fetch tool in the deep study (readings + verify/src-19.yaml,
+    pass).
+  supersedes: null
+  origin: agent:2026-12-12
+- id: arcanum12th-documents.reimann-2017-numbers-misstated
+  claim: The school text 'Eleven or all twelve dimensions of your consciousness' says that in 2015 scientists modelled a cortex
+    column of 0.3 cubic millimetres after recording the activity of 14 thousand neurons; the 2017 paper it draws on (Reimann
+    et al., Frontiers in Computational Neuroscience) reports about 31,000 neurons and about 8 million connections in a model
+    reconstructed from data, and neither '14 thousand recorded' nor '0.3 mm3' appears in it.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:11
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The brain-model paper reports a reconstructed model of about 31,000 neurons, not 14,000 recorded neurons.
+  say_ru: В статье о модели мозга — реконструированная модель примерно из 31 000 нейронов, а не запись 14 000 нейронов.
+  note: School line re-read at 52d1e4f; paper read by a fetch tool in the deep study (verify/src-15.yaml, pass).
+  supersedes: null
+  origin: agent:2026-12-12
+- id: arcanum12th-documents.autonomic-text-kox-study-place
+  claim: The school course fragment on conscious control of the autonomic nervous system says 'American scientists' found
+    the cold-tolerance result; the 2014 PNAS endotoxin study it draws on was run at Radboud University Medical Centre, Nijmegen,
+    the Netherlands, as one randomised trial with 12 people per group and 10 days of training.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The 2014 study the text relies on was done in the Netherlands, in one small trial.
+  say_ru: Исследование 2014 года, на которое опирается текст, проведено в Нидерландах, в одном небольшом испытании.
+  note: School line re-read at 52d1e4f; paper read in the deep study (verify/src-09.yaml, pass).
+  supersedes: null
+  origin: agent:2026-12-12
+- id: arcanum12th-documents.autonomic-text-brown-fat-abstract
+  claim: The same school course fragment says scientists noted increased glucose uptake by brown adipose tissue; the abstract
+    of the 2018 NeuroImage paper it draws on says brown adipose tissue activation 'was unremarkable'. Only the abstract was
+    read.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:59
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The cited paper's abstract does not support the brown-fat statement.
+  say_ru: Аннотация цитируемой статьи не подтверждает фразу о буром жире.
+  note: School line re-read at 52d1e4f; abstract read in the deep study (verify/src-13.yaml, pass). Body text of the paper
+    not read.
+  supersedes: null
+  origin: agent:2026-12-12
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: arcanum12th-documents.k-corpus
   claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2235 findings (core 618,

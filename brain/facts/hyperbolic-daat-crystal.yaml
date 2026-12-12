@@ -622,6 +622,47 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP documents (campaign draft against study repository)
+- id: hyperbolic-daat-crystal.five-tests-unadjusted
+  claim: 'The statistical plan runs five tests each at an unadjusted alpha of 0.05: the Stage A primary contrast E1, the Stage
+    B primary H1, H7 (labelled hypothesis-generating), H9 and APSI (both labelled exploratory). If all five were independent
+    and every null true, the chance of at least one false positive would be 1 - 0.95^5 = 0.226.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/STATISTICAL_ANALYSIS_PLAN.md:149
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/STATISTICAL_ANALYSIS_PLAN.md:152
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/STATISTICAL_ANALYSIS_PLAN.md:153
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/STATISTICAL_ANALYSIS_PLAN.md:154
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/STATISTICAL_ANALYSIS_PLAN.md:116
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: Only the primary tests are meant to be confirmatory; a single hit among the other tests at 0.05 would be weak evidence.
+  say_ru: Подтверждающими задуманы только основные тесты; отдельная находка среди остальных при 0,05 — слабое свидетельство.
+  note: Lines read at research-hub 6a51575; 0.226 is arithmetic under an independence assumption. Deep study 2026-12-12, numbers
+    group, verified. No human data exists yet.
+  supersedes: null
+  origin: agent:2026-12-12
+- id: hyperbolic-daat-crystal.seed-field-396ut-computed
+  claim: 'The study''s corner records a computed, not measured, field at the seed position about 10 mm in front of the apex
+    coil: about 396 microtesla at 50 Hz, short-term, with a 2x50 W amplifier and 4 ohm coils (Biot-Savart on CAD geometry;
+    turn counts of the built coils not measured); the growth protocol''s continuous field within the PLA heating limit is
+    about 150 uT (4 ohm) or 165 uT (8 ohm).'
+  status: stated
+  source: sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/findings.yaml:2933
+  also:
+  - sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/findings.yaml:2937
+  - sources/research-hub/studies/hyperbolic-daat-crystal/knowledge/findings.yaml:8363
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: 'The ordinary magnetic field at the crystal seed is calculated, not measured: about 150 microtesla continuous, up
+    to about 396 briefly.'
+  say_ru: 'Обычное магнитное поле у затравки кристалла рассчитано, не измерено: около 150 мкТл непрерывно, кратковременно
+    до примерно 396.'
+  note: Lines read at research-hub 6a51575. Deep study 2026-12-12, outside group, verified. Related calculated values in hyperbolic-emitter-generator
+    facts.
+  supersedes: null
+  origin: agent:2026-12-12
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-daat-crystal.k-thesis
   claim: 'A DAAT crystal grown under the ASRP hyperbolic emitter and worn at its matching neuroendocrine centre (flagship:
