@@ -314,7 +314,7 @@ answer.
    a. Plasma: "7 donors, best single run 11 of 19, exact p 0.024, letter B fixed to channel 19, clotting not
       measured".
    b. Registration: drop "registered prior to data collection" for plasma and yeast, or give the dates.
-   c. Dream synchronisation: -22.6 % (not -33 %); x2.13 per recorded dream (x2.62 raw); 17 % to 27 % (not "100 %").
+   c. Dream synchronisation: -22.6 % (not -33 %); x2.13 per recorded dream (x2.62 raw).
    d. Induction paper: "11 dropped, 7 completed" (not "remaining 11").
    e. Forecasting: "R² 0.111 not reproduced from the printed rows"; "printed parts sum to 136; 22 of 158
       unaccounted"; school-site DOI EM9SF, not BKFHX.
@@ -335,8 +335,9 @@ answer.
     (`run/deep/planes3/repro-banchenko-dream-research.verify.yaml:47`), is no longer present (checked 2026-12-12); a
     full study clone remains in `run/deep/planes3/repro-global-forecasting-system/study_clone`. *Recommended:* delete
     study copies from the run folder after each run.
-11. **Import of verified candidate facts** (`run/deep/synth/*.facts.yaml`, none written yet). *Recommended:* import
-    only neutral items as `stated`, `external: no`, after a verifier who did not write them; nothing on owner topics.
+11. **Import of verified candidate facts** (`run/deep/synth/*.facts.yaml`). A first batch of 33 neutral facts was
+    imported afterwards in a separate commit (origin `agent:2026-12-12`, `external: no`); the rest is not written.
+    *Recommended:* import only neutral items, after a verifier who did not write them; nothing on owner topics.
 
 ## 5. Evidence plan: smallest next steps, in order
 
@@ -375,6 +376,7 @@ proposals, not results.
 - The companion summaries of the 8 statistics planes were never written; three plane files (landscape,
   science-shared-dreaming, number consistency) are not valid YAML and were read through their md and verify files.
 - Number consistency below rank 150 and 431 second-class translation pairs were checked by script only.
-- Nothing from this study has been written into `brain/`; this document is the only change.
+- When this document was written nothing was in `brain/`; the 33 neutral facts came in the next commit. The dream-sync
+  "17 % to 27 %" item was dropped: its verify entry failed (stats-banchenko-dream-research item 11).
 - The writer of this document did not re-run any script; it relied on the five digests, opened the underlying
   verify and integrate files where a line was unclear, and re-read a few repository lines.
