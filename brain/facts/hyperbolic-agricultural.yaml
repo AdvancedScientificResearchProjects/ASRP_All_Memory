@@ -427,6 +427,24 @@ facts:
   say_ru: Репозиторий сельскохозяйственного исследования открыт на GitHub.
   supersedes: null
   origin: agent:2026-11-20
+- id: hyperbolic-agricultural.own-article-read-as-not-circular
+  claim: 'The study''s knowledge corner reads ASRP article 10.66082/asrp-2026-003, which reports this same study''s plant
+    experiments and is called ''not an independent check'' in the study''s own argument file; yet all 20 findings drawn from
+    the review of that article are marked circular: ''no'' (shared authors yes, ASRP-affiliated yes, independent sources 0).'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1438
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:308
+  - sources/research-hub/studies/hyperbolic-agricultural/knowledge/sources.yaml:328
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The ASRP article about these plant experiments is the study's own write-up, not an outside confirmation.
+  say_ru: Статья ASRP об этих опытах с растениями — изложение самого исследования, а не внешнее подтверждение.
+  note: Count of 20 by the writer over findings.yaml (evidence source study-channel17-article-review) at research-hub 6a51575.
+    Deep study 2026-12-12, chains group, verified.
+  supersedes: null
+  origin: agent:2026-12-12
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-agricultural.k-thesis
   claim: The study is the design of a planned, still unexecuted 13-group randomized trial of hyperbolic-field exposure on

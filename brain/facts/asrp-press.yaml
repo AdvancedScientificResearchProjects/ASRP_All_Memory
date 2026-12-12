@@ -1,5 +1,44 @@
 entity: asrp-press
 facts:
+- id: asrp-press.k-corpus-2026-12-12
+  claim: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
+    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved
+    88; 190 before merging duplicates), 20 run records.'
+  status: stated
+  source: sources/press/knowledge/manifest.yaml:4
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
+    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved
+    88; 190 before merging duplicates), 20 run records.'
+  say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 28, выводов 822 (ядро 161, сырьё 661; статус
+    записи proven 411, stated 259, open 152; основа own-text 503, study-text 319), источников 184 (опознано 76, вероятно 20,
+    не опознано 88; до слияния дублей 190), записей прогонов 20.'
+  note: 'New version: the corner grew after the 2026-12-09 import (old: Knowledge corner press (standard 1.2, content hub):
+    23 document records, 483 findings (cor...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at a767ced; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8). The corner hub text still shows 483 findings, E0 384, E1 99 (knowledge/hub.md:18-19).'
+  supersedes: asrp-press.k-corpus@2026-12-09
+  origin: agent:2026-12-12
+- id: asrp-press.k-evidence-2026-12-12
+  claim: 'Findings of press by evidence level: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
+    68. In a content hub `proven` on own-text means only that the document says it.'
+  status: stated
+  source: sources/press/knowledge/README.md:1
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: 'Findings of press by evidence level: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
+    68. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы press по уровню опоры: E0 630, E1 192; ядро 161 по уровню E0 120, E1 41, по основе own-text 93, study-text
+    68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'New version: the corner grew after the 2026-12-09 import (old: Findings of press by evidence level: E0 384, E1 99;
+    core 152 by level E0 113, E1 39, by ba...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at a767ced; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: asrp-press.k-evidence@2026-12-09
+  origin: agent:2026-12-12
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: asrp-press.k-corpus
   claim: 'Knowledge corner press (standard 1.2, content hub): 23 document records, 483 findings (core 152, raw 331; record

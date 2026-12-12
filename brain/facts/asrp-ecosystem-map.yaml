@@ -182,6 +182,46 @@ facts:
   say_ru: Единая учётная запись для всех сервисов — заявление без доказательств.
   supersedes: null
   origin: agent:2026-11-20
+- id: asrp-ecosystem-map.k-corpus-2026-12-12
+  claim: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169;
+    record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable
+    34, unresolved 1; 52 before merging duplicates), 5 run records.'
+  status: stated
+  source: sources/ecosystem-map/knowledge/manifest.yaml:4
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169;
+    record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable
+    34, unresolved 1; 52 before merging duplicates), 5 run records.'
+  say_ru: 'Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб): записей документов 9, выводов 235 (ядро 66, сырьё 169;
+    статус записи proven 120, stated 100, open 15; основа own-text 135, study-text 100), источников 50 (опознано 15, вероятно
+    34, не опознано 1; до слияния дублей 52), записей прогонов 5.'
+  note: 'New version: the corner grew after the 2026-12-09 import (old: Knowledge corner ecosystem-map (standard 1.2, content
+    hub): 9 document records, 235 findin...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at a50652d; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: asrp-ecosystem-map.k-corpus@2026-12-09
+  origin: agent:2026-12-12
+- id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  claim: 'The ecosystem roadmap ticks the Hyperbolic Field Blood Plasma study as published; the roadmap''s own evidence list
+    grades that tick STATED and notes that whitepaper/README.md lists no plasma-study journal article or preprint. The same
+    list grades ''Agricultural field trials Day-4+: ongoing'' NOT VERIFIED, with no evidence on the page.'
+  status: stated
+  source: sources/ecosystem-map/docs/ROADMAP.md:91
+  also:
+  - sources/ecosystem-map/docs/ROADMAP.md:24
+  - sources/ecosystem-map/docs/ROADMAP.md:93
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.
+  say_ru: Отметка «опубликовано» у исследования плазмы в дорожной карте не подкреплена указанной статьёй или препринтом.
+  note: Lines read at ecosystem corner a50652d (branch feat/knowledge-corner; at the pinned submodule commit 63d1f1c the same
+    tick is ROADMAP.md:21 and the evidence row :63). Deep study 2026-12-12, owner group, verified. No plasma manuscript or
+    submission record exists (see hyperbolic-blood-plasma facts).
+  supersedes: null
+  origin: agent:2026-12-12
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: asrp-ecosystem-map.k-corpus
   claim: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169;

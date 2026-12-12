@@ -591,3 +591,17 @@ facts:
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
   note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not known
+- id: asrp-science.crossref-lookup-proposed-not-built
+  claim: The asrp.science platform roadmap proposal suggests one backend call lookupByDoi(doi) to the Crossref API to check
+    extracted article metadata; the API code (asrp.science-api-nest/src) contains no Crossref call.
+  status: proven
+  source: ext/asrp.science-core/docs/proposals/platform-vision-roadmap/README.md:31
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: Checking article DOIs against Crossref is proposed for asrp.science but not built.
+  say_ru: Проверка DOI статей по Crossref для asrp.science предложена, но не сделана.
+  note: Proposal read at asrp.science-core 331f033; search for 'crossref' and 'lookupByDoi' in asrp.science-api-nest/src at
+    c0fc87d returned no file (writer re-run 2026-12-12). Deep study 2026-12-12, owner group, verified.
+  supersedes: null
+  origin: agent:2026-12-12

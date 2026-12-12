@@ -19,6 +19,9 @@ Everything here is `stated` and `external: no`: an agent wrote it and another ag
 - Evidence levels of findings and of the core: [f:arcanum12th-documents.k-evidence]. No finding of this corpus is
   above E1, and every teaching is E0 by rule: `proven` on the school's own text means only "the document really says
   this", never "this is true".
+- Newer counts (2026-12-12, after the corner grew): [f:arcanum12th-documents.k-corpus-2026-12-12], evidence levels
+  [f:arcanum12th-documents.k-evidence-2026-12-12]. The English file of the society-of-magi text is cut short and ends
+  with a translation-tool error line [f:arcanum12th-documents.society-of-magi-en-truncated].
 - Hub claims: how many passed, how many failed and stay open, how many memory routes to the owner instead of keeping
   as facts [f:arcanum12th-documents.k-claims].
 

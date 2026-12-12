@@ -34,6 +34,8 @@ Since 2026-12-09 [f:asrp-ecosystem-map.k-corpus] the repository also carries a m
 outside sources. Memory holds only the top layer, all `stated` and `external: no`:
 - Document records, findings, record status, basis, sources and runs: [f:asrp-ecosystem-map.k-corpus];
   evidence levels: [f:asrp-ecosystem-map.k-evidence].
+- Newer count of run records (2026-12-12): [f:asrp-ecosystem-map.k-corpus-2026-12-12]. The roadmap's 'published' tick
+  for the plasma study has no listed article or preprint behind it [f:asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status].
 - Checks of the map's statements, by result (consistent, contradicted, unconfirmed, not comparable, not checked):
   [f:asrp-ecosystem-map.k-checks]. Money and legal-entity statements are left out by the corner's own rule.
 - Record-level links from the pages to research corners, by relation and target: [f:asrp-ecosystem-map.k-bridges].

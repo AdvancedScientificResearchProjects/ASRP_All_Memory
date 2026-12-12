@@ -167,3 +167,20 @@ facts:
   say_ru: PDF «Inspira_X» в репозитории документации — копии статьи о пилоте, а не презентация продукта.
   supersedes: null
   origin: agent:2026-11-20
+- id: pub-inspira-x-validation.percent-columns-two-formulas
+  claim: In the article, Table 1's percent column is the change divided by the before value (SpO2 3.8 / 94.2 = 4.03%), while
+    Table 3's percent column is the change divided by the midpoint of before and after (SpO2 3.2 / 95.4 = 3.35%; RR 4.8 /
+    15.0 = 32.00%; QoL 18.3 / 64.25 = 28.48%). The two tables are not comparable as printed.
+  status: proven
+  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:97
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:63
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The article computes its percent changes two different ways in two tables.
+  say_ru: В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
+  note: Arithmetic re-done by the writer at research-hub 6a51575. Deep study 2026-12-12, numbers group, verified. The Table
+    4 item of that group was not imported (an inference, not shown by the file).
+  supersedes: null
+  origin: agent:2026-12-12
