@@ -3726,6 +3726,27 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result'
+- from: global-forecasting-system
+  type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:692
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-gfs-forecast-match-without-accuracy'
+- from: hyperbolic-agricultural
+  type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:607
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-study-stages-stronger-than-studies'
+- from: hyperbolic-blood-plasma
+  type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:607
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-study-stages-stronger-than-studies'
 - from: hyperbolic-daat-crystal
   type: qualifies
   to: arcanum12th-documents
@@ -3764,6 +3785,13 @@
   note: 'from passing hub claim(s): c-crystal-eeg-two-works-overstated, c-gaia-conscious-planet, c-planet-wide-brain-sync'
 - from: research-hub
   type: qualifies
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:1273
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-gmsgfs-paper-dates-shared-doi-osf, c-grounded-in-own-publications, c-presented-as-sourced-does-not-hold'
+- from: research-hub
+  type: qualifies
   to: asrp-press
   source: sources/press/knowledge/claims.yaml:396
   status: stated
@@ -3788,6 +3816,14 @@
   note: 'from passing hub claim(s): c-time-as-medicine-stronger-than-studies'
 - from: research-hub
   type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:443
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-gfs-forecast-match-without-accuracy, c-gms-exchange-listed-active-design-only, c-science-journal-framing-beyond-record,
+    c-study-stages-stronger-than-studies'
+- from: research-hub
+  type: undermines
   to: asrp-press
   source: sources/press/knowledge/claims.yaml:1146
   status: stated
@@ -3807,6 +3843,13 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-lazar-reference-point'
+- from: uap-reverse-engineering
+  type: qualifies
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:767
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-uap-line-beyond-checks'
 - from: uap-reverse-engineering
   type: qualifies
   to: media-documents

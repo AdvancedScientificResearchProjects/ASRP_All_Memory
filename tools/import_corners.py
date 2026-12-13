@@ -347,7 +347,7 @@ def content_corner(slug: str, root: Path) -> dict:
         t_ru = (f"{slug} сверяет собственные утверждения репозитория с внешними источниками в {sum(chk.values())} "
                 f"выводах: {_cnt(chk)} (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.")
         facts.append(dict(id=f"{ent}.k-checks", claim=t, source=f"{prefix}/knowledge/README.md:1", say_en=t, say_ru=t_ru,
-                          note="Results: consistent · contradicted · unconfirmed · not_checked · not_comparable.", **base))
+                          note="Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).", **base))
     # hub claims
     cp = k / "claims.yaml"
     claims = yaml.load(cp.read_text(encoding="utf-8"), Loader=Y12)["claims"] if cp.exists() else []

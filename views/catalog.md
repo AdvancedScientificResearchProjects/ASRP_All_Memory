@@ -371,15 +371,15 @@
 | `ovsyannikova-banchenko-hypothesis-2026` | "The relationship between crystalline structures and biological systems: the… | 13 | active |
 | `time-as-medicine-article-2026` | "Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education… | 0 | unknown |
 | `ai-agents` | AI agents: from theory to living systems (course repo ai-agents-course, draft) | 3 | active |
-| `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 35 | active |
+| `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 36 | active |
 | `artifacts` | Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course) | 21 | active |
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
-| `asrp-ecosystem-map` | [ASRP Ecosystem map (self-portrait repository)](../pages/projects/asrp-ecosystem-map.md) | 20 | active |
+| `asrp-ecosystem-map` | [ASRP Ecosystem map (self-portrait repository)](../pages/projects/asrp-ecosystem-map.md) | 41 | active |
 | `asrp-deck-package-2026-06` | ASRP presentation package of 29 June 2026 (17 generated decks, EN and RU) | 6 | active |
 | `asrp-media-blockjam-interviews-2025` | ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07) | 2 | active |
 | `asrp-media-dubna-interview-2025` | ASRP.media article "Dubna against or together with Area S4..." (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09) | 6 | active |
 | `asrp-media-you-have-match-interview-2024` | ASRP.media conversation "You have match" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06) | 7 | active |
-| `media-documents` | [ASRP.media documents (articles and interviews; knowledge corner)](../pages/projects/media-documents.md) | 32 | active |
+| `media-documents` | [ASRP.media documents (articles and interviews; knowledge corner)](../pages/projects/media-documents.md) | 33 | active |
 | `pavlov-hyperbolic-fields-interview-2025` | ASRP.media interview "Hyperbolic fields and the pyramids of Giza" (2025-03-12) | 0 | active |
 | `asrp-media-interview-2023-karkotis` | ASRP.media interview with anthropologist Alexis Karkotis, "Anthropology of Dreams" (Ngöbe, Panama; 2023-03-27) | 6 | active |
 | `asrp-media-banchenko-uap-interview-2025` | ASRP.media interview with Denis Banchenko, "From the dark side of the Force to the light of knowledge of a new time" (2025-08-10) | 11 | active |
@@ -446,7 +446,7 @@
 | `extrasensory` | Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course) | 10 | active |
 | `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | unknown |
 | `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | active |
-| `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 25 | active |
+| `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 26 | active |
 | `press-2021-10-07-genetic-nutrition` | Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07) | 0 | active |
 | `press-mentions-archive-2021-2024` | Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item) | 22 | active |
 | `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |

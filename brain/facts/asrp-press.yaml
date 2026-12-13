@@ -81,16 +81,16 @@ facts:
   origin: agent:2026-12-13
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: asrp-press.k-corpus
-  claim: 'Knowledge corner press (standard 1.2, content hub): 23 document records, 483 findings (core 152, raw 331; record
-    status proven 243, stated 171, open 69; basis own-text 284, study-text 199), 138 sources (resolved 54, probable 10, unresolved
-    74; 144 before merging duplicates), 15 run records.'
+  claim: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
+    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved
+    88; 190 before merging duplicates), 20 run records.'
   source: sources/press/knowledge/manifest.yaml:4
-  say_en: 'Knowledge corner press (standard 1.2, content hub): 23 document records, 483 findings (core 152, raw 331; record
-    status proven 243, stated 171, open 69; basis own-text 284, study-text 199), 138 sources (resolved 54, probable 10, unresolved
-    74; 144 before merging duplicates), 15 run records.'
-  say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 23, выводов 483 (ядро 152, сырьё 331; статус
-    записи proven 243, stated 171, open 69; основа own-text 284, study-text 199), источников 138 (опознано 54, вероятно 10,
-    не опознано 74; до слияния дублей 144), записей прогонов 15.'
+  say_en: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
+    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved
+    88; 190 before merging duplicates), 20 run records.'
+  say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 28, выводов 822 (ядро 161, сырьё 661; статус
+    записи proven 411, stated 259, open 152; основа own-text 503, study-text 319), источников 184 (опознано 76, вероятно 20,
+    не опознано 88; до слияния дублей 190), записей прогонов 20.'
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
@@ -100,13 +100,13 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: asrp-press.k-evidence
-  claim: 'Findings of press by evidence level: E0 384, E1 99; core 152 by level E0 113, E1 39, by basis own-text 88, study-text
-    64. In a content hub `proven` on own-text means only that the document says it.'
+  claim: 'Findings of press by evidence level: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
+    68. In a content hub `proven` on own-text means only that the document says it.'
   source: sources/press/knowledge/README.md:1
-  say_en: 'Findings of press by evidence level: E0 384, E1 99; core 152 by level E0 113, E1 39, by basis own-text 88, study-text
-    64. In a content hub `proven` on own-text means only that the document says it.'
-  say_ru: 'Выводы press по уровню опоры: E0 384, E1 99; ядро 152 по уровню E0 113, E1 39, по основе own-text 88, study-text
-    64. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  say_en: 'Findings of press by evidence level: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
+    68. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы press по уровню опоры: E0 630, E1 192; ядро 161 по уровню E0 120, E1 41, по основе own-text 93, study-text
+    68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
   status: stated
   as_of: '2026-12-09'
@@ -115,18 +115,33 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: asrp-press.k-bridges
-  claim: 'Document records of press hold 33 links to research from 13 documents (relation same_topic 20, explains 6, qualifies
-    5, disputed_by 1, hypothesis_source 1; strength thematic 27, direct 6; target corners research-hub 33); document records
-    verified: pending 12, pass 11.'
+  claim: 'Document records of press hold 45 links to research from 17 documents (relation same_topic 24, explains 9, qualifies
+    9, disputed_by 2, hypothesis_source 1; strength thematic 35, direct 10; target corners research-hub 45); document records
+    verified: pending 17, pass 11.'
   source: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
-  say_en: 'Document records of press hold 33 links to research from 13 documents (relation same_topic 20, explains 6, qualifies
-    5, disputed_by 1, hypothesis_source 1; strength thematic 27, direct 6; target corners research-hub 33); document records
-    verified: pending 12, pass 11.'
-  say_ru: 'Записи документов press содержат связей с исследованиями 33 из 13 документов (отношение same_topic 20, explains
-    6, qualifies 5, disputed_by 1, hypothesis_source 1; сила thematic 27, direct 6; уголки-цели research-hub 33); проверка
-    записей документов: pending 12, pass 11.'
+  say_en: 'Document records of press hold 45 links to research from 17 documents (relation same_topic 24, explains 9, qualifies
+    9, disputed_by 2, hypothesis_source 1; strength thematic 35, direct 10; target corners research-hub 45); document records
+    verified: pending 17, pass 11.'
+  say_ru: 'Записи документов press содержат связей с исследованиями 45 из 17 документов (отношение same_topic 24, explains
+    9, qualifies 9, disputed_by 2, hypothesis_source 1; сила thematic 35, direct 10; уголки-цели research-hub 45); проверка
+    записей документов: pending 17, pass 11.'
   note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
     these record-level links stay in the corner.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: asrp-press.k-checks
+  claim: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8 (standard
+    1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  source: sources/press/knowledge/README.md:1
+  say_en: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8 (standard
+    1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  say_ru: 'press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, partly 8 (стандарт
+    1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+  note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
   status: stated
   as_of: '2026-12-09'
   checked: '2026-12-09'

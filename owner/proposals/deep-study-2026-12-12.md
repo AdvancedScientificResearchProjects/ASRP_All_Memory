@@ -613,9 +613,13 @@ item here: the owner decided to leave that wording as it is.
    half" and "no source read". Done on 2026-12-13: 16 passed "partly" verdicts that had no check record are now
    recorded as claim-check findings (school 7, of them 5 placed by hand and 2 on minimal findings, `K/school` commit
    09e7062; ecosystem 9, commits facc94c and 7107d1e), still stored as "unconfirmed" with a partly note; memory took
-   the new counts (`brain/facts/arcanum12th-documents.yaml`, `asrp-ecosystem-map.yaml`, `k-checks`). Still open: the
-   result value itself. *Recommended:* yes, by an ADR amending standard 1.2 (schema changes go through ADR), then
-   re-run the idempotent import.
+   the new counts (`brain/facts/arcanum12th-documents.yaml`, `asrp-ecosystem-map.yaml`, `k-checks`). The result
+   value itself is amendment A13 of ADR-0008 (memory pull request 17). The owner agreed to the migration on
+   2026-12-13: 211 check records now carry `check.result: partly` with the kind of difference confirmed per record by
+   a reviewer (school 143, media 50, press 8, ecosystem 10; corner commits c1dba37, cd0bacd, 4e3b4d2, 90c2048); 2
+   school records were left as "unconfirmed" because their notes do not describe a partial match. Memory re-imported
+   the four corners in one run; that run also brought in the 20 passing hub claims of the ecosystem corner
+   (`brain/facts/asrp-ecosystem-map.yaml`, all `stated`, `external: no`). Still open: merging pull request 17.
 6. **Metadata corrections of sources not yet applied** (readers proposed, verifiers did not rule): school 178 notes,
    51 open attributions, 32 passed items with no place (`run/deep/integrate/school/out/open.yaml:2`, `:616`, `:782`;
    25 since the 7 partly items were placed, `K/school/knowledge/runs/run-arcanum12th-documents-1101.yaml:162`);

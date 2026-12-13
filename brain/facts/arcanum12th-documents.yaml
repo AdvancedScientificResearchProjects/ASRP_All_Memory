@@ -176,16 +176,16 @@ facts:
   origin: agent:2026-12-13
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: arcanum12th-documents.k-corpus
-  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2235 findings (core 618,
-    raw 1617; record status proven 920, stated 1120, open 195; basis study-text 1180, own-text 1040, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 63 run records.'
+  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
+    raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
+    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
   source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
-  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2235 findings (core 618,
-    raw 1617; record status proven 920, stated 1120, open 195; basis study-text 1180, own-text 1040, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 63 run records.'
-  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2235 (ядро 618,
-    сырьё 1617; статус записи proven 920, stated 1120, open 195; основа study-text 1180, own-text 1040, own-data 15), источников
-    799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 63.'
+  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
+    raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
+    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618,
+    сырьё 1895; статус записи proven 920, stated 1398, open 195; основа study-text 1457, own-text 1041, own-data 15), источников
+    799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.'
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
@@ -195,12 +195,12 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: arcanum12th-documents.k-evidence
-  claim: 'Findings of arcanum12th-documents by evidence level: E0 1331, E1 904; core 618 by level E0 380, E1 238, by basis
+  claim: 'Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis
     study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
   source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
-  say_en: 'Findings of arcanum12th-documents by evidence level: E0 1331, E1 904; core 618 by level E0 380, E1 238, by basis
+  say_en: 'Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis
     study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
-  say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1331, E1 904; ядро 618 по уровню E0 380, E1 238, по основе study-text
+  say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1332, E1 1181; ядро 618 по уровню E0 380, E1 238, по основе study-text
     308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
   status: stated
@@ -223,6 +223,23 @@ facts:
     12, global-forecasting-system 3, hyperbolic-blood-plasma 1); проверка записей документов: pass 35, pending 21, none 12.'
   note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
     these record-level links stay in the corner.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: arcanum12th-documents.k-checks
+  claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
+    consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
+    are not recorded.'
+  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  say_en: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
+    consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
+    are not recorded.'
+  say_ru: 'arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: partly
+    143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+  note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
   status: stated
   as_of: '2026-12-09'
   checked: '2026-12-09'
