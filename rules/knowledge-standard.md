@@ -191,7 +191,8 @@ premises:
 - `links_internal.relation` *(1.2)*: continues · part_of_series · cites · repeats_idea · contradicts · expands ·
   *(A6)* related; `links_research.relation`: explains · hypothesis_source · supports · undermines · qualifies ·
   same_topic · *(A6)* disputed_by; `links_code.relation` *(A6)*: confirmed_by · contradicted_by · undecided
-- `check.result` *(1.2 A11)*: consistent · contradicted · unconfirmed · not_checked · not_comparable
+- `check.result` *(1.2 A11)*: consistent · contradicted · unconfirmed · not_checked · not_comparable · *(A13)* partly;
+  `check.difference` *(A13, required with partly)*: strength · scope · number · population · missing-caveat · wrong-work
 - `design`: rct · cohort · case-control · case-series · case · observational · simulation ·
   literature-review · expert-opinion · theoretical · n/a
 
@@ -379,7 +380,8 @@ the name stands at the locator; for `resolution: resolved` that the identified w
 
 **Checker rules 1.2:** K17 documents (path, `rests_on`) · K18 `links_internal` · K19 `links_research` and `same_as`
 (resolved with `--corners`; `direct` needs a local `finding`) · K20 `own-text` and `self` · K21 levels of
-non-empirical types · K22 chain (ASRP research enters as `explains`) · K23 attribution and resolution · K24 manifest.
+non-empirical types · K22 chain (ASRP research enters as `explains`) · K23 attribution and resolution · K24 manifest ·
+K25 `partly` check (A13).
 
 ### 13.1 Amendments after first use (2026-12-09, ADR-0008 §Amendments)
 
@@ -422,3 +424,15 @@ They are closed here; numbering follows the ADR.
   Finding `as_of` may be `YYYY`, `YYYY-MM`, `YYYY-Qn` or a date (the precision of the source).
 - **A12 debate tag and run documents.** A record changed after a recorded debate carries `debate: {id, at, note}`
   (finding, document, or one `links_internal` entry). A verify run may list per-document results in `documents`.
+
+### 13.2 Amendment after source checks (2026-12-12, ADR-0008 A13)
+
+- **A13 `partly`.** `check.result: partly` — the source was read and says something weaker, narrower or with a
+  different number than the text. It needs `check.difference`, a non-empty list of strength (more cautious: associated,
+  not causes) · scope (narrower or broader) · number (another number, period or unit) · population (another sample) ·
+  missing-caveat (the text drops the source's caveat) · wrong-work (said, but in another work than the one named); the
+  words on what differs stay in `verification.notes` or `scope_en/ru`. `difference` with any other result is an error.
+  Only `consistent` counts as confirmation: a `partly` check is never `proven` (K25) and never raises the checked finding
+  to `proven`; the checked finding's scope or notes name the verdict and the check id (verifier's duty). Old records
+  (`unconfirmed` with "partly" in a note) still pass; `tools/migrate_partly.py` converts them in a separate step, dry
+  run by default, writing only kinds a verifier confirmed (`--kinds`).
