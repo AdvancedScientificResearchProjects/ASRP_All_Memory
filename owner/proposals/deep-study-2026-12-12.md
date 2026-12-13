@@ -44,6 +44,11 @@ DAAT сам называет испытание с плацебо, где эфф
 Где именно ошибка (исследование, старая страница, сайт, маркетинговая страница, наша проверка) — помечено у каждого
 пункта.
 
+Также в разделе 3: адрес OSF у DAAT ведёт на аккаунт без публичных регистраций (скрытая или отложенная запись не исключена);
+проценты в таблицах статьи Inspira-X считаются по-разному, «19,11 %» не сходится; 18 из 19 циклов цитирования — внутри
+8 текстов школы без внешнего корня; на сайте школы для двух статей стоит один и тот же OSF-идентификатор; два сломанных
+перевода; 12 публичных текстов о ненаписанном как о готовом.
+
 Где мы сами были слишком строги (раздел 1). Первый проверяющий был прав в 19 из 27 расхождений со слепой
 перепроверкой (по дрейфу — в 13 из 17), так что «согласие 72 %» его недооценивает; писатели дрейфа ошиблись в
 130 из 484 переходов; два «механизма» критиков по плазме («пропущенная сегментация», «41 % — артефакт кодирования»)
@@ -274,14 +279,15 @@ it, or a script recomputes it; none of this says any treatment, device or foreca
     the checked known-gaps lists accurate (`run/code/school.md:95-96`). Limit: test files were not run, Art/Tech CI does not
     run, no production use is shown.
 19. **Sources rarely contradicted.** Where a cited source could be opened, 15 of 426 judged attributions (3.5 %) are
-    contradicted; press 0 of 18, ecosystem 0 of 35; the red team overturned none of 156 "supported"
-    (`run/deep/synth/sources.md:32-34`, `:113`). Many citations match exact details (Kox 2014, the Docling API, jambonz
-    verbs, LM Studio documentation). All 15 courses (223 lessons, all with text) state their own boundary: not medical, no
+    contradicted; press 0 of 18, ecosystem 0 of 35; the red team overturned none of 156 "supported" to "contradicted" (39 were lowered to "partly")
+    (`run/deep/synth/sources.md:32-34`, `:113`). Many citations match exact details (Kox 2014, the Docling API, LM Studio documentation: 10 supported,
+    6 partly, 0 contradicted; the jambonz verbs match but the list omits some, so that item is "partly"). All 15 courses (223 lessons, all with text) state their own boundary: not medical, no
     guaranteed result (`run/deep/planes/courses.verify.yaml:22-24`). Limit: "partly" (253) outnumbers "supported" (158).
 20. **Topics are not fringe by construction.** Lucid dreaming is trainable at modest rates (16.5 % of mornings in the
     field, 14-27 % signal-verified in the lab); inter-brain synchrony during joint tasks is meta-analytically established;
     exposing seeds or yeast to a weak ordinary field is an ordinary experiment; the hub already holds much of the
-    sceptical literature, for example the registered 37,836-trial test at chance (`run/deep/synth/outside.md` items 2.3,
+    sceptical literature, for example the registered 37,836-trial test at chance (several of the strongest nulls are still
+    missing from its lists, see 4.4; its reading folders also hold favourable meta-analyses) (`run/deep/synth/outside.md` items 2.3,
     2.5, 3.5, 6.x; `RH/studies/global-forecasting-system/knowledge/files/kekecs2023/paper.txt:859`).
 
 **Reasonable, testable leads (leads, not effects)**
