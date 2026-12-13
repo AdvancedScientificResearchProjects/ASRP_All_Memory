@@ -734,6 +734,24 @@ facts:
   say_ru: Внутренний репозиторий; обновление 20 ноября 2026 г. — только правка формулировок.
   supersedes: null
   origin: agent:2026-11-20
+- id: asrp-art.study-nulls-valid-question-b-gated
+  claim: The axionetic-art study front page says no experimental data, ethics approval, preregistration or replication exist
+    and human research is blocked; it states that null, confounded and non-replicating outcomes are valid scientific findings;
+    its study guide puts Question B (creator-viewer association) only after Question A is supported.
+  status: proven
+  source: sources/research-hub/studies/axionetic-art/README.md:31
+  also:
+  - sources/research-hub/studies/axionetic-art/README.md:78
+  - sources/research-hub/studies/axionetic-art/guide/STUDY.md:51
+  as_of: '2026-11-20'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: The art study has no data yet and says in advance that a null result counts.
+  say_ru: У исследования искусства пока нет данных, и оно заранее признаёт нулевой результат значимым.
+  note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
+    (study-axionetic-art s1, s2, s4).'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: asrp-art.k-thesis
   claim: An artwork can induce, or correlate in independent viewers with, a partial reproduction of measurable parameters

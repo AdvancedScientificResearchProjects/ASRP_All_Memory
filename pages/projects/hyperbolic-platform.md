@@ -3,7 +3,7 @@ id: hyperbolic-platform
 kind: project
 title: "Hyperbolic Field Platform study (umbrella)"
 status: draft
-updated: 2026-11-20
+updated: 2026-12-13
 ---
 
 # Hyperbolic Field Platform (theory umbrella)
@@ -24,6 +24,7 @@ Created to stop readers rebuilding the connections between the plasma, yeast, pl
 
 ## Honest status
 - **Proven:** theory and synthesis only [f:hyperbolic-platform.s-plt-1].
+- **Proven (own limits):** the study calls cross-substrate convergence a claim, not a meta-analysed result, and lists nine of its own inconsistencies [f:hyperbolic-platform.convergence-marked-claim].
 - **Stated:** plasma effect "reproduced" by one operator (not independent) [f:hyperbolic-platform.s-plt-2]; yeast CH17 gain preliminary [f:hyperbolic-platform.s-plt-3].
 - **Open:** examination stage and DOI checks [f:hyperbolic-platform.s-plt-6]; "holder = company" wording versus individual applicants [f:hyperbolic-platform.oq-plt-2]; patent scope in synthesis versus metadata [f:hyperbolic-platform.oq-plt-3]; OSF ids [f:hyperbolic-field.osf-jgt3h-attribution].
 

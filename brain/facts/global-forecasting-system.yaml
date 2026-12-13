@@ -264,6 +264,24 @@ facts:
   say_ru: Ряд внешних источников процитирован в статьях ASRP о прогнозировании ради того, чего в них нет.
   supersedes: null
   origin: agent:2026-11-21
+- id: global-forecasting-system.adversarial-passes-narrowed
+  claim: 'The study records that all 4 adversarial passes of its code-and-server check (220 repositories, 2026-08-11) narrowed
+    or partly refuted a headline finding: none was wrong in substance, each was overstated in scope; the guide then lists
+    the corrections the study made to itself.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/README.md:43
+  also:
+  - sources/research-hub/studies/global-forecasting-system/guide/EVIDENCE.md:38
+  - sources/research-hub/studies/global-forecasting-system/guide/EVIDENCE.md:56
+  as_of: '2026-11-20'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: The forecasting study attacked its own headline findings four times and narrowed each one.
+  say_ru: Исследование прогнозирования четыре раза атаковало свои главные выводы и каждый сузило.
+  note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
+    (study-global-forecasting-system S04). The passes were agent runs, not an outside party.'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: global-forecasting-system.k-thesis
   claim: 'The Global Forecasting System Study is a hub that studies the Global Forecasting System as an object. It records

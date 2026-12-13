@@ -171,6 +171,24 @@ facts:
     а не результаты.
   supersedes: null
   origin: agent:2026-11-20
+- id: hyperbolic-platform.convergence-marked-claim
+  claim: The platform study marks cross-substrate convergence, its central argument, as "a claim of the platform, not an independently
+    meta-analysed result", and its guide lists nine inconsistencies inside the repository under the note "None of these is
+    fixed here; source files are untouched."
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-platform/README.md:111
+  also:
+  - sources/research-hub/studies/hyperbolic-platform/guide/OPEN.md:22
+  - sources/research-hub/studies/hyperbolic-platform/guide/OPEN.md:34
+  as_of: '2026-11-20'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: The platform study calls its own central argument a claim, not a shown result.
+  say_ru: Исследование платформы само называет свой главный аргумент утверждением, а не показанным результатом.
+  note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
+    (study-hyperbolic-platform s3, s5).'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-platform.k-thesis
   claim: One H-field intervention, described in the T+/T0/T- three-dimensional-time formalism, shifts the kinetics of biological
