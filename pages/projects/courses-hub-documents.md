@@ -45,4 +45,4 @@ Everything here is `stated` and `external: no`.
 - [[arcanum12th-education]]
 
 ## Leads to
-- [[education]] - the direction.
+- [[arcanum12th-education]] - the school the courses belong to.
