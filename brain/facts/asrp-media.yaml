@@ -501,6 +501,23 @@ facts:
   say_ru: В медиа-архиве 29 статей на английском и русском.
   supersedes: null
   origin: agent:whole-2026-11-20
+- id: asrp-media.repo-migrated-documents-29-en-ru-only-v2
+  claim: Media articles were migrated into the asrp.media-documents repo as 29 documents with content.en.md, content.ru.md
+    and metadata.yaml each, EN and RU only; the 'About us' mention pages are kept separately in the GitHub repository
+    ASRP_ASRP.press_Documents (renamed on 2026-12-13 from asrp.press; the submodule path stays sources/press).
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  also:
+  - sources/website-content/media/README.md:30-32
+  - sources/website-content/media/migration-skipped.md:12-20
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: ok
+  say_en: The media archive holds 29 articles in English and Russian.
+  say_ru: В медиа-архиве 29 статей на английском и русском.
+  supersedes: asrp-media.migrated-documents-29-en-ru-only@2026-11-20
+  origin: agent:2026-12-13
+  note: 'Source form: schema allows a URL source for proven only when the fact id contains ".repo-" (check.py); the rename is visible via gh api repos/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents -q .full_name (returns the new name; old name redirects). Counts (29, EN/RU only) are unchanged from the superseded fact and come from the README in also.'
 - id: asrp-media.press-archive-24-live-5-not-found
   claim: The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full text, 6 metadata-only) and 5 not
     found by the 2026-07-10 web-search pass; outlet names and dates come from the original articles.
