@@ -1,0 +1,422 @@
+entity: courses-hub-documents
+facts:
+# --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- id: courses-hub-documents.k-corpus
+  claim: 'Knowledge corner courses-hub (standard 1.2, content hub): 5 document records, 80 findings (core 0, raw 80; record
+    status proven 62, stated 12, open 6; basis own-data 35, own-text 32, study-text 13), 18 sources (resolved 4, probable
+    8, unresolved 6; 18 before merging duplicates), 4 run records.'
+  source: sources/courses-hub/knowledge/manifest.yaml:4
+  say_en: 'Knowledge corner courses-hub (standard 1.2, content hub): 5 document records, 80 findings (core 0, raw 80; record
+    status proven 62, stated 12, open 6; basis own-data 35, own-text 32, study-text 13), 18 sources (resolved 4, probable
+    8, unresolved 6; 18 before merging duplicates), 4 run records.'
+  say_ru: 'Уголок знаний courses-hub (стандарт 1.2, контент-хаб): записей документов 5, выводов 80 (ядро 0, сырьё 80; статус
+    записи proven 62, stated 12, open 6; основа own-data 35, own-text 32, study-text 13), источников 18 (опознано 4, вероятно
+    8, не опознано 6; до слияния дублей 18), записей прогонов 4.'
+  note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
+    and agent-verified (ADR-0006 D8).
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.k-evidence
+  claim: 'Findings of courses-hub by evidence level: E0 27, E1 53; core 0 by level , by basis . In a content hub `proven`
+    on own-text means only that the document says it.'
+  source: sources/courses-hub/knowledge/README.md:1
+  say_en: 'Findings of courses-hub by evidence level: E0 27, E1 53; core 0 by level , by basis . In a content hub `proven`
+    on own-text means only that the document says it.'
+  say_ru: 'Выводы courses-hub по уровню опоры: E0 27, E1 53; ядро 0 по уровню , по основе . В контент-хабе `proven` у собственного
+    текста значит лишь: документ это говорит.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.k-bridges
+  claim: 'Document records of courses-hub hold 1 links to research from 1 documents (relation same_topic 1; strength thematic
+    1; target corners research-hub 1); document records verified: pending 5.'
+  source: sources/courses-hub/knowledge/documents/b01-course-format-inventory.yaml:1
+  say_en: 'Document records of courses-hub hold 1 links to research from 1 documents (relation same_topic 1; strength thematic
+    1; target corners research-hub 1); document records verified: pending 5.'
+  say_ru: 'Записи документов courses-hub содержат связей с исследованиями 1 из 1 документов (отношение same_topic 1; сила
+    thematic 1; уголки-цели research-hub 1); проверка записей документов: pending 5.'
+  note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+    these record-level links stay in the corner.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.k-claims
+  claim: 'Hub claim registry of courses-hub: 18 claims; 17 passed the semantic check by a second agent, 1 failed and stay
+    open; memory holds 17 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).'
+  source: sources/courses-hub/knowledge/claims.yaml:1
+  say_en: 'Hub claim registry of courses-hub: 18 claims; 17 passed the semantic check by a second agent, 1 failed and stay
+    open; memory holds 17 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).'
+  say_ru: 'Реестр утверждений хаба courses-hub: утверждений 18; смысловую проверку вторым агентом прошли 17, не прошли 1 (остаются
+    open); в памяти фактами — 17, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).'
+  note: Open (failed) claims are leads, not findings; they are never imported.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-hub-aggregates-fifteen-courses
+  claim: 'The hub''s README and passport agree on what the hub is: an aggregator of 15 school course repositories attached
+    as git submodules under courses/, one hub entry in memory instead of 15.'
+  source: sources/courses-hub/knowledge/claims.yaml:9
+  say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): The hub''s
+    README and passport agree on what the hub is: an aggregator of 15 school course repositories attached as git submodules
+    under courses/, one hub entry in memory instead of 15.'
+  say_ru: 'Утверждение о корпусе courses-hub (shared-statement; записал один агент, подтвердил другой): README и паспорт хаба
+    согласны в том, что такое хаб: агрегатор 15 репозиториев курсов школы, подключённых git-субмодулями в courses/, — одна
+    запись в памяти вместо 15.'
+  note: Hub claim courses-hub:c-hub-aggregates-fifteen-courses (3 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-hub-passport-consistent
+  claim: 'README and metadata.yaml give the same passport: status active, classification INTERNAL, mounted in the memory repository
+    at sources/courses-hub.'
+  source: sources/courses-hub/knowledge/claims.yaml:44
+  say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): README and
+    metadata.yaml give the same passport: status active, classification INTERNAL, mounted in the memory repository at sources/courses-hub.'
+  say_ru: 'Утверждение о корпусе courses-hub (shared-statement; записал один агент, подтвердил другой): README и metadata.yaml
+    дают один паспорт: статус active, классификация INTERNAL, подключение к репозиторию памяти в sources/courses-hub.'
+  note: Hub claim courses-hub:c-hub-passport-consistent (3 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-local-hook-is-the-only-gate
+  claim: Course validation runs only as a local pre-commit hook calling course-kit on changed course folders, because CI is
+    down organisation-wide; by the README's own account it skips courses that are not checked out and v1 courses, and the
+    format spec of 2026-09-06 says course-kit then parsed YAML with regular expressions without applying its schemas.
+  source: sources/courses-hub/knowledge/claims.yaml:111
+  say_en: 'Statement about the courses-hub corpus (basis; written by one agent, passed by another): Course validation runs
+    only as a local pre-commit hook calling course-kit on changed course folders, because CI is down organisation-wide; by
+    the README''s own account it skips courses that are not checked out and v1 courses, and the format spec of 2026-09-06
+    says course-kit then parsed YAML with regular expressions without applying its schemas.'
+  say_ru: 'Утверждение о корпусе courses-hub (основа; записал один агент, подтвердил другой): Проверка курсов идёт только
+    локальным pre-commit хуком, вызывающим course-kit на изменённых папках курсов, потому что CI в организации не работает;
+    по словам самого README, он пропускает невыкачанные курсы и курсы v1, а спецификация формата от 2026-09-06 говорит, что
+    course-kit тогда разбирал YAML регулярными выражениями, не применяя схемы.'
+  note: Hub claim courses-hub:c-local-hook-is-the-only-gate (6 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-hub-docs-make-no-effect-claims
+  claim: None of the five extracted hub documents states an effect of any course on health, abilities or learning results;
+    the format spec only plans fields for it (evidence_policy source_first / author_model / mixed, a safety_note, outcomes,
+    a lab safety_class).
+  source: sources/courses-hub/knowledge/claims.yaml:162
+  say_en: 'Statement about the courses-hub corpus (gap; written by one agent, passed by another): None of the five extracted
+    hub documents states an effect of any course on health, abilities or learning results; the format spec only plans fields
+    for it (evidence_policy source_first / author_model / mixed, a safety_note, outcomes, a lab safety_class).'
+  say_ru: 'Утверждение о корпусе courses-hub (пробел; записал один агент, подтвердил другой): Ни один из пяти извлечённых
+    документов хаба не заявляет влияния какого-либо курса на здоровье, способности или результаты обучения; спецификация формата
+    лишь планирует поля для этого (evidence_policy source_first / author_model / mixed, safety_note, outcomes, safety_class
+    лабораторных).'
+  note: Hub claim courses-hub:c-hub-docs-make-no-effect-claims (3 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-extrasensory-effect-traces-unread
+  claim: 'The hub documents show only traces of what the extrasensory course claims: a disclaimer that it is ''an author''s
+    system of perception development'' in 15 of 24 lessons, and a lesson ''scientific context'' note linking sleep, hydration,
+    breathing and oxygenation to stable attention, both cut off in the inventory; what the lessons claim and on what sources
+    is not recorded yet.'
+  source: sources/courses-hub/knowledge/claims.yaml:201
+  say_en: 'Statement about the courses-hub corpus (gap; written by one agent, passed by another): The hub documents show only
+    traces of what the extrasensory course claims: a disclaimer that it is ''an author''s system of perception development''
+    in 15 of 24 lessons, and a lesson ''scientific context'' note linking sleep, hydration, breathing and oxygenation to stable
+    attention, both cut off in the inventory; what the lessons claim and on what sources is not recorded yet.'
+  say_ru: 'Утверждение о корпусе courses-hub (пробел; записал один агент, подтвердил другой): Документы хаба показывают лишь
+    следы того, что заявляет курс extrasensory: дисклеймер «авторская система развития восприятия» в 15 из 24 уроков и примечание
+    урока «научный контекст», связывающее сон, гидратацию, дыхание и оксигенацию с устойчивостью внимания; оба обрезаны в
+    инвентаризации. Что и на каких источниках утверждают уроки, ещё не записано.'
+  note: Hub claim courses-hub:c-extrasensory-effect-traces-unread (3 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-format-work-rests-on-three-of-fifteen
+  claim: The format work of the hub rests on three of the 15 courses (embedded-systems, uap-reverse-engineering, extrasensory),
+    measured at the pins of 2026-09-06; the spec is titled for all ASRP courses and leaves the other twelve to a later stage.
+  source: sources/courses-hub/knowledge/claims.yaml:237
+  say_en: 'Statement about the courses-hub corpus (basis; written by one agent, passed by another): The format work of the
+    hub rests on three of the 15 courses (embedded-systems, uap-reverse-engineering, extrasensory), measured at the pins of
+    2026-09-06; the spec is titled for all ASRP courses and leaves the other twelve to a later stage.'
+  say_ru: 'Утверждение о корпусе courses-hub (основа; записал один агент, подтвердил другой): Работа над форматом в хабе опирается
+    на три курса из 15 (embedded-systems, uap-reverse-engineering, extrasensory), измеренные на закреплениях 2026-09-06; спецификация
+    озаглавлена для всех курсов ASRP и оставляет остальные двенадцать на потом.'
+  note: Hub claim courses-hub:c-format-work-rests-on-three-of-fifteen (2 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-everything-is-draft
+  claim: 'Everything the hub describes is at draft stage: all 88 status fields in the three inspected courses say draft (the
+    inventory''s 85 module and lesson files plus three course.yaml), no file uses review or published; the format spec calls
+    itself a draft proposal and its proof-of-concept linter a quarantine.'
+  source: sources/courses-hub/knowledge/claims.yaml:269
+  say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): Everything
+    the hub describes is at draft stage: all 88 status fields in the three inspected courses say draft (the inventory''s 85
+    module and lesson files plus three course.yaml), no file uses review or published; the format spec calls itself a draft
+    proposal and its proof-of-concept linter a quarantine.'
+  say_ru: 'Утверждение о корпусе courses-hub (shared-statement; записал один агент, подтвердил другой): Всё, что описывает
+    хаб, — на стадии черновика: все 88 полей status в трёх осмотренных курсах равны draft (85 файлов модулей и уроков по инвентаризации
+    плюс три course.yaml), review и published не использует никто; спецификация называет себя черновиком-предложением, а свой
+    линтер-прототип — карантином.'
+  note: Hub claim courses-hub:c-everything-is-draft (4 member findings; verified by agent:opus:run-courses-hub-0702). A statement
+    about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-embedded-lessons-written-assessment-planned
+  claim: 'In the embedded-systems course the lessons are written and fully indexed, but the assessed parts are planned only:
+    the syllabus promises 16 weeks, 24 graded labs, 4 problem sets, a midterm and a final oral exam while labs, exams and
+    assignments hold only a README; 23 lessons have no lesson.yaml and modules 14-15 no module content.md.'
+  source: sources/courses-hub/knowledge/claims.yaml:311
+  say_en: 'Statement about the courses-hub corpus (written-vs-planned; written by one agent, passed by another): In the embedded-systems
+    course the lessons are written and fully indexed, but the assessed parts are planned only: the syllabus promises 16 weeks,
+    24 graded labs, 4 problem sets, a midterm and a final oral exam while labs, exams and assignments hold only a README;
+    23 lessons have no lesson.yaml and modules 14-15 no module content.md.'
+  say_ru: 'Утверждение о корпусе courses-hub (written-vs-planned; записал один агент, подтвердил другой): В курсе embedded-systems
+    уроки написаны и полностью проиндексированы, но оцениваемые части только запланированы: силлабус обещает 16 недель, 24
+    оцениваемые лабораторные, 4 набора задач, промежуточный и устный итоговый экзамены, а в labs, exams и assignments лежит
+    только README; у 23 уроков нет lesson.yaml, у модулей 14-15 — content.md модуля.'
+  note: Hub claim courses-hub:c-embedded-lessons-written-assessment-planned (6 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-extrasensory-library-dwarfs-course-text
+  claim: 'In the extrasensory repository the written course is a small part next to a stored research library: lesson modules
+    take 660 KB of 454 MB, 78 PDFs (447 MB) sit in knowledge/research/areas, six private-only folders (197 MB) hold material
+    with distribution limits, and across the three courses only one of 79 PDFs is in Git LFS.'
+  source: sources/courses-hub/knowledge/claims.yaml:364
+  say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): In the extrasensory
+    repository the written course is a small part next to a stored research library: lesson modules take 660 KB of 454 MB,
+    78 PDFs (447 MB) sit in knowledge/research/areas, six private-only folders (197 MB) hold material with distribution limits,
+    and across the three courses only one of 79 PDFs is in Git LFS.'
+  say_ru: 'Утверждение о корпусе courses-hub (shared-statement; записал один агент, подтвердил другой): В репозитории extrasensory
+    написанный курс — малая часть рядом с хранимой библиотекой исследований: модули уроков занимают 660 КБ из 454 МБ, 78 PDF
+    (447 МБ) лежат в knowledge/research/areas, шесть папок private-only (197 МБ) содержат материалы с ограничением распространения,
+    а из 79 PDF трёх курсов в Git LFS только один.'
+  note: Hub claim courses-hub:c-extrasensory-library-dwarfs-course-text (4 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-metadata-in-sidecar-yaml
+  claim: No Markdown file of the three inspected courses has YAML front-matter; all metadata sits in sidecar YAML, and the
+    spec keeps identity there on purpose (a write-back into front-matter would change author text); the owner's notes later
+    cancelled the spec's front-matter contract.
+  source: sources/courses-hub/knowledge/claims.yaml:405
+  say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): No Markdown
+    file of the three inspected courses has YAML front-matter; all metadata sits in sidecar YAML, and the spec keeps identity
+    there on purpose (a write-back into front-matter would change author text); the owner''s notes later cancelled the spec''s
+    front-matter contract.'
+  say_ru: 'Утверждение о корпусе courses-hub (shared-statement; записал один агент, подтвердил другой): Ни в одном Markdown-файле
+    трёх осмотренных курсов нет YAML front-matter; все метаданные — в sidecar-YAML, и спецификация намеренно держит идентичность
+    там (запись в front-matter меняла бы авторский текст); позднее замечания владельца отменили контракт front-matter в спецификации.'
+  note: Hub claim courses-hub:c-metadata-in-sidecar-yaml (4 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-spec-restates-inventory-figures-with-shifts
+  claim: 'The spec carries the inventory''s content figures over, but not always as the same statistic: images (0) and mermaid
+    diagrams (160 files) match, while lesson sizes become an embedded ''median'' of 95 KB and an extrasensory ''~16 KB'' against
+    the inventory''s averages of 97.4 KB and 18.3 KB; neither file shows how a median was taken.'
+  source: sources/courses-hub/knowledge/claims.yaml:444
+  say_en: 'Statement about the courses-hub corpus (shared-text; written by one agent, passed by another): The spec carries
+    the inventory''s content figures over, but not always as the same statistic: images (0) and mermaid diagrams (160 files)
+    match, while lesson sizes become an embedded ''median'' of 95 KB and an extrasensory ''~16 KB'' against the inventory''s
+    averages of 97.4 KB and 18.3 KB; neither file shows how a median was taken.'
+  say_ru: 'Утверждение о корпусе courses-hub (общий текст; записал один агент, подтвердил другой): Спецификация переносит
+    цифры инвентаризации, но не всегда как ту же статистику: картинки (0) и mermaid-диаграммы (160 файлов) совпадают, а размеры
+    уроков становятся «медианой» 95 КБ для embedded и «~16 КБ» для extrasensory против средних 97,4 КБ и 18,3 КБ в инвентаризации;
+    ни один файл не показывает, как считалась медиана.'
+  note: Hub claim courses-hub:c-spec-restates-inventory-figures-with-shifts (3 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-platform-identity-unfinished
+  claim: 'Platform identity is unfinished in the inspected courses: the uap course carries the placeholder id ''pending-platform-course-id''
+    in course.yaml and all six module files, and remote_id is empty in 19 YAML files.'
+  source: sources/courses-hub/knowledge/claims.yaml:481
+  say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): Platform identity
+    is unfinished in the inspected courses: the uap course carries the placeholder id ''pending-platform-course-id'' in course.yaml
+    and all six module files, and remote_id is empty in 19 YAML files.'
+  say_ru: 'Утверждение о корпусе courses-hub (shared-statement; записал один агент, подтвердил другой): Идентичность на платформе
+    в осмотренных курсах не завершена: курс uap несёт плейсхолдер ''pending-platform-course-id'' в course.yaml и во всех шести
+    файлах модулей, а remote_id пуст в 19 YAML-файлах.'
+  note: Hub claim courses-hub:c-platform-identity-unfinished (2 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-hub-docs-state-own-limits
+  claim: 'A strength of the hub''s own documents: they state their limits openly. The inventory names its scope (three of
+    15 courses, one date); the spec calls itself a draft, quarantines its prototype linter, admits two of its premises were
+    wrong, keeps subjective lint rules as warnings and lists the history-rewrite risk of its own LFS plan; the README says
+    the local hook is the only gate and what it skips.'
+  source: sources/courses-hub/knowledge/claims.yaml:508
+  say_en: 'Statement about the courses-hub corpus (strength; written by one agent, passed by another): A strength of the hub''s
+    own documents: they state their limits openly. The inventory names its scope (three of 15 courses, one date); the spec
+    calls itself a draft, quarantines its prototype linter, admits two of its premises were wrong, keeps subjective lint rules
+    as warnings and lists the history-rewrite risk of its own LFS plan; the README says the local hook is the only gate and
+    what it skips.'
+  say_ru: 'Утверждение о корпусе courses-hub (strength; записал один агент, подтвердил другой): Сильная сторона собственных
+    документов хаба: они открыто называют свои пределы. Инвентаризация называет охват (три курса из 15, одна дата); спецификация
+    называет себя черновиком, держит прототип линтера в карантине, признаёт две неверные предпосылки, оставляет субъективные
+    правила предупреждениями и перечисляет риск переписывания истории в своём плане LFS; README говорит, что локальный хук
+    — единственный гейт, и что он пропускает.'
+  note: Hub claim courses-hub:c-hub-docs-state-own-limits (8 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-spec-body-lags-banner
+  claim: 'The spec''s banner corrects the spec, but its body was not brought in line: it still counts three navigation conventions
+    where the banner says two plus absence, still defines lab, exam and project tracks the owner''s notes allow no longer,
+    and still offers the bilingual content mode the banner says is deleted, although the inventory had found the bilingual
+    corpus the mode was designed for.'
+  source: sources/courses-hub/knowledge/claims.yaml:565
+  say_en: 'Statement about the courses-hub corpus (tension; written by one agent, passed by another): The spec''s banner corrects
+    the spec, but its body was not brought in line: it still counts three navigation conventions where the banner says two
+    plus absence, still defines lab, exam and project tracks the owner''s notes allow no longer, and still offers the bilingual
+    content mode the banner says is deleted, although the inventory had found the bilingual corpus the mode was designed for.'
+  say_ru: 'Утверждение о корпусе courses-hub (напряжение; записал один агент, подтвердил другой): Баннер спецификации исправляет
+    её, но тело не приведено в соответствие: в нём всё ещё три конвенции навигации вместо «двух плюс отсутствие», треки лабораторных,
+    экзаменов и проектов, которых замечания владельца больше не допускают, и двуязычный режим, который баннер называет удалённым,
+    хотя инвентаризация нашла двуязычный корпус, под который режим был задуман.'
+  note: Hub claim courses-hub:c-spec-body-lags-banner (5 member findings; verified by agent:opus:run-courses-hub-0702). A
+    statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-course-evidence-postures-differ
+  claim: 'What the three inspected courses rest on differs and is only partly declared: embedded states a level (MIT advanced
+    undergraduate to graduate) and a source-first evidence posture; extrasensory lessons name a lecture video as source material
+    (23 of 24) and end with a footer naming a raw transcript, with an ''author''s system'' disclaimer in 15; uap keeps one
+    primary PDF, a 2018 anti-gravity talk. The spec plans an evidence_policy field (source_first, author_model, mixed) that
+    would make this explicit.'
+  source: sources/courses-hub/knowledge/claims.yaml:614
+  say_en: 'Statement about the courses-hub corpus (basis; written by one agent, passed by another): What the three inspected
+    courses rest on differs and is only partly declared: embedded states a level (MIT advanced undergraduate to graduate)
+    and a source-first evidence posture; extrasensory lessons name a lecture video as source material (23 of 24) and end with
+    a footer naming a raw transcript, with an ''author''s system'' disclaimer in 15; uap keeps one primary PDF, a 2018 anti-gravity
+    talk. The spec plans an evidence_policy field (source_first, author_model, mixed) that would make this explicit.'
+  say_ru: 'Утверждение о корпусе courses-hub (основа; записал один агент, подтвердил другой): На что опираются три осмотренных
+    курса, различается и объявлено лишь отчасти: embedded указывает уровень (MIT advanced undergraduate to graduate) и позицию
+    «сначала источники»; уроки extrasensory называют видео лекции как исходный материал (23 из 24) и заканчиваются подписью
+    с сырым транскриптом, дисклеймер «авторская система» — в 15; у uap один первичный PDF — доклад 2018 года об антигравитации.
+    Спецификация планирует поле evidence_policy (source_first, author_model, mixed), которое сделало бы это явным.'
+  note: Hub claim courses-hub:c-course-evidence-postures-differ (6 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-extrasensory-psi-library-meets-research
+  claim: The extrasensory course stores a primary psi library (ESP/Zener/ganzfeld, historical psychical research, Stargate
+    remote viewing, PEAR random-number psychokinesis, police psychics), including Rhine 1934, Bem and Honorton 1994, Jahn
+    1982, Puthoff and Targ 1976 and three evaluation documents on remote viewing; the research hub records percipient and
+    psi reports as hypothesis generation only and the psi literature as contested. The hub documents do not say how the lessons
+    use the library.
+  source: sources/courses-hub/knowledge/claims.yaml:665
+  say_en: 'Statement about the courses-hub corpus (chain; written by one agent, passed by another): The extrasensory course
+    stores a primary psi library (ESP/Zener/ganzfeld, historical psychical research, Stargate remote viewing, PEAR random-number
+    psychokinesis, police psychics), including Rhine 1934, Bem and Honorton 1994, Jahn 1982, Puthoff and Targ 1976 and three
+    evaluation documents on remote viewing; the research hub records percipient and psi reports as hypothesis generation only
+    and the psi literature as contested. The hub documents do not say how the lessons use the library.'
+  say_ru: 'Утверждение о корпусе courses-hub (цепочка; записал один агент, подтвердил другой): Курс extrasensory хранит первичную
+    библиотеку по пси (ESP/Зенер/ганцфельд, историческое психическое исследование, удалённое видение Stargate, PEAR — генераторы
+    случайных чисел и психокинез, полицейские экстрасенсы), включая Rhine 1934, Bem и Honorton 1994, Jahn 1982, Puthoff и
+    Targ 1976 и три оценки удалённого видения; хаб исследований считает отчёты перципиентов и пси лишь порождением гипотез,
+    а литературу о пси — спорной. Как уроки используют библиотеку, документы хаба не говорят.'
+  note: Hub claim courses-hub:c-extrasensory-psi-library-meets-research (4 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-uap-course-frames-material-as-claims
+  claim: The UAP course frames its material as claims and hypotheses (lecture titles 'Inertial and Reactionless Drive Claims',
+    'Subsystem Hypotheses'; a lab on Musha/Honda and Biefeld-Brown) and keeps one primary source, a 2018 anti-gravity talk;
+    the related research study likewise records its archive material as claims without validating them.
+  source: sources/courses-hub/knowledge/claims.yaml:709
+  say_en: 'Statement about the courses-hub corpus (chain; written by one agent, passed by another): The UAP course frames
+    its material as claims and hypotheses (lecture titles ''Inertial and Reactionless Drive Claims'', ''Subsystem Hypotheses'';
+    a lab on Musha/Honda and Biefeld-Brown) and keeps one primary source, a 2018 anti-gravity talk; the related research study
+    likewise records its archive material as claims without validating them.'
+  say_ru: 'Утверждение о корпусе courses-hub (цепочка; записал один агент, подтвердил другой): Курс UAP подаёт материал как
+    заявления и гипотезы (лекции «Inertial and Reactionless Drive Claims», «Subsystem Hypotheses»; лабораторная по Musha/Honda
+    и Biefeld-Brown) и хранит один первичный источник — доклад 2018 года об антигравитации; связанное исследование так же
+    записывает архивные материалы как заявления, не проверяя их.'
+  note: Hub claim courses-hub:c-uap-course-frames-material-as-claims (3 member findings; verified by agent:opus:run-courses-hub-0702).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09

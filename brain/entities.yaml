@@ -3926,3 +3926,64 @@
     doi: 10.1371/journal.pone.0033423
   since: 2012
   origin: agent:2026-12-12
+- id: patents-hub-documents
+  name: Patents hub documents (application records and texts; knowledge corner `patents-hub`)
+  name_ru: Документы патентного хаба (записи и тексты заявок; уголок знаний `patents-hub`)
+  aliases:
+  - patents hub documents
+  - patents-hub
+  kind: work
+  direction: business-ip
+  status: active
+  since: null
+  home: pages/projects/patents-hub-documents.md
+  origin: agent:2026-12-09
+- id: science-documents
+  name: ASRP.science documents (journal articles; knowledge corner `science-documents`)
+  name_ru: Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)
+  aliases:
+  - journal documents
+  - asrp.science-documents
+  - science-documents
+  kind: work
+  direction: science
+  status: active
+  since: null
+  home: pages/projects/science-documents.md
+  origin: agent:2026-12-09
+- id: courses-hub-documents
+  name: Courses hub documents (the hub's own documents; knowledge corner `courses-hub`)
+  name_ru: Документы хаба курсов (собственные документы хаба; уголок знаний `courses-hub`)
+  aliases:
+  - courses hub documents
+  - courses-hub
+  kind: work
+  direction: education
+  status: active
+  since: null
+  home: pages/projects/courses-hub-documents.md
+  origin: agent:2026-12-09
+- id: commerce-hub-documents
+  name: Commerce hub documents (Body Food System project documents; knowledge corner `commerce-hub`)
+  name_ru: Документы коммерческого хаба (документы проекта Body Food System; уголок знаний `commerce-hub`)
+  aliases:
+  - commerce hub documents
+  - commerce-hub
+  kind: work
+  direction: commerce
+  status: active
+  since: null
+  home: pages/projects/commerce-hub-documents.md
+  origin: agent:2026-12-09
+- id: partnerships-hub-documents
+  name: Partnerships hub documents (partner engineering records; knowledge corner `partnerships-hub`)
+  name_ru: Документы хаба партнёрств (инженерные записи по партнёрам; уголок знаний `partnerships-hub`)
+  aliases:
+  - partnerships hub documents
+  - partnerships-hub
+  kind: work
+  direction: null
+  status: active
+  since: null
+  home: pages/projects/partnerships-hub-documents.md
+  origin: agent:2026-12-09

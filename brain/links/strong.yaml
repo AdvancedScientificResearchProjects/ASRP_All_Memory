@@ -3719,6 +3719,34 @@
   status: stated
   origin: agent:2026-12-09
   note: the corner covers the texts of this channel
+- from: patents-hub-documents
+  type: describes
+  to: patent-portfolio
+  source: sources/legal/patents-hub/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: science-documents
+  type: part_of
+  to: asrp-science
+  source: ext/asrp.science-documents/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: commerce-hub-documents
+  type: describes
+  to: body-food-system
+  source: sources/commerce-hub/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: partnerships-hub-documents
+  type: describes
+  to: wirebee
+  source: sources/partnerships-hub/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
 - from: banchenko-dream-research
   type: qualifies
   to: media-documents
@@ -3747,6 +3775,13 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-study-stages-stronger-than-studies'
+- from: hyperbolic-blood-plasma
+  type: undermines
+  to: science-documents
+  source: ext/asrp.science-documents/knowledge/claims.yaml:253
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-plasma-ch19-result-and-its-limits'
 - from: hyperbolic-daat-crystal
   type: qualifies
   to: arcanum12th-documents
@@ -3768,6 +3803,20 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-time-as-medicine-stronger-than-studies'
+- from: inspira-x
+  type: qualifies
+  to: science-documents
+  source: ext/asrp.science-documents/knowledge/claims.yaml:527
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-reference-lists-wider-than-their-use'
+- from: inspira-x
+  type: undermines
+  to: science-documents
+  source: ext/asrp.science-documents/knowledge/claims.yaml:475
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot'
 - from: media-documents
   type: describes
   to: research-hub
@@ -3800,6 +3849,13 @@
     c-lucid-dreaming-learnable-skill'
 - from: research-hub
   type: qualifies
+  to: courses-hub-documents
+  source: sources/courses-hub/knowledge/claims.yaml:665
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-extrasensory-psi-library-meets-research'
+- from: research-hub
+  type: qualifies
   to: media-documents
   source: sources/knowledge/media-documents/knowledge/claims.yaml:512
   status: stated
@@ -3807,6 +3863,21 @@
   note: 'from passing hub claim(s): c-algorithm-articles-stronger-than-study, c-arcanum12th-presented-as-research-product,
     c-banchenko-algorithm-presented-as-working-method, c-dream-sync-retold-as-aim-not-result, c-grivtsova-method-retold-without-limits,
     c-predictive-dreams-recur-without-accuracy'
+- from: research-hub
+  type: qualifies
+  to: science-documents
+  source: ext/asrp.science-documents/knowledge/claims.yaml:68
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-publication-labels-disagree, c-reincarnation-leans-on-asrp-field-programme, c-yeast-ch17-up-ch21-down-two-of-three-cycles'
+- from: research-hub
+  type: supports
+  to: science-documents
+  source: ext/asrp.science-documents/knowledge/claims.yaml:9
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-articles-state-own-evidence-limits, c-closed-emitter-blocks-independent-reproduction,
+    c-no-review-process-stated, c-statistical-reporting-uneven'
 - from: research-hub
   type: undermines
   to: arcanum12th-documents
@@ -3836,6 +3907,13 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-sync-brain-rhythms-stronger-than-pilot'
+- from: research-hub
+  type: undermines
+  to: science-documents
+  source: ext/asrp.science-documents/knowledge/claims.yaml:253
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot, c-plasma-ch19-result-and-its-limits'
 - from: uap-reverse-engineering
   type: qualifies
   to: arcanum12th-documents
@@ -3850,6 +3928,13 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-uap-line-beyond-checks'
+- from: uap-reverse-engineering
+  type: qualifies
+  to: courses-hub-documents
+  source: sources/courses-hub/knowledge/claims.yaml:709
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-uap-course-frames-material-as-claims'
 - from: uap-reverse-engineering
   type: qualifies
   to: media-documents
