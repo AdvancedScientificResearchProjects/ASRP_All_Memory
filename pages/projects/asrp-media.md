@@ -46,7 +46,7 @@ tproger articles of December 2024 [f:press-2024-12-05-tproger-hr-neurointerfaces
 and two Astana Hub posts that could not be opened [f:astanahub-asrp-blog-posts.what].
 
 **Languages.** Outside items are all in Russian-language outlets; ASRP.media is EN and RU in the archive
-[f:asrp-media.migrated-documents-29-en-ru-only], English only on the live selector [f:asrp-media.site-live-2026-11-21].
+[f:asrp-media.repo-migrated-documents-29-en-ru-only-v2], English only on the live selector [f:asrp-media.site-live-2026-11-21].
 
 **Tone.** The founder's voice grows more assertive over time while the outside experts quoted stay cautious
 [f:asrp-media.tone-2026-11-21] [f:asrp-media.outside-voices-register].

@@ -7,7 +7,7 @@
 	update = none
 [submodule "sources/knowledge/arcanum12th-documents"]
 	path = sources/knowledge/arcanum12th-documents
-	url = ../arcanum12th-documents.git
+	url = ../ASRP_Arcanum12th_Documents.git
 	update = none
 [submodule "sources/knowledge/presentations"]
 	path = sources/knowledge/presentations
@@ -43,7 +43,7 @@
 	update = none
 [submodule "sources/press"]
 	path = sources/press
-	url = ../asrp.press.git
+	url = ../ASRP_ASRP.press_Documents.git
 	update = none
 [submodule "sources/legal/contracts/asrp"]
 	path = sources/legal/contracts/asrp
