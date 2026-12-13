@@ -7395,6 +7395,17 @@
   found_at: '2026-11-21'
 # --- content-corner links (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - from: arcanum12th-documents
+  to: courses-hub-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): uap-reverse-engineering:p-archives-record-not-validate.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
+  - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
   to: media-documents
   kind: semantic
   weight: 0.3
@@ -7417,6 +7428,29 @@
   evidence:
   - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:335
   - sources/knowledge/media-documents/knowledge/claims.yaml:1507
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
+  to: science-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-all-asrp-results-preliminary-not-confirmatory.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
+  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: asrp-ecosystem-map
+  to: science-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-asrp-doi-misattribution-recurring,
+    research-hub:c-asrp-science-self-published-not-independent-validation, research-hub:c-no-independent-replication-all-in-house.'
+  evidence:
+  - sources/ecosystem-map/knowledge/claims.yaml:1
+  - ext/asrp.science-documents/knowledge/claims.yaml:1
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: asrp-press
@@ -7480,6 +7514,17 @@
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: media-documents
+  to: courses-hub-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): uap-reverse-engineering:p-archives-record-not-validate.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
   to: research-hub
   kind: semantic
   weight: 0.3
@@ -7488,5 +7533,28 @@
     the study backs the corpus or the corpus retells the study is not settled by the registry.
   evidence:
   - sources/knowledge/media-documents/knowledge/claims.yaml:1011
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: science-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-uncontrolled-pilots-cannot-attribute-effect.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: science-documents
+  to: research-hub
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-plasma-ch19-result-and-its-limits,
+    c-yeast-ch17-up-ch21-down-two-of-three-cycles); whether the study backs the corpus or the corpus retells the study is
+    not settled by the registry.
+  evidence:
+  - ext/asrp.science-documents/knowledge/claims.yaml:253
   found_by: script:import_corners
   found_at: '2026-12-09'

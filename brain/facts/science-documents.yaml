@@ -1,0 +1,363 @@
+entity: science-documents
+facts:
+# --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- id: science-documents.k-corpus
+  claim: 'Knowledge corner science-documents (standard 1.2, content hub): 5 document records, 760 findings (core 44, raw 716;
+    record status proven 352, stated 385, open 23; basis study-text 392, own-text 334, own-data 34), 456 sources (resolved
+    265, probable 141, unresolved 50; 676 before merging duplicates), 21 run records.'
+  source: ext/asrp.science-documents/knowledge/manifest.yaml:4
+  say_en: 'Knowledge corner science-documents (standard 1.2, content hub): 5 document records, 760 findings (core 44, raw
+    716; record status proven 352, stated 385, open 23; basis study-text 392, own-text 334, own-data 34), 456 sources (resolved
+    265, probable 141, unresolved 50; 676 before merging duplicates), 21 run records.'
+  say_ru: 'Уголок знаний science-documents (стандарт 1.2, контент-хаб): записей документов 5, выводов 760 (ядро 44, сырьё
+    716; статус записи proven 352, stated 385, open 23; основа study-text 392, own-text 334, own-data 34), источников 456
+    (опознано 265, вероятно 141, не опознано 50; до слияния дублей 676), записей прогонов 21.'
+  note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
+    and agent-verified (ADR-0006 D8).
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.k-evidence
+  claim: 'Findings of science-documents by evidence level: E0 274, E1 486; core 44 by level E0 13, E1 31, by basis own-text
+    28, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.'
+  source: ext/asrp.science-documents/knowledge/README.md:1
+  say_en: 'Findings of science-documents by evidence level: E0 274, E1 486; core 44 by level E0 13, E1 31, by basis own-text
+    28, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы science-documents по уровню опоры: E0 274, E1 486; ядро 44 по уровню E0 13, E1 31, по основе own-text 28,
+    own-data 9, study-text 7. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.k-bridges
+  claim: 'Document records of science-documents hold 70 links to research from 5 documents (relation explains 30, same_topic
+    15, qualifies 14, supports 6, disputed_by 5; strength direct 51, thematic 19; target corners research-hub 56, inspira-x
+    3, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, hyperbolic-saccharomyces 2, hyperbolic-emitter-programs
+    1, hyperbolic-platform 1, uap-reverse-engineering 1); document records verified: pending 3, none 2.'
+  source: ext/asrp.science-documents/knowledge/documents/chrono-regulatory-hyperbolic-field.yaml:1
+  say_en: 'Document records of science-documents hold 70 links to research from 5 documents (relation explains 30, same_topic
+    15, qualifies 14, supports 6, disputed_by 5; strength direct 51, thematic 19; target corners research-hub 56, inspira-x
+    3, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, hyperbolic-saccharomyces 2, hyperbolic-emitter-programs
+    1, hyperbolic-platform 1, uap-reverse-engineering 1); document records verified: pending 3, none 2.'
+  say_ru: 'Записи документов science-documents содержат связей с исследованиями 70 из 5 документов (отношение explains 30,
+    same_topic 15, qualifies 14, supports 6, disputed_by 5; сила direct 51, thematic 19; уголки-цели research-hub 56, inspira-x
+    3, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, hyperbolic-saccharomyces 2, hyperbolic-emitter-programs
+    1, hyperbolic-platform 1, uap-reverse-engineering 1); проверка записей документов: pending 3, none 2.'
+  note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+    these record-level links stay in the corner.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.k-claims
+  claim: 'Hub claim registry of science-documents: 14 claims; 13 passed the semantic check by a second agent, 1 failed and
+    stay open; memory holds 12 passing claims as facts and routes 1 to the owner (commerce, money, IP, legal, people).'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:1
+  say_en: 'Hub claim registry of science-documents: 14 claims; 13 passed the semantic check by a second agent, 1 failed and
+    stay open; memory holds 12 passing claims as facts and routes 1 to the owner (commerce, money, IP, legal, people).'
+  say_ru: 'Реестр утверждений хаба science-documents: утверждений 14; смысловую проверку вторым агентом прошли 13, не прошли
+    1 (остаются open); в памяти фактами — 12, владельцу — 1 (коммерция, деньги, ИС, юридическое, люди).'
+  note: Open (failed) claims are leads, not findings; they are never imported.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-no-review-process-stated
+  claim: 'No document of the journal hub states a peer-review or editorial-review process, reviewer or review date: the catalog
+    has a Status column that holds only ''published'', the reincarnation article''s files and PDF first page state none, and
+    the chrono report was inserted directly into the production database. The Crossref checks the hub records confirm identifiers
+    and titles only, not content.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:9
+  say_en: 'Statement about the science-documents corpus (gap; written by one agent, passed by another): No document of the
+    journal hub states a peer-review or editorial-review process, reviewer or review date: the catalog has a Status column
+    that holds only ''published'', the reincarnation article''s files and PDF first page state none, and the chrono report
+    was inserted directly into the production database. The Crossref checks the hub records confirm identifiers and titles
+    only, not content.'
+  say_ru: 'Утверждение о корпусе science-documents (пробел; записал один агент, подтвердил другой): Ни один документ журнального
+    хаба не сообщает о рецензировании или редакционной проверке, рецензентах или датах: в каталоге столбец Status содержит
+    только ''published'', файлы и первая страница PDF статьи о реинкарнации ничего такого не говорят, а хроно-отчёт внесён
+    прямо в рабочую базу. Сверки с Crossref, которые записаны в хабе, подтверждают только идентификаторы и названия, а не
+    содержание.'
+  note: Hub claim science-documents:c-no-review-process-stated (7 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-publication-labels-disagree
+  claim: 'Two of the three articles carry publication labels that disagree with the hub''s own metadata: Inspira-X prints
+    ''Sept. 13, 2025'' in its header while the metadata gives 2026-04-11 under a 2026 DOI; the reincarnation PDF says ''Issue
+    No. 2'' while the live site shows ''Issue 1, Article 2'', and its metadata records this as unresolved instead of choosing.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:68
+  say_en: 'Statement about the science-documents corpus (contradiction; written by one agent, passed by another): Two of the
+    three articles carry publication labels that disagree with the hub''s own metadata: Inspira-X prints ''Sept. 13, 2025''
+    in its header while the metadata gives 2026-04-11 under a 2026 DOI; the reincarnation PDF says ''Issue No. 2'' while the
+    live site shows ''Issue 1, Article 2'', and its metadata records this as unresolved instead of choosing.'
+  say_ru: 'Утверждение о корпусе science-documents (противоречие; записал один агент, подтвердил другой): У двух из трёх статей
+    выходные данные расходятся с метаданными самого хаба: Inspira-X печатает в шапке ''Sept. 13, 2025'', а метаданные дают
+    2026-04-11 при DOI 2026 года; PDF о реинкарнации говорит ''Issue No. 2'', а живой сайт — ''Issue 1, Article 2'', и метаданные
+    записывают это как нерешённое, не выбирая.'
+  note: Hub claim science-documents:c-publication-labels-disagree (5 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-articles-state-own-evidence-limits
+  claim: 'All three articles state limits on their own evidence in their own words: the chrono report calls its result a preliminary
+    signal, not proof; the reincarnation article says unambiguous empirical proof is absent and labels its fifth aspect speculative;
+    Inspira-X calls itself a pilot observational study and words its mechanism as ''most likely''. Two conclusions then speak
+    more strongly than these caveats.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:118
+  say_en: 'Statement about the science-documents corpus (presentation; written by one agent, passed by another): All three
+    articles state limits on their own evidence in their own words: the chrono report calls its result a preliminary signal,
+    not proof; the reincarnation article says unambiguous empirical proof is absent and labels its fifth aspect speculative;
+    Inspira-X calls itself a pilot observational study and words its mechanism as ''most likely''. Two conclusions then speak
+    more strongly than these caveats.'
+  say_ru: 'Утверждение о корпусе science-documents (подача; записал один агент, подтвердил другой): Все три статьи своими
+    словами называют пределы своих данных: хроно-отчёт называет результат предварительным сигналом, а не доказательством;
+    статья о реинкарнации говорит, что однозначного эмпирического доказательства нет, и помечает пятый аспект как спекулятивный;
+    Inspira-X называет себя пилотным наблюдательным исследованием и формулирует механизм как ''скорее всего''. Выводы двух
+    статей затем говорят сильнее этих оговорок.'
+  note: Hub claim science-documents:c-articles-state-own-evidence-limits (10 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-statistical-reporting-uneven
+  claim: 'The two experimental articles report statistics very differently: the chrono report gives its p-value and says it
+    does not survive multiplicity correction, treats the cycle (not the field) as the unit and warns of frame-level leakage,
+    while Inspira-X claims statistical significance with no named test, p-value or interval. The reincarnation article fixes
+    a falsification rule (p < 0.05, two-sided, three windows) for a prediction it has not tested.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:187
+  say_en: 'Statement about the science-documents corpus (tension; written by one agent, passed by another): The two experimental
+    articles report statistics very differently: the chrono report gives its p-value and says it does not survive multiplicity
+    correction, treats the cycle (not the field) as the unit and warns of frame-level leakage, while Inspira-X claims statistical
+    significance with no named test, p-value or interval. The reincarnation article fixes a falsification rule (p < 0.05,
+    two-sided, three windows) for a prediction it has not tested.'
+  say_ru: 'Утверждение о корпусе science-documents (напряжение; записал один агент, подтвердил другой): Две экспериментальные
+    статьи подают статистику очень по-разному: хроно-отчёт даёт p-значение и говорит, что оно не выдерживает поправки на множественность,
+    считает единицей цикл, а не поле, и предупреждает об утечке на уровне кадров; Inspira-X заявляет статистическую значимость
+    без названного теста, p-значений и интервалов. Статья о реинкарнации задаёт правило опровержения (p < 0,05, двусторонний,
+    три окна) для ещё не проверенного предсказания.'
+  note: Hub claim science-documents:c-statistical-reporting-uneven (9 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-plasma-ch19-result-and-its-limits
+  claim: 'The chrono report carries the plasma line''s headline result (blinded Gemini picked CH19 in 11 of 19 sets, p = 0.027;
+    clot frequencies 78 / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded pass
+    used a fixed letter map (B always CH19), and the abstract calls the unblinded frequencies blinded. The research hub reads
+    the same plasma data as not showing a field effect.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:253
+  say_en: 'Statement about the science-documents corpus (chain; written by one agent, passed by another): The chrono report
+    carries the plasma line''s headline result (blinded Gemini picked CH19 in 11 of 19 sets, p = 0.027; clot frequencies 78
+    / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded pass used a fixed letter
+    map (B always CH19), and the abstract calls the unblinded frequencies blinded. The research hub reads the same plasma
+    data as not showing a field effect.'
+  say_ru: 'Утверждение о корпусе science-documents (цепочка; записал один агент, подтвердил другой): Хроно-отчёт несёт главный
+    результат линии плазмы (вслепую Gemini выбрал CH19 в 11 из 19 наборов, p = 0,027; частоты сгустка 78 / 65 / 41 %) и рядом
+    печатает то, что его ограничивает: p без поправки, в слепом проходе фиксированная схема букв (B всегда CH19), а аннотация
+    называет неслепые частоты слепыми. Исследовательский хаб читает те же данные плазмы как не показывающие эффекта поля.'
+  note: Hub claim science-documents:c-plasma-ch19-result-and-its-limits (7 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-yeast-ch17-up-ch21-down-two-of-three-cycles
+  claim: In yeast the chrono report finds CH17 densest (+83 percent) and CH21 least dense (-21 percent) in cycles 2-3, but
+    cycle 1 inverts the order and the CH19 morphology prediction was not confirmed; the report itself counts two of three
+    cycles in favour and asks for at least five.
+  source: ext/asrp.science-documents/knowledge/claims.yaml:311
+  say_en: 'Statement about the science-documents corpus (chain; written by one agent, passed by another): In yeast the chrono
+    report finds CH17 densest (+83 percent) and CH21 least dense (-21 percent) in cycles 2-3, but cycle 1 inverts the order
+    and the CH19 morphology prediction was not confirmed; the report itself counts two of three cycles in favour and asks
+    for at least five.'
+  say_ru: 'Утверждение о корпусе science-documents (цепочка; записал один агент, подтвердил другой): В дрожжах хроно-отчёт
+    находит наибольшую плотность при CH17 (+83 %) и наименьшую при CH21 (-21 %) в циклах 2-3, но цикл 1 переворачивает порядок,
+    а морфологическое предсказание для CH19 не подтвердилось; отчёт сам считает два из трёх циклов в пользу и просит не меньше
+    пяти.'
+  note: Hub claim science-documents:c-yeast-ch17-up-ch21-down-two-of-three-cycles (7 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-reincarnation-leans-on-asrp-field-programme
+  claim: The reincarnation article cites the ASRP experimental programme (plant germination, plasma reaction rates) as observing
+    a change in the pace of processes, an empirical correlate of its 'channel 13' time-stop model, and says this does not
+    confirm the ontology; it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive.
+    The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical
+    time, and calls its result a preliminary signal.
+  source: ext/asrp.science-documents/knowledge/claims.yaml:363
+  say_en: 'Statement about the science-documents corpus (chain; written by one agent, passed by another): The reincarnation
+    article cites the ASRP experimental programme (plant germination, plasma reaction rates) as observing a change in the
+    pace of processes, an empirical correlate of its ''channel 13'' time-stop model, and says this does not confirm the ontology;
+    it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive. The chrono report,
+    which carries that programme, defines chrono-regulation as a change of process tempo, not of physical time, and calls
+    its result a preliminary signal.'
+  say_ru: 'Утверждение о корпусе science-documents (цепочка; записал один агент, подтвердил другой): Статья о реинкарнации
+    ссылается на экспериментальную программу ASRP (прорастание растений, скорость реакций в плазме) как на наблюдение изменения
+    темпа процессов — эмпирический коррелят её модели ''канала 13'' с остановкой времени — и говорит, что онтологию это не
+    подтверждает; она же сообщает, что цитируемая работа ASRP [46] сама оценила свои результаты по гиперболическому полю как
+    неубедительные. Хроно-отчёт, который несёт эту программу, определяет хронорегуляцию как изменение темпа процессов, а не
+    физического времени, и называет результат предварительным сигналом.'
+  note: Hub claim science-documents:c-reincarnation-leans-on-asrp-field-programme (7 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-inspira-superiority-from-uncontrolled-pilot
+  claim: Inspira-X concludes that its device gave the best result of all breathing-correction systems compared and effects
+    'unattainable' in the elderly, from a single-group before/after pilot whose comparison arms are not described in the Methods
+    and whose Table 4 does not match Table 1.
+  source: ext/asrp.science-documents/knowledge/claims.yaml:475
+  say_en: 'Statement about the science-documents corpus (stronger-than-data; written by one agent, passed by another): Inspira-X
+    concludes that its device gave the best result of all breathing-correction systems compared and effects ''unattainable''
+    in the elderly, from a single-group before/after pilot whose comparison arms are not described in the Methods and whose
+    Table 4 does not match Table 1.'
+  say_ru: 'Утверждение о корпусе science-documents (stronger-than-data; записал один агент, подтвердил другой): Inspira-X
+    делает вывод, что её устройство дало лучший результат из всех сравнённых систем коррекции дыхания и ''недостижимые'' эффекты
+    у пожилых, на основе одногруппового пилота «до/после», чьи сравниваемые режимы не описаны в Методах, а таблица 4 не совпадает
+    с таблицей 1.'
+  note: Hub claim science-documents:c-inspira-superiority-from-uncontrolled-pilot (7 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-reference-lists-wider-than-their-use
+  claim: 'The articles'' reference lists are wider than what their text uses, and differ in candour: Inspira-X lists 29 works
+    and cites 5 in its introduction, none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing
+    papers and legal instruments with Wikipedia, YouTube, a memoir and ASRP''s own education platform, and labels the non-academic
+    entries itself.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:527
+  say_en: 'Statement about the science-documents corpus (basis; written by one agent, passed by another): The articles'' reference
+    lists are wider than what their text uses, and differ in candour: Inspira-X lists 29 works and cites 5 in its introduction,
+    none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing papers and legal instruments
+    with Wikipedia, YouTube, a memoir and ASRP''s own education platform, and labels the non-academic entries itself.'
+  say_ru: 'Утверждение о корпусе science-documents (основа; записал один агент, подтвердил другой): Списки литературы шире
+    того, что использует текст, и различаются откровенностью: Inspira-X перечисляет 29 работ и цитирует 5 во введении, ни
+    одной для своих данных; список статьи о реинкарнации (около 216 записей) смешивает статьи с DOI или PMID и правовые акты
+    с Википедией, YouTube, мемуарами и собственной образовательной платформой ASRP и сам помечает неакадемические записи.'
+  note: Hub claim science-documents:c-reference-lists-wider-than-their-use (9 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-closed-emitter-blocks-independent-reproduction
+  claim: The chrono report says the emitter hardware, field parameters and channel semantics are proprietary, so independent
+    reproduction from the published data is precluded; it names this its principal structural limitation. This matches the
+    research hub's finding that all evidence for the emitter comes from one in-house group.
+  source: ext/asrp.science-documents/knowledge/claims.yaml:591
+  say_en: 'Statement about the science-documents corpus (gap; written by one agent, passed by another): The chrono report
+    says the emitter hardware, field parameters and channel semantics are proprietary, so independent reproduction from the
+    published data is precluded; it names this its principal structural limitation. This matches the research hub''s finding
+    that all evidence for the emitter comes from one in-house group.'
+  say_ru: 'Утверждение о корпусе science-documents (пробел; записал один агент, подтвердил другой): Хроно-отчёт говорит, что
+    устройство излучателя, параметры поля и смысл каналов закрыты, поэтому независимое воспроизведение по опубликованным данным
+    исключено; он называет это главным структурным ограничением. Это совпадает с выводом исследовательского хаба, что все
+    данные об излучателе идут от одной внутренней группы.'
+  note: Hub claim science-documents:c-closed-emitter-blocks-independent-reproduction (3 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-catalog-records-agree-in-sequence
+  claim: 'The two catalog documents agree once read in order: the migration report found 9 database rows, of which 7 were
+    draft placeholders and 2 real articles (Inspira-X, reincarnation); the index now lists 3 published articles because the
+    third (chrono, Issue No. 3) was added later by a direct database insert.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:670
+  say_en: 'Statement about the science-documents corpus (presentation; written by one agent, passed by another): The two catalog
+    documents agree once read in order: the migration report found 9 database rows, of which 7 were draft placeholders and
+    2 real articles (Inspira-X, reincarnation); the index now lists 3 published articles because the third (chrono, Issue
+    No. 3) was added later by a direct database insert.'
+  say_ru: 'Утверждение о корпусе science-documents (подача; записал один агент, подтвердил другой): Два каталожных документа
+    согласуются, если читать их по порядку: отчёт о миграции нашёл 9 строк базы, из них 7 черновых заглушек и 2 настоящие
+    статьи (Inspira-X, реинкарнация); индекс теперь перечисляет 3 опубликованные статьи, потому что третья (хроно, выпуск
+    3) добавлена позже прямой вставкой в базу.'
+  note: Hub claim science-documents:c-catalog-records-agree-in-sequence (4 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: science-documents.kc-documented-and-speculative-layers-kept-apart
+  claim: 'Both longer articles separate data, interpretation and speculation in so many words: the chrono report separates
+    measurements, interpretation and mechanism hypotheses and calls the mechanisms speculative; the reincarnation article
+    keeps documented, academic and hypothetical layers apart, treats physical sources in its ontology as analogies only and
+    derives its predictions only from the empirical aspects. The separation is not airtight: its abstract still speaks of
+    ''scientifically verified reincarnation'', and section 8 makes ''architectural proposals'' after saying it proposes no
+    reforms.'
+  source: ext/asrp.science-documents/knowledge/claims.yaml:712
+  say_en: 'Statement about the science-documents corpus (presentation; written by one agent, passed by another): Both longer
+    articles separate data, interpretation and speculation in so many words: the chrono report separates measurements, interpretation
+    and mechanism hypotheses and calls the mechanisms speculative; the reincarnation article keeps documented, academic and
+    hypothetical layers apart, treats physical sources in its ontology as analogies only and derives its predictions only
+    from the empirical aspects. The separation is not airtight: its abstract still speaks of ''scientifically verified reincarnation'',
+    and section 8 makes ''architectural proposals'' after saying it proposes no reforms.'
+  say_ru: 'Утверждение о корпусе science-documents (подача; записал один агент, подтвердил другой): Обе длинные статьи прямо
+    разделяют данные, интерпретацию и спекуляцию: хроно-отчёт разделяет измерения, интерпретацию и гипотезы механизма и называет
+    механизмы спекулятивными; статья о реинкарнации держит документированный, академический и гипотетический слои раздельно,
+    использует физические источники в онтологии лишь как аналогии и выводит предсказания только из эмпирических аспектов.
+    Разделение не герметично: аннотация всё же говорит о ''научно верифицированной реинкарнации'', а раздел 8 делает ''архитектурные
+    предложения'', сказав, что реформ не предлагает.'
+  note: Hub claim science-documents:c-documented-and-speculative-layers-kept-apart (7 member findings; verified by agent:2026-12-13:run-science-documents-hub
+    (self-check by the writer of the claims, as the task asked; not an independent verifier)). A statement about what the
+    corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09

@@ -232,6 +232,32 @@ CONTENT = {
                ["asrp.press", "press corner", "press mentions"]),
               ("describes", "asrp")),
     "ecosystem-map": ("asrp-ecosystem-map", "sources/ecosystem-map", None, None),
+    # corners added 2026-12-13 (owner agreed); the optional 4th item of the spec is the direction of the new neuron
+    "patents-hub": ("patents-hub-documents", "sources/legal/patents-hub",
+                    ("Patents hub documents (application records and texts; knowledge corner `patents-hub`)",
+                     "Документы патентного хаба (записи и тексты заявок; уголок знаний `patents-hub`)",
+                     ["patents hub documents"], "business-ip"),
+                    ("describes", "patent-portfolio")),
+    "science-documents": ("science-documents", "ext/asrp.science-documents",
+                          ("ASRP.science documents (journal articles; knowledge corner `science-documents`)",
+                           "Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)",
+                           ["journal documents", "asrp.science-documents"], "science"),
+                          ("part_of", "asrp-science")),
+    "courses-hub": ("courses-hub-documents", "sources/courses-hub",
+                    ("Courses hub documents (the hub's own documents; knowledge corner `courses-hub`)",
+                     "Документы хаба курсов (собственные документы хаба; уголок знаний `courses-hub`)",
+                     ["courses hub documents"], "education"),
+                    None),
+    "commerce-hub": ("commerce-hub-documents", "sources/commerce-hub",
+                     ("Commerce hub documents (Body Food System project documents; knowledge corner `commerce-hub`)",
+                      "Документы коммерческого хаба (документы проекта Body Food System; уголок знаний `commerce-hub`)",
+                      ["commerce hub documents"], "commerce"),
+                     ("describes", "body-food-system")),
+    "partnerships-hub": ("partnerships-hub-documents", "sources/partnerships-hub",
+                         ("Partnerships hub documents (partner engineering records; knowledge corner `partnerships-hub`)",
+                          "Документы хаба партнёрств (инженерные записи по партнёрам; уголок знаний `partnerships-hub`)",
+                          ["partnerships hub documents"], None),
+                         ("describes", "wirebee")),
 }
 STUDY_ENTITY = {"axionetic-art": "asrp-art"}   # research corner slug → neuron, where they differ (as ENTITY above)
 # Passing hub claims that touch commerce, money, IP or how named people are titled/credited: owner proposals, not facts
@@ -244,6 +270,14 @@ ROUTE = {
         "c-patent-mentions-unverified": "patents: application wording in interviews",
         "c-states-of-consciousness-recordable-and-tradable": "commerce: states of consciousness as priced goods",
         "c-asrp-art-framing-escalates-over-time": "commerce: pricing artworks by measured impact",
+    },
+    # "*" routes every passing claim of the corner (the whole corner is an owner topic)
+    "patents-hub": {"*": "patents: application records and texts (AGENTS.md law: patents go to the owner)"},
+    "partnerships-hub": {"*": "legal and people: partner contracts, a partner company and its engineering records"},
+    "commerce-hub": {"*": "commerce: documents of a commercial product"},
+    "science-documents": {
+        "c-patent-wording-application-not-granted": "patents: application wording in journal articles",
+        "c-ethics-and-consent-not-on-record": "legal: ethics approval and consent",
     },
     "press": {
         "c-banchenko-titles-vary": "people: how a named person is titled",
@@ -353,8 +387,9 @@ def content_corner(slug: str, root: Path) -> dict:
     claims = yaml.load(cp.read_text(encoding="utf-8"), Loader=Y12)["claims"] if cp.exists() else []
     passing = [c for c in claims if (c.get("verification") or {}).get("semantic") == "pass"]
     route = ROUTE.get(slug, {})
-    routed = [(c, route[c["id"]]) for c in passing if c["id"] in route]
-    kept = [c for c in passing if c["id"] not in route]
+    why = lambda c: route.get(c["id"], route.get("*"))
+    routed = [(c, why(c)) for c in passing if why(c)]
+    kept = [c for c in passing if not why(c)]
     if claims:
         t = (f"Hub claim registry of {slug}: {len(claims)} claims; {len(passing)} passed the semantic check by a second "
              f"agent, {len(claims) - len(passing)} failed and stay open; memory holds {len(kept)} passing claims as facts "
@@ -455,9 +490,9 @@ def content_main(args: list[str]) -> int:
             print(f"unknown content corner {slug}"); return 2
         ent, prefix, spec, parent = CONTENT[slug]
         if ent not in ids:
-            name, name_ru, aliases = spec
+            name, name_ru, aliases, *dr = spec
             added.append({"id": ent, "name": name, "name_ru": name_ru, "aliases": aliases + [slug], "kind": "work",
-                          "direction": "school-media-journal", "status": "active", "since": None,
+                          "direction": dr[0] if dr else "school-media-journal", "status": "active", "since": None,
                           "home": f"pages/projects/{ent}.md", "origin": f"agent:{CONTENT_DAY}"})
             ids.add(ent)
         c = content_corner(slug, Path(path).resolve())
