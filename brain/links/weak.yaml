@@ -7443,6 +7443,17 @@
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: media-documents
+  to: asrp-ecosystem-map
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-gfs-no-forecast-accuracy-shown.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - sources/ecosystem-map/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
   to: asrp-press
   kind: semantic
   weight: 0.3

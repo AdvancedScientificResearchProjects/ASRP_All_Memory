@@ -428,8 +428,8 @@
 | `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 5 | active |
 | `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | active |
 | `pub-grivtsova-stress` | Гривцова — диагностика и управление стрессом | 11 | unknown |
-| `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 32 | active |
-| `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 35 | active |
+| `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 33 | active |
+| `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 36 | active |
 | `breathing-practices` | Дыхательные практики | 5 | active |
 | `ai-agents` | ИИ-агенты — от теории к живым системам | 3 | active |
 | `investor-package` | [Инвесторский пакет](../../pages/projects/investor-package.md) | 7 | active |
@@ -445,9 +445,9 @@
 | `asrp-media-interview-2023-gorelik` | Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25) | 6 | active |
 | `asrpart-interview-2024-12` | Интервью ASRPART, 2024-12-18 | 0 | active |
 | `way-home-series` | Как я нашёл дорогу домой | 13 | dormant |
-| `asrp-ecosystem-map` | [Карта экосистемы ASRP](../../pages/projects/asrp-ecosystem-map.md) | 20 | active |
+| `asrp-ecosystem-map` | [Карта экосистемы ASRP](../../pages/projects/asrp-ecosystem-map.md) | 41 | active |
 | `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр | 0 | active |
-| `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 25 | active |
+| `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 26 | active |
 | `tarot` | Курс по технологии взаимодействия и синергии в системе Таро как области исследования | 6 | active |
 | `press-2021-11-17-aif-keys-to-subconscious` | Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17 | 4 | active |
 | `press-2021-08-10-aif-neurorevolution` | Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10 | 5 | active |
