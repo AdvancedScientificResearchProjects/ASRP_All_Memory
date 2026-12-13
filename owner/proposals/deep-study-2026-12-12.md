@@ -4,7 +4,7 @@ title_ru: "Глубокое исследование 2026-12-12: провере�
 type: proposal
 lang: en
 status: draft
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Deep study of the content corners and studies, 12 December 2026
@@ -18,8 +18,10 @@ updated: 2026-12-12
 
 Насколько можно верить. Второй слепой проверяющий перепроверил 240 случайных пунктов. Согласие с первым
 проверяющим: 89 % (212 из 238). Явные ошибки первого проверяющего: по источникам около 1 % (1 из 120), по
-цепочкам и плоскостям около 2 % (1 из 60, 1 из 58); по «дрейфу» формулировок согласие только 72 %, эти метки
-надо читать как «верно примерно 7 раз из 10». Все агенты были субагентами под ролевыми контрактами иерархии
+цепочкам и плоскостям около 2 % (1 из 60, 1 из 58). По «дрейфу» формулировок согласие было только 72 %, поэтому
+2026-12-13 все метки дрейфа пересудил третий агент (большинство из трёх судей): из 427 пересуженных переходов все
+трое согласны в 242 (57 %), двое из трёх — в 155 (36 %), не решено 30 (7 %); ещё 57 переходов «без изменений»
+первый проверяющий пропустил, их не пересуживали. Все агенты были субагентами под ролевыми контрактами иерархии
 ASRP Agents Hierarchy, без квитанций иерархии.
 
 Главное (подробно в разделе 2):
@@ -32,15 +34,20 @@ ASRP Agents Hierarchy, без квитанций иерархии.
 - Статья о синхронизации снов: «−33 %» на деле −22,6 %, «×2,5» на деле ×2,62 (×2,13 на записанный сон);
   статистических тестов в работе нет.
 - Префикс DOI 10.66082: 4 записи, 0 журнальных статей; записи журнала нет ни в Crossref, ни в OpenAlex, ни в DOAJ.
-- 191 случай, когда текст ниже по цепочке меняет утверждение исследования (сильнее — 67, статус выше — 49);
-  главный источник — живой сайт; в 39 случаях страница просто старше оговорки исследования (обновить, а не
-  «раздула»).
+- Из 484 пересказов 14 исследований 210 меняют утверждение исследования (сильнее — 74, статус выше — 52,
+  потеряна оговорка — 25); в 136 из них согласны все три судьи; половина (105) — на живом сайте. В 67 случаях
+  страница просто старше оговорки исследования (обновить, а не «раздула»); 30 случаев не решены.
 - Из 1 018 ссылок на источники: подтверждено 158, отчасти 253, противоречит 15, проверить нельзя 531.
 
 Что решить (раздел 4): формулировки о заявках на патенты; заметки об этике и регуляторике; цифры
-иерархии агентов; поправка к схеме — результат проверки «partly» («отчасти»); 178+ непринятых исправлений
-метаданных источников; правки текста, которые можно сделать сегодня. Ни по патентам, деньгам, юридическому,
-этике и людям выводов здесь нет — только списки.
+иерархии агентов; поправка к схеме — результат проверки «partly» («отчасти»; 16 таких вердиктов, которых не было
+в записях проверок, 2026-12-13 записаны в уголках: школа 7, экосистема 9); 178+ непринятых исправлений
+метаданных источников; правки текста, которые можно сделать сегодня. Формулировку «6 KZ patents» на маркетинговых
+страницах экосистемы владелец решил оставить как есть. Ни по патентам, деньгам, юридическому, этике и людям
+выводов здесь нет — только списки.
+
+План доказательств (раздел 5): пункты 3–14 теперь проверены по отдельности: расчёты мощности воспроизведены
+точно, 1 пункт подтверждён, 6 исправлены (новые размеры выборок), 5 отклонены в нынешнем виде.
 
 ---
 
@@ -67,6 +74,9 @@ original; rejected items are dropped (named once as "rejected on check"); items 
 | outside | 6 science, landscape, publication record, chronology | 485 (+14 ordering problems) | 429 (+14) |
 | owner | patent wording, ethics-regulatory, hierarchy claims, plans vs done, courses, terms | 65; 66; 29; 49; 40; 37 (+173 quotes) | 60; 63; 28-29; 47; 35; 33 (173 of 173) |
 
+Drift labels were then re-judged by a third agent (2026-12-13): see the reliability paragraph below. Drift
+numbers in sections 2 and 3.2 are the majority of three judges, not the first verifier's pass count above.
+
 Sources: `run/deep/synth/sources.md:11-13`, `chains.md:12-16`, `numbers.md:15-158`, `outside.md:9-19`,
 `owner.md:13-20`. Hierarchy-claims category counts do not add up in its verify file (`owner.md:22`): read as
 approximate.
@@ -82,9 +92,17 @@ approximate.
 | all | 212/238 = 89 % (85-92); fully blind 146/171 = 85 % | 3 clear errors in 27 disagreements |
 
 Plain reading: source-reading verdicts are right about 9 times in 10 on agreement and about 97-99 times in 100 on
-clear error; drift labels about 7 times in 10 (a floor: the second checker was shallower there). Weakest strata:
-"caveat lost" or "scope widened" drift labels, 5 of 11 agreement. Blinding was imperfect (18 items not blind, 49
-partly blind).
+clear error. Blinding was imperfect (18 items not blind, 49 partly blind).
+
+**Drift labels re-judged by a third agent** (2026-12-13; `run/deep/drift-final/<study>.yaml`, counted by
+`run/deep/drift-final/count.py`). Because drift labels agreed only 72 % of the time, every drift hop with a label
+other than "none" (and every sampled "none" hop) got a third judge, who wrote a label from the two texts before
+opening the earlier labels. Three judges per hop: the writer, the first verifier, the third judge; the majority
+wins; three different labels give "unsettled". Of 484 hops, 427 were re-judged: all three agree on 242 (57 %), two
+of three on 155 (36 %), unsettled 30 (7 %). The other 57 are "none" hops that the first verifier passed and the
+third judge did not re-open (art 7, forecasting 18, GMS 9, DAAT 9, Inspira-X 14). The final label differs from the
+writer's on 100 hops (70 relabelled, 30 unsettled). The main cause of disagreement is time order: whether the
+downstream text is older than the study's caveat.
 
 **Limits that apply to everything below.**
 - Outside literature was read mostly as abstracts, not full texts; searches were limited (OpenAlex,
@@ -158,13 +176,16 @@ whether any treatment, device or forecast works.
 13. **Wrong identifiers in circulation.** The school site shows 10.17605/OSF.IO/BKFHX for both dream synchronisation
     and forecasting; the forecasting registration is EM9SF. The ecosystem whitepaper gives an OSF project DOI as a
     journal-article DOI (`K/ecosystem/whitepaper/README.md:28`, `:63`; `K/ecosystem/docs/RESEARCH_AND_IP.md:89`).
-14. **Drift on the way out.** Of 354 verified downstream restatements of 14 studies: 124 unchanged, 39 on pages
-    older than the study's later caveat (update stale pages; not inflation), 191 changed: strength raised 67, status
-    upgraded 49, caveat lost 22, scope widened 20, new claim with no origin 16, number changed 11
-    (`synth/chains.md:22-33`). The live product site is the main place where wording goes beyond the study.
+14. **Drift on the way out** (majority of three judges, `run/deep/drift-final/`, counted by `count.py`). Of 484
+    downstream restatements of 14 studies, 210 change the claim: strength raised 74, status upgraded 52, caveat lost
+    25, scope widened 23, new claim with no origin 22, number changed 13, contradicts the study 1; all three judges
+    agree on 136 of the 210. 67 sit on pages older than the study's later caveat (update stale pages; not
+    inflation), 170 are unchanged, 7 are weaker or follow the study's own old wording, 30 are unsettled. The live
+    product site holds 105 of the 210 changes, the ecosystem documents 79.
 15. **Self-published grade.** Ecosystem documents grade a self-published pilot as "Article (journal-published)" and
     say "All published in journals" (`K/ecosystem/whitepaper/README.md:57`, `:61`); the Inspira-X study has said
-    "self-published" since 2026-07-15.
+    "self-published" since 2026-07-15. The row dates from 2026-04-28, before that statement: all three drift judges
+    read it as a stale page to update, not as drift (`run/deep/drift-final/inspira-x.yaml:69-78`).
 16. **Plans written as working things.** Of 49 plans: 27 not started, 13 partly, 7 cannot tell. GMS and the exchange
     have no code (`K/code/asrp.gms-core/README.md:25`, `K/code/asrp.exchange-core/README.md:25`) while the site
     speaks in the present tense (`run/live/products-live.yaml:61`); ASRP.art sensing is a mock returning a random
@@ -184,7 +205,7 @@ whether any treatment, device or forecast works.
     limits for the EEG study exists only in RU (`.../crystals-and-their-possible-interaction-.../content.ru.md:139`);
     the "society of magi" EN file stops at line 50 with a model refusal ("The content provided does not match the
     required format.") (`K/school/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:50`).
-21. **Stale hub counts.** Media hub says 1,109 findings, files hold 1,280; press 483 vs 822; school 2,235 vs 2,504
+21. **Stale hub counts.** Media hub says 1,109 findings, files hold 1,280; press 483 vs 822; school 2,235 vs 2,513
     (`K/media/knowledge/hub.md:13`, `K/press/knowledge/hub.md:18`, `K/school/knowledge/hub.md:24` against each
     `manifest.yaml:6`).
 22. **Study restated nowhere.** QTDSA appears in none of the six downstream layers; it says itself "No hardware has
@@ -208,9 +229,13 @@ whether any treatment, device or forecast works.
   reversed.
 
 ### 3.2 Chains (`synth/chains.md`)
-- Drift per study, verified hops: forecasting 44, platform 37, dream research 36, drift 28, UAP 28, GMS 29, plasma 26,
-  Inspira-X 26, DAAT 25, art 24, agriculture 20, emitter programs 16, yeast 15, QTDSA 0. Drift files miscounted
-  their own totals in several studies; only verifier counts are used.
+- Drift per study, majority of three judges (changed / page older than the caveat / unchanged / unsettled, of all
+  hops; the rest are weaker or follow the study's old wording): drift 21 / 0 / 10 / 4 of 37; art 14 / 17 / 7 / 1 of
+  39; dream research 26 / 3 / 15 / 0 of 45; forecasting 22 / 0 / 32 / 4 of 58; GMS 21 / 0 / 12 / 10 of 43;
+  agriculture 17 / 0 / 4 / 1 of 23; plasma 20 / 3 / 10 / 0 of 35; DAAT 12 / 7 / 15 / 0 of 34; emitter programs
+  11 / 1 / 9 / 0 of 21; platform 14 / 24 / 11 / 1 of 50; yeast 11 / 0 / 12 / 1 of 24; Inspira-X 9 / 8 / 17 / 4 of 39;
+  UAP 12 / 4 / 16 / 4 of 36; QTDSA 0 hops. GMS has the most unsettled hops: ecosystem text committed 2026-11-17 is
+  older in substance (`run/deep/drift-final/gms.yaml`, dating_findings).
 - Contradictions: 69 pairs, 65 passed (17 "cannot both be true", 22 inside one layer, 17 stance only, 7 dated or
   scoped, 3 resolved, 3 undecided). Also: ecosystem "~1M viewers" for one video vs 27K views for the whole channel
   (`K/ecosystem/knowledge/findings/media-and-channels.yaml:79`, `:146`).
@@ -219,7 +244,9 @@ whether any treatment, device or forecast works.
   `brain/facts/pub-lucid-dreaming-induction.yaml:68`), the rest rounding, date of statement or different objects.
 - Translations: 104 first-class RU/EN pairs; Inspira-X RU "Клиническая апробация" became EN "Clinical Validation";
   organisation name rendered three ways in EN; a reincarnation abstract adds "scientifically verified" in EN only.
-- Rejected on check: 130 drift hops, 8 circular-support items, 4 contradiction pairs, 12 number items, 8 translation
+- Drift: the 130 hops the first verifier failed are no longer dropped; each now carries the majority label of three
+  judges.
+- Rejected on check: 8 circular-support items, 4 contradiction pairs, 12 number items, 8 translation
   items.
 
 ### 3.3 Numbers (`synth/numbers.md`)
@@ -232,7 +259,9 @@ whether any treatment, device or forecast works.
 - Plasma reproduction: the stored probe file is trained on all labelled photos, so it cannot stand in for the
   leave-one-set-out result, which has no code in the repository; stored repeat runs disagree (one model identical on
   14 of 19 triplets, another on 9 of 19).
-- Evidence plan: 35 of 52 passed; the verified part is used in section 5.
+- Evidence plan: 35 of 52 passed; rows 3-14 then got an item-level check (2026-12-13,
+  `run/deep/planes3/evidence-plan.verify-3-14.yaml`): power numbers re-ran exactly, 1 row passed, 11 failed as
+  written. Both verified parts are used in section 5.
 - Rejected on check (selection): "41 % is a coding artefact"; "effective sample is 4-5 dreamers"; "threefold rise";
   GFS 158 as the headline sample size.
 
@@ -269,7 +298,8 @@ whether any treatment, device or forecast works.
 ## 4. Decisions asked of the owner
 
 Lists only; no conclusion is drawn on patents, money, legal matters, ethics or people. Each item has a recommended
-answer.
+answer. The "6 KZ patents" wording on the ecosystem marketing pages, and the corner finding that quotes it, are not an
+item here: the owner decided to leave that wording as it is.
 
 1. **Patent wording (applications, not grants).** Verified: no grant is documented for any filing family; the newest
    status is the cabinet snapshot of 2026-07-14 (`brain/facts/kazpatent.yaml:4`, `:18-21`). Of 131 mentions, wording
@@ -303,10 +333,15 @@ answer.
 5. **Schema amendment: add a "partly" check result.** `check.result` allows consistent, contradicted, unconfirmed,
    not_checked, not_comparable (`rules/knowledge-standard.md:194`); the import maps 253 "partly" readings to
    "unconfirmed" (`run/deep/integrate/media/integrate.py:41`), which loses the difference between "source supports
-   half" and "no source read". *Recommended:* yes, by an ADR amending standard 1.2 (schema changes go through ADR),
-   then re-run the idempotent import.
+   half" and "no source read". Done on 2026-12-13: 16 passed "partly" verdicts that had no check record are now
+   recorded as claim-check findings (school 7, of them 5 placed by hand and 2 on minimal findings, `K/school` commit
+   09e7062; ecosystem 9, commits facc94c and 7107d1e), still stored as "unconfirmed" with a partly note; memory took
+   the new counts (`brain/facts/arcanum12th-documents.yaml`, `asrp-ecosystem-map.yaml`, `k-checks`). Still open: the
+   result value itself. *Recommended:* yes, by an ADR amending standard 1.2 (schema changes go through ADR), then
+   re-run the idempotent import.
 6. **Metadata corrections of sources not yet applied** (readers proposed, verifiers did not rule): school 178 notes,
-   51 open attributions, 32 passed items with no place (`run/deep/integrate/school/out/open.yaml:2`, `:616`, `:782`);
+   51 open attributions, 32 passed items with no place (`run/deep/integrate/school/out/open.yaml:2`, `:616`, `:782`;
+   25 since the 7 partly items were placed, `K/school/knowledge/runs/run-arcanum12th-documents-1101.yaml:162`);
    media 10 proposals (`run/deep/integrate/media/curated.yaml:323`); ecosystem 5 not applied
    (`run/deep/integrate/ecosystem/integrate.py:450`). *Recommended:* one verifier pass that re-opens each work, then
    apply only what it confirms.
@@ -348,21 +383,45 @@ The order "wording first, plasma second" is a judgement from material already he
 2. Plasma, no new samples: publish the stored verdicts with the fixed letter map and per donor; then re-run the blind
    model test with letters randomised per triplet on the stored photos. With 19 triplets and a true rate of 0.50,
    power is 0.32; 58 triplets are needed. A donor-level study needs 34 donors at d_z 0.5 (41 with Bonferroni).
-3. Yeast, no new samples: report at cycle level; blind re-count of the 398 stored 100x fields; five cycles are
-   underpowered unless the ratio is about 1.5 with run SD about 0.15.
-4. Agriculture: publish the 52 frames with labels; record capture times; interleave arms on the trays.
-5. Inspira-X: release per-person before/after data and name the test; a controlled study needs 64 per arm at d 0.5.
-6. DAAT crystal: make the registration public; the move to N = 34 is already in the draft v2.0 amendment
-   (`STUDY_DESIGN.md:21`, `:28`); registered N = 20 gives power 0.565 at d_z 0.8.
-7. Dream research: release per-person counts; a matched dream study needs 12 to 18 groups under stated assumptions.
-8. Forecasting: keep a sealed, dated forecast log; a Brier-score test needs about 300 to 600 independent questions,
-   1,000 or more with clustering (`planes/stats-global-forecasting-system.yaml`).
+3. Yeast, no new samples: report at cycle level; blind re-count of the 398 stored 100x fields with file metadata
+   stripped (capture dates differ by arm). A replication needs 25-34 runs (30-41 for two contrasts), not 18.
+4. Agriculture: first write the sample size and analysis plan for the Exp 29 readout; a germination test then needs
+   14 trays per arm at ICC 0.02 (0.80 vs 0.88). The 52 frames and plant labels are not in any repository.
+5. Inspira-X: size a controlled study on d 0.3 or smaller: 176 per arm, 208 enrolled (not 64 per arm at d 0.5).
+   Per-person data are not in any repository; publishing them is an owner action.
+6. DAAT crystal: make the registration public; Stage B N = 34 is already in the draft v2.0 amendment
+   (`STUDY_DESIGN.md:21`, `:28`); Stage A needs 10 blocks per type if the intra-block correlation is 0.3.
+7. Dream research: lucid induction 93-103 completers per arm, 240 enrolled at 39 % retention; dream sync 13 groups
+   of 7 per arm at ICC 0.05 (about 16 if groups shrink to 5). Per-dream records are not in any repository.
+8. Forecasting: freeze, hash and register the pilot question set already in the GFS platform repository and run it;
+   size the main test by its validation protocol (170 to 1,170 distinct questions).
 9. Sources: one verifier pass over the 178+ open metadata notes; re-open the 403 pages; read full texts where only
    abstracts were read.
 10. Searches not yet run: OpenAlex, ClinicalTrials.gov, Cochrane for each study topic.
 
-Items 3 to 14 of the evidence plan's own ranking have no item-level verify entry beyond the sample sizes: they are
-proposals, not results.
+**Evidence-plan rows 3-14, checked item by item** (2026-12-13, `run/deep/planes3/evidence-plan.verify-3-14.yaml`;
+verifier ADVERSARIAL_METHODOLOGIST, not the writer). Power numbers re-ran byte-identical and by an independent
+script; the evidence levels match every corner. Verdicts: verified = the row stands; corrected = the step stands,
+numbers or first step changed; rejected = the row's step or design does not hold as written.
+
+| Row | Item | Verdict | Corrected sizes or step |
+|---|---|---|---|
+| 3 | AI dream matching | rejected | no matching model is in the product code; the owner must first name and deposit the model; 45+45 pairs are a lower bound (55+55 under dreamer-pair clustering, an assumption) |
+| 4 | GFS forecasting | rejected | use the existing pilot and validation protocol (170-1,170 distinct questions); if hit rate stays secondary, stable n 169, not 158 |
+| 5 | Yeast | corrected | 25-34 runs (30-41 for two contrasts), not 18; the plan ignored dish noise |
+| 6 | Agriculture | corrected | 14 trays per arm at ICC 0.02 (13 in the plan); write the Exp 29 plan first; frames and labels not in the repository |
+| 7 | Inspira-X | corrected | 176 per arm, 208 enrolled at d 0.3; 64 per arm at d 0.5 dropped as headline |
+| 8 | Lucid / EEG-audio / sync | corrected | lucid 93-103 completers, 240 enrolled; EEG-audio 34 / 90 stand; sync 13 groups per arm (about 16 with 5 per group) |
+| 9 | DAAT crystal | corrected | Stage B 34 stands; Stage A 10 blocks per type at intra-block correlation 0.3; a null at the planned N is inconclusive |
+| 10 | UAP | corrected | 28 / 68 / 141 sessions (stable n), over at least 10 naive percipients, analysed by percipient |
+| 11 | Art, Question A | rejected | feasibility and signal reliability come first (the study's own plan); if run, 44 viewers per sample (d_z 0.5) or 117 (d_z 0.3) |
+| 12 | QTDSA | rejected | smallest step is a two-channel floor plus an injected known offset; a change test needs about 866 degrees of freedom per condition and at least 4 oscillators per type |
+| 13 | drift, GMS, emitter programs | verified | no study can be designed yet; only reading the stored BCI review is possible from material already held |
+| 14 | Platform | rejected | no falsifier given; cheaper first step: register a cross-substrate prediction table before any sub-study |
+
+Across rows, most "no cost" publication steps need data that are not in any repository, and most falsifiers are
+non-significance at an N that cannot show equivalence: a null at the planned N is inconclusive. Consent, medical
+wording and patent wording in these rows are owner notes.
 
 ## 6. Not done
 
@@ -376,7 +435,10 @@ proposals, not results.
 - The companion summaries of the 8 statistics planes were never written; three plane files (landscape,
   science-shared-dreaming, number consistency) are not valid YAML and were read through their md and verify files.
 - Number consistency below rank 150 and 431 second-class translation pairs were checked by script only.
-- When this document was written nothing was in `brain/`; the 33 neutral facts came in the next commit. The dream-sync
+- When this document was written nothing was in `brain/`; the 33 neutral facts came in the next commit. Update of
+  2026-12-13: drift numbers replaced by the third-judge majority, evidence-plan rows 3-14 checked, partly counts
+  updated; none of the 33 imported facts rested on a drift label. The 20 passing hub claims of the ecosystem corner
+  are not imported (several touch market figures; routing them needs a separate pass). The dream-sync
   "17 % to 27 %" item was dropped: its verify entry failed (stats-banchenko-dream-research item 11).
 - The writer of this document did not re-run any script; it relied on the five digests, opened the underlying
   verify and integrate files where a line was unclear, and re-read a few repository lines.
