@@ -317,7 +317,7 @@
 | `portfolio` | [ASRP project portfolio (the 18 projects on asrp.tech/projects)](../pages/projects/portfolio.md) | 10 | active |
 | `research-hub` | ASRP research hub (studies + reports) | 94 | active |
 | `universal-operating-system` | [ASRP Universal Operating System (UOS)](../pages/projects/universal-operating-system.md) | 7 | active |
-| `asrp-art` | [ASRP.art](../pages/projects/axionetic-art.md) | 56 | unknown |
+| `asrp-art` | [ASRP.art](../pages/projects/axionetic-art.md) | 57 | unknown |
 | `asrp-dance` | ASRP.dance | 0 | unknown |
 | `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 29 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 4 | unknown |
@@ -326,7 +326,7 @@
 | `asrp-science` | [ASRP.science](../pages/projects/asrp-science-journal.md) | 42 | unknown |
 | `asrp-tech` | [asrp.tech](../pages/projects/asrp-tech.md) | 22 | unknown |
 | `asrp-shop` | ASRPshop | 1 | unknown |
-| `banchenko-dream-research` | [Banchenko Dream Research Study](../pages/projects/banchenko-dream-research.md) | 26 | unknown |
+| `banchenko-dream-research` | [Banchenko Dream Research Study](../pages/projects/banchenko-dream-research.md) | 27 | unknown |
 | `body-food-system` | Body Food System | 9 | unknown |
 | `campaign-dream-twins-bot` | Crowdfunding campaign "Same Night" (public release of the dream-journal bot with opt-in dream-twin matching; draft) | 3 | planned |
 | `campaign-dream-shared-week` | Crowdfunding campaign "The Shared Week" (controlled repeat of the 2023 dream-synchronisation pilot; draft) | 2 | planned |
@@ -338,14 +338,14 @@
 | `grants-and-programs` | [Grants, accelerators and investor screenings](../pages/projects/grants-and-programs.md) | 4 | active |
 | `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study | 3 | unknown |
 | `hyperbolic-plants` | Hyperbolic Field Plants Study | 3 | unknown |
-| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../pages/projects/hyperbolic-agricultural.md) | 38 | unknown |
-| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study](../pages/projects/hyperbolic-blood-plasma.md) | 46 | unknown |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../pages/projects/hyperbolic-agricultural.md) | 39 | unknown |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study](../pages/projects/hyperbolic-blood-plasma.md) | 47 | unknown |
 | `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study](../pages/projects/hyperbolic-daat-crystal.md) | 47 | planned |
 | `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study](../pages/projects/hyperbolic-saccharomyces.md) | 50 | unknown |
 | `inspira-x` | [Inspira-X](../pages/projects/inspira-x.md) | 29 | unknown |
 | `inspira-x-crowdfunding` | Inspira-X crowdfunding | 0 | unknown |
 | `kapusta-money` | [Kapusta.money](../pages/projects/kapusta-qrl-exchange.md) | 11 | unknown |
-| `qtdsa` | [QTDSA — Quantum-Grade Time Deviation Sensor Array](../pages/projects/qtdsa.md) | 25 | unknown |
+| `qtdsa` | [QTDSA — Quantum-Grade Time Deviation Sensor Array](../pages/projects/qtdsa.md) | 26 | unknown |
 | `stock-asrp` | stock.asrp.* subdomain | 0 | unknown |
 | `crowdfunding-uap-archive-book` | UAP archive book crowdfunding campaign ("Eleven Files", draft) | 7 | planned |
 | `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study](../pages/projects/uap-reverse-engineering.md) | 39 | unknown |
@@ -355,8 +355,8 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `channel19-chocolate-study` | [Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)](../pages/projects/channel19-chocolate-study.md) | 6 | active |
-| `global-forecasting-system` | GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ | 26 | unknown |
-| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../pages/projects/hyperbolic-platform.md) | 18 | unknown |
+| `global-forecasting-system` | GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ | 27 | unknown |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../pages/projects/hyperbolic-platform.md) | 19 | unknown |
 
 ## work (110)
 
