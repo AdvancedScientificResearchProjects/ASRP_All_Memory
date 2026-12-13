@@ -313,7 +313,7 @@
 | `arcanum12th-education` | [Arcanum12th.education — образовательная платформа](../../pages/projects/arcanum12th-education.md) | 63 | unknown |
 | `arcanum12th-bot` | [Arcanum12th_BOT — дневник снов](../../pages/projects/arcanum12th-bot.md) | 14 | unknown |
 | `universal-operating-system` | [ASRP Universal Operating System](../../pages/projects/universal-operating-system.md) | 7 | active |
-| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/axionetic-art.md) | 56 | unknown |
+| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/axionetic-art.md) | 57 | unknown |
 | `asrp-dance` | ASRP.dance — нейронаука движений | 0 | unknown |
 | `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 29 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 4 | unknown |
@@ -322,21 +322,21 @@
 | `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) | 42 | unknown |
 | `asrp-tech` | [asrp.tech — портфолио проектов и патентов](../../pages/projects/asrp-tech.md) | 22 | unknown |
 | `asrp-shop` | ASRPshop — B2C-витрина | 1 | unknown |
-| `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 26 | unknown |
+| `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 27 | unknown |
 | `body-food-system` | Body Food System — персональное питание по генетике | 9 | unknown |
 | `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 9 | unknown |
 | `gfs` | [GFS — Глобальная система прогнозирования](../../pages/projects/gfs.md) | 57 | unknown |
 | `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 26 | unknown |
 | `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study — икра рыбы (OSF) | 3 | unknown |
 | `hyperbolic-plants` | Hyperbolic Field Plants Study — растения (OSF) | 3 | unknown |
-| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 38 | unknown |
-| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 46 | unknown |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 39 | unknown |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 47 | unknown |
 | `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../pages/projects/hyperbolic-daat-crystal.md) | 47 | planned |
 | `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 50 | unknown |
 | `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../pages/projects/inspira-x.md) | 29 | unknown |
 | `inspira-x-crowdfunding` | Inspira-X — краудфандинг | 0 | unknown |
 | `kapusta-money` | [Kapusta.money — субстрат рейтинговой системы](../../pages/projects/kapusta-qrl-exchange.md) | 11 | unknown |
-| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 25 | unknown |
+| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 26 | unknown |
 | `stock-asrp` | stock.asrp.* — БД ментальных объектов | 0 | unknown |
 | `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 39 | unknown |
 | `hyperbolic-emitter-generator` | [Генератор гиперболического поля ASRP (архив аппаратуры излучателя)](../../pages/projects/hyperbolic-emitter-generator.md) | 19 | active |
@@ -354,8 +354,8 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `global-forecasting-system` | GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ | 26 | unknown |
-| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 18 | unknown |
+| `global-forecasting-system` | GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ | 27 | unknown |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 19 | unknown |
 | `channel19-chocolate-study` | [Нейрокогнитивное исследование «шоколад Channel19» (протокол N-of-1)](../../pages/projects/channel19-chocolate-study.md) | 6 | active |
 
 ## work (110)
