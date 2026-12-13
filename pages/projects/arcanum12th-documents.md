@@ -3,7 +3,7 @@ id: arcanum12th-documents
 kind: project
 title: "Arcanum12th school documents - the school's texts as a knowledge corner"
 status: draft
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 # Arcanum12th school documents (knowledge corner `arcanum12th-documents`)
@@ -20,7 +20,10 @@ Everything here is `stated` and `external: no`: an agent wrote it and another ag
   above E1, and every teaching is E0 by rule: `proven` on the school's own text means only "the document really says
   this", never "this is true".
 - Newer counts (2026-12-12, after the corner grew): [f:arcanum12th-documents.k-corpus-2026-12-12], evidence levels
-  [f:arcanum12th-documents.k-evidence-2026-12-12]. The English file of the society-of-magi text is cut short and ends
+  [f:arcanum12th-documents.k-evidence-2026-12-12]. Counts after the last partly source checks were recorded
+  (2026-12-13): [f:arcanum12th-documents.k-corpus-2026-12-13], evidence levels
+  [f:arcanum12th-documents.k-evidence-2026-12-13]; checks of attributions against the cited sources, by result
+  [f:arcanum12th-documents.k-checks-2026-12-13]. The English file of the society-of-magi text is cut short and ends
   with a translation-tool error line [f:arcanum12th-documents.society-of-magi-en-truncated].
 - Hub claims: how many passed, how many failed and stay open, how many memory routes to the owner instead of keeping
   as facts [f:arcanum12th-documents.k-claims].

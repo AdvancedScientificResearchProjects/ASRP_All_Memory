@@ -3,7 +3,7 @@ id: media-documents
 kind: project
 title: "ASRP.media documents - articles and interviews as a knowledge corner"
 status: draft
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 # ASRP.media documents (knowledge corner `media-documents`)
@@ -61,7 +61,9 @@ Interviews rest on the speakers' own words; explainers rest on unnamed "studies"
 rests on ASRP's own reports. Source resolution: [f:media-documents.k-corpus].
 
 ## Bridges to research
-- Record-level links to research corners, by relation and target: [f:media-documents.k-bridges].
+- Record-level links to research corners, by relation and target: [f:media-documents.k-bridges]; newer count
+  (2026-12-13) [f:media-documents.k-bridges-2026-12-13].
+- Checks of attributions against the cited sources, by result: [f:media-documents.k-checks-2026-12-13].
 - Strong links from passing claims: the research hub, the dream-research study and the UAP study qualify or
   undermine statements of this corpus; two retellings are recorded as `describes` (corpus to research hub) - a
   retelling of a study is not support (ADR-0008 D5).
