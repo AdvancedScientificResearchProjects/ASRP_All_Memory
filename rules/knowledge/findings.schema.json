@@ -497,7 +497,7 @@
       "required": [
        "result"
       ],
-      "description": "1.2 amendment (type claim-check): a repository claim set against an external value",
+      "description": "1.2 amendment (type claim-check): a repository claim set against an external value; A13: result partly needs difference",
       "properties": {
        "repo_statement_en": {
         "type": [
@@ -529,9 +529,41 @@
          "contradicted",
          "unconfirmed",
          "not_checked",
-         "not_comparable"
+         "not_comparable",
+         "partly"
         ]
+       },
+       "difference": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "description": "1.2 amendment A13: what differs when result is partly (the source says something weaker, narrower or different than the text)",
+        "items": {
+         "enum": [
+          "strength",
+          "scope",
+          "number",
+          "population",
+          "missing-caveat",
+          "wrong-work"
+         ]
+        }
        }
+      },
+      "if": {
+       "required": [
+        "result"
+       ],
+       "properties": {
+        "result": {
+         "const": "partly"
+        }
+       }
+      },
+      "then": {
+       "required": [
+        "difference"
+       ]
       }
      },
      "debate": {
