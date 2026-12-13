@@ -505,7 +505,7 @@ Removed from this list after the defence round: "stale hub counts" (a hand-typin
 ### 4.3 Numbers (`synth/numbers.md`)
 - Statistics planes, all "pass with corrections": dream research 62/76; forecasting 48/54; agriculture 45/46;
   plasma 52/63; DAAT 68/74; yeast 51/57; Inspira-X 46/52; QTDSA 47/51 (QTDSA holds no data: design numbers only,
-  14 of 21 agree with its own tools, 0 disagree). These are pass rates of our planes, not faults of the studies: for
+  21 recounted, 14 have a counterpart in its own tools and all 14 agree, 7 have none, 0 disagree). These are pass rates of our planes, not faults of the studies: for
   example all 14 dream-research fails were errors of the reviewing plane.
 - Reproduction planes: yeast "pass with corrections" (972 images re-run identically, report tables reproduce). Five
   others "fail", for different reasons: for dream research the fail is the reviewers' own (a study copy left in the
