@@ -27,4 +27,4 @@ Everything here is `stated` and `external: no`.
 - [[wirebee]]
 
 ## Leads to
-- [[company]] - the direction.
+- [[asrp]] - the company.

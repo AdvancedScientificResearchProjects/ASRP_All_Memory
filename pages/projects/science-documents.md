@@ -41,4 +41,4 @@ Everything here is `stated` and `external: no`.
 - [[asrp-science]]
 
 ## Leads to
-- [[science]] - the direction.
+- [[asrp-science]] - the journal.
