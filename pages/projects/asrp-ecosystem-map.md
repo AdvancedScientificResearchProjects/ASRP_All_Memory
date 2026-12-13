@@ -3,7 +3,7 @@ id: asrp-ecosystem-map
 kind: project
 title: "ASRP Ecosystem map - the external self-portrait"
 status: draft
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 # ASRP Ecosystem map (what the company says about itself vs the facts)
@@ -37,7 +37,9 @@ outside sources. Memory holds only the top layer, all `stated` and `external: no
 - Newer count of run records (2026-12-12): [f:asrp-ecosystem-map.k-corpus-2026-12-12]. The roadmap's 'published' tick
   for the plasma study has no listed article or preprint behind it [f:asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status].
 - Checks of the map's statements, by result (consistent, contradicted, unconfirmed, not comparable, not checked):
-  [f:asrp-ecosystem-map.k-checks]. Money and legal-entity statements are left out by the corner's own rule.
+  [f:asrp-ecosystem-map.k-checks]. Money and legal-entity statements are left out by the corner's own rule. After 9
+  partly source checks were recorded (2026-12-13): counts [f:asrp-ecosystem-map.k-corpus-2026-12-13], evidence levels
+  [f:asrp-ecosystem-map.k-evidence-2026-12-13], checks by result [f:asrp-ecosystem-map.k-checks-2026-12-13].
 - Record-level links from the pages to research corners, by relation and target: [f:asrp-ecosystem-map.k-bridges].
   The document records are still awaiting their verifier pass, so memory takes no strong links from them yet.
 - The corner has no hub claim registry and no hub map; it lives on an unmerged branch and the

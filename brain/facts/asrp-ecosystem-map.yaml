@@ -222,6 +222,69 @@ facts:
     submission record exists (see hyperbolic-blood-plasma facts).
   supersedes: null
   origin: agent:2026-12-12
+- id: asrp-ecosystem-map.k-corpus-2026-12-13
+  claim: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178;
+    record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable
+    34, unresolved 1; 52 before merging duplicates), 5 run records.'
+  status: stated
+  source: sources/ecosystem-map/knowledge/manifest.yaml:4
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178;
+    record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable
+    34, unresolved 1; 52 before merging duplicates), 5 run records.'
+  say_ru: 'Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб): записей документов 9, выводов 244 (ядро 66, сырьё 178;
+    статус записи proven 120, stated 109, open 15; основа own-text 135, study-text 109), источников 50 (опознано 15, вероятно
+    34, не опознано 1; до слияния дублей 52), записей прогонов 5.'
+  note: 'New version: 9 passed ''partly'' source checks that sat only in scope text were added as claim-check findings on
+    2026-12-13 (corner commits facc94c, 7107d1e) (old: Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document
+    records, 235 findin...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at 7107d1e; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: asrp-ecosystem-map.k-corpus-2026-12-12@2026-12-12
+  origin: agent:2026-12-13
+- id: asrp-ecosystem-map.k-evidence-2026-12-13
+  claim: 'Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39,
+    study-text 27. In a content hub `proven` on own-text means only that the document says it.'
+  status: stated
+  source: sources/ecosystem-map/knowledge/README.md:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39,
+    study-text 27. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы ecosystem-map по уровню опоры: E0 107, E1 137; ядро 66 по уровню E0 30, E1 36, по основе own-text 39, study-text
+    27. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'New version: 9 passed ''partly'' source checks that sat only in scope text were added as claim-check findings on
+    2026-12-13 (corner commits facc94c, 7107d1e) (old: Findings of ecosystem-map by evidence level: E0 107, E1 128; core 66
+    by level E0 30, E1 36...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at 7107d1e; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: asrp-ecosystem-map.k-evidence@2026-12-09
+  origin: agent:2026-12-13
+- id: asrp-ecosystem-map.k-checks-2026-12-13
+  claim: 'ecosystem-map checks the repository''s own statements against outside sources in 48 findings: unconfirmed 25, contradicted
+    13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository
+    are not recorded.'
+  status: stated
+  source: sources/ecosystem-map/knowledge/README.md:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'ecosystem-map checks the repository''s own statements against outside sources in 48 findings: unconfirmed 25, contradicted
+    13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository
+    are not recorded.'
+  say_ru: 'ecosystem-map сверяет собственные утверждения репозитория с внешними источниками в 48 выводах: unconfirmed 25,
+    contradicted 13, not_comparable 4, consistent 3, not_checked 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не
+    записаны.'
+  note: 'New version: 9 passed ''partly'' source checks that sat only in scope text were added as claim-check findings on
+    2026-12-13 (corner commits facc94c, 7107d1e) (old: ecosystem-map checks the repository''s own statements against outside
+    sources in 39 finding...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at 7107d1e; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: asrp-ecosystem-map.k-checks@2026-12-09
+  origin: agent:2026-12-13
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: asrp-ecosystem-map.k-corpus
   claim: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169;

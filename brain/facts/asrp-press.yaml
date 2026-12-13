@@ -39,6 +39,46 @@ facts:
     agent-verified (ADR-0006 D8).'
   supersedes: asrp-press.k-evidence@2026-12-09
   origin: agent:2026-12-12
+- id: asrp-press.k-bridges-2026-12-13
+  claim: 'Document records of press hold 45 links to research from 17 documents (relation same_topic 24, explains 9, qualifies
+    9, disputed_by 2, hypothesis_source 1; strength thematic 35, direct 10; target corners research-hub 45); document records
+    verified: pending 17, pass 11.'
+  status: stated
+  source: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'Document records of press hold 45 links to research from 17 documents (relation same_topic 24, explains 9, qualifies
+    9, disputed_by 2, hypothesis_source 1; strength thematic 35, direct 10; target corners research-hub 45); document records
+    verified: pending 17, pass 11.'
+  say_ru: 'Записи документов press содержат связей с исследованиями 45 из 17 документов (отношение same_topic 24, explains
+    9, qualifies 9, disputed_by 2, hypothesis_source 1; сила thematic 35, direct 10; уголки-цели research-hub 45); проверка
+    записей документов: pending 17, pass 11.'
+  note: 'New version: document records gained research links after the 2026-12-09 import (old: Document records of press hold
+    33 links to research from 13 documents (relation same_topic...). Counted with tools/import_corners.py content_corner()
+    over corner branch feat/knowledge-corner at a767ced; the generated block in this file is left as it was until the next
+    full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
+  supersedes: asrp-press.k-bridges@2026-12-09
+  origin: agent:2026-12-13
+- id: asrp-press.k-checks-2026-12-13
+  claim: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, unconfirmed
+    8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  status: stated
+  source: sources/press/knowledge/README.md:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, unconfirmed
+    8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  say_ru: 'press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, unconfirmed
+    8 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+  note: 'New fact: the corner now records check results (verified source readings were recorded as claim-check findings after the 2026-12-09 import);
+    ''partly'' readings are stored as unconfirmed with a partly note until the schema has a partly value (owner/proposals/deep-study-2026-12-12.md,
+    4.5). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner at a767ced; the generated
+    block in this file is left as it was until the next full re-import. Corner is agent-made and agent-verified (ADR-0006
+    D8).'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: asrp-press.k-corpus
   claim: 'Knowledge corner press (standard 1.2, content hub): 23 document records, 483 findings (core 152, raw 331; record

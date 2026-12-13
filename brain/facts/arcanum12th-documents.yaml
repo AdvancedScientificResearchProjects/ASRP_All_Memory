@@ -114,6 +114,66 @@ facts:
     not read.
   supersedes: null
   origin: agent:2026-12-12
+- id: arcanum12th-documents.k-corpus-2026-12-13
+  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
+    raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
+    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
+    raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
+    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618,
+    сырьё 1895; статус записи proven 920, stated 1398, open 195; основа study-text 1457, own-text 1041, own-data 15), источников
+    799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.'
+  note: 'New version: 7 passed ''partly'' source checks that had no check record were added on 2026-12-13 (5 placed by hand,
+    2 on minimal findings; corner commit 09e7062) (old: Knowledge corner arcanum12th-documents (standard 1.2, content hub):
+    68 document records, 2...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at 09e7062; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: arcanum12th-documents.k-corpus-2026-12-12@2026-12-12
+  origin: agent:2026-12-13
+- id: arcanum12th-documents.k-evidence-2026-12-13
+  claim: 'Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis
+    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis
+    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1332, E1 1181; ядро 618 по уровню E0 380, E1 238, по основе study-text
+    308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'New version: 7 passed ''partly'' source checks that had no check record were added on 2026-12-13 (5 placed by hand,
+    2 on minimal findings; corner commit 09e7062) (old: Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173;
+    core 618 by level E...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
+    at 09e7062; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
+    agent-verified (ADR-0006 D8).'
+  supersedes: arcanum12th-documents.k-evidence-2026-12-12@2026-12-12
+  origin: agent:2026-12-13
+- id: arcanum12th-documents.k-checks-2026-12-13
+  claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: unconfirmed
+    176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: unconfirmed
+    176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  say_ru: 'arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: unconfirmed
+    176, consistent 88, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+  note: 'New fact: the corner now records check results (7 passed ''partly'' source checks that had no check record were added
+    on 2026-12-13 (5 placed by hand, 2 on minimal findings; corner commit 09e7062)); ''partly'' readings are stored as unconfirmed
+    with a partly note until the schema has a partly value (owner/proposals/deep-study-2026-12-12.md, 4.5). Counted with tools/import_corners.py
+    content_corner() over corner branch feat/knowledge-corner at 09e7062; the generated block in this file is left as it was
+    until the next full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: arcanum12th-documents.k-corpus
   claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2235 findings (core 618,

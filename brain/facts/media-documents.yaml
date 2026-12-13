@@ -39,6 +39,49 @@ facts:
     is agent-made and agent-verified (ADR-0006 D8).'
   supersedes: media-documents.k-evidence@2026-12-09
   origin: agent:2026-12-12
+- id: media-documents.k-bridges-2026-12-13
+  claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
+    12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art
+    3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified:
+    pending 20, pass 10, none 1.'
+  status: stated
+  source: sources/knowledge/media-documents/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
+    12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art
+    3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified:
+    pending 20, pass 10, none 1.'
+  say_ru: 'Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic 45,
+    qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20; уголки-цели research-hub 54,
+    axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); проверка
+    записей документов: pending 20, pass 10, none 1.'
+  note: 'New version: document records gained research links after the 2026-12-09 import (old: Document records of media-documents
+    hold 61 links to research from 22 documents (relation ...). Counted with tools/import_corners.py content_corner() over
+    corner branch feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next full
+    re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
+  supersedes: media-documents.k-bridges@2026-12-09
+  origin: agent:2026-12-13
+- id: media-documents.k-checks-2026-12-13
+  claim: 'media-documents checks the repository''s own statements against outside sources in 76 findings: unconfirmed 55,
+    consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  status: stated
+  source: sources/knowledge/media-documents/knowledge/README.md:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: 'media-documents checks the repository''s own statements against outside sources in 76 findings: unconfirmed 55,
+    consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  say_ru: 'media-documents сверяет собственные утверждения репозитория с внешними источниками в 76 выводах: unconfirmed 55,
+    consistent 18, contradicted 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+  note: 'New fact: the corner now records check results (verified source readings were recorded as claim-check findings after the 2026-12-09 import);
+    ''partly'' readings are stored as unconfirmed with a partly note until the schema has a partly value (owner/proposals/deep-study-2026-12-12.md,
+    4.5). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner at 50b2a81; the generated
+    block in this file is left as it was until the next full re-import. Corner is agent-made and agent-verified (ADR-0006
+    D8).'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: media-documents.k-corpus
   claim: 'Knowledge corner media-documents (standard 1.2, content hub): 29 document records, 1109 findings (core 231, raw
