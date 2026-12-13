@@ -445,6 +445,26 @@ facts:
     Deep study 2026-12-12, chains group, verified.
   supersedes: null
   origin: agent:2026-12-12
+- id: hyperbolic-agricultural.report-own-limits-and-fix
+  claim: 'The 2026-07-03 pattern-embedding report prints the blind model panel''s forced classification at 51 % (chance) beside
+    its classifier, names pseudoreplication (frame instead of leaf or plant as the unit) as the "First-order limitation",
+    and lists the fix: label frames by leaf or plant for leave-one-leaf-out testing, and standardise capture of control and
+    treated in one session.'
+  status: proven
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:94
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:101
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:102
+  as_of: '2026-07-03'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: The agricultural report itself names its main weakness and the steps that would remove it; none has been run yet.
+  say_ru: Отчёт сельхоз-исследования сам называет свою главную слабость и шаги, которые её снимут; ни один ещё не выполнен.
+  note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
+    (study-hyperbolic-agricultural s2, s9).'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-agricultural.k-thesis
   claim: The study is the design of a planned, still unexecuted 13-group randomized trial of hyperbolic-field exposure on

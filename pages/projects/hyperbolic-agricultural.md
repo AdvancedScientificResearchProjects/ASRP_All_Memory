@@ -3,7 +3,7 @@ id: hyperbolic-agricultural
 kind: project
 title: "Hyperbolic field - agricultural (seeds and plants) study"
 status: draft
-updated: 2026-11-20
+updated: 2026-12-13
 ---
 
 # Agricultural study (seeds, plants; basis of the HFAS idea)
@@ -22,6 +22,7 @@ Third in the family, built on the yeast and plasma channels; the protocol v8.3 t
 
 ## Honest status
 - **Proven:** radish blind panel chose the treated side in 10 of 10 runs, pixel metrics did not confirm [f:hyperbolic-agricultural.s-agr-2]; DINOv2 frame-level accuracy 0.921, p=0.001, from frames of 52 [f:hyperbolic-agricultural.s-agr-3]. The emitter audit shows the classes were shot in separate blocks, so session and treatment are confounded [f:hyperbolic-emitter-generator.plants-audit-session-confound].
+- **Proven (own limits):** the July report names pseudoreplication as its first-order limitation, prints the chance-level blind panel beside the classifier and lists the fix [f:hyperbolic-agricultural.report-own-limits-and-fix].
 - **Refuted wording:** "live field trials, Day-4+ measurements, double-blind; commercial basis of HFAS" [f:hyperbolic-agricultural.c21-claim].
 - **Stated:** channel 14, Mars/Moon regolith survival, crystal arm: no data [f:hyperbolic-agricultural.s-agr-5]; percipient impressions are subjective [f:hyperbolic-agricultural.s-agr-6].
 - **Open:** growth result for exp29 [f:hyperbolic-agricultural.s-agr-7]; patent stage wording [f:hyperbolic-agricultural.oq-agr-4].

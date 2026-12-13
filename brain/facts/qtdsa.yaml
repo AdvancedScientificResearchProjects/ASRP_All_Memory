@@ -243,6 +243,24 @@ facts:
     (see qtdsa facts).
   supersedes: null
   origin: agent:2026-12-12
+- id: qtdsa.seven-inconsistencies-self-listed
+  claim: The study guide lists seven inconsistencies inside its own repository (minimum channel count 8 vs 4-8; resolution
+    "10-50 ps" vs "50 ps"; an atomic-clock phase vs the listed references; no security level assigned; planned files absent;
+    team roster TBD; investment contact pending) and says they are recorded and not fixed in the source.
+  status: proven
+  source: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:48
+  also:
+  - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:50
+  - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:62
+  as_of: '2026-11-20'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: The QTDSA specification publishes its own seven inconsistencies instead of hiding them.
+  say_ru: Спецификация QTDSA сама публикует свои семь несоответствий.
+  note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
+    (study-qtdsa S5, F4). Concept stage only, no hardware.'
+  supersedes: null
+  origin: agent:2026-12-13
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: qtdsa.k-thesis
   claim: 'QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation
