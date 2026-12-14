@@ -2,16 +2,16 @@ entity: courses-hub-documents
 facts:
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: courses-hub-documents.k-corpus
-  claim: 'Knowledge corner courses-hub (standard 1.2, content hub): 463 document records, 7799 findings (core 606, raw 7193;
-    record status proven 4949, stated 2593, open 257; basis own-text 5073, study-text 2502, own-data 224), 2015 sources (resolved
-    648, probable 801, unresolved 566; 2496 before merging duplicates), 180 run records.'
+  claim: 'Knowledge corner courses-hub (standard 1.2, content hub): 480 document records, 8136 findings (core 647, raw 7489;
+    record status proven 5184, stated 2686, open 266; basis own-text 5289, study-text 2623, own-data 224), 2083 sources (resolved
+    660, probable 818, unresolved 605; 2572 before merging duplicates), 189 run records.'
   source: sources/courses-hub/knowledge/manifest.yaml:4
-  say_en: 'Knowledge corner courses-hub (standard 1.2, content hub): 463 document records, 7799 findings (core 606, raw 7193;
-    record status proven 4949, stated 2593, open 257; basis own-text 5073, study-text 2502, own-data 224), 2015 sources (resolved
-    648, probable 801, unresolved 566; 2496 before merging duplicates), 180 run records.'
-  say_ru: 'Уголок знаний courses-hub (стандарт 1.2, контент-хаб): записей документов 463, выводов 7799 (ядро 606, сырьё 7193;
-    статус записи proven 4949, stated 2593, open 257; основа own-text 5073, study-text 2502, own-data 224), источников 2015
-    (опознано 648, вероятно 801, не опознано 566; до слияния дублей 2496), записей прогонов 180.'
+  say_en: 'Knowledge corner courses-hub (standard 1.2, content hub): 480 document records, 8136 findings (core 647, raw 7489;
+    record status proven 5184, stated 2686, open 266; basis own-text 5289, study-text 2623, own-data 224), 2083 sources (resolved
+    660, probable 818, unresolved 605; 2572 before merging duplicates), 189 run records.'
+  say_ru: 'Уголок знаний courses-hub (стандарт 1.2, контент-хаб): записей документов 480, выводов 8136 (ядро 647, сырьё 7489;
+    статус записи proven 5184, stated 2686, open 266; основа own-text 5289, study-text 2623, own-data 224), источников 2083
+    (опознано 660, вероятно 818, не опознано 605; до слияния дублей 2572), записей прогонов 189.'
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
@@ -21,13 +21,13 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: courses-hub-documents.k-evidence
-  claim: 'Findings of courses-hub by evidence level: E0 5154, E1 2645; core 606 by level E0 368, E1 238, by basis own-text
-    429, study-text 169, own-data 8. In a content hub `proven` on own-text means only that the document says it.'
+  claim: 'Findings of courses-hub by evidence level: E0 5441, E1 2695; core 647 by level E0 406, E1 241, by basis own-text
+    464, study-text 175, own-data 8. In a content hub `proven` on own-text means only that the document says it.'
   source: sources/courses-hub/knowledge/README.md:1
-  say_en: 'Findings of courses-hub by evidence level: E0 5154, E1 2645; core 606 by level E0 368, E1 238, by basis own-text
-    429, study-text 169, own-data 8. In a content hub `proven` on own-text means only that the document says it.'
-  say_ru: 'Выводы courses-hub по уровню опоры: E0 5154, E1 2645; ядро 606 по уровню E0 368, E1 238, по основе own-text 429,
-    study-text 169, own-data 8. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  say_en: 'Findings of courses-hub by evidence level: E0 5441, E1 2695; core 647 by level E0 406, E1 241, by basis own-text
+    464, study-text 175, own-data 8. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы courses-hub по уровню опоры: E0 5441, E1 2695; ядро 647 по уровню E0 406, E1 241, по основе own-text 464,
+    study-text 175, own-data 8. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
   status: stated
   as_of: '2026-12-09'
@@ -36,19 +36,19 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: courses-hub-documents.k-bridges
-  claim: 'Document records of courses-hub hold 255 links to research from 159 documents (relation same_topic 241, qualifies
-    7, explains 4, supports 3; strength thematic 240, direct 15; target corners research-hub 182, uap-reverse-engineering
-    56, hyperbolic-daat-crystal 12, inspira-x 3, hyperbolic-platform 1, qtdsa 1); document records verified: pending 394,
-    pass 49, none 18, fail 2.'
+  claim: 'Document records of courses-hub hold 270 links to research from 169 documents (relation same_topic 255, qualifies
+    8, explains 4, supports 3; strength thematic 255, direct 15; target corners research-hub 190, uap-reverse-engineering
+    56, hyperbolic-daat-crystal 17, inspira-x 3, qtdsa 3, hyperbolic-platform 1); document records verified: pending 409,
+    pass 51, none 18, fail 2.'
   source: sources/courses-hub/knowledge/documents/b01-course-format-inventory.yaml:1
-  say_en: 'Document records of courses-hub hold 255 links to research from 159 documents (relation same_topic 241, qualifies
-    7, explains 4, supports 3; strength thematic 240, direct 15; target corners research-hub 182, uap-reverse-engineering
-    56, hyperbolic-daat-crystal 12, inspira-x 3, hyperbolic-platform 1, qtdsa 1); document records verified: pending 394,
-    pass 49, none 18, fail 2.'
-  say_ru: 'Записи документов courses-hub содержат связей с исследованиями 255 из 159 документов (отношение same_topic 241,
-    qualifies 7, explains 4, supports 3; сила thematic 240, direct 15; уголки-цели research-hub 182, uap-reverse-engineering
-    56, hyperbolic-daat-crystal 12, inspira-x 3, hyperbolic-platform 1, qtdsa 1); проверка записей документов: pending 394,
-    pass 49, none 18, fail 2.'
+  say_en: 'Document records of courses-hub hold 270 links to research from 169 documents (relation same_topic 255, qualifies
+    8, explains 4, supports 3; strength thematic 255, direct 15; target corners research-hub 190, uap-reverse-engineering
+    56, hyperbolic-daat-crystal 17, inspira-x 3, qtdsa 3, hyperbolic-platform 1); document records verified: pending 409,
+    pass 51, none 18, fail 2.'
+  say_ru: 'Записи документов courses-hub содержат связей с исследованиями 270 из 169 документов (отношение same_topic 255,
+    qualifies 8, explains 4, supports 3; сила thematic 255, direct 15; уголки-цели research-hub 190, uap-reverse-engineering
+    56, hyperbolic-daat-crystal 17, inspira-x 3, qtdsa 3, hyperbolic-platform 1); проверка записей документов: pending 409,
+    pass 51, none 18, fail 2.'
   note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
     these record-level links stay in the corner.
   status: stated
@@ -58,13 +58,13 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: courses-hub-documents.k-claims
-  claim: 'Hub claim registry of courses-hub: 62 claims; 57 passed the semantic check by a second agent, 5 failed and stay
-    open; memory holds 40 passing claims as facts and routes 17 to the owner (commerce, money, IP, legal, people).'
+  claim: 'Hub claim registry of courses-hub: 63 claims; 58 passed the semantic check by a second agent, 5 failed and stay
+    open; memory holds 41 passing claims as facts and routes 17 to the owner (commerce, money, IP, legal, people).'
   source: sources/courses-hub/knowledge/claims.yaml:1
-  say_en: 'Hub claim registry of courses-hub: 62 claims; 57 passed the semantic check by a second agent, 5 failed and stay
-    open; memory holds 40 passing claims as facts and routes 17 to the owner (commerce, money, IP, legal, people).'
-  say_ru: 'Реестр утверждений хаба courses-hub: утверждений 62; смысловую проверку вторым агентом прошли 57, не прошли 5 (остаются
-    open); в памяти фактами — 40, владельцу — 17 (коммерция, деньги, ИС, юридическое, люди).'
+  say_en: 'Hub claim registry of courses-hub: 63 claims; 58 passed the semantic check by a second agent, 5 failed and stay
+    open; memory holds 41 passing claims as facts and routes 17 to the owner (commerce, money, IP, legal, people).'
+  say_ru: 'Реестр утверждений хаба courses-hub: утверждений 63; смысловую проверку вторым агентом прошли 58, не прошли 5 (остаются
+    open); в памяти фактами — 41, владельцу — 17 (коммерция, деньги, ИС, юридическое, люди).'
   note: Open (failed) claims are leads, not findings; they are never imported.
   status: stated
   as_of: '2026-12-09'
@@ -75,7 +75,7 @@ facts:
 - id: courses-hub-documents.kc-hub-aggregates-fifteen-courses
   claim: 'The hub''s README and passport agree on what the hub is: an aggregator of 15 school course repositories attached
     as git submodules under courses/, one hub entry in memory instead of 15.'
-  source: sources/courses-hub/knowledge/claims.yaml:14
+  source: sources/courses-hub/knowledge/claims.yaml:19
   say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): The hub''s
     README and passport agree on what the hub is: an aggregator of 15 school course repositories attached as git submodules
     under courses/, one hub entry in memory instead of 15.'
@@ -93,7 +93,7 @@ facts:
 - id: courses-hub-documents.kc-hub-passport-consistent
   claim: 'README and metadata.yaml give the same passport: status active, classification INTERNAL, mounted in the memory repository
     at sources/courses-hub.'
-  source: sources/courses-hub/knowledge/claims.yaml:59
+  source: sources/courses-hub/knowledge/claims.yaml:64
   say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): README and
     metadata.yaml give the same passport: status active, classification INTERNAL, mounted in the memory repository at sources/courses-hub.'
   say_ru: 'Утверждение о корпусе courses-hub (shared-statement; записал один агент, подтвердил другой): README и metadata.yaml
@@ -111,7 +111,7 @@ facts:
     Actions workflow that would do it in pull requests is written but parked in docs/ (the token lacked the workflow scope,
     and Actions is down organisation-wide for billing); by the README''s own account the hook skips courses that are not checked
     out and v1 courses, and on 2026-09-06 course-kit parsed YAML without applying its schemas.'
-  source: sources/courses-hub/knowledge/claims.yaml:148
+  source: sources/courses-hub/knowledge/claims.yaml:153
   say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): Course validation
     runs only as a local pre-commit hook calling course-kit on changed course folders: the GitHub Actions workflow that would
     do it in pull requests is written but parked in docs/ (the token lacked the workflow scope, and Actions is down organisation-wide
@@ -134,7 +134,7 @@ facts:
   claim: The hub's own documents that describe course content (README, the three-course inventory and the three review prompts)
     state no effect of any course on health, abilities or results; the review prompts go the other way and ask outside reviewers
     to audit the courses' empirical claims and to treat a chance-level blind result as a normal outcome.
-  source: sources/courses-hub/knowledge/claims.yaml:201
+  source: sources/courses-hub/knowledge/claims.yaml:206
   say_en: 'Statement about the courses-hub corpus (absence; written by one agent, passed by another): The hub''s own documents
     that describe course content (README, the three-course inventory and the three review prompts) state no effect of any
     course on health, abilities or results; the review prompts go the other way and ask outside reviewers to audit the courses''
@@ -155,7 +155,7 @@ facts:
   claim: The format specification and the inventory it rests on measure three of the 15 courses (embedded-systems, uap-reverse-engineering,
     extrasensory) at the pins of 2026-09-06; the hub documents of the next day widen the base to all 15 (a computed readiness
     rating) and to five content courses (a census of conventions), but the specification was not rewritten on that wider base.
-  source: sources/courses-hub/knowledge/claims.yaml:254
+  source: sources/courses-hub/knowledge/claims.yaml:259
   say_en: 'Statement about the courses-hub corpus (scope; written by one agent, passed by another): The format specification
     and the inventory it rests on measure three of the 15 courses (embedded-systems, uap-reverse-engineering, extrasensory)
     at the pins of 2026-09-06; the hub documents of the next day widen the base to all 15 (a computed readiness rating) and
@@ -176,7 +176,7 @@ facts:
   claim: 'Every course is at draft stage: the hub''s 2026-09 counts find draft in all status fields they read (88 in three
     courses; every course.yaml of the 15, body-building having no course.yaml at all), and the course files read on 2026-12-13
     still mark their course, modules and lessons draft; no file says review or published.'
-  source: sources/courses-hub/knowledge/claims.yaml:301
+  source: sources/courses-hub/knowledge/claims.yaml:306
   say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): Every course
     is at draft stage: the hub''s 2026-09 counts find draft in all status fields they read (88 in three courses; every course.yaml
     of the 15, body-building having no course.yaml at all), and the course files read on 2026-12-13 still mark their course,
@@ -198,7 +198,7 @@ facts:
     24 graded labs, problem sets, a midterm and a final oral exam, while the labs, exams and assignments folders hold only
     a README; the hub''s readiness rating says the owner cancelled these entities and that module.yaml declares only 27 of
     the 52 lessons.'
-  source: sources/courses-hub/knowledge/claims.yaml:361
+  source: sources/courses-hub/knowledge/claims.yaml:366
   say_en: 'Statement about the courses-hub corpus (written-vs-planned; written by one agent, passed by another): In the embedded-systems
     course the 52 lessons are written, but the assessed parts are not: the syllabus still promises 24 graded labs, problem
     sets, a midterm and a final oral exam, while the labs, exams and assignments folders hold only a README; the hub''s readiness
@@ -219,7 +219,7 @@ facts:
   claim: 'In the extrasensory repository the written course is a small part next to a stored research library: lesson modules
     take 660 KB of 454 MB, 78 PDFs (447 MB) sit in knowledge/research/areas, six private-only folders (197 MB) hold material
     with distribution limits, and across the three courses only one of 79 PDFs is in Git LFS.'
-  source: sources/courses-hub/knowledge/claims.yaml:413
+  source: sources/courses-hub/knowledge/claims.yaml:418
   say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): In the extrasensory
     repository the written course is a small part next to a stored research library: lesson modules take 660 KB of 454 MB,
     78 PDFs (447 MB) sit in knowledge/research/areas, six private-only folders (197 MB) hold material with distribution limits,
@@ -240,7 +240,7 @@ facts:
   claim: No Markdown file of the three inspected courses has YAML front-matter; all metadata sits in sidecar YAML, and the
     spec keeps identity there on purpose (a write-back into front-matter would change author text); the owner's notes later
     cancelled the spec's front-matter contract.
-  source: sources/courses-hub/knowledge/claims.yaml:464
+  source: sources/courses-hub/knowledge/claims.yaml:469
   say_en: 'Statement about the courses-hub corpus (shared-statement; written by one agent, passed by another): No Markdown
     file of the three inspected courses has YAML front-matter; all metadata sits in sidecar YAML, and the spec keeps identity
     there on purpose (a write-back into front-matter would change author text); the owner''s notes later cancelled the spec''s
@@ -260,7 +260,7 @@ facts:
   claim: 'The spec carries the inventory''s content figures over, but not always as the same statistic: images (0) and mermaid
     diagrams (160 files) match, while lesson sizes become an embedded ''median'' of 95 KB and an extrasensory ''~16 KB'' against
     the inventory''s averages of 97.4 KB and 18.3 KB; neither file shows how a median was taken.'
-  source: sources/courses-hub/knowledge/claims.yaml:512
+  source: sources/courses-hub/knowledge/claims.yaml:517
   say_en: 'Statement about the courses-hub corpus (shared-text; written by one agent, passed by another): The spec carries
     the inventory''s content figures over, but not always as the same statistic: images (0) and mermaid diagrams (160 files)
     match, while lesson sizes become an embedded ''median'' of 95 KB and an extrasensory ''~16 KB'' against the inventory''s
@@ -282,7 +282,7 @@ facts:
     15 courses, one date); the spec calls itself a draft, quarantines its prototype linter, admits two of its premises were
     wrong, keeps subjective lint rules as warnings and lists the history-rewrite risk of its own LFS plan; the README says
     the local hook is the only gate and what it skips.'
-  source: sources/courses-hub/knowledge/claims.yaml:635
+  source: sources/courses-hub/knowledge/claims.yaml:640
   say_en: 'Statement about the courses-hub corpus (strength; written by one agent, passed by another): A strength of the hub''s
     own documents: they state their limits openly. The inventory names its scope (three of 15 courses, one date); the spec
     calls itself a draft, quarantines its prototype linter, admits two of its premises were wrong, keeps subjective lint rules
@@ -306,7 +306,7 @@ facts:
     where the banner says two plus absence, still defines lab, exam and project tracks the owner''s notes allow no longer,
     and still offers the bilingual content mode the banner says is deleted, although the inventory had found the bilingual
     corpus the mode was designed for.'
-  source: sources/courses-hub/knowledge/claims.yaml:702
+  source: sources/courses-hub/knowledge/claims.yaml:707
   say_en: 'Statement about the courses-hub corpus (tension; written by one agent, passed by another): The spec''s banner corrects
     the spec, but its body was not brought in line: it still counts three navigation conventions where the banner says two
     plus absence, still defines lab, exam and project tracks the owner''s notes allow no longer, and still offers the bilingual
@@ -328,7 +328,7 @@ facts:
     evidence ladder, uap on claim levels L0-L4 and source grades, tarot on a four-level ladder, embedded declares a source-first
     posture; at least nine other courses say in their passports or guides that the repository names no evidence class and
     give each source a use and a caution instead. The format spec only plans an evidence_policy field.'
-  source: sources/courses-hub/knowledge/claims.yaml:761
+  source: sources/courses-hub/knowledge/claims.yaml:766
   say_en: 'Statement about the courses-hub corpus (comparison; written by one agent, passed by another): The courses rest
     on different, partly declared evidence postures: extrasensory grades its material on a six-level evidence ladder, uap
     on claim levels L0-L4 and source grades, tarot on a four-level ladder, embedded declares a source-first posture; at least
@@ -353,7 +353,7 @@ facts:
     viewing, PEAR, police psychics and others), including Rhine 1934, Bem and Honorton 1994 and Puthoff and Targ 1976; its
     own lesson on what an extrasensory operator is says there are no scientifically confirmed cases and that the research
     is contested, which matches how the research hub places percipient and psi reports (hypothesis generation, contested literature).
-  source: sources/courses-hub/knowledge/claims.yaml:844
+  source: sources/courses-hub/knowledge/claims.yaml:849
   say_en: 'Statement about the courses-hub corpus (chain; written by one agent, passed by another): The extrasensory course
     stores a primary psi library in eight research areas (ESP/Zener/ganzfeld, Stargate remote viewing, PEAR, police psychics
     and others), including Rhine 1934, Bem and Honorton 1994 and Puthoff and Targ 1976; its own lesson on what an extrasensory
@@ -377,7 +377,7 @@ facts:
     and ''Hypotheses'', its patent corpus says a patent shows only that a mechanism was formally claimed, and its lectures
     and labs accept no positive result that has not survived dummy-load, off-resonance and blind-order controls; the related
     ASRP study likewise records archive material as claims without validating it.'
-  source: sources/courses-hub/knowledge/claims.yaml:900
+  source: sources/courses-hub/knowledge/claims.yaml:905
   say_en: 'Statement about the courses-hub corpus (chain; written by one agent, passed by another): The UAP course frames
     its material as claims to be tested, not as technology: its lecture and link titles say ''Claims'' and ''Hypotheses'',
     its patent corpus says a patent shows only that a mechanism was formally claimed, and its lectures and labs accept no
@@ -402,7 +402,7 @@ facts:
     and result (''explain the key limits, do a minimal practice, record it in an engineering or research journal'') are the
     same sentences in ai-agents, artifacts, breathing, communication-protocols and robotics, and tarot''s module text still
     matches the ai-agents template.'
-  source: sources/courses-hub/knowledge/claims.yaml:950
+  source: sources/courses-hub/knowledge/claims.yaml:955
   say_en: 'Statement about the courses-hub corpus (shared-template; written by one agent, passed by another): Ten courses
     were generated from one scaffold (five modules of two lessons, fixed YAML key sets), and its traces stay in the course
     files: the module goal (''a working map of the topic, basic terminology and verifiable practical actions'') and result
@@ -428,7 +428,7 @@ facts:
     modules, evidence and boundary, safety, sources, figures, open questions, no-loss) that quotes the course files by path
     and line and passes no verdict of its own; the no-loss pages say the old README was archived byte-identical, but they
     give the verification commands without a run result.
-  source: sources/courses-hub/knowledge/claims.yaml:1015
+  source: sources/courses-hub/knowledge/claims.yaml:1020
   say_en: 'Statement about the courses-hub corpus (shared-template; written by one agent, passed by another): Most course
     repositories carry the same added presentation layer, a guide/ folder of about eight pages (course map, modules, evidence
     and boundary, safety, sources, figures, open questions, no-loss) that quotes the course files by path and line and passes
@@ -451,7 +451,7 @@ facts:
   claim: 'The editorial safety rules are one shared block copied across courses without fitting it to the subject: the technical
     courses (robotics, security, communication-protocols) forbid promising treatment or diagnosis for body and mind practices
     they do not teach, and the tarot and artifacts courses forbid instructions for unauthorised access ''in technical courses''.'
-  source: sources/courses-hub/knowledge/claims.yaml:1074
+  source: sources/courses-hub/knowledge/claims.yaml:1079
   say_en: 'Statement about the courses-hub corpus (shared-template; written by one agent, passed by another): The editorial
     safety rules are one shared block copied across courses without fitting it to the subject: the technical courses (robotics,
     security, communication-protocols) forbid promising treatment or diagnosis for body and mind practices they do not teach,
@@ -474,7 +474,7 @@ facts:
     allows school and media material as language but ties every health claim to an outside source, lucid-dreams calls the
     platform snapshot context and not primary evidence, artifacts marks the school crystals fragment a hypothesis only, and
     the uap course names ''ASRP speculative framing'' as a separate category.'
-  source: sources/courses-hub/knowledge/claims.yaml:1128
+  source: sources/courses-hub/knowledge/claims.yaml:1133
   say_en: 'Statement about the courses-hub corpus (recurring-rule; written by one agent, passed by another): Courses that
     draw on ASRP school and media material say the same thing about it: it is context, vocabulary or motivation, not evidence.
     ai-agents keeps ASRP/media narratives out of technical claims unless independently supported, breathing allows school
@@ -500,7 +500,7 @@ facts:
     caution, and a usage rule says no claim moves into a lesson without checking the source''s context, level of evidence
     and caution; the cautions fence the sources off (a position stand is not an individual prescription, a healthy-volunteer
     study is not a treatment protocol, Jung is not diagnosis).'
-  source: sources/courses-hub/knowledge/claims.yaml:1189
+  source: sources/courses-hub/knowledge/claims.yaml:1194
   say_en: 'Statement about the courses-hub corpus (recurring-rule; written by one agent, passed by another): Across the courses
     the source registers share one discipline: each reference carries an intended use and a limiting caution, and a usage
     rule says no claim moves into a lesson without checking the source''s context, level of evidence and caution; the cautions
@@ -524,7 +524,7 @@ facts:
     ASRP UAP study its main research base and uses its archives mostly to downgrade claims (testimony graded L1, a 22-orders
     gap for element 115); extrasensory lists an ASRP reincarnation article as a required source labelled ''not proof''; lucid-dreams
     quarantines two ASRP.media health articles; breathing marks its ASRP media source ''context only''.'
-  source: sources/courses-hub/knowledge/claims.yaml:1433
+  source: sources/courses-hub/knowledge/claims.yaml:1449
   say_en: 'Statement about the courses-hub corpus (chain; written by one agent, passed by another): Courses lean on ASRP''s
     own research as framework or context, not as proof of an effect: the uap course names the ASRP UAP study its main research
     base and uses its archives mostly to downgrade claims (testimony graded L1, a 22-orders gap for element 115); extrasensory
@@ -549,7 +549,7 @@ facts:
     same courses: the inventory counts extrasensory as 7 modules and 24 lessons and uap as 12 lessons, while the course guides
     now show 9 modules and 40 lessons and 14 lessons; the readiness rating of 2026-09-07 already saw the larger extrasensory
     and uap counts.'
-  source: sources/courses-hub/knowledge/claims.yaml:1500
+  source: sources/courses-hub/knowledge/claims.yaml:1516
   say_en: 'Statement about the courses-hub corpus (drift; written by one agent, passed by another): The hub''s measurements
     of September 2026 and the course files read on 2026-12-13 describe different states of the same courses: the inventory
     counts extrasensory as 7 modules and 24 lessons and uap as 12 lessons, while the course guides now show 9 modules and
@@ -566,47 +566,29 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
-- id: courses-hub-documents.kc-extrasensory-labels-author-model
-  claim: 'The extrasensory course labels its own worldview consistently: castes, the assemblage point, chakras, subtle bodies
-    and the elements are tagged author model in its concept register, the lessons say chakras are ''not proven physical anatomy''
-    and reincarnation is ''an author-model explanation'', the Minor Arcana practicum calls its cross of elements ''a diagnostic
-    taxonomy, not a physics claim'', and a six-level evidence ladder is used in lessons and homework.'
-  source: sources/courses-hub/knowledge/claims.yaml:1726
-  say_en: 'Statement about the courses-hub corpus (recurring-rule; written by one agent, passed by another): The extrasensory
-    course labels its own worldview consistently: castes, the assemblage point, chakras, subtle bodies and the elements are
-    tagged author model in its concept register, the lessons say chakras are ''not proven physical anatomy'' and reincarnation
-    is ''an author-model explanation'', the Minor Arcana practicum calls its cross of elements ''a diagnostic taxonomy, not
-    a physics claim'', and a six-level evidence ladder is used in lessons and homework.'
-  say_ru: 'Утверждение о корпусе courses-hub (recurring-rule; записал один агент, подтвердил другой): Курс extrasensory последовательно
-    помечает собственную картину мира: касты, точка сборки, чакры, тонкие тела и стихии отмечены как авторская модель в реестре
-    понятий, уроки говорят, что чакры — «не доказанная физическая анатомия», а реинкарнация — «объяснение в рамках авторской
-    модели», практикум Малых Арканов называет крест стихий «диагностической таксономией, а не утверждением физики», а шестиуровневая
-    лестница доказательности используется в уроках и домашних заданиях.'
-  note: Hub claim courses-hub:c-extrasensory-labels-author-model (7 member findings; verified by agent:sonnet:redteam-courses-hub-1214).
-    A statement about what the corpus says, not about whether it is true.
-  status: stated
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-12-09
 - id: courses-hub-documents.kc-extrasensory-teaches-cosmology-in-own-voice
   claim: 'Beside its labels, the extrasensory course teaches its cosmology in its own voice and without sources: Earth is
     a living superorganism ''meant literally'', castes have twelve sub-levels tied to zodiac signs, a caste transition always
-    passes through a stress the system sets up as a test, allies from past incarnations give skill and memory, and a first
-    extrasensory channel opens under pressure.'
-  source: sources/courses-hub/knowledge/claims.yaml:1781
+    passes through a stress the system sets up as a test, allies from past incarnations give skill and memory, a first extrasensory
+    channel opens under pressure, properly educated children up to about 14 can tell colours without their eyes (the author''s
+    observation), an alchemist invoking an earth elemental can crack a building, the body ''mutates'' at level 4.3 (hair falls
+    out and regrows), and demiurges govern the planet.'
+  source: sources/courses-hub/knowledge/claims.yaml:1831
   say_en: 'Statement about the courses-hub corpus (recurring-idea; written by one agent, passed by another): Beside its labels,
     the extrasensory course teaches its cosmology in its own voice and without sources: Earth is a living superorganism ''meant
     literally'', castes have twelve sub-levels tied to zodiac signs, a caste transition always passes through a stress the
-    system sets up as a test, allies from past incarnations give skill and memory, and a first extrasensory channel opens
-    under pressure.'
-  say_ru: 'Утверждение о корпусе courses-hub (повторяющаяся идея; записал один агент, подтвердил другой): Наряду с пометками
-    курс extrasensory преподаёт свою космологию собственным голосом и без источников: Земля — живой суперорганизм, «понимаемый
-    буквально», у каст двенадцать подуровней, связанных со знаками зодиака, переход между кастами всегда идёт через стресс,
-    который система устраивает как испытание, союзники из прошлых воплощений дают навык и память, а первый экстрасенсорный
-    канал открывается под давлением.'
-  note: Hub claim courses-hub:c-extrasensory-teaches-cosmology-in-own-voice (7 member findings; verified by agent:sonnet:redteam-courses-hub-1214).
+    system sets up as a test, allies from past incarnations give skill and memory, a first extrasensory channel opens under
+    pressure, properly educated children up to about 14 can tell colours without their eyes (the author''s observation), an
+    alchemist invoking an earth elemental can crack a building, the body ''mutates'' at level 4.3 (hair falls out and regrows),
+    and demiurges govern the planet.'
+  say_ru: 'Утверждение о корпусе courses-hub (повторяющаяся идея; записал один агент, подтвердил другой): Наряду со своими
+    пометками курс по экстрасенсорике излагает свою космологию от своего лица и без источников: Земля — живой суперорганизм
+    «в буквальном смысле», у каст двенадцать подуровней, связанных со знаками зодиака, переход между кастами всегда идёт через
+    стресс, который система ставит как проверку, союзники из прошлых воплощений дают навыки и память, первый экстрасенсорный
+    канал открывается под давлением, правильно воспитанные дети примерно до 14 лет различают цвета без глаз (наблюдение автора),
+    алхимик, призвав элементаля земли, может расколоть здание, тело на уровне 4.3 «мутирует» (волосы выпадают и отрастают
+    заново), а демиурги управляют планетой.'
+  note: Hub claim courses-hub:c-extrasensory-teaches-cosmology-in-own-voice (12 member findings; verified by agent:sonnet:redteam-courses-hub-1214-r2).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   as_of: '2026-12-09'
@@ -619,7 +601,7 @@ facts:
     every guess before feedback and scores 25 cards against a 20 percent baseline, the element practicum fixes one raw word
     per mode before any guess on neutral objects only, a worked example logs a hit as ''one data point'', and the hub''s review
     prompt asks that a chance-level result be treated as a normal outcome.'
-  source: sources/courses-hub/knowledge/claims.yaml:1953
+  source: sources/courses-hub/knowledge/claims.yaml:2070
   say_en: 'Statement about the courses-hub corpus (strength; written by one agent, passed by another): The extrasensory practicum
     turns perception claims into blind drills scored against chance: the Zener homework logs every guess before feedback and
     scores 25 cards against a 20 percent baseline, the element practicum fixes one raw word per mode before any guess on neutral
@@ -638,12 +620,38 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+- id: courses-hub-documents.kc-extrasensory-twins-differ-in-substance
+  claim: 'The extrasensory course''s English and Russian twins differ in substance, not only in wording: in lessons of modules
+    4, 5, 7 and 8 the science-context note or the boundary notice that fences the author model stands only in the Russian
+    file; the Russian homework of module 4 has its ladder-classification item cut mid-sentence in several lessons; and other
+    lessons and homework are cut or damaged in the English file. The course''s own style guide requires every meaningful block
+    in both languages.'
+  source: sources/courses-hub/knowledge/claims.yaml:2121
+  say_en: 'Statement about the courses-hub corpus (gap; written by one agent, passed by another): The extrasensory course''s
+    English and Russian twins differ in substance, not only in wording: in lessons of modules 4, 5, 7 and 8 the science-context
+    note or the boundary notice that fences the author model stands only in the Russian file; the Russian homework of module
+    4 has its ladder-classification item cut mid-sentence in several lessons; and other lessons and homework are cut or damaged
+    in the English file. The course''s own style guide requires every meaningful block in both languages.'
+  say_ru: 'Утверждение о корпусе courses-hub (пробел; записал один агент, подтвердил другой): Английские и русские двойники
+    курса по экстрасенсорике различаются по существу, а не только формулировками: в уроках модулей 4, 5, 7 и 8 научная пометка
+    или пограничное уведомление, ограждающие модель автора, есть только в русском файле; в русских домашних заданиях модуля
+    4 пункт классификации по лестнице доказательности в нескольких уроках оборван на полуслове; а другие уроки и домашние
+    задания оборваны или повреждены в английском файле. Собственное руководство курса по стилю требует каждый содержательный
+    блок на обоих языках.'
+  note: Hub claim courses-hub:c-extrasensory-twins-differ-in-substance (11 member findings; verified by agent:sonnet:redteam-courses-hub-1214-r2).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
 - id: courses-hub-documents.kc-uap-ordinary-explanations-first
   claim: 'The UAP course''s method is to clear ordinary explanations before any exotic model: range is ''the master variable''
     of a sensor recording, a posterior that ignores the base rate of balloons, drones, satellites and aircraft is ''arithmetic
     theatre'', and the first lab assigns any force of a high-voltage capacitor to ion wind, electrostatic coupling or heat
     before a residual is even named.'
-  source: sources/courses-hub/knowledge/claims.yaml:2004
+  source: sources/courses-hub/knowledge/claims.yaml:2215
   say_en: 'Statement about the courses-hub corpus (method; written by one agent, passed by another): The UAP course''s method
     is to clear ordinary explanations before any exotic model: range is ''the master variable'' of a sensor recording, a posterior
     that ignores the base rate of balloons, drones, satellites and aircraft is ''arithmetic theatre'', and the first lab assigns
@@ -665,7 +673,7 @@ facts:
     audit trail and penalises an exotic verdict on weak evidence, its agent build loop scores ''this does NOT establish''
     statements at full marks, and its labs allow a ''physically implausible'' verdict; the hub''s review prompt asked for
     exactly this rubric.'
-  source: sources/courses-hub/knowledge/claims.yaml:2057
+  source: sources/courses-hub/knowledge/claims.yaml:2268
   say_en: 'Statement about the courses-hub corpus (strength; written by one agent, passed by another): The UAP course rewards
     an honest null: its final gate gives full marks to a null or undecided dossier with a clean audit trail and penalises
     an exotic verdict on weak evidence, its agent build loop scores ''this does NOT establish'' statements at full marks,
@@ -686,7 +694,7 @@ facts:
   claim: 'The UAP course admits ASRP''s percipient method (ECP) only as a generator of hypotheses: every case study says the
     author-model layer is not proof, percipient observation is not factual diagnosis, and statements about a named person''s
     psychology or hidden activity are out of scope; the research hub likewise holds percipient reports to hypothesis generation.'
-  source: sources/courses-hub/knowledge/claims.yaml:2163
+  source: sources/courses-hub/knowledge/claims.yaml:2374
   say_en: 'Statement about the courses-hub corpus (chain; written by one agent, passed by another): The UAP course admits
     ASRP''s percipient method (ECP) only as a generator of hypotheses: every case study says the author-model layer is not
     proof, percipient observation is not factual diagnosis, and statements about a named person''s psychology or hidden activity
@@ -708,7 +716,7 @@ facts:
     repository holds 8 lecture files and 16 lab pages with no stated mapping, the knowledge map and table list different areas,
     the source registry calls itself a working queue whose grading will come ''eventually'', and the readiness rating notes
     a phantom module 07 and no homework.'
-  source: sources/courses-hub/knowledge/claims.yaml:2213
+  source: sources/courses-hub/knowledge/claims.yaml:2424
   say_en: 'Statement about the courses-hub corpus (written-vs-planned; written by one agent, passed by another): The UAP course
     is structurally unfinished: the syllabus promises 14 weeks of two lectures and a lab each while the repository holds 8
     lecture files and 16 lab pages with no stated mapping, the knowledge map and table list different areas, the source registry
@@ -731,20 +739,56 @@ facts:
   claim: 'The tarot course teaches Tarot as a cultural and semiotic system, not divination: its ladder puts prediction, health
     effects and paranormal causation at level 4, allowed only as objects of study or hypotheses; the history lesson separates
     a 15th-century card game from the later occult layer; card meanings are ''a practical frame'' valued for coherence, not
-    truth; and a spread is a protocol of question and context that ''does not know the future'' and is no basis for medical,
-    legal or financial decisions.'
-  source: sources/courses-hub/knowledge/claims.yaml:2426
+    truth; a spread is a protocol of question and context that ''does not know the future'' and is no basis for medical, legal
+    or financial decisions; the interpretation lesson of module 4 says readings are studied as meaning-making and the future
+    is not predicted; and module 5 says coding readings does not prove that the cards work and that a reading neither is nor
+    replaces medical, psychological, legal or financial consultation.'
+  source: sources/courses-hub/knowledge/claims.yaml:2637
   say_en: 'Statement about the courses-hub corpus (strength; written by one agent, passed by another): The tarot course teaches
     Tarot as a cultural and semiotic system, not divination: its ladder puts prediction, health effects and paranormal causation
     at level 4, allowed only as objects of study or hypotheses; the history lesson separates a 15th-century card game from
-    the later occult layer; card meanings are ''a practical frame'' valued for coherence, not truth; and a spread is a protocol
-    of question and context that ''does not know the future'' and is no basis for medical, legal or financial decisions.'
-  say_ru: 'Утверждение о корпусе courses-hub (strength; записал один агент, подтвердил другой): Курс tarot преподаёт Таро
-    как культурную и семиотическую систему, а не гадание: его лестница ставит предсказание, эффекты для здоровья и паранормальную
-    причинность на уровень 4, допустимый лишь как предмет изучения или гипотеза; урок истории отделяет карточную игру XV века
-    от позднего оккультного слоя; значения карт — «практическая рамка», ценная связностью, а не истинностью; расклад — протокол
-    вопроса и контекста, который «не знает будущего» и не основание для медицинских, юридических или финансовых решений.'
-  note: Hub claim courses-hub:c-tarot-semiotic-not-divination (7 member findings; verified by agent:sonnet:redteam-courses-hub-1214).
+    the later occult layer; card meanings are ''a practical frame'' valued for coherence, not truth; a spread is a protocol
+    of question and context that ''does not know the future'' and is no basis for medical, legal or financial decisions; the
+    interpretation lesson of module 4 says readings are studied as meaning-making and the future is not predicted; and module
+    5 says coding readings does not prove that the cards work and that a reading neither is nor replaces medical, psychological,
+    legal or financial consultation.'
+  say_ru: 'Утверждение о корпусе courses-hub (strength; записал один агент, подтвердил другой): Курс таро преподаёт Таро как
+    культурную и семиотическую систему, а не гадание: его лестница помещает предсказание, эффекты для здоровья и паранормальную
+    причинность на уровень 4 — только как объект изучения или гипотезу; урок истории отделяет карточную игру XV века от позднего
+    оккультного слоя; значения карт — «практическая рамка», ценная связностью, а не истинностью; расклад — протокол вопроса
+    и контекста, который «не знает будущего» и не основание для медицинских, юридических или финансовых решений; урок интерпретации
+    модуля 4 говорит, что толкования изучаются как практика смыслообразования и будущее не предсказывается; модуль 5 говорит,
+    что кодирование раскладов не доказывает, что карты «работают», и что чтение не является и не заменяет медицинскую, психологическую,
+    юридическую или финансовую консультацию.'
+  note: Hub claim courses-hub:c-tarot-semiotic-not-divination (12 member findings; verified by agent:sonnet:redteam-courses-hub-1214-r2).
+    A statement about what the corpus says, not about whether it is true.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+- id: courses-hub-documents.kc-tarot-projection-explains-hits
+  claim: 'The tarot course explains a card that ''hits the mark'' by the reader, not by the card: module 3 treats an archetype
+    as a model for reading an image, not a diagnosis of a person, and has the journal separate observation, projection and
+    conclusion; module 4 lesson 2 calls a first reading that almost always wins over its counter-reading a sign of confirmation
+    bias, not of accuracy; module 5 names retrospective fitting as the main enemy of repeatability and defines repeatability
+    as the reader''s own consistency, not prophecies coming true. That reflective inquiry helps a learner see their own projection
+    is stated without evidence.'
+  source: sources/courses-hub/knowledge/claims.yaml:2722
+  say_en: 'Statement about the courses-hub corpus (teaching; written by one agent, passed by another): The tarot course explains
+    a card that ''hits the mark'' by the reader, not by the card: module 3 treats an archetype as a model for reading an image,
+    not a diagnosis of a person, and has the journal separate observation, projection and conclusion; module 4 lesson 2 calls
+    a first reading that almost always wins over its counter-reading a sign of confirmation bias, not of accuracy; module
+    5 names retrospective fitting as the main enemy of repeatability and defines repeatability as the reader''s own consistency,
+    not prophecies coming true. That reflective inquiry helps a learner see their own projection is stated without evidence.'
+  say_ru: 'Утверждение о корпусе courses-hub (teaching; записал один агент, подтвердил другой): Курс таро объясняет карту,
+    которая «попала в точку», читающим, а не картой: модуль 3 считает архетип моделью для чтения образа, а не диагнозом человека,
+    и велит в журнале разделять наблюдение, проекцию и вывод; модуль 4 урок 2 называет первое толкование, которое почти всегда
+    побеждает контртолкование, признаком подтверждающего смещения, а не точности; модуль 5 называет главным врагом повторяемости
+    ретроспективную подгонку и определяет повторяемость как согласованность самого читающего, а не сбывание пророчеств. Что
+    рефлексия помогает ученику увидеть собственную проекцию, утверждается без доказательств.'
+  note: Hub claim courses-hub:c-tarot-projection-explains-hits (8 member findings; verified by agent:sonnet:redteam-courses-hub-1214-r2).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   as_of: '2026-12-09'
@@ -758,7 +802,7 @@ facts:
     its first lessons call the artifact formula an operating model ''not proven physics'' that claims no field, and the Yin/Yang
     metal correspondences are ''the language of a tradition'', not a statement about magnetic resonance; this matches the
     research hub''s reading of crystal and biofield effects as expectancy and placebo.'
-  source: sources/courses-hub/knowledge/claims.yaml:2868
+  source: sources/courses-hub/knowledge/claims.yaml:3127
   say_en: 'Statement about the courses-hub corpus (chain; written by one agent, passed by another): The artifacts course treats
     amulets and talismans as cultural-technical objects, not as carriers of a force: its position is that museum sources confirm
     their cultural functions but not supernatural, protective or healing effects, its first lessons call the artifact formula
@@ -785,7 +829,7 @@ facts:
     no stop guarantee, hallucinated steps, irreversible actions); RAG is not a cure for hallucination; and benchmarks are
     evidence about specific tasks, not general agent quality. Its claim that tool calling breaks in reality without schema,
     permissions and error handling is given without data.'
-  source: sources/courses-hub/knowledge/claims.yaml:2978
+  source: sources/courses-hub/knowledge/claims.yaml:3237
   say_en: 'Statement about the courses-hub corpus (teaching; written by one agent, passed by another): The ai-agents course
     teaches an agent as a bounded, inspectable engineered loop and says plainly what it cannot do: reasoning traces are debugging
     signals, not truthful explanations; autonomy has four named limits (error accumulation, no stop guarantee, hallucinated
@@ -811,7 +855,7 @@ facts:
     deep-research layer to feed, while the lessons now carry real topic text (the hub''s readiness rating checked them by
     hand) and the guide lists the source work still to do (pin framework versions, choose ASRP articles for close reading,
     add prompt-injection sources).'
-  source: sources/courses-hub/knowledge/claims.yaml:3031
+  source: sources/courses-hub/knowledge/claims.yaml:3290
   say_en: 'Statement about the courses-hub corpus (drift; written by one agent, passed by another): The ai-agents course''s
     context file is older than its lessons: it says each module holds two lesson stubs for the deep-research layer to feed,
     while the lessons now carry real topic text (the hub''s readiness rating checked them by hand) and the guide lists the
@@ -835,7 +879,7 @@ facts:
     forbid mains voltage and require a current limit and polarity checks, and the research brief warns that a protocol decoder
     is an aid, not proof; the hub''s readiness rating finds its module text authored but no homework; the module text promises
     oscilloscope and logic-analyzer work that its first two lessons do not yet contain.'
-  source: sources/courses-hub/knowledge/claims.yaml:3074
+  source: sources/courses-hub/knowledge/claims.yaml:3333
   say_en: 'Statement about the courses-hub corpus (teaching; written by one agent, passed by another): The microelectronics
     course is built around a measure-first habit on low-voltage breadboards: lesson 2 says the habit no engineer can work
     without is to assemble, check with a multimeter and only then trust conclusions, the lab rules forbid mains voltage and
@@ -862,7 +906,7 @@ facts:
     the unicorn problem (Landsberg versus Berwald) is presented as open, and the guide admits it has not read the lessons
     for mathematical correctness; one lesson''s l^p example is flagged for a mathematician. The hub''s readiness rating finds
     its module text authored and no homework.'
-  source: sources/courses-hub/knowledge/claims.yaml:3130
+  source: sources/courses-hub/knowledge/claims.yaml:3389
   say_en: 'Statement about the courses-hub corpus (strength; written by one agent, passed by another): The Finsler-geometry
     course holds itself to mathematical rigour and marks what is unchecked: every theorem-like statement needs a source ID
     and its assumptions, Finsler notions are not to be carried into physics, cosmology or metaphysics, the unicorn problem
@@ -889,7 +933,7 @@ facts:
     same rule: no tutorial where official documentation or a standard exists); but some lesson claims carry neither a measurement
     nor a source, such as that misconfigured MQTT topics, QoS, retained messages and sessions are what ''most often'' loses
     or freezes telemetry.'
-  source: sources/courses-hub/knowledge/claims.yaml:3184
+  source: sources/courses-hub/knowledge/claims.yaml:3443
   say_en: 'Statement about the courses-hub corpus (basis; written by one agent, passed by another): The communication-protocols
     course rests on standards and says so: specifications and RFCs are authoritative, vendor notes are guidance, case studies
     are examples, and only 5 of its 38 sources are case studies (embedded-systems has the same rule: no tutorial where official
@@ -913,7 +957,7 @@ facts:
     by commands, versions and logs, yet its own indexes disagree about its size: the module index and README show 15 modules
     and 52 lessons, while the lectures index calls 26 lessons in 13 modules the full lecture set, and the readiness rating
     finds module.yaml declaring 27 of 52.'
-  source: sources/courses-hub/knowledge/claims.yaml:3236
+  source: sources/courses-hub/knowledge/claims.yaml:3495
   say_en: 'Statement about the courses-hub corpus (internal-inconsistency; written by one agent, passed by another): The embedded-systems
     course declares a source-first evidence posture and asks that every firmware claim be backed by commands, versions and
     logs, yet its own indexes disagree about its size: the module index and README show 15 modules and 52 lessons, while the
@@ -937,7 +981,7 @@ facts:
     and a safety zone, and simulation is ''not proof that hardware is safe'', while its open questions leave the E-stop mechanism,
     speed, payload and workspace limits, the ROS 2 distro and the robot hardware undecided; every lesson has a Safety section,
     but the guide does not show whether those apply the rule.'
-  source: sources/courses-hub/knowledge/claims.yaml:3286
+  source: sources/courses-hub/knowledge/claims.yaml:3545
   say_en: 'Statement about the courses-hub corpus (written-vs-planned; written by one agent, passed by another): The robotics
     course states a safety rule but not yet its parameters: powered practices need an E-stop, a speed limit and a safety zone,
     and simulation is ''not proof that hardware is safe'', while its open questions leave the E-stop mechanism, speed, payload
@@ -961,7 +1005,7 @@ facts:
     a conservative bound on the target hardware, and it carries into lessons only claims tied to RTOS version, board, configuration
     and measurement setup; the lab notebooks and board materials its source map names are not in the repository, and its open
     questions ask where they are.
-  source: sources/courses-hub/knowledge/claims.yaml:3337
+  source: sources/courses-hub/knowledge/claims.yaml:3596
   say_en: 'Statement about the courses-hub corpus (written-vs-planned; written by one agent, passed by another): The RTOS
     course defines a real-time guarantee as an upper bound confirmed by measurement or analysis and WCET as a conservative
     bound on the target hardware, and it carries into lessons only claims tied to RTOS version, board, configuration and measurement
@@ -986,7 +1030,7 @@ facts:
     people''s processes is out of scope, and the SSH lesson says changing the port is not real protection (the communication-protocols
     labs set the same own-or-permitted-bench boundary); a few recommendations are stated flatly or without a source, such
     as a passphrase making a stolen key ''useless by itself'' and the order-of-volatility rule.'
-  source: sources/courses-hub/knowledge/claims.yaml:3385
+  source: sources/courses-hub/knowledge/claims.yaml:3644
   say_en: 'Statement about the courses-hub corpus (strength; written by one agent, passed by another): The security, SSH and
     debugging course is defensive by construction: every technique applies only to the learner''s own stand or to systems
     with written owner permission, a threat model is ''not a permission to test'', attaching to other people''s processes

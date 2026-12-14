@@ -413,7 +413,7 @@
 | `commerce-hub-documents` | [Commerce hub documents (Body Food System project documents; knowledge corner `commerce-hub`)](../pages/projects/commerce-hub-documents.md) | 4 | active |
 | `communication-protocols` | Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft) | 3 | active |
 | `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
-| `courses-hub-documents` | [Courses hub documents (the hub's own documents; knowledge corner `courses-hub`)](../pages/projects/courses-hub-documents.md) | 44 | active |
+| `courses-hub-documents` | [Courses hub documents (the hub's own documents; knowledge corner `courses-hub`)](../pages/projects/courses-hub-documents.md) | 45 | active |
 | `creative-awakening-article-2024` | Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024) | 6 | active |
 | `ref-derakhshani-2022-orch-or-bounds` | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022 | 3 | active |
 | `embedded-systems` | Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft) | 4 | active |
