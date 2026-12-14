@@ -82,15 +82,15 @@ facts:
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: asrp-press.k-corpus
   claim: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
-    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved
-    88; 190 before merging duplicates), 20 run records.'
+    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 84, probable 30, unresolved
+    70; 190 before merging duplicates), 20 run records.'
   source: sources/press/knowledge/manifest.yaml:4
   say_en: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
-    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved
-    88; 190 before merging duplicates), 20 run records.'
+    status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 84, probable 30, unresolved
+    70; 190 before merging duplicates), 20 run records.'
   say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 28, выводов 822 (ядро 161, сырьё 661; статус
-    записи proven 411, stated 259, open 152; основа own-text 503, study-text 319), источников 184 (опознано 76, вероятно 20,
-    не опознано 88; до слияния дублей 190), записей прогонов 20.'
+    записи proven 411, stated 259, open 152; основа own-text 503, study-text 319), источников 184 (опознано 84, вероятно 30,
+    не опознано 70; до слияния дублей 190), записей прогонов 20.'
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated

@@ -432,7 +432,7 @@
 | `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 16 | active |
 | `commerce-hub-documents` | [Документы коммерческого хаба (документы проекта Body Food System; уголок знаний `commerce-hub`)](../../pages/projects/commerce-hub-documents.md) | 4 | active |
 | `patents-hub-documents` | [Документы патентного хаба (записи и тексты заявок; уголок знаний `patents-hub`)](../../pages/projects/patents-hub-documents.md) | 4 | active |
-| `courses-hub-documents` | [Документы хаба курсов (собственные документы хаба; уголок знаний `courses-hub`)](../../pages/projects/courses-hub-documents.md) | 21 | active |
+| `courses-hub-documents` | [Документы хаба курсов (собственные документы хаба; уголок знаний `courses-hub`)](../../pages/projects/courses-hub-documents.md) | 44 | active |
 | `partnerships-hub-documents` | [Документы хаба партнёрств (инженерные записи по партнёрам; уголок знаний `partnerships-hub`)](../../pages/projects/partnerships-hub-documents.md) | 4 | active |
 | `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 36 | active |
 | `breathing-practices` | Дыхательные практики | 5 | active |

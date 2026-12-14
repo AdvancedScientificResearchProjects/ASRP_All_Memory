@@ -289,14 +289,14 @@ facts:
 - id: asrp-ecosystem-map.k-corpus
   claim: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178;
     record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable
-    34, unresolved 1; 52 before merging duplicates), 5 run records.'
+    35, unresolved 0; 52 before merging duplicates), 5 run records.'
   source: sources/ecosystem-map/knowledge/manifest.yaml:4
   say_en: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178;
     record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable
-    34, unresolved 1; 52 before merging duplicates), 5 run records.'
+    35, unresolved 0; 52 before merging duplicates), 5 run records.'
   say_ru: 'Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб): записей документов 9, выводов 244 (ядро 66, сырьё 178;
     статус записи proven 120, stated 109, open 15; основа own-text 135, study-text 109), источников 50 (опознано 15, вероятно
-    34, не опознано 1; до слияния дублей 52), записей прогонов 5.'
+    35, не опознано 0; до слияния дублей 52), записей прогонов 5.'
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
