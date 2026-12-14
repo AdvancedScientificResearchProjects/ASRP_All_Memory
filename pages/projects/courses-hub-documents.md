@@ -65,6 +65,7 @@ Everything here is `stated` and `external: no`.
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
 - Every finding has passed or failed a second agent's check. A finding that passed can still be `stated`: by rule only own-text findings are promoted to `proven`.
 - Claims about effects on body, health or abilities, and one about a named public claimant, are with the owner (`owner/proposals/courses-2026-12-14.md`), not in memory.
+- Read at heads, compared with the hub pins by file hash: the lessons are unchanged; only the newer `guide/` folders and the course `README.md` files differ (counts are in the corner's `knowledge/hub.md`).
 - The corner lives on an unmerged branch; memory's source pin does not contain it yet.
 
 ## Built on
