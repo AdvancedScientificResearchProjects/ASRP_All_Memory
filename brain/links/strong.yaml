@@ -3850,11 +3850,11 @@
 - from: research-hub
   type: qualifies
   to: courses-hub-documents
-  source: sources/courses-hub/knowledge/claims.yaml:1433
+  source: sources/courses-hub/knowledge/claims.yaml:1449
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-artifacts-cultural-function-not-effect, c-courses-lean-on-asrp-studies-as-framework,
-    c-tarot-semiotic-not-divination'
+    c-tarot-projection-explains-hits, c-tarot-semiotic-not-divination'
 - from: research-hub
   type: qualifies
   to: media-documents
@@ -3874,7 +3874,7 @@
 - from: research-hub
   type: supports
   to: courses-hub-documents
-  source: sources/courses-hub/knowledge/claims.yaml:844
+  source: sources/courses-hub/knowledge/claims.yaml:849
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-extrasensory-psi-library-meets-research'
@@ -3939,7 +3939,7 @@
 - from: uap-reverse-engineering
   type: qualifies
   to: courses-hub-documents
-  source: sources/courses-hub/knowledge/claims.yaml:1433
+  source: sources/courses-hub/knowledge/claims.yaml:1449
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-courses-lean-on-asrp-studies-as-framework'
@@ -3953,7 +3953,7 @@
 - from: uap-reverse-engineering
   type: supports
   to: courses-hub-documents
-  source: sources/courses-hub/knowledge/claims.yaml:900
+  source: sources/courses-hub/knowledge/claims.yaml:905
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-uap-course-frames-material-as-claims'

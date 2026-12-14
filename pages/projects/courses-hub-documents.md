@@ -41,14 +41,15 @@ Everything here is `stated` and `external: no`.
 - Courses every source carries caution [f:courses-hub-documents.kc-courses-every-source-carries-caution].
 - Courses lean on asrp studies as framework [f:courses-hub-documents.kc-courses-lean-on-asrp-studies-as-framework].
 - Hub snapshots predate course reads [f:courses-hub-documents.kc-hub-snapshots-predate-course-reads].
-- Extrasensory labels author model [f:courses-hub-documents.kc-extrasensory-labels-author-model].
 - Extrasensory teaches cosmology in own voice [f:courses-hub-documents.kc-extrasensory-teaches-cosmology-in-own-voice].
 - Extrasensory blind tests chance baseline [f:courses-hub-documents.kc-extrasensory-blind-tests-chance-baseline].
+- Extrasensory twins differ in substance [f:courses-hub-documents.kc-extrasensory-twins-differ-in-substance].
 - Uap ordinary explanations first [f:courses-hub-documents.kc-uap-ordinary-explanations-first].
 - Uap null verdict rewarded [f:courses-hub-documents.kc-uap-null-verdict-rewarded].
 - Uap ecp hypothesis only [f:courses-hub-documents.kc-uap-ecp-hypothesis-only].
 - Uap structure unfinished [f:courses-hub-documents.kc-uap-structure-unfinished].
 - Tarot semiotic not divination [f:courses-hub-documents.kc-tarot-semiotic-not-divination].
+- Tarot projection explains hits [f:courses-hub-documents.kc-tarot-projection-explains-hits].
 - Artifacts cultural function not effect [f:courses-hub-documents.kc-artifacts-cultural-function-not-effect].
 - Aiagents bounded loop and limits [f:courses-hub-documents.kc-aiagents-bounded-loop-and-limits].
 - Aiagents context lags lessons [f:courses-hub-documents.kc-aiagents-context-lags-lessons].
@@ -62,7 +63,7 @@ Everything here is `stated` and `external: no`.
 
 ## Known limits
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
-- About a third of the course findings were not reached by a verifier and stay `stated`; four batches of tarot and extrasensory files were not extracted.
+- Every finding has passed or failed a second agent's check. A finding that passed can still be `stated`: by rule only own-text findings are promoted to `proven`.
 - Claims about effects on body, health or abilities, and one about a named public claimant, are with the owner (`owner/proposals/courses-2026-12-14.md`), not in memory.
 - The corner lives on an unmerged branch; memory's source pin does not contain it yet.
 
