@@ -7399,10 +7399,24 @@
   kind: semantic
   weight: 0.3
   confidence: low
-  why: 'Passing hub claims of both corpora meet the same research claim(s): uap-reverse-engineering:p-archives-record-not-validate.'
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects,
+    uap-reverse-engineering:p-archives-record-not-validate.'
   evidence:
   - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
   - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
+  to: courses-hub-documents
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (assembly point): c-assembly-point-central,
+    c-assembly-point-castaneda-plus-chakras, c-assembly-point-gradual-vs-sudden, c-mechanisms-deferred-to-own-articles, c-castaneda-most-named-outside-author,
+    c-extrasensory-labels-author-model, c-micro-measure-first-low-voltage. No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:275
+  - sources/courses-hub/knowledge/claims.yaml:1726
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: arcanum12th-documents
@@ -7476,6 +7490,17 @@
   - sources/press/knowledge/claims.yaml:1076
   found_by: script:import_corners
   found_at: '2026-12-09'
+- from: courses-hub-documents
+  to: research-hub
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-uap-ecp-hypothesis-only); whether
+    the study backs the corpus or the corpus retells the study is not settled by the registry.
+  evidence:
+  - sources/courses-hub/knowledge/claims.yaml:2163
+  found_by: script:import_corners
+  found_at: '2026-12-09'
 - from: media-documents
   to: asrp-ecosystem-map
   kind: semantic
@@ -7522,6 +7547,18 @@
   evidence:
   - sources/knowledge/media-documents/knowledge/claims.yaml:1
   - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: courses-hub-documents
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (assembly point): c-castaneda-as-vocabulary,
+    c-extrasensory-labels-author-model, c-micro-measure-first-low-voltage. No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1507
+  - sources/courses-hub/knowledge/claims.yaml:1726
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: media-documents

@@ -85,15 +85,15 @@ facts:
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: media-documents.k-corpus
   claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-    1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable
-    32, unresolved 133; 237 before merging duplicates), 30 run records.'
+    1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable
+    50, unresolved 91; 237 before merging duplicates), 30 run records.'
   source: sources/knowledge/media-documents/knowledge/manifest.yaml:4
   say_en: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-    1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable
-    32, unresolved 133; 237 before merging duplicates), 30 run records.'
+    1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable
+    50, unresolved 91; 237 before merging duplicates), 30 run records.'
   say_ru: 'Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1280 (ядро 239, сырьё
-    1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано 70,
-    вероятно 32, не опознано 133; до слияния дублей 237), записей прогонов 30.'
+    1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано 94,
+    вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.'
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated

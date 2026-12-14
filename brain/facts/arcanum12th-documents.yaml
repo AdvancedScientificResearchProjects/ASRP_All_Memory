@@ -178,14 +178,14 @@ facts:
 - id: arcanum12th-documents.k-corpus
   claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
     raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+    (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 65 run records.'
   source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
   say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
     raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+    (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 65 run records.'
   say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618,
     сырьё 1895; статус записи proven 920, stated 1398, open 195; основа study-text 1457, own-text 1041, own-data 15), источников
-    799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.'
+    799 (опознано 212, вероятно 330, не опознано 257; до слияния дублей 842), записей прогонов 65.'
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
