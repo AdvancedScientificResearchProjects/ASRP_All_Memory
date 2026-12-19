@@ -247,3 +247,32 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+- id: gms.code-no-code-2026-12-09
+  claim: 'Code check 2026-12-09: asrp.gms-core still holds no source file in any language, its manifest registers no submodule, and only eight
+    module specifications exist; no GMS-like module (mental object, QRL, rights registry) is in gfs-model, gfs-api, gfs-website or gfs-mcp.'
+  status: proven
+  source: ext/asrp.gms-core/README.md:17
+  also:
+  - ext/asrp.gms-core/manifest.json:3
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GMS still has written specifications and no code.
+  say_ru: У GMS по-прежнему есть только спецификации и нет кода.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gms-rights-registry, st-gms-design-on-paper, st-gms-rights-registrar; verified by run-code-gfs-gms-exchange-0201. Confirms gms.s-gms-1
+    and gms.core-repo-specs-2026-08-12.
+- id: gms.code-whitepaper-implemented-claim
+  claim: 'Claim (2025 GMS/GFS whitepaper, as recorded in hub claim c-whitepaper-implementation-claims-vs-no-code): its modules are already partially
+    implemented. For GMS no code exists; only the GFS text-analysis engine is real. The whitepaper text itself is not in the code repositories.'
+  status: refuted
+  source: ext/asrp.gms-core/README.md:17
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: No part of GMS is implemented; only the GFS text engine exists as code.
+  say_ru: Ни одна часть GMS не реализована; кодом существует только текстовый движок GFS.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: st-gms-whitepaper-implemented (contradicted for the GMS half; said_in corrected to the hub claim); verified by run-code-gfs-gms-exchange-0201

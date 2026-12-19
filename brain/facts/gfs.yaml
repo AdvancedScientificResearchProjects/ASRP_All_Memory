@@ -887,3 +887,361 @@ facts:
   say_ru: У GFS нет оценённой истории прогнозов; ASRP планирует запечатанный тест, чтобы её создать.
   supersedes: null
   origin: agent:2026-11-21
+- id: gfs.code-repo-map
+  claim: 'Code read 2026-12-09 (default branches): GFS is split into gfs-model (the Python/FastAPI engine), gfs-api (a NestJS business layer for
+    users, API keys, organisations, plans and subscriptions), gfs-website (Nuxt 3), gfs-infrastructure (compose, nginx, deploy workflow), gfs-mcp
+    (an MCP wrapper of the engine) and asrp.gfs-core (a docs-only umbrella that pins the API, the site and the infrastructure but not the engine).
+    In compose the container named gfs-api runs the engine image; the NestJS API is a separate service.'
+  status: proven
+  source: ext/gfs-infrastructure/docker-compose.yml:183
+  also:
+  - ext/gfs-infrastructure/docker-compose.yml:259
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS code is split into an engine, a business API, a website, infrastructure and an MCP wrapper.
+  say_ru: Код GFS разделён на движок, бизнес-API, сайт, инфраструктуру и MCP-обёртку.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: repos map; verified by run-code-gfs-gms-exchange-0201. asrp.gfs-staff-website and gfs-telegram-bot are empty repositories (inventory,
+    not cloned).
+- id: gfs.code-event-extraction
+  claim: Pass 1 of the engine asks a language model to extract events from the dream text, each with a headline, evidence quotes and a confidence
+    from 0 to 1 that the model assigns itself. It is a prompted model judgment, not a trained or validated classifier.
+  status: proven
+  source: ext/gfs-model/app/services/pass1_events.py:62
+  also:
+  - ext/gfs-model/app/services/dream_analyzer.py:279
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The engine uses a language model to pull event statements out of dream text; the model also rates its own confidence.
+  say_ru: Движок с помощью языковой модели выделяет из текста сна утверждения о событиях; уверенность модель оценивает сама.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-event-extraction, st-gfs-four-stage-core; verified by run-code-gfs-gms-exchange-0201. Passes 5-7 exist besides the four-stage
+    core recorded in gfs.four-stage-core.
+- id: gfs.code-sphere-taxonomy
+  claim: 'Passes 2-3: a language model labels each event economic, social or geopolitical; embedding search (FAISS) plus keyword search then maps
+    it to NAICS, CAMEO/ACLED or ICD-11/ISCO entries. No accuracy measurement of this mapping was found.'
+  status: proven
+  source: ext/gfs-model/app/services/pass2_triage.py:15
+  also:
+  - ext/gfs-model/app/services/dream_analyzer.py:372
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: Each extracted event is labelled by sphere and matched to standard classification codes; the matching is not measured for accuracy.
+  say_ru: Каждое событие получает метку сферы и привязывается к стандартным классификаторам; точность этой привязки не измерялась.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-sphere-taxonomy; verified by run-code-gfs-gms-exchange-0201
+- id: gfs.code-news-verification
+  claim: Pass 4 searches news and government feeds in windows 1, 3, 7, 21 and 35 days after the dream date (weights 0.5, 1.0, 0.8, 1.0, 0.6) plus
+    a 7-day window before it. Each article scores level weight (L1 official, L2 quality media, L3 other) x embedding similarity to the event text
+    x recency decay x window weight; hand-set thresholds turn the evidence into verified, partially_verified, awaiting or contested. It measures
+    topical similarity of later news; there is no base rate, no control run and no calibrated probability.
+  status: proven
+  source: ext/gfs-model/app/services/evidence/time_window.py:181
+  also:
+  - ext/gfs-model/app/services/prediction_scoring.py:69
+  - ext/gfs-model/config/scoring/thresholds.yaml:1
+  - ext/gfs-model/app/services/prediction_scoring.py:371
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS marks a dream event 'verified' when later news in fixed time windows is similar enough; the thresholds are set by hand.
+  say_ru: GFS помечает событие из сна как «подтверждённое», если более поздние новости в фиксированных окнах достаточно на него похожи; пороги
+    заданы вручную.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-news-verification, st-gfs-windows-in-code; verified by run-code-gfs-gms-exchange-0201. Consistent with gfs.verification-windows-code;
+    'no calibrated probability' per debate A.
+- id: gfs.code-optional-passes
+  claim: Fact-checking (a language-model prompt used as natural-language inference, enable_fact_checking false) and causal reasoning (domain agents
+    over JanusGraph/NetworkX with validators, enable_causal false) are built but off by default. Pass 6 rewrites the result as hedged scientific
+    text with a language model. Whether causal chains are correct is not measured.
+  status: proven
+  source: ext/gfs-model/app/schemas/request.py:94
+  also:
+  - ext/gfs-model/app/schemas/request.py:48
+  - ext/gfs-model/app/services/fact_verification.py:4
+  - ext/gfs-model/app/services/dream_analyzer.py:1189
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: Fact-checking and causal-chain passes exist in the engine but are switched off by default.
+  say_ru: Проходы проверки фактов и причинных цепочек в движке есть, но по умолчанию выключены.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-factcheck-nli, cap-gfs-causal-reasoning, cap-gfs-scientific-text; verified by run-code-gfs-gms-exchange-0201
+- id: gfs.code-similar-dreams
+  claim: A similar-dreams route searches a vector index (BGE embeddings, FAISS/NumPy) and clusters dreams; the dream corpus it searches is not
+    in the repository.
+  status: proven
+  source: ext/gfs-model/app/routers/similar.py:34
+  also:
+  - ext/gfs-model/app/main.py:624
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The engine can search for similar dreams by text embeddings; the dream collection it searches is not stored in the code.
+  say_ru: Движок умеет искать похожие сны по векторным представлениям текста; сама коллекция снов в коде не хранится.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-similar-dreams; verified by run-code-gfs-gms-exchange-0201
+- id: gfs.code-prediction-store
+  claim: POST /analyze saves nothing and its response carries no prediction id. A separate /predictions CRUD with JSONL and async stores saves
+    a record only when a caller posts one; the model repository has no database migrations and no outcome field on the dream-prediction path.
+    No automatic time-stamped record exists and nothing is sealed before an outcome.
+  status: proven
+  source: ext/gfs-model/app/routers/predictions.py:77
+  also:
+  - ext/gfs-model/app/services/prediction_store.py:1
+  - ext/gfs-model/app/main.py:622
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: An analysis is not stored automatically; a prediction record exists only if someone saves it by a separate call, and no outcome is recorded
+    for it.
+  say_ru: Результат анализа автоматически не сохраняется; запись прогноза появляется только при отдельном вызове, и исход для неё не записывается.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: 'cap-gfs-prediction-store, st-gfs-no-prediction-record (partly: not automatic rather than impossible); verified by run-code-gfs-gms-exchange-0201.
+    Debate A arbiter added ''no migrations, no outcome field''. Confirms gfs.analyze-returns-no-id.'
+- id: gfs.code-no-outcome-validation
+  claim: 'No outcome-based validation of dream-to-event predictions exists in the code: no hit rate, Brier score, base rate or control run (shuffled
+    or random text). What exists is validation of the news-retrieval step (benchmarks grade article relevance against hand labels), calibration_set.jsonl
+    with 24 placeholder hypotheses labelled with an expected verifier status, and predictions_analyzed.json with 13 hypotheses run through the pipeline
+    without resolved outcomes. Brier/ECE calibration with recorded outcomes appears in the market-betting module, not for dream predictions.'
+  status: proven
+  source: ext/gfs-model/benchmarks/README.md:1
+  also:
+  - ext/gfs-model/data/calibration/calibration_set.jsonl:1
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS code does not measure how often dream-derived events come true; only its news-search step is benchmarked.
+  say_ru: Код GFS не измеряет, как часто события из снов сбываются; проверяется только этап поиска новостей.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-accuracy-validation, st-gfs-no-accuracy; verified by run-code-gfs-gms-exchange-0201. Scoped to dream-to-event per debate A (do
+    not write 'GFS has no validation').
+- id: gfs.code-polymarket-module
+  claim: A Polymarket module (market scanner, language-model debate analyser, bet executor, backtest) has a real order-posting path; POLYMARKET_DRY_RUN
+    defaults to true and enable_betting to false. It bets on public markets by language-model judgment and is not a test of dream forecasts.
+  status: proven
+  source: ext/gfs-model/app/config/__init__.py:129
+  also:
+  - ext/gfs-model/app/services/betting/bet_executor.py:269
+  - ext/gfs-model/app/services/providers/polymarket_trader.py:152
+  - ext/gfs-model/app/schemas/request.py:116
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS code contains a prediction-market betting module that runs without real bets by default; it is separate from dream analysis.
+  say_ru: В коде GFS есть модуль ставок на рынках предсказаний, по умолчанию без реальных ставок; к анализу снов он не относится.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: 'cap-gfs-polymarket-betting; verified by run-code-gfs-gms-exchange-0201. Money-adjacent: listed in owner/proposals/code-reality-2026-12-09.md.'
+- id: gfs.code-text-input-only
+  claim: The analysis request takes dream text with optional metadata; the 'sensory' schemas extract colours, sounds and textures from that text.
+    No EEG, GSR or other device data is ingested anywhere in gfs-model (searched eeg, gsr, biosensor, wearable, heart).
+  status: proven
+  source: ext/gfs-model/app/schemas/request.py:4
+  also:
+  - ext/gfs-model/app/schemas/sensory.py:15
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS works only from the written dream text; it does not take biosensor data.
+  say_ru: GFS работает только с текстом сна; данные биосенсоров он не принимает.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-biosensor-input, st-gfs-biosensors; verified by run-code-gfs-gms-exchange-0201. Confirms gfs.c10-biosensors.
+- id: gfs.code-api-auth
+  claim: 'gfs-api signs users in with a Tech-issued JWT checked against a shared secret (signature only: no issuer, audience or algorithm pin),
+    creates the user on first request, and supports API keys (''Authorization: ApiKey id:secret'') and organisation roles.'
+  status: proven
+  source: ext/gfs-api/src/modules/public-auth/public-auth.guard.ts:210
+  also:
+  - ext/gfs-api/prisma/schema.prisma:77
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The GFS business API has sign-in, API keys and organisation roles.
+  say_ru: В бизнес-API GFS есть вход, API-ключи и роли организаций.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-api-auth-orgs; verified by run-code-gfs-gms-exchange-0201
+- id: gfs.code-plans-no-billing
+  claim: gfs-api stores plans with quotas and a subscription state machine administered by staff; its source has no payment provider and no usage
+    metering (searched stripe, paypal, paddle, usage, metering).
+  status: proven
+  source: ext/gfs-api/src/domain/types/plan-quotas.ts:4
+  also:
+  - ext/gfs-api/prisma/migrations/20260804210000_subscriptions/migration.sql
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS has plans and subscription records but no payment or usage metering in code.
+  say_ru: У GFS есть тарифы и записи подписок, но в коде нет ни приёма оплаты, ни учёта использования.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: 'cap-gfs-plans-subscriptions; verified by run-code-gfs-gms-exchange-0201. Money-adjacent: listed in owner/proposals/code-reality-2026-12-09.md.'
+- id: gfs.code-no-forecast-route
+  claim: gfs-api has eight modules (api-keys, auth, health, organizations, plans, public-auth, subscriptions, users). A typed client of the engine
+    (analyze, verify, similar) is bound globally but injected only by the health indicator, so no HTTP route of the business API runs an analysis;
+    forecast requests and published forecasts exist only as two specification files. The nginx config answers 410 for the old public /gfs-api
+    path.
+  status: proven
+  source: ext/gfs-api/src/infrastructure/gfs-model/gfs-model.module.ts:16
+  also:
+  - ext/gfs-infrastructure/docker/nginx/default.conf:193
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The GFS business API has no route that runs a forecast; forecast requests are specified but not built.
+  say_ru: В бизнес-API GFS нет маршрута, запускающего прогноз; запросы прогнозов описаны в спецификации, но не построены.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-forecast-requests, st-gfs-no-forecast-route; verified by run-code-gfs-gms-exchange-0201. Confirms gfs.c9-no-routes. The engine
+    itself mounts analyze and prediction routers (gfs.code-engine-size), so do not write 'GFS does not produce forecasts' (debate A).
+- id: gfs.code-engine-size
+  claim: 'The engine is a large tested code base: about 218 test files with about 4,700 test functions by grep (not run in this check); main.py
+    mounts the analyze, prediction and predictions routers. The commit count (407) and the v1.0.0 tag were not checkable in a shallow clone.'
+  status: proven
+  source: ext/gfs-model/app/main.py:622
+  also:
+  - ext/gfs-model/app/main.py:627
+  - ext/gfs-model/app/main.py:628
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The GFS engine is substantial code with a large test suite.
+  say_ru: Движок GFS — объёмный код с большим набором тестов.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: st-gfs-engine-real; verified by run-code-gfs-gms-exchange-0201. Confirms gfs.engine-code-size (217 vs 218 test files is immaterial).
+- id: gfs.code-website
+  claim: gfs-website is a Nuxt 3 site with Russian text only (the en and ru locale files are empty) that fetches price plans live from gfs-api.
+    Per the core docs the production host still serves an older site; that is not checkable from code.
+  status: proven
+  source: ext/gfs-website/composables/useGfsApi.ts:36
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The new GFS website is written in Russian and reads its price plans from the API.
+  say_ru: Новый сайт GFS написан на русском языке и берёт тарифы из API.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-public-site; verified by run-code-gfs-gms-exchange-0201
+- id: gfs.code-dashboard-prototype
+  claim: The customer cabinet is six pages with hard-coded invented data and no authentication; it is dropped from the build unless NUXT_ENABLE_DASHBOARD=true.
+    A working customer cabinet is not built.
+  status: proven
+  source: ext/gfs-website/nuxt.config.ts:38
+  also:
+  - ext/gfs-website/pages/dashboard/index.vue:287
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The GFS customer cabinet is a prototype with sample data and is not shipped.
+  say_ru: Кабинет клиента GFS — прототип с выдуманными данными, в сборку он не входит.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-customer-dashboard, st-gfs-website-live (contradicted); verified by run-code-gfs-gms-exchange-0201
+- id: gfs.code-site-developer-api-unbacked
+  claim: 'Claim (GFS website developer page): a public API at api.gfs.asrp.tech/analyze and client SDKs (Python gfs, npm @asrp/gfs-sdk). No SDK
+    repository exists in the GFS family and gfs-api has no analysis route.'
+  status: refuted
+  source: ext/gfs-website/pages/users.vue:88
+  also:
+  - ext/gfs-website/pages/users.vue:106
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS has no public analysis API and no published SDK; the developer page describes a plan.
+  say_ru: Публичного API анализа и SDK у GFS нет; страница для разработчиков описывает замысел.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: st-site-developer-api (contradicted), cap-gfs-sdk-docs-claim; verified by run-code-gfs-gms-exchange-0201. The nginx 410 block covers the
+    old /gfs-api path, not the api.gfs.asrp.tech host; absence of a route rests on gfs-api. Listed in owner/proposals.
+- id: gfs.code-mcp
+  claim: gfs-mcp registers 71 tools (recounted per tool file) and, per its README, has a public variant with 17; its default base URL is the /gfs-api
+    path for which the nginx config returns 410.
+  status: proven
+  source: ext/gfs-mcp/src/config.ts:7
+  also:
+  - ext/gfs-mcp/README.md:11
+  - ext/gfs-infrastructure/docker/nginx/default.conf:193
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The GFS MCP wrapper is complete code but is configured for a retired address.
+  say_ru: MCP-обёртка GFS написана полностью, но настроена на закрытый адрес.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-mcp, st-gfs-mcp-71; verified by run-code-gfs-gms-exchange-0201. Confirms gfs.mcp-71-tools; the 17-public split rests on the README
+    only.
+- id: gfs.code-deploy
+  claim: Deployment is defined as one Docker Compose host behind nginx with digest-pinned images and a one-service deploy workflow; there is no
+    staging, and the engine has no authentication of its own (the infra comments rely on network isolation). The model repository's own deploy
+    workflow is disabled.
+  status: proven
+  source: ext/gfs-infrastructure/docker-compose.yml:183
+  also:
+  - ext/gfs-infrastructure/docker/nginx/default.conf:193
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: GFS is deployed on one Docker Compose host; the engine relies on network isolation instead of its own authentication.
+  say_ru: GFS разворачивается на одном хосте через Docker Compose; движок защищён изоляцией сети, собственной аутентификации у него нет.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gfs-deploy-infra; verified by run-code-gfs-gms-exchange-0201. Configuration only; live-host reachability not examined (debate A hold).
+- id: gfs.code-interval-prior
+  claim: 'Of the mechanism hypotheses only the interval idea is in code: the 1/3/7/21/35-day windows and their weights (3 and 21 days highest)
+    hard-code the 2024 paper''s twelve-case pattern as a prior, and it is never tested against outcomes. Field, antenna and dimension ideas have
+    no code.'
+  status: proven
+  source: ext/gfs-model/app/services/evidence/time_window.py:6
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The time windows GFS uses come from a hypothesis built on twelve cases; the code does not test that hypothesis.
+  say_ru: Временные окна GFS взяты из гипотезы, построенной на двенадцати случаях; код эту гипотезу не проверяет.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: st-gfs-mechanisms-untested; verified by run-code-gfs-gms-exchange-0201. Consistent with gfs.windows-origin-twelve-cases.
+- id: gfs.code-site-r2-headline
+  claim: The GFS website home and researchers pages show R2 0.111 and 39% as headline figures; the investors page adds the caveat that no predictor
+    was significant.
+  status: proven
+  source: ext/gfs-website/pages/index.vue:25
+  also:
+  - ext/gfs-website/pages/researchers.vue:36
+  - ext/gfs-website/pages/investors.vue:148
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The GFS site shows the 2024 regression figures as headlines; only the investors page adds that no predictor was significant.
+  say_ru: Сайт GFS выносит цифры регрессии 2024 года в заголовки; только страница для инвесторов уточняет, что ни один предиктор не значим.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: st-gfs-only-test-null (undecidable as to the premise); verified by run-code-gfs-gms-exchange-0201. No reading of predictive value (debate
+    A hold c). Listed in owner/proposals.
+- id: gfs.code-maturity
+  claim: 'Maturity on 2026-12-09 per the code report: gfs-api has 37 spec/e2e files and 6 Prisma migrations dated 2026-08-04; gfs-website and
+    gfs-mcp have no tests; CI builds images and gfs-api runs typecheck, lint and tests. Last pushes: gfs-api, gfs-website, gfs-infrastructure
+    2026-11-27; gfs-model main 2026-08-06; gfs-mcp 2026-03-22. Shallow clones; history not assessed.'
+  status: stated
+  source: ext/gfs-api/prisma/migrations/20260804210000_subscriptions/migration.sql
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: Only the GFS engine and business API have tests; the site and the MCP wrapper have none.
+  say_ru: Тесты есть только у движка и бизнес-API GFS; у сайта и MCP-обёртки их нет.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: maturity section of the gfs-gms-exchange report (stated by the code reader); verified by run-code-gfs-gms-exchange-0201
