@@ -542,6 +542,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — Some ASRP papers cite ASRP.media interviews as sources. ⚠️ `asrp-media.journal-cites-media`
 - **ASRP.media** — The asrp.media site itself does not carry the 100+ articles / 13 languages counter. ⚠️ `asrp-media.landing-shell-no-100-articles-claim`
 - **ASRP.media** — The media archive holds 29 articles in English and Russian. `asrp-media.migrated-documents-29-en-ru-only`
+- **ASRP.media** — The media archive holds 29 articles in English and Russian. `asrp-media.repo-migrated-documents-29-en-ru-only-v2`
 - **ASRP.media** — Of 29 archived press mentions, 24 were confirmed live and 5 could not be found. ⚠️ `asrp-media.press-archive-24-live-5-not-found`
 - **ASRP.media** — Describe the ladder as ASRP's own plan for how channels should work together. ⚠️ `asrp-media.frequency-ladder`
 - **ASRP.media** — Describe the block as third-party mentions archived in the press repo (29 entries 2021-2024), not as a count of outlets. ⚠️ `asrp-media.about-us-seven-topics-stated`

@@ -318,7 +318,7 @@
 | `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 20 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 4 | unknown |
 | `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 0 | unknown |
-| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 64 | unknown |
+| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 65 | unknown |
 | `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) | 41 | unknown |
 | `asrp-tech` | [asrp.tech — портфолио проектов и патентов](../../pages/projects/asrp-tech.md) | 21 | unknown |
 | `asrp-shop` | ASRPshop — B2C-витрина | 1 | unknown |
