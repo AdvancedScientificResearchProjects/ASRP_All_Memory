@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "asrp-knowledge/1.0/findings",
+ "$id": "asrp-knowledge/1.1/findings",
  "title": "ASRP knowledge — findings.yaml",
  "type": "object",
  "required": [
@@ -11,7 +11,10 @@
  "additionalProperties": false,
  "properties": {
   "standard": {
-   "const": "asrp-knowledge/1.0"
+   "enum": [
+    "asrp-knowledge/1.0",
+    "asrp-knowledge/1.1"
+   ]
   },
   "corner": {
    "type": "string",
@@ -329,6 +332,19 @@
       "type": [
        "string",
        "null"
+      ]
+     },
+     "tier": {
+      "enum": [
+       "core",
+       "raw"
+      ]
+     },
+     "basis": {
+      "enum": [
+       "source-text",
+       "study-text",
+       "own-data"
       ]
      }
     }

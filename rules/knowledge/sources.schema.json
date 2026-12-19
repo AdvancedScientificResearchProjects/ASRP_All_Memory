@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "asrp-knowledge/1.0/sources",
+ "$id": "asrp-knowledge/1.1/sources",
  "title": "ASRP knowledge — sources.yaml",
  "type": "object",
  "required": [
@@ -11,7 +11,10 @@
  "additionalProperties": false,
  "properties": {
   "standard": {
-   "const": "asrp-knowledge/1.0"
+   "enum": [
+    "asrp-knowledge/1.0",
+    "asrp-knowledge/1.1"
+   ]
   },
   "corner": {
    "type": "string",
@@ -167,6 +170,211 @@
        "string",
        "null"
       ]
+     },
+     "appraisal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "basis",
+       "design",
+       "level",
+       "citation_fidelity",
+       "appraised_by",
+       "appraised_at"
+      ],
+      "properties": {
+       "basis": {
+        "enum": [
+         "full-text",
+         "abstract",
+         "metadata"
+        ]
+       },
+       "design": {
+        "enum": [
+         "rct",
+         "cohort",
+         "case-control",
+         "case-series",
+         "case",
+         "observational",
+         "simulation",
+         "literature-review",
+         "meta-analysis",
+         "expert-opinion",
+         "theoretical",
+         "n/a"
+        ]
+       },
+       "n": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "control": {
+        "enum": [
+         "yes",
+         "no",
+         "unknown",
+         "n/a"
+        ]
+       },
+       "blinding": {
+        "enum": [
+         "none",
+         "single",
+         "double",
+         "unknown",
+         "n/a"
+        ]
+       },
+       "preregistered": {
+        "enum": [
+         "yes",
+         "no",
+         "unknown",
+         "n/a"
+        ]
+       },
+       "coi": {
+        "enum": [
+         "yes",
+         "no",
+         "unknown",
+         "n/a"
+        ]
+       },
+       "effect": {
+        "type": "object"
+       },
+       "level": {
+        "enum": [
+         "E0",
+         "E1",
+         "E2",
+         "E3",
+         "E4"
+        ]
+       },
+       "citation_fidelity": {
+        "enum": [
+         "matches",
+         "overstated",
+         "misreported",
+         "not-checked"
+        ]
+       },
+       "notes_en": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "notes_ru": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "appraised_by": {
+        "type": "string"
+       },
+       "appraised_at": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       }
+      }
+     },
+     "followup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "status",
+       "checked_at",
+       "items"
+      ],
+      "properties": {
+       "status": {
+        "enum": [
+         "replicated",
+         "failed-replication",
+         "contested",
+         "retracted",
+         "not-tested",
+         "unknown"
+        ]
+       },
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "title",
+          "relation"
+         ],
+         "properties": {
+          "title": {
+           "type": "string"
+          },
+          "doi": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "year": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "relation": {
+           "enum": [
+            "replicates",
+            "fails-to-replicate",
+            "critiques",
+            "meta-analysis",
+            "supports",
+            "retraction-notice"
+           ]
+          },
+          "note_en": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "note_ru": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         }
+        }
+       },
+       "notes_en": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "notes_ru": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "checked_by": {
+        "type": "string"
+       },
+       "checked_at": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+       }
+      }
      }
     }
    }

@@ -4,12 +4,12 @@ title_ru: "Стандарт знаний ASRP — источники, вывод
 type: moc
 lang: en
 status: draft
-version: 1.0.0
+version: 1.1.0
 updated: 2026-12-07
-related: ["[[ADR-0006-knowledge-corners]]", "[[ADR-0005-memory-v2-brain]]", "[[ADR-0003-research-method]]"]
+related: ["[[ADR-0007-knowledge-standard-1-1]]", "[[ADR-0006-knowledge-corners]]", "[[ADR-0005-memory-v2-brain]]", "[[ADR-0003-research-method]]"]
 ---
 
-# ASRP knowledge standard v1.0.0
+# ASRP knowledge standard v1.1.0
 
 Decided by [ADR-0006](../decisions/ADR-0006-knowledge-corners.md). This file is the single place that
 states the format. Machine form: JSON Schemas in [`rules/knowledge/`](knowledge/). Checker:
@@ -39,7 +39,9 @@ knowledge/
   files/<source-id>/  # downloaded full texts (Git LFS), only where the licence allows
 ```
 
-Every YAML file starts with `standard: asrp-knowledge/1.0` and `corner: <corner>`.
+Every YAML file starts with `standard: asrp-knowledge/1.1` (1.0 is still accepted) and `corner: <corner>`.
+Findings may be split by document into `knowledge/findings/<part>.yaml` (ADR-0007 D4); ids stay unique in the corner.
+The hub corner may add `knowledge/claims.yaml` (§12).
 `.gitattributes` in the corner tracks `knowledge/files/**` with Git LFS.
 
 ## 3. Sources — `knowledge/sources.yaml`
@@ -84,6 +86,8 @@ findings:
     polarity: positive         # positive | negative | null   (negative results are recorded, D7)
     scope_en: "12 adults, one lab, single session"
     scope_ru: "…"
+    tier: core                 # core | raw (default raw) — ADR-0007 D1, §12
+    basis: source-text         # source-text | study-text | own-data — ADR-0007 D2
     record_status: proven      # axis 1 — is the record right about what the source says
     evidence_level: E1         # axis 2 — how strong the claim itself is (E0–E4, §5)
     design: case-series        # §8
@@ -197,7 +201,9 @@ notes: "…"
    stays at `record_status` ≤ `stated` and `evidence_level` ≤ `E1`.
 2. The semantic verifier is never the writer (`verified_by` ≠ the run in `origin`).
 3. Contested semantic checks go to an adversarial pass (Opus) before `pass`.
-4. 10 % of `pass` findings get a human spot check; the error rate goes in the run file.
+4. Spot checks (20–30 core findings per corner before it goes public) are done by agents, then reviewed by a strong
+   model (Opus class) as an independent reviewer — neither the writer nor the verifier; the error rate goes in the
+   run file (`spot_check`). This replaces the 10 % human check (ADR-0007 D6).
 5. Patents, money, legal status, people, and first `external: ok` → `owner/proposals/` (memory schema §8).
 
 ## 11. What memory does with a corner (later, ADR-0006 D12)
@@ -205,3 +211,63 @@ notes: "…"
 Memory imports a corner through its `sources/` pin: a finding becomes a neuron of kind `finding`, a
 source a neuron of kind `work`, premise relations become strong links of the new types. The record keeps
 its global ID; memory never edits it.
+
+## 12. Version 1.1 — core, basis, claim registry, index (ADR-0007)
+
+**Core and raw.** `tier: core` marks the 20–50 findings a corner's argument and outside speech rest on. Core needs
+`basis`, specific `falsifiable_by_en/ru`, `alternatives_en/ru`, `assumptions_en/ru`, `verification.mechanical: pass`
+and a **strict** `semantic: pass` (default-reject verifier, no rescue rewording). Hub views and memory show core;
+raw is for search and audit. Checker rule K12 (more than 50 core findings → warning).
+
+**Basis of the quote.** `source-text` — the quote is from the source's own text; `study-text` — from the study
+retelling a source; `own-data` — the study's own data and analysis. `record_status: proven` is not allowed with
+`study-text` (K13).
+
+**Claim registry (hub only)** — `knowledge/claims.yaml`:
+
+```yaml
+standard: asrp-knowledge/1.1
+corner: research-hub
+claims:
+  - id: c-field-changes-growth
+    claim_en: "Exposure to the hyperbolic field changes the growth of living cells."
+    claim_ru: "Воздействие гиперболического поля меняет рост живых клеток."
+    members:
+      - {finding: "hyperbolic-saccharomyces:f-…", relation: supports}
+      - {finding: "hyperbolic-blood-plasma:f-…", relation: undermines}
+    as_of: 2026-12-07
+    origin: "agent:2026-12-07:run-research-hub-0701"
+```
+`relation`: `same` · `supports` · `undermines` · `qualifies` · `replicates`. Members resolve with
+`--corners` and come from at least two corners (K14).
+
+**Index.** The hub builds a SQLite index from all corners (`tools/build_knowledge_index.py` in the hub); it is
+generated, not committed. YAML in the corners stays the canon.
+
+**Source appraisal (level 1, ADR-0007 D7)** — on a source used by a core finding:
+
+```yaml
+    appraisal:
+      basis: full-text            # full-text | abstract | metadata
+      design: rct                 # finding design list + meta-analysis
+      n: 48
+      control: yes                # yes | no | unknown | n/a
+      blinding: double            # none | single | double | unknown | n/a
+      preregistered: no
+      coi: unknown                # conflict of interest
+      effect: {size: "d = 0.41", ci: "0.02–0.80", p: 0.04}
+      level: E2                   # strength of the SOURCE itself
+      citation_fidelity: overstated   # matches | overstated | misreported | not-checked
+      notes_en: "…"
+      notes_ru: "…"
+      appraised_by: "agent:sonnet:run-…"
+      appraised_at: 2026-12-07
+```
+
+**Follow-up (level 2, D8)** — on a source under a critical premise: `followup: {status, items: [{title, doi, year,
+relation}], notes_en/ru, checked_by, checked_at}`; `status`: replicated · failed-replication · contested · retracted ·
+not-tested · unknown; item `relation`: replicates · fails-to-replicate · critiques · meta-analysis · supports ·
+retraction-notice.
+
+**Thesis context (D8)** — `thesis.context: {for: [...], against: [...], summary_en/ru, checked_by, checked_at}`:
+independent literature for and against the thesis.
