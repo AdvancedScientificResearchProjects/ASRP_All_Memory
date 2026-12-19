@@ -452,7 +452,7 @@
 | `way-home-series` | Как я нашёл дорогу домой | 13 | dormant |
 | `asrp-ecosystem-map` | [Карта экосистемы ASRP](../../pages/projects/asrp-ecosystem-map.md) | 41 | active |
 | `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр | 0 | active |
-| `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 26 | active |
+| `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 30 | active |
 | `tarot` | Курс по технологии взаимодействия и синергии в системе Таро как области исследования | 6 | active |
 | `press-2021-11-17-aif-keys-to-subconscious` | Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17 | 4 | active |
 | `press-2021-08-10-aif-neurorevolution` | Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10 | 5 | active |
