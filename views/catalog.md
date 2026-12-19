@@ -320,7 +320,7 @@
 | `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 20 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 4 | unknown |
 | `asrp-fashion` | ASRP.fashion | 0 | unknown |
-| `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 64 | unknown |
+| `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 65 | unknown |
 | `asrp-science` | [ASRP.science](../pages/projects/asrp-science-journal.md) | 41 | unknown |
 | `asrp-tech` | [asrp.tech](../pages/projects/asrp-tech.md) | 21 | unknown |
 | `asrp-shop` | ASRPshop | 1 | unknown |
