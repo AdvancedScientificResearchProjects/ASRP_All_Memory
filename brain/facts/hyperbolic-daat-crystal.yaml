@@ -122,8 +122,8 @@ facts:
   verified_by: provenance-auditor
 - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras
   claim: 'The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29,
-    the Ovsyannikova-Banchenko hypothesis parts I and II on 2026-01-11; the DAAT study lists them as its ASRP articles; the
-    name DAAT is older (2020-10-09).'
+    the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name DAAT
+    is older (2020-10-09).'
   status: proven
   source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:701
   also:

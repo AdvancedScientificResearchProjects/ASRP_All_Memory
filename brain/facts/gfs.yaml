@@ -333,6 +333,7 @@ facts:
   say_ru: Публичные тарифы GFS (Free $0 / Pro $29 / Enterprise $299) измерены, а конечные точки анализа не отвечали.
   supersedes: null
   origin: v1:maps/studies/global-forecasting-system.md:75
+  amount_public: true
 - id: gfs.publication-chain-cites
   claim: The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation
     paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract

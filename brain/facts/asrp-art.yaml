@@ -551,6 +551,7 @@ facts:
   say_ru: Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP.
   supersedes: null
   origin: v1:maps/studies/axionetic-art.md:58
+  amount_public: true
 - id: asrp-art.audit-set-multiagent
   claim: 33 files in reports/audits (baseline, skeptic review 2026-10-04, independent review 2026-10-10); the repo was run
     by a multi-agent AI process (session 2026-10-06), not a human research group.

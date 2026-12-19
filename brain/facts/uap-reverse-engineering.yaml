@@ -74,9 +74,8 @@ facts:
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-5
-  claim: 'Claim: outreach to DoE/Los Alamos (''first-reader event''), Stanford/Nolan, NCI SBIR, Cortical Labs; Boeing/DARPA
-    BAA about $40M (illustrative), DARPA portal access. Only graph nodes in graph/uap_kumu.json with no source field; no letters,
-    replies or dates.'
+  claim: 'Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph
+    nodes in graph/uap_kumu.json with no source field; no letters, replies or dates.'
   status: stated
   source: sources/research-hub/studies/uap-reverse-engineering/README.md:48
   as_of: 2026-11-19

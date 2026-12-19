@@ -1,0 +1,36 @@
+entity: techstars-founder-catalyst-2026
+visibility: internal
+facts:
+- id: techstars-founder-catalyst-2026.not-selected-2026-09-17
+  claim: ASRP (GFS) was not among the 20 companies of the Techstars Founder Catalyst Alabama Fall 2026 cohort announced 2026-09-17;
+    the programme is free, equity-free and has no investment component.
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Techstars/OUTCOME_2026-09-17_PUBLIC_COHORT.md:9
+  as_of: '2026-09-17'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: GFS was not selected for the Techstars Founder Catalyst cohort.
+  say_ru: GFS не отобрана в когорту Techstars Founder Catalyst.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+  visibility: closed
+- id: techstars-founder-catalyst-2026.not-selected
+  claim: 'Techstars Founder Catalyst Alabama Fall 2026: the official 20-company cohort announcement of 2026-09-17 does not
+    list ASRP or GFS; no applicant-specific reason archived. Earlier applications to Techstars London and New York received
+    form rejection letters dated 2026-01-09.'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Techstars/OUTCOME_2026-09-17_PUBLIC_COHORT.md:9
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:12
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:13
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:14
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: ASRP was not selected for Techstars Founder Catalyst Alabama.
+  say_ru: ASRP не отобрана в Techstars Founder Catalyst Alabama.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+  visibility: closed

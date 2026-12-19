@@ -4,9 +4,6 @@
 | neuron | key | value |
 |---|---|---|
 | `asrp-llc-florida` | registry_url | https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC |
-| `asrp-too-pnir-kazakhstan` | bin | 240140033296 |
-| `asrp-too-pnir-kazakhstan` | registry_url | https://kyc.kz/search/bin/240140033296 |
-| `asrp-uk-entity` | registry_url | https://find-and-update.company-information.service.gov.uk/company/11022831 |
 | `banchenko-tarot-copyright` | us_copyright | TXu002122428 |
 | `body-food-system` | us_copyright | TXu002116250 |
 | `copyright-txu002114560` | us_copyright | TXu002114560 |

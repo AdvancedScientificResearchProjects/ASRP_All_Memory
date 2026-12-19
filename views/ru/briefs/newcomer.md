@@ -17,6 +17,8 @@
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta - баланс очков в колонке БД 2021 года, начисляется за публикацию снов. `kapusta-money.c11-balance`
 - **Kapusta.money — субстрат рейтинговой системы** — Кода кошелька, токена или расчёта через QRL для Kapusta/GMS в организации нет. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. ⚠️ `kapusta-money.definition`
+- **Patrons** — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
+- **Patrons** — Цифра по патронам - сумма публичного списка. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 - **Товарный знак ASRP, свидетельство РК № 94456** — Товарный знак РК № 94456 защищает логотип ASRP, не продукт. `asrp-trademark-kz-94456.logo-mark`
 
 ## company
@@ -36,7 +38,7 @@
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале из перечня ВАК (категория К3), индексируемом в РИНЦ. ⚠️ `pub-banchenko-market.venue-status-2026-11-20`
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — Статья 2023 года в «Московском экономическом журнале» — текст на 27 страницах с 48 ссылками. ⚠️ `pub-banchenko-market.full-text-located`
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат. ⚠️ `pub-banchenko-market.what-it-is`
-- **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — В статье 2023 года перечислены тринадцать потребительских устройств для индукции осознанных сновидений ценой примерно от 95 до более чем 1000 долларов. ⚠️ `pub-banchenko-market.device-comparison-table`
+- **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — В статье 2023 года перечислены тринадцать потребительских устройств для индукции осознанных сновидений ценой примерно от 95 до более чем 1000 долларов. ⚠️ `pub-banchenko-market.device-comparison-table` <!-- vis:ok pub-banchenko-market.device-comparison-table -->
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз. ⚠️ `pub-banchenko-market.induction-result-as-restated`
 - **Banchenko-Market — финансирование фундаментальной науки на блокчейне** — По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем 38 рабочих дней. ⚠️ `pub-banchenko-market.grant-time-statistic`
 - **Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934** — Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A. ⚠️ `ref-beevers-lipson-1934-cuso4.record`
@@ -131,7 +133,7 @@
 - **Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009** — Внешняя работа: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. `ref-voss-2009-lucid-dreaming.doi`
 - **Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015** — Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci. ⚠️ `ref-wager-atlas-2015-placebo.record`
 - **Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015** — Одно ожидание меняет те самые показатели, которые мы записываем, поэтому нужен плацебо-кристалл. ⚠️ `ref-wager-atlas-2015-placebo.asrp-use`
-- **Waverox** — Waverox указан вместе с Neiry как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
+- **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
 - **Архитектурная статья GMS / GFS** — DOI журнала 10.33140/JIBF.03.01.03. ⚠️ `pub-gms-gfs-whitepaper.doi`
 - **Архитектурная статья GMS / GFS** — Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). ⚠️ `pub-gms-gfs-whitepaper.published-2025-01`
 - **Архитектурная статья GMS / GFS** — Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025. ⚠️ `pub-gms-gfs-whitepaper.submit-accept-2024-12`
@@ -222,7 +224,7 @@
 - **ASRP.art — нейрофизиологическая оценка искусства** — Слои доказательности L0–L6 - L0–L1 поддержаны литературой; L2–L3 частично; L4 не установлен; L5 (гипотеза платформы) не валидирована; L6 (перенос состояния) спекулятивен `asrp-art.s-axa-9`
 - **ASRP.art — нейрофизиологическая оценка искусства** — Паспорт художника — только спецификация; ничего не реализовано. `asrp-art.artist-passport-specified`
 - **ASRP.art — нейрофизиологическая оценка искусства** — ASRP.art выросла из статей о осознанных снах и блокчейн-финансировании 2023-2024 годов, затем последовала статья GMS/GFS 2025 года. `asrp-art.publication-chain-2023-2026`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP. ⚠️ `asrp-art.market-layer-2025`
+- **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP. ⚠️ `asrp-art.market-layer-2025` <!-- vis:ok asrp-art.market-layer-2025 -->
 - **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art проверен ИИ-аудитами (октябрь 2026); за ним нет человеческой исследовательской группы. ⚠️ `asrp-art.audit-set-multiagent`
 - **ASRP.art — нейрофизиологическая оценка искусства** — Первый эксперимент ASRP.art спроектирован, но не проведён: он проверил бы, вызывает ли картина повторяемый отклик зрителя сверх подобранных контрольных изображений. ⚠️ `asrp-art.exp-001-design`
 - **ASRP.art — нейрофизиологическая оценка искусства** — По собственному дизайну опыт на одной картине скажет что-то только об этом одном изображении. ⚠️ `asrp-art.exp-001-single-artwork-limit`
@@ -400,16 +402,6 @@
 - **"Crystals and their possible interaction with the so-called human energy centers…** — Статья 2025 года - рассуждение на основе литературы; собственных экспериментов ASRP в ней нет, продукт не назван. ⚠️ `crystals-chakras-article-2025.no-conclusion-no-product`
 - **"Crystals and their possible interaction with the so-called human energy centers…** — Стороннее исследование 2020 года измерило высокочастотные сигналы с поверхности кожи в семи точках тела у 44 человек; авторы пишут, что значение для здоровья неизвестно. ⚠️ `crystals-chakras-article-2025.pmc8981232-identified`
 - **"Crystals and their possible interaction with the so-called human energy centers…** — Работа по физиологии биополей, на которую опирается статья, - реальный обзор 2015 года, предлагающий исследовательскую рамку. ⚠️ `crystals-chakras-article-2025.hammerschlag-2015-verified`
-- **"The relationship between crystalline structures and biological systems: the…** — Гипотеза Овсянниковой-Банченко опубликована в двух частях в январе 2026 года как теоретический текст без экспериментальных данных. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.what-it-is`
-- **"The relationship between crystalline structures and biological systems: the…** — Часть I утверждает, что организм регулируется через связанные функциональные узлы и что субъективные отчёты нужно привязывать к объективным измерениям. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part1-thesis`
-- **"The relationship between crystalline structures and biological systems: the…** — Гипотеза говорит, что такие состояния требуют долгой личной подготовки и потому не универсальны. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part1-barrier-of-entry`
-- **"The relationship between crystalline structures and biological systems: the…** — В гипотезе основателей кристалл важен как упорядоченная форма, а не как вещество. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-crystal-definition`
-- **"The relationship between crystalline structures and biological systems: the…** — Гипотеза говорит, что форма действует пассивно, через геометрию, ничего не излучая. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-shape-effect`
-- **"The relationship between crystalline structures and biological systems: the…** — Гипотеза описывает кристалл как форму, удерживающую режим, а не как источник воздействия. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-crystal-stores-regime`
-- **"The relationship between crystalline structures and biological systems: the…** — Гипотеза: выращенный кристалл - структурный посредник, который может способствовать согласованию состояния; о прямом действии на организм речи нет. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-grown-crystal-mediator`
-- **"The relationship between crystalline structures and biological systems: the…** — Гипотеза связывает кристалл и человека через согласование ритмов и говорит, что эффект зависел бы от человека и его подготовки. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-resonance-definition`
-- **"The relationship between crystalline structures and biological systems: the…** — Сам текст гипотезы говорит, что механизмы спорны, а экспериментальных подтверждений мало. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-own-caveats`
-- **"The relationship between crystalline structures and biological systems: the…** — Мысль ASRP сместилась от картины частот и пьезоэффекта (2025) к картине формы и согласования (2026). ⚠️ `ovsyannikova-banchenko-hypothesis-2026.differs-from-2025-article`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — В исследовании DAAT Crystal данные на людях не собраны; все эффекты - гипотезы. `hyperbolic-daat-crystal.c16-no-data`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Протокол DAAT Crystal не имеет этического одобрения и не зарегистрирован. `hyperbolic-daat-crystal.c16-ethics`
@@ -612,7 +604,6 @@
 - **Inspira-X — двухканальный пневмограф + ЭКГ** — Записано как provisional; в аутентифицированном кабинете не найдена, официальные материалы pending ⚠️ `inspira-x.s-inx-4`
 - **Inspira-X — двухканальный пневмограф + ЭКГ** — Заявлено со стороны drift в другом репо, потока данных нет; плана без даты запуска ⚠️ `inspira-x.s-inx-5`
 - **Inspira-X — двухканальный пневмограф + ЭКГ** — Единственное найденное фото Inspira-X показывает два пояса, на каждом свой модуль с экраном e-ink. ⚠️ `inspira-x.cover-photo-two-modules`
-- **NCI SBIR FY26 — submission then systemic cancellation** — Заявка NCI SBIR 75N91025R00005 отменена в октябре 2025. ⚠️ `nci-sbir-fy26.application-id`
 - **QTDSA — массив датчиков отклонения времени** — QTDSA существует только как спецификация и не связан с патентными заявками ASRP. `qtdsa.c24-readme-only`
 - **QTDSA — массив датчиков отклонения времени** — Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ сам: железо не построено, прошивка не написана, данные не собраны ⚠️ `qtdsa.s-qtd-1`
 - **QTDSA — массив датчиков отклонения времени** — Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата ⚠️ `qtdsa.s-qtd-2`

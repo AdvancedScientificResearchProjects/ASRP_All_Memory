@@ -12,9 +12,9 @@ visibility: public
 Co-founder and CTO of ASRP [f:mykhailo-kapustin.role-cto]. Public professional role only.
 
 ## What he is behind
-- The technology side of ASRP; the Arcanum12th Telegram bot was last committed 2026-11-07 (deployment and users unconfirmed) [f:private].
+- The technology side of ASRP; the Arcanum12th Telegram bot (deployment and users unconfirmed) [f:private].
 - A dream-matching AI model attributed to him in the dream-research study; its reuse in GFS is not confirmed by code [f:kapustin-dream-match-search.definition] [f:kapustin-dream-match-search.reuse-in-gfs-unconfirmed].
-- Listed member of ASRP LLC and applicant, with the other two founders, on the main patent applications [f:private] [f:private].
+- An applicant, with the other founders, on the main patent applications [f:private].
 - GFS was shown at a Berlin hackathon 2025-09-11; the claim of a win is refuted [f:theta-hackathon-berlin.gfs-presented-2025-09-11] [f:theta-hackathon-berlin.c12-win].
 
 ## Built on

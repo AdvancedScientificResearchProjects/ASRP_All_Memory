@@ -1,0 +1,20 @@
+entity: allosta-2026-screening
+visibility: internal
+facts:
+- id: allosta-2026-screening.declined
+  claim: 'Allosta Partners (investment fund) screened GFS twice: the 2025 notice (2025-10-19) said the deal did not advance
+    to the second stage; in 2026 an automated screening notice (2026-08-10) and a later decision (2026-09-18) declined it;
+    no offer, contract or receipt.'
+  status: proven
+  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:20
+  also:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:19
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Allosta Partners declined GFS in 2025 and again in 2026.
+  say_ru: Allosta Partners отклонил GFS в 2025 и снова в 2026.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+  visibility: closed

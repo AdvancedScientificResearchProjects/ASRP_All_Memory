@@ -1,0 +1,17 @@
+entity: patrons
+visibility: internal
+facts:
+- id: patrons.named-list-owner-gate
+  claim: The funding page names individual patrons with amounts; keeping those names out of memory is an open owner decision
+    (E-gaps O2), so no names are carried here.
+  status: open
+  source: sources/ecosystem-map/docs/FUNDING.md:43
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Do not name individual patrons or amounts per person.
+  say_ru: Не называть отдельных патронов и суммы по людям.
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+  visibility: closed

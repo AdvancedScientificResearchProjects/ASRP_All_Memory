@@ -18,6 +18,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Kapusta.money** — Kapusta is a points balance in a 2021 database column, earned by posting dreams. `kapusta-money.c11-balance`
 - **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
+- **Patrons** — ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
+- **Patrons** — The patron figure is the sum of the public list on the company site. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 
 ## company
 
@@ -65,7 +67,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category K3) and in the Russian citation index. ⚠️ `pub-banchenko-market.venue-status-2026-11-20`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — The 2023 Moscow Economic Journal article is a 27-page text with 48 references. ⚠️ `pub-banchenko-market.full-text-located`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result. ⚠️ `pub-banchenko-market.what-it-is`
-- **Banchenko-Market — Funding for Fundamental Science via Blockchain** — The 2023 article lists thirteen consumer devices sold for lucid-dream induction, priced from about USD 95 to over USD 1,000. ⚠️ `pub-banchenko-market.device-comparison-table`
+- **Banchenko-Market — Funding for Fundamental Science via Blockchain** — The 2023 article lists thirteen consumer devices sold for lucid-dream induction, priced from about USD 95 to over USD 1,000. ⚠️ `pub-banchenko-market.device-comparison-table` <!-- vis:ok pub-banchenko-market.device-comparison-table -->
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times. ⚠️ `pub-banchenko-market.induction-result-as-restated`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average. ⚠️ `pub-banchenko-market.grant-time-statistic`
 - **Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934** — External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570. ⚠️ `ref-beevers-lipson-1934-cuso4.record`
@@ -206,7 +208,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009** — External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. `ref-voss-2009-lucid-dreaming.doi`
 - **Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015** — External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403. ⚠️ `ref-wager-atlas-2015-placebo.record`
 - **Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015** — Expectation alone changes the body measures we plan to record, which is why the study needs a sham. ⚠️ `ref-wager-atlas-2015-placebo.asrp-use`
-- **Waverox** — Waverox is listed with Neiry as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
+- **Waverox** — Waverox is listed as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
 
 ## consciousness
 
@@ -222,7 +224,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.art** — Evidence stops at literature-level support; the platform hypothesis (L5) is not validated and state transfer (L6) is speculative. `asrp-art.s-axa-9`
 - **ASRP.art** — The Artist Passport is a specification only; no part of it is built. `asrp-art.artist-passport-specified`
 - **ASRP.art** — ASRP.art grew out of the dream and blockchain-funding articles of 2023-2024, followed by the 2025 GMS/GFS paper. `asrp-art.publication-chain-2023-2026`
-- **ASRP.art** — The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results. ⚠️ `asrp-art.market-layer-2025`
+- **ASRP.art** — The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results. ⚠️ `asrp-art.market-layer-2025` <!-- vis:ok asrp-art.market-layer-2025 -->
 - **ASRP.art** — The ASRP.art repo was audited by AI-run reviews (October 2026); there is no human research group behind it. ⚠️ `asrp-art.audit-set-multiagent`
 - **ASRP.art** — The first ASRP.art experiment is designed, not run: it would test whether a painting produces a repeatable viewer response beyond matched control images. ⚠️ `asrp-art.exp-001-design`
 - **ASRP.art** — By its own design, a test on one painting would say something about that one image only. ⚠️ `asrp-art.exp-001-single-artwork-limit`
@@ -400,16 +402,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **"Crystals and their possible interaction with the so-called human energy centers…** — The 2025 article is a literature-based argument; it reports no ASRP experiment and names no product. ⚠️ `crystals-chakras-article-2025.no-conclusion-no-product`
 - **"Crystals and their possible interaction with the so-called human energy centers…** — An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. ⚠️ `crystals-chakras-article-2025.pmc8981232-identified`
 - **"Crystals and their possible interaction with the so-called human energy centers…** — The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework. ⚠️ `crystals-chakras-article-2025.hammerschlag-2015-verified`
-- **"The relationship between crystalline structures and biological systems: the…** — The Ovsyannikova-Banchenko hypothesis was published in two parts in January 2026 as a theoretical text without experimental data. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.what-it-is`
-- **"The relationship between crystalline structures and biological systems: the…** — Part I argues that the body is regulated through connected functional nodes and that subjective reports must be tied to objective measurement. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part1-thesis`
-- **"The relationship between crystalline structures and biological systems: the…** — The hypothesis says such states need long personal preparation, so they are not universal. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part1-barrier-of-entry`
-- **"The relationship between crystalline structures and biological systems: the…** — In the founders' hypothesis a crystal matters as an ordered form, not as a chemical. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-crystal-definition`
-- **"The relationship between crystalline structures and biological systems: the…** — The hypothesis says form acts passively, through geometry, not by emitting anything. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-shape-effect`
-- **"The relationship between crystalline structures and biological systems: the…** — The hypothesis describes the crystal as a form that holds a regime, not as a source of influence. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-crystal-stores-regime`
-- **"The relationship between crystalline structures and biological systems: the…** — The hypothesis: a grown crystal is a structural mediator that may help a state align; it is not claimed to act on the body as an agent. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-grown-crystal-mediator`
-- **"The relationship between crystalline structures and biological systems: the…** — The hypothesis links crystal and person through alignment of rhythms, and says the effect would depend on the individual and their preparation. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-resonance-definition`
-- **"The relationship between crystalline structures and biological systems: the…** — The hypothesis text itself says the mechanisms are debated and experimental confirmation is limited. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-own-caveats`
-- **"The relationship between crystalline structures and biological systems: the…** — ASRP's thinking moved from a frequency-and-piezoelectric picture (2025) to a form-and-alignment picture (2026). ⚠️ `ovsyannikova-banchenko-hypothesis-2026.differs-from-2025-article`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal study has collected no human data; all effects are hypotheses. `hyperbolic-daat-crystal.c16-no-data`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal protocol has no ethics approval and is not registered. `hyperbolic-daat-crystal.c16-ethics`
@@ -649,7 +641,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The phrase "progressive aerospace transport" appears in press as early as August 2021. ⚠️ `press-2021-08-10-aif-neurorevolution.uap-pat-term`
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The Soviet "biological communication" references reused in ASRP texts were answered by an outside researcher in 2023: such signals are too weak to leave the body. ⚠️ `press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs`
 - **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a collaboration partner on the ASRP site. ⚠️ `strategy-medical-center.partner-collaborations-page`
-- **NCI SBIR FY26 — submission then systemic cancellation** — The NCI SBIR application 75N91025R00005 was cancelled in October 2025. ⚠️ `nci-sbir-fy26.application-id`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA exists only as a specification; it is not tied to any ASRP patent filing. `qtdsa.c24-readme-only`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a concept document only: no hardware, firmware, data or patent application. ⚠️ `qtdsa.s-qtd-1`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA specifications are design targets with no hardware or measurements. ⚠️ `qtdsa.s-qtd-2`

@@ -674,12 +674,6 @@
   source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:701
   status: proven
   note: README lists it under "ASRP articles on crystals and centres".
-- from: hyperbolic-daat-crystal
-  type: built_on
-  to: ovsyannikova-banchenko-hypothesis-2026
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:702
-  status: proven
-  note: Parts I and II (lines 702-703).
 - from: crystals-chakras-article-2025
   type: part_of
   to: artifacts
@@ -903,11 +897,6 @@
   type: during
   to: era-2020-school
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
-  status: proven
-- from: ovsyannikova-banchenko-hypothesis-2026
-  type: during
-  to: era-2026-studies
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:702
   status: proven
 - from: time-as-medicine-article-2026
   type: during
@@ -1335,14 +1324,6 @@
   to: neurointerface
   source: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
   status: proven
-  origin: verify:2026-11-21
-- from: ovsyannikova-banchenko-hypothesis-2026
-  type: contradicts
-  to: crystals-chakras-article-2025
-  source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
-  status: proven
-  note: 'in part: 2026 says resonance is not frequency coincidence; 2025 explains coupling by frequency resonance and piezoelectricity
-    (content.ru.md:83)'
   origin: verify:2026-11-21
 - from: assembly-point-lecture-2020
   type: part_of

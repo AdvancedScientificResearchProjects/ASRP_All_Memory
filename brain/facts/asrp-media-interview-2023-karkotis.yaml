@@ -3,9 +3,8 @@ visibility: public
 facts:
 - id: asrp-media-interview-2023-karkotis.what
   claim: 'Interview (3 questions) with social anthropologist Alexis Karkotis about the place of dreams among the Ngöbe (Ngöbe-Buglé
-    comarca, western Panama), publication_date 2023-03-27; byline: author Tatiana Burilova, translation and editing Mykhailo
-    Kapustin. Karkotis says his doctoral work at the University of Bristol ran 2006-2012 and that he lived 18 months in the
-    comarca.'
+    comarca, western Panama), publication_date 2023-03-27; byline: an ASRP author, translation and editing Mykhailo Kapustin.
+    Karkotis says his doctoral work at the University of Bristol ran 2006-2012 and that he lived 18 months in the comarca.'
   status: proven
   source: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:13-16
   also:

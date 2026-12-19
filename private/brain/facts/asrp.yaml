@@ -1,0 +1,89 @@
+entity: asrp
+visibility: internal
+facts:
+- id: asrp.founders-three-members
+  claim: 'The Florida registry listing for ASRP LLC names three members with roles: Banchenko (CEO), Kapustin (CTO), Ovseannicova
+    (CBE); roles are per asrp.tech/transparency (per the indexed Sunbiz page; the registry itself was not opened directly).'
+  status: stated
+  source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: 'ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE).'
+  say_ru: 'У ASRP LLC три члена в реестре: Банченко (CEO), Капустин (CTO), Овсянникова (CBE).'
+  supersedes: null
+  origin: fill:G1
+  verified_by: provenance-auditor
+  note: 'record.md Верификация: Sunbiz direct fetch blocked; WebSearch index + bizprofile.net.'
+  visibility: closed
+- id: asrp.ceo-directive-author-order-2026-04-21
+  claim: '2026-04-21 CEO directive: author order in repository tables - Ovseannicova first, Banchenko last.'
+  status: stated
+  source: v1:materials/chronology.md:103
+  as_of: '2026-04-21'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: A CEO directive of 21 April 2026 sets the author order in repository tables.
+  say_ru: Директива CEO от 21 апреля 2026 задаёт порядок авторов в таблицах репозиториев.
+  supersedes: null
+  origin: v1:materials/chronology.md:103
+  visibility: internal
+- id: asrp.code-umbrella-six-cores
+  claim: asrp-core, the top level of ASRP's software, pins exactly six product cores as submodules (arcanum12th, tech, media,
+    science, art, gfs; manifest updated 2026-11-27); its README says five integrated products connect through Tech and GFS
+    is not yet connected to Tech. GMS, ASRP.exchange, AION, kapusta and the asrp-kit package are not in it. 266 of its 310
+    tracked files are documents (including 64 decision files); it has a tested deploy agent and a public-API contract test,
+    but no CI workflow and no shared code packages.
+  status: proven
+  source: ext/asrp-core/README.md:11
+  also:
+  - ext/asrp-core/README.md:31
+  - ext/asrp-core/manifest.json:2
+  - ext/asrp-core/tests/contract/public-api.test.mjs:13
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: ASRP's software ties six product cores together through asrp.tech; GMS is not part of it.
+  say_ru: Программная часть ASRP связывает шесть продуктовых ядер через asrp.tech; GMS в неё не входит.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: 'cap-core-umbrella-submodules, cap-core-deploy-agent (confirmed), cap-core-ecosystem-docs (corrected: 64 decision
+    files), st-core-umbrella-five-products (confirmed), st-core-gms-umbrella (contradicted for the software; GMS as a paper
+    design stands); verified by code-verify-art-tech-core (2026-12-11)'
+  visibility: internal
+- id: asrp.code-shared-code-outside-umbrella
+  claim: 'Shared code lives outside asrp-core: asrp-kit and asrp-mcp-kit (separate repositories, not read), asrp-tech-client,
+    asrp-ui-library (early: Button and Input, 2 tests; product apps use asrp-kit) and editor (a Tiptap Vue editor of about
+    5.2k lines, last commit 2025-08-20). The ecosystem gap list records five copies of token and key verification code.'
+  status: proven
+  source: ext/asrp-core/docs/ecosystem/known-gaps.md:23
+  also:
+  - ext/asrp-core/README.md:43
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: ASRP products share an interface kit kept in separate repositories; some security code is still copied between products.
+  say_ru: Продукты ASRP используют общий набор интерфейса из отдельных репозиториев; часть кода безопасности всё ещё скопирована
+    между продуктами.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: 'cap-core-shared-packages (absent, confirmed), cap-core-ui-and-editor-libs (corrected: partial, editor ~5.2k lines);
+    verified by code-verify-art-tech-core (2026-12-11)'
+  visibility: internal
+- id: asrp.code-small-services
+  claim: 'Small shared services are real but small: media-service (Express upload service, 2 tests, active), asrp.partner-telegram-bot
+    (grammY bot as a REST client of Tech, 9 test files, active), asrp.monitoring (one index.js of host and Docker metrics,
+    no tests, stale) and email-service (no tests, stale, not wired into Tech). crossref-service is the journal''s Crossref
+    DOI deposit service, not a cron service.'
+  status: stated
+  source: ext/crossref-service/README.md:13
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  external: 'no'
+  say_en: ASRP has a few small helper services; the mail service is not connected.
+  say_ru: У ASRP есть несколько небольших служебных сервисов; почтовый сервис не подключён.
+  supersedes: null
+  origin: agent:2026-12-11
+  note: cap-core-small-services (partial, confirmed), st-crossref-cron (contradicted, corrected citations). Inventory corrections;
+    counts by the verifier; verified by code-verify-art-tech-core (2026-12-11)
+  visibility: internal

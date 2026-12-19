@@ -1,0 +1,69 @@
+entity: hypercomplex-hyperbolic-math
+visibility: internal
+facts:
+- id: hypercomplex-hyperbolic-math.cards-not-peer-reviewed
+  claim: Every card is an AI-agent analysis of a primary source, not a peer-reviewed publication; physical claims carry evidence_quality
+    (anecdotal/exploratory/controlled/replicated) and must be checked against the original.
+  status: proven
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:66
+  also:
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/agents/MATH_AGENT_INTERFACE.md:58
+  as_of: 2026-11-11
+  checked: '2026-11-20'
+  external: ok
+  say_en: The cards are AI-written analyses of sources, not peer-reviewed work.
+  say_ru: Карточки - анализ источников агентами ИИ, а не рецензируемая работа.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+  visibility: internal
+- id: hypercomplex-hyperbolic-math.no-emitter-protocol
+  claim: The base itself states that no reproducible experimental protocol for any emitter effect exists in its corpus, only
+    descriptions without raw data; the book's lens parameters are assumed, not measured.
+  status: proven
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/docs/emitters/README.md:58
+  as_of: 2026-11-11
+  checked: '2026-11-20'
+  external: ok
+  say_en: The mathematical sources describe emitter effects but give no reproducible experimental protocol.
+  say_ru: Математические источники описывают эффекты излучателей, но не дают воспроизводимого протокола эксперимента.
+  supersedes: null
+  origin: fill:G2
+  verified_by: provenance-auditor
+  visibility: internal
+- id: hypercomplex-hyperbolic-math.card-recount-2026-11-20
+  claim: The showcase recount (live main, 2026-11-20) of data/cards.json gives 588 cards = 13 book parts + 573 site items
+    + 2 local articles; there is no separate overview card, so the earlier README split '13 + 1 + 560' does not add up to
+    its own total.
+  status: stated
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/guide/OPEN.md:11
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: caveat
+  say_en: 'The maths base holds 588 cards: 13 on the Kokarev-Pavlov book, 573 on the mirrored site corpus and 2 on local articles.'
+  say_ru: 'В математической базе 588 карточек: 13 по книге Кокарева-Павлова, 573 по корпусу сайта и 2 по локальным статьям.'
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the repo guide page on live main; the memory ext cache is at 6e19f43 (2026-11-11) and has no guide/ folder.
+  visibility: internal
+- id: hypercomplex-hyperbolic-math.partial-reading
+  claim: By the repo's own flags 340 of the 588 cards were written from an abstract only, 63 from a partial reading, 22 source
+    documents are scans and the 7 videos are catalogued from site descriptions only; no card carries the evidence label 'controlled'
+    or 'replicated'.
+  status: stated
+  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/guide/OPEN.md:27
+  also:
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/guide/OPEN.md:23
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: caveat
+  say_en: More than half of the maths cards were written from abstracts, and none records a controlled or replicated physical
+    result.
+  say_ru: Больше половины математических карточек написаны по аннотациям, и ни одна не фиксирует контролируемый или воспроизведённый
+    физический результат.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the repo guide page on live main (2026-11-20).
+  visibility: internal

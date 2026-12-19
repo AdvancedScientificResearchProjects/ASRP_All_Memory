@@ -1,0 +1,41 @@
+entity: patent-portfolio
+visibility: internal
+facts:
+- id: patent-portfolio.withdraw-refile-pattern
+  claim: 'Deadline-driven withdrawals recur in the filing history: Axionetic 2024/0998.1 withdrawn 2025-03-14 and GFS 2024/1018.1
+    withdrawn 2025-04-01 (formal-examination replies missed, both refiled in 2025), PCT/KZ2026/000010 deemed withdrawn 2026-05-12
+    (fees not paid), and the drift reply deadline of 2026-08-18 has an undocumented outcome.'
+  status: proven
+  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:77
+  also:
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/legal/correspondence-log.md:47
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:13
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/translations/2026-05-18_ForeignApplicantQuery_EN_RU.md:118
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Two early applications were withdrawn on missed deadlines and refiled; one PCT application lapsed for unpaid fees.
+  say_ru: Две ранние заявки отозваны из-за пропущенных сроков и поданы заново; одна PCT-заявка прекращена из-за неуплаты сборов.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+  visibility: internal
+- id: patent-portfolio.individual-applicants-rule
+  claim: 'Owner decision 2026-11-19: patent applicants stay individuals; no assignment to the KZ LLP; public texts must not
+    say the applications belong to the company. Documents show no assignment or licence to any ASRP entity; in the summary
+    letter of about 2026-06-06 the applicants asked the office whether transferring rights to the LLP is permissible.'
+  status: stated
+  source: owner:2026-11-19 (log.md:47; fact kazpatent.applicants-individuals-owner-decision-2026-11-19)
+  also:
+  - ext/Kazpatent_Global_Forecasting_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:154
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Patent applications are filed by the inventors as individuals; no assignment to a company is documented.
+  say_ru: Заявки поданы изобретателями как физлицами; уступка компании не оформлена.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+  note: Owner decision is cited by log reference, not a file line. Replaced a pointer to a line with applicant personal identifiers
+    by the 2026-06-06 applicants letter (line 154).
+  visibility: internal

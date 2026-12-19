@@ -1,0 +1,24 @@
+[submodule "sources/legal/contracts/asrp"]
+	path = sources/legal/contracts/asrp
+	url = ../asrp.contracts.git
+	update = none
+[submodule "sources/legal/corporate"]
+	path = sources/legal/corporate
+	url = ../asrp.corporate-records.git
+	update = none
+[submodule "sources/legal/grants"]
+	path = sources/legal/grants
+	url = ../asrp.grants.git
+	update = none
+[submodule "sources/legal/data-dumps/education-backup"]
+	path = sources/legal/data-dumps/education-backup
+	url = ../arcanum12th.education-backup.git
+	update = none
+[submodule "sources/commerce-hub"]
+	path = sources/commerce-hub
+	url = ../asrp.commerce-hub.git
+	update = none
+[submodule "sources/partnerships-hub"]
+	path = sources/partnerships-hub
+	url = ../asrp.partnerships-hub.git
+	update = none

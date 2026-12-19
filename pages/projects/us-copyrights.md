@@ -27,7 +27,7 @@ visibility: public
 
 ## Honest status
 - **Proven:** the four numbers, dates and claimants [f:private]; live certificate check documented for TXu002114560 only [f:private].
-- **Open:** a second GFS copyright number "VAu 001-625-508" in a README is absent from the register [f:private]; the Moldovan address on the painting record is a location, not an entity [f:private].
+- **Open:** a second GFS copyright number "VAu 001-625-508" in a README is absent from the register [f:private].
 - **Risk:** personal ownership of most registrations [f:private].
 
 ## How to say it outside

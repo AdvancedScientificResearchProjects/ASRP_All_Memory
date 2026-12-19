@@ -6,6 +6,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## commerce
 
 - **ASRP trademark KZ certificate No. 94456** — Kazakhstan trademark 94456 protects the ASRP logo, not a product. `asrp-trademark-kz-94456.logo-mark`
+- **Patrons** — ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
+- **Patrons** — The patron figure is the sum of the public list on the company site. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 
 ## company
 
@@ -15,7 +17,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **NeuroSputnik** — NeuroSputnik is listed as a collaboration partner on the ASRP site. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Tesla Business Program accreditation** — ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP reports accreditation in the Tesla Business Program in August 2025. ⚠️ `tesla-business-program.accredited-2025-08-22`
-- **Waverox** — Waverox is listed with Neiry as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
+- **Waverox** — Waverox is listed as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
 
 ## education
 

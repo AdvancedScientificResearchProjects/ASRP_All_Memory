@@ -10,6 +10,8 @@
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta - баланс очков в колонке БД 2021 года, начисляется за публикацию снов. `kapusta-money.c11-balance`
 - **Kapusta.money — субстрат рейтинговой системы** — Кода кошелька, токена или расчёта через QRL для Kapusta/GMS в организации нет. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. ⚠️ `kapusta-money.definition`
+- **Patrons** — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
+- **Patrons** — Цифра по патронам - сумма публичного списка. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 
 ## company
 
@@ -24,7 +26,7 @@
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Подписки — unverified (отозвано); второй вход, вероятно, мёртв, не определено без доступа к серверу ⚠️ `global-forecasting-system.s-gfs-6`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — На 11 августа 2026 г. API GFS содержал 24 пути и не имел маршрута запуска анализа. ⚠️ `global-forecasting-system.openapi-2026-08-11`
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
-- **Waverox** — Waverox указан вместе с Neiry как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
+- **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
 - **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — На странице проектов asrp.tech перечислено 18 проектов. `portfolio.site-lists-18-projects`
 - **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — Сайт сначала перечисляет 13 продуктов и платформ, затем пять исследований. `portfolio.site-order-products-then-studies`
 - **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — Сайт помечает семь программ как Active и две как Development. ⚠️ `portfolio.site-status-labels-nine`
@@ -49,7 +51,7 @@
 - **ASRP.art — нейрофизиологическая оценка искусства** — Слои доказательности L0–L6 - L0–L1 поддержаны литературой; L2–L3 частично; L4 не установлен; L5 (гипотеза платформы) не валидирована; L6 (перенос состояния) спекулятивен `asrp-art.s-axa-9`
 - **ASRP.art — нейрофизиологическая оценка искусства** — Паспорт художника — только спецификация; ничего не реализовано. `asrp-art.artist-passport-specified`
 - **ASRP.art — нейрофизиологическая оценка искусства** — ASRP.art выросла из статей о осознанных снах и блокчейн-финансировании 2023-2024 годов, затем последовала статья GMS/GFS 2025 года. `asrp-art.publication-chain-2023-2026`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP. ⚠️ `asrp-art.market-layer-2025`
+- **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP. ⚠️ `asrp-art.market-layer-2025` <!-- vis:ok asrp-art.market-layer-2025 -->
 - **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art проверен ИИ-аудитами (октябрь 2026); за ним нет человеческой исследовательской группы. ⚠️ `asrp-art.audit-set-multiagent`
 - **ASRP.art — нейрофизиологическая оценка искусства** — Первый эксперимент ASRP.art спроектирован, но не проведён: он проверил бы, вызывает ли картина повторяемый отклик зрителя сверх подобранных контрольных изображений. ⚠️ `asrp-art.exp-001-design`
 - **ASRP.art — нейрофизиологическая оценка искусства** — По собственному дизайну опыт на одной картине скажет что-то только об этом одном изображении. ⚠️ `asrp-art.exp-001-single-artwork-limit`

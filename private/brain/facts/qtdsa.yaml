@@ -1,0 +1,15 @@
+entity: qtdsa
+visibility: internal
+facts:
+- id: qtdsa.last-commits-2026-07-18
+  claim: Last QTDSA commits 2026-07-18 (also 2026-04-18); per dossier, not rechecked.
+  status: stated
+  source: v1:maps/stories/qtdsa.md
+  as_of: '2026-07-18'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The QTDSA repo was last updated in July 2026.
+  say_ru: Репозиторий QTDSA последний раз обновлялся в июле 2026 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:102
+  visibility: internal

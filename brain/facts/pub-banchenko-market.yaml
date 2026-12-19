@@ -102,6 +102,7 @@ facts:
     от 95 до более чем 1000 долларов.
   supersedes: null
   origin: agent:2026-11-20
+  amount_public: true
 - id: pub-banchenko-market.induction-result-as-restated
   claim: 'The article restates the 2023 induction pilot as: ''out of 18 participants, 7 were able to achieve a lucid dream
     state, and 5 of them did so 2 to 6 times during the study''. This matches Table 2 of the induction paper (counts 6, 3,
@@ -157,8 +158,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.school-named-as-market-player
-  claim: The article lists 'the "12th Arcanum" School by Denis Banchenko and Tatiana Burilova' first among the 'key players'
-    of the market for lucid-dream courses, next to the Institute of Noetic Sciences, the Monroe Institute and Raduga's course,
+  claim: The article lists 'the "12th Arcanum" School by Denis Banchenko' (a co-founder's name is omitted here) first among the 'key players' of
+    the market for lucid-dream courses, next to the Institute of Noetic Sciences, the Monroe Institute and Raduga's course,
     and says course prices 'range from tens of dollars to several thousand dollars'. The authors' own school is thus presented
     as a market participant without a conflict-of-interest note.
   status: proven

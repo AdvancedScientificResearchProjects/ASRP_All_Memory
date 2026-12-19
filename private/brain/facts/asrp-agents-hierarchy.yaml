@@ -1,0 +1,38 @@
+entity: asrp-agents-hierarchy
+visibility: internal
+facts:
+- id: asrp-agents-hierarchy.registry-counts
+  claim: The agents registry (registry/native_agents.json) holds 846 agents; 820 have status TOOL_EXECUTION_VERIFIED, 15 CONTRACT_ONLY,
+    6 DOMAIN_BENCHMARKED, 4 DOMAIN_PIPELINE_VERIFIED, 1 VERIFIED. The README table gives the same 846 and 820.
+  status: proven
+  source: ext/ASRP_Agents_Hierarchy/README.md:20
+  also:
+  - ext/ASRP_Agents_Hierarchy/README.md:21
+  - ext/ASRP_Agents_Hierarchy/registry/native_agents.json:1
+  as_of: '2026-11-30'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The ASRP agents registry lists 846 agents.
+  say_ru: В реестре агентов ASRP 846 агентов.
+  note: Counted by the writer at commit 5430ed4 (2026-11-30). registry/agents.csv is a different table with 720 rows; do not
+    read it as the agent count.
+  supersedes: null
+  origin: agent:2026-12-12
+  visibility: internal
+- id: asrp-agents-hierarchy.tool-execution-verified-meaning
+  claim: The label TOOL_EXECUTION_VERIFIED is written by scripts/register_specialist_algorithms.py when an agent's own algorithm
+    returns PASS on its default run and its built-in known-answer self-test also returns PASS; it is a self-test label, not
+    an independent review.
+  status: proven
+  source: ext/ASRP_Agents_Hierarchy/scripts/register_specialist_algorithms.py:55
+  also:
+  - ext/ASRP_Agents_Hierarchy/scripts/register_specialist_algorithms.py:83
+  as_of: '2026-11-30'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: '''Verified'' in the agents registry means the agent passed its own built-in test, not an outside review.'
+  say_ru: '«Проверен» в реестре агентов значит: агент прошёл собственный встроенный тест, а не внешнюю проверку.'
+  note: Read at commit 5430ed4. Deep study 2026-12-12, owner group, verified.
+  supersedes: null
+  origin: agent:2026-12-12
+  visibility: internal

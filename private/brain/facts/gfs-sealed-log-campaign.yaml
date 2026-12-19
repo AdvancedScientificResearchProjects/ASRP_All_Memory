@@ -1,0 +1,221 @@
+entity: gfs-sealed-log-campaign
+visibility: internal
+facts:
+- id: gfs-sealed-log-campaign.what-and-status
+  claim: 'The GFS crowdfunding folder (status card updated 2026-11-17) proposes a "Sealed Log": a public sealed test in which
+    each engine statement is fixed by a SHA-256 fingerprint on the day it is written, opened after its window closes, and
+    published whatever the result; backers get a "seat" (they forecast the same questions as a human yardstick). The card
+    says nothing was registered, submitted, published or paid, and the concept is the lead producer''s proposal, not an owner
+    decision.'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:6
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:2
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document (campaign status card).'
+  say_en: The GFS campaign is a draft for a sealed, publicly scored test; nothing has been submitted anywhere.
+  say_ru: Кампания GFS — черновик запечатанного теста с публичным подсчётом; никуда ничего не подано.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.proposed-dates
+  claim: No launch date is in the plan; the card proposes Tuesday 14 Sep 2027, 21 days, ending 5 Oct 2027, possible only after
+    three preconditions (protocol, question list and scoring rule filed in a public registry; an independent statistician
+    and an ethics host named; a working internal run of the engine confirmed). The page draft plans the first sealed batch
+    for December 2027 and the final report for July 2028.
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:7
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:31
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:79
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:82
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document. All dates are proposals marked [OWNER CONFIRM], not decisions.'
+  say_en: A launch in autumn 2027 is only a proposal and depends on three conditions that are not met.
+  say_ru: Запуск осенью 2027 года — только предложение; он зависит от трёх условий, которые не выполнены.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.seven-rules
+  claim: 'Page draft v2 sets seven rules: rules filed in a public registry first; one frozen program version; dreams only
+    from consenting volunteers; sealed on the day; a yes/no question, window and settling source per statement before the
+    window opens; three yardsticks (base rate, a news-only language model that never sees a dream, human seat-holders) scored
+    by the Brier score; everything published, a no-skill result with the same weight.'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:40
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:47
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:48
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document (unsubmitted page draft carrying [OWNER] markers).'
+  say_en: The draft test design fixes the rules, the yardsticks and the Brier score before any result.
+  say_ru: Черновой план теста задаёт правила, ориентиры и счёт Брайера до любого результата.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.no-accuracy-shown
+  claim: The page draft says the prediction log on the website "has no scoring rule, no stored question text and no base rate,
+    so we do not count it as evidence", and "No accuracy figure exists, so we show none."
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:73
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:69
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: caveat
+  note: 'basis: ASRP document.'
+  say_en: ASRP's own campaign draft says no accuracy figure exists for GFS.
+  say_ru: Собственный черновик кампании ASRP говорит, что показателя точности у GFS нет.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.fingerprint-sentence-overstated
+  claim: 'Claim on the page draft: "We publish the fingerprint of each statement the day it is written ... That way nobody,
+    including us, can edit the statement afterwards." Haber and Stornetta (1991, section 3, p. 101) state that nothing in
+    a simple scheme "prevents the TSS from colluding with a client" to back-date; a fingerprint shows a text is unchanged,
+    not when it was fixed. If the list of fingerprints lives on a page ASRP can rewrite, "including us" is not true.'
+  status: refuted
+  source: ext/Global_Forecasting_System_Study/references/notes/haber1991.md:16
+  also:
+  - ext/Global_Forecasting_System_Study/references/notes/haber1991.md:29
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:36
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/global-forecasting-system.md:63
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: full text (Haber and Stornetta 1991) against an ASRP draft. Refuted as written; true once each day''s fingerprints
+    are lodged the same day with an independent party.'
+  say_en: A published fingerprint proves the text was not changed; with an independent time-stamp it also proves the date.
+  say_ru: Опубликованный отпечаток доказывает, что текст не меняли; с независимой меткой времени он доказывает и дату.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.short-answers-need-salt
+  claim: A fingerprint of a one-word sealed answer (yes/no) can be recovered by hashing both words; the protocol needs a random
+    secret value added to each sealed line before hashing. The page draft does not say this.
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/global-forecasting-system.md:136
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: agent inference from the definition of a hash (the digest marks it [inferred], no quoted source). Stated by
+    the sources-and-graphs agent pass of 2026-11-20.'
+  say_en: Sealed short answers must be salted before hashing, or the seal can be broken by guessing.
+  say_ru: Короткие запечатанные ответы нужно «солить» перед хешированием, иначе печать вскрывается перебором.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.goal-working-number
+  claim: Working funding goal USD 5,500 for about USD 5,000 net and about 100 pledges, marked [proposal]; no print, shipping
+    or hosting quote exists.
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/paste/kickstarter-paste/08-funding-goal.md:24
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/story-v2.md:88
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document; an assumption, not a decision.'
+  say_en: The GFS campaign goal is a working assumption only.
+  say_ru: Цель кампании GFS — только рабочее допущение.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: closed
+- id: gfs-sealed-log-campaign.five-application-packs
+  claim: Five application packs were drafted on 2026-11-17 (Kickstarter Publishing > Academic, Kickstarter Technology > Software,
+    Indiegogo, Experiment.com, a Manifund pointer); nothing was registered, typed, submitted or accepted on any platform.
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/launch/applications/README.md:3
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/launch/applications/README.md:7
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document.'
+  say_en: Five draft application packs exist for the GFS test; none was submitted.
+  say_ru: Есть пять черновых пакетов заявок на тест GFS; ни один не подан.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.films
+  claim: 'Two campaign films exist as drafts: "Sealed Today", 9:16, 50 s, kinetic type with no voice, marked DRAFT, NOT APPROVED,
+    whose on-screen hash is computed from the string "EXAMPLE sealed entry" because no real sealed entry exists; and concept
+    video v2, 16:9, 89 s, with a scratch synthetic voice "not for publication", plus a 22 s 9:16 cut.'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/sealed-today/NOTES.md:3
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/sealed-today/NOTES.md:15
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/concept-video/README.md:11
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/story-and-film/concept-video/README.md:15
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document (film notes).'
+  say_en: The GFS campaign films are unapproved drafts and show no real sealed entry.
+  say_ru: Фильмы кампании GFS — неутверждённые черновики, реальной запечатанной записи в них нет.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.old-kickstarter-draft
+  claim: An older Kickstarter draft, project 1930095567 (read in creator view on 2026-11-17, not changed), titled "Global
+    Forecasting System by ASRP.tech", is set to Mexican pesos with a goal of MX$ 40,039,238, offers "forecasts on stock prices,
+    military events, and natural disasters" as perks, claims a "proven track record" and says that if the goal is not met
+    "all funds will still go" to development; its only reward tier is dated Jan 2025.
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/research/ks-draft-export-2026-11-17.md:20
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/research/ks-draft-export-2026-11-17.md:10
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/research/ks-draft-export-2026-11-17.md:25
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/research/ks-draft-export-2026-11-17.md:39
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/research/ks-draft-export-2026-11-17.md:41
+  - ext/ASRP_Crowdfunding_Research/campaigns/gfs/research/ks-draft-export-2026-11-17.md:45
+  as_of: '2026-11-17'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: platform page read by an agent (creator view). The creation date of the draft is undocumented; its text is
+    not reused by the current campaign.'
+  say_en: An old unpublished Kickstarter draft for GFS exists; its claims are not used and must not be.
+  say_ru: Есть старый неопубликованный черновик GFS на Kickstarter; его утверждения не используются и не должны.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: closed
+- id: gfs-sealed-log-campaign.sequence-after-dream-line
+  claim: The studies analysis of 2026-11-20 recommends running the Sealed Log after the dream campaigns, because the test
+    needs a consented pool of dream texts, a consent and revocation record and an internal run path, and none exists today
+    (no dream texts in any repository, no recorded consent for the 2023 pilot, the bot path never worked).
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/consciousness-forecast.md:267
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/consciousness-forecast.md:270
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document (agent analysis); a recommendation, not an owner decision.'
+  say_en: The sealed test depends on consented dream texts that do not yet exist.
+  say_ru: Запечатанный тест зависит от текстов снов с согласием, которых пока нет.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: gfs-sealed-log-campaign.wrong-date-control
+  claim: 'Proposed control arm "Wrong Date": run every dream twice, once with its real date and once with a false one; if
+    the false date scores as well, there is nothing there. The same analysis proposes dropping the engine''s "T-past" window
+    (the 7 days before the dream, weight 0.3) from scoring.'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/consciousness-forecast.md:113
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/consciousness-forecast.md:81
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  note: 'basis: ASRP document (agent proposal).'
+  say_en: A false-date control is proposed so that chance matches can be told apart from skill.
+  say_ru: Предложен контроль с ложной датой, чтобы отличить случайные совпадения от умения.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal

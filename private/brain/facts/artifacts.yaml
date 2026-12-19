@@ -1,0 +1,38 @@
+entity: artifacts
+visibility: internal
+facts:
+- id: artifacts.teaches
+  claim: 'The course teaches designing artifacts as cultural-technical objects: materials, symbols, protocols of use, documentation,
+    wearables and a safety-aware research frame. Its own boundary: no promise of supernatural effects, treatment or physical
+    protection; electronic and wearable devices follow electrical and skin-contact safety.'
+  status: proven
+  source: ext/artifacts-course/README.md:25
+  also:
+  - ext/artifacts-course/README.md:28
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: 'The course covers designing artifacts as cultural-technical objects: materials.'
+  say_ru: 'Курс о теме: проектирование артефактов как культурно-технических объектов: материалы, символы, протоколы использования,
+    документация, носимые устройства.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: ASRP document (course repo)
+  visibility: internal
+- id: artifacts.catalogue-card-goals-claim
+  claim: The public catalogue card says the course will 'teach you to use them [amulets, talismans, magical machines] to achieve
+    goals and improve quality of life'; the repo course's safety note forbids promising supernatural effects, treatment or
+    physical protection.
+  status: proven
+  source: sources/website-content/arcanum12th/catalog/artifacts/card.en.md:3
+  also:
+  - ext/artifacts-course/knowledge/safety/artifacts-course-safety.md:3
+  as_of: '2026-07-09'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: 'Internal: the catalogue card promises outcomes from amulets that the course does not claim.'
+  say_ru: 'Внутреннее: карточка каталога обещает результат от амулетов, которого курс не заявляет.'
+  supersedes: null
+  origin: agent:2026-11-21
+  basis: site crawl
+  visibility: internal

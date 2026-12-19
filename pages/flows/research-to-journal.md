@@ -22,8 +22,7 @@ visibility: public
 ## How it came to be
 The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-04-11] although its header says 2025-09-13
 [f:asrp-science.header-date-2025-09-13]. Article 003 reports the April 2026 yeast cycles
-[f:hyperbolic-saccharomyces.imaging-2026-04-19] ; a planned external journal publication of the plasma work did not happen,
-so the self-published article is the only one [f:private].
+[f:hyperbolic-saccharomyces.imaging-2026-04-19]; the self-published article is the only one [f:private].
 
 ## Built on
 - Inspira-X study [f:asrp-science.s-jrn-3]; hyperbolic plasma, yeast and plant studies [f:asrp-science.s-jrn-4];

@@ -765,7 +765,7 @@ facts:
   as_of: '2024-12-18'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: no partnership document in memory (that repository is excluded by owner ruling).'
+  say_en: 'NOT FOUND: no partnership document in memory.'
   say_ru: 'НЕ НАЙДЕНО: документа о партнёрстве в памяти нет.'
   supersedes: null
   origin: agent:2026-11-21
@@ -773,7 +773,7 @@ facts:
   support: NOT FOUND
   area: partners
   refs:
-  - asrp-media.asrpart-neiry-partner-line
+  - asrp-media.asrpart-partner-logo-line
 - id: public-claims.darpa-tesla-accreditations
   claim: 'Public claim (asrp.tech collaborations page): DARPA and Tesla listed as accreditations/collaborations.'
   status: stated

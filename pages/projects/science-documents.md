@@ -17,7 +17,7 @@ Everything here is `stated` and `external: no`.
 - Document records, findings, record status, basis, sources and runs: [f:private].
 - Evidence levels: [f:private].
 - Record-level links to research: [f:private].
-- Hub claims passed, failed and routed to the owner: [f:private].
+- Hub claims passed and failed: [f:private].
 
 ## Statements about the corpus (passing hub claims only)
 - No review process stated [f:private].

@@ -1,0 +1,392 @@
+# weak -> strong candidates (fired >= 3). Verifier checks evidence, picks a strong `type`.
+- from: mnemonic-dream-synchronization
+  to: pub-dream-synchronisation
+  kind: co-mention
+  weight: 0.756
+  confidence: medium
+  why: mentioned together in 52 files across 10 sources (npmi 0.77)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/publication_graph_nodes.csv:10
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-07B8B45F19AA.txt:12
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:149
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: hyperbolic-agricultural
+  to: hyperbolic-daat-crystal
+  kind: co-mention
+  weight: 0.75
+  confidence: medium
+  why: mentioned together in 52 files across 17 sources (npmi 0.74)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:328
+  - ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:244
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: hyperbolic-daat-crystal
+  to: hyperbolic-saccharomyces
+  kind: co-mention
+  weight: 0.748
+  confidence: medium
+  why: mentioned together in 46 files across 15 sources (npmi 0.72)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:245
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:53
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: gfs
+  to: gms
+  kind: co-mention
+  weight: 0.746
+  confidence: medium
+  why: mentioned together in 200 files across 26 sources (npmi 0.71)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:32
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:78
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:145
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: gms
+  to: pub-gms-gfs-whitepaper
+  kind: co-mention
+  weight: 0.739
+  confidence: medium
+  why: mentioned together in 55 files across 9 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:145
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: hyperbolic-agricultural
+  to: hyperbolic-saccharomyces
+  kind: co-mention
+  weight: 0.739
+  confidence: medium
+  why: mentioned together in 54 files across 19 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:28
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:244
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: hyperbolic-blood-plasma
+  to: hyperbolic-daat-crystal
+  kind: co-mention
+  weight: 0.728
+  confidence: medium
+  why: mentioned together in 55 files across 17 sources (npmi 0.60)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:326
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:149
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: global-forecasting-system
+  to: gms
+  kind: co-mention
+  weight: 0.728
+  confidence: medium
+  why: mentioned together in 62 files across 14 sources (npmi 0.60)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:78
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:145
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: kazpatent
+  to: patent-portfolio
+  kind: co-mention
+  weight: 0.925
+  confidence: medium
+  why: mentioned together in 48 files across 26 sources (npmi 0.57)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:72
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:12
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:79
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 12
+  last_fired: '2026-11-20'
+- from: hyperbolic-agricultural
+  to: hyperbolic-blood-plasma
+  kind: co-mention
+  weight: 0.723
+  confidence: medium
+  why: mentioned together in 72 files across 25 sources (npmi 0.57)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:28
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:328
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: asrp-too-pnir-kazakhstan
+  to: asrp-uk-entity
+  kind: co-mention
+  weight: 0.694
+  confidence: medium
+  why: mentioned together in 63 files across 3 sources (npmi 0.55)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/COMPANIES.md:19
+  - sources/legal/corporate/README.md:75
+  - sources/legal/corporate/metadata.yaml:32
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: asrp-llc-florida
+  to: legal-entities
+  kind: co-mention
+  weight: 0.684
+  confidence: medium
+  why: mentioned together in 5 files across 5 sources (npmi 0.31)
+  evidence:
+  - ext/uap-reverse-engineering-course/AGENTS.md:25
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17
+  - sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:30
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: asrp-llc-florida
+  to: asrp-too-pnir-kazakhstan
+  kind: co-mention
+  weight: 0.834
+  confidence: medium
+  why: mentioned together in 35 files across 11 sources (npmi 0.30)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:51
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/legal/REGULATORY_ANALYSIS.md:18
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/COMPANIES.md:7
+  found_by: script:weave
+  found_at: '2026-11-20'
+  fired: 8
+  last_fired: '2026-11-20'
+- from: asrp-llc-florida
+  to: asrp-uk-entity
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: kazpatent
+  to: kazpatent-incoming-number
+  kind: usage
+  weight: 0.886
+  confidence: low
+  why: co-helpful in 6 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 12
+  last_fired: '2026-11-20'
+- from: banchenko-tarot-copyright
+  to: copyright-txu002114560
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: kazpatent-incoming-number
+  to: patent-portfolio
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: asrp
+  to: gfs
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: gfs
+  to: pub-gms-gfs-whitepaper
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: doe-los-alamos
+  to: research-to-patents-to-grants
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: doe-los-alamos
+  to: stanford-nolan
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: research-to-patents-to-grants
+  to: stanford-nolan
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: arcanum12th-education
+  to: flow-money
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: flow-money
+  to: patrons
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: asrp-too-pnir-kazakhstan
+  to: linkedin-asrp-llc
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: asrp-llc-florida
+  to: asrp-science
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: asrp
+  to: legal-entities
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: asrp-too-pnir-kazakhstan
+  to: fbhfs-patent
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: arcanum12th-education
+  to: patrons
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: banchenko-dream-research
+  to: pub-lucid-dreaming-induction
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: gfs-patent
+  to: pub-gms-gfs-whitepaper
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: consciousness-dreams
+  to: hyperbolic-field
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'

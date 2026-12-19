@@ -1,0 +1,42 @@
+entity: hfas
+visibility: internal
+facts:
+- id: hfas.definition
+  claim: 'HFAS - Hyperbolic Field Agricultural Systems: non-invasive, non-ionising field treatment of biomaterial; productisation
+    of the FBHFS application (KZ 2025/1095.1 - application, not a granted patent), re-applied per vertical (agro, then cosmetology);
+    first product brand over FBHFS.'
+  status: stated
+  source: v1:materials/glossary.md:34
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: HFAS is a planned product brand built on the FBHFS patent application; efficacy is not independently demonstrated.
+  say_ru: HFAS — планируемый продуктовый бренд на основе заявки FBHFS; эффективность независимо не подтверждена.
+  supersedes: null
+  origin: v1:materials/glossary.md:34
+  visibility: internal
+- id: hfas.study-repo-no-hfas-mention
+  claim: The agro study repo does not mention HFAS and has no quantitative RCT results (claims-ledger C21).
+  status: stated
+  source: v1:materials/glossary.md:37
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: No quantitative randomised-trial results exist for HFAS.
+  say_ru: Количественных результатов рандомизированных испытаний HFAS нет.
+  supersedes: null
+  origin: v1:materials/glossary.md:37
+  visibility: internal
+- id: hfas.commercial-model
+  claim: 'HFAS commercial model (base fee plus variable reward for the delta result) and the real draft deals are in commerce
+    (sensitivity: internal).'
+  status: stated
+  source: v1:materials/glossary.md:36
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: commercial terms are not public.'
+  say_ru: 'Внутреннее: коммерческие условия не публичны.'
+  supersedes: null
+  origin: v1:materials/glossary.md:36
+  visibility: closed

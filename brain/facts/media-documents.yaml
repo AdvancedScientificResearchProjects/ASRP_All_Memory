@@ -555,13 +555,13 @@ facts:
   origin: agent:2026-12-09
 - id: media-documents.kc-what-a-dream-is-differs
   claim: 'What a dream is differs by speaker: a real subjective experience, not a separate reality (Schredl); a derivative
-    of bodily experience for which the brain is not the organ (Saveliev); a space several people build together (Blokhin);
+    of bodily experience for which the brain is not the organ (an interviewee); a space several people build together (Blokhin);
     a personal ''Sandbox'' with further locations that cannot be mapped (Nelin); one dimension shared with spirits (the Ngobe,
     as Karkotis reports). These are different stances on one question, not contradictions of quoted statements.'
   source: sources/knowledge/media-documents/knowledge/claims.yaml:1464
   say_en: 'Statement about the media-documents corpus (tension; written by one agent, passed by another): What a dream is
     differs by speaker: a real subjective experience, not a separate reality (Schredl); a derivative of bodily experience
-    for which the brain is not the organ (Saveliev); a space several people build together (Blokhin); a personal ''Sandbox''
+    for which the brain is not the organ (an interviewee); a space several people build together (Blokhin); a personal ''Sandbox''
     with further locations that cannot be mapped (Nelin); one dimension shared with spirits (the Ngobe, as Karkotis reports).
     These are different stances on one question, not contradictions of quoted statements.'
   say_ru: 'Утверждение о корпусе media-documents (напряжение; записал один агент, подтвердил другой): Что такое сон, у собеседников

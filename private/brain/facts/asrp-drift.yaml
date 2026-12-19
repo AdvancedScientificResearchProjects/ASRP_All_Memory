@@ -1,0 +1,63 @@
+entity: asrp-drift
+visibility: internal
+facts:
+- id: asrp-drift.oq-drf-2
+  claim: Owner must align the 'holder = TOO' wording (the application has applicants not a holder; individuals unnamed), the
+    Russian spelling and graph id of the third team member, FBHFS and Biophotonic repo URLs and PDF checksums.
+  status: open
+  source: sources/research-hub/studies/asrp-drift/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: 'Согласовать с владельцем: формулировка «holder = ТОО» (у заявки заявители, не держатель; физлица не названы); русское
+    написание и граф-id третьего члена команды; URL репо FBHFS и Biophotonic; контрольные суммы PDF'
+  ledger: DRF-2
+  supersedes: null
+  origin: v1:materials/open-questions.md:55
+  visibility: internal
+- id: asrp-drift.oq-drf-3
+  claim: metadata.yaml says visibility 'public' but the repo is private on GitHub (checked 2026-11-19); the patent card says
+    'examination is ongoing' versus TO VERIFY; three different graph ids for the shared Kapustin Markers layer.
+  status: open
+  source: sources/research-hub/studies/asrp-drift/metadata.yaml
+  as_of: 2026-11-19
+  checked: 2026-11-19
+  external: 'no'
+  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+  say_ru: '`metadata.yaml`: visibility «public», а репо private на GitHub (проверено 2026-11-19); карта патента «examination
+    is ongoing» против `TO VERIFY`; три разных граф-id для общего слоя Kapustin Markers'
+  ledger: DRF-3
+  supersedes: null
+  origin: v1:materials/open-questions.md:56
+  visibility: internal
+- id: asrp-drift.synchromodel-repo-empty
+  claim: 'The repository ASRP.synchromodel is empty: size 0 and the GitHub API answers ''Git Repository is empty'' (checked
+    2026-11-20).'
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP.synchromodel
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+  visibility: internal
+- id: asrp-drift.study-live-head-2026-11-20
+  claim: The live repository ASRP_Drift_Study is at f37c6f0 (2026-11-20), one merge ahead of the memory snapshot 0e59f88 (2026-11-19).
+    The change is wording only on the showcase pages and two redrawn figures; no new evidence was added.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: 'no'
+  say_en: Internal repository detail.
+  say_ru: Деталь внутреннего репозитория.
+  supersedes: null
+  origin: agent:2026-11-20
+  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+  visibility: internal

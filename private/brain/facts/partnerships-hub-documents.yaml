@@ -1,0 +1,72 @@
+entity: partnerships-hub-documents
+visibility: internal
+facts:
+- id: partnerships-hub-documents.k-corpus
+  claim: 'Knowledge corner partnerships-hub (standard 1.2, content hub): 138 document records, 1278 findings (core 217, raw
+    1061; record status proven 914, stated 320, open 44; basis own-text 942, study-text 331, own-data 5), 179 sources (resolved
+    22, probable 57, unresolved 100; 179 before merging duplicates), 20 run records.'
+  source: sources/partnerships-hub/knowledge/manifest.yaml:4
+  say_en: 'Knowledge corner partnerships-hub (standard 1.2, content hub): 138 document records, 1278 findings (core 217, raw
+    1061; record status proven 914, stated 320, open 44; basis own-text 942, study-text 331, own-data 5), 179 sources (resolved
+    22, probable 57, unresolved 100; 179 before merging duplicates), 20 run records.'
+  say_ru: 'Уголок знаний partnerships-hub (стандарт 1.2, контент-хаб): записей документов 138, выводов 1278 (ядро 217, сырьё
+    1061; статус записи proven 914, stated 320, open 44; основа own-text 942, study-text 331, own-data 5), источников 179
+    (опознано 22, вероятно 57, не опознано 100; до слияния дублей 179), записей прогонов 20.'
+  note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
+    and agent-verified (ADR-0006 D8).
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: closed
+- id: partnerships-hub-documents.k-evidence
+  claim: 'Findings of partnerships-hub by evidence level: E0 801, E1 477; core 217 by level E0 161, E1 56, by basis own-text
+    200, study-text 14, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  source: sources/partnerships-hub/knowledge/README.md:1
+  say_en: 'Findings of partnerships-hub by evidence level: E0 801, E1 477; core 217 by level E0 161, E1 56, by basis own-text
+    200, study-text 14, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы partnerships-hub по уровню опоры: E0 801, E1 477; ядро 217 по уровню E0 161, E1 56, по основе own-text 200,
+    study-text 14, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: closed
+- id: partnerships-hub-documents.k-bridges
+  claim: 'Document records of partnerships-hub hold 0 links to research from 0 documents (relation ; strength ; target corners
+    ); document records verified: pending 111, pass 22, none 5.'
+  source: sources/partnerships-hub/knowledge/documents/b01-cd-archive-readme.yaml:1
+  say_en: 'Document records of partnerships-hub hold 0 links to research from 0 documents (relation ; strength ; target corners
+    ); document records verified: pending 111, pass 22, none 5.'
+  say_ru: 'Записи документов partnerships-hub содержат связей с исследованиями 0 из 0 документов (отношение ; сила ; уголки-цели
+    ); проверка записей документов: pending 111, pass 22, none 5.'
+  note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+    these record-level links stay in the corner.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: closed
+- id: partnerships-hub-documents.k-claims
+  claim: 'Hub claim registry of partnerships-hub: 26 claims; 19 passed the semantic check by a second agent, 7 failed and
+    stay open; memory holds 0 passing claims as facts and routes 19 to the owner (commerce, money, IP, legal, people).'
+  source: sources/partnerships-hub/knowledge/claims.yaml:1
+  say_en: 'Hub claim registry of partnerships-hub: 26 claims; 19 passed the semantic check by a second agent, 7 failed and
+    stay open; memory holds 0 passing claims as facts and routes 19 to the owner (commerce, money, IP, legal, people).'
+  say_ru: 'Реестр утверждений хаба partnerships-hub: утверждений 26; смысловую проверку вторым агентом прошли 19, не прошли
+    7 (остаются open); в памяти фактами — 0, владельцу — 19 (коммерция, деньги, ИС, юридическое, люди).'
+  note: Open (failed) claims are leads, not findings; they are never imported.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: closed

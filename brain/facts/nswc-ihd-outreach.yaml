@@ -1,17 +1,3 @@
 entity: nswc-ihd-outreach
 visibility: public
-facts:
-- id: nswc-ihd-outreach.c22-feedback
-  claim: 'Claim: NSWC IHD ''feedback received''. In the UAP repo NSWC IHD appears as the author of an external post, not as
-    a correspondent.'
-  status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/sources/cardillo-2026-langley-investigation.md:1-12
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: There is no documented feedback from NSWC IHD; it appears only as author of an external post.
-  say_ru: Документированной обратной связи от NSWC IHD нет; он фигурирует лишь автором внешнего поста.
-  ledger: C22
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:64
-  verified_by: provenance-auditor
+facts: []

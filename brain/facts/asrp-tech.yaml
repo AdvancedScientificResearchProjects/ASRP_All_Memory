@@ -16,7 +16,7 @@ facts:
   origin: v1:materials/partnerships-registry.md:18
 - id: asrp-tech.design-reference-owner-2026-11-20
   claim: 'Owner 2026-11-20: asrp.tech is the design reference; sub-projects try to follow a very similar design. No single
-    brand file is ratified as canon (brand-system.md is titled Arcanum12th); which of the 17 decks is canonical is not decided.'
+    brand file is ratified as canon.'
   status: stated
   source: owner:2026-11-20 (log.md)
   as_of: '2026-11-20'
@@ -84,9 +84,9 @@ facts:
   origin: agent:2026-11-20
 - id: asrp-tech.site-collaborations-listed
   claim: 'The asrp.tech collaborations page lists as partners: a portable-EEG maker (for Arcanum12th course monitoring), the
-    Tomsk centre "Strategy" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, OSNOVA GmbH, and two
-    programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews of 2024 are
-    the only narrative evidence for the first three in this corpus; no agreement text is in the site content.'
+    Tomsk centre "Strategy" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, a further company,
+    and two programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews of
+    2024 are the only narrative evidence for the first three in this corpus; no agreement text is in the site content.'
   status: stated
   source: sources/website-content/tech/pages/collaborations/content.en.md:13-46
   as_of: '2026-07-09'

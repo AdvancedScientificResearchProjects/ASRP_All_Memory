@@ -37,8 +37,8 @@ facts:
   verified_by: provenance-auditor
   amount_public: true
 - id: patrons.payments-not-documented
-  claim: 'The page evidence table marks "patrons actually paid these amounts" and "lead patron gave $100k" as STATED: no payment
-    records in the repository, and the Russian text says "accumulated" not "confirmed".'
+  claim: 'The page evidence table marks "patrons actually paid these amounts" as STATED: no payment records in the repository,
+    and the Russian text says "accumulated" not "confirmed".'
   status: stated
   source: sources/ecosystem-map/docs/FUNDING.md:75
   also:
@@ -51,4 +51,3 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
-  amount_public: true

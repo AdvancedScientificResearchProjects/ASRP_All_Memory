@@ -1,0 +1,117 @@
+entity: inspira-x
+visibility: internal
+facts:
+- id: inspira-x.reva-pack-generated
+  claim: 'The ''RevA'' documentation pack of January 2026 (7 .docx files: user manual, service manual, technical description,
+    software and AI specification, compliance package, labelling, test and acceptance criteria; plus 6 figures and an HTML
+    compilation) names its technical writer as ''AI Documentation System'', creation date 7 January 2026; its own notes say
+    the illustrations are AI-generated placeholders, the certificate and report numbers in the compliance document are placeholders,
+    and the manufacturer name and address are still to be filled in.'
+  status: proven
+  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:150
+  also:
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:131
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:141
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/TECHNICAL_DOCUMENTATION_DATABASE.md:1
+  as_of: '2026-01-07'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The Inspira-X RevA documentation pack is a generated regulatory template with placeholders; it is not a record of
+    a built or tested device.
+  say_ru: Пакет документации Inspira-X RevA — сгенерированный регуляторный шаблон с заглушками, а не запись о собранном или
+    испытанном устройстве.
+  supersedes: null
+  origin: agent:2026-11-20
+  visibility: internal
+- id: inspira-x.reva-pack-spec
+  claim: 'The RevA pack describes a different configuration from the photo: one central electronic module, a thoracic belt,
+    an abdominal belt and a USB-C charging cable; Li-ion 3.7 V 900-1200 mAh, 24-48 h battery life, Bluetooth Low Energy 5.0,
+    USB-C for charging and service, single-lead ECG sampled at 250-500 Hz, respiration at 50-200 Hz, IP54, belt length 65-120
+    cm, a mobile app and an AI module. It calls the product a medical device (risk class 2a) intended for health monitoring,
+    sleep analysis, rehabilitation and stress assessment. No test report or measurement accompanies these values.'
+  status: stated
+  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:62
+  also:
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:67
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:103
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:85
+  as_of: '2026-01-07'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: 'no'
+  say_en: The RevA documents specify a battery-powered Bluetooth unit with one central module, ECG and a mobile app; these
+    are design-document values with no test reports.
+  say_ru: Документы RevA описывают батарейный Bluetooth-блок с одним центральным модулем, ЭКГ и мобильным приложением; это
+    проектные значения без протоколов испытаний.
+  supersedes: null
+  origin: agent:2026-11-20
+  visibility: internal
+- id: inspira-x.reva-n250-claim
+  claim: 'Claim in the RevA pack README: ''Clinical validation: N=250 participants, sensitivity 94.2%''. No study with 250
+    participants or a sensitivity figure exists in the journal, the study repository or the documentation repository; the
+    only study on record is the uncontrolled 77-person pilot, and the pack''s own note asks to check the validation data against
+    a real ethics approval.'
+  status: stated
+  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:107
+  also:
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:136
+  as_of: '2026-01-07'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: 'no'
+  say_en: The 'N=250, sensitivity 94.2%' line in the RevA pack has no study behind it and must not be used.
+  say_ru: Строка «N=250, чувствительность 94,2 %» в пакете RevA не подкреплена никаким исследованием; использовать нельзя.
+  supersedes: null
+  origin: agent:2026-11-20
+  visibility: internal
+- id: inspira-x.build-descriptions-conflict
+  claim: 'Four descriptions of the hardware disagree: (1) the photo: two modules with e-ink screens, one per belt; (2) the
+    product page as recorded in the data pack: signal-processing modules on a microcontroller, an ECG electrode, data transfer
+    to PC software; (3) the RevA pack: one central module, battery, Bluetooth, USB-C for charging and service only, mobile
+    app, AI module; (4) the crowdfunding page draft v3: one module, USB cable carrying data, ''no battery and no radio''.
+    Which build exists and works is not documented.'
+  status: open
+  source: sources/research-hub/studies/inspira-x/intake/inspira-x-data-pack.md:23
+  also:
+  - sources/research-hub/journal/documents/documents/inspira-x/images/cover/metadata.yaml:2
+  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:67
+  - ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:53
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: 'no'
+  say_en: It is not documented which Inspira-X build actually exists; four descriptions of the hardware disagree.
+  say_ru: Не задокументировано, какая сборка Inspira-X реально существует; четыре описания железа расходятся.
+  supersedes: null
+  origin: agent:2026-11-20
+  visibility: internal
+- id: inspira-x.no-firmware-schematics-signals
+  claim: Neither the study repository nor the public documentation repository contains firmware, PC software, schematics,
+    PCB files, a bill of materials, a recorded breathing signal, a calibration record or a test report for Inspira-X; the
+    documentation repository holds application documents, office correspondence, the RevA pack and copies of article 001.
+  status: proven
+  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/DOCUMENT_INDEX_EN_RU.md:89
+  also:
+  - sources/research-hub/studies/inspira-x/product-and-hardware/raw/PROVENANCE.md:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: No firmware, schematics, parts list or recorded signal of Inspira-X is in any repository read so far.
+  say_ru: Ни в одном прочитанном репозитории нет прошивки, схем, перечня деталей или записанного сигнала Inspira-X.
+  supersedes: null
+  origin: agent:2026-11-20
+  visibility: internal
+- id: inspira-x.live-repo-2026-11-20
+  claim: 'The live study repository head on 2026-11-20 is commit c5268c6 (merge of pull request 4, ''fix/accept-2026-11'');
+    against the memory snapshot c45d5cc it changes 17 files, wording only: ''pending'' became ''not granted'', and the paragraphs
+    naming a holder of the application were removed. No device data, code or photo was added.'
+  status: proven
+  source: ext/Inspira-X_Study/README.md:36
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; the 20 Nov 2026 update is a wording correction only.
+  say_ru: Внутренний репозиторий; обновление 20 ноября 2026 г. — только правка формулировок.
+  supersedes: null
+  origin: agent:2026-11-20
+  visibility: internal

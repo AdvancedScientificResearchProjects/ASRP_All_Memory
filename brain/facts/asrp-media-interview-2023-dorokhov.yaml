@@ -2,8 +2,8 @@ entity: asrp-media-interview-2023-dorokhov
 visibility: public
 facts:
 - id: asrp-media-interview-2023-dorokhov.what
-  claim: 'Interview (3 questions) with sleep neurophysiologist Vladimir Dorokhov, publication_date 2023-04-18; byline: author
-    Tatiana Burilova, translation and editing Mykhailo Kapustin. The title calls him "a member of the Russian Academy of Sciences";
+  claim: 'Interview (3 questions) with sleep neurophysiologist Vladimir Dorokhov, publication_date 2023-04-18; byline: an
+    ASRP author, translation and editing Mykhailo Kapustin. The title calls him "a member of the Russian Academy of Sciences";
     the 2021 AiF Samara article gives his position as Doctor of Biological Sciences, head of the Laboratory of Sleep and Wakefulness
     Neurobiology, Institute of Higher Nervous Activity and Neurophysiology RAS.'
   status: proven

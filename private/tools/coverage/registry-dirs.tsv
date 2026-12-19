@@ -1,0 +1,491 @@
+source	dir	files	cited	text	doc	bulk	sensitive	status	kinds	home_or_reason	group
+ext/12thArcanumBot	.	17	1	14	0	2	0	cited		v1 entity maps/entities/arcanum12th-bot.md (2023 prototype, dream-match idea at arcanum12th-bot.md:38)	C
+ext/12thArcanumBot	.github	1	0	1	0	0	0	skip		skip: CI boilerplate	C
+ext/12thArcanumBot	docker	2	0	1	0	1	0	metadata		deploy config (nginx)	C
+ext/12thArcanumBot	src	156	0	156	0	0	0	metadata		code: bot TypeScript source (156 files); role in v1 entity	C
+ext/12thArcanumBot	storage	3	0	2	0	1	0	metadata		runtime storage (audio/files, bulk); existence only	C
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	.	5	1	4	0	0	0	cited		v1 repo row only: materials/repositories.md:136 (repo-level; study content not in v1)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	.asrp	1	0	1	0	0	0	metadata		config file; not opened (participant-data repo)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	.github	15	0	15	0	0	0	metadata		CI/config; sensitive: metadata only (participant/EEG repo, not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	agents	7	1	6	0	0	0	metadata		sensitive: metadata only (participant/EEG repo, not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	analysis	1	0	1	0	0	0	metadata		sensitive: metadata only (participant/EEG repo, not opened); reconsider in phase 2 if owner opens non-participant layer	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	dashboards	2	0	2	0	0	0	metadata		sensitive: metadata only (participant/EEG repo, not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	data	173	6	66	49	47	5	metadata		sensitive: metadata only (participant/EEG data)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	docs	229	14	182	0	0	33	metadata		sensitive: metadata only (participant/EEG repo, not opened); 2 files v1-cited (see gaps)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	figures	136	0	136	0	0	0	metadata		sensitive: metadata only (generated figures; not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	manuscript	1	0	1	0	0	0	metadata		sensitive: metadata only (manuscript of participant study; not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	media	19	0	3	0	16	0	metadata		sensitive: metadata only (media; not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	metadata	55	1	50	0	0	4	metadata		sensitive: metadata only (participant/EEG repo, not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	notebooks	1	0	1	0	0	0	metadata		sensitive: metadata only (analysis notebook; not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	raw_data	54	0	4	25	25	0	metadata		sensitive: metadata only (raw participant data; never opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	reports	143	1	139	0	1	2	metadata		sensitive: metadata only (study reports; not opened per brief; see gaps)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	requirements	1	0	0	0	1	0	metadata		auto (registry); requirements file, not opened	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	scripts	68	1	67	0	0	0	metadata		code: sensitive: metadata only (participant/EEG repo, not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	src	2	0	2	0	0	0	metadata		code: sensitive: metadata only (not opened)	A
+ext/ASRP_Channel19_Chocolate_Neurocognitive_Research	tests	10	0	10	0	0	0	metadata		code: sensitive: metadata only (not opened)	A
+ext/ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings	.	1	0	1	0	0	0	skip		empty: title-only README (40 bytes), single commit; v1 row only in repositories.md (under fbhfs-patent)	A
+ext/ASRP_Hiperbolic_Emitter_Generator	.	5	2	3	0	0	0	home	project,claim,method,fact,open-question	projects/hyperbolic-emitter-generator (v1 knows only repositories.md row; repo README is the device dossier)	A
+ext/ASRP_Hiperbolic_Emitter_Generator	3d_models	27	0	0	0	27	0	metadata		auto (registry): renders/CAD images	A
+ext/ASRP_Hiperbolic_Emitter_Generator	docs	424	7	228	0	189	0	home	claim,method,plan,open-question,fact	projects/hyperbolic-emitter-generator; facts/hyperbolic-emitter-evidence; facts/hyperbolic-wave-speed	A
+ext/ASRP_Hiperbolic_Emitter_Generator	hardware	32	0	0	6	26	0	metadata		CAD/STL/print files and drawings; device spec and BOM live in docs/SPECIFICATION.md and docs/BOM.md	A
+ext/ASRP_Hiperbolic_Emitter_Generator	media	46	1	1	0	44	0	metadata		photos/videos; index media/MEDIA_2026-11.md records DAAT-crystal transfer origin (see gaps)	A
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	.	5	2	3	0	0	0	home	fact,claim	facts/due-diligence-evidence-index (README + EVIDENCE_INDEX.md as index; LICENSE ignored)	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	.claude	20	1	19	0	0	0	skip	-	skip: agent tooling config (20 agent prompt files)	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	agents	1	1	0	0	0	0	skip	-	skip: agent-routing README	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	analytics	87	15	64	0	8	0	home	fact,claim,method,decision,open-question,event	timeline + projects/<slug> + decisions/funding-application-lessons (WHY_WE_LOST/PROGRESS, NEXT_TIME_PLAYBOOK, MISTAKE/GOOD_PRACTICE libraries); 40 oncology-term files: oncology cases skip	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	assets	47	0	47	0	0	0	metadata	-	metadata: 47 chart/diagram derivatives of registry data	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	cases	182	13	62	106	1	0	home	event,money,claim,legal-entity,open-question	projects/thg-pirro-investment-case (deal facts; 02-parties profile + 09-osint = private-individual dossier -> metadata); canonical NCI-FY26-CAT/HFS/FY27 = skip: out of scope (oncology); MJFF/NORD/DARPA/IONS/Forge/Techstars/Allosta/OpenGrant cases -> facts/funding-applications	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	docs	125	3	121	0	1	0	skip	-	skip: agent-operation docs (routing, templates, raw-ingest, acceptance, tools); playbook content duplicated in analytics/NEXT_TIME_PLAYBOOK; 15 oncology-term files	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	investors	1	0	1	0	0	0	home	legal-entity,money,claim,decision	facts/investor-registry (party status/score only; no contacts)	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	legal	4	0	3	1	0	0	home	decision,open-question,legal-entity	decisions/archive-publication-risk (PUBLICATION_DECISION.md, LEG-01); NDA .odt = legal-entity/contract metadata only	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	organizations	12	0	12	0	0	0	home	fact,legal-entity,event	organizations/<slug> (allosta-partners, darpa, forge, ions, mjff, opengrant, techstars, thg); nci.md + nord.md = skip: out of scope (oncology)	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	programs	153	8	36	91	18	0	home	event,money,claim,decision,open-question	facts/funding-applications + timeline (DARPA, IONS, MJFF, Japan-Forge-TIB, Techstars, _intermediaries/open-grant-net, FUNDING_VALUE, SUBMISSION_LOG); SBIR-NCI and NORD = skip: out of scope (oncology/rare cancer)	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	raw_data	121	0	5	59	57	0	metadata	-	metadata: immutable raw evidence layer (attachments zips, emails PDFs/JPGs, 57 bulk); cited via cases; private correspondence	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	registry	42	4	38	0	0	0	home	money,fact,claim,event,open-question	facts/funding-ledger (FINANCIAL_LEDGER/KPIS), claims (CLAIM_LEDGER), timeline; INTEL_* oncology rows excluded; people/contact indexes = metadata	B
+ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis	visuals	76	0	76	0	0	0	metadata	-	metadata: 76 generated SVG diagrams (regenerate from registry)	B
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	.	14	4	10	0	0	0	home	project,decision,claim	projects/kapusta (v1 kapusta-money is commerce framing; status and prototype facts are new)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	.github	4	0	4	0	0	0	metadata		CI/templates	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	assets	34	0	34	0	0	0	metadata		SVG figures	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	audit	8	1	7	0	0	0	home	claim,open-question	projects/kapusta (audit scope, invariants, known limitations, crypto assumptions)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	benchmarks	1	0	1	0	0	0	metadata		one benchmark file; results data	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	contracts	5	0	1	0	4	0	metadata		contract code; role only	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	data	3	0	3	0	0	0	metadata		data files	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	docs	103	5	98	0	0	0	home	project,concept,money,decision,plan,claim	projects/kapusta; facts/kapusta-tokenomics (all quantities TBD)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	reports	57	0	57	0	0	0	home	event,open-question,claim	projects/kapusta (phase/review snapshots; docs/STATUS.md is canon)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	research	13	2	11	0	0	0	home	fact,claim	facts/qrl-network; projects/kapusta (origin-claim register)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	scripts	5	0	5	0	0	0	metadata		code	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	specs	10	0	10	0	0	0	home	method,product,flow	projects/kapusta (bridge, wallet, NFT, protocol specs)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	src	6	0	6	0	0	0	metadata		code (Phase-1 offline prototype)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	tests	9	0	9	0	0	0	metadata		code (29/29 offline tests)	A
+ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency	tools	2	0	2	0	0	0	metadata		code	A
+ext/ASRP_Legal_Entities_and_Contracts_Registry	.	54	6	48	0	0	0	metadata	-	metadata: generated EN/RU portal and index pages (COMPANIES/CONTRACTS/...); knowledge routed to registry/*.yaml, entities/, contracts/	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	cases	2	0	2	0	0	0	home	event,money,claim,legal-entity,open-question	projects/neiry-case (human overview of Neiry case; 2024 referral + 2026 unsigned drafts)	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	contracts	26	3	23	0	0	0	home	money,event,legal-entity,decision	flows/neiry-to-asrp (ASRP-CTR-2024-0001 referral RUB 15,000 executed; ASRP-CTR-2026-0001/0002 unsigned drafts); signatories, IIN, bank data never quoted	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	correspondence	16	0	16	0	0	0	home	event,claim	timeline + counterparties/neiry (threads CAND-001..004 summarized; sender contacts not quoted)	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	counterparties	60	2	58	0	0	0	home	legal-entity,fact,open-question	facts/counterparties-<slug> for astana-hub, gsgf, hc-asrpkz, igpich, ions, rebis, neiry, neirorevolyutsiya-ao, neiry-group, neyri-ooo; asrp-cp-nci = skip: out of scope (oncology); asrp-cp-wirebee = skip: client	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	deliverables	40	0	8	32	0	0	metadata	-	metadata: signature-copy PDF/DOCX of contracts with personal-data signatory fields; existence and role only	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	docs	20	0	20	0	0	0	skip	-	skip: registry-authoring process docs (FILING_STANDARD, HOW-IT-WORKS, DESIGN_SYSTEM, ADR corpus storage)	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	documents	944	5	939	0	0	0	metadata	-	metadata: 944 per-document dossier cards and text representations; facts consumed via registry/DOCUMENTS.yaml + EVENTS.yaml; WireBee acts = skip: client; payment identifiers sensitive	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	entities	59	3	56	0	0	0	home	legal-entity,era,fact	entities/kz-llp (asrp-too-pnir-kazakhstan), uk-ltd (asrp-uk-entity), us-llc (asrp-llc-florida), ru-llc-historical; self-employed = personal status -> metadata only	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	portal	2	0	2	0	0	0	skip	-	skip: language portal landing pages (navigation only)	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	quarantine	2	0	2	0	0	0	skip	-	skip: unclassified-documents list; nothing to classify yet	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	raw_data	355	1	4	260	76	14	metadata	-	metadata: 355 raw originals (PDF/DOCX/JPG); 14 sensitive (registration/ID documents with personal data); existence and role only	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	registry	205	12	193	0	0	0	home	fact,event,legal-entity,money,claim,open-question,decision	facts/legal-entities + timeline (EVENTS*.yaml) + open-questions (LEGAL_ACTIONS.yaml, MISSING_EVIDENCE.yaml) + money (FINANCIAL_EVIDENCE, COMMERCIAL_PROPOSALS); PEOPLE, EMPLOYMENT, BANKING, DISCOVERED_PEOPLE, forensic = metadata	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	reports	107	1	94	0	12	0	skip	-	skip: pipeline QA/audit reports (EXPERT_COUNCIL, DEFECT_REGISTER, etc.); findings duplicated in registry; ONCOLOGY_UX_REFERENCE_AUDIT = skip: out of scope (oncology)	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	snapshots	10	1	9	0	0	0	metadata	-	metadata: 10 point-in-time page snapshots	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	source-corpus	103	0	3	7	93	0	metadata	-	metadata: original-file bulk store (93 bulk); only RELOCATION_MAP/README are text	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	tools	38	0	38	0	0	0	metadata	-	metadata: Python generators and forensic scan scripts (code; not memory per policy)	B
+ext/ASRP_Legal_Entities_and_Contracts_Registry	visuals	38	0	20	0	18	0	metadata	-	metadata: 38 generated SVG/PNG diagrams	B
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	.	4	1	3	0	0	0	home	work,method,concept	works/hypercomplex-kb (v1 knows repo row only)	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	Articles	2	1	0	1	0	0	home	work	works/hyperbolic-field-articles (2 PDFs; filenames only, binaries not opened)	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	BooK	1	0	0	1	0	0	home	work,claim,concept	works/kokarev-pavlov-book (v1 names authors only in entities/hyperbolic-field-theory)	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	Site	2048	6	1310	376	356	0	home	work,event,person	works/hypercomplex-journal-archive (use cards and indexes, not raw third-party mirror pages)	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	agents	3	2	1	0	0	0	home	method	methods/hyperbolic-evidence-policy (MATH_AGENT_INTERFACE evidence rules)	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	corpus	1697	0	1696	0	1	0	metadata		generated extracted text of documents and pages; reached via data/cards and docs	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	data	600	1	598	0	1	0	metadata		generated machine layer (cards.json, formulas, graph); reached via docs/catalog	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	docs	1194	1	1193	0	0	0	home	claim,concept,method,fact,work	directions/hyperbolic-field; works/hypercomplex-kb; facts/hyperbolic-field-claims	A
+ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields	tools	7	0	7	0	0	0	metadata		code: hcq.py query tool and generator	A
+ext/ASRP_Universal_Operating_System	.	1	1	0	0	0	0	home	project,decision	projects/universal-operating-system (v1 repo row only)	A
+ext/ASRP_Universal_Operating_System	.asrp	1	0	1	0	0	0	metadata		config	A
+ext/ASRP_Universal_Operating_System	.github	1	0	1	0	0	0	metadata		CI	A
+ext/ASRP_Universal_Operating_System	comparisons	1	0	1	0	0	0	home	method,decision	projects/universal-operating-system (kernel alternatives; no selection made)	A
+ext/ASRP_Universal_Operating_System	docs	13	1	12	0	0	0	home	plan,decision,method,open-question	projects/universal-operating-system	A
+ext/ASRP_Universal_Operating_System	integration	1	1	0	0	0	0	home	flow	flows/uos-to-agents-aion-model-vault (D06 boundary rules)	A
+ext/ASRP_Universal_Operating_System	reports	19	2	17	0	0	0	home	claim,open-question,event	projects/universal-operating-system (phase-0 status, evidence audit)	A
+ext/ASRP_Universal_Operating_System	research	2	0	2	0	0	0	home	fact	projects/universal-operating-system (literature landscape and systematic review, 21 entries)	A
+ext/ASRP_Universal_Operating_System	tools	2	0	2	0	0	0	metadata		code	A
+ext/ASRP_Universal_Operating_System	visuals	22	0	12	0	10	0	metadata		SVG diagrams	A
+ext/DENIS_BANCHENKO_WORKSPACE	.	5	2	2	0	1	0	home	method,flow	projects/arcanum12th-education (publishing standard and pipeline): style-guide.md, README.md:12-21 sync claims, dashboard.md; launch.sh is code	F
+ext/DENIS_BANCHENKO_WORKSPACE	.obsidian	24	0	19	0	5	0	skip		skip: Obsidian app config and community plugin files, no knowledge	F
+ext/DENIS_BANCHENKO_WORKSPACE	content	961	5	175	0	779	2	cited		v1 covers the RU originals via sources/knowledge/arcanum12th-documents (69) and media-documents (30); 110 md = ~55 article IDs (titled + Untitled draft); 847 images, media_database.json, 3 generated reports = metadata	F
+ext/DENIS_BANCHENKO_WORKSPACE	knowledge	1	0	1	0	0	0	metadata		sensitive: metadata only (identity template with personal-information section; headings only, not quoted)	F
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	.	4	2	2	0	0	0	cited	-	cited: maps/patents/drift.md; materials/identifiers.md (KZ 2026/0347.1, vx 413554)	B
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	INBOX	1	0	1	0	0	0	metadata	-	metadata: empty (.gitkeep)	B
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	archive	1	0	1	0	0	0	metadata	-	metadata: empty (.gitkeep)	B
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	correspondence	6	0	2	4	0	0	cited	-	cited: maps/patents/drift.md; relations-ledger (ForeignApplicantQuery 2026-05-18)	B
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	docs	17	1	6	10	0	0	cited	-	cited: drift.md + DOCUMENT_INDEX/SCIENTIFIC_RESEARCH_DATABASE covered; prior-art scans (1970/1979 refs) not in v1 -> gaps	B
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	legal	1	0	1	0	0	0	cited	-	cited: maps/patents/drift.md	B
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	payment-receipts	2	0	1	1	0	0	metadata	-	metadata: fee receipts (amounts only, in dossier); payer and bank data sensitive	B
+ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent	translations	3	2	1	0	0	0	cited	-	cited: maps/patents/drift.md; relations-ledger	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	.	6	2	4	0	0	0	cited	-	cited: maps/patents/axionetic.md; identifiers.md (KZ 2025/0592.1, PCT/KZ2026/000010)	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	.github	3	1	2	0	0	0	metadata	-	metadata: CI config (3 files)	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	INBOX	1	0	1	0	0	0	metadata	-	metadata: 1 placeholder file	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	archive	2	0	2	0	0	0	cited	-	cited: maps/patents/axionetic.md (withdrawn KZ 2024/0998.1)	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	correspondence	15	1	0	14	0	0	cited	-	cited: maps/patents/axionetic.md; relations-ledger (rejections 2025, deemed-withdrawn PCT)	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	docs	20	1	0	18	0	1	cited	-	cited: maps/patents/axionetic.md; 1 EEG algorithm figure flagged sensitive (not opened)	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	legal	2	1	0	1	0	0	cited	-	cited: maps/patents/axionetic.md	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	payment-receipts	5	0	1	4	0	0	metadata	-	metadata: fee receipts (amounts only); payer and bank data sensitive	B
+ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent	translations	3	2	1	0	0	0	cited	-	cited: maps/patents/axionetic.md	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	.	2	1	1	0	0	0	cited	-	cited: maps/patents/biophotonic.md; identifiers.md (KZ 2025/1097.1)	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	INBOX	1	0	1	0	0	0	metadata	-	metadata: placeholder	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	archive	9	0	1	1	7	0	metadata	-	metadata: 9 archived earlier uploads (7 bulk); superseded	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	correspondence	11	1	3	7	0	0	cited	-	cited: maps/patents/biophotonic.md (formal exam 2025-12 onward; foreign-applicant notice 2026-05-18)	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	docs	12	0	7	5	0	0	cited	-	cited: maps/patents/biophotonic.md; EEG formula/description DOCX (2025_1097.1) flagged sensitive, not opened	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	legal	1	0	1	0	0	0	cited	-	cited: maps/patents/biophotonic.md	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	payment-receipts	4	0	1	3	0	0	metadata	-	metadata: fee receipts (amounts only); payer and bank data sensitive	B
+ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent	translations	5	2	3	0	0	0	cited	-	cited: maps/patents/biophotonic.md; relations-ledger	B
+ext/Kazpatent_Body_Food_System_Patent	.	2	2	0	0	0	0	cited	-	cited: maps/patents/body-food.md; body-food-patent (= US copyright TXu002116250, not a patent)	B
+ext/Kazpatent_Body_Food_System_Patent	docs	4	1	0	3	0	0	cited	-	cited: US copyright docs covered by body-food.md and identifiers.md caveat	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	.	10	2	8	0	0	0	cited	-	cited: maps/patents/fbhfs.md; identifiers.md (KZ 2025/1095.1)	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	INBOX	1	0	1	0	0	0	metadata	-	metadata: placeholder	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	archive	1	0	1	0	0	0	metadata	-	metadata: archived earlier upload	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	correspondence	12	1	3	8	0	0	cited	-	cited: maps/patents/fbhfs.md; relations-ledger (foreign-applicant notice; patent-attorney requirement)	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	docs	11	0	6	5	0	0	cited	-	cited: maps/patents/fbhfs.md	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	legal	1	0	1	0	0	0	cited	-	cited: maps/patents/fbhfs.md	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	payment-receipts	2	0	1	1	0	0	metadata	-	metadata: fee receipts; payer and bank data sensitive	B
+ext/Kazpatent_Fractal_Biomedical_System_Patent	translations	7	3	4	0	0	0	cited	-	cited: maps/patents/fbhfs.md; relations-ledger	B
+ext/Kazpatent_Global_Forecasting_System_Patent	.	2	1	1	0	0	0	cited	-	cited: maps/patents/gfs.md; identifiers.md (KZ 2025/1096.1, predecessor 2024/1018.1 withdrawn)	B
+ext/Kazpatent_Global_Forecasting_System_Patent	INBOX	1	0	1	0	0	0	metadata	-	metadata: placeholder	B
+ext/Kazpatent_Global_Forecasting_System_Patent	archive	1	0	1	0	0	0	metadata	-	metadata: archived earlier upload	B
+ext/Kazpatent_Global_Forecasting_System_Patent	correspondence	12	2	1	9	0	0	cited	-	cited: maps/patents/gfs.md (withdrawal 2025-04-01; response 2026-04-04)	B
+ext/Kazpatent_Global_Forecasting_System_Patent	docs	36	0	1	35	0	0	home	concept,claim,fact,event	maps/patents/gfs.md (prior-art block) + concepts/information-transmission-literature (5 EN papers: perceptual channel, sensory shielding, remote viewing, wearable sensor, closed ecological life support; LoC registration; JP journal article) - partly unknown to v1	B
+ext/Kazpatent_Global_Forecasting_System_Patent	legal	3	0	1	2	0	0	cited	-	cited: maps/patents/gfs.md	B
+ext/Kazpatent_Global_Forecasting_System_Patent	payment-receipts	5	0	1	4	0	0	metadata	-	metadata: fee receipts; payer and bank data sensitive	B
+ext/Kazpatent_Global_Forecasting_System_Patent	translations	9	3	6	0	0	0	cited	-	cited: maps/patents/gfs.md; relations-ledger	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	.	6	1	2	3	0	0	cited	-	cited: maps/patents/inspira-x.md; identifiers.md (KZ 2025/0914.1; vx 399693 is not a patent number)	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	INBOX	1	0	1	0	0	0	metadata	-	metadata: placeholder	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	archive	1	0	1	0	0	0	metadata	-	metadata: archived earlier upload	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	correspondence	9	1	2	6	0	0	cited	-	cited: maps/patents/inspira-x.md (positive formal result 2025-12-11)	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	docs	32	0	9	15	8	0	home	product,fact,claim	projects/inspira-x (device documentation set: IFU/user manual, labeling warnings, service manual, software/AI spec, compliance package, technical description; only partly in v1 via maps/patents/inspira-x.md)	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	legal	1	0	1	0	0	0	cited	-	cited: maps/patents/inspira-x.md	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	payment-receipts	3	0	1	2	0	0	metadata	-	metadata: fee receipts; payer and bank data sensitive	B
+ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent	translations	4	2	2	0	0	0	cited	-	cited: maps/patents/inspira-x.md; relations-ledger	B
+ext/ai-agents-course	.	5	1	4	0	0	0	cited		v1 dossier maps/courses/ai-agents.md cites README/course.yaml of this repo	C
+ext/ai-agents-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate for CourseKit .asrp (classified once here: CourseKit agent scaffolding, project.yaml bootstrap generated 2026-09-14); same tree in the other CourseKit repos	C
+ext/ai-agents-course	knowledge	12	2	10	0	0	0	cited		v1 dossier maps/courses/ai-agents.md cites knowledge refs; file-level cited 4/12	C
+ext/ai-agents-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/ai-agents.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/arcanum12th.education	.	11	0	10	0	1	0	skip		skip: template duplicate (create-next-app boilerplate README; app root config)	C
+ext/arcanum12th.education	.github	1	0	1	0	0	0	skip		skip: CI boilerplate	C
+ext/arcanum12th.education	.idea	4	0	3	0	1	0	skip		skip: IDE config	C
+ext/arcanum12th.education	public	115	0	22	0	93	0	metadata		website static assets (93 bulk, 22 text)	C
+ext/arcanum12th.education	src	12	0	0	0	12	0	metadata		code: platform web source	C
+ext/artifacts-course	.	5	1	4	0	0	0	cited		v1 dossier maps/courses/artifacts.md cites README/course.yaml of this repo	C
+ext/artifacts-course	.asrp	11	1	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/artifacts-course	knowledge	12	2	10	0	0	0	cited		v1 dossier maps/courses/artifacts.md cites knowledge refs; file-level cited 5/12	C
+ext/artifacts-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/artifacts.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/asrp-courses	.	24	0	19	0	5	0	home	project,fact	projects/arcanum12th-courses-hub (hub README: legacy Whisper+ChatGPT+ffmpeg video pipeline; GraphQL deploy scripts). Not in v1 beyond repositories.md row	C
+ext/asrp-courses	__pycache__	2	0	0	0	2	0	metadata		generated bytecode	C
+ext/asrp-courses	banchenko	6	0	1	0	5	0	metadata		personal photos; metadata only	C
+ext/asrp-courses	course-repos	2	0	2	0	0	0	home	fact	facts/arcanum-course-platform-ids (courses.tsv: 13 course_id UUIDs, pending uap id; 3 courses missing - gap)	C
+ext/asrp-courses	covers	57	0	9	2	46	0	metadata		course cover art (46 bulk, 2 PDF, 9 svg/text)	C
+ext/asrp-courses	en	1	0	1	0	0	0	skip		skip: empty (only .DS_Store)	C
+ext/asrp-courses	mykhailo	15	0	1	0	14	0	metadata		personal images and exam screenshots; metadata only	C
+ext/asrp-courses	processed_videos	4	0	2	0	2	0	metadata		generated video outputs and summary json	C
+ext/asrp-courses	projects	54	0	1	0	53	0	metadata		project screenshots/mockups (media)	C
+ext/asrp-courses	ru	4	0	1	0	3	0	metadata		intro video and instructor photos (media)	C
+ext/asrp-courses	tiktok	6	0	1	0	5	0	metadata		video media; see maps/entities/tiktok-arcanum12th.md	C
+ext/asrp-courses	tools	4	0	3	0	1	0	home	method	flows/course-video-processing (transcribe-local.py, transcribe-youtube.sh, README pipeline)	C
+ext/asrp.application-submissions	.	1	1	0	0	0	0	home	project,fact,event	facts/application-submissions (status table: IONS LGOBPrize 2026 submitted; Techstars Founder Catalyst Alabama outcome not selected)	B
+ext/asrp.application-submissions	dois	1	1	0	0	0	0	cited	-	cited: DOI 10.66082/asrp-2026-003 in maps/publication-lineage.md and maps/overview.md	B
+ext/asrp.application-submissions	ions-lgobprize-2026	1	0	1	0	0	0	home	event,money,project	organizations/ions + programs/ions (LGOBPrize 2026 submission; $100,000 not won; referral allocation $11,600 is not cash, outcome open)	B
+ext/asrp.application-submissions	techstars-founder-catalyst-alabama	5	0	1	4	0	0	home	event,project,claim	events/techstars-founder-catalyst-alabama-2026 (not selected per 2026-09-17 public record); GFS deck .pptx/.pdf = metadata (binaries)	B
+ext/asrp.investor-package	.	1	1	0	0	0	0	home	fact,money,decision	company.md investment-package index (confidential; memo + financial-model + agreement bundles, EN/RU)	B
+ext/asrp.investor-package	00-overview	2	1	0	1	0	0	home	fact,plan	company.md (company overview EN/RU PDFs; binaries not opened)	B
+ext/asrp.investor-package	article	2	0	0	2	0	0	home	claim,concept	publications/asrp-article (EN/RU PDFs; binaries not opened; check against publication-lineage)	B
+ext/asrp.investor-package	projects	84	0	0	84	0	0	home	project,money,plan,claim,decision	projects/<slug> for 14 ventures (arcanum12th, asrp.agro/art/drift/fashion/media/science, body-food-system, daat-crystal, fractal-biomedical, gfs, global-mental-system, inspira-x, uap-reverse-engineering) from memo + financial-model; agreement.*.pdf = contracts with signatory data -> metadata only (6 flagged sensitive)	B
+ext/body-building-course	.	4	0	4	0	0	0	cited		v1 dossier maps/courses/body-building.md cites README/course.yaml of this repo	C
+ext/body-building-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/body-building-course	knowledge	13	2	11	0	0	0	cited		v1 dossier maps/courses/body-building.md cites knowledge refs; file-level cited 6/13	C
+ext/body-building-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/body-building.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/breathing-practices-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/breathing-practices.md cites README/course.yaml of this repo	C
+ext/breathing-practices-course	.asrp	11	1	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/breathing-practices-course	knowledge	13	3	10	0	0	0	cited		v1 dossier maps/courses/breathing-practices.md cites knowledge refs; file-level cited 5/13	C
+ext/breathing-practices-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/breathing-practices.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/communication-protocols-telemetry-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/communication-protocols.md cites README/course.yaml of this repo	C
+ext/communication-protocols-telemetry-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/communication-protocols-telemetry-course	knowledge	12	2	10	0	0	0	cited		v1 dossier maps/courses/communication-protocols.md cites knowledge refs; file-level cited 3/12	C
+ext/communication-protocols-telemetry-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/communication-protocols.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/documents	.	4	1	3	0	0	0	metadata		code/config: .cursorrules orchestrator prompt, extract/process python scripts, README of article-formatting agents (editorial gap, see F-gaps)	F
+ext/documents	agents	2	2	0	0	0	0	metadata		agent prompt configs (teacher-bot, journalist-bot); not in v1; role in F-gaps	F
+ext/documents	courses	28	1	27	0	0	0	cited		14 of 15 real courses already in v1 maps/courses; web-dev course is a gap (F-gaps); 13 stubs/test courses skipped	F
+ext/documents	documents	102	4	97	0	0	1	cited		RU originals of v1 sources/knowledge/arcanum12th-documents + media-documents; 1 dream-related article sensitive-flagged, not opened (v1 has EN version); 2 placeholder files skipped	F
+ext/embedded-systems-programming-course	.	13	2	11	0	0	0	cited		v1 dossier maps/courses/embedded-systems.md cites README	C
+ext/embedded-systems-programming-course	.asrp	17	2	15	0	0	0	skip		skip: template duplicate (CourseKit-style .asrp incl. generated .v2-batch/.expert-batch logs)	C
+ext/embedded-systems-programming-course	.github	5	0	5	0	0	0	skip		skip: CI boilerplate	C
+ext/embedded-systems-programming-course	assignments	1	0	1	0	0	0	skip		owner N-9 (courses-hub OWNER_NOTES:174-186): assignments not shipped; taxonomy removed	C
+ext/embedded-systems-programming-course	docs	3	2	1	0	0	0	home	claim,open-question	decisions/course-format-owner-notes (2026-09-06/07 external review + verification; 1044 broken links claim, owner notes)	C
+ext/embedded-systems-programming-course	exams	1	0	1	0	0	0	skip		owner N-9: exams = module-end homework, not a separate entity; not shipped	C
+ext/embedded-systems-programming-course	knowledge	28	4	24	0	0	0	cited		v1 dossier maps/courses/embedded-systems.md; file-level cited 7/28	C
+ext/embedded-systems-programming-course	labs	1	0	1	0	0	0	skip		owner N-9: labs not shipped/not justified; repo labs/README only. Content gap flagged	C
+ext/embedded-systems-programming-course	lectures	1	0	1	0	0	0	skip		owner N-9: lectures not shipped; single README	C
+ext/embedded-systems-programming-course	modules	486	3	483	0	0	0	cited		v1 dossier maps/courses/embedded-systems.md; 15 modules / 117 content.md (Buran, TRON, QNX, DRAKON case studies) - lesson-level not in v1	C
+ext/embedded-systems-programming-course	projects	1	0	1	0	0	0	skip		owner N-9: projects not shipped; single README	C
+ext/embedded-systems-programming-course	readings	1	0	1	0	0	0	skip		owner N-9: readings not shipped; single README	C
+ext/embedded-systems-programming-course	sources	1	0	1	0	0	0	metadata		single README index of sources; no independent knowledge	C
+ext/embedded-systems-programming-course	templates	1	0	1	0	0	0	skip		skip: template (lab-report-template.md); lab taxonomy removed (N-9)	C
+ext/extrasensory-course	.	6	2	4	0	0	0	cited		v1 dossier maps/courses/extrasensory.md cites README	C
+ext/extrasensory-course	docs	42	5	34	0	0	3	metadata		sensitive: metadata only (docs/reviews incl. student-journey reviews; 3 sensitive files, rest course-review docs)	C
+ext/extrasensory-course	knowledge	446	15	350	78	1	2	metadata		knowledge/research = 216 third-party papers (copyrighted corpus); videos/ media + practices.tsv; sensitive subtree (dream diary, student analysis) never opened	C
+ext/extrasensory-course	modules	272	0	267	0	5	0	cited		v1 dossier maps/courses/extrasensory.md (99 lines) covers modules; 267 text files, lesson-level not in v1	C
+ext/extrasensory-course	reports	480	1	465	0	14	0	metadata		generated agent-run reports (465 text) - metadata only	C
+ext/extrasensory-course	threads	2	0	2	0	0	0	metadata		generated thread files (2)	C
+ext/finsler-geometry-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/finsler-geometry.md cites README/course.yaml of this repo	C
+ext/finsler-geometry-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/finsler-geometry-course	knowledge	13	2	11	0	0	0	cited		v1 dossier maps/courses/finsler-geometry.md cites knowledge refs; file-level cited 6/13	C
+ext/finsler-geometry-course	modules	36	1	35	0	0	0	cited		v1 dossier maps/courses/finsler-geometry.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/kazpatent	.	7	0	6	0	1	0	metadata	-	metadata: code repo (Kazpatent tracker CLI, Python; README); tooling-class, not memory per policy	B
+ext/kazpatent	docs	3	0	3	0	0	0	metadata	-	metadata: 3 tool docs	B
+ext/kazpatent	prompts	1	0	1	0	0	0	skip	-	skip: LLM prompt for the tool	B
+ext/kazpatent	scripts	9	0	9	0	0	0	metadata	-	metadata: 9 scripts (code)	B
+ext/kazpatent	src	55	2	53	0	0	0	metadata	-	metadata: 55 source files (code)	B
+ext/kazpatent	tests	3	0	3	0	0	0	metadata	-	metadata: 3 test files (code)	B
+ext/lucid-dreams-course	.	5	1	4	0	0	0	cited		v1 dossier maps/courses/lucid-dreams.md cites README/course.yaml of this repo	C
+ext/lucid-dreams-course	.asrp	11	1	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/lucid-dreams-course	docs	1	0	1	0	0	0	cited		v1 maps/courses/lucid-dreams.md (single file already cited)	C
+ext/lucid-dreams-course	knowledge	231	8	174	23	1	25	metadata		sensitive: metadata only. knowledge/platform-snapshot = platform DB export incl. student homework tables; knowledge/research = third-party paper PDFs (copyrighted corpus). Not opened	C
+ext/lucid-dreams-course	modules	27	0	27	0	0	0	cited		v1 dossier maps/courses/lucid-dreams.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/microelectronics-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/microelectronics.md cites README/course.yaml of this repo	C
+ext/microelectronics-course	.asrp	11	2	9	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/microelectronics-course	knowledge	12	3	9	0	0	0	cited		v1 dossier maps/courses/microelectronics.md cites knowledge refs; file-level cited 4/12	C
+ext/microelectronics-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/microelectronics.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/robotics-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/robotics.md cites README/course.yaml of this repo	C
+ext/robotics-course	.asrp	11	1	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/robotics-course	knowledge	12	3	9	0	0	0	cited		v1 dossier maps/courses/robotics.md cites knowledge refs; file-level cited 3/12	C
+ext/robotics-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/robotics.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/rtos-embedded-os-course	.	5	1	4	0	0	0	cited		v1 dossier maps/courses/rtos-embedded-os.md cites README/course.yaml of this repo	C
+ext/rtos-embedded-os-course	.asrp	11	1	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/rtos-embedded-os-course	knowledge	12	3	9	0	0	0	cited		v1 dossier maps/courses/rtos-embedded-os.md cites knowledge refs; file-level cited 3/12	C
+ext/rtos-embedded-os-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/rtos-embedded-os.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/security-ssh-debugging-course	.	5	0	5	0	0	0	cited		v1 dossier maps/courses/security-ssh-debugging.md cites README/course.yaml of this repo	C
+ext/security-ssh-debugging-course	.asrp	11	1	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/security-ssh-debugging-course	knowledge	12	2	10	0	0	0	cited		v1 dossier maps/courses/security-ssh-debugging.md cites knowledge refs; file-level cited 3/12	C
+ext/security-ssh-debugging-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/security-ssh-debugging.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/tarot-course	.	5	2	3	0	0	0	cited		v1 dossier maps/courses/tarot.md cites README/course.yaml of this repo	C
+ext/tarot-course	.asrp	11	1	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp; classified once in ext/ai-agents-course/.asrp)	C
+ext/tarot-course	knowledge	131	6	125	0	0	0	metadata		sensitive: metadata only. knowledge/platform-snapshot = platform DB export incl. student homework tables; knowledge/research = third-party paper PDFs (copyrighted corpus). Not opened	C
+ext/tarot-course	modules	36	0	36	0	0	0	cited		v1 dossier maps/courses/tarot.md covers module structure; lesson-level text not in v1 (see gaps)	C
+ext/uap-reverse-engineering-course	.	10	4	6	0	0	0	cited		v1 dossier maps/courses/uap-reverse-engineering.md cites SYLLABUS/README	C
+ext/uap-reverse-engineering-course	.asrp	12	2	10	0	0	0	skip		skip: template duplicate (CourseKit .asrp)	C
+ext/uap-reverse-engineering-course	.opencode	57	4	52	0	0	1	metadata		AI-agent tooling prompts (.opencode/agent/*, 56 text) - metadata only; student-psychologist.md is sensitive, not opened	C
+ext/uap-reverse-engineering-course	agents	3	1	2	0	0	0	cited		v1 entity maps/entities/uap-course-agent-team.md	C
+ext/uap-reverse-engineering-course	assignments	1	0	1	0	0	0	skip		owner N-9: assignments not shipped; single README	C
+ext/uap-reverse-engineering-course	docs	48	5	43	0	0	0	home	open-question,claim	projects/course-uap-reverse-engineering (review/audit docs, 32 files under docs/reviews; only 5/48 cited)	C
+ext/uap-reverse-engineering-course	exams	1	0	1	0	0	0	skip		owner N-9: exams not a separate entity; already cited in v1 (single README)	C
+ext/uap-reverse-engineering-course	knowledge	31	3	28	0	0	0	cited		v1 dossier maps/courses/uap-reverse-engineering.md; file-level cited 6/31	C
+ext/uap-reverse-engineering-course	labs	18	0	18	0	0	0	skip		owner N-9: labs not shipped (18 files in repo; content gap flagged)	C
+ext/uap-reverse-engineering-course	lectures	9	0	9	0	0	0	skip		owner N-9: lectures not shipped (9 files in repo; content gap flagged)	C
+ext/uap-reverse-engineering-course	modules	47	0	47	0	0	0	cited		v1 dossier maps/courses/uap-reverse-engineering.md covers 6-module syllabus; lesson-level not in v1	C
+ext/uap-reverse-engineering-course	projects	1	0	1	0	0	0	skip		owner N-9: projects not shipped; single README	C
+ext/uap-reverse-engineering-course	readings	1	0	1	0	0	0	skip		owner N-9: readings not shipped; single README	C
+ext/uap-reverse-engineering-course	sources	5	0	4	1	0	0	metadata		third-party HAL5 talk PDF + transcript txt + source note; not opened	C
+ext/uap-reverse-engineering-course	tools	3	1	2	0	0	0	metadata		code: tools/ingest pipeline	C
+sources/commerce-hub	.	3	1	2	0	0	0	cited		harvest ecosystem-web covers commerce-hub README; nested client repos (none in registry) = skip: client	E
+sources/commerce-hub	documents	4	3	0	1	0	0	home	product,plan,claim	projects/body-food-system: BFS v1.6/v1.8 PDFs + Vision doc (binaries not opened); v1 has only entity body-food-system.md; owner: which version is canonical	E
+sources/courses-hub	.	6	2	4	0	0	0	cited		v1 README/metadata cited (2 of 6); config files (.pre-commit, .gitignore, .gitmodules) skip	C
+sources/courses-hub	docs	14	8	6	0	0	0	home	decision,open-question,method	decisions/course-format-owner-notes (OWNER_NOTES_RECONCILIATION N-1..N-13 owner rulings; N-10 fork OPEN; MIGRATION_COST; census/*; reviews/2026-09-07-cli-review)	C
+sources/courses-hub	poc	46	0	46	0	0	0	metadata		code: course-lint poc (44 text: python, tests, fixtures) + AUDIT.md/SPEC-NOTES.md design notes (candidate method source)	C
+sources/courses-hub	scripts	1	0	1	0	0	0	metadata		code: validate-changed-courses.sh	C
+sources/ecosystem-map	.	8	2	6	0	0	0	cited		README(.ru) + whitepaper/graph harvested; CHANGELOG 2026-04-28 entry = timeline (not harvested, minor)	E
+sources/ecosystem-map	.asrp	1	0	1	0	0	0	metadata		project.yaml repo metadata	E
+sources/ecosystem-map	archive	4	0	4	0	0	0	skip		superseded snapshot (pre-marketing-update 2026-11-17); live docs/ are canon	E
+sources/ecosystem-map	assets	17	0	0	0	17	0	metadata		banner/diagram images (auto)	E
+sources/ecosystem-map	docs	85	25	60	0	0	0	home	claim,money,plan,event	company.md (self-portrait claims, each to verify) + flows/media-to-school-to-journal (ECOSYSTEM.md:19); 13 pages with Evidence-status tables (NOT VERIFIED rows 0-15/page); v1 harvested only README	E
+sources/ecosystem-map	graph	12	4	8	0	0	0	cited		MONEY_FLOW + graph README harvested; claims-ledger C4-C7	E
+sources/ecosystem-map	tests	1	0	1	0	0	0	metadata		test code	E
+sources/ecosystem-map	tools	14	2	12	0	0	0	metadata		build/verify scripts	E
+sources/ecosystem-map	whitepaper	2	0	2	0	0	0	cited		whitepaper README harvested (ecosystem-web)	E
+sources/knowledge/arcanum12th-documents	.	4	2	2	0	0	0	cited		v1 maps/articles/school.md + README passport	C
+sources/knowledge/arcanum12th-documents	documents	1411	1055	135	0	217	4	cited		all 69 article dirs slugs cited in maps/articles/school.md (grep); images bulk and 4 sensitive metadata.yaml not opened	C
+sources/knowledge/arcanum12th-documents	topics	8	1	7	0	0	0	skip		skip: duplicate navigation index of the cited article set (8 topic lists)	C
+sources/knowledge/av-archive	.	3	1	2	0	0	0	metadata		sensitive: n/a; stub spec only, AV bytes not in repo (only known copy is asrp.tech-backup/media, outside memory)	E
+sources/knowledge/books	.	3	2	1	0	0	0	cited		book shelf spec stub; Litres / US Copyright TXu002122428 already in v1 identifiers/tarot cluster (13 hits)	E
+sources/knowledge/brand	.	5	2	3	0	0	0	metadata		brand ToR + brand-system.md, which is titled 'Arcanum12th - Brand System' though README says ASRP brand (gap G3)	E
+sources/knowledge/brand	logos	9	1	2	0	6	0	metadata		logo binaries	E
+sources/knowledge/brand	tokens	3	0	1	0	2	0	metadata		design tokens (css/json)	E
+sources/knowledge/media-documents	.	4	2	2	0	0	0	cited		hub README/metadata; harvested media-documents.json	E
+sources/knowledge/media-documents	documents	182	120	56	0	0	6	home	person,event,claim,era,flow,concept,fact	flows/media-to-school-to-journal; people/<interviewees>; timeline (2023 LD-only -> 2024-25 deep-tech); v1 cites all 29 (maps/articles/media.md) but dates and journal/school flows unlinked; path-of-knowledge-... subdir flagged sensitive: NOT opened, excluded	E
+sources/knowledge/media-documents	topics	10	0	10	0	0	0	cited		topic groups already mirrored in maps/articles/media.md	E
+sources/knowledge/presentations	.	3	2	1	0	0	0	cited		README harvested	E
+sources/knowledge/presentations	agents	1	0	1	0	0	0	skip		portable agent prompt; its rules restated in brand/ and prompts/	E
+sources/knowledge/presentations	assets	7	0	2	0	5	0	metadata		logo PNG/SVG	E
+sources/knowledge/presentations	brand	1	0	1	0	0	0	home	speech-rule	rules/speech-status-language: status vocabulary (use suggests/preliminary/requires validation; avoid proves/guarantees/cures/breakthrough); not in v1	E
+sources/knowledge/presentations	notes	3	1	2	0	0	0	cited		session/generation summaries harvested	E
+sources/knowledge/presentations	outputs	72	1	1	36	34	0	metadata		generated: 34 PPTX + 34 ndjson + 2 PDF = deck family 01-17 (EN/RU); derived from sources; role only; owner: canonical deck versions	E
+sources/knowledge/presentations	plans	1	1	0	0	0	0	cited		presentation-roadmap harvested	E
+sources/knowledge/presentations	prompts	3	2	1	0	0	0	home	speech-rule,plan	rules/speech-status-language (Do not invent / Needs Verification rules); deck-run-queue.md per-deck framing not in v1	E
+sources/knowledge/presentations	qa	36	0	1	0	35	0	metadata		contact-sheet images	E
+sources/knowledge/presentations	sources	1	0	1	0	0	0	cited		source-map harvested	E
+sources/knowledge/presentations	tools	3	0	1	0	2	0	metadata		generator scripts (.mjs)	E
+sources/legal/contracts/asrp	.	4	1	3	0	0	0	metadata	-	metadata: metadata.yaml + .gitignore	B
+sources/legal/contracts/asrp	assets	1	0	0	0	1	0	metadata	-	metadata: logo image	B
+sources/legal/contracts/asrp	deals	92	10	36	46	0	0	home	money,legal-entity,plan,decision	projects/hfas-agro-royalty-deals (offers, tariffs, acceptance acts for 4 HFAS royalty deals + _profit-projection); counterparty IDNO, signatories, contacts not quoted; commerce.md:111 covers only the table	B
+sources/legal/contracts/asrp	schemes	2	0	1	1	0	0	home	method,flow	flows/hfas-process-scheme (process-scheme.tex source readable; PDF not opened)	B
+sources/legal/contracts/asrp	templates	1	0	1	0	0	0	skip	-	skip: LaTeX preamble boilerplate	B
+sources/legal/corporate	.	3	2	1	0	0	0	cited	-	cited: materials/identifiers.md; maps/clusters/science.md; corporate README (20 cites)	B
+sources/legal/corporate	copyrights	4	4	0	0	0	0	cited	-	cited: materials/identifiers.md US Copyright section; TXu002114560/TXu002122428/VAu001586295 found in maps	B
+sources/legal/corporate	entities	6	6	0	0	0	0	cited	-	cited: maps/entities/asrp-llc-florida, asrp-uk-entity, asrp-too-pnir-kazakhstan	B
+sources/legal/corporate	licenses	1	1	0	0	0	0	cited	-	cited: maps/entities/kz-media-license	B
+sources/legal/corporate	ror	1	1	0	0	0	0	cited	-	cited: materials/identifiers.md (ROR)	B
+sources/legal/corporate	transparency-snapshots	1	0	1	0	0	0	metadata	-	metadata: single dated snapshot (content.md) of public registry pages	B
+sources/legal/grants	.	3	2	1	0	0	0	cited	-	cited: index.md + maps/clusters/rnd.md; repo is a spec-only stub (no application texts yet)	B
+sources/legal/patents-hub	.	4	1	3	0	0	0	cited	-	cited: materials/repositories.md:177-180; patents-hub passport	B
+sources/legal/patents-hub	patents	22	3	1	14	0	4	cited	-	cited: maps/patents/{axionetic,biophotonic,body-food,drift,fbhfs,gfs,inspira-x}.md; identifiers.md Kazpatent section; 4 EEG formula/description DOCX flagged sensitive (not opened); atlant/ subfolder empty (submodule not checked out)	B
+sources/partnerships-hub	.	4	2	2	0	0	0	cited		partnerships-registry.md covers hub; nested wirebee/osnova repos = skip: client (not registry rows)	E
+sources/press	.	6	2	4	0	0	0	cited		README + press harvested	E
+sources/press	.github	1	0	1	0	0	0	metadata		CI workflow	E
+sources/press	press-mentions	201	47	124	0	24	6	cited		29 index.json entries, each cited >=2x in v1 (maps/clusters/media.md); alimentation/ folder flagged sensitive: NOT opened	E
+sources/press	scripts	1	0	0	0	1	0	metadata		script (auto)	E
+sources/research-hub	.	5	2	3	0	0	0	cited		maps/home.md, maps/publication-lineage.md (top-level README/metadata/CLAUDE.md already mapped)	D2
+sources/research-hub	reports	56	26	10	1	17	2	cited		maps/publication-lineage.md (PDF chain rows 0-10); sensitive grivtsova figure data not opened	D2
+sources/research-hub/journal/documents	.	6	3	3	0	0	0	cited		maps/studies/asrp-science-journal.md	D2
+sources/research-hub/journal/documents	archive	1	1	0	0	0	0	skip		archive snapshot (pre-showcase), not canon	D2
+sources/research-hub/journal/documents	documents	31	15	2	5	9	0	cited		maps/publication-lineage.md rows 8-10 (inspira-x, reincarnation, chrono-regulatory); content.en.md is canon	D2
+sources/research-hub/journal/documents	guide	40	4	36	0	0	0	cited		maps/studies/asrp-science-journal.md (guide duplicates root docs)	D2
+sources/research-hub/journal/documents	tests	1	0	1	0	0	0	skip		tests	D2
+sources/research-hub/journal/documents	tools	10	4	6	0	0	0	metadata		code: journal build tools (tree.py, facts.py, verify_no_loss.py)	D2
+sources/research-hub/studies/asrp-drift	.	7	3	4	0	0	0	cited		maps/studies/asrp-drift.md	D2
+sources/research-hub/studies/asrp-drift	analysis	4	4	0	0	0	0	cited		maps/studies/asrp-drift.md (bci-technical-review, patent-kz-413554)	D2
+sources/research-hub/studies/asrp-drift	archive	1	1	0	0	0	0	skip		archive snapshot	D2
+sources/research-hub/studies/asrp-drift	catalog	1	0	1	0	0	0	cited		maps/studies/asrp-drift.md (source catalog)	D2
+sources/research-hub/studies/asrp-drift	diagrams	3	0	1	0	2	0	metadata		generated mermaid/diagram sources	D2
+sources/research-hub/studies/asrp-drift	graph	10	2	8	0	0	0	metadata		generated kumu JSON + build_blueprint.py; edges are registry-level	D2
+sources/research-hub/studies/asrp-drift	guide	36	2	34	0	0	0	cited		maps/studies/asrp-drift.md	D2
+sources/research-hub/studies/asrp-drift	intake	2	1	1	0	0	0	cited		maps/studies/asrp-drift.md	D2
+sources/research-hub/studies/asrp-drift	tests	1	0	1	0	0	0	skip		tests	D2
+sources/research-hub/studies/asrp-drift	tools	10	4	6	0	0	0	metadata		code	D2
+sources/research-hub/studies/axionetic-art	.	7	2	5	0	0	0	cited		maps/studies/axionetic-art.md	D2
+sources/research-hub/studies/axionetic-art	archive	2	1	1	0	0	0	skip		archive snapshot (pre-showcase README)	D2
+sources/research-hub/studies/axionetic-art	assets	35	0	30	0	1	4	metadata		images/brand assets; 4 sensitive files not opened	D2
+sources/research-hub/studies/axionetic-art	automation	14	0	14	0	0	0	metadata		code: codex-host runner scripts (tooling-class; v1 mentions codex only in axionetic map)	D2
+sources/research-hub/studies/axionetic-art	data	26	4	22	0	0	0	home	fact,event,patent,claim	facts/asrp-art-registries (PUBLIC_MENTIONS, PATENT_REGISTRY, PUBLICATION_RIGHTS, PROJECT_STATUS, BERNADOTTE_*); v1 cites 8 of 26 files; registries are the canonical facts layer for ASRP.art	D2
+sources/research-hub/studies/axionetic-art	docs	210	12	189	3	0	6	home	product,flow,concept,plan,decision,claim,speech-rule,legal-entity,era,method	projects/asrp-art; gaps: Artist Passport product spec (docs/product/ARTIST_PASSPORT.md:7), RIGHTS_MATRIX (docs/ip/RIGHTS_MATRIX.md:7-10), SCIENTIFIC_TERMINOLOGY_REFINEMENT (docs/SCIENTIFIC_TERMINOLOGY_REFINEMENT_EN_RU.md:6-34); 6 sensitive files not opened	D2
+sources/research-hub/studies/axionetic-art	guide	50	4	46	0	0	0	cited		maps/studies/axionetic-art.md (guide duplicates docs/README)	D2
+sources/research-hub/studies/axionetic-art	issues	2	0	2	0	0	0	home	product,decision	projects/asrp-art; ISSUE-001 platform architecture (v1 cites 1 of 2)	D2
+sources/research-hub/studies/axionetic-art	publications	2	0	2	0	0	0	cited		maps/studies/axionetic-art.md; journal PDFs chain in docs/history/PROJECT_HISTORY.md:22-35	D2
+sources/research-hub/studies/axionetic-art	reports	59	2	57	0	0	0	home	plan,decision,open-question,fact	projects/asrp-art; dated audit/status snapshots (only dated status claims; not canon)	D2
+sources/research-hub/studies/axionetic-art	schemas	17	0	1	0	0	16	metadata		sensitive: metadata only (16 of 17 files flagged; participant/artist record schemas)	D2
+sources/research-hub/studies/axionetic-art	src	8	1	6	0	1	0	metadata		code	D2
+sources/research-hub/studies/axionetic-art	tests	9	0	9	0	0	0	skip		tests	D2
+sources/research-hub/studies/axionetic-art	tools	36	4	30	0	2	0	metadata		code	D2
+sources/research-hub/studies/banchenko-dream-research	.	7	5	2	0	0	0	cited		maps/studies/banchenko-dream-research.md	D2
+sources/research-hub/studies/banchenko-dream-research	analysis	3	3	0	0	0	0	cited		maps/studies/banchenko-dream-research.md	D2
+sources/research-hub/studies/banchenko-dream-research	archive	1	1	0	0	0	0	skip		archive snapshot	D2
+sources/research-hub/studies/banchenko-dream-research	banchenko-market-economics	8	1	3	0	4	0	cited		maps/studies/banchenko-dream-research.md; maps/publication-lineage.md row 2	D2
+sources/research-hub/studies/banchenko-dream-research	dream-synchronization	15	2	5	0	8	0	cited		maps/studies/banchenko-dream-research.md; maps/publication-lineage.md row 3; dream records = sensitive (metadata only)	D2
+sources/research-hub/studies/banchenko-dream-research	graph	13	2	11	0	0	0	metadata		generated kumu JSON	D2
+sources/research-hub/studies/banchenko-dream-research	guide	56	4	52	0	0	0	cited		maps/studies/banchenko-dream-research.md	D2
+sources/research-hub/studies/banchenko-dream-research	intake	2	0	2	0	0	0	cited		maps/studies/banchenko-dream-research.md	D2
+sources/research-hub/studies/banchenko-dream-research	lucid-dreaming-induction	12	2	4	0	5	1	cited		maps/studies/banchenko-dream-research.md; maps/publication-lineage.md row 1; diary files sensitive (not opened)	D2
+sources/research-hub/studies/banchenko-dream-research	tests	1	0	1	0	0	0	skip		tests	D2
+sources/research-hub/studies/banchenko-dream-research	tools	10	3	7	0	0	0	metadata		code	D2
+sources/research-hub/studies/global-forecasting-system	.	8	4	4	0	0	0	cited		maps/studies/global-forecasting-system.md	D2
+sources/research-hub/studies/global-forecasting-system	TRACK_TEMPLATE	5	0	5	0	0	0	skip		boilerplate track template (README.md header is template comment)	D2
+sources/research-hub/studies/global-forecasting-system	analysis	4	3	1	0	0	0	cited		maps/studies/global-forecasting-system.md	D2
+sources/research-hub/studies/global-forecasting-system	archive	1	1	0	0	0	0	skip		archive snapshot (README_2026-11-19_pre-showcase.md)	D2
+sources/research-hub/studies/global-forecasting-system	dream-biosensor-pipeline	8	0	6	0	2	0	cited		maps/studies/global-forecasting-system.md (biosensor, 8 hits); dream records sensitive	D2
+sources/research-hub/studies/global-forecasting-system	ecosystem-reconciliation	48	15	30	0	3	0	cited		maps/studies/global-forecasting-system.md (Track 4); raw protocols are bulk	D2
+sources/research-hub/studies/global-forecasting-system	graph	7	2	5	0	0	0	metadata		generated kumu JSON	D2
+sources/research-hub/studies/global-forecasting-system	guide	44	4	40	0	0	0	cited		maps/studies/global-forecasting-system.md	D2
+sources/research-hub/studies/global-forecasting-system	intake	2	0	2	0	0	0	cited		maps/studies/global-forecasting-system.md	D2
+sources/research-hub/studies/global-forecasting-system	methodology-papers	12	4	4	0	4	0	cited		maps/publication-lineage.md rows 4 and 6	D2
+sources/research-hub/studies/global-forecasting-system	product-and-build	18	3	9	0	6	0	cited		maps/studies/global-forecasting-system.md	D2
+sources/research-hub/studies/global-forecasting-system	tests	1	0	1	0	0	0	skip		tests	D2
+sources/research-hub/studies/global-forecasting-system	tools	10	4	6	0	0	0	metadata		code	D2
+sources/research-hub/studies/gms	.	7	3	4	0	0	0	cited		maps/studies/gms.md	D2
+sources/research-hub/studies/gms	analysis	6	5	1	0	0	0	cited		maps/studies/gms.md	D2
+sources/research-hub/studies/gms	archive	1	1	0	0	0	0	skip		archive snapshot	D2
+sources/research-hub/studies/gms	catalog	1	0	1	0	0	0	cited		maps/studies/gms.md	D2
+sources/research-hub/studies/gms	diagrams	4	0	0	0	4	0	metadata		generated diagram sources	D2
+sources/research-hub/studies/gms	guide	40	1	39	0	0	0	cited		maps/studies/gms.md	D2
+sources/research-hub/studies/gms	intake	2	0	2	0	0	0	cited		maps/studies/gms.md	D2
+sources/research-hub/studies/gms	tests	2	0	2	0	0	0	skip		tests	D2
+sources/research-hub/studies/gms	tools	10	4	6	0	0	0	metadata		code	D2
+sources/research-hub/studies/hyperbolic-agricultural	.	4	1	3	0	0	0	cited		maps/studies/hyperbolic-agricultural.md (README EN/RU; RU mirror not re-read)	D1
+sources/research-hub/studies/hyperbolic-agricultural	archive	1	1	0	0	0	0	skip		duplicate: pre-showcase README snapshot; current README.md is canonical	D1
+sources/research-hub/studies/hyperbolic-agricultural	charts	4	0	1	0	3	0	metadata		generated chart images only	D1
+sources/research-hub/studies/hyperbolic-agricultural	data	89	2	17	0	70	0	cited		maps/studies/hyperbolic-agricultural.md 'Данные и артефакты'; data/photos manifest + earlier-samples cited; photo/bulk files metadata only	D1
+sources/research-hub/studies/hyperbolic-agricultural	guide	46	1	45	0	0	0	cited		maps/studies/hyperbolic-agricultural.md (guide/EVIDENCE, PILOT, OPEN, ECOSYSTEM); RU mirrors not re-read	D1
+sources/research-hub/studies/hyperbolic-agricultural	protocols	2	1	1	0	0	0	cited		maps/studies/hyperbolic-agricultural.md (exp29 protocol 2026-06-29)	D1
+sources/research-hub/studies/hyperbolic-agricultural	reports	42	5	18	0	19	0	cited		maps/studies/hyperbolic-agricultural.md (2026-06-16..07-03 reports); reports/percipient_reports = participant session data, sensitive, not opened	D1
+sources/research-hub/studies/hyperbolic-agricultural	results	4	0	2	0	2	0	cited		maps/studies/hyperbolic-agricultural.md (results/llm_blind KEY + runs.json)	D1
+sources/research-hub/studies/hyperbolic-agricultural	scripts	3	1	2	0	0	0	cited		maps/studies/hyperbolic-agricultural.md (run_blind_panel.py protocol); see gaps GAP-3	D1
+sources/research-hub/studies/hyperbolic-agricultural	tests	1	0	1	0	0	0	metadata		code: test_no_loss.py	D1
+sources/research-hub/studies/hyperbolic-agricultural	tools	10	4	6	0	0	0	metadata		code: shared README/figure toolchain (svgkit.py identical in 5 studies); see gaps GAP-2	D1
+sources/research-hub/studies/hyperbolic-blood-plasma	.	5	2	3	0	0	0	cited		maps/studies/hyperbolic-blood-plasma.md; OSF_PREREGISTRATION.md (25 Jan 2026 vs donor log 24 Jan)	D1
+sources/research-hub/studies/hyperbolic-blood-plasma	ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS	47	2	13	0	32	0	skip		duplicate: nested copy of the study tree (README, charts, original_research); contains donor-level data, never opened	D1
+sources/research-hub/studies/hyperbolic-blood-plasma	archive	1	1	0	0	0	0	skip		duplicate: pre-showcase README snapshot	D1
+sources/research-hub/studies/hyperbolic-blood-plasma	guide	87	4	83	0	0	0	cited		maps/studies/hyperbolic-blood-plasma.md (guide/ECOSYSTEM, PUBLICATIONS, DESIGN); RU mirrors not re-read	D1
+sources/research-hub/studies/hyperbolic-blood-plasma	original_research	504	8	228	11	257	0	cited		maps/studies/hyperbolic-blood-plasma.md (reports 2026-02-25..03-14, scripts, results); data/ and processed/ = donor-level sensitive, never opened; charts metadata	D1
+sources/research-hub/studies/hyperbolic-blood-plasma	tests	1	0	1	0	0	0	metadata		code: test_no_loss.py	D1
+sources/research-hub/studies/hyperbolic-blood-plasma	tools	13	3	10	0	0	0	metadata		code: shared README/figure toolchain; see gaps GAP-2	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	.	5	1	4	0	0	0	cited		maps/studies/hyperbolic-daat-crystal.md (README EN/RU, .gitmodules)	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	agents	4	0	4	0	0	0	home	method,work	methods/ai-agent-roles (DAAT-CRYSTALLOGRAPHY-AGENT and materials-science agent specs; agent-ID roster shared with emitter WORK_LOG; GAP-4)	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	charts	5	0	1	0	4	0	metadata		generated chart images only	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	data	105	0	10	0	95	0	cited		maps/studies/hyperbolic-daat-crystal.md (data/ refs); crystal photo manifest + model JSON = metadata; exposure/baseline/post-exposure empty placeholders	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	docs	136	5	92	1	38	0	home	concept,claim,theory-anchor,method	projects/hyperbolic-daat-crystal (theory and evidence layer: ASSEMBLY_POINT, PENROSE bridge, INTEGRATED_MODEL, EVIDENCE_* were not read by v1; STATISTICAL_ANALYSIS_PLAN, MEASUREMENT_PROTOCOL partly cited); internal DSP docx not opened	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	drawings	1	0	1	0	0	0	skip		placeholder (.gitkeep only)	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	protocols	3	1	2	0	0	0	cited		maps/studies/hyperbolic-daat-crystal.md (protocols README: v1.3 registered, v2.0 amendment)	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	references	4	2	2	0	0	0	cited		maps/studies/hyperbolic-daat-crystal.md:79 (719 sources, 713 verified); sources.json 1 MB literature registry = metadata	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	reports	14	1	13	0	0	0	home	claim,fact,method	facts/daat-evidence-bases (reports/evidence/*.json: six topic evidence bases generated 2026-11-17 by ASRP evidence agent under UNIFIED_ASRP_STANDARD v6.1 with PubMed verification; reports/qa internal UX notes skip; GAP-5)	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	scripts	29	2	27	0	0	0	metadata		code: visuals/renders, randomize.py, power_analysis.py (study methods expressed as code; GAP-6)	D1
+sources/research-hub/studies/hyperbolic-daat-crystal	tools	8	0	8	0	0	0	metadata		code: crystal_agent CLI and MCP server	D1
+sources/research-hub/studies/hyperbolic-platform	.	7	4	3	0	0	0	cited		maps/studies/hyperbolic-platform.md; maps/threads/hyperbolic-family.md	D1
+sources/research-hub/studies/hyperbolic-platform	TRACK_TEMPLATE	5	0	5	0	0	0	skip		template for sub-studies	D1
+sources/research-hub/studies/hyperbolic-platform	analysis	5	5	0	0	0	0	cited		maps/studies/hyperbolic-platform.md; materials/relations-ledger.md (family-roadmap.md:50); family-roadmap plants/caviar rows = GAP-7	D1
+sources/research-hub/studies/hyperbolic-platform	archive	1	1	0	0	0	0	skip		duplicate: pre-showcase README snapshot	D1
+sources/research-hub/studies/hyperbolic-platform	catalog	1	0	1	0	0	0	cited		family-index.md navigation aid (maps/studies/hyperbolic-platform.md)	D1
+sources/research-hub/studies/hyperbolic-platform	diagrams	3	0	1	0	2	0	metadata		diagram images and source	D1
+sources/research-hub/studies/hyperbolic-platform	graph	5	1	4	0	0	0	cited		materials/relations-ledger.md (studies-hyperbolic-core); kumu JSON and fragments = generated metadata	D1
+sources/research-hub/studies/hyperbolic-platform	guide	37	1	36	0	0	0	cited		maps/studies/hyperbolic-platform.md (guide/PATENT, FAMILY, THEORY, EVIDENCE, OPEN); RU mirrors not re-read	D1
+sources/research-hub/studies/hyperbolic-platform	intake	2	0	2	0	0	0	cited		hyperbolic-platform-data-pack.md (maps/studies/hyperbolic-platform.md); fable-brief.md internal architect brief, 2 lines read	D1
+sources/research-hub/studies/hyperbolic-platform	tests	1	0	1	0	0	0	metadata		code	D1
+sources/research-hub/studies/hyperbolic-platform	tools	10	4	6	0	0	0	metadata		code: shared README/figure toolchain; see gaps GAP-2	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	.	5	2	3	0	0	0	cited		maps/studies/hyperbolic-saccharomyces.md (README, OSF_PREREGISTRATION.md)	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	archive	1	1	0	0	0	0	cited		maps/studies/hyperbolic-saccharomyces.md (pre-showcase README with earlier plan timeline)	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	charts	5	0	1	0	4	0	metadata		generated chart images only	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	data	2005	0	34	0	1971	0	cited		maps/studies/hyperbolic-saccharomyces.md (17 refs); 1971 photo/bulk files = metadata	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	en	1	0	1	0	0	0	skip		duplicate: EN mirror of root README	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	guide	58	3	55	0	0	0	cited		maps/studies/hyperbolic-saccharomyces.md (13 refs); RU mirrors not re-read	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	protocols	1	0	1	0	0	0	skip		empty placeholder; protocol lives in reports/experiment_protocol_en.md	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	reports	11	2	4	0	5	0	cited		maps/studies/hyperbolic-saccharomyces.md (2026-06-09 density analysis, experiment protocol EN); RU not re-read	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	results	11	1	9	0	1	0	cited		maps/studies/hyperbolic-saccharomyces.md (cv_analysis, llm_blind, llm_full); see GAP-3	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	ru	1	0	1	0	0	0	skip		duplicate: RU mirror of root README	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	scripts	12	1	11	0	0	0	metadata		code: cv_analysis and llm_analysis providers; lineage in GAP-1	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	tests	1	0	1	0	0	0	metadata		code	D1
+sources/research-hub/studies/hyperbolic-saccharomyces	tools	10	4	6	0	0	0	metadata		code: shared README/figure toolchain; see GAP-2	D1
+sources/research-hub/studies/inspira-x	.	7	4	3	0	0	0	cited		maps/studies/inspira-x.md	D2
+sources/research-hub/studies/inspira-x	analysis	1	1	0	0	0	0	cited		maps/studies/inspira-x.md	D2
+sources/research-hub/studies/inspira-x	archive	1	1	0	0	0	0	skip		archive snapshot	D2
+sources/research-hub/studies/inspira-x	clinical-validation	4	2	2	0	0	0	cited		maps/studies/inspira-x.md; maps/entities/pub-inspira-x-validation.md	D2
+sources/research-hub/studies/inspira-x	guide	42	3	39	0	0	0	cited		maps/studies/inspira-x.md	D2
+sources/research-hub/studies/inspira-x	intake	2	0	2	0	0	0	cited		maps/studies/inspira-x.md	D2
+sources/research-hub/studies/inspira-x	product-and-hardware	9	3	4	0	2	0	cited		maps/studies/inspira-x.md (roadmap, IP)	D2
+sources/research-hub/studies/inspira-x	tests	1	0	1	0	0	0	skip		tests	D2
+sources/research-hub/studies/inspira-x	tools	10	4	6	0	0	0	metadata		code	D2
+sources/research-hub/studies/qtdsa	.	4	0	4	0	0	0	cited		maps/studies/qtdsa.md	D2
+sources/research-hub/studies/qtdsa	archive	1	1	0	0	0	0	skip		archive snapshot	D2
+sources/research-hub/studies/qtdsa	guide	14	1	13	0	0	0	cited		maps/studies/qtdsa.md (ECOSYSTEM/EVIDENCE/STUDY); design-stage, no measurements	D2
+sources/research-hub/studies/qtdsa	tests	1	0	1	0	0	0	skip		tests	D2
+sources/research-hub/studies/qtdsa	tools	5	2	3	0	0	0	metadata		code	D2
+sources/research-hub/studies/uap-reverse-engineering	.	4	1	3	0	0	0	cited		maps/studies/uap-reverse-engineering.md	D2
+sources/research-hub/studies/uap-reverse-engineering	analysis	5	2	3	0	0	0	cited		maps/studies/uap-reverse-engineering.md	D2
+sources/research-hub/studies/uap-reverse-engineering	archive	1	1	0	0	0	0	skip		archive snapshot	D2
+sources/research-hub/studies/uap-reverse-engineering	bob-lazar-archive	79	2	65	0	12	0	home	event,claim,fact	projects/uap-reverse-engineering (Track 2); v1 cites 2 of 79 files, reads README/topicals only (maps/studies/uap-reverse-engineering.md:210)	D2
+sources/research-hub/studies/uap-reverse-engineering	charts	29	0	11	0	18	0	metadata		generated charts/data	D2
+sources/research-hub/studies/uap-reverse-engineering	chernobrov-archive	133	2	121	0	10	0	home	claim,fact,work,event	projects/uap-reverse-engineering (Track 3); v1 cites 9 of 133; analysis/topical + catalog read by grep only (maps/studies/uap-reverse-engineering.md:210)	D2
+sources/research-hub/studies/uap-reverse-engineering	corporate-economic-analysis	63	0	45	0	18	0	home	money,legal-entity,claim	facts/uap-corporate-economic-analysis (Track 7); v1 cites 2 of 63	D2
+sources/research-hub/studies/uap-reverse-engineering	data	27	0	12	0	15	0	metadata		data files; only existence/size matter	D2
+sources/research-hub/studies/uap-reverse-engineering	docs	1	0	1	0	0	0	skip		empty directory	D2
+sources/research-hub/studies/uap-reverse-engineering	dubna-element-115-analysis	41	0	23	0	18	0	home	fact,claim,event	facts/uap-dubna-element-115 (Track 8); v1 cites 2 of 41	D2
+sources/research-hub/studies/uap-reverse-engineering	experiments	3	1	2	0	0	0	metadata		sensitive: percipient protocols (ECP, security level RESTRICTED, experiments/protocol_ecp.md:14); not inventoried	D2
+sources/research-hub/studies/uap-reverse-engineering	gershtein-archive	263	0	248	3	12	0	home	work,claim,event	projects/uap-reverse-engineering (Track 10); v1 read only README + synthesis (maps/studies/uap-reverse-engineering.md:210); SUMMARY.md = collection provenance	D2
+sources/research-hub/studies/uap-reverse-engineering	graph	19	4	15	0	0	0	cited		threads/uap-graph-only-edges (graph-only edges); kumu JSON not re-read	D2
+sources/research-hub/studies/uap-reverse-engineering	guide	69	2	67	0	0	0	cited		maps/studies/uap-reverse-engineering.md	D2
+sources/research-hub/studies/uap-reverse-engineering	hardware	1	0	1	0	0	0	skip		empty directory	D2
+sources/research-hub/studies/uap-reverse-engineering	mermaid	180	0	60	0	120	0	metadata		generated diagram sources	D2
+sources/research-hub/studies/uap-reverse-engineering	osint-intelligence-analysis	17	0	9	0	8	0	home	method,claim	projects/uap-reverse-engineering (method); person-level content not opened	D2
+sources/research-hub/studies/uap-reverse-engineering	people-analysis	31	0	21	0	10	0	metadata		sensitive: person-level dossiers; metadata only	D2
+sources/research-hub/studies/uap-reverse-engineering	pipeline	18	0	18	0	0	0	metadata		code (pipeline/run.py, stages)	D2
+sources/research-hub/studies/uap-reverse-engineering	reports	6	1	5	0	0	0	metadata		sensitive: percipient reports (reports/percipient_reports); ai_reports not opened	D2
+sources/research-hub/studies/uap-reverse-engineering	tests	1	0	1	0	0	0	skip		tests	D2
+sources/research-hub/studies/uap-reverse-engineering	tools	12	4	8	0	0	0	metadata		code	D2
+sources/research-hub/studies/uap-reverse-engineering	uap-scientific-publications	49	1	48	0	0	0	home	work,claim,fact	publications/uap-scientific (Track 9); v1 cites 2 of 49	D2
+sources/research-hub/studies/uap-reverse-engineering	war-gov-pursue-archive	550	0	534	0	16	0	home	event,claim,fact,era	timeline + facts/uap-pursue-corpus (Track 11); 1522 per-document claims in 222 files (analysis/per-document), verdict split README.md:163-170; v1 read README hub only (maps/studies/uap-reverse-engineering.md:210)	D2
+sources/website-content/arcanum12th	.	4	3	1	0	0	0	cited		v1 relations-ledger.md:68 cites migration-skipped.md:63 (unverified counters); README/metadata cited	C
+sources/website-content/arcanum12th	catalog	42	14	28	0	0	0	cited		v1 cites course cards (28 of 42 files); 14 card.ru.md ~ one per course (finsler card cites Dmitry Pavlov research)	C
+sources/website-content/arcanum12th	pages	6	6	0	0	0	0	cited		v1 cites landing/about pages (6 of 6)	C
+sources/website-content/media	.	4	3	1	0	0	0	cited		README + migration-skipped harvested	E
+sources/website-content/media	pages	9	9	0	0	0	0	cited		pages harvested (auto)	E
+sources/website-content/science	.	3	2	1	0	0	0	skip		stub: site yields no extractable content (2026-07-09 audit); journal text lives in research-hub/journal (other group)	E
+sources/website-content/tech	.	4	3	1	0	0	0	cited		README + migration-skipped harvested; /gfs-model 404 known	E
+sources/website-content/tech	pages	32	32	0	0	0	0	cited		11 pages harvested (auto)	E

@@ -3307,7 +3307,6 @@
   confidence: medium
   why: mentioned together in 11 files across 3 sources (npmi 0.48)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/neiry_research_workflow.md:78
   - sources/research-hub/studies/asrp-drift/README.md:198
   - sources/research-hub/studies/axionetic-art/README.md:343
   found_by: script:weave
@@ -3438,9 +3437,7 @@
   confidence: medium
   why: mentioned together in 103 files across 24 sources (npmi 0.28)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/neiry_research_workflow.md:78
   - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:3
-  - ext/ASRP_Legal_Entities_and_Contracts_Registry/counterparties/NEIRY/MESSAGE_TIMELINE.md:12
   found_by: script:weave
   found_at: '2026-11-20'
 - from: finsler-geometry

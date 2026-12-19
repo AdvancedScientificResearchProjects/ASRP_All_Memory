@@ -1,0 +1,17 @@
+entity: kazpatent-incoming-number
+visibility: internal
+facts:
+- id: kazpatent-incoming-number.definition
+  claim: Incoming number (вх. №) of a Kazpatent application is a pre-registration number (e.g. 399693, 412106, 413554, 380648,
+    'PCT 412362'); it is not a patent number and not the registration number 'YYYY/NNNN.1'.
+  status: stated
+  source: v1:materials/glossary.md:59
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: An 'incoming number' is a pre-registration reference, not a patent number.
+  say_ru: «Входящий номер» — допрегистрационный номер заявки, не номер патента.
+  supersedes: null
+  origin: v1:materials/glossary.md:59
+  note: self-description
+  visibility: internal

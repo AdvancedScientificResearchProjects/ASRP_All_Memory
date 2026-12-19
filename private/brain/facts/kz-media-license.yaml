@@ -1,0 +1,17 @@
+entity: kz-media-license
+visibility: internal
+facts:
+- id: kz-media-license.number
+  claim: The Kazakhstan media licence number is KZ20VPY00087939, issued 2024-02-21 (relates to asrp.media).
+  status: proven
+  source: sources/legal/corporate/README.md:106
+  as_of: '2024-02-21'
+  checked: '2026-11-20'
+  external: ok
+  say_en: ASRP holds Kazakhstan media licence KZ20VPY00087939 (issued 2024-02-21).
+  say_ru: Медиа-лицензия Казахстана KZ20VPY00087939 выдана 2024-02-21.
+  supersedes: null
+  origin: v1:materials/identifiers.md:30 ; v1:materials/chronology.md:41
+  verified_by: provenance-auditor
+  note: merged duplicate kz-media-license.issued-2024-02-21 (one home)
+  visibility: closed

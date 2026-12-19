@@ -1,0 +1,51 @@
+entity: osnova-gmbh
+visibility: internal
+facts:
+- id: osnova-gmbh.partner-collaborations-page
+  claim: OSNOVA GmbH (contract cooperation) is listed as a partner on the collaborations page; repo docs 'osnova-contract-docs'
+    (contracts, governance, records, reference, templates, OSNOVA_ARCHIVE) are mounted as a submodule in sources/partnerships-hub/.
+  status: stated
+  source: sources/website-content/tech/pages/collaborations/content.en.md:33
+  also:
+  - v1:materials/partnerships-registry.md:20
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: caveat
+  say_en: OSNOVA GmbH is listed as a collaboration partner on the ASRP site.
+  say_ru: OSNOVA GmbH указана как партнёр на сайте ASRP.
+  supersedes: null
+  origin: v1:materials/partnerships-registry.md:29
+  verified_by: provenance-auditor
+  visibility: closed
+- id: osnova-gmbh.repo-osnova
+  claim: 'GitHub repository AdvancedScientificResearchProjects/osnova (private; role: партнёр (см. partnerships-registry);
+    language TypeScript; last push 2026-10-01) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/osnova
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:263
+  also:
+  - v1:materials/repositories.json:2267
+  verified_by: provenance-auditor
+  visibility: closed
+- id: osnova-gmbh.repo-osnova-contract-docs
+  claim: 'GitHub repository AdvancedScientificResearchProjects/osnova-contract-docs (private; role: партнёр (см. partnerships-registry);
+    language HTML; last push 2026-10-09) belongs to this entity. Connected to memory at sources/partnerships-hub/partnerships/osnova/contract-docs.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/osnova-contract-docs
+  as_of: '2026-11-19'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:264
+  also:
+  - v1:materials/repositories.json:2277
+  verified_by: provenance-auditor
+  visibility: closed

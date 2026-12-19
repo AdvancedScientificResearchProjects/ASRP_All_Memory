@@ -1,0 +1,17 @@
+entity: study-hub
+visibility: internal
+facts:
+- id: study-hub.definition
+  claim: 'study hub: a study repo in its role of hub-projection into which analysis/ecosystem-relations.md is transferred;
+    6 of 14 study repos have such a hub file (hyperbolic-platform, asrp-drift, inspira-x, gms, banchenko-dream-research, global-forecasting-system)
+    + 4 drafts in memory (maps/hub-drafts/README.md).'
+  status: stated
+  source: v1:materials/glossary.md:94
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal term for a study repo acting as a hub.
+  say_ru: 'Внутренний термин: study-репо в роли хаба.'
+  supersedes: null
+  origin: v1:materials/glossary.md:94
+  visibility: internal

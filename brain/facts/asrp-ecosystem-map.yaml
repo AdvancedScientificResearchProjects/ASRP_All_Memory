@@ -86,6 +86,7 @@ facts:
   supersedes: null
   origin: fill:G5
   verified_by: provenance-auditor
+  amount_public: true
 - id: asrp-ecosystem-map.accreditation-framing
   claim: The map lists DARPA BAA proposal-portal access (2025-09-16) under 'Accreditations & Credentials'; it is submission
     access, and ASRP's three 2026 DARPA abstracts were rejected.
@@ -709,6 +710,7 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  amount_public: true
 - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
   claim: Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT peak
     under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the cocoa rise
@@ -751,6 +753,7 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  amount_public: true
 - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
   claim: 'The market pages grade their own outside figures rather than take them whole: company states are VERIFIED 109, SECONDARY
     17 and UNKNOWN 6; agency market sizes that differ up to 8.54 times are not used as a TAM; a GFI cost figure is counted

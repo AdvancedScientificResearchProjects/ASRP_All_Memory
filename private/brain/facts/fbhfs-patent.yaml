@@ -1,0 +1,251 @@
+entity: fbhfs-patent
+visibility: internal
+facts:
+- id: fbhfs-patent.number-and-filing
+  claim: 'KZ application 2025/1095.1 (FBHFS) was filed 2025-11-08 per the office letter (cabinet: 2025-11-07); no separate
+    incoming number in the corpus.'
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:68
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  as_of: '2025-11-08'
+  checked: '2026-11-19'
+  external: ok
+  say_en: FBHFS is a patent application KZ 2025/1095.1 (filed November 2025), not a granted patent.
+  say_ru: FBHFS — заявка KZ 2025/1095.1 (подана в ноябре 2025), не выданный патент.
+  supersedes: null
+  origin: v1:materials/identifiers.md:56
+  visibility: internal
+- id: fbhfs-patent.stage
+  claim: Formal examination passed 2026-03-18 (out. 2026-22270); substantive examination per cabinet 2026-07-14; attorney
+    requirement 2026-05-18.
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-03-18_PositiveResult_EN_RU.md:15
+  also:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:34
+  as_of: '2026-07-14'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: FBHFS passed formal examination (March 2026) and was at substantive examination as of July 2026.
+  say_ru: FBHFS прошла формальную экспертизу (март 2026); на июль 2026 — экспертиза по существу.
+  supersedes: null
+  origin: v1:materials/identifiers.md:56
+  visibility: internal
+- id: fbhfs-patent.applicants-three-cofounders
+  claim: Applicants are individuals — the three co-founders; the LLP is the correspondence address.
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:98
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The applicants are the inventors as individuals.
+  say_ru: Заявители — изобретатели как физлица.
+  supersedes: null
+  origin: v1:materials/identifiers.md:56
+  visibility: internal
+- id: fbhfs-patent.plasma-crystal-link-claimed
+  claim: 'STATED: the FBHFS base is ''DAAT Crystal + fashion + blood plasma''. The application text mentions none of DAAT,
+    clothing or blood plasma; the link is asserted only in the repo README/issue.'
+  status: stated
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:87
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: caveat
+  say_en: The application text itself does not mention blood plasma or crystals; the research connection is the applicants'
+    own claim.
+  say_ru: Текст заявки не упоминает плазму крови и кристаллы; связь — утверждение самих заявителей.
+  supersedes: null
+  origin: v1:materials/identifiers.md:56
+  visibility: internal
+- id: fbhfs-patent.filed-2025-11-08
+  claim: FBHFS application 2025/1095.1 filed 2025-11-08 per office documents; the cabinet shows 2025-11-07 (office letter
+    is more authoritative).
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:68
+  also:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:17
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  as_of: '2025-11-08'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The FBHFS application (2025/1095.1) was filed on 8 November 2025.
+  say_ru: Заявка FBHFS (2025/1095.1) подана 8 ноября 2025 г.
+  supersedes: null
+  origin: v1:materials/chronology.md:63
+  visibility: internal
+- id: fbhfs-patent.formal-exam-positive-2026-03-18
+  claim: '2025/1095.1: positive formal-examination result (no. 2026-22270) on 2026-03-18, then examination on the merits.'
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-03-18_PositiveResult_EN_RU.md:15
+  also:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:113
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:114
+  as_of: '2026-03-18'
+  checked: '2026-11-19'
+  external: ok
+  say_en: The FBHFS application passed formal examination on 18 March 2026 and moved to substantive examination.
+  say_ru: Заявка FBHFS прошла формальную экспертизу 18 марта 2026 г. и перешла к экспертизе по существу.
+  supersedes: null
+  origin: v1:materials/chronology.md:83
+  visibility: internal
+- id: fbhfs-patent.foreign-applicant-notice-2026-05-18
+  claim: '2026-05-18: Kazpatent notice requiring a Kazakhstan patent attorney be appointed (two of three applicants are foreign);
+    no deadline stated in the translation.'
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:14
+  also:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-05-18_ForeignApplicantNotice_EN_RU.md:87
+  as_of: '2026-05-18'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: the patent office has requested a local patent attorney for foreign applicants.'
+  say_ru: 'Внутреннее: ведомство потребовало назначить патентного поверенного РК для иностранных заявителей.'
+  supersedes: null
+  origin: v1:materials/chronology.md:92
+  visibility: internal
+- id: fbhfs-patent.summary-letter-2026-06-06
+  claim: About 2026-06-06 the applicant sent a summary letter on six applications (objection plus a question about transferring
+    rights to the TOO); no office reply in the corpus.
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:88
+  as_of: '2026-06-06'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: 'Internal: a reply to the patent office on the attorney requirement was sent in June 2026; no response is documented.'
+  say_ru: 'Внутреннее: в июне 2026 г. отправлен ответ ведомству по требованию о поверенном; ответ не задокументирован.'
+  supersedes: null
+  origin: v1:materials/chronology.md:93
+  visibility: internal
+- id: fbhfs-patent.repo-asrp-channel19-chocolate-neurocognitive-research
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Channel19_Chocolate_Neurocognitive_Research (private;
+    role: платформа H-поля; language Python; last push 2026-09-14) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Channel19_Chocolate_Neurocognitive_Research
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:136
+  also:
+  - v1:materials/repositories.json:1207
+  visibility: internal
+- id: fbhfs-patent.repo-asrp-d-g-ahmetov-toroidal-vortex-rings
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings (private; role: платформа
+    H-поля; last push 2026-11-10) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_D_G_Ahmetov_Toroidal_Vortex_Rings
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:137
+  also:
+  - v1:materials/repositories.json:1227
+  visibility: internal
+- id: fbhfs-patent.repo-asrp-hiperbolic-emitter-generator
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hiperbolic_Emitter_Generator (private; role: платформа
+    H-поля; last push 2026-11-17) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hiperbolic_Emitter_Generator
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:138
+  also:
+  - v1:materials/repositories.json:1267
+  visibility: internal
+- id: fbhfs-patent.repo-asrp-hyperbolic-field-platform-study
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study (private; role: платформа
+    H-поля; language Python; last push 2026-07-18) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:143
+  also:
+  - v1:materials/repositories.json:1317
+  visibility: internal
+- id: fbhfs-patent.repo-asrp-the-hypercomplexs-numbers-and-hyperbolic-fields
+  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields (private;
+    role: платформа H-поля; language HTML; last push 2026-11-11) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:145
+  also:
+  - v1:materials/repositories.json:1427
+  visibility: internal
+- id: fbhfs-patent.repo-crystal-oscillator
+  claim: 'GitHub repository AdvancedScientificResearchProjects/crystal-oscillator (private; role: платформа H-поля; last push
+    2026-02-03) belongs to this entity.'
+  status: proven
+  source: https://github.com/AdvancedScientificResearchProjects/crystal-oscillator
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: Internal repository; not public.
+  say_ru: Внутренний репозиторий; не публичный.
+  supersedes: null
+  origin: v1:materials/repositories.md:146
+  also:
+  - v1:materials/repositories.json:1737
+  visibility: internal
+- id: fbhfs-patent.definition
+  claim: 'FBHFS - Fractal Biomedical Hyperbolic Field System: title of Kazpatent application KZ 2025/1095.1 (an application,
+    not a granted patent); umbrella of the hyperbolic line.'
+  status: stated
+  source: v1:materials/glossary.md:64
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: ok
+  say_en: FBHFS is the title of a patent application, not a granted patent.
+  say_ru: FBHFS — название патентной заявки, не выданного патента.
+  supersedes: null
+  origin: v1:materials/glossary.md:64
+  note: self-description
+  visibility: internal
+- id: fbhfs-patent.filed-before-plasma-data
+  claim: FBHFS was filed 2025-11-08 (cabinet 2025-11-07), about 77 days before the first plasma session (2026-01-24), so the
+    application text predates all hyperbolic-field experiments.
+  status: proven
+  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  as_of: '2025-11-08'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The FBHFS application was filed before the plasma experiments began.
+  say_ru: Заявка FBHFS подана до начала экспериментов с плазмой.
+  supersedes: null
+  origin: sleep:B2
+  visibility: internal
+- id: fbhfs-patent.substantive-fee-2026-03-18
+  claim: '2026-03-18: substantive-examination fee 20,805.18 KZT paid (barcode 3901740).'
+  status: proven
+  source: ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:140
+  also:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/correspondence/CORRESPONDENCE_FLOW_EN_RU.md:156
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: The FBHFS substantive-examination fee was paid on 2026-03-18.
+  say_ru: Пошлина за экспертизу по существу FBHFS уплачена 2026-03-18.
+  supersedes: null
+  origin: v1:maps/patents/fbhfs.md:58
+  visibility: internal

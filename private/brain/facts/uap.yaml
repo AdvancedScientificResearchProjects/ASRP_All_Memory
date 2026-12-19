@@ -1,0 +1,20 @@
+entity: uap
+visibility: internal
+facts:
+- id: uap.dossier-inventory-2026-11-21
+  claim: 'The UAP dossier of 21 Nov 2026 inventories 52 UAP-related items of ASRP: 29 in or around the public study repository
+    (tracks, protocols, reports, graph, uncommitted literature base and graph layer, memory mirror), 3 course items, 12 school,
+    media, journal and website items, 2 funding and outreach items, and 6 crowdfunding items. The earliest is the 2021 school
+    article series; ASRP''s only own measurement is the April 2026 session and image test; no laboratory measurement, patent
+    or peer-reviewed UAP publication exists.'
+  status: proven
+  basis: ASRP document (agent inventory)
+  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/memory-wave-2026-11-21/uap-dossier.md:9
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: ASRP's UAP work is mostly archives, articles and drafts; its one own test is small and unmeasured in a laboratory.
+  say_ru: Работа ASRP по UAP — в основном архивы, статьи и черновики; единственный собственный тест мал и не подкреплён лабораторией.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal

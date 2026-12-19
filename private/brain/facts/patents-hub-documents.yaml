@@ -1,0 +1,78 @@
+entity: patents-hub-documents
+visibility: internal
+facts:
+- id: patents-hub-documents.k-corpus
+  claim: 'Knowledge corner patents-hub (standard 1.2, content hub): 25 document records, 300 findings (core 130, raw 170;
+    record status proven 199, stated 96, open 5; basis own-text 199, study-text 100, own-data 1), 111 sources (resolved 5,
+    probable 57, unresolved 49; 112 before merging duplicates), 6 run records.'
+  source: sources/legal/patents-hub/knowledge/manifest.yaml:4
+  say_en: 'Knowledge corner patents-hub (standard 1.2, content hub): 25 document records, 300 findings (core 130, raw 170;
+    record status proven 199, stated 96, open 5; basis own-text 199, study-text 100, own-data 1), 111 sources (resolved 5,
+    probable 57, unresolved 49; 112 before merging duplicates), 6 run records.'
+  say_ru: 'Уголок знаний patents-hub (стандарт 1.2, контент-хаб): записей документов 25, выводов 300 (ядро 130, сырьё 170;
+    статус записи proven 199, stated 96, open 5; основа own-text 199, study-text 100, own-data 1), источников 111 (опознано
+    5, вероятно 57, не опознано 49; до слияния дублей 112), записей прогонов 6.'
+  note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
+    and agent-verified (ADR-0006 D8).
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: internal
+- id: patents-hub-documents.k-evidence
+  claim: 'Findings of patents-hub by evidence level: E0 225, E1 75; core 130 by level E0 105, E1 25, by basis own-text 94,
+    study-text 35, own-data 1. In a content hub `proven` on own-text means only that the document says it.'
+  source: sources/legal/patents-hub/knowledge/README.md:1
+  say_en: 'Findings of patents-hub by evidence level: E0 225, E1 75; core 130 by level E0 105, E1 25, by basis own-text 94,
+    study-text 35, own-data 1. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы patents-hub по уровню опоры: E0 225, E1 75; ядро 130 по уровню E0 105, E1 25, по основе own-text 94, study-text
+    35, own-data 1. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: internal
+- id: patents-hub-documents.k-bridges
+  claim: 'Document records of patents-hub hold 78 links to research from 22 documents (relation same_topic 43, qualifies 20,
+    supports 10, hypothesis_source 4, explains 1; strength thematic 68, direct 10; target corners research-hub 61, inspira-x
+    5, asrp-drift 3, axionetic-art 3, global-forecasting-system 3, hyperbolic-emitter-programs 3); document records verified:
+    pending 25.'
+  source: sources/legal/patents-hub/knowledge/documents/b01-applications-json.yaml:1
+  say_en: 'Document records of patents-hub hold 78 links to research from 22 documents (relation same_topic 43, qualifies
+    20, supports 10, hypothesis_source 4, explains 1; strength thematic 68, direct 10; target corners research-hub 61, inspira-x
+    5, asrp-drift 3, axionetic-art 3, global-forecasting-system 3, hyperbolic-emitter-programs 3); document records verified:
+    pending 25.'
+  say_ru: 'Записи документов patents-hub содержат связей с исследованиями 78 из 22 документов (отношение same_topic 43, qualifies
+    20, supports 10, hypothesis_source 4, explains 1; сила thematic 68, direct 10; уголки-цели research-hub 61, inspira-x
+    5, asrp-drift 3, axionetic-art 3, global-forecasting-system 3, hyperbolic-emitter-programs 3); проверка записей документов:
+    pending 25.'
+  note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+    these record-level links stay in the corner.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: internal
+- id: patents-hub-documents.k-claims
+  claim: 'Hub claim registry of patents-hub: 25 claims; 24 passed the semantic check by a second agent, 1 failed and stay
+    open; memory holds 0 passing claims as facts and routes 24 to the owner (commerce, money, IP, legal, people).'
+  source: sources/legal/patents-hub/knowledge/claims.yaml:1
+  say_en: 'Hub claim registry of patents-hub: 25 claims; 24 passed the semantic check by a second agent, 1 failed and stay
+    open; memory holds 0 passing claims as facts and routes 24 to the owner (commerce, money, IP, legal, people).'
+  say_ru: 'Реестр утверждений хаба patents-hub: утверждений 25; смысловую проверку вторым агентом прошли 24, не прошли 1 (остаются
+    open); в памяти фактами — 0, владельцу — 24 (коммерция, деньги, ИС, юридическое, люди).'
+  note: Open (failed) claims are leads, not findings; they are never imported.
+  status: stated
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  supersedes: null
+  origin: agent:2026-12-09
+  visibility: internal

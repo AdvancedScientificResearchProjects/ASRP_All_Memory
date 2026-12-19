@@ -1,0 +1,16 @@
+entity: banchenko-technology-patent
+visibility: internal
+facts:
+- id: banchenko-technology-patent.no-number
+  claim: 'Banchenko-Technology Set has no application number and is not in the kazpatent table (type patent without ids):
+    either an early-stage application or mistyped; do not invent a number.'
+  status: open
+  source: v1:materials/identifiers.md:134
+  as_of: '2026-11-19'
+  checked: '2026-11-19'
+  external: 'no'
+  say_en: No application number is known for a Banchenko-Technology patent.
+  say_ru: Номера заявки на патент Banchenko-Technology нет.
+  supersedes: null
+  origin: v1:materials/identifiers.md:134
+  visibility: internal

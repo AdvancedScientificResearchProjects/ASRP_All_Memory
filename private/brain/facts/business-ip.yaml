@@ -1,0 +1,22 @@
+entity: business-ip
+visibility: internal
+facts:
+- id: business-ip.governance-risk
+  claim: 'Governance risk is documented from three directions: the corporate registry (3 of 4 US copyrights personal), the
+    repository inventory (all 7 Kazpatent repositories under the founder''s personal GitHub account) and the investor overview''s
+    own risk section (filings on a founder''s personal account; KZ holding not executed; rights chain to be formalized).'
+  status: stated
+  source: sources/legal/corporate/README.md:89
+  also:
+  - ext/asrp.investor-package/00-overview/overview.en.pdf:3
+  as_of: '2026-11-20'
+  checked: '2026-11-20'
+  external: 'no'
+  say_en: Ownership of ASRP intellectual property currently sits with individuals; this is a known risk.
+  say_ru: Права на IP ASRP сейчас у физлиц; это известный риск.
+  supersedes: null
+  origin: fill:G5
+  verified_by: provenance-auditor
+  note: 'Downgraded: cited lines show the copyright claimants (3 of 4 personal) and the investor overview risk section (p.3);
+    the claim that all 7 Kazpatent repos sit under the founder personal GitHub account is not shown at the cited lines.'
+  visibility: closed

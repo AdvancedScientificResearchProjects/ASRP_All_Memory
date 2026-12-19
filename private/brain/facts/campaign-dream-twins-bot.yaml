@@ -1,0 +1,56 @@
+entity: campaign-dream-twins-bot
+visibility: internal
+facts:
+- id: campaign-dream-twins-bot.stage-2026-11-20
+  claim: 'ASRP document (campaign card). "Same Night" would release the Arcanum12th dream-journal bot as a small public app
+    with opt-in matching of same-night dreams by text and a published chance baseline; stage: worked up (page, paste pack,
+    film), no date; nothing registered, submitted, published or paid. Whether the bot is deployed and how many users it has
+    is not confirmed.'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:4
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:5
+  - ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:2
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: We plan to release our 2023 dream-journal bot publicly, with matching off by default.
+  say_ru: Мы планируем публично выпустить бот-дневник снов 2023 года; сопоставление по умолчанию выключено.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: campaign-dream-twins-bot.code-gaps
+  claim: ASRP document (campaign card, from code reading 2026-11-20). No repository has full data deletion, diary export or
+    a per-dream matching switch; the code has a GFS button with "influence on stocks" and a "buy similar dreams" stub; no
+    version shows two people to each other.
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:24
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:25
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: Deletion, export and a matching switch are to be built before any public release.
+  say_ru: Удаление, экспорт и выключатель сопоставления нужно построить до публичного выпуска.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: campaign-dream-twins-bot.safe-claims
+  claim: 'Agent reading of memory facts. What "Same Night" can safely say: a dream-journal Telegram bot released in 2023 (first
+    commit 2023-07-18); matching in 2023 counted shared dream objects; the similarity model has no validation figure, so any
+    score must sit next to its chance rate. It should not say the bot forecasts, feeds GFS or knows what a dream means, and
+    should not give user numbers.'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:138
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/dream-twins-bot/README.md:23
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: A dream journal that can, if you switch it on, look for someone who dreamed something similar the same night.
+  say_ru: Дневник снов, который по вашему желанию ищет человека с похожим сном той же ночи.
+  supersedes: null
+  origin: agent:2026-11-21
+  note: Stated by the dreams-dossier agent from arcanum12th-bot.first-commit-2023-07-18, kapustin-dream-match-search.reuse-in-gfs-unconfirmed,
+    gfs.c9-no-routes.
+  visibility: internal

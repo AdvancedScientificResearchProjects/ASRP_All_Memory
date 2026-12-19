@@ -28,7 +28,7 @@ facts:
     interfaces'', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces
     matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section (pp. 35-45), then
     device-by-device cards of third-party consumer and research EEG products (among them Muse, NeuroPlay, an implant, OpenBCI,
-    Neiry, Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an Apple earphone-electrode
+    Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an Apple earphone-electrode
     patent application).'
   status: proven
   source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1

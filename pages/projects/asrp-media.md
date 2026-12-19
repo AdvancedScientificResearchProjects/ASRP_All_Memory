@@ -65,7 +65,7 @@ the 16 medical claims is supported. See [public claims](../flows/public-claims.m
 
 ## Built on
 - Interviews with external researchers and Banchenko; the bot and dream research [f:asrp-media.bot-cta-in-articles].
-- Social channels as cross-posts [f:instagram-asrp-media.crosspost] [f:private].
+- Social channels as cross-posts [f:instagram-asrp-media.crosspost].
 
 ## Leads to
 - School and bot (call-to-action) [f:asrp-media.bot-cta-in-articles]; school landing returns the favour [f:arcanum12th-education.landing-cross-promotes-media].

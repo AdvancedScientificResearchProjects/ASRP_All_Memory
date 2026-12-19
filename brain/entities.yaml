@@ -421,7 +421,6 @@
 - id: asrp-too-pnir-kazakhstan
   name: ASRP ТОО ПНИР (Kazakhstan)
   aliases:
-  - '240140033296'
   - ASRP ТОО
   - TOO PNIR
   - Передовые научно-исследовательские разработки
@@ -429,9 +428,7 @@
   kind: legal-entity
   v1_type: legal-entity
   status: unknown
-  ids:
-    bin: '240140033296'
-    registry_url: https://kyc.kz/search/bin/240140033296
+  ids: {}
   v1: maps/entities/asrp-too-pnir-kazakhstan.md
   v1_status: verified
   visibility: public
@@ -452,13 +449,11 @@
 - id: asrp-uk-entity
   name: ASRP UK entity (dissolved 2019)
   aliases:
-  - '11022831'
   - ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD
   kind: legal-entity
   v1_type: legal-entity
   status: unknown
-  ids:
-    registry_url: https://find-and-update.company-information.service.gov.uk/company/11022831
+  ids: {}
   v1: maps/entities/asrp-uk-entity.md
   v1_status: verified
   visibility: public
@@ -1671,7 +1666,7 @@
   note: Neurotechnology laboratory; cluster Rebis/NeuroSputnik/Strategy.
   visibility: public
 - id: nswc-ihd-outreach
-  name: NSWC IHD — Cardillo LinkedIn engagement
+  name: NSWC IHD — LinkedIn engagement
   kind: event
   v1_type: outreach
   direction: rnd
@@ -1691,16 +1686,8 @@
   v1: maps/entities/osf.md
   v1_status: verified
   visibility: public
-- id: ovsyannikova-banchenko-hypothesis-2026
-  name: '"The relationship between crystalline structures and biological systems: the…'
-  kind: work
-  direction: hyperbolic-field
-  status: active
-  since: '2026-01-11'
-  origin: sleep:B1
-  visibility: public
 - id: patrons
-  name: Patrons (≈$165k cumulative)
+  name: Patrons
   kind: organization
   v1_type: funding-source
   direction: commerce
@@ -2863,15 +2850,6 @@
   v1: maps/entities/tiktok-asrp-tech.md
   v1_status: verified
   visibility: public
-- id: tiktok-ovseannikova
-  name: TikTok @ovseannikova
-  kind: channel
-  v1_type: channel
-  direction: media
-  status: unknown
-  v1: maps/entities/tiktok-ovseannikova.md
-  v1_status: verified
-  visibility: public
 - id: time-as-medicine-article-2026
   name: '"Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education…'
   kind: work
@@ -3032,7 +3010,7 @@
   ids: {}
   since: null
   origin: v1:materials/partnerships-registry.md:32
-  note: Neuro-interface / cognitive analytics; co-mentioned with Neiry on the collaborations page; ingested 2026-07-14.
+  note: Neuro-interface / cognitive analytics; co-mentioned with another neurointerface maker on the collaborations page; ingested 2026-07-14.
   visibility: public
 - id: way-home-series
   name: How I found my way home (article series)

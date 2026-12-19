@@ -1,0 +1,3306 @@
+- from: techstars-founder-catalyst-2026
+  to: forge-tokyo-cohort-3-2026
+  kind: shared-date
+  weight: 0.5
+  confidence: medium
+  why: Techstars (announced 2026-09-17), Allosta (decision 2026-09-18) and Forge (announced 2026-09-25) outcomes fall in one
+    nine-day window, after IONS declined on 2026-08-07; the repo draws its gate rules from this cluster.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Techstars/OUTCOME_2026-09-17_PUBLIC_COHORT.md:9
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/Japan-Forge-TIB/OUTCOME_2026-09-25_PUBLIC_SELECTION.md:9
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
+  found_by: fill:G1
+  found_at: '2026-11-20'
+  fired: 0
+- from: neiry-referral-contract-2024
+  to: neiry-partnership-draft-2026
+  kind: lineage
+  weight: 0.55
+  confidence: medium
+  why: The 2026 partnership draft follows the 2024 paid referral with the same counterparty family (AO Neyrorevolyutsiya,
+    OOO Neiry); the 2026 draft is the unsigned next step.
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:6
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2026-0002/README.md:11
+  found_by: fill:G1
+  found_at: '2026-11-20'
+  fired: 0
+- from: pre-submission-gate
+  to: darpa-2026-abstracts
+  kind: lineage
+  weight: 0.6
+  confidence: medium
+  why: The gate was written from the post-mortem of three DARPA abstracts filed in four days without a second reviewer; its
+    first checklist rows name PA-485, PA-488 and PA-026 as the cases that taught them.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/docs/playbooks/PRE_SUBMISSION_GATE.md:3
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/docs/playbooks/PRE_SUBMISSION_GATE.md:18
+  found_by: fill:G1
+  found_at: '2026-11-20'
+  fired: 0
+- from: axionetic-patent
+  to: gfs-patent
+  kind: shared-date
+  weight: 0.567
+  confidence: medium
+  why: First filings nine days apart (2024-11-18 and 2024-11-27), both withdrawn in spring 2025 and refiled; likely one filing
+    workflow (same applicants, same formal-examination deadline problem), not documented as such.
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:36
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/catalog/identifiers.md:33
+  found_by: fill:G3
+  found_at: 2026-11-20
+  fired: 2
+  last_fired: '2026-11-20'
+- from: editorial-agents
+  to: asrp-media
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: The journalist-bot prompt file and README examples target documents/asrp.media articles, so the editorial AI may be
+    the intended production tool for the media archive.
+  evidence:
+  - ext/documents/README.md:120-127
+  found_by: fill:G4
+  found_at: 2026-11-20
+  fired: 0
+- from: grants-and-programs
+  to: patent-portfolio
+  kind: semantic
+  weight: 0.639
+  confidence: medium
+  why: 'The 2026 funding applications reuse the patent-application themes: DARPA PA-485 is FBHFS, PA-026 and the Techstars
+    entry are GFS, the Forge entry is Inspira-X; the patents are the only IP behind the asks, yet applicants differ (LLC for
+    grants, individuals for patents).'
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:4
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:11
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:12
+  found_by: fill:G5
+  found_at: '2026-11-20'
+  fired: 2
+  last_fired: '2026-11-20'
+- from: darpa-2026-abstracts
+  to: forge-tokyo-2026
+  kind: shared-date
+  weight: 0.3
+  confidence: medium
+  why: DARPA abstracts (2026-07-26 to 07-30), the Forge application (2026-07-17), the NCI FY2027 application (2026-07-19)
+    and the IONS letter (2026-07-22) all fall into one July 2026 submission sprint by the same applicant entity, so a shared
+    template or lessons-learned thread is likely.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:11
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:6
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:9
+  found_by: fill:G5
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: asrp-ecosystem-map
+  kind: lineage
+  weight: 0.5
+  confidence: medium
+  why: Both documents describe the KZ LLP as holder of the patent portfolio with the same wording and the same count family
+    (6-7 KZ applications plus 1 PCT), which points to one inherited seed statement rather than two independent checks.
+  evidence:
+  - ext/asrp.investor-package/00-overview/overview.en.pdf:1
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:53
+  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:39
+  found_by: fill:G5
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: business-ip
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The investor overview's own risk section (personal accounts, unexecuted KZ holding, rights chain) matches the owner
+    decision of 2026-11-19 to keep applicants as individuals; investor diligence will meet the same gap the owner has parked.
+  evidence:
+  - ext/asrp.investor-package/00-overview/overview.en.pdf:3
+  - owner:2026-11-19 (log.md:47)
+  found_by: fill:G5
+  found_at: '2026-11-20'
+  fired: 0
+- from: universal-operating-system
+  to: uap-reverse-engineering
+  kind: shared-term
+  weight: 0.25
+  confidence: low
+  why: UOS names UAP and temporal-system topics as separately classified, excluded-as-evidence areas; this shares vocabulary
+    with the UAP reverse-engineering study, but no document links the two programmes.
+  evidence:
+  - ext/ASRP_Universal_Operating_System/README.md:84
+  - ext/ASRP_Universal_Operating_System/reports/scientific-evidence-audit.md:19
+  found_by: fill:G5
+  found_at: '2026-11-20'
+  fired: 0
+- from: neiry-2024-referral-payment
+  to: neiry
+  kind: co-mention
+  weight: 0.3
+  confidence: low
+  why: The only documented income (2024 referral, paid to the founder as self-employed) and the unsigned 2026 strategic-partnership
+    draft sit with the same counterparty; the 2024 deal may be the origin of the 2026 outreach.
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:6
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/FINANCIALS.md:21
+  found_by: fill:G5
+  found_at: '2026-11-20'
+  fired: 0
+- from: channel-17
+  to: era-2020-school
+  kind: lineage
+  weight: 0.45
+  confidence: low
+  why: A 2020 article says the auctioned 'Daat or Artificial Sephira' artifact carries the frequencies of channels 17 and
+    15. In 2026 channel 17 is the largest program (88 files) and the yeast channel with +83 percent cells. Number 17 recurs;
+    the texts do not say it is the same channel.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:45
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: channel19-chocolate-study
+  to: channel-19-21-taxonomy
+  kind: shared-term
+  weight: 0.5
+  confidence: medium
+  why: The chocolate protocol of the consciousness line tests 'Channel 19' and uses Netzach as its label for dream and altered-state
+    episodes. In the emitter catalogue all three populated channels (14, 17, 19) start at Netzach. Same vocabulary in both
+    directions; the chocolate repo never says its Channel 19 is the emitter's.
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:8
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:150
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: channel19-chocolate-study
+  to: hyperbolic-daat-crystal
+  kind: shared-term
+  weight: 0.567
+  confidence: medium
+  why: The chocolate repo's 'Ajna / DAAT theoretical integration' page treats a DAAT crystal practice as a separate, longer-running
+    exposure from the 2026 Ajna crystal event. The 2026 DAAT study frames the crystal as a centre-feeding device. Two repos
+    hold the same crystal vocabulary with different roles (participant practice versus product hypothesis).
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:44
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:45
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 2
+  last_fired: '2026-11-20'
+- from: tarot
+  to: channel19-chocolate-study
+  kind: lineage
+  weight: 0.35
+  confidence: medium
+  why: The 2018 tarot-course copyright and 2020 teaching present tarot as a way to tune the brain to 'systemic channels'.
+    The 2026 chocolate protocol keeps a TAROT task (10 min) and lists 'Tarot-related practice' in the ASRP experimental track,
+    now with frozen targets and scoring. Same practice, moved from teaching into a protocol.
+  evidence:
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:208
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/prospective_research_design.md:32
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/evidence/epistemic_framework.md:31
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: channel19-chocolate-study
+  to: ecp-protocol
+  kind: semantic
+  weight: 0.35
+  confidence: medium
+  why: The UAP ECP session scored ten parameters after the reference was revealed and blinding was broken. The chocolate protocol
+    defines tarot and perception tasks with an 'immutable target statement', a resolution deadline and a non-tarot control,
+    which reads like the repair of that weakness in the next study.
+  evidence:
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:43
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/prospective_research_design.md:60
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/prospective_research_design.md:63
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: study-toolchain
+  to: uap-course-agent-team
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: The emitter work log assigns stages to named agent roles with IDs (AcademicAgent, Physicist, Chrono Physicist). The
+    UAP course repo ships a physicist agent and others in its own agent team. The same role vocabulary is used for research
+    work and for course production.
+  evidence:
+  - ext/uap-reverse-engineering-course/AGENTS.md:6
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: study-toolchain
+  to: editorial-agents
+  kind: semantic
+  weight: 0.35
+  confidence: medium
+  why: Research repos credit work to registered agent IDs; the media archive has a prompt-file agent (journalist-bot) meant
+    to format all future articles. Same practice of agent-as-staff in the science and media lines, with separate rosters.
+  evidence:
+  - ext/documents/README.md:125
+  - ext/documents/README.md:127
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: study-toolchain
+  to: universal-operating-system
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: UOS plans to consume an 'Agents Hierarchy' (registry of roles, origin and routing) as a read-only artifact. The research
+    repos already keep an informal registry of agent IDs and roles in work logs. A platform idea whose pilot data sits in
+    the studies.
+  evidence:
+  - ext/ASRP_Universal_Operating_System/integration/README.md:5
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: pre-submission-gate
+  to: asrp-science
+  kind: semantic
+  weight: 0.45
+  confidence: medium
+  why: Since 2026-09-26 nothing goes to a funder without a second reviewer. The journal that supplies the funders' evidence
+    is self-published and its repo holds no reviewer, dates or ISSN. The control sits at the last step, not at the source.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/docs/playbooks/PRE_SUBMISSION_GATE.md:3
+  - sources/research-hub/journal/documents/README.md:81
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: channel19-chocolate-study
+  to: hyperbolic-saccharomyces
+  kind: semantic
+  weight: 0.494
+  confidence: medium
+  why: The chocolate repo keeps every dated measurement before any intervention and splits instrument records from model constructs.
+    The yeast OSF text was first committed after the data and contains the result. The consciousness line shows the stricter
+    practice the hyperbolic line lacks.
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:22
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/README.md:59
+  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 2
+  last_fired: '2026-11-20'
+- from: fbhfs-patent
+  to: hyperbolic-blood-plasma
+  kind: shared-date
+  weight: 0.675
+  confidence: medium
+  why: 'FBHFS was filed on 2025-11-08 (cabinet: 11-07). The first plasma session was 2026-01-24, about 11 weeks (77 days)
+    later, and the OSF framework a day after that. So the application cannot rest on the plasma experiments; the experiments
+    came after the claim.'
+  evidence:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 2
+  last_fired: '2026-11-20'
+- from: kazpatent-triple-filing-2025-11
+  to: darpa-2026-abstracts
+  kind: shared-date
+  weight: 0.45
+  confidence: medium
+  why: Five applications are dated 7-12 November 2025; three DARPA abstracts were filed 26-30 July 2026. Both are batch pushes
+    in a few days. The ASRP post-mortem names 'seven filings in 14 days, no second reviewer'.
+  evidence:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:30
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:31
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA485.md:57
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: allosta-partners-screening
+  to: kazpatent-triple-filing-2025-11
+  kind: shared-date
+  weight: 0.3
+  confidence: low
+  why: Allosta's first rejection of GFS is dated 2025-10-19; the GFS refiling and two new applications follow on 2025-11-07/08,
+    twenty days later. The Theta hackathon submission page carries the same 2025-10-19 date. Order is documented; a causal
+    link is not.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2025-GFS.md:53
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:27
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: drift-patent
+  to: darpa-2026-abstracts
+  kind: shared-date
+  weight: 0.5
+  confidence: medium
+  why: The examiner's reply deadline on the Drift application expired on 2026-08-18. The Drift abstract (PA-488, submitted
+    2026-07-28) was rejected on 2026-08-19, the next day. A funder pitch rested on an application with an open query.
+  evidence:
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA488.md:53
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA488.md:146
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: axionetic-patent
+  to: drift-patent
+  kind: lineage
+  weight: 0.567
+  confidence: medium
+  why: The ASRP.art PCT was deemed withdrawn on 2026-05-12 because fee documents were not submitted; Drift's reply deadline
+    lapsed on 2026-08-18. After the first PCT loss no document shows a deadline calendar being set up.
+  evidence:
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/translations/2026-05-12_PCT_WithdrawalNotice_EN_RU.md:13
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 2
+  last_fired: '2026-11-20'
+- from: pub-chrono-regulatory
+  to: darpa-2026-abstracts
+  kind: shared-date
+  weight: 0.3
+  confidence: low
+  why: Article 003 (dated June 2026 at month level, folder added and confirmed live 2026-07-19) is the only hyperbolic-field
+    publication behind FBHFS. PA-485 (FBHFS) was filed a week later and rejected as 'too exploratory'; the article calls itself
+    exploratory. Whether the abstract cited it is not in the corpus.
+  evidence:
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:4
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:16
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/DARPA-BTO-PA485.md:57
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: hfas
+  to: hyperbolic-agricultural
+  kind: semantic
+  weight: 0.55
+  confidence: medium
+  why: HFAS calls the agricultural study its 'commercial basis'. The study's own repo says no quantitative results exist,
+    does not mention HFAS and claims no IP. The product rests on a study that does not know about it.
+  evidence:
+  - v1:materials/claims-ledger.md:63
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: hyperbolic-agricultural
+  kind: semantic
+  weight: 0.5
+  confidence: medium
+  why: The package has an asrp.agro bundle (memo, model, agreement). The agricultural study has no quantitative results and
+    its blind photo panel is at chance. The agreement is ahead of the evidence.
+  evidence:
+  - ext/asrp.investor-package/README.md:19
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: hyperbolic-daat-crystal
+  kind: semantic
+  weight: 0.5
+  confidence: medium
+  why: The package has a daat-crystal bundle. The DAAT repo says no human-subject data exists and ethics approval is not received.
+  evidence:
+  - ext/asrp.investor-package/README.md:26
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: gms
+  kind: semantic
+  weight: 0.5
+  confidence: medium
+  why: The package has a global-mental-system bundle. The GMS study found no code for the Mental Object / QRL / Kapusta design
+    (0 hits in 220 manifests).
+  evidence:
+  - ext/asrp.investor-package/README.md:29
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: gfs
+  kind: semantic
+  weight: 0.5
+  confidence: medium
+  why: The package has a gfs bundle. The GFS API was disabled on 2026-08-06 and has no forecast route; the fund screened it
+    twice and declined.
+  evidence:
+  - ext/asrp.investor-package/README.md:28
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:76
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: uap-reverse-engineering
+  kind: semantic
+  weight: 0.45
+  confidence: medium
+  why: The package has a uap-reverse-engineering bundle. The UAP study has one ECP session with broken blinding, no lab analysis,
+    no OSF and no patent.
+  evidence:
+  - ext/asrp.investor-package/README.md:31
+  - sources/research-hub/studies/uap-reverse-engineering/README.md:48
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: investor-package
+  to: asrp-drift
+  kind: semantic
+  weight: 0.45
+  confidence: medium
+  why: The package has an asrp.drift bundle. The drift study has two documents, no code, data or measurement; its application
+    is awaiting a reply that was due 2026-08-18.
+  evidence:
+  - ext/asrp.investor-package/README.md:21
+  - sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129
+  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:38
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: gfs
+  to: allosta-partners-screening
+  kind: semantic
+  weight: 0.4
+  confidence: medium
+  why: GFS is the most-pitched asset (2018 copyright, 2025 and 2026 fund screenings, accelerator, DARPA PA-026). Between the
+    two Allosta decisions its API was switched off. The same story was pitched before and after it ceased to run.
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/cases/canonical/ALLOSTA-2026-GFS.md:53
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:76
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: kyryl-zmiienko
+  to: uap-reverse-engineering
+  kind: shared-person
+  weight: 0.5
+  confidence: medium
+  why: The Chief AI Engineer moderated and analysed the UAP ECP session. The same person is author on the hyperbolic article
+    and on the reincarnation article. One engineer connects the UAP, hyperbolic and consciousness lines.
+  evidence:
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:40
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:191
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: kyryl-zmiienko
+  to: pub-reincarnation
+  kind: shared-person
+  weight: 0.4
+  confidence: medium
+  why: He is a listed author of the reincarnation paper (consciousness line) and of the plasma article (hyperbolic line);
+    the UAP session is the third.
+  evidence:
+  - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:7
+  found_by: sleep:B2
+  found_at: '2026-11-20'
+  fired: 0
+- from: pub-gms-gfs-whitepaper
+  to: neiry-referral-contract-2024
+  kind: shared-date
+  weight: 0.4
+  confidence: medium
+  why: The whitepaper (submitted 2024-12-11) claims "collaborations with neurointerface manufacturers such as Neiry"; the
+    only documented relation is a 15,000 RUB referral contract dated 2024-12-02, nine days earlier.
+  evidence:
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13
+  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:13
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/contracts/ASRP-CTR-2024-0001/README.md:5
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+  fired: 0
+- from: pub-inspira-x-validation
+  to: inspira-x-filing-2025-09-20
+  kind: shared-date
+  weight: 0.35
+  confidence: low
+  why: The Inspira-X article header says "Sept. 13, 2025" (the journal database record is 2026-04-11); the patent application
+    was filed seven days later.
+  evidence:
+  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5
+  - https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:47
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+  fired: 0
+- from: blokhin-dreaming-cell
+  to: hyperbolic-emitter-generator
+  kind: semantic
+  weight: 0.25
+  confidence: low
+  why: 'Both involve weak low-frequency electromagnetic fields for sleep/biology: the Blokhin gadget (1-49 Hz pulses, 2023
+    market article) and the 2026 coil emitter; nothing links them.'
+  evidence:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:25
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+  fired: 0
+- from: rtos-embedded-os
+  to: universal-operating-system
+  kind: lineage
+  weight: 0.3
+  confidence: low
+  why: The RTOS course materials (QNX profiling 2025-09, TRON article 2025-12) precede the UOS research programme (first commit
+    2026-10-09); both concern portable embedded operating systems.
+  evidence:
+  - ext/rtos-embedded-os-course/course.yaml:2
+  - ext/ASRP_Universal_Operating_System/README.md:80
+  found_by: sleep:B1
+  found_at: '2026-11-20'
+  fired: 0
+- from: kazpatent-incoming-number
+  to: patent-portfolio
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: arcanum12th-education
+  to: flow-money
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: flow-money
+  to: patrons
+  kind: usage
+  weight: 0.698
+  confidence: low
+  why: co-helpful in 3 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 6
+  last_fired: '2026-11-20'
+- from: asrp
+  to: legal-entities
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: asrp-too-pnir-kazakhstan
+  to: fbhfs-patent
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: arcanum12th-education
+  to: patrons
+  kind: usage
+  weight: 0.582
+  confidence: low
+  why: co-helpful in 2 agent tasks (brain/usage/log.jsonl)
+  evidence: []
+  found_by: usage
+  found_at: '2026-11-20'
+  fired: 4
+  last_fired: '2026-11-20'
+- from: channel-17
+  to: channel-19-21-taxonomy
+  kind: co-mention
+  weight: 0.545
+  confidence: medium
+  why: mentioned together in 110 files across 10 sources (npmi 0.82)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
+  - ext/tarot-course/knowledge/platform-snapshot/backup-export/modules/course/010-введение-в-систему-таро--a8059ec3/lessons/090-основы--af94bbfe/lesson.md:31
+  - sources/knowledge/presentations/plans/presentation-roadmap.md:104
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: biophotonic-patent
+  to: inspira-x-patent
+  kind: co-mention
+  weight: 0.538
+  confidence: medium
+  why: mentioned together in 82 files across 22 sources (npmi 0.79)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:314
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:270
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: neurable
+  to: paradromics
+  kind: co-mention
+  weight: 0.538
+  confidence: medium
+  why: mentioned together in 13 files across 3 sources (npmi 0.96)
+  evidence:
+  - sources/ecosystem-map/docs/TARGET_MARKETS.md:68
+  - sources/ecosystem-map/docs/TARGET_MARKETS.ru.md:68
+  - sources/research-hub/studies/asrp-drift/README.md:198
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.531
+  confidence: medium
+  why: mentioned together in 24 files across 7 sources (npmi 0.77)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - sources/ecosystem-map/docs/TEAM.md:21
+  - sources/ecosystem-map/docs/TEAM.ru.md:21
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kapustin-markers-algorithm
+  to: mnemonic-dream-synchronization
+  kind: co-mention
+  weight: 0.525
+  confidence: medium
+  why: mentioned together in 38 files across 7 sources (npmi 0.75)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/public_derived/study_b_structured_extraction.json:4
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:21
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:427
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: inspira-x
+  to: inspira-x-patent
+  kind: co-mention
+  weight: 0.52
+  confidence: medium
+  why: mentioned together in 93 files across 23 sources (npmi 0.73)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:77
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:287
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:274
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-shop
+  to: koniku
+  kind: co-mention
+  weight: 0.52
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.73)
+  evidence:
+  - sources/ecosystem-map/docs/ROADMAP.md:30
+  - sources/ecosystem-map/docs/ROADMAP.ru.md:30
+  - sources/ecosystem-map/docs/TARGET_MARKETS.md:84
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: olena-mutsalkhanova-yushchenko
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.52
+  confidence: medium
+  why: mentioned together in 28 files across 10 sources (npmi 0.73)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:3
+  - sources/ecosystem-map/docs/FUNDING.md:47
+  - sources/ecosystem-map/docs/FUNDING.ru.md:47
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: lev-shishkin
+  to: olena-mutsalkhanova-yushchenko
+  kind: shared-person
+  weight: 0.511
+  confidence: medium
+  why: mentioned together in 28 files across 10 sources (npmi 0.70)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:2
+  - sources/ecosystem-map/docs/FUNDING.md:47
+  - sources/ecosystem-map/docs/FUNDING.ru.md:47
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: blokhin-dreaming-cell
+  to: kapustin-markers-algorithm
+  kind: co-mention
+  weight: 0.511
+  confidence: medium
+  why: mentioned together in 27 files across 5 sources (npmi 0.70)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/public_derived/study_b_structured_extraction.json:4
+  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.de.md:5
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ilya-blokhin
+  to: olena-mutsalkhanova-yushchenko
+  kind: shared-person
+  weight: 0.51
+  confidence: medium
+  why: mentioned together in 15 files across 4 sources (npmi 0.70)
+  evidence:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:111
+  - sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:27
+  - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:16
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-dance
+  to: asrp-fashion
+  kind: co-mention
+  weight: 0.509
+  confidence: medium
+  why: mentioned together in 15 files across 9 sources (npmi 0.70)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:29
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:86
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:86
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kapustin-markers-algorithm
+  to: pub-dream-synchronisation
+  kind: co-mention
+  weight: 0.509
+  confidence: medium
+  why: mentioned together in 46 files across 8 sources (npmi 0.70)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/public_derived/study_b_structured_extraction.json:4
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:427
+  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: andrii-kryliuk
+  kind: shared-person
+  weight: 0.509
+  confidence: medium
+  why: mentioned together in 19 files across 4 sources (npmi 0.70)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:30
+  - sources/ecosystem-map/docs/TEAM.ru.md:30
+  - sources/research-hub/studies/global-forecasting-system/README.md:200
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-shop
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.508
+  confidence: medium
+  why: mentioned together in 5 files across 5 sources (npmi 0.69)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:76
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:76
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:74
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: kyryl-zmiienko
+  kind: shared-person
+  weight: 0.508
+  confidence: medium
+  why: mentioned together in 50 files across 7 sources (npmi 0.69)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/darpa.json:1556
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:14
+  - sources/ecosystem-map/docs/TEAM.md:30
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: cortical-labs
+  to: stanford-university
+  kind: co-mention
+  weight: 0.507
+  confidence: medium
+  why: mentioned together in 27 files across 14 sources (npmi 0.69)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/IONS/README.md:202
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:111
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: axionetic-patent
+  to: drift-patent
+  kind: co-mention
+  weight: 0.506
+  confidence: medium
+  why: mentioned together in 89 files across 31 sources (npmi 0.69)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:316
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:186
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-fashion
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.506
+  confidence: medium
+  why: mentioned together in 9 files across 5 sources (npmi 0.69)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:31
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:31
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:95
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: biophotonic-patent
+  to: drift-patent
+  kind: co-mention
+  weight: 0.505
+  confidence: medium
+  why: mentioned together in 67 files across 22 sources (npmi 0.68)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:314
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:270
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: pub-gms-gfs-whitepaper
+  kind: shared-person
+  weight: 0.505
+  confidence: medium
+  why: mentioned together in 23 files across 7 sources (npmi 0.68)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:65
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: garry-nolan
+  to: stanford-university
+  kind: shared-person
+  weight: 0.505
+  confidence: medium
+  why: mentioned together in 17 files across 11 sources (npmi 0.68)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/IONS/README.md:206
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - sources/ecosystem-map/docs/OUTREACH.md:58
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ivan-savelev
+  to: kyryl-zmiienko
+  kind: shared-person
+  weight: 0.503
+  confidence: medium
+  why: mentioned together in 50 files across 12 sources (npmi 0.68)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:27
+  - sources/ecosystem-map/docs/TEAM.ru.md:27
+  - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/content.en.md:3
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: irina-grivtsova
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.503
+  confidence: medium
+  why: mentioned together in 29 files across 11 sources (npmi 0.68)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - sources/ecosystem-map/docs/FUNDING.md:48
+  - sources/ecosystem-map/docs/FUNDING.ru.md:48
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: axionetic-patent
+  to: gfs-patent
+  kind: co-mention
+  weight: 0.502
+  confidence: medium
+  why: mentioned together in 95 files across 29 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:31
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:316
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: axionetic-patent
+  to: kazpatent
+  kind: co-mention
+  weight: 0.502
+  confidence: medium
+  why: mentioned together in 145 files across 30 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/documents/DOC-RAW-198943658DB5.md:38
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:316
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/.github/ISSUE_TEMPLATE/correspondence-tracking.md:61
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: channel-17
+  to: hyperbolic-saccharomyces
+  kind: co-mention
+  weight: 0.502
+  confidence: medium
+  why: mentioned together in 49 files across 9 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:63
+  - sources/knowledge/presentations/plans/presentation-roadmap.md:104
+  - sources/knowledge/presentations/prompts/deck-run-queue.md:102
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: irina-grivtsova
+  kind: shared-person
+  weight: 0.502
+  confidence: medium
+  why: mentioned together in 30 files across 8 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-26C999B15C6E.txt:98
+  - sources/ecosystem-map/docs/TEAM.md:21
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: bob-lazar
+  to: us-doe-lanl
+  kind: shared-person
+  weight: 0.501
+  confidence: medium
+  why: mentioned together in 58 files across 4 sources (npmi 0.67)
+  evidence:
+  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/a83aed0f-1160-4096-87da-bdc0718503cb_Untitled_ru.md:18
+  - ext/documents/documents/arcanum12th.education/files/Как я нашел дорогу домой или события, которые меняют нас навсегда—часть
+    седьмая.md:58
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:56
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: drift-patent
+  to: fbhfs-patent
+  kind: co-mention
+  weight: 0.5
+  confidence: medium
+  why: mentioned together in 88 files across 31 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:10
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:54
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:275
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: banchenko-dream-research
+  to: kapustin-markers-algorithm
+  kind: co-mention
+  weight: 0.5
+  confidence: medium
+  why: mentioned together in 21 files across 4 sources (npmi 0.67)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/audit/dream_synchronization_publication_verification_20260910.md:24
+  - sources/research-hub/studies/asrp-drift/README.md:215
+  - sources/research-hub/studies/banchenko-dream-research/README.ru.md:5
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kyryl-zmiienko
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.498
+  confidence: medium
+  why: mentioned together in 114 files across 18 sources (npmi 0.66)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:325
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:117
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:19
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa
+  to: ions
+  kind: co-mention
+  weight: 0.497
+  confidence: medium
+  why: mentioned together in 100 files across 4 sources (npmi 0.66)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:49
+  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/1ce73cc0-6320-4c5f-9a39-5940d05eeb73_Untitled_ru.md:523
+  - ext/documents/documents/arcanum12th.education/files/«Психокинетика», «Псионика» это миф и выдумки шарлатанов.md:140
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ivan-savelev
+  to: patrons
+  kind: shared-person
+  weight: 0.497
+  confidence: medium
+  why: mentioned together in 41 files across 11 sources (npmi 0.66)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/README.md:127
+  - sources/research-hub/studies/banchenko-dream-research/README.ru.md:85
+  - sources/research-hub/studies/global-forecasting-system/README.md:197
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-exchange
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.496
+  confidence: medium
+  why: mentioned together in 14 files across 5 sources (npmi 0.65)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:79
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:79
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:131
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nswc-ihd
+  to: robert-cardillo
+  kind: shared-person
+  weight: 0.496
+  confidence: medium
+  why: mentioned together in 6 files across 5 sources (npmi 0.65)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:111
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:111
+  - sources/ecosystem-map/docs/OUTREACH.md:31
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: michael-j-fox-foundation
+  to: nci-nih
+  kind: co-mention
+  weight: 0.496
+  confidence: medium
+  why: mentioned together in 15 files across 4 sources (npmi 0.65)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:317
+  - sources/ecosystem-map/docs/OUTREACH.md:71
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:71
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-drift
+  to: biophotonic-patent
+  kind: co-mention
+  weight: 0.495
+  confidence: medium
+  why: mentioned together in 77 files across 22 sources (npmi 0.65)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:76
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:1
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:275
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-science
+  to: ivan-savelev
+  kind: shared-person
+  weight: 0.495
+  confidence: medium
+  why: mentioned together in 65 files across 11 sources (npmi 0.65)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/README.md:127
+  - sources/research-hub/studies/banchenko-dream-research/README.ru.md:85
+  - sources/research-hub/studies/global-forecasting-system/README.md:197
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: pub-gms-gfs-whitepaper
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.494
+  confidence: medium
+  why: mentioned together in 19 files across 5 sources (npmi 0.65)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:49
+  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:57
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: mnemonic-dream-synchronization
+  to: olena-mutsalkhanova-yushchenko
+  kind: shared-person
+  weight: 0.492
+  confidence: medium
+  why: mentioned together in 15 files across 4 sources (npmi 0.64)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:3
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:109
+  - sources/research-hub/reports/banchenko-dream-synchronization/README.md:3
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: stanford-university
+  to: temporal-desynchronization
+  kind: co-mention
+  weight: 0.492
+  confidence: medium
+  why: mentioned together in 12 files across 5 sources (npmi 0.64)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:21
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:21
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:25
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-drift
+  to: fbhfs-patent
+  kind: co-mention
+  weight: 0.491
+  confidence: medium
+  why: mentioned together in 102 files across 29 sources (npmi 0.64)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:142
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:76
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:1
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: gfs-patent
+  to: inspira-x-patent
+  kind: co-mention
+  weight: 0.491
+  confidence: medium
+  why: mentioned together in 50 files across 20 sources (npmi 0.64)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:315
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:272
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-dance
+  to: asrp-exchange
+  kind: co-mention
+  weight: 0.49
+  confidence: medium
+  why: mentioned together in 21 files across 8 sources (npmi 0.63)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:29
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:86
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:86
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: drift-patent
+  to: inspira-x-patent
+  kind: co-mention
+  weight: 0.489
+  confidence: medium
+  why: mentioned together in 44 files across 20 sources (npmi 0.63)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:10
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:54
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:275
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: patent-portfolio
+  to: portfolio
+  kind: co-mention
+  weight: 0.488
+  confidence: medium
+  why: mentioned together in 52 files across 27 sources (npmi 0.63)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/README.md:259
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:72
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:1
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-tech
+  to: patrons
+  kind: co-mention
+  weight: 0.487
+  confidence: medium
+  why: mentioned together in 92 files across 21 sources (npmi 0.62)
+  evidence:
+  - sources/ecosystem-map/docs/FUNDING.md:21
+  - sources/ecosystem-map/docs/FUNDING.ru.md:21
+  - sources/knowledge/arcanum12th-documents/README.md:34
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: biophotonic-patent
+  to: fbhfs-patent
+  kind: co-mention
+  weight: 0.486
+  confidence: medium
+  why: mentioned together in 84 files across 23 sources (npmi 0.62)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:314
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:202
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: arcanum12th-bot
+  to: asrp-dance
+  kind: co-mention
+  weight: 0.486
+  confidence: medium
+  why: mentioned together in 12 files across 5 sources (npmi 0.62)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:56
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:79
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:79
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: gfs-code-repositories
+  to: theta-hackathon-berlin
+  kind: co-mention
+  weight: 0.486
+  confidence: medium
+  why: mentioned together in 16 files across 4 sources (npmi 0.62)
+  evidence:
+  - sources/ecosystem-map/docs/TRACK_RECORD.md:70
+  - sources/ecosystem-map/docs/TRACK_RECORD.ru.md:70
+  - sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:168
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: channel-17
+  to: pub-chrono-regulatory
+  kind: co-mention
+  weight: 0.486
+  confidence: medium
+  why: mentioned together in 27 files across 5 sources (npmi 0.62)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-drift
+  to: inspira-x-patent
+  kind: co-mention
+  weight: 0.484
+  confidence: medium
+  why: mentioned together in 53 files across 22 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:76
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:1
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:275
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: fbhfs-patent
+  to: inspira-x-patent
+  kind: co-mention
+  weight: 0.484
+  confidence: medium
+  why: mentioned together in 64 files across 20 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:313
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:271
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: inspira-x-patent
+  to: kazpatent
+  kind: co-mention
+  weight: 0.484
+  confidence: medium
+  why: mentioned together in 72 files across 22 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:77
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:312
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:274
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: banchenko-algorithm
+  to: kapustin-markers-algorithm
+  kind: co-mention
+  weight: 0.484
+  confidence: medium
+  why: mentioned together in 32 files across 6 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:2
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:21
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:425
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: banchenko-market
+  to: olena-mutsalkhanova-yushchenko
+  kind: shared-person
+  weight: 0.483
+  confidence: medium
+  why: mentioned together in 11 files across 5 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:5
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:25
+  - sources/research-hub/reports/banchenko-market-nft-funding/README.md:3
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: biophotonic-patent
+  to: gfs-patent
+  kind: co-mention
+  weight: 0.482
+  confidence: medium
+  why: mentioned together in 58 files across 22 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:314
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:202
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: biophotonic-patent
+  to: kazpatent
+  kind: co-mention
+  weight: 0.482
+  confidence: medium
+  why: mentioned together in 90 files across 24 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:75
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:314
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:202
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: andrii-kryliuk
+  to: kyryl-zmiienko
+  kind: shared-person
+  weight: 0.482
+  confidence: medium
+  why: mentioned together in 17 files across 4 sources (npmi 0.61)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:29
+  - sources/ecosystem-map/docs/TEAM.ru.md:29
+  - sources/research-hub/studies/global-forecasting-system/README.md:202
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: axionetic-patent
+  to: biophotonic-patent
+  kind: co-mention
+  weight: 0.48
+  confidence: medium
+  why: mentioned together in 75 files across 23 sources (npmi 0.60)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:316
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:12
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: tesla-inc
+  to: woolf-university
+  kind: co-mention
+  weight: 0.48
+  confidence: medium
+  why: mentioned together in 5 files across 3 sources (npmi 0.77)
+  evidence:
+  - sources/partnerships-hub/README.md:30
+  - sources/website-content/tech/README.md:72
+  - sources/website-content/tech/pages/collaborations/content.en.md:36
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-drift
+  to: axionetic-patent
+  kind: co-mention
+  weight: 0.479
+  confidence: medium
+  why: mentioned together in 86 files across 30 sources (npmi 0.60)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:76
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:1
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:275
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: fbhfs-patent
+  to: kazpatent
+  kind: co-mention
+  weight: 0.479
+  confidence: medium
+  why: mentioned together in 123 files across 32 sources (npmi 0.60)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/grants.json:262
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:73
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:313
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kapustin-dream-match-search
+  to: kapustin-markers-algorithm
+  kind: co-mention
+  weight: 0.479
+  confidence: medium
+  why: mentioned together in 9 files across 6 sources (npmi 0.60)
+  evidence:
+  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - sources/ecosystem-map/graph/preview.html:193
+  - sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.de.md:5
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: lev-shishkin
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.479
+  confidence: medium
+  why: mentioned together in 37 files across 11 sources (npmi 0.60)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:2
+  - sources/ecosystem-map/docs/FUNDING.md:47
+  - sources/ecosystem-map/docs/FUNDING.ru.md:47
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: fbhfs-patent
+  to: hyperbolic-agricultural
+  kind: co-mention
+  weight: 0.478
+  confidence: medium
+  why: mentioned together in 70 files across 16 sources (npmi 0.59)
+  evidence:
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:313
+  - ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:233
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:14
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: kapustin-dream-match-search
+  kind: shared-person
+  weight: 0.478
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.59)
+  evidence:
+  - sources/ecosystem-map/graph/preview.html:299
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:295
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:295
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: fbhfs-patent
+  to: inspira-x
+  kind: co-mention
+  weight: 0.477
+  confidence: medium
+  why: mentioned together in 106 files across 30 sources (npmi 0.59)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:139
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:73
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:313
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: garry-nolan
+  to: nci-nih
+  kind: shared-person
+  weight: 0.476
+  confidence: medium
+  why: mentioned together in 10 files across 7 sources (npmi 0.59)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/translations_ru.json:261
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - sources/ecosystem-map/docs/OUTREACH.md:58
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kapustin-markers-algorithm
+  to: pub-forecasting-banchenko-technology
+  kind: co-mention
+  weight: 0.476
+  confidence: medium
+  why: mentioned together in 29 files across 5 sources (npmi 0.59)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:3
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:427
+  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: cortical-labs
+  to: koniku
+  kind: co-mention
+  weight: 0.475
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.58)
+  evidence:
+  - sources/ecosystem-map/docs/ROADMAP.md:24
+  - sources/ecosystem-map/docs/ROADMAP.ru.md:24
+  - sources/ecosystem-map/docs/TARGET_MARKETS.md:66
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: mykhailo-kapustin
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.475
+  confidence: medium
+  why: mentioned together in 263 files across 35 sources (npmi 0.58)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:3
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:325
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:117
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ivan-savelev
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.475
+  confidence: medium
+  why: mentioned together in 74 files across 17 sources (npmi 0.58)
+  evidence:
+  - ext/documents/documents/arcanum12th.education/files/Кристаллы и их возможное взаимодействие с так называемыми энергетическими
+    центрами (чакрами) человека попытка научного обоснования и перспективы.md:5
+  - sources/ecosystem-map/docs/TEAM.md:27
+  - sources/ecosystem-map/docs/TEAM.ru.md:27
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-dance
+  to: gfs-code-repositories
+  kind: co-mention
+  weight: 0.472
+  confidence: medium
+  why: mentioned together in 10 files across 4 sources (npmi 0.57)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:29
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:19
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:19
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: andrii-kryliuk
+  to: ivan-savelev
+  kind: shared-person
+  weight: 0.472
+  confidence: medium
+  why: mentioned together in 12 files across 4 sources (npmi 0.57)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:29
+  - sources/ecosystem-map/docs/TEAM.ru.md:29
+  - sources/research-hub/studies/global-forecasting-system/README.md:202
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-science
+  to: kyryl-zmiienko
+  kind: shared-person
+  weight: 0.471
+  confidence: medium
+  why: mentioned together in 60 files across 12 sources (npmi 0.57)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:327
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-26C999B15C6E.txt:6
+  - ext/asrp.application-submissions/dois/asrp-2026-003.json:4
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: fbhfs-patent
+  to: hyperbolic-daat-crystal
+  kind: co-mention
+  weight: 0.47
+  confidence: medium
+  why: mentioned together in 43 files across 12 sources (npmi 0.57)
+  evidence:
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:313
+  - ext/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent/README.md:233
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/ISSUE_6_RESEARCH_CONNECTION.md:14
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ilya-blokhin
+  to: lev-shishkin
+  kind: shared-person
+  weight: 0.47
+  confidence: medium
+  why: mentioned together in 19 files across 4 sources (npmi 0.57)
+  evidence:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:111
+  - sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:27
+  - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:16
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ilya-blokhin
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.47
+  confidence: medium
+  why: mentioned together in 17 files across 4 sources (npmi 0.57)
+  evidence:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:111
+  - sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:27
+  - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:16
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa
+  to: portfolio
+  kind: co-mention
+  weight: 0.469
+  confidence: medium
+  why: mentioned together in 82 files across 8 sources (npmi 0.56)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:49
+  - ext/uap-reverse-engineering-course/agents/README.md:74
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:53
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kazpatent
+  to: patent-portfolio
+  kind: co-mention
+  weight: 0.469
+  confidence: medium
+  why: mentioned together in 47 files across 26 sources (npmi 0.56)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:72
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/MASTER_INDEX.md:12
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:79
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: cortical-labs
+  to: nswc-ihd
+  kind: co-mention
+  weight: 0.469
+  confidence: medium
+  why: mentioned together in 6 files across 6 sources (npmi 0.56)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:111
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:111
+  - sources/ecosystem-map/docs/OUTREACH.md:21
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kyryl-zmiienko
+  to: mykhailo-kapustin
+  kind: shared-person
+  weight: 0.467
+  confidence: medium
+  why: mentioned together in 118 files across 18 sources (npmi 0.56)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:325
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:117
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/ORIGINALS.md:72
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: patrons
+  kind: shared-person
+  weight: 0.467
+  confidence: medium
+  why: mentioned together in 11 files across 7 sources (npmi 0.56)
+  evidence:
+  - sources/ecosystem-map/docs/FUNDING.md:21
+  - sources/ecosystem-map/docs/FUNDING.ru.md:43
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: axionetic-patent
+  to: inspira-x-patent
+  kind: co-mention
+  weight: 0.466
+  confidence: medium
+  why: mentioned together in 49 files across 21 sources (npmi 0.55)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-48404BD4D85C.txt:9
+  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:316
+  - ext/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent/README.md:186
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: gfs
+  to: gfs-code-repositories
+  kind: co-mention
+  weight: 0.466
+  confidence: medium
+  why: mentioned together in 53 files across 8 sources (npmi 0.55)
+  evidence:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:309
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:93
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:72
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nswc-ihd
+  to: stanford-university
+  kind: co-mention
+  weight: 0.465
+  confidence: medium
+  why: mentioned together in 7 files across 7 sources (npmi 0.55)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:111
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:111
+  - sources/ecosystem-map/docs/OUTREACH.md:31
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-dance
+  to: asrp-shop
+  kind: co-mention
+  weight: 0.465
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.55)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:29
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:86
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:86
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: ivan-savelev
+  kind: shared-person
+  weight: 0.465
+  confidence: medium
+  why: mentioned together in 10 files across 4 sources (npmi 0.55)
+  evidence:
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
+  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: channel-17
+  to: hyperbolic-daat-crystal
+  kind: co-mention
+  weight: 0.465
+  confidence: medium
+  why: mentioned together in 23 files across 6 sources (npmi 0.55)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/REPORT_VERIFICATION_v3.md:115
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:198
+  - sources/research-hub/studies/hyperbolic-blood-plasma/README.md:361
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: global-forecasting-system
+  kind: shared-person
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 19 files across 7 sources (npmi 0.55)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:65
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: pub-banchenko-market
+  kind: shared-person
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 22 files across 7 sources (npmi 0.55)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:44
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:65
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: global-forecasting-system
+  to: kapustin-markers-algorithm
+  kind: co-mention
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 27 files across 7 sources (npmi 0.55)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:3
+  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:43
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-dance
+  to: mental-object
+  kind: co-mention
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 13 files across 5 sources (npmi 0.55)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:29
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:86
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:86
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-ecosystem-map
+  to: patrons
+  kind: co-mention
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 40 files across 19 sources (npmi 0.55)
+  evidence:
+  - sources/ecosystem-map/docs/FUNDING.md:3
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:3
+  - sources/ecosystem-map/docs/README.md:3
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-science
+  to: patrons
+  kind: co-mention
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 48 files across 12 sources (npmi 0.55)
+  evidence:
+  - sources/research-hub/journal/documents/README.md:7
+  - sources/research-hub/studies/asrp-drift/README.md:127
+  - sources/research-hub/studies/banchenko-dream-research/README.ru.md:85
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: hyperbolic-daat-crystal
+  to: ivan-savelev
+  kind: shared-person
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 21 files across 5 sources (npmi 0.55)
+  evidence:
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:325
+  - sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md:50
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:718
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ivan-savelev
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 15 files across 6 sources (npmi 0.55)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:27
+  - sources/ecosystem-map/docs/TEAM.ru.md:27
+  - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:15
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kyryl-zmiienko
+  to: pub-chrono-regulatory
+  kind: shared-person
+  weight: 0.464
+  confidence: medium
+  why: mentioned together in 23 files across 8 sources (npmi 0.55)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:325
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:117
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nci-sbir-fy26
+  to: stanford-university
+  kind: co-mention
+  weight: 0.463
+  confidence: medium
+  why: mentioned together in 6 files across 5 sources (npmi 0.54)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:60
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:60
+  - sources/ecosystem-map/docs/TRACK_RECORD.md:51
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.463
+  confidence: medium
+  why: mentioned together in 14 files across 4 sources (npmi 0.54)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:30
+  - sources/ecosystem-map/docs/TEAM.ru.md:30
+  - sources/research-hub/studies/global-forecasting-system/README.md:200
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: mental-object
+  kind: shared-person
+  weight: 0.462
+  confidence: medium
+  why: mentioned together in 16 files across 5 sources (npmi 0.54)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:44
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:65
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: kyryl-zmiienko
+  kind: shared-person
+  weight: 0.462
+  confidence: medium
+  why: mentioned together in 19 files across 5 sources (npmi 0.54)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-26C999B15C6E.txt:98
+  - sources/ecosystem-map/docs/TEAM.md:21
+  - sources/ecosystem-map/docs/TEAM.ru.md:21
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-dance
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.462
+  confidence: medium
+  why: mentioned together in 8 files across 3 sources (npmi 0.71)
+  evidence:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:86
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:86
+  - sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:258
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-dance
+  to: asrp-science
+  kind: co-mention
+  weight: 0.46
+  confidence: medium
+  why: mentioned together in 21 files across 8 sources (npmi 0.53)
+  evidence:
+  - ext/embedded-systems-programming-course/knowledge/research/asrp-ecosystem.md:23
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:29
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:86
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa
+  to: nci-nih
+  kind: co-mention
+  weight: 0.46
+  confidence: medium
+  why: mentioned together in 29 files across 4 sources (npmi 0.53)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:49
+  - sources/legal/grants/README.md:32
+  - sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:80
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alireza-sepehri
+  to: osf
+  kind: shared-person
+  weight: 0.46
+  confidence: medium
+  why: mentioned together in 18 files across 5 sources (npmi 0.53)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-26C999B15C6E.txt:98
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:10
+  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:59
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-tech
+  to: gfs-code-repositories
+  kind: co-mention
+  weight: 0.459
+  confidence: medium
+  why: mentioned together in 44 files across 5 sources (npmi 0.53)
+  evidence:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:76
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:79
+  - sources/research-hub/studies/global-forecasting-system/analysis/gfs-gms-ecosystem-map.md:163
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: hyperbolic-agricultural
+  to: patrons
+  kind: co-mention
+  weight: 0.459
+  confidence: medium
+  why: mentioned together in 31 files across 12 sources (npmi 0.53)
+  evidence:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:68
+  - sources/ecosystem-map/docs/ROADMAP.md:65
+  - sources/knowledge/arcanum12th-documents/README.md:178
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: hyperbolic-agricultural
+  to: patent-portfolio
+  kind: co-mention
+  weight: 0.458
+  confidence: medium
+  why: mentioned together in 23 files across 13 sources (npmi 0.53)
+  evidence:
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:150
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:305
+  - sources/knowledge/arcanum12th-documents/README.md:178
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: biophotonic-patent
+  to: neurointerface
+  kind: co-mention
+  weight: 0.458
+  confidence: medium
+  why: mentioned together in 35 files across 7 sources (npmi 0.53)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:294
+  - sources/knowledge/arcanum12th-documents/README.md:197
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kapusta-money
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.457
+  confidence: medium
+  why: mentioned together in 14 files across 5 sources (npmi 0.52)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:31
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:31
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:46
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: lev-shishkin
+  to: pub-lucid-dreaming-induction
+  kind: shared-person
+  weight: 0.457
+  confidence: medium
+  why: mentioned together in 17 files across 4 sources (npmi 0.52)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:2
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:45
+  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:35
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: hyperbolic-emitter-generator
+  to: hyperbolic-field-theory
+  kind: co-mention
+  weight: 0.457
+  confidence: medium
+  why: mentioned together in 317 files across 4 sources (npmi 0.52)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/SPECIFICATION.ru.md:5
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
+  - sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:88
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nci-nih
+  to: portfolio
+  kind: co-mention
+  weight: 0.456
+  confidence: medium
+  why: mentioned together in 33 files across 4 sources (npmi 0.52)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:46
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-92D07110E97D.txt:352
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/NEXT.md:36
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: global-forecasting-system
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.456
+  confidence: medium
+  why: mentioned together in 16 files across 5 sources (npmi 0.52)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:27
+  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:57
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.454
+  confidence: medium
+  why: mentioned together in 55 files across 7 sources (npmi 0.51)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/darpa.json:1556
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:14
+  - sources/ecosystem-map/docs/TEAM.md:30
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: body-food-system
+  to: koniku
+  kind: co-mention
+  weight: 0.453
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.51)
+  evidence:
+  - sources/ecosystem-map/docs/ROADMAP.md:34
+  - sources/ecosystem-map/docs/ROADMAP.ru.md:34
+  - sources/ecosystem-map/docs/TARGET_MARKETS.md:86
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nci-nih
+  to: stanford-university
+  kind: co-mention
+  weight: 0.453
+  confidence: medium
+  why: mentioned together in 14 files across 8 sources (npmi 0.51)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/programs/IONS/README.md:39
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - sources/ecosystem-map/docs/OUTREACH.md:60
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: channel-17
+  to: daat-crystal
+  kind: co-mention
+  weight: 0.453
+  confidence: medium
+  why: mentioned together in 41 files across 8 sources (npmi 0.51)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/BOM.md:56
+  - sources/knowledge/presentations/plans/presentation-roadmap.md:104
+  - sources/knowledge/presentations/prompts/deck-run-queue.md:102
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-fashion
+  to: nswc-ihd
+  kind: co-mention
+  weight: 0.452
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.51)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:31
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:31
+  - sources/ecosystem-map/docs/README.md:24
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-science
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.452
+  confidence: medium
+  why: mentioned together in 11 files across 5 sources (npmi 0.51)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:31
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:31
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:74
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: pub-lucid-dreaming-induction
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.452
+  confidence: medium
+  why: mentioned together in 14 files across 4 sources (npmi 0.51)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:2
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/README.md:1
+  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:149
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: channel-17
+  to: osf
+  kind: co-mention
+  weight: 0.452
+  confidence: medium
+  why: mentioned together in 28 files across 4 sources (npmi 0.51)
+  evidence:
+  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:81
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: channel-17
+  to: hyperbolic-blood-plasma
+  kind: co-mention
+  weight: 0.45
+  confidence: medium
+  why: mentioned together in 49 files across 9 sources (npmi 0.50)
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:109
+  - sources/knowledge/presentations/plans/presentation-roadmap.md:104
+  - sources/knowledge/presentations/prompts/deck-run-queue.md:102
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: olena-mutsalkhanova-yushchenko
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.45
+  confidence: medium
+  why: mentioned together in 6 files across 5 sources (npmi 0.50)
+  evidence:
+  - sources/ecosystem-map/docs/FUNDING.md:47
+  - sources/ecosystem-map/docs/FUNDING.ru.md:47
+  - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:13
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: lucid-dreams
+  to: olena-mutsalkhanova-yushchenko
+  kind: shared-person
+  weight: 0.449
+  confidence: medium
+  why: mentioned together in 17 files across 6 sources (npmi 0.50)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:3
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:13
+  - sources/research-hub/reports/banchenko-dream-synchronization/README.md:4
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nci-sbir-fy26
+  to: us-doe-lanl
+  kind: co-mention
+  weight: 0.449
+  confidence: medium
+  why: mentioned together in 6 files across 5 sources (npmi 0.50)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:60
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:60
+  - sources/ecosystem-map/docs/TRACK_RECORD.md:51
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: denis-banchenko
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.448
+  confidence: medium
+  why: mentioned together in 365 files across 51 sources (npmi 0.49)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/intervention/batch_registry.csv:2
+  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:325
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:108
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: gfs-code-repositories
+  to: kapusta-money
+  kind: co-mention
+  weight: 0.448
+  confidence: medium
+  why: mentioned together in 30 files across 4 sources (npmi 0.49)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:93
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:110
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:110
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: banchenko-market
+  to: lev-shishkin
+  kind: shared-person
+  weight: 0.448
+  confidence: medium
+  why: mentioned together in 15 files across 5 sources (npmi 0.49)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:5
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:25
+  - sources/research-hub/reports/banchenko-market-nft-funding/README.md:3
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: patent-portfolio
+  to: patrons
+  kind: co-mention
+  weight: 0.448
+  confidence: medium
+  why: mentioned together in 17 files across 12 sources (npmi 0.49)
+  evidence:
+  - sources/knowledge/arcanum12th-documents/README.md:56
+  - sources/knowledge/media-documents/README.md:171
+  - sources/research-hub/studies/asrp-drift/archive/README_2026-11-19_pre-showcase.md:312
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: association-of-sleep-research-projects
+  to: lucid-dreams
+  kind: co-mention
+  weight: 0.447
+  confidence: medium
+  why: mentioned together in 17 files across 7 sources (npmi 0.49)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:24
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-tech
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.446
+  confidence: medium
+  why: mentioned together in 144 files across 33 sources (npmi 0.49)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:6
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:124
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:32
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: channel-17
+  kind: shared-person
+  weight: 0.446
+  confidence: medium
+  why: mentioned together in 8 files across 4 sources (npmi 0.49)
+  evidence:
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
+  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: robert-cardillo
+  to: stanford-university
+  kind: shared-person
+  weight: 0.445
+  confidence: medium
+  why: mentioned together in 7 files across 5 sources (npmi 0.48)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:111
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:111
+  - sources/ecosystem-map/docs/OUTREACH.md:30
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: strategy-medical-center
+  to: tesla-inc
+  kind: co-mention
+  weight: 0.445
+  confidence: medium
+  why: mentioned together in 5 files across 3 sources (npmi 0.65)
+  evidence:
+  - sources/partnerships-hub/README.md:30
+  - sources/website-content/tech/README.md:81
+  - sources/website-content/tech/pages/collaborations/content.en.md:20
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-tech
+  to: axionetic-patent
+  kind: co-mention
+  weight: 0.444
+  confidence: medium
+  why: mentioned together in 98 files across 31 sources (npmi 0.48)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:6
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:32
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-71B4CBE3E219.txt:3
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa
+  to: tesla-inc
+  kind: co-mention
+  weight: 0.443
+  confidence: medium
+  why: mentioned together in 12 files across 9 sources (npmi 0.48)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:25
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:53
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.ru.md:53
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: andrii-kryliuk
+  to: vlada-bilovodenko
+  kind: shared-person
+  weight: 0.443
+  confidence: medium
+  why: mentioned together in 10 files across 3 sources (npmi 0.64)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:29
+  - sources/ecosystem-map/docs/TEAM.ru.md:29
+  - sources/research-hub/studies/global-forecasting-system/README.md:202
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-tech
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.442
+  confidence: medium
+  why: mentioned together in 14 files across 5 sources (npmi 0.47)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:75
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:75
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:23
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: daat-crystal
+  kind: shared-person
+  weight: 0.441
+  confidence: medium
+  why: mentioned together in 12 files across 8 sources (npmi 0.47)
+  evidence:
+  - sources/ecosystem-map/graph/preview.html:299
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:295
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:295
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-media
+  to: stock-asrp
+  kind: co-mention
+  weight: 0.44
+  confidence: medium
+  why: mentioned together in 12 files across 5 sources (npmi 0.47)
+  evidence:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:33
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.ru.md:31
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:55
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: garry-nolan
+  to: us-doe-lanl
+  kind: shared-person
+  weight: 0.44
+  confidence: medium
+  why: mentioned together in 8 files across 7 sources (npmi 0.47)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:58
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:89
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:44
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: gfs-code-repositories
+  to: nci-nih
+  kind: co-mention
+  weight: 0.439
+  confidence: medium
+  why: mentioned together in 9 files across 4 sources (npmi 0.46)
+  evidence:
+  - sources/ecosystem-map/docs/TRACK_RECORD.md:70
+  - sources/ecosystem-map/docs/TRACK_RECORD.ru.md:70
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/NEXT.md:88
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: axionetic-patent
+  to: us-copyrights
+  kind: co-mention
+  weight: 0.437
+  confidence: medium
+  why: mentioned together in 23 files across 7 sources (npmi 0.46)
+  evidence:
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:476
+  - sources/legal/contracts/asrp/deals/budanova-hair/01-offer.tex:49
+  - sources/legal/corporate/README.md:200
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-media
+  to: gfs-code-repositories
+  kind: co-mention
+  weight: 0.437
+  confidence: medium
+  why: mentioned together in 29 files across 8 sources (npmi 0.46)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/agents/full_workforce_registry.yaml:31
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:19
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:19
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: stanford-university
+  to: us-doe-lanl
+  kind: co-mention
+  weight: 0.437
+  confidence: medium
+  why: mentioned together in 16 files across 7 sources (npmi 0.46)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:21
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:21
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:25
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: body-food-system
+  to: darpa-baa-access
+  kind: co-mention
+  weight: 0.435
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.45)
+  evidence:
+  - sources/ecosystem-map/docs/TARGET_MARKETS.md:86
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:271
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:271
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa-baa-access
+  to: kapustin-dream-match-search
+  kind: co-mention
+  weight: 0.435
+  confidence: medium
+  why: mentioned together in 3 files across 3 sources (npmi 0.62)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:506
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:506
+  - sources/research-hub/studies/uap-reverse-engineering/graph/preview.html:506
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: andrii-kryliuk
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.435
+  confidence: medium
+  why: mentioned together in 18 files across 4 sources (npmi 0.45)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:29
+  - sources/ecosystem-map/docs/TEAM.ru.md:29
+  - sources/research-hub/studies/global-forecasting-system/README.md:202
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa
+  to: strategy-medical-center
+  kind: co-mention
+  weight: 0.435
+  confidence: medium
+  why: mentioned together in 7 files across 5 sources (npmi 0.45)
+  evidence:
+  - sources/ecosystem-map/docs/TEAM.md:19
+  - sources/ecosystem-map/docs/TEAM.ru.md:19
+  - sources/partnerships-hub/README.md:30
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: association-of-sleep-research-projects
+  to: neurointerface
+  kind: co-mention
+  weight: 0.434
+  confidence: medium
+  why: mentioned together in 9 files across 4 sources (npmi 0.45)
+  evidence:
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7
+  - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.de.md:5
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: irina-grivtsova
+  to: olena-mutsalkhanova-yushchenko
+  kind: shared-person
+  weight: 0.434
+  confidence: medium
+  why: mentioned together in 9 files across 6 sources (npmi 0.45)
+  evidence:
+  - sources/ecosystem-map/docs/FUNDING.md:48
+  - sources/ecosystem-map/docs/FUNDING.ru.md:48
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:43
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: patrons
+  to: uap-reverse-engineering
+  kind: co-mention
+  weight: 0.434
+  confidence: medium
+  why: mentioned together in 25 files across 11 sources (npmi 0.45)
+  evidence:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:76
+  - sources/ecosystem-map/docs/README.md:27
+  - sources/knowledge/media-documents/README.md:33
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: patent-portfolio
+  to: us-copyrights
+  kind: co-mention
+  weight: 0.433
+  confidence: medium
+  why: mentioned together in 9 files across 7 sources (npmi 0.44)
+  evidence:
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:153
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:470
+  - sources/legal/contracts/asrp/deals/budanova-hair/04-annex-4-tech-spec.tex:45
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: patent-portfolio
+  to: uspto-copyright-office
+  kind: co-mention
+  weight: 0.432
+  confidence: medium
+  why: mentioned together in 9 files across 7 sources (npmi 0.44)
+  evidence:
+  - ext/Kazpatent_Body_Food_System_Patent/README.md:153
+  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:470
+  - sources/legal/contracts/asrp/deals/budanova-hair/04-annex-4-tech-spec.tex:45
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: patent-portfolio
+  to: uap-reverse-engineering
+  kind: co-mention
+  weight: 0.432
+  confidence: medium
+  why: mentioned together in 18 files across 13 sources (npmi 0.44)
+  evidence:
+  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:285
+  - sources/knowledge/media-documents/README.md:171
+  - sources/press/README.md:40
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: arcanum12th-bot
+  to: gfs-code-repositories
+  kind: co-mention
+  weight: 0.431
+  confidence: medium
+  why: mentioned together in 7 files across 4 sources (npmi 0.44)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:56
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:79
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:79
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: patent-portfolio
+  to: study-repo
+  kind: co-mention
+  weight: 0.431
+  confidence: medium
+  why: mentioned together in 9 files across 6 sources (npmi 0.44)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/STYLE_GUIDE.md:67
+  - sources/research-hub/studies/banchenko-dream-research/STYLE_GUIDE.md:67
+  - sources/research-hub/studies/global-forecasting-system/STYLE_GUIDE.md:67
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa
+  to: tesla-business-program
+  kind: co-mention
+  weight: 0.427
+  confidence: medium
+  why: mentioned together in 8 files across 7 sources (npmi 0.42)
+  evidence:
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:25
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:53
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.ru.md:53
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-too-pnir-kazakhstan
+  to: valeria-ovseannicova
+  kind: shared-person
+  weight: 0.425
+  confidence: medium
+  why: mentioned together in 96 files across 15 sources (npmi 0.42)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/EVIDENCE_INDEX.md:117
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:30
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/documents/DOC-RAW-03B30CD15ED6.TEXT.md:22
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: darpa-baa-access
+  kind: shared-person
+  weight: 0.423
+  confidence: medium
+  why: mentioned together in 3 files across 3 sources (npmi 0.58)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:295
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:295
+  - sources/research-hub/studies/uap-reverse-engineering/graph/preview.html:295
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: microelectronics
+  to: uap-course-agent-team
+  kind: co-mention
+  weight: 0.422
+  confidence: medium
+  why: mentioned together in 6 files across 5 sources (npmi 0.41)
+  evidence:
+  - ext/uap-reverse-engineering-course/.opencode/agent/prerequisite-bridge-architect.md:21
+  - sources/courses-hub/README.md:25
+  - sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md:69
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: percipient
+  to: vadim-chernobrov
+  kind: shared-person
+  weight: 0.421
+  confidence: medium
+  why: mentioned together in 26 files across 4 sources (npmi 0.40)
+  evidence:
+  - ext/uap-reverse-engineering-course/docs/reviews/2026-09-06-external-review.md:32
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:427
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:427
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: mykhailo-kapustin
+  kind: shared-person
+  weight: 0.421
+  confidence: medium
+  why: mentioned together in 52 files across 7 sources (npmi 0.40)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/darpa.json:1556
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:14
+  - sources/ecosystem-map/docs/TEAM.md:30
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: association-of-sleep-research-projects
+  to: mykhailo-kapustin
+  kind: shared-person
+  weight: 0.419
+  confidence: medium
+  why: mentioned together in 26 files across 9 sources (npmi 0.40)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:50
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:24
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nci-nih
+  to: us-doe-lanl
+  kind: co-mention
+  weight: 0.417
+  confidence: medium
+  why: mentioned together in 10 files across 5 sources (npmi 0.39)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:60
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:60
+  - sources/ecosystem-map/docs/TRACK_RECORD.md:51
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: robert-cardillo
+  to: us-doe-lanl
+  kind: shared-person
+  weight: 0.413
+  confidence: medium
+  why: mentioned together in 12 files across 3 sources (npmi 0.54)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:30
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:34
+  - sources/research-hub/studies/uap-reverse-engineering/README.md:320
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: ecp-protocol
+  to: percipient
+  kind: co-mention
+  weight: 0.412
+  confidence: low
+  why: mentioned together in 14 files across 2 sources (npmi 0.71)
+  evidence:
+  - ext/uap-reverse-engineering-course/SYLLABUS.md:68
+  - sources/research-hub/studies/uap-reverse-engineering/README.md:157
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: temporal-desynchronization
+  to: us-doe-lanl
+  kind: co-mention
+  weight: 0.412
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.37)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:63
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:63
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:42
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: nci-nih
+  to: theta-hackathon-berlin
+  kind: co-mention
+  weight: 0.411
+  confidence: medium
+  why: mentioned together in 5 files across 4 sources (npmi 0.37)
+  evidence:
+  - sources/ecosystem-map/docs/TRACK_RECORD.md:51
+  - sources/ecosystem-map/docs/TRACK_RECORD.ru.md:51
+  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:112
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: robotics
+  to: uap-course-agent-team
+  kind: co-mention
+  weight: 0.41
+  confidence: medium
+  why: mentioned together in 6 files across 5 sources (npmi 0.37)
+  evidence:
+  - ext/uap-reverse-engineering-course/.opencode/agent/prerequisite-bridge-architect.md:21
+  - sources/courses-hub/README.md:26
+  - sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md:70
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: garry-nolan
+  to: nswc-ihd
+  kind: shared-person
+  weight: 0.407
+  confidence: medium
+  why: mentioned together in 3 files across 3 sources (npmi 0.52)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:58
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:89
+  - sources/ecosystem-map/docs/README.md:26
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: embedded-systems
+  to: uap-course-agent-team
+  kind: co-mention
+  weight: 0.407
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.36)
+  evidence:
+  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:13
+  - sources/courses-hub/docs/COURSE_FORMAT_INVENTORY.md:367
+  - sources/courses-hub/docs/COURSE_FORMAT_SPEC.md:248
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-media
+  to: koniku
+  kind: co-mention
+  weight: 0.406
+  confidence: medium
+  why: mentioned together in 4 files across 4 sources (npmi 0.35)
+  evidence:
+  - sources/ecosystem-map/docs/ROADMAP.md:30
+  - sources/ecosystem-map/docs/ROADMAP.ru.md:30
+  - sources/ecosystem-map/docs/TARGET_MARKETS.md:84
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: andrii-kryliuk
+  to: theta-hackathon-berlin
+  kind: shared-person
+  weight: 0.406
+  confidence: low
+  why: mentioned together in 13 files across 2 sources (npmi 0.69)
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/README.md:202
+  - sources/website-content/tech/pages/events/content.en.md:17
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: michael-j-fox-foundation
+  to: nci-sbir-fy26
+  kind: co-mention
+  weight: 0.406
+  confidence: medium
+  why: mentioned together in 3 files across 3 sources (npmi 0.52)
+  evidence:
+  - sources/ecosystem-map/docs/OUTREACH.md:71
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:71
+  - sources/legal/grants/README.md:84
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: portfolio
+  kind: shared-person
+  weight: 0.404
+  confidence: medium
+  why: mentioned together in 7 files across 7 sources (npmi 0.35)
+  evidence:
+  - sources/ecosystem-map/graph/preview.html:299
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:295
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:295
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-llc-florida
+  to: tesla-inc
+  kind: co-mention
+  weight: 0.403
+  confidence: medium
+  why: mentioned together in 6 files across 5 sources (npmi 0.34)
+  evidence:
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:26
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.ru.md:26
+  - sources/legal/contracts/asrp/deals/eco-walnuts/01-offer.tex:405
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-llc-florida
+  to: darpa
+  kind: co-mention
+  weight: 0.401
+  confidence: medium
+  why: mentioned together in 28 files across 7 sources (npmi 0.34)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/.claude/agents/dd-grant-strategist.md:81
+  - ext/uap-reverse-engineering-course/AGENTS.md:25
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:26
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-media
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.401
+  confidence: medium
+  why: mentioned together in 26 files across 7 sources (npmi 0.34)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/screenshots/SCREENSHOTS.yaml:32
+  - ext/documents/documents/asrp.media/files/Антропология сновидений научное исследование Алексиса Каркотиса о мистическом
+    мире осознанных сновидений народа Нгобе в.md:11
+  - ext/extrasensory-course/docs/reviews/2026-10-26/00-plan.md:84
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa
+  to: woolf-university
+  kind: co-mention
+  weight: 0.401
+  confidence: medium
+  why: mentioned together in 5 files across 3 sources (npmi 0.50)
+  evidence:
+  - sources/partnerships-hub/README.md:30
+  - sources/website-content/tech/README.md:72
+  - sources/website-content/tech/pages/collaborations/content.en.md:39
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: tesla-inc
+  to: waverox
+  kind: co-mention
+  weight: 0.401
+  confidence: low
+  why: mentioned together in 4 files across 2 sources (npmi 0.67)
+  evidence:
+  - sources/website-content/tech/README.md:72
+  - sources/website-content/tech/pages/collaborations/content.en.md:36
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: denis-banchenko
+  kind: shared-person
+  weight: 0.398
+  confidence: medium
+  why: mentioned together in 71 files across 8 sources (npmi 0.33)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/darpa.json:1556
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:14
+  - ext/documents/documents/asrp.media/files/“У Вас - match!” Будущее HR и синхронизация состояний.md:5
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa-baa-access
+  to: percipient
+  kind: co-mention
+  weight: 0.397
+  confidence: medium
+  why: mentioned together in 4 files across 3 sources (npmi 0.49)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:506
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:506
+  - sources/research-hub/studies/uap-reverse-engineering/graph/preview.html:506
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: andrii-kryliuk
+  to: astanahub-digital-bridge-2025
+  kind: shared-person
+  weight: 0.397
+  confidence: low
+  why: mentioned together in 7 files across 2 sources (npmi 0.66)
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/graph/global-forecasting-system-study_kumu.json:261
+  - sources/website-content/tech/pages/events/content.en.md:17
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-llc-florida
+  to: legal-entities
+  kind: co-mention
+  weight: 0.393
+  confidence: medium
+  why: mentioned together in 5 files across 5 sources (npmi 0.31)
+  evidence:
+  - ext/uap-reverse-engineering-course/AGENTS.md:25
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:26
+  - sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:30
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: association-of-sleep-research-projects
+  to: denis-banchenko
+  kind: shared-person
+  weight: 0.389
+  confidence: medium
+  why: mentioned together in 31 files across 10 sources (npmi 0.30)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:50
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:24
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: association-of-sleep-research-projects
+  to: waverox
+  kind: co-mention
+  weight: 0.387
+  confidence: low
+  why: mentioned together in 4 files across 2 sources (npmi 0.62)
+  evidence:
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:24
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: boeing
+  to: us-doe-lanl
+  kind: co-mention
+  weight: 0.387
+  confidence: medium
+  why: mentioned together in 18 files across 3 sources (npmi 0.46)
+  evidence:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:25
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:25
+  - sources/research-hub/studies/uap-reverse-engineering/README.md:48
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: extrasensory
+  to: uap-course-agent-team
+  kind: co-mention
+  weight: 0.386
+  confidence: medium
+  why: mentioned together in 9 files across 8 sources (npmi 0.29)
+  evidence:
+  - ext/uap-reverse-engineering-course/.opencode/agent/prerequisite-bridge-architect.md:21
+  - sources/courses-hub/README.md:22
+  - sources/courses-hub/docs/COURSE_FORMAT_INVENTORY.md:8
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: denis-banchenko
+  to: lev-shishkin
+  kind: shared-person
+  weight: 0.383
+  confidence: medium
+  why: mentioned together in 74 files across 11 sources (npmi 0.28)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:2
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/PEOPLE.md:9
+  - ext/documents/documents/asrp.media/files/Алгоритм Банченко метод стимуляции осознанных сновидений, благотворно влияющий
+    на здоровье..md:1
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-trademark-kz-94456
+  to: lev-shishkin
+  kind: shared-person
+  weight: 0.383
+  confidence: low
+  why: mentioned together in 12 files across 2 sources (npmi 0.61)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/DOCUMENTS.yaml:6854
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:43
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: asrp-too-pnir-kazakhstan
+  kind: shared-person
+  weight: 0.383
+  confidence: medium
+  why: mentioned together in 36 files across 3 sources (npmi 0.44)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/documents/DOC-RAW-0DE1569B922D.TEXT.md:21
+  - sources/research-hub/studies/global-forecasting-system/README.ru.md:194
+  - sources/research-hub/studies/gms/README.ru.md:255
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp
+  to: association-of-sleep-research-projects
+  kind: co-mention
+  weight: 0.381
+  confidence: medium
+  why: mentioned together in 39 files across 11 sources (npmi 0.27)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:293
+  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:24
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: alexander-ovsyannikov
+  to: hyperbolic-field-theory
+  kind: shared-person
+  weight: 0.376
+  confidence: medium
+  why: mentioned together in 10 files across 4 sources (npmi 0.25)
+  evidence:
+  - sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:265
+  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:16
+  - sources/research-hub/studies/hyperbolic-daat-crystal/README.ru.md:790
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: aleksandr-gromyko
+  to: theta-hackathon-berlin
+  kind: shared-person
+  weight: 0.374
+  confidence: low
+  why: mentioned together in 18 files across 2 sources (npmi 0.58)
+  evidence:
+  - sources/research-hub/studies/global-forecasting-system/README.md:200
+  - sources/website-content/tech/pages/events/content.en.md:17
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: kapustin-dream-match-search
+  to: percipient
+  kind: co-mention
+  weight: 0.371
+  confidence: medium
+  why: mentioned together in 3 files across 3 sources (npmi 0.40)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:189
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:189
+  - sources/research-hub/studies/uap-reverse-engineering/graph/preview.html:189
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: michael-j-fox-foundation
+  to: research-grants
+  kind: co-mention
+  weight: 0.371
+  confidence: low
+  why: mentioned together in 3 files across 2 sources (npmi 0.57)
+  evidence:
+  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/analytics/evidence/grants.json:2777
+  - sources/legal/grants/README.md:84
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: artifacts
+  to: uap-course-agent-team
+  kind: co-mention
+  weight: 0.369
+  confidence: medium
+  why: mentioned together in 9 files across 6 sources (npmi 0.23)
+  evidence:
+  - ext/uap-reverse-engineering-course/.asrp/context.md:135
+  - sources/courses-hub/README.md:17
+  - sources/courses-hub/docs/COURSE_FORMAT_SPEC.md:895
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: jinr-dubna
+  to: percipient
+  kind: co-mention
+  weight: 0.365
+  confidence: medium
+  why: mentioned together in 10 files across 3 sources (npmi 0.38)
+  evidence:
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/forensic/extracted_text/SRC-RAW-2CF59C3E9648.txt:1
+  - ext/uap-reverse-engineering-course/docs/reviews/2026-09-07-verification.md:157
+  - sources/research-hub/studies/uap-reverse-engineering/README.md:47
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: association-of-sleep-research-projects
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.356
+  confidence: medium
+  why: mentioned together in 5 files across 3 sources (npmi 0.35)
+  evidence:
+  - ext/documents/documents/asrp.media/files/Антропология сновидений научное исследование Алексиса Каркотиса о мистическом
+    мире осознанных сновидений народа Нгобе в.md:105
+  - sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:31
+  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:88
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: asrp-uk-entity
+  to: legal-entities
+  kind: co-mention
+  weight: 0.354
+  confidence: medium
+  why: mentioned together in 4 files across 3 sources (npmi 0.35)
+  evidence:
+  - sources/legal/corporate/README.md:76
+  - sources/legal/corporate/entities/asrp-uk-entity/metadata.yaml:1
+  - sources/legal/corporate/metadata.yaml:43
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: arcanum12th-education
+  to: boeing
+  kind: co-mention
+  weight: 0.347
+  confidence: medium
+  why: mentioned together in 50 files across 4 sources (npmi 0.16)
+  evidence:
+  - ext/embedded-systems-programming-course/.asrp/enhanced-standard.md:72
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:19
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:19
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: percipient
+  to: progressive-aerospace-transport
+  kind: co-mention
+  weight: 0.345
+  confidence: medium
+  why: mentioned together in 3 files across 3 sources (npmi 0.32)
+  evidence:
+  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:940
+  - sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:51
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:70
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: darpa-baa-access
+  to: vadim-chernobrov
+  kind: shared-person
+  weight: 0.341
+  confidence: medium
+  why: mentioned together in 4 files across 3 sources (npmi 0.30)
+  evidence:
+  - sources/research-hub/studies/asrp-drift/graph/preview.html:506
+  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:506
+  - sources/research-hub/studies/uap-reverse-engineering/graph/preview.html:506
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: breathing-practices
+  to: lev-shishkin
+  kind: shared-person
+  weight: 0.335
+  confidence: medium
+  why: mentioned together in 6 files across 3 sources (npmi 0.28)
+  evidence:
+  - sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:5
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
+  - sources/research-hub/studies/banchenko-dream-research/SPEC.md:111
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: breathing-practices
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.322
+  confidence: medium
+  why: mentioned together in 4 files across 3 sources (npmi 0.24)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/research_journey.md:151
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
+  - sources/research-hub/studies/banchenko-dream-research/SPEC.md:111
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: percipient
+  to: robotics
+  kind: co-mention
+  weight: 0.319
+  confidence: medium
+  why: mentioned together in 4 files across 3 sources (npmi 0.23)
+  evidence:
+  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:940
+  - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/index.md:102
+  - sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:51
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: neurosputnik
+  to: tesla-inc
+  kind: co-mention
+  weight: 0.3
+  confidence: low
+  why: mentioned together in 4 files across 2 sources (npmi 0.33)
+  evidence:
+  - sources/website-content/tech/README.md:165
+  - sources/website-content/tech/pages/collaborations/content.en.md:45
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: neurosputnik
+  to: tatyana-burilova
+  kind: shared-person
+  weight: 0.285
+  confidence: low
+  why: mentioned together in 9 files across 2 sources (npmi 0.28)
+  evidence:
+  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/en/research_journey.md:271
+  - ext/ASRP_Legal_Entities_and_Contracts_Registry/registry/screenshots/SCREENSHOTS.yaml:539
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: hyperbolic-emitter-generator
+  to: three-dimensional-time
+  kind: co-mention
+  weight: 0.256
+  confidence: low
+  why: mentioned together in 23 files across 2 sources (npmi 0.19)
+  evidence:
+  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/data/cards/site-151.json:97
+  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/MATHEMATICAL_BASIS.md:88
+  found_by: script:weave
+  found_at: '2026-11-20'
+- from: hyperbolic-emitter-generator
+  to: hyperbolic-daat-crystal
+  kind: co-mention
+  weight: 0.5
+  confidence: high
+  why: Generator photos 08-35 and videos 04-07 come from the DAAT raw-media drop of 2026-11-13 (shared media).
+  evidence:
+  - ext/ASRP_Hiperbolic_Emitter_Generator/media/MEDIA_2026-11.md:5
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: crowdfunding-inspira-x
+  to: pub-inspira-x-validation
+  kind: semantic
+  weight: 0.5
+  confidence: high
+  why: The campaign page deliberately avoids the word clinical and does not cite the pilot; the article title is Clinical
+    Validation.
+  evidence:
+  - ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:129
+  - sources/research-hub/journal/documents/documents/inspira-x/README.md:1
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: uap-course-agent-team
+  to: uap-reverse-engineering
+  kind: lineage
+  weight: 0.4
+  confidence: medium
+  why: The course is built from the study tracks; the study names the course as its teaching outlet.
+  evidence:
+  - sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:66
+  found_by: agent:fable
+  found_at: '2026-11-20'
+- from: crowdfunding-uap-archive-book
+  to: asrp-art
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: The ASRP.art experiment's control strategy (blinding check, positive and negative controls, no group sessions) is what
+    the UAP perception session lacked; proposed as the book's method page.
+  evidence:
+  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/studies-analysis-2026-11-20/devices-art-uap.md:365
+  found_by: agent:uap-dossier
+  found_at: 2026-11-21
+- from: pub-forecasting-banchenko-technology
+  to: campaign-dream-twins-bot
+  kind: semantic
+  weight: 0.2
+  confidence: low
+  why: The 2024 forecasting paper describes group dream observations (15 people, 2017-2020) and the bot code has a GFS 'tickers'
+    button; the Same Night page excludes forecasting. Shared idea only.
+  evidence:
+  - ext/arcanum12th-telegram-bot/docs/diagrams/DREAMS.md:38
+  found_by: agent:dreams-dossier
+  found_at: '2026-11-21'
+- from: arcanum12th-documents
+  to: courses-hub-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects,
+    uap-reverse-engineering:p-archives-record-not-validate.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
+  - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
+  to: courses-hub-documents
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (assembly point): c-assembly-point-central,
+    c-assembly-point-castaneda-plus-chakras, c-assembly-point-gradual-vs-sudden, c-mechanisms-deferred-to-own-articles, c-castaneda-most-named-outside-author,
+    c-micro-measure-first-low-voltage. No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:269
+  - sources/courses-hub/knowledge/claims.yaml:3333
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: courses-hub-documents
+  to: research-hub
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-uap-ecp-hypothesis-only); whether
+    the study backs the corpus or the corpus retells the study is not settled by the registry.
+  evidence:
+  - sources/courses-hub/knowledge/claims.yaml:2374
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: courses-hub-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): uap-reverse-engineering:p-archives-record-not-validate.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: courses-hub-documents
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (assembly point): c-castaneda-as-vocabulary,
+    c-micro-measure-first-low-voltage. No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1507
+  - sources/courses-hub/knowledge/claims.yaml:3333
+  found_by: script:import_corners
+  found_at: '2026-12-09'

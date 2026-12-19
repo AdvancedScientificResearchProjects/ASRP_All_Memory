@@ -50,6 +50,11 @@ def esc(s):
     return str(s or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
+def vis(x):
+    """ADR-0009 V4: a line carrying a public amount names its fact."""
+    return f" <!-- vis:ok {x['id']} -->" if x.get("amount_public") else ""
+
+
 def write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(HEAD + text)
@@ -90,7 +95,7 @@ def main():
                 lines.append(f"\n## {y}\n"); year = y
             e = ents.get(x["_e"], {"id": x["_e"]})
             txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ `{x['id']}`")
+            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ `{x['id']}`{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
         # claims
         lines = [f"# {T('Claims vs documents', 'Заявления и документы')}\n",
@@ -101,7 +106,7 @@ def main():
             if x.get("status") in ("stated", "refuted"):
                 e = ents.get(x["_e"], {"id": x["_e"]})
                 say = x.get("say_ru") if ru else x.get("say_en")
-                lines.append(f"| {esc(link(e, ru))} | {esc(x.get('claim'))} | {x.get('status')} | {x.get('external')} | {esc(say)} | `{esc(x.get('source'))}` |")
+                lines.append(f"| {esc(link(e, ru))} | {esc(x.get('claim'))} | {x.get('status')} | {x.get('external')} | {esc(say)} | `{esc(x.get('source'))}` |{vis(x)}")
         write(out / "claims.md", "\n".join(lines) + "\n")
         # open questions
         lines = [f"# {T('Open questions', 'Открытые вопросы')}\n"]
@@ -109,7 +114,7 @@ def main():
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
                 txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-                lines.append(f"- {link(e, ru)} — {esc(txt)} `{x['id']}` ⟵ `{esc(x.get('source'))}`")
+                lines.append(f"- {link(e, ru)} — {esc(txt)} `{x['id']}` ⟵ `{esc(x.get('source'))}`{vis(x)}")
         write(out / "open-questions.md", "\n".join(lines) + "\n")
         # briefs
         for role, (en, r, kinds_ok) in ROLES.items():
@@ -129,7 +134,7 @@ def main():
             for g in sorted(groups):
                 lines.append(f"\n## {g}\n")
                 for e, x, say in sorted(groups[g], key=lambda t: nm(t[0], ru)):
-                    lines.append(f"- **{nm(e, ru)}** — {esc(say)}{' ⚠️' if x.get('external') == 'caveat' else ''} `{x['id']}`")
+                    lines.append(f"- **{nm(e, ru)}** — {esc(say)}{' ⚠️' if x.get('external') == 'caveat' else ''} `{x['id']}`{vis(x)}")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
     # identifiers (EN only; input of tools/verify-freshness.py)
     lines = ["# External identifiers (for tools/verify-freshness.py)\n", "| neuron | key | value |", "|---|---|---|"]

@@ -1,0 +1,28 @@
+entity: era-2020-school
+visibility: internal
+facts:
+- id: era-2020-school.hub-layer-hazard-register
+  claim: 'The 2020-2021 lessons and essays on the hub contain passages that are hazards for any outside use: a child-blood
+    adrenochrome conspiracy story; advice against fluoride, amalgam and vaccines with "detox" recipes; drug passages (DMT,
+    methamphetamine); claims of healing "diseases of any severity" and reviving the dead; named organisations presented as
+    participants of a "market of magic"; a doctrine ranking people into castes; statements that magic stands above science
+    and that the periodic table was falsified.'
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:141
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:246
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:188
+  - sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:67
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:192
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
+  external: 'no'
+  say_en: The 2020-2021 school texts are an archive of the founder's earlier teaching; they contain medical and conspiracy
+    claims ASRP does not make today, so campaigns quote them only line by line and never link to them wholesale.
+  say_ru: Тексты школы 2020-2021 годов - архив раннего учения основателя; в них есть медицинские и конспирологические утверждения,
+    которых ASRP сегодня не делает, поэтому кампании цитируют их только построчно и не ссылаются на них целиком.
+  supersedes: null
+  origin: agent:2026-11-20
+  visibility: internal

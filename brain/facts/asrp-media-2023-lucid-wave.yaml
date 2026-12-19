@@ -236,9 +236,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-2023-lucid-wave.bylines
-  claim: 'Public bylines of the 2023 wave: authors Marina Kutsina, Tatiana Burilova, Irina Bukach, Anna Budanova, and Denis
-    Banchenko (co-author of the Blokhin interview); 18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin",
-    the Raduga interview "Mikhail Kapustin", and the dream-dictionary explainer carries no translator line.'
+  claim: 'Public bylines of the 2023 wave: several named ASRP authors and Denis Banchenko (co-author of the Blokhin interview);
+    18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin", the Raduga interview "Mikhail Kapustin",
+    and the dream-dictionary explainer carries no translator line.'
   status: proven
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91
   as_of: '2023-11-06'

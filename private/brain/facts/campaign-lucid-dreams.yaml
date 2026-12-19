@@ -1,0 +1,40 @@
+entity: campaign-lucid-dreams
+visibility: internal
+facts:
+- id: campaign-lucid-dreams.stage-2026-11-20
+  claim: 'ASRP document (campaign card). "Thirty Mornings" is a thin printed journal for 30 mornings with short how-to pages
+    that mirror the seven-lesson course; stage: worked up (applications, page v3 and films in files), no date in the plan;
+    nothing registered, submitted, published or paid.'
+  status: proven
+  source: ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:5
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:2
+  - ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:4
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: A dream-journal campaign is in preparation; nothing is launched.
+  say_ru: Кампания дневника снов готовится; ничего не запущено.
+  supersedes: null
+  origin: agent:2026-11-21
+  visibility: internal
+- id: campaign-lucid-dreams.safe-claims
+  claim: 'Agent reading of memory facts. What "Thirty Mornings" can safely say: the 2023 pilot recorded more dreams (164 before,
+    202 after) and fewer lucid dreams (62 to 48) with no control group; keeping a diary raises dream recall (outside source
+    Aspy 2016); MILD gave lucid dreams on about one night in six in one large study with an alarm 5 h after bedtime (Aspy
+    2020); no induction technique was verified to work reliably (Stumbrys 2012). It should not promise lucid dreams, health
+    effects, nightmare reduction or anything from the induction paper''s diet and breathing programme.'
+  status: stated
+  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:131
+  also:
+  - ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/README.md:18
+  as_of: '2026-11-21'
+  checked: '2026-11-21'
+  external: caveat
+  say_en: Our pilot did not find more lucid dreams; it found more written-down dreams. This journal is a practice, not a promise.
+  say_ru: Наш пилот не нашёл больше осознанных снов; он нашёл больше записанных снов. Этот дневник — практика, а не обещание.
+  supersedes: null
+  origin: agent:2026-11-21
+  note: Stated by the dreams-dossier agent from facts banchenko-dream-research.s-drm-1, ref-aspy-2020-ildis, ref-stumbrys-2012-induction-review
+    and the study digest page findings.
+  visibility: internal

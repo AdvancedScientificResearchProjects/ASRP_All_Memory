@@ -34,9 +34,9 @@ facts:
   origin: fill:G1
   verified_by: provenance-auditor
 - id: asrp.team-roles-stated
-  claim: 'The ecosystem map lists seven leaders: Ovseannicova (CBE, co-founder), Kapustin (CTO, co-founder), Savelyev (CSO),
-    Zmiienko (Senior AI Engineer), Kryliuk (Lead Front-End Developer), Gromyko (Lead Backend Developer), Banchenko (CEO, founder);
-    the table is a copy of the asrp.tech team page and was not compared with it.'
+  claim: 'The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three
+    lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page
+    and was not compared with it.'
   status: stated
   source: sources/ecosystem-map/docs/TEAM.md:25
   also:

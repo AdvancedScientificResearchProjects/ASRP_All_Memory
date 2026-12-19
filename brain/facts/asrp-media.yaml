@@ -649,10 +649,9 @@ facts:
     а не партнёры.
   supersedes: null
   origin: agent:2026-11-20
-- id: asrp-media.asrpart-neiry-partner-line
-  claim: The interview shows a partner-logo strip of the neurointerface maker Neiry with the ASRP logo and says the project
-    uses that company's portable neurointerfaces. Owner ruling 2026-11-20 keeps the Neiry repository out of memory; the partnership
-    itself is not documented here beyond the logo strip.
+- id: asrp-media.asrpart-partner-logo-line
+  claim: The interview shows a partner-logo strip of a neurointerface maker with the ASRP logo and says the project uses that
+    company's portable neurointerfaces; the partnership is not documented here beyond the logo strip.
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41
   as_of: '2024-12-18'

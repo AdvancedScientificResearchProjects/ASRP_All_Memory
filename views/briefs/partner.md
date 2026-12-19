@@ -10,6 +10,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Kapusta.money** — Kapusta is a points balance in a 2021 database column, earned by posting dreams. `kapusta-money.c11-balance`
 - **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
+- **Patrons** — ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
+- **Patrons** — The patron figure is the sum of the public list on the company site. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 
 ## company
 
@@ -33,7 +35,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead. ⚠️ `global-forecasting-system.s-gfs-6`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis. ⚠️ `global-forecasting-system.openapi-2026-08-11`
 - **NeuroSputnik** — NeuroSputnik is listed as a collaboration partner on the ASRP site. ⚠️ `neurosputnik.partner-collaborations-page`
-- **Waverox** — Waverox is listed with Neiry as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
+- **Waverox** — Waverox is listed as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
 
 ## consciousness
 
@@ -49,7 +51,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.art** — Evidence stops at literature-level support; the platform hypothesis (L5) is not validated and state transfer (L6) is speculative. `asrp-art.s-axa-9`
 - **ASRP.art** — The Artist Passport is a specification only; no part of it is built. `asrp-art.artist-passport-specified`
 - **ASRP.art** — ASRP.art grew out of the dream and blockchain-funding articles of 2023-2024, followed by the 2025 GMS/GFS paper. `asrp-art.publication-chain-2023-2026`
-- **ASRP.art** — The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results. ⚠️ `asrp-art.market-layer-2025`
+- **ASRP.art** — The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results. ⚠️ `asrp-art.market-layer-2025` <!-- vis:ok asrp-art.market-layer-2025 -->
 - **ASRP.art** — The ASRP.art repo was audited by AI-run reviews (October 2026); there is no human research group behind it. ⚠️ `asrp-art.audit-set-multiagent`
 - **ASRP.art** — The first ASRP.art experiment is designed, not run: it would test whether a painting produces a repeatable viewer response beyond matched control images. ⚠️ `asrp-art.exp-001-design`
 - **ASRP.art** — By its own design, a test on one painting would say something about that one image only. ⚠️ `asrp-art.exp-001-single-artwork-limit`

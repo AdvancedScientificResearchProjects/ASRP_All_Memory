@@ -5,6 +5,8 @@
 
 ## commerce
 
+- **Patrons** — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
+- **Patrons** — Цифра по патронам - сумма публичного списка. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 - **Товарный знак ASRP, свидетельство РК № 94456** — Товарный знак РК № 94456 защищает логотип ASRP, не продукт. `asrp-trademark-kz-94456.logo-mark`
 
 ## company
@@ -15,7 +17,7 @@
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Tesla Business Program accreditation** — ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. ⚠️ `tesla-business-program.accredited-2025-08-22`
-- **Waverox** — Waverox указан вместе с Neiry как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
+- **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
 
 ## education
 
