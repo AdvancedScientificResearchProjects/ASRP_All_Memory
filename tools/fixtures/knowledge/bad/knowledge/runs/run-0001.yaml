@@ -1,0 +1,10 @@
+standard: asrp-knowledge/1.0
+run_id: run-0001
+date: 2026-12-07
+corner: demo-corner
+step: extract
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-extract/1.0
+inputs: [{path: "README.md", sha256: null}]
+outputs: [{path: "knowledge/findings.yaml", sha256: null}]
+counts: {sources: 2, findings: 2}
