@@ -6,7 +6,9 @@ facts:
     experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003;
     on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
   status: stated
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-07-19'
   checked: '2026-11-20'
   external: caveat
@@ -14,32 +16,16 @@ facts:
   say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
   supersedes: null
   origin: v1:materials/identifiers.md:86
-  also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:85
   verified_by: provenance-auditor
-  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved
-- id: pub-chrono-regulatory.caveat-no-peer-review-sql
-  claim: Own ASRP prefix; the record was added by direct SQL insert into the production DB, not via the author panel; no peer-review
-    information.
-  status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:60
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The report was self-published without peer review.
-  say_ru: Отчёт опубликован самостоятельно, без рецензирования.
-  supersedes: null
-  origin: v1:materials/identifiers.md:88
-  verified_by: provenance-auditor
+  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
+    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.caveat-affiliation-proprietary
   claim: Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication
     is excluded by the authors' own words.
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:29
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -49,13 +35,16 @@ facts:
   origin: v1:materials/identifiers.md:88
   note: l.149 confirms author affiliation/COI and l.29,137 the closed emitter; "independent replication excluded" is an inference
     (authors call for independent verification). NB l.149 calls ASRP LLP the "rights holder" - conflicts with owner decision
-    2026-11-19 (applicants are individuals).
+    2026-11-19 (applicants are individuals). Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository
+    that held the copy is private (ADR-0009 D4, A14).
   verified_by: provenance-auditor
 - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity
   claim: 'The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call
     the result exploratory; self-assessment: ''preliminary cross-system signal, not proof''.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -64,10 +53,14 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:88
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.caveat-yeast-ch17
   claim: Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:75
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -76,10 +69,14 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:88
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.caveat-plants-rct-empty
   claim: The planned plant RCT was not run — all 13 cells are empty.
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:117
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -88,18 +85,8 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:88
   verified_by: provenance-auditor
-- id: pub-chrono-regulatory.caveat-no-ethics
-  claim: There are no records of ethical approval or informed consent of donors.
-  status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:145
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: No ethical approval or donor consent is documented.
-  say_ru: Этическое одобрение и согласие доноров не задокументированы.
-  supersedes: null
-  origin: v1:materials/identifiers.md:88
-  verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.published-2026-07-19
   claim: 'Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-07-19 - first publication on the
     hyperbolic field; Crossref deposit carries 2026-07-18.'
@@ -113,29 +100,14 @@ facts:
   say_ru: Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).
   supersedes: null
   origin: v1:materials/chronology.md:106
-- id: pub-chrono-regulatory.dated-june-2026-live-2026-07-19
-  claim: The journal metadata of article 003 gives publication_date '2026-06' (month precision only); 2026-07-19 is the date
-    the folder was added and the live page confirmed, not a publication date.
-  status: open
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:16
-  also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:17
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:4
-  as_of: 2026-06
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Article 003 is dated June 2026; it was confirmed live on 2026-07-19.
-  say_ru: Статья 003 датирована июнем 2026; подтверждена онлайн 2026-07-19.
-  supersedes: null
-  origin: sleep:B2
 - id: pub-chrono-regulatory.self-verdict-not-proof
   claim: 'The article''s own verdict, in the abstract and again in the conclusion: ''This is a reproducible but preliminary
     cross-system signal, not proof'' and ''This is not proof but a signal requiring an expanded sample, unified imaging protocols,
     an independent reference, and a fully populated RCT design''.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -144,6 +116,8 @@ facts:
   say_ru: Сами авторы называют результат «сигналом, а не доказательством».
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.plasma-method-as-stated
   claim: 'Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min, pooled and split into two controls
     (1.5 m from the emitters), one CH19 and one CH21 sample; exposure about 1 h 12 min at 17 C; smartphone time-lapse, one
@@ -151,10 +125,9 @@ facts:
     models (channels renamed A/B/C, 164 verdicts). The headline 78 % / 65 % / 41 % clot frequencies come from the unblinded
     pass.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:47
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -165,14 +138,16 @@ facts:
     какая.
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.priming-finding
   claim: 'The article reports label priming as a finding of its own: one model ''never selected the control (0/15)'' and gave
     ''53% CH19'' on identical photos in the blinded batch run ''versus 0% in the unblinded mode''; ''unblinded prompts invert
     the verdicts''. It concludes ''Blinding here is not a formality but a necessary condition''.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -182,6 +157,8 @@ facts:
   say_ru: Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка.
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.yeast-numbers-and-negative
   claim: 'Yeast arm as stated: 972 microscopy fields over three cycles, counted by three methods (Cellpose cyto2 at 100x on
     398 fields, segmentation-free occupancy, blind language-model scoring of 920 fields; agreement Spearman 0.81-0.89). Cycles
@@ -189,11 +166,9 @@ facts:
     of CH19 cells was not found (''The direct morphological test, however, did not confirm the prediction''), and cycle 1
     inverts the order (CH21 densest, +74 %). The article asks for ''at least five cycles under a unified imaging protocol''.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:71
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:73
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:75
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -204,6 +179,8 @@ facts:
     прогон дал обратный результат, и одно предсказание не подтвердилось.
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.plants-biomass-and-microscopy
   claim: 'Plant arm as stated: self-reported harvest biomass, three replicates per crop, kale about +34 % and radish about
     -21 % against control (no weighing documentation, units not specified; the article keeps the negative sign); epidermis
@@ -211,12 +188,9 @@ facts:
     0.92 with permutation p = 0.001 at frame level, which the article calls inflated by pseudoreplication; a blind language-model
     panel was at chance (51 %).'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:95
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:97
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:101
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:103
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:105
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -225,14 +199,16 @@ facts:
   say_ru: 'Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей.'
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.percipient-at-chance
   claim: A blind 'percipient' survey on the same microscopy frames gave 6 of 10 correct treated/control calls from one person
     (p about 0.38), and the channel named did not match; the article states that this layer 'does not distinguish treated
     from control above chance'.
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:113
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -242,6 +218,8 @@ facts:
     это сообщает.
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.scale-gap-radical-pair
   claim: 'The article places itself against mainstream physics: the only accepted mechanism for weak-field bioeffects (radical
     pairs) bounds plausible effects at about 10 ppm or lower (Hore 2019, eLife 8:e44179), ''orders of magnitude below the
@@ -249,9 +227,9 @@ facts:
     ''hyperbolic field'' has an established physical meaning only in hyperbolic metamaterials and that the channel names ''are
     software identifiers, not physics''.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -260,12 +238,16 @@ facts:
   say_ru: Авторы пишут, что известная физика не объясняет эффекты такого масштаба и что этот разрыв — повод для осторожности.
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.rejects-water-memory-morphic
   claim: 'Section 7 explicitly sets aside popular notions: that intention, words or music alter freezing water, ''morphic
     resonance'' and the ''pyramid effect'' ''have no scientific confirmation and are not used here as evidence'', citing Cowan
     et al. 2005 (hydrogen-bond correlations decay within about 50 fs), Ivanitskii and Narimanov 2002 and Maddox 1981.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:133
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -276,13 +258,17 @@ facts:
     входят.
   supersedes: null
   origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-chrono-regulatory.nine-limitations
   claim: 'Section 8 lists nine limitations: small samples; pseudoreplication; no independent biological reference (no haematology,
     no OD600, no viability stain); imaging confounds; label priming; the plant part; the closed emitter (''independent reproduction
     by an external group from the published data is precluded - this is the principal structural limitation''); the reading
     instrument (AI models that ''change and become obsolete''); and the scale gap. The reference list has 53 entries.'
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -293,20 +279,5 @@ facts:
     потому что устройство не раскрыто.
   supersedes: null
   origin: agent:2026-11-20
-- id: pub-chrono-regulatory.figures-seven
-  claim: The journal mirror holds seven figures of the article as PNG files (clot frequency chart, plasma tube pair, yeast
-    count chart, yeast microscopy pair, biomass pilot chart, epidermis pair, classifier metrics). Figures 2, 4 and 6 are captioned
-    in the figure metadata as examples of maximal contrast, not group averages; Figure 1 shows a ninth detector bar ('Groq',
-    33.3 %) that the text never mentions.
-  status: proven
-  source: sources/research-hub/journal/documents/guide/FIGURES.md:17
-  also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/images/figures/metadata.yaml:14
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: The article's seven figures are ASRP's own; the photo pairs show the strongest contrast, not the average.
-  say_ru: Семь иллюстраций статьи принадлежат ASRP; парные фото показывают самый сильный контраст, а не среднее.
-  supersedes: null
-  origin: agent:2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).

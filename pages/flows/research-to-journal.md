@@ -13,14 +13,14 @@ visibility: public
 
 ## Evidence status
 - **file:** the journal repo holds three articles (001 Inspira-X, 002 reincarnation, 003 hyperbolic field) and the
-  journal is a mirror that does not verify the claims [f:asrp-science.three-doi-articles] [f:asrp-science.s-jrn-1]; the DOI prefix belongs to ASRP LLC
+  journal is a mirror that does not verify the claims [f:asrp-science.three-doi-articles] [f:private]; the DOI prefix belongs to ASRP LLC
   [f:asrp-llc-florida.crossref-prefix]; article 003 names the school's yeast cohort [f:asrp-science.003-uses-school-cohort].
 - **self-report:** DOIs checked by owners against Crossref [f:asrp-science.s-jrn-2].
 - **claim only:** peer review. No reviewer or acceptance records exist [f:private]; the claim is refuted
-  as stated [f:asrp-science.c26-peer-reviewed].
+  as stated [f:private].
 
 ## How it came to be
-The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-04-11] although its header says 2025-09-13
+The first article appears in 2026 [f:private] although its header says 2025-09-13
 [f:asrp-science.header-date-2025-09-13]. Article 003 reports the April 2026 yeast cycles
 [f:hyperbolic-saccharomyces.imaging-2026-04-19]; the self-published article is the only one [f:private].
 
@@ -37,4 +37,4 @@ Article claims are stronger than their own tables: 001 percentages do not recomp
 
 ## How to say it outside
 "ASRP publishes preliminary results in its own self-published journal with DOIs under its own prefix"
-[f:asrp-science.publisher-naming-no-issn].
+[f:private].

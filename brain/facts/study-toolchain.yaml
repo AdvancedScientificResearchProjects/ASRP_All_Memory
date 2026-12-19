@@ -49,33 +49,6 @@ facts:
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
-- id: study-toolchain.daat-evidence-bases
-  claim: DAAT reports/evidence holds six structured JSON evidence bases (meridians, chakras, biofield_water, crystals_biology,
-    penrose_quantum_biology, assembly_point), generated 2026-11-17 under UNIFIED_ASRP_STANDARD v6.1 and checked via PubMed
-    E-utilities and Crossref.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/reports/evidence/meridians.json:3
-  as_of: 2026-11-17
-  checked: '2026-11-20'
-  external: ok
-  say_en: The DAAT literature base is kept as structured records checked against PubMed and Crossref.
-  say_ru: Литературная база DAAT хранится как структурированные записи, сверенные с PubMed и Crossref.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
-- id: study-toolchain.daat-randomisation-code
-  claim: DAAT scripts/analysis/randomize.py (blocked, stratified allocation list, protocol v2.0 draft) and power_analysis.py
-    define the human-stage randomisation and sample size; the human stage has not started.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/scripts/analysis/randomize.py:2
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: ok
-  say_en: Randomisation and power code for the planned human stage exists; the stage itself has not begun.
-  say_ru: Код рандомизации и расчёта мощности для запланированного этапа на людях есть; сам этап не начат.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
 - id: study-toolchain.svgkit-spread
   claim: 'tools/svgkit.py has the same md5 (ea283f8b) in 12 repos, not 5: the four hyperbolic studies already listed, emitter-programs,
     platform, and also the journal repo and the studies of dream research, drift, GFS, Inspira-X and UAP; GMS and ASRP.art

@@ -17,16 +17,15 @@
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Tesla Business Program accreditation** — ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. ⚠️ `tesla-business-program.accredited-2025-08-22`
+- **US Copyright TXu002116250 - Body Food System** — У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент. ⚠️ `copyright-txu002116250.public-record`
 - **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
 
 ## education
 
 - **Woolf University** — Woolf University указан как партнёр на сайте ASRP. ⚠️ `woolf-university.partner-collaborations-page`
-- **Авторское право US на курс/книгу по Таро (TXu 2-122-428)** — Банченко написал курс по Таро для начинающих в 2018 году. ⚠️ `banchenko-tarot-copyright.first-appearance`
 
 ## rnd
 
-- **GFS — Global Forecasting System (Kazpatent)** — Первая заявка GFS отозвана в апреле 2025 и подана заново как KZ 2025/1096.1 в ноябре 2025. `gfs-patent.c13-withdrawn`
 - **Rebis** — Rebis указан как партнёр на сайте ASRP. ⚠️ `rebis.partner-collaborations-page`
 - **Медицинский центр «Стратегия» (центр снятия стресса)** — Медицинский центр «Стратегия» указан как партнёр на сайте ASRP. ⚠️ `strategy-medical-center.partner-collaborations-page`
 

@@ -14,7 +14,6 @@ patents and business as **neurons** (things), **facts** (checkable statements wi
 | what happened when | [`views/timeline.md`](views/timeline.md) |
 | what is still open | [`views/open-questions.md`](views/open-questions.md) |
 | format / rules | [`rules/schema.md`](rules/schema.md) · [`AGENTS.md`](AGENTS.md) · [`rules/memory-policy.md`](rules/memory-policy.md) |
-| what waits for people | [`owner/`](owner) — questions to the owner and Banchenko, proposals |
 | why it is built this way | [`decisions/ADR-0005-memory-v2-brain.md`](decisions/ADR-0005-memory-v2-brain.md) |
 | the previous memory (v1) | git history only: `git show d4e801b:<old path>` |
 

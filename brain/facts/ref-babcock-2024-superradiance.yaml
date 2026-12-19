@@ -34,13 +34,3 @@ facts:
     (Babcock и др.); это не говорит ничего о сознании или кристаллах.
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-babcock-2024-superradiance.asrp-use
-  claim: 'The DAAT Penrose bridge document classes it correctly: "collective optics, not mass superposition", L2.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:111
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-11-20

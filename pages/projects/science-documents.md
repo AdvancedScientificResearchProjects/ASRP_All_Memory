@@ -35,7 +35,7 @@ Everything here is `stated` and `external: no`.
 
 ## Known limits
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
-- Patent wording in the articles, and ethics approval and consent, are with the owner (`owner/proposals/new-corners-2026-12-13.md`), not here.
+- Some topics are not in the public map.
 - The corner lives on an unmerged branch; memory's source pin does not contain it yet.
 
 ## Built on

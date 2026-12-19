@@ -1,0 +1,20 @@
+entity: copyright-txu002116250
+visibility: public
+facts:
+- id: copyright-txu002116250.public-record
+  claim: Body Food System is registered with the US Copyright Office as TXu002116250 (a copyright record, not a patent); the
+    public record is publicrecords.copyright.gov record 30445851, linked from the 2021 press item on Body Food System.
+  status: stated
+  source: https://publicrecords.copyright.gov/detailed-record/30445851
+  also:
+  - sources/press/README.md:169
+  - sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:25
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  external: caveat
+  say_en: Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent.
+  say_ru: У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент.
+  supersedes: null
+  origin: agent:2026-12-19
+  note: Re-sourced to the public registry record and the public press archive (ADR-0009 red-team fixes); the registry page
+    itself was not opened (network not used); the press README line is from the press repo as of 2026-12-19 (commit 874b695).

@@ -5,7 +5,9 @@ facts:
   claim: Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (journal 'Brain and Nerves', OAText, vol.
     8, 2023-03-24).
   status: proven
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
+  source: https://doi.org/10.15761/JBN.1000134
+  also:
+  - sources/research-hub/metadata.yaml:577
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: ok
@@ -13,9 +15,9 @@ facts:
   say_ru: DOI 10.15761/JBN.1000134.
   supersedes: null
   origin: v1:materials/identifiers.md:83
-  also:
-  - sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-lucid-dreaming-induction.rg-370913525-disputed
   claim: 'ResearchGate id 370913525 is DISPUTED: flagged fabricated on 2026-07-11 (0 occurrences in sources/ then), but present
     in sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml while the study repo says ''removed:
@@ -35,7 +37,9 @@ facts:
 - id: pub-lucid-dreaming-induction.date-2023-vs-2022
   claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled.
   status: open
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
+  source: https://doi.org/10.15761/JBN.1000134
+  also:
+  - sources/research-hub/metadata.yaml:577
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -44,11 +48,15 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:83
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-lucid-dreaming-induction.published-2023
   claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, canon date 2023-03-24;
     Crossref per the study repo gives year 2022 (not reconciled).'
   status: open
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
+  source: https://doi.org/10.15761/JBN.1000134
+  also:
+  - sources/research-hub/metadata.yaml:577
   as_of: '2023-03-24'
   checked: '2026-11-20'
   external: caveat
@@ -58,12 +66,14 @@ facts:
   supersedes: null
   origin: v1:materials/chronology.md:35
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-lucid-dreaming-induction.submit-accept-publish-2023
   claim: Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
   status: stated
-  source: sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:5
+  source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/studies/banchenko-dream-research/lucid-dreaming-induction/analysis/MASTER_banchenko-algorithm.md:6
+  - sources/research-hub/metadata.yaml:577
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -71,6 +81,8 @@ facts:
   say_ru: Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023.
   supersedes: null
   origin: v1:maps/studies/banchenko-dream-research.md:31-34
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-lucid-dreaming-induction.sample-and-dropout
   claim: The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in different countries) on a 68-day
     course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'.

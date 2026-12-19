@@ -4,9 +4,6 @@
 - prefix: ext/documents/backups
   why: platform DB dump with token/profile tables (secrets)
   owner: '2026-11-20'
-- prefix: ext/Neiry_BCI
-  why: owner ruling - not in memory
-  owner: '2026-11-20'
 - prefix: ext/Atlant_Patents
   why: owner ruling - not in memory (two STL models, no patent text)
   owner: '2026-11-20'

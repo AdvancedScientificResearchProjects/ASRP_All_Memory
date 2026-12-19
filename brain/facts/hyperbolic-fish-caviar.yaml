@@ -12,19 +12,6 @@ facts:
   say_ru: На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация.
   supersedes: null
   origin: v1:materials/identifiers.md:93
-- id: hyperbolic-fish-caviar.roadmap-planned-no-repo
-  claim: The platform study's family roadmap lists 'Hyperbolic Field Fish Caviar Study' as planned, focus aquaculture embryonic
-    kinetics, with no repository; its pre-registration status is marked 'TO VERIFY'. No protocol, species, photo or data file
-    for it was found in the memory on 2026-11-20.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:39
-  as_of: '2026-07-11'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: A fish-egg study is planned; nothing beyond its name and topic exists yet.
-  say_ru: Исследование на рыбьей икре запланировано; кроме названия и темы пока ничего нет.
-  supersedes: null
-  origin: agent:2026-11-20
 - id: hyperbolic-fish-caviar.hub-readme-declared
   claim: The research-hub README lists the fish-caviar study with 'pre-registration on OSF declared for 2026-04-22' and nothing
     else.

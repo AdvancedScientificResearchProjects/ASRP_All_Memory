@@ -3,7 +3,7 @@ visibility: public
 facts:
 - id: asrp-media-interview-2023-schredl.what
   claim: 'Short Q&A interview (3 questions) with dream researcher Michael Schredl, published on ASRP.media with publication_date
-    2023-03-10; byline: author Marina Kutsina, translation and editing Mykhailo Kapustin. One of the two first dated ASRP.media
+    2023-03-10; byline: an ASRP.media author, translation and editing Mykhailo Kapustin. One of the two first dated ASRP.media
     articles.'
   status: proven
   source: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:34-36

@@ -142,12 +142,29 @@ def check(root, deny=None, key=None):
         texts.append((f"{rel(f)}:{fid}", " ".join(str(x.get(k, "")) for k in TEXT_FIELDS), bool(x.get("amount_public"))))
     for i, e in t.ents.items():
         texts.append((f"entities:{i}", " ".join(str(e.get(k, "")) for k in ("name", "name_ru")) + " " + " ".join(map(str, e.get("aliases") or [])), False))
-    extra = [t.root / n for n in ("README.md", "README.ru.md", "START.md", "llms.txt", "log.md")]
+    extra = [t.root / n for n in ("README.md", "README.ru.md", "START.md", "AGENTS.md", "CLAUDE.md", "llms.txt", "log.md", "CITATION.cff", "CHANGELOG.md")]
+    for d in ("decisions", "rules", "docs"):
+        q = t.root / d
+        if q.exists():
+            extra += sorted(x for x in q.rglob("*") if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".json", ".jsonld", ".txt", ".svg", ".html")
+                            and x.name not in ("deny.hmac",) and "knowledge" not in x.relative_to(t.root).parts[1:2])
     extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
         for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
             ok = VIS_OK.search(line)
             texts.append((f"{rel(p)}:{n}", line, bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
+    CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps)|sources/(commerce|partnerships)-hub|private/)")
+    for name in ("strong", "weak"):
+        for n, l in enumerate(ld(t.root / "brain/links" / f"{name}.yaml") or [], 1):
+            blob = " ".join(map(str, [l.get("source", "")] + list(l.get("evidence") or []) + [l.get("why", "")]))
+            texts.append((f"brain/links/{name}:{l.get('from')}->{l.get('to')}", blob, False))
+            if CLOSED_SRC.search(blob):
+                err.append(f"V4 brain/links/{name}: {l.get('from')}->{l.get('to')} cites a closed source tree")
+    for fid, (x, fv, f) in t.facts.items():
+        if CLOSED_SRC.search(" ".join(map(str, [x.get("source", "")] + list(x.get("also") or [])))):
+            err.append(f"V4 {rel(f)}:{fid}: cites a closed source tree (contracts, corporate, grants, dumps, commerce, partnerships)")
+    for i, e in t.ents.items():
+        texts.append((f"entities:{i}:aliases", " ".join(str(v) for k, v in (e.get("ids") or {}).items() if k != "orcid"), False))
     for where, s, amount_ok in texts:
         for kind, hit in leaks_in(s, amount_ok):
             err.append(f"V4 {where}: {kind} {hit[:40]!r}")

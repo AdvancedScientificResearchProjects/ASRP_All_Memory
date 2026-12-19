@@ -37,17 +37,3 @@ facts:
     названы предварительными, механизм открыт, в Crossref нет цитирующих её работ.
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-pavlov-2020-vacuum-diode.asrp-use
-  claim: The DAAT literature table rates it L2 and writes "small-journal, unreplicated", which is accurate. The knowledge-base
-    card calls it "a direct experimental test" of the hyperbolic lens; the record supports only "search experiments motivated
-    by" that idea. No ASRP text may present it as experimental confirmation of a hyperbolic field.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:101
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: 'Not a confirmation of the field: a search experiment by the theory''s own authors.'
-  say_ru: 'Это не подтверждение поля: поисковый эксперимент самих авторов теории.'
-  supersedes: null
-  origin: agent:2026-11-20

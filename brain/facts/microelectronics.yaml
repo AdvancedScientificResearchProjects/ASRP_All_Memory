@@ -17,8 +17,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
-    so the student number is not traction.
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
+    student number is not traction.
 - id: microelectronics.catalogue-card-biomedical-scope
   claim: The public catalogue card describes the course as embedded systems and microelectronics 'in the context of biomedical
     device development' with biosensors and biosignal transmission; the repo course is a low-voltage breadboard course on

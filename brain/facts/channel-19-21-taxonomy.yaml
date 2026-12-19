@@ -16,34 +16,3 @@ facts:
   say_ru: Номера каналов в исследованиях поля следуют схеме школы 2020 года, где канал N соответствует старшему аркану N.
   supersedes: null
   origin: owner:2026-11-20
-- id: channel-19-21-taxonomy.audio-only-14-17-19
-  claim: 'The DAAT growth protocol records that at the generator''s last check only CH14, CH17 and CH19 audio were present
-    in the programmes repository (CH21: README only), and that which channel or channels are used for the Anahata crystal
-    is TO CONFIRM.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:126
-  as_of: '2026-11-12'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Audio exists for channels 14, 17 and 19 only; no channel-21 file is archived.
-  say_ru: Аудио есть только для каналов 14, 17 и 19; файла канала 21 в архиве нет.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: channel-19-21-taxonomy.sign-has-no-mechanism
-  claim: 'The DAAT growth protocol notes that no source mechanism gives a programme a sign: to first order the modelled effect
-    has zero mean, a second-order or rectified coupling would shift tempo in the same direction for CH19 and CH21, and only
-    the ASRP programme-specific hypothesis (CH19 faster, CH21 slower, from the tier-C report) predicts opposite directions;
-    this is the discriminating test E4, which cannot run without a CH21 file.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:91
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:88
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Nothing in the underlying theory explains why one channel would speed a process up and another slow it down; a planned
-    test would check exactly that.
-  say_ru: В теории нет объяснения, почему один канал ускорял бы процесс, а другой замедлял; запланированный тест проверил
-    бы именно это.
-  supersedes: null
-  origin: agent:2026-11-20

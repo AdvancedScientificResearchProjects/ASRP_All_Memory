@@ -36,7 +36,6 @@ facts:
   area: prediction
   refs:
   - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
-  - gfs.verdict-not-a-track-record
 - id: public-claims.led-lamps-melatonin-2022
   claim: 'Public claim (Moskovskaya Pravda interview, 2022-12-21, ASRP founder): LED and mercury lamps "cause serious damage
     in terms of melatonin synthesis"; red or incandescent lamps recommended.'
@@ -277,7 +276,9 @@ facts:
   claim: 'Public claim (ASRP.science Inspira-X article, conclusion): "The presence of a statistically significant positive
     impact" verified "using statistically reliable methods".'
   status: open
-  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:129
+  source: https://doi.org/10.66082/asrp-2026-001
+  also:
+  - sources/research-hub/metadata.yaml:478
   as_of: '2026-04-11'
   checked: '2026-11-21'
   external: 'no'
@@ -290,12 +291,14 @@ facts:
   area: medical
   refs:
   - pub-inspira-x-validation.c18-design
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: public-claims.inspira-x-rr-25-percent-2026
   claim: 'Public claim (ASRP.science Inspira-X article, results text): respiratory rate fell "by more than 25%".'
   status: refuted
-  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:72
+  source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/journal/documents/guide/EVIDENCE.md:45
+  - sources/research-hub/metadata.yaml:478
   as_of: '2026-04-11'
   checked: '2026-11-21'
   external: 'no'
@@ -309,6 +312,8 @@ facts:
   refs:
   - pub-inspira-x-validation.text-table-mismatches
   - pub-inspira-x-validation.c18-percent
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: public-claims.dream-sync-confirmed-2023
   claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
     hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
@@ -472,7 +477,6 @@ facts:
   area: prediction
   refs:
   - asrp-media-you-have-match-interview-2024.employee-dream-claim
-  - gfs.verdict-not-a-track-record
 - id: public-claims.hr-systems-used-2024
   claim: 'Public claim (tproger.ru article by ASRP''s CTO with an outside co-author, 2024-12-05): ASRP''s founder''s systems
     are used in HR, military, psychology and consciousness research; neurointerface team matching methods "minimise errors,
@@ -509,9 +513,6 @@ facts:
   basis: press (author's own) vs code reading
   support: NOT FOUND
   area: product
-  refs:
-  - gfs.c10-biosensors
-  - gfs.evidence-score-formula
 - id: public-claims.gfs-hackathon-win
   claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
   status: refuted
@@ -531,39 +532,6 @@ facts:
   refs:
   - theta-hackathon-berlin.c12-win
   - asrp-tech.events-page-gfs-hackathon-demonstration
-- id: public-claims.gfs-working-product
-  claim: 'Public claim (asrp.tech and ecosystem map, 2026): GFS is a working product with a public API.'
-  status: refuted
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
-  as_of: '2026-08-11'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Contradicted: on 2026-08-11 no caller could obtain a forecast.'
-  say_ru: 'Опровергнуто: на 2026-08-11 получить прогноз было невозможно.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: code reading
-  support: contradicted
-  area: product
-  refs:
-  - gfs.c9-working-product
-- id: public-claims.gfs-biosensors
-  claim: 'Public claim (asrp.tech homepage and GFS definition): GFS analyses biosensor data (EEG, GSR, ANS) together with
-    dreams.'
-  status: refuted
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:543
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Contradicted: the code accepts only free-text dream, date and language; zero biosensor code.'
-  say_ru: 'Опровергнуто: код принимает только текст сна, дату и язык.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: code reading
-  support: contradicted
-  area: product
-  refs:
-  - gfs.c10-biosensors
 - id: public-claims.hyperbolic-no-dark-matter-2025
   claim: 'Public claim (ASRP.media interview with the hyperbolic-field theorist, 2025-03-12): "There is no dark matter; there
     is a new fundamental interaction, which we have named hyperbolic"; pyramids as field "lenses"; thrust without useful mass.'
@@ -589,10 +557,9 @@ facts:
   claim: 'Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-19 on the site): "a reproducible
     but preliminary cross-system signal, not proof".'
   status: stated
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-07-19'
   checked: '2026-11-21'
   external: caveat
@@ -607,7 +574,8 @@ facts:
   refs:
   - pub-chrono-regulatory.caveat-p-0.027-multiplicity
   - pub-chrono-regulatory.percipient-at-chance
-  - pub-chrono-regulatory.caveat-no-ethics
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: public-claims.journal-peer-reviewed
   claim: 'Public claim (asrp.tech projects page, crawl 2026-07-09): "ASRP.science — Peer-reviewed scientific journal and research
     platform".'
@@ -628,7 +596,6 @@ facts:
   area: status
   refs:
   - asrp-tech.site-journal-called-peer-reviewed
-  - asrp-science.c26-peer-reviewed
 - id: public-claims.media-medical-title
   claim: 'Public claim (asrp.media landing title and hero, crawl 2026-07-09 and again live 2026-11-21): "Scientific Articles
     on the Latest Medical Brain Research" / "Medical Scientific Articles on Brain Research".'
@@ -667,8 +634,6 @@ facts:
   support: contradicted
   area: status
   refs:
-  - arcanum12th-education.media-block-counters-unverified
-  - asrp-media.migrated-documents-29-en-ru-only
   - asrp-media.site-live-2026-11-21
 - id: public-claims.press-third-party-mentions
   claim: 'Public claim (asrp.tech "They talk about us" carousel and press index): 29 third-party press mentions, 2021-2024.'
@@ -781,8 +746,8 @@ facts:
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Stated only: DARPA is proposal-portal registration, not an award, and three abstracts were rejected; the Tesla
-    accreditation is stated, not documented here.'
+  say_en: 'Stated only: DARPA is proposal-portal registration, not an award; the Tesla accreditation is stated, not documented
+    here.'
   say_ru: 'Только заявлено: DARPA — регистрация в портале заявок, не награда.'
   supersedes: null
   origin: agent:2026-11-21
@@ -790,8 +755,6 @@ facts:
   support: stated only
   area: partners
   refs:
-  - darpa-baa-access.accreditation
-  - darpa-2026-abstracts.three-rejected
   - tesla-business-program.accredited-2025-08-22
 - id: public-claims.nft-price-increase-2022
   claim: 'Public claim (digital-report.ru essay, 2022-01-25): NFT buyers "become investors in the research" and "can expect
@@ -993,7 +956,9 @@ facts:
   claim: 'Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm study is published (Brain and Nerves,
     DOI 10.15761/JBN.1000134).'
   status: proven
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:33
+  source: https://doi.org/10.15761/JBN.1000134
+  also:
+  - sources/research-hub/metadata.yaml:577
   as_of: '2023-06-16'
   checked: '2026-11-21'
   external: caveat
@@ -1007,6 +972,8 @@ facts:
   refs:
   - pub-lucid-dreaming-induction.doi
   - pub-lucid-dreaming-induction.venue-status-2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: public-claims.dream-matching-stack-2023
   claim: 'Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsearch, Pinecone and an OpenAI model.'
   status: stated

@@ -20,19 +20,6 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
-- id: asrp.antenna-hypothesis-not-implemented
-  claim: The mechanism hypothesis "the brain as an antenna of the H-field" is a stated hypothesis in the GFS publication guide;
-    no code or data in the corpus implements or tests it.
-  status: open
-  source: sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The link between dreams and the hyperbolic field is a hypothesis, not a tested result.
-  say_ru: Связь снов и гиперболического поля - гипотеза, не проверенный результат.
-  supersedes: null
-  origin: fill:G1
-  verified_by: provenance-auditor
 - id: asrp.team-roles-stated
   claim: 'The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three
     lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page
@@ -57,8 +44,6 @@ facts:
   source: owner:2026-11-20 (log.md)
   also:
   - sources/ecosystem-map/docs/TEAM.md:31
-  - sources/legal/corporate/entities/asrp-llc-florida/record.md:16
-  - sources/research-hub/studies/hyperbolic-platform/metadata.yaml:116
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat

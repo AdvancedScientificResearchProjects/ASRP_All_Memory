@@ -29,12 +29,12 @@ Read the page/fact files recall points to; recall's output is a pointer, not the
 
 ## Map
 Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links, usage log) · `views/` (generated EN/RU) ·
-`owner/` (questions and proposals awaiting people) · `rules/` · `tools/` · `decisions/` · `sources/` (primary documents).
+`rules/` · `tools/` · `decisions/` · `sources/` (primary documents).
 
 | path | what |
 |---|---|
 | `pages/company.md` | the whole picture: 3 idea cores, entities, people, eras 2017→2026, money, directions |
-| `pages/directions/` | hyperbolic-field · consciousness-dreams · school-media-journal · business-ip |
+| `pages/directions/` | consciousness-dreams |
 | `pages/ideas/` `pages/projects/` `pages/flows/` `pages/people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
 | `brain/entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
 | `brain/facts/<id>.yaml` | all checkable facts, one home each |
@@ -42,7 +42,6 @@ Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links
 | `brain/links/weak.yaml` | **hypotheses** of links (weight, why, evidence) — hints where to look, never facts |
 | `rules/speech.yaml` | what must not be said outside, and the honest wording |
 | `decisions/` | owner decisions (ADRs) |
-| `owner/` | questions to the owner and to Banchenko; `proposals/` = sensitive items awaiting the owner |
 | `rules/schema.md` | the format of everything above |
 
 ## Truth rules (non-negotiable)

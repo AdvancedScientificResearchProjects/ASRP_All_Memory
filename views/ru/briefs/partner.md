@@ -7,8 +7,6 @@
 
 - **Body Food System — персональное питание по генетике** — Body Food System датируется 2018 годом, публично описана в 2021. ⚠️ `body-food-system.first-appearance`
 - **Body Food System — персональное питание по генетике** — Body Food System - концепция питания ASRP 2018 года, отдельная от GFS. ⚠️ `body-food-system.origin-answers-open-question`
-- **Kapusta.money — субстрат рейтинговой системы** — Kapusta - баланс очков в колонке БД 2021 года, начисляется за публикацию снов. `kapusta-money.c11-balance`
-- **Kapusta.money — субстрат рейтинговой системы** — Кода кошелька, токена или расчёта через QRL для Kapusta/GMS в организации нет. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money — субстрат рейтинговой системы** — Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. ⚠️ `kapusta-money.definition`
 - **Patrons** — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
 - **Patrons** — Цифра по патронам - сумма публичного списка. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
@@ -18,13 +16,6 @@
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — Денис Банченко - основатель и CEO ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
 - **ASRP LLC (Florida)** — DOI с префиксом 10.66082 — самоиздание ASRP. ⚠️ `asrp-llc-florida.crossref-prefix`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Продуктовый домен не отдаёт ни одного маршрута анализа: 33 операции (admin, планы, подписки, ключи API), публичный путь выведен на 410 Gone 2026-08-06; замена специфицирована, не построена - Вердикт Track 4 на 2026-08-11: «GFS is real, substantial, and currently unreachable»; ~407 коммитов движка `global-forecasting-system.s-gfs-1`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Нет кода для дизайна GMS из whitepaper (Mental Object, QRL, права, площадка); «Kapusta» — баланс очков на колонке Postgres 2021 года, не связан с точностью прогноза - Но в модели GFS есть подсистема ставок Polymarket с реальным подписью ордеров и расчётом — нулевое пересечение с брендом Kapusta/GMS ⚠️ `global-forecasting-system.s-gfs-2`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Единственный эмпирический тест корпуса: статья 2024 (Japan Journal of Research) — регрессия на 10 строках, R²=0.111, все p-значения в обеих таблицах незначимы - Прочитана впервые 2026-08-12 `global-forecasting-system.s-gfs-3`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Собственное цитированное доказательство хакатона не показывает награды; в заявке — три физлица; репо возвращает 404; кода ингестии биосенсоров нет ⚠️ `global-forecasting-system.s-gfs-4`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — 5 несовместимых схем нумерации, «Pass 5» с пятью смыслами; честного единого числа нет ⚠️ `global-forecasting-system.s-gfs-5`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Подписки — unverified (отозвано); второй вход, вероятно, мёртв, не определено без доступа к серверу ⚠️ `global-forecasting-system.s-gfs-6`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — На 11 августа 2026 г. API GFS содержал 24 пути и не имел маршрута запуска анализа. ⚠️ `global-forecasting-system.openapi-2026-08-11`
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
 - **Портфолио проектов ASRP (18 проектов на asrp.tech/projects)** — На странице проектов asrp.tech перечислено 18 проектов. `portfolio.site-lists-18-projects`
@@ -39,46 +30,10 @@
 
 ## consciousness
 
-- **ASRP.art — нейрофизиологическая оценка искусства** — Сам репо ASRP.art отмечает оценку по нейроданным как неподтверждённую, перенос состояния - как не заявленный. `asrp-art.c17-claims-status`
 - **ASRP.art — нейрофизиологическая оценка искусства** — Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69. ⚠️ `asrp-art.printed-mention-2024`
 - **ASRP.art — нейрофизиологическая оценка искусства** — Ссылка Kaplan 2024 — подкаст, а не журнальная статья. `asrp-art.kaplan-2024-not-a-paper`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Гипотеза платформы — «unvalidated research hypothesis»; null/confounded исходы признаны валидными - Так сказано в самом репо; независимое skeptic-review: «No ASRP empirical data, device-validation evidence, ethics approval, preregistration, independent replication» `asrp-art.s-axa-1`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Ограниченное локальное синтетическое демо реестра существует как код - `src/asrp_art_app/service.py`; примеры паспортов — плейсхолдеры (`docs/product/PASSPORT_EXAMPLES.md`) `asrp-art.s-axa-2`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Рыночные цифры 2025 — внешние факты (Art Basel & UBS), не результаты ASRP; 21 Crossref-проверенных ссылок; 4 PDF публикаций с SHA-256 - Реестры `MARKET_METRICS.csv`, `SCIENTIFIC_REFERENCES.csv`, `PUBLICATION_ARCHIVE.csv` `asrp-art.s-axa-3`
-- **ASRP.art — нейрофизиологическая оценка искусства** — «Uncertain — KZ380648 in substantive examination»; подача заявки ≠ доказательство эффекта ⚠️ `asrp-art.s-axa-4`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Всё design-only: «nothing implemented; no certifications»; «PROTOTYPE STATUS: none»; KAPUSTA — контракт, «Nothing here may be read as live»; модель — сценарии, «not a forecast» ⚠️ `asrp-art.s-axa-5`
-- **ASRP.art — нейрофизиологическая оценка искусства** — «UNKNOWN — no license/assignment/partner agreement retrieved» (OQ-017) ⚠️ `asrp-art.s-axa-6`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Слои доказательности L0–L6 - L0–L1 поддержаны литературой; L2–L3 частично; L4 не установлен; L5 (гипотеза платформы) не валидирована; L6 (перенос состояния) спекулятивен `asrp-art.s-axa-9`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Паспорт художника — только спецификация; ничего не реализовано. `asrp-art.artist-passport-specified`
-- **ASRP.art — нейрофизиологическая оценка искусства** — ASRP.art выросла из статей о осознанных снах и блокчейн-финансировании 2023-2024 годов, затем последовала статья GMS/GFS 2025 года. `asrp-art.publication-chain-2023-2026`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art приводит внешние данные рынка искусства (Art Basel & UBS); это не результаты ASRP. ⚠️ `asrp-art.market-layer-2025` <!-- vis:ok asrp-art.market-layer-2025 -->
-- **ASRP.art — нейрофизиологическая оценка искусства** — Репозиторий ASRP.art проверен ИИ-аудитами (октябрь 2026); за ним нет человеческой исследовательской группы. ⚠️ `asrp-art.audit-set-multiagent`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Первый эксперимент ASRP.art спроектирован, но не проведён: он проверил бы, вызывает ли картина повторяемый отклик зрителя сверх подобранных контрольных изображений. ⚠️ `asrp-art.exp-001-design`
-- **ASRP.art — нейрофизиологическая оценка искусства** — По собственному дизайну опыт на одной картине скажет что-то только об этом одном изображении. ⚠️ `asrp-art.exp-001-single-artwork-limit`
-- **ASRP.art — нейрофизиологическая оценка искусства** — План контролей ASRP.art называет 13 альтернативных объяснений и способ исключить каждое, включая положительные и отрицательные контрольные изображения. ⚠️ `asrp-art.control-strategy-13-threats`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Протокол записи художника за работой из 17 этапов написан как шаблон и не одобрен для исследований на людях. ⚠️ `asrp-art.creator-protocol-17-stages`
-- **ASRP.art — нейрофизиологическая оценка искусства** — В собственном реестре статусов ASRP.art ничего научного не реализовано: исследования на людях заблокированы, ни один датчик не валидирован. ⚠️ `asrp-art.project-status-register`
-- **ASRP.art — нейрофизиологическая оценка искусства** — В репозитории исследования ASRP.art есть небольшое синтетическое демо реестра и примеры схем паспортов; реальных произведений и измерений в нём нет. ⚠️ `asrp-art.demo-code-inventory`
-- **ASRP.art — нейрофизиологическая оценка искусства** — Есть 80-секундный концепт-ролик ASRP.art; датчики в нём — иллюстрация, происхождение ролика не проверено. ⚠️ `asrp-art.presentation-video`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — Механизм питания drift-ом DAAT и других подсистем не задокументирован. `asrp-drift.c23-dAAT-edge`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — Корпус исследования — два первичных документа (заявка KZ 413554 и 184-страничный BCI-обзор); кода, данных и измерений нет - Репо показывает только структуру, граф (19 узлов, 20 связей, 0 сирот) и два документа; код/API/roadmap/demo не опубликованы ⚠️ `asrp-drift.s-drf-1`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — Однонаправлено и заявлено самим drift; со стороны GFS в собственной сверке нет ни одного нарратива, потока данных или входа, называющих drift ⚠️ `asrp-drift.s-drf-2`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — Первое — cross-consistent, но из одного авторского конвейера; второе — трёхстороннее только со стороны drift (другие подтверждают двустороннее); третье — «genuine but thin», механизма нет ⚠️ `asrp-drift.s-drf-3`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — Это заявка, не патент; статус экспертизы не подтверждён (`metadata.yaml` `exam_status: TO VERIFY`) ⚠️ `asrp-drift.s-drf-4`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — PDF в репо отсутствует и не открывался; контактов с партнёрами нет; возможности взяты со страницы продукта ⚠️ `asrp-drift.s-drf-5`
 - **ASRP.drift (PlayOne) — нейроинтеграция** — В 2025 году ASRP подготовила 184-страничный технический обзор нейроинтерфейсов; это отчёт без DOI. ⚠️ `asrp-drift.bci-review-pdf-in-memory`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — Единственная статья, на которую ссылается ASRP.drift, — пилот по синхронизации снов 2023 года; собственных данных у drift нет. ⚠️ `asrp-drift.product-page-cites-dream-sync-paper`
-- **ASRP.drift (PlayOne) — нейроинтеграция** — Исследование ASRP.drift — документальный синтез без экспериментов и кода. ⚠️ `asrp-drift.study-inventory`
 - **DAAT Crystal — кристалл (название продукта)** — DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт. ⚠️ `daat-crystal.definition`
-- **DAAT Crystal — кристалл (название продукта)** — Флагманский DAAT-1 — кристалл медного купороса (стадия протокола исследования). `daat-crystal.flagship-daat-1`
-- **DAAT Crystal — кристалл (название продукта)** — Кристаллы растут, пока излучатель проигрывает 75-минутную аудиопрограмму; её настройки в протоколе ещё не зафиксированы. ⚠️ `daat-crystal.emitter-programme`
-- **DAAT Crystal — кристалл (название продукта)** — В схеме имён ASRP DAAT - точка пересечения каналов 15 и 17; это схема именования, а не физический параметр. ⚠️ `daat-crystal.tree-position-15-17`
-- **DAAT Crystal — кристалл (название продукта)** — В исследовании кристалл можно носить только в герметичной проверенной капсуле. ⚠️ `daat-crystal.wearable-class-b`
-- **Global Mental System (GMS) — мета-кластер** — GMS — дизайн на бумаге: 0 файлов кода, нет датасета, измерений, публикаций только по GMS - Только Markdown/Mermaid/YAML/PNG; `patent.connected` false, номер «NOT confirmed» `gms.s-gms-1`
-- **Global Mental System (GMS) — мета-кластер** — Фигура 4: если пользователь решает хранить структуру — процесс завершён, права передаются только на пути продажи; Фигура 5: ASRP.exchange инициирует передачу прав «from the creator (or owner)» - Цитаты whitepaper p.14–15; первые цепочки жизненного цикла были неверны, исправлены 2026-08-12 `gms.s-gms-2`
-- **Global Mental System (GMS) — мета-кластер** — Только формулировка репо; физлица не названы, номера патента для GMS нет ⚠️ `gms.s-gms-3`
-- **Global Mental System (GMS) — мета-кластер** — Из карты экосистемы, не первичного документа; Rebis — кредит на внешней странице ⚠️ `gms.s-gms-4`
-- **Global Mental System (GMS) — мета-кластер** — Взято со страницы продукта; метаданные репо — Preliminary; DOI — verified в `metadata.yaml` (Crossref 2026-07-11), «verify on journal page» в других файлах ⚠️ `gms.s-gms-5`
 - **Global Mental System (GMS) — мета-кластер** — GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми. ⚠️ `gms.definition`
 - **Global Mental System (GMS) — мета-кластер** — В текущем проекте GMS — реестр авторства и прав использования для объектов экосистемы ASRP; это проект, а не работающая система. ⚠️ `gms.redefined-rights-registrar`
 
@@ -99,25 +54,8 @@
 ## hyperbolic-field
 
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — В исследовании DAAT Crystal данные на людях не собраны; все эффекты - гипотезы. `hyperbolic-daat-crystal.c16-no-data`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Протокол DAAT Crystal не имеет этического одобрения и не зарегистрирован. `hyperbolic-daat-crystal.c16-ethics`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Дизайн DAAT Crystal - план кроссовера с sham; Inspira-X и drift в сессиях не участвуют. `hyperbolic-daat-crystal.c16-design`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Идея точки сборки в исследовании взята из лекции курса 2020 года, которую исследование относит к авторской модели. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование проверяет гипотезу и не утверждает, что кристалл работает. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — DAAT-кристалл продолжает идею, впервые использованную основателем в 2020 году, — артефакт «Даат», связанный с каналами 17 и 15. ⚠️ `hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — В репозитории исследования есть протокол этапа A, но записей прогонов и данных роста пока нет. ⚠️ `hyperbolic-daat-crystal.stage-a-no-run-records`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Этап роста кристаллов запланирован как минимум из 12 рандомизированных временных блоков с включённым или полностью выключенным излучателем; это примерно 6-12 месяцев. ⚠️ `hyperbolic-daat-crystal.stage-a-block-design`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Контрольные кристаллы должны расти в периоды, когда все излучатели в здании выключены. ⚠️ `hyperbolic-daat-crystal.stage-a-true-off-site-wide`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Главная мера этапа роста кристаллов - скорость роста в миллиграммах в сутки на сосуд. ⚠️ `hyperbolic-daat-crystal.stage-a-primary-metric`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — По собственному протоколу тест роста кристаллов регистрируется публично до первого прогона; эта подача ещё не сделана. ⚠️ `hyperbolic-daat-crystal.stage-a-prereg-before-first-run`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Отсутствие файла канала 21 блокирует одно поисковое сравнение этапа роста кристаллов, а не основной тест. ⚠️ `hyperbolic-daat-crystal.stage-a-e4-blocked-ch21`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Тест роста в исследовании описан для малых затравочных монокристаллов; диски размером с ладонь растут в чаше, в более слабом и менее однородном расчётном поле. ⚠️ `hyperbolic-daat-crystal.stage-a-druse-vs-seeded`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Этап с людьми запланирован как 45-дневное перекрёстное исследование не менее чем с 40 участниками; прежний план на 20 человек давал около 56 % шанса заметить умеренный эффект. ⚠️ `hyperbolic-daat-crystal.stage-b-schedule-power`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — При 40-48 участниках исход «разницы нет» скорее всего будет неопределённым, а не твёрдым «нет». ⚠️ `hyperbolic-daat-crystal.null-result-inconclusive`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Опубликованные слепые тесты не нашли эффекта, специфичного для кристаллов; одна из двух обычно цитируемых работ существует только как доклад на конференции. ⚠️ `hyperbolic-daat-crystal.evidence-no-blinded-crystal-effect`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Четыре ранних именных кристалла - справочные образцы; в контролируемое сравнение они не входят. ⚠️ `hyperbolic-daat-crystal.reference-specimens-no-sham`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — В исследовании около 78 настоящих фотографий и 8 видео кристаллов, их роста и упаковки; дат съёмки у фотографий нет. ⚠️ `hyperbolic-daat-crystal.media-intake-2026-11`
 
 ## media
 
@@ -137,7 +75,7 @@
 - **ASRP.media — официальное СМИ** — В медиа-архиве 29 статей на английском и русском. `asrp-media.repo-migrated-documents-29-en-ru-only-v2`
 - **ASRP.media — официальное СМИ** — Из 29 архивных упоминаний в прессе 24 подтверждены как доступные, 5 найти не удалось. ⚠️ `asrp-media.press-archive-24-live-5-not-found`
 - **ASRP.media — официальное СМИ** — Описывать лестницу как собственный план ASRP о совместной работе каналов. ⚠️ `asrp-media.frequency-ladder`
-- **ASRP.media — официальное СМИ** — Описывать блок как архивные упоминания третьих сторон (29 записей 2021-2024), а не как число изданий. ⚠️ `asrp-media.about-us-seven-topics-stated`
+- **ASRP.media — официальное СМИ** — Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий. ⚠️ `asrp-media.about-us-seven-topics-stated`
 - **ASRP.media — официальное СМИ** — ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media в декабре 2024 года. ⚠️ `asrp-media.asrpart-what`
 - **ASRP.media — официальное СМИ** — ASRP.art начался с трёх картин, которые художница-инженер написала по собственным снам; каждая опубликована вместе со сном и состоянием, которое она старалась перенести на холст. ⚠️ `asrp-media.asrpart-three-paintings`
 - **ASRP.media — официальное СМИ** — Дизайн исследования ASRP.art (объявлен в декабре 2024): записать сон художника и активность мозга во время работы, затем — активность мозга зрителей перед холстом. Результатов в интервью нет. ⚠️ `asrp-media.asrpart-method-plan`
@@ -156,46 +94,27 @@
 - **ASRP.media — официальное СМИ** — Внешние публикации ASRP — в основном региональные и IT-издания на русском; чаще всего АиФ-Самара и tproger.ru. ⚠️ `asrp-media.outlets-tally-2026-11-21`
 - **ASRP.media — официальное СМИ** — Внешние публикации закончились до исследований 2026 года; ни гиперболическое поле, ни DAAT, ни Inspira-X, ни UAP никто не освещал. ⚠️ `asrp-media.coverage-gaps-2026-11-21`
 - **ASRP.media — официальное СМИ** — Голос ASRP в медиа со временем стал категоричнее, а цитируемые внешние эксперты остаются осторожными. ⚠️ `asrp-media.tone-2026-11-21`
+- **ASRP.media — официальное СМИ** — Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. ⚠️ `asrp-media.press-archive-61-entries-2026-12-14`
 - **asrp.tech — портфолио проектов и патентов** — ASRP указывает девять публичных партнёров на странице сотрудничества. `asrp-tech.public-partner-count`
 - **asrp.tech — портфолио проектов и патентов** — Инвесторы и партнёры могут связаться с ASRP по адресу info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
 - **asrp.tech — портфолио проектов и патентов** — GFS показывали на хакатоне в Берлине; награда не указана. `asrp-tech.events-page-gfs-hackathon-demonstration`
 - **asrp.tech — портфолио проектов и патентов** — На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике. ⚠️ `asrp-tech.site-about-scope`
-- **asrp.tech — портфолио проектов и патентов** — ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года и публично указывает, что заявка на питч-баттл 2025 года не прошла отбор. ⚠️ `asrp-tech.site-events-2025-2026`
+- **asrp.tech — портфолио проектов и патентов** — ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года. ⚠️ `asrp-tech.site-events-2025-2026`
 - **asrp.tech — портфолио проектов и патентов** — На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны. ⚠️ `asrp-tech.about-podcast-embed-2026-11-21`
 
 ## rnd
 
-- **GFS — Global Forecasting System (Kazpatent)** — Первая заявка GFS отозвана в апреле 2025 и подана заново как KZ 2025/1096.1 в ноябре 2025. `gfs-patent.c13-withdrawn`
-- **GFS — Глобальная система прогнозирования** — Живой API GFS отдаёт только админ/биллинг-маршруты (24 пути, 33 операции); маршрута прогноза нет. `gfs.c9-no-routes`
-- **GFS — Глобальная система прогнозирования** — Старый путь API GFS отключён 2026-08-06 из соображений безопасности. ⚠️ `gfs.c9-410`
-- **GFS — Глобальная система прогнозирования** — Ярлык «Active» относится к биллингу и витрине, а не к прогнозированию. ⚠️ `gfs.c9-active-label`
 - **GFS — Глобальная система прогнозирования** — GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны. ⚠️ `gfs.definition`
 - **GFS — Глобальная система прогнозирования** — Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, до первой патентной заявки; это высказывание идеи, а не проверенный результат. ⚠️ `gfs.idea-first-text-2024-10-06`
-- **GFS — Глобальная система прогнозирования** — Одна из четырёх гипотез механизма в исследовании GFS предполагает, что мозг принимает гиперболическое поле; гипотеза не проверена. ⚠️ `gfs.antenna-hypothesis`
-- **GFS — Глобальная система прогнозирования** — GFS v0.1.0 (MVP) датирован 12 сентября 2025; v1.0.0 помечена «Production» (14 октября 2025); v2.0.0 — план. ⚠️ `gfs.build-versions-2025`
 - **GFS — Глобальная система прогнозирования** — Каждая следующая статья линии прогнозирования цитирует предыдущие. `gfs.publication-chain-cites`
 - **GFS — Глобальная система прогнозирования** — Движок GFS — реальная кодовая база примерно из 400 коммитов; тесты автоматически не запускаются. ⚠️ `gfs.engine-code-size`
-- **GFS — Глобальная система прогнозирования** — Движок GFS извлекает из текста сна утверждения о событиях, классифицирует их, сопоставляет со стандартными классификаторами и сверяет с новостями. ⚠️ `gfs.four-stage-core`
 - **GFS — Глобальная система прогнозирования** — Временные окна GFS взяты из двенадцати наблюдений, описанных в статье 2024 года; это исходное допущение, а не проверенный результат. ⚠️ `gfs.windows-origin-twelve-cases`
 - **GFS — Глобальная система прогнозирования** — В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему. ⚠️ `gfs.paper-2024-dream-count-breakdown`
 - **GFS — Глобальная система прогнозирования** — Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её собственная регрессия на десяти строках значимого эффекта не показывает. ⚠️ `gfs.paper-2024-self-critique`
-- **GFS — Глобальная система прогнозирования** — Статьи предлагают механизмы прогноза по снам; это непроверенные гипотезы, и программа от них не зависит. ⚠️ `gfs.two-mechanism-claims`
-- **GFS — Глобальная система прогнозирования** — Инженерные документы GFS задают строгую статистическую планку для внешних сигналов; к самой предпосылке о снах её пока не применяли. ⚠️ `gfs.engineering-admission-bar`
-- **GFS — Глобальная система прогнозирования** — Фильтр проверяемости утверждений был спроектирован для GFS, но не построен. ⚠️ `gfs.falsifiability-gate-not-built`
-- **GFS — Глобальная система прогнозирования** — GFS выносит вердикт по каждому утверждению; правила, превращающего вердикты в измеренную точность, пока нет. ⚠️ `gfs.verdict-not-a-track-record`
-- **GFS — Глобальная система прогнозирования** — У ASRP есть 4-минутное презентационное видео GFS и 12-минутная запись выступления со сцены. ⚠️ `gfs.videos-added-2026-11-17`
 - **Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)** — На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
-- **Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)** — Исследование на рыбьей икре запланировано; кроме названия и темы пока ничего нет. ⚠️ `hyperbolic-fish-caviar.roadmap-planned-no-repo`
 - **Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)** — Исследование на рыбьей икре упомянуто только как заявленная будущая регистрация. ⚠️ `hyperbolic-fish-caviar.hub-readme-declared`
 - **Hyperbolic Field Plants Study — растения (OSF)** — На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. `hyperbolic-plants.osf-prereg-jgt3h`
-- **Hyperbolic Field Plants Study — растения (OSF)** — Отдельное исследование растений запланировано; репозитория и данных у него нет. ⚠️ `hyperbolic-plants.roadmap-planned-no-repo`
 - **Hyperbolic Field Plants Study — растения (OSF)** — Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования. ⚠️ `hyperbolic-plants.pilot-data-lives-in-agricultural`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — Репо — теория и синтез: 12 страниц, 0 собственных публикаций, сырых данных нет; суб-исследования только ссылками - Вердикт файла дерева; граф 43 узла / 54 связи, 0 сирот; 31 пометка TO VERIFY `hyperbolic-platform.s-plt-1`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — Один оператор, confidence `medium`; external-unverified, single-source ⚠️ `hyperbolic-platform.s-plt-2`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — Предварительно, неподтверждающе; ранняя «group-2 superiority» была ошибкой и снята ⚠️ `hyperbolic-platform.s-plt-3`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — DOI не сверен со страницей журнала; гипотеза из одного внутреннего источника ⚠️ `hyperbolic-platform.s-plt-4`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — Утверждение репо; не сверено с реестром; стадия экспертизы TO VERIFY ⚠️ `hyperbolic-platform.s-plt-5`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — Страница платформы перечисляет семь исследований, пять из них активные; «активное» там значит, что есть репозиторий, а не результаты. ⚠️ `hyperbolic-platform.family-seven-substudies`
 - **Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)** — В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет. `hyperbolic-agricultural.c21-no-results`
 - **Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)** — Пилотные отчёты по агро не доказывают эффекта обработки. `hyperbolic-agricultural.c21-pilot`
 - **Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)** — Количественных результатов RCT нет; целевые диапазоны (T50 −20–40 %, всхожесть +10–20 %) — планы, не данные - Прямо в README; ни одно фото не отнесено ни к одному из 13 RCT-бинов; CH19 и CH21 — 0 фото ⚠️ `hyperbolic-agricultural.s-agr-1`
@@ -216,7 +135,6 @@
 - **Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)** — Более поздняя партия фото растений, включая два намеренно неподписанных тестовых кадра, ждёт анализа. ⚠️ `hyperbolic-agricultural.incoming-batch-2026-07-08`
 - **Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)** — Репозиторий сельскохозяйственного исследования открыт на GitHub. ⚠️ `hyperbolic-agricultural.live-repo-2026-11-20`
 - **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E). ⚠️ `hyperbolic-blood-plasma.osf-prereg-8q42f`
-- **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — Рамочная регистрация на OSF подана на день позже начала сбора данных — это не настоящая предрегистрация эксперимента. ⚠️ `hyperbolic-blood-plasma.osf-gwa9e-framework-late`
 - **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — Набор данных исследования плазмы: 7 участников, 101 фотография, 33 образца, 24 января - 7 февраля 2026. `hyperbolic-blood-plasma.c19-data`
 - **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — Цифры -37%/-42% получены детектором с долей ложных срабатываний свыше 95%. `hyperbolic-blood-plasma.c19-detector`
 - **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024. `hyperbolic-blood-plasma.c19-pvalue`
@@ -236,6 +154,7 @@
 - **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — Приведённое p=0,027 не имеет описанного метода; точный биномиальный тест для 11/19 даёт 0,024. ⚠️ `hyperbolic-blood-plasma.comparative-llm-p-exact`
 - **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — От пилота с плазмой остались 101 фотография, 11 сканов протоколов и четыре аналитических отчёта. ⚠️ `hyperbolic-blood-plasma.file-inventory-2026-11-19`
 - **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — Репозиторий исследования плазмы открыт на GitHub. ⚠️ `hyperbolic-blood-plasma.live-repo-2026-11-20`
+- **Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)** — Файлы по отдельным донорам исследования плазмы на проверке; использовать только агрегаты. ⚠️ `hyperbolic-blood-plasma.donor-files-under-review`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Регистрация исследования дрожжей на OSF существует, но не публична. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — +83% по дрожжам основано всего на двух циклах. `hyperbolic-saccharomyces.c20-n2`
@@ -268,13 +187,6 @@
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — В пилоте с дрожжами превышение у канала 17 есть только в нейтральной среде (279 против 124 клеток в поле зрения, четыре чашки против четырёх); в питательной среде канал 17 на уровне контроля (102 против 92). Два независимых пересчёта открытых файлов совпадают; причина неизвестна, данных — два цикла. ⚠️ `hyperbolic-saccharomyces.medium-split-verified`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата. ⚠️ `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. ⚠️ `hyperbolic-saccharomyces.literature-base-40`
-- **Inspira-X — двухканальный пневмограф + ЭКГ** — Связь Inspira-X с DAAT декларативна; технический интерфейс не задокументирован. `inspira-x.c18-daat-link`
-- **Inspira-X — двухканальный пневмограф + ЭКГ** — Репо — вторичный синтез одного дата-пака (2026-07-10) и страницы продукта; 0 файлов кода, нет сырых сигналов, протокола измерений и результатов - Устройство заявлено как не сертифицированное медицинское `inspira-x.s-inx-1`
-- **Inspira-X — двухканальный пневмограф + ЭКГ** — За цифрой «22 методики» нет перечня. `inspira-x.s-inx-2`
-- **Inspira-X — двухканальный пневмограф + ЭКГ** — Текста статьи (аннотация, N, результаты) в репо нет; связь с DAAT — декларативная, протокол DAAT не сверен; `verified_against_source: true` расходится с отсутствием текста ⚠️ `inspira-x.s-inx-3`
-- **Inspira-X — двухканальный пневмограф + ЭКГ** — Записано как provisional; в аутентифицированном кабинете не найдена, официальные материалы pending ⚠️ `inspira-x.s-inx-4`
-- **Inspira-X — двухканальный пневмограф + ЭКГ** — Заявлено со стороны drift в другом репо, потока данных нет; плана без даты запуска ⚠️ `inspira-x.s-inx-5`
-- **Inspira-X — двухканальный пневмограф + ЭКГ** — Единственное найденное фото Inspira-X показывает два пояса, на каждом свой модуль с экраном e-ink. ⚠️ `inspira-x.cover-photo-two-modules`
 - **QTDSA — массив датчиков отклонения времени** — QTDSA существует только как спецификация и не связан с патентными заявками ASRP. `qtdsa.c24-readme-only`
 - **QTDSA — массив датчиков отклонения времени** — Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ сам: железо не построено, прошивка не написана, данные не собраны ⚠️ `qtdsa.s-qtd-1`
 - **QTDSA — массив датчиков отклонения времени** — Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата ⚠️ `qtdsa.s-qtd-2`
@@ -308,31 +220,21 @@
 ## science
 
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Журнал ASRP — самиздат; не называть его рецензируемым. `asrp-science.self-published-journal`
-- **ASRP.science — журнал (self-published; peer review не задокументирован)** — У журнала нет ISSN. ⚠️ `asrp-science.publisher-naming-no-issn`
-- **ASRP.science — журнал (self-published; peer review не задокументирован)** — Журнал самоиздан, репо — зеркало; собственный Disclaimer: не проверяет научные утверждения; 7 из 9 строк БД — плейсхолдеры/черновики - Так сказано в `migration-skipped.md` и README документов `asrp-science.s-jrn-1`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Записей рецензирования нет; DOI проверены владельцами по Crossref (самоотчёт, ответы не сохранены); ISSN не найден ⚠️ `asrp-science.s-jrn-2`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются из собственных до/после ⚠️ `asrp-science.s-jrn-3`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; записей этики/согласия доноров нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401) ⚠️ `asrp-science.s-jrn-4`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста ⚠️ `asrp-science.s-jrn-5`
-- **ASRP.science — журнал (self-published; peer review не задокументирован)** — Собственный журнал ASRP создал первую запись о статье в апреле 2026 г.; это самиздат. ⚠️ `asrp-science.first-record-2026-04-11`
-- **ASRP.science — журнал (self-published; peer review не задокументирован)** — Зеркало статей журнала построено по образцу архива медиа; сам журнал — сайт на БД. `asrp-science.no-content-repo-db-served`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — На сайте журнала нет редколлегии и архива выпусков. ⚠️ `asrp-science.site-no-editorial-pages`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Данные по дрожжам собрала группа при школе; внешней лаборатории нет. ⚠️ `asrp-science.003-uses-school-cohort`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г. ⚠️ `asrp-science.header-date-2025-09-13`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — В журнале три статьи с DOI под собственным префиксом ASRP. ⚠️ `asrp-science.three-doi-articles`
-- **ASRP.science — журнал (self-published; peer review не задокументирован)** — У журнала и медиа-архива одна структура документов. `asrp-science.documents-modelled-on-media-documents`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования. ⚠️ `asrp-science.crossref-records-typed-dataset`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале». ⚠️ `asrp-science.external-venues-summary-2026-11-20`
-- **ASRP.science — журнал (self-published; peer review не задокументирован)** — В ASRP.science на сегодня опубликовано три текста. ⚠️ `asrp-science.journal-intake-numbers`
 - **Banchenko Dream Research Study — исследование сновидений** — Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама: синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было `banchenko-dream-research.s-drm-1`
 - **Banchenko Dream Research Study — исследование сновидений** — Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека 1 `banchenko-dream-research.s-drm-2`
-- **Banchenko Dream Research Study — исследование сновидений** — Три DOI сверены по Crossref 2026-07-11; пайплайн Arcanum12th без корпуса, датасета и кода (только реестровые описания) - Сверено `banchenko-dream-research.s-drm-3`
-- **Banchenko Dream Research Study — исследование сновидений** — Код не опубликован; Трек 1 Arcanum не упоминает; Трек 3 — модель без данных; дневники велись в Telegram ⚠️ `banchenko-dream-research.s-drm-4`
-- **Banchenko Dream Research Study — исследование сновидений** — Capability без оценки; нет контрольной группы (запись дневника и тренировка припоминания — альтернатива); эффективность — возможно субъективна, ЭЭГ отложена ⚠️ `banchenko-dream-research.s-drm-5`
 - **Banchenko Dream Research Study — исследование сновидений** — В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. `banchenko-dream-research.dream-sync-experiment-2023`
 - **Banchenko Dream Research Study — исследование сновидений** — Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами. ⚠️ `banchenko-dream-research.sync-viewing-dates-2023`
 - **Banchenko Dream Research Study — исследование сновидений** — В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55. ⚠️ `banchenko-dream-research.sync-pilot-adherence`
-- **Banchenko Dream Research Study — исследование сновидений** — В исследовании сновидений хранятся две опубликованные статьи и их рисунки; самих текстов снов в репозитории нет. ⚠️ `banchenko-dream-research.file-inventory`
 - **Banchenko Dream Research Study — исследование сновидений** — В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов. ⚠️ `banchenko-dream-research.induction-paper-consent-line`
 - **Banchenko Dream Research Study — исследование сновидений** — Пилот 2023 года связал участников из шести стран в разных часовых поясах. ⚠️ `banchenko-dream-research.sync-map-figure`
 - **Open Science Framework (OSF)** — osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. ⚠️ `osf.prereg-jgt3h-2026-04-22`

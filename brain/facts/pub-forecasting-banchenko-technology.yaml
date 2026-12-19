@@ -4,7 +4,9 @@ facts:
 - id: pub-forecasting-banchenko-technology.doi
   claim: Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal of Research); ResearchGate 381995064.
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/metadata.yaml:50
+  source: https://doi.org/10.33425/2690-8077.1119
+  also:
+  - sources/research-hub/metadata.yaml:541
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -14,12 +16,15 @@ facts:
   origin: v1:materials/identifiers.md:80
   verified_by: provenance-auditor
   note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-    resolved
+    resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-forecasting-banchenko-technology.bkfhx-citation-error
   claim: The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI 10.17605/OSF.IO/BKFHX instead of
     10.33140/iimj.02.01.06 (a citation error, not a separate publication).
   status: stated
-  source: sources/research-hub/journal/documents/guide/STUDIES.md:21
+  source: https://doi.org/10.33425/2690-8077.1119
+  also:
+  - sources/research-hub/metadata.yaml:541
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: 'no'
@@ -28,7 +33,8 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:97
   note: STUDIES.md:21 shows article 002 (reincarnation) citing OSF BKFHX for dream synchronization; that the forecasting article
-    itself does so is not confirmed by a primary source.
+    itself does so is not confirmed by a primary source. Re-sourced 2026-12-19 to the public record (DOI / hub registry);
+    the study repository that held the copy is private (ADR-0009 D4, A14).
   verified_by: provenance-auditor
 - id: pub-forecasting-banchenko-technology.published-2024
   claim: 'Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.'
@@ -44,7 +50,9 @@ facts:
 - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024
   claim: 'Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, published 2024-07-04.'
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jjr-forecasting.md:7
+  source: https://doi.org/10.33425/2690-8077.1119
+  also:
+  - sources/research-hub/metadata.yaml:541
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -52,6 +60,8 @@ facts:
   say_ru: Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024.
   supersedes: null
   origin: v1:maps/studies/global-forecasting-system.md:32
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-forecasting-banchenko-technology.regression-tables-values
   claim: 'The regression tables are extractable text. Table 1 has ten rows dated 21.12.2022 to 14.08.2023. Table 2: intercept
     p = 0.097, ''price at the moment'' p = 0.323, exporter/domestic market p = 0.527. Table 3: stock index p = 0.788, inflation
@@ -242,9 +252,9 @@ facts:
     A straight-line fit over the ten rows printed in Table 1 gives r = 0.433, R2 = 0.187, p = 0.21. The analysed data may
     differ from the printed table; this does not say the paper's R2 is wrong, and neither value is significant.
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/knowledge/files/asrp2024forecasting/paper.txt:670
+  source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/studies/global-forecasting-system/knowledge/files/asrp2024forecasting/paper.txt:427
+  - sources/research-hub/metadata.yaml:541
   as_of: '2026-12-12'
   checked: '2026-12-12'
   external: 'no'
@@ -253,6 +263,7 @@ facts:
   say_ru: R2 = 0,111 из статьи не воспроизводится по напечатанной таблице (по десяти строкам 0,187); в любом случае связь
     незначима.
   note: Recomputed by the deep-study statistician and again by this writer (Pearson over potential vs percent change of the
-    ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value.
+    ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
+    to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
   supersedes: null
   origin: agent:2026-12-12

@@ -3,8 +3,8 @@ visibility: public
 facts:
 - id: asrp-media-interview-2023-blokhin.what
   claim: 'Long interview (8 questions) with Ilya Blokhin on lucid-dream research, the "dreaming cell" model, weak electromagnetic
-    fields and the "Dream Cube" / "Sleep Cube" device, publication_date 2023-04-26; byline: authors Denis Banchenko and Marina
-    Kutsina, translation and editing Mykhailo Kapustin.'
+    fields and the "Dream Cube" / "Sleep Cube" device, publication_date 2023-04-26; byline: authors Denis Banchenko and an
+    ASRP.media author, translation and editing Mykhailo Kapustin.'
   status: proven
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91
   as_of: '2023-04-26'

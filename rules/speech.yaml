@@ -38,7 +38,7 @@
 - id: gov-labs-partnership
   pattern: "(DoE|Department of Energy|Los Alamos|LANL|Stanford|DARPA)[^\n]{0,60}(partner|сотрудни|партнер|партнёр|cooperat|collaborat|грант от|grant from)"
   unless: "не\\s|not\\s|no\\s|rejected|отклон"
-  say: "No partnership with DoE/LANL/Stanford/DARPA is documented (DARPA abstracts were rejected)."
+  say: "No partnership with DoE/LANL/Stanford/DARPA is documented (DARPA portal access is registration, not an award)."
   source: materials/claims-ledger.md
 - id: llp-holds-portfolio
   pattern: "(ТОО|LLP)[^\n]{0,40}(держ\\w+|влад\\w+|hold\\w*|own\\w*)[^\n]{0,30}(портфел|патент|portfolio|patent)"

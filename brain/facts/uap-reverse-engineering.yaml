@@ -156,23 +156,6 @@ facts:
   also:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:162
   verified_by: provenance-auditor
-- id: uap-reverse-engineering.oq-uap-3
-  claim: The graph links the FBHFS application to 'UAP-adjacent oncology' while README says no patent exists under the study;
-    outreach/Boeing/DARPA graph nodes lack sources; README's Application column says 'KZ 413554' (not verified); a percipient's
-    sketch is dated 2026-04-02, two days before the session (reproduction consent only with percipient and lead permission).
-  status: open
-  source: sources/research-hub/studies/uap-reverse-engineering/README.md:48
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Граф связывает FBHFS-заявку с «UAP-adjacent oncology», README говорит, что патента под исследованием нет; граф-узлы
-    outreach/Boeing/DARPA без источников; в README колонка Application пишет «KZ 413554» (не верифицировано); эскиз перципиента
-    датирован 2026-04-02, за два дня до сессии (согласие на воспроизведение — только с разрешения перципиента и руководителя)
-  ledger: UAP-3
-  supersedes: null
-  origin: v1:materials/open-questions.md:148
-  verified_by: provenance-auditor
 - id: uap-reverse-engineering.oq-uap-4
   claim: 'Russian text of the old README: ''all ten tracks available, Track 10 reserved'' vs a table of 11 and 62 transcripts
     of Track 10; Track 7 ''placeholder'' in the graph README; the mermaid/ folder (60 PNG) is not in the README tree; the
@@ -189,22 +172,6 @@ facts:
   ledger: UAP-4
   supersedes: null
   origin: v1:materials/open-questions.md:149
-  verified_by: provenance-auditor
-- id: uap-reverse-engineering.oq-uap-5
-  claim: 'Decisions needed: OSF preregistration and patent-filing intent; sources (letters, replies, dates) for each outreach
-    claim in the graph or removal of the nodes; name and link of the course repo; the FBI date 2026-04-19 (sole YouTube author)
-    is not verified.'
-  status: open
-  source: sources/research-hub/studies/uap-reverse-engineering/README.md:48
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Решения: OSF-пререгистрация и намерение подавать патент; источники (письма, ответы, даты) для каждого outreach-утверждения
-    графа либо удаление узлов; название и ссылка на репо курса; дата ФБР 2026-04-19 (единственный автор YouTube) — не верифицирована'
-  ledger: UAP-5
-  supersedes: null
-  origin: v1:materials/open-questions.md:150
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.ai-control-2026-04-09
   claim: '2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological

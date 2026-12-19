@@ -13,15 +13,15 @@ Co-founder and CTO of ASRP [f:mykhailo-kapustin.role-cto]. Public professional r
 
 ## What he is behind
 - The technology side of ASRP; the Arcanum12th Telegram bot (deployment and users unconfirmed) [f:private].
-- A dream-matching AI model attributed to him in the dream-research study; its reuse in GFS is not confirmed by code [f:kapustin-dream-match-search.definition] [f:kapustin-dream-match-search.reuse-in-gfs-unconfirmed].
-- An applicant, with the other founders, on the main patent applications [f:private].
+- A dream-matching AI model attributed to him in the dream-research study; its reuse in GFS is not confirmed by code [f:kapustin-dream-match-search.definition] [f:private].
+- One of the applicants on the main patent applications [f:private].
 - GFS was shown at a Berlin hackathon 2025-09-11; the claim of a win is refuted [f:theta-hackathon-berlin.gfs-presented-2025-09-11] [f:theta-hackathon-berlin.c12-win].
 
 ## Built on
-- The 2018–2023 dream and GFS ideas of the other founders [f:private] [f:banchenko-dream-research.dream-sync-experiment-2023]; `pages/company.md` core 1 and core 3.
+- The 2018–2023 dream and GFS ideas of the founders [f:private] [f:banchenko-dream-research.dream-sync-experiment-2023]; `pages/company.md` core 1 and core 3.
 
 ## Leads to
-- `pages/directions/consciousness-dreams.md` (GFS, dream matching) and `pages/directions/school-media-journal.md` (platform code).
+- `pages/directions/consciousness-dreams.md` (GFS, dream matching).
 
 ## Honest status
 - Proven: registry role; applicant status.

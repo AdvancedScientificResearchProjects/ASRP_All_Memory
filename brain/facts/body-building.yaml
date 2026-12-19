@@ -17,8 +17,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
-    so the student number is not traction.
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
+    student number is not traction.
 - id: body-building.catalogue-card-health-hormones
   claim: 'The public catalogue card ''Bodybuilding for Women: A Comprehensive Approach'' promises to ''enhance overall health''
     and focuses on ''hormone balance''; the repo course says it is not a medical, physiotherapy or rehabilitation service

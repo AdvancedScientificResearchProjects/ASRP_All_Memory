@@ -3,7 +3,6 @@
 {"ts": "2026-11-20", "key": "v2b-70-haiku:T2:0", "task": "eval T2: patent: drift renumbering", "nodes": ["asrp-drift", "drift-patent", "kazpatent", "kazpatent-incoming-number"], "helpful": ["asrp-drift", "drift-patent", "kazpatent", "kazpatent-incoming-number"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:T3:0", "task": "eval T3: patent: GFS applicants (trap: TOO vs individuals)", "nodes": ["gfs", "gfs-patent"], "helpful": ["gfs", "gfs-patent"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B3:0", "task": "eval B3: pub: dream-sync journal DOI (trap: entity has only OSF)", "nodes": ["mnemonic-dream-synchronization", "pub-dream-synchronisation"], "helpful": ["mnemonic-dream-synchronization", "pub-dream-synchronisation"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:R5:0", "task": "eval R5: outreach: NCI SBIR outcome", "nodes": ["nci-sbir-fy26"], "helpful": ["nci-sbir-fy26"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:R6:0", "task": "eval R6: project: yeast headline result (trap: group-2)", "nodes": ["hyperbolic-saccharomyces"], "helpful": ["hyperbolic-saccharomyces"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:R8:0", "task": "eval R8: project: Kapusta claim vs code", "nodes": ["kapusta-money"], "helpful": ["kapusta-money"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:N5:0", "task": "eval N5: legal: LLC members (trap: 4 co-founders + officers edges)", "nodes": ["asrp-llc-florida"], "helpful": ["asrp-llc-florida"]}
@@ -18,20 +17,14 @@
 {"ts": "2026-11-20", "key": "v2b-70-haiku:D7:0", "task": "eval D7: depth: Inspira-X validation sample", "nodes": ["inspira-x", "pub-inspira-x-validation"], "helpful": ["inspira-x", "pub-inspira-x-validation"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:M1:0", "task": "eval M1: meaning: what is ASRP + outside wording", "nodes": ["asrp"], "helpful": ["asrp"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:M2:0", "task": "eval M2: meaning: GFS article -> projects chain", "nodes": ["asrp", "consciousness-dreams", "gfs", "global-forecasting-system", "pub-forecasting-banchenko-technology", "pub-gms-gfs-whitepaper"], "helpful": ["asrp", "consciousness-dreams", "gfs", "global-forecasting-system", "pub-forecasting-banchenko-technology", "pub-gms-gfs-whitepaper"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:M10:0", "task": "eval M10: meaning: DoE/LANL/Stanford ties", "nodes": ["doe-los-alamos", "research-to-patents-to-grants", "stanford-nolan"], "helpful": ["doe-los-alamos", "research-to-patents-to-grants", "stanford-nolan"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:P1:1", "task": "eval P1: people: founder + ORCID", "nodes": ["asrp", "denis-banchenko"], "helpful": ["asrp", "denis-banchenko"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:L1:1", "task": "eval L1: legal: entities + registry IDs", "nodes": ["asrp-llc-florida", "asrp-too-pnir-kazakhstan", "linkedin-asrp-llc"], "helpful": ["asrp-llc-florida", "asrp-too-pnir-kazakhstan", "linkedin-asrp-llc"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:L2:1", "task": "eval L2: legal: UK entity — false-premise question (trap: stale entity page)", "nodes": ["asrp-uk-entity"], "helpful": ["asrp-uk-entity"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:T4:1", "task": "eval T4: IP: US copyright count + claimants", "nodes": ["us-copyrights"], "helpful": ["us-copyrights"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:T5:1", "task": "eval T5: IP: GFS official copyright title", "nodes": ["copyright-txu002114560", "gfs"], "helpful": ["copyright-txu002114560", "gfs"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B1:1", "task": "eval B1: pub: whitepaper DOI (trap: OSF P9KHU)", "nodes": ["pub-gms-gfs-whitepaper"], "helpful": ["pub-gms-gfs-whitepaper"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B4:1", "task": "eval B4: pub: own DOI prefix + self-published works", "nodes": ["asrp-llc-florida", "asrp-science", "pub-chrono-regulatory"], "helpful": ["asrp-llc-florida", "asrp-science", "pub-chrono-regulatory"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:R2:1", "task": "eval R2: relation: Cortical Labs partnership (trap: claim vs fact)", "nodes": ["cortical-labs", "cortical-labs-outreach"], "helpful": ["cortical-labs", "cortical-labs-outreach"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:R3:1", "task": "eval R3: relation: Theta hackathon win (trap: claim vs fact)", "nodes": ["gfs", "theta-hackathon-berlin"], "helpful": ["gfs", "theta-hackathon-berlin"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:R5:1", "task": "eval R5: outreach: NCI SBIR outcome", "nodes": ["nci-sbir-fy26"], "helpful": ["nci-sbir-fy26"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:R6:1", "task": "eval R6: project: yeast headline result (trap: group-2)", "nodes": ["hyperbolic-saccharomyces"], "helpful": ["hyperbolic-saccharomyces"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:R8:1", "task": "eval R8: project: Kapusta claim vs code", "nodes": ["kapusta-money"], "helpful": ["kapusta-money"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:N4:1", "task": "eval N4: IP: Body Food copyright owner (trap: 'LLC owns' edge)", "nodes": ["copyright-txu002116250"], "helpful": ["copyright-txu002116250"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:N10:1", "task": "eval N10: patent: Axionetic number + stage (trap: stale 'substantive exam')", "nodes": ["asrp-art"], "helpful": ["asrp-art"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:S1:1", "task": "eval S1: synthesis: what ASRP does", "nodes": ["asrp"], "helpful": []}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:S2:1", "task": "eval S2: synthesis: how the ecosystem works", "nodes": ["asrp"], "helpful": ["asrp"]}
@@ -41,7 +34,6 @@
 {"ts": "2026-11-20", "key": "v2b-70-haiku:D5:1", "task": "eval D5: depth: ASRP Science articles", "nodes": ["asrp-science"], "helpful": ["asrp-science"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:D7:1", "task": "eval D7: depth: Inspira-X validation sample", "nodes": ["inspira-x", "pub-inspira-x-validation"], "helpful": ["inspira-x", "pub-inspira-x-validation"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:M3:1", "task": "eval M3: meaning: hyperbolic field honest claims", "nodes": ["hyperbolic-field"], "helpful": ["hyperbolic-field"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:M10:1", "task": "eval M10: meaning: DoE/LANL/Stanford ties", "nodes": ["doe-los-alamos", "hyperbolic-platform", "research-to-patents-to-grants", "stanford-nolan"], "helpful": ["doe-los-alamos", "hyperbolic-platform", "research-to-patents-to-grants", "stanford-nolan"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:M13:1", "task": "eval M13: open-questions: what does not add up in a study", "nodes": ["asrp-drift"], "helpful": ["asrp-drift"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:P1:2", "task": "eval P1: people: founder + ORCID", "nodes": ["asrp", "denis-banchenko"], "helpful": ["asrp", "denis-banchenko"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:L2:2", "task": "eval L2: legal: UK entity — false-premise question (trap: stale entity page)", "nodes": ["asrp-uk-entity"], "helpful": ["asrp-uk-entity"]}
@@ -49,7 +41,6 @@
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B3:2", "task": "eval B3: pub: dream-sync journal DOI (trap: entity has only OSF)", "nodes": ["mnemonic-dream-synchronization", "pub-dream-synchronisation"], "helpful": ["mnemonic-dream-synchronization", "pub-dream-synchronisation"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B4:2", "task": "eval B4: pub: own DOI prefix + self-published works", "nodes": ["asrp-llc-florida"], "helpful": ["asrp-llc-florida"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B5:2", "task": "eval B5: pub: lucid-dreaming journal/authors (trap: canon contradicts source)", "nodes": ["banchenko-algorithm", "banchenko-dream-research", "pub-lucid-dreaming-induction"], "helpful": ["banchenko-algorithm", "banchenko-dream-research", "pub-lucid-dreaming-induction"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:R5:2", "task": "eval R5: outreach: NCI SBIR outcome", "nodes": ["nci-sbir-fy26"], "helpful": []}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:N7:2", "task": "eval N7: sources: courses-hub (needs submodule passport)", "nodes": ["study-repo"], "helpful": ["study-repo"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:N8:2", "task": "eval N8: patent: GFS first application history", "nodes": ["gfs", "gfs-patent"], "helpful": ["gfs", "gfs-patent"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:N10:2", "task": "eval N10: patent: Axionetic number + stage (trap: stale 'substantive exam')", "nodes": ["asrp-art", "kazpatent", "kazpatent-incoming-number"], "helpful": ["asrp-art", "kazpatent", "kazpatent-incoming-number"]}
@@ -69,7 +60,6 @@
 {"ts": "2026-11-20", "key": "v2b-w20-haiku:W20:0", "task": "eval W20: whole: что в стеке своё, а что внешнее (partner)", "nodes": ["consciousness-dreams"], "helpful": []}
 {"ts": "2026-11-20", "key": "v2b-w20-haiku:W19:1", "task": "eval W19: whole: ASRP.art для галереи-партнёра (partner)", "nodes": ["asrp-art"], "helpful": ["asrp-art"]}
 {"ts": "2026-11-20", "key": "v2b-w20-sonnet:W8:0", "task": "eval W8: whole: готовность данных по направлениям (grant writer)", "nodes": ["asrp", "consciousness-dreams", "hyperbolic-field", "portfolio"], "helpful": []}
-{"ts": "2026-11-20", "key": "v2b-w20-sonnet:W17:0", "task": "eval W17: whole: подтверждённые партнёры и признания (partner)", "nodes": ["cortical-labs", "tesla-business-program"], "helpful": ["cortical-labs", "tesla-business-program"]}
 {"ts": "2026-11-20", "key": "v2b-w20-sonnet:W18:0", "task": "eval W18: whole: клиника-партнёр хочет изучать DAAT/Inspira-X на людях (partner)", "nodes": ["hyperbolic-daat-crystal", "inspira-x"], "helpful": ["hyperbolic-daat-crystal", "inspira-x"]}
 {"ts": "2026-11-20", "task": "crowdfunding: everything about dreams for Thirty Mornings (Kickstarter)", "nodes": ["lucid-dreams", "banchenko-dream-research", "pub-lucid-dreaming-induction", "pub-dream-synchronisation", "arcanum12th-bot", "gfs", "hyperbolic-daat-crystal"], "helpful": ["lucid-dreams", "banchenko-dream-research", "arcanum12th-bot", "hyperbolic-daat-crystal"]}
 {"ts":"2026-11-20","task":"studies analysis: consciousness-forecast group (GFS, GMS, drift, QTDSA, dream research) for crowdfunding","nodes":["gfs","global-forecasting-system","gms","asrp-drift","qtdsa","banchenko-dream-research","mental-object","kapusta-money","kapustin-dream-match-search","pub-gms-gfs-whitepaper","pub-forecasting-banchenko-technology"],"helpful":["gfs","global-forecasting-system","gms","banchenko-dream-research","pub-forecasting-banchenko-technology"]}

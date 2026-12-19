@@ -14,8 +14,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **Body Food System** — Body Food System dates from 2018 and was publicly described in 2021. ⚠️ `body-food-system.first-appearance`
 - **Body Food System** — Body Food System is an ASRP nutrition concept from 2018, separate from GFS. ⚠️ `body-food-system.origin-answers-open-question`
-- **Kapusta.money** — Kapusta is a points balance in a 2021 database column, earned by posting dreams. `kapusta-money.c11-balance`
-- **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
 
 ## company
@@ -42,7 +40,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — DOI 10.33140/IIMJ.02.01.06. `pub-dream-synchronisation.doi`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — The dream-synchronisation article was published in 2024. ⚠️ `pub-dream-synchronisation.published-2024`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024. ⚠️ `pub-dream-synchronisation.submit-accept-publish-2024`
-- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — A press item of 18 January 2024 reported the dream-synchronisation results. ⚠️ `pub-dream-synchronisation.press-2024-01-18`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4. ⚠️ `pub-dream-synchronisation.tag-meme-table`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before. ⚠️ `pub-dream-synchronisation.train-example`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group. ⚠️ `pub-dream-synchronisation.own-alternative-explanation`
@@ -61,16 +58,13 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times. ⚠️ `pub-banchenko-market.induction-result-as-restated`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average. ⚠️ `pub-banchenko-market.grant-time-statistic`
 - **Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934** — External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570. ⚠️ `ref-beevers-lipson-1934-cuso4.record`
-- **Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934** — Copper sulfate crystals have a centrosymmetric structure known since 1934, so they cannot generate a piezoelectric voltage; we do not claim one. ⚠️ `ref-beevers-lipson-1934-cuso4.asrp-use`
 - **Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013** — External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365. ⚠️ `ref-button-2013-power-failure.record`
-- **Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013** — Small studies tend to overstate effects (Button et al., 2013); ours are small, which is why we are asking for a larger, blinded one. ⚠️ `ref-button-2013-power-failure.asrp-use`
 - **Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022** — External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8. ⚠️ `ref-derakhshani-2022-orch-or-bounds.record`
 - **Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022** — An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model "highly implausible" (Derakhshani et al., 2022); other versions remain untested. ⚠️ `ref-derakhshani-2022-orch-or-bounds.finding`
 - **Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020** — External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383. ⚠️ `ref-erlacher-stumbrys-2020-wbtb-mild.record`
 - **Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020** — In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher & Stumbrys, 2020). ⚠️ `ref-erlacher-stumbrys-2020-wbtb-mild.finding`
 - **Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025** — External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515. ⚠️ `ref-escola-gascon-2025-crystal-placebo.record`
 - **Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025** — In a 14-day randomised study of 138 adults, people who believed in crystals felt less anxious whether they held rose quartz or a look-alike placebo; non-believers did not improve (Escolà-Gascón et al., 2025). ⚠️ `ref-escola-gascon-2025-crystal-placebo.finding`
-- **Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025** — ASRP's crystal study protocol cites this trial as the reason it needs a matched sham crystal. ⚠️ `ref-escola-gascon-2025-crystal-placebo.asrp-use`
 - **Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025** — A 2025 randomised study of 138 adults: anxiety fell only in people who believed in crystals, with real and fake stones alike. ⚠️ `ref-escola-gascon-2025-crystal-placebo.not-described-blinded`
 - **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — DOI 10.33425/2690-8077.1119. ⚠️ `pub-forecasting-banchenko-technology.doi`
 - **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119). ⚠️ `pub-forecasting-banchenko-technology.published-2024`
@@ -83,16 +77,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology** — Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed in PubMed or DOAJ. ⚠️ `pub-forecasting-banchenko-technology.venue-status-2026-11-20`
 - **French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001** — French and colleagues presented the study at the British Psychological Society conference in 2001; it was never published as a journal paper. ⚠️ `ref-french-2001-crystal-power.record`
 - **French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001** — In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper). ⚠️ `ref-french-2001-crystal-power.finding`
-- **French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001** — Cite as a conference presentation, without percentages. ⚠️ `ref-french-2001-crystal-power.asrp-use`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — GFS's product plane has been unreachable since 2026-08-06: only billing/admin routes exist and no forecast route. `global-forecasting-system.s-gfs-1`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Kapusta is a points balance, not an accuracy credit; GFS's real money-handling code is a Polymarket betting module. ⚠️ `global-forecasting-system.s-gfs-2`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The only empirical test behind GFS is a 10-row regression with no significant results. `global-forecasting-system.s-gfs-3`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS hackathon win, LLP patent holding, live API and biosensor input are not supported by the cited evidence. ⚠️ `global-forecasting-system.s-gfs-4`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS 'pass' count has no consistent meaning; do not cite a pass number. ⚠️ `global-forecasting-system.s-gfs-5`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead. ⚠️ `global-forecasting-system.s-gfs-6`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis. ⚠️ `global-forecasting-system.openapi-2026-08-11`
 - **Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015** — External reference: Garfinkel et al. 2015, Biol. Psychol. 104:65. ⚠️ `ref-garfinkel-2015-interoception.record`
-- **Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015** — What a person feels and how accurately they sense their own body are measured separately, following Garfinkel et al. (2015). ⚠️ `ref-garfinkel-2015-interoception.asrp-use`
 - **Grivtsova stress diagnostics & management** — Journal DOI 10.58372/2835-6276.1206. ⚠️ `pub-grivtsova-stress.doi`
 - **Grivtsova stress diagnostics & management** — The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). ⚠️ `pub-grivtsova-stress.published-2024`
 - **Grivtsova stress diagnostics & management** — A 2024 paper describes 25 clients of a stress-relief centre who listened for a month to audio tracks derived from their own EEG; there was no control group. ⚠️ `pub-grivtsova-stress.design-as-stated`
@@ -113,7 +98,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — ResearchGate id 404163473. ⚠️ `pub-inspira-x-validation.rg-id`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. `pub-inspira-x-validation.c18-design`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — Several percentages in the Inspira-X article do not match its own tables. ⚠️ `pub-inspira-x-validation.c18-percent`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X validation article is dated 13 Sept 2025 in its header; the journal record was created on 11 April 2026. ⚠️ `pub-inspira-x-validation.journal-record-2026-04-11`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The pilot ran 4 weeks with 6-7 short sessions a week in three breathing modes, with measurements before and after. ⚠️ `pub-inspira-x-validation.training-protocol`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments. ⚠️ `pub-inspira-x-validation.no-device-signal-in-article`
 - **Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010** — External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1. ⚠️ `ref-jain-mills-2010-biofield.record`
@@ -121,7 +105,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004** — That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question. ⚠️ `ref-jorgensen-tyers-2004-growth-division.asrp-use`
 - **Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010** — External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591. ⚠️ `ref-kaptchuk-2010-open-label-placebo.record`
 - **Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010** — In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk et al., 2010). ⚠️ `ref-kaptchuk-2010-open-label-placebo.finding`
-- **Kokarev & Pavlov, "Geometry and Physics of Two-Dimensional Algebras" (Геометрия и физика двумерных алгебр), NII GSGF / RNOC Logos, 2022-2024, 1038 pp.** — The geometry is real mathematics; that it describes a physical field is a hypothesis, and the book contains no experiment that shows it. ⚠️ `ref-kokarev-pavlov-2024-two-dim-algebras.math-vs-physics`
 - **Kokarev & Pavlov, "Geometry and Physics of Two-Dimensional Algebras" (Геометрия и физика двумерных алгебр), NII GSGF / RNOC Logos, 2022-2024, 1038 pp.** — The Berwald-Moor geometry was developed from the 2000s by D. G. Pavlov, G. I. Garas'ko and S. S. Kokarev and taken up by geometers in Romania; most of it appeared in the group's own journal. ⚠️ `ref-kokarev-pavlov-2024-two-dim-algebras.authors-as-published`
 - **Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021** — External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026. ⚠️ `ref-konkoly-2021-dream-dialogue.record`
 - **Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021** — Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye signals (Konkoly et al., 2021, 36 participants). ⚠️ `ref-konkoly-2021-dream-dialogue.finding`
@@ -131,13 +114,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept. Mot. Skills 52(3):727-732, 1981** — External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727. ⚠️ `ref-laberge-1981-volitional-communication.record`
 - **LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept. Mot. Skills 52(3):727-732, 1981** — For "verified in the laboratory", cite LaBerge et al. 1981. ⚠️ `ref-laberge-1981-volitional-communication.asrp-use`
 - **Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147** — External reference: Lai et al. 2012, IEEE ICSAI conference paper. ⚠️ `ref-lai-2012-crystal-eeg.record`
-- **Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147** — One uncontrolled conference study (20 men, no sham crystal) reported EEG changes after touching a crystal; it cannot show a crystal effect. ⚠️ `ref-lai-2012-crystal-eeg.asrp-use`
 - **Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017** — External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355. ⚠️ `ref-lakens-2017-equivalence-tests.record`
-- **Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017** — The plan includes an equivalence test, so "the crystal did no more than the sham" can be reported as a result. ⚠️ `ref-lakens-2017-equivalence-tests.asrp-use`
 - **Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009** — External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81. ⚠️ `ref-montagnier-2009-dna-em.record`
 - **Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125** — External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125. ⚠️ `ref-pavlov-2020-vacuum-diode.record`
 - **Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125** — The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its results preliminary and the mechanism open, and Crossref lists no work citing it. ⚠️ `ref-pavlov-2020-vacuum-diode.finding`
-- **Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125** — Not a confirmation of the field: a search experiment by the theory's own authors. ⚠️ `ref-pavlov-2020-vacuum-diode.asrp-use`
 - **Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006** — External reference: Radin et al. 2006, Explore 2:408. ⚠️ `ref-radin-2006-water-crystals.record`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — DOI 10.15761/JBN.1000134. `pub-lucid-dreaming-induction.doi`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023. ⚠️ `pub-lucid-dreaming-induction.submit-accept-publish-2023`
@@ -156,63 +136,22 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012** — A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012). ⚠️ `ref-stumbrys-2012-induction-review.finding`
 - **Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012** — Say "a 2012 review" and keep "although some looked promising". ⚠️ `ref-stumbrys-2012-induction-review.asrp-use`
 - **Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996** — External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability. ⚠️ `ref-task-force-1996-hrv.record`
-- **Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996** — Heart-rate recordings in the study follow the 1996 international measurement standard. ⚠️ `ref-task-force-1996-hrv.asrp-use`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — Journal DOI 10.33140/JIBF.03.01.03. ⚠️ `pub-gms-gfs-whitepaper.doi`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). ⚠️ `pub-gms-gfs-whitepaper.published-2025-01`
 - **Technological Transformations — GMS / GFS architectural whitepaper** — The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. ⚠️ `pub-gms-gfs-whitepaper.submit-accept-2024-12`
-- **Technological Transformations — GMS / GFS architectural whitepaper** — GMS and GFS come from the same 2025 paper: GMS is the registry layer and GFS the forecasting layer above it. ⚠️ `pub-gms-gfs-whitepaper.one-paper-two-systems`
 - **Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000** — External reference: Tegmark 2000, Phys. Rev. E 61:4194. ⚠️ `ref-tegmark-2000-decoherence.record`
 - **Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000** — A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers. ⚠️ `ref-tegmark-2000-decoherence.finding`
 - **Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…** — External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. `ref-tononi-2008-iit.doi`
 - **Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…** — Integrated information theory (Tononi, 2008) is a theory, and a disputed one. ⚠️ `ref-tononi-2008-iit.record-2026-11-20`
 - **Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009** — External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. `ref-voss-2009-lucid-dreaming.doi`
 - **Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015** — External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403. ⚠️ `ref-wager-atlas-2015-placebo.record`
-- **Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015** — Expectation alone changes the body measures we plan to record, which is why the study needs a sham. ⚠️ `ref-wager-atlas-2015-placebo.asrp-use`
 
 ## consciousness
 
-- **ASRP.art** — The ASRP.art repo itself marks neurodata valuation as unsupported and state transfer as not claimed. `asrp-art.c17-claims-status`
 - **ASRP.art** — ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). ⚠️ `asrp-art.printed-mention-2024`
 - **ASRP.art** — The Kaplan 2024 reference is a podcast episode, not a journal article. `asrp-art.kaplan-2024-not-a-paper`
-- **ASRP.art** — The platform hypothesis is unvalidated; there is no empirical data, ethics approval, preregistration or replication yet. `asrp-art.s-axa-1`
-- **ASRP.art** — Only a limited synthetic demo of the registry exists as code; passport examples are placeholders. `asrp-art.s-axa-2`
-- **ASRP.art** — Market figures cited are third-party data (Art Basel/UBS), not ASRP results. `asrp-art.s-axa-3`
-- **ASRP.art** — The patent application (KZ 380648) is under substantive examination; it is not a granted patent and proves no effect. ⚠️ `asrp-art.s-axa-4`
-- **ASRP.art** — Certified-evaluator programme, biophotonic channel, KAPUSTA integration and the economic model are design-only; nothing is implemented. ⚠️ `asrp-art.s-axa-5`
-- **ASRP.art** — ASRP.art's rights to RU 2848137 are not established; no licence or assignment has been found. ⚠️ `asrp-art.s-axa-6`
-- **ASRP.art** — Evidence stops at literature-level support; the platform hypothesis (L5) is not validated and state transfer (L6) is speculative. `asrp-art.s-axa-9`
-- **ASRP.art** — The Artist Passport is a specification only; no part of it is built. `asrp-art.artist-passport-specified`
-- **ASRP.art** — ASRP.art grew out of the dream and blockchain-funding articles of 2023-2024, followed by the 2025 GMS/GFS paper. `asrp-art.publication-chain-2023-2026`
-- **ASRP.art** — The ASRP.art repo cites external art-market figures (Art Basel & UBS); they are not ASRP results. ⚠️ `asrp-art.market-layer-2025` <!-- vis:ok asrp-art.market-layer-2025 -->
-- **ASRP.art** — The ASRP.art repo was audited by AI-run reviews (October 2026); there is no human research group behind it. ⚠️ `asrp-art.audit-set-multiagent`
-- **ASRP.art** — The first ASRP.art experiment is designed, not run: it would test whether a painting produces a repeatable viewer response beyond matched control images. ⚠️ `asrp-art.exp-001-design`
-- **ASRP.art** — By its own design, a test on one painting would say something about that one image only. ⚠️ `asrp-art.exp-001-single-artwork-limit`
-- **ASRP.art** — The ASRP.art control plan names 13 alternative explanations and how each would be ruled out, including positive and negative control images. ⚠️ `asrp-art.control-strategy-13-threats`
-- **ASRP.art** — A 17-stage protocol for recording an artist at work is written as a template and is not approved for human research. ⚠️ `asrp-art.creator-protocol-17-stages`
-- **ASRP.art** — In ASRP.art's own status list nothing scientific is implemented: human research is blocked and no sensor has been validated. ⚠️ `asrp-art.project-status-register`
-- **ASRP.art** — The ASRP.art study repository holds a small synthetic registry demo and example passport schemas; it stores no real artwork or measurement. ⚠️ `asrp-art.demo-code-inventory`
-- **ASRP.art** — An 80-second ASRP.art concept video exists; its sensor imagery is illustration and its origin is not yet verified. ⚠️ `asrp-art.presentation-video`
-- **ASRP.drift (PlayOne)** — No mechanism is documented for drift feeding DAAT or other subsystems. `asrp-drift.c23-dAAT-edge`
-- **ASRP.drift (PlayOne)** — The ASRP.drift study consists of two documents and a graph; there is no code, data or measurements. ⚠️ `asrp-drift.s-drf-1`
-- **ASRP.drift (PlayOne)** — The claim that drift feeds five subsystems is stated by drift only and is not confirmed from the other side. ⚠️ `asrp-drift.s-drf-2`
-- **ASRP.drift (PlayOne)** — Links of drift to Inspira-X, Kapustin Markers and DAAT are declared by drift; no technical mechanism is documented. ⚠️ `asrp-drift.s-drf-3`
-- **ASRP.drift (PlayOne)** — KZ 413554 is a patent application whose examination status is unconfirmed. ⚠️ `asrp-drift.s-drf-4`
-- **ASRP.drift (PlayOne)** — The BCI review PDF is not in the repo and no partner contact is documented; capabilities cited are from product pages. ⚠️ `asrp-drift.s-drf-5`
 - **ASRP.drift (PlayOne)** — ASRP wrote a 184-page technical review of brain-computer interfaces in 2025; it is a report without a DOI. ⚠️ `asrp-drift.bci-review-pdf-in-memory`
-- **ASRP.drift (PlayOne)** — The one paper cited for ASRP.drift is the 2023 dream-synchronisation pilot; drift has no data of its own. ⚠️ `asrp-drift.product-page-cites-dream-sync-paper`
-- **ASRP.drift (PlayOne)** — The ASRP.drift study is a document synthesis without experiments or code. ⚠️ `asrp-drift.study-inventory`
-- **Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024)** — A 2024 essay in the art magazine Russian Gallery XXI Century on art made from lucid dreams. ⚠️ `creative-awakening-article-2024.what-it-is`
-- **Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024)** — The essay places ASRP's idea next to artists who already work from their dreams, such as Dave Green in the UK. ⚠️ `creative-awakening-article-2024.examples-named`
 - **DAAT Crystal** — DAAT Crystal is a product concept announced on the website; it is not a verified product. ⚠️ `daat-crystal.definition`
-- **DAAT Crystal** — The flagship DAAT-1 is a copper sulfate pentahydrate crystal (study protocol stage). `daat-crystal.flagship-daat-1`
-- **DAAT Crystal** — The crystals are grown while the emitter plays a 75-minute audio programme; its settings are not yet fixed in the protocol. ⚠️ `daat-crystal.emitter-programme`
-- **DAAT Crystal** — In ASRP's naming scheme DAAT is the point where channels 15 and 17 cross; this is a naming scheme, not a physical parameter. ⚠️ `daat-crystal.tree-position-15-17`
-- **DAAT Crystal** — In the study a crystal may be worn only inside a sealed, tested capsule. ⚠️ `daat-crystal.wearable-class-b`
-- **Global Mental System (GMS)** — GMS is a paper design with no code, data or patent number. `gms.s-gms-1`
-- **Global Mental System (GMS)** — The whitepaper figures 4-5 describe rights transfer on sale only, initiated by ASRP.exchange from the creator or owner. `gms.s-gms-2`
-- **Global Mental System (GMS)** — The statement that one patent holder covers GMS and GFS is unsupported; no GMS patent number exists. ⚠️ `gms.s-gms-3`
-- **Global Mental System (GMS)** — Kapusta as rating substrate and Rebis as partner come from the ecosystem map, not from a primary document. ⚠️ `gms.s-gms-4`
-- **Global Mental System (GMS)** — GMS status 'Active' is from a product page; repo metadata says Preliminary. ⚠️ `gms.s-gms-5`
 - **Global Mental System (GMS)** — GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. ⚠️ `gms.definition`
 - **Global Mental System (GMS)** — In the current design GMS is a registry of authorship and usage rights for things made in the ASRP ecosystem; it is a design, not a running system. ⚠️ `gms.redefined-rights-registrar`
 - **Mental Object** — Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented. ⚠️ `mental-object.definition`
@@ -355,25 +294,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **"Crystals and their possible interaction with the so-called human energy centers…** — An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. ⚠️ `crystals-chakras-article-2025.pmc8981232-identified`
 - **"Crystals and their possible interaction with the so-called human energy centers…** — The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework. ⚠️ `crystals-chakras-article-2025.hammerschlag-2015-verified`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal study has collected no human data; all effects are hypotheses. `hyperbolic-daat-crystal.c16-no-data`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal protocol has no ethics approval and is not registered. `hyperbolic-daat-crystal.c16-ethics`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal design is a sham-controlled crossover plan; Inspira-X and drift are not part of the sessions. `hyperbolic-daat-crystal.c16-design`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The study's assembly-point idea comes from a 2020 course lecture, which the study classes as an author's model. ⚠️ `hyperbolic-daat-crystal.assembly-point-2020-lecture`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The study tests a hypothesis; it does not assert that the crystal works. ⚠️ `hyperbolic-daat-crystal.central-hypothesis`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal continues an idea the founder first used in 2020, a "Daat" artifact tied to channels 17 and 15. ⚠️ `hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The study repository contains the Stage A protocol but no Stage A run records or growth data yet. ⚠️ `hyperbolic-daat-crystal.stage-a-no-run-records`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The crystal-growth stage is planned as at least 12 randomised time blocks with the emitter on or fully off, which takes roughly 6 to 12 months. ⚠️ `hyperbolic-daat-crystal.stage-a-block-design`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The control crystals must be grown in periods when every emitter in the building is switched off. ⚠️ `hyperbolic-daat-crystal.stage-a-true-off-site-wide`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The main measure of the crystal-growth stage is growth rate in milligrams per day per vessel. ⚠️ `hyperbolic-daat-crystal.stage-a-primary-metric`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — By its own protocol the crystal-growth test is to be registered publicly before its first run; that filing is still open. ⚠️ `hyperbolic-daat-crystal.stage-a-prereg-before-first-run`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The missing channel-21 file blocks one exploratory comparison of the crystal-growth stage, not its main test. ⚠️ `hyperbolic-daat-crystal.stage-a-e4-blocked-ch21`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The study's growth test is specified for small seeded single crystals; palm-size discs grow in a dish, in a weaker and less uniform calculated field. ⚠️ `hyperbolic-daat-crystal.stage-a-druse-vs-seeded`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The human stage is planned as a 45-day crossover with at least 40 people; the earlier plan of 20 had about a 56 % chance of detecting a moderate effect. ⚠️ `hyperbolic-daat-crystal.stage-b-schedule-power`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — With 40 to 48 participants a 'no difference' outcome would most likely be inconclusive rather than a firm 'no'. ⚠️ `hyperbolic-daat-crystal.null-result-inconclusive`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — Published blinded tests found no effect specific to crystals; one of the two usually cited studies exists only as a conference presentation. ⚠️ `hyperbolic-daat-crystal.evidence-no-blinded-crystal-effect`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The four earlier named crystals are reference pieces; they are not part of the controlled comparison. ⚠️ `hyperbolic-daat-crystal.reference-specimens-no-sham`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The study holds about 78 real photographs and 8 videos of the crystals, their growth and packaging; the photos carry no capture dates. ⚠️ `hyperbolic-daat-crystal.media-intake-2026-11`
 
 ## media
 
@@ -393,7 +315,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — The media archive holds 29 articles in English and Russian. `asrp-media.repo-migrated-documents-29-en-ru-only-v2`
 - **ASRP.media** — Of 29 archived press mentions, 24 were confirmed live and 5 could not be found. ⚠️ `asrp-media.press-archive-24-live-5-not-found`
 - **ASRP.media** — Describe the ladder as ASRP's own plan for how channels should work together. ⚠️ `asrp-media.frequency-ladder`
-- **ASRP.media** — Describe the block as third-party mentions archived in the press repo (29 entries 2021-2024), not as a count of outlets. ⚠️ `asrp-media.about-us-seven-topics-stated`
+- **ASRP.media** — Describe the block as third-party mentions archived in the press repo, not as a count of outlets. ⚠️ `asrp-media.about-us-seven-topics-stated`
 - **ASRP.media** — ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024. ⚠️ `asrp-media.asrpart-what`
 - **ASRP.media** — ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream and the state she tried to carry into the canvas. ⚠️ `asrp-media.asrpart-three-paintings`
 - **ASRP.media** — The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview. ⚠️ `asrp-media.asrpart-method-plan`
@@ -412,6 +334,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF Samara and tproger.ru. ⚠️ `asrp-media.outlets-tally-2026-11-21`
 - **ASRP.media** — Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research has been covered by others. ⚠️ `asrp-media.coverage-gaps-2026-11-21`
 - **ASRP.media** — ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. ⚠️ `asrp-media.tone-2026-11-21`
+- **ASRP.media** — The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications. ⚠️ `asrp-media.press-archive-61-entries-2026-12-14`
 - **Facebook /asrp.tech/** — ASRP has a Facebook page used for cross-posting. `facebook-asrp-tech.crosspost`
 - **Instagram @asrp.media** — ASRP cross-posts on Instagram. `instagram-asrp-media.crosspost`
 - **LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC** — ASRP has a LinkedIn company page with about 50+ followers. ⚠️ `linkedin-asrp-llc.company-page`
@@ -425,7 +348,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **asrp.tech** — Investors and partners can reach ASRP at info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
 - **asrp.tech** — GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. `asrp-tech.events-page-gfs-hackathon-demonstration`
 - **asrp.tech** — ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. ⚠️ `asrp-tech.site-about-scope`
-- **asrp.tech** — ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025 and publicly records that a 2025 pitch-battle application was not selected. ⚠️ `asrp-tech.site-events-2025-2026`
+- **asrp.tech** — ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025. ⚠️ `asrp-tech.site-events-2025-2026`
 - **asrp.tech** — The about page has a podcast player about ASRP; its source and date are not shown. ⚠️ `asrp-tech.about-podcast-embed-2026-11-21`
 
 ## rnd
@@ -443,10 +366,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media interview with Denis Banchenko, "From the dark side of the Force to the light of knowledge of a new time" (2025-08-10)** — Founder's line usable for ASRP.art: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed." ⚠️ `asrp-media-banchenko-uap-interview-2025.art-civilisation-quote`
 - **ASRP.media interview with Denis Banchenko, "From the dark side of the Force to the light of knowledge of a new time" (2025-08-10)** — Safe physics anchor: frame dragging by the rotating Earth was measured by Gravity Probe B. "Hidden by official science" is not accurate: gravitoelectromagnetism is textbook general relativity. ⚠️ `asrp-media-banchenko-uap-interview-2025.gem-physics`
 - **Channel-19 / Channel-21 taxonomy** — The channel numbers used in the field studies follow the school's 2020 scheme in which channel N corresponds to Major Arcanum N. ⚠️ `channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20`
-- **Channel-19 / Channel-21 taxonomy** — Audio exists for channels 14, 17 and 19 only; no channel-21 file is archived. ⚠️ `channel-19-21-taxonomy.audio-only-14-17-19`
-- **Channel-19 / Channel-21 taxonomy** — Nothing in the underlying theory explains why one channel would speed a process up and another slow it down; a planned test would check exactly that. ⚠️ `channel-19-21-taxonomy.sign-has-no-mechanism`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — Self-published report (DOI 10.66082/asrp-2026-003); no peer review. ⚠️ `pub-chrono-regulatory.doi-first-hyperbolic-pub`
-- **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The report was self-published without peer review. ⚠️ `pub-chrono-regulatory.caveat-no-peer-review-sql`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The authors are affiliated with the patent applicants; independent replication is not possible. ⚠️ `pub-chrono-regulatory.caveat-affiliation-proprietary`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The plasma result is exploratory and not corrected for multiple comparisons. ⚠️ `pub-chrono-regulatory.caveat-p-0.027-multiplicity`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The yeast effect appears in two of three cycles; the first cycle reverses it. ⚠️ `pub-chrono-regulatory.caveat-yeast-ch17`
@@ -459,42 +379,20 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution. ⚠️ `pub-chrono-regulatory.scale-gap-radical-pair`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are not part of its case. ⚠️ `pub-chrono-regulatory.rejects-water-memory-morphic`
 - **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed. ⚠️ `pub-chrono-regulatory.nine-limitations`
-- **Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants** — The article's seven figures are ASRP's own; the photo pairs show the strongest contrast, not the average. ⚠️ `pub-chrono-regulatory.figures-seven`
-- **GFS — Global Forecasting System** — The live GFS API exposes only admin/billing routes (24 paths, 33 operations); no forecast route. `gfs.c9-no-routes`
-- **GFS — Global Forecasting System** — The old GFS API path was switched off on 2026-08-06 for security reasons. ⚠️ `gfs.c9-410`
-- **GFS — Global Forecasting System** — The 'Active' label refers to billing and storefront, not to forecasting. ⚠️ `gfs.c9-active-label`
 - **GFS — Global Forecasting System** — GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. ⚠️ `gfs.definition`
 - **GFS — Global Forecasting System** — The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent filing; this is a statement of the idea, not a validated result. ⚠️ `gfs.idea-first-text-2024-10-06`
-- **GFS — Global Forecasting System** — One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested hypothesis. ⚠️ `gfs.antenna-hypothesis`
-- **GFS — Global Forecasting System** — GFS v0.1.0 (MVP) dates from 12 September 2025; v1.0.0 is labelled 'Production' (14 October 2025); v2.0.0 is a plan. ⚠️ `gfs.build-versions-2025`
 - **GFS — Global Forecasting System** — Each later ASRP paper in the forecasting line cites the earlier ones. `gfs.publication-chain-cites`
 - **GFS — Global Forecasting System** — The GFS engine is a real code base of about 400 commits; its tests are not run automatically. ⚠️ `gfs.engine-code-size`
-- **GFS — Global Forecasting System** — The GFS engine extracts event statements from dream text, classifies them, maps them to standard taxonomies and checks them against news. ⚠️ `gfs.four-stage-core`
 - **GFS — Global Forecasting System** — The time windows used by GFS come from twelve observed cases reported in a 2024 paper; they are a starting assumption, not a validated result. ⚠️ `gfs.windows-origin-twelve-cases`
 - **GFS — Global Forecasting System** — The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. ⚠️ `gfs.paper-2024-dream-count-breakdown`
 - **GFS — Global Forecasting System** — The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. ⚠️ `gfs.paper-2024-self-critique`
-- **GFS — Global Forecasting System** — The papers propose mechanisms for dream forecasting; they are untested hypotheses and the software does not depend on them. ⚠️ `gfs.two-mechanism-claims`
-- **GFS — Global Forecasting System** — GFS engineering documents set a strict statistical bar for outside signals; that bar has not yet been applied to the dream premise. ⚠️ `gfs.engineering-admission-bar`
-- **GFS — Global Forecasting System** — A testability filter for statements was designed for GFS but not built. ⚠️ `gfs.falsifiability-gate-not-built`
-- **GFS — Global Forecasting System** — GFS gives a verdict per statement; no scoring rule yet turns verdicts into a measured accuracy. ⚠️ `gfs.verdict-not-a-track-record`
-- **GFS — Global Forecasting System** — ASRP holds a 4-minute GFS presentation video and a 12-minute recording of the stage pitch. ⚠️ `gfs.videos-added-2026-11-17`
 - **Grivtsova stress diagnosis and correction method** — A stress diagnosis and management method by I. Grivtsova (publication #4). ⚠️ `grivtsova-method.definition`
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
-- **Hyperbolic Field Fish Caviar Study** — A fish-egg study is planned; nothing beyond its name and topic exists yet. ⚠️ `hyperbolic-fish-caviar.roadmap-planned-no-repo`
 - **Hyperbolic Field Fish Caviar Study** — The fish-egg study is mentioned only as a declared future registration. ⚠️ `hyperbolic-fish-caviar.hub-readme-declared`
 - **Hyperbolic Field Plants Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-plants.osf-prereg-jgt3h`
-- **Hyperbolic Field Plants Study** — A separate plants study is planned; it has no repository and no data. ⚠️ `hyperbolic-plants.roadmap-planned-no-repo`
 - **Hyperbolic Field Plants Study** — The only plant data so far belong to the agricultural study's pilot. ⚠️ `hyperbolic-plants.pilot-data-lives-in-agricultural`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The hyperbolic-platform repo is a synthesis; it holds no raw data or own publications. `hyperbolic-platform.s-plt-1`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The plasma effect, Cortical Labs talks and Stanford photos are single-source and externally unverified. ⚠️ `hyperbolic-platform.s-plt-2`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The yeast +83% is a preliminary cell-count result in cycles 2-3, not a confirmed effect. ⚠️ `hyperbolic-platform.s-plt-3`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The three-dimensional-time DOI is not verified and the desynchronisation hypothesis has a single internal source. ⚠️ `hyperbolic-platform.s-plt-4`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The scope of KZ 2025/1095.1 over four applications is a repo statement not checked against the register. ⚠️ `hyperbolic-platform.s-plt-5`
-- **Hyperbolic Field Platform Study / Исследование платформы гиперболических полей** — The platform page lists seven studies, five of them active; 'active' there means a repository exists, not that results exist. ⚠️ `hyperbolic-platform.family-seven-substudies`
 - **Hyperbolic field (H-field) theory** — The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated. ⚠️ `hyperbolic-field-theory.definition`
 - **Hyperbolic field (H-field) theory** — ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper. ⚠️ `hyperbolic-field-theory.first-appearance-asrp-text`
-- **Hyperbolic field (H-field) theory** — In the team's model the hypothesised field would fill the whole building, so a control sample has to be grown at a different time, not in a different place. ⚠️ `hyperbolic-field-theory.g1-uniform-no-concurrent-control`
-- **Hyperbolic field (H-field) theory** — The hyperbolic field is a model: it has been calculated, not measured. ⚠️ `hyperbolic-field-theory.l1-model-in-daat-study`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative results and makes no separate IP claim. `hyperbolic-agricultural.c21-no-results`
 - **Hyperbolic_Field_Agricultural_Study** — Agricultural pilot reports are not proof of a treatment effect. `hyperbolic-agricultural.c21-pilot`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study has no quantitative RCT results; the stated target ranges are plans. ⚠️ `hyperbolic-agricultural.s-agr-1`
@@ -515,7 +413,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_Agricultural_Study** — A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis. ⚠️ `hyperbolic-agricultural.incoming-batch-2026-07-08`
 - **Hyperbolic_Field_Agricultural_Study** — The agricultural study repository is public on GitHub. ⚠️ `hyperbolic-agricultural.live-repo-2026-11-20`
 - **Hyperbolic_Field_BloodPlasma_Study** — The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E). ⚠️ `hyperbolic-blood-plasma.osf-prereg-8q42f`
-- **Hyperbolic_Field_BloodPlasma_Study** — The OSF framework registration was filed one day after data collection began, so it is not a true pre-registration of the plasma experiment. ⚠️ `hyperbolic-blood-plasma.osf-gwa9e-framework-late`
 - **Hyperbolic_Field_BloodPlasma_Study** — The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. `hyperbolic-blood-plasma.c19-data`
 - **Hyperbolic_Field_BloodPlasma_Study** — The -37%/-42% figures come from a detector with over 95% false positives. `hyperbolic-blood-plasma.c19-detector`
 - **Hyperbolic_Field_BloodPlasma_Study** — The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. `hyperbolic-blood-plasma.c19-pvalue`
@@ -535,6 +432,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_BloodPlasma_Study** — The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024. ⚠️ `hyperbolic-blood-plasma.comparative-llm-p-exact`
 - **Hyperbolic_Field_BloodPlasma_Study** — The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. ⚠️ `hyperbolic-blood-plasma.file-inventory-2026-11-19`
 - **Hyperbolic_Field_BloodPlasma_Study** — The plasma study repository is public on GitHub. ⚠️ `hyperbolic-blood-plasma.live-repo-2026-11-20`
+- **Hyperbolic_Field_BloodPlasma_Study** — Donor-level files of the plasma study are under review; use aggregates only. ⚠️ `hyperbolic-blood-plasma.donor-files-under-review`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — A yeast OSF registration exists but is not public. ⚠️ `hyperbolic-saccharomyces.osf-vxkum`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. ⚠️ `hyperbolic-saccharomyces.group2-correction`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast +83% rests on two cycles only. `hyperbolic-saccharomyces.c20-n2`
@@ -567,13 +465,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — In the yeast pilot the channel-17 excess appears only in the neutral medium (279 against 124 cells per field, four dishes against four); in the nutrient medium channel 17 is level with control (102 against 92). Two independent recounts of the public files agree; the cause is unknown and the evidence is two cycles. ⚠️ `hyperbolic-saccharomyces.medium-split-verified`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result. ⚠️ `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast pilot cited almost no literature; a literature base was built afterwards. ⚠️ `hyperbolic-saccharomyces.literature-base-40`
-- **Inspira-X** — Inspira-X's link to DAAT is declarative; no technical interface is documented. `inspira-x.c18-daat-link`
-- **Inspira-X** — The Inspira-X study repo is a secondary synthesis with no code, signals or results; the device is not a certified medical device. `inspira-x.s-inx-1`
-- **Inspira-X** — The '22 methodologies' figure has no list behind it. `inspira-x.s-inx-2`
-- **Inspira-X** — The claim that the article validates Inspira-X within the DAAT stack is unsupported by the repo. ⚠️ `inspira-x.s-inx-3`
-- **Inspira-X** — KZ 2025/0914.1 is not confirmed in the Kazpatent cabinet; its examination stage is unverified. ⚠️ `inspira-x.s-inx-4`
-- **Inspira-X** — Inspira-X as a drift module, the pre-order channel and B2B plans are claims with no documented data flow or launch date. ⚠️ `inspira-x.s-inx-5`
-- **Inspira-X** — The one existing photo of Inspira-X shows two belts, each carrying its own small module with an e-ink screen. ⚠️ `inspira-x.cover-photo-two-modules`
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces. ⚠️ `press-2021-08-10-aif-neurorevolution.what`
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea. ⚠️ `press-2021-08-10-aif-neurorevolution.laser-lightcraft`
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The phrase "progressive aerospace transport" appears in press as early as August 2021. ⚠️ `press-2021-08-10-aif-neurorevolution.uap-pat-term`
@@ -587,7 +478,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a written design for comparing many oscillators against a reference; nothing has been built. ⚠️ `qtdsa.design-components`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The QTDSA design describes a detector of oscillator instability, not a clock. ⚠️ `qtdsa.self-stated-limits`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The public QTDSA repository contains documentation only. ⚠️ `qtdsa.showcase-files-2026-11`
-- **Quantum Resistant Ledger (QRL)** — QRL is a planned ledger concept; ASRP has not implemented it. ⚠️ `quantum-resistant-ledger.definition`
 - **Three-Dimensional Time framework** — External reference: Kletetschka 2025, DOI 10.1142/S2424942425500045. `three-dimensional-time.kletetschka-doi`
 - **Three-Dimensional Time framework** — Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result. ⚠️ `three-dimensional-time.definition`
 - **Three-Dimensional Time framework** — External reference: Kletetschka 2025, Rep. Adv. Phys. Sci. 9:2550004. ⚠️ `three-dimensional-time.kletetschka-record-2026-11-20`
@@ -634,35 +524,25 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## science
 
 - **ASRP.science** — ASRP's journal is self-published; do not call it peer-reviewed. `asrp-science.self-published-journal`
-- **ASRP.science** — The journal has no ISSN. ⚠️ `asrp-science.publisher-naming-no-issn`
-- **ASRP.science** — ASRP.science is self-published; it does not verify scientific claims and 7 of 9 database rows are placeholders. `asrp-science.s-jrn-1`
 - **ASRP.science** — There are no peer-review records or ISSN; do not describe ASRP.science as peer-reviewed. ⚠️ `asrp-science.s-jrn-2`
 - **ASRP.science** — Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. ⚠️ `asrp-science.s-jrn-3`
 - **ASRP.science** — Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application. ⚠️ `asrp-science.s-jrn-4`
 - **ASRP.science** — Article 002 on reincarnation admits there is no unambiguous empirical proof and is speculative. ⚠️ `asrp-science.s-jrn-5`
-- **ASRP.science** — ASRP's own journal published its first article record in April 2026; it is self-published. ⚠️ `asrp-science.first-record-2026-04-11`
-- **ASRP.science** — The journal's article mirror was modelled on the media archive structure; the journal itself is a database-backed site. `asrp-science.no-content-repo-db-served`
 - **ASRP.science** — The journal site shows no editorial board or issue archive. ⚠️ `asrp-science.site-no-editorial-pages`
 - **ASRP.science** — The yeast data were collected by a school-affiliated group; no external lab. ⚠️ `asrp-science.003-uses-school-cohort`
 - **ASRP.science** — The article header carries the date 13 Sept 2025; the journal record was created in April 2026. ⚠️ `asrp-science.header-date-2025-09-13`
 - **ASRP.science** — The journal has three articles with DOIs under ASRP's own prefix. ⚠️ `asrp-science.three-doi-articles`
-- **ASRP.science** — The journal and the media archive share one document layout. `asrp-science.documents-modelled-on-media-documents`
 - **ASRP.science** — ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. ⚠️ `asrp-science.crossref-records-typed-dataset`
 - **ASRP.science** — ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'. ⚠️ `asrp-science.external-venues-summary-2026-11-20`
-- **ASRP.science** — ASRP.science has published three texts so far. ⚠️ `asrp-science.journal-intake-numbers`
 - **Banchenko Algorithm** — The Banchenko Algorithm was published in March 2023. ⚠️ `banchenko-algorithm.first-appearance`
 - **Banchenko Business Model (NFT-funding)** — An OSF preprint (10.31219/osf.io/3k7tn). ⚠️ `pub-banchenko-business-model.osf-doi`
 - **Banchenko Business Model (NFT-funding)** — The Banchenko Business Model text is an OSF preprint, not a journal article. ⚠️ `pub-banchenko-business-model.osf-2024`
 - **Banchenko Business Model (NFT-funding)** — A 2024 preprint on OSF; it has not been through peer review. ⚠️ `pub-banchenko-business-model.osf-preprint-registered-2024-06-27`
 - **Banchenko Dream Research Study** — Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. `banchenko-dream-research.s-drm-1`
 - **Banchenko Dream Research Study** — Track 1 is a small self-report group (18 started, 7 completed). `banchenko-dream-research.s-drm-2`
-- **Banchenko Dream Research Study** — The three Dream Research DOIs are Crossref-verified; the Arcanum12th pipeline has no published code or data. `banchenko-dream-research.s-drm-3`
-- **Banchenko Dream Research Study** — The links of Arcanum12th and GFS to the dream tracks are unsupported by published code or data. ⚠️ `banchenko-dream-research.s-drm-4`
-- **Banchenko Dream Research Study** — The effectiveness of the dream-synchronisation algorithm is unproven: there is no control group. ⚠️ `banchenko-dream-research.s-drm-5`
 - **Banchenko Dream Research Study** — A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. `banchenko-dream-research.dream-sync-experiment-2023`
 - **Banchenko Dream Research Study** — The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the dates. ⚠️ `banchenko-dream-research.sync-viewing-dates-2023`
 - **Banchenko Dream Research Study** — In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. ⚠️ `banchenko-dream-research.sync-pilot-adherence`
-- **Banchenko Dream Research Study** — The dream study keeps the two published papers and their figures; the dream texts themselves are not in the repository. ⚠️ `banchenko-dream-research.file-inventory`
 - **Banchenko Dream Research Study** — The 2023 induction paper states that all participants consented to data processing and publication of results. ⚠️ `banchenko-dream-research.induction-paper-consent-line`
 - **Banchenko Dream Research Study** — The 2023 pilot linked participants in six countries across time zones. ⚠️ `banchenko-dream-research.sync-map-figure`
 - **Blokhin's Dreaming Cell Concept** — The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina. ⚠️ `blokhin-dreaming-cell.definition`

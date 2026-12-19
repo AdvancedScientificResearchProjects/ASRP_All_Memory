@@ -34,13 +34,3 @@ facts:
     (Derakhshani и др., 2022); другие версии не проверены.
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-derakhshani-2022-orch-or-bounds.asrp-use
-  claim: Quoted accurately in the DAAT Penrose bridge document, including the restriction to the simplest Diósi-Penrose model.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:109
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-11-20

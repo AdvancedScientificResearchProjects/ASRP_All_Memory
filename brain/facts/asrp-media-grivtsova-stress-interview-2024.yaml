@@ -3,8 +3,8 @@ visibility: public
 facts:
 - id: asrp-media-grivtsova-stress-interview-2024.what
   claim: 'Long interview with publication_date 2024-12-26 with the head of a Tomsk centre that offers "neurotraining with
-    alpha rhythm" (individually selected binaural-beat tracks after EEG); bylines: authors Sergey Khanin and Oksana Golovina,
-    translation and editing Mykhailo Kapustin. It is the media companion of the journal paper on the stress method.'
+    alpha rhythm" (individually selected binaural-beat tracks after EEG); bylines: two ASRP.media authors, translation and
+    editing Mykhailo Kapustin. It is the media companion of the journal paper on the stress method.'
   status: proven
   source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:308-312
   also:

@@ -42,8 +42,7 @@ facts:
   note: 'self-description: the organisation''s published contact address.'
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
   claim: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at
-    the Hackathon') with six participants and no award listed; the AstanaHub Industry 4.0 Pitch Battle 2025 entry says the
-    project did not pass the selection stage.
+    the Hackathon') with six participants and no award listed.
   status: proven
   source: sources/website-content/tech/pages/events/content.en.md:13-22
   as_of: '2026-07-09'
@@ -119,20 +118,17 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-tech.site-events-2025-2026
-  claim: 'Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin, 2025-09-11; an application to
-    the Industry 4.0 Pitch Battle at AstanaHub in 2025 that "did not pass the selection stage"; GITEX AI Central Asia & Caucasus,
-    Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, 5-7 June 2026. The two
-    BlockJam interviews on ASRP.media come from the Berlin hackathon.'
+  claim: 'Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin, 2025-09-11; GITEX AI Central Asia
+    & Caucasus, Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, 5-7 June
+    2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon.'
   status: proven
   source: sources/website-content/tech/pages/events/content.en.md:7-35
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025 and publicly records
-    that a 2025 pitch-battle application was not selected.
-  say_ru: ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года и публично указывает,
-    что заявка на питч-баттл 2025 года не прошла отбор.
+  say_en: ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025.
+  say_ru: ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-tech.about-podcast-embed-2026-11-21
