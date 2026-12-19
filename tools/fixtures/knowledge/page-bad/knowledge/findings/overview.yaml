@@ -76,3 +76,79 @@ findings:
     as_of: 2026-12-09
     checked: 2026-12-09
     origin: "agent:2026-12-09:run-pages-0001"
+  - id: f-ov-partly-no-difference
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: study-text
+    voice: editor
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD, one segment", result: partly}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"
+  - id: f-ov-partly-bad-kind
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: study-text
+    voice: editor
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD, one segment", result: partly, difference: [timing]}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"
+  - id: f-ov-difference-not-partly
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: study-text
+    voice: editor
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD", result: consistent, difference: [number]}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"
+  - id: f-ov-partly-proven
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: source-text
+    voice: editor
+    record_status: proven
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD, one segment", result: partly, difference: [scope]}
+    verification: {mechanical: pass, semantic: pass, verified_by: "agent:sonnet:run-pages-0004", verified_at: 2026-12-12, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"

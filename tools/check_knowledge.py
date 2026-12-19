@@ -45,6 +45,9 @@ Checks (rule ids are quoted in every message):
   K23 attribution     content-hub sources have attribution + resolution; unresolved sources carry no DOI/PMID/arXiv;
                       kind asrp-study has asrp_ref
   K24 manifest        knowledge/manifest.yaml (optional): type equals the inferred corner type, counts equal the files
+  K25 partly          check.result partly (ADR-0008 amendment A13): the schema requires check.difference (strength ·
+                      scope · number · population · missing-caveat · wrong-work); difference only with partly; a
+                      partly check is never proven
   --- K3 also resolves `speaker` (a source id); K15 is a warning in a content hub (ADR-0008 amendment A7) ---
 YAML: only `true`/`false` are booleans (YAML 1.2 style); `yes`/`no` stay strings.
 """
@@ -305,6 +308,11 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
                 err("K22", f"{where}: rests on ASRP research — basis is study-text (or source-text), not own-text")
             if (f.get("independence") or {}).get("asrp_affiliated") != "yes":
                 err("K22", f"{where}: rests on ASRP research but independence.asrp_affiliated is not yes")
+        ch = f.get("check") if isinstance(f.get("check"), dict) else {}
+        if ch.get("difference") and ch.get("result") != "partly":   # ADR-0008 amendment A13
+            err("K25", f"{where}: check.difference names what differs in a partly result (result is {ch.get('result')})")
+        if ch.get("result") == "partly" and status == "proven":
+            err("K25", f"{where}: a partly check never makes a record proven (the source says only part of it)")
         if f.get("tier") == "core":
             miss = [k for k in ("basis",) if not f.get(k)]
             if not content_hub or f.get("type") in EMPIRICAL_TYPES:   # ADR-0008 amendment A3
@@ -553,10 +561,16 @@ def selftest() -> int:
              ("content-good", check(fx / "content-good", linked),
               ["K5", "K9", "K14", "K17", "K18", "K19", "K20", "K21", "K22", "K23"], check(fx / "content-bad", linked)),
              ("page-good", check(fx / "page-good", linked),   # ADR-0008 amendments after first use
-              ["K3", "K12", "K17", "K18", "K20", "K24"], check(fx / "page-bad", linked))]
+              ["K3", "K12", "K17", "K18", "K20", "K24", "K25",
+               # amendment A13: rule + a fragment of the message, for errors that share a rule id
+               ("K1", "/check: 'difference' is a required property"),
+               ("K1", "/check/difference/0: 'timing' is not one of"),
+               ("K25", "f-ov-difference-not-partly: check.difference"),
+               ("K25", "f-ov-partly-proven: a partly check never")], check(fx / "page-bad", linked))]
     rc = 0
     for name, good, expect, bad in cases:
-        missing = [r for r in expect if not any(e.startswith(r + ":") for e in bad["errors"])]
+        missing = [r for r in expect if not any(e.startswith(r + ":") if isinstance(r, str) else
+                                                (e.startswith(r[0] + ":") and r[1] in e) for e in bad["errors"])]
         print(f"{name}:".ljust(14), "PASS" if not good["errors"] else good["errors"])
         print(f"{name.replace('good', 'bad')}:".ljust(14), "PASS" if not missing else f"missing rules {missing}")
         rc |= bool(good["errors"] or missing)

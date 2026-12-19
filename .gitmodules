@@ -63,7 +63,7 @@
 	update = none
 [submodule "sources/research-hub"]
 	path = sources/research-hub
-	url = ../asrp.research-hub.git
+	url = ../ASRP_Research_Hub.git
 	update = none
 [submodule "sources/courses-hub"]
 	path = sources/courses-hub

@@ -451,7 +451,7 @@
 | `patents-hub-documents` | [Patents hub documents (application records and texts; knowledge corner `patents-hub`)](../pages/projects/patents-hub-documents.md) | 4 | active |
 | `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | unknown |
 | `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | active |
-| `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 26 | active |
+| `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 30 | active |
 | `press-2021-10-07-genetic-nutrition` | Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07) | 0 | active |
 | `press-mentions-archive-2021-2024` | Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item) | 22 | active |
 | `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |

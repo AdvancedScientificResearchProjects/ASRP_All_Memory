@@ -16,8 +16,9 @@ Some press items have no text of record and were not extracted (listed in the co
 ## The corpus in numbers
 - Document records, findings, record status, basis, sources and runs: [f:asrp-press.k-corpus].
 - Evidence levels: [f:asrp-press.k-evidence] - nothing above E1.
-- Newer counts (2026-12-12, after the corner grew): [f:asrp-press.k-corpus-2026-12-12], evidence levels
-  [f:asrp-press.k-evidence-2026-12-12]; the corner's own hub text still shows the older total.
+- Newest counts (2026-12-19, press corner main at 7bfc845, 55 documents): [f:asrp-press.k-corpus-2026-12-19], evidence
+  levels [f:asrp-press.k-evidence-2026-12-19]. Earlier counts, kept as history: [f:asrp-press.k-corpus-2026-12-12],
+  [f:asrp-press.k-evidence-2026-12-12].
 - Hub claims passed, failed and routed to the owner: [f:asrp-press.k-claims].
 
 ## Main themes (passing hub claims only)
@@ -49,9 +50,9 @@ The speakers' own voice and practice, implicit "research shows" sources, and ASR
 Source resolution: [f:asrp-press.k-corpus].
 
 ## Bridges to research
-- Record-level links to research corners: [f:asrp-press.k-bridges]; newer count (2026-12-13)
-  [f:asrp-press.k-bridges-2026-12-13].
-- Checks of attributions against the cited sources, by result: [f:asrp-press.k-checks-2026-12-13].
+- Record-level links to research corners: [f:asrp-press.k-bridges]; newest count (2026-12-19; the corner main
+  now holds none) [f:asrp-press.k-bridges-2026-12-19], earlier [f:asrp-press.k-bridges-2026-12-13].
+- Checks of attributions against the cited sources, by result: [f:asrp-press.k-checks-2026-12-19] (earlier [f:asrp-press.k-checks-2026-12-13]).
 - Strong links from passing claims: the research hub qualifies or undermines statements of this corpus. Where a press claim lists a study result as "the same", memory keeps only a weak link: a retelling is
   not support (ADR-0008 D5).
 
