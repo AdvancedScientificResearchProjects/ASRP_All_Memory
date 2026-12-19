@@ -10,7 +10,8 @@ updated: 2026-11-20
 
 ## What it is (product card)
 A Telegram dream journal: it records dreams and interprets them with an AI model [f:arcanum12th-bot.origin-2023-media].
-Matching similar dreams between users is stated in the media but not built: no matching code or trained model exists
+Matching similar dreams between users is stated in the media but not built: the 2023 version only counted dream objects shared across all
+dreams, and no trained model exists
 [f:arcanum12th-bot.code-interpretation-no-matching] [f:arcanum12th-bot.code-no-trained-model]. Several private repos (original, grammY rewrite, web app). Dream content and user
 data are PII-class and not in memory [f:arcanum12th-bot.dream-interpretation-pii].
 

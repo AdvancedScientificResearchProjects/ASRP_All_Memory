@@ -211,18 +211,20 @@ facts:
   note: "Diagram read through gh api from repo arcanum12th-telegram-bot (last push 2026-10-25). Whether the button is reachable in a deployed bot is not confirmed (see arcanum12th-bot.last-commit-2026-11-07; gfs.c9-no-routes)."
 - id: arcanum12th-bot.code-interpretation-no-matching
   claim: 'In code the bots record dreams and request an interpretation: the legacy bot asks Tech for it, and the 2023 prototype used an OpenAI
-    prompt chain (validate and summarise, then a Freud-style interpretation under 700 characters, temperature 0). Matching similar dreams between
-    users appears only as an intent in the 2023 README; no matching code exists in any School repository.'
+    prompt chain (validate and summarise, then a Freud-style interpretation under 700 characters, temperature 0). The 2023 prototype also has a
+    "matches" report that counts how often each object of a dream occurs across all stored dreams (database view accuracy_view); no version pairs
+    the dream of one user with that of another or shows two people to each other.'
   status: proven
   source: ext/arcanum12th-telegram-bot/src/lib/pgBoss/handlers/interpretation.js:94
   also:
   - ext/12thArcanumBot/src/classes/Interpreter.ts:14
   - ext/12thArcanumBot/README.md:5
+  - ext/12thArcanumBot/src/handlers/callbacks/matches/rangeMatches.ts:33
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
-  say_en: The bot records dreams and gives an AI interpretation; it does not match dreams between users.
-  say_ru: Бот записывает сны и даёт их толкование с помощью ИИ; сны разных пользователей он не сопоставляет.
+  say_en: The bot records dreams and gives an AI interpretation; the 2023 version counted shared dream objects, but no version matches one user's dream with another's.
+  say_ru: Бот записывает сны и даёт их толкование с помощью ИИ; версия 2023 года считала общие объекты снов, но ни одна версия не сопоставляет сон одного пользователя со сном другого.
   supersedes: null
   origin: agent:2026-12-09
   note: st-school-ai-interprets-and-matches (partly), cap-school-dream-diary-ai-interpretation; verified by run-code-school-0201. Corrects pages/projects/arcanum12th-bot.md
