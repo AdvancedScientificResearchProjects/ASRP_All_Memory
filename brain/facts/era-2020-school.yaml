@@ -128,7 +128,6 @@ facts:
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
   also:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:76
-  - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:11
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:118
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
   as_of: '2026-01-11'

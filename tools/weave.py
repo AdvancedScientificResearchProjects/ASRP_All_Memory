@@ -30,7 +30,7 @@ EXCLUDED = _excluded_re()
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_FILES, MIN_SOURCES, MAX_PER_NODE = 3, 2, 8
-EXCLUDE = {"wirebee", "osnova-gmbh"}  # client work: out of scope (ADR-0005 D5)
+EXCLUDE = set()  # client work lives in private/ (ADR-0009); was out of scope by ADR-0005 D5
 SKIP_FILE = re.compile(r"(^|/)(node_modules|vendor|dist|build|\.venv|__pycache__|backups)/|\.(min\.js|lock)$|package-lock")
 
 

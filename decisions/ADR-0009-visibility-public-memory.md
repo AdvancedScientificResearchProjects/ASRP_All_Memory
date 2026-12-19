@@ -90,7 +90,7 @@ updated: 2026-12-19
 **D7. Перенос.**
 - Делается одним PR.
 - Внутренние и закрытые факты, нейроны, страницы и `owner/` переносятся в `private/`.
-- 53 файла `sources/legal/{wirebee,osnova,portfolio-withdrawn}-2026-08` уходят в `private/sources/legal/`.
+- 53 файла из трёх папок `sources/legal/*-2026-08` уходят в `private/sources/legal/`.
 - Подключения `legal/contracts`, `legal/corporate`, `legal/grants`, `legal/data-dumps/education-backup`,
   `commerce-hub` и `partnerships-hub` переносятся в `private/.gitmodules`.
 - `patents-hub` и прочие закрытые сабмодули остаются указателями (решение владельца 2026-12-19).
