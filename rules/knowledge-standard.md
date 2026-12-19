@@ -201,7 +201,9 @@ notes: "…"
    stays at `record_status` ≤ `stated` and `evidence_level` ≤ `E1`.
 2. The semantic verifier is never the writer (`verified_by` ≠ the run in `origin`).
 3. Contested semantic checks go to an adversarial pass (Opus) before `pass`.
-4. 10 % of `pass` findings get a human spot check; the error rate goes in the run file.
+4. Spot checks (20–30 core findings per corner before it goes public) are done by agents, then reviewed by a strong
+   model (Opus class) as an independent reviewer — neither the writer nor the verifier; the error rate goes in the
+   run file (`spot_check`). This replaces the 10 % human check (ADR-0007 D6).
 5. Patents, money, legal status, people, and first `external: ok` → `owner/proposals/` (memory schema §8).
 
 ## 11. What memory does with a corner (later, ADR-0006 D12)
