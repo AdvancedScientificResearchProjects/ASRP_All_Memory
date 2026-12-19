@@ -12,7 +12,7 @@ updated: 2026-12-13
 A concept and code base for forecasting events from dream text (B2G/B2B pitch) [f:gfs.definition]. Today there are several private
 repos (model, API, site, bot, infrastructure, study); the product plane does not serve forecasts. The study repo
 (Global Forecasting System Study) is the evidence hub for it.
-What the code does: it takes free text with a date and runs a four-stage core (event extraction, sphere classification, taxonomy mapping, news verification) [f:gfs.four-stage-core]; the verifier looks for matching news in fixed windows around the dream date [f:gfs.verification-windows-code]; an analysis returns no identifier and is not stored as a prediction record, so nothing is scored later [f:gfs.analyze-returns-no-id].
+What the code does: it takes free text with a date and runs a four-stage core (event extraction, sphere classification, taxonomy mapping, news verification) [f:gfs.four-stage-core]; the verifier looks for matching news in fixed windows around the dream date [f:gfs.verification-windows-code]; an analysis returns no identifier and is not stored as a prediction record, so nothing is scored later [f:gfs.analyze-returns-no-id]; a separate call can save a record, but no outcome is recorded for it [f:gfs.code-prediction-store]. The code check of 2026-12-09 is summarised in [product code reality](product-code-reality.md).
 
 ## How it came to be
 - Name collision: the 2018 US copyright "Global Foresight System" is Banchenko's personally [f:gfs.us-copyright-2018-08-27];

@@ -171,3 +171,20 @@ facts:
   origin: sleep:B1
   note: 'Refuted 2026-11-20 as a 2021 trace: the migration file entered asrp.tech-api on 2024-09-16 (first commit); the
     2021 timestamp comes from the file name only. Owner: bot development began in 2023.'
+- id: kapusta-money.code-no-accuracy-link
+  claim: Nothing in gfs-model or the gfs-api schema links a forecast verification result to any balance, credit or rating (searched kapusta, credit,
+    rating, balance, points). That Kapusta today is a simple points counter is said in the asrp.gms-core README; the bot code was not part of
+    this check.
+  status: proven
+  source: ext/asrp.gms-core/README.md:25
+  also:
+  - ext/asrp.gms-core/README.md:35
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: Forecast accuracy is not linked to Kapusta in any GFS or GMS code.
+  say_ru: Точность прогнозов не связана с Капустой ни в каком коде GFS и GMS.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-gms-mental-object-kapusta, st-kapusta-rating (partly); verified by run-code-gfs-gms-exchange-0201. Confirms the code half of kapusta-money.c11-rating
+    (refuted).

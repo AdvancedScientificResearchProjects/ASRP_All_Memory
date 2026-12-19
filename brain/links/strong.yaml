@@ -3957,3 +3957,101 @@
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-uap-course-frames-material-as-claims'
+- from: asrp-science
+  type: built_on
+  to: asrp-tech
+  source: ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
+  status: proven
+  origin: agent:2026-12-09
+  note: sign-in by Tech OIDC, author accreditation and paid-access entitlements come from Tech; verified by run-code-media-science-0201
+- from: asrp-media
+  type: built_on
+  to: asrp-tech
+  source: ext/asrp.media-api-nest/package.json:50
+  status: proven
+  origin: agent:2026-12-09
+  note: sign-in by Tech OIDC (asrp-tech-client) and author accreditation from Tech; verified by run-code-media-science-0201
+- from: arcanum12th-education
+  type: built_on
+  to: asrp-tech
+  source: ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:143
+  status: proven
+  origin: agent:2026-12-09
+  note: sign-in, payments and accreditation are Tech services; a signed Tech callback grants course access; verified by run-code-school-0201
+- from: gfs-code-repositories
+  type: part_of
+  to: gfs
+  source: ext/gfs-infrastructure/docker-compose.yml:183
+  status: proven
+  origin: agent:2026-12-09
+  note: engine, business API, website, infrastructure and MCP wrapper of GFS; verified by run-code-gfs-gms-exchange-0201
+- from: product-code-reality
+  type: describes
+  to: gfs
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-09
+  note: page built from the verified code reports of 2026-12-09
+- from: product-code-reality
+  type: describes
+  to: gms
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-09
+  note: page built from the verified code reports of 2026-12-09
+- from: product-code-reality
+  type: describes
+  to: asrp-science
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-09
+  note: page built from the verified code reports of 2026-12-09
+- from: product-code-reality
+  type: describes
+  to: asrp-media
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-09
+  note: page built from the verified code reports of 2026-12-09
+- from: product-code-reality
+  type: describes
+  to: arcanum12th-education
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-09
+  note: page built from the verified code reports of 2026-12-09
+- from: product-code-reality
+  type: describes
+  to: asrp-tech
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-09
+  note: page built from the verified code reports of 2026-12-09
+- from: asrp-art
+  type: built_on
+  to: asrp-tech
+  source: ext/asrp.art-api-nest/src/modules/auth/auth.service.ts:183
+  status: proven
+  origin: agent:2026-12-11
+  note: ASRP.art signs in through Tech OIDC (PKCE S256); payment through Tech is coded but off by default; verified by code-verify-art-tech-core
+- from: product-code-reality
+  type: describes
+  to: asrp-art
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-11
+  note: section added from the verified art-tech-core code report (2026-12-11)
+- from: product-code-reality
+  type: describes
+  to: aion-command-center
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-11
+  note: section added from the verified art-tech-core code report (2026-12-11)
+- from: product-code-reality
+  type: describes
+  to: asrp
+  source: pages/projects/product-code-reality.md
+  status: stated
+  origin: agent:2026-12-11
+  note: top umbrella asrp-core section added from the verified art-tech-core code report (2026-12-11)

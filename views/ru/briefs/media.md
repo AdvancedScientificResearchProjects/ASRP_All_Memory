@@ -518,6 +518,7 @@
 - **ASRP.media — официальное СМИ** — Некоторые работы ASRP цитируют интервью ASRP.media как источники. ⚠️ `asrp-media.journal-cites-media`
 - **ASRP.media — официальное СМИ** — На самом сайте asrp.media нет счётчика «100+ статей / 13 языков». ⚠️ `asrp-media.landing-shell-no-100-articles-claim`
 - **ASRP.media — официальное СМИ** — В медиа-архиве 29 статей на английском и русском. `asrp-media.migrated-documents-29-en-ru-only`
+- **ASRP.media — официальное СМИ** — В медиа-архиве 29 статей на английском и русском. `asrp-media.repo-migrated-documents-29-en-ru-only-v2`
 - **ASRP.media — официальное СМИ** — Из 29 архивных упоминаний в прессе 24 подтверждены как доступные, 5 найти не удалось. ⚠️ `asrp-media.press-archive-24-live-5-not-found`
 - **ASRP.media — официальное СМИ** — Описывать лестницу как собственный план ASRP о совместной работе каналов. ⚠️ `asrp-media.frequency-ladder`
 - **ASRP.media — официальное СМИ** — Описывать блок как архивные упоминания третьих сторон (29 записей 2021-2024), а не как число изданий. ⚠️ `asrp-media.about-us-seven-topics-stated`
