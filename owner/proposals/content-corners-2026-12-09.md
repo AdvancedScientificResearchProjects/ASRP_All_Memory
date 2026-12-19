@@ -50,7 +50,7 @@ updated: 2026-12-09
   ASRP.fashion «scientifically shown», «double-blind peer review process» и др.) — сайт сильнее вывода, но не
   опровергнут; список в `asrp.tech-claims-verify.yaml:35-200`.
 - 2.10 Утверждения хабов школы и СМИ «сильнее исследования» уже в памяти фактами (`stated`, `external: no`):
-  `arcanum12th-documents.kc-time-as-medicine-stronger-than-studies` and `…kc-crystal-eeg-two-works-overstated` (both dropped from the school registry at e9b5329, no longer facts),
+  `arcanum12th-documents.kc-time-as-medicine-stronger-than-studies` and `…kc-crystal-eeg-two-works-overstated` (both dropped from the school registry at 0e7df17, no longer facts),
   `media-documents.kc-algorithm-articles-stronger-than-study`, `…kc-sync-brain-rhythms-stronger-than-pilot`,
   `…kc-grivtsova-method-retold-without-limits`, `asrp-press.kc-dream-ai-model-accuracy-claimed`. Решить: править ли сами статьи.
 
@@ -137,7 +137,7 @@ Checked through public registry APIs only (Crossref, DataCite, OSF, GitHub); 14 
 - Fix: one page gives two different dates for the same filing ("registered on" vs "filed").
 - Note: a journal-list label printed next to one article is not present in its registry record.
 
-## Addendum 2026-12-19 — 28 утверждений школы, не прошедших смысловую проверку (пин 43e4686)
+## Addendum 2026-12-19 — 28 утверждений школы, не прошедших смысловую проверку (пин bccb819)
 
 Реестр школы `sources/knowledge/arcanum12th-documents/knowledge/claims.yaml`: 48 утверждений, 20 `pass`, 28 `fail`
 (все `record_status: open`, проверяющий `agent:sonnet:run-arcanum12th-documents-0702`, 2026-12-09). Импорт их не берёт

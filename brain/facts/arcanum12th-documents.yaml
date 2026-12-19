@@ -185,9 +185,9 @@ facts:
   say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618,
     сырьё 1895; статус записи proven 919, stated 1399, open 195; основа study-text 1458, own-text 1040, own-data 15), источников
     799 (опознано 212, вероятно 330, не опознано 257; до слияния дублей 842), записей прогонов 67.'
-  note: 'New version: the corner main (ASRP_Arcanum12th_Documents PR #6 merged, e9b5329) was verified after the 2026-12-13
+  note: 'New version: the corner main (ASRP_Arcanum12th_Documents PR #6 merged, 0e7df17) was verified after the 2026-12-13
     count (old: record status proven 920, stated 1398; basis study-text 1457, own-text 1041; sources resolved 188, probable
-    294, unresolved 317; 65 runs). Counted with tools/import_corners.py content_corner() over corner main at e9b5329; the
+    294, unresolved 317; 65 runs). Counted with tools/import_corners.py content_corner() over corner main at c7f83ad (re-counted 2026-12-19 after the history rewrite; equal to 0e7df17); the
     generated block in this file is regenerated at the same commit. Corner is agent-made and agent-verified (ADR-0006 D8).'
   status: stated
   as_of: '2026-12-19'
@@ -203,9 +203,9 @@ facts:
     study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
   say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1336, E1 1177; ядро 618 по уровню E0 383, E1 235, по основе study-text
     309, own-text 306, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
-  note: 'New version: the corner main (ASRP_Arcanum12th_Documents PR #6 merged, e9b5329) was verified after the 2026-12-13
+  note: 'New version: the corner main (ASRP_Arcanum12th_Documents PR #6 merged, 0e7df17) was verified after the 2026-12-13
     count (old: E0 1332, E1 1181; core E0 380, E1 238; core by basis study-text 308, own-text 307). Counted with tools/import_corners.py
-    content_corner() over corner main at e9b5329; the generated block in this file is regenerated at the same commit. Corner
+    content_corner() over corner main at c7f83ad (re-counted 2026-12-19 after the history rewrite; equal to 0e7df17); the generated block in this file is regenerated at the same commit. Corner
     is agent-made and agent-verified (ADR-0006 D8).'
   status: stated
   as_of: '2026-12-19'

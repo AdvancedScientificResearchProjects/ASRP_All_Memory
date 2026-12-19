@@ -23,7 +23,7 @@ Everything here is `stated` and `external: no`: an agent wrote it and another ag
   [f:arcanum12th-documents.k-evidence-2026-12-12]. Counts after the last partly source checks were recorded
   (2026-12-13): [f:arcanum12th-documents.k-corpus-2026-12-13], evidence levels
   [f:arcanum12th-documents.k-evidence-2026-12-13]; checks of attributions against the cited sources, by result
-  [f:arcanum12th-documents.k-checks-2026-12-13]. Newest counts (2026-12-19, corner main at e9b5329 after its
+  [f:arcanum12th-documents.k-checks-2026-12-13]. Newest counts (2026-12-19, corner main at c7f83ad (same counts at 0e7df17) after its
   verification): [f:arcanum12th-documents.k-corpus-2026-12-19], evidence levels
   [f:arcanum12th-documents.k-evidence-2026-12-19]. The English file of the society-of-magi text is cut short and ends
   with a translation-tool error line [f:arcanum12th-documents.society-of-magi-en-truncated].
