@@ -1,0 +1,46 @@
+standard: asrp-knowledge/1.0
+corner: demo-corner
+findings:
+  - id: f-alpha
+    claim_en: "Alpha power rose in all twelve participants."
+    claim_ru: "Альфа-мощность выросла у всех двенадцати участников."
+    type: observation
+    polarity: positive
+    record_status: proven
+    evidence_level: E1
+    design: case-series
+    evidence:
+      - source: demo-2020
+        locator: "knowledge/files/demo-2020/paper.txt:2"
+        quote: "We observed a stable alpha increase in all twelve participants."
+        relation: supports
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: no, circular: no}
+    falsifiable_by_en: "No alpha change in a replication."
+    falsifiable_by_ru: "Нет изменения альфы при повторении."
+    alternatives_en: ["Habituation to the lab."]
+    alternatives_ru: ["Привыкание к лаборатории."]
+    assumptions_en: ["EEG montage is standard."]
+    assumptions_ru: ["Монтаж ЭЭГ стандартный."]
+    verification: {mechanical: pass, semantic: pass, verified_by: "agent:sonnet:run-0002", verified_at: 2026-12-07, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-0001"
+  - id: f-own
+    claim_en: "The own article claims an effect."
+    claim_ru: "Собственная статья заявляет эффект."
+    type: review-statement
+    polarity: positive
+    record_status: stated
+    evidence_level: E0
+    evidence:
+      - source: asrp-own-2025
+        locator: "p. 3"
+        quote: "an effect was found"
+        relation: supports
+    independence: {independent_sources: 0, shared_authors: yes, asrp_affiliated: yes, circular: unknown}
+    verification: {mechanical: pending, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-0001"
