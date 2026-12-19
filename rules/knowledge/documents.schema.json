@@ -215,13 +215,13 @@
       "additionalProperties": false,
       "required": [
        "target",
-       "relation",
-       "strength"
+       "relation"
       ],
       "properties": {
        "target": {
         "type": "string",
-        "pattern": "^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$"
+        "pattern": "^(?:[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*|[a-z0-9][a-z0-9.-]*:\\(private finding\\))$",
+        "description": "global id of a research corner, or `<study-slug>:(private finding)` for a link to a private study (ADR-0008 A14: the fact of the link only)"
        },
        "relation": {
         "enum": [
@@ -237,8 +237,10 @@
        "strength": {
         "enum": [
          "direct",
-         "thematic"
-        ]
+         "thematic",
+         "unknown"
+        ],
+        "description": "direct | thematic; unknown only (and optional) for a private-study target (A14)"
        },
        "finding": {
         "type": [
@@ -259,6 +261,39 @@
          "string",
          "null"
         ]
+       }
+      },
+      "if": {
+       "properties": {
+        "target": {
+         "pattern": ":\\(private finding\\)$"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "strength": {
+         "const": "unknown"
+        },
+        "note_en": {
+         "type": "null"
+        },
+        "note_ru": {
+         "type": "null"
+        }
+       }
+      },
+      "else": {
+       "required": [
+        "strength"
+       ],
+       "properties": {
+        "strength": {
+         "enum": [
+          "direct",
+          "thematic"
+         ]
+        }
        }
       }
      }
