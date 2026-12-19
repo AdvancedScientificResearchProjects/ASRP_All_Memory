@@ -3,7 +3,7 @@ id: portfolio
 kind: project
 title: "ASRP project portfolio (18 projects on asrp.tech)"
 status: draft
-updated: 2026-11-20
+updated: 2026-12-11
 ---
 
 # ASRP project portfolio
@@ -17,7 +17,7 @@ The company site's list of what ASRP builds and studies: 18 projects [f:portfoli
 | 1 | Global Foresight (Forecasting) System | [[gfs]] | product/platform | Active | concept plus code base; no forecast route in the live API, product plane disabled [f:gfs.c9-no-routes] [f:gfs.api-disabled-2026-08-06]; the site describes it as energy-flow monitoring, repositories as dream forecasting [f:portfolio.site-gfs-described-as-energy-flows] |
 | 2 | Global Mental System | [[gms]] | product/platform | Development | paper design, no code or dataset [f:gms.s-gms-1] |
 | 3 | ASRP.drift (PlayOne) | [[asrp-drift]] | product/platform | Development | design only; the stage claim "Development" is refuted [f:asrp-drift.c23-stage] |
-| 4 | ASRP.art | [[asrp-art]] | product/platform | Active | specification and a synthetic local demo [f:asrp-art.s-axa-2]; "operating platform" is refuted [f:asrp-art.c17-operational] |
+| 4 | ASRP.art | [[asrp-art]] | product/platform | Active | marketplace with human expert review built as code [f:asrp-art.code-marketplace-built]; the neuro part is a synthetic demo [f:asrp-art.code-synthetic-capture]; "operating platform" for the neuro evaluation is refuted [f:asrp-art.code-operating-platform] |
 | 5 | ASRP.media | [[asrp-media]] | product/platform (channel) | none | running article archive, first dated articles 2023-03-10 [f:asrp-media.first-articles-2023-03-10] |
 | 6 | ASRP.exchange | [[asrp-exchange]] | product/platform | none | design; private repos only, no working exchange documented [f:portfolio.exchange-private-repos-only] |
 | 7 | ASRP.fashion | [[asrp-fashion]] | product/platform | none | product idea, no prototype documented [f:portfolio.fashion-listing-only] |

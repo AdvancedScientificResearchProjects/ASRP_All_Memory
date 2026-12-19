@@ -3,7 +3,7 @@ id: asrp
 kind: company
 title: "ASRP — the company as a whole"
 status: draft
-updated: 2026-11-20
+updated: 2026-12-11
 ---
 
 # ASRP — the company as a whole
@@ -89,7 +89,7 @@ The company's own map (self-portrait: 121 evidence rows are unverified [f:asrp-e
   4. The hyperbolic-field platform and the FBHFS application are the base of studies (plasma, yeast, agricultural) and of products (DAAT Crystal, ASRP.fashion, HFAS). Documented: the studies are small and preliminary [f:hyperbolic-field.no-independent-replication]; the application text names none of DAAT, plasma or fashion [f:fbhfs-patent.plasma-crystal-link-claimed]; the agricultural study is not shown to be the basis of HFAS [f:hyperbolic-agricultural.c21-claim].
   5. Inspira-X is the respiratory biosensor of the DAAT stack [f:asrp-ecosystem-map.inspira-in-daat-stack]; the DAAT study does not combine them [f:daat-crystal.c16-working-stack].
   6. The journal and publications give legitimacy and media distribute: the media lists the journal as a channel [f:asrp-media.journal-listed-as-channel]; journals do cite media interviews [f:asrp-media.journal-cites-media]; the journal is self-published, not peer-reviewed [f:asrp-science.c26-peer-reviewed].
-- **GMS as umbrella:** the map binds GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into one "consciousness economy" [f:asrp-ecosystem-map.gms-meta-cluster]; GMS itself is a paper design [f:gms.s-gms-1]. A single account for all services is unverified [f:asrp-ecosystem-map.one-account-claim].
+- **GMS as umbrella:** the map binds GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into one "consciousness economy" [f:asrp-ecosystem-map.gms-meta-cluster]; GMS itself is a paper design [f:gms.s-gms-1]; the software umbrella pins six product cores joined through asrp.tech and holds no GMS [f:asrp.code-umbrella-six-cores]. A single account for all services is unverified [f:asrp-ecosystem-map.one-account-claim].
 - Reading rule: the flow is **designed or claimed**; what is **documented as working** is the school catalogue, the media archive, the journal site, the bot code, a points balance and small study data sets.
 
 ## Directions

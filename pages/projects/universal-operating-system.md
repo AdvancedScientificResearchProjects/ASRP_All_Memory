@@ -3,7 +3,7 @@ id: universal-operating-system
 kind: project
 title: "ASRP Universal Operating System (UOS)"
 status: draft
-updated: 2026-11-20
+updated: 2026-12-11
 ---
 
 # ASRP Universal Operating System (product card)
@@ -11,7 +11,7 @@ updated: 2026-11-20
 **What it is.** A research program of ASRP LLC for a portable coordination platform across classical, embedded, quantum, biological and neuromorphic substrates. It is at Phase 0, research and specification, blocked for Phase 1; it is not an operating system you can run [f:universal-operating-system.phase0-status].
 
 ## How it came to be
-The repository's visible history starts in October 2026, the Phase 0 assessment dated 2026-10-09 [f:universal-operating-system.phase0-verdict]. It grew beside three other systems it reads from but does not edit: Agents Hierarchy, AION and Model Vault [f:universal-operating-system.ecosystem-boundary].
+The repository's visible history starts in October 2026, the Phase 0 assessment dated 2026-10-09 [f:universal-operating-system.phase0-verdict]. It grew beside three other systems it reads from but does not edit: Agents Hierarchy, AION and Model Vault [f:universal-operating-system.ecosystem-boundary]. AION is a desktop AI command centre at prototype stage, not certified [f:aion-command-center.code-what-it-is] (see [product code reality](product-code-reality.md)).
 
 ## What exists
 - 15 proposed requirements, an adapter-contract draft v0.1.0, kernel decision open (ADR-001 not approved), no production kernel [f:universal-operating-system.state-table].
