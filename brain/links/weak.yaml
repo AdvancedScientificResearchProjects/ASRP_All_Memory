@@ -7415,7 +7415,7 @@
     c-assembly-point-castaneda-plus-chakras, c-assembly-point-gradual-vs-sudden, c-mechanisms-deferred-to-own-articles, c-castaneda-most-named-outside-author,
     c-micro-measure-first-low-voltage. No claim names the other corpus.'
   evidence:
-  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:275
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:269
   - sources/courses-hub/knowledge/claims.yaml:3333
   found_by: script:import_corners
   found_at: '2026-12-09'
@@ -7440,7 +7440,7 @@
     c-guests-decline-the-questions-premises, c-assembly-point-central, c-assembly-point-gradual-vs-sudden, c-mechanisms-deferred-to-own-articles.
     No claim names the other corpus.'
   evidence:
-  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:335
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:326
   - sources/knowledge/media-documents/knowledge/claims.yaml:1507
   found_by: script:import_corners
   found_at: '2026-12-09'
