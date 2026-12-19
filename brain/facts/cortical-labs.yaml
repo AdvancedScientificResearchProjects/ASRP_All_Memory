@@ -1,4 +1,5 @@
 entity: cortical-labs
+visibility: public
 facts:
 - id: cortical-labs.negotiations-2025-unverified
   claim: '2025: negotiations with Cortical Labs (entry via the BloodPlasma repo); external-unverified (claims-ledger C2).'

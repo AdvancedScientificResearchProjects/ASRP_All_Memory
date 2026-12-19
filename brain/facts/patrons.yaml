@@ -1,4 +1,5 @@
 entity: patrons
+visibility: public
 facts:
 - id: patrons.c4-165k
   claim: 'Founder-disclosed claim: about $165k cumulative patron funding ''confirmed'' from 22+ contributors; no bank statement
@@ -17,9 +18,10 @@ facts:
   - sources/ecosystem-map/docs/FUNDING.md:74
   - sources/website-content/tech/pages/patrons/content.en.md:15
   note: 'self-description: owner 2026-11-20 - the figure is published on the company site (asrp.tech patrons page), may be
-    said outside as the company''s own figure. Patron names stay out of memory (owner 2026-11-20). FUNDING.md:74 only re-adds the listed patron amounts ($164.1k, 22 names) from the public page table; no bank statement
-    or third-party payment confirmation.'
+    said outside as the company''s own figure. Patron names stay out of memory (owner 2026-11-20). FUNDING.md:74 only re-adds
+    the listed patron amounts ($164.1k, 22 names) from the public page table; no bank statement or third-party payment confirmation.'
   verified_by: provenance-auditor
+  amount_public: true
 - id: patrons.table-sums-164k
   claim: The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the "about $165k"
     figure is that sum rounded.
@@ -33,6 +35,7 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
+  amount_public: true
 - id: patrons.payments-not-documented
   claim: 'The page evidence table marks "patrons actually paid these amounts" and "lead patron gave $100k" as STATED: no payment
     records in the repository, and the Russian text says "accumulated" not "confirmed".'
@@ -48,16 +51,4 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
-- id: patrons.named-list-owner-gate
-  claim: The funding page names individual patrons with amounts; keeping those names out of memory is an open owner decision
-    (E-gaps O2), so no names are carried here.
-  status: open
-  source: sources/ecosystem-map/docs/FUNDING.md:43
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Do not name individual patrons or amounts per person.
-  say_ru: Не называть отдельных патронов и суммы по людям.
-  supersedes: null
-  origin: fill:G1
-  verified_by: provenance-auditor
+  amount_public: true

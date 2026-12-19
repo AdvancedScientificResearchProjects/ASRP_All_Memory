@@ -1,4 +1,5 @@
 entity: ref-button-2013-power-failure
+visibility: public
 facts:
 - id: ref-button-2013-power-failure.record
   claim: 'Crossref: Nature Reviews Neuroscience 14(5):365-376, 10 April 2013; 6 611 citing works in Crossref on 2026-11-20.'

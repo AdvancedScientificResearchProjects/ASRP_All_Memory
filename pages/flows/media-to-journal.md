@@ -4,6 +4,7 @@ kind: flow
 title: "Flow: media to journal"
 status: draft
 updated: 2026-11-20
+visibility: public
 ---
 
 # Media to journal

@@ -1,4 +1,5 @@
 entity: medium-kapustinomm
+visibility: public
 facts:
 - id: medium-kapustinomm.profile
   claim: Medium @kapustinomm is active until 06.2026, 13 followers; unique engineering write-ups (GFS at Theta, Docling, voice

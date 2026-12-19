@@ -1,4 +1,5 @@
 entity: ref-beevers-lipson-1934-cuso4
+visibility: public
 facts:
 - id: ref-beevers-lipson-1934-cuso4.record
   claim: 'Crossref: Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1934; 86 citing works in Crossref

@@ -1,4 +1,5 @@
 entity: osf
+visibility: public
 facts:
 - id: osf.prereg-jgt3h-2026-04-22
   claim: OSF pre-registration osf.io/Jgt3h dated 2026-04-22 (a pre-registration, not a publication).

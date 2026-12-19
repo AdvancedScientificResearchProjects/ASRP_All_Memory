@@ -1,4 +1,5 @@
 entity: asrp-science
+visibility: public
 facts:
 - id: asrp-science.c26-peer-reviewed
   claim: 'Claim: ASRP.science is a peer-reviewed journal. The repo has no review information (reviewers, submission/acceptance
@@ -320,20 +321,6 @@ facts:
   ledger: S-JRN-5
   supersedes: null
   origin: v1:materials/claims-ledger.md:182
-- id: asrp-science.s-jrn-6
-  claim: 'Not done: peer-review/acceptance records; raw data (local, outside git); ISSN; randomized plant comparison (13 cells
-    empty). None.'
-  status: open
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/guide/EVIDENCE.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: caveat
-  say_en: ASRP.science still lacks review records, raw data, ISSN and the randomized plant comparison.
-  say_ru: Записи рецензирования/принятия; сырые данные (локально, вне git); ISSN; рандомизированное сравнение растений (13
-    ячеек пусты) - Нет
-  ledger: S-JRN-6
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:183
 - id: asrp-science.oq-jrn-1
   claim: 'Article 001: 5 of 12 percentages do not recompute from their own before/after (RR 32.00 % vs 27.6 %; QoL table 2
     19.11 % vs 27.6 %; QoL table 3 28.48 % vs 33.2 % etc.); text ''>25 %'' vs -24.70 %; Inspira-X row of table 4 differs from
@@ -386,36 +373,6 @@ facts:
   ledger: JRN-3
   supersedes: null
   origin: v1:materials/open-questions.md:205
-- id: asrp-science.oq-jrn-4
-  claim: No reviewer, editor, report, submission/acceptance date although the old README calls the journal peer-reviewed;
-    ISSN; ethics/consent for article 001 participants and article 003 donors; raw data (local); English full text of 002;
-    Crossref replies not saved.
-  status: open
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/archive/README_2026-11-19_pre-showcase.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Нет рецензента, редактора, отчёта, даты подачи/принятия — при том что прежний README называет журнал peer-reviewed;
-    ISSN; этика/согласие для участников 001 и доноров 003; сырые данные (локально); английский полный текст 002; ответы Crossref
-    не сохранены
-  ledger: JRN-4
-  supersedes: null
-  origin: v1:materials/open-questions.md:206
-- id: asrp-science.oq-jrn-5
-  claim: 'Old README: DOI of 003 ''not yet registered'' (verified 2026-07-19 in metadata.yaml); ''2 migrated / 2 active''
-    with 3 published (two migrated, one inserted directly); ''Last Updated'' July 2026, status ''Built''.'
-  status: open
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/archive/README_2026-11-19_pre-showcase.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Прежний README: DOI 003 «not yet registered» (в `metadata.yaml` verified 2026-07-19); «2 migrated / 2 active» при
-    3 опубликованных (две мигрированы, одна вставлена напрямую); «Last Updated» июль 2026, статус «Built»'
-  ledger: JRN-5
-  supersedes: null
-  origin: v1:materials/open-questions.md:207
 - id: asrp-science.first-record-2026-04-11
   claim: 'Journal DB record of publication #1 (Inspira-X, 10.66082/asrp-2026-001) 2026-04-11; self-published journal under
     Crossref prefix 10.66082.'
@@ -526,54 +483,78 @@ facts:
   supersedes: null
   origin: agent:whole-2026-11-20
 - id: asrp-science.crossref-records-typed-dataset
-  claim: "Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scientific Research Projects LLC' (member id 55651). The three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title 'ASRP Science', record type 'dataset' (not 'journal-article'), no ISSN, no issue date, 0 deposited references and cited-by 0. Crossref registration is a paid membership service and is not a review or indexing of content."
+  claim: 'Web check 2026-11-20: Crossref prefix 10.66082 belongs to member ''Advanced Scientific Research Projects LLC'' (member
+    id 55651). The three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title ''ASRP Science'',
+    record type ''dataset'' (not ''journal-article''), no ISSN, no issue date, 0 deposited references and cited-by 0. Crossref
+    registration is a paid membership service and is not a review or indexing of content.'
   status: proven
-  source: "https://doi.org/10.66082/asrp-2026-003"
-  also: ["https://api.crossref.org/works/10.66082/asrp-2026-003", "https://api.crossref.org/prefixes/10.66082", "https://api.crossref.org/works/10.66082/asrp-2026-001", "https://api.crossref.org/works/10.66082/asrp-2026-002"]
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - https://api.crossref.org/works/10.66082/asrp-2026-003
+  - https://api.crossref.org/prefixes/10.66082
+  - https://api.crossref.org/works/10.66082/asrp-2026-001
+  - https://api.crossref.org/works/10.66082/asrp-2026-002
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed."
-  say_ru: "ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования."
+  say_en: ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed.
+  say_ru: ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-science.external-venues-summary-2026-11-20
-  claim: "Web check 2026-11-20 of the venues of the six ASRP-authored papers published outside ASRP.science (Brain and Nerves / OAText 2023; Moscow Economic Journal 2023; International Internal Medicine Journal / Opast 2024; Japan Journal of Research / SciVision 2024; American Journal of Medical and Clinical Research & Reviews 2024; Journal of Investment, Banking and Finance / Opast 2025): all six DOIs resolve in Crossref; none of the six journals is in DOAJ or has an NLM Catalog record; Crossref shows cited-by 0 for all six; the five with printed dates went from receipt to acceptance in 9 to 33 days (11, 20, 9, 10 and 33). Only the Moscow Economic Journal has a national listing (VAK K3, RINC)."
+  claim: 'Web check 2026-11-20 of the venues of the six ASRP-authored papers published outside ASRP.science (Brain and Nerves
+    / OAText 2023; Moscow Economic Journal 2023; International Internal Medicine Journal / Opast 2024; Japan Journal of Research
+    / SciVision 2024; American Journal of Medical and Clinical Research & Reviews 2024; Journal of Investment, Banking and
+    Finance / Opast 2025): all six DOIs resolve in Crossref; none of the six journals is in DOAJ or has an NLM Catalog record;
+    Crossref shows cited-by 0 for all six; the five with printed dates went from receipt to acceptance in 9 to 33 days (11,
+    20, 9, 10 and 33). Only the Moscow Economic Journal has a national listing (VAK K3, RINC).'
   status: proven
-  source: "https://doi.org/10.33140/JIBF.03.01.03"
-  also: ["https://api.crossref.org/works/10.33140/JIBF.03.01.03", "https://api.openalex.org/sources/issn:2997-2256", "https://qje.su/"]
+  source: https://doi.org/10.33140/JIBF.03.01.03
+  also:
+  - https://api.crossref.org/works/10.33140/JIBF.03.01.03
+  - https://api.openalex.org/sources/issn:2997-2256
+  - https://qje.su/
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'."
-  say_ru: "Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале»."
+  say_en: ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published',
+    never 'peer-reviewed in a leading journal'.
+  say_ru: Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано»,
+    но не «рецензировано в ведущем журнале».
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-science.seven-draft-titles
-  claim: "The journal database export of 2026-07-19 held seven draft rows with status 'todo', no DOI, no body and one shared seed timestamp (2023-09-15); their English working titles are: 'Scientific legitimization of biofields and enhanced cognitive abilities', 'FEG and artificial intelligence', 'Biophysical interactions of crystals with the human nervous system', 'Interstellar network of hyperbolic fields', 'Two types of gravity', 'From theories and philosophical concepts to scientific analysis, research, and verification', 'Forgotten Civilizations'. None was ever written or published."
+  claim: 'The journal database export of 2026-07-19 held seven draft rows with status ''todo'', no DOI, no body and one shared
+    seed timestamp (2023-09-15); their English working titles are: ''Scientific legitimization of biofields and enhanced cognitive
+    abilities'', ''FEG and artificial intelligence'', ''Biophysical interactions of crystals with the human nervous system'',
+    ''Interstellar network of hyperbolic fields'', ''Two types of gravity'', ''From theories and philosophical concepts to
+    scientific analysis, research, and verification'', ''Forgotten Civilizations''. None was ever written or published.'
   status: proven
-  source: "sources/research-hub/journal/documents/migration-skipped.md:25"
-  also: ["sources/research-hub/journal/documents/migration-skipped.md:16"]
+  source: sources/research-hub/journal/documents/migration-skipped.md:25
+  also:
+  - sources/research-hub/journal/documents/migration-skipped.md:16
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Not for outside use: seven journal article titles existed only as empty placeholders."
-  say_ru: "Не для внешнего использования: семь названий статей журнала существовали только как пустые заготовки."
+  external: 'no'
+  say_en: 'Not for outside use: seven journal article titles existed only as empty placeholders.'
+  say_ru: 'Не для внешнего использования: семь названий статей журнала существовали только как пустые заготовки.'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-science.journal-intake-numbers
-  claim: "Journal mirror snapshot: 9 rows in the database export, 3 published DOI-bearing articles (2 migrated, 1 inserted directly on 2026-07-19), 7 skipped drafts; 2 articles with a full Markdown body (001 and 003, EN and RU), 1 abstract-only (002); 5 original PDFs (24.8 MB) and 9 images (7 figures of article 003, 2 covers)."
+  claim: 'Journal mirror snapshot: 9 rows in the database export, 3 published DOI-bearing articles (2 migrated, 1 inserted
+    directly on 2026-07-19), 7 skipped drafts; 2 articles with a full Markdown body (001 and 003, EN and RU), 1 abstract-only
+    (002); 5 original PDFs (24.8 MB) and 9 images (7 figures of article 003, 2 covers).'
   status: proven
-  source: "sources/research-hub/journal/documents/guide/JOURNAL.md:37"
+  source: sources/research-hub/journal/documents/guide/JOURNAL.md:37
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP.science has published three texts so far."
-  say_ru: "В ASRP.science на сегодня опубликовано три текста."
+  say_en: ASRP.science has published three texts so far.
+  say_ru: В ASRP.science на сегодня опубликовано три текста.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-science.site-counters-2026-11-21
@@ -591,355 +572,3 @@ facts:
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
   note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not known
-- id: asrp-science.crossref-lookup-proposed-not-built
-  claim: The asrp.science platform roadmap proposal suggests one backend call lookupByDoi(doi) to the Crossref API to check
-    extracted article metadata; the API code (asrp.science-api-nest/src) contains no Crossref call.
-  status: proven
-  source: ext/asrp.science-core/docs/proposals/platform-vision-roadmap/README.md:31
-  as_of: '2026-12-12'
-  checked: '2026-12-12'
-  external: 'no'
-  say_en: Checking article DOIs against Crossref is proposed for asrp.science but not built.
-  say_ru: Проверка DOI статей по Crossref для asrp.science предложена, но не сделана.
-  note: Proposal read at asrp.science-core 331f033; search for 'crossref' and 'lookupByDoi' in asrp.science-api-nest/src at
-    c0fc87d returned no file (writer re-run 2026-12-12). Deep study 2026-12-12, owner group, verified.
-  supersedes: null
-  origin: agent:2026-12-12
-- id: asrp-science.code-platform-map
-  claim: 'Code read 2026-12-09: the live journal back end is asrp.science-api-nest (NestJS, 233 REST operations, 44 migrations, 91 models); around
-    it sit a public site, an author centre and a staff panel (Nuxt 4), an author MCP server and an infrastructure repository. Only the api-nest
-    image runs in compose; asrp.science-api-graphql is retired (GraphQL removed 2026-10) and asrp.science-api holds documentation only.'
-  status: proven
-  source: ext/asrp.science-infrastructure/docker-compose.yml:332
-  also:
-  - ext/asrp.science-api-graphql/README.md:1
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal runs on one NestJS API with three web apps; the older API repositories are retired.
-  say_ru: Журнал работает на одном NestJS-API с тремя веб-приложениями; старые репозитории API выведены из работы.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: repos map, st-science-live-api-generation; verified by run-code-media-science-0201
-- id: asrp-science.code-author-submission
-  claim: 'Authors draft and submit in the author centre: POST public/documents/:id/submit runs DocumentService.submit (lead author only, accreditation
-    check for article, book, chapter, preprint, thesis and patent, optimistic version) and moves the document from todo to moderation. There are
-    19 document types. If Tech is unreachable the accreditation check lets the submission through (known gap G7).'
-  status: proven
-  source: ext/asrp.science-api-nest/src/applications/public/documents.controller.ts:379
-  also:
-  - ext/asrp.science-api-nest/src/modules/documents/document.service.ts:611
-  - ext/asrp.science-api-nest/prisma/schema.prisma:99
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Authors write and submit articles to the journal through its author centre.
-  say_ru: Авторы пишут и подают статьи в журнал через кабинет автора.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-author-submission; verified by run-code-media-science-0201
-- id: asrp-science.code-internal-review
-  claim: 'The journal''s review in code is an internal staff workflow: a reviewer claims a document and can only return it to the author (with
-    a reason) or forward it; a chief editor, who must differ from the reviewer, approves, returns or publishes. Statuses run moderation, moderation-in-progress,
-    moderation-chief-review, moderation-chief-accept, published. Every action writes an append-only review event, and authors cannot review their
-    own document. Whether the three DOI articles went through this workflow is not recorded.'
-  status: proven
-  source: ext/asrp.science-api-nest/src/modules/documents/document-review.service.ts:207-300
-  also:
-  - ext/asrp.science-api-nest/src/modules/documents/document-review.service.ts:463
-  - ext/asrp.science-api-nest/prisma/schema.prisma:544
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal's software has an internal two-step editorial check by staff, not external peer review.
-  say_ru: В программе журнала есть внутренняя двухступенчатая редакционная проверка сотрудниками, а не внешнее рецензирование.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-internal-editorial-review, st-science-peer-reviewed; verified by run-code-media-science-0201
-- id: asrp-science.code-no-external-peer-review
-  claim: 'The platform has no mechanism for external peer review: no invited reviewers, blind modes, reviewer reports or conflict-of-interest
-    handling (searched api-nest source and schema); reviewers are staff only, and the product''s own gap list marks external peer review (J5)
-    ''Not built''.'
-  status: proven
-  source: ext/asrp.science-core/docs/known-gaps.md:20
-  also:
-  - ext/asrp.science-api-nest/src/modules/documents/document-review.service.ts:207
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: ASRP.science has no external peer review in its software; do not call it peer-reviewed.
-  say_ru: В платформе ASRP.science нет внешнего рецензирования; называть журнал рецензируемым нельзя.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-external-peer-review, st-science-peer-reviewed (contradicted); verified by run-code-media-science-0201. Confirms asrp-science.c26-peer-reviewed
-    (refuted). No universal negative about articles 001-003 (debate C hold).
-- id: asrp-science.code-site-peer-review-text
-  claim: The public article page template renders peer-review and double-blind review text for an article that has no files, although the platform
-    has no such review mechanism. Whether that text was shown on articles 001-003 is not verified.
-  status: stated
-  source: ext/asrp.science-website/pages/articles/[slug].vue:200
-  also:
-  - ext/asrp.science-website/lang/en.json:563
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal site template carries peer-review wording that the platform does not back.
-  say_ru: Шаблон страницы статьи содержит слова о рецензировании, которых платформа не обеспечивает.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-external-peer-review; counter-fact added by the debate C arbiter, not by the run-code verifier, so stated until a separate
-    check. Listed in owner/proposals.
-- id: asrp-science.code-review-records-in-schema
-  claim: The schema and review service write a review state and append-only review events (action, from and to state, reason, actor, round) on
-    every workflow action, so 'no review records' is a question of production data, not of missing code; whether records exist for the three DOI
-    articles is not decidable from code.
-  status: proven
-  source: ext/asrp.science-api-nest/prisma/schema.prisma:544
-  also:
-  - ext/asrp.science-api-nest/src/modules/documents/document-review.service.ts:207
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal software records each review step; whether the published articles went through it is not known.
-  say_ru: Платформа журнала записывает каждый шаг проверки; проходили ли через неё опубликованные статьи, неизвестно.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: st-science-no-review-records (undecidable); verified by run-code-media-science-0201. Nuance to asrp-science.s-jrn-6 and pages/flows/research-to-journal.md.
-- id: asrp-science.code-accreditation-gate
-  claim: At publication, under a row lock, every linked author of an article, book, chapter, preprint, thesis or patent must be verified in Tech
-    (422 accreditation_required; 503 when Tech is unreachable, so the gate fails closed).
-  status: proven
-  source: ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
-  also:
-  - ext/asrp.science-api-nest/src/modules/documents/document-review.service.ts:297
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Scientific texts can be published only when all their authors are verified in the ASRP account system.
-  say_ru: Научные тексты публикуются, только если все их авторы подтверждены в учётной системе ASRP.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-publication-accreditation-gate; verified by run-code-media-science-0201
-- id: asrp-science.code-doi-not-automated
-  claim: DOI registration is not tied to publication. A separate crossref-service (a science-core submodule) builds Crossref 4.3.7 deposit XML,
-    posts it to Crossref and can check a DOI, but it is not in the infrastructure compose and nothing calls it, and its /deposit answers 202 whatever
-    Crossref replies; api-nest only reads and returns documents.doi and never writes it. The three DOIs 10.66082/asrp-2026-001..003 were registered
-    outside the running platform (deposit files dated 2026-04-11, 2026-05-17, 2026-07-19); who ran the deposit and how is not recorded.
-  status: proven
-  source: ext/crossref-service/src/app.js:152
-  also:
-  - ext/asrp.science-api-nest/prisma/schema.prisma:753
-  - ext/asrp.science-core/docs/known-gaps.md:18
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal's DOIs are registered by a manual step outside the platform, not automatically on publication.
-  say_ru: DOI журнала регистрируются вручную вне платформы, а не автоматически при публикации.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-doi-registration (partial); verified by run-code-media-science-0201. Wording per debate C; operator and route not recorded
-    (hold).
-- id: asrp-science.code-doi-typed-dataset
-  claim: 'The deposit code types each article as a Crossref ''dataset'' of type ''record'' inside a ''database'' container (DOI 10.66082/asrp)
-    and writes only DOI, resource URL, title and author names: no publication date, abstract, keywords, ORCID, ISSN or references. This explains
-    why Crossref shows the three DOIs as datasets.'
-  status: proven
-  source: ext/crossref-service/src/lib/crossref-xml.js:50
-  also:
-  - ext/crossref-service/src/lib/crossref-xml.js:37
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal's own deposit code registers its articles as datasets, not journal articles.
-  say_ru: Собственный код депонирования журнала регистрирует статьи как наборы данных, а не как журнальные статьи.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-doi-registration, st-science-self-published-doi-own-prefix; verified by run-code-media-science-0201. Confirms asrp-science.crossref-records-typed-dataset;
-    cite lines :37 and :50 per debate C.
-- id: asrp-science.code-issues-mock-foreign-issn
-  claim: The database schema has no issue, volume or ISSN. The public issues page is a hard-coded 'Volume 188 (2025)' block repeated five times,
-    and the subscription page shows ISSN 0028-0836 / 1476-4687, which is not ASRP's, with '100$' and placeholder text.
-  status: proven
-  source: ext/asrp.science-website/pages/issues/index.vue:13
-  also:
-  - ext/asrp.science-website/lang/en.json:858
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal has no issues, volumes or ISSN of its own; its issues and subscription pages are placeholders.
-  say_ru: У журнала нет собственных выпусков, томов и ISSN; страницы выпусков и подписки — заглушки.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-issues-volumes (stub), st-science-issn-absent, st-science-db-served-site; verified by run-code-media-science-0201. Confirms
-    the ISSN part of asrp-science.s-jrn-6. Listed in owner/proposals.
-- id: asrp-science.code-team-page-editorial-board
-  claim: The public site code (default branch, 2026-12-09) has a /team page with a hard-coded editorial-board block listing one editor-in-chief;
-    there are no dedicated editorial, review-policy or author-instruction pages, and the issue archive is a placeholder. The 2026-07-09 crawl
-    had found no editorial board.
-  status: proven
-  source: ext/asrp.science-website/pages/team/index.vue:37
-  also:
-  - ext/asrp.science-website/pages/team/index.vue:171
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal site lists a one-person editorial board on its team page and has no other editorial pages.
-  say_ru: На странице команды сайта журнала указан редсовет из одного человека; других редакционных страниц нет.
-  supersedes: asrp-science.site-no-editorial-pages@2026-07-09
-  origin: agent:2026-12-09
-  note: st-science-no-editorial-pages (partly); verified by run-code-media-science-0201. Person not named here.
-- id: asrp-science.code-public-reading
-  claim: 'Public reading works through a BFF to api-nest: articles, authors, categories, comments, likes, bookmarks, and immutable published-version
-    snapshots with review of new versions; the article widget shows a DOI when the API returns one.'
-  status: proven
-  source: ext/asrp.science-website/widgets/article/ui/SubInfo.vue:33
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Readers can read, comment on and bookmark journal articles on the public site.
-  say_ru: Читатели могут читать, комментировать и сохранять статьи журнала на публичном сайте.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-public-reading; verified by run-code-media-science-0201
-- id: asrp-science.code-paid-access
-  claim: Open or paid access terms are set by staff, stored immutably and checked against Tech entitlements on every read (fail-closed); prices
-    are compared in USD only (gap G9). Commercial use in production is not established from code.
-  status: proven
-  source: ext/asrp.science-api-nest/prisma/schema.prisma:593
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal software can restrict articles to paying readers; whether this is used is not known.
-  say_ru: Платформа журнала умеет закрывать статьи платным доступом; используется ли это, неизвестно.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: 'cap-science-paid-access-tech (partial); verified by run-code-media-science-0201. Money-adjacent: listed in owner/proposals.'
-- id: asrp-science.code-latex-compile
-  claim: 'LaTeX authoring and PDF compilation in a sandboxed compile service are built and in compose; known gaps: the bibliography field is ignored,
-    the cache key is global, and the compile service has no CI.'
-  status: proven
-  source: ext/asrp.science-infrastructure/docker-compose.yml:399
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Authors can write in LaTeX and compile PDFs on the journal platform.
-  say_ru: Авторы могут писать в LaTeX и собирать PDF прямо на платформе журнала.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-latex-compile (partial); verified by run-code-media-science-0201
-- id: asrp-science.code-coauthors
-  claim: 'Co-authors: invitations, confirmation, lead-only operations and lead handover are built and tested; income-split proposals exist but
-    are off by default (COAUTHOR_SPLIT_ENABLED).'
-  status: proven
-  source: ext/asrp.science-api-nest/src/modules/coauthors/coauthor.service.ts:141
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Articles can have invited co-authors; revenue sharing between them is switched off.
-  say_ru: К статье можно пригласить соавторов; распределение дохода между ними выключено.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-coauthors; verified by run-code-media-science-0201
-- id: asrp-science.code-author-mcp
-  claim: 'An author MCP server with 38 tools (documents, LaTeX, bibliography, co-authors, profile, read-only access terms and income) holds no
-    credential of its own: it forwards the author''s API key, and the API enforces scopes, draft-only writes, 30/120 requests per minute and a
-    daily draft quota. It has no publish, key, price or payout tool and runs in compose.'
-  status: proven
-  source: ext/asrp.science-author-mcp/src/tools.ts:15
-  also:
-  - ext/asrp.science-infrastructure/docker-compose.yml:269
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: An AI assistant can draft journal articles with the author's own key, but cannot publish.
-  say_ru: ИИ-ассистент может готовить черновики статей по ключу автора, но публиковать не может.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-author-mcp; verified by run-code-media-science-0201
-- id: asrp-science.code-staff-grants
-  claim: Staff access is a registry of 35 permission keys and 7 presets with append-only grant events. The code default enforces it; the infrastructure
-    compose declares STAFF_POLICY_MODE=report, in which denials are only logged. The value on the production host is not verified.
-  status: proven
-  source: ext/asrp.science-infrastructure/docker-compose.yml:371
-  also:
-  - ext/asrp.science-api-nest/src/modules/auth/permissions/staff-policy.guard.ts:38
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Staff permissions are defined in code; the deployment file sets them to log-only mode.
-  say_ru: Права сотрудников заданы в коде; файл развёртывания переводит их в режим, где нарушения только журналируются.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: 'cap-science-staff-grants; verified by run-code-media-science-0201. Compose declaration only (debate C hold: not a production fact).'
-- id: asrp-science.code-no-email
-  claim: Notifications are in-product only; api-nest has no e-mail sending code (gap G17).
-  status: proven
-  source: ext/asrp.science-api-nest/docs/known-gaps.md:55
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal does not send e-mail notifications.
-  say_ru: Журнал не отправляет уведомления по электронной почте.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-notifications-email (absent); verified by run-code-media-science-0201
-- id: asrp-science.code-unconnected-services
-  claim: 'Two Science services are real code but not connected: asrp.science-llm (FastAPI/LangChain PDF metadata extraction, last commit 2026-01-07)
-    is not in compose and api-nest does not call it (gap J8); asrp.science-studio is a milestone-0 authoring skeleton (document CRUD, compile
-    module, two pages) with no AI code and is not deployed.'
-  status: proven
-  source: ext/asrp.science-llm/app/agent/logic.py:118
-  also:
-  - ext/asrp.science-core/docs/known-gaps.md:23
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: An LLM metadata service and an authoring studio exist as code but are not part of the running journal.
-  say_ru: Сервис извлечения метаданных на LLM и студия авторинга написаны, но в работающий журнал не входят.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-pdf-metadata-llm (partial), cap-science-studio (partial); verified by run-code-media-science-0201
-- id: asrp-science.code-telegram-bot-not-journal
-  claim: The repository asrp.science-telegram-bot is a 'ChatGPT History Downloader' bot with no journal function; its package description mentions
-    journal notifications that nothing implements.
-  status: proven
-  source: ext/asrp.science-telegram-bot/science-journal-telegram-bot/README.md:1
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The repository named as the journal's Telegram bot is an unrelated chat-history tool.
-  say_ru: Репозиторий, названный ботом журнала, — посторонний инструмент для выгрузки истории чатов.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-science-telegram-bot (absent); verified by run-code-media-science-0201. Secret and chat-export paths in this repository are listed
-    in owner/proposals, not here.
-- id: asrp-science.code-same-platform-as-media
-  claim: 'The journal and ASRP.media run the same platform shape in code: their document status enums differ only by name, the review state machine
-    is a copied and extended service (614 vs 1487 lines), the umbrella layouts match, the two author MCP servers share a byte-identical contract
-    v0.3, and all six Nuxt apps pin @asrp/kit 0.18.1. There is no shared source package; the code is copied.'
-  status: proven
-  source: ext/asrp.science-api-nest/prisma/schema.prisma:99
-  also:
-  - ext/asrp.media-api-nest/prisma/schema.prisma:1314
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal was built as a copy of the media platform and shares its design.
-  say_ru: Журнал построен как копия медиаплатформы и повторяет её устройство.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: st-shared-journal-media-same-platform, cap-shared-review-engine, cap-shared-asrp-kit-ui; verified by run-code-media-science-0201. Confirms
-    and strengthens asrp-science.no-content-repo-db-served (media archive as model).
-- id: asrp-science.code-maturity
-  claim: 'Per the code report: api-nest has 257 spec/e2e files (68 database e2e under testcontainers); its CI runs only on manual dispatch or
-    a ''ci'' pull-request label; crossref-service, science-llm, studio and the telegram bot are not deployed.'
-  status: stated
-  source: ext/asrp.science-api-nest/test
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal API is heavily tested, but its CI does not run on every push.
-  say_ru: API журнала хорошо покрыт тестами, но CI запускается не на каждый push.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: maturity section of the media-science report (stated by the code reader); verified by run-code-media-science-0201

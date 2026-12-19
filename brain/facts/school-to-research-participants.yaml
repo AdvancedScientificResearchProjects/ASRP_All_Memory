@@ -1,4 +1,5 @@
 entity: school-to-research-participants
+visibility: public
 facts:
 - id: school-to-research-participants.biodata-claim-not-verified
   claim: Ecosystem map claims Arcanum12th courses collect raw biological data from students (genetics, EEG, skin response,

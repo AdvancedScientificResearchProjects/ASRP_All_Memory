@@ -1,4 +1,5 @@
 entity: asrp-tech
+visibility: public
 facts:
 - id: asrp-tech.public-partner-count
   claim: The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because they
@@ -13,156 +14,6 @@ facts:
   say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.
   supersedes: null
   origin: v1:materials/partnerships-registry.md:18
-- id: asrp-tech.repo-asrp-tech-client
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp-tech-client (private; role: asrp.tech; language TypeScript;
-    last push 2026-11-04) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp-tech-client
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:187
-  also:
-  - v1:materials/repositories.json:387
-- id: asrp-tech.repo-asrp-donate-website
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.donate-website- (private; role: asrp.tech; language Vue;
-    last push 2026-10-09) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.donate-website-
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:188
-  also:
-  - v1:materials/repositories.json:607
-- id: asrp-tech.repo-asrp-tech-api
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api (private; role: asrp.tech; language JavaScript;
-    last push 2026-11-09) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:200
-  also:
-  - v1:materials/repositories.json:1077
-- id: asrp-tech.repo-asrp-tech-api-nest
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-api-nest (private; role: asrp.tech; language TypeScript;
-    last push 2026-11-15) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-api-nest
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:201
-  also:
-  - v1:materials/repositories.json:1087
-- id: asrp-tech.repo-asrp-tech-backup
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-backup (private; role: asrp.tech; last push 2026-07-23)
-    belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-backup
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:202
-  also:
-  - v1:materials/repositories.json:1097
-- id: asrp-tech.repo-asrp-tech-core
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-core (private; role: asrp.tech; language Shell; last
-    push 2026-11-09) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-core
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:203
-  also:
-  - v1:materials/repositories.json:1107
-- id: asrp-tech.repo-asrp-tech-infrastructure
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-infrastructure (private; role: asrp.tech; language
-    Shell; last push 2026-11-17) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-infrastructure
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:204
-  also:
-  - v1:materials/repositories.json:1117
-- id: asrp-tech.repo-asrp-tech-staff-website
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-staff-website (private; role: asrp.tech; language
-    TypeScript; last push 2026-11-15) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-staff-website
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:205
-  also:
-  - v1:materials/repositories.json:1127
-- id: asrp-tech.repo-asrp-tech-website
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.tech-website (private; role: asrp.tech; language Vue;
-    last push 2026-11-16) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.tech-website
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:206
-  also:
-  - v1:materials/repositories.json:1137
-- id: asrp-tech.site-11-of-12-pages
-  claim: The asrp.tech content extraction (2026-07-09) holds 11 of 12 planned pages; /gfs-model returned 404.
-  status: proven
-  source: sources/website-content/tech/README.md:14-28
-  as_of: '2026-07-09'
-  checked: '2026-11-20'
-  external: ok
-  say_en: The asrp.tech portfolio site has 11 content pages (projects, patents, team, partners, patrons and others).
-  say_ru: На сайте asrp.tech 11 содержательных страниц (проекты, патенты, команда и др.).
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
-- id: asrp-tech.site-18-projects
-  claim: The asrp.tech /projects page lists 18 projects (the brief expected 17).
-  status: proven
-  source: sources/website-content/tech/README.md:28
-  as_of: '2026-07-09'
-  checked: '2026-11-20'
-  external: ok
-  say_en: The portfolio page lists 18 projects.
-  say_ru: На странице портфолио 18 проектов.
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
 - id: asrp-tech.design-reference-owner-2026-11-20
   claim: 'Owner 2026-11-20: asrp.tech is the design reference; sub-projects try to follow a very similar design. No single
     brand file is ratified as canon (brand-system.md is titled Arcanum12th); which of the 17 decks is canonical is not decided.'
@@ -203,67 +54,85 @@ facts:
   supersedes: null
   origin: agent:whole-2026-11-20
 - id: asrp-tech.site-journal-called-peer-reviewed
-  claim: "The asrp.tech projects page (crawl 2026-07-09) lists \"ASRP.science - Peer-reviewed scientific journal and research platform\". The memory's standing rule is that the journal is self-published and peer review is not documented."
+  claim: The asrp.tech projects page (crawl 2026-07-09) lists "ASRP.science - Peer-reviewed scientific journal and research
+    platform". The memory's standing rule is that the journal is self-published and peer review is not documented.
   status: proven
   source: sources/website-content/tech/pages/projects/content.en.md:17
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Page correction: asrp.tech calls ASRP.science \"peer-reviewed\"; say \"self-published journal\"."
-  say_ru: "Правка страницы: asrp.tech называет ASRP.science «рецензируемым»; говорить «самоиздаваемый журнал»."
+  say_en: 'Page correction: asrp.tech calls ASRP.science "peer-reviewed"; say "self-published journal".'
+  say_ru: 'Правка страницы: asrp.tech называет ASRP.science «рецензируемым»; говорить «самоиздаваемый журнал».'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-tech.site-gfs-two-descriptions
-  claim: "The asrp.tech projects page describes the Global Foresight (Forecasting) System as \"Monitoring and optimization of energy flows for sustainable development\", while the patents page of the same site describes it as a system for \"prediction of social, geopolitical, and economic events based on dream analysis, group mnemonic synchronization, and AI algorithms\"."
+  claim: The asrp.tech projects page describes the Global Foresight (Forecasting) System as "Monitoring and optimization of
+    energy flows for sustainable development", while the patents page of the same site describes it as a system for "prediction
+    of social, geopolitical, and economic events based on dream analysis, group mnemonic synchronization, and AI algorithms".
   status: proven
   source: sources/website-content/tech/pages/projects/content.en.md:7
   also:
   - sources/website-content/tech/pages/patents/content.en.md:36
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting)."
-  say_ru: "Правка страницы: на сайте два несвязанных описания GFS (потоки энергии и прогноз по снам)."
+  say_en: 'Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).'
+  say_ru: 'Правка страницы: на сайте два несвязанных описания GFS (потоки энергии и прогноз по снам).'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-tech.site-collaborations-listed
-  claim: "The asrp.tech collaborations page lists as partners: a portable-EEG maker (for Arcanum12th course monitoring), the Tomsk centre \"Strategy\" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, OSNOVA GmbH, and two programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews of 2024 are the only narrative evidence for the first three in this corpus; no agreement text is in the site content."
+  claim: 'The asrp.tech collaborations page lists as partners: a portable-EEG maker (for Arcanum12th course monitoring), the
+    Tomsk centre "Strategy" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, OSNOVA GmbH, and two
+    programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews of 2024 are
+    the only narrative evidence for the first three in this corpus; no agreement text is in the site content.'
   status: stated
   source: sources/website-content/tech/pages/collaborations/content.en.md:13-46
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent."
-  say_ru: "Список партнёров на asrp.tech — заявление самого сайта; на странице кампании партнёра называть только при наличии документа или его согласия."
+  say_en: Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document
+    or the partner's consent.
+  say_ru: Список партнёров на asrp.tech — заявление самого сайта; на странице кампании партнёра называть только при наличии
+    документа или его согласия.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-tech.site-about-scope
-  claim: "The asrp.tech about page says ASRP \"unites alternative media, research institutes and educational institutions\" and lists focus areas including \"xenobiology\", \"cryptobiology, cryptophysics\", \"sciences of lost civilizations\" and \"esoteric knowledge through modern academic perspectives\". Its \"They talk about us\" carousel (about ten press titles and a \"View all mentions\" link) was deliberately not captured in the site content and lives in the press archive."
+  claim: The asrp.tech about page says ASRP "unites alternative media, research institutes and educational institutions" and
+    lists focus areas including "xenobiology", "cryptobiology, cryptophysics", "sciences of lost civilizations" and "esoteric
+    knowledge through modern academic perspectives". Its "They talk about us" carousel (about ten press titles and a "View
+    all mentions" link) was deliberately not captured in the site content and lives in the press archive.
   status: proven
   source: sources/website-content/tech/pages/about/content.en.md:5-13
   also:
   - sources/website-content/tech/pages/about/content.en.md:28-32
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens."
-  say_ru: "На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике."
+  say_en: ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines,
+    including esoteric knowledge read through an academic lens.
+  say_ru: На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое
+    знание в академической оптике.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-tech.site-events-2025-2026
-  claim: "Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin, 2025-09-11; an application to the Industry 4.0 Pitch Battle at AstanaHub in 2025 that \"did not pass the selection stage\"; GITEX AI Central Asia & Caucasus, Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs' camp in Moldova, 5-7 June 2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon."
+  claim: 'Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin, 2025-09-11; an application to
+    the Industry 4.0 Pitch Battle at AstanaHub in 2025 that "did not pass the selection stage"; GITEX AI Central Asia & Caucasus,
+    Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, 5-7 June 2026. The two
+    BlockJam interviews on ASRP.media come from the Berlin hackathon.'
   status: proven
   source: sources/website-content/tech/pages/events/content.en.md:7-35
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025 and publicly records that a 2025 pitch-battle application was not selected."
-  say_ru: "ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года и публично указывает, что заявка на питч-баттл 2025 года не прошла отбор."
+  say_en: ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025 and publicly records
+    that a 2025 pitch-battle application was not selected.
+  say_ru: ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года и публично указывает,
+    что заявка на питч-баттл 2025 года не прошла отбор.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-tech.about-podcast-embed-2026-11-21
@@ -281,219 +150,3 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
-- id: asrp-tech.accreditation-submit-blocked-no-mail
-  claim: The asrp.tech website README says submitting an accreditation is blocked by the API, because the API requires a confirmed
-    e-mail and cannot send mail yet; corporate pages, login, registration, profile, wallet history and the wizard up to the
-    draft work.
-  status: stated
-  source: ext/asrp.tech-website/README.md:69
-  also:
-  - ext/asrp.tech-website/README.md:68
-  as_of: '2026-12-06'
-  checked: '2026-12-12'
-  external: 'no'
-  say_en: On asrp.tech, accreditation requests cannot be submitted yet because the platform does not send confirmation e-mail.
-  say_ru: 'На asrp.tech пока нельзя отправить заявку на аккредитацию: платформа не отправляет письма подтверждения.'
-  note: Read at asrp.tech-website abfb959 (2026-12-06). Deep study 2026-12-12, owner group, verified.
-  supersedes: null
-  origin: agent:2026-12-12
-- id: asrp-tech.code-account-and-commerce-hub
-  claim: 'Product code shows asrp.tech is more than a portfolio site: the School, journal and media back ends sign users in through Tech OIDC
-    (RS256 tokens, via the asrp-tech-client package); the journal and media check author accreditation in Tech; the journal checks paid-access
-    entitlements in Tech; and the School takes no money itself: a signed (HMAC) Tech payment callback grants course access. Tech''s own repositories
-    were not part of a verified check.'
-  status: proven
-  source: ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:143
-  also:
-  - ext/asrp.science-api-nest/package.json:44
-  - ext/asrp.media-api-nest/package.json:50
-  - ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
-  - ext/arcanum12th-core/README.md:37
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: asrp.tech provides sign-in, author accreditation and payments for the school, the journal and the media.
-  say_ru: asrp.tech обеспечивает вход, аккредитацию авторов и платежи для школы, журнала и медиа.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-shared-tech-oidc-identity, cap-science-publication-accreditation-gate (verified by run-code-media-science-0201); cap-school-auth-oidc,
-    cap-school-payments-one-time, st-school-payments-school-side (verified by run-code-school-0201). Corrects pages/projects/asrp-tech.md 'not
-    a product with its own users' (page line, no earlier fact). Payment details are in owner/proposals.
-- id: asrp-tech.code-forwards-dreams-to-gfs
-  claim: The Tech API's dreams service forwards free dream text to the GFS /analyze service; in the School's current bot the forecast action is
-    switched off. Only text is sent.
-  status: proven
-  source: ext/asrp.tech-api-nest/src/modules/dreams/dreams.service.ts:263
-  also:
-  - ext/arcanum12th-telegram-bot-grammy/src/handlers/dreams.ts:16
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Dream text reaches GFS through the asrp.tech API, as plain text only.
-  say_ru: Текст сна попадает в GFS через API asrp.tech, только в виде текста.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-gfs-link (evidence added by the verifier); verified by run-code-school-0201
-- id: asrp-tech.code-repo-map
-  claim: 'Tech product code (read 2026-12-09): asrp.tech-core is an umbrella with four submodules (website, api-nest, infrastructure, staff panel); asrp.tech-api-nest
-    is the hub back end (NestJS, Prisma schema with 120 models and 86 migrations, plus Kysely), which also carries the legacy dream-journal domain used
-    by the School bot; asrp.tech-website is the corporate site, account, accreditation wizard and hosted login; asrp.tech-staff-website is the staff panel;
-    asrp-tech-client is a shared npm client for product APIs. asrp.tech-api is the archived legacy ''Recurrent Payment'' service (RabbitMQ), superseded
-    by asrp.tech-api-nest.'
-  status: proven
-  source: ext/asrp.tech-core/.gitmodules:5
-  also:
-  - ext/asrp.tech-core/.gitmodules:2
-  - ext/asrp.tech-core/.gitmodules:11
-  - ext/asrp.tech-api/README.md:1
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: asrp.tech is built as one hub API with a corporate website, a staff panel and a shared client package.
-  say_ru: asrp.tech построен как один API-хаб с корпоративным сайтом, панелью сотрудников и общим клиентским пакетом.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: 'repos group 2 (recounts by the verifier: 86 Prisma migrations, ~77k non-spec lines); verified by code-verify-art-tech-core (2026-12-11)'
-- id: asrp-tech.code-hub-for-products
-  claim: 'Product code shows asrp.tech is more than a portfolio site: it is the OIDC identity provider, author accreditation authority and commerce hub
-    of the ecosystem. The School, journal, media and ASRP.art back ends sign users in through Tech OIDC (PKCE S256, RS256 user tokens); the journal and
-    media check author accreditation in Tech; the journal checks paid-access entitlements in Tech; the School takes no money itself (a signed Tech payment
-    callback grants course access). Tech''s own API holds users, orders, payments, a revenue journal and a staff panel (362 spec files).'
-  status: proven
-  source: ext/asrp.tech-api-nest/src/modules/identity/oidc/tokens/access-token.service.ts:8
-  also:
-  - ext/asrp.art-api-nest/src/modules/auth/auth.service.ts:183
-  - ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:29
-  - ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
-  - ext/asrp.media-api-nest/package.json:50
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: asrp.tech provides sign-in, author accreditation and payments for the school, the journal, the media and ASRP.art.
-  say_ru: asrp.tech обеспечивает вход, аккредитацию авторов и платежи для школы, журнала, медиа и ASRP.art.
-  supersedes: asrp-tech.code-account-and-commerce-hub@2026-12-09
-  origin: agent:2026-12-11
-  note: 'st-tech-portfolio-site-only (contradicted, confirmed), cap-tech-oidc-idp, cap-tech-commerce-orders (confirmed). New version: adds Tech''s own repositories
-    and ASRP.art, now verified. Payment details are in owner/proposals; verified by code-verify-art-tech-core (2026-12-11)'
-- id: asrp-tech.code-oidc-identity-provider
-  claim: 'Tech''s identity provider is implemented: OIDC authorization code with PKCE S256 verification, RS256 user tokens with refresh and an SSO session,
-    Telegram login and a hosted login page on the website. The repository''s gap list names two defects: UserInfo omits e-mail, and the website session
-    uses HS256 with a shared secret.'
-  status: proven
-  source: ext/asrp.tech-api-nest/src/modules/identity/oidc/pkce.ts:12
-  also:
-  - ext/asrp.tech-api-nest/src/modules/identity/oidc/tokens/access-token.service.ts:8
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: One ASRP account signs in to the products through asrp.tech.
-  say_ru: Единая учётная запись ASRP входит в продукты через asrp.tech.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: 'cap-tech-oidc-idp (confirmed); st-tech-one-account (partly: SSO implemented for Art; production per product not decidable from code); verified
-    by code-verify-art-tech-core (2026-12-11)'
-- id: asrp-tech.code-no-email-delivery
-  claim: 'Tech sends no e-mail: MAIL_TRANSPORT is bound to UnconfiguredMailTransport, which refuses every send. Per the API''s own gap list, no e-mail can
-    be verified, so accreditation submission fails with email_not_verified and password reset sends nothing. A separate email-service repository (RabbitMQ,
-    Mailgun / ESputnik, no tests, last commit 2026-05) exists but is not wired in.'
-  status: proven
-  source: ext/asrp.tech-api-nest/src/modules/email-verification/mail-transport.ts:22
-  also:
-  - ext/asrp.tech-api-nest/docs/known-gaps.md:16
-  - ext/asrp.tech-api-nest/docs/known-gaps.md:17
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: asrp.tech cannot send e-mail yet, so author accreditation cannot be submitted.
-  say_ru: asrp.tech пока не отправляет письма, поэтому подать заявку на аккредитацию автора нельзя.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: cap-tech-email-delivery (stub, confirmed), st-tech-email (partly); live host not checked; verified by code-verify-art-tech-core (2026-12-11)
-- id: asrp-tech.code-accreditation
-  claim: Author and censor accreditation per (product, kind) is coded in the API, the website wizard, the staff panel and the asrp-tech-client package,
-    but submission is blocked by the e-mail gap. The audience map that lets a product's audience apply lists school, science and media only, so ASRP.art
-    applications go through the Tech website alone.
-  status: proven
-  source: ext/asrp.tech-api-nest/src/modules/accreditations/accreditation.service.ts:38
-  also:
-  - ext/asrp.tech-api-nest/docs/known-gaps.md:17
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: Author accreditation is built in asrp.tech but blocked until e-mail works.
-  say_ru: Аккредитация авторов в asrp.tech построена, но заблокирована, пока не работает почта.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: cap-tech-accreditation (partial, confirmed); verified by code-verify-art-tech-core (2026-12-11)
-- id: asrp-tech.code-staff-panel
-  claim: The Tech staff panel (asrp.tech-staff-website, on asrp-kit) builds 19 menu items (sales, refunds, promotions, accreditation, employments, users,
-    support, donate-page moderation and others); its README says two panels are not built. Keys decide visibility and the API re-checks.
-  status: proven
-  source: ext/asrp.tech-staff-website/README.md:9
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: asrp.tech has a working staff panel; two of its sections are not built.
-  say_ru: У asrp.tech есть рабочая панель сотрудников; два раздела не построены.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: 'cap-tech-staff-panel (partial, confirmed: nav.ts builds exactly 19 items); verified by code-verify-art-tech-core (2026-12-11)'
-- id: asrp-tech.code-site-projects-static
-  claim: In the asrp.tech-website code (read 2026-12-09) the projects index lists 19 projects (ids 1-19), pages/projects holds 20 folders and pages/researches
-    7; project and research pages are static text in 14 locale files, not backed by an API. The 2026-07-09 extraction counted 18 projects; the code now
-    lists 19.
-  status: proven
-  source: ext/asrp.tech-website/prod/pages/projects/index.vue:379
-  also:
-  - sources/website-content/tech/README.md:28
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: The asrp.tech projects page now lists 19 projects; the pages are the site's own description.
-  say_ru: На странице проектов asrp.tech теперь 19 проектов; страницы — самоописание сайта.
-  supersedes: asrp-tech.site-18-projects@2026-07-09
-  origin: agent:2026-12-11
-  note: cap-tech-corporate-site (confirmed), st-tech-18-projects-site (partly, corrected counts). New version of the project count; '11 of 12 planned pages'
-    is not decidable from code; verified by code-verify-art-tech-core (2026-12-11)
-- id: asrp-tech.code-donate-pages
-  claim: 'Donate pages of accredited authors are built in Tech (API module, website page, staff moderation). The older asrp.donate-website- repository is
-    a stub: one Nuxt page with a donation modal over hard-coded data and no backend; the asrp.author-profile-website app (Apollo clients, last commit 2025-09)
-    is likewise superseded by the Tech profile.'
-  status: proven
-  source: ext/asrp.tech-website/prod/pages/donate/[name]/index.vue:1
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: Author donation pages live on asrp.tech; the older standalone donation site is a stub.
-  say_ru: Страницы пожертвований авторам работают на asrp.tech; старый отдельный сайт пожертвований — заглушка.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: 'cap-tech-donate-pages (confirmed), cap-core-legacy-small-sites (stub, confirmed). The donate site''s data file is a personal-data path: owner/proposals;
-    verified by code-verify-art-tech-core (2026-12-11)'
-- id: asrp-tech.code-profile-placeholders
-  claim: The website's profile achievements page shows progress values fixed in the page, and the profile dreams page has empty sections and no sign-in
-    guard (the website's own gap list).
-  status: proven
-  source: ext/asrp.tech-website/docs/known-gaps.md:24
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: The achievements and dreams sections of the asrp.tech profile are placeholders.
-  say_ru: Разделы достижений и снов в профиле asrp.tech — заглушки.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: cap-tech-profile-achievements (stub, confirmed); verified by code-verify-art-tech-core (2026-12-11)
-- id: asrp-tech.code-maturity
-  claim: 'Tech maturity from the repositories (not executed): test files api-nest 362, staff website about 133, website 59, asrp-tech-client 3; the infrastructure
-    compose file declares 11 services; GitHub Actions workflows exist but per the website''s gap list the latest runs did not start (account billing limit)
-    and images are built by hand. Tech repositories were pushed 2026-12-04..09.'
-  status: stated
-  source: ext/asrp.tech-website/docs/known-gaps.md:39
-  as_of: '2026-12-09'
-  checked: '2026-12-11'
-  external: 'no'
-  say_en: asrp.tech has a large test suite, but its automatic builds do not run.
-  say_ru: У asrp.tech большой набор тестов, но автоматические сборки не запускаются.
-  supersedes: null
-  origin: agent:2026-12-11
-  note: maturity block, cap-tech-infrastructure (confirmed); counts by the writer and verifier; verified by code-verify-art-tech-core (2026-12-11)

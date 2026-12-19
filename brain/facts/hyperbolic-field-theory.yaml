@@ -1,4 +1,5 @@
 entity: hyperbolic-field-theory
+visibility: public
 facts:
 - id: hyperbolic-field-theory.definition
   claim: 'Hyperbolic field (H-field): a non-ionising field whose action ASRP''s small experiments study (plasma, yeast, plants);

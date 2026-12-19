@@ -1,62 +1,82 @@
 entity: asrp-media-interview-2023-raduga
+visibility: public
 facts:
 - id: asrp-media-interview-2023-raduga.what
-  claim: "Short Q&A interview (6 questions) with phase-state researcher Michael Raduga, publication_date 2023-03-10, topic tag \"Technology and AI\"; byline: author Marina Kutsina, translation and editing Mikhail Kapustin. The English text renders the Russian abbreviation for lucid dreams (OS) as \"operating system\" / \"OS\" in several questions (machine-translation artefact)."
+  claim: 'Short Q&A interview (6 questions) with phase-state researcher Michael Raduga, publication_date 2023-03-10, topic
+    tag "Technology and AI"; byline: author Marina Kutsina, translation and editing Mikhail Kapustin. The English text renders
+    the Russian abbreviation for lucid dreams (OS) as "operating system" / "OS" in several questions (machine-translation
+    artefact).'
   status: proven
   source: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:20-52
-  as_of: "2023-03-10"
+  as_of: '2023-03-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP.media published a short interview with Michael Raduga in March 2023."
-  say_ru: "ASRP.media опубликовало короткое интервью с Михаилом Радугой в марте 2023 года."
+  say_en: ASRP.media published a short interview with Michael Raduga in March 2023.
+  say_ru: ASRP.media опубликовало короткое интервью с Михаилом Радугой в марте 2023 года.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-interview-2023-raduga.prevalence-88
-  claim: "Raduga says publications in his field almost doubled year on year and that lucid dreams and related dissociative phenomena (sleep paralysis, false awakenings, out-of-body experiences) are extremely common, \"up to 88% have encountered them at least once\"."
+  claim: Raduga says publications in his field almost doubled year on year and that lucid dreams and related dissociative
+    phenomena (sleep paralysis, false awakenings, out-of-body experiences) are extremely common, "up to 88% have encountered
+    them at least once".
   status: stated
   source: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:16
-  as_of: "2023-03-10"
+  as_of: '2023-03-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Raduga, in an ASRP.media interview, says up to 88% of people have met lucid dreams or related states at least once (his figure, source not given in the interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement."
-  say_ru: "Радуга в интервью ASRP.media: до 88% людей хотя бы раз сталкивались с осознанными снами или близкими состояниями (его цифра, источник в интервью не назван). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта."
+  say_en: Raduga, in an ASRP.media interview, says up to 88% of people have met lucid dreams or related states at least once
+    (his figure, source not given in the interview). Reuse of the interviewee's words on a campaign page needs the interviewee's
+    permission; cite as an ASRP.media interview, never as an endorsement.
+  say_ru: 'Радуга в интервью ASRP.media: до 88% людей хотя бы раз сталкивались с осознанными снами или близкими состояниями
+    (его цифра, источник в интервью не назван). Цитировать на странице кампании только с разрешения собеседника; это интервью
+    ASRP.media, а не поддержка проекта.'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-interview-2023-raduga.niche-until-device
-  claim: "Asked about the future market, Raduga says: until there is a \"magical\" device that lets anyone easily enter a lucid dream, it will always be a niche topic with a relatively small market."
+  claim: 'Asked about the future market, Raduga says: until there is a "magical" device that lets anyone easily enter a lucid
+    dream, it will always be a niche topic with a relatively small market.'
   status: stated
   source: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:40
-  as_of: "2023-03-10"
+  as_of: '2023-03-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Raduga told ASRP.media that lucid dreaming stays a niche market until an easy induction device exists. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement."
-  say_ru: "Радуга сказал ASRP.media, что осознанные сны останутся нишевым рынком, пока нет простого устройства для входа. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта."
+  say_en: Raduga told ASRP.media that lucid dreaming stays a niche market until an easy induction device exists. Reuse of
+    the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never
+    as an endorsement.
+  say_ru: Радуга сказал ASRP.media, что осознанные сны останутся нишевым рынком, пока нет простого устройства для входа. Цитировать
+    на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-interview-2023-raduga.alternative-reality-quote
-  claim: "Raduga describes the dream world as \"a full-fledged alternative reality, where, unlike virtual reality, there are all sensations\" and names as the most fantastic technology communication between people in lucid dreams and access \"through a button\"."
+  claim: Raduga describes the dream world as "a full-fledged alternative reality, where, unlike virtual reality, there are
+    all sensations" and names as the most fantastic technology communication between people in lucid dreams and access "through
+    a button".
   status: stated
   source: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:24
-  as_of: "2023-03-10"
+  as_of: '2023-03-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Raduga calls lucid dreaming a full alternative reality with all sensations, unlike VR (his words in an ASRP.media interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement."
-  say_ru: "Радуга называет осознанный сон полноценной альтернативной реальностью со всеми ощущениями, в отличие от VR. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта."
+  say_en: Raduga calls lucid dreaming a full alternative reality with all sensations, unlike VR (his words in an ASRP.media
+    interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media
+    interview, never as an endorsement.
+  say_ru: Радуга называет осознанный сон полноценной альтернативной реальностью со всеми ощущениями, в отличие от VR. Цитировать
+    на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-interview-2023-raduga.researcher-count-question
-  claim: "The interviewer's question asserts that there are \"no more than 20\" serious lucid-dream researchers in the world and in Russia; Raduga does not confirm the number and answers that uniting for its own sake makes no sense."
+  claim: The interviewer's question asserts that there are "no more than 20" serious lucid-dream researchers in the world
+    and in Russia; Raduga does not confirm the number and answers that uniting for its own sake makes no sense.
   status: stated
   source: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:28-32
-  as_of: "2023-03-10"
+  as_of: '2023-03-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "The \"no more than 20 researchers\" figure is the interviewer's premise, not a confirmed number."
-  say_ru: "«Не более 20 исследователей» — посылка вопроса, а не подтверждённая цифра."
+  say_en: The "no more than 20 researchers" figure is the interviewer's premise, not a confirmed number.
+  say_ru: «Не более 20 исследователей» — посылка вопроса, а не подтверждённая цифра.
   supersedes: null
   origin: agent:2026-11-20

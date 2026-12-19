@@ -9,19 +9,11 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP Ecosystem map (self-portrait repository)** — The data flow from school and bot into forecasts is a design, not a documented working pipeline. ⚠️ `asrp-ecosystem-map.designed-data-flow`
 - **ASRP Ecosystem map (self-portrait repository)** — Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built. ⚠️ `asrp-ecosystem-map.inspira-in-daat-stack`
 - **ASRP Ecosystem map (self-portrait repository)** — GMS is the umbrella concept that ties five projects together on paper. ⚠️ `asrp-ecosystem-map.gms-meta-cluster`
-- **ASRP Universal Operating System (UOS)** — UOS is a research and specification program, not a working operating system. `universal-operating-system.phase0-status`
-- **ASRP Universal Operating System (UOS)** — UOS has proposed requirements and an interface contract draft but no kernel. `universal-operating-system.state-table`
-- **ASRP Universal Operating System (UOS)** — Phase 0 is only partly complete; no implementation has started. `universal-operating-system.phase0-verdict`
-- **ASRP Universal Operating System (UOS)** — UOS does not rest on UAP or time-travel claims. `universal-operating-system.evidence-boundary`
-- **ASRP Universal Operating System (UOS)** — UOS would read, not edit, the other three ecosystem systems. `universal-operating-system.ecosystem-boundary`
-- **ASRP Universal Operating System (UOS)** — UOS is an internal research repository; it is not part of the public ecosystem story. `universal-operating-system.absent-from-self-portrait`
 
 ## commerce
 
-- **Body Food System** — Body Food System was copyright-registered in the US in 2018 (TXu002116250) by an individual author. ⚠️ `body-food-system.us-copyright-2018-09-08`
 - **Body Food System** — Body Food System dates from 2018 and was publicly described in 2021. ⚠️ `body-food-system.first-appearance`
 - **Body Food System** — Body Food System is an ASRP nutrition concept from 2018, separate from GFS. ⚠️ `body-food-system.origin-answers-open-question`
-- **Body Food System** — A public US copyright-office record number is referenced for Body Food (30445851); no Kazakh application is documented for it. ⚠️ `body-food-system.public-record-30445851`
 - **Kapusta.money** — Kapusta is a points balance in a 2021 database column, earned by posting dreams. `kapusta-money.c11-balance`
 - **Kapusta.money** — No wallet, token or QRL settlement code for Kapusta/GMS exists in the organisation. ⚠️ `kapusta-money.c14-narrow`
 - **Kapusta.money** — Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. ⚠️ `kapusta-money.definition`
@@ -30,7 +22,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — Denis Banchenko is the founder and CEO of ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
-- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP LLC has three listed members: Banchenko (CEO), Kapustin (CTO), Ovseannicova (CBE). ⚠️ `asrp.founders-three-members`
 - **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The asrp.tech projects page lists 18 projects. `portfolio.site-lists-18-projects`
 - **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The site lists 13 products or platforms first and then five research studies. `portfolio.site-order-products-then-studies`
 - **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The site marks seven programmes 'Active' and two 'Development'. ⚠️ `portfolio.site-status-labels-nine`
@@ -61,7 +52,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — The 2024 paper is open access under a Creative Commons Attribution licence. ⚠️ `pub-dream-synchronisation.licence-cc-by`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams. ⚠️ `pub-dream-synchronisation.emotion-reporting-fell`
 - **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF. ⚠️ `pub-dream-synchronisation.venue-status-2026-11-20`
-- **Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)** — Quote only the pilot's counts; the paper's literature review misdescribes some sources. ⚠️ `pub-dream-synchronisation.literature-check-3-sources`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — DOI 10.55186/2413046X_2023_8_8_414. `pub-banchenko-market.doi`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — Banchenko-Market was published in the Moscow Economic Journal in August 2023. ⚠️ `pub-banchenko-market.published-2023-08`
 - **Banchenko-Market — Funding for Fundamental Science via Blockchain** — Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category K3) and in the Russian citation index. ⚠️ `pub-banchenko-market.venue-status-2026-11-20`
@@ -101,8 +91,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS 'pass' count has no consistent meaning; do not cite a pass number. ⚠️ `global-forecasting-system.s-gfs-5`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — Purchasability of GFS subscriptions is unverified and the second /analyze entry is probably dead. ⚠️ `global-forecasting-system.s-gfs-6`
 - **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — As of 11 Aug 2026 the GFS API exposed 24 paths and no route to launch an analysis. ⚠️ `global-forecasting-system.openapi-2026-08-11`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — The GFS study now checks its claims against 86 outside sources; most citation problems are in ASRP's own papers. ⚠️ `global-forecasting-system.references-base-2026-11-20`
-- **GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ** — ASRP's forecasting papers do not engage the forecast-scoring literature or the failed replications of precognition. ⚠️ `global-forecasting-system.papers-cite-no-scoring`
 - **Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015** — External reference: Garfinkel et al. 2015, Biol. Psychol. 104:65. ⚠️ `ref-garfinkel-2015-interoception.record`
 - **Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015** — What a person feels and how accurately they sense their own body are measured separately, following Garfinkel et al. (2015). ⚠️ `ref-garfinkel-2015-interoception.asrp-use`
 - **Grivtsova stress diagnostics & management** — Journal DOI 10.58372/2835-6276.1206. ⚠️ `pub-grivtsova-stress.doi`
@@ -128,26 +116,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The Inspira-X validation article is dated 13 Sept 2025 in its header; the journal record was created on 11 April 2026. ⚠️ `pub-inspira-x-validation.journal-record-2026-04-11`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The pilot ran 4 weeks with 6-7 short sessions a week in three breathing modes, with measurements before and after. ⚠️ `pub-inspira-x-validation.training-protocol`
 - **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments. ⚠️ `pub-inspira-x-validation.no-device-signal-in-article`
-- **Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…** — The 'Inspira_X' PDFs in the documentation repository are copies of the pilot article, not a product presentation. ⚠️ `pub-inspira-x-validation.pdf-copies`
 - **Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010** — External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1. ⚠️ `ref-jain-mills-2010-biofield.record`
 - **Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004** — External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014. ⚠️ `ref-jorgensen-tyers-2004-growth-division.record`
 - **Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004** — That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question. ⚠️ `ref-jorgensen-tyers-2004-growth-division.asrp-use`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The Axionetic national application is KZ 2025/0592.1 (filed June 2025). `axionetic-patent.number-and-filing`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — Axionetic passed formal examination in September 2025; later stages are unconfirmed. ⚠️ `axionetic-patent.stage`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The inventors are three individuals and correspondence with the patent office is signed by them; the formal applicant of record is not confirmed here. ⚠️ `axionetic-patent.applicants`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The international (PCT) application for Axionetic is deemed withdrawn since May 2026. `axionetic-patent.pct-withdrawn`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — A first Axionetic application (2024/0998.1) was withdrawn in March 2025. ⚠️ `axionetic-patent.predecessor-2024-0998-1`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — Application KZ 2025/0592.1 was filed on 2025-06-20 and passed formal examination on 2025-09-17; its current status is not confirmed (not in the 2026-07-14 cabinet snapshot). It is an application, not a granted patent. ⚠️ `axionetic-patent.c1-national`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The PCT application PCT/KZ2026/000010 has been withdrawn since 2026-05-12; do not describe it as active. `axionetic-patent.c1-pct`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — 412362 is an incoming number of the filing, not a PCT application number. ⚠️ `axionetic-patent.c1-pct-412362`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The first Kazakhstan application for the ASRP.art system was filed on 18 November 2024 (no. 2024/0998.1). `axionetic-patent.first-application-filed-2024-11-18`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The first ASRP.art application was withdrawn on 14 March 2025 because the formal-examination request went unanswered. `axionetic-patent.first-application-withdrawn-2025-03-14`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The national application for the ASRP.art system was filed on 20 June 2025 (no. 2025/0592.1); it is an application, not a granted patent. `axionetic-patent.national-application-filed-2025-06-20`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The formal examination of the ASRP.art national application was passed on 17 September 2025. `axionetic-patent.formal-exam-positive-2025-09-17`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — A request for expedited examination of the ASRP.art application was refused on 24 September 2025. `axionetic-patent.expedited-exam-refused-2025-09-24`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — On 16 July 2025 the patent office rejected 'ASRP.art' as a trade name in the application title. `axionetic-patent.trade-name-refused-2025-07-16`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — An international (PCT) application for the ASRP.art system was filed on 7 March 2026 (PCT/KZ2026/000010). `axionetic-patent.pct-filed-2026-03-07`
-- **KZ 2025/0592.1 (+ PCT/KZ2026/000010, deemed withdrawn) — Axionetic Sensing Reactions…** — The international application PCT/KZ2026/000010 is considered withdrawn since 12 May 2026 for non-payment of fees. `axionetic-patent.pct-withdrawn-2026-05-12`
 - **Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010** — External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591. ⚠️ `ref-kaptchuk-2010-open-label-placebo.record`
 - **Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010** — In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk et al., 2010). ⚠️ `ref-kaptchuk-2010-open-label-placebo.finding`
 - **Kokarev & Pavlov, "Geometry and Physics of Two-Dimensional Algebras" (Геометрия и физика двумерных алгебр), NII GSGF / RNOC Logos, 2022-2024, 1038 pp.** — The geometry is real mathematics; that it describes a physical field is a hypothesis, and the book contains no experiment that shows it. ⚠️ `ref-kokarev-pavlov-2024-two-dim-algebras.math-vs-physics`
@@ -177,7 +148,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks. ⚠️ `pub-lucid-dreaming-induction.routine-components`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — The 2023 paper is open access under a Creative Commons Attribution licence. ⚠️ `pub-lucid-dreaming-induction.licence-cc-by`
 - **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed in PubMed or DOAJ. ⚠️ `pub-lucid-dreaming-induction.venue-status-2026-11-20`
-- **Research on methods of inducing lucid dreaming (Banchenko Algorithm)** — A 2026 check of the induction paper's references found that several of its biological claims are not supported by the sources it cites; do not quote those claims. ⚠️ `pub-lucid-dreaming-induction.literature-check-15-sources`
 - **Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998** — External reference: Rosa et al. 1998, JAMA 279:1005. ⚠️ `ref-rosa-1998-therapeutic-touch.record`
 - **Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998** — In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44 % of 280 trials, no better than chance (Rosa et al., JAMA 1998). ⚠️ `ref-rosa-1998-therapeutic-touch.finding`
 - **Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016** — External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002. ⚠️ `ref-saunders-2016-incidence.record`
@@ -202,7 +172,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## consciousness
 
 - **ASRP.art** — The ASRP.art repo itself marks neurodata valuation as unsupported and state transfer as not claimed. `asrp-art.c17-claims-status`
-- **ASRP.art** — The painting 'Bearer of Souls' (ASRP.art) is copyright-registered (VAu001586295), registration date 4 January 2026. `asrp-art.copyright-vau-2026-01-04`
 - **ASRP.art** — ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). ⚠️ `asrp-art.printed-mention-2024`
 - **ASRP.art** — The Kaplan 2024 reference is a podcast episode, not a journal article. `asrp-art.kaplan-2024-not-a-paper`
 - **ASRP.art** — The platform hypothesis is unvalidated; there is no empirical data, ethics approval, preregistration or replication yet. `asrp-art.s-axa-1`
@@ -239,21 +208,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **DAAT Crystal** — The crystals are grown while the emitter plays a 75-minute audio programme; its settings are not yet fixed in the protocol. ⚠️ `daat-crystal.emitter-programme`
 - **DAAT Crystal** — In ASRP's naming scheme DAAT is the point where channels 15 and 17 cross; this is a naming scheme, not a physical parameter. ⚠️ `daat-crystal.tree-position-15-17`
 - **DAAT Crystal** — In the study a crystal may be worn only inside a sealed, tested capsule. ⚠️ `daat-crystal.wearable-class-b`
-- **DAAT Crystal** — We describe our model as a hypothesis that is calculated, not measured; the disc is a display object with no promised effect. ⚠️ `daat-crystal.hypothesis-wording-2026-11-20`
-- **DAAT Crystal** — The crystal campaign film uses real footage of the discs; the voice is synthetic and disclosed. ⚠️ `daat-crystal.films-registered`
-- **Global Forecasting System presentation (Techstars Founder Catalyst 2026 application deck)** — A 2026 deck presents the Global Forecasting System as an attempt to test whether dream reports add anything to event forecasting. ⚠️ `gfs-founder-catalyst-deck-2026.what-it-is`
-- **Global Forecasting System presentation (Techstars Founder Catalyst 2026 application deck)** — ASRP has published 13 dated forecasts since 2021 and grades two of them as realised, four as partial, four as open and three as not confirmed; it claims no accuracy rate. ⚠️ `gfs-founder-catalyst-deck-2026.thirteen-forecasts-status-table`
-- **Global Forecasting System presentation (Techstars Founder Catalyst 2026 application deck)** — ASRP states that it claims no forecast accuracy, and that in its system 'verified' means 'matched against published evidence', not 'came true'. ⚠️ `gfs-founder-catalyst-deck-2026.no-accuracy-claimed`
-- **Global Forecasting System presentation (Techstars Founder Catalyst 2026 application deck)** — The planned test compares the same forecasting pipeline with and without dream input, with every forecast logged before the outcome is known. ⚠️ `gfs-founder-catalyst-deck-2026.test-design-with-and-without`
-- **Global Forecasting System presentation (Techstars Founder Catalyst 2026 application deck)** — The 2026 design rewards accurate contributors with a reputation score only: no token and no payout. ⚠️ `gfs-founder-catalyst-deck-2026.no-token-no-payout`
-- **Global Forecasting System presentation (Techstars Founder Catalyst 2026 application deck)** — The forecasting software was built between September 2025 and March 2026; its code is private. ⚠️ `gfs-founder-catalyst-deck-2026.engineering-timeline-as-stated`
 - **Global Mental System (GMS)** — GMS is a paper design with no code, data or patent number. `gms.s-gms-1`
 - **Global Mental System (GMS)** — The whitepaper figures 4-5 describe rights transfer on sale only, initiated by ASRP.exchange from the creator or owner. `gms.s-gms-2`
 - **Global Mental System (GMS)** — The statement that one patent holder covers GMS and GFS is unsupported; no GMS patent number exists. ⚠️ `gms.s-gms-3`
 - **Global Mental System (GMS)** — Kapusta as rating substrate and Rebis as partner come from the ecosystem map, not from a primary document. ⚠️ `gms.s-gms-4`
 - **Global Mental System (GMS)** — GMS status 'Active' is from a product page; repo metadata says Preliminary. ⚠️ `gms.s-gms-5`
 - **Global Mental System (GMS)** — GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. ⚠️ `gms.definition`
-- **Global Mental System (GMS)** — GMS has written specifications and no code. ⚠️ `gms.core-repo-specs-2026-08-12`
 - **Global Mental System (GMS)** — In the current design GMS is a registry of authorship and usage rights for things made in the ASRP ecosystem; it is a design, not a running system. ⚠️ `gms.redefined-rights-registrar`
 - **Mental Object** — Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented. ⚠️ `mental-object.definition`
 - **Mental Object** — The Mental Object idea is first met in a December 2024 interview about ASRP.art. ⚠️ `mental-object.first-appearance`
@@ -315,50 +275,25 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21** — In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia. ⚠️ `press-2022-12-21-mospravda-insomnia.what`
 - **Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21** — A 2022 pharmacy-chain study quoted by the newspaper: sleeping-pill sales up 43% in November against summer (third-party figure). ⚠️ `press-2022-12-21-mospravda-insomnia.sber-figures`
 - **Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21** — General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic problems) is safe to repeat as general advice, not treatment. ⚠️ `press-2022-12-21-mospravda-insomnia.daylight-advice`
-- **Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)** — The Channel19 chocolate study is a single-person protocol still at baseline; the intervention has not started and there are no results. ⚠️ `channel19-chocolate-study.design-and-phase`
-- **Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)** — The study keeps measured evidence apart from ASRP model terms. `channel19-chocolate-study.three-claim-kinds`
-- **Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)** — The Channel 19 chocolate protocol has not started its intervention; there is no result. ⚠️ `channel19-chocolate-study.not-started-blockers`
-- **Channel19 Chocolate Neurocognitive Research (N-of-1 protocol)** — The chocolate offered on crowdfunding is sold as food only, with no Channel 19 or effect claim. ⚠️ `channel19-chocolate-study.campaign-keeps-channel19-off`
-- **Crowdfunding campaign "Same Night" (public release of the dream-journal bot with opt-in dream-twin matching; draft)** — We plan to release our 2023 dream-journal bot publicly, with matching off by default. ⚠️ `campaign-dream-twins-bot.stage-2026-11-20`
-- **Crowdfunding campaign "Same Night" (public release of the dream-journal bot with opt-in dream-twin matching; draft)** — A dream journal that can, if you switch it on, look for someone who dreamed something similar the same night. ⚠️ `campaign-dream-twins-bot.safe-claims`
-- **Crowdfunding campaign "The Shared Week" (controlled repeat of the 2023 dream-synchronisation pilot; draft)** — We plan a controlled public repeat of our 2023 dream pilot; it needs ethics review first. ⚠️ `campaign-dream-shared-week.stage-2026-11-20`
-- **Crowdfunding campaign "The Shared Week" (controlled repeat of the 2023 dream-synchronisation pilot; draft)** — In 2023 our dreams changed and we cannot tell you why; this repeat has a control arm. ⚠️ `campaign-dream-shared-week.safe-claims`
-- **Crowdfunding campaign "Thirty Mornings" (printed 30-morning dream journal; draft)** — A dream-journal campaign is in preparation; nothing is launched. ⚠️ `campaign-lucid-dreams.stage-2026-11-20`
-- **Crowdfunding campaign "Thirty Mornings" (printed 30-morning dream journal; draft)** — Our pilot did not find more lucid dreams; it found more written-down dreams. This journal is a practice, not a promise. ⚠️ `campaign-lucid-dreams.safe-claims`
-- **GFS "Sealed Log" crowdfunding campaign (draft)** — ASRP's own campaign draft says no accuracy figure exists for GFS. ⚠️ `gfs-sealed-log-campaign.no-accuracy-shown`
 - **Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16** — In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports. ⚠️ `press-2023-06-16-tproger-ai-lucid-dreams.what`
 - **Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16** — The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language model, built as TypeScript microservices. ⚠️ `press-2023-06-16-tproger-ai-lucid-dreams.architecture`
 - **Kutsina, "Keys to the Subconscious. What are Lucid Dreams and What Are They For?", AiF Samara, 2021-11-17** — In November 2021 AiF Samara published an article on lucid dreams with Denis Banchenko and two independent sleep specialists. ⚠️ `press-2021-11-17-aif-keys-to-subconscious.what`
 - **Kutsina, "Keys to the Subconscious. What are Lucid Dreams and What Are They For?", AiF Samara, 2021-11-17** — An independent psychotherapist and sleep specialist quoted beside ASRP in 2021 warned that deliberate lucid dreaming is not fully studied and may be unsuitable for people with unstable mental health. ⚠️ `press-2021-11-17-aif-keys-to-subconscious.polyakov-caution`
 - **Kutsina, "Keys to the Subconscious. What are Lucid Dreams and What Are They For?", AiF Samara, 2021-11-17** — The article retells the Dalí spoon-and-basin nap anecdote as an example of dreams feeding art. ⚠️ `press-2021-11-17-aif-keys-to-subconscious.dali-pushkin`
 - **Kutsina, Blokhina, Banchenko, "The future belongs to dreams", AiF Samara, 2022-02-22** — AiF Samara ran an article on lucid-dream research in February 2022, co-bylined by Denis Banchenko. ⚠️ `press-2022-02-22-future-belongs-to-dreams.what`
-- **Sealed Log (sealed, pre-scored forecast test)** — The Sealed Log is a proposed test design; no forecast has been sealed under it. ⚠️ `sealed-log.definition`
-- **Sealed Log (sealed, pre-scored forecast test)** — Not a single forecast has yet been sealed and scored under a rule announced in advance. ⚠️ `sealed-log.nothing-sealed-yet`
-- **Sealed Log (sealed, pre-scored forecast test)** — Dream-ESP studies test guessing of hidden pictures, not forecasting of news; they do not support GFS. ⚠️ `sealed-log.dream-esp-context`
 
 ## education
 
-- **AI agents: from theory to living systems (course repo ai-agents-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `ai-agents.repo-card-2026-11-20`
-- **AI agents: from theory to living systems (course repo ai-agents-course, draft)** — The course covers designing AI agents: reasoning/action loops. ⚠️ `ai-agents.teaches`
 - **Arcanum12th.education** — The platform catalogue has 14 courses. `arcanum12th-education.catalogue-14-courses`
 - **Arcanum12th.education** — Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction. ⚠️ `arcanum12th-education.lessons-zero-8-of-14`
-- **Arcanum12th.education** — Say what the media archive actually holds (about 29 article folders in the memory mirror), not the landing counters. ⚠️ `arcanum12th-education.media-block-counters-unverified`
-- **Arcanum12th.education** — Course repositories are drafts; say 'in preparation', not 'launched'. ⚠️ `arcanum12th-education.courses-13-draft`
-- **Arcanum12th.education** — Do not cite exact 2020-2021 publication dates; they are platform metadata of uncertain origin. ⚠️ `arcanum12th-education.era-2020-dated-articles`
-- **Arcanum12th.education** — The early school (2020-21 content) was framed as an esoteric school; today's catalogue is broader (AI agents, embedded systems, geometry). ⚠️ `arcanum12th-education.school-of-magic-framing`
 - **Arcanum12th.education** — The school landing promotes ASRP.media. `arcanum12th-education.landing-cross-promotes-media`
 - **Arcanum12th.education** — The school's public article archive holds 68 articles. ⚠️ `arcanum12th-education.hub-article-counts-disagree`
 - **Arcanum12th.education** — The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. ⚠️ `arcanum12th-education.hub-layers`
 - **Arcanum12th.education** — The school site lists a 33-lesson lucid-dreaming course and a 25-lesson tarot course. ⚠️ `arcanum12th-education.site-course-cards-dream-tarot-artifacts`
 - **Arcanum12th.education** — The school describes itself as presenting practices once considered mystical in the light of scientific data. ⚠️ `arcanum12th-education.about-page-self-description`
-- **Arcanum12th.education** — The school has 15 course repositories with 223 draft lessons; none is published from them yet. ⚠️ `arcanum12th-education.course-repos-lessons-2026-11-21`
 - **Arcanum12th.education** — On the live platform two courses (lucid dreams, tarot) carry most of the lessons. ⚠️ `arcanum12th-education.catalogue-lessons-62-of-14`
-- **Arcanum12th.education** — Internal history of the course repositories. ⚠️ `arcanum12th-education.asrp-courses-predecessor-hub`
-- **Arcanum12th_BOT** — The Arcanum12th bot code was last updated on 7 Nov 2026; deployment and user numbers are not confirmed. ⚠️ `arcanum12th-bot.last-commit-2026-11-07`
 - **Arcanum12th_BOT** — The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). ⚠️ `arcanum12th-bot.origin-2023-media`
 - **Arcanum12th_BOT** — ASRP media articles on the dream research lead readers to the Arcanum12th bot. `arcanum12th-bot.media-chain`
-- **Arcanum12th_BOT** — The dream-journal bot has been developed since 2023. ⚠️ `arcanum12th-bot.dev-started-2023-owner`
-- **Arcanum12th_BOT** — The 2023 bot asked ten self-rating questions about each dream (lucidity, vividness, detail). ⚠️ `arcanum12th-bot.dream-details-survey-2023`
 - **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — The Artifacts course has four published fragments on the school site, from 2020 to 2025. ⚠️ `artifacts.hub-lessons`
 - **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. ⚠️ `artifacts.artifact-definition-2020`
 - **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. ⚠️ `artifacts.course-shape`
@@ -369,7 +304,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel. ⚠️ `artifacts.tarot-as-tuning-glyphs`
 - **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. ⚠️ `artifacts.seven-base-courses`
 - **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `artifacts.repo-card-2026-11-20`
-- **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — The course covers designing artifacts as cultural-technical objects: materials. ⚠️ `artifacts.teaches`
 - **Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)** — The 2026 Artifacts course treats artifacts as designed cultural objects and claims no field or healing effect. ⚠️ `artifacts.repo-2026-reverses-2020-framing`
 - **Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23)** — The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020. ⚠️ `sixth-channel-tarot-spread-article-2020.what-it-is`
 - **Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23)** — In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed; the 15th is for bonds already formed. ⚠️ `sixth-channel-tarot-spread-article-2020.spread-purpose`
@@ -383,14 +317,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)** — In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state. ⚠️ `school-essays-magic-worldview-2020-2023.totem-2021`
 - **Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)** — In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the reader does the work. ⚠️ `school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact`
 - **Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)** — The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself. ⚠️ `school-essays-magic-worldview-2020-2023.memoir-pieces`
-- **Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `body-building.repo-card-2026-11-20`
-- **Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')** — The course covers technique of basic movements. ⚠️ `body-building.teaches`
-- **Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')** — The body-building course gives standard beginner programming (full body two to three times a week) with cited sports-science sources. ⚠️ `body-building.training-claims`
-- **Breathing practices (course repo breathing-practices-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `breathing-practices.repo-card-2026-11-20`
-- **Breathing practices (course repo breathing-practices-course, draft)** — The course covers physiology of breathing. ⚠️ `breathing-practices.teaches`
-- **Breathing practices (course repo breathing-practices-course, draft)** — The breathing course teaches slow breathing near six breaths a minute as a self-observation practice, not a treatment. ⚠️ `breathing-practices.physiology-numbers`
-- **Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `communication-protocols.repo-card-2026-11-20`
-- **Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)** — The course covers reliable data exchange from UART/CAN/I2C/SPI and field buses to MQTT/CoAP/DDS. ⚠️ `communication-protocols.teaches`
 - **Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…** — The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles. ⚠️ `art-of-dreaming-first-gates-2020.course-shape`
 - **Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…** — Six lecture fragments of the 2020 dreaming course are published on the school site. ⚠️ `art-of-dreaming-first-gates-2020.fragments-on-hub`
 - **Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…** — In 2020 the school's founder taught that sleeping minds may form one network; ASRP's dream studies test whether any trace of that can be measured. ⚠️ `art-of-dreaming-first-gates-2020.dreams-lecture-network-claim`
@@ -403,30 +329,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…** — A 2020 dreaming lecture links dreams to the pineal gland and to brain-network mathematics; the brain-network paper it cites is about connectivity, not about extra dimensions of space. ⚠️ `art-of-dreaming-first-gates-2020.eleven-dimensions-thesis`
 - **Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…** — The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom dark. ⚠️ `art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology`
 - **Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…** — The 2020 course cited a real PNAS study showing that trained breathing and cold exposure changed an immune response in volunteers. ⚠️ `art-of-dreaming-first-gates-2020.consciousness-ans-lecture`
-- **Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)** — The embedded systems course is a large bilingual draft (52 lessons) that needs link and structure repair before upload. ⚠️ `embedded-systems.repo-card-2026-11-20`
-- **Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)** — The course covers embedded programming from MCU basics to real-time operating systems. ⚠️ `embedded-systems.teaches`
-- **Finsler geometry (course repo finsler-geometry-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `finsler-geometry.repo-card-2026-11-20`
-- **Finsler geometry (course repo finsler-geometry-course, draft)** — The course covers Finsler geometry from Minkowski norms and Finsler metrics to geodesics. ⚠️ `finsler-geometry.teaches`
 - **Finsler geometry (course repo finsler-geometry-course, draft)** — The Finsler geometry course is a mathematics course; links to ASRP physics are on the old catalogue card only. ⚠️ `finsler-geometry.catalogue-card-pavlov-physics`
-- **Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `microelectronics.repo-card-2026-11-20`
-- **Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)** — The course covers safe breadboard work and measuring instruments. ⚠️ `microelectronics.teaches`
 - **Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)** — The microelectronics course teaches breadboard electronics and digital logic. ⚠️ `microelectronics.catalogue-card-biomedical-scope`
-- **Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)** — The school's extrasensory course uses a dream diary as a practice step; it is not a dream course. ⚠️ `extrasensory.dream-lessons-four`
-- **Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)** — Dream diary practice in the school always comes with a no-sleep-loss rule. ⚠️ `extrasensory.dream-diary-rules`
-- **Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)** — The extrasensory course is the most complete course repository of the school: 40 bilingual lessons in nine modules, still a draft. ⚠️ `extrasensory.repo-card-2026-11-20`
-- **Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)** — The school's extrasensory course teaches its author's esoteric model and labels each claim as author's model, contested research or mainstream science. ⚠️ `extrasensory.teaches`
-- **Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)** — The course keeps a register of its own claims with allowed and forbidden wording. ⚠️ `extrasensory.claims-register-16`
-- **Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)** — The course says plainly that science has not proven telepathy or clairvoyance. ⚠️ `extrasensory.esp-not-proven-lesson`
-- **RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `rtos-embedded-os.repo-card-2026-11-20`
-- **RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)** — The course covers RTOS architecture. ⚠️ `rtos-embedded-os.teaches`
-- **Robotics: systems design of robots (course repo robotics-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `robotics.repo-card-2026-11-20`
-- **Robotics: systems design of robots (course repo robotics-course, draft)** — The course covers systems design of robots: mechanics. ⚠️ `robotics.teaches`
-- **Security, SSH and debugging (course repo security-ssh-debugging-course, draft)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `security-ssh-debugging.repo-card-2026-11-20`
-- **Security, SSH and debugging (course repo security-ssh-debugging-course, draft)** — The course covers safe remote access. ⚠️ `security-ssh-debugging.teaches`
-- **Tarot course (12th Arcanum school; platform course and repo tarot-course)** — A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform. ⚠️ `tarot.repo-card-2026-11-20`
-- **Tarot course (12th Arcanum school; platform course and repo tarot-course)** — The course covers Tarot as a language of symbols: history of decks. ⚠️ `tarot.teaches`
-- **Tarot course (12th Arcanum school; platform course and repo tarot-course)** — The tarot course repo has ten written lessons; its module introductions are still template text. ⚠️ `tarot.module-texts-template`
-- **Tarot course (12th Arcanum school; platform course and repo tarot-course)** — The school runs a published tarot course on its platform (25 lessons); a new research-style version is being written in the course repository. ⚠️ `tarot.platform-course-published`
 - **Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)** — Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony. ⚠️ `school-hub-tech-and-research-articles-2025-2026.what-it-is`
 - **Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)** — ASRP's CTO publishes practical engineering articles on the school site. ⚠️ `school-hub-tech-and-research-articles-2025-2026.kapustin-authored`
 - **Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)** — ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science. ⚠️ `school-hub-tech-and-research-articles-2025-2026.docling-asrp-science`
@@ -434,17 +338,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)** — ASRP's engineering articles name dream analysis among its research fields. ⚠️ `school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams`
 - **Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)** — A review on the school site argues that future brain interfaces should be grown from a person's own cells rather than implanted as metal. ⚠️ `school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`
 - **Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)** — The school has beginner lessons on digital electronics in Russian. ⚠️ `school-hub-tech-and-research-articles-2025-2026.electronics-lessons`
-- **UAP Course Agent Team** — The UAP engineering course is written as 6 modules and 14 lessons with 16 labs; it is not yet published on the school platform. ⚠️ `uap-course-agent-team.course-structure`
-- **Web development basics course (description only)** — A web-development course description exists; it is not documented as launched. ⚠️ `web-development-course.description-exists`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The lucid-dreams course draws on the 2020 school lectures and the 2023 media articles. ⚠️ `lucid-dreams.lineage-sources`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The lucid-dreams course has seven lessons in four modules; it is a Russian-language draft. ⚠️ `lucid-dreams.course-structure-4-modules-7-lessons`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The course ends with a 30-day practice plan (diary, reality checks, MILD, gentle WBTB) and promises no result. ⚠️ `lucid-dreams.thirty-day-plan`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The course lessons were reviewed in September 2026; the review found a real literature base and several citation errors. ⚠️ `lucid-dreams.external-review-2026-09-07`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The seven-lesson course was drafted in June 2026; corrections from its September review are still to be applied. ⚠️ `lucid-dreams.lessons-written-2026-06-26`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The short course is a draft and not yet on the platform; its working title will change. ⚠️ `lucid-dreams.draft-not-uploaded-long-title`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The older platform course is mostly a video archive; the seven-lesson draft replaces it. ⚠️ `lucid-dreams.platform-snapshot-counts`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The course carries a basic safety note; a qualified reader still has to approve it. ⚠️ `lucid-dreams.safety-text-generic`
-- **Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…** — The school's lucid-dream course has been on the platform since February 2024. ⚠️ `lucid-dreams.platform-course-created-2024-02-16`
 
 ## hyperbolic-field
 
@@ -470,23 +363,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **"The relationship between crystalline structures and biological systems: the…** — The hypothesis links crystal and person through alignment of rhythms, and says the effect would depend on the individual and their preparation. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-resonance-definition`
 - **"The relationship between crystalline structures and biological systems: the…** — The hypothesis text itself says the mechanisms are debated and experimental confirmation is limited. ⚠️ `ovsyannikova-banchenko-hypothesis-2026.part2-own-caveats`
 - **"The relationship between crystalline structures and biological systems: the…** — ASRP's thinking moved from a frequency-and-piezoelectric picture (2025) to a form-and-alignment picture (2026). ⚠️ `ovsyannikova-banchenko-hypothesis-2026.differs-from-2025-article`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter's field is calculated from its geometry; it has not been measured on the device. ⚠️ `hyperbolic-emitter-generator.field-calculated-not-measured`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — Whether a hyperbolic field exists and acts on samples has not been confirmed experimentally. `hyperbolic-emitter-generator.hyperbolic-wave-unconfirmed`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The speed of the postulated hyperbolic wave has never been measured. `hyperbolic-emitter-generator.wave-speed-unmeasured`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — An internal audit rates the plasma, yeast and plant experiments as exploratory observations, not confirmation. `hyperbolic-emitter-generator.samples-tier-c`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — Across all blinded plasma verdicts the channel choices are at chance level. `hyperbolic-emitter-generator.plasma-audit-recount`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The yeast difference is not statistically confirmed at the level of independent dishes. `hyperbolic-emitter-generator.yeast-audit-dish-level`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — In the plant images the treated and control frames were shot in separate blocks, so session effects cannot be separated from treatment. `hyperbolic-emitter-generator.plants-audit-session-confound`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — A 33-experiment programme to measure the device and test the hypotheses is written but not yet run. `hyperbolic-emitter-generator.experiment-programme`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The programme audio files differ little between channels, and the channel-21 file is missing from the archive. ⚠️ `hyperbolic-emitter-generator.programs-practically-identical`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter hypotheses are derived from a published two-dimensional-algebras book; their application to the device is the team's extension. `hyperbolic-emitter-generator.built-on-kokarev-pavlov`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter is a 3D-printed plastic body with two perpendicular coils and a pyramid, driven by an audio amplifier. `hyperbolic-emitter-generator.as-built-plastic`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter design goes back to 2022 drawings. ⚠️ `hyperbolic-emitter-generator.first-appearance`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — Of the 192 audio files analysed, 138 are emitter programs and 54 are archived space-signal recordings. ⚠️ `hyperbolic-emitter-generator.audio-192-split`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter's ordinary magnetic field at the sample is calculated at tens to about 150 microtesla; it has not been measured. ⚠️ `hyperbolic-emitter-generator.field-at-sample-calculated`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — By the team's own calculation the plastic pyramid does not focus anything onto the sample. ⚠️ `hyperbolic-emitter-generator.pyramid-not-a-lens`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — The emitter archive has 35 real photographs and 7 videos of the devices and the lab. ⚠️ `hyperbolic-emitter-generator.media-archive`
-- **ASRP Hyperbolic Field Generator (emitter hardware archive)** — No measurement has yet been made on the emitter itself; the first planned steps are simple bench measurements. ⚠️ `hyperbolic-emitter-generator.no-measurement-on-device`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal study has collected no human data; all effects are hypotheses. `hyperbolic-daat-crystal.c16-no-data`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT Crystal protocol has no ethics approval and is not registered. `hyperbolic-daat-crystal.c16-ethics`
@@ -507,15 +383,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_DAAT_Crystal_Study** — Published blinded tests found no effect specific to crystals; one of the two usually cited studies exists only as a conference presentation. ⚠️ `hyperbolic-daat-crystal.evidence-no-blinded-crystal-effect`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The four earlier named crystals are reference pieces; they are not part of the controlled comparison. ⚠️ `hyperbolic-daat-crystal.reference-specimens-no-sham`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The study holds about 78 real photographs and 8 videos of the crystals, their growth and packaging; the photos carry no capture dates. ⚠️ `hyperbolic-daat-crystal.media-intake-2026-11`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT study keeps a literature base of 719 outside and in-house sources graded by evidence level; it is a reading list, not a result. ⚠️ `hyperbolic-daat-crystal.literature-base-719`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — Our own literature review found no blinded test in which a real crystal did more than a fake one. ⚠️ `hyperbolic-daat-crystal.evidence-crystals-biology-verdict`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The study's meridian review finds no tested link between gemstones, meridians and chakras. ⚠️ `hyperbolic-daat-crystal.evidence-meridians-verdict`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — No controlled study of crystals placed on chakras exists; the study turns the question into one about attention, touch and belief. ⚠️ `hyperbolic-daat-crystal.evidence-chakras-verdict`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — No study shows that a crystal changes the body's measurable fields beyond a sham. ⚠️ `hyperbolic-daat-crystal.evidence-biofield-water-verdict`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — No study measures an 'assembly point'; the study would test perceptual self-location, which is measurable. ⚠️ `hyperbolic-daat-crystal.evidence-assembly-point-verdict`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — Penrose's work is not evidence for crystal or emitter effects; the study says so itself. ⚠️ `hyperbolic-daat-crystal.evidence-penrose-verdict`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — Lai 2012: of 20 men, 11 showed larger and 7 smaller EEG energy after touching a crystal, 2 no change; no control. ⚠️ `hyperbolic-daat-crystal.lai-2012-count-in-study`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The chakra-as-gland-and-plexus mapping is the founders' hypothesis; the cited philosophy paper does not contain it. ⚠️ `hyperbolic-daat-crystal.miraglia-2025-misattributed`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — The image-scoring code of the yeast study was modelled on the plasma study's code. `study-toolchain.provider-layer-lineage`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — The README and figure tooling is copied between study repositories rather than shared. `study-toolchain.svgkit-identical`
 - **Shared study toolchain (providers, figure kit, blind protocol, agent roster)** — Only the plant study's blind image test includes a flip control for position bias. `study-toolchain.blind-photo-protocol`
@@ -525,9 +392,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## media
 
-- **ASRP presentation package of 29 June 2026 (17 generated decks, EN and RU)** — In June 2026 ASRP generated a family of 17 short presentations in English and Russian. ⚠️ `asrp-deck-package-2026-06.what-it-is`
-- **ASRP presentation package of 29 June 2026 (17 generated decks, EN and RU)** — ASRP's own presentation rules forbid the words 'breakthrough', 'cure' and 'guaranteed return'. ⚠️ `asrp-deck-package-2026-06.explicit-do-not-claim-lists`
-- **ASRP presentation package of 29 June 2026 (17 generated decks, EN and RU)** — ASRP's stated order of work: reproduce the conditions, blind and randomise, have outsiders run the statistics, then replicate in an independent laboratory. ⚠️ `asrp-deck-package-2026-06.validation-ladder`
 - **ASRP.media** — Media articles lead readers to the dream-diary bot. `asrp-media.bot-cta-in-articles`
 - **ASRP.media** — Media began as a lucid-dreaming outlet in 2023 and moved to deep-tech themes from late 2024. ⚠️ `asrp-media.articles-2023-cluster`
 - **ASRP.media** — Early (2024) media text framed the forecasting idea before the first Kazpatent GFS filing. ⚠️ `asrp-media.you-have-match-2024-10-06`
@@ -541,7 +405,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — ASRP.media began on 10 March 2023; its early articles are cited in later papers. ⚠️ `asrp-media.first-articles-2023-03-10`
 - **ASRP.media** — Some ASRP papers cite ASRP.media interviews as sources. ⚠️ `asrp-media.journal-cites-media`
 - **ASRP.media** — The asrp.media site itself does not carry the 100+ articles / 13 languages counter. ⚠️ `asrp-media.landing-shell-no-100-articles-claim`
-- **ASRP.media** — The media archive holds 29 articles in English and Russian. `asrp-media.migrated-documents-29-en-ru-only`
 - **ASRP.media** — The media archive holds 29 articles in English and Russian. `asrp-media.repo-migrated-documents-29-en-ru-only-v2`
 - **ASRP.media** — Of 29 archived press mentions, 24 were confirmed live and 5 could not be found. ⚠️ `asrp-media.press-archive-24-live-5-not-found`
 - **ASRP.media** — Describe the ladder as ASRP's own plan for how channels should work together. ⚠️ `asrp-media.frequency-ladder`
@@ -565,8 +428,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research has been covered by others. ⚠️ `asrp-media.coverage-gaps-2026-11-21`
 - **ASRP.media** — ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. ⚠️ `asrp-media.tone-2026-11-21`
 - **asrp.tech** — ASRP lists nine public partners on its collaborations page. `asrp-tech.public-partner-count`
-- **asrp.tech** — The asrp.tech portfolio site has 11 content pages (projects, patents, team, partners, patrons and others). `asrp-tech.site-11-of-12-pages`
-- **asrp.tech** — The portfolio page lists 18 projects. `asrp-tech.site-18-projects`
 - **asrp.tech** — Investors and partners can reach ASRP at info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
 - **asrp.tech** — GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. `asrp-tech.events-page-gfs-hackathon-demonstration`
 - **asrp.tech** — ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. ⚠️ `asrp-tech.site-about-scope`
@@ -587,7 +448,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media interview with Denis Banchenko, "From the dark side of the Force to the light of knowledge of a new time" (2025-08-10)** — Safe anchors for a UAP archive page: the 26 July 2023 congressional hearing (Grusch testimony under oath) and the Galileo Project (2021, privately funded). The Silurian hypothesis paper is a thought experiment, not confirmation. ⚠️ `asrp-media-banchenko-uap-interview-2025.public-events-cited`
 - **ASRP.media interview with Denis Banchenko, "From the dark side of the Force to the light of knowledge of a new time" (2025-08-10)** — Founder's line usable for ASRP.art: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed." ⚠️ `asrp-media-banchenko-uap-interview-2025.art-civilisation-quote`
 - **ASRP.media interview with Denis Banchenko, "From the dark side of the Force to the light of knowledge of a new time" (2025-08-10)** — Safe physics anchor: frame dragging by the rotating Earth was measured by Gravity Probe B. "Hidden by official science" is not accurate: gravitoelectromagnetism is textbook general relativity. ⚠️ `asrp-media-banchenko-uap-interview-2025.gem-physics`
-- **Channel-19 / Channel-21 taxonomy** — Channels 17/19/21 are software identifiers of field modes; their physical meaning is not disclosed. ⚠️ `channel-19-21-taxonomy.definition`
 - **Channel-19 / Channel-21 taxonomy** — The channel numbers used in the field studies follow the school's 2020 scheme in which channel N corresponds to Major Arcanum N. ⚠️ `channel-19-21-taxonomy.arcana-scheme-owner-2026-11-20`
 - **Channel-19 / Channel-21 taxonomy** — Audio exists for channels 14, 17 and 19 only; no channel-21 file is archived. ⚠️ `channel-19-21-taxonomy.audio-only-14-17-19`
 - **Channel-19 / Channel-21 taxonomy** — Nothing in the underlying theory explains why one channel would speed a process up and another slow it down; a planned test would check exactly that. ⚠️ `channel-19-21-taxonomy.sign-has-no-mechanism`
@@ -609,8 +469,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System** — The live GFS API exposes only admin/billing routes (24 paths, 33 operations); no forecast route. `gfs.c9-no-routes`
 - **GFS — Global Forecasting System** — The old GFS API path was switched off on 2026-08-06 for security reasons. ⚠️ `gfs.c9-410`
 - **GFS — Global Forecasting System** — The 'Active' label refers to billing and storefront, not to forecasting. ⚠️ `gfs.c9-active-label`
-- **GFS — Global Forecasting System** — GFS was registered with the US Copyright Office in 2018 (TXu002114560, title 'Global Foresight System'), by an individual author, not the company. ⚠️ `gfs.us-copyright-2018-08-27`
-- **GFS — Global Forecasting System** — The GFS API endpoint was switched off on 6 August 2026 for a security fix. ⚠️ `gfs.api-disabled-2026-08-06`
 - **GFS — Global Forecasting System** — GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. ⚠️ `gfs.definition`
 - **GFS — Global Forecasting System** — The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent filing; this is a statement of the idea, not a validated result. ⚠️ `gfs.idea-first-text-2024-10-06`
 - **GFS — Global Forecasting System** — One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested hypothesis. ⚠️ `gfs.antenna-hypothesis`
@@ -618,8 +476,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System** — Each later ASRP paper in the forecasting line cites the earlier ones. `gfs.publication-chain-cites`
 - **GFS — Global Forecasting System** — The GFS engine is a real code base of about 400 commits; its tests are not run automatically. ⚠️ `gfs.engine-code-size`
 - **GFS — Global Forecasting System** — The GFS engine extracts event statements from dream text, classifies them, maps them to standard taxonomies and checks them against news. ⚠️ `gfs.four-stage-core`
-- **GFS — Global Forecasting System** — GFS checks each statement against news in fixed windows 1, 3, 7, 21 and 35 days after the dream. ⚠️ `gfs.verification-windows-code`
-- **GFS — Global Forecasting System** — GFS scores each piece of news evidence by source level, similarity to the statement, and timing. ⚠️ `gfs.evidence-score-formula`
 - **GFS — Global Forecasting System** — The time windows used by GFS come from twelve observed cases reported in a 2024 paper; they are a starting assumption, not a validated result. ⚠️ `gfs.windows-origin-twelve-cases`
 - **GFS — Global Forecasting System** — The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. ⚠️ `gfs.paper-2024-dream-count-breakdown`
 - **GFS — Global Forecasting System** — The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. ⚠️ `gfs.paper-2024-self-critique`
@@ -627,19 +483,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System** — GFS engineering documents set a strict statistical bar for outside signals; that bar has not yet been applied to the dream premise. ⚠️ `gfs.engineering-admission-bar`
 - **GFS — Global Forecasting System** — A testability filter for statements was designed for GFS but not built. ⚠️ `gfs.falsifiability-gate-not-built`
 - **GFS — Global Forecasting System** — GFS gives a verdict per statement; no scoring rule yet turns verdicts into a measured accuracy. ⚠️ `gfs.verdict-not-a-track-record`
-- **GFS — Global Forecasting System** — A consented, closed test loop would produce the first labelled dataset for the GFS premise. ⚠️ `gfs.school-loop-gives-labelled-dataset`
 - **GFS — Global Forecasting System** — ASRP holds a 4-minute GFS presentation video and a 12-minute recording of the stage pitch. ⚠️ `gfs.videos-added-2026-11-17`
-- **GFS — Global Forecasting System** — The site lists 13 dated dream-based forecasts with ASRP's own labels; there is no scoring rule behind them. ⚠️ `gfs.prediction-log-site-2026-11-11`
-- **GFS — Global Forecasting System** — GFS has no scored track record; ASRP plans a sealed test to create one. ⚠️ `gfs.no-scored-track-record`
-- **GFS — Global Forecasting System (Kazpatent)** — GFS is patent application KZ 2025/1096.1 (filed November 2025). `gfs-patent.number-and-filing`
-- **GFS — Global Forecasting System (Kazpatent)** — GFS was at substantive examination as of July 2026 per the cabinet. ⚠️ `gfs-patent.stage`
-- **GFS — Global Forecasting System (Kazpatent)** — The applicants are the inventors as individuals. `gfs-patent.applicants-three-cofounders`
-- **GFS — Global Forecasting System (Kazpatent)** — A first GFS application (2024/1018.1) was withdrawn in April 2025; the current application is 2025/1096.1. ⚠️ `gfs-patent.predecessor-2024-1018-1`
 - **GFS — Global Forecasting System (Kazpatent)** — The first GFS application was withdrawn in 2025-04 and refiled as KZ 2025/1096.1 in November 2025. `gfs-patent.c13-withdrawn`
-- **GFS — Global Forecasting System (Kazpatent)** — The first Kazakhstan application for GFS was filed on 27 November 2024. `gfs-patent.first-application-filed-2024-11-27`
-- **GFS — Global Forecasting System (Kazpatent)** — The current GFS application (2025/1096.1) was filed on 8 November 2025. `gfs-patent.refiled-2025-11-08`
-- **GFS — Global Forecasting System (Kazpatent)** — A reply on the author set of the first GFS application was sent on 2024-12-23. ⚠️ `gfs-patent.authors-change-reply-2024-12-23`
-- **GFS — Global Forecasting System (Kazpatent)** — The office issued a formal-examination query on 2026-01-06 with a deadline of 2026-04-06. ⚠️ `gfs-patent.formal-exam-query-2026-01-06`
 - **Grivtsova stress diagnosis and correction method** — A stress diagnosis and management method by I. Grivtsova (publication #4). ⚠️ `grivtsova-method.definition`
 - **Hyperbolic Field Fish Caviar Study** — A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. `hyperbolic-fish-caviar.osf-prereg-jgt3h`
 - **Hyperbolic Field Fish Caviar Study** — A fish-egg study is planned; nothing beyond its name and topic exists yet. ⚠️ `hyperbolic-fish-caviar.roadmap-planned-no-repo`
@@ -665,7 +510,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_Agricultural_Study** — The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo. ⚠️ `hyperbolic-agricultural.s-agr-4`
 - **Hyperbolic_Field_Agricultural_Study** — Channel 14, regolith survival and a crystal arm are claimed without any data. ⚠️ `hyperbolic-agricultural.s-agr-5`
 - **Hyperbolic_Field_Agricultural_Study** — Percipient impressions on plant trays have no evidential value by the repo's own assessment. ⚠️ `hyperbolic-agricultural.s-agr-6`
-- **Hyperbolic_Field_Agricultural_Study** — The agro study repo gained analysis reports on 15 June 2026. ⚠️ `hyperbolic-agricultural.reports-commits-2026-06-15`
 - **Hyperbolic_Field_Agricultural_Study** — A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it. ⚠️ `hyperbolic-agricultural.llm-blind-panel-2026-06-16`
 - **Hyperbolic_Field_Agricultural_Study** — A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated. ⚠️ `hyperbolic-agricultural.pattern-embedding-2026-07-03`
 - **Hyperbolic_Field_Agricultural_Study** — The ASRP_Hyperbolic_Field_Agricultural_Study repository belongs to this project's codebase. `hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study`
@@ -683,7 +527,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_BloodPlasma_Study** — The -37%/-42% figures come from a detector with over 95% false positives. `hyperbolic-blood-plasma.c19-detector`
 - **Hyperbolic_Field_BloodPlasma_Study** — The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. `hyperbolic-blood-plasma.c19-pvalue`
 - **Hyperbolic_Field_BloodPlasma_Study** — The authors state the result does not survive multiplicity correction. `hyperbolic-blood-plasma.c19-multiplicity`
-- **Hyperbolic_Field_BloodPlasma_Study** — The plasma work is not published in a peer-reviewed journal; only a self-published article exists. ⚠️ `hyperbolic-blood-plasma.c19-publication`
 - **Hyperbolic_Field_BloodPlasma_Study** — The plasma dataset (7 participants, 101 photos) exists as described in its README. ⚠️ `hyperbolic-blood-plasma.s-blp-1`
 - **Hyperbolic_Field_BloodPlasma_Study** — The 11-of-19 result is one model run and cannot be separated from position preference. `hyperbolic-blood-plasma.s-blp-2`
 - **Hyperbolic_Field_BloodPlasma_Study** — Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict. `hyperbolic-blood-plasma.s-blp-3`
@@ -738,28 +581,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Inspira-X** — KZ 2025/0914.1 is not confirmed in the Kazpatent cabinet; its examination stage is unverified. ⚠️ `inspira-x.s-inx-4`
 - **Inspira-X** — Inspira-X as a drift module, the pre-order channel and B2B plans are claims with no documented data flow or launch date. ⚠️ `inspira-x.s-inx-5`
 - **Inspira-X** — The one existing photo of Inspira-X shows two belts, each carrying its own small module with an e-ink screen. ⚠️ `inspira-x.cover-photo-two-modules`
-- **Inspira-X** — No firmware, schematics, parts list or recorded signal of Inspira-X is in any repository read so far. ⚠️ `inspira-x.no-firmware-schematics-signals`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X is patent application KZ 2025/0914.1 (filed September 2025); 399693 is an incoming number, not a patent. `inspira-x-patent.number-and-filing`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — Inspira-X passed formal examination in December 2025; substantive examination start is unconfirmed. ⚠️ `inspira-x-patent.stage`
-- **KZ 2025/0914.1 — Inspira-X Respiratory Analysis** — The Inspira-X application (2025/0914.1) was filed on 20 September 2025. `inspira-x-patent.filed-2025-09-20`
-- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — FBHFS is a patent application KZ 2025/1095.1 (filed November 2025), not a granted patent. `fbhfs-patent.number-and-filing`
-- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — FBHFS passed formal examination (March 2026) and was at substantive examination as of July 2026. ⚠️ `fbhfs-patent.stage`
-- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — The applicants are the inventors as individuals. `fbhfs-patent.applicants-three-cofounders`
-- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — The application text itself does not mention blood plasma or crystals; the research connection is the applicants' own claim. ⚠️ `fbhfs-patent.plasma-crystal-link-claimed`
-- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — The FBHFS application (2025/1095.1) was filed on 8 November 2025. `fbhfs-patent.filed-2025-11-08`
-- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — The FBHFS application passed formal examination on 18 March 2026 and moved to substantive examination. `fbhfs-patent.formal-exam-positive-2026-03-18`
-- **KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)** — FBHFS is the title of a patent application, not a granted patent. `fbhfs-patent.definition`
-- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Biophotonic neurodiagnostic system is patent application KZ 2025/1097.1 (filed November 2025). `biophotonic-patent.number-and-filing`
-- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Biophotonic was at substantive examination as of July 2026 per the cabinet. ⚠️ `biophotonic-patent.stage`
-- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — The applicants are the inventors as individuals. `biophotonic-patent.applicants-three-cofounders`
-- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — The Biophotonic application (2025/1097.1) was filed on 8 November 2025. `biophotonic-patent.filed-2025-11-08`
-- **KZ 2025/1097.1 — Biophotonic Neurodiagnostic System** — Biophotonic formal examination was completed in March 2026; the substantive report is estimated by the applicants for late 2027. ⚠️ `biophotonic-patent.formal-exam-completed-2026-03-18`
-- **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Drift is patent application KZ 2026/0347.1 (filed March 2026). `drift-patent.number-and-filing`
-- **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Applicants are two individuals. `drift-patent.applicants`
-- **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — Drift is one application; 413554 was the incoming number and 2026/0347.1 the registration number. ⚠️ `drift-patent.renumbering-413554`
-- **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — The drift application is KZ 2026/0347.1; 413554 is its earlier incoming number. `drift-patent.c1-413554`
-- **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — The reply deadline on the drift application passed on 2026-08-18; its current status is unconfirmed. ⚠️ `drift-patent.c23-deadline`
-- **KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration** — The drift application (2026/0347.1) was filed on 24 March 2026. `drift-patent.filed-2026-03-24`
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces. ⚠️ `press-2021-08-10-aif-neurorevolution.what`
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea. ⚠️ `press-2021-08-10-aif-neurorevolution.laser-lightcraft`
 - **Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10** — The phrase "progressive aerospace transport" appears in press as early as August 2021. ⚠️ `press-2021-08-10-aif-neurorevolution.uap-pat-term`
@@ -768,7 +589,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a concept document only: no hardware, firmware, data or patent application. ⚠️ `qtdsa.s-qtd-1`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA specifications are design targets with no hardware or measurements. ⚠️ `qtdsa.s-qtd-2`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — 'Quantum-Grade' in the QTDSA name is not defined in the document. ⚠️ `qtdsa.s-qtd-3`
-- **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The QTDSA repo was last updated in July 2026. ⚠️ `qtdsa.last-commits-2026-07-18`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a specification for a time-deviation sensor array, not a biological sensor. ⚠️ `qtdsa.definition`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase. `qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a written design for comparing many oscillators against a reference; nothing has been built. ⚠️ `qtdsa.design-components`
@@ -852,7 +672,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko Dream Research Study** — The dream study keeps the two published papers and their figures; the dream texts themselves are not in the repository. ⚠️ `banchenko-dream-research.file-inventory`
 - **Banchenko Dream Research Study** — The 2023 induction paper states that all participants consented to data processing and publication of results. ⚠️ `banchenko-dream-research.induction-paper-consent-line`
 - **Banchenko Dream Research Study** — The 2023 pilot linked participants in six countries across time zones. ⚠️ `banchenko-dream-research.sync-map-figure`
-- **Banchenko Dream Research Study** — Our dream study keeps a checked literature base; it found errors in how our own two papers cite sources. ⚠️ `banchenko-dream-research.literature-base-2026-11-20`
 - **Blokhin's Dreaming Cell Concept** — The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina. ⚠️ `blokhin-dreaming-cell.definition`
 - **Mnemonic Dream Synchronization Method (Banchenko)** — A mnemonic method for synchronising dreams between participants, described in publication #6. ⚠️ `mnemonic-dream-synchronization.definition`
 - **Reincarnation as an Object of Interdisciplinary Research** — Theoretical article, self-published by ASRP (DOI 10.66082/asrp-2026-002). ⚠️ `pub-reincarnation.doi`
@@ -868,4 +687,3 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **UAP study literature base and references graph layer (references/, 20 Nov 2026)** — NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35). ⚠️ `uap-literature-base.nasa-2023-no-et-source`
 - **UAP study literature base and references graph layer (references/, 20 Nov 2026)** — US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane. ⚠️ `uap-literature-base.odni-report-counts`
 - **UAP study literature base and references graph layer (references/, 20 Nov 2026)** — The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed. ⚠️ `uap-literature-base.ubatuba-precedent`
-- **UAP study literature base and references graph layer (references/, 20 Nov 2026)** — A believable lab report needs custody records, a quality-assured lab, reference materials, uncertainties and a pre-set decision rule. ⚠️ `uap-literature-base.lab-report-conditions`

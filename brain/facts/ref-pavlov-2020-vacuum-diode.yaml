@@ -1,4 +1,5 @@
 entity: ref-pavlov-2020-vacuum-diode
+visibility: public
 facts:
 - id: ref-pavlov-2020-vacuum-diode.record
   claim: Crossref shows the paper in Metafizika (Metaphysics, RUDN University, ISSN 2224-7580), 2020 No. 4, pp. 115-125, 15

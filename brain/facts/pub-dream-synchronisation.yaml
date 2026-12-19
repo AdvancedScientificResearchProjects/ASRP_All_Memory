@@ -1,4 +1,5 @@
 entity: pub-dream-synchronisation
+visibility: public
 facts:
 - id: pub-dream-synchronisation.doi
   claim: Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn;
@@ -68,155 +69,194 @@ facts:
   supersedes: null
   origin: v1:materials/relations-ledger.md:1057
 - id: pub-dream-synchronisation.tag-meme-table
-  claim: "Table 1 of the paper counts dream elements before / after the shared viewing as dreams (dreamers): energy flows 9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2), train 1(1) to 7(4), book 2(1) to 6(4). Elements unrelated to the series mostly stayed flat or fell (car 8 to 4, kitchen 6 to 3, bed 12 to 6)."
+  claim: 'Table 1 of the paper counts dream elements before / after the shared viewing as dreams (dreamers): energy flows
+    9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2),
+    train 1(1) to 7(4), book 2(1) to 6(4). Elements unrelated to the series mostly stayed flat or fell (car 8 to 4, kitchen
+    6 to 3, bed 12 to 6).'
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
-  also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10", "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11"]
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4."
-  say_ru: "После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери в 10 снах вместо 5, деревья в 8 вместо 4."
+  say_en: 'After sixteen evenings of watching the same series, images from it turned up in more of the group''s dreams: doors
+    in 10 dreams instead of 5, trees in 8 instead of 4.'
+  say_ru: 'После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери в
+    10 снах вместо 5, деревья в 8 вместо 4.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.train-example
-  claim: "The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member had described a vivid train experience, and the paper concludes that the train 'also became a form of tag-meme'."
+  claim: The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train
+    dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member had described
+    a vivid train experience, and the paper concludes that the train 'also became a form of tag-meme'.
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11"
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before."
-  say_ru: "Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего семь снов против одного раньше."
+  say_en: One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven
+    dreams in all, against one dream before.
+  say_ru: Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего
+    семь снов против одного раньше.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.own-alternative-explanation
-  claim: "The Results section names the alternative itself: 'the potential impact of dream recall training and an increase in discipline towards dream journaling over time should not be ruled out', and the abstract says 'The systematic keeping of dream journals may influence the content of dreams'. There was no comparison group that journaled without the shared viewing."
+  claim: 'The Results section names the alternative itself: ''the potential impact of dream recall training and an increase
+    in discipline towards dream journaling over time should not be ruled out'', and the abstract says ''The systematic keeping
+    of dream journals may influence the content of dreams''. There was no comparison group that journaled without the shared
+    viewing.'
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
-  also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2"]
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group."
-  say_ru: "Авторы сами пишут, что часть изменений может объясняться более долгим ведением дневника; группы сравнения не было."
+  say_en: The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison
+    group.
+  say_ru: Авторы сами пишут, что часть изменений может объясняться более долгим ведением дневника; группы сравнения не было.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.lucid-dreams-did-not-rise
-  claim: "The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 after, the share of lucid dreams 0.378 to 0.238, and the sentence 'Synchronization does not increase the number of lucid dreams' is printed three times; the abstract says the frequency 'remained stable'. Lucid dreams among the dreams featuring the group fell from 20 of 21 to 10 of 55."
+  claim: 'The paper''s own finding is negative for lucidity: lucid dreams 62 before and 48 after, the share of lucid dreams
+    0.378 to 0.238, and the sentence ''Synchronization does not increase the number of lucid dreams'' is printed three times;
+    the abstract says the frequency ''remained stable''. Lucid dreams among the dreams featuring the group fell from 20 of
+    21 to 10 of 55.'
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
-  also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2"]
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly."
-  say_ru: "Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо."
+  say_en: 'Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.'
+  say_ru: 'Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.model-limits-stated
-  claim: "On the matching model the paper concludes that it 'demonstrated high efficacy in detecting and tallying physical objects within dreams' while 'tasks involving the qualitative and quantitative assessment of emotions and actions are better handled by humans'; all model output was manually verified. No accuracy figure, test set or code is given."
+  claim: On the matching model the paper concludes that it 'demonstrated high efficacy in detecting and tallying physical
+    objects within dreams' while 'tasks involving the qualitative and quantitative assessment of emotions and actions are
+    better handled by humans'; all model output was manually verified. No accuracy figure, test set or code is given.
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9"
-  also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8"]
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy figure."
-  say_ru: "Программа 2023 года считала предметы в текстах снов, люди проверяли результат вручную; показателя точности в статье нет."
+  say_en: The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy
+    figure.
+  say_ru: Программа 2023 года считала предметы в текстах снов, люди проверяли результат вручную; показателя точности в статье
+    нет.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.mechanism-is-hypothesis-only
-  claim: "The paper recorded no EEG or other physiology. Its mechanism sections (electromagnetic fields between brains, DNA luminescence, the seven-member 'dreaming cell' of the Cubbit theory, Schumann resonance, dark matter, qubits) are literature and hypothesis; the paper says of the cell 'this hypothesis requires further research' and of the signal 'the mechanism of signal encoding remains presently uncertain'."
+  claim: The paper recorded no EEG or other physiology. Its mechanism sections (electromagnetic fields between brains, DNA
+    luminescence, the seven-member 'dreaming cell' of the Cubbit theory, Schumann resonance, dark matter, qubits) are literature
+    and hypothesis; the paper says of the cell 'this hypothesis requires further research' and of the signal 'the mechanism
+    of signal encoding remains presently uncertain'.
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16"
-  also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6", "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17"]
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding."
-  say_ru: "В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат."
+  external: 'no'
+  say_en: The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
+  say_ru: В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.voss-abstract-first-person
-  claim: "Page 5 reproduces first-person sentences of Voss et al. 2014 ('We found that stimulation of the lower gamma range during rapid eye movement (REM) sleep ... induces self-reflective awareness within dreams') as running text, and cites them as [23] (Kox et al. 2014) although Voss et al. is reference 22. ASRP ran no stimulation experiment."
+  claim: Page 5 reproduces first-person sentences of Voss et al. 2014 ('We found that stimulation of the lower gamma range
+    during rapid eye movement (REM) sleep ... induces self-reflective awareness within dreams') as running text, and cites
+    them as [23] (Kox et al. 2014) although Voss et al. is reference 22. ASRP ran no stimulation experiment.
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p5"
-  also: ["sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p18"]
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p5
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p18
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP."
-  say_ru: "Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP."
+  external: 'no'
+  say_en: The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
+  say_ru: Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.funding-coi-limitation
-  claim: "End matter of the paper: 'Limitations: There is a limitation of the study due to the number of subjects. Funding: No funding was received for this research.' The authors declare no conflict of interest. No ethics or consent statement is printed."
+  claim: 'End matter of the paper: ''Limitations: There is a limitation of the study due to the number of subjects. Funding:
+    No funding was received for this research.'' The authors declare no conflict of interest. No ethics or consent statement
+    is printed.'
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17"
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The paper states that it received no funding and that its main limit is the small number of participants."
-  say_ru: "В статье указано, что финансирования не было и что главное ограничение — малое число участников."
+  say_en: The paper states that it received no funding and that its main limit is the small number of participants.
+  say_ru: В статье указано, что финансирования не было и что главное ограничение — малое число участников.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.licence-cc-by
-  claim: "The article is open access under the Creative Commons Attribution License, copyright 2024 the authors (p. 18), so its text, table and five charts may be reused with credit. The stimulus was the Netflix series 'The OA' (reference 2), a third-party work: it can be named, its images cannot be used."
+  claim: 'The article is open access under the Creative Commons Attribution License, copyright 2024 the authors (p. 18), so
+    its text, table and five charts may be reused with credit. The stimulus was the Netflix series ''The OA'' (reference 2),
+    a third-party work: it can be named, its images cannot be used.'
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p18"
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p18
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The 2024 paper is open access under a Creative Commons Attribution licence."
-  say_ru: "Статья 2024 года опубликована в открытом доступе по лицензии Creative Commons Attribution."
+  say_en: The 2024 paper is open access under a Creative Commons Attribution licence.
+  say_ru: Статья 2024 года опубликована в открытом доступе по лицензии Creative Commons Attribution.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.emotion-reporting-fell
-  claim: "Emotion words in dream reports fell after the viewing started (joy 10 to 1, fear 10 to 4, surprise 10 to 6) while anger and irritation rose 0 to 5; the paper reads this as participants 'paying less attention to describing emotions' and notes that negative dreams rose for two participants, 'which might be related to personal experiences'."
+  claim: Emotion words in dream reports fell after the viewing started (joy 10 to 1, fear 10 to 4, surprise 10 to 6) while
+    anger and irritation rose 0 to 5; the paper reads this as participants 'paying less attention to describing emotions'
+    and notes that negative dreams rose for two participants, 'which might be related to personal experiences'.
   status: proven
-  source: "sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p12"
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p12
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams."
-  say_ru: "Не всё изменилось в одну сторону: после начала просмотра в отчётах стало меньше эмоций, а у двоих стало больше негативных снов."
+  say_en: 'Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative
+    dreams.'
+  say_ru: 'Не всё изменилось в одну сторону: после начала просмотра в отчётах стало меньше эмоций, а у двоих стало больше
+    негативных снов.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.venue-status-2026-11-20
-  claim: "Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('International Internal Medicine Journal', ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed), although its page shows a PubMed logo and an unsourced 'impact factor 1.02'. An independent 2023 review of the publisher (predatory-publishing.com) counted 108 journals, none in COPE or DOAJ, and reported warnings that it is a predatory publisher without giving its own verdict. The fee charged was not found on the publisher's site. A dream study in an internal-medicine journal is out of the journal's stated field. The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content dated 2024-01-18."
+  claim: 'Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC (''International Internal Medicine Journal'',
+    ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed),
+    although its page shows a PubMed logo and an unsourced ''impact factor 1.02''. An independent 2023 review of the publisher
+    (predatory-publishing.com) counted 108 journals, none in COPE or DOAJ, and reported warnings that it is a predatory publisher
+    without giving its own verdict. The fee charged was not found on the publisher''s site. A dream study in an internal-medicine
+    journal is out of the journal''s stated field. The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content
+    dated 2024-01-18.'
   status: proven
-  source: "https://doi.org/10.33140/IIMJ.02.01.06"
-  also: ["https://api.crossref.org/works/10.33140/IIMJ.02.01.06", "https://predatory-publishing.com/checking-out-opast-publishing-group/", "https://api.openalex.org/sources/issn:2837-4835", "https://api.crossref.org/works/10.31219/osf.io/mgpxn"]
+  source: https://doi.org/10.33140/IIMJ.02.01.06
+  also:
+  - https://api.crossref.org/works/10.33140/IIMJ.02.01.06
+  - https://predatory-publishing.com/checking-out-opast-publishing-group/
+  - https://api.openalex.org/sources/issn:2837-4835
+  - https://api.crossref.org/works/10.31219/osf.io/mgpxn
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF."
-  say_ru: "Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом в PubMed и DOAJ; препринт размещён на OSF."
+  say_en: Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in
+    PubMed or DOAJ; a preprint is on OSF.
+  say_ru: Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом
+    в PubMed и DOAJ; препринт размещён на OSF.
   supersedes: null
   origin: agent:2026-11-20
-- id: pub-dream-synchronisation.literature-check-3-sources
-  claim: 'Basis: abstracts (duane1965 also through the full text of liu2018). The 2026-11-20 literature check marks 3 references of this Track 2 paper as misreported: duane1965 (alpha rhythm in identical twins, described as EEG correlation "during sleep while engaged in joint activities"), voss2014 (its abstract reused in first person and the method renamed PEMF) and kox2014 (cited for parasympathetic stimulation; the source reports sympathetic activation). Its counts (366 dreams, before and after) are not affected.'
-  status: proven
-  source: ext/Banchenko_Dream_Research_Study/references/sources.json:1473
-  also:
-  - ext/Banchenko_Dream_Research_Study/references/sources.json:1855
-  - ext/Banchenko_Dream_Research_Study/references/sources.json:788
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: "Quote only the pilot's counts; the paper's literature review misdescribes some sources."
-  say_ru: "Цитировать только подсчёты пилота; обзор литературы в статье неверно описывает часть источников."
-  supersedes: null
-  origin: agent:2026-11-21

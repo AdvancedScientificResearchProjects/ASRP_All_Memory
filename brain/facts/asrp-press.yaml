@@ -1,4 +1,5 @@
 entity: asrp-press
+visibility: public
 facts:
 - id: asrp-press.k-corpus-2026-12-12
   claim: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
@@ -72,11 +73,11 @@ facts:
     8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
   say_ru: 'press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, unconfirmed
     8 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
-  note: 'New fact: the corner now records check results (verified source readings were recorded as claim-check findings after the 2026-12-09 import);
-    ''partly'' readings are stored as unconfirmed with a partly note until the schema has a partly value (owner/proposals/deep-study-2026-12-12.md,
-    4.5). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner at a767ced; the generated
-    block in this file is left as it was until the next full re-import. Corner is agent-made and agent-verified (ADR-0006
-    D8).'
+  note: 'New fact: the corner now records check results (verified source readings were recorded as claim-check findings after
+    the 2026-12-09 import); ''partly'' readings are stored as unconfirmed with a partly note until the schema has a partly
+    value (owner/proposals/deep-study-2026-12-12.md, 4.5). Counted with tools/import_corners.py content_corner() over corner
+    branch feat/knowledge-corner at a767ced; the generated block in this file is left as it was until the next full re-import.
+    Corner is agent-made and agent-verified (ADR-0006 D8).'
   supersedes: null
   origin: agent:2026-12-13
 - id: asrp-press.k-corpus-2026-12-19
@@ -151,7 +152,6 @@ facts:
     PR #3). Corner is agent-made and agent-verified (ADR-0006 D8).'
   supersedes: asrp-press.k-checks-2026-12-13@2026-12-13
   origin: agent:2026-12-19
-# --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: asrp-press.k-corpus
   claim: 'Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record
     status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31, unresolved

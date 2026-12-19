@@ -1,4 +1,5 @@
 entity: ref-aspy-2020-ildis
+visibility: public
 facts:
 - id: ref-aspy-2020-ildis.record
   claim: 'Crossref and PubMed (PMID 32765385, PMC7379166): Frontiers in Psychology 11:1746, 17 July 2020, single author, University

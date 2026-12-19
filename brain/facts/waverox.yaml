@@ -1,4 +1,5 @@
 entity: waverox
+visibility: public
 facts:
 - id: waverox.partner-collaborations-page
   claim: Waverox (neurointerface / cognitive analytics) is co-mentioned with Neiry on the collaborations page (neurophysiological

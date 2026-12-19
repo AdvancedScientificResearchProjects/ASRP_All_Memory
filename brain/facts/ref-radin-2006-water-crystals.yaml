@@ -1,4 +1,5 @@
 entity: ref-radin-2006-water-crystals
+visibility: public
 facts:
 - id: ref-radin-2006-water-crystals.record
   claim: 'Crossref and PubMed (PMID 16979104): Explore (NY) 2(5):408-411, Sept 2006; M. Emoto is a co-author.'

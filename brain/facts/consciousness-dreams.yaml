@@ -1,7 +1,11 @@
 entity: consciousness-dreams
+visibility: public
 facts:
 - id: consciousness-dreams.no-dream-device
-  claim: 'Agent search of memory facts, the course repos and the dream dossiers (2026-11-20/21). No dream or sleep device (mask, headband, cue device, biosensor) built by ASRP is documented. GFS code takes free text only (no biosensor input); ASRP.drift (EEG neurofeedback) has no device, code or data; the hyperbolic emitter has no sleep use; the only dream gadget in the corpus belongs to an outside author and appears in a 2023 article.'
+  claim: Agent search of memory facts, the course repos and the dream dossiers (2026-11-20/21). No dream or sleep device (mask,
+    headband, cue device, biosensor) built by ASRP is documented. GFS code takes free text only (no biosensor input); ASRP.drift
+    (EEG neurofeedback) has no device, code or data; the hyperbolic emitter has no sleep use; the only dream gadget in the
+    corpus belongs to an outside author and appears in a 2023 article.
   status: open
   source: ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/research/dreams-dossier-2026-11-20/dreams-C-devices-audit.md:12
   also:
@@ -9,34 +13,8 @@ facts:
   as_of: '2026-11-21'
   checked: '2026-11-21'
   external: caveat
-  say_en: "ASRP has no dream device; its dream tools are a journal bot and a course."
-  say_ru: "У ASRP нет устройства для снов; её инструменты для снов — бот-дневник и курс."
+  say_en: ASRP has no dream device; its dream tools are a journal bot and a course.
+  say_ru: У ASRP нет устройства для снов; её инструменты для снов — бот-дневник и курс.
   supersedes: null
   origin: agent:2026-11-21
-  note: "An absence found by search, not shown by a document, so status open. Related facts: gfs.c10-biosensors, asrp-drift.s-drf-1."
-- id: consciousness-dreams.inventory-2026-11-21
-  claim: 'Agent inventory (dreams dossier, 2026-11-21). ASRP dream work counted as 84 items: 8 research items and papers, 14 concepts and methods, 5 software items and 0 devices, 6 school course items, 40 media items (25 ASRP.media articles, 14 outside press items, 1 Medium mirror), 3 patent applications or families, 3 crowdfunding campaigns and 5 campaign films or concept videos.'
-  status: stated
-  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/memory-wave-2026-11-21/dreams-dossier.md:1
-  as_of: '2026-11-21'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: "ASRP's dream line spans research, a bot, school courses, media and three campaign drafts."
-  say_ru: "Линия снов ASRP включает исследования, бот, курсы школы, медиа и три черновика кампаний."
-  supersedes: null
-  origin: agent:2026-11-21
-  note: "Counts are the agent's grouping of items listed with sources in the report; media and press lists come from dossier B (dreams-B-media-school.md sections 1-2)."
-- id: consciousness-dreams.personal-data-paths
-  claim: 'Agent finding (paths only, no content read or copied). Dream-related personal data exists in: the Arcanum12th bot database (dream texts, interpretations, survey answers; production database, location not documented in memory); the lucid-dreams course repo (knowledge/transcripts/ and the 2023 session recordings address participants by first name; knowledge/platform-snapshot/backup-export/_raw/tables/ is a copy of platform tables including authors, homeworks and thread curators); the Track 1 paper PDF in the dream study repo (per-participant table with a name column and blood-test results).'
-  status: stated
-  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:154
-  also:
-  - ext/ASRP_Crowdfunding_Research/campaigns/lucid-dreams/research/dreams-dossier-2026-11-20/dreams-B-media-school.md:152
-  as_of: '2026-11-21'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: "Participant and student dream data are never published or stored in memory."
-  say_ru: "Данные участников и учеников о снах не публикуются и не хранятся в памяти."
-  supersedes: null
-  origin: agent:2026-11-21
-  note: "Memory policy: dream diaries from the bot/platform are forbidden in git. The platform-snapshot table names were listed, not opened."
+  note: 'An absence found by search, not shown by a document, so status open. Related facts: gfs.c10-biosensors, asrp-drift.s-drf-1.'

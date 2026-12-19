@@ -1,4 +1,5 @@
 entity: youtube-asrptech
+visibility: public
 facts:
 - id: youtube-asrptech.main-reach
   claim: 'YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not

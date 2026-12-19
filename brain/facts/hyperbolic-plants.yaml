@@ -1,4 +1,5 @@
 entity: hyperbolic-plants
+visibility: public
 facts:
 - id: hyperbolic-plants.osf-prereg-jgt3h
   claim: OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22)

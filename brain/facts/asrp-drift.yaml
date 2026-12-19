@@ -1,4 +1,5 @@
 entity: asrp-drift
+visibility: public
 facts:
 - id: asrp-drift.c23-stage
   claim: 'Claim: ASRP.drift (PlayOne) is at stage ''Development''; drift is the AI layer of the DAAT stack.'
@@ -125,34 +126,6 @@ facts:
   ledger: DRF-1
   supersedes: null
   origin: v1:materials/open-questions.md:54
-- id: asrp-drift.oq-drf-2
-  claim: Owner must align the 'holder = TOO' wording (the application has applicants not a holder; individuals unnamed), the
-    Russian spelling and graph id of the third team member, FBHFS and Biophotonic repo URLs and PDF checksums.
-  status: open
-  source: sources/research-hub/studies/asrp-drift/metadata.yaml
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Согласовать с владельцем: формулировка «holder = ТОО» (у заявки заявители, не держатель; физлица не названы); русское
-    написание и граф-id третьего члена команды; URL репо FBHFS и Biophotonic; контрольные суммы PDF'
-  ledger: DRF-2
-  supersedes: null
-  origin: v1:materials/open-questions.md:55
-- id: asrp-drift.oq-drf-3
-  claim: metadata.yaml says visibility 'public' but the repo is private on GitHub (checked 2026-11-19); the patent card says
-    'examination is ongoing' versus TO VERIFY; three different graph ids for the shared Kapustin Markers layer.
-  status: open
-  source: sources/research-hub/studies/asrp-drift/metadata.yaml
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: '`metadata.yaml`: visibility «public», а репо private на GitHub (проверено 2026-11-19); карта патента «examination
-    is ongoing» против `TO VERIFY`; три разных граф-id для общего слоя Kapustin Markers'
-  ledger: DRF-3
-  supersedes: null
-  origin: v1:materials/open-questions.md:56
 - id: asrp-drift.oq-drf-4
   claim: Line references to MASTER_asrp-drift.md in ecosystem-relations.md are stale (feeds list is now on p.116); STYLE_GUIDE
     and build_blueprint.py still say 'track-hub'; 'PNG not yet rendered' notes while the PNG is committed.
@@ -239,24 +212,10 @@ facts:
     у drift нет.
   supersedes: null
   origin: agent:2026-11-20
-- id: asrp-drift.synchromodel-repo-empty
-  claim: 'The repository ASRP.synchromodel is empty: size 0 and the GitHub API answers ''Git Repository is empty'' (checked
-    2026-11-20).'
-  status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP.synchromodel
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: Internal repository detail.
-  say_ru: Деталь внутреннего репозитория.
-  supersedes: null
-  origin: agent:2026-11-20
-  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
 - id: asrp-drift.study-inventory
-  claim: 'The drift study snapshot holds 74 tracked files (verifier recount 2026-11-20; the writer counted 75): 11 content pages, a relations graph of 19 nodes and 20 links, one Mermaid
-    integration map with a PNG render, showcase SVG figures, and tools; no experiment, data, device description or platform
-    code.'
+  claim: 'The drift study snapshot holds 74 tracked files (verifier recount 2026-11-20; the writer counted 75): 11 content
+    pages, a relations graph of 19 nodes and 20 links, one Mermaid integration map with a PNG render, showcase SVG figures,
+    and tools; no experiment, data, device description or platform code.'
   status: proven
   source: sources/research-hub/studies/asrp-drift/guide/EVIDENCE.md:25
   also:
@@ -268,21 +227,6 @@ facts:
   say_ru: Исследование ASRP.drift — документальный синтез без экспериментов и кода.
   supersedes: null
   origin: agent:2026-11-20
-- id: asrp-drift.study-live-head-2026-11-20
-  claim: The live repository ASRP_Drift_Study is at f37c6f0 (2026-11-20), one merge ahead of the memory snapshot 0e59f88 (2026-11-19).
-    The change is wording only on the showcase pages and two redrawn figures; no new evidence was added.
-  status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: Internal repository detail.
-  say_ru: Деталь внутреннего репозитория.
-  supersedes: null
-  origin: agent:2026-11-20
-  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: asrp-drift.k-thesis
   claim: 'ASRP.drift is described as the central neurointegration platform of the ASRP ecosystem (EEG neurofeedback plus AI
     analytics): it feeds five subsystems while borrowing its three methods from sibling studies. The study owns only two primary

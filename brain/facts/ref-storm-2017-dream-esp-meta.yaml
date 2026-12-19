@@ -1,4 +1,5 @@
 entity: ref-storm-2017-dream-esp-meta
+visibility: public
 facts:
 - id: ref-storm-2017-dream-esp-meta.pooled-effect
   claim: 'Storm et al. 2017 meta-analysis of laboratory dream-ESP studies 1966-2016 (International Journal of Dream Research

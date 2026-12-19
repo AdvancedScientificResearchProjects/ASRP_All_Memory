@@ -4,6 +4,7 @@ kind: project
 title: "Arcanum12th school documents - the school's texts as a knowledge corner"
 status: draft
 updated: 2026-12-13
+visibility: public
 ---
 
 # Arcanum12th school documents (knowledge corner `arcanum12th-documents`)

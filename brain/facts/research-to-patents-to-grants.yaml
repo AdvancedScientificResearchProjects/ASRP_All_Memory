@@ -1,4 +1,5 @@
 entity: research-to-patents-to-grants
+visibility: public
 facts:
 - id: research-to-patents-to-grants.grant-chain-not-verified
   claim: The ecosystem map's research-to-client chain (DoE/LANL first reader, Boeing/Stanford/DoE/VA tracks, DoD spend) is

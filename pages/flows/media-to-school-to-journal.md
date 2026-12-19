@@ -4,6 +4,7 @@ kind: flow
 title: "Flow: one account across media, school and journal"
 status: draft
 updated: 2026-11-20
+visibility: public
 ---
 
 # Media to school to journal (one account)
@@ -20,10 +21,10 @@ marketplace; the owner confirms that registration goes through asrp.tech and one
   works across the projects [f:media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20]. Not checked in code.
 
 ## How it came to be
-Media and school grew separately: the school carries 2020-21 esoteric content [f:arcanum12th-education.era-2020-dated-articles],
+Media and school grew separately: the school carries 2020-21 esoteric content [f:private],
 the media starts in 2023 as a lucid-dream outlet [f:asrp-media.articles-2023-cluster]. The cross-promotion is the
 only wiring that text shows. Landing counters that make the funnel look large are unsupported
-[f:arcanum12th-education.landing-counters-refuted] [f:arcanum12th-education.media-block-counters-unverified].
+[f:private] [f:private].
 
 ## Built on
 - ASRP.media [f:asrp-media.bot-cta-in-articles]; the school landing [f:arcanum12th-education.landing-cross-promotes-media].

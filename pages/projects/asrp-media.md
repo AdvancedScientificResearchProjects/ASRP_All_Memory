@@ -4,12 +4,13 @@ kind: project
 title: "ASRP.media"
 status: draft
 updated: 2026-11-21
+visibility: public
 ---
 
 # ASRP.media
 
 **What it is.** ASRP's media outlet: long-form interviews and articles, plus social channels. It operates under a
-Kazakhstan media licence [f:kz-media-license.number] and carries the call-to-action that leads readers to the
+Kazakhstan media licence [f:private] and carries the call-to-action that leads readers to the
 Arcanum12th bot [f:asrp-media.bot-cta-in-articles].
 
 ## How it came to be (chronology)
@@ -64,7 +65,7 @@ the 16 medical claims is supported. See [public claims](../flows/public-claims.m
 
 ## Built on
 - Interviews with external researchers and Banchenko; the bot and dream research [f:asrp-media.bot-cta-in-articles].
-- Social channels as cross-posts [f:instagram-asrp-media.crosspost] [f:telegram-asrptech.reach].
+- Social channels as cross-posts [f:instagram-asrp-media.crosspost] [f:private].
 
 ## Leads to
 - School and bot (call-to-action) [f:asrp-media.bot-cta-in-articles]; school landing returns the favour [f:arcanum12th-education.landing-cross-promotes-media].
@@ -73,7 +74,7 @@ the 16 medical claims is supported. See [public claims](../flows/public-claims.m
 - The public claims register [[public-claims]]: what the media said, checked against ASRP's own evidence.
 
 ## Honest status
-- **Proven:** licence [f:kz-media-license.number]; article call-to-action [f:asrp-media.bot-cta-in-articles].
+- **Proven:** licence [f:private]; article call-to-action [f:asrp-media.bot-cta-in-articles].
 - **Proven:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register].
 - **Stated:** interview claims, notably the UAP lineage [f:asrp-media.uap-lineage-claims]; asrpart's stale patent status
   [f:asrp-media.asrpart-2024-12-18].
@@ -81,5 +82,5 @@ the 16 medical claims is supported. See [public claims](../flows/public-claims.m
 
 ## How to say it outside
 "ASRP.media publishes interviews and articles on lucid dreaming, consciousness and deep-tech" [f:asrp-media.articles-2023-cluster].
-Do not repeat landing counters [f:arcanum12th-education.media-block-counters-unverified] or interview lineage claims
+Do not repeat landing counters [f:private] or interview lineage claims
 [f:asrp-media.uap-lineage-claims].

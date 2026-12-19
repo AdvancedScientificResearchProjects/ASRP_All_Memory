@@ -1,4 +1,5 @@
 entity: way-home-series
+visibility: public
 facts:
 - id: way-home-series.publication
   claim: The series consists of 11 documents (parts one to ten plus a separate 'part ten, part II'), published 2021-06-07

@@ -1,4 +1,5 @@
 entity: portfolio
+visibility: public
 facts:
 - id: portfolio.site-lists-18-projects
   claim: The asrp.tech /projects page lists 18 projects as one numbered list titled 'Projects List' (items 1-18).
@@ -138,8 +139,8 @@ facts:
   say_ru: ASRP.exchange — проект-замысел; работающая биржа не задокументирована.
   supersedes: null
   origin: agent:2026-11-20
-  note: 'stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts Verifier 2026-11-21: "a sweep of 220
-    manifests" corrected to "a survey of 220 repositories" (study metadata.yaml:108, README badge); MASTER_reconciliation.md:49
+  note: 'stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts Verifier 2026-11-21: "a sweep of
+    220 manifests" corrected to "a survey of 220 repositories" (study metadata.yaml:108, README badge); MASTER_reconciliation.md:49
     confirms "nothing" implemented for Mental Object.'
 - id: portfolio.honest-status-summary
   claim: 'Memory''s reading of the 18 listed projects: none has independent validation; five are research studies with preliminary

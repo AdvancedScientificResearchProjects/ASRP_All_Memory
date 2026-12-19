@@ -4,6 +4,7 @@ kind: idea
 title: "Dream synchronisation (Banchenko mnemonics)"
 status: draft
 updated: 2026-11-20
+visibility: public
 ---
 
 # Dream synchronisation

@@ -4,6 +4,7 @@ kind: project
 title: "ASRP.media documents - articles and interviews as a knowledge corner"
 status: draft
 updated: 2026-12-13
+visibility: public
 ---
 
 # ASRP.media documents (knowledge corner `media-documents`)

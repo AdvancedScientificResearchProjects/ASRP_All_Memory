@@ -1,4 +1,5 @@
 entity: ref-escola-gascon-2025-crystal-placebo
+visibility: public
 facts:
 - id: ref-escola-gascon-2025-crystal-placebo.record
   claim: 'Crossref and PubMed (PMID 40855750) show the paper: Escolà-Gascón, Dagnall, Drinkwater, Denovan, Benito-León; CNS

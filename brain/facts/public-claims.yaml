@@ -1,4 +1,5 @@
 entity: public-claims
+visibility: public
 facts:
 - id: public-claims.lucid-rejuvenation-2021
   claim: 'Public claim (AiF Samara interview, 2021-11-17, ASRP founder): in a lucid dream a person "can influence their health,
@@ -308,27 +309,6 @@ facts:
   refs:
   - pub-inspira-x-validation.text-table-mismatches
   - pub-inspira-x-validation.c18-percent
-- id: public-claims.inspira-x-n250-sensitivity-2026
-  claim: 'Public claim (README of the public Inspira-X patent documentation repository, RevA pack, January 2026): "Clinical
-    validation: N=250 participants, sensitivity 94.2%".'
-  status: refuted
-  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:107
-  also:
-  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27
-  as_of: 2026-01
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Contradicted: the only study on record has 77 participants and reports no sensitivity. Correct or remove the line
-    in the public repository.'
-  say_ru: 'Опровергнуто: единственное исследование — 77 человек, чувствительность не измерялась.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document
-  support: contradicted
-  area: medical
-  refs:
-  - inspira-x.reva-n250-claim
-  - pub-inspira-x-validation.sample-composition
 - id: public-claims.dream-sync-confirmed-2023
   claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
     hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
@@ -649,27 +629,6 @@ facts:
   refs:
   - asrp-tech.site-journal-called-peer-reviewed
   - asrp-science.c26-peer-reviewed
-- id: public-claims.patented-technologies
-  claim: 'Public claim (asrp.tech patents page, crawl 2026-07-09): "Our patented technologies"; "Total Patents: 7".'
-  status: refuted
-  source: sources/website-content/tech/pages/patents/content.en.md:3
-  also:
-  - sources/website-content/tech/pages/patents/content.en.md:7
-  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:26-30
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Contradicted: the entries are applications and copyrights; no grant is documented as of 2026-07-14. Say "patent
-    applications".'
-  say_ru: 'Опровергнуто: это заявки и авторские свидетельства; выданных патентов нет.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: web page vs patent office records
-  support: contradicted
-  area: status
-  refs:
-  - kazpatent.no-granted-patents
-  - patent-portfolio.withdraw-refile-pattern
 - id: public-claims.media-medical-title
   claim: 'Public claim (asrp.media landing title and hero, crawl 2026-07-09 and again live 2026-11-21): "Scientific Articles
     on the Latest Medical Brain Research" / "Medical Scientific Articles on Brain Research".'
@@ -1030,24 +989,6 @@ facts:
   - asrp-media.first-articles-2023-03-10
   - asrp-media-2023-lucid-wave.composition
   - asrp-media.outside-voices-register
-- id: public-claims.media-licence
-  claim: 'Public claim (asrp.media footer): ASRP.media operates under a media licence.'
-  status: proven
-  source: sources/legal/corporate/README.md:106
-  also:
-  - https://asrp.media/
-  as_of: '2024-02-21'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: 'Supported: Kazakhstan media licence issued 2024-02-21.'
-  say_ru: 'Подтверждено: лицензия СМИ Казахстана от 2024-02-21.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document
-  support: supported
-  area: status
-  refs:
-  - kz-media-license.number
 - id: public-claims.induction-paper-doi
   claim: 'Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm study is published (Brain and Nerves,
     DOI 10.15761/JBN.1000134).'

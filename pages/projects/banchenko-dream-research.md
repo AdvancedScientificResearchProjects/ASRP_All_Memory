@@ -4,6 +4,7 @@ kind: project
 title: "Banchenko dream research"
 status: draft
 updated: 2026-12-13
+visibility: public
 ---
 
 # Banchenko dream research

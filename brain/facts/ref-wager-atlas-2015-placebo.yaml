@@ -1,4 +1,5 @@
 entity: ref-wager-atlas-2015-placebo
+visibility: public
 facts:
 - id: ref-wager-atlas-2015-placebo.record
   claim: 'Crossref: Nature Reviews Neuroscience 16(7):403-418, 19 June 2015; 821 citing works in Crossref on 2026-11-20. A

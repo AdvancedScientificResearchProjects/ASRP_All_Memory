@@ -1,4 +1,5 @@
 entity: ref-tegmark-2000-decoherence
+visibility: public
 facts:
 - id: ref-tegmark-2000-decoherence.record
   claim: 'Crossref and PubMed (PMID 11088215): Physical Review E 61(4):4194-4206, April 2000; 502 citing works in Crossref

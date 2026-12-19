@@ -1,4 +1,5 @@
 entity: hyperbolic-agricultural
+visibility: public
 facts:
 - id: hyperbolic-agricultural.c21-claim
   claim: 'Claim: live field trials, Day-4+ measurements, double-blind; the agricultural study is the commercial basis of HFAS.'
@@ -204,31 +205,6 @@ facts:
   ledger: AGR-4
   supersedes: null
   origin: v1:materials/open-questions.md:69
-- id: hyperbolic-agricultural.oq-agr-5
-  claim: Participant consent to be mentioned in the (public) percipient layer of the repo is not recorded.
-  status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/percipient_reports/
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Согласие участников на упоминание в (публичном) репо перципиентского слоя не зафиксировано
-  ledger: AGR-5
-  supersedes: null
-  origin: v1:materials/open-questions.md:70
-- id: hyperbolic-agricultural.reports-commits-2026-06-15
-  claim: 2026-06-15 commits 8704260 and 3df2a28 added reports to the agro repo (README 'no quantitative results' lags behind).
-  status: stated
-  source: v1:maps/stories/hyperbolic-agricultural.md
-  as_of: '2026-06-15'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: no primary source found (commit hashes absent from submodule; shallow clone)
-  external: caveat
-  say_en: The agro study repo gained analysis reports on 15 June 2026.
-  say_ru: В репозиторий агро-исследования 15 июня 2026 г. добавлены аналитические отчёты.
-  supersedes: null
-  origin: v1:materials/chronology.md:98
 - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16
   claim: '2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.'
   status: proven
@@ -241,19 +217,6 @@ facts:
   say_ru: Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
   supersedes: null
   origin: v1:materials/chronology.md:99
-- id: hyperbolic-agricultural.exp29-laid-2026-06-29
-  claim: exp29 (irradiated germination) was set up 2026-06-29; the growth result was expected ~2026-07-02 and is not in the
-    corpus (plan, not outcome).
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:4
-  as_of: '2026-06-29'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: 'no'
-  say_en: 'Internal: the exp29 result has not been received.'
-  say_ru: 'Внутреннее: результат exp29 не получен.'
-  supersedes: null
-  origin: v1:materials/chronology.md:100
 - id: hyperbolic-agricultural.pattern-embedding-2026-07-03
   claim: 2026-07-03 pattern-embedding analysis (DINOv2 balanced accuracy 0.921, p=0.001 at frame level; the report calls the
     estimate inflated).
@@ -271,18 +234,6 @@ facts:
     завышенной.
   supersedes: null
   origin: v1:materials/chronology.md:101
-- id: hyperbolic-agricultural.hfas-draft-negotiations-2026-05
-  claim: 'May-June 2026: first draft negotiations for HFAS (4 counterparties: 3 agro MD, 1 beauty UA); pipeline, not revenue;
-    counterparties/tariffs are internal.'
-  status: stated
-  source: v1:materials/chronology.md:104
-  as_of: 2026-05
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: 'Internal: early commercial discussions for HFAS exist; they are a pipeline, not revenue.'
-  say_ru: 'Внутреннее: идут ранние коммерческие обсуждения HFAS; это pipeline, а не выручка.'
-  supersedes: null
-  origin: v1:materials/chronology.md:104
 - id: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study (public; role: исследование;
     language Python; last push 2026-07-18) belongs to this entity.'
@@ -465,7 +416,6 @@ facts:
     (study-hyperbolic-agricultural s2, s9).'
   supersedes: null
   origin: agent:2026-12-13
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-agricultural.k-thesis
   claim: The study is the design of a planned, still unexecuted 13-group randomized trial of hyperbolic-field exposure on
     seed germination, plant growth and yield, plus a small pilot layer whose signals are preliminary and do not establish

@@ -1,44 +1,6 @@
 entity: microelectronics
+visibility: public
 facts:
-- id: microelectronics.repo-card-2026-11-20
-  claim: 'Course repo microelectronics-course (private, CourseKit layout): RU title "Основы микроэлектроники и цифровой логики";
-    5 modules and 10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework
-    (0 of 10 lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first
-    commit 2026-06-27; all 10 lessons were written in one pull request on 2026-06-28 (commit a406360); last change 2026-11-20
-    (passport README). Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching
-    / export): 71.4 / 36.3.'
-  status: proven
-  source: ext/microelectronics-course/course.yaml:5
-  also:
-  - ext/microelectronics-course/README.md:25
-  - https://github.com/AdvancedScientificResearchProjects/microelectronics-course/commit/a406360
-  - sources/courses-hub/docs/COURSE_READINESS.md:21
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
-  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
-- id: microelectronics.teaches
-  claim: 'The course teaches safe breadboard work and measuring instruments, basic components, digital logic (CMOS, timing),
-    memory, interfaces, debugging and a final mini-project. Its own boundary: only low-voltage breadboard circuits, under
-    lab safety rules.'
-  status: proven
-  source: ext/microelectronics-course/README.md:24
-  also:
-  - ext/microelectronics-course/README.md:28
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The course covers safe breadboard work and measuring instruments.
-  say_ru: 'Курс о теме: безопасная работа с макетной платой и приборами, компоненты, цифровая логика, память, интерфейсы,
-    отладка, мини-проект.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
 - id: microelectronics.catalogue-card-2026-07-09
   claim: The public catalogue of arcanum12th.education showed a card "Fundamentals of Microelectronics and Digital Logic"
     for this course on 2026-07-09 with 1 lessons and 0 students visible through the public API.

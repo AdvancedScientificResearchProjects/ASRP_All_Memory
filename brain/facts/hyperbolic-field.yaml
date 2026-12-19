@@ -1,4 +1,5 @@
 entity: hyperbolic-field
+visibility: public
 facts:
 - id: hyperbolic-field.no-independent-replication
   claim: The only publication on the field is the self-published article with DOI 10.66082/asrp-2026-003; its authors call
@@ -48,7 +49,6 @@ facts:
   origin: fill:G2
   verified_by: provenance-auditor
   note: 'Owner asked 2026-11-20: does not know either. Stays open; ask the study authors.'
-
 - id: hyperbolic-field.osf-jgt3h-attribution
   claim: osf.io/Jgt3h is labelled 'preregistration of the yeast study' in ecosystem-map README.ru.md, while the yeast repo
     itself gives osf.io/vxkum and v1 memory assigned Jgt3h to the plants and fish-caviar studies; the 2026-04-22 announcement

@@ -1,4 +1,5 @@
 entity: grivtsova-method
+visibility: public
 facts:
 - id: grivtsova-method.definition
   claim: 'Grivtsova stress diagnostics: stress diagnosis and management method (publication #4, 10.58372/2835-6276.1206; centre

@@ -1,4 +1,5 @@
 entity: udemy-denis-banchenko
+visibility: public
 facts:
 - id: udemy-denis-banchenko.profile
   claim: 'Udemy udemy.com/user/denis-banchenko: 180 students, 2 courses, rating 4.7 (35 reviews); an external course platform.'

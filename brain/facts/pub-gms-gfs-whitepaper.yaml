@@ -1,4 +1,5 @@
 entity: pub-gms-gfs-whitepaper
+visibility: public
 facts:
 - id: pub-gms-gfs-whitepaper.doi
   claim: GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF 10.31219/osf.io/yq5wt; ResearchGate 388438082.
@@ -32,19 +33,6 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:90
   verified_by: provenance-auditor
-- id: pub-gms-gfs-whitepaper.seed-correction-p9khu
-  claim: The entity was corrected from deprecated 10.17605/OSF.IO/P9KHU to 10.33140/JIBF.03.01.03, but seed:81 and the kumu
-    status field still hold the old DOI (regen-protection).
-  status: stated
-  source: v1:materials/identifiers.md:151
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal regen-safety note.
-  say_ru: Внутренняя заметка о защите от регенерации.
-  supersedes: null
-  origin: v1:materials/identifiers.md:151
-  note: no primary source found
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.'
   status: stated

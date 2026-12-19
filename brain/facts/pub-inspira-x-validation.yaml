@@ -1,4 +1,5 @@
 entity: pub-inspira-x-validation
+visibility: public
 facts:
 - id: pub-inspira-x-validation.doi
   claim: '''Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback''
@@ -150,21 +151,6 @@ facts:
   external: 'no'
   say_en: The pilot article contradicts itself in several places; its comparison table has no described comparison groups.
   say_ru: Статья о пилоте противоречит себе в нескольких местах; у сравнительной таблицы нет описанных групп сравнения.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: pub-inspira-x-validation.pdf-copies
-  claim: The files Inspira_X_EN.pdf and Inspira_X_RU.pdf in the public documentation repository are the 4-page article 001
-    itself (title, six authors, 4 tables, 4 figures, 29 references), not a product presentation; the same article is held
-    as inspira-x.en.pdf / inspira-x.ru.pdf in the journal documents folder.
-  status: proven
-  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/DOCUMENT_INDEX_EN_RU.md:1
-  also:
-  - sources/research-hub/journal/documents/documents/inspira-x/README.md:1
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The 'Inspira_X' PDFs in the documentation repository are copies of the pilot article, not a product presentation.
-  say_ru: PDF «Inspira_X» в репозитории документации — копии статьи о пилоте, а не презентация продукта.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-inspira-x-validation.percent-columns-two-formulas

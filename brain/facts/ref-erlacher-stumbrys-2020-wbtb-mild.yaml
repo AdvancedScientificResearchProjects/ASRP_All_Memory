@@ -1,4 +1,5 @@
 entity: ref-erlacher-stumbrys-2020-wbtb-mild
+visibility: public
 facts:
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.record
   claim: 'Crossref and PubMed (PMID 32670163, PMC7332853): Frontiers in Psychology 11:1383, 26 June 2020.'
@@ -30,19 +31,5 @@ facts:
     & Stumbrys, 2020).
   say_ru: В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении,
     около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020).
-  supersedes: null
-  origin: agent:2026-11-20
-- id: ref-erlacher-stumbrys-2020-wbtb-mild.asrp-use
-  claim: 'Thirty Mornings story v3 names it "for waking in the night" (campaigns/lucid-dreams/story-and-film/story-v3.md:147,
-    crowdfunding repo) and flags that its bibliographic details had not been re-opened (:218). They are now confirmed. Small
-    groups (11 to 15), one night each, sport students: say so if a number is quoted.'
-  status: proven
-  source: https://doi.org/10.3389/fpsyg.2020.01383
-  also:
-  - https://pubmed.ncbi.nlm.nih.gov/32670163/
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
   supersedes: null
   origin: agent:2026-11-20

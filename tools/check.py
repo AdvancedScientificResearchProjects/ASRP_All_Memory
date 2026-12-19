@@ -168,7 +168,7 @@ def schema():
             if not m or m.group(1) not in ids:
                 err.append(f"{rel}: frontmatter id missing or unknown")
             for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
-                if r not in fids:
+                if r not in fids and r != "private":  # [f:private] = stub for a non-public fact (ADR-0009 D4)
                     err.append(f"{rel}: fact ref [f:{r}] does not exist")
             for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
                 if r not in ids:

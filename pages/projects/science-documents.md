@@ -4,6 +4,7 @@ kind: project
 title: "ASRP.science documents - journal articles as a knowledge corner"
 status: draft
 updated: 2026-12-13
+visibility: public
 ---
 
 # ASRP.science documents (knowledge corner `science-documents`)
@@ -13,24 +14,24 @@ Memory holds only the top layer: counts, the hub claims that passed a second age
 Everything here is `stated` and `external: no`.
 
 ## The corpus in numbers
-- Document records, findings, record status, basis, sources and runs: [f:science-documents.k-corpus].
-- Evidence levels: [f:science-documents.k-evidence].
-- Record-level links to research: [f:science-documents.k-bridges].
-- Hub claims passed, failed and routed to the owner: [f:science-documents.k-claims].
+- Document records, findings, record status, basis, sources and runs: [f:private].
+- Evidence levels: [f:private].
+- Record-level links to research: [f:private].
+- Hub claims passed, failed and routed to the owner: [f:private].
 
 ## Statements about the corpus (passing hub claims only)
-- No review process stated [f:science-documents.kc-no-review-process-stated].
-- Publication labels disagree [f:science-documents.kc-publication-labels-disagree].
-- Articles state own evidence limits [f:science-documents.kc-articles-state-own-evidence-limits].
-- Statistical reporting uneven [f:science-documents.kc-statistical-reporting-uneven].
-- Plasma ch19 result and its limits [f:science-documents.kc-plasma-ch19-result-and-its-limits].
-- Yeast ch17 up ch21 down two of three cycles [f:science-documents.kc-yeast-ch17-up-ch21-down-two-of-three-cycles].
-- Reincarnation leans on asrp field programme [f:science-documents.kc-reincarnation-leans-on-asrp-field-programme].
-- Inspira superiority from uncontrolled pilot [f:science-documents.kc-inspira-superiority-from-uncontrolled-pilot].
-- Reference lists wider than their use [f:science-documents.kc-reference-lists-wider-than-their-use].
-- Closed emitter blocks independent reproduction [f:science-documents.kc-closed-emitter-blocks-independent-reproduction].
-- Catalog records agree in sequence [f:science-documents.kc-catalog-records-agree-in-sequence].
-- Documented and speculative layers kept apart [f:science-documents.kc-documented-and-speculative-layers-kept-apart].
+- No review process stated [f:private].
+- Publication labels disagree [f:private].
+- Articles state own evidence limits [f:private].
+- Statistical reporting uneven [f:private].
+- Plasma ch19 result and its limits [f:private].
+- Yeast ch17 up ch21 down two of three cycles [f:private].
+- Reincarnation leans on asrp field programme [f:private].
+- Inspira superiority from uncontrolled pilot [f:private].
+- Reference lists wider than their use [f:private].
+- Closed emitter blocks independent reproduction [f:private].
+- Catalog records agree in sequence [f:private].
+- Documented and speculative layers kept apart [f:private].
 
 ## Known limits
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.

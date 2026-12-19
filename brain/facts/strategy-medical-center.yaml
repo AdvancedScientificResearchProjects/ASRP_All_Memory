@@ -1,4 +1,5 @@
 entity: strategy-medical-center
+visibility: public
 facts:
 - id: strategy-medical-center.partner-collaborations-page
   claim: Medical Center 'Strategy' (biomedical / stress diagnostics) is listed as a partner on asrp.tech/collaborations; Grivtsova

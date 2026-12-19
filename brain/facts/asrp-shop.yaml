@@ -1,4 +1,5 @@
 entity: asrp-shop
+visibility: public
 facts:
 - id: asrp-shop.repo-asrp-shop-backup
   claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.shop-backup- (private; role: ASRPshop; last push 2026-03-09)

@@ -1,18 +1,6 @@
 entity: arcanum12th-education
+visibility: public
 facts:
-- id: arcanum12th-education.c3-metrics
-  claim: Metrics and reviews of the Arcanum 12 Academy education platform in the education-backup DB are partly seeded (not
-    organic users).
-  status: stated
-  source: v1:materials/claims-ledger.md:45
-  as_of: 2026-07-14
-  checked: 2026-07-14
-  external: 'no'
-  say_en: Do not present Arcanum 12 Academy metrics or reviews as traction; part of them are seeded.
-  say_ru: 'Метрики и отзывы Arcanum 12 Academy не подавать как traction: часть засеяна.'
-  ledger: C3
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:45
 - id: arcanum12th-education.repo-ai-agents-course
   claim: 'GitHub repository AdvancedScientificResearchProjects/ai-agents-course (private; role: курс; last push 2026-10-15)
     belongs to this entity. Connected to memory at sources/courses-hub/courses/ai-agents.'
@@ -503,33 +491,6 @@ facts:
   origin: v1:materials/repositories.md:95
   also:
   - v1:materials/repositories.json:2507
-- id: arcanum12th-education.landing-counters-refuted
-  claim: Landing hero block shows 'Students 250K+' and 'Courses 1 800+'; the migration audit marks both unverified and contradicted
-    by the visible catalogue of 14 courses.
-  status: refuted
-  source: sources/website-content/arcanum12th/migration-skipped.md:24-34
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The school's landing counters (250K students, 1 800 courses) are marketing figures without support; the catalogue
-    lists 14 courses.
-  say_ru: Счётчики лендинга школы (250K студентов, 1 800 курсов) не подтверждены; в каталоге 14 курсов.
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
-- id: arcanum12th-education.instructor-block-counters-refuted
-  claim: Instructor block shows Authors 16+, Courses 14+, Students 1.2M; the audit says 1.2M is incompatible with per-course
-    student counts (largest course 127).
-  status: refuted
-  source: sources/website-content/arcanum12th/migration-skipped.md:36-47
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Do not quote the 1.2M student figure; per-course counts in the catalogue are far smaller.
-  say_ru: 'Не приводить 1,2 млн студентов: по каталогу на курс приходятся единицы-сотни.'
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
 - id: arcanum12th-education.catalogue-14-courses
   claim: The live catalogue of arcanum12th.education returned exactly 14 courses at the 2026-07-09 extraction.
   status: proven
@@ -554,105 +515,6 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
-- id: arcanum12th-education.media-block-counters-unverified
-  claim: Landing block C cross-promotes ASRP.media with '13 languages, 100+ articles, 23+ authors', marked unverified-marketing-claim
-    by the audit.
-  status: stated
-  source: sources/website-content/arcanum12th/migration-skipped.md:55-64
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Say what the media archive actually holds (about 29 article folders in the memory mirror), not the landing counters.
-  say_ru: Не повторять счётчики лендинга; архив медиа — порядка 29 статей в зеркале памяти.
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
-- id: arcanum12th-education.n9-taxonomy-ruling
-  claim: 'Owner ruling N-9 (2026-09-07): canonical course content types are lesson and homework (lesson-level and module-level);
-    an exam is end-of-module homework; assignments, exams, labs, lectures, projects, readings are not shipped.'
-  status: proven
-  source: sources/courses-hub/docs/OWNER_NOTES_RECONCILIATION.md:174-186
-  as_of: '2026-09-07'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal course-format decision.
-  say_ru: Внутреннее решение о формате курсов.
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
-- id: arcanum12th-education.courses-13-draft
-  claim: 13 of the 15 course repos in courses-hub (and the PRP course repo) carry status draft in course.yaml; extrasensory
-    and body-building were not matched by that field.
-  status: proven
-  source: ext/ai-agents-course/course.yaml:9
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Course repositories are drafts; say 'in preparation', not 'launched'.
-  say_ru: 'Репозитории курсов — черновики: «в подготовке», не «запущены».'
-  supersedes: null
-  origin: fill:G4
-  also:
-  - ext/uap-reverse-engineering-course/course.yaml:9
-  - ext/tarot-course/course.yaml:9
-  verified_by: provenance-auditor
-- id: arcanum12th-education.era-2020-dated-articles
-  claim: In the author workspace export 20 articles carry publishDate in 2020 and 20 in 2021 (1 in 2022, 3 in 2023); the 2020
-    items are esoteric (magic, artifacts, dream archetypes).
-  status: stated
-  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:15
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Do not cite exact 2020-2021 publication dates; they are platform metadata of uncertain origin.
-  say_ru: 'Не цитировать точные даты 2020-2021: это метаданные платформы неясного происхождения.'
-  supersedes: null
-  origin: fill:G4
-  also:
-  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/ab096818-8925-49b4-9bf5-a5247e5cd0ff_я-тебя-вижуэто-древнее-приветствие-у-одного-из-нар_ru.md:14
-  verified_by: provenance-auditor
-- id: arcanum12th-education.era-dates-pattern
-  claim: 44 of the 54 dated workspace articles share the time tail 25:06.805Z (exactly 20 in 2020 and 20 in 2021), which looks
-    like bulk-assigned timestamps rather than real publication moments.
-  status: stated
-  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:15
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The 2020-2021 dates are real (owner); the shared time of day is a migration artefact.
-  say_ru: Даты 2020-2021 настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
-  supersedes: null
-  note: 'Owner 2026-11-20: the dates are real; only the identical time tail 25:06.805Z is bulk-assigned.'
-  origin: fill:G4
-  verified_by: provenance-auditor
-- id: arcanum12th-education.school-of-magic-framing
-  claim: A 2020-dated course-fragment lesson states that teaching proceeds 'within the school of Magic of the Western tradition'
-    and that artifacts are used intensively.
-  status: proven
-  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:53
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The early school (2020-21 content) was framed as an esoteric school; today's catalogue is broader (AI agents, embedded
-    systems, geometry).
-  say_ru: Ранняя школа (контент 2020-21) подавалась как эзотерическая; нынешний каталог шире (ИИ-агенты, встраиваемые системы,
-    геометрия).
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
-- id: arcanum12th-education.egyptian-school-article-2020
-  claim: A 2020-dated article asserts an 'Egyptian School of Magic' that received knowledge from Atlanteans; this is a narrative
-    claim of the article, not a researched fact.
-  status: stated
-  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/ab096818-8925-49b4-9bf5-a5247e5cd0ff_я-тебя-вижуэто-древнее-приветствие-у-одного-из-нар_ru.md:79
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Do not present the article's Atlantis/Egypt narrative as established.
-  say_ru: Не подавать атлантско-египетский нарратив статьи как установленный.
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
 - id: arcanum12th-education.landing-cross-promotes-media
   claim: The school landing links to ASRP.media ('experts worldwide', 'read in 13 languages').
   status: proven
@@ -665,79 +527,11 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
-- id: arcanum12th-education.courses-remote-id-empty
-  claim: remote_id is empty in the course.yaml of 13 of the 15 course repos (extrasensory and body-building have no such field);
-    the UAP course still has course_id pending-platform-course-id; no repo records a platform course link.
-  status: proven
-  source: ext/ai-agents-course/course.yaml:3
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Say course material is prepared in repositories; upload to the platform is not documented.
-  say_ru: Материалы курсов готовятся в репозиториях; выгрузка на платформу не задокументирована.
-  supersedes: null
-  origin: fill:G4
-  also:
-  - ext/uap-reverse-engineering-course/README.md:19-21
-  verified_by: provenance-auditor
-- id: arcanum12th-education.n10-github-canon-owner-2026-11-20
-  claim: 'Owner ruling 2026-11-20 on fork N-10: the GitHub course repositories are the canonical version of each course; the
-    arcanum12th.education platform shows what is uploaded from them.'
-  status: stated
-  source: owner:2026-11-20 (log.md)
-  also:
-  - sources/courses-hub/docs/OWNER_NOTES_RECONCILIATION.md:201-218
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The course repositories on GitHub are the master copy of the school's courses.
-  say_ru: Главная версия курсов школы — их репозитории на GitHub.
-  supersedes: arcanum12th-education.n10-fork-open@2026-09-07
-  origin: owner:2026-11-20
-- id: arcanum12th-education.hero-98-satisfied-unverified
-  claim: The school landing hero block also shows 'Satisfied 98%' next to Students 250K+ and Courses 1 800+; no source for
-    the figure was found.
-  status: stated
-  source: sources/website-content/arcanum12th/migration-skipped.md:30
-  as_of: '2026-07-09'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Do not quote the 98% satisfaction figure; it has no source.
-  say_ru: 'Не приводить показатель удовлетворённости 98%: у него нет источника.'
-  supersedes: null
-  origin: agent:whole-2026-11-20
-- id: arcanum12th-education.author-cards-counters-unverified
-  claim: Author cards for Kapustin and Banchenko on the school landing show '10 courses / 40K / 4.9' each; the audit did not
-    verify them, and the catalogue has 14 courses in total with at most 127 students per course.
-  status: stated
-  source: sources/website-content/arcanum12th/migration-skipped.md:49-52
-  also:
-  - sources/website-content/arcanum12th/pages/landing/content.en.md:49
-  - sources/website-content/arcanum12th/migration-skipped.md:46
-  as_of: '2026-07-09'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Do not quote per-author course, student or rating counters.
-  say_ru: Не приводить счётчики курсов, студентов и рейтинга по авторам.
-  supersedes: null
-  origin: agent:whole-2026-11-20
-- id: arcanum12th-education.block-d-successful-stories-100
-  claim: The landing block 'Arcanum12th Platform is' shows 5 mind-changing courses, 3 learning methods and 100 successful
-    stories; the audit lists them without verification and they do not match the 14-course catalogue.
-  status: stated
-  source: sources/website-content/arcanum12th/migration-skipped.md:68-72
-  as_of: '2026-07-09'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Do not quote '100 successful stories'; no documents back it.
-  say_ru: 'Не приводить «100 успешных историй»: документов нет.'
-  supersedes: null
-  origin: agent:whole-2026-11-20
 - id: arcanum12th-education.hub-article-counts-disagree
-  claim: 'The documents hub counts its articles three ways: metadata.yaml says 65 active articles (44 EN+RU, 20 RU only, 1 EN
-    only), documents/README.md says 67 (46 EN+RU, 20 RU only), and the documents folder holds 68 article directories with metadata
-    on 2026-11-20. Counted on disk: 47 folders hold both language files (in one of them, "The society of magi", the EN file
-    has 50 lines against 116 RU lines), 20 Russian only, 1 English only.'
+  claim: 'The documents hub counts its articles three ways: metadata.yaml says 65 active articles (44 EN+RU, 20 RU only, 1
+    EN only), documents/README.md says 67 (46 EN+RU, 20 RU only), and the documents folder holds 68 article directories with
+    metadata on 2026-11-20. Counted on disk: 47 folders hold both language files (in one of them, "The society of magi", the
+    EN file has 50 lines against 116 RU lines), 20 Russian only, 1 English only.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/metadata.yaml:30
   also:
@@ -749,16 +543,16 @@ facts:
   external: caveat
   say_en: The school's public article archive holds 68 articles.
   say_ru: Публичный архив статей школы содержит 68 статей.
-  note: 'Verifier 2026-11-21: disk count corrected from 46 both / 21 RU only to 47 / 20 (the writer counted the partial EN file
-    of "The society of magi" as RU only); metadata EN-only count added.'
+  note: 'Verifier 2026-11-21: disk count corrected from 46 both / 21 RU only to 47 / 20 (the writer counted the partial EN
+    file of "The society of magi" as RU only); metadata EN-only count added.'
   supersedes: null
   origin: agent:2026-11-20
 - id: arcanum12th-education.hub-layers
   claim: 'By content the 68 hub articles fall into five layers: course lessons and fragments of the 2020-2021 school (about
-    14: dreaming 6, artifacts 4 incl. the 2025 crystals article, tarot 1, totem and others), worldview, caste, service and memoir
-    essays of 2020-2023 (about 20), the 11-part "way home" series (June 2021), 2 parts of the 2026 crystal hypothesis, and technical
-    and research articles of 2025-2026 (about 21). The split between lessons and essays is a reading judgement. The hub''s own
-    topic index groups 65 of them into 7 topics.'
+    14: dreaming 6, artifacts 4 incl. the 2025 crystals article, tarot 1, totem and others), worldview, caste, service and
+    memoir essays of 2020-2023 (about 20), the 11-part "way home" series (June 2021), 2 parts of the 2026 crystal hypothesis,
+    and technical and research articles of 2025-2026 (about 21). The split between lessons and essays is a reading judgement.
+    The hub''s own topic index groups 65 of them into 7 topics.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/topics/README.md:7
   also:
@@ -768,8 +562,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts
-    and recent engineering articles.
+  say_en: The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and
+    recent engineering articles.
   say_ru: Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах
     и недавние инженерные статьи.
   note: 'Verifier 2026-11-21: the writer''s layer counts (14+21+11+2+21) summed to 69, not 68; approximate counts marked "about";
@@ -780,8 +574,8 @@ facts:
   claim: At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons, for the tarot course 25 lessons,
     and for the artifacts course 1 lesson; the lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical
     sleep and neurotraining including virtual reality; the tarot card describes "semiotics, meta-analysis, and hermeneutics
-    in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines".
-    Student counters shown beside them are site-reported and unverified.
+    in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines". Student
+    counters shown beside them are site-reported and unverified.
   status: proven
   source: sources/website-content/arcanum12th/catalog/lucid-dreams/metadata.yaml:12
   also:
@@ -798,45 +592,10 @@ facts:
   say_ru: На сайте школы есть курс осознанных сновидений из 33 уроков и курс таро из 25 уроков.
   supersedes: null
   origin: agent:2026-11-20
-- id: arcanum12th-education.site-risky-card-wording
-  claim: 'Course cards on the site promise outcomes: the extrasensory card says "you will learn to perceive the subtlest
-    energetic vibrations, read auras, and predict events"; the artifacts card says the course will teach using amulets "to
-    achieve goals and improve quality of life".'
-  status: proven
-  source: sources/website-content/arcanum12th/catalog/extrasensory/card.en.md:3
-  also:
-  - sources/website-content/arcanum12th/catalog/artifacts/card.en.md:3
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: Two course cards on the school site promise prediction and life improvement; campaign pages must not link to them
-    as proof.
-  say_ru: Две карточки курсов на сайте школы обещают предсказания и улучшение жизни; страницы кампаний не должны ссылаться
-    на них как на доказательство.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: arcanum12th-education.about-page-unverified-collaboration
-  claim: The About page says the school "actively collaborates with leading global research centers and companies in neuroscience,
-    neurointerface development, bioinformatics, and genetics" and builds programmes "based on genetic analysis, microbiome
-    data, and biometric parameters"; no partner is named and no document in the memory supports the collaboration claim.
-  status: stated
-  source: sources/website-content/arcanum12th/pages/about/content.en.md:40
-  also:
-  - sources/website-content/arcanum12th/pages/about/content.en.md:59
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: The site's claim of collaboration with leading research centres is unsupported and must not be repeated.
-  say_ru: Утверждение сайта о сотрудничестве с ведущими исследовательскими центрами ничем не подтверждено и повторяться
-    не должно.
-  supersedes: null
-  origin: agent:2026-11-20
 - id: arcanum12th-education.about-page-self-description
-  claim: The About page describes Arcanum12th as integrating "cutting-edge scientific research with practices that were
-    previously considered mystical, presenting them in the light of modern scientific data"; the landing page calls it "combining
-    cutting-edge scientific achievements and ancient mystical practices".
+  claim: The About page describes Arcanum12th as integrating "cutting-edge scientific research with practices that were previously
+    considered mystical, presenting them in the light of modern scientific data"; the landing page calls it "combining cutting-edge
+    scientific achievements and ancient mystical practices".
   status: proven
   source: sources/website-content/arcanum12th/pages/about/content.en.md:13
   also:
@@ -849,27 +608,6 @@ facts:
   say_ru: Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных.
   supersedes: null
   origin: agent:2026-11-20
-- id: arcanum12th-education.course-repos-lessons-2026-11-21
-  claim: 'Course content in the 15 hub repos on 2026-11-21: 223 lessons, all with text (11 repos with 10 lessons each, embedded-systems
-    52, extrasensory 40, UAP 14, lucid-dreams 7). In 11 repos all 10 lessons were written in one pull request each on 2026-06-28/29
-    from CourseKit scaffolds and reference lists; only extrasensory (from 2026-06-23 transcripts), embedded-systems, UAP and
-    lucid-dreams grew beyond that. Homework exists only in extrasensory (40) and embedded-systems (52). No repo names lesson
-    authors; none has a remote_id, so none is uploaded from GitHub.'
-  status: proven
-  source: sources/courses-hub/docs/COURSE_READINESS.md:21
-  also:
-  - https://github.com/AdvancedScientificResearchProjects/breathing-practices-course/commit/49efca1
-  - sources/courses-hub/docs/COURSE_READINESS.md:389
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The school has 15 course repositories with 223 draft lessons; none is published from them yet.
-  say_ru: У школы 15 курс-репозиториев с 223 черновыми уроками; ни один пока не опубликован из них.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Counts made on full clones at HEAD 2026-11-21 (lesson.yaml files; a lesson counts as written when its text has more
-    than 250 words). The extrasensory clone was sparse.
 - id: arcanum12th-education.catalogue-lessons-62-of-14
   claim: 'The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: lucid-dreams 33, tarot 25, and 1 each
     for artifacts, breathing-practices, extrasensory and microelectronics; the other 8 showed 0. The UAP course has no card.'
@@ -887,256 +625,3 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-- id: arcanum12th-education.asrp-courses-predecessor-hub
-  claim: 'The repository asrp-courses (created 2026-03-08) was the first hub for course materials: course covers, a legacy
-    Whisper/ChatGPT video-processing script, a transcription pipeline (2026-06-29) and, from 2026-06-28, 13 course repos as
-    submodules with an index (all hub courses except body-building and finsler-geometry). asrp.courses-hub (created 2026-07-09)
-    replaced it as the hub mounted in memory.'
-  status: proven
-  source: ext/asrp-courses/README.md:7
-  also:
-  - https://github.com/AdvancedScientificResearchProjects/asrp-courses/commit/59e344f
-  - sources/courses-hub/README.md:7
-  as_of: '2026-06-29'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: Internal history of the course repositories.
-  say_ru: Внутренняя история курс-репозиториев.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: The repo also holds personal folders and a portrait file; recorded as a path class only (owner proposal courses-2026-11-21).
-- id: arcanum12th-education.course-personal-data-paths
-  claim: 'Course repositories hold folders with personal data that must stay out of memory and out of any public mirror: tarot-course
-    knowledge/platform-snapshot/backup-export/_raw/ (36 platform table files) and threads/ (group-thread exports); extrasensory-course
-    knowledge/transcripts/ (16 lecture transcripts), knowledge/videos/ (80 files) and docs/reviews/2026-10-26/09-student-journey.md
-    (not opened); lucid-dreams-course knowledge/transcripts/ and knowledge/platform-snapshot/backup-export/_raw/tables/ (per
-    the dreams dossier); asrp-courses personal folders and a portrait image. The PRP course repo is excluded by owner ruling.
-    None of these were read in this pass; paths only.'
-  status: proven
-  source: ext/tarot-course/knowledge/platform-snapshot/backup-export/content-index.tsv:1
-  also:
-  - sources/courses-hub/docs/census/content-courses.md:342
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Internal: course repos contain platform exports and transcripts; keep them private.'
-  say_ru: 'Внутреннее: в курс-репозиториях лежат выгрузки платформы и транскрипты; держать закрытыми.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Only directory listings (git ls-tree) were used; file contents under these paths were not opened, except the tarot
-    content index (lesson titles and sizes, no personal data).
-- id: arcanum12th-education.code-repo-map
-  claim: 'Code read 2026-12-09: the School is 17 repositories. arcanum12th-api-nest is the only back end (NestJS, Prisma/Kysely, 224 Prisma models);
-    arcanum12th-website (Nuxt 4) is the live public and student site; arcanum12th.education (Next.js 13, four course pages) is the earlier landing
-    and is absent from compose; the legacy GraphQL API, Telegraf bot, gateway and admin repositories are archived. nginx answers 410 for the legacy
-    /api and 404 for /public-graphql (retired 2026-07-30).'
-  status: proven
-  source: ext/arcanum12th-infrastructure/docker-compose.yml:242
-  also:
-  - ext/arcanum12th-infrastructure/docker/nginx/default.conf:293
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school runs on one NestJS API and a Nuxt website; the old Next.js landing and GraphQL API are retired.
-  say_ru: Школа работает на одном NestJS-API и сайте на Nuxt; старый лендинг на Next.js и GraphQL-API выведены из работы.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: repos map, st-school-two-public-sites; verified by run-code-school-0201
-- id: arcanum12th-education.code-course-delivery
-  claim: 'Course delivery is built end to end: course, thread, module, lesson and homework with enrolment, availability rules and progress; a
-    thread keeps its own copy of the course tree; e2e specs cover it and website pages serve it.'
-  status: proven
-  source: ext/arcanum12th-api-nest/src/modules/threads/threads.repository.impl.ts:1105
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school platform delivers courses with modules, lessons and homework.
-  say_ru: Платформа школы проводит курсы с модулями, уроками и домашними заданиями.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-course-delivery; verified by run-code-school-0201
-- id: arcanum12th-education.code-homework-grading
-  claim: Homework is graded by curators by hand with a score; per-variant automatic answer checking is not built and repeated task submission
-    is not idempotent. Curators work in the website's /curator pages; the separate curator-web app is placeholder tabs with no API calls.
-  status: proven
-  source: ext/arcanum12th-api-nest/src/modules/homework/homework.repository.impl.ts:1405
-  also:
-  - ext/arcanum12th-curator-web/app/pages/index.vue:8
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Homework is checked by curators by hand; there is no automatic checking.
-  say_ru: Домашние задания кураторы проверяют вручную; автоматической проверки нет.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-homework-curator (partial), cap-school-curator-panel (stub); verified by run-code-school-0201
-- id: arcanum12th-education.code-upload-path
-  claim: 'The upload path from course repositories to the platform exists in code: the author MCP server (88 tools) spawns the external course-kit
-    engine and writes drafts through author API keys, next to the author web cabinet; keys can never publish, staff publish. The tooling lacks
-    externalRef, idempotency and managed-by markers, so repositories and platform can drift, and the old Course CLI cannot authenticate. The course
-    repositories'' remote_id stays empty, so no repository is linked to a platform course, and whether the live courses were uploaded this way
-    is not decidable from code.'
-  status: proven
-  source: ext/arcanum12th-author-mcp/src/course-kit-runner.ts:17
-  also:
-  - ext/arcanum12th-core/docs/courses-as-code.md:83
-  - ext/ai-agents-course/course.yaml:3
-  - ext/arcanum12th-api-nest/test/api-key-thread-versions.e2e-spec.ts
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Courses can be uploaded from their repositories to the platform as drafts with an author tool; staff then publish them.
-  say_ru: Курсы можно загружать из репозиториев на платформу черновиками через инструмент автора; публикуют их сотрудники.
-  supersedes: arcanum12th-education.courses-remote-id-empty@2026-11-20
-  origin: agent:2026-12-09
-  note: 'cap-school-author-mcp-api-keys, st-school-upload-code-not-in-repos (contradicted), st-school-github-canon (partly: canon is a policy,
-    not enforced by code); verified by run-code-school-0201. Corrects pages/projects/arcanum12th-education.md ''code not in the repositories''
-    and the say_en of the superseded fact.'
-- id: arcanum12th-education.code-author-and-staff
-  claim: 'The author cabinet (course, module, lesson and homework editing, articles, threads, landing editor, income view, co-authors) and staff
-    review and publishing with roles (reviewer, rector, curator, support, owner) are built with e2e tests. Gaps: reviewers can change document
-    status directly, legacy JSON permissions are still honoured (STAFF_LEGACY_DUALREAD on by default), and there is no audit journal.'
-  status: proven
-  source: ext/arcanum12th-api-nest/src/modules/staff/STAFF-ACCESS.md:52
-  also:
-  - ext/arcanum12th-api-nest/test/author-thread-review.e2e-spec.ts
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Authors edit courses in their own cabinet; staff review and publish them.
-  say_ru: Авторы редактируют курсы в своём кабинете, сотрудники проверяют и публикуют их.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-author-tooling, cap-school-review-publish; verified by run-code-school-0201
-- id: arcanum12th-education.code-chat
-  claim: A Socket.IO chat gateway (thread group chat and student-curator chat) is built; the website cannot open the socket with an OIDC session,
-    so chats load over REST without live updates.
-  status: proven
-  source: ext/arcanum12th-api-nest/src/modules/chat/chat.gateway.ts:105
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: School chat on the website works without live updates.
-  say_ru: Чат школы на сайте работает без обновлений в реальном времени.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-chat (partial); verified by run-code-school-0201
-- id: arcanum12th-education.code-certificates
-  claim: '''Certificates'' are a list derived from completed courses: issue date, download URL and share URL are always null, so no certificate
-    document (PDF or share page) exists, and the site''s ''Expert Certificates'' badge has no document behind it.'
-  status: proven
-  source: ext/arcanum12th-api-nest/src/modules/users/users.service.ts:252
-  also:
-  - ext/arcanum12th-api-nest/src/modules/users/dto/certificate.dto.ts:3
-  - ext/arcanum12th-website/lang/en.json:328
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school shows a list of completed courses; it does not issue certificate documents.
-  say_ru: Школа показывает список пройденных курсов, но документов-сертификатов не выдаёт.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-certificates (partial), st-school-expert-certificates (partly); verified by run-code-school-0201. Badge listed in owner/proposals.
-- id: arcanum12th-education.code-ai-features
-  claim: AI in the School API is a landing-page builder that proxies to an external agent-landing-builder service (its code and model are outside
-    the School repositories) and an OpenAI-compatible document translation whose consumer is off by default.
-  status: proven
-  source: ext/arcanum12th-api-nest/src/applications/author/landing-builder.controller.ts:184
-  also:
-  - ext/arcanum12th-api-nest/src/infrastructure/document-translate/document-translate.module.ts:20
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school's AI features are a landing-page builder and a translation helper, both using outside models.
-  say_ru: ИИ-функции школы — конструктор лендингов и переводчик документов, оба на внешних моделях.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-ai-landing-builder, cap-school-ai-translation; verified by run-code-school-0201
-- id: arcanum12th-education.code-platform-stats
-  claim: The new site's counters (courses, students, satisfaction) are computed from the database by a platform-stats endpoint; no live code computes
-    the old 250K students / 1 800 courses figures.
-  status: proven
-  source: ext/arcanum12th-website/src/widgets/homepage/ui/HeroSection.vue:93
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school site's counters come from the database; the old large figures are produced by no code.
-  say_ru: Счётчики на сайте школы считаются по базе данных; старые большие цифры никаким кодом не вычисляются.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-platform-stats, st-school-landing-counters (confirmed); verified by run-code-school-0201. Confirms arcanum12th-education.landing-counters-refuted.
-- id: arcanum12th-education.code-miniapp
-  claim: 'The Telegram Mini App''s release build sets VITE_USE_MOCKS=0 and calls the real APIs; the mock gateway is only the development default.
-    Known gaps: the dream diary likely fails in production (the Tech URL is not passed), and quizzes and curator comments are not shown.'
-  status: proven
-  source: ext/arcanum12th-telegram-webapp/Dockerfile:51
-  also:
-  - ext/arcanum12th-telegram-webapp/.github/workflows/ci-docker.yml:146
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school's Telegram mini app works with the real platform, not with mock data.
-  say_ru: Мини-приложение школы в Telegram работает с настоящей платформой, а не с тестовыми данными.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-miniapp (partial); verified by run-code-school-0201
-- id: arcanum12th-education.code-mobile
-  claim: 'The student mobile app (Expo) is pre-alpha: its screens read real School and Tech data, but 19 of 53 screen-registry entries are missing
-    (28 present, 6 partial), sign-in is decorative, there is no bundle id or store build, and checkout is blocked by decision.'
-  status: proven
-  source: ext/arcanum12th-mobile/src/navigation/screenRegistry.ts:67
-  also:
-  - ext/arcanum12th-mobile/README.md:37
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school's mobile app is an early pre-release and has never been published to an app store.
-  say_ru: Мобильное приложение школы — ранняя предварительная версия, в магазины приложений оно не выпускалось.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-mobile (partial), st-school-mobile-in-pre-alpha; verified by run-code-school-0201
-- id: arcanum12th-education.code-switched-off-modules
-  claim: 'Several School modules are built and tested but off by default or incomplete: video upload with paid-access gating (transcoding not
-    built), a research-participation tariff (SCHOOL_RESEARCH_TARIFF_ENABLED off), and League achievements (off in the website and the bot per
-    the core docs).'
-  status: proven
-  source: ext/arcanum12th-api-nest/src/modules/research-tariff/research-admin.service.ts:30
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Video, research-participation and league features exist in the school code but are mostly switched off.
-  say_ru: Видео, тариф участия в исследованиях и лига есть в коде школы, но в основном выключены.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-video, cap-school-research-tariff, cap-school-league-gamification (all partial); verified by run-code-school-0201. Research
-    tariff listed in owner/proposals.
-- id: arcanum12th-education.code-no-biosensor-data
-  claim: 'No School repository collects or ingests biosensor data (EEG, GSR, HRV, genetics): searches across the API, website, bots, mobile, staff
-    and author apps hit only legacy seed JSON, lockfiles and consent wording.'
-  status: stated
-  source: ext/arcanum12th-api-nest/src
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school does not collect biosensor data.
-  say_ru: Школа не собирает данные биосенсоров.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-school-biosensor-data (absent), st-school-biosensor-gfs-flow (contradicted); verified by run-code-school-0201. Stated by the verifier's
-    searches; pages/company.md already marks the biosensor flow as designed, not working.
-- id: arcanum12th-education.code-maturity
-  claim: 'Per the code report: api-nest has 222 unit and 149 e2e spec files; the website about 192 vitest and 16 e2e files; author-web 122, staff
-    71, mobile 113, Mini App 69, grammY bot 34; legacy repositories none. Deployment is one host with digest-pinned compose; PostgreSQL 17 with
-    a Prisma baseline and four later migrations. Every checked known gap in the core docs matched the code.'
-  status: stated
-  source: ext/arcanum12th-api-nest/test
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The school code is well tested, and its own list of known gaps matched the code.
-  say_ru: Код школы хорошо покрыт тестами, а его собственный список известных пробелов совпал с кодом.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: maturity section of the school report (stated by the code reader, counts corrected by the verifier); verified by run-code-school-0201

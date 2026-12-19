@@ -1,4 +1,5 @@
 entity: ref-garfinkel-2015-interoception
+visibility: public
 facts:
 - id: ref-garfinkel-2015-interoception.record
   claim: 'Crossref: Biological Psychology 104:65-74, January 2015; authors Garfinkel, Seth, Barrett, Suzuki, Critchley; 1

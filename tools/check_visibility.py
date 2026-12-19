@@ -19,7 +19,7 @@ CLASSES = ("public", "internal", "closed")
 # V4: leak patterns (text). Each: (name, regex). Allow-lists below.
 LEAKS = [
     ("bin-iin", re.compile(r"(?i)(\bBIN\b|\bIIN\b|БИН|ИИН|\bINN\b|ИНН)\W{0,6}\d{10,12}\b")),
-    ("iban", re.compile(r"\b[A-Z]{2}\d{2}[A-Z0-9]{4}\d{7}[A-Z0-9]{0,16}\b")),
+    ("iban", re.compile(r"\b[A-Z]{2}\d{2}[A-Z0-9]{14,30}\b")),
     ("card", re.compile(r"\b(?:\d{4}[ -]){3}\d{4}\b")),
     ("phone", re.compile(r"(?<![\w/.])(\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d{3}[\s-]?\d{2}[\s-]?\d{2})")),
     ("email", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", re.I)),
@@ -61,6 +61,8 @@ def leaks_in(text, allowed_amount=False):
             if name == "email" and EMAIL_OK.match(s):
                 continue
             if name == "phone" and PHONE_OK.search(s):
+                continue
+            if name == "card" and re.search(r"orcid", text, re.I) and re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]", s):
                 continue
             if name == "amount" and allowed_amount:
                 continue

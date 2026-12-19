@@ -1,4 +1,5 @@
 entity: vidrush
+visibility: public
 facts:
 - id: vidrush.derivative-fanout
   claim: 'Auto fan-out via Vidrush/DOHOO classes (1 asset to about 11 units on about 10 platforms) produces derivatives, not

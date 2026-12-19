@@ -1,4 +1,5 @@
 entity: pub-lucid-dreaming-induction
+visibility: public
 facts:
 - id: pub-lucid-dreaming-induction.doi
   claim: Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (journal 'Brain and Nerves', OAText, vol.
@@ -43,19 +44,6 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:83
   verified_by: provenance-auditor
-- id: pub-lucid-dreaming-induction.seed-correction-rg
-  claim: RG 370913525 was demoted from 'fabricated' to 'disputed' on 2026-11-19; entity and seed were synchronised, kumu was
-    not.
-  status: stated
-  source: v1:materials/identifiers.md:153
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal regen-safety note.
-  say_ru: Внутренняя заметка о защите от регенерации.
-  supersedes: null
-  origin: v1:materials/identifiers.md:153
-  note: no primary source found
 - id: pub-lucid-dreaming-induction.published-2023
   claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, canon date 2023-03-24;
     Crossref per the study repo gives year 2022 (not reconciled).'
@@ -84,170 +72,197 @@ facts:
   supersedes: null
   origin: v1:maps/studies/banchenko-dream-research.md:31-34
 - id: pub-lucid-dreaming-induction.sample-and-dropout
-  claim: "The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in different countries) on a 68-day course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'."
+  claim: The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in different countries) on a 68-day
+    course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'.
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4"
-  also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"]
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
+  also:
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it."
-  say_ru: "Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца."
+  say_en: 'A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it.'
+  say_ru: 'Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.control-group-is-dropouts
-  claim: "The paper's 'control group' is the participants who dropped out: 'those who completed the experiment and had induced lucid dreams ... are included in the main group, while those who dropped out are in the control group' (p. 5). There is no randomised or pre-defined comparison group and no data are reported for the dropouts."
+  claim: 'The paper''s ''control group'' is the participants who dropped out: ''those who completed the experiment and had
+    induced lucid dreams ... are included in the main group, while those who dropped out are in the control group'' (p. 5).
+    There is no randomised or pre-defined comparison group and no data are reported for the dropouts.'
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The study had no real control group; the paper calls the people who dropped out its control group."
-  say_ru: "Настоящей контрольной группы не было: «контрольной» в статье названы выбывшие участники."
+  say_en: The study had no real control group; the paper calls the people who dropped out its control group.
+  say_ru: 'Настоящей контрольной группы не было: «контрольной» в статье названы выбывшие участники.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2
-  claim: "Table 2 lists the seven completers with their lucid-dream counts over the 68 days: 1, 6, 3, 3, 3, 2, 1 (19 in total); the two counts of 1 are marked as recorded shortly after the end of the course (on video, not in the journal). Practice adherence is given per person as days out of 68 (for example diet 39 to 68 days, breathing 32 to 43 days)."
+  claim: 'Table 2 lists the seven completers with their lucid-dream counts over the 68 days: 1, 6, 3, 3, 3, 2, 1 (19 in total);
+    the two counts of 1 are marked as recorded shortly after the end of the course (on video, not in the journal). Practice
+    adherence is given per person as days out of 68 (for example diet 39 to 68 days, breathing 32 to 43 days).'
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended."
-  say_ru: "Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них случились сразу после курса."
+  say_en: The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those
+    came just after the course ended.
+  say_ru: Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них
+    случились сразу после курса.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.no-eeg-self-report
-  claim: "No EEG or other sleep recording was used. Lucidity was judged by self-report against Tholey's seven awareness criteria (Holzinger and Mayer 2020). The conclusions say the results 'can also be considered subjective' and propose further work 'with application of the necessary equipment including EEG'."
+  claim: No EEG or other sleep recording was used. Lucidity was judged by self-report against Tholey's seven awareness criteria
+    (Holzinger and Mayer 2020). The conclusions say the results 'can also be considered subjective' and propose further work
+    'with application of the necessary equipment including EEG'.
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1"
-  also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7"]
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1
+  also:
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective."
-  say_ru: "Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы называют результаты субъективными."
+  say_en: Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the
+    results subjective.
+  say_ru: Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы называют
+    результаты субъективными.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated
-  claim: "The paper says '90% of the participants experienced an improvement in sleep quality and more vivid dreams' and '10% experienced increased anxiety' (p. 7, about Figure 4). No base is given; 10 % is not a whole number of the 7 completers, so the shares cannot be recomputed from the paper."
+  claim: The paper says '90% of the participants experienced an improvement in sleep quality and more vivid dreams' and '10%
+    experienced increased anxiety' (p. 7, about Figure 4). No base is given; 10 % is not a whole number of the 7 completers,
+    so the shares cannot be recomputed from the paper.
   status: open
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7"
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Do not quote the 90 %/10 % figures: the paper gives no base for them."
-  say_ru: "Цифры 90 %/10 % не цитировать: в статье нет базы расчёта."
+  external: 'no'
+  say_en: 'Do not quote the 90 %/10 % figures: the paper gives no base for them.'
+  say_ru: 'Цифры 90 %/10 % не цитировать: в статье нет базы расчёта.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured
-  claim: "The paper states twelve hypotheses (pineal calcification, endogenous DMT and melatonin, visual after-image work, interhemispheric finger exercises, low-sugar diet, chlorella/spirulina and methylmercury, daylight plus red light, reality checks, 10,000 steps forward, 10,000 steps backward, and the combined 'Algorithm'). None of the biological ones was measured: the conclusions say the theobromine hypothesis 'was partially proven indirectly, but requires further research in laboratory conditions', hypotheses 2-7 got 'indirect confirmation', and the discussion says 'Blood tests for hormone levels and general analysis did not reflect subsequent research results'."
+  claim: 'The paper states twelve hypotheses (pineal calcification, endogenous DMT and melatonin, visual after-image work,
+    interhemispheric finger exercises, low-sugar diet, chlorella/spirulina and methylmercury, daylight plus red light, reality
+    checks, 10,000 steps forward, 10,000 steps backward, and the combined ''Algorithm''). None of the biological ones was
+    measured: the conclusions say the theobromine hypothesis ''was partially proven indirectly, but requires further research
+    in laboratory conditions'', hypotheses 2-7 got ''indirect confirmation'', and the discussion says ''Blood tests for hormone
+    levels and general analysis did not reflect subsequent research results''.'
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3"
-  also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4", "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7"]
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3
+  also:
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones."
-  say_ru: "В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась."
+  external: 'no'
+  say_en: The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
+  say_ru: В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.routine-components
-  claim: "The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a handwritten dream journal with markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion, visual exercises with negative after-images, and an hourly ten-action reality check; plus daily self-measurements 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio."
+  claim: 'The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises,
+    a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a handwritten dream journal with markers,
+    mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion,
+    visual exercises with negative after-images, and an hourly ten-action reality check; plus daily self-measurements ''subjective
+    minute'', ''subjective decimetre'' and heart-rate to breathing-rate ratio.'
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3"
-  also: ["sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p6"]
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3
+  also:
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p6
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks."
-  say_ru: "Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, рукописный дневник снов и ежечасные проверки реальности."
+  say_en: The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening,
+    a handwritten dream journal and hourly reality checks.
+  say_ru: 'Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером,
+    рукописный дневник снов и ежечасные проверки реальности.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.health-claim-single-case
-  claim: "The paper infers that the technique 'has the potential to strengthen mental and physical health' from one named participant's two blood tests (four out-of-range values before the course, one after). It is a single uncontrolled case."
+  claim: The paper infers that the technique 'has the potential to strengthen mental and physical health' from one named participant's
+    two blood tests (four out-of-range values before the course, one after). It is a single uncontrolled case.
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4"
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The paper makes no supported health claim; never present the routine as improving blood values or health."
-  say_ru: "Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье."
+  external: 'no'
+  say_en: The paper makes no supported health claim; never present the routine as improving blood values or health.
+  say_ru: Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.participant-table-names
-  claim: "Table 1 and Table 2 of the published paper print participants' full names next to blood-test dates and practice data. This is personal data published by the journal; campaign and memory materials must not reproduce the tables or the names."
+  claim: Table 1 and Table 2 of the published paper print participants' full names next to blood-test dates and practice data.
+    This is personal data published by the journal; campaign and memory materials must not reproduce the tables or the names.
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4"
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Do not reproduce Tables 1-3 of the paper: they contain participants' names."
-  say_ru: "Таблицы 1-3 статьи не воспроизводить: в них имена участников."
+  external: 'no'
+  say_en: 'Do not reproduce Tables 1-3 of the paper: they contain participants'' names.'
+  say_ru: 'Таблицы 1-3 статьи не воспроизводить: в них имена участников.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.licence-cc-by
-  claim: "The article is published open access under the Creative Commons Attribution License, copyright 2023 Banchenko DY (p. 8 footer); text and figures may be reused with credit to author and source."
+  claim: The article is published open access under the Creative Commons Attribution License, copyright 2023 Banchenko DY
+    (p. 8 footer); text and figures may be reused with credit to author and source.
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p8"
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p8
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The 2023 paper is open access under a Creative Commons Attribution licence."
-  say_ru: "Статья 2023 года опубликована в открытом доступе по лицензии Creative Commons Attribution."
+  say_en: The 2023 paper is open access under a Creative Commons Attribution licence.
+  say_ru: Статья 2023 года опубликована в открытом доступе по лицензии Creative Commons Attribution.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.pwb-five-of-seven
-  claim: "A well-being questionnaire (34 + 16 + 18 items) was filled in over two months; Figure 2 shows it for five participants. The text says lucid dreams 'statistically significantly coincide' with above-average self-assessment, but no test, statistic or p-value is printed, and the paper itself notes that the questionnaire contents and data processing 'are not described'."
+  claim: A well-being questionnaire (34 + 16 + 18 items) was filled in over two months; Figure 2 shows it for five participants.
+    The text says lucid dreams 'statistically significantly coincide' with above-average self-assessment, but no test, statistic
+    or p-value is printed, and the paper itself notes that the questionnaire contents and data processing 'are not described'.
   status: proven
-  source: "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5"
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The paper reports no statistical test; do not say its results were statistically significant."
-  say_ru: "Статистических тестов в статье нет; не говорить о статистической значимости её результатов."
+  external: 'no'
+  say_en: The paper reports no statistical test; do not say its results were statistically significant.
+  say_ru: Статистических тестов в статье нет; не говорить о статистической значимости её результатов.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.venue-status-2026-11-20
-  claim: "Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt Ltd (journal 'Brain and Nerves', ISSN 2515-012X), issued year 2022, 0 deposited references, cited-by 0. The publisher's page states a publication charge of USD 500 payable on acceptance and shows an unsourced 'impact factor 1.569'. The journal is not in DOAJ (OpenAlex is_in_doaj false) and has no NLM Catalog record, so it is not indexed in PubMed/MEDLINE. Receipt to acceptance took 11 days (10 to 21 March 2023)."
+  claim: 'Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt Ltd (journal ''Brain and Nerves'',
+    ISSN 2515-012X), issued year 2022, 0 deposited references, cited-by 0. The publisher''s page states a publication charge
+    of USD 500 payable on acceptance and shows an unsourced ''impact factor 1.569''. The journal is not in DOAJ (OpenAlex
+    is_in_doaj false) and has no NLM Catalog record, so it is not indexed in PubMed/MEDLINE. Receipt to acceptance took 11
+    days (10 to 21 March 2023).'
   status: proven
-  source: "https://doi.org/10.15761/JBN.1000134"
-  also: ["https://api.crossref.org/works/10.15761/JBN.1000134", "https://oatext.com/Brain-and-Nerves-JBN.php", "https://api.openalex.org/sources/issn:2515-012X"]
+  source: https://doi.org/10.15761/JBN.1000134
+  also:
+  - https://api.crossref.org/works/10.15761/JBN.1000134
+  - https://oatext.com/Brain-and-Nerves-JBN.php
+  - https://api.openalex.org/sources/issn:2515-012X
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed in PubMed or DOAJ."
-  say_ru: "Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию, не индексируемом в PubMed и DOAJ."
+  say_en: Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed
+    in PubMed or DOAJ.
+  say_ru: Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию,
+    не индексируемом в PubMed и DOAJ.
   supersedes: null
   origin: agent:2026-11-20
-- id: pub-lucid-dreaming-induction.literature-check-15-sources
-  claim: 'Basis: abstracts for 12 sources, full text for 3 (holzinger2020, figueiro2010, kline2014). The 2026-11-20 literature check of the study repo marks 15 references of this Track 1 paper as not supporting the sentence that cites them: 7 overstated (holzinger2020 seven criteria; zhao2012 and murphy2019 red light; nakashima2009 algae; colantuoni2001 sugar; wang2022 finger exercises; kline2014 exercise and REM) and 8 misreported (kox2014 breathing and DMT; tan2023 authors; luke2001 fluoride and pineal; santos2014 algae and mercury; burr1987 choline in rats; terman2005 and figueiro2010 red light and melatonin; markofski2019 walking and grey matter).'
-  status: proven
-  source: ext/Banchenko_Dream_Research_Study/references/sources.json:752
-  also:
-  - ext/Banchenko_Dream_Research_Study/references/sources.json:904
-  - ext/Banchenko_Dream_Research_Study/references/sources.json:1402
-  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:63
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: "A 2026 check of the induction paper's references found that several of its biological claims are not supported by the sources it cites; do not quote those claims."
-  say_ru: "Проверка ссылок статьи об индукции (2026) показала, что ряд её биологических утверждений не подтверждается цитируемыми источниками; эти утверждения не цитировать."
-  supersedes: null
-  origin: agent:2026-11-21
-  note: "Verdicts per source in references/sources.json field verdict (study repo main d9d48a4). Most verdicts rest on abstracts; the digest lists manual steps to read the paywalled full texts."
 - id: pub-lucid-dreaming-induction.remaining-11-misprint
   claim: The paper says 18 volunteers started and 11 dropped out before the midpoint, then says 'Of the remaining 11 participants,
     7 completed the project'. 18 minus 11 leaves 7, so 'remaining 11' is a misprint; the paper's other numbers (11 out, 7

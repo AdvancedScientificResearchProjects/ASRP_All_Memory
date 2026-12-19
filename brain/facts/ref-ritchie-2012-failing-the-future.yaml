@@ -1,4 +1,5 @@
 entity: ref-ritchie-2012-failing-the-future
+visibility: public
 facts:
 - id: ref-ritchie-2012-failing-the-future.result
   claim: 'Ritchie, Wiseman and French 2012, ''Failing the Future'' (PLoS ONE 7(3): e33423, DOI 10.1371/journal.pone.0033423):

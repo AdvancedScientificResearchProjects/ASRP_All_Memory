@@ -1,4 +1,5 @@
 entity: ref-kaptchuk-2010-open-label-placebo
+visibility: public
 facts:
 - id: ref-kaptchuk-2010-open-label-placebo.record
   claim: 'Crossref and PubMed (PMID 21203519): PLoS ONE 5(12):e15591, 22 Dec 2010; registered trial NCT01010191; 720 citing

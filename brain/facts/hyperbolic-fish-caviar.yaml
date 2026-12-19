@@ -1,4 +1,5 @@
 entity: hyperbolic-fish-caviar
+visibility: public
 facts:
 - id: hyperbolic-fish-caviar.osf-prereg-jgt3h
   claim: The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study.

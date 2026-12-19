@@ -1,4 +1,5 @@
 entity: banchenko-market
+visibility: public
 facts:
 - id: banchenko-market.definition
   claim: 'Banchenko-Market: a global market for lucid dreaming and transcendental states of consciousness; see publication

@@ -1,4 +1,5 @@
 entity: neurointerface
+visibility: public
 facts:
 - id: neurointerface.definition
   claim: 'Neurointerface (deliberately NOT ''BCI''): transfer of states of consciousness between biological subjects.'

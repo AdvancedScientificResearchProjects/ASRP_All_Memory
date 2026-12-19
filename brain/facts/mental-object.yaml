@@ -1,4 +1,5 @@
 entity: mental-object
+visibility: public
 facts:
 - id: mental-object.definition
   claim: 'Mental Object: a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised on

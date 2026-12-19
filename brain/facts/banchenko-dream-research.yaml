@@ -1,4 +1,5 @@
 entity: banchenko-dream-research
+visibility: public
 facts:
 - id: banchenko-dream-research.s-drm-1
   claim: 'Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisation (+23 %); lucid dreams 62 to
@@ -194,10 +195,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: banchenko-dream-research.file-inventory
-  claim: 'The study snapshot holds 127 tracked files (verifier recount 2026-11-20; the writer counted 128): two paper PDFs (induction, 8 pages; synchronisation, 18 pages), 12 rendered
-    figures (5 for synchronisation, 4 for induction, 3 for the market track; several are figures taken from the published
-    papers), 12 redrawn schema SVGs in two languages, analysis pages and tools. It holds no dream texts, no dataset and no
-    model code; the Track 3 paper PDF is missing.'
+  claim: 'The study snapshot holds 127 tracked files (verifier recount 2026-11-20; the writer counted 128): two paper PDFs
+    (induction, 8 pages; synchronisation, 18 pages), 12 rendered figures (5 for synchronisation, 4 for induction, 3 for the
+    market track; several are figures taken from the published papers), 12 redrawn schema SVGs in two languages, analysis
+    pages and tools. It holds no dream texts, no dataset and no model code; the Track 3 paper PDF is missing.'
   status: proven
   source: sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:45
   also:
@@ -236,34 +237,6 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked.
-- id: banchenko-dream-research.study-live-head-2026-11-20
-  claim: The live repository Banchenko_Dream_Research_Study is at 6e46551 (2026-11-20), one merge ahead of the memory snapshot
-    a5f7340 (2026-11-19); the only content change adds '(ResearchGate RG-IDs are reference-only)' to the DOI sentence.
-  status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: Internal repository detail.
-  say_ru: Деталь внутреннего репозитория.
-  supersedes: null
-  origin: agent:2026-11-20
-  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
-- id: banchenko-dream-research.literature-base-2026-11-20
-  claim: 'ASRP document (study repo). The dream study literature base holds 108 sources, 93 verified against Crossref, PubMed, DataCite or Open Library; 37 reading notes; verdicts on ASRP claims: 11 matches, 7 overstated, 10 misreported, 4 not checked, 5 context only. All 17 overstated or misreported cases sit in ASRP''s two published dream papers (15 in the Track 1 induction paper, 3 in the Track 2 synchronisation paper; Kox 2014 in both); none is on the three campaign pages.'
-  status: proven
-  source: ext/Banchenko_Dream_Research_Study/references/sources.json:23
-  also:
-  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/banchenko-dream-research.md:17
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: "Our dream study keeps a checked literature base; it found errors in how our own two papers cite sources."
-  say_ru: "У исследования снов есть проверенная база литературы; она нашла ошибки в том, как наши две статьи цитируют источники."
-  supersedes: null
-  origin: agent:2026-11-21
-  note: "Counts recomputed from sources.json on 2026-11-21 (17 = 7 overstated + 10 misreported sources)."
 - id: banchenko-dream-research.claimed-not-shown-table
   claim: The study guide keeps a "Claimed, not shown" table of 11 rows, each giving why the claim is not shown and where the
     claim comes from; the same guide prints the paper's own "-33 %" lucid-dream label beside the arithmetic -23 % (62 to 48).
@@ -283,7 +256,6 @@ facts:
     (study-banchenko-dream-research s2, s3).'
   supersedes: null
   origin: agent:2026-12-13
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: banchenko-dream-research.k-thesis
   claim: The study is a methodological hub for three published ASRP works. It asks whether waking-state group synchronization
     can change dream content or the number of lucid dreams, and whether an AI model can match dream elements across people.

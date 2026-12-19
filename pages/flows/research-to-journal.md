@@ -4,6 +4,7 @@ kind: flow
 title: "Flow: studies to journal articles"
 status: draft
 updated: 2026-11-20
+visibility: public
 ---
 
 # Research to journal
@@ -15,14 +16,14 @@ updated: 2026-11-20
   journal is a mirror that does not verify the claims [f:asrp-science.three-doi-articles] [f:asrp-science.s-jrn-1]; the DOI prefix belongs to ASRP LLC
   [f:asrp-llc-florida.crossref-prefix]; article 003 names the school's yeast cohort [f:asrp-science.003-uses-school-cohort].
 - **self-report:** DOIs checked by owners against Crossref [f:asrp-science.s-jrn-2].
-- **claim only:** peer review. No reviewer or acceptance records exist [f:asrp-science.s-jrn-6]; the claim is refuted
+- **claim only:** peer review. No reviewer or acceptance records exist [f:private]; the claim is refuted
   as stated [f:asrp-science.c26-peer-reviewed].
 
 ## How it came to be
 The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-04-11] although its header says 2025-09-13
 [f:asrp-science.header-date-2025-09-13]. Article 003 reports the April 2026 yeast cycles
 [f:hyperbolic-saccharomyces.imaging-2026-04-19] ; a planned external journal publication of the plasma work did not happen,
-so the self-published article is the only one [f:hyperbolic-blood-plasma.c19-publication].
+so the self-published article is the only one [f:private].
 
 ## Built on
 - Inspira-X study [f:asrp-science.s-jrn-3]; hyperbolic plasma, yeast and plant studies [f:asrp-science.s-jrn-4];

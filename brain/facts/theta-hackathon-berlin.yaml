@@ -1,4 +1,5 @@
 entity: theta-hackathon-berlin
+visibility: public
 facts:
 - id: theta-hackathon-berlin.c12-win
   claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page

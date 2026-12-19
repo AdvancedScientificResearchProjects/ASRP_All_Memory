@@ -1,4 +1,5 @@
 entity: ref-kokarev-pavlov-2024-two-dim-algebras
+visibility: public
 facts:
 - id: ref-kokarev-pavlov-2024-two-dim-algebras.record
   claim: The book exists as a 1038-page PDF in the ASRP hypercomplex repository (BooK/book-pavlov.pdf) with publisher data

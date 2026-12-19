@@ -1,4 +1,5 @@
 entity: pub-banchenko-market
+visibility: public
 facts:
 - id: pub-banchenko-market.doi
   claim: Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal, VAK); ResearchGate 378492156.
@@ -28,141 +29,194 @@ facts:
   supersedes: null
   origin: v1:materials/chronology.md:37
 - id: pub-banchenko-market.venue-status-2026-11-20
-  claim: "Web check 2026-11-20: the DOI is registered in Crossref by 'Electronic Science' (Moscow Economic Journal, ISSN 2413-046X), issued 2023-08-21, with 48 deposited references, cited-by 0. The journal's site (qje.su) lists it in the Russian VAK list, category K3, and in RINC (eLibrary id 55003). It is not in DOAJ. The publication fee was not found on the page fetched."
+  claim: 'Web check 2026-11-20: the DOI is registered in Crossref by ''Electronic Science'' (Moscow Economic Journal, ISSN
+    2413-046X), issued 2023-08-21, with 48 deposited references, cited-by 0. The journal''s site (qje.su) lists it in the
+    Russian VAK list, category K3, and in RINC (eLibrary id 55003). It is not in DOAJ. The publication fee was not found on
+    the page fetched.'
   status: proven
-  source: "https://doi.org/10.55186/2413046X_2023_8_8_414"
-  also: ["https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414", "https://qje.su/", "https://api.openalex.org/sources/issn:2413-046X"]
+  source: https://doi.org/10.55186/2413046X_2023_8_8_414
+  also:
+  - https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414
+  - https://qje.su/
+  - https://api.openalex.org/sources/issn:2413-046X
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category K3) and in the Russian citation index."
-  say_ru: "Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале из перечня ВАК (категория К3), индексируемом в РИНЦ."
+  say_en: Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category
+    K3) and in the Russian citation index.
+  say_ru: Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале из перечня
+    ВАК (категория К3), индексируемом в РИНЦ.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.full-text-located
-  claim: "The full text of the article (27 pages, English body with Russian abstract, 48 references, six authors) is in the memory sources as a PDF in the axionetic-art study's docs folder; the reports folder holds only a README and two figures for it."
+  claim: The full text of the article (27 pages, English body with Russian abstract, 48 references, six authors) is in the
+    memory sources as a PDF in the axionetic-art study's docs folder; the reports folder holds only a README and two figures
+    for it.
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p1"
-  also: ["sources/research-hub/reports/banchenko-market-nft-funding/README.md:1"]
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p1
+  also:
+  - sources/research-hub/reports/banchenko-market-nft-funding/README.md:1
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The 2023 Moscow Economic Journal article is a 27-page text with 48 references."
-  say_ru: "Статья 2023 года в «Московском экономическом журнале» — текст на 27 страницах с 48 ссылками."
+  say_en: The 2023 Moscow Economic Journal article is a 27-page text with 48 references.
+  say_ru: Статья 2023 года в «Московском экономическом журнале» — текст на 27 страницах с 48 ссылками.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.what-it-is
-  claim: "The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales), proposes the 'NFT creator' model for funding lucid-dream research, and describes a 'Banchenko Market' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised."
+  claim: 'The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace;
+    company with its own fan token; game with NFT sales), proposes the ''NFT creator'' model for funding lucid-dream research,
+    and describes a ''Banchenko Market'' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas,
+    cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.'
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p20"
-  also: ["sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p3", "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p7"]
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p20
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p3
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p7
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result."
-  say_ru: "Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат."
+  say_en: A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers'
+    own digital tokens; it describes an idea, not a result.
+  say_ru: Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей
+    авторских цифровых токенов; описана идея, а не результат.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.device-comparison-table
-  claim: "Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM detection, availability and price in USD (for example NovaDreamer 450, Aurora 300, Remee 95, REM-Dreamer 170, Hypnodyne ZMax over 1000, iBand 300, Neuroon 450, LucidCatcher 350, mask 'LUNA 2' 200, 'Cube Deep M.' 162), credited to a 2022 review by Kukharenko; prices are 'last reported' and undated."
+  claim: Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM detection, availability and price
+    in USD (for example NovaDreamer 450, Aurora 300, Remee 95, REM-Dreamer 170, Hypnodyne ZMax over 1000, iBand 300, Neuroon
+    450, LucidCatcher 350, mask 'LUNA 2' 200, 'Cube Deep M.' 162), credited to a 2022 review by Kukharenko; prices are 'last
+    reported' and undated.
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p8"
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p8
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The 2023 article lists thirteen consumer devices sold for lucid-dream induction, priced from about USD 95 to over USD 1,000."
-  say_ru: "В статье 2023 года перечислены тринадцать потребительских устройств для индукции осознанных сновидений ценой примерно от 95 до более чем 1000 долларов."
+  say_en: The 2023 article lists thirteen consumer devices sold for lucid-dream induction, priced from about USD 95 to over
+    USD 1,000.
+  say_ru: В статье 2023 года перечислены тринадцать потребительских устройств для индукции осознанных сновидений ценой примерно
+    от 95 до более чем 1000 долларов.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.induction-result-as-restated
-  claim: "The article restates the 2023 induction pilot as: 'out of 18 participants, 7 were able to achieve a lucid dream state, and 5 of them did so 2 to 6 times during the study'. This matches Table 2 of the induction paper (counts 6, 3, 3, 3, 2 for five people and one each for two)."
+  claim: 'The article restates the 2023 induction pilot as: ''out of 18 participants, 7 were able to achieve a lucid dream
+    state, and 5 of them did so 2 to 6 times during the study''. This matches Table 2 of the induction paper (counts 6, 3,
+    3, 3, 2 for five people and one each for two).'
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p7"
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p7
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times."
-  say_ru: "В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз."
+  say_en: In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times.
+  say_ru: В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.drug-market-section
-  claim: "The article treats prescription dementia drugs (donepezil, galantamine, memantine, rivastigmine) as 'one of the main components' of the lucid-dream market and prints their Russian sales for 2020-2022 (total 25,087.9 to 41,679.7 thousand defined daily doses; 1,975.3 to 2,584.8 million roubles) as 'the entire market of lucid dreams'. These are sales for dementia treatment; the only lucid-dream evidence cited is LaBerge, LaMarca and Baird 2018 for galantamine."
+  claim: The article treats prescription dementia drugs (donepezil, galantamine, memantine, rivastigmine) as 'one of the main
+    components' of the lucid-dream market and prints their Russian sales for 2020-2022 (total 25,087.9 to 41,679.7 thousand
+    defined daily doses; 1,975.3 to 2,584.8 million roubles) as 'the entire market of lucid dreams'. These are sales for dementia
+    treatment; the only lucid-dream evidence cited is LaBerge, LaMarca and Baird 2018 for galantamine.
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p9"
-  also: ["sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p10"]
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p9
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p10
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Never present prescription drugs as part of a lucid-dream product or market."
-  say_ru: "Не представлять рецептурные препараты частью продукта или рынка осознанных сновидений."
+  external: 'no'
+  say_en: Never present prescription drugs as part of a lucid-dream product or market.
+  say_ru: Не представлять рецептурные препараты частью продукта или рынка осознанных сновидений.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.weak-citations-herbs-foods
-  claim: "Several health statements rest on sources that do not carry them: a 'traditional Tibetan tea Pouchong' is cited to a review of oolong tea chemistry (ref 25); a '2012 green tea study' to a 2008 web article (ref 28); a '2011 mugwort study' to an IUCN Red List entry for Achillea millefolium, a different plant (ref 29); galangal to a Wikipedia page (ref 27). The foods paragraph (egg yolks, bananas, dairy, nuts, oatmeal 'can promote the induction of lucid dreams') and the claim that a genetic-code diet helps 'more effective generation of lucid dreams' have no study behind them; the article itself adds that 'these products do not guarantee the induction of lucid dreaming'."
+  claim: 'Several health statements rest on sources that do not carry them: a ''traditional Tibetan tea Pouchong'' is cited
+    to a review of oolong tea chemistry (ref 25); a ''2012 green tea study'' to a 2008 web article (ref 28); a ''2011 mugwort
+    study'' to an IUCN Red List entry for Achillea millefolium, a different plant (ref 29); galangal to a Wikipedia page (ref
+    27). The foods paragraph (egg yolks, bananas, dairy, nuts, oatmeal ''can promote the induction of lucid dreams'') and
+    the claim that a genetic-code diet helps ''more effective generation of lucid dreams'' have no study behind them; the
+    article itself adds that ''these products do not guarantee the induction of lucid dreaming''.'
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p11"
-  also: ["sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p12", "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p16", "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17", "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p24"]
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p11
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p12
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p16
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p24
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do not support them."
-  say_ru: "Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: ссылки их не подтверждают."
+  external: 'no'
+  say_en: Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do not
+    support them.
+  say_ru: 'Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: ссылки их не подтверждают.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.school-named-as-market-player
-  claim: "The article lists 'the \"12th Arcanum\" School by Denis Banchenko and Tatiana Burilova' first among the 'key players' of the market for lucid-dream courses, next to the Institute of Noetic Sciences, the Monroe Institute and Raduga's course, and says course prices 'range from tens of dollars to several thousand dollars'. The authors' own school is thus presented as a market participant without a conflict-of-interest note."
+  claim: The article lists 'the "12th Arcanum" School by Denis Banchenko and Tatiana Burilova' first among the 'key players'
+    of the market for lucid-dream courses, next to the Institute of Noetic Sciences, the Monroe Institute and Raduga's course,
+    and says course prices 'range from tens of dollars to several thousand dollars'. The authors' own school is thus presented
+    as a market participant without a conflict-of-interest note.
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17"
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The 2023 article names ASRP's own school among the providers of lucid-dream courses."
-  say_ru: "Статья 2023 года называет собственную школу ASRP среди поставщиков курсов по осознанным сновидениям."
+  external: 'no'
+  say_en: The 2023 article names ASRP's own school among the providers of lucid-dream courses.
+  say_ru: Статья 2023 года называет собственную школу ASRP среди поставщиков курсов по осознанным сновидениям.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.nft-partial-funding-claim
-  claim: "The abstract states that a joint study of lucid-dream techniques with a Moscow research institute of higher nervous activity is a 'notable example utilizing NFTs for partial project financing'. The article gives no amount, token, contract or date for it."
+  claim: The abstract states that a joint study of lucid-dream techniques with a Moscow research institute of higher nervous
+    activity is a 'notable example utilizing NFTs for partial project financing'. The article gives no amount, token, contract
+    or date for it.
   status: stated
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p3"
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p3
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Not for outside use: an unverified statement that a study was partly financed with NFTs."
-  say_ru: "Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT."
+  external: 'no'
+  say_en: 'Not for outside use: an unverified statement that a study was partly financed with NFTs.'
+  say_ru: 'Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT.'
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.investment-and-military-wording
-  claim: "The conclusion says the market 'has enormous potential for development and investment' and that 'investing in this market can be highly promising'; a section on 'military and dual-use' cites a Russian defence-ministry magazine and press pieces on DARPA and the Stargate project. Neither is supported by data in the article."
+  claim: The conclusion says the market 'has enormous potential for development and investment' and that 'investing in this
+    market can be highly promising'; a section on 'military and dual-use' cites a Russian defence-ministry magazine and press
+    pieces on DARPA and the Stargate project. Neither is supported by data in the article.
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p20"
-  also: ["sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p18", "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p21"]
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p20
+  also:
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p18
+  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p21
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Never quote the article's investment-promise or military passages."
-  say_ru: "Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении."
+  external: 'no'
+  say_en: Never quote the article's investment-promise or military passages.
+  say_ru: Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-banchenko-market.grant-time-statistic
-  claim: "For the case that researchers need other funding routes the article cites Herbert, Barnett, Clarke and Graves 2013 (BMJ Open 3:e002800): preparing a new grant proposal takes on average 38 working days, and about 550 working years went into one Australian funding round. The article writes 'among 285 biomedical researchers', which is the survey's respondent count, and omits that the 550 years refer to 3,727 proposals."
+  claim: 'For the case that researchers need other funding routes the article cites Herbert, Barnett, Clarke and Graves 2013
+    (BMJ Open 3:e002800): preparing a new grant proposal takes on average 38 working days, and about 550 working years went
+    into one Australian funding round. The article writes ''among 285 biomedical researchers'', which is the survey''s respondent
+    count, and omits that the 550 years refer to 3,727 proposals.'
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p5"
-  also: ["https://bmjopen.bmj.com/content/3/5/e002800"]
+  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p5
+  also:
+  - https://bmjopen.bmj.com/content/3/5/e002800
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average."
-  say_ru: "По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем 38 рабочих дней."
+  say_en: A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average.
+  say_ru: По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем
+    38 рабочих дней.
   supersedes: null
   origin: agent:2026-11-20

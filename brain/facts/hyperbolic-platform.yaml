@@ -1,4 +1,5 @@
 entity: hyperbolic-platform
+visibility: public
 facts:
 - id: hyperbolic-platform.s-plt-1
   claim: 'The platform repo is theory and synthesis: 12 pages, 0 own publications, no raw data; sub-studies only by reference.
@@ -189,7 +190,6 @@ facts:
     (study-hyperbolic-platform s3, s5).'
   supersedes: null
   origin: agent:2026-12-13
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-platform.k-thesis
   claim: One H-field intervention, described in the T+/T0/T- three-dimensional-time formalism, shifts the kinetics of biological
     processes, and the same mechanism acts across seeds, blood plasma, yeast and human autonomic state. The study states this

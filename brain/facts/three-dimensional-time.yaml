@@ -1,4 +1,5 @@
 entity: three-dimensional-time
+visibility: public
 facts:
 - id: three-dimensional-time.kletetschka-doi
   claim: 'Kletetschka, ''Three-Dimensional Time: A Mathematical Framework for Fundamental Physics'', Rep. Adv. Phys. Sci.

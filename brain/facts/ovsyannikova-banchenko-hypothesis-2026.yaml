@@ -1,4 +1,5 @@
 entity: ovsyannikova-banchenko-hypothesis-2026
+visibility: public
 facts:
 - id: ovsyannikova-banchenko-hypothesis-2026.what-it-is
   claim: 'Two short articles on the school hub, both published 2026-01-11 (metadata), EN and RU: Part I (Introduction and
@@ -14,8 +15,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The Ovsyannikova-Banchenko hypothesis was published in two parts in January 2026 as a theoretical text without
-    experimental data.
+  say_en: The Ovsyannikova-Banchenko hypothesis was published in two parts in January 2026 as a theoretical text without experimental
+    data.
   say_ru: Гипотеза Овсянниковой-Банченко опубликована в двух частях в январе 2026 года как теоретический текст без экспериментальных
     данных.
   supersedes: null
@@ -41,9 +42,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: ovsyannikova-banchenko-hypothesis-2026.part1-barrier-of-entry
-  claim: 'Part I says there is a structural "barrier of entry" to states of deep regulation of attention and body: long,
-    deliberate internal preparation is required; the practices spread little "not because access is impossible, but because
-    almost no one is ready".'
+  claim: 'Part I says there is a structural "barrier of entry" to states of deep regulation of attention and body: long, deliberate
+    internal preparation is required; the practices spread little "not because access is impossible, but because almost no
+    one is ready".'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:17
   as_of: '2026-01-11'
@@ -55,18 +56,18 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: ovsyannikova-banchenko-hypothesis-2026.part1-reproducibility-clause
-  claim: Part I hypothesises that access to certain states is possible only with prior preparation of the subject, which
-    makes them "fundamentally non-universal and difficult to reproduce under standard experimental conditions", and says
-    the absence of large-scale reproducibility "cannot be regarded as evidence against the existence of the phenomenon".
-    This clause makes the hypothesis hard to falsify and is a wording risk outside.
+  claim: Part I hypothesises that access to certain states is possible only with prior preparation of the subject, which makes
+    them "fundamentally non-universal and difficult to reproduce under standard experimental conditions", and says the absence
+    of large-scale reproducibility "cannot be regarded as evidence against the existence of the phenomenon". This clause makes
+    the hypothesis hard to falsify and is a wording risk outside.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:21
   as_of: '2026-01-11'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: 'Do not quote the clause that missing reproducibility is not evidence against the effect; a campaign must say
-    the opposite: the test is preregistered and a null result will be published.'
+  say_en: 'Do not quote the clause that missing reproducibility is not evidence against the effect; a campaign must say the
+    opposite: the test is preregistered and a null result will be published.'
   say_ru: 'Не цитировать тезис о том, что отсутствие воспроизводимости не говорит против эффекта; кампания должна говорить
     обратное: проверка заявлена заранее, нулевой результат будет опубликован.'
   supersedes: null
@@ -87,9 +88,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: ovsyannikova-banchenko-hypothesis-2026.part2-shape-effect
-  claim: 'Part II introduces the "shape effect": geometric structures (pyramids, cones, honeycombs, fractal and periodic
-    surfaces) are said to create stable zones where physical parameters are redistributed, acting "not through active emission,
-    but through the topology of interaction with surrounding fields and media".'
+  claim: 'Part II introduces the "shape effect": geometric structures (pyramids, cones, honeycombs, fractal and periodic surfaces)
+    are said to create stable zones where physical parameters are redistributed, acting "not through active emission, but
+    through the topology of interaction with surrounding fields and media".'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:5
   as_of: '2026-01-11'
@@ -115,9 +116,9 @@ facts:
   origin: agent:2026-11-20
 - id: ovsyannikova-banchenko-hypothesis-2026.part2-grown-crystal-mediator
   claim: Part II says crystals, "particularly those grown under conditions that generate complex morphology", may be regarded
-    as fractally and topologically active elements able to resonate with self-similar structures of biological systems;
-    the interaction is "not direct causal influence, but a mode of state alignment"; "the crystal functions not as an agent,
-    but as a structural mediator".
+    as fractally and topologically active elements able to resonate with self-similar structures of biological systems; the
+    interaction is "not direct causal influence, but a mode of state alignment"; "the crystal functions not as an agent, but
+    as a structural mediator".
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:11
   also:
@@ -128,25 +129,25 @@ facts:
   external: caveat
   say_en: 'The hypothesis: a grown crystal is a structural mediator that may help a state align; it is not claimed to act
     on the body as an agent.'
-  say_ru: 'Гипотеза: выращенный кристалл - структурный посредник, который может способствовать согласованию состояния; о
-    прямом действии на организм речи нет.'
+  say_ru: 'Гипотеза: выращенный кристалл - структурный посредник, который может способствовать согласованию состояния; о прямом
+    действии на организм речи нет.'
   supersedes: null
   origin: agent:2026-11-20
 - id: ovsyannikova-banchenko-hypothesis-2026.part2-resonance-definition
-  claim: Part II defines resonance "not as the coincidence of fixed frequencies, but as contextual alignment of phases,
-    rhythms, and system sensitivity"; crystalline structures are said to modify interaction conditions, "increasing the
-    stability or likelihood of specific states"; the alignment "exhibits an individual character dependent on the level
-    of internal organization and preparation of the subject".
+  claim: Part II defines resonance "not as the coincidence of fixed frequencies, but as contextual alignment of phases, rhythms,
+    and system sensitivity"; crystalline structures are said to modify interaction conditions, "increasing the stability or
+    likelihood of specific states"; the alignment "exhibits an individual character dependent on the level of internal organization
+    and preparation of the subject".
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
   as_of: '2026-01-11'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The hypothesis links crystal and person through alignment of rhythms, and says the effect would depend on the
-    individual and their preparation.
-  say_ru: Гипотеза связывает кристалл и человека через согласование ритмов и говорит, что эффект зависел бы от человека
-    и его подготовки.
+  say_en: The hypothesis links crystal and person through alignment of rhythms, and says the effect would depend on the individual
+    and their preparation.
+  say_ru: Гипотеза связывает кристалл и человека через согласование ритмов и говорит, что эффект зависел бы от человека и
+    его подготовки.
   supersedes: null
   origin: agent:2026-11-20
 - id: ovsyannikova-banchenko-hypothesis-2026.part2-own-caveats
@@ -200,8 +201,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: ovsyannikova-banchenko-hypothesis-2026.title-gender-inconsistency
-  claim: The hub card of Part II gives the short Russian name "Гипотеза Овсянникова-Банченко II" (masculine form) while
-    the full titles say "гипотеза Овсянниковой-Банченко" (feminine form).
+  claim: The hub card of Part II gives the short Russian name "Гипотеза Овсянникова-Банченко II" (masculine form) while the
+    full titles say "гипотеза Овсянниковой-Банченко" (feminine form).
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md:3
   also:

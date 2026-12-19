@@ -1,4 +1,5 @@
 entity: asrp-media
+visibility: public
 facts:
 - id: asrp-media.repo-ai-journalist
   claim: 'GitHub repository AdvancedScientificResearchProjects/ai-journalist (private; role: ASRP.media / контент-фабрика;
@@ -487,24 +488,10 @@ facts:
   say_ru: На самом сайте asrp.media нет счётчика «100+ статей / 13 языков».
   supersedes: null
   origin: agent:whole-2026-11-20
-- id: asrp-media.migrated-documents-29-en-ru-only
-  claim: Media articles were migrated into the asrp.media-documents repo as 29 documents with content.en.md, content.ru.md
-    and metadata.yaml each, EN and RU only; the 'About us' mention pages are kept separately in asrp.press.
-  status: proven
-  source: sources/website-content/media/README.md:30-32
-  also:
-  - sources/website-content/media/migration-skipped.md:12-20
-  as_of: '2026-07-09'
-  checked: '2026-11-20'
-  external: ok
-  say_en: The media archive holds 29 articles in English and Russian.
-  say_ru: В медиа-архиве 29 статей на английском и русском.
-  supersedes: null
-  origin: agent:whole-2026-11-20
 - id: asrp-media.repo-migrated-documents-29-en-ru-only-v2
   claim: Media articles were migrated into the asrp.media-documents repo as 29 documents with content.en.md, content.ru.md
-    and metadata.yaml each, EN and RU only; the 'About us' mention pages are kept separately in the GitHub repository
-    ASRP_ASRP.press_Documents (renamed on 2026-12-13 from asrp.press; the submodule path stays sources/press).
+    and metadata.yaml each, EN and RU only; the 'About us' mention pages are kept separately in the GitHub repository ASRP_ASRP.press_Documents
+    (renamed on 2026-12-13 from asrp.press; the submodule path stays sources/press).
   status: proven
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   also:
@@ -517,7 +504,10 @@ facts:
   say_ru: В медиа-архиве 29 статей на английском и русском.
   supersedes: asrp-media.migrated-documents-29-en-ru-only@2026-11-20
   origin: agent:2026-12-13
-  note: 'Source form: schema allows a URL source for proven only when the fact id contains ".repo-" (check.py); the rename is visible via gh api repos/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents -q .full_name (returns the new name; old name redirects). Counts (29, EN/RU only) are unchanged from the superseded fact and come from the README in also.'
+  note: 'Source form: schema allows a URL source for proven only when the fact id contains ".repo-" (check.py); the rename
+    is visible via gh api repos/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents -q .full_name (returns the new
+    name; old name redirects). Counts (29, EN/RU only) are unchanged from the superseded fact and come from the README in
+    also.'
 - id: asrp-media.press-archive-24-live-5-not-found
   claim: The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full text, 6 metadata-only) and 5 not
     found by the 2026-07-10 web-search pass; outlet names and dates come from the original articles.
@@ -573,216 +563,273 @@ facts:
   supersedes: null
   origin: agent:whole-2026-11-20
 - id: asrp-media.asrpart-what
-  claim: "Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic \"Art and Culture\", author Oksana Golovina, translation and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the project's co-author; it says ASRP.art was first mentioned in the founder's article \"Awakening of Art: Creativity through Lucid Dreams and New Technologies\" in the magazine \"Russian Gallery XXI\", No. 6 of 2024, pages 67-69."
+  claim: 'Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", author Oksana Golovina, translation
+    and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the project''s
+    co-author; it says ASRP.art was first mentioned in the founder''s article "Awakening of Art: Creativity through Lucid
+    Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.'
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7-15
-  as_of: "2024-12-18"
+  as_of: '2024-12-18'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP.art was first described in an article in the art magazine \"Russian Gallery XXI\" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024."
-  say_ru: "ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media в декабре 2024 года."
+  say_en: ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and
+    then in an ASRP.media interview in December 2024.
+  say_ru: ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media
+    в декабре 2024 года.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.asrpart-three-paintings
-  claim: "The interview presents three paintings made by the project's artist from her own dreams, each with a description and a written \"transmitted state of consciousness\": \"Bearer of Souls\" (compassion; an old man as a bridge whose faces change), \"The Crowd\" (alienation above a faceless collective) and \"The Watcher\" (curiosity; a robot with a lens-eye). She \"created three paintings that reproduced not only what she saw in her dream but also the state of consciousness that remained in memory\"."
+  claim: 'The interview presents three paintings made by the project''s artist from her own dreams, each with a description
+    and a written "transmitted state of consciousness": "Bearer of Souls" (compassion; an old man as a bridge whose faces
+    change), "The Crowd" (alienation above a faceless collective) and "The Watcher" (curiosity; a robot with a lens-eye).
+    She "created three paintings that reproduced not only what she saw in her dream but also the state of consciousness that
+    remained in memory".'
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:65-111
-  as_of: "2024-12-18"
+  as_of: '2024-12-18'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream and the state she tried to carry into the canvas."
-  say_ru: "ASRP.art начался с трёх картин, которые художница-инженер написала по собственным снам; каждая опубликована вместе со сном и состоянием, которое она старалась перенести на холст."
+  say_en: ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream and
+    the state she tried to carry into the canvas.
+  say_ru: ASRP.art начался с трёх картин, которые художница-инженер написала по собственным снам; каждая опубликована вместе
+    со сном и состоянием, которое она старалась перенести на холст.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.asrpart-method-plan
-  claim: "Plan as described: record the artist's polysomnography, then EEG through a portable neurointerface while painting, film everything, hang the painting in a gallery and record visitors' EEG while they look; \"This concept is currently in the implementation stage\" and \"we are preparing for a large-scale study\". No viewer data are reported in the interview."
+  claim: 'Plan as described: record the artist''s polysomnography, then EEG through a portable neurointerface while painting,
+    film everything, hang the painting in a gallery and record visitors'' EEG while they look; "This concept is currently
+    in the implementation stage" and "we are preparing for a large-scale study". No viewer data are reported in the interview.'
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53-59
-  as_of: "2024-12-18"
+  as_of: '2024-12-18'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview."
-  say_ru: "Дизайн исследования ASRP.art (объявлен в декабре 2024): записать сон художника и активность мозга во время работы, затем — активность мозга зрителей перед холстом. Результатов в интервью нет."
+  say_en: 'The ASRP.art study design (announced December 2024): record the artist''s sleep and brain activity while painting,
+    then record viewers'' brain activity in front of the canvas. No results were reported in the interview.'
+  say_ru: 'Дизайн исследования ASRP.art (объявлен в декабре 2024): записать сон художника и активность мозга во время работы,
+    затем — активность мозга зрителей перед холстом. Результатов в интервью нет.'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.asrpart-risky-claims
-  claim: "Unevidenced statements in the interview: the original \"Mona Lisa\" impresses differently from reproductions because it \"manages to convey the state of the artist\"; the author-viewer loop \"resembles the effect of quantum entanglement\"; the brain as \"a quantum processor\"; lucid-dream art is in \"unprecedented demand\"; the induction method is \"the leading method in this field\"; price would be set by \"the impact strength of the work on the consciousness\"; a planned own cryptocurrency \"resistant to hacking by quantum computers\" and an NFT platform; each of the three canvases carries an \"initial estimated value\" stated in the text."
+  claim: 'Unevidenced statements in the interview: the original "Mona Lisa" impresses differently from reproductions because
+    it "manages to convey the state of the artist"; the author-viewer loop "resembles the effect of quantum entanglement";
+    the brain as "a quantum processor"; lucid-dream art is in "unprecedented demand"; the induction method is "the leading
+    method in this field"; price would be set by "the impact strength of the work on the consciousness"; a planned own cryptocurrency
+    "resistant to hacking by quantum computers" and an NFT platform; each of the three canvases carries an "initial estimated
+    value" stated in the text.'
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-123
-  as_of: "2024-12-18"
+  as_of: '2024-12-18'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Risky: quantum-entanglement language, objective pricing by brain response, own cryptocurrency, and stated valuations of the canvases. Keep all of it out of a reward campaign."
-  say_ru: "Риск: язык «квантовой запутанности», объективное ценообразование по реакции мозга, собственная криптовалюта и заявленные оценки стоимости холстов. В кампанию с наградами не брать."
+  say_en: 'Risky: quantum-entanglement language, objective pricing by brain response, own cryptocurrency, and stated valuations
+    of the canvases. Keep all of it out of a reward campaign.'
+  say_ru: 'Риск: язык «квантовой запутанности», объективное ценообразование по реакции мозга, собственная криптовалюта и заявленные
+    оценки стоимости холстов. В кампанию с наградами не брать.'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.asrpart-outside-artists
-  claim: "Outside artists named as examples of dream-based art: British artist Dave Green (draws during lucid dreams and reproduces the drawings awake), Leningrad painter Oleg Marushkin (\"dream realism\") and St. Petersburg illustrator Tanya Shatseva; and psychophysiologist Alexander Kaplan (Moscow State University) as a researcher of Tibetan meditation practices. They are mentioned, not partners."
+  claim: 'Outside artists named as examples of dream-based art: British artist Dave Green (draws during lucid dreams and reproduces
+    the drawings awake), Leningrad painter Oleg Marushkin ("dream realism") and St. Petersburg illustrator Tanya Shatseva;
+    and psychophysiologist Alexander Kaplan (Moscow State University) as a researcher of Tibetan meditation practices. They
+    are mentioned, not partners.'
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-31
-  as_of: "2024-12-18"
+  as_of: '2024-12-18'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators."
-  say_ru: "Интервью ссылается на существующих художников, работающих со снами (например, Дэйв Грин в Великобритании); это ссылки, а не партнёры."
+  say_en: The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not
+    collaborators.
+  say_ru: Интервью ссылается на существующих художников, работающих со снами (например, Дэйв Грин в Великобритании); это ссылки,
+    а не партнёры.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.asrpart-neiry-partner-line
-  claim: "The interview shows a partner-logo strip of the neurointerface maker Neiry with the ASRP logo and says the project uses that company's portable neurointerfaces. Owner ruling 2026-11-20 keeps the Neiry repository out of memory; the partnership itself is not documented here beyond the logo strip."
+  claim: The interview shows a partner-logo strip of the neurointerface maker Neiry with the ASRP logo and says the project
+    uses that company's portable neurointerfaces. Owner ruling 2026-11-20 keeps the Neiry repository out of memory; the partnership
+    itself is not documented here beyond the logo strip.
   status: stated
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41
-  as_of: "2024-12-18"
+  as_of: '2024-12-18'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Do not claim a partnership with a neurointerface maker on a campaign page without a signed document."
-  say_ru: "Не заявлять партнёрство с производителем нейроинтерфейсов на странице кампании без подписанного документа."
+  say_en: Do not claim a partnership with a neurointerface maker on a campaign page without a signed document.
+  say_ru: Не заявлять партнёрство с производителем нейроинтерфейсов на странице кампании без подписанного документа.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.asrpart-forgetting-quote
-  claim: "Founder's line in the interview: \"Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years.\""
+  claim: 'Founder''s line in the interview: "Have you noticed that dreams are forgotten after waking up? Only some visions
+    are remembered for years."'
   status: proven
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:133
-  as_of: "2024-12-18"
+  as_of: '2024-12-18'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "\"Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years.\" (ASRP.media, December 2024)"
-  say_ru: "«Вы замечали, что сны забываются после пробуждения? Лишь некоторые видения помнятся годами». (ASRP.media, декабрь 2024)"
+  say_en: '"Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media,
+    December 2024)'
+  say_ru: «Вы замечали, что сны забываются после пробуждения? Лишь некоторые видения помнятся годами». (ASRP.media, декабрь
+    2024)
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.giza-what
   claim: 'Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12,
     topic "UAP and Cosmology") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences,
     director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute
-    in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and dreams,
-    UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
+    in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and
+    dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3-9
-  as_of: "2025-03-12"
+  as_of: '2025-03-12'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time."
-  say_ru: "В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института, работающего над финслеровыми моделями пространства-времени."
+  say_en: In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry
+    models of space-time.
+  say_ru: В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института,
+    работающего над финслеровыми моделями пространства-времени.
   note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines.'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.giza-theory-unfinished
-  claim: "Pavlov states the limits himself: \"Our theory, which we have not yet fully created (this process will take a long time, we have only built separate bricks)\"; \"We cannot boast that we have an equivalent level of Maxwell's equation for the electromagnetic field\"; the cosmology results come from a \"two-dimensional toy model\"; \"we lack some empirical data\"."
+  claim: 'Pavlov states the limits himself: "Our theory, which we have not yet fully created (this process will take a long
+    time, we have only built separate bricks)"; "We cannot boast that we have an equivalent level of Maxwell''s equation for
+    the electromagnetic field"; the cosmology results come from a "two-dimensional toy model"; "we lack some empirical data".'
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31-139
-  as_of: "2025-03-12"
+  as_of: '2025-03-12'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission."
-  say_ru: "Автор идеи гиперболического поля сам говорит в интервью, что теория не завершена, аналога уравнений Максвелла пока нет, а выводы получены на двумерной игрушечной модели. Для цитирования нужно его разрешение."
+  say_en: The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of
+    Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission.
+  say_ru: Автор идеи гиперболического поля сам говорит в интервью, что теория не завершена, аналога уравнений Максвелла пока
+    нет, а выводы получены на двумерной игрушечной модели. Для цитирования нужно его разрешение.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.giza-brain-sand-declined
-  claim: "ASRP's interviewer asks whether pineal \"brain sand\" could be part of a hyperbolic-field system for seeing the future in dreams. Pavlov answers: \"I do not know; our theory is not developed enough to suspect any connections here\", and on prophetic dreams: \"I find it difficult to answer. According to the equations - it is possible, but as a fact - experiments need to be conducted.\""
+  claim: 'ASRP''s interviewer asks whether pineal "brain sand" could be part of a hyperbolic-field system for seeing the future
+    in dreams. Pavlov answers: "I do not know; our theory is not developed enough to suspect any connections here", and on
+    prophetic dreams: "I find it difficult to answer. According to the equations - it is possible, but as a fact - experiments
+    need to be conducted."'
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37-53
-  as_of: "2025-03-12"
+  as_of: '2025-03-12'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered \"I do not know\" and said prophetic dreams would need experiments. Reuse of his words needs his permission."
-  say_ru: "На вопрос ASRP, связывают ли кристаллы в мозге сны с его полем, автор теории ответил «не знаю», а о вещих снах — что нужны эксперименты. Для цитирования нужно его разрешение."
+  say_en: Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered "I do not know"
+    and said prophetic dreams would need experiments. Reuse of his words needs his permission.
+  say_ru: На вопрос ASRP, связывают ли кристаллы в мозге сны с его полем, автор теории ответил «не знаю», а о вещих снах —
+    что нужны эксперименты. Для цитирования нужно его разрешение.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.giza-ufo-skeptic
-  claim: "On UFO sightings Pavlov says: \"I am extremely skeptical about any messages regarding observations of devices from a highly developed civilization\", keeps the speed-of-light limit, and calls his own \"perpendicular worlds\" idea \"quite serious fiction\". He nevertheless asserts that the pyramids are an engineering device of an earlier advanced civilisation that acted remotely."
+  claim: 'On UFO sightings Pavlov says: "I am extremely skeptical about any messages regarding observations of devices from
+    a highly developed civilization", keeps the speed-of-light limit, and calls his own "perpendicular worlds" idea "quite
+    serious fiction". He nevertheless asserts that the pyramids are an engineering device of an earlier advanced civilisation
+    that acted remotely.'
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-67
-  as_of: "2025-03-12"
+  as_of: '2025-03-12'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation."
-  say_ru: "Сторонний физик в интервью ASRP.media открыто скептичен к сообщениям об НЛО, но придерживается собственного недоказанного взгляда, что пирамиды построила более ранняя развитая цивилизация."
+  say_en: The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own
+    unproven view that the pyramids were built by an earlier advanced civilisation.
+  say_ru: Сторонний физик в интервью ASRP.media открыто скептичен к сообщениям об НЛО, но придерживается собственного недоказанного
+    взгляда, что пирамиды построила более ранняя развитая цивилизация.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.giza-risky
-  claim: "Unproven statements in the interview: pyramids as \"lenses\" for a new field built by a civilisation that directed construction remotely; \"There is no dark matter; there is a new fundamental interaction, which we have named hyperbolic\"; thrust \"without having a gram of useful mass on the device\"; a drop experiment from 12 metres offered as evidence."
+  claim: 'Unproven statements in the interview: pyramids as "lenses" for a new field built by a civilisation that directed
+    construction remotely; "There is no dark matter; there is a new fundamental interaction, which we have named hyperbolic";
+    thrust "without having a gram of useful mass on the device"; a drop experiment from 12 metres offered as evidence.'
   status: stated
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-161
-  as_of: "2025-03-12"
+  as_of: '2025-03-12'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal pages must not borrow them as fact."
-  say_ru: "Утверждения о гиперболическом поле в интервью — незавершённая теория одного автора; ни одно не является принятой физикой. Страницы о кристаллах не должны брать их как факт."
+  say_en: Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal
+    pages must not borrow them as fact.
+  say_ru: Утверждения о гиперболическом поле в интервью — незавершённая теория одного автора; ни одно не является принятой
+    физикой. Страницы о кристаллах не должны брать их как факт.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.site-landing-medical-title
-  claim: "The asrp.media landing page title and hero (crawl 2026-07-09) read \"Scientific Articles on the Latest Medical Brain Research\" / \"Medical Scientific Articles on Brain Research\"; the 29 migrated articles contain no medical research articles: they are interviews and explainers on dreams, UAP, physics and art."
+  claim: 'The asrp.media landing page title and hero (crawl 2026-07-09) read "Scientific Articles on the Latest Medical Brain
+    Research" / "Medical Scientific Articles on Brain Research"; the 29 migrated articles contain no medical research articles:
+    they are interviews and explainers on dreams, UAP, physics and art.'
   status: proven
   source: sources/website-content/media/pages/landing/content.en.md:9-18
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Page correction: the asrp.media title promises \"medical\" brain research; the content is interviews and popular science. Do not call ASRP.media a medical publication."
-  say_ru: "Правка страницы: заголовок asrp.media обещает «медицинские» исследования мозга; содержание — интервью и научпоп. Не называть ASRP.media медицинским изданием."
+  say_en: 'Page correction: the asrp.media title promises "medical" brain research; the content is interviews and popular
+    science. Do not call ASRP.media a medical publication.'
+  say_ru: 'Правка страницы: заголовок asrp.media обещает «медицинские» исследования мозга; содержание — интервью и научпоп.
+    Не называть ASRP.media медицинским изданием.'
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.site-about-scope
-  claim: "The asrp.media about page calls it \"an independent platform for interdisciplinary research\" exploring \"lucid dreaming, parallel worlds, higher and extraterrestrial civilizations, time travel\", and says \"We closely collaborate with leading scientists and research groups\"."
+  claim: The asrp.media about page calls it "an independent platform for interdisciplinary research" exploring "lucid dreaming,
+    parallel worlds, higher and extraterrestrial civilizations, time travel", and says "We closely collaborate with leading
+    scientists and research groups".
   status: proven
   source: sources/website-content/media/pages/about/content.en.md:20-35
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP.media describes itself as an independent platform for interdisciplinary research; \"collaborates with leading scientists\" should be said as \"has interviewed researchers such as ...\"."
-  say_ru: "ASRP.media называет себя независимой платформой междисциплинарных исследований; «сотрудничает с ведущими учёными» лучше говорить как «брало интервью у исследователей, таких как…»."
+  say_en: ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading
+    scientists" should be said as "has interviewed researchers such as ...".
+  say_ru: ASRP.media называет себя независимой платформой междисциплинарных исследований; «сотрудничает с ведущими учёными»
+    лучше говорить как «брало интервью у исследователей, таких как…».
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.site-support-block
-  claim: "The asrp.media landing has a \"Support the Media\" block: support \"to ensure regular interviews with leading scientists\" in return for an internal currency that \"can be spent on subscriptions and other projects\"."
+  claim: 'The asrp.media landing has a "Support the Media" block: support "to ensure regular interviews with leading scientists"
+    in return for an internal currency that "can be spent on subscriptions and other projects".'
   status: proven
   source: sources/website-content/media/pages/landing/content.en.md:38-42
-  as_of: "2026-07-09"
+  as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "ASRP.media already asks readers for support to fund interviews; the internal-currency reward is not a crowdfunding reward."
-  say_ru: "ASRP.media уже просит читателей о поддержке ради интервью; внутренняя валюта — не награда краудфандинга."
+  say_en: ASRP.media already asks readers for support to fund interviews; the internal-currency reward is not a crowdfunding
+    reward.
+  say_ru: ASRP.media уже просит читателей о поддержке ради интервью; внутренняя валюта — не награда краудфандинга.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.outside-voices-register
-  claim: "Outside voices in the 29 media documents, by reading: sleep and dream researchers (Schredl, Dorokhov, Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a physicist-engineer (Pavlov), a biophysicist-inventor (Blokhin), a cybernetician (Gorelik), a nuclear physicist (unnamed, JINR), two neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In every case the outside voice is more cautious than the framing around it; none of the texts contains a statement of support for ASRP's own methods by an outside researcher."
+  claim: 'Outside voices in the 29 media documents, by reading: sleep and dream researchers (Schredl, Dorokhov, Erlacher,
+    Raduga, two Chinese researchers), an anthropologist (Karkotis), a physicist-engineer (Pavlov), a biophysicist-inventor
+    (Blokhin), a cybernetician (Gorelik), a nuclear physicist (unnamed, JINR), two neurotechnology and stress practitioners
+    (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In every case the outside voice is more
+    cautious than the framing around it; none of the texts contains a statement of support for ASRP''s own methods by an outside
+    researcher.'
   status: stated
   source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23-24
   also:
   - sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
   - sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
   - sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73-75
-  as_of: "2025-12-09"
+  as_of: '2025-12-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of the interviews is an endorsement of ASRP's methods."
-  say_ru: "С 2023 года ASRP.media взяло интервью примерно у десятка сторонних исследователей; они говорили о своих областях, и ни одно интервью не является одобрением методов ASRP."
-  supersedes: null
-  origin: agent:2026-11-20
-- id: asrp-media.one-doc-not-opened
-  claim: "One of the 29 media documents, \"Path of knowledge: from the biophysics of neurons to the mysteries of DNA and dreams\", is flagged sensitive in the coverage registry and was not opened in the 2026-11-20 corpus pass; the other 28 were read (27 in full, the Giza interview by questions and answer openings)."
-  status: stated
-  source: sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/metadata.yaml:1
-  as_of: "2026-11-20"
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: "Internal note: one media document is not covered."
-  say_ru: "Внутренняя заметка: один документ медиа не охвачен."
+  say_en: ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of
+    the interviews is an endorsement of ASRP's methods.
+  say_ru: С 2023 года ASRP.media взяло интервью примерно у десятка сторонних исследователей; они говорили о своих областях,
+    и ни одно интервью не является одобрением методов ASRP.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media.site-live-2026-11-21
@@ -919,143 +966,3 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: agent count over ASRP archives and web search
-- id: asrp-media.code-platform-map
-  claim: 'Code read 2026-12-09: ASRP.media runs on asrp.media-api-nest (NestJS, 237 REST operations, 30 migrations, 99 models, seven document
-    types: article, interview, news, webinar, research, live, mention) with a public site, an author centre, a staff panel, an author MCP server
-    and an infrastructure repository. Only the nest image runs in compose; the Apollo/Sequelize asrp.media-api is retired (legacy GraphQL paths
-    answer 404).'
-  status: proven
-  source: ext/ASRP_ASRP.media_Infrastructure/docker-compose.yml:309
-  also:
-  - ext/asrp.media-api/README.md:3
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: ASRP.media runs on one NestJS API with three web apps; the old GraphQL API is retired.
-  say_ru: ASRP.media работает на одном NestJS-API с тремя веб-приложениями; старый GraphQL-API выведен из работы.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: repos map, st-science-live-api-generation; verified by run-code-media-science-0201
-- id: asrp-media.code-author-submission
-  claim: Only the lead author can submit, content is required, and external authors may propose only an article, interview, news item or research
-    text; news and interview authors whose Tech accreditation is rejected or revoked are refused (409 accreditation_blocked).
-  status: proven
-  source: ext/asrp.media-api-nest/src/modules/documents/document-review.service.ts:376
-  also:
-  - ext/asrp.media-api-nest/src/applications/public/documents.controller.ts:482
-  - ext/asrp.media-api-nest/src/modules/documents/documents.constants.ts:60
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: Outside authors can submit articles, interviews, news and research to ASRP.media.
-  say_ru: Внешние авторы могут подавать в ASRP.media статьи, интервью, новости и исследования.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-media-author-submission; verified by run-code-media-science-0201
-- id: asrp-media.code-editorial-review
-  claim: 'ASRP.media uses the same reviewer-then-chief state machine as the journal plus a publication gate (publish date, access terms, verified
-    news and interview authors; publication_blocked) and a journaled override permission media:publish:override: an editorial-desk workflow.'
-  status: proven
-  source: ext/asrp.media-api-nest/src/modules/documents/document-review.service.ts:763-843
-  also:
-  - ext/asrp.media-api-nest/src/modules/documents/document-review.service.ts:1481
-  - ext/asrp.media-api-nest/contracts/permissions.json:105
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: ASRP.media has a two-step editorial check before publication.
-  say_ru: В ASRP.media есть двухступенчатая редакционная проверка перед публикацией.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-media-editorial-review; verified by run-code-media-science-0201
-- id: asrp-media.code-site-locales
-  claim: The public site is Nuxt 4 with a BFF and 14 UI locale files (ar, de, en, es, fa, fr, he, it, ko, kz, pl, ru, ua, zh). This neither confirms
-    nor contradicts '13 content languages'; content languages and article counts are data, not code.
-  status: proven
-  source: ext/ASRP_ASRP.media_Website/README.md:103
-  also:
-  - ext/ASRP_ASRP.media_Website/README.md:10
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The ASRP.media site interface is translated into 14 languages; the languages of the articles themselves are a separate matter.
-  say_ru: Интерфейс сайта ASRP.media переведён на 14 языков; языки самих материалов — отдельный вопрос.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-media-public-site, st-media-13-languages-100-articles (undecidable), st-media-licence-channel (undecidable); verified by run-code-media-science-0201.
-    The live selector showed English only (asrp-media.site-live-2026-11-21).
-- id: asrp-media.code-paid-access-off
-  claim: 'Media Premium (paid access modes) is built and tested but off by default: MEDIA_ACCESS_MODES_ENABLED is not set in compose. The repository''s
-    gap list says paid files under /storage are not protected.'
-  status: proven
-  source: ext/asrp.media-api-nest/src/modules/document-access/access-terms.policy.ts:45
-  also:
-  - ext/asrp.media-api-nest/docs/known-gaps.md:20
-  - ext/asrp.media-api-nest/docs/known-gaps.md:37
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: ASRP.media has paid-access code that is switched off.
-  say_ru: В ASRP.media есть код платного доступа, но он выключен.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: 'cap-media-paid-access (partial); verified by run-code-media-science-0201. Money-adjacent and a protection gap: listed in owner/proposals.'
-- id: asrp-media.code-author-mcp
-  claim: An author MCP server with 29 tools follows the journal's model (the author's own key forwarded, drafts only); it is deployed as mcp-author
-    but is not a submodule of the media umbrella.
-  status: proven
-  source: ext/ASRP_ASRP.media_Author_MCP/src/tools.ts:11
-  also:
-  - ext/ASRP_ASRP.media_Infrastructure/docker-compose.yml:350
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: An AI assistant can draft ASRP.media materials with the author's own key, but cannot publish.
-  say_ru: ИИ-ассистент может готовить черновики материалов ASRP.media по ключу автора, но публиковать не может.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-media-author-mcp; verified by run-code-media-science-0201
-- id: asrp-media.code-mobile-dead-backend
-  claim: The Expo mobile app has 27 screens with GraphQL queries, but its client targets the retired public-graphql endpoint; it has no tests
-    and no deploy configuration and sits in no compose or umbrella, so it cannot work with the current REST API.
-  status: proven
-  source: ext/ASRP_ASRP.media_Mobile/graphql/client.ts:5
-  also:
-  - ext/asrp.media-api/README.md:3
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The ASRP.media mobile app was built for a retired API and cannot work with the current server.
-  say_ru: Мобильное приложение ASRP.media написано под выведенный из работы API и с нынешним сервером работать не может.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-media-mobile-app (partial); verified by run-code-media-science-0201
-- id: asrp-media.code-no-doi
-  claim: ASRP.media has no DOI code (searched doi, crossref and 10.66082 in the api-nest source and schema); the media website knows doi only
-    as a type field. The 10.66082 prefix is used by the journal alone.
-  status: proven
-  source: ext/ASRP_ASRP.media_Website/app/shared/types/research.ts:16
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: ASRP.media does not register DOIs.
-  say_ru: ASRP.media не регистрирует DOI.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-media-doi (absent); verified by run-code-media-science-0201
-- id: asrp-media.code-shared-media-service
-  claim: One media-service image (file and image upload plus static files) runs in both the journal and the media composes; write routes need
-    authentication, static files are served without it. Neither umbrella owns it as a submodule.
-  status: proven
-  source: ext/media-service/src/app.js:27
-  also:
-  - ext/asrp.science-infrastructure/docker-compose.yml:234
-  - ext/ASRP_ASRP.media_Infrastructure/docker-compose.yml:156
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: The journal and the media share one file-upload service.
-  say_ru: Журнал и медиа пользуются одним общим сервисом загрузки файлов.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-shared-media-service; verified by run-code-media-science-0201

@@ -1,4 +1,5 @@
 entity: ref-rosa-1998-therapeutic-touch
+visibility: public
 facts:
 - id: ref-rosa-1998-therapeutic-touch.record
   claim: 'Crossref and PubMed (PMID 9533499): JAMA 279(13):1005-1010, 1 April 1998. PubMed lists twelve published comments

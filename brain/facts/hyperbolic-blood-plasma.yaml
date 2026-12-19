@@ -1,4 +1,5 @@
 entity: hyperbolic-blood-plasma
+visibility: public
 facts:
 - id: hyperbolic-blood-plasma.osf-prereg-8q42f
   claim: The plasma registration is osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E).
@@ -96,19 +97,6 @@ facts:
   external: ok
   say_en: The authors state the result does not survive multiplicity correction.
   say_ru: Авторы сами пишут, что значимость не выдерживает поправки на множественность.
-  ledger: C19
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:61
-- id: hyperbolic-blood-plasma.c19-publication
-  claim: 'A planned journal publication (April-May 2026) did not happen; only the self-published article #11 exists. Cortical/Nolan/T+T0T-
-    are absent from the repo texts.'
-  status: stated
-  source: v1:materials/claims-ledger.md:61
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: caveat
-  say_en: The plasma work is not published in a peer-reviewed journal; only a self-published article exists.
-  say_ru: Работа по плазме не опубликована в рецензируемом журнале; есть только самиздат-статья.
   ledger: C19
   supersedes: null
   origin: v1:materials/claims-ledger.md:61
@@ -558,7 +546,6 @@ facts:
     data collection''; the live site still says ''confirmed'' (see c19 facts).'
   supersedes: null
   origin: agent:2026-12-13
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-blood-plasma.k-thesis
   claim: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel
     19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best

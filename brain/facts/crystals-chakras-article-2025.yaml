@@ -1,4 +1,5 @@
 entity: crystals-chakras-article-2025
+visibility: public
 facts:
 - id: crystals-chakras-article-2025.what-it-is
   claim: 'A Russian-language lesson of the Artifacts course on the school hub, published 2025-09-29 (metadata), 139 lines,
@@ -73,9 +74,9 @@ facts:
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.two-verifiable-crystal-properties
   claim: 'The article names two physically verifiable crystal properties it considers relevant: (a) an ordered lattice without
-    a centre of inversion in some minerals (alpha-quartz, tourmaline) gives a piezoelectric response; (b) crystals have
-    their own resonant modes and high Q-factor (the quartz resonator), which makes them sensitive to contact with biological
-    layers (the basis of QCM biosensors).'
+    a centre of inversion in some minerals (alpha-quartz, tourmaline) gives a piezoelectric response; (b) crystals have their
+    own resonant modes and high Q-factor (the quartz resonator), which makes them sensitive to contact with biological layers
+    (the basis of QCM biosensors).'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:87
   also:
@@ -86,8 +87,8 @@ facts:
   external: caveat
   say_en: 'Two crystal properties in the article are textbook physics: piezoelectricity in quartz and tourmaline, and the
     sharp resonance used in quartz microbalance sensors.'
-  say_ru: 'Два свойства кристаллов из статьи - учебная физика: пьезоэлектричество кварца и турмалина и острый резонанс,
-    на котором работают кварцевые микровесы.'
+  say_ru: 'Два свойства кристаллов из статьи - учебная физика: пьезоэлектричество кварца и турмалина и острый резонанс, на
+    котором работают кварцевые микровесы.'
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.four-testable-pathways
@@ -139,8 +140,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported
-  claim: 'The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 touched an "energy crystal" for
-    60 s with eyes closed while counting; in 18 of 20 (90%) delta (1-4 Hz) and alpha (8-12 Hz) power rose in 31 of 32 channels.
+  claim: 'The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 touched an "energy crystal" for 60
+    s with eyes closed while counting; in 18 of 20 (90%) delta (1-4 Hz) and alpha (8-12 Hz) power rose in 31 of 32 channels.
     This is the article''s account of an outside study; the article does not mention a control object or blinding.'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:121
@@ -158,9 +159,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.vukovic-2023-as-reported
-  claim: The article reports Vukovic M. (2023), a preprint in which the author claims to store and transfer colours and
-    feelings in a quartz crystal, checked by pendulum dowsing; electrical/magnetic instruments showed no standard effects.
-    The article itself calls the approach speculative and subjective and says it "requires very strict scientific validation".
+  claim: The article reports Vukovic M. (2023), a preprint in which the author claims to store and transfer colours and feelings
+    in a quartz crystal, checked by pendulum dowsing; electrical/magnetic instruments showed no standard effects. The article
+    itself calls the approach speculative and subjective and says it "requires very strict scientific validation".
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:135
   also:
@@ -175,8 +176,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.tourmaline-claims
-  claim: The article says tourmaline emits in the far infrared and can generate negative ions, linked by cited papers to
-    changes of cell-membrane potential and lower oxidative stress; these are the article's readings of outside papers.
+  claim: The article says tourmaline emits in the far infrared and can generate negative ions, linked by cited papers to changes
+    of cell-membrane potential and lower oxidative stress; these are the article's readings of outside papers.
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:111
   as_of: '2025-09-29'
@@ -188,8 +189,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.strong-wording-fluids
-  claim: 'The article contains unhedged sentences: disturbances of the centres "unambiguously manifest" as imbalance in
-    the circulation of fluids such as cerebrospinal fluid; biofields "are proof"; oscillatory action may raise "the efficiency
+  claim: 'The article contains unhedged sentences: disturbances of the centres "unambiguously manifest" as imbalance in the
+    circulation of fluids such as cerebrospinal fluid; biofields "are proof"; oscillatory action may raise "the efficiency
     of metabolic and transport processes".'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:73
@@ -224,8 +225,7 @@ facts:
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The article builds on published biofield-physiology and piezoelectricity literature plus one small EEG study.
-  say_ru: Статья опирается на опубликованную литературу по физиологии биополей и пьезоэлектричеству и на одно небольшое
-    ЭЭГ-исследование.
+  say_ru: Статья опирается на опубликованную литературу по физиологии биополей и пьезоэлектричеству и на одно небольшое ЭЭГ-исследование.
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.no-conclusion-no-product
@@ -260,14 +260,14 @@ facts:
     power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test
     is still missing.'
   say_ru: 'Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля:
-    из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что
-    аккуратной контролируемой проверки до сих пор нет.'
+    из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной
+    контролируемой проверки до сих пор нет.'
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.pmc8981232-identified
   claim: 'The damaged line 105 embeds the abstract of Rowold and Hewson, "Biofield frequency bands: definitions and group
-    differences", Global Advances in Health and Medicine, 2020 (PMC8981232, opened 2026-11-20): surface EMG above 200 Hz
-    at seven body sites, 20 biofield practitioners and 24 students, 342 data sets, 10 frequency bands, higher spectral power
+    differences", Global Advances in Health and Medicine, 2020 (PMC8981232, opened 2026-11-20): surface EMG above 200 Hz at
+    seven body sites, 20 biofield practitioners and 24 students, 342 data sets, 10 frequency bands, higher spectral power
     in practitioners; the authors state the samples are not representative and the link to health is unknown.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:105

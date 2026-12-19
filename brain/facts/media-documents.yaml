@@ -1,4 +1,5 @@
 entity: media-documents
+visibility: public
 facts:
 - id: media-documents.k-corpus-2026-12-12
   claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
@@ -75,14 +76,13 @@ facts:
     consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
   say_ru: 'media-documents сверяет собственные утверждения репозитория с внешними источниками в 76 выводах: unconfirmed 55,
     consistent 18, contradicted 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
-  note: 'New fact: the corner now records check results (verified source readings were recorded as claim-check findings after the 2026-12-09 import);
-    ''partly'' readings are stored as unconfirmed with a partly note until the schema has a partly value (owner/proposals/deep-study-2026-12-12.md,
-    4.5). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner at 50b2a81; the generated
-    block in this file is left as it was until the next full re-import. Corner is agent-made and agent-verified (ADR-0006
-    D8).'
+  note: 'New fact: the corner now records check results (verified source readings were recorded as claim-check findings after
+    the 2026-12-09 import); ''partly'' readings are stored as unconfirmed with a partly note until the schema has a partly
+    value (owner/proposals/deep-study-2026-12-12.md, 4.5). Counted with tools/import_corners.py content_corner() over corner
+    branch feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next full re-import.
+    Corner is agent-made and agent-verified (ADR-0006 D8).'
   supersedes: null
   origin: agent:2026-12-13
-# --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: media-documents.k-corpus
   claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
     1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable

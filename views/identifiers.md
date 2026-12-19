@@ -3,24 +3,18 @@
 
 | neuron | key | value |
 |---|---|---|
-| `aleksandr-gromyko` | orcid | 0009-0004-1664-5927 |
 | `asrp-llc-florida` | registry_url | https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC |
 | `asrp-too-pnir-kazakhstan` | bin | 240140033296 |
 | `asrp-too-pnir-kazakhstan` | registry_url | https://kyc.kz/search/bin/240140033296 |
 | `asrp-uk-entity` | registry_url | https://find-and-update.company-information.service.gov.uk/company/11022831 |
-| `axionetic-patent` | kz_patent | KZ 2025/0592.1 |
-| `axionetic-patent` | pct | PCT/KZ2026/000010 |
 | `banchenko-tarot-copyright` | us_copyright | TXu002122428 |
-| `biophotonic-patent` | kz_patent | KZ 2025/1097.1 |
 | `body-food-system` | us_copyright | TXu002116250 |
 | `copyright-txu002114560` | us_copyright | TXu002114560 |
 | `copyright-txu002116250` | us_copyright | TXu002116250 |
 | `copyright-vau001586295` | us_copyright | VAu001586295 |
 | `denis-banchenko` | orcid | 0000-0002-1286-2981 |
 | `drift-patent` | kz_patent | KZ 2026/0347.1 |
-| `fbhfs-patent` | kz_patent | KZ 2025/1095.1 |
 | `gfs-patent` | kz_patent | KZ 2025/1096.1 |
-| `inspira-x-patent` | kz_patent | KZ 2025/0914.1 |
 | `mykhailo-kapustin` | orcid | 0009-0004-6680-7349 |
 | `pub-banchenko-business-model` | doi | 10.31219/osf.io/3k7tn |
 | `pub-banchenko-market` | doi | 10.55186/2413046X_2023_8_8_414 |
@@ -75,14 +69,9 @@
 
 ## IDs mentioned in facts
 
-- `aleksandr-gromyko.orcid` — Gromyko's ORCID iD is 0009-0004-1664-5927. name-on-record verified 2026-07-14; no affiliation.
-- `asrp-art.copyright-vau-2026-01-04` — US Copyright VAu001586295 (painting 'Bearer of Souls', claimant ASRP LLC) registered 2026-01-04.
 - `asrp-art.kaplan-2024-not-a-paper` — Kaplan 2024 in the axionetic-art reference DB is not a scientific paper but the YouTube podcast 'Flow' (2024), 'Kaplan, A. — What game are we playing?'; it has no DOI and none should be assigned (earlier 'not found' note withdrawn; candidate 10.1016/j.neubiorev.2024.105621 about birds' social play is unrelated).
 - `asrp-drift.product-page-cites-dream-sync-paper` — The drift product page cites a 2024 publication in the International Internal Medicine Journal; that is the dream-synchronisation paper (DOI 10.33140/iimj.02.01.06) of the sibling dream study, not a drift study. Drift has no publication, dataset or measurement of its own.
 - `asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf` — The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history (preprint October 2024, extended preprint, article in the Journal of Investment Banking and Finance, January 2025), and the whitepaper page gives it the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU; the research hub records citing the OSF project DOI as the whitepaper DOI among ASRP's recurring DOI misattributions.
-- `asrp-llc-florida.holds-1-of-4-copyrights` — ASRP LLC holds 1 of 4 US Copyright registrations (VAu001586295); the other 3 are registered to Banchenko personally.
-- `asrp-llc-florida.moldova-location-not-entity` — ASRP has no registered Moldovan entity or registry id; the corporate registry files do not document a Chisinau address for the VAu001586295 claimant, so any Moldova presence is an unverified address annotation, not a jurisdiction; owner decision pending.
-- `asrp-llc-florida.ip-personal-accounts` — Governance risk: 3 of 4 US Copyrights (TXu002114560, TXu002116250, TXu002122428) are in Banchenko's personal name, and all 7 Kazpatent repos (the only documentation of the patent portfolio) sit under the personal account denisbanchenko, outside the organisation; recommendation (docs/06-inventory §4b): move/mirror into the org; owner decision pending.
 - `asrp-media-2023-lucid-wave.prestigious-journal-wording` — The dream-dictionary explainer (2023-09-11) says the induction study was "published in the prestigious British scientific journal 'Brain and Nerves'"; tproger texts say "an article from a British journal". The paper is in the journal Brain and Nerves (OAText, DOI 10.15761/JBN.1000134; Crossref-checked 2026-11-20, issue year 2022), an open-access publisher's journal; "prestigious" is the article's own adjective.
 - `asrp-media-2023-lucid-wave.market-explainer` — Explainer "Blockchain, NFTs and science..." (2023-10-04) summarises the Moscow Economic Journal paper (DOI 10.55186/2413046X_2023_8_8_414): NFTs and IP-NFTs as research funding, a review of lucid dreaming, the "Banchenko Market" (medicines, devices, herbal products, cocoa, essential oils, pillows, diets) and four NFT business models.
 - `asrp-media-interview-2023-blokhin.raduga-ufo-rem` — Blokhin cites Raduga, Shashkov, Zhunusova, "Emulating alien and UFO encounters in REM sleep" (International Journal of Dream Research, 2021, DOI 10.11588/ijodr.2021.2.78599) for the view that UFO-contact experiences occur in lucid dreams, out-of-body experiences, sleep paralysis and false awakenings; he calls himself "a supporter of many conspiracy theories" and says these topics are "vectors for scientific exploration, not a statement of the fact of their existence".
@@ -90,30 +79,13 @@
 - `asrp-science.header-date-2025-09-13` — The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 \| Sept. 13, 2025" (2025-09-13), although the journal record is dated 2026-04-11.
 - `asrp-science.three-doi-articles` — The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-001 (Inspira-X), -002 (reincarnation) and -003 (chrono-regulatory hyperbolic field).
 - `asrp-science.crossref-records-typed-dataset` — Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scientific Research Projects LLC' (member id 55651). The three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title 'ASRP Science', record type 'dataset' (not 'journal-article'), no ISSN, no issue date, 0 deposited references and cited-by 0. Crossref registration is a paid membership service and is not a review or indexing of content.
-- `asrp-science.code-doi-not-automated` — DOI registration is not tied to publication. A separate crossref-service (a science-core submodule) builds Crossref 4.3.7 deposit XML, posts it to Crossref and can check a DOI, but it is not in the infrastructure compose and nothing calls it, and its /deposit answers 202 whatever Crossref replies; api-nest only reads and returns documents.doi and never writes it. The three DOIs 10.66082/asrp-2026-001..003 were registered outside the running platform (deposit files dated 2026-04-11, 2026-05-17, 2026-07-19); who ran the deposit and how is not recorded.
-- `asrp-science.code-doi-typed-dataset` — The deposit code types each article as a Crossref 'dataset' of type 'record' inside a 'database' container (DOI 10.66082/asrp) and writes only DOI, resource URL, title and author names: no publication date, abstract, keywords, ORCID, ISSN or references. This explains why Crossref shows the three DOIs as datasets.
-- `banchenko-tarot-copyright.registration` — US Copyright TXu002122428 registers 'The short divination tarot couse for beginners' (official typo 'couse'), dated 2018-10-23, claimant Banchenko personally.
-- `banchenko-tarot-copyright.us-copyright-2018-10-23` — US Copyright TXu002122428 'The short divination tarot course for beginners' registered 2018-10-23; tied to books; not mentioned in the tarot course repo (maps/courses/tarot.md:43).
 - `banchenko-tarot-copyright.first-appearance` — The tarot line starts with a 2018 beginners book (ISBN 978-5-532-08114-7, Litres) cited in the 2023 market article, and the copyright TXu002122428 dated 2018-10-23; the 2026 tarot course repo mentions neither.
-- `body-food-system.us-copyright-2018-09-08` — US Copyright TXu002116250 'Body Food System' registered 2018-09-08 (claimant Banchenko personally).
 - `body-food-system.first-appearance` — Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the press item "Nutrition Based on Genetic Code" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).
-- `body-food-system.filing-undocumented` — Documents do not confirm that a Kazpatent application for Body Food was ever filed: the repo holds only US Copyright TXu002116250, no correspondence or receipts; absent from the cabinet and from the ~2026-06-06 summary letter; the inventors in the README are '[TBD]'. Owner ruling 2026-07-15: it exists in 'another patent place/account', materials pending (public documents neither confirm nor refute).
-- `body-food-system.c27-application` — Claim: Body Food System is a Kazpatent application. The repo holds only a US Copyright TXu002116250; no application number, applicant, correspondence or receipts; not in the cabinet nor the ~2026-06-06 covering letter. Owner ruling 2026-07-15: exists elsewhere/another account, materials pending.
-- `channel-19-21-taxonomy.definition` — Channel taxonomy (H-field 17/19/21 plus ch14 'mutagenic'): applied in blood plasma, binned in agri-RCT (direct/water/crystal/combined). 2026-11-19: the channel set differs by repo (plasma 0/19/21; yeast 0/17/19/21 (+17+19); agro 17/19/21 without meaning, 14='mutagenic'). In article 10.66082/asrp-2026-003 channels are 'software identifiers', not physical parameters; field parameters are not disclosed.
-- `copyright-txu002114560.registration` — The corporate registry row lists US Copyright TXu002114560 'Global Foresight System' (GFS), dated 2018-08-27, claimant Banchenko personally.
-- `copyright-txu002114560.vau-001-625-508-unconfirmed` — The GFS patent repo README attributes a second copyright number 'VAu 001-625-508' to GFS (false/unconfirmed wording): it is absent from the Copyright Office register; the only VAu is VAu001586295 (a painting).
-- `copyright-txu002116250.registration` — US Copyright TXu002116250 registers Body Food System (BFS), dated 2018-09-08, claimant Banchenko personally.
-- `copyright-txu002116250.readme-says-2024` — The Body Food patent repo README dates TXu002116250 to '2024' without naming a source (false wording).
-- `copyright-vau001586295.registration` — US Copyright VAu001586295 registers the painting 'Bearer of Souls' (project ASRP.art), registered 2026-01-04, claimant ASRP LLC.
 - `creative-awakening-article-2024.cites-moscow-journal-oddly` — The essay cites the 2023 article as 'Moscow Economic Journal No 414-VAK dated 21 August 2023'; 414 is the article number inside DOI 10.55186/2413046X_2023_8_8_414 and the issue is no. 8, 2023. The date 21 August 2023 agrees with the Crossref issue date.
 - `crystals-chakras-article-2025.hammerschlag-2015-verified` — The article's main framework reference is correctly cited: Hammerschlag, Levin, McCraty, Bat, Ives, Lutgendorf, Oschman, "Biofield physiology: a framework for an emerging discipline", Global Advances in Health and Medicine 4 (suppl.), 2015, DOI 10.7453/gahmj.2015.015.suppl (Crossref record checked 2026-11-20). It is a framework/review paper; the article's sentence that it "is proof" overstates it.
 - `denis-banchenko.orcid` — Banchenko's ORCID iD is 0000-0002-1286-2981.
-- `denis-banchenko.holds-3-of-4-us-copyrights` — 3 of 4 US Copyright registrations (TXu002114560, TXu002116250, TXu002122428) list Denis Banchenko personally as claimant, not ASRP LLC; only VAu001586295 is registered to ASRP LLC.
 - `ecp-2026-04-04-session.definition` — ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article 10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).
-- `gfs.us-copyright-2018-08-27` — US Copyright TXu002114560 'Global Foresight System' registered 2018-08-27 (claimant Banchenko personally); GFS was recorded 7 years before the product.
 - `gfs.definition` — GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Official US Copyright title is 'Foresight', not 'Forecasting' (TXu002114560); Kazpatent application KZ 2025/1096.1; rating substrate Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.
-- `gfs.first-appearance` — Earliest dated record of the GFS idea is the US copyright TXu002114560 "Global Foresight System" registered 2018-08-27; the earliest text of the forecasting system under the name GFS is the forecasting paper of 2024-07-04 (abstract and p11, "Global Event Forecasting System (GFS)").
-- `gfs.chain-copyright-name-only` — No document located links the 2018 copyright 'Global Foresight System' (TXu002114560) to the 2024 forecasting paper or to the patent applications beyond the shared name; the 2018 deposit is the earliest dated record of the name, not documented as the origin of the 2024 design.
 - `grivtsova-method.definition` — Grivtsova stress diagnostics: stress diagnosis and management method (publication #4, 10.58372/2835-6276.1206; centre 'Strategy').
 - `hyperbolic-agricultural.own-article-read-as-not-circular` — The study's knowledge corner reads ASRP article 10.66082/asrp-2026-003, which reports this same study's plant experiments and is called 'not an independent check' in the study's own argument file; yet all 20 findings drawn from the review of that article are marked circular: 'no' (shared authors yes, ASRP-affiliated yes, independent sources 0).
 - `hyperbolic-blood-plasma.osf-prereg-8q42f` — The plasma registration is osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E).
@@ -141,7 +113,6 @@
 - `pub-forecasting-banchenko-technology.published-2024` — Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.
 - `pub-gms-gfs-whitepaper.doi` — GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF 10.31219/osf.io/yq5wt; ResearchGate 388438082.
 - `pub-gms-gfs-whitepaper.p9khu-not-article-doi` — Internal READMEs claimed DOI 10.17605/OSF.IO/P9KHU as the GMS/GFS article DOI (false wording): it is an OSF-project DOI, not a Crossref article.
-- `pub-gms-gfs-whitepaper.seed-correction-p9khu` — The entity was corrected from deprecated 10.17605/OSF.IO/P9KHU to 10.33140/JIBF.03.01.03, but seed:81 and the kumu status field still hold the old DOI (regen-protection).
 - `pub-gms-gfs-whitepaper.published-2025-01` — Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.
 - `pub-grivtsova-stress.doi` — Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD; ResearchGate 394039715.
 - `pub-grivtsova-stress.osf-trbq5-dead` — OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returns 404 on doi.org and DataCite, verified 2026-07-14).
@@ -163,13 +134,6 @@
 - `ref-storm-2017-dream-esp-meta.pooled-effect` — Storm et al. 2017 meta-analysis of laboratory dream-ESP studies 1966-2016 (International Journal of Dream Research 10(2), DOI 10.11588/ijodr.2017.2.34888): a homogeneous set of 50 studies (14 from the Maimonides laboratory, 36 others) gives mean z 0.75 (effect size .20, SD 0.31).
 - `ref-tononi-2008-iit.doi` — Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008 has DOI 10.2307/25470707 (Crossref-verified 2026-07-14: title, author and year match); an external classic cited in the axionetic-art reference DB, NOT an ASRP work.
 - `ref-voss-2009-lucid-dreaming.doi` — Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 has DOI 10.1093/sleep/32.9.1191 (Crossref-verified 2026-07-14: title, author and year match); an external classic cited in the axionetic-art reference DB, NOT an ASRP work.
-- `research-hub.kc-gms-gfs-single-shared-whitepaper` — GMS and GFS rest on one shared whitepaper (DOI 10.33140/JIBF.03.01.03) written by ASRP founders and affiliates; no GMS-only or independent publication supports GMS.
-- `research-hub.kc-kletetschka-3d-time-as-asrp-theoretical-support` — The three-dimensional time framework (Kletetschka 2025, DOI 10.1142/S2424942425500045, T+/T0/T-) is theoretical support for ASRP mechanisms (forecasting substrate; H-field kinetic shift).
-- `research-hub.kc-gms-rests-on-single-shared-whitepaper` — GMS (tokenised consciousness states) is supported by the shared GMS/GFS whitepaper (DOI 10.33140/JIBF.03.01.03), which establishes a working mechanism for storing and trading mental objects.
-- `research-hub.kc-gfs-paper2-doi-and-attribution` — DOI 10.33425/2690-8077.1119 identifies the GFS Forecasting paper (Japan Journal of Research, 2024) and no other ASRP paper; ASRP has a documented history of misattributed DOIs.
 - `strategy-medical-center.partner-collaborations-page` — Medical Center 'Strategy' (biomedical / stress diagnostics) is listed as a partner on asrp.tech/collaborations; Grivtsova is team member, co-author and partner; ties to publication pub-grivtsova-stress (10.58372/2835-6276.1206).
 - `three-dimensional-time.kletetschka-doi` — Kletetschka, 'Three-Dimensional Time: A Mathematical Framework for Fundamental Physics', Rep. Adv. Phys. Sci. (World Scientific) 2025, DOI 10.1142/S2424942425500045 — Crossref-verified; NOT an ASRP work.
 - `three-dimensional-time.definition` — 3DT - Three-Dimensional Time: T+/T0/T- formalism, temporal backbone of the platform. An EXTERNAL publication (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work.
-- `us-copyrights.four-registrations` — Four US Copyright registrations: TXu002114560 (Global Foresight System, 2018-08-27), TXu002116250 (Body Food System, 2018-09-08) and TXu002122428 (short tarot course for beginners, 2018-10-23) list Banchenko personally as claimant; VAu001586295 (painting Bearer of Souls, registered 2026-01-04) lists ASRP LLC.
-- `us-copyrights.carried-as-is-note` — The corporate registry notes that the four registrations were carried as-is from a prior verification window and not independently re-checked on 2026-07-09 (the register is a client-side app); TXu002114560 was later live-verified via the certificate on 2026-07-14.
-- `us-copyrights.not-a-patent` — A US copyright registration is a registration of a work (text, painting, course), not a patent application; the Body Food 'patent' repository contains only TXu002116250 and the ecosystem map lists it as 'patent #7'.

@@ -1,4 +1,5 @@
 entity: pub-bci-neural-review
+visibility: public
 facts:
 - id: pub-bci-neural-review.no-doi
   claim: The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGate id 396126506.
@@ -23,40 +24,53 @@ facts:
   supersedes: null
   origin: v1:materials/chronology.md:95
 - id: pub-bci-neural-review.what-it-is
-  claim: "The document is a 184-page Russian-language slide report titled 'Technological review of BCI systems and neural interfaces', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section (pp. 35-45), then device-by-device cards of third-party consumer and research EEG products (among them Muse, NeuroPlay, an implant, OpenBCI, Neiry, Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an Apple earphone-electrode patent application)."
+  claim: 'The document is a 184-page Russian-language slide report titled ''Technological review of BCI systems and neural
+    interfaces'', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces
+    matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section (pp. 35-45), then
+    device-by-device cards of third-party consumer and research EEG products (among them Muse, NeuroPlay, an implant, OpenBCI,
+    Neiry, Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an Apple earphone-electrode
+    patent application).'
   status: proven
-  source: "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1"
-  also: ["sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p15", "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p35", "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p46", "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p184"]
+  source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1
+  also:
+  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p15
+  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p35
+  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p46
+  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p184
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies."
-  say_ru: "Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей."
+  say_en: A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
+  say_ru: Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-bci-neural-review.no-own-experiment
-  claim: "Page 2 says the report 'presents the results of research carried out by' ASRP and sets out 'the analysis of conducted experiments'. A keyword search of the full text finds no ASRP experiment, dataset, method section, conclusion or reference list, and the name ASRP occurs only on page 2. The report is a compilation of public product and patent information."
+  claim: Page 2 says the report 'presents the results of research carried out by' ASRP and sets out 'the analysis of conducted
+    experiments'. A keyword search of the full text finds no ASRP experiment, dataset, method section, conclusion or reference
+    list, and the name ASRP occurs only on page 2. The report is a compilation of public product and patent information.
   status: proven
-  source: "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2"
+  source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The BCI review is a technology overview; it contains no ASRP experiment."
-  say_ru: "Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет."
+  external: 'no'
+  say_en: The BCI review is a technology overview; it contains no ASRP experiment.
+  say_ru: Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-bci-neural-review.duplicate-copy-art-study
-  claim: "The same PDF (byte-identical extracted text, 184 pages) is also stored in the axionetic-art study's docs folder under a 2026-dated file name, while the report metadata dates it October 2025."
+  claim: The same PDF (byte-identical extracted text, 184 pages) is also stored in the axionetic-art study's docs folder under
+    a 2026-dated file name, while the report metadata dates it October 2025.
   status: proven
-  source: "sources/research-hub/studies/axionetic-art/docs/2026-ASRP_Technological-Review-BCI-Neural-Interfaces_Report-EN_RU.pdf:p1"
-  also: ["sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md:1"]
+  source: sources/research-hub/studies/axionetic-art/docs/2026-ASRP_Technological-Review-BCI-Neural-Interfaces_Report-EN_RU.pdf:p1
+  also:
+  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md:1
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The BCI review is dated October 2025."
-  say_ru: "Обзор BCI датирован октябрём 2025 года."
+  external: 'no'
+  say_en: The BCI review is dated October 2025.
+  say_ru: Обзор BCI датирован октябрём 2025 года.
   supersedes: null
   origin: agent:2026-11-20

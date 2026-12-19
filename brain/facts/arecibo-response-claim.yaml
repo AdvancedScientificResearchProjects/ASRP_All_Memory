@@ -1,4 +1,5 @@
 entity: arecibo-response-claim
+visibility: public
 facts:
 - id: arecibo-response-claim.chilbolton-2001
   claim: The series presents an August 2001 crop formation near the Chilbolton radio telescope (73 rows of 23 points, like

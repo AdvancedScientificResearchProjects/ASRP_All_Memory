@@ -1,4 +1,5 @@
 entity: mnemonic-dream-synchronization
+visibility: public
 facts:
 - id: mnemonic-dream-synchronization.definition
   claim: 'Banchenko Dream Synchronization Mnemonics: mnemonic method for synchronising dreams (publication #6, OSF mgpxn).'

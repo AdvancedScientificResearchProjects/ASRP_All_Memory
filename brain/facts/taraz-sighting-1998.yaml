@@ -1,4 +1,5 @@
 entity: taraz-sighting-1998
+visibility: public
 facts:
 - id: taraz-sighting-1998.date-place
   claim: The author reports that on April 21-22, 1998 he and a friend saw an unusual object in the sky near the main building

@@ -1,4 +1,5 @@
 entity: ref-task-force-1996-hrv
+visibility: public
 facts:
 - id: ref-task-force-1996-hrv.record
   claim: 'Crossref: Circulation 93(5):1043-1065, March 1996; 12 134 citing works in Crossref on 2026-11-20. The standard reference

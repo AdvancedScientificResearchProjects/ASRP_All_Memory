@@ -4,6 +4,7 @@ kind: person
 title: "Denis Banchenko"
 status: draft
 updated: 2026-11-20
+visibility: public
 ---
 
 # Denis Banchenko
@@ -14,9 +15,9 @@ Founder and CEO of ASRP [f:denis-banchenko.role-founder-ceo]; title confirmed by
 - The dreaming method (the "Banchenko Algorithm", paper dated 2023-03-24) and the 2023 dream-synchronisation pilot [f:pub-lucid-dreaming-induction.published-2023] [f:banchenko-dream-research.dream-sync-experiment-2023].
 - The school: in 2020 he ran personal online courses on dreaming and artifacts, before the ASRP platform [f:denis-banchenko.school-author-2020] [f:era-2020-school.first-gates-course-2020].
 - The media and journal voice: a media interview calls him the creator of the journal ASRP.science, which is self-published [f:asrp-science.self-published-journal].
-- Listed member of ASRP LLC and an applicant, with the other two founders, on the main patent applications [f:asrp.founders-three-members] [f:fbhfs-patent.applicants-three-cofounders].
-- Holds three of the four US copyright registrations personally; the Kazpatent documentation repos are on his personal account [f:denis-banchenko.holds-3-of-4-us-copyrights] [f:denis-banchenko.kazpatent-repos-personal-account].
-- In the one paid contract in the registry he was the self-employed party [f:neiry-referral-contract-2024.executed-paid].
+- Listed member of ASRP LLC and an applicant, with the other two founders, on the main patent applications [f:private] [f:private].
+- Holds three of the four US copyright registrations personally; the Kazpatent documentation repos are on his personal account [f:private] [f:private].
+- In the one paid contract in the registry he was the self-employed party [f:private].
 
 ## His own account (2021 series)
 In June 2021 he published "How I found my way home", eleven parts left unfinished [f:way-home-series.publication] [f:way-home-series.unfinished] [f:denis-banchenko.wrote-way-home-series]. Everything in it is his account, not checked fact:
@@ -26,7 +27,7 @@ In June 2021 he published "How I found my way home", eleven parts left unfinishe
 The series never mentions ASRP, the school, dreaming or DAAT; its link to the later UAP study is a theme overlap only (hypothesis).
 
 ## Built on
-- The 2018 copyrights [f:copyright-txu002114560.registration] [f:body-food-system.us-copyright-2018-09-08] [f:banchenko-tarot-copyright.us-copyright-2018-10-23] and the 2020 course practice [f:era-2020-school.first-gates-course-2020].
+- The 2018 copyrights [f:private] [f:private] [f:private] and the 2020 course practice [f:era-2020-school.first-gates-course-2020].
 
 ## Leads to
 - Directions: `pages/directions/consciousness-dreams.md`, `pages/directions/school-media-journal.md`, `pages/directions/business-ip.md`; company picture `pages/company.md`.

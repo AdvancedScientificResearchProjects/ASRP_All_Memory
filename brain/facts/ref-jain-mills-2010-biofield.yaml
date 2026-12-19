@@ -1,4 +1,5 @@
 entity: ref-jain-mills-2010-biofield
+visibility: public
 facts:
 - id: ref-jain-mills-2010-biofield.record
   claim: 'Crossref and PubMed (PMID 19856109): International Journal of Behavioral Medicine 17(1):1-16, online 24 Oct 2009;

@@ -1,4 +1,5 @@
 entity: linkedin-asrp-llc
+visibility: public
 facts:
 - id: linkedin-asrp-llc.company-page
   claim: 'LinkedIn company page ''ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC'' (plus a second company page and project groups

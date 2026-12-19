@@ -1,4 +1,5 @@
 entity: kapustin-dream-match-search
+visibility: public
 facts:
 - id: kapustin-dream-match-search.definition
   claim: 'Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).'

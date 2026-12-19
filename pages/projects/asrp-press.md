@@ -4,6 +4,7 @@ kind: project
 title: "Press corpus about ASRP - outside press pieces as a knowledge corner"
 status: draft
 updated: 2026-12-13
+visibility: public
 ---
 
 # Press corpus about ASRP (knowledge corner `press`)

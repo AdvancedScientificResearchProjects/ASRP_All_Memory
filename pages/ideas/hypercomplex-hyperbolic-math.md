@@ -4,6 +4,7 @@ kind: concept
 title: "Hypercomplex numbers and hyperbolic fields (maths base)"
 status: draft
 updated: 2026-11-20
+visibility: public
 ---
 
 # Hypercomplex numbers and hyperbolic fields
@@ -17,14 +18,14 @@ Three borrowed sources: the Kokarev-Pavlov book, a mirror of the hypercomplex-nu
 - [[kokarev-pavlov-book]] (strong); the journal mirror and articles (strong, same source line).
 
 ## Leads to
-- [[hyperbolic-emitter-generator]]: the generator's hypotheses H1-H6 are computed inside the book's mathematics; applying them to the device is an extension, and the generator flags a sign error in one book formula [f:hyperbolic-emitter-generator.built-on-kokarev-pavlov].
+- [[hyperbolic-emitter-generator]]: the generator's hypotheses H1-H6 are computed inside the book's mathematics; applying them to the device is an extension, and the generator flags a sign error in one book formula [f:private].
 - [[hyperbolic-field-theory]] (strong, stated).
 - (hypothesis) [[finsler-geometry]] course: shared Finsler vocabulary only, no document links them.
 
 ## Honest status
-- **Proven:** the base exists; every card is an AI-agent analysis, not peer review [f:hypercomplex-hyperbolic-math.cards-not-peer-reviewed].
+- **Proven:** the base exists; every card is an AI-agent analysis, not peer review [f:private].
 - **Stated:** the sizes in the repo's README (cards, formulas, sources) are self-reported.
-- **Open / limit:** the base itself says no reproducible experimental protocol for any emitter effect exists in its corpus, and the book's lens parameters are assumed, not measured [f:hypercomplex-hyperbolic-math.no-emitter-protocol]. It certifies no emitter effect.
+- **Open / limit:** the base itself says no reproducible experimental protocol for any emitter effect exists in its corpus, and the book's lens parameters are assumed, not measured [f:private]. It certifies no emitter effect.
 
 ## How to say it outside
 "The hyperbolic-field idea builds on published mathematics of two-dimensional algebras by Kokarev and Pavlov. ASRP keeps an AI-assisted index of that literature; it is a reading aid, not evidence that an emitter works."

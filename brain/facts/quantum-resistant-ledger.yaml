@@ -1,4 +1,5 @@
 entity: quantum-resistant-ledger
+visibility: public
 facts:
 - id: quantum-resistant-ledger.definition
   claim: 'QRL - Quantum-Resistant Ledger: settlement substrate for Mental Object / Kapusta.money / ASRP.exchange. [design]:

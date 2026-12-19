@@ -1,4 +1,5 @@
 entity: ref-french-2001-crystal-power
+visibility: public
 facts:
 - id: ref-french-2001-crystal-power.record
   claim: 'The work is a conference presentation, not a journal paper: the first author''s own 2021 account in The Skeptic

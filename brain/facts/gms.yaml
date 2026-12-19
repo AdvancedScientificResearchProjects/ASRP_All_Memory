@@ -1,4 +1,5 @@
 entity: gms
+visibility: public
 facts:
 - id: gms.s-gms-1
   claim: 'GMS is a paper design: 0 code files, no dataset, measurements or GMS-only publications; only Markdown/Mermaid/YAML/PNG;
@@ -186,21 +187,6 @@ facts:
   origin: v1:materials/repositories.md:114
   also:
   - v1:materials/repositories.json:2037
-- id: gms.core-repo-specs-2026-08-12
-  claim: 'The umbrella repository asrp.gms-core holds 12 files and no code: a README, an architecture document, a modules
-    index and eight module specifications (parties, objects, registrations, grants, derivations, journal, authorization, delivery),
-    and a manifest.json with no submodule registered. Its README states, as of 2026-08-12: ''No GMS code exists ... not poorly
-    built, not started''. Last commit 2026-08-12.'
-  status: proven
-  source: ext/asrp.gms-core/README.md:25
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: GMS has written specifications and no code.
-  say_ru: У GMS есть написанные спецификации и нет кода.
-  supersedes: null
-  origin: agent:2026-11-20
-  note: File tree and README read through the GitHub API on 2026-11-20.
 - id: gms.redefined-rights-registrar
   claim: 'The design step of 2026-08-12 redefines GMS as a rights registrar: it registers authorship of any object produced
     in the ecosystem (course, article, artwork, dream) and grants of rights to third parties; registry only, not custodial
@@ -232,22 +218,6 @@ facts:
   say_ru: Внутренняя проектная заметка.
   supersedes: null
   origin: agent:2026-11-20
-- id: gms.study-live-head-2026-11-20
-  claim: The live repository Global_Mental_System_Study is at 849cf3b (2026-11-20), one merge ahead of the memory snapshot
-    2832733 (2026-11-19). The change is wording only on the showcase pages (10 text files and a waiver list); no new evidence
-    was added.
-  status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: Internal repository detail.
-  say_ru: Деталь внутреннего репозитория.
-  supersedes: null
-  origin: agent:2026-11-20
-  note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: gms.k-thesis
   claim: 'GMS is a design on paper, not a built system: the substrate and marketplace layer of the ASRP ecosystem for tokenized
     consciousness states (Mental Objects), resting on one shared GMS/GFS whitepaper and ASRP product pages, with no code,
@@ -401,32 +371,3 @@ facts:
   note: 'Independent literature for the thesis: 1 for, 0 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:gms:t-main
-- id: gms.code-no-code-2026-12-09
-  claim: 'Code check 2026-12-09: asrp.gms-core still holds no source file in any language, its manifest registers no submodule, and only eight
-    module specifications exist; no GMS-like module (mental object, QRL, rights registry) is in gfs-model, gfs-api, gfs-website or gfs-mcp.'
-  status: proven
-  source: ext/asrp.gms-core/README.md:17
-  also:
-  - ext/asrp.gms-core/manifest.json:3
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: GMS still has written specifications and no code.
-  say_ru: У GMS по-прежнему есть только спецификации и нет кода.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: cap-gms-rights-registry, st-gms-design-on-paper, st-gms-rights-registrar; verified by run-code-gfs-gms-exchange-0201. Confirms gms.s-gms-1
-    and gms.core-repo-specs-2026-08-12.
-- id: gms.code-whitepaper-implemented-claim
-  claim: 'Claim (2025 GMS/GFS whitepaper, as recorded in hub claim c-whitepaper-implementation-claims-vs-no-code): its modules are already partially
-    implemented. For GMS no code exists; only the GFS text-analysis engine is real. The whitepaper text itself is not in the code repositories.'
-  status: refuted
-  source: ext/asrp.gms-core/README.md:17
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  say_en: No part of GMS is implemented; only the GFS text engine exists as code.
-  say_ru: Ни одна часть GMS не реализована; кодом существует только текстовый движок GFS.
-  supersedes: null
-  origin: agent:2026-12-09
-  note: st-gms-whitepaper-implemented (contradicted for the GMS half; said_in corrected to the hub claim); verified by run-code-gfs-gms-exchange-0201

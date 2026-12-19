@@ -1,44 +1,6 @@
 entity: ai-agents
+visibility: public
 facts:
-- id: ai-agents.repo-card-2026-11-20
-  claim: 'Course repo ai-agents-course (private, CourseKit layout): RU title "ИИ-агенты — от теории к живым системам"; 5 modules
-    and 10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework (0 of
-    10 lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first commit
-    2026-06-28; all 10 lessons were written in one pull request on 2026-06-28 (commit c462170); last change 2026-11-20 (passport
-    README). Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching / export):
-    61.4 / 55.0.'
-  status: proven
-  source: ext/ai-agents-course/course.yaml:5
-  also:
-  - ext/ai-agents-course/README.md:25
-  - https://github.com/AdvancedScientificResearchProjects/ai-agents-course/commit/c462170
-  - sources/courses-hub/docs/COURSE_READINESS.md:21
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
-  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
-- id: ai-agents.teaches
-  claim: 'The course teaches designing AI agents: reasoning/action loops, tools, memory, multi-agent coordination, evaluation,
-    safety, observability and production deployment. Its own boundary: no agent access to production secrets, payments, infrastructure
-    or external actions without sandbox, allowlist, logging, human approval and rollback.'
-  status: proven
-  source: ext/ai-agents-course/README.md:24
-  also:
-  - ext/ai-agents-course/README.md:27
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: 'The course covers designing AI agents: reasoning/action loops.'
-  say_ru: 'Курс о теме: проектирование ИИ-агентов: циклы рассуждения и действия, инструменты, память, координация агентов,
-    оценка, безопасность, наблюдаемость.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
 - id: ai-agents.catalogue-card-2026-07-09
   claim: The public catalogue of arcanum12th.education showed a card "AI Agents — From Theory to Living Systems" for this
     course on 2026-07-09 with 0 lessons and 0 students visible through the public API.

@@ -1,4 +1,5 @@
 entity: ref-lakens-2017-equivalence-tests
+visibility: public
 facts:
 - id: ref-lakens-2017-equivalence-tests.record
   claim: 'Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2 226 citing works in Crossref on

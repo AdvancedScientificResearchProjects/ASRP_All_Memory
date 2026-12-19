@@ -1,4 +1,5 @@
 entity: study-toolchain
+visibility: public
 facts:
 - id: study-toolchain.provider-layer-lineage
   claim: The multi-provider vision-LLM layer was adapted from asrp.science-llm into the blood-plasma study (8 providers),
