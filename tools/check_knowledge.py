@@ -35,7 +35,8 @@ Checks (rule ids are quoted in every message):
                       path or id); evidence is 'thematic[…]', `<file>:<line>` in the document folder, or a corner-relative
                       `<path>:<line>` inside this or the linked document
   K19 links-research  links_research targets (and claims same_as) are global ids of another corner, resolved with
-                      --corners; strength: direct names a local finding
+                      --corners; strength: direct names a local finding; a private study is linked as
+                      `<study>:(private finding)` with strength unknown or none and no note (ADR-0008 A14)
   K20 own-text        basis own-text rests on `self` (or a personal-experience source) with independent_sources 0;
                       `self` only with own-text / own-data, or beside a recorded source in a study-text finding;
                       proven needs mechanical + semantic pass by a verifier who is not the writer
@@ -71,6 +72,7 @@ KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
 STATUS_RANK = {"open": 0, "refuted": 0, "stated": 1, "proven": 2}
 GID = re.compile(r"^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$")
+PRIVATE_LINK = re.compile(r"^([a-z0-9][a-z0-9.-]*):\(private finding\)$")   # ADR-0008 A14: link to a private study
 E0_TYPES = {"teaching", "opinion", "hypothesis"}            # ADR-0008 D4: no empirical claim → E0
 NON_EMPIRICAL_KINDS = {"tradition", "personal-experience", "oral-teaching", "unspecified"}
 SUPPORT_RELATIONS = {"supports", "replicates", "same"}
@@ -469,6 +471,16 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
                     err("K18", f"{where}: links_internal evidence {ev} is past the end of the file")
         for lr in d.get("links_research") or []:
             tgt = str(lr.get("target", ""))
+            fid = lr.get("finding")
+            pm = PRIVATE_LINK.match(tgt)
+            if pm:   # A14: only the fact of the link; strength unknown or absent, no note (K1 enforces both)
+                if pm.group(1) == corner:
+                    err("K19", f"{where}: private-study link {tgt!r} must name another corner")
+                if fid and fid in findings and lr.get("relation") in SUPPORT_RELATIONS and rests_on_asrp(findings[fid]):
+                    err("K22", f"{where}: {fid} retells ASRP research — link to {tgt} is explains, not {lr.get('relation')}")
+                continue
+            if lr.get("strength") == "unknown":
+                err("K19", f"{where}: strength unknown is only for a private-study target (<study>:(private finding)), not {tgt}")
             if not GID.match(tgt) or tgt.split(":", 1)[0] == corner:
                 err("K19", f"{where}: links_research target {tgt!r} must be a global id of another corner")
                 continue
@@ -477,7 +489,6 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
                 unresolved_links += 1
             elif not ok:
                 err("K19", f"{where}: links_research target {tgt} not found")
-            fid = lr.get("finding")
             if lr.get("strength") == "direct" and (not fid or fid not in findings):
                 err("K19", f"{where}: direct link to {tgt} needs a local finding that names it (finding: {fid!r})")
             elif fid and fid in findings and lr.get("relation") in SUPPORT_RELATIONS \
@@ -559,7 +570,13 @@ def selftest() -> int:
     linked = {"demo-corner": fx / "good"}
     cases = [("good", check(fx / "good"), ["K3", "K4", "K5", "K7", "K8", "K9", "K10", "K12", "K13"], check(fx / "bad")),
              ("content-good", check(fx / "content-good", linked),
-              ["K5", "K9", "K14", "K17", "K18", "K19", "K20", "K21", "K22", "K23"], check(fx / "content-bad", linked)),
+              ["K5", "K9", "K14", "K17", "K18", "K19", "K20", "K21", "K22", "K23",
+               # amendment A14: link to a private study — fact of the link only
+               ("K1", "/note_en: 'Names the private claim.' is not of type 'null'"),
+               ("K1", "/strength: 'unknown' was expected"),
+               ("K1", "'strength' is a required property"),
+               ("K19", "private-study link 'demo-school:(private finding)' must name another corner"),
+               ("K19", "strength unknown is only for a private-study target")], check(fx / "content-bad", linked)),
              ("page-good", check(fx / "page-good", linked),   # ADR-0008 amendments after first use
               ["K3", "K12", "K17", "K18", "K20", "K24", "K25",
                # amendment A13: rule + a fragment of the message, for errors that share a rule id

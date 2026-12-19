@@ -190,7 +190,7 @@ premises:
   news · review · course-fragment · reference · opinion
 - `links_internal.relation` *(1.2)*: continues · part_of_series · cites · repeats_idea · contradicts · expands ·
   *(A6)* related; `links_research.relation`: explains · hypothesis_source · supports · undermines · qualifies ·
-  same_topic · *(A6)* disputed_by; `links_code.relation` *(A6)*: confirmed_by · contradicted_by · undecided
+  same_topic · *(A6)* disputed_by; `links_research.strength`: direct · thematic · *(A14)* unknown (private target only); `links_code.relation` *(A6)*: confirmed_by · contradicted_by · undecided
 - `check.result` *(1.2 A11)*: consistent · contradicted · unconfirmed · not_checked · not_comparable · *(A13)* partly;
   `check.difference` *(A13, required with partly)*: strength · scope · number · population · missing-caveat · wrong-work
 - `design`: rct · cohort · case-control · case-series · case · observational · simulation ·
@@ -326,6 +326,7 @@ document:
     - {target: "research-hub:c-…", relation: explains, strength: direct, finding: f-time-med-…, note_en: "…", note_ru: "…"}
       # relation: explains | hypothesis_source | supports | undermines | qualifies | same_topic
       # strength: direct (the article names the study, device or result; `finding` quotes that) | thematic
+    - {target: "<study-slug>:(private finding)", relation: same_topic}   # A14: a private study, fact of the link only
   links_other_hubs:                       # courses, media, products: global id if a corner, else "<kind>: <name>"
     - {target: "course: Lucid Dreams", relation: promotes, note_en: "…", note_ru: "…"}
       # promotes | mentions | part_of | cites | same_topic
@@ -445,3 +446,17 @@ They are closed here; numbering follows the ADR.
   to `proven`; the checked finding's scope or notes name the verdict and the check id (verifier's duty). Old records
   (`unconfirmed` with "partly" in a note) still pass; `tools/migrate_partly.py` converts them in a separate step, dry
   run by default, writing only kinds a verifier confirmed (`--kinds`).
+
+### 13.3 Amendment: link to a private study (2026-12-19, ADR-0008 A14)
+
+- **A14 private-study link.** When the hub is public (`hub_public`, ADR-0007 D9, ADR-0008 D8) and a document is
+  linked to a study that is not public, `links_research` carries only the fact of the link:
+  `target: "<study-slug>:(private finding)"` — the study slug, never a finding, premise or claim id. `relation` is
+  required as usual (K22 still applies: a retelling of ASRP research is `explains`). `strength` may be left out or set
+  to `unknown`; `direct` and `thematic` are not allowed, because nobody outside the closed module can check them.
+  `note_en/note_ru` must be absent or null (no text of the private claim). `unknown` with any other target is an error.
+  The local `finding` may be given (it is the document's own public text). The target is not resolved with
+  `--corners`; the full link, with its id and strength, lives in the closed module. Checks: schema (K1: target
+  pattern, `strength` required for every other target, no note) and K19 (slug is another corner; `unknown` only here);
+  selftest: `content-good`/`content-bad`. Corners that moved such links to `links_other_hubs` or to claim notes still
+  pass; moving them back is optional.
