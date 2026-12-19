@@ -1,0 +1,51 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+findings:
+  - id: f-lb-own-on-book
+    claim_en: "Lucid dreaming is a learnable skill."
+    claim_ru: "Осознанным сновидениям можно научиться."
+    type: opinion
+    polarity: positive
+    basis: own-text
+    record_status: proven
+    evidence_level: E1
+    evidence:
+      - {source: laberge-guessed, locator: "documents/lucid-basics/content.en.md:5", quote: "lucid dreaming is a learnable skill", relation: supports}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: no, circular: no}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: f-lb-field-own
+    claim_en: "Alpha rose in all twelve participants."
+    claim_ru: "Альфа выросла у всех двенадцати участников."
+    type: observation
+    polarity: positive
+    basis: own-text
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: asrp-field-study, locator: "documents/lucid-basics/content.en.md:6", quote: "alpha rose in all twelve participants", relation: supports}
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: no, circular: no}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: f-lb-self-retold
+    claim_en: "Do a reality check every hour."
+    claim_ru: "Проверяйте реальность каждый час."
+    type: teaching
+    polarity: positive
+    basis: study-text
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: self, locator: "documents/lucid-basics/content.en.md:3", quote: "Do a reality check every hour", relation: supports}
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"

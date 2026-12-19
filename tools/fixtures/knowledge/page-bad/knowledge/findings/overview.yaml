@@ -1,0 +1,154 @@
+standard: asrp-knowledge/1.2
+corner: demo-pages
+findings:
+  - id: f-ov-check-not-rating
+    claim_en: "The page says a check result compares a claim with register rows and does not rate the project."
+    claim_ru: "Страница говорит, что результат проверки сравнивает утверждение со строками реестра и не оценивает проект."
+    type: epistemic-stance
+    polarity: negative
+    tier: core
+    basis: own-text
+    voice: author
+    record_status: proven
+    evidence_level: E0
+    evidence:
+      - {source: self, locator: "pages/overview.md:2", quote: "it does not rate the project", relation: supports}
+    independence: {independent_sources: 0, shared_authors: yes, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pass, verified_by: "agent:sonnet:run-pages-0001", verified_at: 2026-12-09, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-pages-0001"
+  - id: f-ov-guest-dreams-teacher
+    claim_en: "The guest says dreams are the best teacher."
+    claim_ru: "Гость говорит, что сны — лучший учитель."
+    type: opinion
+    polarity: positive
+    tier: raw
+    basis: own-text
+    voice: speaker
+    speaker: nobody
+    record_status: stated
+    evidence_level: E0
+    evidence:
+      - {source: self, locator: "pages/overview.md:3", quote: "dreams are the best teacher", relation: supports}
+    independence: {independent_sources: 0, shared_authors: unknown, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-pages-0001"
+  - id: f-ov-art-market-register
+    claim_en: "The page retells register R1: the art market is 6.4 billion USD in 2026-Q2, against 64 billion in the repository."
+    claim_ru: "Страница пересказывает реестр R1: арт-рынок — 6,4 млрд долларов во 2-м квартале 2026, против 64 млрд в репозитории."
+    type: claim-check
+    polarity: negative
+    tier: raw
+    basis: study-text
+    voice: editor
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: self, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: supports}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    quantity: [{value: 6.4, unit: "billion USD", period: "2026-Q2", basis_as_printed: "register R1", text: "6.4 billion USD"}]
+    check: {repo_statement_en: "64 billion USD", external_value: "6.4 billion USD", ratio: 10.0, result: contradicted}
+    repo_check: {status: "NOT VERIFIED", how_en: "register row only", checked_on: 2026-12-08}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-pages-0001"
+  - id: f-ov-field-yeast
+    claim_en: "The page says field exposure speeds up yeast growth."
+    claim_ru: "Страница говорит, что воздействие поля ускоряет рост дрожжей."
+    type: causal
+    polarity: positive
+    tier: core
+    basis: own-text
+    record_status: stated
+    evidence_level: E0
+    evidence:
+      - {source: self, locator: "pages/overview.md:7", quote: "Field exposure speeds up yeast growth", relation: supports}
+    independence: {independent_sources: 0, shared_authors: yes, asrp_affiliated: yes, circular: no}
+    verification: {mechanical: pass, semantic: pass, verified_by: "agent:sonnet:run-pages-0002", verified_at: 2026-12-09, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-pages-0001"
+  - id: f-ov-partly-no-difference
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: study-text
+    voice: editor
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD, one segment", result: partly}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"
+  - id: f-ov-partly-bad-kind
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: study-text
+    voice: editor
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD, one segment", result: partly, difference: [timing]}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"
+  - id: f-ov-difference-not-partly
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: study-text
+    voice: editor
+    record_status: stated
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD", result: consistent, difference: [number]}
+    verification: {mechanical: pass, semantic: pending, verified_by: null, verified_at: null, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"
+  - id: f-ov-partly-proven
+    claim_en: "Source check: the register supports the 6.4 billion USD figure only for one segment of the art market."
+    claim_ru: "Проверка источника: реестр подтверждает цифру 6,4 млрд долларов лишь для одного сегмента арт-рынка."
+    type: claim-check
+    polarity: null
+    tier: raw
+    basis: source-text
+    voice: editor
+    record_status: proven
+    evidence_level: E1
+    evidence:
+      - {source: market-register, locator: "pages/overview.md:4", quote: "the art market is 6.4 billion USD", relation: qualifies}
+    independence: {independent_sources: 1, shared_authors: no, asrp_affiliated: yes, circular: no}
+    check: {external_value: "6.4 billion USD, one segment", result: partly, difference: [scope]}
+    verification: {mechanical: pass, semantic: pass, verified_by: "agent:sonnet:run-pages-0004", verified_at: 2026-12-12, signed_by: [], spot_checked: no}
+    external: no
+    as_of: 2026-Q2
+    checked: 2026-12-12
+    origin: "agent:2026-12-12:run-pages-0003"

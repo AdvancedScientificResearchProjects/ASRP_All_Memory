@@ -1,0 +1,33 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+sources:
+  - id: laberge-guessed
+    kind: book
+    title: "Lucid Dreaming"
+    year: 1985
+    ids: {doi: "10.0000/guessed"}
+    peer_review: unknown
+    publisher_affiliation: unknown
+    access: unknown
+    license: unknown
+    file: null
+    sha256: null
+    attribution: named
+    resolution: unresolved
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: asrp-field-study
+    kind: asrp-study
+    title: "Field study without its corner"
+    year: null
+    ids: {}
+    peer_review: unknown
+    publisher_affiliation: asrp-affiliated
+    access: unknown
+    license: unknown
+    file: null
+    sha256: null
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"

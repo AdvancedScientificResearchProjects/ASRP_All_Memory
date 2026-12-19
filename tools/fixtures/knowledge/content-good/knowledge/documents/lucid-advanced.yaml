@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+documents:
+  - id: d-lucid-advanced
+    path: documents/lucid-advanced
+    title_en: "Advanced practice"
+    title_ru: "Продвинутая практика"
+    genre: practice-guide
+    topic: lucid-dreaming
+    thesis_en: "Advanced practice keeps the basic reality check."
+    thesis_ru: "Продвинутая практика сохраняет базовую проверку реальности."
+    rests_on:
+      - {finding: f-la-reality-check, relation: supports}
+    source_base_en: "Own teaching only; no source named."
+    source_base_ru: "Только собственное учение; источники не названы."
+    links_internal:
+      - {document: documents/lucid-basics, relation: expands, note_en: null, note_ru: null, evidence: thematic}
+    origin: "agent:2026-12-09:run-school-0001"
