@@ -162,8 +162,14 @@ def schema():
     for d in ("pages/company.md", "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
-            pages += 1
             t = f.read_text(); rel = f.relative_to(ROOT)
+            if re.match(r"---\n(?:.*\n)*?type:\s*index\s*\n(?:.*\n)*?---\n", t):
+                # generated index page (tools/build_public.py, ADR-0011): no neuron of its own; its fact refs must exist
+                for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
+                    if r not in fids and r != "private":
+                        err.append(f"{rel}: fact ref [f:{r}] does not exist")
+                continue
+            pages += 1
             m = re.search(r"^id:\s*(\S+)", t, re.M)
             if not m or m.group(1) not in ids:
                 err.append(f"{rel}: frontmatter id missing or unknown")

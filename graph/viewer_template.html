@@ -1,337 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ASRP activity graph</title>
+<title>ASRP memory map — link viewer</title>
+<!-- Template of docs/graph/memory-map.html, filled by tools/build_public.py: theme tokens from tools/theme/asrp-dark.json
+     and the public graph (a subset of docs/data/memory.json). Cytoscape is loaded from graph/libs/ (MIT): no network. -->
 <style>
-  :root { --bg:#0F172A; --panel:#1E293B; --line:#334155; --text:#E2E8F0; --muted:#94A3B8; --accent:#3B82F6; }
-  html, body { margin:0; padding:0; height:100%; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background:var(--bg); color:var(--text); }
-  #cy { position:absolute; top:0; left:0; right:360px; bottom:0; background:var(--bg); }
-  #panel { position:absolute; top:0; right:0; width:360px; bottom:0; background:var(--panel); border-left:1px solid var(--line); padding:14px; overflow-y:auto; box-sizing:border-box; }
-  #status { position:absolute; left:12px; bottom:10px; font-size:11px; color:var(--muted); pointer-events:none; }
-  h1 { font-size:16px; margin:0 0 4px 0; }
-  h2 { font-size:11px; text-transform:uppercase; letter-spacing:.06em; margin:14px 0 6px; color:var(--muted); font-weight:600; }
-  .stat { font-size:12px; color:#CBD5E1; }
-  .controls { display:flex; gap:5px; margin:8px 0; flex-wrap:wrap; }
-  .btn { padding:4px 9px; background:var(--line); color:var(--text); border:none; border-radius:4px; cursor:pointer; font-size:11px; }
-  .btn:hover { background:#475569; } .btn.on { background:var(--accent); }
-  input[type=text] { width:100%; padding:6px 9px; background:var(--bg); border:1px solid var(--line); color:var(--text); border-radius:4px; font-size:12px; box-sizing:border-box; }
-  .chips { display:flex; flex-wrap:wrap; gap:4px; }
-  .chip { padding:2px 8px; background:var(--line); border:1px solid #475569; border-radius:11px; cursor:pointer; font-size:10.5px; user-select:none; display:flex; align-items:center; gap:5px; }
-  .chip.off { opacity:.3; }
-  .sw { width:10px; height:10px; display:inline-block; border-radius:2px; flex-shrink:0; }
-  #results div { font-size:12px; padding:3px 4px; cursor:pointer; border-radius:3px; } #results div:hover { background:var(--line); }
-  #info { font-size:12px; line-height:1.5; }
-  #info .label { font-weight:600; font-size:14px; margin-bottom:2px; }
-  #info .type { font-size:10px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-bottom:6px; }
-  .field { margin:5px 0; } .key { color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:.05em; }
-  .value { word-break:break-word; } .value code { font-size:11px; color:#BFDBFE; }
-  a { color:#60A5FA; } .nb { cursor:pointer; color:#BFDBFE; } .nb:hover { text-decoration:underline; }
-  .legend-row { font-size:11px; display:flex; align-items:center; gap:6px; margin:2px 0; }
-  .note { font-size:10.5px; color:var(--muted); margin-top:4px; }
+  :root { /*__THEME_VARS__*/ }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 14px; }
+  body { display: grid; grid-template-rows: auto 1fr; }
+  header { padding: 12px 16px 10px; border-bottom: 1px solid var(--border); background: linear-gradient(135deg, var(--bg), var(--bg2)); }
+  .kicker { color: var(--accent2); font-weight: 700; letter-spacing: 1.5px; font-size: 13px; }
+  h1 { font-size: 22px; margin: 2px 0 4px; }
+  .note { color: var(--muted); font-size: 13px; margin: 2px 0; }
+  .asof { color: var(--implemented); font-weight: 700; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 6px; }
+  input, button { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 4px 10px; }
+  button.on { border-color: var(--accent); color: var(--accent); }
+  main { display: grid; grid-template-columns: 1fr 340px; min-height: 0; }
+  #cy { min-height: 300px; }
+  aside { border-left: 1px solid var(--border); background: var(--panel); padding: 12px 14px; overflow: auto; }
+  aside h2 { font-size: 16px; margin: 0 0 6px; }
+  .legend { display: grid; grid-template-columns: 26px 1fr; gap: 4px 8px; align-items: center; color: var(--muted); font-size: 13px; margin-bottom: 12px; }
+  .legend svg { width: 22px; height: 14px; }
+  .st { display: inline-flex; gap: 4px; align-items: center; margin-right: 10px; }
+  a { color: var(--accent); }
+  .nb { cursor: pointer; color: var(--accent); }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; grid-template-rows: 60vh auto; } aside { border-left: 0; border-top: 1px solid var(--border); } }
 </style>
 </head>
 <body>
-<div id="cy"></div>
-<div id="status"></div>
-<div id="panel">
-  <h1 id="title">ASRP activity graph</h1>
-  <div class="stat" id="stat"></div>
-  <div class="controls">
-    <button class="btn" id="b-overview" onclick="resetOverview()">Overview</button>
-    <button class="btn" id="b-expandall" onclick="expandAll()">Expand all</button>
-    <button class="btn" id="b-fit" onclick="cy.fit(undefined,40)">Fit</button>
-    <button class="btn" id="b-layout" onclick="relayout(true)">Re-layout</button>
-    <button class="btn" id="b-weak" onclick="toggleWeak()">Weak links: on</button>
-    <button class="btn" id="b-elabels" onclick="toggleEdgeLabels()">Edge labels: hover</button>
-    <button class="btn on" id="b-lang" onclick="toggleLang()">EN / RU</button>
+<header>
+  <div class="kicker" id="kicker">ASRP MEMORY MAP · LINK VIEWER</div>
+  <h1 id="title">ASRP memory map</h1>
+  <p class="note" id="lead"></p>
+  <p class="note" id="honest"></p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search neurons" aria-label="Search neurons">
+    <button id="weak" class="on" type="button">Hypotheses</button>
+    <button id="lang" type="button">Русский</button>
+    <span class="note asof" id="asof"></span>
   </div>
-  <input type="text" id="search" placeholder="Search all nodes (Esc clears)…" oninput="doSearch()">
-  <div id="results"></div>
-  <h2 id="h-sel">Selection</h2>
-  <div id="info"></div>
-  <h2 id="h-layer">Layers (shape)</h2>
-  <div class="chips" id="f-layer"></div>
-  <h2 id="h-topic">Topics (colour)</h2>
-  <div class="chips" id="f-topic"></div>
-  <h2 id="h-verdict">Claim verdicts</h2>
-  <div id="legend-verdict"></div>
-  <div class="note" id="help"></div>
-</div>
-
-<!--__LIBS__-->
+</header>
+<main>
+  <div id="cy" role="img" aria-label="ASRP memory map: graph of public neurons and links"></div>
+  <aside>
+    <div class="legend" id="legend"></div>
+    <div id="panel"></div>
+  </aside>
+</main>
 <script type="application/json" id="graph-data">__DATA_JSON__</script>
+<script src="../../graph/libs/cytoscape.min.js"></script>
 <script>
-if (typeof cytoscapeFcose !== 'undefined') cytoscape.use(cytoscapeFcose);
-if (typeof cytoscapeCoseBilkent !== 'undefined') cytoscape.use(cytoscapeCoseBilkent);
-
-const DATA = JSON.parse(document.getElementById('graph-data').textContent);
-const META = DATA.meta;
-const NODES = new Map(DATA.elements.map(n => [n.id, n]));
-const CLUSTERS = new Map(META.clusters.map(c => [c.id, c]));
-const VERDICT_COLORS = { matches:'#22C55E', overstated:'#F97316', misreported:'#EF4444', unsupported:'#A21CAF', unchecked:'#64748B' };
-const VERDICT_RU = { matches:'совпадает', overstated:'преувеличено', misreported:'искажено', unsupported:'не подтверждено', unchecked:'не проверено' };
-const UI = {
-  en: { overview:'Overview', expandall:'Expand all', fit:'Fit', layout:'Re-layout', weakOn:'Weak links: on', weakOff:'Weak links: off',
-        eHover:'Edge labels: hover', eAlways:'Edge labels: always', search:'Search all nodes (Esc clears)…', sel:'Selection',
-        layer:'Layers (shape)', topic:'Topics (colour)', verdict:'Claim verdicts (fill of claims, ring of sources)',
-        pick:'Click a node. Click a group (dashed) to open it.', expand:'Open group', collapse:'Close this group',
-        members:'members', conns:'Connections', more:'more', layerK:'layer', topicK:'topic', typeK:'type', statusK:'status',
-        verdictK:'verdict', descK:'description', sourceK:'source path', pageK:'memory page', factsK:'facts in memory',
-        studiesK:'study graphs', urlK:'link', sinceK:'since', idK:'id',
-        help:'Groups (dashed outline) hold nodes of one layer under one study or topic; the number is how many. Click a group to open it. Weak links (dashed lines) are hypotheses from the memory, not facts. Expanding everything shows thousands of nodes and takes a few seconds.',
-        stat:(v,e,n,m)=>`Showing ${v} items, ${e} links · data: ${n} nodes, ${m} edges` },
-  ru: { overview:'Обзор', expandall:'Раскрыть всё', fit:'Вписать', layout:'Перестроить', weakOn:'Слабые связи: вкл', weakOff:'Слабые связи: выкл',
-        eHover:'Подписи связей: при наведении', eAlways:'Подписи связей: всегда', search:'Поиск по всем узлам (Esc — сброс)…', sel:'Выбор',
-        layer:'Слои (форма)', topic:'Темы (цвет)', verdict:'Вердикты (заливка утверждений, кольцо источников)',
-        pick:'Нажмите на узел. Нажмите на группу (пунктир), чтобы открыть её.', expand:'Открыть группу', collapse:'Закрыть эту группу',
-        members:'узлов', conns:'Связи', more:'ещё', layerK:'слой', topicK:'тема', typeK:'тип', statusK:'статус',
-        verdictK:'вердикт', descK:'описание', sourceK:'путь к источнику', pageK:'страница памяти', factsK:'фактов в памяти',
-        studiesK:'графы исследований', urlK:'ссылка', sinceK:'с', idK:'id',
-        help:'Группа (пунктирная рамка) — узлы одного слоя внутри одного исследования или темы; число — сколько их. Нажмите, чтобы открыть. Слабые связи (пунктир) — гипотезы памяти, а не факты. Полное раскрытие — тысячи узлов, займёт несколько секунд.',
-        stat:(v,e,n,m)=>`На экране ${v} элементов, ${e} связей · всего: ${n} узлов, ${m} связей` },
-};
-let lang = 'en', showWeak = true, edgeLabels = 'hover';
-const expanded = new Set();
-const layerOn = Object.fromEntries(Object.keys(META.layers).map(k => [k, true]));
-const topicOn = Object.fromEntries(Object.keys(META.topics).map(k => [k, true]));
-
-function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-function L(o) { return lang === 'ru' ? (o.labelRu || o.label || o.id) : (o.label || o.id); }
-function nodeColor(n) {
-  if (n.layer === 'claim') return VERDICT_COLORS[n.verdict || 'unchecked'];
-  return META.topics[n.topic].color;
-}
-function passes(n) { return layerOn[n.layer] && topicOn[n.topic]; }
-function rep(id) {
-  const n = NODES.get(id);
-  if (!n || !passes(n)) return null;
-  if (n.anchor || !n.cluster || expanded.has(n.cluster)) return id;
-  const c = CLUSTERS.get(n.cluster);
-  return (layerOn[c.layer] && topicOn[c.topic]) ? n.cluster : null;
-}
-
-function desiredElements() {
-  const nodes = new Map(), edges = new Map();
-  for (const n of DATA.elements) {
-    const r = rep(n.id);
-    if (!r || nodes.has(r)) continue;
-    if (r === n.id) {
-      nodes.set(r, { group:'nodes', data:{ id:r, label:L(n), shape:META.layers[n.layer].shape, color:nodeColor(n),
-        ring: n.layer !== 'claim' && n.verdict ? VERDICT_COLORS[n.verdict] : '#0F172A', ringW: n.layer !== 'claim' && n.verdict && n.verdict !== 'unchecked' ? 4 : 1,
-        size: n.id.startsWith('topic:') ? 70 : (n.anchor ? 44 : Math.min(40, 16 + Math.sqrt(n.degree || 0) * 3)), kind:'node' },
-        classes: (n.anchor ? 'anchor ' : '') + (n.id.startsWith('topic:') ? 'topic' : '') });
-    } else {
-      const c = CLUSTERS.get(r);
-      nodes.set(r, { group:'nodes', data:{ id:r, label: lang === 'ru' ? c.labelRu : c.label, shape:META.layers[c.layer].shape,
-        color:META.topics[c.topic].color, ring:'#E2E8F0', ringW:2, size: Math.min(110, 26 + Math.sqrt(c.count) * 5), kind:'cluster' }, classes:'cluster' });
-    }
+(function () {
+  const D = JSON.parse(document.getElementById('graph-data').textContent);
+  const v = n => getComputedStyle(document.documentElement).getPropertyValue('--' + n).trim();
+  const S = {
+    en: { kicker: 'ASRP MEMORY MAP · LINK VIEWER', title: 'ASRP memory map',
+          lead: (n, e) => n + ' neurons with public facts and ' + e + ' links between them. Click a neuron for its facts and neighbours.',
+          honest: 'proven = a document says so (path:line), not that the claim is true. Dashed grey = hypothesis, never evidence. Patent entries are applications, not grants.',
+          asof: 'As of ', q: 'Search neurons', weak: 'Hypotheses', lang: 'Русский', facts: 'public facts', kind: 'kind', page: 'story page',
+          file: 'facts file', nb: 'linked to', none: 'Click a neuron.',
+          legend: [['page', 'neuron with a story page'], ['nopage', 'neuron without a page'], ['own', "ASRP's own imprint"],
+                   ['doi', 'journal DOI'], ['preprint', 'preprint (not peer-reviewed)'], ['patent', 'application — not granted'],
+                   ['strong', 'curated link'], ['weak', 'hypothesis']],
+          st: { proven: 'proven — a document says so', stated: 'stated — someone says so', open: 'open — not settled', refuted: 'refuted — a document contradicts it' } },
+    ru: { kicker: 'КАРТА ПАМЯТИ ASRP · ПРОСМОТР СВЯЗЕЙ', title: 'Карта памяти ASRP',
+          lead: (n, e) => 'Нейронов с публичными фактами: ' + n + ', связей между ними: ' + e + '. Нажмите на нейрон, чтобы увидеть его факты и соседей.',
+          honest: 'proven = так написано в документе (путь:строка), а не «это правда». Серый пунктир — гипотеза, не доказательство. Патентные записи — заявки, патенты не выданы.',
+          asof: 'Данные на ', q: 'Поиск нейронов', weak: 'Гипотезы', lang: 'English', facts: 'публичных фактов', kind: 'вид', page: 'страница',
+          file: 'файл фактов', nb: 'связан с', none: 'Нажмите на нейрон.',
+          legend: [['page', 'нейрон со страницей'], ['nopage', 'нейрон без страницы'], ['own', 'собственный импринт ASRP'],
+                   ['doi', 'DOI журнала'], ['preprint', 'препринт (без рецензирования)'], ['patent', 'заявка — патент не выдан'],
+                   ['strong', 'курируемая связь'], ['weak', 'гипотеза']],
+          st: { proven: 'proven — так написано в документе', stated: 'stated — так кто-то говорит', open: 'open — не решено', refuted: 'refuted — документ противоречит' } }
+  };
+  let lang = 'en';
+  const G = { page: ['ellipse', 'accent', 'text'], nopage: ['ellipse', 'bg', 'accent'], own: ['diamond', 'implemented', 'implemented'],
+              doi: ['ellipse', 'accent', 'accent'], preprint: ['ellipse', 'bg', 'text'], patent: ['triangle', 'accent2', 'accent2'] };
+  const els = [];
+  D.nodes.forEach(n => els.push({ group: 'nodes', data: { id: n.id, n: n, glyph: n.glyph,
+    label: '', size: 6 + 3.2 * Math.sqrt(1 + n.facts.proven + n.facts.stated + n.facts.open + n.facts.refuted) },
+    position: { x: n.x, y: n.y } }));
+  D.edges.forEach((e, i) => els.push({ group: 'edges', data: { id: 'e' + i, source: e.from, target: e.to, weak: e.weak ? 1 : 0 } }));
+  const style = [
+    { selector: 'node', style: { width: 'data(size)', height: 'data(size)', 'border-width': 1.5, label: 'data(label)',
+      color: v('text'), 'font-size': 12, 'text-valign': 'bottom', 'text-margin-y': 3, 'font-family': v('sans'),
+      'text-outline-color': v('bg'), 'text-outline-width': 2 } },
+    { selector: 'edge', style: { width: 1, 'line-color': v('accent2'), opacity: 0.55, 'curve-style': 'straight' } },
+    { selector: 'edge[weak = 1]', style: { 'line-style': 'dashed', 'line-color': v('planned'), opacity: 0.5 } },
+    { selector: '.hl', style: { opacity: 1, width: 2 } },
+    { selector: 'node:selected', style: { 'border-width': 4, 'border-color': v('implemented') } },
+    { selector: '.dim', style: { opacity: 0.15 } }
+  ];
+  Object.keys(G).forEach(g => style.push({ selector: 'node[glyph = "' + g + '"]', style: { shape: G[g][0],
+    'background-color': v(G[g][1]), 'border-color': v(G[g][2]) } }));
+  const cy = cytoscape({ container: document.getElementById('cy'), elements: els, layout: { name: 'preset', fit: true, padding: 30 },
+    style: style, wheelSensitivity: 0.25, minZoom: 0.2, maxZoom: 4 });
+  const deg = D.nodes.slice().sort((a, b) => b.degree - a.degree || (a.id < b.id ? -1 : 1));
+  const top = new Set(deg.slice(0, 14).map(n => n.id));
+  const nm = n => (lang === 'ru' && n.name_ru) ? n.name_ru : n.name;
+  const short = n => { let s = nm(n); [' (', ' — ', ' / ', ': '].forEach(p => { const i = s.indexOf(p, 3); if (i > 0) s = s.slice(0, i); }); return s; };
+  function glyphSvg(k) {
+    if (k === 'strong') return '<svg viewBox="0 0 22 14"><line x1="1" y1="7" x2="21" y2="7" style="stroke:var(--accent2);stroke-width:2.4"/></svg>';
+    if (k === 'weak') return '<svg viewBox="0 0 22 14"><line x1="1" y1="7" x2="21" y2="7" style="stroke:var(--planned);stroke-width:2;stroke-dasharray:3 2.5"/></svg>';
+    const g = G[k];
+    const st = 'fill:var(--' + g[1] + ');stroke:var(--' + g[2] + ');stroke-width:1.5';
+    if (g[0] === 'diamond') return '<svg viewBox="0 0 22 14"><path d="M11 1L17 7L11 13L5 7Z" style="' + st + '"/></svg>';
+    if (g[0] === 'triangle') return '<svg viewBox="0 0 22 14"><path d="M11 1L17 13H5Z" style="' + st + '"/></svg>';
+    return '<svg viewBox="0 0 22 14"><circle cx="11" cy="7" r="5" style="' + st + '"/></svg>';
   }
-  for (const e of DATA.connections) {
-    if (!showWeak && e.origin === 'memory-weak') continue;
-    const a = rep(e.from), b = rep(e.to);
-    if (!a || !b || a === b) continue;
-    const agg = !(a === e.from && b === e.to);
-    const key = agg ? (a < b ? a + '~' + b : b + '~' + a) : a + '>' + b + '>' + e.type;
-    const x = edges.get(key);
-    if (x) { x.data.count += 1; x.data.label = agg ? String(x.data.count) : x.data.label; continue; }
-    edges.set(key, { group:'edges', data:{ id:'e:' + key, source:a, target:b, count:1, label: agg ? '1' : e.type,
-      weak: e.origin === 'memory-weak' ? 1 : 0, agg: agg ? 1 : 0, vcolor: e.verdict && e.verdict !== 'unchecked' ? VERDICT_COLORS[e.verdict] : '' } });
+  function stGlyph(s) {
+    const m = { proven: 'fill:var(--accent)', stated: 'fill:none;stroke:var(--text);stroke-width:1.6',
+                open: 'fill:none;stroke:var(--planned);stroke-width:1.6;stroke-dasharray:2 1.6', refuted: '' };
+    if (s === 'refuted') return '<svg viewBox="0 0 14 14" width="12" height="12"><path d="M2 2L12 12M12 2L2 12" style="stroke:var(--blocked);stroke-width:2.2"/></svg>';
+    return '<svg viewBox="0 0 14 14" width="12" height="12"><rect x="2" y="2" width="10" height="10" rx="1" style="' + m[s] + '"/></svg>';
   }
-  return { nodes, edges };
-}
-
-let cy;
-function render(layoutAll) {
-  const { nodes, edges } = desiredElements();
-  const added = [];
-  cy.batch(() => {
-    cy.elements().forEach(el => {
-      const id = el.id();
-      if (el.isNode() ? !nodes.has(id) : !edges.has(id.slice(2))) el.remove();
-    });
-    for (const [id, el] of nodes) {
-      const ex = cy.getElementById(id);
-      if (ex.length) { ex.data(el.data); continue; }
-      // place a new node near the group or neighbour it came from
-      const n = NODES.get(id);
-      let pos = null;
-      if (n && n.cluster && lastOpened[n.cluster]) pos = lastOpened[n.cluster];
-      if (!pos && n && n.hub && cy.getElementById(n.hub).length) pos = cy.getElementById(n.hub).position();
-      const p = pos ? { x: pos.x + (Math.random() - .5) * 160, y: pos.y + (Math.random() - .5) * 160 } : undefined;
-      added.push(cy.add(Object.assign({}, el, p ? { position:p } : {})));
-    }
-    for (const [key, el] of edges) {
-      const ex = cy.getElementById('e:' + key);
-      if (ex.length) ex.data(el.data); else cy.add(el);
-    }
-  });
-  updateStat();
-  if (layoutAll || added.length) relayout(layoutAll || cy.nodes().length < 60);
-}
-const lastOpened = {};
-let firstLayout = true;
-function relayout(randomize) {
-  const n = cy.nodes().length;
-  const animate = !firstLayout && n < 900; firstLayout = false;
-  cy.style().selector('node').style('min-zoomed-font-size', n > 800 ? 11 : 7).update();
-  cy.layout({ name:'fcose', quality: n > 1500 ? 'draft' : 'default', randomize: !!randomize, animate, animationDuration: 600,
-    fit:true, padding:40, nodeDimensionsIncludeLabels: n < 1200, packComponents:true, nodeSeparation:150,
-    nodeRepulsion: () => n > 1500 ? 6000 : 12000, idealEdgeLength: e => e.data('agg') ? 160 : 110, edgeElasticity: () => 0.4,
-    numIter: n > 1500 ? 1200 : 2500, gravity:0.3, tile:true }).run();
-}
-function updateStat() {
-  document.getElementById('stat').textContent = UI[lang].stat(cy.nodes().length, cy.edges().length, META.counts.nodes, META.counts.edges);
-  document.getElementById('status').textContent = expanded.size ? (lang === 'ru' ? 'Открыто групп: ' : 'Groups open: ') + expanded.size : '';
-}
-
-function openCluster(cid) {
-  const el = cy.getElementById(cid);
-  if (el.length) lastOpened[cid] = Object.assign({}, el.position());
-  expanded.add(cid);
-  render(false);
-}
-function closeCluster(cid) { expanded.delete(cid); render(false); showInfo(null); }
-function resetOverview() { expanded.clear(); render(true); showInfo(null); }
-function expandAll() { for (const c of CLUSTERS.keys()) expanded.add(c); render(true); }
-function toggleWeak() { showWeak = !showWeak; document.getElementById('b-weak').textContent = showWeak ? UI[lang].weakOn : UI[lang].weakOff; render(false); }
-function toggleEdgeLabels() {
-  edgeLabels = edgeLabels === 'hover' ? 'always' : 'hover';
-  document.getElementById('b-elabels').textContent = edgeLabels === 'hover' ? UI[lang].eHover : UI[lang].eAlways;
-  cy.edges().toggleClass('show-label', edgeLabels === 'always');
-}
-function reveal(id) {
-  const n = NODES.get(id); if (!n) return;
-  layerOn[n.layer] = true; topicOn[n.topic] = true; buildChips();
-  if (n.cluster && !n.anchor) expanded.add(n.cluster);
-  render(false);
-  const el = cy.getElementById(id);
-  if (el.length) { cy.$(':selected').unselect(); el.select(); cy.animate({ center:{ eles:el }, zoom: Math.max(cy.zoom(), 0.9) }, { duration:400 }); showInfo(id); }
-}
-
-function field(k, v) { return v ? `<div class="field"><div class="key">${esc(k)}</div><div class="value">${v}</div></div>` : ''; }
-function showInfo(id) {
-  const T = UI[lang], box = document.getElementById('info');
-  cy.elements().removeClass('faded');
-  if (!id) { box.textContent = T.pick; return; }
-  if (CLUSTERS.has(id)) {
-    const c = CLUSTERS.get(id);
-    box.innerHTML = `<div class="label">${esc(lang === 'ru' ? c.labelRu : c.label)}</div><div class="type">${esc(META.layers[c.layer][lang])} · ${esc(META.topics[c.topic][lang])}</div>
-      <div class="field">${c.count} ${T.members}</div><button class="btn on" onclick="openCluster('${esc(c.id)}')">${T.expand}</button>`;
-    return;
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  function show(id) {
+    const t = S[lang];
+    if (!id) { document.getElementById('panel').innerHTML = '<p class="note">' + t.none + '</p>'; return; }
+    const node = cy.getElementById(id), n = node.data('n');
+    const total = n.facts.proven + n.facts.stated + n.facts.open + n.facts.refuted;
+    let h = '<h2>' + esc(nm(n)) + '</h2><p class="note">' + t.kind + ' <code>' + esc(n.kind) + '</code> · <code>' + esc(n.id) + '</code></p>';
+    h += '<p>' + total + ' ' + t.facts + '</p><p>';
+    ['proven', 'stated', 'open', 'refuted'].forEach(s => { h += '<span class="st">' + stGlyph(s) + n.facts[s] + ' ' + esc(t.st[s].split(' — ')[0]) + '</span>'; });
+    h += '</p>';
+    if (n.home) h += '<p><a href="../../' + esc(n.home) + '">' + t.page + '</a></p>';
+    h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';
+    if (n.doi) h += '<p>DOI <a href="https://doi.org/' + esc(n.doi) + '">' + esc(n.doi) + '</a></p>';
+    const nbs = node.connectedEdges().map(e => [e.data('weak'), e.source().id() === id ? e.target() : e.source()]);
+    h += '<p class="note">' + t.nb + ' (' + nbs.length + '):</p><ul>';
+    nbs.forEach(([w, o]) => { h += '<li><span class="nb" data-id="' + esc(o.id()) + '">' + esc(short(o.data('n'))) + '</span>' + (w ? ' <span class="note">(' + esc(S[lang].legend[7][1]) + ')</span>' : '') + '</li>'; });
+    h += '</ul>';
+    document.getElementById('panel').innerHTML = h;
+    document.querySelectorAll('.nb').forEach(a => a.onclick = () => { cy.$(':selected').unselect(); const o = cy.getElementById(a.dataset.id); o.select(); focus(o.id()); });
   }
-  const n = NODES.get(id); if (!n) return;
-  const desc = lang === 'ru' ? (n.descriptionRu || n.description) : n.description;
-  const status = lang === 'ru' ? (n.statusRu || n.status) : n.status;
-  let h = `<div class="label">${esc(L(n))}</div><div class="type">${esc(META.layers[n.layer][lang])} · ${esc(META.topics[n.topic][lang])}${n.type ? ' · ' + esc(n.type) : ''}</div>`;
-  h += field(T.statusK, esc(status));
-  if (n.verdict) h += field(T.verdictK, `<span class="sw" style="background:${VERDICT_COLORS[n.verdict]}"></span> ${esc(lang === 'ru' ? VERDICT_RU[n.verdict] : n.verdict)}${n.verdictText && n.verdictText !== n.verdict ? ' — ' + esc(n.verdictText) : ''}`);
-  h += field(T.descK, esc(desc));
-  h += field(T.sourceK, (n.source || '').split(' · ').map(s => /^https?:/.test(s) ? `<a href="${esc(s)}" target="_blank">${esc(s)}</a>` : `<code>${esc(s)}</code>`).join('<br>'));
-  if (n.page && n.page !== n.source) h += field(T.pageK, `<code>${esc(n.page)}</code>`);
-  if (n.facts) h += field(T.factsK, `${n.facts} <code>${esc(n.factsFile || '')}</code>` + (n.factStatus ? ' · ' + esc(Object.entries(n.factStatus).map(([k,v]) => k + ' ' + v).join(', ')) : ''));
-  if (n.studies && n.studies.length) h += field(T.studiesK, esc(n.studies.join(', ')));
-  if (n.since) h += field(T.sinceK, esc(n.since));
-  if (n.url) h += field(T.urlK, `<a href="${esc(n.url)}" target="_blank">${esc(n.url)}</a>`);
-  h += field(T.idK, `<code>${esc(n.id)}</code>`);
-  if (n.cluster && expanded.has(n.cluster)) h += `<button class="btn" onclick="closeCluster('${esc(n.cluster)}')">${T.collapse}</button>`;
-  const nb = DATA.connections.filter(e => e.from === id || e.to === id);
-  if (nb.length) {
-    h += `<h2>${T.conns} (${nb.length})</h2>`;
-    h += nb.slice(0, 60).map(e => {
-      const out = e.from === id, o = NODES.get(out ? e.to : e.from);
-      return `<div class="field"><span class="key">${out ? '→' : '←'} ${esc(e.type)}${e.origin === 'memory-weak' ? ' (hypothesis)' : ''}</span><br><span class="nb" onclick="reveal('${esc(o.id)}')">${esc(L(o))}</span></div>`;
-    }).join('');
-    if (nb.length > 60) h += `<div class="note">+ ${nb.length - 60} ${T.more}</div>`;
+  function focus(id) {
+    cy.elements().removeClass('dim hl');
+    if (!id) return show(null);
+    const nd = cy.getElementById(id);
+    cy.elements().addClass('dim'); nd.closedNeighborhood().removeClass('dim').addClass('hl');
+    show(id);
   }
-  box.innerHTML = h;
-  const el = cy.getElementById(id);
-  if (el.length) cy.elements().difference(el.closedNeighborhood()).addClass('faded');
-}
-
-function doSearch() {
-  const q = document.getElementById('search').value.trim().toLowerCase(), box = document.getElementById('results');
-  box.innerHTML = '';
-  if (q.length < 2) return;
-  const hits = DATA.elements.filter(n => (n.label || '').toLowerCase().includes(q) || (n.labelRu || '').toLowerCase().includes(q) || n.id.toLowerCase().includes(q)
-    || (n.description || '').toLowerCase().includes(q)).slice(0, 40);
-  box.innerHTML = hits.map(n => `<div onclick="reveal('${esc(n.id)}')"><span class="sw" style="background:${nodeColor(n)}"></span> ${esc(L(n))} <span class="key">${esc(META.layers[n.layer][lang])}</span></div>`).join('')
-    || `<div class="note">0</div>`;
-}
-
-function buildChips() {
-  const cnt = META.counts;
-  const fl = document.getElementById('f-layer'), ft = document.getElementById('f-topic');
-  fl.innerHTML = ''; ft.innerHTML = '';
-  const shapeGlyph = { 'ellipse':'●', 'hexagon':'⬢', 'rectangle':'■', 'diamond':'◆', 'star':'★', 'round-triangle':'▲', 'round-tag':'⬟', 'octagon':'⯃', 'round-rectangle':'▢' };
-  for (const [k, v] of Object.entries(META.layers)) {
-    const d = document.createElement('div'); d.className = 'chip' + (layerOn[k] ? '' : ' off');
-    d.innerHTML = `${shapeGlyph[v.shape] || '•'} ${esc(v[lang])} (${cnt.nodes_by_layer[k] || 0})`;
-    d.onclick = () => { layerOn[k] = !layerOn[k]; buildChips(); render(false); }; fl.appendChild(d);
+  function relabel() {
+    const t = S[lang];
+    document.documentElement.lang = lang;
+    ['kicker', 'title', 'honest'].forEach(k => document.getElementById(k).textContent = t[k]);
+    document.getElementById('lead').textContent = t.lead(D.nodes.length, D.edges.length);
+    document.getElementById('asof').textContent = t.asof + D.as_of;
+    document.getElementById('q').placeholder = t.q;
+    document.getElementById('weak').textContent = t.weak;
+    document.getElementById('lang').textContent = t.lang;
+    document.getElementById('legend').innerHTML = t.legend.map(([k, w]) => glyphSvg(k) + '<span>' + esc(w) + '</span>').join('');
+    cy.nodes().forEach(nd => nd.data('label', top.has(nd.id()) ? short(nd.data('n')) : ''));
+    const sel = cy.$('node:selected');
+    show(sel.length ? sel[0].id() : null);
   }
-  for (const [k, v] of Object.entries(META.topics)) {
-    const d = document.createElement('div'); d.className = 'chip' + (topicOn[k] ? '' : ' off');
-    d.innerHTML = `<span class="sw" style="background:${v.color}"></span>${esc(v[lang])} (${cnt.nodes_by_topic[k] || 0})`;
-    d.onclick = () => { topicOn[k] = !topicOn[k]; buildChips(); render(false); }; ft.appendChild(d);
-  }
-  document.getElementById('legend-verdict').innerHTML = Object.entries(VERDICT_COLORS).map(([k, c]) =>
-    `<div class="legend-row"><span class="sw" style="background:${c}"></span>${esc(lang === 'ru' ? VERDICT_RU[k] : k)}</div>`).join('');
-}
-function applyLang() {
-  const T = UI[lang];
-  for (const [id, k] of [['b-overview','overview'],['b-expandall','expandall'],['b-fit','fit'],['b-layout','layout'],['h-sel','sel'],['h-layer','layer'],['h-topic','topic'],['h-verdict','verdict'],['help','help']])
-    document.getElementById(id).textContent = T[k];
-  document.getElementById('b-weak').textContent = showWeak ? T.weakOn : T.weakOff;
-  document.getElementById('b-elabels').textContent = edgeLabels === 'hover' ? T.eHover : T.eAlways;
-  document.getElementById('b-lang').textContent = lang === 'en' ? 'EN → RU' : 'RU → EN';
-  document.getElementById('search').placeholder = T.search;
-  document.getElementById('title').textContent = lang === 'ru' ? 'Граф деятельности ASRP' : 'ASRP activity graph';
-  buildChips(); doSearch();
-}
-function toggleLang() {
-  lang = lang === 'en' ? 'ru' : 'en';
-  applyLang(); render(false);
-  const sel = cy.$('node:selected').first(); showInfo(sel.length ? sel.id() : null);
-}
-
-cy = cytoscape({
-  container: document.getElementById('cy'), minZoom: 0.02, maxZoom: 4,
-  hideEdgesOnViewport: true, textureOnViewport: false,
-  style: [
-    { selector:'node', style:{ 'shape':'data(shape)', 'background-color':'data(color)', 'width':'data(size)', 'height':'data(size)',
-      'border-width':'data(ringW)', 'border-color':'data(ring)', 'label':'data(label)', 'color':'#F1F5F9', 'font-size':10,
-      'text-wrap':'wrap', 'text-max-width':150, 'text-valign':'bottom', 'text-margin-y':4, 'text-outline-color':'#0F172A',
-      'text-outline-width':2.5, 'min-zoomed-font-size':7 } },
-    { selector:'node.cluster', style:{ 'border-style':'dashed', 'background-opacity':0.55, 'font-size':11, 'font-weight':600 } },
-    { selector:'node.anchor', style:{ 'font-size':12, 'font-weight':600, 'min-zoomed-font-size':3 } },
-    { selector:'node.topic', style:{ 'font-size':16, 'border-width':3, 'border-color':'#F8FAFC', 'text-valign':'center', 'text-margin-y':0 } },
-    { selector:'node:selected', style:{ 'border-width':5, 'border-color':'#FBBF24', 'z-index':999 } },
-    { selector:'edge', style:{ 'width':'mapData(count, 1, 60, 1, 7)', 'line-color':'#64748B', 'target-arrow-color':'#64748B',
-      'target-arrow-shape':'triangle', 'arrow-scale':0.7, 'curve-style':'bezier', 'opacity':0.6, 'label':'data(label)', 'font-size':9,
-      'color':'#E2E8F0', 'text-rotation':'autorotate', 'text-background-color':'#0F172A', 'text-background-opacity':0.9,
-      'text-background-padding':2, 'text-opacity':0 } },
-    { selector:'edge[agg = 1]', style:{ 'target-arrow-shape':'none', 'line-color':'#94A3B8' } },
-    { selector:'edge[weak = 1]', style:{ 'line-style':'dashed', 'line-color':'#A78BFA', 'target-arrow-color':'#A78BFA' } },
-    { selector:'edge[vcolor != ""]', style:{ 'line-color':'data(vcolor)', 'target-arrow-color':'data(vcolor)', 'opacity':0.8 } },
-    { selector:'edge.show-label', style:{ 'text-opacity':1, 'opacity':0.9 } },
-    { selector:'.faded', style:{ 'opacity':0.08 } },
-  ],
-});
-cy.on('tap', 'node', e => {
-  const id = e.target.id();
-  if (CLUSTERS.has(id)) { openCluster(id); return; }
-  showInfo(id);
-});
-cy.on('tap', e => { if (e.target === cy) showInfo(null); });
-cy.on('mouseover', 'node', e => { if (edgeLabels === 'hover') e.target.connectedEdges().addClass('show-label'); });
-cy.on('mouseout', 'node', e => { if (edgeLabels === 'hover') e.target.connectedEdges().removeClass('show-label'); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.getElementById('search').value = ''; doSearch(); showInfo(null); } });
-applyLang();
-if (location.hash === '#all') { for (const c of CLUSTERS.keys()) expanded.add(c); }
-else if (location.hash.startsWith('#open=')) { decodeURIComponent(location.hash.slice(6)).split(',').forEach(c => CLUSTERS.has(c) && expanded.add(c)); }
-render(true);
-showInfo(null);
+  cy.on('tap', 'node', e => focus(e.target.id()));
+  cy.on('tap', e => { if (e.target === cy) focus(null); });
+  document.getElementById('lang').onclick = () => { lang = lang === 'en' ? 'ru' : 'en'; relabel(); };
+  document.getElementById('weak').onclick = function () {
+    this.classList.toggle('on'); cy.edges('[weak = 1]').style('display', this.classList.contains('on') ? 'element' : 'none');
+  };
+  document.getElementById('q').oninput = function () {
+    const q = this.value.trim().toLowerCase();
+    cy.nodes().forEach(nd => { const n = nd.data('n'); const hit = q && (n.id + ' ' + n.name + ' ' + (n.name_ru || '')).toLowerCase().includes(q);
+      nd.data('label', hit || (!q && top.has(nd.id())) ? short(n) : ''); });
+    const hits = cy.nodes().filter(nd => q && nd.data('label'));
+    if (hits.length) cy.animate({ fit: { eles: hits, padding: 80 } }, { duration: 300 });
+  };
+  relabel();
+})();
 </script>
 </body>
 </html>

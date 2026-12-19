@@ -1,0 +1,54 @@
+# ASRP memory map
+
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 262 neurons, 1527 facts
+> with source (path:line) and status, 458 curated links and 356 hypotheses. proven means a document
+> says so, not that the claim is true. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld.
+
+## Read first
+- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.md): overview, counts, honesty rules, start-here table (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md))
+- [START](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/START.md): how to answer a question from this memory in 3–4 reads
+- [AGENTS](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/AGENTS.md): the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws
+- [Company](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/company.md): the whole picture of ASRP
+- [Memory as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld): schema.org graph: organisation, dataset, neurons, works, claims
+- [Memory as JSON](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.json): all public neurons, facts, links and hypotheses
+
+## Topic pages
+- [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md): research directions, direction tags, flows
+- [Projects](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/README.md): projects, products, studies, channels
+- [Research and ideas](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/ideas/README.md): ideas, concepts, methods
+- [People in public roles](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/people/README.md): people in public roles (name and role only)
+- [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/publications/README.md): works with a DOI, patent applications (not granted), cited works
+- [Link map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/graph/README.md): the public graph as SVG and an offline viewer
+
+## Standard
+- [Schema](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/schema.md): neurons, facts, links, pages, visibility
+- [Memory policy](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/memory-policy.md): no personal data, no secrets
+- [Speech rules](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/speech.yaml): what must not be said outside, and the honest wording
+- [Knowledge standard](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/knowledge-standard.md): knowledge corners
+- [ADR-0001](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0001-second-memory-repository.md): Second Memory Repository (accepted; in Russian)
+- [ADR-0002](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0002-canonical-writable-layer.md): Canonical Writable Layer & Derived Graph (accepted; in Russian)
+- [ADR-0003](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0003-research-method.md): Research method: map→adversarial-verify + model-routing (accepted; in Russian)
+- [ADR-0004](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0004-ecosystem-access-model.md): Ecosystem access model: one Person, product-local Grants, permissions in code (accepted; in Russian)
+- [ADR-0005](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0005-memory-v2-brain.md): Memory v2: a self-extending company brain (neurons, synapses, facts) (accepted; in Russian)
+- [ADR-0006](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0006-knowledge-corners.md): Knowledge corners: one standard, knowledge kept in its own repository (study → hub → memory) (accepted; in Russian)
+- [ADR-0007](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0007-knowledge-standard-1-1.md): Knowledge standard 1.1: core vs raw, basis of the quote, claim registry, split files, index (accepted; in Russian)
+- [ADR-0008](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0008-knowledge-standard-1-2.md): Knowledge standard 1.2: school and media as content hubs, document records, source attribution, chain of support across hubs (accepted; in Russian)
+- [ADR-0009](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0009-visibility-public-memory.md): Visibility: public memory map and the closed module (memory schema 2.1, knowledge standard 1.3) (proposed; in Russian)
+- [ADR-0010](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0010-geo-review-dates-ids-provenance.md): For AI readers: review dates, persistent IDs, provenance, renaming `proven` (proposal) (proposed; in Russian)
+- [ADR-0011](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0011-generated-public-presentation.md): Generated public presentation: README, llms.txt, index pages and marked regions in pages (proposed; in Russian)
+
+## ASRP ecosystem
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications, reports and patent applications
+- [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem hub: what the group has built, what backs it, how to partner or support
+- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue, interviews, articles and research pieces about ASRP
+- [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press and publication documents
+- [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): Arcanum 12th documents
+
+## Caveats
+- `proven` = a primary document says so (path:line); it is not a verdict that the claim is true. `stated` = someone says so.
+- Weak links are hypotheses, never evidence.
+- Patent entries are applications, not granted patents; the applicants are individuals.
+- Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; peer review is not described there.
+- No claim here is clinically validated; nothing is medical advice.
+- Licence: CC BY 4.0 for texts and data, MIT for code in tools/; see LICENSE, LICENSE-CODE, NOTICE (pending owner confirmation).
+- Last updated: 2026-12-19.

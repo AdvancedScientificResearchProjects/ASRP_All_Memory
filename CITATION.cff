@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this memory map, please cite it as below."
+title: "ASRP memory map: the public record of Advanced Scientific Research Projects"
+type: dataset
+authors:
+  - name: "Advanced Scientific Research Projects LLC"
+    alias: "Advanced Scientific Research Projects (ASRP)"
+    website: "https://asrp.tech"
+repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
+url: "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: 2026-12-19
+keywords:
+  - knowledge graph
+  - provenance
+  - research organisation
+  - ASRP
+abstract: >-
+  The public memory map of ASRP: 262 neurons, 1527 facts with source and status,
+  458 curated links and 356 hypotheses. proven means a primary document says so, not
+  that the claim is true; patents are applications, not grants; asrp.science is ASRP's own imprint and peer review
+  is not described.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """gen_views — generated views of the brain for people (EN + RU). Never edit views/ by hand.
 
-    python3 tools/gen_views.py          # writes views/*.md and views/ru/*.md
+    python3 tools/gen_views.py          # writes views/*.md and views/ru/*.md (tools/build_public.py wraps it)
 
 catalog      — every neuron by kind, with page and facts file
 timeline     — dated facts (as_of) in order: what happened when
@@ -55,12 +55,16 @@ def vis(x):
     return f" <!-- vis:ok {x['id']} -->" if x.get("amount_public") else ""
 
 
+OUT = {}
+
+
 def write(path, text):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(HEAD + text)
+    OUT[path] = HEAD + text
 
 
-def main():
+def render():
+    """All views as {path: text}, written by main() or compared by tools/build_public.py --check."""
+    OUT.clear()
     ents, facts = load()
     by_e = defaultdict(list)
     for x in facts:
@@ -149,6 +153,13 @@ def main():
         if re.search(r"10\.\d{4,5}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]|[TV]Xu\d{9}|VAu\d{9}", c):
             lines.append(f"- `{x['id']}` — {esc(c)}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
+    return dict(OUT)
+
+
+def main():
+    for path, text in render().items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text)
     print("views written:", sorted(str(p.relative_to(ROOT)) for p in V.rglob("*.md"))[:20])
 
 

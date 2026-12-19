@@ -29,12 +29,14 @@ Read the page/fact files recall points to; recall's output is a pointer, not the
 
 ## Map
 Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links, usage log) · `views/` (generated EN/RU) ·
-`owner/` (questions and proposals awaiting people) · `rules/` · `tools/` · `decisions/` · `sources/` (primary documents).
+`rules/` · `tools/` · `decisions/` · `sources/` (primary documents). **This is the public tree** (ADR-0009): only `public`
+records. Internal and closed records (and `owner/`) live in `private/`, the closed submodule — absent for most readers.
+README, `llms.txt`, index pages, `docs/` and the nav regions of pages are generated: `python3 tools/build_public.py` (ADR-0011).
 
 | path | what |
 |---|---|
 | `pages/company.md` | the whole picture: 3 idea cores, entities, people, eras 2017→2026, money, directions |
-| `pages/directions/` | hyperbolic-field · consciousness-dreams · school-media-journal · business-ip |
+| `pages/directions/` | direction pages + generated index (`README.md`) |
 | `pages/ideas/` `pages/projects/` `pages/flows/` `pages/people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
 | `brain/entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
 | `brain/facts/<id>.yaml` | all checkable facts, one home each |
@@ -42,7 +44,7 @@ Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links
 | `brain/links/weak.yaml` | **hypotheses** of links (weight, why, evidence) — hints where to look, never facts |
 | `rules/speech.yaml` | what must not be said outside, and the honest wording |
 | `decisions/` | owner decisions (ADRs) |
-| `owner/` | questions to the owner and to Banchenko; `proposals/` = sensitive items awaiting the owner |
+| `private/` | closed module (submodule): internal/closed facts, `owner/` questions and proposals |
 | `rules/schema.md` | the format of everything above |
 
 ## Truth rules (non-negotiable)
@@ -62,4 +64,4 @@ Give the answer first. Then, **only if you are allowed to write files**, append 
 (read-only sessions skip this silently — never end with a note about it):
 `{"ts":"YYYY-MM-DD","task":"<short>","nodes":[<neuron ids you used>],"helpful":[<ids that actually answered it>]}`.
 Found a new fact or link? Write it as `status: stated` with source + `origin: agent:<date>`; patents/money/legal/
-people → `owner/proposals/` (see schema §8). Check: `python3 tools/check.py --schema`.
+people → `private/owner/proposals/` (see schema §8). Check: `python3 tools/check.py --schema`.

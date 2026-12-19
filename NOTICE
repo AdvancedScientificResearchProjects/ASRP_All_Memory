@@ -1,0 +1,13 @@
+Third-party material in ASRP_All_Memory
+
+graph/libs/ — JavaScript libraries used by the offline link viewer (docs/graph/memory-map.html). Each keeps its own
+licence; all are MIT-licensed. Copied unchanged from Banchenko_Dream_Research_Study/graph/libs/.
+
+  cytoscape.min.js            Cytoscape.js 3 — Copyright (c) 2016-2026, The Cytoscape Consortium. MIT License
+                              (notice kept at the top of the file).
+  layout-base.js, cose-base.js, cytoscape-cose-bilkent.js, cytoscape-fcose.js
+                              i-Vis Research Group, Bilkent University. MIT License.
+                              https://github.com/iVis-at-Bilkent
+
+Fonts are not bundled: figures name the DejaVu / Liberation / system font stack of tools/theme/asrp-dark.json.
+Status: licence notices pending owner confirmation (see CHANGELOG.md).
