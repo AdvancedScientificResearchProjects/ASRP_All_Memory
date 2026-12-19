@@ -2,8 +2,15 @@
 """check — keep the brain and any text honest (ADR-0005 D1: no placeholders; discrepancies are caught, not hidden).
 
     python3 tools/check.py --schema            # validate brain/entities.yaml, brain/facts/, brain/links/, PII patterns; exit 1 on errors
+    python3 tools/check.py --cites             # source lines exist and are inside the file (needs sources checked out)
     python3 tools/check.py FILE [FILE...]      # text check: speech rules + mentions of refuted/open facts
     echo "text" | python3 tools/check.py -     # same for stdin (e.g. an article before pushing it to a site)
+
+--cites resolves `sources/...` in this checkout, so check out the pinned submodules first (they are `update = none`):
+    git submodule update --init --checkout sources/research-hub sources/knowledge/arcanum12th-documents sources/press ...
+`ext/<repo>/...` resolves in ~/.cache/asrp-memory-v2/ext/<repo> (a clone of that repository). Paths that are not checked
+out are counted as "not resolvable", not as errors. CI (.github/workflows/lint.yml) checks out no submodules (most are
+private) and does not run --cites; it is a local gate before pushing source lines.
 
 Text check prints, per sentence: violated speech rules (rules/speech.yaml) with the honest wording, and for every
 neuron mentioned, its refuted/open facts whose wording overlaps the sentence (so the writer can verify).
@@ -51,8 +58,8 @@ def resolve(src):
     path, line = m.group(1), m.group(2)
     if path.startswith("ext/"):
         cands = [Path.home() / ".cache/asrp-memory-v2" / path]
-    else:
-        cands = [ROOT / path, Path.home() / "Projects/asrp/asrp.memory" / path]
+    else:   # this checkout first (pinned commit), then the main checkout (old and new repo name)
+        cands = [ROOT / path] + [Path.home() / "Projects/asrp" / n / path for n in ("ASRP_All_Memory", "asrp.memory")]
     for c in cands:
         if c.exists():
             return c, int(line) if line else None
