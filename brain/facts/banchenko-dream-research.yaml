@@ -264,3 +264,163 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   note: "Counts recomputed from sources.json on 2026-11-21 (17 = 7 overstated + 10 misreported sources)."
+- id: banchenko-dream-research.claimed-not-shown-table
+  claim: The study guide keeps a "Claimed, not shown" table of 11 rows, each giving why the claim is not shown and where the
+    claim comes from; the same guide prints the paper's own "-33 %" lucid-dream label beside the arithmetic -23 % (62 to 48).
+  status: proven
+  source: sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:26
+  also:
+  - sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:30
+  - sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:40
+  - sources/research-hub/studies/banchenko-dream-research/guide/EVIDENCE.md:19
+  as_of: '2026-11-19'
+  checked: '2026-12-13'
+  external: 'no'
+  say_en: The dream-research hub lists 11 claims it cannot show and flags the paper's -33 % label as -23 % by arithmetic.
+  say_ru: Хаб исследования снов перечисляет 11 утверждений, которые он не может показать, и отмечает, что «−33 %» статьи по
+    арифметике −23 %.
+  note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
+    (study-banchenko-dream-research s2, s3).'
+  supersedes: null
+  origin: agent:2026-12-13
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: banchenko-dream-research.k-thesis
+  claim: The study is a methodological hub for three published ASRP works. It asks whether waking-state group synchronization
+    can change dream content or the number of lucid dreams, and whether an AI model can match dream elements across people.
+    Its own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams); it shows group-featuring dreams rising
+    from 21 to 55 and lucid dreams falling from 62 to 48, and it does not show causation, AI matching or the downstream chain
+    to forecasts.
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: The study is a methodological hub for three published ASRP works. It asks whether waking-state group synchronization
+    can change dream content or the number of lucid dreams, and whether an AI model can match dream elements across people.
+    Its own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams); it shows group-featuring dreams rising
+    from 21 to 55 and lucid dreams falling from 62 to 48, and it does not show causation, AI matching or the downstream chain
+    to forecasts.
+  say_ru: 'Исследование — методологический хаб для трёх опубликованных работ ASRP. Оно спрашивает, может ли групповая синхронизация
+    в бодрствовании изменить содержание снов или число осознанных снов и может ли ИИ-модель сопоставлять элементы снов между
+    людьми. Собственные данные — один малый пилот без контроля (8 человек, 6 стран, 366 снов): сны с участием группы выросли
+    с 21 до 55, осознанные снизились с 62 до 48; причинность, ИИ-сопоставление и цепочка дальше к прогнозам не показаны.'
+  note: Thesis of knowledge corner banchenko-dream-research (asrp-knowledge/1.0), global id banchenko-dream-research:t-main.
+  supersedes: null
+  origin: corner:banchenko-dream-research:t-main
+- id: banchenko-dream-research.k-evidence
+  claim: 'Knowledge corner banchenko-dream-research: 263 findings (E0 64, E1 199, E2 0, E3 0, E4 0); 4 critical premises,
+    4 of them rest only on E0–E1; core 19 (12 on the source''s own text); 9 failed the strict check.'
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner banchenko-dream-research: 263 findings (E0 64, E1 199, E2 0, E3 0, E4 0); 4 critical premises,
+    4 of them rest only on E0–E1; core 19 (12 on the source''s own text); 9 failed the strict check.'
+  say_ru: 'Уголок знаний banchenko-dream-research: 263 выводов (E0 64, E1 199, E2 0, E3 0, E4 0); критичных посылок 4, из
+    них 4 держатся только на E0–E1; ядро 19 (на тексте источника 12); строгую проверку не прошли 9.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:banchenko-dream-research
+- id: banchenko-dream-research.k-content-change
+  claim: 'In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21
+    to 55 and total dreams from 164 to 202.'
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/argument.yaml:71
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (3 supporting, 3 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 3 выводов).
+  note: 'Global id banchenko-dream-research:p-content-change; supports: banchenko-dream-research:f-p1-dream-sync-result-group-dreams,
+    banchenko-dream-research:f-p1-dream-sync-result-dream-count, banchenko-dream-research:f-p1-dream-sync-conclusion-sync-affects-dream-content'
+  supersedes: null
+  origin: corner:banchenko-dream-research:p-content-change
+- id: banchenko-dream-research.k-lucid-not-raised
+  claim: 'In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams
+    among group-featuring dreams fell from 20 of 21 to 10 of 55.'
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/argument.yaml:105
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+  note: 'Global id banchenko-dream-research:p-lucid-not-raised; supports: banchenko-dream-research:f-p1-dream-sync-result-ld-count,
+    banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased, banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop'
+  supersedes: null
+  origin: corner:banchenko-dream-research:p-lucid-not-raised
+- id: banchenko-dream-research.k-pilot-small-uncontrolled
+  claim: The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that
+    synchronization caused the change.
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/argument.yaml:133
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (4 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 4, подрывают 0 выводов).
+  note: 'Global id banchenko-dream-research:p-pilot-small-uncontrolled; supports: banchenko-dream-research:f-p1-dream-sync-participants,
+    banchenko-dream-research:f-p1-dream-sync-limitation-subjects, banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit,
+    banchenko-dream-research:f-p3-readme-guide-t2-causal-not-shown'
+  supersedes: null
+  origin: corner:banchenko-dream-research:p-pilot-small-uncontrolled
+- id: banchenko-dream-research.k-ai-matching
+  claim: An AI model can match dream elements across people (the Kapustin model); the paper reports it detects objects well,
+    but the model, its code and a hold-out check are not published.
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/argument.yaml:159
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E0 (1 supporting, 4 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 1, подрывают 4 выводов).
+  note: 'Global id banchenko-dream-research:p-ai-matching; supports: banchenko-dream-research:f-p1-dream-sync-model-detects-objects'
+  supersedes: null
+  origin: corner:banchenko-dream-research:p-ai-matching
+- id: banchenko-dream-research.k-sources
+  claim: 'Core of banchenko-dream-research rests on 6 sources, 5 of them ASRP''s own; appraised 6 (read: abstract 2, full-text
+    4; source level: E1 6; citation fidelity: matches 3, overstated 3); follow-up: not-tested 1, unknown 4.'
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of banchenko-dream-research rests on 6 sources, 5 of them ASRP''s own; appraised 6 (read: abstract 2, full-text
+    4; source level: E1 6; citation fidelity: matches 3, overstated 3); follow-up: not-tested 1, unknown 4.'
+  say_ru: 'Ядро banchenko-dream-research опирается на 6 источников, из них собственных ASRP 5; оценено 6 (прочитано: abstract
+    2, full-text 4; уровень источников: E1 6; верность цитирования: matches 3, overstated 3); судьба источников: not-tested
+    1, unknown 4.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:banchenko-dream-research
+- id: banchenko-dream-research.k-context
+  claim: 'No independent study tests the thesis itself: nothing found shows that shared waking viewing and discussion make
+    a group''s dreams converge, so the ''for'' works only show that waking events and social context enter dreams (day-residue
+    and dream-lag effects, social dream content) and that automatic scoring of dream reports has precedent. The ''against''
+    works show that keeping a diary changes and inflates measured dream recall, which is the confound the pilot admits, and
+    that lucid-dream frequency rises with specific induction techniques rather than with shared tuning. Search was limited
+    to Europe PMC and PubMed abstracts (OpenAlex quota was used up); older dream-telepathy studies were seen by title only
+    and are not listed.'
+  status: stated
+  source: sources/research-hub/studies/banchenko-dream-research/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'No independent study tests the thesis itself: nothing found shows that shared waking viewing and discussion make
+    a group''s dreams converge, so the ''for'' works only show that waking events and social context enter dreams (day-residue
+    and dream-lag effects, social dream content) and that automatic scoring of dream reports has precedent. The ''against''
+    works show that keeping a diary changes and inflates measured dream recall, which is the confound the pilot admits, and
+    that lucid-dream frequency rises with specific induction techniques rather than with shared tuning. Search was limited
+    to Europe PMC and PubMed abstracts (OpenAlex quota was used up); older dream-telepathy studies were seen by title only
+    and are not listed.'
+  say_ru: 'Независимых исследований самого тезиса нет: не найдено работ, показывающих, что совместный просмотр и обсуждение
+    в бодрствовании сближают сны группы, поэтому работы «за» показывают лишь, что события бодрствования и социальный контекст
+    попадают в сны (эффекты остатка дня и dream-lag, социальное содержание снов) и что у автоматической оценки отчётов о снах
+    есть прецеденты. Работы «против» показывают, что ведение дневника меняет и завышает измеряемое воспоминание снов — это
+    ограничение, которое признаёт сам пилот, — и что частота осознанных снов растёт от конкретных техник индукции, а не от
+    совместной настройки. Поиск ограничен аннотациями Europe PMC и PubMed (квота OpenAlex исчерпана); старые работы о телепатии
+    во снах видны только по названиям и не включены.'
+  note: 'Independent literature for the thesis: 7 for, 5 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:banchenko-dream-research:t-main

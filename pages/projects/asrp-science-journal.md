@@ -36,6 +36,7 @@ The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-0
 - **Proven (Crossref, 2026-11-20):** the three DOIs are typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset]; the six ASRP papers in outside journals are in no DOAJ or NLM Catalog listing, only the Moscow Economic Journal has a national listing [f:asrp-science.external-venues-summary-2026-11-20].
 - **Open:** review records, ISSN, raw data [f:asrp-science.s-jrn-6]; table errors in 001 [f:asrp-science.oq-jrn-1];
   003 holder wording [f:asrp-science.oq-jrn-2].
+- **Proven (code):** a Crossref check of article DOIs is proposed for the platform but not built [f:asrp-science.crossref-lookup-proposed-not-built].
 
 ## How to say it outside
 "ASRP.science is ASRP's own self-published journal; articles carry DOIs under ASRP's prefix and have not been

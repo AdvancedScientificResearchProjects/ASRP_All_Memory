@@ -7393,3 +7393,205 @@
   - ext/arcanum12th-telegram-bot/docs/diagrams/DREAMS.md:38
   found_by: agent:dreams-dossier
   found_at: '2026-11-21'
+# --- content-corner links (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- from: arcanum12th-documents
+  to: courses-hub-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects,
+    uap-reverse-engineering:p-archives-record-not-validate.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
+  - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
+  to: courses-hub-documents
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (assembly point): c-assembly-point-central,
+    c-assembly-point-castaneda-plus-chakras, c-assembly-point-gradual-vs-sudden, c-mechanisms-deferred-to-own-articles, c-castaneda-most-named-outside-author,
+    c-micro-measure-first-low-voltage. No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:269
+  - sources/courses-hub/knowledge/claims.yaml:3333
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
+  to: media-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): uap-reverse-engineering:p-archives-record-not-validate.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
+  to: media-documents
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (Castaneda, Lazar, assembly point): c-assembly-point-castaneda-plus-chakras,
+    c-castaneda-most-named-outside-author, c-castaneda-as-vocabulary, c-lazar-reference-point, c-lazar-element-115-shared-frame,
+    c-guests-decline-the-questions-premises, c-assembly-point-central, c-assembly-point-gradual-vs-sudden, c-mechanisms-deferred-to-own-articles.
+    No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:326
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1507
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: arcanum12th-documents
+  to: science-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-all-asrp-results-preliminary-not-confirmatory.'
+  evidence:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
+  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: asrp-ecosystem-map
+  to: science-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-asrp-doi-misattribution-recurring,
+    research-hub:c-asrp-science-self-published-not-independent-validation, research-hub:c-no-independent-replication-all-in-house.'
+  evidence:
+  - sources/ecosystem-map/knowledge/claims.yaml:1
+  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: asrp-press
+  to: banchenko-dream-research
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-dream-ai-model-accuracy-claimed,
+    c-dream-sync-lucid-result-diverges); whether the study backs the corpus or the corpus retells the study is not settled
+    by the registry.
+  evidence:
+  - sources/press/knowledge/claims.yaml:1076
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: asrp-press
+  to: research-hub
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-dream-sync-lucid-result-diverges);
+    whether the study backs the corpus or the corpus retells the study is not settled by the registry.
+  evidence:
+  - sources/press/knowledge/claims.yaml:1076
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: courses-hub-documents
+  to: research-hub
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-uap-ecp-hypothesis-only); whether
+    the study backs the corpus or the corpus retells the study is not settled by the registry.
+  evidence:
+  - sources/courses-hub/knowledge/claims.yaml:2374
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: asrp-ecosystem-map
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-gfs-no-forecast-accuracy-shown.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - sources/ecosystem-map/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: asrp-press
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-ai-dream-matching-unpublished,
+    research-hub:c-banchenko-algorithm-induces-lucid-dreams, research-hub:c-dream-sync-lucid-not-raised, research-hub:c-dreams-forecast-events-unproven,
+    research-hub:c-kapustin-matching-algorithm-unverifiable, research-hub:c-lucid-dreams-judged-without-eeg.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - sources/press/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: asrp-press
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (Banchenko algorithm): c-accessible-to-anyone-vs-hard-and-rare,
+    c-banchenko-algorithm-presented-as-working-method, c-algorithm-content-drifts-across-documents, c-banchenko-algorithm-paper-cited-for-different-things.
+    No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:98
+  - sources/press/knowledge/claims.yaml:1286
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: courses-hub-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): uap-reverse-engineering:p-archives-record-not-validate.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - sources/courses-hub/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: courses-hub-documents
+  kind: shared-term
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora rest on the same outside figure or term (assembly point): c-castaneda-as-vocabulary,
+    c-micro-measure-first-low-voltage. No claim names the other corpus.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1507
+  - sources/courses-hub/knowledge/claims.yaml:3333
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: research-hub
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-gfs-gms-dataflow-asserted); whether
+    the study backs the corpus or the corpus retells the study is not settled by the registry.
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1011
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: media-documents
+  to: science-documents
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-uncontrolled-pilots-cannot-attribute-effect.'
+  evidence:
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1
+  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  found_by: script:import_corners
+  found_at: '2026-12-09'
+- from: science-documents
+  to: research-hub
+  kind: semantic
+  weight: 0.3
+  confidence: low
+  why: A passing hub claim of the corpus lists a research claim as the same statement (c-plasma-ch19-result-and-its-limits,
+    c-yeast-ch17-up-ch21-down-two-of-three-cycles); whether the study backs the corpus or the corpus retells the study is
+    not settled by the registry.
+  evidence:
+  - ext/asrp.science-documents/knowledge/claims.yaml:253
+  found_by: script:import_corners
+  found_at: '2026-12-09'

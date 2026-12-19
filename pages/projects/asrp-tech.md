@@ -36,6 +36,8 @@ since a security fix [f:gfs.api-disabled-2026-08-06].
   sign-in and accreditation code [f:asrp-tech.code-oidc-identity-provider] [f:asrp-tech.code-accreditation]; profile placeholders
   [f:asrp-tech.code-profile-placeholders].
 - **Stated:** the site's statuses are the project's own [f:media-to-school-to-journal.reinforce-claim].
+- **Open:** login, account and traffic behaviour (not documented).
+- **Stated (site README):** accreditation requests cannot be submitted yet, because the platform cannot send confirmation e-mail [f:asrp-tech.accreditation-submit-blocked-no-mail].
 - **Open:** traffic and live use; which payment switches are on in production (owner proposals).
 
 ## How to say it outside

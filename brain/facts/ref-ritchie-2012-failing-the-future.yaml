@@ -1,0 +1,18 @@
+entity: ref-ritchie-2012-failing-the-future
+facts:
+- id: ref-ritchie-2012-failing-the-future.result
+  claim: 'Ritchie, Wiseman and French 2012, ''Failing the Future'' (PLoS ONE 7(3): e33423, DOI 10.1371/journal.pone.0033423):
+    three preregistered replications of Bem''s ''retroactive facilitation of recall'' experiment, combined n = 150, combined
+    p = .83 one-tailed; no support for the effect. Not a dream test.'
+  status: stated
+  source: sources/research-hub/studies/global-forecasting-system/knowledge/files/ritchie2012/paper.txt:10
+  also:
+  - sources/research-hub/studies/global-forecasting-system/knowledge/files/ritchie2012/paper.txt:13
+  as_of: '2012'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: Three preregistered 2012 replications of a precognition experiment found no effect.
+  say_ru: Три предрегистрированные репликации 2012 года эксперимента о предвидении эффекта не нашли.
+  note: Read from the copy stored in the GFS study corner at research-hub 6a51575.
+  supersedes: null
+  origin: agent:2026-12-12
