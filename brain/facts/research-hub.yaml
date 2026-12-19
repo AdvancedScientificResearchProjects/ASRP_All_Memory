@@ -10,7 +10,7 @@ facts:
   source: sources/research-hub/knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:155
   also:
   - sources/research-hub/studies/banchenko-dream-research/knowledge/files/asrp2023induction/paper.txt:155
-  - sources/research-hub/knowledge/claims.yaml:2611
+  - ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2392
   as_of: '2026-12-12'
   checked: '2026-12-12'
   external: 'no'
@@ -174,7 +174,7 @@ facts:
   claim: One H-field (hyperbolic emitter) mechanism shifts the kinetics of unrelated biological systems (seeds, blood plasma,
     yeast, human autonomic state), and this convergence is hard to explain by substrate-specific artefacts.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -194,7 +194,7 @@ facts:
   claim: Emitter channel 19 accelerates and channel 21 decelerates biological process time (earlier or faster change under
     CH19, delayed or slower under CH21).
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:71
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:71
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -212,7 +212,7 @@ facts:
   claim: 'The channel numbers (17, 19, 21) have no stated physical specification: they are labels whose direction of effect
     comes from one internal source, not from a documented physical parameter.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:111
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:111
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -231,7 +231,7 @@ facts:
   claim: Under emitter channel 17, S. cerevisiae shows about 83% more cells than control (205 against 112 per field) in cycles
     2-3, and channel 21 about 21% fewer.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:139
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:139
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -249,7 +249,7 @@ facts:
   claim: Blood plasma exposed to emitter channel 19 clots more or faster than control (78% against 65%), and channel 21 less
     (41%), as detected by blinded image classification.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:195
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:195
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -269,7 +269,7 @@ facts:
   claim: Emitter channel 17 (with CH19) raises plant growth or tissue-structure measures in treated seedlings and leaves against
     control.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:241
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:241
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -288,7 +288,7 @@ facts:
     fibrinogen, fermentation and viability, growth and yield in the trial, HRV in humans); only proxy or image-based signals
     exist.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:279
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:279
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -308,7 +308,7 @@ facts:
   claim: All ASRP hyperbolic-field results (plasma, yeast, plants, human) are preliminary or exploratory (tier C); none is
     confirmatory.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:313
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:313
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -326,7 +326,7 @@ facts:
   claim: The hyperbolic-field studies were preregistered on OSF before data collection and their registered primary outcomes
     were then tested.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:339
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:339
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -344,7 +344,7 @@ facts:
 - id: research-hub.kc-patent-exam-stage-substantive-examination
   claim: Patent application KZ 2025/1095.1 is in substantive examination.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:379
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:379
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -361,7 +361,7 @@ facts:
   claim: All evidence for the hyperbolic emitter effects comes from one ASRP group chain (overlapping authors, self-registered
     DOI); no independent laboratory has replicated any effect.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:407
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:407
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -379,7 +379,7 @@ facts:
   claim: The Pavlov-Kokarev hyperbolic-field theory gives an independent physical basis for the emitter's effect on living
     systems.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:427
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:427
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -395,7 +395,7 @@ facts:
   claim: In the 8-person pilot, waking-state group synchronisation (co-viewing a series) was followed by more group-featuring
     dreams (21 to 55) and more recorded dreams (164 to 202).
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:457
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:457
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -414,7 +414,7 @@ facts:
     attendance (5 of 8 attended, 4 kept diaries regularly) could explain the rise in dream counts and content, so causation
     by synchronisation is not shown.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:496
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:496
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -434,7 +434,7 @@ facts:
     at the same time and results are diary counts, so it does not show inter-brain synchrony, and inter-person synchrony in
     general does not prove a shared subjective state.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:527
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:527
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -455,7 +455,7 @@ facts:
     dreaming cells) is a hypothesis taken from outside literature; no study here tests it, and the whitepaper theory built
     on it (quantum intelligences) is also untested.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:553
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:553
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -475,7 +475,7 @@ facts:
   claim: 'The Banchenko algorithm induces lucid dreams with high probability and works for anyone: reported from 18 volunteers,
     of whom 11 dropped out and 7 completed, with success judged by self-report.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:588
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -493,7 +493,7 @@ facts:
   claim: Lucid dreams in the ASRP studies are judged by self-report (Tholey criteria, diaries) without EEG or other physiological
     confirmation; the authors themselves say EEG is needed to confirm.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:639
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:639
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -511,7 +511,7 @@ facts:
   claim: EEG features can characterise and objectify states of consciousness (lucid dream, meditation, "spiritual state")
     so that they can be tokenised and transferred; the EEG-methods literature says EEG alone does not directly measure consciousness.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:662
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:662
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -529,7 +529,7 @@ facts:
   claim: The Grivtsova EEG-to-audio alpha-correction method rests on one single-centre, uncontrolled study of 25 mixed patients
     with showcased subsets and attrition; the paper itself says a larger group and rigorous lab studies are needed.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:698
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:698
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -548,7 +548,7 @@ facts:
   claim: Listening for one month to audio generated from the patient's own EEG normalises EEG indicators, lowers stress and
     improves clinical state (including blood pressure and dream content), as reported by Grivtsova.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:739
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:739
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -566,7 +566,7 @@ facts:
   claim: Alpha-rhythm mechanisms and functions do not converge into one theory, and hypotheses that alpha replays visual images
     are unproven, so the theoretical basis of alpha-based correction is open.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:766
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:766
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -584,7 +584,7 @@ facts:
   claim: Stress under high-beta activity impedes lucid-dream induction, so alpha/stress correction must precede it and alpha
     balance raises the likelihood of lucid dreams.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:789
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:789
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -601,7 +601,7 @@ facts:
   claim: The AI model (Kapustin markers / Arcanum12th) that matches dream elements is reported to work well, but its code,
     training data and hold-out check are unpublished, so the accuracy is not shown.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:814
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:814
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -619,7 +619,7 @@ facts:
   claim: Data flows between ASRP ecosystem parts (Arcanum12th to GMS, drift to GFS, dream study to GFS) are asserted from
     one side only; the receiving studies document neither content nor existence.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:839
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:839
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -637,7 +637,7 @@ facts:
   claim: Dreams carry usable information about future events and markets (forecasting); the only data shown are tiny, a null
     second regression and the authors' own admission of coincidence, and the forecast function is off.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:872
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:872
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -655,7 +655,7 @@ facts:
   claim: The dream and consciousness-state exchange (Banchenko-Market, ASRP.exchange, GMS) is a conceptual proposal, not an
     operating market, although the whitepaper says such exchanges already exist.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:907
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:907
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -673,7 +673,7 @@ facts:
   claim: A patent application or filing is an intellectual-property claim, not a granted patent and not scientific validation
     of the described effect.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:934
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -693,7 +693,7 @@ facts:
   claim: Before/after pilots without control group, randomisation or blinding (dream-sync, 77-person breathing pilot, 25-patient
     alpha study, ECP session) cannot attribute the observed change to the intervention.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1002
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -713,7 +713,7 @@ facts:
   claim: The programme's experiments are not preregistered and have no confirmed ethics approval or raw data, so confirmatory
     status is not available.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1041
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1041
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -731,7 +731,7 @@ facts:
   claim: The ASRP BCI technical review compiles vendor-stated specifications (with internal conflicts), not author measurements,
     and the drift study has not read its content.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1070
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1070
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -749,7 +749,7 @@ facts:
   claim: 'References in ASRP papers do not match the sources: reference lists copied from other reviews and mostly uncited,
     mismatched citation numbers, and sources overstated (red light, chlorella).'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1113
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1113
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -767,7 +767,7 @@ facts:
   claim: 'Percipient/remote-viewing-style reports (ECP sessions, ESP neuroimaging, ganzfeld, state transfer) are hypothesis
     generation only: blinding was compromised in the ECP session, and the outside literature is mixed or contested.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1138
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1138
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -786,7 +786,7 @@ facts:
   claim: 'No aggregate forecast accuracy (hit rate, Brier score, calibration) exists for dream-based forecasting by GFS: the
     ability to forecast events from dreams is claimed, not shown.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1164
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1164
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -804,7 +804,7 @@ facts:
   claim: The only empirical test in the 2024 forecasting paper is a ten-row regression (R2 = 0.111) in which no predictor
     is significant at 0.05.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1197
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1197
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -821,7 +821,7 @@ facts:
   claim: The forecasting paper concludes that dream-event correlation 'has been demonstrated' although its own regression
     tables show no significant predictor; ASRP materials then cite the paper as evidence.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1222
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1222
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -839,7 +839,7 @@ facts:
   claim: The 1, 3, 7, 21 and 35 day 'Fibonacci-like' dream-to-event intervals rest on about a dozen cases and are not independently
     replicated, yet GFS verification windows are built on them.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1249
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1249
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -858,7 +858,7 @@ facts:
     136; lucid-dream drop called 33% but 22.6%; 'stable' lucid frequency while counts fell; '100%' while ratios rose from
     1/6 to 8/30; percent cells that do not recompute).
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1276
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1276
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -879,7 +879,7 @@ facts:
     48 (the paper says minus 33 percent, the counts give minus 22.6 percent) and lucid dreams among group-featuring dreams
     fell from 20 of 21 to 10 of 55, although the abstract says lucid frequency stayed stable.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1311
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1311
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -899,7 +899,7 @@ facts:
   claim: 'GMS (the marketplace of tokenised consciousness states, Mental Objects, QRL ledger) exists only as a design: no
     code, API, dataset, live marketplace or operating funding mechanism has been found.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1348
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1348
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -916,7 +916,7 @@ facts:
   claim: The GMS/GFS whitepaper says its modules are 'already partially implemented' and demonstrate technical feasibility,
     but audits find no code implementing the GMS part; only the GFS text-analysis engine exists.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1382
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1382
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -934,7 +934,7 @@ facts:
   claim: GMS and GFS rest on one shared whitepaper (DOI 10.33140/JIBF.03.01.03) written by ASRP founders and affiliates; no
     GMS-only or independent publication supports GMS.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1411
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1411
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -952,7 +952,7 @@ facts:
   claim: 'The anticipation/precognition literature that ASRP forecasting papers lean on is contested: positive meta-analyses
     coexist with large pre-registered replications at chance level, which the ASRP papers do not cite.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1436
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1436
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -970,7 +970,7 @@ facts:
   claim: Patent application KZ 2025/1096.1 (GFS) names three individuals as applicants, not ASRP LLP; ASRP wording that the
     LLP holds it, and holder statements for other ASRP applications, are unverified.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1467
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -990,7 +990,7 @@ facts:
   claim: Every ASRP ecosystem patent item recorded in these studies (GFS, drift, Inspira-X, ASRP.art, biophotonic) is a pending
     or lapsed application, not a granted patent, so none counts as validation.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1512
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1512
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1010,7 +1010,7 @@ facts:
   claim: The GFS patent claims an accuracy-to-credit mechanism that depends on the GMS substrate, yet GMS has no confirmed
     Kazpatent number and the GFS patent is not shown to cover GMS.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1551
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1551
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1028,7 +1028,7 @@ facts:
   claim: The GFS patent row (and the four-item ecosystem patent table) in other studies' READMEs is copied template text,
     so it is not independent evidence of a relation to GFS or of the study's own IP.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1582
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1582
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1047,7 +1047,7 @@ facts:
   claim: 'The narrative that biosensor data (EEG, GSR, ANS, genetics) from drift or Arcanum12th feeds GFS has no implementation:
     GFS accepts free text only, the bot sends dream text only, and no study documents the data flow from its own side.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1613
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1613
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1066,7 +1066,7 @@ facts:
   claim: 'Kapusta as a rating substrate (forecast accuracy raises or lowers credit, protected by the GFS patent) is only described:
     in code Kapusta is a 2021 integer points balance unrelated to accuracy, and the sources give three unreconciled specifications.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1655
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1655
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1086,7 +1086,7 @@ facts:
     a consciousness-state marketplace; Banchenko-Technology for the dream bundle and for the forecasting method; Foresight
     vs Forecasting System), so cross-study references are ambiguous.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1690
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1690
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1106,7 +1106,7 @@ facts:
   claim: ASRP materials repeatedly attach the wrong DOI or leave DOI verification inconsistent (IIMJ DOI belongs to the dream
     paper, not GFS or drift; OSF project DOI cited as the whitepaper DOI; Inspira-X and GFS DOIs confused).
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1717
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1717
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1127,7 +1127,7 @@ facts:
     accuracy'', forecasting algorithm ''has been created'') but cannot be checked: code, corpus and hold-out evaluation are
     unpublished, and its reuse in GFS is not shown.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1746
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1746
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1147,7 +1147,7 @@ facts:
   claim: A blinded LLM run that picks the treated condition above chance is not evidence of a field effect while label position,
     image orientation or prompt content can carry the answer.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1781
+  source: sources/research-hub/knowledge/claims.yaml:6
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1165,7 +1165,7 @@ facts:
   claim: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
     above-chance results are single runs or single frames.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1810
+  source: sources/research-hub/knowledge/claims.yaml:35
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1183,7 +1183,7 @@ facts:
   claim: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
     direction, so only blinded runs carry any weight.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1845
+  source: sources/research-hub/knowledge/claims.yaml:70
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1201,7 +1201,7 @@ facts:
   claim: The blood-plasma pilot is used as the precedent for channel direction (CH19 faster, CH21 slower) in yeast and the
     crystal model, although the plasma study itself does not show an effect.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1865
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1781
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1219,7 +1219,7 @@ facts:
   claim: Frames, fields or triplets from the same sample or donor are pseudoreplicates, so per-frame statistics in the ASRP
     pilots overstate evidence; the independent unit is the plant, cycle or donor.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1888
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1804
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1237,7 +1237,7 @@ facts:
   claim: 'Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before
     the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists.'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1922
+  source: sources/research-hub/knowledge/claims.yaml:90
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1256,7 +1256,7 @@ facts:
 - id: research-hub.kc-pilot-sample-sizes-too-small-to-detect-hypothesised-effects
   claim: Sample sizes in the ASRP pilots and registered plans are too small to detect or exclude the hypothesised effects.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1946
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1838
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1274,7 +1274,7 @@ facts:
   claim: ASRP's own papers, reviews and reports (own DOI prefix, shared authors, self-citation) do not count as independent
     validation of its methods or devices.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:1971
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1863
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1292,7 +1292,7 @@ facts:
   claim: ASRP texts often misreport, overstate or misattribute the sources they cite; independent reading notes grade a large
     share of cited items as overstated or misreported.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2015
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1907
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1311,7 +1311,7 @@ facts:
   claim: Reviews, audits and critiques run by the same project's AI agents or assistants are not independent review and do
     not replace a human sceptic or external expert.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2057
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1949
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1328,7 +1328,7 @@ facts:
   claim: Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle, scale,
     timing), so image differences can come from capture rather than treatment.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2081
+  source: sources/research-hub/knowledge/claims.yaml:114
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1346,7 +1346,7 @@ facts:
   claim: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
     baseline, so they can only generate hypotheses.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2110
+  source: sources/research-hub/knowledge/claims.yaml:143
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1364,7 +1364,7 @@ facts:
   claim: Machine-vision and ML results in ASRP studies are validated at frame level, on crops or without a held-out set, so
     reported accuracy overstates discrimination.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2131
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1973
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1382,7 +1382,7 @@ facts:
   claim: Anomalous anticipation and dream-ESP effects are real and cumulatively supported; the evidence from preregistered
     replications points the other way.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2153
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:1995
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1400,7 +1400,7 @@ facts:
   claim: Many ASRP study repositories hold specifications, inventories or plans only, with no experiment, measurement, dataset
     or protocol results behind their stated claims.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2188
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2030
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1418,7 +1418,7 @@ facts:
   claim: Reported effects of crystals, biofield and device interventions on subjective outcomes follow belief and expectation,
     and blinding is needed to separate them from specific effects.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2214
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2056
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1436,7 +1436,7 @@ facts:
   claim: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and
     cannot be read as inferential tests.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2237
+  source: sources/research-hub/knowledge/claims.yaml:164
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1454,7 +1454,7 @@ facts:
   claim: ASRP Science papers and reports (DOI prefix 10.66082, ASRP's own Crossref prefix) are published by ASRP itself and
     are neither peer-reviewed nor independent validation, yet several studies use them as their evidence anchor.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2263
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2079
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1474,7 +1474,7 @@ facts:
   claim: Agreement between ASRP repositories about each other (module-of, feeds, shared layers, shared whitepaper) comes from
     one authoring pipeline with overlapping authors, so it is cross-consistency and not independent confirmation.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2295
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2111
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1494,7 +1494,7 @@ facts:
   claim: Blood plasma clots more under CH19 and less under CH21 than control (clot rate 78 / 65 / 41 percent), confirmed by
     a blinded Gemini run (57.9 percent, p = 0.027).
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2320
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2136
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1512,7 +1512,7 @@ facts:
   claim: A DINOv2 classifier separates broccoli epidermis frames of treated and control plants with balanced accuracy 92 percent
     (p = 0.001), showing a field effect on plant tissue.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2356
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2172
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1530,7 +1530,7 @@ facts:
   claim: CH19 speeds and CH21 slows biological process rates (programme sign +1 / -1), a direction established in plasma and
     yeast and transferable to other substrates.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2387
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2203
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1547,7 +1547,7 @@ facts:
 - id: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound
   claim: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2417
+  source: sources/research-hub/knowledge/claims.yaml:190
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1565,7 +1565,7 @@ facts:
   claim: 'Dream-based forecasting is demonstrated: dreams predict stock-market and socio-political events (regression R-squared
     0.111, called ''verified predictions'').'
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2452
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2233
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1583,7 +1583,7 @@ facts:
   claim: Dream-to-event intervals cluster near Fibonacci numbers (1, 3, 7, 21, 35 days), and people perceive historical epochs
     at discrete 'beacons' of about 30, 70-80 and 100 years.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2487
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2268
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1601,7 +1601,7 @@ facts:
   claim: The psi and precognition literature supports a real effect of future events on present dreams or physiology (Bem
     meta-analysis, Mossbridge, Cardena).
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2523
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2304
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1618,7 +1618,7 @@ facts:
   claim: The mechanism hypotheses of the shared ASRP whitepaper and Paper 2 (Gaia superorganism, brain as H-field antenna,
     simulation, 11+1 dimensions, Orch-OR) explain a dream-based forecasting signal and are supported by the cited literature.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2555
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2336
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1637,7 +1637,7 @@ facts:
   claim: The three-dimensional time framework (Kletetschka 2025, DOI 10.1142/S2424942425500045, T+/T0/T-) is theoretical support
     for ASRP mechanisms (forecasting substrate; H-field kinetic shift).
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2587
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2368
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1655,7 +1655,7 @@ facts:
   claim: Evening red light restores pineal function and raises melatonin and serotonin, improving sleep and enabling lucid-dream
     induction.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2611
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2392
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1672,7 +1672,7 @@ facts:
   claim: Duane and Behrendt 1965 recorded EEG of two sleepers in joint activity; Kline 2014 shows exercise increases REM sleep;
     Kox 2014 supports breathing-induced catecholamines linked to pineal DMT; Colantuoni 2001 supports total sugar abstinence.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2640
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2421
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1691,7 +1691,7 @@ facts:
   claim: The Grivtsova alpha-rhythm stress-correction method is demonstrated by a 25-patient study (indicators normalised
     in one month) and is a sound basis for later platform layers.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2675
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2456
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1709,7 +1709,7 @@ facts:
   claim: GMS (tokenised consciousness states) is supported by the shared GMS/GFS whitepaper (DOI 10.33140/JIBF.03.01.03),
     which establishes a working mechanism for storing and trading mental objects.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2713
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2494
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -1727,7 +1727,7 @@ facts:
   claim: DOI 10.33425/2690-8077.1119 identifies the GFS Forecasting paper (Japan Journal of Research, 2024) and no other ASRP
     paper; ASRP has a documented history of misattributed DOIs.
   status: stated
-  source: sources/research-hub/knowledge/claims.yaml:2743
+  source: ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2524
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'

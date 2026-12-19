@@ -18,5 +18,5 @@ patents and business as **neurons** (things), **facts** (checkable statements wi
 | why it is built this way | [`decisions/ADR-0005-memory-v2-brain.md`](decisions/ADR-0005-memory-v2-brain.md) |
 | the previous memory (v1) | git history only: `git show d4e801b:<old path>` |
 
-Checks: `python3 tools/check.py --schema` · `python3 tools/check.py <text-file>` · `python3 tools/check.py --cites`.
+Checks: `python3 tools/check.py --schema` · `python3 tools/check.py <text-file>` · `python3 tools/check.py --cites` (local only: check out the pinned submodules first, `git submodule update --init --checkout <paths>`; CI has no submodules and skips it).
 Primary sources are git submodules in `sources/` (private; fetched on demand).

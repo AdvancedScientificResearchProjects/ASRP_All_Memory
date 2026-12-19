@@ -60,7 +60,7 @@ updated: 2026-12-09
 
 | Уголок | id | Где | Почему здесь |
 |---|---|---|---|
-| школа | `c-commercial-frame` | `sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2454` | коммерция: платные предложения, цены курсов и услуг |
+| школа | `c-commercial-frame` | `sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2200` | коммерция: платные предложения, цены курсов и услуг |
 | СМИ | `c-same-answer-under-two-speakers` | `sources/knowledge/media-documents/knowledge/claims.yaml:650` | люди: чьи слова — один и тот же ответ под двумя говорящими |
 | СМИ | `c-states-of-consciousness-recordable-and-tradable` | `…/media-documents/knowledge/claims.yaml:789` | коммерция: состояния сознания как товар с ценой |
 | СМИ | `c-asrp-art-framing-escalates-over-time` | `…/media-documents/knowledge/claims.yaml:848` | коммерция: оценка произведений по измеренному эффекту |
@@ -118,6 +118,8 @@ updated: 2026-12-09
 - Школа: значок «Expert Certificates» без документа сертификата за ним (`run/live/code-vs-live.yaml:44`, 3b).
 - Учения школы наружу (ADR-0008, открытый вопрос 1): можно ли говорить «школа учит X» с `external: caveat`, или
   все утверждения контент-хабов остаются `external: no`? До ответа — `no`.
+  **Закрыт владельцем 2026-12-19 (ADR-0008, вопрос 1):** да, с пометкой «учение школы» (`proven · E0`,
+  `external: caveat`). Факты этого импорта пока `external: no`; перевод — отдельным шагом.
 - Карта экосистемы: записи документов ждут проверяющего (`verification: pending`), поэтому связи с исследованиями
   из неё в память не взяты; запускать ли проход проверки.
 
@@ -134,3 +136,27 @@ Checked through public registry APIs only (Crossref, DataCite, OSF, GitHub); 14 
 - Confirmed: the blood-plasma study has a registration record dated 2026-01-28 (project page created 2026-01-25); three older DOIs are journal articles with matching journal and date.
 - Fix: one page gives two different dates for the same filing ("registered on" vs "filed").
 - Note: a journal-list label printed next to one article is not present in its registry record.
+
+## Addendum 2026-12-19 — 28 утверждений школы, не прошедших смысловую проверку (пин 43e4686)
+
+Реестр школы `sources/knowledge/arcanum12th-documents/knowledge/claims.yaml`: 48 утверждений, 20 `pass`, 28 `fail`
+(все `record_status: open`, проверяющий `agent:sonnet:run-arcanum12th-documents-0702`, 2026-12-09). Импорт их не берёт
+(факт `arcanum12th-documents.k-claims` так и говорит); 19 прошедших — факты, 1 (`c-commercial-frame`) — в 3.1.
+Причина каждого `fail` — в `verification.notes` самой записи, с узкой формулировкой, которая выдержала бы проверку.
+Ни одно не упало из-за сдвига строки или цитаты после правок школы, метки «учение» или неопознанного источника;
+строки 19 импортированных утверждений сверены с пином — все указывают на свою запись.
+- Обобщение шире участников (корпусное «нигде / все / каждый» при 2–4 документах): `c-tarot-precise-without-accuracy`,
+  `c-magic-exist-repeats-chosen-two`, `c-closed-elite-markets`, `c-artifacts-necessary-not-measured`,
+  `c-closed-citation-network`, `c-evidence-offered-is-own-media`, `c-production-experience-unnamed`,
+  `c-telephony-series-one-model`, `c-research-register-hedges`, `c-architecture-not-model`.
+- Часть формулировки не несёт ни один участник или участник ей противоречит: `c-caste-doctrine-recurs`,
+  `c-system-channels-fifteenth-drift`, `c-pineal-organ-of-magic`, `c-adrenochrome-article-reused`,
+  `c-breath-ph-opens-access`, `c-ans-control-stronger-than-sources`, `c-soviet-biocommunication-shared-sources`,
+  `c-magic-is-science-definitions-drift`, `c-irreproducibility-shield-persists`, `c-ancient-civilisations-ahead`,
+  `c-wikipedia-scaffold`, `c-real-papers-used-by-analogy`, `c-ufo-series-reads-sources-stronger`,
+  `c-arecibo-reply-thread`, `c-personal-accounts-without-witness`, `c-asrp-named-only-from-2025`,
+  `c-asrp-products-running-vs-planned`.
+- Сужено после проверки (зачистка приватной связи 2026-12-19), нужна повторная проверка: `c-daat-crystal-sold-before-study`.
+
+Исправлять — в уголке школы (память в уголки не пишет, ADR-0006 D1): переписать по узкой формулировке из заметки и
+отдать на повторную проверку другим агентом; после `pass` они войдут при следующем импорте.
