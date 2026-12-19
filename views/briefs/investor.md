@@ -62,6 +62,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Banchenko tarot book/course copyright TXu 2-122-428** — TXu002122428 (2018-10-23) is a US copyright for a short tarot course, registered to the founder personally. ⚠️ `banchenko-tarot-copyright.registration`
 - **Banchenko tarot book/course copyright TXu 2-122-428** — A beginners' tarot course was copyright-registered in the US in 2018 (TXu002122428) by an individual author. ⚠️ `banchenko-tarot-copyright.us-copyright-2018-10-23`
 - **Banchenko tarot book/course copyright TXu 2-122-428** — Banchenko wrote a tarot beginners course in 2018. ⚠️ `banchenko-tarot-copyright.first-appearance`
+- **TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)** — ASRP has a small Android tarot reference app, rebuilt in 2026 for Google Play. ⚠️ `taro-app.repo-history`
 - **Woolf University** — Woolf University is listed as a collaboration partner on the ASRP site. ⚠️ `woolf-university.partner-collaborations-page`
 
 ## rnd
@@ -102,6 +103,14 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## school-media-journal
 
+- **Flow: ASRP's public claims to outside audiences (register)** — Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation. ⚠️ `public-claims.seven-person-sync-2024`
+- **Flow: ASRP's public claims to outside audiences (register)** — Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run). ⚠️ `public-claims.chrono-reproducible-signal-2026`
+- **Flow: ASRP's public claims to outside audiences (register)** — Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". ⚠️ `public-claims.press-third-party-mentions`
+- **Flow: ASRP's public claims to outside audiences (register)** — Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. ⚠️ `public-claims.first-media-interviews-2023`
+- **Flow: ASRP's public claims to outside audiences (register)** — Supported: Kazakhstan media licence issued 2024-02-21. ⚠️ `public-claims.media-licence`
+- **Flow: ASRP's public claims to outside audiences (register)** — Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. ⚠️ `public-claims.induction-paper-doi`
+- **Flow: ASRP's public claims to outside audiences (register)** — Stated only: architecture described by its author; code not re-read for this register. ⚠️ `public-claims.dream-matching-stack-2023`
+- **Flow: ASRP's public claims to outside audiences (register)** — Supported: presentation, not a win. ⚠️ `public-claims.gfs-presented-hackathon-2025`
 - **Flow: one account across media, school and journal (claim)** — Describe these as ASRP's own picture of how the parts should connect. ⚠️ `media-to-school-to-journal.reinforce-claim`
 - **Flow: one account across media, school and journal (claim)** — Registration goes through asrp.tech, and one ASRP account is used across the projects. ⚠️ `media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20`
 - **Flow: school to research participants and data** — The only documented school-to-study flow is one small April 2026 yeast cohort. ⚠️ `school-to-research-participants.yeast-cohort-at-school`
