@@ -16,6 +16,10 @@ sources:
     file: knowledge/files/demo-2020/paper.txt
     sha256: "b595b17624e0df15204616934be7487e7951b9e2ab0406e7fa2455d861314211"
     cited_in: ["README.md:1"]
+    appraisal: {basis: full-text, design: case-series, n: 12, control: no, blinding: none, preregistered: no, coi: unknown,
+                level: E1, citation_fidelity: matches, notes_en: "Twelve adults, no control.", notes_ru: "Двенадцать взрослых, без контроля.",
+                appraised_by: "agent:sonnet:run-0003", appraised_at: 2026-12-07}
+    followup: {status: not-tested, items: [], checked_by: "agent:sonnet:run-0004", checked_at: 2026-12-07}
     as_of: 2026-12-07
     checked: 2026-12-07
     origin: "agent:2026-12-07:run-0001"

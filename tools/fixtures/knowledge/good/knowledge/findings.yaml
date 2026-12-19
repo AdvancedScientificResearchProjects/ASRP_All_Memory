@@ -2,6 +2,8 @@ standard: asrp-knowledge/1.0
 corner: demo-corner
 findings:
   - id: f-alpha
+    tier: core
+    basis: source-text
     claim_en: "Alpha power rose in all twelve participants."
     claim_ru: "Альфа-мощность выросла у всех двенадцати участников."
     type: observation
