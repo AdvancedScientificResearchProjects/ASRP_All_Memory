@@ -209,3 +209,68 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   note: "Diagram read through gh api from repo arcanum12th-telegram-bot (last push 2026-10-25). Whether the button is reachable in a deployed bot is not confirmed (see arcanum12th-bot.last-commit-2026-11-07; gfs.c9-no-routes)."
+- id: arcanum12th-bot.code-interpretation-no-matching
+  claim: 'In code the bots record dreams and request an interpretation: the legacy bot asks Tech for it, and the 2023 prototype used an OpenAI
+    prompt chain (validate and summarise, then a Freud-style interpretation under 700 characters, temperature 0). The 2023 prototype also has a
+    "matches" report that counts how often each object of a dream occurs across all stored dreams (database view accuracy_view); no version pairs
+    the dream of one user with that of another or shows two people to each other.'
+  status: proven
+  source: ext/arcanum12th-telegram-bot/src/lib/pgBoss/handlers/interpretation.js:94
+  also:
+  - ext/12thArcanumBot/src/classes/Interpreter.ts:14
+  - ext/12thArcanumBot/README.md:5
+  - ext/12thArcanumBot/src/handlers/callbacks/matches/rangeMatches.ts:33
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The bot records dreams and gives an AI interpretation; the 2023 version counted shared dream objects, but no version matches one user's dream with another's.
+  say_ru: Бот записывает сны и даёт их толкование с помощью ИИ; версия 2023 года считала общие объекты снов, но ни одна версия не сопоставляет сон одного пользователя со сном другого.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: st-school-ai-interprets-and-matches (partly), cap-school-dream-diary-ai-interpretation; verified by run-code-school-0201. Corrects pages/projects/arcanum12th-bot.md
+    'looks for similarities'; arcanum12th-bot.origin-2023-media stays the record of the media statement.
+- id: arcanum12th-bot.code-no-trained-model
+  claim: No trained dream-matching model, corpus, embeddings or evaluation exists in any School repository or in asrp.tech-api-nest (searched
+    embedding, cosine, similarity, sklearn, tensorflow, torch, onnx, pgvector, matching); the AI in use is prompt calls to OpenAI-compatible models.
+    A model in an unpublished repository is not excluded.
+  status: proven
+  source: ext/12thArcanumBot/src/classes/chains/Analyze.ts:1
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: No trained dream-matching model exists in ASRP's school or account code.
+  say_ru: Обученной модели сопоставления снов в коде школы и учётной системы ASRP нет.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: 'cap-school-dream-matching-model (absent), st-school-ai-model-works-well (contradicted: ''unverifiable'' becomes ''not present in code'');
+    verified by run-code-school-0201'
+- id: arcanum12th-bot.code-gfs-text-only
+  claim: 'Only free dream text goes from the bots to GFS: the archived legacy bot posts the dream text to a GFS API and shows the result; the
+    current grammY bot has the forecast action switched off. Nothing is sent to GMS, and no dataset export exists.'
+  status: proven
+  source: ext/arcanum12th-telegram-bot/src/lib/pgBoss/handlers/gfs.js:130
+  also:
+  - ext/arcanum12th-telegram-bot-grammy/src/handlers/dreams.ts:16
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The bot sends only dream text to GFS, one dream at a time; it does not feed any study dataset.
+  say_ru: Бот передаёт в GFS только текст сна, по одному сну; наборов данных для исследований он не формирует.
+  supersedes: null
+  origin: agent:2026-12-09
+  note: cap-school-gfs-link (partial), st-school-bot-data-powers-studies (partly); verified by run-code-school-0201. Tech also forwards dream
+    text (asrp-tech.code-forwards-dreams-to-gfs). Nuance to banchenko-dream-research.s-drm-4.
+- id: arcanum12th-bot.code-grammy-head-2026-12-01
+  claim: The current grammY bot repository's head commit is dated 2026-12-01 (later than the 2026-11-07 recorded before); it is a thin bot with
+    34 test files whose voice, reminders and Mini App buttons are off unless configured. The 2023 prototype README is dated 22 April 2023; whether
+    that bot was released is not decidable from code. Deployment and users are not confirmed.
+  status: stated
+  source: ext/arcanum12th-telegram-bot-grammy/package.json
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  external: 'no'
+  say_en: The current bot code was last changed on 2026-12-01; its deployment and users are not confirmed.
+  say_ru: Код текущего бота последний раз менялся 2026-12-01; развёртывание и пользователи не подтверждены.
+  supersedes: arcanum12th-bot.last-commit-2026-11-07@2026-11-07
+  origin: agent:2026-12-09
+  note: st-school-bot-2023-release (partly), cap-school-telegram-bot; verified by run-code-school-0201. Dates from git log of shallow clones.
