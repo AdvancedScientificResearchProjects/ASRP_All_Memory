@@ -19,6 +19,11 @@ documents:
       - {target: "demo-school:f-lb-field-own", relation: same_topic, strength: thematic}
       - {target: "demo-corner:p-missing", relation: explains, strength: direct}
       - {target: "demo-corner:p-1", relation: supports, strength: direct, finding: f-lb-field-own, note_en: "Counts the retelling as support."}
+      # A14: private-study links that break the form
+      - {target: "demo-private-study:(private finding)", relation: same_topic, strength: direct, note_en: "Names the private claim."}
+      - {target: "demo-school:(private finding)", relation: same_topic}
+      - {target: "demo-corner:p-1", relation: same_topic, strength: unknown}
+      - {target: "demo-corner:p-1", relation: same_topic}
     origin: "agent:2026-12-09:run-school-0001"
   - id: d-ghost
     path: documents/ghost
