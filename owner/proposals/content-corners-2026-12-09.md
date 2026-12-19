@@ -50,7 +50,7 @@ updated: 2026-12-09
   ASRP.fashion «scientifically shown», «double-blind peer review process» и др.) — сайт сильнее вывода, но не
   опровергнут; список в `asrp.tech-claims-verify.yaml:35-200`.
 - 2.10 Утверждения хабов школы и СМИ «сильнее исследования» уже в памяти фактами (`stated`, `external: no`):
-  `arcanum12th-documents.kc-time-as-medicine-stronger-than-studies`, `…kc-crystal-eeg-two-works-overstated`,
+  `arcanum12th-documents.kc-time-as-medicine-stronger-than-studies` and `…kc-crystal-eeg-two-works-overstated` (both dropped from the school registry at e9b5329, no longer facts),
   `media-documents.kc-algorithm-articles-stronger-than-study`, `…kc-sync-brain-rhythms-stronger-than-pilot`,
   `…kc-grivtsova-method-retold-without-limits`, `asrp-press.kc-dream-ai-model-accuracy-claimed`. Решить: править ли сами статьи.
 

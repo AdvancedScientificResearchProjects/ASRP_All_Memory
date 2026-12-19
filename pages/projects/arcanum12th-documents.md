@@ -23,7 +23,9 @@ Everything here is `stated` and `external: no`: an agent wrote it and another ag
   [f:arcanum12th-documents.k-evidence-2026-12-12]. Counts after the last partly source checks were recorded
   (2026-12-13): [f:arcanum12th-documents.k-corpus-2026-12-13], evidence levels
   [f:arcanum12th-documents.k-evidence-2026-12-13]; checks of attributions against the cited sources, by result
-  [f:arcanum12th-documents.k-checks-2026-12-13]. The English file of the society-of-magi text is cut short and ends
+  [f:arcanum12th-documents.k-checks-2026-12-13]. Newest counts (2026-12-19, corner main at e9b5329 after its
+  verification): [f:arcanum12th-documents.k-corpus-2026-12-19], evidence levels
+  [f:arcanum12th-documents.k-evidence-2026-12-19]. The English file of the society-of-magi text is cut short and ends
   with a translation-tool error line [f:arcanum12th-documents.society-of-magi-en-truncated].
 - Hub claims: how many passed, how many failed and stay open, how many memory routes to the owner instead of keeping
   as facts [f:arcanum12th-documents.k-claims].
@@ -50,12 +52,10 @@ the corpus leans on most [f:arcanum12th-documents.kc-castaneda-most-named-outsid
 its events against Lazar's account [f:arcanum12th-documents.kc-lazar-reference-point]. The corpus gives two
 incompatible figures for how far Magic is ahead of science [f:arcanum12th-documents.kc-magic-lead-2000-vs-8000-years].
 
-**ASRP research retold.** One essay retells the hyperbolic-field programme as a working therapy class, stronger than
-the research records it [f:arcanum12th-documents.kc-time-as-medicine-stronger-than-studies]; the crystals and chakras
-article reads two crystal-EEG works more strongly than the DAAT study's audit does
-[f:arcanum12th-documents.kc-crystal-eeg-two-works-overstated]; its chakra-gland map is stated in the article's own
-voice [f:arcanum12th-documents.kc-chakra-gland-map]. The two articles are not set against each other here (memory
-hold B).
+**ASRP research retold.** The chakra-gland map of the crystals and chakras article is stated in the article's own
+voice [f:arcanum12th-documents.kc-chakra-gland-map]. The two earlier statements about the "time as medicine" essay and
+the crystal-EEG reading were dropped from the corner registry after its 2026-12-19 verification and are no longer facts.
+The two articles are not set against each other here (memory hold B).
 
 **How ASRP is presented.** ASRP is described differently from text to text
 [f:arcanum12th-documents.kc-asrp-self-description-varies].
