@@ -1,0 +1,43 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+sources:
+  - id: laberge-lucid-dreaming
+    kind: book
+    title: "Lucid Dreaming"
+    authors: ["LaBerge, S."]
+    year: null
+    ids: {doi: null, url: null}
+    peer_review: unknown
+    publisher_affiliation: unknown
+    access: unknown
+    license: unknown
+    file: null
+    sha256: null
+    attribution: named
+    resolution: probable
+    resolution_note_en: "The article names the author only; the 1985 book is the likely work."
+    resolution_note_ru: "Статья называет только автора; вероятно, книга 1985 года."
+    asrp_ref: null
+    cited_in: ["documents/lucid-basics/content.en.md:5"]
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"
+  - id: asrp-field-study
+    kind: asrp-study
+    title: "Demo corner field study"
+    year: null
+    ids: {}
+    peer_review: unknown
+    publisher_affiliation: asrp-affiliated
+    access: unknown
+    license: unknown
+    file: null
+    sha256: null
+    attribution: named
+    resolution: resolved
+    resolution_note_en: "The article says 'our own study of the hyperbolic field'; only one corner matches."
+    resolution_note_ru: "Статья говорит «наше исследование гиперболического поля»; подходит один уголок."
+    asrp_ref: demo-corner
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0001"

@@ -1,0 +1,42 @@
+standard: asrp-knowledge/1.2
+corner: demo-pages
+sources:
+  - id: guest-interview
+    kind: interview
+    title: "Interview with the guest (this page)"
+    year: null
+    ids: {}
+    peer_review: unknown
+    publisher_affiliation: unknown
+    access: unknown
+    license: unknown
+    file: null
+    sha256: null
+    attribution: speaker
+    resolution: resolved
+    resolution_note_en: "The guest speaks on this page."
+    resolution_note_ru: "Гость говорит на этой странице."
+    asrp_ref: null
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-pages-0001"
+  - id: market-register
+    kind: dataset
+    title: "Market register R1"
+    year: 2026
+    ids: {url: "https://example.org/register"}
+    peer_review: unknown
+    publisher_affiliation: independent
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    attribution: explicit
+    resolution: resolved
+    resolution_note_en: "Row R1 cited on the page."
+    resolution_note_ru: "Строка R1 названа на странице."
+    asrp_ref: null
+    identification: {by: script, via: [http-get], note: "page title: Register", checked: 2026-12-09}
+    as_of: 2026-12-09
+    checked: 2026-12-09
+    origin: "agent:2026-12-09:run-pages-0001"

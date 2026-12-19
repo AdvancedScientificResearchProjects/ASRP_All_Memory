@@ -1,0 +1,11 @@
+standard: asrp-knowledge/1.2
+corner: demo-school
+claims:
+  - id: c-one-document-only
+    claim_en: "Reality checks and the field result in one article."
+    claim_ru: "Проверки реальности и результат поля в одной статье."
+    members:
+      - {finding: "demo-school:f-lb-self-retold", relation: same}
+      - {finding: "demo-school:f-lb-field-own", relation: supports}
+    as_of: 2026-12-09
+    origin: "agent:2026-12-09:run-school-0003"

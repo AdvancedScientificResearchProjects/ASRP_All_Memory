@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "asrp-knowledge/1.1/run",
+ "$id": "asrp-knowledge/1.2/run",
  "title": "ASRP knowledge — runs/<run-id>.yaml",
  "type": "object",
  "required": [
@@ -18,7 +18,8 @@
   "standard": {
    "enum": [
     "asrp-knowledge/1.0",
-    "asrp-knowledge/1.1"
+    "asrp-knowledge/1.1",
+    "asrp-knowledge/1.2"
    ]
   },
   "run_id": {
@@ -106,6 +107,59 @@
     "string",
     "null"
    ]
+  },
+  "documents": {
+   "type": "array",
+   "description": "1.2 amendment: per-document results of a semantic run in a content hub",
+   "items": {
+    "type": "object",
+    "required": [
+     "path"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "findings_checked": {
+      "type": "integer"
+     },
+     "passed": {
+      "type": "integer"
+     },
+     "failed": {
+      "type": "integer"
+     },
+     "failed_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "promoted_core": {
+      "type": "integer"
+     },
+     "sources_added": {
+      "type": "integer"
+     },
+     "links_removed": {
+      "type": "integer"
+     },
+     "normalised_fields": {},
+     "notes_en": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "notes_ru": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
   }
  }
 }
