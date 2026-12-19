@@ -1,0 +1,2 @@
+# ADR-0009 D7: set enforce: true in the migration PR (public tree holds only public).
+enforce: false

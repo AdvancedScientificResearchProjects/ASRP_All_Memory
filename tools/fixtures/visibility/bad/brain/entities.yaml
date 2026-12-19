@@ -1,0 +1,2 @@
+- {id: demo-study, name: Demo study, kind: study, visibility: public}
+- {id: secret-person, name: Ivan Testovich, kind: person, visibility: closed}

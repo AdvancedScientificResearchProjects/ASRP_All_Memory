@@ -1,0 +1,18 @@
+diff --git a/.github/workflows/lint.yml b/.github/workflows/lint.yml
+index aa24448..6a9c3c2 100644
+--- a/.github/workflows/lint.yml
++++ b/.github/workflows/lint.yml
+@@ -20,6 +20,13 @@ jobs:
+       - run: pip install pyyaml
+       - name: Schema, page refs, PII
+         run: python3 tools/check.py --schema
++      - name: Visibility (ADR-0009) — selftest and public tree
++        env:
++          MEMORY_DENY_KEY: ${{ secrets.MEMORY_DENY_KEY }}
++          VIS_REQUIRE_KEY: ${{ github.ref == 'refs/heads/main' && github.repository == 'AdvancedScientificResearchProjects/ASRP_All_Memory' && '1' || '0' }}
++        run: |
++          python3 tools/check_visibility.py --selftest
++          python3 tools/check_visibility.py
+       - name: Speech rules on story pages
+         run: python3 tools/check.py pages/company.md pages/directions/*.md pages/ideas/*.md pages/projects/*.md pages/flows/*.md pages/people/*.md
+       - name: Views are regenerated

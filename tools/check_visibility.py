@@ -1,0 +1,218 @@
+#!/usr/bin/env python3
+"""check_visibility — nothing internal or closed reaches the public tree (ADR-0009 D5).
+
+    python3 tools/check_visibility.py              # V1–V5 on the public tree; exit 1 on errors when enforced
+    python3 tools/check_visibility.py --selftest   # fixtures in tools/fixtures/visibility must behave
+    python3 tools/check_visibility.py --build-deny # private/rules/deny-terms.yaml -> rules/deny.hmac (needs MEMORY_DENY_KEY)
+
+Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, ADR-0009 D7). Before that the
+check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning, except when
+VIS_REQUIRE_KEY=1 (set on main in CI), where a missing key is an error.
+"""
+import hashlib, hmac, json, os, re, sys, unicodedata
+from pathlib import Path
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+CLASSES = ("public", "internal", "closed")
+
+# V4: leak patterns (text). Each: (name, regex). Allow-lists below.
+LEAKS = [
+    ("bin-iin", re.compile(r"(?i)(\bBIN\b|\bIIN\b|БИН|ИИН|\bINN\b|ИНН)\W{0,6}\d{10,12}\b")),
+    ("iban", re.compile(r"\b[A-Z]{2}\d{2}[A-Z0-9]{4}\d{7}[A-Z0-9]{0,16}\b")),
+    ("card", re.compile(r"\b(?:\d{4}[ -]){3}\d{4}\b")),
+    ("phone", re.compile(r"(?<![\w/.])(\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d{3}[\s-]?\d{2}[\s-]?\d{2})")),
+    ("email", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", re.I)),
+    ("contract-no", re.compile(r"\bASRP-CTR-[\w-]+|\bICA-\d+\b|(?i:договор\w*\s+№\s*\S+)")),
+    ("amount", re.compile(r"(?i)(?:[$€₸£¥]\s?\d[\d,.\s]*(?:k|m|млн|тыс)?\b|\b\d[\d,.\s]*\s?(?:k|m|млн|тыс\.?)?\s?(?:usd|eur|kzt|rub|руб\w*|тенге|₸|€|долл\w*)\b)")),
+]
+EMAIL_OK = re.compile(r"^(info@asrp\.tech|noreply@[\w.]+|[\w.+-]+@users\.noreply\.github\.com)$", re.I)
+PHONE_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
+VIS_OK = re.compile(r"<!--\s*vis:ok\s+([\w.\-:]+)\s*-->")
+
+TEXT_FIELDS = ("claim", "say_en", "say_ru", "note")
+
+
+def ld(p):
+    return yaml.safe_load(p.read_text()) if p.exists() else None
+
+
+def front(t):
+    m = re.match(r"---\n(.*?)\n---\n", t, re.S)
+    return (yaml.safe_load(m.group(1)) or {}) if m else {}
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKC", s).lower().replace("ё", "е")
+    return re.findall(r"[\w]+", s)
+
+
+def ngrams(words, nmax=4):
+    for n in range(1, nmax + 1):
+        for i in range(len(words) - n + 1):
+            yield " ".join(words[i:i + n])
+
+
+def leaks_in(text, allowed_amount=False):
+    out = []
+    for name, rx in LEAKS:
+        for m in rx.finditer(text):
+            s = m.group(0).strip()
+            if name == "email" and EMAIL_OK.match(s):
+                continue
+            if name == "phone" and PHONE_OK.search(s):
+                continue
+            if name == "amount" and allowed_amount:
+                continue
+            out.append((name, s))
+    return out
+
+
+class Tree:
+    """The public tree at `root` (the repo root without private/)."""
+
+    def __init__(self, root):
+        self.root = Path(root)
+        self.ents = {e["id"]: e for e in (ld(self.root / "brain/entities.yaml") or []) if e.get("id")}
+        self.facts = {}      # fact id -> (fact, file visibility, path)
+        self.files = {}      # facts file -> file visibility
+        for f in sorted((self.root / "brain/facts").glob("*.yaml")):
+            d = ld(f) or {}
+            fv = d.get("visibility")
+            self.files[f] = fv
+            for x in d.get("facts") or []:
+                self.facts[x.get("id")] = (x, fv, f)
+
+    def pages(self):
+        for d in ("pages", "views"):
+            q = self.root / d
+            if q.exists():
+                yield from sorted(q.rglob("*.md"))
+
+
+def check(root, deny=None, key=None):
+    t = Tree(root)
+    err, warn = [], []
+    rel = lambda p: str(Path(p).relative_to(t.root))
+    # V1 neurons, fact files, facts, pages
+    for i, e in t.ents.items():
+        v = e.get("visibility")
+        if v != "public":
+            err.append(f"V1 entities:{i}: visibility {v!r} (public tree holds only public)")
+    for f, fv in t.files.items():
+        if fv not in (None, "public"):
+            err.append(f"V1 {rel(f)}: file visibility {fv!r}")
+    for fid, (x, fv, f) in t.facts.items():
+        v = x.get("visibility", fv)
+        if v != "public":
+            err.append(f"V1 {rel(f)}:{fid}: visibility {v!r}")
+    for p in t.pages():
+        if p.parts[-2:-1] == ("views",) or "views" in p.relative_to(t.root).parts[:1]:
+            continue  # generated; V4/V5 still scan them
+        v = front(p.read_text()).get("visibility")
+        if v != "public":
+            err.append(f"V1 {rel(p)}: frontmatter visibility {v!r}")
+    # V2 page refs
+    for p in t.pages():
+        for r in set(re.findall(r"\[f:([^\]\s]+)\]", p.read_text())):
+            if r != "private" and r not in t.facts:
+                err.append(f"V2 {rel(p)}: [f:{r}] is not a public fact (use [f:private])")
+    # V3 links and usage
+    known = set(t.ents) | set(t.facts)
+    for name in ("strong", "weak"):
+        for l in ld(t.root / "brain/links" / f"{name}.yaml") or []:
+            for k in ("from", "to"):
+                if l.get(k) not in known:
+                    err.append(f"V3 brain/links/{name}: {k} {l.get(k)!r} is not public")
+    u = t.root / "brain/usage/log.jsonl"
+    if u.exists():
+        for n, line in enumerate(u.read_text().splitlines(), 1):
+            if line.strip():
+                for node in json.loads(line).get("nodes") or []:
+                    if node not in known:
+                        err.append(f"V3 brain/usage/log.jsonl:{n}: node {node!r} is not public")
+    # V4 text leaks
+    texts = []
+    for fid, (x, fv, f) in t.facts.items():
+        texts.append((f"{rel(f)}:{fid}", " ".join(str(x.get(k, "")) for k in TEXT_FIELDS), bool(x.get("amount_public"))))
+    for i, e in t.ents.items():
+        texts.append((f"entities:{i}", " ".join(str(e.get(k, "")) for k in ("name", "name_ru")) + " " + " ".join(map(str, e.get("aliases") or [])), False))
+    extra = [t.root / n for n in ("README.md", "README.ru.md", "START.md", "llms.txt", "log.md")]
+    extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
+    for p in list(t.pages()) + [p for p in extra if p.is_file()]:
+        for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
+            ok = VIS_OK.search(line)
+            texts.append((f"{rel(p)}:{n}", line, bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
+    for where, s, amount_ok in texts:
+        for kind, hit in leaks_in(s, amount_ok):
+            err.append(f"V4 {where}: {kind} {hit[:40]!r}")
+    # V5 deny-list (HMAC of closed names/terms)
+    if deny is not None and key:
+        for where, s, _ in texts:
+            for g in ngrams(norm(s)):
+                if hmac.new(key, g.encode(), hashlib.sha256).hexdigest() in deny:
+                    err.append(f"V5 {where}: closed term ({len(g.split())}-gram)")
+                    break
+    elif deny is not None:
+        (err if os.environ.get("VIS_REQUIRE_KEY") == "1" else warn).append("V5 skipped: MEMORY_DENY_KEY not set")
+    return err, warn
+
+
+def load_deny():
+    p = ROOT / "rules/deny.hmac"
+    if not p.exists():
+        return set()
+    return {l.strip() for l in p.read_text().splitlines() if l.strip() and not l.startswith("#")}
+
+
+def build_deny(key):
+    src = ROOT / "private/rules/deny-terms.yaml"
+    if not src.exists():
+        print("private/rules/deny-terms.yaml missing (check out private/)"); return 1
+    terms = ld(src) or []
+    out = sorted({hmac.new(key, " ".join(norm(str(x))).encode(), hashlib.sha256).hexdigest() for x in terms if norm(str(x))})
+    (ROOT / "rules/deny.hmac").write_text("# ADR-0009 V5: HMAC-SHA256 of closed terms; key = MEMORY_DENY_KEY. Rebuild: tools/check_visibility.py --build-deny\n" + "\n".join(out) + "\n")
+    print(f"deny.hmac: {len(out)} terms"); return 0
+
+
+def selftest():
+    fx = ROOT / "tools/fixtures/visibility"
+    key = b"selftest-key"
+    deny = {hmac.new(key, b"ivan testovich", hashlib.sha256).hexdigest()}
+    e_good, _ = check(fx / "good", deny, key)
+    e_bad, _ = check(fx / "bad", deny, key)
+    need = {"V1", "V2", "V3", "V4", "V5"}
+    got = {e.split()[0] for e in e_bad}
+    kinds = {e.split()[2] for e in e_bad if e.startswith("V4")}
+    ok = not e_good and need <= got and {"bin-iin", "email", "amount", "iban", "contract-no"} <= kinds
+    print(f"selftest: good {len(e_good)} errors (want 0); bad {len(e_bad)} errors, rules {sorted(got)}, leak kinds {sorted(kinds)}")
+    for e in e_good:
+        print("  unexpected", e)
+    print("selftest", "ok" if ok else "FAILED")
+    return 0 if ok else 1
+
+
+def main(a):
+    if a == ["--selftest"]:
+        return selftest()
+    key = os.environ.get("MEMORY_DENY_KEY", "").encode() or None
+    if a == ["--build-deny"]:
+        if not key:
+            print("MEMORY_DENY_KEY not set"); return 1
+        return build_deny(key)
+    cfg = ld(ROOT / "rules/visibility.yaml") or {}
+    err, warn = check(ROOT, load_deny(), key)
+    enforce = bool(cfg.get("enforce"))
+    by = {}
+    for e in err:
+        by[e.split()[0]] = by.get(e.split()[0], 0) + 1
+    print(f"visibility ({'enforced' if enforce else 'report only, ADR-0009 D7 pending'}): {len(err)} errors {dict(sorted(by.items()))}, {len(warn)} warnings")
+    for e in err[: (60 if enforce else 10)]:
+        print("  ERROR", e)
+    for w in warn:
+        print("  warn ", w)
+    return 1 if (err and enforce) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
