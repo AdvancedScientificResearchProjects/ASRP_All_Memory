@@ -96,7 +96,10 @@ def check(root, deny=None, key=None):
     t = Tree(root)
     err, warn = [], []
     rel = lambda p: str(Path(p).relative_to(t.root))
-    # V1 neurons, fact files, facts, pages
+    # V0 private/ must be the submodule pointer, never committed files (CI checks out no submodules)
+    pv = t.root / "private"
+    if pv.is_dir() and not (pv / ".git").exists() and any(pv.rglob("*")):
+        err.append("V0 private/: holds files but is not the submodule checkout (private content committed to the public tree?)")
     for i, e in t.ents.items():
         v = e.get("visibility")
         if v != "public":
