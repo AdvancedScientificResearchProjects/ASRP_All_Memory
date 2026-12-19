@@ -31,6 +31,7 @@ updated: 2026-11-20
 - **Proven:** it is a protocol package; readiness checklist open; ethics not approved [f:hyperbolic-daat-crystal.c16-no-data], [f:hyperbolic-daat-crystal.c16-ethics]; no Stage A run records exist [f:hyperbolic-daat-crystal.stage-a-no-run-records], and the Stage A design needs at least 12 time blocks for its primary contrast [f:hyperbolic-daat-crystal.stage-a-block-design].
 - **Stated:** the central hypothesis [f:hyperbolic-daat-crystal.central-hypothesis]; the OSF registration of v1.3, which the live check does not show [f:hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20].
 - **Design only:** emitter crystals vs sham, AB/BA crossover, primary endpoint ln RMSSD [f:hyperbolic-daat-crystal.c16-design].
+- **Design only (statistics):** five tests run at an unadjusted 0.05, three of them labelled exploratory or hypothesis-generating [f:hyperbolic-daat-crystal.five-tests-unadjusted]; the ordinary field at the seed is calculated, not measured [f:hyperbolic-daat-crystal.seed-field-396ut-computed].
 - **Open:** missing guide pages in the repo [f:hyperbolic-daat-crystal.oq-dat-1]; the CH21 file is not archived [f:hyperbolic-emitter-generator.programs-practically-identical]; this blocks only the exploratory sign test E4 of Stage A, not its primary contrast [f:hyperbolic-daat-crystal.stage-a-e4-blocked-ch21].
 - The study's own literature review finds that blinded tests of crystals show no specific effect; effects are explained by expectation.
 

@@ -247,6 +247,160 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: Stated by the GitHub API as read by the writing agent on 2026-11-20; no file line exists to cite.
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
+- id: gms.k-thesis
+  claim: 'GMS is a design on paper, not a built system: the substrate and marketplace layer of the ASRP ecosystem for tokenized
+    consciousness states (Mental Objects), resting on one shared GMS/GFS whitepaper and ASRP product pages, with no code,
+    API, dataset, measurement or confirmed GMS patent number in the repository.'
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'GMS is a design on paper, not a built system: the substrate and marketplace layer of the ASRP ecosystem for tokenized
+    consciousness states (Mental Objects), resting on one shared GMS/GFS whitepaper and ASRP product pages, with no code,
+    API, dataset, measurement or confirmed GMS patent number in the repository.'
+  say_ru: 'GMS — проект на бумаге, а не построенная система: слой подложки и маркетплейса экосистемы ASRP для токенизированных
+    состояний сознания (Mental Objects), опирающийся на один общий whitepaper GMS/GFS и страницы продуктов ASRP; в репозитории
+    нет кода, API, набора данных, измерений и подтверждённого номера патента GMS.'
+  note: Thesis of knowledge corner gms (asrp-knowledge/1.0), global id gms:t-main.
+  supersedes: null
+  origin: corner:gms:t-main
+- id: gms.k-evidence
+  claim: 'Knowledge corner gms: 99 findings (E0 13, E1 86, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
+    E0–E1; core 54 (10 on the source''s own text); 8 failed the strict check.'
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/findings.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Knowledge corner gms: 99 findings (E0 13, E1 86, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
+    E0–E1; core 54 (10 on the source''s own text); 8 failed the strict check.'
+  say_ru: 'Уголок знаний gms: 99 выводов (E0 13, E1 86, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только на
+    E0–E1; ядро 54 (на тексте источника 10); строгую проверку не прошли 8.'
+  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  supersedes: null
+  origin: corner:gms
+- id: gms.k-1-not-built
+  claim: 'GMS exists only as a design: the repository and the sources it reviews hold no GMS code, API, dataset, measurement
+    or deployed marketplace.'
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:43
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (6 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 6, подрывают 0 выводов).
+  note: 'Global id gms:p-1-not-built; supports: gms:f-p3-front-guide-en-no-code-or-api, gms:f-p3-front-guide-en-no-dataset-or-measurement,
+    gms:f-p1-whitepaper-gms-code-api-not-published, gms:f-p2-ecosystem-gms-status-code-unpublished, gms:f-p3-front-guide-en-marketplace-not-deployed,
+    gms:f-p2-ecosystem-exchange-no-api-pricing'
+  supersedes: null
+  origin: corner:gms:p-1-not-built
+- id: gms.k-2-substrate-layer
+  claim: In the ASRP ecosystem GMS is the substrate and marketplace layer for tokenized consciousness states (Mental Objects);
+    GFS forecasting and ASRP.exchange sit on or beside it.
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:81
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (8 supporting, 2 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 8, подрывают 2 выводов).
+  note: 'Global id gms:p-2-substrate-layer; supports: gms:f-p2-ecosystem-gms-substrate-gfs-forecast, gms:f-p1-whitepaper-gms-substrate-gfs-analytics,
+    gms:f-p2-ecosystem-gms-meta-cluster, gms:f-p2-ecosystem-exchange-product-face, gms:f-p2-ecosystem-gms-page-quote, gms:f-p1-whitepaper-product-page-gms-active-children,
+    gms:f-p2-ecosystem-ecosystem-map-umbrella, gms:f-p2-ecosystem-asrp-art-data-in'
+  supersedes: null
+  origin: corner:gms:p-2-substrate-layer
+- id: gms.k-3-whitepaper-mechanism
+  claim: The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale
+    or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal
+    and market terms undefined.
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:129
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (9 supporting, 8 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 8 выводов).
+  note: 'Global id gms:p-3-whitepaper-mechanism; supports: gms:f-p1-whitepaper-fig4-user-decides-sell-or-store, gms:f-p1-whitepaper-fig4-gms-mints-identifier,
+    gms:f-p1-whitepaper-fig4-sale-vs-licence-token, gms:f-p1-whitepaper-fig4-order-token-rights-ownership, gms:f-p1-whitepaper-fig4-system-assigns-to-creator,
+    gms:f-p1-whitepaper-fig5-buyer-flow-sequence, gms:f-p1-whitepaper-fig5-exchange-initiates-transfer, gms:f-p1-whitepaper-fig5-exchange-own-database,
+    gms:f-p1-whitepaper-fig5-buyer-receives-account-entry'
+  supersedes: null
+  origin: corner:gms:p-3-whitepaper-mechanism
+- id: gms.k-4-single-shared-source
+  claim: GMS rests on one shared GMS/GFS whitepaper written by ASRP founders and affiliates; no GMS-only or independent publication
+    supports it.
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:191
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (7 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 7, подрывают 0 выводов).
+  note: 'Global id gms:p-4-single-shared-source; supports: gms:f-p3-front-guide-en-gms-and-gfs-share-one-whitepaper, gms:f-p2-ecosystem-gms-gfs-one-whitepaper,
+    gms:f-p3-front-guide-en-no-gms-only-publication, gms:f-p1-whitepaper-whitepaper-covers-both-gms-and-gfs, gms:f-p3-front-guide-en-whitepaper-publication-card,
+    gms:f-p1-whitepaper-card-authors-asrp-founders, gms:f-p2-ecosystem-whitepaper-seven-authors'
+  supersedes: null
+  origin: corner:gms:p-4-single-shared-source
+- id: gms.k-5-claimed-vs-proven
+  claim: Patent status, the Kapusta token role, data inflows and market figures are claimed only; the study does not treat
+    them as shown.
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:230
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: Critical premise; strongest support E1 (7 supporting, 0 undermining findings).
+  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 7, подрывают 0 выводов).
+  note: 'Global id gms:p-5-claimed-vs-proven; supports: gms:f-p2-ecosystem-gms-no-patent-number, gms:f-p2-ecosystem-gfs-patent-not-gms,
+    gms:f-p3-front-guide-en-application-not-granted-patent, gms:f-p2-ecosystem-kapusta-on-qrl-unsupported, gms:f-p3-front-guide-en-kapusta-rating-substrate-claim-unproven,
+    gms:f-p2-ecosystem-asrp-art-patent-number-mismatch, gms:f-p3-front-guide-en-market-figures-conceptual'
+  supersedes: null
+  origin: corner:gms:p-5-claimed-vs-proven
+- id: gms.k-sources
+  claim: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: full-text 8, metadata 2; source level:
+    E0 2, E1 8; citation fidelity: matches 7, not-checked 2, overstated 1); follow-up: not-tested 1, unknown 9.'
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/sources.yaml:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: 'Core of gms rests on 10 sources, 10 of them ASRP''s own; appraised 10 (read: full-text 8, metadata 2; source level:
+    E0 2, E1 8; citation fidelity: matches 7, not-checked 2, overstated 1); follow-up: not-tested 1, unknown 9.'
+  say_ru: 'Ядро gms опирается на 10 источников, из них собственных ASRP 10; оценено 10 (прочитано: full-text 8, metadata 2;
+    уровень источников: E0 2, E1 8; верность цитирования: matches 7, not-checked 2, overstated 1); судьба источников: not-tested
+    1, unknown 9.'
+  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  supersedes: null
+  origin: corner:gms
+- id: gms.k-context
+  claim: No independent work evaluates GMS or the Banchenko-Market; OpenAlex, Crossref and Europe PMC return only the whitepaper
+    and earlier papers of the same group. One indirect work was kept (a neurorights paper whose abstract calls the link between
+    mind reading and neurotechnology partial and ambiguous); it does not test the thesis. Three other candidates (a consciousness-theory
+    database, a brain-data governance paper, a built health-data marketplace) were removed in the second-pass check because
+    their abstracts do not bear on the thesis. No work found refutes it. The OpenAlex quota ended during the search, so the
+    search is shallow and no review of tokenized mental states was found.
+  status: stated
+  source: sources/research-hub/studies/gms/knowledge/argument.yaml:4
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  external: 'no'
+  say_en: No independent work evaluates GMS or the Banchenko-Market; OpenAlex, Crossref and Europe PMC return only the whitepaper
+    and earlier papers of the same group. One indirect work was kept (a neurorights paper whose abstract calls the link between
+    mind reading and neurotechnology partial and ambiguous); it does not test the thesis. Three other candidates (a consciousness-theory
+    database, a brain-data governance paper, a built health-data marketplace) were removed in the second-pass check because
+    their abstracts do not bear on the thesis. No work found refutes it. The OpenAlex quota ended during the search, so the
+    search is shallow and no review of tokenized mental states was found.
+  say_ru: 'Независимых работ, оценивающих GMS или Banchenko-Market, нет; OpenAlex, Crossref и Europe PMC возвращают только
+    whitepaper и более ранние работы той же группы. Оставлена одна косвенная работа (статья о нейроправах, где в аннотации
+    связь между чтением мыслей и нейротехнологиями названа частичной и неоднозначной); тезис она не проверяет. Три других
+    кандидата (база теорий сознания, статья об управлении данными мозга, построенный маркетплейс медицинских данных) убраны
+    при повторной проверке: их аннотации к тезису не относятся. Опровергающих работ не найдено. Лимит OpenAlex закончился
+    во время поиска, поэтому поиск неглубокий и обзора токенизации ментальных состояний не найдено.'
+  note: 'Independent literature for the thesis: 1 for, 0 against (ADR-0007 D8; a sample, not a full review).'
+  supersedes: null
+  origin: corner:gms:t-main
 - id: gms.code-no-code-2026-12-09
   claim: 'Code check 2026-12-09: asrp.gms-core still holds no source file in any language, its manifest registers no submodule, and only eight
     module specifications exist; no GMS-like module (mental object, QRL, rights registry) is in gfs-model, gfs-api, gfs-website or gfs-mcp.'

@@ -192,6 +192,7 @@ Student and participant dream data exist but never enter memory (memory policy).
 - Is the bot deployed, under which name, with how many users, and where is its database hosted? [f:arcanum12th-bot.last-commit-2026-11-07]
 - Recordings: 23 parts (repo) or 21 sessions (campaign workup), 2022 or 2023? [f:lucid-dreams.study-recordings-23-parts]
 - Induction paper year: 2023 (PDF) or 2022 (Crossref)? [f:pub-lucid-dreaming-induction.date-2023-vs-2022]
+  The records differ in volume too: the PDF prints volume 8 (2023), the DOI registry volume 6, issue 2 (2022) [f:pub-lucid-dreaming-induction.volume-and-year-records-differ].
 - Will the two papers get an erratum for the misreported references? [f:banchenko-dream-research.literature-base-2026-11-20]
 - Will the review fixes and an English version be applied to the seven lessons before any campaign links them? [f:lucid-dreams.lessons-written-2026-06-26]
 - Does an ethics committee approve a repeat with backers? No approval exists for any ASRP human study [f:campaign-dream-shared-week.stage-2026-11-20].

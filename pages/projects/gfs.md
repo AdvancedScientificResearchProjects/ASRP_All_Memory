@@ -3,7 +3,7 @@ id: gfs
 kind: project
 title: "Global Forecasting System (GFS)"
 status: draft
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Global Forecasting System (GFS)
@@ -88,6 +88,7 @@ Roles, not names, except published authors. "Where" is the home of the record.
   code accepts free text, not biosensor data [f:gfs.c10-biosensors].
 - Stated: hackathon win, live API, patent held by the LLP [f:global-forecasting-system.s-gfs-4]; applicants are three individuals [f:gfs-patent.applicants-three-cofounders].
 - Proven (limits): the verification windows are a generalisation from twelve cases in the 2024 paper [f:gfs.windows-origin-twelve-cases]; that paper states the survivorship objection to its own idea [f:gfs.paper-2024-self-critique]; per-statement verdicts are not a track record, and calibration was never established [f:gfs.verdict-not-a-track-record].
+- Proven (process): the study's four adversarial passes each narrowed a headline finding [f:global-forecasting-system.adversarial-passes-narrowed].
 - Open: stage of the application [f:gfs-patent.stage]; request lifecycle and billing never built [f:global-forecasting-system.s-gfs-7]; which labelling of the published forecasts is current [f:gfs.prediction-log-labels-disagree].
 - Proven (track record): nothing sealed, nothing scored [f:gfs.no-scored-track-record].
 

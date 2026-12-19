@@ -281,6 +281,22 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
+- id: asrp-tech.accreditation-submit-blocked-no-mail
+  claim: The asrp.tech website README says submitting an accreditation is blocked by the API, because the API requires a confirmed
+    e-mail and cannot send mail yet; corporate pages, login, registration, profile, wallet history and the wizard up to the
+    draft work.
+  status: stated
+  source: ext/asrp.tech-website/README.md:69
+  also:
+  - ext/asrp.tech-website/README.md:68
+  as_of: '2026-12-06'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: On asrp.tech, accreditation requests cannot be submitted yet because the platform does not send confirmation e-mail.
+  say_ru: 'На asrp.tech пока нельзя отправить заявку на аккредитацию: платформа не отправляет письма подтверждения.'
+  note: Read at asrp.tech-website abfb959 (2026-12-06). Deep study 2026-12-12, owner group, verified.
+  supersedes: null
+  origin: agent:2026-12-12
 - id: asrp-tech.code-account-and-commerce-hub
   claim: 'Product code shows asrp.tech is more than a portfolio site: the School, journal and media back ends sign users in through Tech OIDC
     (RS256 tokens, via the asrp-tech-client package); the journal and media check author accreditation in Tech; the journal checks paid-access

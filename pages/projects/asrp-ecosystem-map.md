@@ -3,7 +3,7 @@ id: asrp-ecosystem-map
 kind: project
 title: "ASRP Ecosystem map - the external self-portrait"
 status: draft
-updated: 2026-11-20
+updated: 2026-12-13
 ---
 
 # ASRP Ecosystem map (what the company says about itself vs the facts)
@@ -27,6 +27,23 @@ Written as the outward story for investors and partners (dated as of 2026-Q2 by 
 ## Built on
 - [[asrp-llc-florida]] facts that the map states correctly (registry number, filing date, reinstatement) [f:asrp-llc-florida.sunbiz-id].
 - [[patent-portfolio]], [[us-copyrights]], [[legal-entities]], [[grants-and-programs]] as the corrective registers.
+
+## Knowledge corner (standard 1.2, `ecosystem-map`)
+Since 2026-12-09 [f:asrp-ecosystem-map.k-corpus] the repository also carries a machine-readable knowledge layer
+(content hub, ADR-0008): what each page says, what it rests on, and checks of the map's own statements against
+outside sources. Memory holds only the top layer, all `stated` and `external: no`:
+- Document records, findings, record status, basis, sources and runs: [f:asrp-ecosystem-map.k-corpus];
+  evidence levels: [f:asrp-ecosystem-map.k-evidence].
+- Newer count of run records (2026-12-12): [f:asrp-ecosystem-map.k-corpus-2026-12-12]. The roadmap's 'published' tick
+  for the plasma study has no listed article or preprint behind it [f:asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status].
+- Checks of the map's statements, by result (consistent, contradicted, unconfirmed, not comparable, not checked):
+  [f:asrp-ecosystem-map.k-checks]. Money and legal-entity statements are left out by the corner's own rule. After 9
+  partly source checks were recorded (2026-12-13): counts [f:asrp-ecosystem-map.k-corpus-2026-12-13], evidence levels
+  [f:asrp-ecosystem-map.k-evidence-2026-12-13], checks by result [f:asrp-ecosystem-map.k-checks-2026-12-13].
+- Record-level links from the pages to research corners, by relation and target: [f:asrp-ecosystem-map.k-bridges].
+  The document records are still awaiting their verifier pass, so memory takes no strong links from them yet.
+- The corner has no hub claim registry and no hub map; it lives on an unmerged branch and the
+  `sources/ecosystem-map` pin does not contain it yet.
 
 ## Leads to
 - Any public text derived from the map inherits its errors; run such text through the speech rules before use.

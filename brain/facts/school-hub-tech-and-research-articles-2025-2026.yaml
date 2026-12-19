@@ -145,3 +145,35 @@ facts:
   say_ru: У школы есть уроки для начинающих по цифровой электронике на русском языке.
   supersedes: null
   origin: agent:2026-11-20
+- id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
+  claim: The Docling article calls Docling an open-source project 'designed for linguists, researchers, and digital humanists'
+    and describes a paper in Docling as a knowledge graph; the Docling README describes a general document-conversion toolkit
+    started by IBM Research Zurich and does not mention linguists, and its documents link items to parents and children (a
+    tree), with no statement that any node can link to any other.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:11
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:55
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: Docling is a general document-conversion toolkit with a tree-shaped document model, not a tool made for linguists.
+  say_ru: Docling — общий инструмент конвертации документов с древовидной моделью документа, а не инструмент для лингвистов.
+  note: School lines re-read at 52d1e4f; README and docling-core read in the deep study (verify/src-07.yaml, pass for both
+    items).
+  supersedes: null
+  origin: agent:2026-12-12
+- id: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row
+  claim: The LM Studio guide's table gives '~8-12' tokens per second for a 27B 4-bit model on an RTX 4090 and names the model
+    'Gemini 2-27B (NVIDIA blog)'; the NVIDIA blog it cites shows 8.2 tokens/s at 90% GPU offload and 39 tokens/s at 100% for
+    Gemma 2 27B (2.1 tokens/s is the CPU-only value), with no '8-12' range.
+  status: stated
+  source: sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:372
+  as_of: '2026-12-12'
+  checked: '2026-12-12'
+  external: 'no'
+  say_en: The cited NVIDIA figures for Gemma 2 27B on an RTX 4090 are 8.2 tokens/s (90% offload) and 39 tokens/s (full offload).
+  say_ru: 'Приводимые NVIDIA цифры для Gemma 2 27B на RTX 4090: 8,2 токена/с (90% на GPU) и 39 токенов/с (полностью на GPU).'
+  note: School line re-read at 52d1e4f; blog table read in the deep study (verify/src-13.yaml, pass).
+  supersedes: null
+  origin: agent:2026-12-12

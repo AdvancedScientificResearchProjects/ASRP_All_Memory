@@ -3839,6 +3839,154 @@
   status: planned
   since: null
   origin: agent:2026-11-21
+- id: research-hub
+  name: ASRP research hub (studies + reports)
+  name_ru: Хаб исследований ASRP (исследования + отчёты)
+  kind: project
+  direction: null
+  status: active
+  since: null
+- id: arcanum12th-documents
+  name: Arcanum12th school documents (texts of the school; knowledge corner)
+  name_ru: Документы школы Arcanum12th (тексты школы; уголок знаний)
+  aliases:
+  - school documents
+  - arcanum12th-documents
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: null
+  home: pages/projects/arcanum12th-documents.md
+  origin: agent:2026-12-09
+- id: media-documents
+  name: ASRP.media documents (articles and interviews; knowledge corner)
+  name_ru: Документы ASRP.media (статьи и интервью; уголок знаний)
+  aliases:
+  - ASRP.media documents
+  - media-documents
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: null
+  home: pages/projects/media-documents.md
+  origin: agent:2026-12-09
+- id: asrp-press
+  name: 'Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)'
+  name_ru: 'Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)'
+  aliases:
+  - asrp.press
+  - press corner
+  - press mentions
+  - press
+  kind: work
+  direction: school-media-journal
+  status: active
+  since: null
+  home: pages/projects/asrp-press.md
+  origin: agent:2026-12-09
+- id: asrp-agents-hierarchy
+  name: ASRP Agents Hierarchy (registry of AI agent roles with role contracts and self-tested algorithms)
+  name_ru: Иерархия агентов ASRP (реестр ролей ИИ-агентов с контрактами ролей и самопроверяемыми алгоритмами)
+  aliases:
+  - ASRP_Agents_Hierarchy
+  - agents hierarchy
+  kind: project
+  direction: null
+  status: active
+  since: null
+  home: null
+  origin: agent:2026-12-12
+- id: ref-storm-2017-dream-esp-meta
+  name: 'Storm et al., "On the correspondence between dream content and target material under laboratory conditions: a meta-analysis
+    of dream-ESP studies, 1966-2016", Int. J. Dream Res. 10(2), 2017'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.11588/ijodr.2017.2.34888
+  since: 2017
+  origin: agent:2026-12-12
+- id: ref-kekecs-2023-transparent-psi
+  name: 'Kekecs et al., "Raising the value of research studies in psychological science by increasing the credibility of research
+    reports: the transparent Psi project", R. Soc. Open Sci. 10:191375, 2023'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1098/rsos.191375
+  since: 2023
+  origin: agent:2026-12-12
+- id: ref-ritchie-2012-failing-the-future
+  name: 'Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem''s Retroactive Facilitation
+    of Recall Effect", PLoS ONE 7(3): e33423, 2012'
+  kind: work
+  direction: null
+  status: active
+  ids:
+    doi: 10.1371/journal.pone.0033423
+  since: 2012
+  origin: agent:2026-12-12
+- id: patents-hub-documents
+  name: Patents hub documents (application records and texts; knowledge corner `patents-hub`)
+  name_ru: Документы патентного хаба (записи и тексты заявок; уголок знаний `patents-hub`)
+  aliases:
+  - patents hub documents
+  - patents-hub
+  kind: work
+  direction: business-ip
+  status: active
+  since: null
+  home: pages/projects/patents-hub-documents.md
+  origin: agent:2026-12-09
+- id: science-documents
+  name: ASRP.science documents (journal articles; knowledge corner `science-documents`)
+  name_ru: Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)
+  aliases:
+  - journal documents
+  - asrp.science-documents
+  - science-documents
+  kind: work
+  direction: science
+  status: active
+  since: null
+  home: pages/projects/science-documents.md
+  origin: agent:2026-12-09
+- id: courses-hub-documents
+  name: Courses hub documents (the hub's own documents; knowledge corner `courses-hub`)
+  name_ru: Документы хаба курсов (собственные документы хаба; уголок знаний `courses-hub`)
+  aliases:
+  - courses hub documents
+  - courses-hub
+  kind: work
+  direction: education
+  status: active
+  since: null
+  home: pages/projects/courses-hub-documents.md
+  origin: agent:2026-12-09
+- id: commerce-hub-documents
+  name: Commerce hub documents (Body Food System project documents; knowledge corner `commerce-hub`)
+  name_ru: Документы коммерческого хаба (документы проекта Body Food System; уголок знаний `commerce-hub`)
+  aliases:
+  - commerce hub documents
+  - commerce-hub
+  kind: work
+  direction: commerce
+  status: active
+  since: null
+  home: pages/projects/commerce-hub-documents.md
+  origin: agent:2026-12-09
+- id: partnerships-hub-documents
+  name: Partnerships hub documents (partner engineering records; knowledge corner `partnerships-hub`)
+  name_ru: Документы хаба партнёрств (инженерные записи по партнёрам; уголок знаний `partnerships-hub`)
+  aliases:
+  - partnerships hub documents
+  - partnerships-hub
+  kind: work
+  direction: null
+  status: active
+  since: null
+  home: pages/projects/partnerships-hub-documents.md
+  origin: agent:2026-12-09
 - id: product-code-reality
   name: ASRP product code reality (what the product repositories build, read 2026-12-09)
   name_ru: Реальность кода продуктов ASRP (что построено в репозиториях, прочитано 2026-12-09)
