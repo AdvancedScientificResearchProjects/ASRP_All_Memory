@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """recall — ask the ASRP brain what is relevant to a question (spreading activation).
 
     python3 tools/recall.py "как школа связана с журналом?" [-n 12] [--hops 2] [--json] [--no-weak]

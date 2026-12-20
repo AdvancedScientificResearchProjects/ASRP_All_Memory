@@ -29,12 +29,16 @@ updated: 2026-12-19
   `next_review_at` и `review_status: current | due | overdue | unverifiable`.
 - Срок по умолчанию: 180 дней для статусов и стадий (патенты, проекты), 365 дней для публикаций с DOI, без срока для
   исторических событий.
-- `review_status` вычисляет `tools/verify-freshness.py`, руками его не пишут.
-- В JSON-LD (`dateModified`, `lastReviewed`) и в `llms.txt` попадают эти же даты.
+- `review_status` вычисляет `tools/verify_freshness.py` (snake_case, как остальные инструменты), руками его не пишут.
+- В JSON-LD эти даты идут как `dateModified` у каждого `Claim` (= `checked`/`last_verified_at`; `lastReviewed` не
+  используется — это свойство только `WebPage`), `review_status` — в `additionalProperty` у `Dataset`; в `llms.txt` — те же даты.
+  (С 2026-12-20 генератор уже пишет `dateModified` = `checked` у каждого `Claim`.)
 
 **P2. Постоянные ID.**
-- У каждого публичного нейрона и факта появляется постоянный адрес: `https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/<entity>.yaml#<fact-id>`
-  и короткий `asrp:fact/<fact-id>` (`asrp:entity/<id>`).
+- Канонический постоянный адрес — форма, которую уже публикует JSON-LD (ADR-0011): `https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-<fact-id>`
+  и `#n-<id>` (позже можно перенести на w3id). Адрес `…/blob/main/brain/facts/<entity>.yaml` — только `url`
+  (якоря GitHub внутри YAML не работают). Короткая форма: `asrp:fact/<fact-id>` (`asrp:entity/<id>`).
+- `rules/id-aliases.yaml` заводится сразу (пустой), чтобы переименования не ломали адреса.
 - При переименовании пишется `supersedes`, а старый ID остаётся в `rules/id-aliases.yaml`. ID никогда не
   переиспользуется.
 - Внешние ID (DOI, ORCID, ROR `https://ror.org/03v7hjb52`, номер заявки) остаются в `ids` и идут в JSON-LD как
@@ -47,10 +51,13 @@ updated: 2026-12-19
 
 У публичных фактов со статусом `stated` поле обязательно. Для закрытых людей пишется роль, а не имя.
 
-**P4. Переименовать `proven`.** Варианты (рекомендую a):
+**P4. Переименовать `proven`.** Затрагивает ось 1 стандарта знаний: это «стандарт знаний 1.4 + схема 2.2»;
+меняются §5, §10.6, K20/K21/K25 и A10 (`rules/knowledge-standard.md`). Варианты (рекомендую a):
 - a) `documented` — «так написано в документе». Остальные статусы остаются (`stated`, `open`, `refuted`).
 - b) `source-confirmed`.
 - c) Оставить `proven` в данных, а наружу (страницы, views, JSON-LD) выводить «documented».
+  Временно, до решения владельца, слой показа (README, рисунки, просмотрщик, оглавления, `llms.txt`, подписи JSON-LD)
+  уже выводит «documented» / «задокументировано», а данные хранят `proven` (2026-12-20).
 
 Миграция для a: в схеме, в `findings.schema.json` и в `tools/*` значение `proven` принимается как синоним ещё 6
 месяцев; скрипт переименовывает значение во всех уголках, каждый своим PR. В правила речи добавляется правило «не

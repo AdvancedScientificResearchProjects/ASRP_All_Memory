@@ -17,7 +17,7 @@ facts:
   origin: v1:materials/claims-ledger.md:54
   note: no primary source found
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
-  claim: GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; Medium @kapustinomm).
+  claim: GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; the CTO Medium blog).
   status: stated
   source: v1:materials/chronology.md:59
   as_of: '2025-09-11'

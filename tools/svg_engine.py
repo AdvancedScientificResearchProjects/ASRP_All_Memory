@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """svg_engine — the ASRP figure engine, ported from ASRP_Research_Hub (no change to its logic).
 
 Ported verbatim (hub commit 733df40):
@@ -31,7 +33,7 @@ _W_REG['\u00a0'], _W_BOLD['\u00a0'] = _W_REG[' '], _W_BOLD[' ']
 DESKTOP_W, PHONE_W = 1000, 380
 # GitHub README column: ~846 px at a 1440 desktop (13 units = 11 px). Phone twin 380 wide: 12 units = 12.3 px on a
 # 390 px screen, the same density as the hub's other twins (14 units at 440; tests/test_mobile.py).
-FLOOR = {DESKTOP_W: 13, PHONE_W: 12}
+FLOOR = {DESKTOP_W: 14, PHONE_W: 12}  # 14 u = 11.6 px at an 830 px column (owner decision 2026-12-20)
 
 
 class LayoutError(SystemExit):
@@ -146,18 +148,19 @@ def header(cv: Canvas, lang: str, kicker: str, title: str, sub: str) -> float:
     pad = 28 if cv.w == DESKTOP_W else 20
     maxw = cv.w - 2 * pad
     k = f'{KICKER[lang]} · {kicker}'
-    if text_w(k, 13, True) + 1.2 * len(k) > maxw:
+    ks = 14 if cv.w == DESKTOP_W else 13
+    if text_w(k, ks, True) + 1.2 * len(k) > maxw:
         k = kicker
-    cv.text(pad, 40, k, 13, weight=700, fill=cv.C["accent"], spacing=1.2, maxw=maxw)
+    cv.text(pad, 40, k, ks, weight=700, fill=cv.C["accent"], spacing=1.2, maxw=maxw)
     tsize = 26 if cv.w == DESKTOP_W else 21
-    y = cv.para(pad, 40 + tsize + 10, title, tsize, maxw, tsize + 6, weight=700)
-    return cv.para(pad, y + 2, sub, 14 if cv.w == DESKTOP_W else 13, maxw, 20, fill=cv.C["muted"]) + 4
+    y = cv.para(pad, 40 + tsize + 10, title, tsize, maxw, round(tsize * 1.22), weight=700)
+    return cv.para(pad, y + 2, sub, 15 if cv.w == DESKTOP_W else 13, maxw, 21, fill=cv.C["muted"]) + 4
 
 
 def footer(cv: Canvas, lang: str, y: float, src: str) -> float:
     pad = 28 if cv.w == DESKTOP_W else 20
     cv.add(f'<line x1="{pad}" y1="{y:.1f}" x2="{cv.w - pad}" y2="{y:.1f}" stroke="{cv.C["border"]}"/>')
-    return cv.para(pad, y + 22, src, 13 if cv.w == DESKTOP_W else 12, cv.w - 2 * pad, 18, mono=True,
+    return cv.para(pad, y + 22, src, 14 if cv.w == DESKTOP_W else 12, cv.w - 2 * pad, 19, mono=True,
                    fill=cv.C["muted"]) + 4
 
 

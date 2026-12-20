@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Coverage registry for asrp.memory v2 (ADR-0005 D5/D6, phase 1).
 
     python3 tools/coverage.py [--main /path/to/main/checkout] [--ext ~/.cache/asrp-memory-v2/ext]

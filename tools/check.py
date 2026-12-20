@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """check — keep the brain and any text honest (ADR-0005 D1: no placeholders; discrepancies are caught, not hidden).
 
     python3 tools/check.py --schema            # validate brain/entities.yaml, brain/facts/, brain/links/, PII patterns; exit 1 on errors

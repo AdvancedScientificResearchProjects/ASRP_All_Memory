@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """weave — find weak synapses by script (ADR-0005 D2 «поиск связей: явные ссылки, общие люди/термины»).
 
     python3 tools/weave.py [--main ~/Projects/asrp/asrp.memory] [--ext ~/.cache/asrp-memory-v2/ext] [--write]

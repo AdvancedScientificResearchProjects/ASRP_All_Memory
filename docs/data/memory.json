@@ -132,54 +132,6 @@
    "status": "stated"
   },
   {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/12thArcanumBot (private; role: Telegram-бот / webapp; language TypeScript; last push 2023-10-23) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-bot.repo-12tharcanumbot",
-   "neuron": "arcanum12th-bot",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/12thArcanumBot",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-bot (private; role: Telegram-бот / webapp; language JavaScript; last push 2026-10-25) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-bot.repo-arcanum12th-telegram-bot",
-   "neuron": "arcanum12th-bot",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy (private; role: Telegram-бот / webapp; language TypeScript; last push 2026-11-08) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-bot.repo-arcanum12th-telegram-bot-grammy",
-   "neuron": "arcanum12th-bot",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-webapp (private; role: Telegram-бот / webapp; language TypeScript; last push 2026-11-16) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-bot.repo-arcanum12th-telegram-webapp",
-   "neuron": "arcanum12th-bot",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-webapp",
-   "status": "proven"
-  },
-  {
    "as_of": "2026-12-12",
    "checked": "2026-12-12",
    "claim": "The same school course fragment says scientists noted increased glucose uptake by brown adipose tissue; the abstract of the 2018 NeuroImage paper it draws on says brown adipose tissue activation 'was unremarkable'. Only the abstract was read.",
@@ -696,426 +648,6 @@
    "status": "proven"
   },
   {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ai-agents-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/ai-agents.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-ai-agents-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ai-agents-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-admin-web (private; role: платформа школы; language Vue; last push 2026-10-09) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-admin-web",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-admin-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-api (private; role: платформа школы; language JavaScript; last push 2026-10-30) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-api",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-api",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-api-nest (private; role: платформа школы; language TypeScript; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-api-nest",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-api-nest",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-gateway (private; role: платформа школы; language TypeScript; last push 2026-10-11) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-author-gateway",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-gateway",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-mcp (private; role: платформа школы; language TypeScript; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-author-mcp",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-mcp",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-author-web (private; role: платформа школы; language Vue; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-author-web",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-author-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-automation (private; role: платформа школы; language TypeScript; last push 2026-08-19) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-automation",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-automation",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-cli (private; role: платформа школы; language Python; last push 2026-11-11) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-cli",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-cli",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-core (private; role: платформа школы; language Shell; last push 2026-11-09) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-core",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-core",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-curator-web (private; role: платформа школы; language TypeScript; last push 2026-10-23) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-curator-web",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-curator-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th.education (private; role: платформа школы; language TypeScript; last push 2026-10-11) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-education",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th.education",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-infrastructure (private; role: платформа школы; language Shell; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-infrastructure",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-infrastructure",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-marketing (private; role: платформа школы; last push 2026-07-30) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-marketing",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-marketing",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-mobile (private; role: платформа школы; language TypeScript; last push 2026-11-11) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-mobile",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-mobile",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-pentest-harness (private; role: платформа школы; language TypeScript; last push 2026-10-11) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-pentest-harness",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-pentest-harness",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/arcanum12th-website (private; role: платформа школы; language Vue; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-arcanum12th-website",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/arcanum12th-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/artifacts-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/artifacts.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-artifacts-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/artifacts-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course (private; role: курс; language HTML; last push 2026-11-15) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-asrp-arcanum12th-extrasensory-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp-author-kit (private; role: платформа школы; language Vue; last push 2026-11-10) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-asrp-author-kit",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp-author-kit",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.author-profile-website (private; role: платформа школы; language Vue; last push 2026-01-06) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-asrp-author-profile-website",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.author-profile-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp-courses (private; role: платформа школы; language Python; last push 2026-06-29) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-asrp-courses",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp-courses",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.school-staff-website (private; role: платформа школы; language JavaScript; last push 2026-11-13) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-asrp-school-staff-website",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.school-staff-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/body-building-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/body-building.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-body-building-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/body-building-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/breathing-practices-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/breathing-practices.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-breathing-practices-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/breathing-practices-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/communication-protocols-telemetry-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/communication-protocols.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-communication-protocols-telemetry-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/communication-protocols-telemetry-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/course-kit (private; role: платформа школы; language Python; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-course-kit",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/course-kit",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/embedded-systems-programming-course (private; role: курс; language Shell; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/embedded-systems.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-embedded-systems-programming-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/embedded-systems-programming-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/finsler-geometry-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/finsler-geometry.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-finsler-geometry-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/finsler-geometry-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/lucid-dreams-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/lucid-dreams.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-lucid-dreams-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/lucid-dreams-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/microelectronics-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/microelectronics.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-microelectronics-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/microelectronics-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/robotics-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/robotics.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-robotics-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/robotics-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/rtos-embedded-os-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/rtos-embedded-os.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-rtos-embedded-os-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/rtos-embedded-os-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/security-ssh-debugging-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/security-ssh-debugging.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-security-ssh-debugging-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/security-ssh-debugging-course",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/tarot-course (private; role: курс; last push 2026-10-15) belongs to this entity. Connected to memory at sources/courses-hub/courses/tarot.",
-   "external": "no",
-   "id": "arcanum12th-education.repo-tarot-course",
-   "neuron": "arcanum12th-education",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/tarot-course",
-   "status": "proven"
-  },
-  {
    "as_of": "2026-07-09",
    "checked": "2026-11-21",
    "claim": "At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons, for the tarot course 25 lessons, and for the artifacts course 1 lesson; the lucid-dreams card describes \"oneirology and oneirohermeneutics\", paradoxical sleep and neurotraining including virtual reality; the tarot card describes \"semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes\"; the artifacts card says \"amulets, talismans, and magical machines\". Student counters shown beside them are site-reported and unverified.",
@@ -1608,30 +1140,6 @@
    "status": "stated"
   },
   {
-   "as_of": "2026-11-20",
-   "checked": "2026-11-21",
-   "claim": "The 2026 repo lesson 1.1 says the course is 'an operator model of design and research, not proven physics: we do not claim that the object emits a field', and the course safety note forbids promising supernatural effects, treatment or physical protection. The 2020 school lecture defined an artifact as a device able to exert 'a registrable influence' on consciousness, physiology or the noosphere (artifacts.artifact-definition-2020).",
-   "external": "caveat",
-   "id": "artifacts.repo-2026-reverses-2020-framing",
-   "neuron": "artifacts",
-   "say_en": "The 2026 Artifacts course treats artifacts as designed cultural objects and claims no field or healing effect.",
-   "say_ru": "Курс «Артефакты» 2026 года рассматривает артефакты как спроектированные культурные объекты и не заявляет ни поля, ни лечебного эффекта.",
-   "source": "ext/artifacts-course/modules/01-artifact-as-system/lessons/01-obekt-polzovatel-kontekst-i-protocol-of-use/content.md:21",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-20",
-   "checked": "2026-11-21",
-   "claim": "Course repo artifacts-course (private, CourseKit layout): RU title \"Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование\"; 5 modules and 10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework (0 of 10 lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first commit 2026-06-28; all 10 lessons were written in one pull request on 2026-06-28 (commit de2b3c7); last change 2026-11-20 (passport README). Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching / export): 61.4 / 55.0.",
-   "external": "caveat",
-   "id": "artifacts.repo-card-2026-11-20",
-   "neuron": "artifacts",
-   "say_en": "A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.",
-   "say_ru": "Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.",
-   "source": "ext/artifacts-course/course.yaml:5",
-   "status": "proven"
-  },
-  {
    "as_of": "2020-10-21",
    "checked": "2026-11-21",
    "claim": "Both the market lecture and \"The society of magi\" end with the same list of seven base courses of the school: Fundamentals of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation and use of potions; Magical technologies and machines.",
@@ -1668,30 +1176,6 @@
    "status": "proven"
   },
   {
-   "as_of": "2026-12-09",
-   "checked": "2026-12-11",
-   "claim": "Claim: ASRP.art is an operating platform of neurophysiological art valuation (SPR) with 'SPR-certified' states. Still refuted for the neuro platform: no capture, analysis or certification exists in code. What is built as code is a different thing: an art marketplace with human expert rounds, passports and certificates ([f:private]).",
-   "external": "no",
-   "id": "asrp-art.code-operating-platform",
-   "neuron": "asrp-art",
-   "say_en": "The neurophysiological valuation platform is not implemented and no certifications exist; what exists as code is an art marketplace with human expert review.",
-   "say_ru": "Платформа нейрофизиологической оценки не реализована, сертификаций нет; кодом существует маркетплейс искусства с экспертизой людьми.",
-   "source": "ext/asrp.art-core/docs/domain/creation-sessions.md:9",
-   "status": "refuted"
-  },
-  {
-   "as_of": "2026-12-09",
-   "checked": "2026-12-11",
-   "claim": "Claim (asrp.tech research page on ASRP.art): ASRP.art replaces subjective expert assessments with objective neurophysiological data: the artist's EEG, MEG or fMRI is registered during creation, AI analyses it, and neurointerfaces capture viewers' states. In the product code evaluation is by three human experts, capture is simulated, and there is no AI analysis or viewer measurement; the product's own public site calls the idea an unconfirmed research hypothesis.",
-   "external": "no",
-   "id": "asrp-art.code-tech-site-neuro-evaluation",
-   "neuron": "asrp-art",
-   "say_en": "ASRP.art does not evaluate art by neurophysiological data; its experts are people, and the neuro idea is an untested hypothesis.",
-   "say_ru": "ASRP.art не оценивает искусство по нейрофизиологическим данным; эксперты — люди, а нейро-идея — непроверенная гипотеза.",
-   "source": "ext/asrp.tech-website/prod/locales/en.json:3408",
-   "status": "refuted"
-  },
-  {
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "Kaplan 2024 in the axionetic-art reference DB is not a scientific paper but the YouTube podcast 'Flow' (2024), 'Kaplan, A. — What game are we playing?'; it has no DOI and none should be assigned (earlier 'not found' note withdrawn; candidate 10.1016/j.neubiorev.2024.105621 about birds' social play is unrelated).",
@@ -1716,126 +1200,6 @@
    "status": "stated"
   },
   {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-api-nest (private; role: ASRP.art; language TypeScript; last push 2026-11-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-api-nest",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-api-nest",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-author-mcp (private; role: ASRP.art; language TypeScript; last push 2026-11-16) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-author-mcp",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-author-mcp",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-author-web (private; role: ASRP.art; language TypeScript; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-author-web",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-author-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-core (private; role: ASRP.art; language Shell; last push 2026-11-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-core",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-core",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-expert-web (private; role: ASRP.art; language TypeScript; last push 2026-11-14) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-expert-web",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-expert-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-infrastructure (private; role: ASRP.art; language Shell; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-infrastructure",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-infrastructure",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-staff-web (private; role: ASRP.art; language TypeScript; last push 2026-11-14) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-staff-web",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-staff-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-web (private; role: ASRP.art; language TypeScript; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-web",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.art-website (private; role: ASRP.art; language JavaScript; last push 2026-01-13) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-art-website",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.art-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art (private; role: ASRP.art; language Python; last push 2026-11-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-art.repo-asrp-axionetic-sensing-reactions-platform-in-art",
-   "neuron": "asrp-art",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art",
-   "status": "proven"
-  },
-  {
    "as_of": "2025-10-31",
    "checked": "2026-11-20",
    "claim": "The BCI technical review is present in the memory sources as a PDF of 184 pages (8,943,327 bytes; page count read from the file on 2026-11-20). Its metadata record: title 'A Technological Review of BCI Systems and Neural Interfaces', technical report no. 1, dated 2025-10, no DOI. The drift study itself has not summarised its content.",
@@ -1845,30 +1209,6 @@
    "say_en": "ASRP wrote a 184-page technical review of brain-computer interfaces in 2025; it is a report without a DOI.",
    "say_ru": "В 2025 году ASRP подготовила 184-страничный технический обзор нейроинтерфейсов; это отчёт без DOI.",
    "source": "sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:18",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Drift_Study (private; role: ASRP.drift; language JavaScript; last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/asrp-drift.",
-   "external": "no",
-   "id": "asrp-drift.repo-asrp-drift-study",
-   "neuron": "asrp-drift",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP.synchromodel (private; role: ASRP.drift; last push 2023-10-06) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-drift.repo-asrp-synchromodel",
-   "neuron": "asrp-drift",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP.synchromodel",
    "status": "proven"
   },
   {
@@ -2350,42 +1690,6 @@
    "say_ru": "Британское юрлицо ликвидировано; восстановление не документировано.",
    "source": "sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17",
    "status": "refuted"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.exchange-core (private; role: ASRP.exchange / Market; last push 2026-08-12) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-exchange.repo-asrp-exchange-core",
-   "neuron": "asrp-exchange",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.exchange-core",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.market-api (private; role: ASRP.exchange / Market; language JavaScript; last push 2026-01-07) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-exchange.repo-asrp-market-api",
-   "neuron": "asrp-exchange",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.market-api",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.market-website (private; role: ASRP.exchange / Market; language Vue; last push 2026-10-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-exchange.repo-asrp-market-website",
-   "neuron": "asrp-exchange",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.market-website",
-   "status": "proven"
   },
   {
    "as_of": "2026-11-19",
@@ -3912,246 +3216,6 @@
    "status": "stated"
   },
   {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ai-journalist (private; role: ASRP.media / контент-фабрика; language Vue; last push 2026-01-06) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-ai-journalist",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ai-journalist",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_marketing_engine (private; role: ASRP.media / контент-фабрика; language Python; last push 2026-05-31) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-marketing-engine",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_marketing_engine",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP.media (private; role: ASRP.media / контент-фабрика; last push 2023-10-06) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP.media",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-api (private; role: ASRP.media / контент-фабрика; language JavaScript; last push 2026-11-03) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-api",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-api",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-api-nest (private; role: ASRP.media / контент-фабрика; language TypeScript; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-api-nest",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-api-nest",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-author-mcp (private; role: ASRP.media / контент-фабрика; language TypeScript; last push 2026-11-16) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-author-mcp",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-author-mcp",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-author-web (private; role: ASRP.media / контент-фабрика; language Vue; last push 2026-11-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-author-web",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-author-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-backup (private; role: ASRP.media / контент-фабрика; last push 2026-03-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-backup",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-backup",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-core (private; role: ASRP.media / контент-фабрика; language Shell; last push 2026-11-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-core",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-core",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-infrastructure (private; role: ASRP.media / контент-фабрика; language Shell; last push 2026-11-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-infrastructure",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-infrastructure",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-mobile (private; role: ASRP.media / контент-фабрика; language TypeScript; last push 2026-10-25) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-mobile",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-mobile",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-staff-website (private; role: ASRP.media / контент-фабрика; language TypeScript; last push 2026-11-16) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-staff-website",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-staff-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.media-website (private; role: ASRP.media / контент-фабрика; language Vue; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-asrp-media-website",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.media-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/content-orchestrator-agentic (private; role: ASRP.media / контент-фабрика; language Python; last push 2026-01-24) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-content-orchestrator-agentic",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/content-orchestrator-agentic",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/content-orchestrator-cursor (private; role: ASRP.media / контент-фабрика; language Python; last push 2026-10-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-content-orchestrator-cursor",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/content-orchestrator-cursor",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/media-service (private; role: ASRP.media / контент-фабрика; language JavaScript; last push 2026-10-11) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-media-service",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/media-service",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-12-13",
-   "checked": "2026-12-13",
-   "claim": "Media articles were migrated into the asrp.media-documents repo as 29 documents with content.en.md, content.ru.md and metadata.yaml each, EN and RU only; the 'About us' mention pages are kept separately in the GitHub repository ASRP_ASRP.press_Documents (renamed on 2026-12-13 from asrp.press; the submodule path stays sources/press).",
-   "external": "ok",
-   "id": "asrp-media.repo-migrated-documents-29-en-ru-only-v2",
-   "neuron": "asrp-media",
-   "say_en": "The media archive holds 29 articles in English and Russian.",
-   "say_ru": "В медиа-архиве 29 статей на английском и русском.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/presfeed-scrapper (private; role: ASRP.media / контент-фабрика; language Python; last push 2026-03-08) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-presfeed-scrapper",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/presfeed-scrapper",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/pressfeed-scrapper (private; role: ASRP.media / контент-фабрика; last push 2026-01-29) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-pressfeed-scrapper",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/pressfeed-scrapper",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/video-uploader-engine (private; role: ASRP.media / контент-фабрика; language Python; last push 2026-05-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-media.repo-video-uploader-engine",
-   "neuron": "asrp-media",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/video-uploader-engine",
-   "status": "proven"
-  },
-  {
    "as_of": "2026-07-09",
    "checked": "2026-11-21",
    "claim": "The asrp.media about page calls it \"an independent platform for interdisciplinary research\" exploring \"lucid dreaming, parallel worlds, higher and extraterrestrial civilizations, time travel\", and says \"We closely collaborate with leading scientists and research groups\".",
@@ -4664,7 +3728,7 @@
    "neuron": "asrp-science",
    "say_en": "Unresolved inside the study repo; do not cite the affected number or status without this caveat.",
    "say_ru": "Статья 001: 5 из 12 процентов не пересчитываются из своих до/после (RR 32.00 % против 27.6 %; QoL табл. 2 19.11 % против 27.6 %; QoL табл. 3 28.48 % против 33.2 % и др.); текст «>25 %» против −24.70 %; строка Inspira-X табл. 4 расходится с табл. 1–2; сравнительные «arms» без описания; нет статметода и этики при выборке с детьми и пожилыми; дата 13 сентября 2025 против года DOI 2026 и даты БД 2026-04-11",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/inspira-x/content.en.md",
+   "source": "[source held in a closed ASRP repository]",
    "status": "open"
   },
   {
@@ -4676,176 +3740,8 @@
    "neuron": "asrp-science",
    "say_en": "Unresolved inside the study repo; do not cite the affected number or status without this caveat.",
    "say_ru": "Статья 003: «confirmed» (§6) против потери значимости после поправки (§3); «preregistered prior to data collection» против ссылки [1] — общая рамочная регистрация и [2] (дрожжи) недоступна; Figure 1 показывает детектор Groq 33.3 %, не упомянутый в тексте; даты (обложка июнь, Crossref 2026-07-18, БД 2026-07-19); 002 «Issue №2» против «Issue 1 · Article 2»; 002 (май) ссылается на эмпирические корреляты в растениях/плазме, а 003 (июнь) говорит, что фото растений не несут доказательной силы",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/chrono-regulatory-hyperbolic-field/content.en.md",
+   "source": "[source held in a closed ASRP repository]",
    "status": "open"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-api (private; role: ASRP.science; last push 2026-10-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-api",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-api",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-api-graphql (private; role: ASRP.science; language JavaScript; last push 2026-10-11) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-api-graphql",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-api-graphql",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-api-nest (private; role: ASRP.science; language TypeScript; last push 2026-11-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-api-nest",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-api-nest",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-author-mcp (private; role: ASRP.science; language TypeScript; last push 2026-11-16) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-author-mcp",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-author-mcp",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-author-web (private; role: ASRP.science; language Vue; last push 2026-11-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-author-web",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-author-web",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-core (private; role: ASRP.science; language Shell; last push 2026-11-11) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-core",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-core",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-infrastructure (private; role: ASRP.science; language Shell; last push 2026-11-17) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-infrastructure",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-infrastructure",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-llm (private; role: ASRP.science; language Python; last push 2026-10-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-llm",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-llm",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-staff-website (private; role: ASRP.science; language TypeScript; last push 2026-11-16) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-staff-website",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-staff-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-studio (private; role: ASRP.science; language TypeScript; last push 2026-10-11) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-studio",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-studio",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-telegram-bot (private; role: ASRP.science; language JavaScript; last push 2026-01-28) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-telegram-bot",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-telegram-bot",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.science-website (private; role: ASRP.science; language Vue; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-asrp-science-website",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/crossref-service (private; role: ASRP.science; language JavaScript; last push 2026-11-11) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-crossref-service",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/crossref-service",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/docling (private; role: ASRP.science; language Python; last push 2026-01-06) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-science.repo-docling",
-   "neuron": "asrp-science",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/docling",
-   "status": "proven"
   },
   {
    "as_of": "2026-11-19",
@@ -4856,7 +3752,7 @@
    "neuron": "asrp-science",
    "say_en": "There are no peer-review records or ISSN; do not describe ASRP.science as peer-reviewed.",
    "say_ru": "Записей рецензирования нет; DOI проверены владельцами по Crossref (самоотчёт, ответы не сохранены); ISSN не найден",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/archive/README_2026-11-19_pre-showcase.md",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated"
   },
   {
@@ -4868,7 +3764,7 @@
    "neuron": "asrp-science",
    "say_en": "Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute.",
    "say_ru": "Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются из собственных до/после",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/inspira-x/content.en.md",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated"
   },
   {
@@ -4880,7 +3776,7 @@
    "neuron": "asrp-science",
    "say_en": "Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application.",
    "say_ru": "Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; записей этики/согласия доноров нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/chrono-regulatory-hyperbolic-field/content.en.md",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated"
   },
   {
@@ -4892,7 +3788,7 @@
    "neuron": "asrp-science",
    "say_en": "Article 002 on reincarnation admits there is no unambiguous empirical proof and is speculative.",
    "say_ru": "Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/reincarnation-interdisciplinary-research/content.en.md",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated"
   },
   {
@@ -4941,18 +3837,6 @@
    "say_en": "The journal has three articles with DOIs under ASRP's own prefix.",
    "say_ru": "В журнале три статьи с DOI под собственным префиксом ASRP.",
    "source": "sources/research-hub/metadata.yaml:478",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.shop-backup- (private; role: ASRPshop; last push 2026-03-09) belongs to this entity.",
-   "external": "no",
-   "id": "asrp-shop.repo-asrp-shop-backup",
-   "neuron": "asrp-shop",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.shop-backup-",
    "status": "proven"
   },
   {
@@ -5109,6 +3993,18 @@
    "say_en": "Denis Banchenko is the founder and CEO of ASRP.",
    "say_ru": "Денис Банченко - основатель и CEO ASRP.",
    "source": "owner:2026-11-20 (log.md)",
+   "status": "stated"
+  },
+  {
+   "as_of": "2026-12-19",
+   "checked": "2026-12-19",
+   "claim": "The Research Organization Registry (ROR) lists Advanced Scientific Research Projects under the identifier https://ror.org/03v7hjb52; the ASRP Research Hub uses the same id as its Organization @id.",
+   "external": "caveat",
+   "id": "asrp.ror-id",
+   "neuron": "asrp",
+   "say_en": "ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52).",
+   "say_ru": "Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52).",
+   "source": "https://ror.org/03v7hjb52",
    "status": "stated"
   },
   {
@@ -6312,114 +5208,6 @@
    "status": "proven"
   },
   {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.gfs-core (private; role: GFS; language Shell; last push 2026-11-07) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-asrp-gfs-core",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.gfs-core",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.gfs-staff-website (private; role: GFS; last push 2026-09-29) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-asrp-gfs-staff-website",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.gfs-staff-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/gfs-api (private; role: GFS; language TypeScript; last push 2026-11-08) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-gfs-api",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/gfs-api",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/gfs-infrastructure (private; role: GFS; language Shell; last push 2026-11-08) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-gfs-infrastructure",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/gfs-infrastructure",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/gfs-mcp (private; role: GFS; language TypeScript; last push 2026-03-22) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-gfs-mcp",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/gfs-mcp",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/gfs-model (private; role: GFS; language Python; last push 2026-10-09) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-gfs-model",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/gfs-model",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/gfs-telegram-bot (private; role: GFS; last push 2026-01-09) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-gfs-telegram-bot",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/gfs-telegram-bot",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/gfs-website (private; role: GFS; language Vue; last push 2026-11-08) belongs to this entity.",
-   "external": "no",
-   "id": "gfs.repo-gfs-website",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/gfs-website",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/Global_Forecasting_System_Study (private; role: GFS; language HTML; last push 2026-11-17) belongs to this entity. Connected to memory at sources/research-hub/studies/global-forecasting-system.",
-   "external": "no",
-   "id": "gfs.repo-global-forecasting-system-study",
-   "neuron": "gfs",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study",
-   "status": "proven"
-  },
-  {
    "as_of": "2024-07-04",
    "checked": "2026-11-20",
    "claim": "The verification windows trace to the 2024 forecasting paper: p. 9 counts 12 cases (day 1: 3, day 3: 5, day 7: 1, day 21: 3) and p. 8 gives the interval sequence '1, 3, 7, 21, 35 days', called 'very close (but not identical)' to the Fibonacci numbers. The study's source note says the origin of T+35 is unlocated; the p. 8 sentence supplies it, though no case at day 35 is counted on p. 9.",
@@ -6477,30 +5265,6 @@
    "say_en": "In the current design GMS is a registry of authorship and usage rights for things made in the ASRP ecosystem; it is a design, not a running system.",
    "say_ru": "В текущем проекте GMS — реестр авторства и прав использования для объектов экосистемы ASRP; это проект, а не работающая система.",
    "source": "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:45",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/asrp.gms-core (private; role: GMS; last push 2026-08-12) belongs to this entity.",
-   "external": "no",
-   "id": "gms.repo-asrp-gms-core",
-   "neuron": "gms",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/asrp.gms-core",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/Global_Mental_System_Study (private; role: GMS; language Mermaid; last push 2026-10-09) belongs to this entity. Connected to memory at sources/research-hub/studies/gms.",
-   "external": "no",
-   "id": "gms.repo-global-mental-system-study",
-   "neuron": "gms",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study",
    "status": "proven"
   },
   {
@@ -6801,18 +5565,6 @@
    "say_en": "One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference.",
    "say_ru": "На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую сторону, но измерения по пикселям разницы не нашли.",
    "source": "sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:35",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study (public; role: исследование; language Python; last push 2026-07-18) belongs to this entity.",
-   "external": "ok",
-   "id": "hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study",
-   "neuron": "hyperbolic-agricultural",
-   "say_en": "The ASRP_Hyperbolic_Field_Agricultural_Study repository belongs to this project's codebase.",
-   "say_ru": "Репозиторий ASRP_Hyperbolic_Field_Agricultural_Study относится к кодовой базе проекта.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study",
    "status": "proven"
   },
   {
@@ -7298,18 +6050,6 @@
   {
    "as_of": "2026-11-19",
    "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study (public; role: исследование; language Jupyter Notebook; last push 2026-07-18) belongs to this entity.",
-   "external": "ok",
-   "id": "hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study",
-   "neuron": "hyperbolic-blood-plasma",
-   "say_en": "The ASRP_Hyperbolic_Field_BloodPlasma_Study repository belongs to this project's codebase.",
-   "say_ru": "Репозиторий ASRP_Hyperbolic_Field_BloodPlasma_Study относится к кодовой базе проекта.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
    "claim": "The dataset exists as described: 7 patients, 101 photos; photos match logs.",
    "external": "caveat",
    "id": "hyperbolic-blood-plasma.s-blp-1",
@@ -7450,18 +6190,6 @@
    "say_ru": "Публичная запись OSF не показывает регистрации исследования кристалла DAAT по ссылке, которую приводит исследование; статус регистрации должен подтвердить владелец.",
    "source": "https://api.osf.io/v2/guids/m9h6g/",
    "status": "open"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private; role: исследование; language Python; last push 2026-11-18) belongs to this entity.",
-   "external": "no",
-   "id": "hyperbolic-daat-crystal.repo-asrp-hyperbolic-field-daat-crystal-study",
-   "neuron": "hyperbolic-daat-crystal",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study",
-   "status": "proven"
   },
   {
    "as_of": "2026-11-19",
@@ -7916,7 +6644,7 @@
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "In the yeast pilot the channel-17 excess appears only in the neutral medium (279 against 124 cells per field, four dishes against four); in the nutrient medium channel 17 is level with control (102 against 92). Two independent recounts of the public files agree; the cause is unknown and the evidence is two cycles.",
    "say_ru": "В пилоте с дрожжами превышение у канала 17 есть только в нейтральной среде (279 против 124 клеток в поле зрения, четыре чашки против четырёх); в питательной среде канал 17 на уровне контроля (102 против 92). Два независимых пересчёта открытых файлов совпадают; причина неизвестна, данных — два цикла.",
-   "source": "ext/ASRP_Crowdfunding_Research/campaigns/yeast-replication-study/research/medium_split_recompute.py:1",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated"
   },
   {
@@ -8078,18 +6806,6 @@
   {
    "as_of": "2026-11-19",
    "checked": "2026-11-19",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study (public; role: исследование; language Python; last push 2026-07-18) belongs to this entity.",
-   "external": "ok",
-   "id": "hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study",
-   "neuron": "hyperbolic-saccharomyces",
-   "say_en": "The ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study repository belongs to this project's codebase.",
-   "say_ru": "Репозиторий ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study относится к кодовой базе проекта.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-19",
    "claim": "Cell density at 100x field, cycles 2-3: CH0 112, CH17 205 (+83 %), CH19 118, CH21 88 (-21 %); recomputed from CSV and equal to the report. Preliminary; rank CH17=1, CH21=4 in both cycles with 100x data.",
    "external": "ok",
    "id": "hyperbolic-saccharomyces.s-sac-1",
@@ -8206,18 +6922,6 @@
    "say_ru": "У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (заявка, а не выданный патент); её стадия здесь не подтверждена.",
    "source": "sources/research-hub/metadata.yaml:655",
    "status": "open"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/Inspira-X_Study (private; role: Inspira-X; language Mermaid; last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/inspira-x.",
-   "external": "no",
-   "id": "inspira-x.repo-inspira-x-study",
-   "neuron": "inspira-x",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study",
-   "status": "proven"
   },
   {
    "as_of": "2026-11-19",
@@ -8341,18 +7045,6 @@
   },
   {
    "as_of": "2026-11-19",
-   "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency (private; role: Kapusta; language Python; last push 2026-10-05) belongs to this entity.",
-   "external": "no",
-   "id": "kapusta-money.repo-asrp-kapusta-hybrid-quantum-resistant-cryptocurrency",
-   "neuron": "kapusta-money",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
    "checked": "2026-11-19",
    "claim": "Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).",
    "external": "caveat",
@@ -8386,30 +7078,6 @@
    "say_ru": "Не говорить «восемь патентов»: документированы шесть номерных заявок в Казпатент, поданных изобретателями; выдача не подтверждена.",
    "source": "sources/ecosystem-map/graph/MONEY_FLOW.md:22",
    "status": "refuted"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/kazpatent (private; role: патентные инструменты/портфель; language Python; last push 2026-07-15) belongs to this entity.",
-   "external": "no",
-   "id": "kazpatent.repo-kazpatent",
-   "neuron": "kazpatent",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/kazpatent",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/patents-reverse-engineering (private; role: патентные инструменты/портфель; last push 2026-05-05) belongs to this entity.",
-   "external": "no",
-   "id": "kazpatent.repo-patents-reverse-engineering",
-   "neuron": "kazpatent",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/patents-reverse-engineering",
-   "status": "proven"
   },
   {
    "as_of": "2026-11-19",
@@ -8846,10 +7514,10 @@
   {
    "as_of": "2026-11-19",
    "checked": "2026-11-19",
-   "claim": "Medium @kapustinomm is active until 06.2026, 13 followers; unique engineering write-ups (GFS at Theta, Docling, voice AI) - archive as a primary source.",
+   "claim": "Medium (CTO engineering blog) is active until 06.2026, 13 followers; unique engineering write-ups (GFS at Theta, Docling, voice AI) - archive as a primary source.",
    "external": "caveat",
-   "id": "medium-kapustinomm.profile",
-   "neuron": "medium-kapustinomm",
+   "id": "medium-cto-blog.profile",
+   "neuron": "medium-cto-blog",
    "say_en": "The CTO publishes engineering write-ups on Medium.",
    "say_ru": "CTO публикует инженерные статьи на Medium.",
    "source": "v1:materials/channels.md:45",
@@ -10486,18 +9154,6 @@
    "say_ru": "Статья о синхронизации снов опубликована в 2024 г.",
    "source": "v1:materials/identifiers.md:81",
    "status": "stated"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study (private; role: исследование сновидений; language JavaScript; last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/banchenko-dream-research.",
-   "external": "no",
-   "id": "pub-dream-synchronisation.repo-banchenko-dream-research-study",
-   "neuron": "pub-dream-synchronisation",
-   "say_en": "Internal repository; not public.",
-   "say_ru": "Внутренний репозиторий; не публичный.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study",
-   "status": "proven"
   },
   {
    "as_of": "2026-11-20",
@@ -12206,18 +10862,6 @@
   {
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (public; role: QTDSA (концепт-ТЗ); last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/qtdsa.",
-   "external": "ok",
-   "id": "qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa",
-   "neuron": "qtdsa",
-   "say_en": "The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase.",
-   "say_ru": "Репозиторий ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA относится к кодовой базе проекта.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
    "claim": "The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself says hardware is not built, firmware not written, data not collected.",
    "external": "caveat",
    "id": "qtdsa.s-qtd-1",
@@ -12644,7 +11288,7 @@
    "neuron": "ref-kokarev-pavlov-2024-two-dim-algebras",
    "say_en": "The Berwald-Moor geometry was developed from the 2000s by D. G. Pavlov, G. I. Garas'ko and S. S. Kokarev and taken up by geometers in Romania; most of it appeared in the group's own journal.",
    "say_ru": "Геометрию Бервальда-Моора с 2000-х развивали Д. Г. Павлов, Г. И. Гарасько и С. С. Кокарев, её подхватили геометры в Румынии; большая часть вышла в журнале самой группы.",
-   "source": "ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/data/authors.json:1",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven"
   },
   {
@@ -13898,7 +12542,7 @@
   {
    "as_of": "2025-09-11",
    "checked": "2026-11-19",
-   "claim": "GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; Medium @kapustinomm).",
+   "claim": "GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; the CTO Medium blog).",
    "external": "caveat",
    "id": "theta-hackathon-berlin.gfs-presented-2025-09-11",
    "neuron": "theta-hackathon-berlin",
@@ -14402,42 +13046,6 @@
   {
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
-   "claim": "GitHub repository AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study (public; role: исследование; language HTML; last push 2026-10-09) belongs to this entity.",
-   "external": "ok",
-   "id": "uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study",
-   "neuron": "uap-reverse-engineering",
-   "say_en": "The ASRP_UAP_Reverse_Engineering_Study repository belongs to this project's codebase.",
-   "say_ru": "Репозиторий ASRP_UAP_Reverse_Engineering_Study относится к кодовой базе проекта.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-20",
-   "checked": "2026-11-21",
-   "claim": "Build history of the public study repository (main, 100 commits on 29 distinct days): initial structure 2026-04-01; 10-stage image pipeline and first AI report 2026-04-07; control images and control-test report 2026-04-10; Lazar interview archive 2026-04-14; Chernobrov archive 2026-04-19; Dubna / element 115 archive 2026-04-24; OSINT and people layers 2026-04-26; facts-and-events graph 2026-04-27; corporate / economic layer 2026-04-29; publications catalogue and patrons banner 2026-04-30; privacy hardening 2026-05-03; Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested 2026-05-23; house-template README 2026-07-18; showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.",
-   "external": "caveat",
-   "id": "uap-reverse-engineering.repo-build-history",
-   "neuron": "uap-reverse-engineering",
-   "say_en": "The UAP study repository was built between April and May 2026 and rewritten as a plain-language showcase in November 2026.",
-   "say_ru": "Репозиторий исследования UAP построен в апреле–мае 2026 года и переписан простым языком в ноябре 2026 года.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commits/main",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-21",
-   "checked": "2026-11-21",
-   "claim": "Commit 860907e (2026-05-03, \"v7 privacy hardening\") deleted a team member's raw notes, redacted a home address and renamed a classification tier across 18 files; the git history was not rewritten, so earlier commits of the public repository still contain the removed text.",
-   "external": "no",
-   "id": "uap-reverse-engineering.repo-privacy-hardening-2026-05-03",
-   "neuron": "uap-reverse-engineering",
-   "say_en": "Earlier privacy fixes in the UAP repository left the removed text in git history.",
-   "say_ru": "Прежние правки приватности в репозитории UAP оставили удалённый текст в истории git.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/860907e",
-   "status": "proven"
-  },
-  {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
    "claim": "The ECP session gave only descriptive matches: 7 exact, 2 partial, 1 miss of 10 parameters; the report itself rejects independent convergence. Blinding was broken for 2 of 3 percipients (group call); the first percipient saw the object earlier; no chance baseline.",
    "external": "ok",
    "id": "uap-reverse-engineering.s-uap-1",
@@ -14582,7 +13190,7 @@
   {
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
-   "claim": "Auto fan-out via Vidrush/DOHOO classes (1 asset to about 11 units on about 10 platforms) produces derivatives, not primary content; archive primary sources only: YouTube long-form, LinkedIn posts, Medium @kapustinomm; for YouTube keep metadata (title/date/URL/description), not the video bytes.",
+   "claim": "Auto fan-out via Vidrush/DOHOO classes (1 asset to about 11 units on about 10 platforms) produces derivatives, not primary content; archive primary sources only: YouTube long-form, LinkedIn posts, the CTO Medium blog; for YouTube keep metadata (title/date/URL/description), not the video bytes.",
    "external": "no",
    "id": "vidrush.derivative-fanout",
    "neuron": "vidrush",
@@ -16650,7 +15258,7 @@
   {
    "from": "drift-patent",
    "note": null,
-   "source": "ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:139",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "denis-banchenko",
    "type": "filed_by"
@@ -16658,7 +15266,7 @@
   {
    "from": "drift-patent",
    "note": null,
-   "source": "ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:140",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "mykhailo-kapustin",
    "type": "filed_by"
@@ -16866,7 +15474,7 @@
   {
    "from": "hypercomplex-hyperbolic-math",
    "note": null,
-   "source": "ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:19",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "kokarev-pavlov-book",
    "type": "built_on"
@@ -16874,7 +15482,7 @@
   {
    "from": "hypercomplex-hyperbolic-math",
    "note": null,
-   "source": "ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "hyperbolic-field",
    "type": "part_of"
@@ -16978,7 +15586,7 @@
   {
    "from": "hyperbolic-field-theory",
    "note": null,
-   "source": "ext/ASRP_Hiperbolic_Emitter_Generator/README.md:120",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "kokarev-pavlov-book",
    "type": "built_on"
@@ -17122,7 +15730,7 @@
   {
    "from": "uap-reverse-engineering",
    "note": "course_id still pending-platform-course-id",
-   "source": "ext/uap-reverse-engineering-course/README.md:19-21",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -17130,7 +15738,7 @@
   {
    "from": "arcanum12th-education",
    "note": "2020-21 esoteric content on the same platform; dates uncertain",
-   "source": "ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:53",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "era-2020-school",
    "type": "grew_out_of"
@@ -17138,7 +15746,7 @@
   {
    "from": "gfs-patent",
    "note": null,
-   "source": "ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "denis-banchenko",
    "type": "filed_by"
@@ -17146,7 +15754,7 @@
   {
    "from": "gfs-patent",
    "note": null,
-   "source": "ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "mykhailo-kapustin",
    "type": "filed_by"
@@ -17417,7 +16025,7 @@
   },
   {
    "from": "crystals-chakras-article-2025",
-   "note": "course_id c5273db3-e078-4485-8e0d-6795bf8dab1f = the Artifacts course (ext/artifacts-course/course.yaml:2).",
+   "note": "course_id c5273db3-e078-4485-8e0d-6795bf8dab1f = the Artifacts course ([source held in a closed ASRP repository]",
    "source": "sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13",
    "status": "proven",
    "to": "artifacts",
@@ -17546,7 +16154,7 @@
   {
    "from": "taro-app",
    "note": "school tarot product line; package tech.asrp.tarot (commit 7096bec); no platform link documented",
-   "source": "ext/TARO/README.md:2",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -17554,18 +16162,10 @@
   {
    "from": "extrasensory",
    "note": "author voice derived from his documents; lessons call the system his model; course.yaml names no authors",
-   "source": "ext/extrasensory-course/knowledge/author-voice/README.md:3",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "denis-banchenko",
    "type": "authored_by"
-  },
-  {
-   "from": "artifacts.repo-2026-reverses-2020-framing",
-   "note": null,
-   "source": "ext/artifacts-course/modules/01-artifact-as-system/lessons/01-obekt-polzovatel-kontekst-i-protocol-of-use/content.md:21",
-   "status": "proven",
-   "to": "artifacts.artifact-definition-2020",
-   "type": "contradicts"
   },
   {
    "from": "crystals-chakras-article-2025",
@@ -17586,7 +16186,7 @@
   {
    "from": "lucid-dreams",
    "note": "Course map: school materials of \"The Art of Dreaming\" used as author model; course title carries \"First Transcendental Gates\".",
-   "source": "ext/lucid-dreams-course/knowledge/source-materials/school.md:4",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "art-of-dreaming-first-gates-2020",
    "type": "built_on"
@@ -17594,7 +16194,7 @@
   {
    "from": "lucid-dreams",
    "note": "SCHOOL-002 \"Assembly Point\".",
-   "source": "ext/lucid-dreams-course/knowledge/source-materials/school.md:12",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "assembly-point-lecture-2020",
    "type": "built_on"
@@ -17602,7 +16202,7 @@
   {
    "from": "lucid-dreams",
    "note": "Twelve media items (MEDIA-001..012) mapped to modules; MEDIA-011 is the Banchenko Algorithm article, flagged \"use carefully\".",
-   "source": "ext/lucid-dreams-course/knowledge/source-materials/asrp-media.md:3",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "asrp-media-2023-lucid-wave",
    "type": "built_on"
@@ -17610,7 +16210,7 @@
   {
    "from": "lucid-dreams",
    "note": "Course title: \"...within the Body Food System based on genetic and microbiome analysis\".",
-   "source": "ext/lucid-dreams-course/course.yaml:5",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "body-food-system",
    "type": "built_on"
@@ -17618,7 +16218,7 @@
   {
    "from": "extrasensory",
    "note": "Course title (RU) ends \"...in the framework of the Body Food System\".",
-   "source": "ext/extrasensory-course/course.yaml:9",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "body-food-system",
    "type": "built_on"
@@ -18121,7 +16721,7 @@
   },
   {
    "from": "gfs",
-   "note": "the verification windows in the engine code are taken from the twelve cases of this paper (code docstring: ext/gfs-model/app/services/evidence/time_window.py:5)",
+   "note": "the verification windows in the engine code are taken from the twelve cases of this paper (code docstring: [source held in a closed ASRP repository]",
    "source": "sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:35",
    "status": "proven",
    "to": "pub-forecasting-banchenko-technology",
@@ -18650,7 +17250,7 @@
   {
    "from": "lucid-dreams",
    "note": "course source catalogue row (checked via gh 2026-11-21)",
-   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:10",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-aspy-2020-ildis",
    "type": "cites"
@@ -18658,7 +17258,7 @@
   {
    "from": "lucid-dreams",
    "note": "course source catalogue row (checked via gh 2026-11-21)",
-   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:8",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-stumbrys-2012-induction-review",
    "type": "cites"
@@ -18666,7 +17266,7 @@
   {
    "from": "lucid-dreams",
    "note": "course source catalogue row (checked via gh 2026-11-21)",
-   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:12",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-erlacher-stumbrys-2020-wbtb-mild",
    "type": "cites"
@@ -18674,7 +17274,7 @@
   {
    "from": "lucid-dreams",
    "note": "course source catalogue row (checked via gh 2026-11-21)",
-   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:16",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-saunders-2016-incidence",
    "type": "cites"
@@ -18682,7 +17282,7 @@
   {
    "from": "lucid-dreams",
    "note": "course source catalogue row (checked via gh 2026-11-21)",
-   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:2",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-laberge-1981-volitional-communication",
    "type": "cites"
@@ -18690,7 +17290,7 @@
   {
    "from": "lucid-dreams",
    "note": "course source catalogue row (checked via gh 2026-11-21)",
-   "source": "ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:28",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-konkoly-2021-dream-dialogue",
    "type": "cites"
@@ -18722,7 +17322,7 @@
   {
    "from": "ref-kokarev-pavlov-2024-two-dim-algebras",
    "note": "two neurons for the same 1038-page book; merge candidate",
-   "source": "ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:45",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "kokarev-pavlov-book",
    "type": "same_as"
@@ -18946,7 +17546,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": null,
-   "source": "ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:178",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-escola-gascon-2025-crystal-placebo",
    "type": "cites"
@@ -18954,7 +17554,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": "cited as \"18/20\" without direction (overstated)",
-   "source": "ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:176",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-lai-2012-crystal-eeg",
    "type": "cites"
@@ -18962,7 +17562,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": null,
-   "source": "ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:101",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-pavlov-2020-vacuum-diode",
    "type": "cites"
@@ -18970,7 +17570,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": null,
-   "source": "ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:133",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-jain-mills-2010-biofield",
    "type": "cites"
@@ -18978,7 +17578,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": null,
-   "source": "ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/EVIDENCE_BIOFIELD_WATER.md:322",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-radin-2006-water-crystals",
    "type": "cites"
@@ -18986,7 +17586,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": null,
-   "source": "ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/EVIDENCE_BIOFIELD_WATER.md:275",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-montagnier-2009-dna-em",
    "type": "cites"
@@ -18994,7 +17594,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": null,
-   "source": "ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:177",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "ref-french-2001-crystal-power",
    "type": "cites"
@@ -19954,7 +18554,7 @@
   {
    "from": "science-documents",
    "note": "the corner covers the texts of this channel",
-   "source": "ext/asrp.science-documents/knowledge/README.md:3",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "asrp-science",
    "type": "part_of"
@@ -19994,7 +18594,7 @@
   {
    "from": "hyperbolic-blood-plasma",
    "note": "from passing hub claim(s): c-plasma-ch19-result-and-its-limits",
-   "source": "ext/asrp.science-documents/knowledge/claims.yaml:253",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "science-documents",
    "type": "undermines"
@@ -20018,7 +18618,7 @@
   {
    "from": "inspira-x",
    "note": "from passing hub claim(s): c-reference-lists-wider-than-their-use",
-   "source": "ext/asrp.science-documents/knowledge/claims.yaml:527",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "science-documents",
    "type": "qualifies"
@@ -20026,7 +18626,7 @@
   {
    "from": "inspira-x",
    "note": "from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot",
-   "source": "ext/asrp.science-documents/knowledge/claims.yaml:475",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "science-documents",
    "type": "undermines"
@@ -20074,7 +18674,7 @@
   {
    "from": "research-hub",
    "note": "from passing hub claim(s): c-publication-labels-disagree, c-reincarnation-leans-on-asrp-field-programme, c-yeast-ch17-up-ch21-down-two-of-three-cycles",
-   "source": "ext/asrp.science-documents/knowledge/claims.yaml:68",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "science-documents",
    "type": "qualifies"
@@ -20082,7 +18682,7 @@
   {
    "from": "research-hub",
    "note": "from passing hub claim(s): c-articles-state-own-evidence-limits, c-closed-emitter-blocks-independent-reproduction, c-no-review-process-stated, c-statistical-reporting-uneven",
-   "source": "ext/asrp.science-documents/knowledge/claims.yaml:9",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "science-documents",
    "type": "supports"
@@ -20114,7 +18714,7 @@
   {
    "from": "research-hub",
    "note": "from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot, c-plasma-ch19-result-and-its-limits",
-   "source": "ext/asrp.science-documents/knowledge/claims.yaml:253",
+   "source": "[source held in a closed ASRP repository]",
    "status": "stated",
    "to": "science-documents",
    "type": "undermines"
@@ -20146,7 +18746,7 @@
   {
    "from": "asrp-science",
    "note": "sign-in by Tech OIDC, author accreditation and paid-access entitlements come from Tech; verified by run-code-media-science-0201",
-   "source": "ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "asrp-tech",
    "type": "built_on"
@@ -20154,7 +18754,7 @@
   {
    "from": "asrp-media",
    "note": "sign-in by Tech OIDC (asrp-tech-client) and author accreditation from Tech; verified by run-code-media-science-0201",
-   "source": "ext/asrp.media-api-nest/package.json:50",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "asrp-tech",
    "type": "built_on"
@@ -20162,7 +18762,7 @@
   {
    "from": "arcanum12th-education",
    "note": "sign-in, payments and accreditation are Tech services; a signed Tech callback grants course access; verified by run-code-school-0201",
-   "source": "ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:143",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "asrp-tech",
    "type": "built_on"
@@ -20170,7 +18770,7 @@
   {
    "from": "asrp-art",
    "note": "ASRP.art signs in through Tech OIDC (PKCE S256); payment through Tech is coded but off by default; verified by code-verify-art-tech-core",
-   "source": "ext/asrp.art-api-nest/src/modules/auth/auth.service.ts:183",
+   "source": "[source held in a closed ASRP repository]",
    "status": "proven",
    "to": "asrp-tech",
    "type": "built_on"
@@ -20179,21 +18779,21 @@
  "meta": {
   "as_of": "2026-12-19",
   "counts": {
-   "facts": 1227,
+   "facts": 1111,
    "neurons": 250,
    "open": 80,
    "pages": 18,
-   "proven": 527,
-   "refuted": 33,
-   "stated": 587,
-   "strong": 441,
+   "proven": 412,
+   "refuted": 31,
+   "stated": 588,
+   "strong": 440,
    "weak": 231
   },
-  "fingerprint": "e71d8822a618",
+  "fingerprint": "067b170a90c3",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
-  "note": "proven = a document says so (path:line), not that the claim is true; hypotheses are weak links, never evidence; patents are applications.",
+  "note": "status `proven` is shown as 'documented': a document says so (path:line), not that the claim is true; hypotheses are weak links, never evidence; patents are applications; facts that only list a private repository are not exported.",
   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
   "version": "2026.12",
   "visibility": "public"
@@ -20216,8 +18816,8 @@
    "name": "AI agents: from theory to living systems (course repo ai-agents-course, draft)",
    "name_ru": "ИИ-агенты — от теории к живым системам",
    "status": "active",
-   "x": 583.2,
-   "y": 443.3
+   "x": 472.5,
+   "y": 543.6
   },
   {
    "cluster": "projects",
@@ -20226,7 +18826,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 5,
+    "proven": 1,
     "refuted": 2,
     "stated": 1
    },
@@ -20236,8 +18836,8 @@
    "name": "Arcanum12th_BOT",
    "name_ru": "Arcanum12th_BOT — дневник снов",
    "status": "unknown",
-   "x": 647.7,
-   "y": 273.3
+   "x": 492.6,
+   "y": 338.6
   },
   {
    "cluster": "works",
@@ -20256,8 +18856,8 @@
    "name": "Arcanum12th school documents (texts of the school; knowledge corner)",
    "name_ru": "Документы школы Arcanum12th (тексты школы; уголок знаний)",
    "status": "active",
-   "x": 646.9,
-   "y": 361.9
+   "x": 529.9,
+   "y": 445.4
   },
   {
    "cluster": "projects",
@@ -20266,7 +18866,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 43,
+    "proven": 8,
     "refuted": 0,
     "stated": 0
    },
@@ -20276,8 +18876,8 @@
    "name": "Arcanum12th.education",
    "name_ru": "Arcanum12th.education — образовательная платформа",
    "status": "unknown",
-   "x": 603.2,
-   "y": 355.2
+   "x": 464.1,
+   "y": 440.8
   },
   {
    "cluster": "directions",
@@ -20296,8 +18896,8 @@
    "name": "Arecibo reply claim (Chilbolton 2001, as presented in the series)",
    "name_ru": "Версия «ответа на Аресибо» (Чилболтон 2001, как в серии)",
    "status": "unknown",
-   "x": 471.9,
-   "y": 485.7
+   "x": 232.4,
+   "y": 625.0
   },
   {
    "cluster": "works",
@@ -20316,17 +18916,17 @@
    "name": "Course \"The Art of Dreaming - The First Gates\" (2020-06-27 .. 2020-08-08) and its lecture…",
    "name_ru": null,
    "status": "closed",
-   "x": 679.1,
-   "y": 296.0
+   "x": 579.5,
+   "y": 358.6
   },
   {
    "cluster": "works",
-   "degree": 15,
+   "degree": 13,
    "direction": "education",
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 14,
+    "proven": 12,
     "refuted": 1,
     "stated": 4
    },
@@ -20336,8 +18936,8 @@
    "name": "Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)",
    "name_ru": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование",
    "status": "active",
-   "x": 606.7,
-   "y": 397.8
+   "x": 478.2,
+   "y": 496.6
   },
   {
    "cluster": "works",
@@ -20368,7 +18968,7 @@
     "open": 0,
     "proven": 0,
     "refuted": 0,
-    "stated": 4
+    "stated": 5
    },
    "home": "pages/company.md",
    "id": "asrp",
@@ -20376,8 +18976,8 @@
    "name": "ASRP - Advanced Scientific Research Projects (the company as a whole)",
    "name_ru": "ASRP - Advanced Scientific Research Projects (компания целиком)",
    "status": "active",
-   "x": 565.2,
-   "y": 273.8
+   "x": 363.3,
+   "y": 361.2
   },
   {
    "cluster": "projects",
@@ -20386,8 +18986,8 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 11,
-    "refuted": 2,
+    "proven": 1,
+    "refuted": 0,
     "stated": 1
    },
    "home": null,
@@ -20396,8 +18996,8 @@
    "name": "ASRP.art",
    "name_ru": "ASRP.art — нейрофизиологическая оценка искусства",
    "status": "unknown",
-   "x": 659.5,
-   "y": 327.0
+   "x": 544.4,
+   "y": 401.5
   },
   {
    "cluster": "projects",
@@ -20406,7 +19006,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 3,
+    "proven": 1,
     "refuted": 0,
     "stated": 0
    },
@@ -20416,8 +19016,8 @@
    "name": "ASRP.drift (PlayOne)",
    "name_ru": "ASRP.drift (PlayOne) — нейроинтеграция",
    "status": "unknown",
-   "x": 660.8,
-   "y": 317.5
+   "x": 537.7,
+   "y": 393.0
   },
   {
    "cluster": "works",
@@ -20436,8 +19036,8 @@
    "name": "ASRP Ecosystem map (self-portrait repository)",
    "name_ru": "Карта экосистемы ASRP",
    "status": "active",
-   "x": 623.9,
-   "y": 308.4
+   "x": 473.7,
+   "y": 387.6
   },
   {
    "cluster": "projects",
@@ -20446,7 +19046,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 3,
+    "proven": 0,
     "refuted": 0,
     "stated": 0
    },
@@ -20456,8 +19056,8 @@
    "name": "ASRP.exchange / ASRP Market",
    "name_ru": "ASRP.exchange / ASRP Market — биржа состояний сознания",
    "status": "unknown",
-   "x": 702.3,
-   "y": 256.5
+   "x": null,
+   "y": null
   },
   {
    "cluster": "projects",
@@ -20516,8 +19116,8 @@
    "name": "ASRP LLC (Florida)",
    "name_ru": null,
    "status": "unknown",
-   "x": 496.5,
-   "y": 217.2
+   "x": 227.0,
+   "y": 318.6
   },
   {
    "cluster": "projects",
@@ -20526,7 +19126,7 @@
    "doi": null,
    "facts": {
     "open": 1,
-    "proven": 28,
+    "proven": 8,
     "refuted": 0,
     "stated": 35
    },
@@ -20536,8 +19136,8 @@
    "name": "ASRP.media",
    "name_ru": "ASRP.media — официальное СМИ",
    "status": "unknown",
-   "x": 605.2,
-   "y": 212.3
+   "x": 433.5,
+   "y": 265.0
   },
   {
    "cluster": "works",
@@ -20556,8 +19156,8 @@
    "name": "ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)",
    "name_ru": null,
    "status": "active",
-   "x": 628.3,
-   "y": 164.9
+   "x": 471.4,
+   "y": 201.7
   },
   {
    "cluster": "works",
@@ -20576,8 +19176,8 @@
    "name": "ASRP.media interview with Denis Banchenko, \"From the dark side of the Force to the light of knowledge of a new time\" (2025-08-10)",
    "name_ru": "Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10)",
    "status": "active",
-   "x": 625.1,
-   "y": 450.6
+   "x": 313.6,
+   "y": 455.5
   },
   {
    "cluster": "works",
@@ -20596,7 +19196,7 @@
    "name": "ASRP.media \"Innovating at BlockJam 2025\" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07)",
    "name_ru": "Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07)",
    "status": "active",
-   "x": 14.0,
+   "x": 66,
    "y": 748
   },
   {
@@ -20616,7 +19216,7 @@
    "name": "ASRP.media article \"Dubna against or together with Area S4...\" (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09)",
    "name_ru": "Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09)",
    "status": "active",
-   "x": 38.3,
+   "x": 92,
    "y": 748
   },
   {
@@ -20636,8 +19236,8 @@
    "name": "ASRP.media interview with Irina Grivtsova, \"Stress kills: how to bring the brain back to normal life\" (2024-12-26)",
    "name_ru": "Интервью ASRP.media с Ириной Гривцовой «Стресс убивает: как вернуть мозг к нормальной жизни» (2024-12-26)",
    "status": "active",
-   "x": 880.0,
-   "y": 172.4
+   "x": 912.0,
+   "y": 168.9
   },
   {
    "cluster": "works",
@@ -20656,8 +19256,8 @@
    "name": "ASRP.media interview with Ilya Blokhin, \"This is augmented reality\" (2023-04-26)",
    "name_ru": "Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26)",
    "status": "active",
-   "x": 619.2,
-   "y": 148.3
+   "x": 458.0,
+   "y": 182.5
   },
   {
    "cluster": "works",
@@ -20676,8 +19276,8 @@
    "name": "ASRP.media interview with Prof. Vladimir Dorokhov, \"A chance shared dream led to a unique study of lucid dreaming\" (2023-04-18)",
    "name_ru": "Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18)",
    "status": "active",
-   "x": 598.7,
-   "y": 132.3
+   "x": 394.0,
+   "y": 168.5
   },
   {
    "cluster": "works",
@@ -20696,8 +19296,8 @@
    "name": "ASRP.media interview with Prof. Dr. Daniel Erlacher, \"Training athletes in their sleep\" (2023-11-06)",
    "name_ru": "Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06)",
    "status": "active",
-   "x": 610.1,
-   "y": 90.0
+   "x": 425.8,
+   "y": 112.8
   },
   {
    "cluster": "works",
@@ -20716,8 +19316,8 @@
    "name": "ASRP.media interview with Prof. Samuil Gorelik, \"Cybernetics, space and microflora\" (2023-05-25)",
    "name_ru": "Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25)",
    "status": "active",
-   "x": 587.7,
-   "y": 128.9
+   "x": 414.7,
+   "y": 167.0
   },
   {
    "cluster": "works",
@@ -20736,8 +19336,8 @@
    "name": "ASRP.media interview with anthropologist Alexis Karkotis, \"Anthropology of Dreams\" (Ngöbe, Panama; 2023-03-27)",
    "name_ru": "Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27)",
    "status": "active",
-   "x": 600.7,
-   "y": 116.4
+   "x": 463.4,
+   "y": 146.1
   },
   {
    "cluster": "works",
@@ -20756,8 +19356,8 @@
    "name": "ASRP.media interview with Michael Raduga, \"Connect the world of dreams and reality\" (2023-03-10)",
    "name_ru": "Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10)",
    "status": "active",
-   "x": 614.0,
-   "y": 119.5
+   "x": 414.3,
+   "y": 147.5
   },
   {
    "cluster": "works",
@@ -20776,8 +19376,8 @@
    "name": "ASRP.media interview with Prof. Michael Schredl, \"This is a real experience\" (2023-03-10)",
    "name_ru": "Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10)",
    "status": "active",
-   "x": 627.2,
-   "y": 119.4
+   "x": 439.6,
+   "y": 148.2
   },
   {
    "cluster": "works",
@@ -20796,8 +19396,8 @@
    "name": "ASRP.media conversation \"You have match\" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06)",
    "name_ru": "Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)",
    "status": "active",
-   "x": 731.2,
-   "y": 273.5
+   "x": 660.1,
+   "y": 326.5
   },
   {
    "cluster": "works",
@@ -20816,8 +19416,8 @@
    "name": "Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)",
    "name_ru": "Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)",
    "status": "active",
-   "x": 615.3,
-   "y": 287.8
+   "x": 454.2,
+   "y": 365.9
   },
   {
    "cluster": "projects",
@@ -20826,7 +19426,7 @@
    "doi": null,
    "facts": {
     "open": 3,
-    "proven": 19,
+    "proven": 5,
     "refuted": 0,
     "stated": 7
    },
@@ -20836,8 +19436,8 @@
    "name": "ASRP.science",
    "name_ru": "ASRP.science — журнал (self-published; peer review не задокументирован)",
    "status": "unknown",
-   "x": 591.0,
-   "y": 266.8
+   "x": 405.5,
+   "y": 348.1
   },
   {
    "cluster": "projects",
@@ -20846,7 +19446,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 0,
     "refuted": 0,
     "stated": 0
    },
@@ -20856,8 +19456,8 @@
    "name": "ASRPshop",
    "name_ru": "ASRPshop — B2C-витрина",
    "status": "unknown",
-   "x": 428.8,
-   "y": 257.7
+   "x": null,
+   "y": null
   },
   {
    "cluster": "projects",
@@ -20876,8 +19476,8 @@
    "name": "asrp.tech",
    "name_ru": "asrp.tech — портфолио проектов и патентов",
    "status": "unknown",
-   "x": 550.7,
-   "y": 244.1
+   "x": 361.1,
+   "y": 290.0
   },
   {
    "cluster": "company",
@@ -20916,7 +19516,7 @@
    "name": "ASRP trademark KZ certificate No. 94456",
    "name_ru": "Товарный знак ASRP, свидетельство РК № 94456",
    "status": "unknown",
-   "x": 62.7,
+   "x": 118,
    "y": 748
   },
   {
@@ -20936,8 +19536,8 @@
    "name": "ASRP UK entity (dissolved 2019)",
    "name_ru": null,
    "status": "unknown",
-   "x": 433.9,
-   "y": 164.1
+   "x": 95.5,
+   "y": 309.3
   },
   {
    "cluster": "context",
@@ -21036,8 +19636,8 @@
    "name": "Astana Hub blog posts by ASRP (BCI overview; \"From pet project to scientific research\")",
    "name_ru": "Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)",
    "status": "unknown",
-   "x": 708.3,
-   "y": 156.4
+   "x": 598.8,
+   "y": 182.7
   },
   {
    "cluster": "directions",
@@ -21056,8 +19656,8 @@
    "name": "Banchenko Algorithm",
    "name_ru": "Алгоритм Банченко",
    "status": "unknown",
-   "x": 677.7,
-   "y": 168.8
+   "x": 552.0,
+   "y": 197.9
   },
   {
    "cluster": "projects",
@@ -21076,8 +19676,8 @@
    "name": "Banchenko Dream Research Study",
    "name_ru": "Banchenko Dream Research Study — исследование сновидений",
    "status": "unknown",
-   "x": 650.5,
-   "y": 296.9
+   "x": 520.9,
+   "y": 368.6
   },
   {
    "cluster": "directions",
@@ -21096,8 +19696,8 @@
    "name": "Banchenko-Market (concept)",
    "name_ru": "Banchenko-Market (концепция)",
    "status": "unknown",
-   "x": 700.1,
-   "y": 203.5
+   "x": 581.7,
+   "y": 226.0
   },
   {
    "cluster": "works",
@@ -21136,8 +19736,8 @@
    "name": "Blokhin's Dreaming Cell Concept",
    "name_ru": "Концепция «ячейки сновидений» Блохина",
    "status": "unknown",
-   "x": 666.7,
-   "y": 117.0
+   "x": 532.9,
+   "y": 136.1
   },
   {
    "cluster": "people",
@@ -21156,8 +19756,8 @@
    "name": "Bob Lazar",
    "name_ru": null,
    "status": "unknown",
-   "x": 474.3,
-   "y": 439.1
+   "x": 225.7,
+   "y": 550.0
   },
   {
    "cluster": "works",
@@ -21176,8 +19776,8 @@
    "name": "Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')",
    "name_ru": "Бодибилдинг: биомеханика, техника и тренировочный процесс",
    "status": "active",
-   "x": 645.6,
-   "y": 394.1
+   "x": 557.4,
+   "y": 471.8
   },
   {
    "cluster": "projects",
@@ -21196,8 +19796,8 @@
    "name": "Body Food System",
    "name_ru": "Body Food System — персональное питание по генетике",
    "status": "unknown",
-   "x": 489.0,
-   "y": 291.1
+   "x": 268.4,
+   "y": 399.4
   },
   {
    "cluster": "directions",
@@ -21236,8 +19836,8 @@
    "name": "Breathing practices (course repo breathing-practices-course, draft)",
    "name_ru": "Дыхательные практики",
    "status": "active",
-   "x": 582.8,
-   "y": 321.0
+   "x": 411.3,
+   "y": 406.1
   },
   {
    "cluster": "directions",
@@ -21256,8 +19856,8 @@
    "name": "Channel-19 / Channel-21 taxonomy",
    "name_ru": null,
    "status": "unknown",
-   "x": 619.3,
-   "y": 374.0
+   "x": 478.4,
+   "y": 478.9
   },
   {
    "cluster": "works",
@@ -21276,8 +19876,8 @@
    "name": "Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)",
    "name_ru": "Протоколы связи и телеметрия",
    "status": "active",
-   "x": 577.6,
-   "y": 417.9
+   "x": 471.3,
+   "y": 522.0
   },
   {
    "cluster": "directions",
@@ -21336,7 +19936,7 @@
    "name": "US Copyright TXu002116250 - Body Food System",
    "name_ru": null,
    "status": "active",
-   "x": 87.0,
+   "x": 144,
    "y": 748
   },
   {
@@ -21376,8 +19976,8 @@
    "name": "\"Crystals and their possible interaction with the so-called human energy centers…",
    "name_ru": null,
    "status": "active",
-   "x": 650.5,
-   "y": 420.7
+   "x": 550.0,
+   "y": 525.6
   },
   {
    "cluster": "projects",
@@ -21396,8 +19996,8 @@
    "name": "DAAT Crystal",
    "name_ru": "DAAT Crystal — кристалл (название продукта)",
    "status": "unknown",
-   "x": 636.3,
-   "y": 430.1
+   "x": 521.0,
+   "y": 536.9
   },
   {
    "cluster": "people",
@@ -21416,8 +20016,8 @@
    "name": "Denis Y. Banchenko",
    "name_ru": null,
    "status": "unknown",
-   "x": 541.5,
-   "y": 336.7
+   "x": 334.3,
+   "y": 434.4
   },
   {
    "cluster": "context",
@@ -21436,8 +20036,8 @@
    "name": "Direct sales (DAAT crystals)",
    "name_ru": null,
    "status": "unknown",
-   "x": 595.5,
-   "y": 361.6
+   "x": 436.4,
+   "y": 461.3
   },
   {
    "cluster": "context",
@@ -21456,8 +20056,8 @@
    "name": "DoE / Los Alamos — first-reader event",
    "name_ru": null,
    "status": "unknown",
-   "x": 0.0,
-   "y": 690.0
+   "x": 14,
+   "y": 748
   },
   {
    "cluster": "directions",
@@ -21516,8 +20116,8 @@
    "name": "ECP-2026-04-04 session",
    "name_ru": null,
    "status": "unknown",
-   "x": 616.1,
-   "y": 387.8
+   "x": 452.7,
+   "y": 487.8
   },
   {
    "cluster": "directions",
@@ -21536,8 +20136,8 @@
    "name": "ECP perception-session protocol",
    "name_ru": "Протокол сессий восприятия ECP",
    "status": "unknown",
-   "x": 522.2,
-   "y": 383.1
+   "x": 315.3,
+   "y": 518.3
   },
   {
    "cluster": "works",
@@ -21556,8 +20156,8 @@
    "name": "Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)",
    "name_ru": "Программирование встроенных систем",
    "status": "active",
-   "x": 588.2,
-   "y": 424.3
+   "x": 453.0,
+   "y": 523.4
   },
   {
    "cluster": "context",
@@ -21596,8 +20196,8 @@
    "name": "Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns",
    "name_ru": "Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе",
    "status": "closed",
-   "x": 617.6,
-   "y": 346.5
+   "x": 476.5,
+   "y": 435.9
   },
   {
    "cluster": "context",
@@ -21616,8 +20216,8 @@
    "name": "Era 2023: dream research and first publications",
    "name_ru": "Эра 2023: исследования снов и первые публикации",
    "status": "unknown",
-   "x": 601.0,
-   "y": 244.1
+   "x": 437.6,
+   "y": 311.2
   },
   {
    "cluster": "context",
@@ -21696,8 +20296,8 @@
    "name": "Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)",
    "name_ru": "Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга",
    "status": "active",
-   "x": 545.1,
-   "y": 366.3
+   "x": 363.3,
+   "y": 479.4
   },
   {
    "cluster": "projects",
@@ -21716,8 +20316,8 @@
    "name": "Facebook /asrp.tech/",
    "name_ru": null,
    "status": "unknown",
-   "x": 485.2,
-   "y": 191.3
+   "x": 280.9,
+   "y": 181.9
   },
   {
    "cluster": "works",
@@ -21736,8 +20336,8 @@
    "name": "Finsler geometry (course repo finsler-geometry-course, draft)",
    "name_ru": "Финслерова геометрия",
    "status": "active",
-   "x": 634.8,
-   "y": 405.6
+   "x": 541.9,
+   "y": 488.1
   },
   {
    "cluster": "people",
@@ -21776,8 +20376,8 @@
    "name": "Genetic bracelet episode (author's account)",
    "name_ru": "Эпизод с «генетическим браслетом» (рассказ автора)",
    "status": "closed",
-   "x": 493.1,
-   "y": 415.0
+   "x": 279.8,
+   "y": 558.9
   },
   {
    "cluster": "projects",
@@ -21786,7 +20386,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 16,
+    "proven": 7,
     "refuted": 1,
     "stated": 2
    },
@@ -21796,8 +20396,8 @@
    "name": "GFS — Global Forecasting System",
    "name_ru": "GFS — Глобальная система прогнозирования",
    "status": "unknown",
-   "x": 639.1,
-   "y": 268.9
+   "x": 506.0,
+   "y": 339.1
   },
   {
    "cluster": "ip",
@@ -21856,8 +20456,8 @@
    "name": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "name_ru": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "status": "unknown",
-   "x": 665.4,
-   "y": 310.6
+   "x": 548.2,
+   "y": 385.7
   },
   {
    "cluster": "projects",
@@ -21866,7 +20466,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 3,
+    "proven": 1,
     "refuted": 0,
     "stated": 2
    },
@@ -21876,8 +20476,8 @@
    "name": "Global Mental System (GMS)",
    "name_ru": "Global Mental System (GMS) — мета-кластер",
    "status": "unknown",
-   "x": 672.3,
-   "y": 312.9
+   "x": 558.1,
+   "y": 388.3
   },
   {
    "cluster": "directions",
@@ -21896,8 +20496,8 @@
    "name": "Grivtsova stress diagnosis and correction method",
    "name_ru": "Метод диагностики и коррекции стресса Гривцовой",
    "status": "unknown",
-   "x": 817.7,
-   "y": 198.4
+   "x": 804.9,
+   "y": 214.0
   },
   {
    "cluster": "projects",
@@ -21906,7 +20506,7 @@
    "doi": null,
    "facts": {
     "open": 4,
-    "proven": 16,
+    "proven": 15,
     "refuted": 1,
     "stated": 13
    },
@@ -21916,8 +20516,8 @@
    "name": "Hyperbolic_Field_Agricultural_Study",
    "name_ru": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
    "status": "unknown",
-   "x": 629.9,
-   "y": 352.6
+   "x": 494.1,
+   "y": 448.1
   },
   {
    "cluster": "projects",
@@ -21926,7 +20526,7 @@
    "doi": null,
    "facts": {
     "open": 6,
-    "proven": 18,
+    "proven": 17,
     "refuted": 1,
     "stated": 15
    },
@@ -21936,8 +20536,8 @@
    "name": "Hyperbolic_Field_BloodPlasma_Study",
    "name_ru": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
    "status": "unknown",
-   "x": 644.3,
-   "y": 345.9
+   "x": 514.4,
+   "y": 433.2
   },
   {
    "cluster": "projects",
@@ -21946,7 +20546,7 @@
    "doi": null,
    "facts": {
     "open": 1,
-    "proven": 2,
+    "proven": 1,
     "refuted": 0,
     "stated": 2
    },
@@ -21956,8 +20556,8 @@
    "name": "Hyperbolic_Field_DAAT_Crystal_Study",
    "name_ru": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
    "status": "planned",
-   "x": 670.9,
-   "y": 401.3
+   "x": 576.6,
+   "y": 499.3
   },
   {
    "cluster": "directions",
@@ -21976,8 +20576,8 @@
    "name": "Hyperbolic field (research direction)",
    "name_ru": "Гиперболическое поле (направление исследований)",
    "status": "active",
-   "x": 597.5,
-   "y": 311.5
+   "x": 422.9,
+   "y": 413.8
   },
   {
    "cluster": "directions",
@@ -21996,8 +20596,8 @@
    "name": "Hyperbolic field (H-field) theory",
    "name_ru": "Теория гиперболического поля (H-поле)",
    "status": "unknown",
-   "x": 631.5,
-   "y": 323.0
+   "x": 496.0,
+   "y": 407.2
   },
   {
    "cluster": "projects",
@@ -22016,7 +20616,7 @@
    "name": "Hyperbolic Field Fish Caviar Study",
    "name_ru": "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)",
    "status": "unknown",
-   "x": 111.4,
+   "x": 170,
    "y": 748
   },
   {
@@ -22036,8 +20636,8 @@
    "name": "Hyperbolic Field Plants Study",
    "name_ru": "Hyperbolic Field Plants Study — растения (OSF)",
    "status": "unknown",
-   "x": 610.4,
-   "y": 414.7
+   "x": 494.8,
+   "y": 549.6
   },
   {
    "cluster": "projects",
@@ -22066,7 +20666,7 @@
    "doi": null,
    "facts": {
     "open": 4,
-    "proven": 22,
+    "proven": 21,
     "refuted": 1,
     "stated": 20
    },
@@ -22076,8 +20676,8 @@
    "name": "Hyperbolic_Field_SaccharomycesCerevisiae_Study",
    "name_ru": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
    "status": "unknown",
-   "x": 633.1,
-   "y": 339.3
+   "x": 506.2,
+   "y": 441.0
   },
   {
    "cluster": "directions",
@@ -22146,7 +20746,7 @@
    "doi": null,
    "facts": {
     "open": 1,
-    "proven": 1,
+    "proven": 0,
     "refuted": 0,
     "stated": 2
    },
@@ -22156,8 +20756,8 @@
    "name": "Inspira-X",
    "name_ru": "Inspira-X — двухканальный пневмограф + ЭКГ",
    "status": "unknown",
-   "x": 648.6,
-   "y": 313.4
+   "x": 516.3,
+   "y": 388.2
   },
   {
    "cluster": "projects",
@@ -22176,8 +20776,8 @@
    "name": "Instagram @asrp.media",
    "name_ru": null,
    "status": "unknown",
-   "x": 563.9,
-   "y": 121.0
+   "x": 353.9,
+   "y": 155.2
   },
   {
    "cluster": "people",
@@ -22216,8 +20816,8 @@
    "name": "Author's childhood UAP encounter in Jambul",
    "name_ru": "Детская встреча автора с НЛО в Джамбуле",
    "status": "closed",
-   "x": 498.1,
-   "y": 509.8
+   "x": 283.8,
+   "y": 653.8
   },
   {
    "cluster": "context",
@@ -22246,7 +20846,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 0,
     "refuted": 1,
     "stated": 1
    },
@@ -22256,8 +20856,8 @@
    "name": "Kapusta.money",
    "name_ru": "Kapusta.money — субстрат рейтинговой системы",
    "status": "unknown",
-   "x": 675.5,
-   "y": 268.0
+   "x": 542.6,
+   "y": 327.3
   },
   {
    "cluster": "directions",
@@ -22276,8 +20876,8 @@
    "name": "Kapustin Dream Match Search AI Model",
    "name_ru": "Kapustin Dream Match Search AI Model",
    "status": "unknown",
-   "x": 407.2,
-   "y": 340.1
+   "x": 117.1,
+   "y": 470.5
   },
   {
    "cluster": "context",
@@ -22286,7 +20886,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 2,
+    "proven": 0,
     "refuted": 1,
     "stated": 0
    },
@@ -22296,7 +20896,7 @@
    "name": "Kazpatent",
    "name_ru": null,
    "status": "unknown",
-   "x": 135.7,
+   "x": 196,
    "y": 748
   },
   {
@@ -22376,8 +20976,8 @@
    "name": "LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC",
    "name_ru": null,
    "status": "unknown",
-   "x": 426.4,
-   "y": 185.9
+   "x": 99.6,
+   "y": 279.7
   },
   {
    "cluster": "projects",
@@ -22496,8 +21096,8 @@
    "name": "ASRP.media documents (articles and interviews; knowledge corner)",
    "name_ru": "Документы ASRP.media (статьи и интервью; уголок знаний)",
    "status": "active",
-   "x": 630.0,
-   "y": 297.3
+   "x": 486.0,
+   "y": 371.5
   },
   {
    "cluster": "directions",
@@ -22536,8 +21136,8 @@
    "name": "Flow: one account across media, school and journal (claim)",
    "name_ru": "Поток: один аккаунт для медиа, школы и журнала (заявление)",
    "status": "unknown",
-   "x": 477.6,
-   "y": 127.2
+   "x": 161.3,
+   "y": 225.7
   },
   {
    "cluster": "projects",
@@ -22551,12 +21151,12 @@
     "stated": 1
    },
    "home": null,
-   "id": "medium-kapustinomm",
+   "id": "medium-cto-blog",
    "kind": "channel",
-   "name": "Medium @kapustinomm",
+   "name": "Medium (CTO engineering blog)",
    "name_ru": null,
    "status": "active",
-   "x": 160.1,
+   "x": 222,
    "y": 748
   },
   {
@@ -22576,8 +21176,8 @@
    "name": "Medium @lorddenisbanchenko",
    "name_ru": null,
    "status": "dormant",
-   "x": 466.0,
-   "y": 335.2
+   "x": 197.7,
+   "y": 439.5
   },
   {
    "cluster": "projects",
@@ -22616,8 +21216,8 @@
    "name": "Mental Object",
    "name_ru": "Ментальный объект (Mental Object)",
    "status": "unknown",
-   "x": 694.8,
-   "y": 280.8
+   "x": 585.1,
+   "y": 335.9
   },
   {
    "cluster": "works",
@@ -22636,8 +21236,8 @@
    "name": "Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)",
    "name_ru": "Основы микроэлектроники и цифровой логики",
    "status": "active",
-   "x": 565.2,
-   "y": 426.0
+   "x": 425.4,
+   "y": 543.9
   },
   {
    "cluster": "directions",
@@ -22656,8 +21256,8 @@
    "name": "Mnemonic Dream Synchronization Method (Banchenko)",
    "name_ru": "Метод мнемонической синхронизации сновидений (Банченко)",
    "status": "unknown",
-   "x": 672.3,
-   "y": 207.3
+   "x": 546.4,
+   "y": 252.5
   },
   {
    "cluster": "people",
@@ -22676,8 +21276,8 @@
    "name": "Mykhailo M. Kapustin",
    "name_ru": null,
    "status": "unknown",
-   "x": 518.0,
-   "y": 241.8
+   "x": 274.5,
+   "y": 331.3
   },
   {
    "cluster": "directions",
@@ -22696,8 +21296,8 @@
    "name": "Neurointerface (ASRP usage)",
    "name_ru": "Нейроинтерфейс (в терминологии ASRP)",
    "status": "unknown",
-   "x": 620.7,
-   "y": 226.5
+   "x": 454.6,
+   "y": 288.3
   },
   {
    "cluster": "context",
@@ -22716,8 +21316,8 @@
    "name": "NeuroSputnik",
    "name_ru": null,
    "status": "unknown",
-   "x": 840.5,
-   "y": 309.4
+   "x": 862.5,
+   "y": 342.1
   },
   {
    "cluster": "context",
@@ -22756,8 +21356,8 @@
    "name": "Open Science Framework (OSF)",
    "name_ru": null,
    "status": "unknown",
-   "x": 788.0,
-   "y": 172.2
+   "x": 750.2,
+   "y": 193.4
   },
   {
    "cluster": "context",
@@ -22776,7 +21376,7 @@
    "name": "Patrons",
    "name_ru": null,
    "status": "unknown",
-   "x": 184.4,
+   "x": 248,
    "y": 748
   },
   {
@@ -22836,7 +21436,7 @@
    "name": "Pinterest boards (planned)",
    "name_ru": null,
    "status": "unknown",
-   "x": 208.7,
+   "x": 274,
    "y": 748
   },
   {
@@ -22876,8 +21476,8 @@
    "name": "ASRP project portfolio (the 18 projects on asrp.tech/projects)",
    "name_ru": "Портфолио проектов ASRP (18 проектов на asrp.tech/projects)",
    "status": "active",
-   "x": 491.9,
-   "y": 253.2
+   "x": 225.7,
+   "y": 353.2
   },
   {
    "cluster": "works",
@@ -22896,8 +21496,8 @@
    "name": "Kutsina, \"Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis\", AiF Samara, 2021-08-10",
    "name_ru": "Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10",
    "status": "active",
-   "x": 405.7,
-   "y": 469.5
+   "x": 130.9,
+   "y": 642.2
   },
   {
    "cluster": "works",
@@ -22936,7 +21536,7 @@
    "name": "Kutsina, \"Keys to the Subconscious. What are Lucid Dreams and What Are They For?\", AiF Samara, 2021-11-17",
    "name_ru": "Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17",
    "status": "active",
-   "x": 233.1,
+   "x": 300,
    "y": 748
   },
   {
@@ -22956,8 +21556,8 @@
    "name": "Banchenko, \"What motivates the wealthy and influential to fund research on lucid…",
    "name_ru": null,
    "status": "active",
-   "x": 745.9,
-   "y": 192.5
+   "x": 675.3,
+   "y": 215.0
   },
   {
    "cluster": "works",
@@ -22976,8 +21576,8 @@
    "name": "Kutsina, Blokhina, Banchenko, \"The future belongs to dreams\", AiF Samara, 2022-02-22",
    "name_ru": null,
    "status": "active",
-   "x": 735.4,
-   "y": 170.1
+   "x": 652.1,
+   "y": 187.7
   },
   {
    "cluster": "works",
@@ -22996,7 +21596,7 @@
    "name": "Bodrienko, \"Sleep in a Winter Night, or How to Beat Insomnia\" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21",
    "name_ru": "Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21",
    "status": "active",
-   "x": 257.4,
+   "x": 326,
    "y": 748
   },
   {
@@ -23016,8 +21616,8 @@
    "name": "Kapustin, \"How AI helps to study lucid dreaming\", tproger.ru, 2023-06-16",
    "name_ru": null,
    "status": "active",
-   "x": 341.1,
-   "y": 347.8
+   "x": 0.0,
+   "y": 492.0
   },
   {
    "cluster": "works",
@@ -23036,8 +21636,8 @@
    "name": "\"The Economy of Dreams. How do our dreams influence global markets?\", AiF Samara,…",
    "name_ru": null,
    "status": "active",
-   "x": 595.2,
-   "y": 225.6
+   "x": 425.5,
+   "y": 286.8
   },
   {
    "cluster": "works",
@@ -23056,8 +21656,8 @@
    "name": "\"Neurointerfaces in HR: how technology changes recruitment\", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author)",
    "name_ru": "«Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05",
    "status": "active",
-   "x": 801.8,
-   "y": 250.3
+   "x": 782.4,
+   "y": 282.0
   },
   {
    "cluster": "works",
@@ -23076,7 +21676,7 @@
    "name": "\"Lucid dreams and VR: training the Swiss Olympic team in their sleep\", tproger.ru, 2024-12-09 (ASRP CTO)",
    "name_ru": "«Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09",
    "status": "active",
-   "x": 606.1,
+   "x": 402.9,
    "y": 0.0
   },
   {
@@ -23096,8 +21696,8 @@
    "name": "\"My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin\", Habr, 2025-09-17 (ASRP CTO)",
    "name_ru": "«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17",
    "status": "active",
-   "x": 697.2,
-   "y": 177.1
+   "x": 609.4,
+   "y": 222.2
   },
   {
    "cluster": "works",
@@ -23116,8 +21716,8 @@
    "name": "Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item)",
    "name_ru": "Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала)",
    "status": "active",
-   "x": 643.4,
-   "y": 160.6
+   "x": 462.2,
+   "y": 216.5
   },
   {
    "cluster": "directions",
@@ -23136,8 +21736,8 @@
    "name": "Progressive aerospace transport (PAT)",
    "name_ru": "Прогрессивный аэрокосмический транспорт (ПАТ)",
    "status": "unknown",
-   "x": 467.6,
-   "y": 424.1
+   "x": 234.2,
+   "y": 570.4
   },
   {
    "cluster": "works",
@@ -23156,8 +21756,8 @@
    "name": "Banchenko Business Model (NFT-funding)",
    "name_ru": "Бизнес-модель Банченко (NFT-финансирование)",
    "status": "unknown",
-   "x": 842.8,
-   "y": 124.4
+   "x": 842.3,
+   "y": 122.7
   },
   {
    "cluster": "works",
@@ -23176,8 +21776,8 @@
    "name": "Banchenko-Market — Funding for Fundamental Science via Blockchain",
    "name_ru": "Banchenko-Market — финансирование фундаментальной науки на блокчейне",
    "status": "unknown",
-   "x": 676.2,
-   "y": 242.8
+   "x": 562.5,
+   "y": 291.2
   },
   {
    "cluster": "works",
@@ -23196,8 +21796,8 @@
    "name": "BCI Systems and Neural Interfaces — ASRP Research Group Technical Review",
    "name_ru": "Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)",
    "status": "unknown",
-   "x": 684.7,
-   "y": 215.2
+   "x": 569.6,
+   "y": 261.6
   },
   {
    "cluster": "works",
@@ -23216,8 +21816,8 @@
    "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants",
    "name_ru": "Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
    "status": "unknown",
-   "x": 596.4,
-   "y": 296.9
+   "x": 424.8,
+   "y": 386.1
   },
   {
    "cluster": "works",
@@ -23226,7 +21826,7 @@
    "doi": "10.33140/IIMJ.02.01.06",
    "facts": {
     "open": 0,
-    "proven": 13,
+    "proven": 12,
     "refuted": 0,
     "stated": 2
    },
@@ -23236,8 +21836,8 @@
    "name": "Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)",
    "name_ru": "Метод мнемонической синхронизации сновидений Банченко",
    "status": "unknown",
-   "x": 667.6,
-   "y": 224.4
+   "x": 538.7,
+   "y": 276.6
   },
   {
    "cluster": "works",
@@ -23256,8 +21856,8 @@
    "name": "Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology",
    "name_ru": "Прогнозирование социально-геополитических событий — Banchenko-Technology",
    "status": "unknown",
-   "x": 664.3,
-   "y": 244.3
+   "x": 543.4,
+   "y": 305.8
   },
   {
    "cluster": "works",
@@ -23276,8 +21876,8 @@
    "name": "Technological Transformations — GMS / GFS architectural whitepaper",
    "name_ru": "Архитектурная статья GMS / GFS",
    "status": "unknown",
-   "x": 704.7,
-   "y": 243.8
+   "x": 611.9,
+   "y": 294.3
   },
   {
    "cluster": "works",
@@ -23296,8 +21896,8 @@
    "name": "Grivtsova stress diagnostics & management",
    "name_ru": "Гривцова — диагностика и управление стрессом",
    "status": "unknown",
-   "x": 726.2,
-   "y": 240.4
+   "x": 647.6,
+   "y": 282.9
   },
   {
    "cluster": "works",
@@ -23316,8 +21916,8 @@
    "name": "Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…",
    "name_ru": "Inspira-X — клиническая валидация (статья)",
    "status": "unknown",
-   "x": 612.3,
-   "y": 246.8
+   "x": 417.2,
+   "y": 319.8
   },
   {
    "cluster": "works",
@@ -23336,8 +21936,8 @@
    "name": "Research on methods of inducing lucid dreaming (Banchenko Algorithm)",
    "name_ru": "Методы инициации осознанных сновидений (алгоритм Банченко)",
    "status": "unknown",
-   "x": 671.3,
-   "y": 252.9
+   "x": 554.8,
+   "y": 309.7
   },
   {
    "cluster": "works",
@@ -23356,8 +21956,8 @@
    "name": "Reincarnation as an Object of Interdisciplinary Research",
    "name_ru": "Реинкарнация как объект междисциплинарного исследования",
    "status": "unknown",
-   "x": 623.9,
-   "y": 251.4
+   "x": 464.2,
+   "y": 322.1
   },
   {
    "cluster": "directions",
@@ -23376,8 +21976,8 @@
    "name": "Flow: ASRP's public claims to outside audiences (register)",
    "name_ru": "Поток: публичные заявления ASRP (реестр)",
    "status": "active",
-   "x": 578.5,
-   "y": 153.9
+   "x": 351.6,
+   "y": 221.2
   },
   {
    "cluster": "projects",
@@ -23386,7 +21986,7 @@
    "doi": null,
    "facts": {
     "open": 4,
-    "proven": 7,
+    "proven": 6,
     "refuted": 1,
     "stated": 13
    },
@@ -23396,8 +21996,8 @@
    "name": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
    "name_ru": "QTDSA — массив датчиков отклонения времени",
    "status": "unknown",
-   "x": 667.1,
-   "y": 344.0
+   "x": 555.1,
+   "y": 427.9
   },
   {
    "cluster": "directions",
@@ -23436,7 +22036,7 @@
    "name": "Rebis",
    "name_ru": "Rebis",
    "status": "unknown",
-   "x": 281.8,
+   "x": 352,
    "y": 748
   },
   {
@@ -23456,7 +22056,7 @@
    "name": "Aspy (record name: Adventure-Heart), \"Findings From the International Lucid Dream Induction Study\", Front. Psychol. 11:1746, 2020",
    "name_ru": null,
    "status": "active",
-   "x": 306.1,
+   "x": 378,
    "y": 748
   },
   {
@@ -23476,8 +22076,8 @@
    "name": "Babcock et al., \"Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures\", J. Phys. Chem. B 128(17):4035-4046, 2024",
    "name_ru": null,
    "status": "active",
-   "x": 660.4,
-   "y": 509.1
+   "x": 650.1,
+   "y": 611.8
   },
   {
    "cluster": "works",
@@ -23496,8 +22096,8 @@
    "name": "Beevers & Lipson, \"The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O\", Proc. R. Soc. Lond. A 146(858):570-582, 1934",
    "name_ru": null,
    "status": "active",
-   "x": 741.6,
-   "y": 462.4
+   "x": 599.9,
+   "y": 635.7
   },
   {
    "cluster": "works",
@@ -23516,8 +22116,8 @@
    "name": "Button et al., \"Power failure: why small sample size undermines the reliability of neuroscience\", Nat. Rev. Neurosci. 14(5):365-376, 2013",
    "name_ru": null,
    "status": "active",
-   "x": 675.2,
-   "y": 511.3
+   "x": 678.8,
+   "y": 594.3
   },
   {
    "cluster": "works",
@@ -23536,8 +22136,8 @@
    "name": "Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, \"At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory\", Phys. Life Rev. 42:8-14, 2022",
    "name_ru": null,
    "status": "active",
-   "x": 718.8,
-   "y": 518.7
+   "x": 687.5,
+   "y": 630.7
   },
   {
    "cluster": "works",
@@ -23556,7 +22156,7 @@
    "name": "Erlacher & Stumbrys, \"Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study\", Front. Psychol. 11:1383, 2020",
    "name_ru": null,
    "status": "active",
-   "x": 330.5,
+   "x": 404,
    "y": 748
   },
   {
@@ -23576,8 +22176,8 @@
    "name": "Escolà-Gascón et al., \"Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?\", CNS Spectrums 30(1):e70, 2025",
    "name_ru": null,
    "status": "active",
-   "x": 705.9,
-   "y": 453.2
+   "x": 659.3,
+   "y": 545.8
   },
   {
    "cluster": "works",
@@ -23596,8 +22196,8 @@
    "name": "French, O'Donnell & Williams, \"Hypnotic susceptibility, paranormal belief and reports of 'crystal power'\", British Psychological Society Centenary Annual Conference, Glasgow, 2001",
    "name_ru": null,
    "status": "active",
-   "x": 723.3,
-   "y": 412.9
+   "x": 671.7,
+   "y": 505.5
   },
   {
    "cluster": "works",
@@ -23616,8 +22216,8 @@
    "name": "Garfinkel et al., \"Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness\", Biol. Psychol. 104:65-74, 2015",
    "name_ru": null,
    "status": "active",
-   "x": 750.7,
-   "y": 426.3
+   "x": 721.9,
+   "y": 512.8
   },
   {
    "cluster": "works",
@@ -23636,8 +22236,8 @@
    "name": "Hameroff & Penrose, \"Consciousness in the universe\" (Orch OR review), Phys. Life Rev.…",
    "name_ru": null,
    "status": "active",
-   "x": 733.7,
-   "y": 584.8
+   "x": 730.2,
+   "y": 710.0
   },
   {
    "cluster": "works",
@@ -23656,8 +22256,8 @@
    "name": "Jain & Mills, \"Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis\", Int. J. Behav. Med. 17(1):1-16, 2010",
    "name_ru": null,
    "status": "active",
-   "x": 684.2,
-   "y": 470.4
+   "x": 608.4,
+   "y": 583.1
   },
   {
    "cluster": "works",
@@ -23676,8 +22276,8 @@
    "name": "Jorgensen & Tyers, \"How Cells Coordinate Growth and Division\", Curr. Biol. 14(23):R1014-R1027, 2004",
    "name_ru": null,
    "status": "active",
-   "x": 557.3,
-   "y": 339.3
+   "x": 497.3,
+   "y": 587.5
   },
   {
    "cluster": "works",
@@ -23696,8 +22296,8 @@
    "name": "Kaptchuk et al., \"Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome\", PLoS ONE 5(12):e15591, 2010",
    "name_ru": null,
    "status": "active",
-   "x": 734.3,
-   "y": 477.0
+   "x": 700.2,
+   "y": 580.3
   },
   {
    "cluster": "works",
@@ -23716,7 +22316,7 @@
    "name": "Kekecs et al., \"Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project\", R. Soc. Open Sci. 10:191375, 2023",
    "name_ru": null,
    "status": "active",
-   "x": 354.8,
+   "x": 430,
    "y": 748
   },
   {
@@ -23736,7 +22336,7 @@
    "name": "Kokarev & Pavlov, \"Geometry and Physics of Two-Dimensional Algebras\" (Геометрия и физика двумерных алгебр), NII GSGF / RNOC Logos, 2022-2024, 1038 pp.",
    "name_ru": null,
    "status": "active",
-   "x": 379.1,
+   "x": 456,
    "y": 748
   },
   {
@@ -23756,7 +22356,7 @@
    "name": "Konkoly et al., \"Real-time dialogue between experimenters and dreamers during REM sleep\", Curr. Biol. 31(7):1417-1427, 2021",
    "name_ru": null,
    "status": "active",
-   "x": 403.5,
+   "x": 482,
    "y": 748
   },
   {
@@ -23776,7 +22376,7 @@
    "name": "LaBerge, Nagel, Dement & Zarcone, \"Lucid Dreaming Verified by Volitional Communication during REM Sleep\", Percept. Mot. Skills 52(3):727-732, 1981",
    "name_ru": null,
    "status": "active",
-   "x": 427.8,
+   "x": 508,
    "y": 748
   },
   {
@@ -23796,7 +22396,7 @@
    "name": "LaBerge, \"Lucid dreaming: Evidence and methodology\", Behav. Brain Sci. 23(6), 2000",
    "name_ru": null,
    "status": "active",
-   "x": 452.2,
+   "x": 534,
    "y": 748
   },
   {
@@ -23816,8 +22416,8 @@
    "name": "Lai, Liao, Shih & Chen, \"EEG power spectrum analysis to the human impact of energy crystal\", ICSAI 2012, pp. 143-147",
    "name_ru": null,
    "status": "active",
-   "x": 669.5,
-   "y": 463.0
+   "x": 584.3,
+   "y": 573.9
   },
   {
    "cluster": "works",
@@ -23836,8 +22436,8 @@
    "name": "Lakens, \"Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses\", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017",
    "name_ru": null,
    "status": "active",
-   "x": 747.9,
-   "y": 446.3
+   "x": 712.2,
+   "y": 560.5
   },
   {
    "cluster": "works",
@@ -23856,8 +22456,8 @@
    "name": "Montagnier et al., \"Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences\", Interdiscip. Sci. 1(2):81-90, 2009",
    "name_ru": null,
    "status": "active",
-   "x": 695.3,
-   "y": 460.5
+   "x": 639.3,
+   "y": 552.8
   },
   {
    "cluster": "works",
@@ -23876,8 +22476,8 @@
    "name": "Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, \"Hyperbolic fields. Search experiments with a vacuum diode\", Metafizika 2020 No. 4, pp. 115-125",
    "name_ru": null,
    "status": "active",
-   "x": 712.9,
-   "y": 441.1
+   "x": 629.4,
+   "y": 570.8
   },
   {
    "cluster": "works",
@@ -23896,8 +22496,8 @@
    "name": "Radin, Hayssen, Emoto & Kizu, \"Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation\", Explore 2(5):408-411, 2006",
    "name_ru": null,
    "status": "active",
-   "x": 719.5,
-   "y": 428.6
+   "x": 663.3,
+   "y": 525.5
   },
   {
    "cluster": "works",
@@ -23916,7 +22516,7 @@
    "name": "Ritchie, Wiseman & French, \"Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect\", PLoS ONE 7(3): e33423, 2012",
    "name_ru": null,
    "status": "active",
-   "x": 476.5,
+   "x": 560,
    "y": 748
   },
   {
@@ -23936,8 +22536,8 @@
    "name": "Rosa, Rosa, Sarner & Barrett, \"A Close Look at Therapeutic Touch\", JAMA 279(13):1005-1010, 1998",
    "name_ru": null,
    "status": "active",
-   "x": 689.6,
-   "y": 505.5
+   "x": 573.4,
+   "y": 635.3
   },
   {
    "cluster": "works",
@@ -23956,7 +22556,7 @@
    "name": "Saunders, Roe, Smith & Clegg, \"Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research\", Conscious. Cogn. 43:197-215, 2016",
    "name_ru": null,
    "status": "active",
-   "x": 500.9,
+   "x": 586,
    "y": 748
   },
   {
@@ -23976,7 +22576,7 @@
    "name": "Storm et al., \"On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966-2016\", Int. J. Dream Res. 10(2), 2017",
    "name_ru": null,
    "status": "active",
-   "x": 525.2,
+   "x": 612,
    "y": 748
   },
   {
@@ -23996,7 +22596,7 @@
    "name": "Stumbrys, Erlacher, Schädlich & Schredl, \"Induction of lucid dreams: A systematic review of evidence\", Conscious. Cogn. 21(3):1456-1475, 2012",
    "name_ru": null,
    "status": "active",
-   "x": 549.5,
+   "x": 638,
    "y": 748
   },
   {
@@ -24016,8 +22616,8 @@
    "name": "Task Force of the ESC and NASPE, \"Heart Rate Variability: standards of measurement, physiological interpretation and clinical use\", Circulation 93(5):1043-1065, 1996",
    "name_ru": null,
    "status": "active",
-   "x": 722.5,
-   "y": 486.5
+   "x": 624.4,
+   "y": 628.4
   },
   {
    "cluster": "works",
@@ -24036,8 +22636,8 @@
    "name": "Tegmark, \"Importance of quantum decoherence in brain processes\", Phys. Rev. E 61(4):4194-4206, 2000",
    "name_ru": null,
    "status": "active",
-   "x": 705.9,
-   "y": 525.9
+   "x": 666.5,
+   "y": 643.5
   },
   {
    "cluster": "works",
@@ -24056,7 +22656,7 @@
    "name": "Tononi, \"Consciousness as Integrated Information: a Provisional Manifesto\", Biol. Bull.,…",
    "name_ru": null,
    "status": "active",
-   "x": 573.9,
+   "x": 664,
    "y": 748
   },
   {
@@ -24076,7 +22676,7 @@
    "name": "Voss et al., \"Lucid Dreaming: a State of Consciousness...\", Sleep 32(9), 2009",
    "name_ru": null,
    "status": "active",
-   "x": 598.2,
+   "x": 690,
    "y": 748
   },
   {
@@ -24096,8 +22696,8 @@
    "name": "Wager & Atlas, \"The neuroscience of placebo effects: connecting context, learning and health\", Nat. Rev. Neurosci. 16(7):403-418, 2015",
    "name_ru": null,
    "status": "active",
-   "x": 706.8,
-   "y": 495.0
+   "x": 720.2,
+   "y": 538.6
   },
   {
    "cluster": "projects",
@@ -24116,8 +22716,8 @@
    "name": "ASRP research hub (studies + reports)",
    "name_ru": "Хаб исследований ASRP (исследования + отчёты)",
    "status": "active",
-   "x": 643.9,
-   "y": 324.2
+   "x": 510.3,
+   "y": 403.2
   },
   {
    "cluster": "directions",
@@ -24156,7 +22756,7 @@
    "name": "ResearchGate Lab",
    "name_ru": null,
    "status": "unknown",
-   "x": 622.6,
+   "x": 716,
    "y": 748
   },
   {
@@ -24176,8 +22776,8 @@
    "name": "Robotics: systems design of robots (course repo robotics-course, draft)",
    "name_ru": "Робототехника",
    "status": "active",
-   "x": 563.0,
-   "y": 415.3
+   "x": 415.0,
+   "y": 534.3
   },
   {
    "cluster": "works",
@@ -24196,8 +22796,8 @@
    "name": "RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)",
    "name_ru": "RTOS и встраиваемые операционные системы",
    "status": "active",
-   "x": 623.6,
-   "y": 413.9
+   "x": 523.6,
+   "y": 501.5
   },
   {
    "cluster": "works",
@@ -24216,8 +22816,8 @@
    "name": "Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)",
    "name_ru": "Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)",
    "status": "closed",
-   "x": 665.9,
-   "y": 363.5
+   "x": 578.1,
+   "y": 430.2
   },
   {
    "cluster": "works",
@@ -24236,8 +22836,8 @@
    "name": "Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)",
    "name_ru": "Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)",
    "status": "active",
-   "x": 563.1,
-   "y": 262.4
+   "x": 360.8,
+   "y": 341.4
   },
   {
    "cluster": "directions",
@@ -24256,8 +22856,8 @@
    "name": "School, media and journal direction",
    "name_ru": "Направление: школа, медиа, журнал",
    "status": "active",
-   "x": 535.2,
-   "y": 193.6
+   "x": 275.2,
+   "y": 295.2
   },
   {
    "cluster": "directions",
@@ -24276,8 +22876,8 @@
    "name": "Flow: school to research participants and data",
    "name_ru": "Поток: школа — участники исследований и данные",
    "status": "unknown",
-   "x": 492.0,
-   "y": 111.7
+   "x": 150.5,
+   "y": 253.7
   },
   {
    "cluster": "works",
@@ -24336,8 +22936,8 @@
    "name": "Security, SSH and debugging (course repo security-ssh-debugging-course, draft)",
    "name_ru": "Безопасность, SSH и отладка",
    "status": "active",
-   "x": 670.9,
-   "y": 415.6
+   "x": 605.5,
+   "y": 473.3
   },
   {
    "cluster": "works",
@@ -24356,8 +22956,8 @@
    "name": "Banchenko D., \"The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work\" (school lesson, 2020-09-23)",
    "name_ru": "Банченко Д., «Сила притяжения или 6-й системный канал \"Гения планеты Земля\" и расклад в \"Системе Таро\", отражающий его работу» (урок школы, 2020-09-23)",
    "status": "active",
-   "x": 570.3,
-   "y": 372.6
+   "x": 395.2,
+   "y": 490.3
   },
   {
    "cluster": "directions",
@@ -24376,8 +22976,8 @@
    "name": "SPR — Sensing Platform of Reactions",
    "name_ru": "SPR — платформа считывания реакций",
    "status": "unknown",
-   "x": 491.5,
-   "y": 435.4
+   "x": 291.2,
+   "y": 588.2
   },
   {
    "cluster": "context",
@@ -24396,8 +22996,8 @@
    "name": "Stanford / Nolan Lab — admin handoff (Feb 2026)",
    "name_ru": null,
    "status": "unknown",
-   "x": 10.1,
-   "y": 714.0
+   "x": 40,
+   "y": 748
   },
   {
    "cluster": "context",
@@ -24416,8 +23016,8 @@
    "name": "Medical Center / Stress Relief Center «Strategy»",
    "name_ru": "Медицинский центр «Стратегия» (центр снятия стресса)",
    "status": "unknown",
-   "x": 802.0,
-   "y": 277.7
+   "x": 789.4,
+   "y": 312.7
   },
   {
    "cluster": "directions",
@@ -24476,8 +23076,8 @@
    "name": "Shared study toolchain (providers, figure kit, blind protocol, agent roster)",
    "name_ru": "Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…",
    "status": "active",
-   "x": 634.2,
-   "y": 313.9
+   "x": 488.2,
+   "y": 400.1
   },
   {
    "cluster": "context",
@@ -24496,8 +23096,8 @@
    "name": "Taraz sighting, April 1998 (author account)",
    "name_ru": "Наблюдение над Таразом, апрель 1998 (рассказ автора)",
    "status": "closed",
-   "x": 483.9,
-   "y": 499.9
+   "x": 256.2,
+   "y": 642.6
   },
   {
    "cluster": "projects",
@@ -24536,8 +23136,8 @@
    "name": "Tarot course (12th Arcanum school; platform course and repo tarot-course)",
    "name_ru": "Курс по технологии взаимодействия и синергии в системе Таро как области исследования",
    "status": "active",
-   "x": 576.5,
-   "y": 313.5
+   "x": 394.5,
+   "y": 417.8
   },
   {
    "cluster": "projects",
@@ -24616,8 +23216,8 @@
    "name": "Temporal-desynchronization hypothesis",
    "name_ru": null,
    "status": "unknown",
-   "x": 589.9,
-   "y": 394.0
+   "x": 424.2,
+   "y": 509.9
   },
   {
    "cluster": "ip",
@@ -24636,7 +23236,7 @@
    "name": "Tesla Business Program accreditation",
    "name_ru": null,
    "status": "unknown",
-   "x": 646.9,
+   "x": 742,
    "y": 748
   },
   {
@@ -24656,8 +23256,8 @@
    "name": "Theta Network Hackathon — Berlin",
    "name_ru": null,
    "status": "unknown",
-   "x": 743.9,
-   "y": 99.5
+   "x": 681.9,
+   "y": 119.0
   },
   {
    "cluster": "directions",
@@ -24676,8 +23276,8 @@
    "name": "Three-Dimensional Time framework",
    "name_ru": null,
    "status": "unknown",
-   "x": 574.5,
-   "y": 350.8
+   "x": 392.5,
+   "y": 463.0
   },
   {
    "cluster": "projects",
@@ -24776,8 +23376,8 @@
    "name": "TikTok @asrp.tech",
    "name_ru": null,
    "status": "unknown",
-   "x": 509.0,
-   "y": 162.8
+   "x": 246.5,
+   "y": 209.3
   },
   {
    "cluster": "works",
@@ -24856,8 +23456,8 @@
    "name": "UAP study literature base and references graph layer (references/, 20 Nov 2026)",
    "name_ru": "Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)",
    "status": "active",
-   "x": 528.4,
-   "y": 405.5
+   "x": 300.5,
+   "y": 495.4
   },
   {
    "cluster": "directions",
@@ -24896,7 +23496,7 @@
    "name": "UAP Proof of Concept session (21 May 2026, Berlin)",
    "name_ru": "Сессия UAP Proof of Concept (21 мая 2026, Берлин)",
    "status": "unknown",
-   "x": 671.3,
+   "x": 768,
    "y": 748
   },
   {
@@ -24906,7 +23506,7 @@
    "doi": null,
    "facts": {
     "open": 5,
-    "proven": 16,
+    "proven": 13,
     "refuted": 0,
     "stated": 13
    },
@@ -24916,8 +23516,8 @@
    "name": "UAP_Reverse_Engineering_Study",
    "name_ru": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
    "status": "unknown",
-   "x": 613.0,
-   "y": 344.4
+   "x": 452.7,
+   "y": 424.8
   },
   {
    "cluster": "projects",
@@ -24936,8 +23536,8 @@
    "name": "Udemy instructor profile denis-banchenko",
    "name_ru": null,
    "status": "active",
-   "x": 468.3,
-   "y": 356.9
+   "x": 203.8,
+   "y": 468.1
   },
   {
    "cluster": "context",
@@ -24976,8 +23576,8 @@
    "name": "Vadim Chernobrov",
    "name_ru": null,
    "status": "unknown",
-   "x": 444.2,
-   "y": 398.6
+   "x": 178.3,
+   "y": 538.8
   },
   {
    "cluster": "directions",
@@ -24996,7 +23596,7 @@
    "name": "Vidrush — AI production class",
    "name_ru": null,
    "status": "unknown",
-   "x": 695.6,
+   "x": 794,
    "y": 748
   },
   {
@@ -25036,8 +23636,8 @@
    "name": "Waverox",
    "name_ru": null,
    "status": "unknown",
-   "x": 781.9,
-   "y": 322.0
+   "x": 760.5,
+   "y": 369.7
   },
   {
    "cluster": "works",
@@ -25056,8 +23656,8 @@
    "name": "How I found my way home (article series)",
    "name_ru": "Как я нашёл дорогу домой",
    "status": "dormant",
-   "x": 531.9,
-   "y": 419.3
+   "x": 332.9,
+   "y": 536.3
   },
   {
    "cluster": "context",
@@ -25076,8 +23676,8 @@
    "name": "Woolf University",
    "name_ru": "Woolf University",
    "status": "unknown",
-   "x": 851.0,
-   "y": 334.4
+   "x": 885.7,
+   "y": 370.5
   },
   {
    "cluster": "projects",
@@ -25096,8 +23696,8 @@
    "name": "X (Twitter) @ASRPtech",
    "name_ru": null,
    "status": "unknown",
-   "x": 496.5,
-   "y": 175.6
+   "x": 241.8,
+   "y": 234.8
   },
   {
    "cluster": "projects",
@@ -25196,8 +23796,8 @@
    "name": "YouTube @ASRPtech",
    "name_ru": null,
    "status": "unknown",
-   "x": 465.6,
-   "y": 231.4
+   "x": 269.8,
+   "y": 203.2
   }
  ]
 }

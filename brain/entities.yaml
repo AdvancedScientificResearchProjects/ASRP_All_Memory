@@ -1466,8 +1466,8 @@
   home: pages/flows/media-to-school-to-journal.md
   origin: fill:G4
   visibility: public
-- id: medium-kapustinomm
-  name: Medium @kapustinomm
+- id: medium-cto-blog
+  name: Medium (CTO engineering blog)
   kind: channel
   direction: media
   status: active

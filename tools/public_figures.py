@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """public_figures — the SVG figures of the public ASRP memory map (EN + RU, desktop 1000 + phone 380).
 
 Called by tools/build_public.py with the public data D (built from brain/, pages/ front matter, decisions/ only).
 Every number drawn is counted from D; every position is computed (no randomness that is not seeded, no hand placing).
-Text goes through svg_engine.Canvas, which aborts the build on overflow, text below the floor (13 desktop / 12 phone)
+Text goes through svg_engine.Canvas, which aborts the build on overflow, text below the floor (14 desktop / 12 phone)
 or a word that would have to break. Glyphs (brief §3): status is always a shape AND a word.
 
   hero-banner      neural field (clusters of neurons on panel islands, synapses, status rings) + title and chips
@@ -26,91 +28,115 @@ GOLDEN = math.pi * (3 - math.sqrt(5))
 T = {
     "en": {
         "title": "ASRP memory map",
+        "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP",
         "sub": "Who ASRP is, what it did and where each fact comes from",
         "corner": "ASRP",
-        "st": {"proven": "proven", "stated": "stated", "open": "open", "refuted": "refuted"},
-        "st_long": {"proven": "proven — a document says so (path:line)", "stated": "stated — someone says so",
+        "st": {"proven": "documented", "stated": "stated", "open": "open", "refuted": "refuted"},
+        "st_long": {"proven": "documented — a document says so (path:line)", "stated": "stated — someone says so",
                     "open": "open — not settled", "refuted": "refuted — a document contradicts it"},
         "links": lambda n: f"{n} curated {'link' if n == 1 else 'links'}",
         "hyp": lambda n: f"{n} {'hypothesis' if n == 1 else 'hypotheses'}",
         "asof": lambda d: f"As of {d}",
+        "links_u": lambda n: f"{n} {'link' if n == 1 else 'links'}",
         "neurons": lambda n: f"{n} {'neuron' if n == 1 else 'neurons'}",
         "facts": lambda n: f"{n} {'fact' if n == 1 else 'facts'}",
         "note": ("Disc = neuron with a story page, ring = without; area grows with its public facts. "
-                 "proven means a document says so, not that the claim is true. Dashed grey = hypothesis."),
+                 "Ring = its facts by status: solid cyan documented (a document says so, not that the claim is true), "
+                 "white dots stated, grey dashes open, red dash-dot refuted. Dashed grey line = hypothesis."),
         "drawn": ("Each dot is one neuron (a thing the memory knows), grouped by kind on an island; violet lines are "
-                  "curated links, grey dashed lines are hypotheses; the ring around a neuron with a story page shows "
-                  "its facts by status, in proportion"),
+                  "curated links, grey dashed lines are hypotheses (the lines show density; each link is on the link map); "
+                  "the ring around a neuron with a story page shows its facts by status, in proportion, each status with "
+                  "its own line pattern"),
         "src": "Source: brain/ (public tree) · tools/build_public.py",
         "ov_k": "LINKS BETWEEN KINDS",
         "ov_t": lambda n, k: f"{n} curated links between {k} kinds of neuron",
         "ov_s": ("Band width = number of curated links (brain/links/strong.yaml) from one kind to another; a link to a "
                  "fact counts for the fact's neuron. Kinds with no link are shown, not hidden. Hypotheses are not "
                  "counted here."),
-        "ov_s_m": ("Number = curated links from the row kind to the column kind (brain/links/strong.yaml). "
-                   "Hypotheses are not counted here."),
-        "ov_from": "FROM", "ov_to": "TO", "ov_hyp": lambda n: f"{n} hypotheses (weak links) are drawn on the link map, not here.",
-        "ov_thin": "Bands thinner than 15 links carry their count in the figure description.",
+        "ov_s_m": ("Number = curated links from the row kind to the column kind (brain/links/strong.yaml); lighter = "
+                   "fewer. Hypotheses are not counted here."),
+        "ov_from": "FROM", "ov_to": "TO", "ov_rc": "row from · col. to", "ov_hyp": lambda n: f"{n} hypotheses (weak links) are drawn on the link map, not here.",
+        "ov_thin": "Thin bands carry their count at the end where they arrive.",
         "lm_k": "LINK MAP",
-        "lm_t": lambda n, e: f"{n} neurons with public facts and {e} links between them",
+        "lm_t": lambda n, s, w: f"{n} neurons with public facts · {s} curated links · {w} hypotheses among them",
         "lm_s": ("Seeded force layout of the public graph: neurons with at least one public fact. Violet = curated "
-                 "link, grey dashed = hypothesis. Node area grows with public facts."),
-        "lm_iso": lambda n: f"Not linked to another drawn neuron yet: {n} neurons with facts",
+                 "link, grey dashed = hypothesis. Node area grows with public facts; position is layout only, distance "
+                 "means nothing. Label = name · public facts; the best-linked neurons are labelled."),
+        "lm_iso": lambda n, k: (f"Outside the main graph: {n} neurons with facts" +
+                                (f" ({k} of them in a small separate group, drawn side by side)" if k else "")),
+        "lm_scope": lambda e, s, S, z: (f"Only neurons with at least one public fact are drawn; {z} neurons have none "
+                                        f"(for example the patent applications) and are left out. So {s} of the {S} "
+                                        f"curated links in memory-overview are drawn here ({e} links in all with "
+                                        f"hypotheses). Each link is counted once, at the kind it starts from."),
         "lm_more": lambda n: f"{n} more neurons are drawn without a label; every neuron is named in the figure description.",
-        "lm_s_m": "Neurons with at least one public fact, by kind, with their links. Full graph: docs/graph/.",
-        "lm_row": lambda n, s, w: f"{n} · {s} curated links · {w} hypotheses",
-        "ev_k": "EVIDENCE LEVELS",
-        "ev_t": lambda n: f"{n} public facts by status, per direction tag",
-        "ev_s": ("proven = a document says so (path:line); it is not a verdict that the claim is true. stated = "
+        "lm_s_m": "The phone version lists the link map by kind of neuron. Full graph: docs/graph/.",
+        "lm_row": lambda n, N, s, S, w: f"{n} of {N} neurons drawn · curated links: {s} drawn of {S} · hypotheses: {w}",
+        "ev_k": "FACT STATUS",
+        "ev_t": lambda n: f"{n} public facts by status, per direction and tag",
+        "ev_s": ("documented = a document says so (path:line); it is not a verdict that the claim is true. stated = "
                  "someone says so. Bars are 100 % of each row; every count is printed."),
+        "ev_dirs": "Direction neurons (facts of the neurons tagged with the direction)",
+        "ev_tags": "Other direction tags (no direction neuron of their own)",
         "ev_all": "All facts", "ev_none": "no direction tag", "ev_tag": lambda t: f"tag: {t}",
-        "glyph": {"own": "ASRP's own imprint", "doi": "journal DOI", "patent": "application — not granted",
+        "glyph": {"own": "ASRP's own imprint", "doi": "journal DOI", "patent": "application — not granted", "preprint": "preprint",
                   "page": "neuron with a story page", "nopage": "neuron without a page",
                   "strong": "curated link", "weak": "hypothesis"},
     },
     "ru": {
         "title": "Карта памяти ASRP",
+        "kicker": "ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ",
         "sub": "Кто такой ASRP, что он сделал и откуда каждый факт",
         "corner": "ПНИР",
-        "st": {"proven": "proven", "stated": "stated", "open": "open", "refuted": "refuted"},
-        "st_long": {"proven": "proven — так написано в документе (путь:строка)", "stated": "stated — так кто-то говорит",
-                    "open": "open — не решено", "refuted": "refuted — документ противоречит"},
+        "st": {"proven": "задокументировано", "stated": "заявлено", "open": "открыто", "refuted": "опровергнуто"},
+        "st_long": {"proven": "задокументировано — так написано в документе (путь:строка)", "stated": "заявлено — так кто-то говорит",
+                    "open": "открыто — не решено", "refuted": "опровергнуто — документ противоречит"},
         "links": lambda n: f"{n} {plural_ru(n, 'курируемая связь', 'курируемые связи', 'курируемых связей')}",
         "hyp": lambda n: f"{n} {plural_ru(n, 'гипотеза', 'гипотезы', 'гипотез')}",
         "asof": lambda d: f"Данные на {d}",
+        "links_u": lambda n: f"{n} {plural_ru(n, 'связь', 'связи', 'связей')}",
         "neurons": lambda n: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')}",
         "facts": lambda n: f"{n} {plural_ru(n, 'факт', 'факта', 'фактов')}",
         "note": ("Диск — нейрон со страницей, кольцо — без неё; площадь растёт с числом публичных фактов. "
-                 "proven значит «так написано в документе», а не «это правда». Серый пунктир — гипотеза."),
+                 "Кольцо — факты по статусам: сплошное голубое — задокументировано (так написано в документе, а не «это правда»), "
+                 "белые точки — заявлено, серые штрихи — открыто, красный штрих-пунктир — опровергнуто. Серый пунктир-линия — гипотеза."),
         "drawn": ("Каждая точка — один нейрон (то, о чём знает память), нейроны сгруппированы по видам на островах; "
-                  "фиолетовые линии — курируемые связи, серый пунктир — гипотезы; кольцо вокруг нейрона со страницей "
-                  "показывает его факты по статусам, пропорционально"),
+                  "фиолетовые линии — курируемые связи, серый пунктир — гипотезы (линии показывают плотность; каждая связь — "
+                  "на карте связей); кольцо вокруг нейрона со страницей показывает его факты по статусам, пропорционально, "
+                  "у каждого статуса свой рисунок линии"),
         "src": "Источник: brain/ (публичное дерево) · tools/build_public.py",
         "ov_k": "СВЯЗИ МЕЖДУ ВИДАМИ",
         "ov_t": lambda n, k: f"{n} {plural_ru(n, 'курируемая связь', 'курируемые связи', 'курируемых связей')} между {k} {plural_ru(k, 'видом', 'видами', 'видами')} нейронов",
         "ov_s": ("Ширина ленты = число курируемых связей (brain/links/strong.yaml) от одного вида к другому; связь с "
                  "фактом считается за нейрон этого факта. Виды без связей показаны, а не скрыты. Гипотезы здесь не "
                  "считаются."),
-        "ov_s_m": ("Число = курируемые связи от вида строки к виду столбца (brain/links/strong.yaml). "
-                   "Гипотезы здесь не считаются."),
-        "ov_from": "ОТКУДА", "ov_to": "КУДА",
+        "ov_s_m": ("Число = курируемые связи от вида строки к виду столбца (brain/links/strong.yaml); светлее — "
+                   "меньше. Гипотезы здесь не считаются."),
+        "ov_from": "ОТКУДА", "ov_to": "КУДА", "ov_rc": "строка откуда",
         "ov_hyp": lambda n: f"Гипотезы (слабые связи, {n}) нарисованы на карте связей, а не здесь.",
-        "ov_thin": "Число у лент тоньше 15 связей — в описании рисунка.",
+        "ov_thin": "У тонких лент число стоит у конца, куда они приходят.",
         "lm_k": "КАРТА СВЯЗЕЙ",
-        "lm_t": lambda n, e: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с публичными фактами и {e} {plural_ru(e, 'связь', 'связи', 'связей')} между ними",
+        "lm_t": lambda n, s, w: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с публичными фактами · курируемых связей: {s} · гипотез: {w}",
         "lm_s": ("Силовая раскладка публичного графа с фиксированным зерном: нейроны, у которых есть хотя бы один "
                  "публичный факт. Фиолетовая линия — курируемая связь, серый пунктир — гипотеза. Площадь узла растёт "
-                 "с числом публичных фактов."),
-        "lm_iso": lambda n: f"Пока не связаны с другими нарисованными нейронами: {n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с фактами",
+                 "с числом публичных фактов; положение — только раскладка, расстояние ничего не значит. Подпись — имя · "
+                 "публичных фактов; подписаны самые связанные нейроны."),
+        "lm_iso": lambda n, k: (f"Вне основного графа: {n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с фактами" +
+                                (f" ({k} из них — отдельная маленькая группа, нарисованы рядом)" if k else "")),
+        "lm_scope": lambda e, s, S, z: (f"Нарисованы только нейроны, у которых есть хотя бы один публичный факт; у {z} "
+                                        f"нейронов фактов нет (например, у патентных заявок), их здесь нет. Поэтому из {S} "
+                                        f"курируемых связей memory-overview здесь нарисовано {s} (всего {e} связей вместе "
+                                        f"с гипотезами). Каждая связь считается один раз — у вида, откуда она идёт."),
         "lm_more": lambda n: f"Ещё {n} {plural_ru(n, 'нейрон нарисован', 'нейрона нарисованы', 'нейронов нарисованы')} без подписи; все нейроны названы в описании рисунка.",
-        "lm_s_m": "Нейроны, у которых есть хотя бы один публичный факт, по видам, с их связями. Полный граф: docs/graph/.",
-        "lm_row": lambda n, s, w: f"{n} · курируемых связей: {s} · гипотез: {w}",
-        "ev_k": "УРОВНИ ДОКАЗАННОСТИ",
-        "ev_t": lambda n: f"{n} {plural_ru(n, 'публичный факт', 'публичных факта', 'публичных фактов')} по статусам и меткам направлений",
-        "ev_s": ("proven = так написано в документе (путь:строка); это не вердикт, что утверждение верно. stated = "
-                 "так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны."),
+        "lm_s_m": "Телефонная версия — карта связей списком по видам нейронов. Полный граф: docs/graph/.",
+        "lm_row": lambda n, N, s, S, w: f"нарисовано нейронов: {n} из {N} · курируемых связей: {s} из {S} · гипотез: {w}",
+        "ev_k": "СТАТУС ФАКТА",
+        "ev_t": lambda n: f"{n} {plural_ru(n, 'публичный факт', 'публичных факта', 'публичных фактов')} по статусам, направлениям и меткам",
+        "ev_s": ("задокументировано = так написано в документе (путь:строка); это не вердикт, что утверждение верно. "
+                 "заявлено = так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны."),
+        "ev_dirs": "Нейроны-направления (факты нейронов с меткой направления)",
+        "ev_tags": "Другие метки направлений (без своего нейрона-направления)",
         "ev_all": "Все факты", "ev_none": "без метки направления", "ev_tag": lambda t: f"метка: {t}",
-        "glyph": {"own": "собственный импринт ASRP", "doi": "DOI журнала", "patent": "заявка — патент не выдан",
+        "glyph": {"own": "собственный импринт ASRP", "doi": "DOI журнала", "patent": "заявка — патент не выдан", "preprint": "препринт",
                   "page": "нейрон со страницей", "nopage": "нейрон без страницы",
                   "strong": "курируемая связь", "weak": "гипотеза"},
     },
@@ -135,7 +161,7 @@ def status_glyph(cv: Canvas, st: str, x: float, y: float, s: float = 5.0) -> Non
 
 def neuron_glyph(cv: Canvas, x: float, y: float, r: float, page: bool) -> None:
     if page:
-        cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{C["accent"]}" fill-opacity=".9" '
+        cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{C["accent"]}" '
                f'stroke="{C["text"]}" stroke-opacity=".6" stroke-width="1"/>')
     else:
         cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{max(r - .6, .9):.1f}" fill="{C["bg"]}" stroke="{C["accent"]}" '
@@ -150,6 +176,8 @@ def pub_glyph(cv: Canvas, kind: str, x: float, y: float, r: float = 5.0) -> None
     elif kind == "doi":
         cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * .55:.1f}" fill="{C["accent"]}"/>'
                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="none" stroke="{C["accent"]}" stroke-width="1.3"/>')
+    elif kind == "preprint":  # hollow circle: an article, not peer-reviewed (hub glyph)
+        cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r - .6:.1f}" fill="{C["bg"]}" stroke="{C["text"]}" stroke-width="1.6"/>')
     else:
         cv.add(f'<path d="M{x:.1f} {y - r * 1.2:.1f}L{x + r * 1.15:.1f} {y + r * 0.9:.1f}'
                f'L{x - r * 1.15:.1f} {y + r * 0.9:.1f}Z" fill="{C["accent2"]}"/>')
@@ -180,10 +208,12 @@ def status_ring(cv: Canvas, x: float, y: float, r: float, cnt: Counter) -> None:
     if not tot:
         return
     a = -math.pi / 2
-    style = {"proven": f'stroke="{C["accent"]}" stroke-width="2.2"',
-             "stated": f'stroke="{C["text"]}" stroke-width="1.2"',
-             "open": f'stroke="{C["planned"]}" stroke-width="1.8" stroke-dasharray="2 1.6"',
-             "refuted": f'stroke="{C["blocked"]}" stroke-width="2.4"'}
+    sw = 3.6  # >= 3 px at the 846 px column
+    style = {"proven": f'stroke="{C["accent"]}" stroke-width="{sw}"',
+             "stated": f'stroke="{C["text"]}" stroke-width="{sw}" stroke-dasharray="0.1 2.6" stroke-linecap="round"',
+             "open": f'stroke="{C["planned"]}" stroke-width="{sw}" stroke-dasharray="3 2"',
+             "refuted": f'stroke="{C["blocked"]}" stroke-width="{sw}" stroke-dasharray="4 1.5 1 1.5"'}
+    cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="none" stroke="{C["bg"]}" stroke-width="{sw + 2}"/>')
     for s in STATUSES:
         if not cnt[s]:
             continue
@@ -199,10 +229,10 @@ def status_ring(cv: Canvas, x: float, y: float, r: float, cnt: Counter) -> None:
 def chips(cv: Canvas, lang: str, D: dict, x0: float, y: float, maxx: float, one_per_row: bool = False) -> float:
     """The hero's legend doubles as its key numbers: every chip carries its glyph and a word."""
     t, n = T[lang], D["n"]
-    items = [("proven", f'{n["proven"]} {t["st"]["proven"]}' if lang == "en" else f'proven: {n["proven"]}', C["accent"]),
-             ("stated", f'{n["stated"]} {t["st"]["stated"]}' if lang == "en" else f'stated: {n["stated"]}', C["text"]),
-             ("open", f'{n["open"]} {t["st"]["open"]}' if lang == "en" else f'open: {n["open"]}', C["planned"]),
-             ("refuted", f'{n["refuted"]} {t["st"]["refuted"]}' if lang == "en" else f'refuted: {n["refuted"]}', C["blocked"]),
+    items = [("proven", f'{n["proven"]} {t["st"]["proven"]}', C["accent"]),
+             ("stated", f'{n["stated"]} {t["st"]["stated"]}', C["text"]),
+             ("open", f'{n["open"]} {t["st"]["open"]}', C["planned"]),
+             ("refuted", f'{n["refuted"]} {t["st"]["refuted"]}', C["blocked"]),
              ("strong", t["links"](n["strong"]), C["accent2"]),
              ("weak", t["hyp"](n["weak"]), C["planned"])]
     x = x0
@@ -213,8 +243,8 @@ def chips(cv: Canvas, lang: str, D: dict, x0: float, y: float, maxx: float, one_
         cv.add(f'<rect x="{x:.0f}" y="{y:.0f}" width="{wc:.0f}" height="30" rx="15" fill="{C["bg"]}" '
                f'stroke="{col}" stroke-opacity=".65" stroke-width="1.4"/>')
         gx, gy = x + 17, y + 15
-        if k in STATUSES:
-            status_glyph(cv, k, gx, gy, 5)
+        if k in STATUSES:  # a sample of the status ring, so the chips are the key of the rings
+            status_ring(cv, gx, gy, 6.5, Counter({k: 1}))
         else:
             link_glyph(cv, k == "weak", gx - 8, gy, 16)
         cv.text(x + 32, y + 20, label, 14, weight=700, fill=col, maxw=wc - 36)
@@ -246,8 +276,8 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
     t = T[lang]
     slot = width / cols
     packs = [(cl, *_pack(D["cluster_members"][cl["id"]], k)) for cl in D["clusters"]]
-    pos, labels, y, bottom = {}, [], y0, y0
-    fs = 13 if cv.w == DESKTOP_W else 12
+    pos, labels, panels, y, bottom = {}, [], [], y0, y0
+    fs = 14 if cv.w == DESKTOP_W else 12
     for i0 in range(0, len(packs), cols):
         row = packs[i0:i0 + cols]
         rmax = max(R for _, _, R in row)
@@ -255,8 +285,8 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
         off = (cols - len(row)) * slot / 2
         for j, (cl, pk, R) in enumerate(row):
             cx = x0 + off + slot * (j + .5)
-            cv.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R:.1f}" fill="{C["panel"]}" fill-opacity=".75" '
-                   f'stroke="{C["border"]}" stroke-width="1"/>')
+            panels.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R:.1f}" fill="{C["panel"]}" fill-opacity=".72" '
+                          f'stroke="{C["border"]}" stroke-width="1"/>')
             for nid, (dx, dy, r) in pk.items():
                 pos[nid] = (cx + dx, cy + dy, r)
             ty = cy + rmax + 18
@@ -267,25 +297,29 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
             labels.append((cx, ty, t["neurons"](len(pk)), 400, C["muted"], slot - 8))
             bottom = max(bottom, ty + 6)
         y = bottom + 16
-    # synapses under the neurons: hypotheses (dashed grey), then curated links (violet)
+    # synapses first, then the islands over them, then the neurons: links never run over a neuron
     for weak, links in ((True, D["weak_e"]), (False, D["strong_e"])):
         for a, b in links:
             if a in pos and b in pos and a != b:
                 (ax, ay, _), (bx, by, _) = pos[a], pos[b]
                 if weak:
                     cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["planned"]}" '
-                           f'stroke-opacity=".32" stroke-width=".7" stroke-dasharray="2 2"/>')
+                           f'stroke-opacity=".28" stroke-width=".7" stroke-dasharray="2 2"/>')
                 else:
                     cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["accent2"]}" '
-                           f'stroke-opacity=".38" stroke-width=".8"/>')
+                           f'stroke-opacity=".3" stroke-width=".8"/>')
+    for pnl in panels:
+        cv.add(pnl)
     for nid, (x, y_, r) in pos.items():
         e = D["E"][nid]
-        if e.get("_glyph") in ("own", "doi", "patent"):
+        if e.get("_glyph"):
             pub_glyph(cv, e["_glyph"], x, y_, max(r, 2.6))
         else:
             neuron_glyph(cv, x, y_, r, bool(e.get("home")))
+    for nid, (x, y_, r) in pos.items():  # status rings last, on a dark halo, so no neighbour covers them
+        e = D["E"][nid]
         if e.get("home") and e["nf"]:
-            status_ring(cv, x, y_, r + 2.6, D["cnt"][nid])
+            status_ring(cv, x, y_, r + 3.4, D["cnt"][nid])
     for x, y_, s, wt, col, mw in labels:  # a background plate keeps synapses from running through the words
         lw = text_w(s, fs, wt >= 600)
         cv.add(f'<rect x="{x - lw / 2 - 4:.1f}" y="{y_ - fs:.1f}" width="{lw + 8:.1f}" height="{fs + 5}" rx="4" '
@@ -303,7 +337,7 @@ def hero_desc(lang: str, D: dict) -> str:
                      f'{t["facts"](sum(e["nf"] for e in mem))}')
     st = "; ".join(f'{t["st_long"][s]}: {n[s]}' for s in STATUSES)
     return (f'{t["title"]}. {t["sub"]}. {t["neurons"](n["neurons"])}, {t["facts"](n["facts"])} ({st}); '
-            f'{t["links"](n["strong"])}; {t["hyp"](n["weak"])}. ' + "; ".join(parts) + f'. {t["drawn"]}. '
+            f'{t["links"](n["strong"])}; {t["hyp"](n["weak"])}. ' + "; ".join(parts) + f'. {t["drawn"]}. {t["note"]} '
             f'{t["asof"](D["as_of"])}.')
 
 
@@ -317,24 +351,55 @@ def _title_lines(s: str, size: float, maxw: float) -> list[str]:
     return [" ".join(w[:best[1]]), " ".join(w[best[1]:])]
 
 
+def _kicker(cv: Canvas, lang: str, x: float, y: float, maxw: float) -> float:
+    """The family kicker, wrapped as the hub does (14 u, letter-spacing 1.5). Returns the next baseline."""
+    kw = lambda line: text_w(line, 14, True) + 1.5 * len(line)
+    lines, cur = [], ""
+    for w in T[lang]["kicker"].replace(" · ", "\u00a7·\u00a7").split(" "):
+        cand = f"{cur} {w}".strip()
+        if cur and kw(cand.replace("\u00a7", " ")) > maxw:
+            lines.append(cur)
+            cand = w
+        cur = cand
+    lines.append(cur)
+    for ln in lines:
+        cv.text(x, y, ln.replace("\u00a7", " "), 14, weight=700, fill=C["accent2"], spacing=1.5, maxw=maxw + 40)
+        y += 20
+    return y
+
+
+def _title_size(s: str, maxw: float, top: float) -> float:
+    size = top
+    while size > 30 and text_w(s, size, True) > maxw:
+        size -= 1
+    return size
+
+
+def _fit_field(lang: str, D: dict, x0: float, y0: float, width: float, cols: int, bottom: float, kmax: float) -> float:
+    """Largest k (step .05) whose field ends above `bottom`; dry runs on a scratch canvas."""
+    k = kmax
+    while k > .6:
+        if field(Canvas(DESKTOP_W if width > 400 else PHONE_W, THEME), lang, D, x0, y0, width, cols, k) <= bottom:
+            return k
+        k = round(k - .05, 2)
+    return k
+
+
 def hero(lang: str, D: dict) -> str:
     t = T[lang]
     cv = Canvas(DESKTOP_W, THEME)
     W, x0 = DESKTOP_W, 588
-    fb = field(cv, lang, D, 36, 34, 540 - 36, 3, 1.5)
     cv.text(W - 28, 40, t["corner"], 15, weight=700, fill=C["accent"], anchor="end")
-    y = 64
-    cv.text(x0, y, "ASRP MEMORY MAP" if lang == "en" else "КАРТА ПАМЯТИ ASRP", 14, weight=700, fill=C["accent2"],
-            spacing=1.5, maxw=W - x0 - 90)
-    y += 54
-    for ln in _title_lines(t["title"], 46, W - x0 - 28):
-        cv.text(x0, y, ln, 46, weight=700, maxw=W - x0 - 28)
-        y += 50
-    y = cv.para(x0, y - 8, t["sub"], 16, W - x0 - 28, 21, fill=C["muted"])
-    y = chips(cv, lang, D, x0, y + 4, W - 24)
-    y = cv.para(x0, y + 28, t["asof"](D["as_of"]), 14, W - x0 - 28, 20, weight=700, fill=C["implemented"])
-    y = cv.para(x0, y + 2, t["note"], 13, W - x0 - 28, 18, fill=C["muted"])
-    return cv.svg(max(340, fb + 10, y + 8), t["title"], hero_desc(lang, D))
+    y = _kicker(cv, lang, x0, 64, W - x0 - 90)
+    ts = _title_size(t["title"], W - x0 - 28, 46)
+    cv.text(x0, y + ts * .9, t["title"], ts, weight=700, maxw=W - x0 - 28)
+    y = cv.para(x0, y + ts * .9 + 30, t["sub"], 16, W - x0 - 28, 21, fill=C["muted"])
+    y = chips(cv, lang, D, x0, y + 2, W - 24)
+    y = cv.para(x0, y + 26, t["asof"](D["as_of"]), 14, W - x0 - 28, 20, weight=700, fill=C["implemented"])
+    h = max(352, y + 18)
+    k = _fit_field(lang, D, 30, 30, 540 - 30, 4, h - 14, 1.5)
+    fb = field(cv, lang, D, 30, 30, 540 - 30, 4, k)
+    return cv.svg(max(h, fb + 14), t["title"], hero_desc(lang, D))
 
 
 def hero_mobile(lang: str, D: dict) -> str:
@@ -342,19 +407,15 @@ def hero_mobile(lang: str, D: dict) -> str:
     cv = Canvas(PHONE_W, THEME)
     W, pad = PHONE_W, 20
     cv.text(W - pad, 36, t["corner"], 15, weight=700, fill=C["accent"], anchor="end")
-    y = 36
-    cv.text(pad, y, "ASRP MEMORY MAP" if lang == "en" else "КАРТА ПАМЯТИ ASRP", 13, weight=700, fill=C["accent2"],
-            spacing=1.5, maxw=W - 2 * pad - 60)
-    y += 44
+    y = _kicker(cv, lang, pad, 36, W - 2 * pad - 60)
     for ln in _title_lines(t["title"], 34, W - 2 * pad):
-        cv.text(pad, y, ln, 34, weight=700, maxw=W - 2 * pad)
-        y += 38
-    y = cv.para(pad, y - 6, t["sub"], 14, W - 2 * pad, 19, fill=C["muted"])
+        cv.text(pad, y + 34, ln, 34, weight=700, maxw=W - 2 * pad)
+        y += 42
+    y = cv.para(pad, y + 22, t["sub"], 14, W - 2 * pad, 19, fill=C["muted"])
     y = field(cv, lang, D, pad, y + 6, W - 2 * pad, 2, 1.1)
     y = chips(cv, lang, D, pad, y + 4, W - pad, one_per_row=True)
     y = cv.para(pad, y + 26, t["asof"](D["as_of"]), 14, W - 2 * pad, 19, weight=700, fill=C["implemented"])
-    y = cv.para(pad, y + 2, t["note"], 12, W - 2 * pad, 17, fill=C["muted"])
-    return cv.svg(y + 8, t["title"], hero_desc(lang, D))
+    return cv.svg(y + 14, t["title"], hero_desc(lang, D))
 
 
 # ------------------------------------------------------------------------------------------ memory overview
@@ -381,26 +442,26 @@ def overview(lang: str, D: dict) -> str:
     sc = (avail - gap * (len(cls) - 1)) / total
     minh = 4
     LX, RX, BW = 330, 670, 14
-    cv.text(LX + BW, y, t["ov_from"], 13, weight=700, fill=C["muted"], anchor="end")
-    cv.text(RX, y, t["ov_to"], 13, weight=700, fill=C["muted"])
+    cv.text(LX + BW, y, t["ov_from"], 14, weight=700, fill=C["muted"], anchor="end")
+    cv.text(RX, y, t["ov_to"], 14, weight=700, fill=C["muted"])
     y += 14
     ly, ry, lpos, rpos = y, y, {}, {}
     for c in cls:
-        h = max(out[c["id"]] * sc, minh)
+        h = out[c["id"]] * sc if out[c["id"]] else minh
         lpos[c["id"]] = [ly, ly]
         cv.add(f'<rect x="{LX}" y="{ly:.1f}" width="{BW}" height="{h:.1f}" rx="2" fill="{C["accent"]}" '
                f'fill-opacity="{".9" if out[c["id"]] else ".25"}"/>')
-        cv.text(LX - 10, ly + min(h, 40) / 2 + 5, f'{nm(c)} · {out[c["id"]]}', 13, weight=700, anchor="end",
+        cv.text(LX - 10, ly + min(h, 40) / 2 + 5, f'{nm(c)} · {t["links_u"](out[c["id"]])}', 14, weight=700, anchor="end",
                 maxw=LX - 10 - 28)
         ly += h + gap
-        h2 = max(inn[c["id"]] * sc, minh)
+        h2 = inn[c["id"]] * sc if inn[c["id"]] else minh
         rpos[c["id"]] = [ry, ry]
         cv.add(f'<rect x="{RX}" y="{ry:.1f}" width="{BW}" height="{h2:.1f}" rx="2" fill="{C["accent"]}" '
                f'fill-opacity="{".9" if inn[c["id"]] else ".25"}"/>')
-        cv.text(RX + BW + 10, ry + min(h2, 40) / 2 + 5, f'{nm(c)} · {inn[c["id"]]}', 13, weight=700,
+        cv.text(RX + BW + 10, ry + min(h2, 40) / 2 + 5, f'{nm(c)} · {t["links_u"](inn[c["id"]])}', 14, weight=700,
                 maxw=DESKTOP_W - 28 - (RX + BW + 10))
         ry += h2 + gap
-    labels = []
+    labels, ends = [], []
     for a in cls:
         for b in cls:
             v = M[a["id"]][b["id"]]
@@ -416,12 +477,25 @@ def overview(lang: str, D: dict) -> str:
                    f'stroke="{C["accent2"]}" stroke-opacity=".55" stroke-width=".6"/>')
             if h >= 15:
                 labels.append((x0 + 6, y0 + h / 2 + 4.5, str(v)))
+            else:  # thin band: its count at the band's end, stacked so counts never overlap
+                ends.append([y1 + h / 2 + 4.5, str(v), y1 + h / 2])
     for x, yy, s in labels:
-        cv.add(f'<rect x="{x - 2:.1f}" y="{yy - 12:.1f}" width="{text_w(s, 13, True) + 4:.1f}" height="16" rx="3" '
+        cv.add(f'<rect x="{x - 2:.1f}" y="{yy - 12:.1f}" width="{text_w(s, 14, True) + 4:.1f}" height="16" rx="3" '
                f'fill="{C["bg"]}" fill-opacity=".8"/>')
-        cv.text(x, yy, s, 13, weight=700, fill=C["text"])
-    y = max(ly, ry) + 10
-    y = cv.para(28, y + 8, t["ov_hyp"](D["n"]["weak"]) + " " + t["ov_thin"], 13, DESKTOP_W - 56, 18, fill=C["muted"])
+        cv.text(x, yy, s, 14, weight=700, fill=C["text"])
+    ends.sort()
+    for i in range(1, len(ends)):
+        ends[i][0] = max(ends[i][0], ends[i - 1][0] + 16)
+    for yy, s, yb in ends:
+        tw = text_w(s, 14, True)
+        xr = RX - 34
+        if abs(yy - 4.5 - yb) > 2:
+            cv.add(f'<line x1="{xr + 2:.1f}" y1="{yy - 4.5:.1f}" x2="{RX:.1f}" y2="{yb:.1f}" stroke="{C["muted"]}" stroke-width=".8"/>')
+        cv.add(f'<rect x="{xr - tw - 2:.1f}" y="{yy - 12:.1f}" width="{tw + 4:.1f}" height="16" rx="3" '
+               f'fill="{C["bg"]}" fill-opacity=".85"/>')
+        cv.text(xr, yy, s, 14, weight=700, fill=C["text"], anchor="end")
+    y = max(ly, ry, max((e[0] + 6 for e in ends), default=0)) + 10
+    y = cv.para(28, y + 8, t["ov_hyp"](D["n"]["weak"]) + " " + t["ov_thin"], 14, DESKTOP_W - 56, 20, fill=C["muted"])
     y = footer(cv, lang, y + 6, t["src"])
     return cv.svg(y, t["ov_t"](D["n"]["strong"], len(cls)), _ov_desc(lang, D))
 
@@ -435,7 +509,7 @@ def overview_mobile(lang: str, D: dict) -> str:
     lw = 148
     cw = (W - 2 * pad - lw) / len(cls)
     vmax = max(max(r.values()) for r in M.values()) or 1
-    cv.text(pad, y, f'{t["ov_from"]} ↓  {t["ov_to"]} →', 12, weight=700, fill=C["muted"], maxw=lw - 4)
+    cv.text(pad, y, t["ov_rc"], 12, weight=700, fill=C["muted"], maxw=lw - 4)
     for j, b in enumerate(cls):
         cv.text(pad + lw + cw * (j + .5), y, str(j + 1), 12, weight=700, fill=C["muted"], anchor="middle")
     y += 8
@@ -445,7 +519,7 @@ def overview_mobile(lang: str, D: dict) -> str:
         for j, b in enumerate(cls):
             v = M[a["id"]][b["id"]]
             x = pad + lw + cw * j
-            op = .15 + .75 * v / vmax if v else 0
+            op = .12 + .48 * math.sqrt(v / vmax) if v else 0  # sqrt scale, capped at .60 so the number keeps >= 3:1
             cv.add(f'<rect x="{x + 1:.1f}" y="{y + 1:.1f}" width="{cw - 2:.1f}" height="{rh - 2}" rx="3" '
                    f'fill="{C["accent2"] if v else C["panel"]}" fill-opacity="{op if v else 1:.2f}" stroke="{C["border"]}" stroke-width=".6"/>')
             cv.text(x + cw / 2, y + rh / 2 + 5, str(v), 12, weight=400, fill=C["text"] if v else C["muted"],
@@ -459,16 +533,40 @@ def overview_mobile(lang: str, D: dict) -> str:
 
 
 # ------------------------------------------------------------------------------------------ link map
+LM_X, LM_W, LM_H = 44, DESKTOP_W - 88, 760  # the link-map field spans the canvas (28 margin + 16 for node radius)
+
+
 def layout(D: dict, w: float, h: float) -> dict:
     """Fruchterman–Reingold with a fixed start (grid per cluster, no randomness) and only + - * / sqrt, so two runs
     and two machines give the same numbers. Positions are rounded every step. Neurons with no link among the drawn
     ones are not pushed to the rim: they sit in a strip under the graph (`D["lm_isolated"]`)."""
-    linked = {n for e in D["lm_edges"] for n in e}
-    nodes = [n for n in D["lm_nodes"] if n in linked]
-    iso = [n for n in D["lm_nodes"] if n not in linked]
-    hg = h - (24 + 22 * math.ceil(len(iso) / 36) if iso else 0)
+    adj = {}
+    for a, b in D["lm_edges"]:
+        adj.setdefault(a, set()).add(b)
+        adj.setdefault(b, set()).add(a)
+    comps, seen = [], set()
+    for n in D["lm_nodes"]:  # connected components, in sorted node order (deterministic)
+        if n in seen or n not in adj:
+            continue
+        st, comp = [n], []
+        seen.add(n)
+        while st:
+            x = st.pop()
+            comp.append(x)
+            for y_ in sorted(adj[x]):
+                if y_ not in seen:
+                    seen.add(y_)
+                    st.append(y_)
+        comps.append(sorted(comp))
+    comps.sort(key=lambda c: (-len(c), c[0]))
+    main = set(comps[0]) if comps else set()
+    nodes = [n for n in D["lm_nodes"] if n in main]
+    # the strip: small components first (kept side by side, so their links stay short), then neurons with no link
+    iso = [n for c in comps[1:] for n in c] + [n for n in D["lm_nodes"] if n not in adj]
+    per_row = int((w - 28) // 26) + 1
+    hg = h - (26 + 24 * math.ceil(len(iso) / per_row) if iso else 0)
     idx = {n: i for i, n in enumerate(nodes)}
-    edges = [(idx[a], idx[b]) for a, b in D["lm_edges"]]
+    edges = [(idx[a], idx[b]) for a, b in D["lm_edges"] if a in idx and b in idx]
     ncl = len(D["clusters"])
     cl_i = {c["id"]: i for i, c in enumerate(D["clusters"])}
     per = Counter()
@@ -512,27 +610,35 @@ def layout(D: dict, w: float, h: float) -> dict:
     x0, x1, y0, y1 = min(X), max(X), min(Y), max(Y)
     sx, sy = w / max(x1 - x0, 1), hg / max(y1 - y0, 1)
     pos = {n: (round((X[i] - x0) * sx, 1), round((Y[i] - y0) * sy, 1)) for n, i in idx.items()}
-    for k, n in enumerate(iso):  # the strip of neurons with facts but no drawn link
-        pos[n] = (round(14 + (k % 36) * (w - 28) / 35, 1), round(hg + 34 + 22 * (k // 36), 1))
+    for k, n in enumerate(iso):  # the strip under the main graph
+        pos[n] = (round(14 + (k % per_row) * 26, 1), round(hg + 38 + 24 * (k // per_row), 1))
     D["lm_isolated"] = iso
-    D["lm_strip_y"] = hg + 14
+    D["lm_small"] = sum(len(c) for c in comps[1:])
+    D["lm_strip_y"] = hg + 16
     return pos
+
+
+def _lm_title(lang, D):
+    s = sum(1 for wk in D["lm_edge_weak"] if not wk)
+    return T[lang]["lm_t"](len(D["lm_nodes"]), s, len(D["lm_edges"]) - s)
 
 
 def _lm_desc(lang, D):
     t = T[lang]
     deg = D["degree"]
-    names = "; ".join(f'{D["short"](n, lang)} ({t["facts"](D["E"][n]["nf"])}, {deg[n]})'
+    lk = (lambda k: f"{k} {'link' if k == 1 else 'links'}") if lang == "en" else \
+        (lambda k: f"{k} {plural_ru(k, 'связь', 'связи', 'связей')}")
+    names = "; ".join(f'{D["short"](n, lang)} ({t["facts"](D["E"][n]["nf"])}, {lk(deg[n])})'
                       for n in sorted(D["lm_nodes"], key=lambda n: (-deg[n], n)))
-    return (f'{t["lm_t"](len(D["lm_nodes"]), len(D["lm_edges"]))}. {t["lm_s"]} ' +
-            ("Neurons (facts, links): " if lang == "en" else "Нейроны (факты, связи): ") + names + ".")
+    return (f'{_lm_title(lang, D)}. {t["lm_s"]} ' +
+            ("Neurons (public facts, links): " if lang == "en" else "Нейроны (публичные факты, связи): ") + names + ".")
 
 
 def link_map(lang: str, D: dict) -> str:
     t, cv = T[lang], Canvas(DESKTOP_W, THEME)
     W = DESKTOP_W
-    y = header(cv, lang, t["lm_k"], t["lm_t"](len(D["lm_nodes"]), len(D["lm_edges"])), t["lm_s"]) + 10
-    gx, gy, gw, gh = 60, y + 20, W - 120, 760
+    y = header(cv, lang, t["lm_k"], _lm_title(lang, D), t["lm_s"] + " " + t["asof"](D["as_of"]) + ".") + 10
+    gx, gy, gw, gh = LM_X, y + 20, LM_W, LM_H
     pos = {n: (gx + x, gy + y_) for n, (x, y_) in D["lm_layout"].items()}
     for weak in (True, False):
         for (a, b), wk in zip(D["lm_edges"], D["lm_edge_weak"]):
@@ -541,54 +647,78 @@ def link_map(lang: str, D: dict) -> str:
             (ax, ay), (bx, by) = pos[a], pos[b]
             if weak:
                 cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["planned"]}" '
-                       f'stroke-opacity=".4" stroke-width=".8" stroke-dasharray="3 2.5"/>')
+                       f'stroke-opacity=".72" stroke-width=".9" stroke-dasharray="3 2.5"/>')
             else:
                 cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["accent2"]}" '
-                       f'stroke-opacity=".5" stroke-width="1"/>')
+                       f'stroke-opacity=".78" stroke-width="1"/>')
+    used = set()
     for n, (x, y_) in pos.items():
         e = D["E"][n]
         r = node_r(e["nf"], 1.6)
-        if e.get("_glyph") in ("own", "doi", "patent"):
+        if e.get("_glyph"):
             pub_glyph(cv, e["_glyph"], x, y_, max(r, 4))
+            used.add(e["_glyph"])
         else:
             neuron_glyph(cv, x, y_, r, bool(e.get("home")))
+            used.add("page" if e.get("home") else "nopage")
+    used |= {"weak" if wk else "strong" for wk in D["lm_edge_weak"]}
     if D["lm_isolated"]:
-        cv.text(gx - 30, gy + D["lm_strip_y"] + 2, t["lm_iso"](len(D["lm_isolated"])), 13, fill=C["muted"], maxw=gw + 60)
-    # labels: top neurons by degree on a background plate; a label never covers another label or leaves the canvas
-    taken, shown = [], 0
-    deg = D["degree"]
-    for n in sorted((n for n in D["lm_nodes"] if n not in D["lm_isolated"]), key=lambda n: (-deg[n], n))[:60]:
+        cv.text(gx - 14, gy + D["lm_strip_y"] + 2, t["lm_iso"](len(D["lm_isolated"]), D["lm_small"]), 14,
+                fill=C["muted"], maxw=gw + 28)
+    # labels: top neurons by degree on a plate. A plate covers no other label and no neuron; a label set off from
+    # its neuron gets a leader line.
+    rad = {n: (max(node_r(D["E"][n]["nf"], 1.6), 4) * 1.3 if D["E"][n].get("_glyph") else node_r(D["E"][n]["nf"], 1.6))
+           for n in pos}
+
+    def hit(box, m):
+        return any(m2 != m and box[0] - rad[m2] - 1.5 < px < box[2] + rad[m2] + 1.5
+                   and box[1] - rad[m2] - 1.5 < py < box[3] + rad[m2] + 1.5 for m2, (px, py) in pos.items())
+    taken, shown, deg, lead, plates = [], 0, D["degree"], [], []
+    for n in sorted((n for n in D["lm_nodes"] if n not in D["lm_isolated"]), key=lambda n: (-deg[n], n))[:80]:
         x, y_ = pos[n]
-        r = node_r(D["E"][n]["nf"], 1.6)
-        s = f'{D["short"](n, lang, 26)} · {D["E"][n]["nf"]}'
-        w = text_w(s, 13, True)
-        for bx, by in ((x + r + 5, y_ + 4), (x - r - 5 - w, y_ + 4), (x - w / 2, y_ - r - 6), (x - w / 2, y_ + r + 15)):
+        r = rad[n]
+        s = f'{D["short"](n, lang, 42)} · {t["facts"](D["E"][n]["nf"])}'
+        w = text_w(s, 14, True)
+        cands = []
+        for d in (5, 22, 44, 66, 80):
+            cands += [(x + r + d, y_ + 4), (x - r - d - w, y_ + 4), (x - w / 2, y_ - r - d - 2), (x - w / 2, y_ + r + d + 11)]
+        for bx, by in cands:
             box = (bx - 3, by - 12, bx + w + 3, by + 4)
-            if bx < 12 or bx + w > W - 12 or box[3] > gy + D["lm_strip_y"] - 6:
+            if box[0] < 12 or box[2] > W - 12 or box[1] < gy - 14 or box[3] > gy + D["lm_strip_y"] - 8:
                 continue
             if any(not (box[2] < b[0] or box[0] > b[2] or box[3] < b[1] or box[1] > b[3]) for b in taken):
                 continue
+            if hit(box, n) or (box[0] - r < x < box[2] + r and box[1] - r < y_ < box[3] + r):
+                continue
             taken.append(box)
-            cv.add(f'<rect x="{box[0]:.1f}" y="{box[1]:.1f}" width="{box[2] - box[0]:.1f}" height="16" rx="3" '
-                   f'fill="{C["bg"]}" fill-opacity=".82"/>')
-            cv.text(bx, by, s, 13, weight=700)
+            qx, qy = min(max(x, box[0]), box[2]), min(max(y_, box[1]), box[3])
+            d = math.hypot(qx - x, qy - y_) or 1
+            if d - r > 8:  # leader from the neuron rim to the nearest point of the plate
+                lead.append(f'<line x1="{x + (qx - x) * r / d:.1f}" y1="{y_ + (qy - y_) * r / d:.1f}" x2="{qx:.1f}" '
+                            f'y2="{qy:.1f}" stroke="{C["text"]}" stroke-opacity=".7" stroke-width=".9"/>')
+            plates.append((box, bx, by, s))
             shown += 1
             break
         if shown >= 24:
             break
+    for ln in lead:
+        cv.add(ln)
+    for box, bx, by, s in plates:
+        cv.add(f'<rect x="{box[0]:.1f}" y="{box[1]:.1f}" width="{box[2] - box[0]:.1f}" height="17" rx="3" '
+               f'fill="{C["bg"]}" fill-opacity=".86"/>')
+        cv.text(bx, by, s, 14, weight=700)
     y = gy + gh + 30
-    y = legend_line(cv, lang, 28, y, W - 56)
-    y = cv.para(28, y + 4, t["lm_more"](len(D["lm_nodes"]) - shown), 13, W - 56, 18, fill=C["muted"])
+    y = legend_line(cv, lang, 28, y, W - 56, used)
+    y = cv.para(28, y + 4, t["lm_more"](len(D["lm_nodes"]) - shown), 14, W - 56, 20, fill=C["muted"])
     y = footer(cv, lang, y + 6, t["src"])
-    return cv.svg(y, t["lm_t"](len(D["lm_nodes"]), len(D["lm_edges"])), _lm_desc(lang, D))
+    return cv.svg(y, _lm_title(lang, D), _lm_desc(lang, D))
 
 
-def legend_line(cv: Canvas, lang: str, x: float, y: float, maxw: float) -> float:
-    """Glyph + word for every mark of the map, flowing into as many lines as needed. Returns the next baseline."""
+def legend_line(cv: Canvas, lang: str, x: float, y: float, maxw: float, used: set) -> float:
+    """Glyph + word for every mark that is drawn (and only those), flowing into lines. Returns the next baseline."""
     g = T[lang]["glyph"]
-    size = 13 if cv.w == DESKTOP_W else 12
-    items = [("page", g["page"]), ("nopage", g["nopage"]), ("own", g["own"]), ("doi", g["doi"]),
-             ("patent", g["patent"]), ("strong", g["strong"]), ("weak", g["weak"])]
+    size = 14 if cv.w == DESKTOP_W else 12
+    items = [(k, g[k]) for k in ("page", "nopage", "own", "doi", "preprint", "patent", "strong", "weak") if k in used]
     cx = x
     for k, label in items:
         w = 26 + text_w(label, size) + 18
@@ -596,7 +726,7 @@ def legend_line(cv: Canvas, lang: str, x: float, y: float, maxw: float) -> float
             cx, y = x, y + 22
         if k in ("page", "nopage"):
             neuron_glyph(cv, cx + 7, y - 4.5, 5.5, k == "page")
-        elif k in ("own", "doi", "patent"):
+        elif k in ("own", "doi", "preprint", "patent"):
             pub_glyph(cv, k, cx + 7, y - 4.5, 5)
         else:
             link_glyph(cv, k == "weak", cx, y - 4.5, 16)
@@ -608,32 +738,56 @@ def legend_line(cv: Canvas, lang: str, x: float, y: float, maxw: float) -> float
 def link_map_mobile(lang: str, D: dict) -> str:
     t, cv = T[lang], Canvas(PHONE_W, THEME)
     pad, W = 20, PHONE_W
-    y = header(cv, lang, t["lm_k"], t["lm_t"](len(D["lm_nodes"]), len(D["lm_edges"])), t["lm_s_m"]) + 14
-    for c in D["clusters"]:
-        cid = c["id"]
-        mem = [n for n in D["lm_nodes"] if D["E"][n]["_cl"] == cid]
-        s = sum(1 for (a, b), wk in zip(D["lm_edges"], D["lm_edge_weak"]) if not wk and cid in (D["E"][a]["_cl"], D["E"][b]["_cl"]))
-        w_ = sum(1 for (a, b), wk in zip(D["lm_edges"], D["lm_edge_weak"]) if wk and cid in (D["E"][a]["_cl"], D["E"][b]["_cl"]))
-        row = wrap(t["lm_row"](t["neurons"](len(mem)), s, w_), 12, W - 2 * pad - 40)
+    y = header(cv, lang, t["lm_k"], _lm_title(lang, D), t["lm_s_m"] + " " + t["asof"](D["as_of"]) + ".") + 14
+    for c, row_t in zip(D["clusters"], _lm_rows(lang, D)):  # each link counted once, at its source kind (as memory-overview)
+        row = wrap(row_t, 12, W - 2 * pad - 40)
         hh = 40 + 17 * len(row)
         cv.add(f'<rect x="{pad}" y="{y:.1f}" width="{W - 2 * pad}" height="{hh}" rx="12" fill="{C["panel"]}" stroke="{C["border"]}"/>')
-        neuron_glyph(cv, pad + 18, y + 20, 6, True)
+        cv.add(f'<rect x="{pad + 13}" y="{y + 15}" width="9" height="9" rx="2" fill="{C["muted"]}"/>')  # neutral bullet
         cv.text(pad + 32, y + 25, c["short_ru" if lang == "ru" else "short_en"], 14, weight=700, maxw=W - 2 * pad - 44)
-        link_glyph(cv, False, pad + 12, y + 42, 12)
         for k, ln in enumerate(row):
             cv.text(pad + 32, y + 47 + 17 * k, ln, 12, fill=C["muted"], maxw=W - 2 * pad - 40)
         y += hh + 8
-    y = legend_line(cv, lang, pad, y + 16, W - 2 * pad)
+    y = cv.para(pad, y + 14, _lm_scope(lang, D), 12, W - 2 * pad, 17, fill=C["muted"])
     y = footer(cv, lang, y + 2, t["src"])
-    return cv.svg(y, t["lm_t"](len(D["lm_nodes"]), len(D["lm_edges"])), _lm_desc(lang, D))
+    return cv.svg(y, _lm_title(lang, D), _lm_desc_m(lang, D))
+
+
+def _lm_rows(lang, D):
+    t, M = T[lang], D["kind_matrix"]
+    cl_of = lambda n: D["E"][n]["_cl"]
+    out = []
+    for c in D["clusters"]:
+        cid = c["id"]
+        mem = [n for n in D["lm_nodes"] if cl_of(n) == cid]
+        s = sum(1 for (a, b), wk in zip(D["lm_edges"], D["lm_edge_weak"]) if not wk and cl_of(a) == cid)
+        w_ = sum(1 for (a, b), wk in zip(D["lm_edges"], D["lm_edge_weak"]) if wk and cl_of(a) == cid)
+        out.append(t["lm_row"](len(mem), len(D["cluster_members"][cid]), s, sum(M[cid].values()), w_))
+    return out
+
+
+def _lm_scope(lang, D):
+    drawn_s = sum(1 for wk in D["lm_edge_weak"] if not wk)
+    return T[lang]["lm_scope"](len(D["lm_edges"]), drawn_s, D["n"]["strong"], D["n"]["neurons"] - len(D["lm_nodes"]))
+
+
+def _lm_desc_m(lang, D):
+    t = T[lang]
+    rows = [f'{c["name_ru" if lang == "ru" else "name_en"]}: {r}' for c, r in zip(D["clusters"], _lm_rows(lang, D))]
+    return f'{_lm_title(lang, D)}. {t["lm_s_m"]} ' + "; ".join(rows) + ". " + _lm_scope(lang, D)
 
 
 # ------------------------------------------------------------------------------------------ evidence strip
 def _ev_rows(lang, D):
+    """[(label, counts, group header or None)]: all facts, then direction neurons, then other tags and "no tag"."""
     t = T[lang]
-    rows = [(t["ev_all"], D["n_status"])]
-    for tag, cnt in D["by_dir"]:
-        rows.append((D["dir_label"](tag, lang), cnt))
+    rows = [(t["ev_all"], D["n_status"], None)]
+    dirs = [(tag, c) for tag, c in D["by_dir"] if tag in D["E"]]
+    rest = [(tag, c) for tag, c in D["by_dir"] if tag not in D["E"]]
+    for k, (tag, cnt) in enumerate(dirs):
+        rows.append((D["dir_label"](tag, lang), cnt, t["ev_dirs"] if k == 0 else None))
+    for k, (tag, cnt) in enumerate(rest):
+        rows.append((D["dir_label"](tag, lang), cnt, t["ev_tags"] if k == 0 else None))
     return rows
 
 
@@ -645,8 +799,10 @@ def _ev_counts(lang, cnt):
 def evidence(lang: str, D: dict, w: int) -> str:
     t, cv = T[lang], Canvas(w, THEME)
     pad = 28 if w == DESKTOP_W else 20
-    fs = 13 if w == DESKTOP_W else 12
+    fs = 14 if w == DESKTOP_W else 12
     y = header(cv, lang, t["ev_k"], t["ev_t"](D["n"]["facts"]), t["ev_s"]) + 14
+    cv.add(f'<defs><pattern id="xhatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+           f'<line x1="0" y1="0" x2="0" y2="6" stroke="{C["bg"]}" stroke-width="1.6" stroke-opacity=".7"/></pattern></defs>')
     # key: glyph + long word for each status
     cx = pad
     for s in STATUSES:
@@ -665,7 +821,13 @@ def evidence(lang: str, D: dict, w: int) -> str:
     y += 30
     LW = 250 if w == DESKTOP_W else 0
     bw = w - 2 * pad - LW
-    for label, cnt in _ev_rows(lang, D):
+    for label, cnt, grp in _ev_rows(lang, D):
+        if grp:  # divider + group header
+            cv.add(f'<line x1="{pad}" y1="{y - 6:.1f}" x2="{w - pad}" y2="{y - 6:.1f}" stroke="{C["border"]}" stroke-width="1"/>')
+            for ln in wrap(grp, fs, w - 2 * pad, True):
+                cv.text(pad, y + 14, ln, fs, weight=700, fill=C["accent2"], maxw=w - 2 * pad)
+                y += 19
+            y += 10
         tot = sum(cnt[s] for s in STATUSES)
         if w == DESKTOP_W:
             lines = wrap(label, fs, LW - 16, True)
@@ -691,8 +853,9 @@ def evidence(lang: str, D: dict, w: int) -> str:
             elif s == "open":
                 cv.add(f'<rect x="{x + .8:.1f}" y="{by + .8:.1f}" width="{max(sw - 1.6, .4):.1f}" height="18.4" fill="url(#hatch)" '
                        f'stroke="{C["planned"]}" stroke-width="1.4" stroke-dasharray="3 2"/>')
-            else:
-                cv.add(f'<rect x="{x:.1f}" y="{by:.1f}" width="{sw:.1f}" height="20" fill="{C["blocked"]}"/>')
+            else:  # refuted: red with cross-hatch, so it is not told apart by colour alone
+                cv.add(f'<rect x="{x:.1f}" y="{by:.1f}" width="{sw:.1f}" height="20" fill="{C["blocked"]}"/>'
+                       f'<rect x="{x:.1f}" y="{by:.1f}" width="{sw:.1f}" height="20" fill="url(#xhatch)"/>')
             x += sw
         cy = by + 38
         cx = bx
@@ -707,7 +870,7 @@ def evidence(lang: str, D: dict, w: int) -> str:
         y = max(cy, y + 17 * (len(wrap(label, fs, LW - 16, True)) if LW else 0)) + 16
     y = footer(cv, lang, y + 4, t["src"])
     desc = (f'{t["ev_t"](D["n"]["facts"])}. {t["ev_s"]} ' +
-            "; ".join(f'{lab}: {_ev_counts(lang, cnt)}' for lab, cnt in _ev_rows(lang, D)) + ".")
+            "; ".join(f'{(grp + ": ") if grp else ""}{lab}: {_ev_counts(lang, cnt)}' for lab, cnt, grp in _ev_rows(lang, D)) + ".")
     return cv.svg(y, t["ev_t"](D["n"]["facts"]), desc)
 
 
@@ -735,7 +898,7 @@ def desc(name: str, lang: str, D: dict) -> str:
     if name == "evidence-strip":
         t = T[lang]
         return (f'{t["ev_t"](D["n"]["facts"])}. {t["ev_s"]} ' +
-                "; ".join(f'{lab}: {_ev_counts(lang, cnt)}' for lab, cnt in _ev_rows(lang, D)) + ".")
+                "; ".join(f'{(grp + ": ") if grp else ""}{lab}: {_ev_counts(lang, cnt)}' for lab, cnt, grp in _ev_rows(lang, D)) + ".")
     return DESCS[name](lang, D)
 
 

@@ -9,3 +9,7 @@ The agent token has no `workflow` scope, so workflow files are changed by the ow
 - `build-public-step.yml` — ADR-0011: `tools/build_public.py --check` (stale/extra files, two byte-identical runs,
   JSON-LD parse with rdflib), visibility check and `cffconvert --validate`. Paste the steps into `lint.yml`; the
   "Views are regenerated" step and `regen.yml` can then call `python3 tools/build_public.py` instead of `gen_views.py`.
+- Hardening for the owner to apply to `.github/workflows/` (this session has no token scope for workflows):
+  `permissions: contents: read` at the top of `lint.yml`; pin `actions/checkout` and `actions/setup-python` by commit SHA
+  in every workflow; scope `SUBMODULE_PAT` to read-only on the submodule repositories. CI must `pip install rdflib`
+  so that `build_public.py --check` parses the JSON-LD (without it the check is structural only).

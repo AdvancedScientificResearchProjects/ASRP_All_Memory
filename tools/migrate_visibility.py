@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """migrate_visibility — one-time split of the memory into the public tree and private/ (ADR-0009 D7).
 
     python3 tools/migrate_visibility.py PLAN.json            # dry run: counts only

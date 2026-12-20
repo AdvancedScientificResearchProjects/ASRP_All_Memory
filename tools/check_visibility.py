@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """check_visibility — nothing internal or closed reaches the public tree (ADR-0009 D5).
 
     python3 tools/check_visibility.py              # V1–V5 on the public tree; exit 1 on errors when enforced

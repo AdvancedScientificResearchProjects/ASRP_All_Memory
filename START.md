@@ -4,14 +4,14 @@ title_ru: "START — мозг компании ASRP"
 type: moc
 lang: en
 status: verified
-updated: 2026-11-20
+updated: 2026-12-20
 ---
 
 # START — the ASRP company brain
 
-This repo is the memory of **ASRP (Advanced Scientific Research Projects)**: four years of research, school,
+This repo is the memory of **ASRP (Advanced Scientific Research Projects)**: research, school,
 media, journal, patents and business, as **neurons** (things), **facts** (checkable statements with sources) and
-**synapses** (links). Read this page, then answer in ≤ 3–4 reads.
+**synapses** (links), from 2017 (the LLC filing, see `pages/company.md`) to 2026. Read this page, then answer in ≤ 3–4 reads.
 
 ## How to answer a question (do this)
 1. **Whole-company / "how does X relate to Y" / "what is built on what"** → read [`pages/company.md`](pages/company.md), then the
@@ -21,14 +21,15 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
    or `grep -ril "<term>" brain/facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
 3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
    `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
-   `denisbanchenko/Kazpatent_*` for patent repos).
+   patent repositories are closed and are not linked from the public tree).
 
 **Search tips.** Search the brain, not the whole tree: `grep -ril "<term>" brain/facts/ pages/company.md pages/directions/ pages/ideas/
 pages/projects/ pages/flows/ pages/people/ brain/entities.yaml`. `sources/` is large — grep them only on a known path.
 Read the page/fact files recall points to; recall's output is a pointer, not the answer.
 
 ## Map
-Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links, usage log) · `views/` (generated EN/RU) ·
+Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links, usage log) · `views/` (generated EN/RU:
+[catalog](views/catalog.md), [claims](views/claims.md), [open questions](views/open-questions.md), [briefs](views/briefs/)) ·
 `rules/` · `tools/` · `decisions/` · `sources/` (primary documents). **This is the public tree** (ADR-0009): only `public`
 records. Internal and closed records (and `owner/`) live in `private/`, the closed submodule — absent for most readers.
 README, `llms.txt`, index pages, `docs/` and the nav regions of pages are generated: `python3 tools/build_public.py` (ADR-0011).
@@ -48,10 +49,10 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 | `rules/schema.md` | the format of everything above |
 
 ## Truth rules (non-negotiable)
-- Fact `status`: **proven** (a document shows it) · **stated** (someone says so) · **open** · **refuted**.
+- Fact `status`: **proven** (shown outside as *documented*: a document says so, not that it is true) · **stated** (someone says so) · **open** · **refuted**.
   Say "stated"/"not documented" when that is the status. Weak links are never evidence.
 - Patents: **application ≠ granted**; applicants are **individuals**, not an ASRP entity; never "company patent".
-  The journal ASRP.science is **self-published** (not peer-reviewed). No clinical validation exists.
+  ASRP.science is ASRP's **own imprint**: the journal states it is peer-reviewed; no review records are documented. No clinical validation exists.
 - Consistency is by design: each number/date lives in ONE fact; pages cite it. `python3 tools/check.py --schema` checks
   schema, fact refs and PII; `--cites` checks source lines; text mode applies `rules/speech.yaml` (granted, 'valid'
   application, company patent, peer-reviewed, LLP holds, clinically validated, landing counters).

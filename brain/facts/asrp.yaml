@@ -65,3 +65,17 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
+- id: asrp.ror-id
+  claim: 'The Research Organization Registry (ROR) lists Advanced Scientific Research Projects under the identifier
+    https://ror.org/03v7hjb52; the ASRP Research Hub uses the same id as its Organization @id.'
+  status: stated
+  source: https://ror.org/03v7hjb52
+  also:
+  - ext/ASRP_Research_Hub/docs/data/registry.jsonld:21
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  external: caveat
+  say_en: ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52).
+  say_ru: Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52).
+  supersedes: null
+  origin: agent:2026-12-20

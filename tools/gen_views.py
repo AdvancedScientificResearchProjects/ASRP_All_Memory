@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """gen_views — generated views of the brain for people (EN + RU). Never edit views/ by hand.
 
     python3 tools/gen_views.py          # writes views/*.md and views/ru/*.md (tools/build_public.py wraps it)
@@ -33,6 +35,8 @@ def load():
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = yaml.safe_load(f.read_text()) or {}
         for x in d.get("facts") or []:
+            if re.search(r"\.(repo|code)-", str(x.get("id"))):
+                continue  # inventory of a private repository (name, push date, contents): internal, ADR-0009 D1
             facts.append(dict(x, _e=d.get("entity", f.stem)))
     return ents, facts
 
@@ -59,7 +63,13 @@ OUT = {}
 
 
 def write(path, text):
-    OUT[path] = HEAD + text
+    """Every view opens with a breadcrumb back to the map (paths relative to the file)."""
+    rel = Path(path).resolve().relative_to(ROOT)
+    up = "../" * (len(rel.parts) - 1)
+    ru = rel.parts[:2] == ("views", "ru")
+    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › Представления" if ru else
+             f"[ASRP memory map]({up}README.md) › Views")
+    OUT[path] = HEAD + crumb + "\n\n" + text
 
 
 def render():
