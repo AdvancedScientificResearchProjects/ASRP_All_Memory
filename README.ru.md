@@ -10,7 +10,7 @@
 > Слабые связи — гипотезы. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; журнал заявляет, что статьи рецензируются; записей о рецензировании нет.
 
 <div align="center">
-<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="1000" height="482" style="width:100%;height:auto" alt="Карта памяти ASRP: нейронов 252, фактов 1111, связей 439, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Карта памяти ASRP: нейронов 252; фактов 1111 (405 задок., 599 заявл., 80 откр., 27 опроверг.); связей 439, гипотез 229; 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -36,7 +36,7 @@
 | **Новичок** | [Справка для новичка](views/ru/briefs/newcomer.md) | вводная справка по-русски | [Компания (EN)](pages/company.md) |
 | **Партнёр** | [Справка для партнёра](views/ru/briefs/partner.md) | допущенные факты о продуктах и коммерции | [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Контакты](#контакты) |
 
-<details><summary>Все разделы</summary>
+**Все разделы**
 
 |   | Раздел |
 |:-:|---|
@@ -48,12 +48,14 @@
 | <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" alt=""> | **[Люди в публичных ролях](pages/people/README.ru.md)**<br>Только имя и публичная роль |
 | <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
 | <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Карта связей](docs/graph/README.ru.md)**<br>Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора) |
-
-</details>
+| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Патентные заявки](publications/README.ru.md#патентные-заявки)**<br>Заявки, а не выданные патенты; заявители — физлица |
+| <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" alt=""> | **[Стандарт](#стандарт-памяти)**<br>Схема, видимость, правила речи и решения (ADR) |
+| <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" alt=""> | **[Машиночитаемо](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON-выгрузка и <code>brain/</code> |
+| <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" alt=""> | **[Журнал изменений](CHANGELOG.ru.md)**<br>Что менялось в каждом выпуске |
 
 **На этой странице:** [Обзор](#обзор) · [Направления](#направления) · [Проекты](#проекты) · [Публикации](#публикации) · [Люди](#люди-в-публичных-ролях) · [Статус факта](#статус-факта-задокументировано--верно) · [Стандарт](#стандарт-памяти) · [Экосистема](#экосистема-asrp) · [Контакты](#контакты)
 
-<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/memory-overview-mobile.ru.svg"><img src="docs/assets/visuals/memory-overview.ru.svg" width="1000" height="905" style="width:100%;height:auto" alt="Курируемые связи между 7 видами нейронов (компания, направления, проекты, работы, люди, ИС, контекст), на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/memory-overview-mobile.ru.svg"><img src="docs/assets/visuals/memory-overview.ru.svg" width="100%" alt="Курируемые связи между 7 видами нейронов (компания, направления, проекты, работы, люди, ИС, контекст), на 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -115,7 +117,7 @@
 
 ## Статус факта (задокументировано ≠ верно)
 
-<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="docs/assets/visuals/evidence-strip.ru.svg" width="1000" height="1063" style="width:100%;height:auto" alt="Статус 1111 публичных фактов по направлениям и меткам, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1111 публичных фактов по направлениям и меткам, на 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -134,7 +136,7 @@
 
 Обе оси рядом: уровень опоры E0–E4 выводов каждого уголка знаний (A) и статус фактов памяти (B). Это разные шкалы; их нельзя складывать.
 
-<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/evidence-chart-mobile.ru.svg"><img src="docs/assets/visuals/evidence-chart.ru.svg" width="1000" height="1207" style="width:100%;height:auto" alt="Уровень опоры по уголкам знаний и статус фактов по направлениям, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-chart-mobile.ru.svg"><img src="docs/assets/visuals/evidence-chart.ru.svg" width="100%" alt="Уровень опоры по уголкам знаний и статус фактов по направлениям, на 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -190,11 +192,19 @@ ASRP_All_Memory/
 
 ## Как это собрано
 
-<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/howbuilt-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt.ru.svg" width="1000" height="2447" style="width:100%;height:auto" alt="Как устроена память: нейроны, факты, связи, страницы и источники, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt.ru.svg" width="100%" alt="Как устроена память: нейроны, факты, связи, страницы и источники, на 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-Пять слоёв: от вещи к её доказательству. Каждое число живёт в одном факте, каждый факт называет источник как путь:строка, а страницы только ссылаются на факты. 1. Нейроны (brain/entities.yaml): Одна строка на вещь: проект, работа, идея, человек в публичной роли. id: kebab-case, стабильный, не переиспользуется; это и имя файла фактов. kind — из закрытого списка (rules/schema.md §1). у каждого факта один дом-нейрон: brain/facts/<neuron-id>.yaml. 2. Факты (brain/facts/<id>.yaml): У факта один дом: claim, status, источник путь:строка, as_of, checked, external, say_en / say_ru. proven значит «так написано в документе», а не «это правда». Изменение — новая версия с supersedes; история сохраняется. связь соединяет два нейрона; у курированной связи свой источник и статус. 3. Связи (brain/links/strong.yaml · weak.yaml): Курированные связи — из закрытого списка типов (схема §3), у каждой источник и статус. У гипотезы есть вес, «почему» и улики; вес меняет только tools/learn.py. Гипотеза подсказывает, где искать. Доказательством она не бывает. страница рассказывает о нейроне по его связям и ссылается на факты [f:<id>]. 4. Страницы (pages/company.md · directions/ · ideas/ · projects/ · flows/ · people/): EN-рассказ об одном нейроне: что это, на чём построено, к чему ведёт, честный статус. Каждое число, дата, статус или ID ссылается на факт: [f:<fact-id>]. Неизвестно — пишем «не задокументировано» и заводим open-факт. Заглушек нет. факт за каждой ссылкой [f:<id>] указывает на строку документа. 5. Источники (sources/<x> (сабмодули) · ext/<repo>): Память не канонична: если источник расходится с ней, прав источник, а факт получает новую версию. Доверие: живой источник > документ > решение владельца > память > архив. ext/<repo> — GitHub-репозиторий организации, а не папка здесь. есть страница 17; без страницы 235; 18 видов в деле: work 106 · channel 28 · project 27 · idea 14 · event 13 · прочие 64. задокументировано 405 (в данных proven) — так написано в документе; заявлено 599 — так кто-то говорит; открыто 80 — не решено; опровергнуто 27 — документ это опровергает. 439 курированных связей (типы: supports 86 · part_of 71 · cites 67 · describes 41 · contradicts 40 · ещё 17 типов; статус: proven 190 · stated 247 · open 2); 229 гипотез (виды: co-mention 119 · semantic 35 · lineage 31 · shared-term 16 · shared-person 16 · usage 10 · shared-date 2). company.md 1, directions 1, ideas 2, projects 7, flows 4, people 2. Куда указывает источник каждого публичного факта. sources/ (сабмодули) 851; веб-адрес 218; снимок v1 в истории git 18; ext/<repo> на GitHub 24. Показать ≠ сказать: два разных вопроса. visibility: можно ли показывать? (public · internal · closed). Здесь лежит только public. external: можно ли сказать от ASRP? (ok · caveat · no). external у 1111 публичных фактов: ok 69, caveat 545, no 497. Пример: 22 refuted-факта показаны здесь с external: no. Вердикт виден, а ложное утверждение не произносится. Текст наружу берёт say_en / say_ru фактов с external ok или caveat; tools/check.py <файл> применяет rules/speech.yaml. Публичное дерево и private/. Публичное дерево: visibility: только public; 252 нейрона, 1111 фактов, 439 связей, 229 гипотез, 17 страниц. private/ закрытый сабмодуль: internal + closed, факты, нейроны, страницы, owner/: вопросы, у большинства читателей нет. Публичная страница ссылается на закрытый факт только как [f:private]: без id, текста и числа. Связь с закрытым нейроном в публичное дерево не попадает. views/, graph/, llms.txt и docs/data/ строятся только из публичного дерева. Проверяет tools/check_visibility.py (V1–V5). Счёт: docs/data/memory.json · tools/build_public.py · отпечаток a9cd3ec9f35b. На 2026-12-20.
+Пять слоёв: от вещи к её доказательству. Каждое число живёт в одном факте, каждый факт называет источник как путь:строка, а страницы только ссылаются на факты. 1. Нейроны (brain/entities.yaml): Одна строка на вещь: проект, работа, идея, человек в публичной роли. id: kebab-case, стабильный, не переиспользуется; это и имя файла фактов. kind — из закрытого списка (rules/schema.md §1). у каждого факта один дом-нейрон: brain/facts/<neuron-id>.yaml. 2. Факты (brain/facts/<id>.yaml): У факта один дом: claim, status, источник путь:строка, as_of, checked, external, say_en / say_ru. proven значит «так написано в документе», а не «это правда». Изменение — новая версия с supersedes; история сохраняется. связь соединяет два нейрона; у курированной связи свой источник и статус. 3. Связи (brain/links/strong.yaml · weak.yaml): Курированные связи — из закрытого списка типов (схема §3), у каждой источник и статус. У гипотезы есть вес, «почему» и улики; вес меняет только tools/learn.py. Гипотеза подсказывает, где искать. Доказательством она не бывает. страница рассказывает о нейроне по его связям и ссылается на факты [f:<id>]. 4. Страницы (pages/company.md · directions/ · ideas/ · projects/ · flows/ · people/): EN-рассказ об одном нейроне: что это, на чём построено, к чему ведёт, честный статус. Каждое число, дата, статус или ID ссылается на факт: [f:<fact-id>]. Неизвестно — пишем «не задокументировано» и заводим open-факт. Заглушек нет. факт за каждой ссылкой [f:<id>] указывает на строку документа. 5. Источники (sources/<x> (сабмодули) · ext/<repo>): Память не канонична: если источник расходится с ней, прав источник, а факт получает новую версию. Доверие: живой источник > документ > решение владельца > память > архив. ext/<repo> — GitHub-репозиторий организации, а не папка здесь. есть страница 17; без страницы 235; 18 видов в деле: work 106 · channel 28 · project 27 · idea 14 · event 13 · прочие 64. задокументировано 405 (в данных proven) — так написано в документе; заявлено 599 — так кто-то говорит; открыто 80 — не решено; опровергнуто 27 — документ это опровергает. 439 курированных связей (типы: supports 86 · part_of 71 · cites 67 · describes 41 · contradicts 40 · ещё 17 типов; статус: proven 190 · stated 247 · open 2); 229 гипотез (виды: co-mention 119 · semantic 35 · lineage 31 · shared-term 16 · shared-person 16 · usage 10 · shared-date 2). company.md 1, directions 1, ideas 2, projects 7, flows 4, people 2. Куда указывает источник каждого публичного факта. sources/ (сабмодули) 851; веб-адрес 218; снимок v1 в истории git 18; ext/<repo> на GitHub 24. Счёт: docs/data/memory.json · tools/build_public.py · отпечаток a9cd3ec9f35b. На 2026-12-20.
+
+</details>
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-rules-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt-rules.ru.svg" width="100%" alt="Что можно показывать и говорить: visibility, external, публичное дерево и private/, на 2026-12-20"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Что можно показывать и что можно говорить. Два правила поверх пяти слоёв: visibility решает, что лежит в публичном дереве; external — что ASRP может говорить наружу. Показать ≠ сказать: два разных вопроса. visibility: можно ли показывать? (public · internal · closed). Здесь лежит только public. external: можно ли сказать от ASRP? (ok · caveat · no). external у 1111 публичных фактов: ok 69, caveat 545, no 497. Пример: 22 refuted-факта показаны здесь с external: no. Вердикт виден, а ложное утверждение не произносится. Текст наружу берёт say_en / say_ru фактов с external ok или caveat; tools/check.py <файл> применяет rules/speech.yaml. Публичное дерево и private/. Публичное дерево: visibility: только public; 252 нейрона, 1111 фактов, 439 связей, 229 гипотез, 17 страниц. private/ закрытый сабмодуль: internal + closed, факты, нейроны, страницы, owner/: вопросы, у большинства читателей нет. Публичная страница ссылается на закрытый факт только как [f:private]: без id, текста и числа. Связь с закрытым нейроном в публичное дерево не попадает. views/, graph/, llms.txt и docs/data/ строятся только из публичного дерева. Проверяет tools/check_visibility.py (V1–V5). Счёт: docs/data/memory.json · tools/build_public.py · отпечаток a9cd3ec9f35b. На 2026-12-20.
 
 </details>
 

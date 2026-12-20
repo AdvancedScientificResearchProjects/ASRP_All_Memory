@@ -24,7 +24,7 @@ from html import escape
 
 from svg_engine import C as _C, FONTS, text_w  # noqa: E402
 
-C = dict(_C, amber=_C["implemented"], slate=_C["planned"], red=_C["blocked"])
+C = dict(_C, slate=_C["planned"], red=_C["blocked"])  # gold (implemented) is kept for the own imprint
 SANS, MONO = FONTS["sans"], FONTS["mono"]
 LBL = 14
 LEVELS = ["E0", "E1", "E2", "E3", "E4"]
@@ -149,7 +149,7 @@ STYLE = f"""<style>
 .ac{{fill:{C['accent']}}} .ac2{{fill:{C['accent2']}}} .dk{{fill:{C['bg']}}}
 .track{{fill:{C['panel_hi']}}} .hl{{stroke:{C['bg']}}} .ln{{stroke:{C['accent2']}}}
 .e0{{fill:url(#pe0)}} .e1{{fill:url(#pe1)}} .e2{{fill:{C['accent2']}}} .e3{{fill:url(#pe3)}} .e4{{fill:url(#pe4)}}
-.s-proven{{fill:{C['accent']}}} .s-stated{{fill:{C['amber']}}} .s-open{{fill:url(#pop)}} .s-refuted{{fill:url(#pre)}}
+.s-proven{{fill:{C['accent']}}} .s-stated{{fill:{C['panel_hi']};stroke:{C['text']};stroke-width:1.5}} .s-open{{fill:url(#pop)}} .s-refuted{{fill:url(#pre)}}
 </style>"""
 
 DEFS = f"""<defs>
@@ -163,7 +163,7 @@ DEFS = f"""<defs>
 
 # in-segment label colour: dark text on solid fills; theme text on the light, patterned E0/E1/open fills
 INK = {"e0": "tx", "e1": "tx", "e2": "dk", "e3": "dk", "e4": "dk",
-       "s-proven": "dk", "s-stated": "dk", "s-open": "tx", "s-refuted": "dk"}
+       "s-proven": "dk", "s-stated": "tx", "s-open": "tx", "s-refuted": "dk"}
 
 
 def bar(x, y, w, h, parts, min_label=34):

@@ -535,8 +535,7 @@ def _layer(c, top, i, s, T, M, mobile):
         x, w = x0 + P, wcard - 2 * P
         y = _col_a(c, x, top + P + 18, w, i, L, counts[i], M)
         y = VIZ[i](c, x, y + 28, w, s, T, M)
-        y = _bullets(c, x, y + 34, L["rules"], M["body"], w, M["lh"], 6)
-        bot = y + P
+        bot = y + P  # phone: the rules of each layer are in the figure description (height <= 3000)
     else:
         (xa, wa), (xb, wb), (xc, wc) = M["cols"]
         ya = _col_a(c, xa, top + P + 18, wa, i, L, counts[i], M)
@@ -655,15 +654,17 @@ def _pub_priv(c, x, y, w, s, T, M, mobile):
     return y + P
 
 
-def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict | None = None) -> str:
+def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict | None = None, part: str = "layers") -> str:
     """memory.json dict + lang ('en'|'ru') -> SVG string. Desktop 1000 wide, phone 390 wide."""
     if lang not in ("en", "ru"):
         raise ValueError(lang)
     theme = theme or json.loads(THEME_PATH.read_text())
     s = stats(data)
     T = words(lang, s)
+    if part == "rules":  # the second figure: show != say, public tree vs private/
+        T = dict(T, title=RULES[lang][0], sub=RULES[lang][1])
     if mobile:
-        W = 390
+        W = 380
         M = dict(m=12, pad=16, gap=58, h=20, h2=18, badge=15, big=30, body=14, small=13, mono=13, lh=20)
         c = Canvas(W, theme, "mobile")
     else:
@@ -682,12 +683,14 @@ def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict
     y = c.para(m + 4, y, T["title"], 30 if not mobile else 26, c.w - 2 * m - 8, 36, weight=700)
     y = c.para(m + 4, y - 4, T["sub"], 16 if not mobile else 14, c.w - 2 * m - 8, 24 if not mobile else 20,
                cls="mut") + 4
-    for i in range(5):
+    for i in range(5 if part == "layers" else 0):
         y = _layer(c, y, i, s, T, M, mobile)
         if i < 4:
             y = _connector(c, y, T["conn"][i], M)
-    y += 32
-    if mobile:
+    y += 32 if part == "layers" else 8
+    if part == "layers":
+        y -= 32
+    elif mobile:
         w = c.w - 2 * m
         for fn in (_show_say, _pub_priv):
             mk = c.mark()
@@ -715,10 +718,21 @@ def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict
         c.text(m + 4, y, T["foot"], fs, mono=True, cls="mut")
         c.text(c.w - m - 4, y, T["asof"], fs, cls="gold", weight=700, anchor="end", mono=True)
         y += 26
-    return c.svg(y, f"{T['kicker']} — {T['title']}", _desc(T, s))
+    return c.svg(y, f"{T['kicker']} — {T['title']}", _desc(T, s, part))
 
 
-def _desc(T: dict, s: dict) -> str:
+RULES = {"en": ("What may be shown, and what may be said",
+               "Two rules across the five layers: visibility decides what this public tree holds; external decides what ASRP may say outside."),
+         "ru": ("Что можно показывать и что можно говорить",
+               "Два правила поверх пяти слоёв: visibility решает, что лежит в публичном дереве; external — что ASRP может говорить наружу.")}
+
+
+def _desc(T: dict, s: dict, part: str = "layers") -> str:
+    if part == "rules":
+        return (f"{T['title']}. {T['sub']} {T['show_t']}. {T['vis_h']}: {T['vis_q']} ({T['vis_v'].replace(chr(160), ' ')}). {T['vis_n']} "
+                f"{T['ext_h']}: {T['ext_q']} ({T['ext_v']}). {T['ext_bar'].format(f=s['f'])} {', '.join(T['ext_lbl'])}. "
+                f"{T['show_ex']} {T['show_out']} {T['pp_t']}. {T['pub_h']}: {T['pub_v']}; {', '.join(T['pub_c'])}. "
+                f"{T['prv_h']} {T['prv_v']}: {', '.join(T['prv_c'])}. " + " ".join(T["pp_rules"]) + f" {T['foot']}. {T['asof']}.")
     parts = [T["sub"]]
     for i, L in enumerate(T["L"]):
         parts.append(f"{i + 1}. {L['name']} ({L['path']}): " + " ".join(L["rules"]))
@@ -730,10 +744,5 @@ def _desc(T: dict, s: dict) -> str:
     parts.append(", ".join(f"{k} {n}" for k, n in s["page_dirs"]) + ".")
     parts.append(T["src_note"] + " " + "; ".join(f"{T['src_lbl'][k]} {s['src'][k]}" for k in SRC_KINDS
                                                   if s["src"].get(k)) + ".")
-    parts.append(f"{T['show_t']}. {T['vis_h']}: {T['vis_q']} ({T['vis_v']}). {T['vis_n']} {T['ext_h']}: "
-                 f"{T['ext_q']} ({T['ext_v']}). {T['ext_bar'].format(f=s['f'])} {', '.join(T['ext_lbl'])}. "
-                 f"{T['show_ex']} {T['show_out']}")
-    parts.append(f"{T['pp_t']}. {T['pub_h']}: {T['pub_v']}; {', '.join(T['pub_c'])}. {T['prv_h']} "
-                 f"{T['prv_v']}: {', '.join(T['prv_c'])}. " + " ".join(T["pp_rules"]))
     parts.append(f"{T['foot']}. {T['asof']}.")
     return " ".join(parts)

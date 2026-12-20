@@ -20,7 +20,8 @@
   input, button { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--planned); border-radius: 8px; padding: 4px 10px; min-height: 32px; }
   button.on, button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .nb { background: none; border: 0; padding: 4px 0; min-height: 24px; text-align: left; }
+  .nb { background: none; border: 0; padding: 4px 0; min-height: 24px; text-align: left; display: inline; line-height: 24px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .skip { position: absolute; left: -999px; top: 8px; background: var(--panel); padding: 6px 10px; border: 1px solid var(--accent); border-radius: 8px; z-index: 9; }
   .skip:focus { left: 8px; }
   #cy:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
@@ -58,6 +59,7 @@
     <p class="note" id="alt"><span id="alt1">Keyboard: Tab to the graph, then arrow keys move from neuron to neuron and Enter opens its panel; or search a neuron by name and press Enter. Tab then moves through its neighbours.</span> <span id="alt2">All data:</span>
       <a href="../data/memory.json">docs/data/memory.json</a> · <span id="alt3">the static map and its description:</span> <a href="README.md">docs/graph/README.md</a>.</p>
     <div class="legend" id="legend"></div>
+    <p class="sr" id="klive" aria-live="polite"></p>
     <div id="panel" aria-live="polite" tabindex="-1"></div>
   </aside>
 </main>
@@ -103,13 +105,15 @@
       'text-outline-color': v('bg'), 'text-outline-width': 2 } },
     { selector: 'edge', style: { width: 1.6, 'line-color': v('accent2'), opacity: 0.85, 'curve-style': 'straight' } },
     { selector: 'edge[weak = 1]', style: { 'line-style': 'dashed', 'line-dash-pattern': [4, 3], width: 1.2, 'line-color': v('planned'), opacity: 0.8 } },
-    { selector: '.hl', style: { opacity: 1, width: 2 } },
+    { selector: 'node.hl', style: { opacity: 1 } },
+    { selector: 'edge.hl', style: { opacity: 1, width: 2 } },
     { selector: 'node:selected', style: { 'border-width': 4, 'border-color': v('implemented'), 'font-size': 15, 'font-weight': 'bold' } },
     { selector: '.dim', style: { opacity: 0.15 } },
     { selector: '.kbd', style: { 'overlay-color': v('accent'), 'overlay-opacity': 0.35, 'overlay-padding': 6, label: 'data(full)', 'font-size': 15 } }
   ];
   Object.keys(G).forEach(g => style.push({ selector: 'node[glyph = "' + g + '"]', style: { shape: G[g][0],
     'background-color': v(G[g][1]), 'border-color': v(G[g][2]) } }));
+  style.push({ selector: 'node[glyph = "doi"]', style: { 'border-style': 'double', 'border-width': 5 } });  // ring + dot: journal DOI
   const cy = cytoscape({ container: document.getElementById('cy'), elements: els, layout: { name: 'preset', fit: true, padding: 30 },
     style: style, wheelSensitivity: 0.25, minZoom: 0.2, maxZoom: 4 });
   const deg = D.nodes.slice().sort((a, b) => b.degree - a.degree || (a.id < b.id ? -1 : 1));
@@ -122,6 +126,7 @@
     const g = G[k];
     const st = 'fill:var(--' + g[1] + ');stroke:var(--' + g[2] + ');stroke-width:1.5';
     if (g[0] === 'diamond') return '<svg viewBox="0 0 22 14"><path d="M11 1L17 7L11 13L5 7Z" style="' + st + '"/></svg>';
+    if (k === 'doi') return '<svg viewBox="0 0 22 14"><circle cx="11" cy="7" r="5.6" style="fill:var(--bg);stroke:var(--accent);stroke-width:1.4"/><circle cx="11" cy="7" r="2.8" style="fill:var(--accent)"/></svg>';
     if (g[0] === 'triangle') return '<svg viewBox="0 0 22 14"><path d="M11 1L17 13H5Z" style="' + st + '"/></svg>';
     return '<svg viewBox="0 0 22 14"><circle cx="11" cy="7" r="5" style="' + st + '"/></svg>';
   }
@@ -205,7 +210,8 @@
     cy.nodes().removeClass('kbd');
     const nd = vis[ki]; nd.data('full', short(nd.data('n'))); nd.addClass('kbd');
     const f = nd.data('n').facts;
-    cyEl.setAttribute('aria-label', short(nd.data('n')) + ': ' + (f.proven + f.stated + f.open + f.refuted) + ' ' + S[lang].facts + ' (' + (ki + 1) + '/' + vis.length + ')');
+    const msg = short(nd.data('n')) + ': ' + (f.proven + f.stated + f.open + f.refuted) + ' ' + S[lang].facts + ' (' + (ki + 1) + '/' + vis.length + ')';
+    cyEl.setAttribute('aria-label', msg); document.getElementById('klive').textContent = msg;
     if (!reduce) cy.animate({ center: { eles: nd } }, { duration: 150 }); else cy.center(nd);
   }
   cyEl.addEventListener('keydown', ev => {

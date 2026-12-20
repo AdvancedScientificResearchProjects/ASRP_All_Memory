@@ -56,7 +56,7 @@ T = {
                  "fact counts for the fact's neuron. Kinds with no link are shown, not hidden. Hypotheses are not "
                  "counted here."),
         "ov_s_m": ("Number = curated links from the row kind to the column kind (brain/links/strong.yaml); lighter = "
-                   "fewer. Hypotheses are not counted here."),
+                   "more. Hypotheses are not counted here."),
         "ov_from": "FROM", "ov_to": "TO", "ov_rc": "row from · col. to", "ov_hyp": lambda n: f"{n} hypotheses (weak links) are drawn on the link map, not here.",
         "ov_thin": "Thin bands carry their count at the end where they arrive.",
         "lm_k": "LINK MAP",
@@ -112,7 +112,7 @@ T = {
                  "фактом считается за нейрон этого факта. Виды без связей показаны, а не скрыты. Гипотезы здесь не "
                  "считаются."),
         "ov_s_m": ("Число = курируемые связи от вида строки к виду столбца (brain/links/strong.yaml); светлее — "
-                   "меньше. Гипотезы здесь не считаются."),
+                   "больше. Гипотезы здесь не считаются."),
         "ov_from": "ОТКУДА", "ov_to": "КУДА", "ov_rc": "строка откуда",
         "ov_hyp": lambda n: f"Гипотезы (слабые связи, {n}) нарисованы на карте связей, а не здесь.",
         "ov_thin": "У тонких лент число стоит у конца, куда они приходят.",
@@ -237,6 +237,10 @@ def chips(cv: Canvas, lang: str, D: dict, x0: float, y: float, maxx: float, one_
              ("refuted", f'{n["refuted"]} {t["st"]["refuted"]}', C["blocked"]),
              ("strong", t["links"](n["strong"]), C["accent2"]),
              ("weak", t["hyp"](n["weak"]), C["planned"])]
+    na = sum(1 for e in D["E"].values() if e.get("_glyph") == "patent")
+    if na:
+        items.append(("patent", (f"{na} patent application{'' if na == 1 else 's'}" if lang == "en"
+                                 else f"патентных заявок: {na}"), C["accent2"]))
     x = x0
     for k, label, col in items:
         wc = est(label, 14, True) * 1.06 + 44
@@ -247,6 +251,8 @@ def chips(cv: Canvas, lang: str, D: dict, x0: float, y: float, maxx: float, one_
         gx, gy = x + 17, y + 15
         if k in STATUSES:  # a sample of the status ring, so the chips are the key of the rings
             status_ring(cv, gx, gy, 6.5, Counter({k: 1}))
+        elif k == "patent":
+            pub_glyph(cv, "patent", gx, gy + 1, 6)
         else:
             link_glyph(cv, k == "weak", gx - 8, gy, 16)
         cv.text(x + 32, y + 20, label, 14, weight=700, fill=col, maxw=wc - 36)
@@ -279,6 +285,7 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
     slot = width / cols
     packs = [(cl, *_pack(D["cluster_members"][cl["id"]], k)) for cl in D["clusters"]]
     pos, labels, panels, y, bottom = {}, [], [], y0, y0
+    isl, cl_of = {}, {}
     fs = 14 if cv.w == DESKTOP_W else 12
     for i0 in range(0, len(packs), cols):
         row = packs[i0:i0 + cols]
@@ -289,8 +296,10 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
             cx = x0 + off + slot * (j + .5)
             panels.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R:.1f}" fill="{C["panel"]}" fill-opacity=".72" '
                           f'stroke="{C["border"]}" stroke-width="1"/>')
+            isl[cl["id"]] = (cx, cy, R)
             for nid, (dx, dy, r) in pk.items():
                 pos[nid] = (cx + dx, cy + dy, r)
+                cl_of[nid] = cl["id"]
             ty = cy + rmax + 18
             name = cl["short_ru" if lang == "ru" else "short_en"]
             for ln in wrap(name, fs, slot - 8, True):
@@ -299,10 +308,30 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
             labels.append((cx, ty, t["neurons"](len(pk)), 400, C["muted"], slot - 8))
             bottom = max(bottom, ty + 6)
         y = bottom + 16
-    # synapses first, then the islands over them, then the neurons: links never run over a neuron
+    # synapses first, then the islands over them, then the neurons: links never run over a neuron.
+    # Links inside an island are drawn one by one; links between islands are one bundle per island pair and kind,
+    # its width growing with the count, which is printed on it.
+    bund = Counter()
     for weak, links in ((True, D["weak_e"]), (False, D["strong_e"])):
         for a, b in links:
-            if a in pos and b in pos and a != b:
+            if a in pos and b in pos and a != b and cl_of[a] != cl_of[b]:
+                bund[tuple(sorted((cl_of[a], cl_of[b]))) + (weak,)] += 1
+    blabels = []
+    for (ca, cb, weak), k_ in sorted(bund.items(), key=lambda kv: (not kv[0][2], kv[0])):
+        (ax, ay, _), (bx, by, _) = isl[ca], isl[cb]
+        off = 5 if weak else -5  # curated and hypotheses side by side
+        dx, dy = bx - ax, by - ay
+        L_ = math.hypot(dx, dy) or 1
+        ox, oy = -dy / L_ * off, dx / L_ * off
+        sw = round(min(1 + .12 * k_, 6), 2)
+        st = (f'stroke="{C["planned"]}" stroke-opacity=".75" stroke-dasharray="5 3.5"' if weak else
+              f'stroke="{C["accent2"]}" stroke-opacity=".8"')
+        cv.add(f'<line x1="{ax + ox:.1f}" y1="{ay + oy:.1f}" x2="{bx + ox:.1f}" y2="{by + oy:.1f}" {st} stroke-width="{sw}"/>')
+        if not weak and k_ >= 3:
+            blabels.append(((ax + bx) / 2 + ox, (ay + by) / 2 + oy, str(k_)))
+    for weak, links in ((True, D["weak_e"]), (False, D["strong_e"])):
+        for a, b in links:
+            if a in pos and b in pos and a != b and cl_of[a] == cl_of[b]:
                 (ax, ay, _), (bx, by, _) = pos[a], pos[b]
                 if weak:
                     cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["planned"]}" '
@@ -322,6 +351,20 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
         e = D["E"][nid]
         if e.get("home") and e["nf"]:
             status_ring(cv, x, y_, r + 3.4, D["cnt"][nid])
+    taken_b = []
+    for x, y_, s in blabels:  # bundle counts: on a plate, between the islands
+        lw = text_w(s, fs, True)
+        if any(math.hypot(x - cx_, y_ - cy_) < R_ + lw for cx_, cy_, R_ in isl.values()):
+            continue  # the midpoint falls on an island: the count is in the figure description
+        box = (x - lw / 2 - 9, y_ - fs / 2 - 8, x + lw / 2 + 9, y_ + fs / 2 + 8)
+        occ = [(lx - text_w(ls, fs, lwt >= 600) / 2 - 4, ly - fs - 2, lx + text_w(ls, fs, lwt >= 600) / 2 + 4, ly + 6)
+               for lx, ly, ls, lwt, _, _ in labels] + taken_b
+        if any(box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3] for o in occ):
+            continue  # would cover a label or another count: the count is in the figure description
+        taken_b.append(box)
+        cv.add(f'<rect x="{x - lw / 2 - 5:.1f}" y="{y_ - fs / 2 - 4:.1f}" width="{lw + 10:.1f}" height="{fs + 8}" rx="6" '
+               f'fill="{C["bg"]}" stroke="{C["accent2"]}" stroke-opacity=".8"/>')
+        cv.text(x, y_ + fs * .36, s, fs, weight=700, fill=C["text"], anchor="middle")
     for x, y_, s, wt, col, mw in labels:  # a background plate keeps synapses from running through the words
         lw = text_w(s, fs, wt >= 600)
         cv.add(f'<rect x="{x - lw / 2 - 4:.1f}" y="{y_ - fs:.1f}" width="{lw + 8:.1f}" height="{fs + 5}" rx="4" '
@@ -896,6 +939,7 @@ def plugged(D: dict, out: dict) -> None:
         return
     for mod, name, fn in (("evidence_chart", "evidence-chart", lambda m, l, mob: m.render(mj, l, mob)),
                           ("howbuilt", "howbuilt", lambda m, l, mob: m.howbuilt_svg(mj, l, mob)),
+                          ("howbuilt", "howbuilt-rules", lambda m, l, mob: m.howbuilt_svg(mj, l, mob, part="rules")),
                           ("linkmap", "link-map", lambda m, l, mob: (m.link_map_mobile_svg if mob else m.link_map_svg)(mj, l))):
         m = _plug(mod)
         if m is None:

@@ -378,6 +378,16 @@ def crumbs(frm: str, lang: str, trail: list[tuple[str, str | None]]) -> str:
     return " › ".join(parts)
 
 
+def view_head(path: str, ru: bool) -> str:
+    """views/*: the EN/RU switch and the nav line, like every other generated page."""
+    en_p = path.replace("views/ru/", "views/", 1) if ru else path
+    ru_p = path if ru else path.replace("views/", "views/ru/", 1)
+    other = ROOT / (en_p if ru else ru_p)
+    sw = ((f"**[English]({rel(path, en_p)}) | Русский**" if ru else f"**English | [Русский]({rel(path, ru_p)})**")
+          if other.exists() else ("**Русский**" if ru else "**English** (no Russian view yet)"))
+    return sw + "\n\n" + nav(path, "ru" if ru else "en", "views")
+
+
 def switch(frm_en: str, frm_ru: str, lang: str) -> str:
     return (L["en"]["switch"].format(ru=Path(frm_ru).name) if lang == "en"
             else L["ru"]["switch"].format(en=Path(frm_en).name))
@@ -398,9 +408,9 @@ def counts(cnt: Counter, lang: str) -> str:
 
 def picture(frm: str, name: str, lang: str, alt: str, D: dict, extra: str = "") -> str:
     base = rel(frm, f"docs/assets/visuals/{name}")
-    h = re.search(r'height="(\d+)"', D["_svg"][f"{name}.{lang}.svg"]).group(1)
-    return (f'<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="{base}-mobile.{lang}.svg">'
-            f'<img src="{base}.{lang}.svg" width="1000" height="{h}" style="width:100%;height:auto" alt="{alt}"></picture>\n\n'
+    # exactly the hub's embedding (asrp.research-hub README): GitHub strips style, so no height is given
+    return (f'<picture><source media="(max-width: 600px)" srcset="{base}-mobile.{lang}.svg">'
+            f'<img src="{base}.{lang}.svg" width="100%" alt="{alt}"></picture>\n\n'
             f'<details><summary>{L[lang]["fig"]}</summary>\n\n{esc(PF.desc(name, lang, D) + extra)}\n\n</details>')
 
 
@@ -408,8 +418,10 @@ def alt_main(D: dict, lang: str, what: str | None = None) -> str:
     """Short alt (<= 125 characters); the full numbers are in the figure description below each figure."""
     n = D["n"]
     if lang == "en":
-        return f"{what or 'ASRP memory map'}: {n['neurons']} neurons, {n['facts']} facts, {n['strong']} curated links, as of {D['as_of']}"
-    return f"{what or 'Карта памяти ASRP'}: нейронов {n['neurons']}, фактов {n['facts']}, связей {n['strong']}, на {D['as_of']}"
+        return (f"{what or 'ASRP memory map'}: {n['neurons']} neurons; {n['facts']} facts ({n['proven']} documented, {n['stated']} stated, "
+                f"{n['open']} open, {n['refuted']} refuted); {n['strong']} links, {n['weak']} hypotheses; {D['as_of']}")
+    return (f"{what or 'Карта памяти ASRP'}: нейронов {n['neurons']}; фактов {n['facts']} ({n['proven']} задок., {n['stated']} заявл., "
+            f"{n['open']} откр., {n['refuted']} опроверг.); связей {n['strong']}, гипотез {n['weak']}; {D['as_of']}")
 
 
 def fref(x) -> str:
@@ -514,11 +526,18 @@ def readme(D: dict, lang: str) -> str:
         ("graph", L[lang]["linkmap"], S("linkmap"),
          T("The public graph: static SVG and an offline viewer (keyboard and screen-reader path)",
            "Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора)")),
+        ("patent", T("Patent applications", "Патентные заявки"), S("publications").split("#")[0] + T("#patent-applications", "#патентные-заявки"),
+         T("Applications, not granted patents; applicants are individuals", "Заявки, а не выданные патенты; заявители — физлица")),
+        ("standard", L[lang]["standard"], T("#the-memory-standard", "#стандарт-памяти"),
+         T("Schema, visibility, speech rules and the decisions (ADRs)", "Схема, видимость, правила речи и решения (ADR)")),
+        ("data", T("Machine-readable", "Машиночитаемо"), "llms.txt",
+         T("<code>llms.txt</code>, JSON-LD, JSON export and <code>brain/</code>", "<code>llms.txt</code>, JSON-LD, JSON-выгрузка и <code>brain/</code>")),
+        ("changelog", T("Changelog", "Журнал изменений"), T("CHANGELOG.md", "CHANGELOG.ru.md"),
+         T("What changed in each release", "Что менялось в каждом выпуске")),
     ]
-    out += ["", f"<details><summary>{T('All sections', 'Все разделы')}</summary>", "", T("|   | Section |", "|   | Раздел |"), "|:-:|---|"]
+    out += ["", T("**All sections**", "**Все разделы**"), "", T("|   | Section |", "|   | Раздел |"), "|:-:|---|"]
     for icon, lab, to, line in rows:
         out.append(f'| <img src="docs/assets/visuals/icons/{icon}.svg" width="44" height="44" alt=""> | **[{lab}]({to})**<br>{line} |')
-    out += ["", "</details>"]
     anchors = T(
         [("Overview", "overview"), ("Directions", "directions"), ("Projects", "projects"), ("Publications", "publications"),
          ("People", "people-in-public-roles"), ("Fact status", "fact-status-documented--true"), ("Standard", "the-memory-standard"),
@@ -587,7 +606,7 @@ def readme(D: dict, lang: str) -> str:
     out += [T("## Publications", "## Публикации"), "", T(
         f"{len(own) + len(jr) + len(pp)} ASRP works with a DOI: {len(own)} in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), "
         f"{len(jr)} with an external journal DOI, {len(pp)} preprint; plus {len(refs)} cited works with a DOI and "
-        f"{len(D['patents'])} patent applications (applications, not granted patents). List: [Publications]({S('publications')}).",
+        f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} (applications, not granted patents). List: [Publications]({S('publications')}).",
         f"Работ ASRP с DOI: {len(own) + len(jr) + len(pp)}: в asrp.science (собственный импринт ASRP, DOI-префикс `10.66082`) — {len(own)}, "
         f"с внешним DOI журнала — {len(jr)}, препринтов — {len(pp)}; а также цитируемых работ с DOI — {len(refs)} и патентных "
         f"заявок — {len(D['patents'])} (заявки, патенты не выданы). Список: [Публикации]({S('publications')})."), ""]
@@ -654,6 +673,9 @@ def readme(D: dict, lang: str) -> str:
     if "howbuilt" in PF.PLUGGED:
         out += [picture(frm, "howbuilt", lang, T(f"How the memory is built: neurons, facts, links, pages and sources, as of {D['as_of']}",
                                                  f"Как устроена память: нейроны, факты, связи, страницы и источники, на {D['as_of']}"), D), ""]
+    if "howbuilt-rules" in PF.PLUGGED:
+        out += [picture(frm, "howbuilt-rules", lang, T(f"What may be shown and what may be said: visibility, external, public tree vs private/, as of {D['as_of']}",
+                                                       f"Что можно показывать и говорить: visibility, external, публичное дерево и private/, на {D['as_of']}"), D), ""]
     out += [f"<details><summary>{T('The generator and its checks', 'Генератор и его проверки')}</summary>", "", T(
         "Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` is generated by "
         "[`tools/build_public.py`](tools/build_public.py) from the public tree only (it wraps `tools/gen_views.py`). "
@@ -819,7 +841,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
         refs = [p for p in D["pubs"] if not p["asrp"]]
         out += [T(f"Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` "
                   f"marks a row whose DOI or year is also stated in a fact. {len(asrp)} ASRP works with a DOI, "
-                  f"{len(refs)} cited works with a DOI, {len(D['patents'])} patent applications. "
+                  f"{len(refs)} cited works with a DOI, {len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'}. "
                   "◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.",
                   f"Собрано из нейронов, у которых есть DOI или номер патентной заявки (`ids` в brain/entities.yaml); `[f:…]` "
                   f"отмечает строку, где DOI или год есть и в факте. Работ ASRP с DOI: {len(asrp)}, "
@@ -1214,6 +1236,7 @@ def render() -> dict[Path, str]:
     for path, fm in D["pages"].items():
         p = ROOT / path
         out[p] = with_region(p.read_text(encoding="utf-8"), nav_region(D, path, fm))
+    gen_views.HEADER = view_head
     for p, t in gen_views.render().items():
         out[p] = t
     return out

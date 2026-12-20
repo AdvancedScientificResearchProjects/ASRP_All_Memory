@@ -60,6 +60,7 @@ def vis(x):
 
 
 OUT = {}
+HEADER = None  # set by tools/build_public.py: (repo-relative path, ru) -> language switch + nav line
 
 
 def write(path, text):
@@ -75,7 +76,8 @@ def write(path, text):
         crumb = crumb.rsplit(" › ", 1)[0] + (" › **Представления**" if ru else " › **Views**")
     else:
         crumb += f" › **{h1}**"
-    OUT[path] = HEAD + crumb + "\n\n" + text
+    head = HEADER(str(rel), ru) + "\n\n" if HEADER else ""
+    OUT[path] = HEAD + head + crumb + "\n\n" + text
 
 
 def render():

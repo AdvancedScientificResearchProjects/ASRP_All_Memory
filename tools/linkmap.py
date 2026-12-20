@@ -65,10 +65,12 @@ T = {
                               "between two corners is listed on both cards."),
         "facts": lambda n: f"{n} {'fact' if n == 1 else 'facts'}",
         "more": lambda n: f"{n} more neurons are drawn without a label; every neuron is named in the figure description.",
-        "scope": lambda z: (f"Only neurons with at least one public fact are drawn; {z} neurons have none and are left out. "
+        "recon": lambda s, S, w, W: (f"{s} of the {S} curated links and {w} of the {W} hypotheses join two drawn neurons; "
+                                     f"the other {S - s} and {W - w} touch a neuron without public facts. "),
+        "scope": lambda z: (f"Only neurons with at least one public fact, and the patent applications, are drawn; {z} neurons are left out. "
                             "Each link is counted once."),
         "glyph": {"page": "neuron with a story page", "nopage": "neuron without a page", "own": "ASRP's own imprint",
-                  "doi": "journal DOI", "preprint": "preprint", "patent": "application — not granted",
+                  "doi": "journal DOI", "preprint": "preprint", "patent": "patent application — not granted",
                   "strong": "curated link", "weak": "hypothesis"},
         "src": "Source: docs/data/memory.json (public tree) · tools/build_public.py",
         "own_note": " (ASRP's own imprint)",
@@ -100,8 +102,10 @@ T = {
                               "фактов нет. Связь между двумя углами указана в обеих карточках."),
         "facts": lambda n: f"фактов: {n}",
         "more": lambda n: f"Ещё {n} нейронов без подписи; все нейроны названы в описании рисунка.",
-        "scope": lambda z: (f"Нарисованы только нейроны, у которых есть хотя бы один публичный факт; у {z} нейронов "
-                            "фактов нет. Каждая связь считается один раз."),
+        "recon": lambda s, S, w, W: (f"Курируемых связей между нарисованными нейронами {s} из {S}, гипотез {w} из {W}; "
+                                     f"остальные {S - s} и {W - w} касаются нейронов без публичных фактов. "),
+        "scope": lambda z: (f"Нарисованы только нейроны, у которых есть хотя бы один публичный факт, и патентные заявки; "
+                            f"не нарисовано нейронов: {z}. Каждая связь считается один раз."),
         "glyph": {"page": "нейрон со страницей", "nopage": "нейрон без страницы", "own": "собственный импринт ASRP",
                   "doi": "DOI журнала", "preprint": "препринт", "patent": "заявка — патент не выдан",
                   "strong": "курируемая связь", "weak": "гипотеза"},
@@ -227,7 +231,7 @@ def prepare(data: dict) -> dict:
     N = {n["id"]: n for n in data["neurons"]}
     fact_of = {f["id"]: f["neuron"] for f in data["facts"]}
     nf = {i: sum(n["facts"].values()) for i, n in N.items()}
-    nodes = sorted(i for i in N if nf[i] > 0)
+    nodes = sorted(i for i in N if nf[i] > 0 or N[i]["kind"] == "patent-application")  # applications: always drawn (▲)
     keep = set(nodes)
     res = lambda x: x if x in N else fact_of.get(x)
     edges = []
@@ -250,7 +254,8 @@ def prepare(data: dict) -> dict:
                     if doi and N[i]["kind"] == "work" else "patent" if N[i]["kind"] == "patent-application"
                     else "page" if N[i].get("home") else "nopage")
     return {"N": N, "nf": nf, "nodes": nodes, "edges": edges, "deg": deg, "cl": cl, "clusters": clusters,
-            "glyph": glyph, "meta": data["meta"], "all_clusters": data["clusters"]}
+            "glyph": glyph, "meta": data["meta"], "all_clusters": data["clusters"],
+            "n_links": len(data["links"]), "n_hyp": len(data["hypotheses"])}
 
 
 def node_r(nf: int) -> float:
@@ -625,7 +630,7 @@ def edge_poly(P, pos, ports, anchors, lane_y, a, b, wk):
 
 
 # ------------------------------------------------------------------------------------------ labels
-def place_labels(P, pos, inner, polys, lang, size=FS, areas=None, skip=(), taken0=(), leaders0=()):
+def place_labels(P, pos, inner, polys, lang, size=FS, areas=None, skip=(), taken0=(), leaders0=(), obst=()):
     """The top-N hubs by degree, in that order. Candidates: 16 directions x 9 distances; a plate keeps LABEL_GAP
     from every other plate and every node, stays in its panel interior, and is not crossed by an earlier leader (nor
     does its leader cross an earlier plate). Score = distance + 6 x edges under the plate."""
@@ -676,6 +681,8 @@ def place_labels(P, pos, inner, polys, lang, size=FS, areas=None, skip=(), taken
                         continue
                     if any(_seg_box(p, q, box) for p, q in leaders):
                         continue
+                    if any(_circ_box_gap(ox, oy, 6, box) < 8 for ox, oy in obst):  # bundle roots stay visible
+                        continue
                     qx, qy = min(max(nx, box[0]), box[2]), min(max(ny, box[1]), box[3])
                     dd = math.hypot(qx - nx, qy - ny) or 1
                     lead = None
@@ -687,7 +694,7 @@ def place_labels(P, pos, inner, polys, lang, size=FS, areas=None, skip=(), taken
                         if strict and any(_seg_circ(lead, pos[j], R[j]) for j in P["nodes"] if j != i):
                             continue
                     under = sum(1 for p, q in segs if _seg_box(p, q, box))
-                    score = d + 6 * under
+                    score = d + 12 * under
                     if best is None or score < best[0]:
                         best = (score, box, s, lead, strict)
             if best:
@@ -897,7 +904,7 @@ def build_desktop(data: dict, lang: str = "en", W: int = 1000):
         areas[c] = (x + 6, y_ + hh + 4, x + w - 6, y_ + h - 6) if c in rows[0] else (x + 6, y_ + 6, x + w - 6, y_ + h - hh - 4)
     labels_l, missed = place_labels(P, pos, node_in, polys, lang, areas=areas,
                                     skip={i for i, *_ in labels}, taken0=[b for _, b, _, _ in labels],
-                                    leaders0=[ld for *_, ld in labels if ld])
+                                    leaders0=[ld for *_, ld in labels if ld], obst=list(anchors.values()))
     labels += labels_l
     R_ = {i: _draw_r(P["glyph"][i], node_r(P["nf"][i])) for i in P["nodes"]}
     listed = [i for i, b_, s_, ld in labels if ld and any(_seg_circ(ld, pos[j], R_[j]) for j in P["nodes"] if j != i)]
@@ -924,7 +931,7 @@ def build_desktop(data: dict, lang: str = "en", W: int = 1000):
         y = sv.para(pad, y + 2, t["listed"] + "; ".join(f'{short_name(P["N"][i], lang, 10 ** 6, FS)} · {t["facts"](P["nf"][i])}'
                                                        for i in sorted(listed, key=lambda i: (-P["deg"][i], i))) + ".",
                     FS, W - 2 * pad, 20, fill=C["text"])
-    y = sv.para(pad, y + 2, t["more"](len(P["nodes"]) - len(labels) - len(listed)) + " " + t["scope"](len(P["N"]) - len(P["nodes"])),
+    y = sv.para(pad, y + 2, t["more"](len(P["nodes"]) - len(labels) - len(listed)) + " " + _recon(P, t) + t["scope"](len(P["N"]) - len(P["nodes"])),
                 FS, W - 2 * pad, 20, fill=C["muted"])
     sv.add(f'<line x1="{pad}" y1="{y:.1f}" x2="{W - pad}" y2="{y:.1f}" stroke="{C["border"]}"/>')
     y = sv.para(pad, y + 26, t["src"], FS, W - 2 * pad, 19, mono=True, fill=C["muted"]) + 6
@@ -935,6 +942,11 @@ def build_desktop(data: dict, lang: str = "en", W: int = 1000):
         hdr[c] = (x, y_, x + w, y_ + hh) if c in rows[0] else (x, y_ + h - hh, x + w, y_ + h)
     return out, {"P": P, "pos": pos, "rects": rects, "inner": node_in, "labels": labels, "missed": missed, "listed": listed,
                  "polys": polys, "op": (op_s, op_w), "headers": hdr}
+
+
+def _recon(P, t) -> str:
+    s = sum(1 for e in P["edges"] if not e[2])
+    return t["recon"](s, P["n_links"], len(P["edges"]) - s, P["n_hyp"])
 
 
 def link_map_svg(data: dict, lang: str = "en") -> str:
@@ -1015,7 +1027,7 @@ def link_map_mobile_svg(data: dict, lang: str = "en", W: int = 380) -> str:
             ly += 18
         y += hh + 10
     y = legend(sv, lang, pad, y + 18, W - 2 * pad, used, 13) + 2
-    y = sv.para(pad, y, t["scope_m"](len(P["N"]) - len(P["nodes"])), 13, W - 2 * pad, 19, fill=C["muted"])
+    y = sv.para(pad, y, _recon(P, t) + t["scope_m"](len(P["N"]) - len(P["nodes"])), 13, W - 2 * pad, 19, fill=C["muted"])
     sv.add(f'<line x1="{pad}" y1="{y:.1f}" x2="{W - pad}" y2="{y:.1f}" stroke="{C["border"]}"/>')
     y = sv.para(pad, y + 22, t["src"], 13, W - 2 * pad, 19, mono=True, fill=C["muted"]) + 6
     return sv.svg(y, title, desc(P, lang, title))
