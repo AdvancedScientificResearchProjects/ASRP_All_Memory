@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """learn — the brain's plasticity: re-weight weak synapses from brain/usage/log.jsonl.
 
     python3 tools/learn.py            # dry run: print changes + promotion candidates

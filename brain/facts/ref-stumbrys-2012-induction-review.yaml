@@ -1,4 +1,5 @@
 entity: ref-stumbrys-2012-induction-review
+visibility: public
 facts:
 - id: ref-stumbrys-2012-induction-review.record
   claim: 'Crossref and PubMed (PMID 22841958): Consciousness and Cognition 21(3):1456-1475, Sept 2012; 115 citing works in

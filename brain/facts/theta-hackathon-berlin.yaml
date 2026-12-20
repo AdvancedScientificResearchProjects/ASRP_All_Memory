@@ -1,4 +1,5 @@
 entity: theta-hackathon-berlin
+visibility: public
 facts:
 - id: theta-hackathon-berlin.c12-win
   claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
@@ -16,11 +17,11 @@ facts:
   origin: v1:materials/claims-ledger.md:54
   note: no primary source found
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
-  claim: GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; Medium @kapustinomm).
+  claim: GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; the CTO Medium blog).
   status: stated
-  source: v1:materials/chronology.md:59
+  source: https://habr.com/ru/articles/947040/
   as_of: '2025-09-11'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: GFS was presented at the Theta Network Hackathon in Berlin on 11 September 2025.
   say_ru: GFS представлена на хакатоне Theta Network в Берлине 11 сентября 2025 г.

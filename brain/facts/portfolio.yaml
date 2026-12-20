@@ -1,4 +1,5 @@
 entity: portfolio
+visibility: public
 facts:
 - id: portfolio.site-lists-18-projects
   claim: The asrp.tech /projects page lists 18 projects as one numbered list titled 'Projects List' (items 1-18).
@@ -122,13 +123,11 @@ facts:
   note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
     for asrp.fashion (platform family docs and the map only)
 - id: portfolio.exchange-private-repos-only
-  claim: For ASRP.exchange the sources hold only listings of three private repositories (core, market API, market website);
-    no study or document shows a working exchange, and the reconciliation study, which surveyed 220 repositories of the organisation,
-    found no code implementing the Mental-Object/QRL/Kapusta-token design.
+  claim: For ASRP.exchange no study or document shows a working exchange; the reconciliation study, which surveyed the organisation's
+    repositories, found no code implementing the Mental-Object/QRL/Kapusta-token design.
   status: stated
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49
   also:
-  - https://github.com/AdvancedScientificResearchProjects/asrp.exchange-core
   - sources/research-hub/studies/global-forecasting-system/metadata.yaml:108
   as_of: '2026-11-20'
   checked: '2026-11-21'
@@ -138,8 +137,8 @@ facts:
   say_ru: ASRP.exchange — проект-замысел; работающая биржа не задокументирована.
   supersedes: null
   origin: agent:2026-11-20
-  note: 'stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts Verifier 2026-11-21: "a sweep of 220
-    manifests" corrected to "a survey of 220 repositories" (study metadata.yaml:108, README badge); MASTER_reconciliation.md:49
+  note: 'stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts Verifier 2026-11-21: "a sweep of
+    220 manifests" corrected to "a survey of 220 repositories" (study metadata.yaml:108, README badge); MASTER_reconciliation.md:49
     confirms "nothing" implemented for Mental Object.'
 - id: portfolio.honest-status-summary
   claim: 'Memory''s reading of the 18 listed projects: none has independent validation; five are research studies with preliminary

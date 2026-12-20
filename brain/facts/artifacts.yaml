@@ -1,8 +1,9 @@
 entity: artifacts
+visibility: public
 facts:
 - id: artifacts.hub-lessons
-  claim: 'Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies
-    of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03
+  claim: 'Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of
+    making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03
     hub date; EN file holds 50 of the 116 RU lines) and the 2025 crystals-and-chakras article. The 2020 fragments name the
     author as Lord Denis Banchenko.'
   status: proven
@@ -21,10 +22,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: artifacts.artifact-definition-2020
-  claim: The first lecture defines an artifact as "a super-high-technology device made by a magus, or by a person using
-    a magical technology, able to exert a registrable influence on a person's consciousness, physiology, or the noosphere
-    of planet Earth, causing actual changes in social or macroscopic processes"; the amulet is called "a product of high
-    technology and deep understanding of processes in the biosphere and noosphere".
+  claim: The first lecture defines an artifact as "a super-high-technology device made by a magus, or by a person using a
+    magical technology, able to exert a registrable influence on a person's consciousness, physiology, or the noosphere of
+    planet Earth, causing actual changes in social or macroscopic processes"; the amulet is called "a product of high technology
+    and deep understanding of processes in the biosphere and noosphere".
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
   also:
@@ -33,8 +34,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the
-    word "registrable" is what the 2026 study takes literally.
+  say_en: In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word
+    "registrable" is what the 2026 study takes literally.
   say_ru: В 2020 году основатель определил артефакт как изготовленное устройство, которое должно оказывать регистрируемое
     влияние на человека; слово «регистрируемое» исследование 2026 года понимает буквально.
   supersedes: null
@@ -55,11 +56,11 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: artifacts.gaia-argument
-  claim: The lecture argues from Vernadsky's noosphere, the Lovelock-Margulis Gaia hypothesis, Lenton et al. "Selection
-    for Gaia across multiple scales" (2018, said to be in "Ecology and Evolution" of Cell Press) and Lenton and Latour "Gaia
-    2.0" (Science), and concludes that the Gaia hypothesis has been "confirmed and proven" and that Earth is "a thinking
-    super-being". The cited papers propose mechanisms for planetary self-regulation; they do not show that the planet thinks,
-    and the first paper appeared in Trends in Ecology & Evolution.
+  claim: The lecture argues from Vernadsky's noosphere, the Lovelock-Margulis Gaia hypothesis, Lenton et al. "Selection for
+    Gaia across multiple scales" (2018, said to be in "Ecology and Evolution" of Cell Press) and Lenton and Latour "Gaia 2.0"
+    (Science), and concludes that the Gaia hypothesis has been "confirmed and proven" and that Earth is "a thinking super-being".
+    The cited papers propose mechanisms for planetary self-regulation; they do not show that the planet thinks, and the first
+    paper appeared in Trends in Ecology & Evolution.
   status: refuted
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
   also:
@@ -86,15 +87,13 @@ facts:
   external: 'no'
   say_en: The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted
     to measurement.
-  say_ru: Лекция 2020 года ставит магию выше академической науки; нынешняя линия ASRP обратная - идеи школы отдаются на
-    измерение.
+  say_ru: Лекция 2020 года ставит магию выше академической науки; нынешняя линия ASRP обратная - идеи школы отдаются на измерение.
   supersedes: null
   origin: agent:2026-11-20
 - id: artifacts.channels-as-data-lines
   claim: The lecture describes the Tree of Sephiroth as the structure of the planet's consciousness and the "system channels",
-    each described by a Major Arcanum, as "data transmission lines", "in a first primitive approximation a kind of radio
-    channel"; the sephira Hod is compared to a data centre, Yesod with Malkuth to a 3D printer at birth and a backup server
-    at death.
+    each described by a Major Arcanum, as "data transmission lines", "in a first primitive approximation a kind of radio channel";
+    the sephira Hod is compared to a data centre, Yesod with Malkuth to a 3D printer at birth and a backup server at death.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:163
   also:
@@ -106,14 +105,13 @@ facts:
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server.'
-  say_ru: 'Школа объясняла свои нумерованные каналы инженерными метафорами: линии передачи данных, дата-центр, резервный
-    сервер.'
+  say_ru: 'Школа объясняла свои нумерованные каналы инженерными метафорами: линии передачи данных, дата-центр, резервный сервер.'
   supersedes: null
   origin: agent:2026-11-20
 - id: artifacts.charon-coin-example
-  claim: 'The worked example of the lecture is the "Charon coin": a copper coin said to be made by a special technology
-    and "tuned by the structure of its substance" to the 13th system channel, so that a dying person''s bonds are switched
-    off and "pain subsides". The 13th Major Arcanum is described as the setting of consciousness on the 13th channel ("stopping
+  claim: 'The worked example of the lecture is the "Charon coin": a copper coin said to be made by a special technology and
+    "tuned by the structure of its substance" to the 13th system channel, so that a dying person''s bonds are switched off
+    and "pain subsides". The 13th Major Arcanum is described as the setting of consciousness on the 13th channel ("stopping
     of time").'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:183
@@ -199,8 +197,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals
-    bought in Mount Shasta, grown in a device the author called a "magic machine".'
+  say_en: 'A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought
+    in Mount Shasta, grown in a device the author called a "magic machine".'
   say_ru: 'Выращенный кристалл под названием DAAT Ver. 2.0 описан уже в лекции школы в октябре 2020 года: затравочные кристаллы
     куплены в Маунт-Шасте и выращены в устройстве, которое автор называл «магической машиной».'
   supersedes: null
@@ -221,8 +219,8 @@ facts:
 - id: artifacts.tarot-as-tuning-glyphs
   claim: Captions in the market lecture define tarot as "a system of cryptographic visual glyphs for tuning the consciousness
     and human brain to the corresponding systemic channels of Gaia" and attach example "forms" to the 13th, 15th, 17th and
-    20th Major Arcana; the 20th-arcanum caption describes "a very loud monotonous low-frequency sound arising when fully
-    synchronizing the left and right hemispheres".
+    20th Major Arcana; the 20th-arcanum caption describes "a very loud monotonous low-frequency sound arising when fully synchronizing
+    the left and right hemispheres".
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:208
   also:
@@ -240,8 +238,8 @@ facts:
 - id: artifacts.market-dangerous-claims
   claim: 'The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses", "complete
     regeneration" healing "diseases of any severity", "complete invulnerability" against nuclear weapons, tablets reviving
-    the dead; named organisations (IBM, CERN, Los Alamos, EG&G, IONS, the Monroe Institute) presented as participants of
-    the market; people and organs as payment units; wars fought for access to the market.'
+    the dead; named organisations (IBM, CERN, Los Alamos, EG&G, IONS, the Monroe Institute) presented as participants of the
+    market; people and organs as payment units; wars fought for access to the market.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:246
   also:
@@ -260,9 +258,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: artifacts.seven-base-courses
-  claim: 'Both the market lecture and "The society of magi" end with the same list of seven base courses of the school:
-    Fundamentals of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of
-    magic; Preparation and use of potions; Magical technologies and machines.'
+  claim: 'Both the market lecture and "The society of magi" end with the same list of seven base courses of the school: Fundamentals
+    of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation
+    and use of potions; Magical technologies and machines.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:290
   also:
@@ -276,11 +274,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: artifacts.society-of-magi-thesis
-  claim: The fragment "The society of magi" says that above the 17th channel lies a "magical area"; magi work by tuning
-    consciousness to channels through the settings described by the corresponding arcanum ("taking the arcanum"); it grades
-    "healer magi" (4.2, assembly point at Vishuddha) and "alchemist magi" (4.3, at Ajna); it presents samadhi as irreversible
-    conservation of the body and cites undecayed bodies of Buddhist monks; it says a "body of light" can also be formed
-    through lucid dreaming.
+  claim: The fragment "The society of magi" says that above the 17th channel lies a "magical area"; magi work by tuning consciousness
+    to channels through the settings described by the corresponding arcanum ("taking the arcanum"); it grades "healer magi"
+    (4.2, assembly point at Vishuddha) and "alchemist magi" (4.3, at Ajna); it presents samadhi as irreversible conservation
+    of the body and cites undecayed bodies of Buddhist monks; it says a "body of light" can also be formed through lucid dreaming.
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:15
   also:
@@ -299,45 +296,6 @@ facts:
     фон.
   supersedes: null
   origin: agent:2026-11-20
-- id: artifacts.repo-card-2026-11-20
-  claim: 'Course repo artifacts-course (private, CourseKit layout): RU title "Артефакты как высокотехнологичные устройства:
-    амулеты, талисманы, магические машины - производство и использование"; 5 modules and 10 lessons, all 10 with authored
-    lesson text in Russian (English pages are marked translations); no homework (0 of 10 lessons, 0 of 5 modules); course.yaml
-    status draft and remote_id empty, so nothing is uploaded from it; first commit 2026-06-28; all 10 lessons were written
-    in one pull request on 2026-06-28 (commit de2b3c7); last change 2026-11-20 (passport README). Audience, level, prerequisites
-    and lesson authors are not stated. Computed readiness 2026-09-07 (teaching / export): 61.4 / 55.0.'
-  status: proven
-  source: ext/artifacts-course/course.yaml:5
-  also:
-  - ext/artifacts-course/README.md:26
-  - https://github.com/AdvancedScientificResearchProjects/artifacts-course/commit/de2b3c7
-  - sources/courses-hub/docs/COURSE_READINESS.md:21
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
-  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
-- id: artifacts.teaches
-  claim: 'The course teaches designing artifacts as cultural-technical objects: materials, symbols, protocols of use, documentation,
-    wearables and a safety-aware research frame. Its own boundary: no promise of supernatural effects, treatment or physical
-    protection; electronic and wearable devices follow electrical and skin-contact safety.'
-  status: proven
-  source: ext/artifacts-course/README.md:25
-  also:
-  - ext/artifacts-course/README.md:28
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: 'The course covers designing artifacts as cultural-technical objects: materials.'
-  say_ru: 'Курс о теме: проектирование артефактов как культурно-технических объектов: материалы, символы, протоколы использования,
-    документация, носимые устройства.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
 - id: artifacts.catalogue-card-2026-07-09
   claim: 'The public catalogue of arcanum12th.education showed a card "Artifacts as High-Tech Devices: Amulets, Talismans,
     Magical Machines - Production and Use" for this course on 2026-07-09 with 1 lessons and 15 students visible through the
@@ -355,40 +313,5 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
-    so the student number is not traction.
-- id: artifacts.repo-2026-reverses-2020-framing
-  claim: 'The 2026 repo lesson 1.1 says the course is ''an operator model of design and research, not proven physics: we do
-    not claim that the object emits a field'', and the course safety note forbids promising supernatural effects, treatment
-    or physical protection. The 2020 school lecture defined an artifact as a device able to exert ''a registrable influence''
-    on consciousness, physiology or the noosphere (artifacts.artifact-definition-2020).'
-  status: proven
-  source: ext/artifacts-course/modules/01-artifact-as-system/lessons/01-obekt-polzovatel-kontekst-i-protocol-of-use/content.md:21
-  also:
-  - ext/artifacts-course/knowledge/safety/artifacts-course-safety.md:3
-  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The 2026 Artifacts course treats artifacts as designed cultural objects and claims no field or healing effect.
-  say_ru: Курс «Артефакты» 2026 года рассматривает артефакты как спроектированные культурные объекты и не заявляет ни поля,
-    ни лечебного эффекта.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-- id: artifacts.catalogue-card-goals-claim
-  claim: The public catalogue card says the course will 'teach you to use them [amulets, talismans, magical machines] to achieve
-    goals and improve quality of life'; the repo course's safety note forbids promising supernatural effects, treatment or
-    physical protection.
-  status: proven
-  source: sources/website-content/arcanum12th/catalog/artifacts/card.en.md:3
-  also:
-  - ext/artifacts-course/knowledge/safety/artifacts-course-safety.md:3
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Internal: the catalogue card promises outcomes from amulets that the course does not claim.'
-  say_ru: 'Внутреннее: карточка каталога обещает результат от амулетов, которого курс не заявляет.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: site crawl
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
+    student number is not traction.

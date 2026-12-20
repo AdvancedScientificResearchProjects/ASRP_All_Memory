@@ -1,4 +1,5 @@
 entity: uap-proof-of-concept-berlin-2026
+visibility: public
 facts:
 - id: uap-proof-of-concept-berlin-2026.site-listing
   claim: 'The asrp.tech events page (crawl 2026-07-09) lists "Unidentified Aerial Phenomena: Proof of Concept for a New Class

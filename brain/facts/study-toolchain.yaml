@@ -1,7 +1,8 @@
 entity: study-toolchain
+visibility: public
 facts:
 - id: study-toolchain.provider-layer-lineage
-  claim: The multi-provider vision-LLM layer was adapted from asrp.science-llm into the blood-plasma study (8 providers),
+  claim: The multi-provider vision-LLM layer was adapted from an internal ASRP app into the blood-plasma study (8 providers),
     then copied to the yeast study, where only the Anthropic / Claude Opus 4.8 entry is active.
   status: proven
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:3
@@ -45,33 +46,6 @@ facts:
   external: ok
   say_en: Only the plant study's blind image test includes a flip control for position bias.
   say_ru: Контроль позиционного смещения (отражение кадра) есть только в слепом тесте изображений для растений.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
-- id: study-toolchain.daat-evidence-bases
-  claim: DAAT reports/evidence holds six structured JSON evidence bases (meridians, chakras, biofield_water, crystals_biology,
-    penrose_quantum_biology, assembly_point), generated 2026-11-17 under UNIFIED_ASRP_STANDARD v6.1 and checked via PubMed
-    E-utilities and Crossref.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/reports/evidence/meridians.json:3
-  as_of: 2026-11-17
-  checked: '2026-11-20'
-  external: ok
-  say_en: The DAAT literature base is kept as structured records checked against PubMed and Crossref.
-  say_ru: Литературная база DAAT хранится как структурированные записи, сверенные с PubMed и Crossref.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
-- id: study-toolchain.daat-randomisation-code
-  claim: DAAT scripts/analysis/randomize.py (blocked, stratified allocation list, protocol v2.0 draft) and power_analysis.py
-    define the human-stage randomisation and sample size; the human stage has not started.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/scripts/analysis/randomize.py:2
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: ok
-  say_en: Randomisation and power code for the planned human stage exists; the stage itself has not begun.
-  say_ru: Код рандомизации и расчёта мощности для запланированного этапа на людях есть; сам этап не начат.
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor

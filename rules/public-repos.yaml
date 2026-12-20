@@ -1,0 +1,43 @@
+# Public repositories of the AdvancedScientificResearchProjects organisation (names only; all public on GitHub).
+# build_public exports a github.com/AdvancedScientificResearchProjects/<repo> link only if <repo> is listed here.
+# Refresh: gh repo list AdvancedScientificResearchProjects --visibility public --limit 300 --json name -q '.[].name' | sort
+checked: '2026-12-20'
+public:
+- ASRP_Arcanum12th_Documents
+- ASRP_ASRP.media_Documents
+- ASRP_ASRP.press_Documents
+- ASRP_Ecosystem_Marketing
+- ASRP_Hyperbolic_Field_Agricultural_Study
+- ASRP_Hyperbolic_Field_BloodPlasma_Study
+- ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
+- ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+- ASRP_Research_Hub
+- ASRP_UAP_Reverse_Engineering_Study
+- ASRP_WebAR_MiniScene
+- aves
+- avex
+- beans-zero
+- BEBE
+- biodcase_2025_task1_public
+- biodenoising
+- biodenoising-datasets
+- birdnet-go
+- drasdic_api
+- Elephant-choruses-context-convergence
+- faive_gym_oss
+- fewshot
+- IsaacLab_team1
+- ispa
+- JOR_PYMC_V3_1
+- leaflet_color_markers
+- NatureLM-audio
+- naturelm-audio-demo
+- OmniVoice-Studio
+- orca_core
+- orcahand_description
+- PLFM_RADAR
+- rwr_system
+- Sensorized-Soft-Skin
+- srl_il
+- voxaboxen
+- vqace_mpc

@@ -1,11 +1,12 @@
 entity: osf
+visibility: public
 facts:
 - id: osf.prereg-jgt3h-2026-04-22
   claim: OSF pre-registration osf.io/Jgt3h dated 2026-04-22 (a pre-registration, not a publication).
   status: stated
-  source: v1:materials/identifiers.md:93
+  source: https://osf.io/jgt3h
   as_of: '2026-04-22'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication.
   say_ru: osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация.

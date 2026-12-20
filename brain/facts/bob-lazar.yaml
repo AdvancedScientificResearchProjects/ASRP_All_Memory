@@ -1,4 +1,5 @@
 entity: bob-lazar
+visibility: public
 facts:
 - id: bob-lazar.series-account
   claim: 'The series reports Lazar''s claims: work at site S-4 near Area 51, nine disc craft in a hangar, a reactor powered
@@ -55,9 +56,9 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: bob-lazar.stable-115-claim
-  claim: 'Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel
+  claim: Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel
     ("115 is strictly an extraterrestrial material"); the claim rests on his testimony alone. Every measured isotope of element
-    115 decays in under about one second and no stable isotope has been observed.'
+    115 decays in under about one second and no stable isotope has been observed.
   status: refuted
   basis: testimony, contradicted by measurement (NUBASE2020 full text)
   source: ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:144

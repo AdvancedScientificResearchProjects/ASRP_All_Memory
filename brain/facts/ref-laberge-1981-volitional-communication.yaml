@@ -1,4 +1,5 @@
 entity: ref-laberge-1981-volitional-communication
+visibility: public
 facts:
 - id: ref-laberge-1981-volitional-communication.record
   claim: 'Crossref: Perceptual and Motor Skills 52(3):727-732, June 1981 (author spelled "La Berge" in the record); 176 citing

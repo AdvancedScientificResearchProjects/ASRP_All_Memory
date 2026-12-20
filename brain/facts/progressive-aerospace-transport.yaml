@@ -1,4 +1,5 @@
 entity: progressive-aerospace-transport
+visibility: public
 facts:
 - id: progressive-aerospace-transport.term-usage
   claim: The author uses 'progressive aerospace transport' (PAT, ПАТ) for craft of unknown origin, including reported UFOs/UAP

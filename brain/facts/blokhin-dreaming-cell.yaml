@@ -1,4 +1,5 @@
 entity: blokhin-dreaming-cell
+visibility: public
 facts:
 - id: blokhin-dreaming-cell.definition
   claim: 'Blokhin Dream Network Concept: the ''Blokhin cell'' / network model of dreams (within publication #6); author Ilya

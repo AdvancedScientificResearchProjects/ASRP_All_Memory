@@ -1,4 +1,5 @@
 entity: ref-tegmark-2000-decoherence
+visibility: public
 facts:
 - id: ref-tegmark-2000-decoherence.record
   claim: 'Crossref and PubMed (PMID 11088215): Physical Review E 61(4):4194-4206, April 2000; 502 citing works in Crossref
@@ -33,16 +34,19 @@ facts:
     нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают.
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-tegmark-2000-decoherence.asrp-use
-  claim: The DAAT Penrose bridge document cites it accurately as "L3 against" and also lists the published reply (Hagan, Hameroff
-    & Tuszynski 2002, Phys. Rev. E 65:061901), so the dispute is shown from both sides.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:103
+- id: ref-tegmark-2000-decoherence.reading
+  claim: 'A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 65:061901 (DOI 10.1103/PhysRevE.65.061901);
+    the dispute should be shown from both sides.'
+  status: stated
+  source: https://doi.org/10.1103/PhysRevE.61.4194
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:364
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
+  - https://doi.org/10.1103/PhysRevE.65.061901
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002)
+    replied.
+  say_ru: 'Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили.'
   supersedes: null
-  origin: agent:2026-11-20
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

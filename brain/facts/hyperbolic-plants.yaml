@@ -1,4 +1,5 @@
 entity: hyperbolic-plants
+visibility: public
 facts:
 - id: hyperbolic-plants.osf-prereg-jgt3h
   claim: OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22)
@@ -14,18 +15,6 @@ facts:
   say_ru: На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация.
   supersedes: null
   origin: v1:materials/identifiers.md:93
-- id: hyperbolic-plants.roadmap-planned-no-repo
-  claim: The platform study's family roadmap lists 'Hyperbolic Field Plants Study' as planned, focus germination and growth
-    kinetics, with no repository; its OSF pre-registration was announced for 2026-04-22 and marked 'TO VERIFY whether registered'.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-platform/analysis/family-roadmap.md:38
-  as_of: '2026-07-11'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: A separate plants study is planned; it has no repository and no data.
-  say_ru: Отдельное исследование растений запланировано; репозитория и данных у него нет.
-  supersedes: null
-  origin: agent:2026-11-20
 - id: hyperbolic-plants.pilot-data-lives-in-agricultural
   claim: All plant material found in the memory on 2026-11-20 (tray photos, the radish frame, experiment 29, broccoli microscopy)
     sits in the agricultural study repository; no file is attributed to a separate 'Plants Study'. Whether the two names mean

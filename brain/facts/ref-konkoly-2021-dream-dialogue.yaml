@@ -1,4 +1,5 @@
 entity: ref-konkoly-2021-dream-dialogue
+visibility: public
 facts:
 - id: ref-konkoly-2021-dream-dialogue.record
   claim: 'Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2021, 20 authors from four laboratories

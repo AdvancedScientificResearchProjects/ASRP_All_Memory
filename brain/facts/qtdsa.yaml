@@ -1,4 +1,5 @@
 entity: qtdsa
+visibility: public
 facts:
 - id: qtdsa.c24-biochronal
   claim: 'Claim: QTDSA is the biochronal sensor line of the hyperbolic platform. The repo describes a metrology hardware concept,
@@ -142,17 +143,6 @@ facts:
   supersedes: null
   origin: v1:materials/open-questions.md:138
   verified_by: provenance-auditor
-- id: qtdsa.last-commits-2026-07-18
-  claim: Last QTDSA commits 2026-07-18 (also 2026-04-18); per dossier, not rechecked.
-  status: stated
-  source: v1:maps/stories/qtdsa.md
-  as_of: '2026-07-18'
-  checked: '2026-11-19'
-  external: caveat
-  say_en: The QTDSA repo was last updated in July 2026.
-  say_ru: Репозиторий QTDSA последний раз обновлялся в июле 2026 г.
-  supersedes: null
-  origin: v1:materials/chronology.md:102
 - id: qtdsa.definition
   claim: 'QTDSA - Quantum-Grade Time Deviation Sensor Array: a README spec of a metrological instability detector for an oscillator
     array; NOT a ''biochronal sensor line'' and not part of the hyperbolic family (C24).'
@@ -212,10 +202,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: qtdsa.showcase-files-2026-11
-  claim: Since the showcase restructuring of 2026-11-19 the public QTDSA repository holds 24 tracked files (verifier recount at head 791127a; the writer counted 25) (README in two languages,
-    guide pages DESIGN, ECOSYSTEM, EVIDENCE, STUDY, four diagrams, tools, tests, the archived README) and still no hardware,
-    firmware, software or data; the live head is 791127a (2026-11-20), whose change only rewords 'holds only README.md today'
-    to refer to the pre-showcase tag.
+  claim: Since the showcase restructuring of 2026-11-19 the public QTDSA repository holds 24 tracked files (verifier recount
+    at head 791127a; the writer counted 25) (README in two languages, guide pages DESIGN, ECOSYSTEM, EVIDENCE, STUDY, four
+    diagrams, tools, tests, the archived README) and still no hardware, firmware, software or data; the live head is 791127a
+    (2026-11-20), whose change only rewords 'holds only README.md today' to refer to the pre-showcase tag.
   status: proven
   source: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:18
   as_of: '2026-11-20'
@@ -261,7 +251,6 @@ facts:
     (study-qtdsa S5, F4). Concept stage only, no hardware.'
   supersedes: null
   origin: agent:2026-12-13
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: qtdsa.k-thesis
   claim: 'QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation
     from phase and frequency instability across a heterogeneous oscillator array with delay compensation. It is a detector

@@ -1,4 +1,5 @@
 entity: ref-montagnier-2009-dna-em
+visibility: public
 facts:
 - id: ref-montagnier-2009-dna-em.record
   claim: 'Crossref and PubMed (PMID 20640822): Interdisciplinary Sciences: Computational Life Sciences 1(2):81-90, online
@@ -14,19 +15,5 @@ facts:
   external: caveat
   say_en: 'External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81.'
   say_ru: 'Внешняя работа: Montagnier и др., 2009.'
-  supersedes: null
-  origin: agent:2026-11-20
-- id: ref-montagnier-2009-dna-em.asrp-use
-  claim: The DAAT evidence base rates the line L1 and records "no independent replication; first paper in a journal chaired
-    by the author; PCR contamination risk, no blinding". That criticism is ASRP's summary of the outside literature; the journal-chair
-    statement was not re-verified in this check. Not usable as support on a campaign page.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:93
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:426
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
   supersedes: null
   origin: agent:2026-11-20

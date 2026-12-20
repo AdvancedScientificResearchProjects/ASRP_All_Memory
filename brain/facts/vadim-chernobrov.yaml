@@ -1,4 +1,5 @@
 entity: vadim-chernobrov
+visibility: public
 facts:
 - id: vadim-chernobrov.ru-patent-2003110067
   claim: Chernobrov RU patent application 2003110067 was discontinued (2005) and not granted; this is an archive statement.

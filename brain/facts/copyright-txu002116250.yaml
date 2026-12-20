@@ -1,25 +1,20 @@
 entity: copyright-txu002116250
+visibility: public
 facts:
-- id: copyright-txu002116250.registration
-  claim: US Copyright TXu002116250 registers Body Food System (BFS), dated 2018-09-08, claimant Banchenko personally.
-  status: proven
-  source: sources/legal/corporate/README.md:90
-  as_of: '2018-09-08'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
+- id: copyright-txu002116250.public-record
+  claim: Body Food System is registered with the US Copyright Office as TXu002116250 (a copyright record, not a patent); the
+    public record is publicrecords.copyright.gov record 30445851, linked from the 2021 press item on Body Food System.
+  status: stated
+  source: https://publicrecords.copyright.gov/detailed-record/30445851
+  also:
+  - sources/press/README.md:169
+  - sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:25
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
   external: caveat
-  say_en: TXu002116250 (2018-09-08) is a US copyright for Body Food System registered to the founder personally.
-  say_ru: TXu002116250 (2018-09-08) — US-копирайт на Body Food System, на основателя лично.
+  say_en: Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent.
+  say_ru: У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент.
   supersedes: null
-  origin: v1:materials/identifiers.md:42
-- id: copyright-txu002116250.readme-says-2024
-  claim: The Body Food patent repo README dates TXu002116250 to '2024' without naming a source (false wording).
-  status: refuted
-  source: ext/Kazpatent_Body_Food_System_Patent/README.md:30
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: The registration date is 2018-09-08 per the Copyright Office certificate.
-  say_ru: Дата регистрации — 2018-09-08 по сертификату Copyright Office.
-  supersedes: null
-  origin: v1:materials/identifiers.md:46
+  origin: agent:2026-12-19
+  note: Re-sourced to the public registry record and the public press archive (ADR-0009 red-team fixes); the registry page
+    itself was not opened (network not used); the press README line is from the press repo as of 2026-12-19 (commit 874b695).

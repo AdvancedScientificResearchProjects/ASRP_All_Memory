@@ -146,3 +146,21 @@ decks before publishing). New rule = new row + source.
 ## 8. Sensitive writes — `owner/proposals/`
 New facts about patents, money, legal status, people, or anything set `external: ok` for the first time, are
 written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id + one line why) until the owner says yes.
+
+## 9. Visibility (schema 2.1, ADR-0009)
+`visibility: public | internal | closed` — may this be **shown** (`external` is whether it may be **said**).
+- Neuron: field of its row in `brain/entities.yaml`. Facts: top-level `visibility:` of `brain/facts/<id>.yaml` (default
+  for all its facts) and/or per fact; a fact is never laxer than its file. Page: frontmatter. Link: derived = the
+  stricter of its two ends.
+- Placement: the public tree holds only `public`. `internal` and `closed` live in `private/` (submodule
+  `ASRP_All_Memory_Sensitive`, `update = none`) with the same layout (`private/brain/…`, `private/pages/…`,
+  `private/owner/…`, `private/rules/deny-terms.yaml`). Tools merge both trees when `private/` is checked out;
+  public `views/`, `graph/`, `llms.txt` are built from the public tree only.
+- A public page or fact points to a non-public fact only as `[f:private]` (no id, text or number; ADR-0008 A14 form).
+- Defaults for new writes (ADR-0009 D6): public source + non-sensitive topic + no text leak + not a `person` → `public`;
+  otherwise `internal`; money, contracts, company identifiers, grants, private persons → `closed`, written in `private/` only.
+- A public amount needs `amount_public: true` on its fact; on a page, the line carries `<!-- vis:ok <fact-id> -->`.
+- Check: `python3 tools/check_visibility.py` (V1 field = public in the public tree · V2 page refs public · V3 link and
+  usage ends public · V4 leak patterns: identifiers, IBAN, cards, phones, e-mails except `info@asrp.tech`, contract
+  numbers, amounts · V5 HMAC deny-list of closed terms, key `MEMORY_DENY_KEY`) · `--selftest`. Blocking once
+  `rules/visibility.yaml: enforce: true`.

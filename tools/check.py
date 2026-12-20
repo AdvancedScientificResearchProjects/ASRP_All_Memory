@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """check — keep the brain and any text honest (ADR-0005 D1: no placeholders; discrepancies are caught, not hidden).
 
     python3 tools/check.py --schema            # validate brain/entities.yaml, brain/facts/, brain/links/, PII patterns; exit 1 on errors
@@ -22,7 +24,11 @@ import yaml
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
     import yaml as _y
-    items = _y.safe_load((Path(__file__).resolve().parent.parent / "rules/excluded.yaml").read_text()) or []
+    root = Path(__file__).resolve().parent.parent
+    items = []
+    for q in (root / "rules/excluded.yaml", root / "private/rules/excluded.yaml"):  # closed entries live in private/ (ADR-0009)
+        if q.exists():
+            items += _y.safe_load(q.read_text()) or []
     alts = [re.escape(i["prefix"]) for i in items]
     alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
     return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")
@@ -162,13 +168,19 @@ def schema():
     for d in ("pages/company.md", "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
-            pages += 1
             t = f.read_text(); rel = f.relative_to(ROOT)
+            if re.match(r"---\n(?:.*\n)*?type:\s*index\s*\n(?:.*\n)*?---\n", t):
+                # generated index page (tools/build_public.py, ADR-0011): no neuron of its own; its fact refs must exist
+                for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
+                    if r not in fids and r != "private":
+                        err.append(f"{rel}: fact ref [f:{r}] does not exist")
+                continue
+            pages += 1
             m = re.search(r"^id:\s*(\S+)", t, re.M)
             if not m or m.group(1) not in ids:
                 err.append(f"{rel}: frontmatter id missing or unknown")
             for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
-                if r not in fids:
+                if r not in fids and r != "private":  # [f:private] = stub for a non-public fact (ADR-0009 D4)
                     err.append(f"{rel}: fact ref [f:{r}] does not exist")
             for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
                 if r not in ids:

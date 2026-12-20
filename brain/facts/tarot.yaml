@@ -1,45 +1,6 @@
 entity: tarot
+visibility: public
 facts:
-- id: tarot.repo-card-2026-11-20
-  claim: 'Course repo tarot-course (private, CourseKit layout): RU title "Курс по технологии взаимодействия и синергии в системе
-    Таро как области исследования: семиотика, метаанализ и герменевтика в исследовании сознания через архетипы"; 5 modules
-    and 10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework (0 of
-    10 lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first commit
-    2026-06-28; all 10 lessons were written in one pull request on 2026-06-29 (commit 9544ec4); last change 2026-11-20 (passport
-    README). Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching / export):
-    61.4 / 55.0.'
-  status: proven
-  source: ext/tarot-course/course.yaml:5
-  also:
-  - ext/tarot-course/README.md:32
-  - https://github.com/AdvancedScientificResearchProjects/tarot-course/commit/9544ec4
-  - sources/courses-hub/docs/COURSE_READINESS.md:21
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
-  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
-- id: tarot.teaches
-  claim: 'The course teaches Tarot as a language of symbols: history of decks, semiotics, archetypes as models, hermeneutics
-    of spreads, coding of interpretations and the discipline of a practice journal. Its own boundary: Tarot is treated as
-    a cultural-semiotic and research system; no promise of predictions, treatment or guaranteed knowledge of the future.'
-  status: proven
-  source: ext/tarot-course/README.md:31
-  also:
-  - ext/tarot-course/README.md:33
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: 'The course covers Tarot as a language of symbols: history of decks.'
-  say_ru: 'Курс о теме: Таро как язык символов: история колод, семиотика, архетипы как модели, герменевтика расклада, кодирование
-    интерпретаций, журнал практики.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
 - id: tarot.catalogue-card-2026-07-09
   claim: The public catalogue of arcanum12th.education showed a card "Course on the technology of interaction and synergy
     in the Tarot system as a field of study (...)" for this course on 2026-07-09 with 25 lessons and 96 students visible through
@@ -57,65 +18,5 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
-    so the student number is not traction.
-- id: tarot.module-texts-template
-  claim: In the tarot-course repo all 5 module-level content.md files are the generic CourseKit scaffold text ('Сформировать
-    у ученика рабочую карту темы...') word for word except the heading, while the 10 lesson texts are written; lessons cite
-    inline [REF-nnn] sources and end with a safety section.
-  status: proven
-  source: sources/courses-hub/docs/COURSE_READINESS.md:299
-  also:
-  - sources/courses-hub/docs/census/content-courses.md:368
-  as_of: '2026-09-07'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The tarot course repo has ten written lessons; its module introductions are still template text.
-  say_ru: В репозитории курса Таро десять написанных уроков; вводные тексты модулей пока шаблонные.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course hub review)
-- id: tarot.platform-course-published
-  claim: 'A platform export inside the tarot-course repo (arcanum12th.education backup commit cc59bf0, added 2026-06-28) shows
-    the platform tarot course with published: true, 6 modules and 25 lessons in the platform fields; its content index lists
-    27 course lessons (2 of them empty test lessons) plus 25 thread lessons, mostly Russian with some English. Lesson titles
-    include ''How to shuffle the cards'', ''Major Arcana'', ''Minor Arcana'', ''Tree of Sefirot and Tarot'', ''Why Tarot works''.
-    This platform course is a different text from the 10 repo lessons.'
-  status: proven
-  source: ext/tarot-course/knowledge/platform-snapshot/backup-export/course.md:38
-  also:
-  - ext/tarot-course/knowledge/platform-snapshot/backup-export/course.md:40
-  - ext/tarot-course/knowledge/platform-snapshot/backup-export/content-index.tsv:1
-  - sources/website-content/arcanum12th/catalog/tarot/metadata.yaml:12
-  as_of: '2026-03-09'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The school runs a published tarot course on its platform (25 lessons); a new research-style version is being written
-    in the course repository.
-  say_ru: На платформе школы опубликован курс Таро (25 уроков); новая исследовательская версия пишется в репозитории курса.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (platform export inside course repo)
-  note: as_of is the backup date named for the platform snapshot in the lucid-dreams and tarot repos (09.03.2026 per the dreams
-    dossier); the _raw/tables folder of the export was not opened.
-- id: tarot.platform-why-tarot-works
-  claim: The published platform lesson 'Why Tarot works' (module 'Introduction to the Tarot system') states that a correctly
-    made and charged Tarot deck is 'the VOLTMETER of the system', that the Major Arcana are tuned to the channels between
-    the Sefirot, and 'TAROT WORKS LIKE A MOBILE PHONE, ONLY ON MORE COMPLEX PRINCIPLES, RECEIVING SIGNALS OF THE BIOLOGICAL
-    COMMUNICATION SYSTEM', explained by resonance of oscillating circuits. The repo course's own boundary says Tarot is a
-    cultural-semiotic system with no promise of predictions or knowledge of the future, and the repo lists 'how strict to
-    be with "works" language' as an open question.
-  status: proven
-  source: ext/tarot-course/knowledge/platform-snapshot/backup-export/modules/course/010-введение-в-систему-таро--a8059ec3/lessons/095-почему-таро-работают--9cd433dc/lesson.md:27
-  also:
-  - ext/tarot-course/knowledge/safety/tarot-course-safety.md:3
-  - ext/tarot-course/guide/OPEN.md:24
-  as_of: '2026-03-09'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Internal: the live tarot lesson presents a physical mechanism (resonance, signals) that the new course version
-    rejects.'
-  say_ru: 'Внутреннее: живой урок Таро описывает физический механизм (резонанс, сигналы), который новая версия курса отвергает.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (platform export inside course repo)
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
+    student number is not traction.
