@@ -184,6 +184,10 @@ def render():
 
 
 def main():
+    global HEADER
+    if HEADER is None:  # standalone run (CI "Views are regenerated"): same headers as tools/build_public.py writes
+        import build_public
+        HEADER = build_public.view_head
     for path, text in render().items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text)
