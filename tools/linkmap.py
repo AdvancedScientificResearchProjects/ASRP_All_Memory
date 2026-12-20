@@ -48,7 +48,7 @@ FS, LH = 14, 18  # desktop label size and line step
 T = {
     "en": {
         "kicker": "ASRP MEMORY MAP · LINK MAP",
-        "title": lambda n, s, w: f"{n} neurons with public facts · {s} curated links · {w} hypotheses",
+        "title": lambda n, s, w: f"{n} neurons on the map · {s} curated links · {w} hypotheses",
         "sub": ("Each panel is one corner of the memory. Inside a panel every link is drawn; links between panels run "
                 "as bundles through the channel between the two rows. Node area grows with public facts; position is layout only, distance means "
                 "nothing. The best-linked neurons are labelled: name · public facts."),
@@ -75,7 +75,7 @@ T = {
         "src": "Source: docs/data/memory.json (public tree) · tools/build_public.py",
         "own_note": " (ASRP's own imprint)",
         "key": "Numbered neurons: ",
-        "listed": "Also among the 20 best-linked, in dense clusters without room for a label: ",
+        "listed": "Also among the 20 best-linked (no room for a label): ",
         "bus": ("Bundles: each line in the middle channel joins two panels; its width grows with the number of links "
                 "it carries (counts per pair are in the figure description). Inside a panel, each link that leaves it runs "
                 "from its neuron to one gathering point on the channel side, then into the bundle."),
@@ -85,10 +85,10 @@ T = {
     },
     "ru": {
         "kicker": "КАРТА ПАМЯТИ ASRP · КАРТА СВЯЗЕЙ",
-        "title": lambda n, s, w: f"Нейронов с публичными фактами: {n} · курируемых связей: {s} · гипотез: {w}",
-        "sub": ("Каждая панель — один угол памяти. Внутри панели нарисована каждая связь; связи между панелями идут "
-                "пучками через канал между двумя рядами. Площадь узла растёт с числом публичных фактов; положение — только раскладка. "
-                "Подписаны самые связанные нейроны: имя · публичных фактов."),
+        "title": lambda n, s, w: f"Нейронов на карте: {n} · курируемых связей: {s} · гипотез: {w}",
+        "sub": ("Панель — один угол памяти. Внутри панели нарисована каждая связь; связи между панелями идут пучками "
+                "через канал между рядами. Площадь узла — число публичных фактов; положение — только раскладка. "
+                "Подписаны самые связанные нейроны: имя · фактов."),
         "sub_m": "Одна карточка на угол памяти: нейроны точками (площадь = публичные факты), связи и узлы-хабы. "
                  "Полный граф: docs/graph/.",
         "asof": lambda d: f"Данные на {d}.",
@@ -112,10 +112,9 @@ T = {
         "src": "Источник: docs/data/memory.json (публичное дерево) · tools/build_public.py",
         "own_note": " (собственный импринт ASRP)",
         "key": "Нейроны под номерами: ",
-        "listed": "Также среди 20 самых связанных, в плотных группах без места для подписи: ",
-        "bus": ("Пучки: каждая линия в среднем канале соединяет две панели; её толщина растёт с числом связей в ней "
-                "(числа по парам — в описании рисунка). Внутри панели каждая связь, уходящая из неё, идёт от нейрона к одной "
-                "точке сбора у канала, а оттуда в пучок."),
+        "listed": "Также среди 20 самых связанных (нет места для подписи): ",
+        "bus": ("Пучки: линия в среднем канале соединяет две панели, толщина — число связей (числа по парам — в описании "
+                "рисунка). Связь, уходящая из панели, идёт от нейрона к точке сбора у канала, а оттуда в пучок."),
         "desc_n": "Нейроны по углам (публичные факты, связи): ",
         "desc_b": "Пучки между углами (сколько связей несут): ",
         "bun": lambda s_, w_: f"курируемых {s_}, гипотез {w_}",
@@ -380,7 +379,7 @@ def _pairs(P):
     return pr
 
 
-MIN_W, AREA_PER, HUB_W, COL_W, NODE_MIN_W = 160.0, 500.0, 12, 196.0, 170.0
+MIN_W, AREA_PER, HUB_W, COL_W, NODE_MIN_W = 160.0, 360.0, 12, 196.0, 170.0
 
 
 def n_sides(hubs: int) -> int:
@@ -919,7 +918,7 @@ def build_desktop(data: dict, lang: str = "en", W: int = 1000):
                f'fill="{C["bg"]}" fill-opacity=".94" stroke="{C["border"]}"/>')
         for k, ln in enumerate(s):
             sv.text(box[0] + 4, box[1] + 15 + LH * k, ln, FS, 700)
-    y = fy + heights[0] + bus_h + heights[1] + 34
+    y = fy + heights[0] + bus_h + heights[1] + 26
     y = legend(sv, lang, pad, y, W - 2 * pad, used, FS)
     y = sv.para(pad, y + 2, t["bus"], FS, W - 2 * pad, 20, fill=C["muted"])
     badges = sorted((lb for lb in labels if len(lb[2]) == 1 and lb[2][0].isdigit()), key=lambda lb: int(lb[2][0]))
