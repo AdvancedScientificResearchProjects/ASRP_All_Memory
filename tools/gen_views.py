@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """gen_views — generated views of the brain for people (EN + RU). Never edit views/ by hand.
 
-    python3 tools/gen_views.py          # writes views/*.md and views/ru/*.md
+    python3 tools/gen_views.py          # writes views/*.md and views/ru/*.md (tools/build_public.py wraps it)
 
 catalog      — every neuron by kind, with page and facts file
 timeline     — dated facts (as_of) in order: what happened when
@@ -33,6 +35,8 @@ def load():
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = yaml.safe_load(f.read_text()) or {}
         for x in d.get("facts") or []:
+            if re.search(r"\.(repo|code)-", str(x.get("id"))):
+                continue  # inventory of a private repository (name, push date, contents): internal, ADR-0009 D1
             facts.append(dict(x, _e=d.get("entity", f.stem)))
     return ents, facts
 
@@ -50,12 +54,35 @@ def esc(s):
     return str(s or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
+def vis(x):
+    """ADR-0009 V4: a line carrying a public amount names its fact."""
+    return f" <!-- vis:ok {x['id']} -->" if x.get("amount_public") else ""
+
+
+OUT = {}
+HEADER = None  # set by tools/build_public.py: (repo-relative path, ru) -> language switch + nav line
+
+
 def write(path, text):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(HEAD + text)
+    """Every view opens with a breadcrumb back to the map (paths relative to the file)."""
+    rel = Path(path).resolve().relative_to(ROOT)
+    up = "../" * (len(rel.parts) - 1)
+    ru = rel.parts[:2] == ("views", "ru")
+    cat = f"{up}views/ru/catalog.md" if ru else f"{up}views/catalog.md"
+    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › [Представления]({cat})" if ru else
+             f"[ASRP memory map]({up}README.md) › [Views]({cat})")
+    h1 = next((ln[2:].strip() for ln in text.splitlines() if ln.startswith("# ")), "")
+    if rel.name == "catalog.md" or not h1:  # the section index stops at the section
+        crumb = crumb.rsplit(" › ", 1)[0] + (" › **Представления**" if ru else " › **Views**")
+    else:
+        crumb += f" › **{h1}**"
+    head = HEADER(str(rel), ru) + "\n\n" if HEADER else ""
+    OUT[path] = HEAD + head + crumb + "\n\n" + text
 
 
-def main():
+def render():
+    """All views as {path: text}, written by main() or compared by tools/build_public.py --check."""
+    OUT.clear()
     ents, facts = load()
     by_e = defaultdict(list)
     for x in facts:
@@ -90,7 +117,7 @@ def main():
                 lines.append(f"\n## {y}\n"); year = y
             e = ents.get(x["_e"], {"id": x["_e"]})
             txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ `{x['id']}`")
+            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ `{x['id']}`{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
         # claims
         lines = [f"# {T('Claims vs documents', 'Заявления и документы')}\n",
@@ -101,7 +128,7 @@ def main():
             if x.get("status") in ("stated", "refuted"):
                 e = ents.get(x["_e"], {"id": x["_e"]})
                 say = x.get("say_ru") if ru else x.get("say_en")
-                lines.append(f"| {esc(link(e, ru))} | {esc(x.get('claim'))} | {x.get('status')} | {x.get('external')} | {esc(say)} | `{esc(x.get('source'))}` |")
+                lines.append(f"| {esc(link(e, ru))} | {esc(x.get('claim'))} | {x.get('status')} | {x.get('external')} | {esc(say)} | `{esc(x.get('source'))}` |{vis(x)}")
         write(out / "claims.md", "\n".join(lines) + "\n")
         # open questions
         lines = [f"# {T('Open questions', 'Открытые вопросы')}\n"]
@@ -109,7 +136,7 @@ def main():
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
                 txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-                lines.append(f"- {link(e, ru)} — {esc(txt)} `{x['id']}` ⟵ `{esc(x.get('source'))}`")
+                lines.append(f"- {link(e, ru)} — {esc(txt)} `{x['id']}` ⟵ `{esc(x.get('source'))}`{vis(x)}")
         write(out / "open-questions.md", "\n".join(lines) + "\n")
         # briefs
         for role, (en, r, kinds_ok) in ROLES.items():
@@ -126,10 +153,19 @@ def main():
                 groups[e.get("direction") or "company"].append((e, x, say))
             lines = [f"# {T(en, r)}\n", T("Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.",
                                        "Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.")]
+            cav = T(" (caveat)", " (с оговоркой)")
             for g in sorted(groups):
                 lines.append(f"\n## {g}\n")
-                for e, x, say in sorted(groups[g], key=lambda t: nm(t[0], ru)):
-                    lines.append(f"- **{nm(e, ru)}** — {esc(say)}{' ⚠️' if x.get('external') == 'caveat' else ''} `{x['id']}`")
+                by_n = defaultdict(list)
+                for e, x, say in groups[g]:
+                    by_n[e["id"]].append((e, x, say))
+                for _, rows in sorted(by_n.items(), key=lambda kv: nm(kv[1][0][0], ru).lower()):
+                    # one folded block per neuron: short pages on a phone; names wrap (no raw ids in bold)
+                    name = nm(rows[0][0], ru).replace("_", " ")
+                    lines.append(f"<details><summary><b>{esc(name)}</b> ({len(rows)})</summary>\n")
+                    for e, x, say in sorted(rows, key=lambda t: t[1]["id"]):
+                        lines.append(f"- {esc(say)}{cav if x.get('external') == 'caveat' else ''} <sub>{x['id']}</sub>{vis(x)}")
+                    lines.append("\n</details>\n")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
     # identifiers (EN only; input of tools/verify-freshness.py)
     lines = ["# External identifiers (for tools/verify-freshness.py)\n", "| neuron | key | value |", "|---|---|---|"]
@@ -144,6 +180,13 @@ def main():
         if re.search(r"10\.\d{4,5}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]|[TV]Xu\d{9}|VAu\d{9}", c):
             lines.append(f"- `{x['id']}` — {esc(c)}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
+    return dict(OUT)
+
+
+def main():
+    for path, text in render().items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text)
     print("views written:", sorted(str(p.relative_to(ROOT)) for p in V.rglob("*.md"))[:20])
 
 

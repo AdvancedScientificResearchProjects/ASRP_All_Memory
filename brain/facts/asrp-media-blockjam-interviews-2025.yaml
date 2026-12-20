@@ -1,17 +1,20 @@
 entity: asrp-media-blockjam-interviews-2025
+visibility: public
 facts:
 - id: asrp-media-blockjam-interviews-2025.what
-  claim: "Two short English-language interviews recorded by ASRP's CTO at the THETA EuroCon conference and BlockJam hackathon in Berlin, published 2025-09-10 (Chang Cao) and 2025-10-07 (Siamon Piazolo); both organisers answer the same three questions about the hackathon."
+  claim: Two short English-language interviews recorded by ASRP's CTO at the THETA EuroCon conference and BlockJam hackathon
+    in Berlin, published 2025-09-10 (Chang Cao) and 2025-10-07 (Siamon Piazolo); both organisers answer the same three questions
+    about the hackathon.
   status: proven
   source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
   also:
   - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
-  as_of: "2025-10-07"
+  as_of: '2025-10-07'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025."
-  say_ru: "Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam."
+  say_en: ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
+  say_ru: Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-blockjam-interviews-2025.five-days-incubator
@@ -23,16 +26,16 @@ facts:
   source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:7-23
   also:
   - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7-23
-  as_of: "2025-10-07"
+  as_of: '2025-10-07'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP's CTO interviewed the organisers of a five-day hackathon in Berlin in 2025; the interviews do not mention ASRP's
     own project or result.
-  say_ru: Технический директор ASRP взял интервью у организаторов пятидневного хакатона в Берлине в 2025 году; в интервью не
-    упоминается ни проект ASRP, ни его результат.
-  note: 'Verifier 2026-11-21: the Prague sentence was misread ("this year''s was the conference''s first hackathon"): the source
-    says the first Theta Hackathon was seen in Prague the year before; say_en/say_ru claimed ASRP "took part" in September 2025,
-    which these sources do not show.'
+  say_ru: Технический директор ASRP взял интервью у организаторов пятидневного хакатона в Берлине в 2025 году; в интервью
+    не упоминается ни проект ASRP, ни его результат.
+  note: 'Verifier 2026-11-21: the Prague sentence was misread ("this year''s was the conference''s first hackathon"): the
+    source says the first Theta Hackathon was seen in Prague the year before; say_en/say_ru claimed ASRP "took part" in September
+    2025, which these sources do not show.'
   supersedes: null
   origin: agent:2026-11-20

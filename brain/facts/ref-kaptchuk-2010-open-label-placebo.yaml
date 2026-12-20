@@ -1,4 +1,5 @@
 entity: ref-kaptchuk-2010-open-label-placebo
+visibility: public
 facts:
 - id: ref-kaptchuk-2010-open-label-placebo.record
   claim: 'Crossref and PubMed (PMID 21203519): PLoS ONE 5(12):e15591, 22 Dec 2010; registered trial NCT01010191; 720 citing
@@ -33,17 +34,18 @@ facts:
     лечения (Kaptchuk и др., 2010).
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-kaptchuk-2010-open-label-placebo.asrp-use
-  claim: 'Cited accurately in the DAAT study as evidence that expectation alone changes symptoms. Limits to state when it
-    is used outside: one centre, subjective outcomes, a patient group; it is about symptoms in an illness, and must not be
-    turned into a health promise for a crystal.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:233
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:129
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
+- id: ref-kaptchuk-2010-open-label-placebo.reading
+  claim: The trial was run at one centre with 80 patients with irritable bowel syndrome over three weeks, on self-reported
+    symptoms. It shows that expectation can change symptoms; it is no basis for a health promise about any object.
+  status: stated
+  source: https://doi.org/10.1371/journal.pone.0015591
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis
+    for health promises.
+  say_ru: Открытое плацебо изменило самооценку симптомов СРК в одном малом исследовании (Kaptchuk и др., 2010); это не основание
+    для обещаний здоровья.
   supersedes: null
-  origin: agent:2026-11-20
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

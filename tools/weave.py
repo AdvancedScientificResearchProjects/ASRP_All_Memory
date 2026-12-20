@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """weave — find weak synapses by script (ADR-0005 D2 «поиск связей: явные ссылки, общие люди/термины»).
 
     python3 tools/weave.py [--main ~/Projects/asrp/asrp.memory] [--ext ~/.cache/asrp-memory-v2/ext] [--write]
@@ -30,7 +32,7 @@ EXCLUDED = _excluded_re()
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_FILES, MIN_SOURCES, MAX_PER_NODE = 3, 2, 8
-EXCLUDE = {"wirebee", "osnova-gmbh"}  # client work: out of scope (ADR-0005 D5)
+EXCLUDE = set()  # client work lives in private/ (ADR-0009); was out of scope by ADR-0005 D5
 SKIP_FILE = re.compile(r"(^|/)(node_modules|vendor|dist|build|\.venv|__pycache__|backups)/|\.(min\.js|lock)$|package-lock")
 
 

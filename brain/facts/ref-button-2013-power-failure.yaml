@@ -1,4 +1,5 @@
 entity: ref-button-2013-power-failure
+visibility: public
 facts:
 - id: ref-button-2013-power-failure.record
   claim: 'Crossref: Nature Reviews Neuroscience 14(5):365-376, 10 April 2013; 6 611 citing works in Crossref on 2026-11-20.'
@@ -14,20 +15,17 @@ facts:
   say_ru: 'Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci.'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-button-2013-power-failure.asrp-use
-  claim: 'The DAAT study cites it for "small samples inflate effects" and names the 20-person Lai study as the pattern to
-    avoid. The same paper applies to ASRP''s own small studies (yeast, plasma, plants, the dream pilots): a campaign can cite
-    it against itself.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:226
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:70
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+- id: ref-button-2013-power-failure.reading
+  claim: The review shows that low statistical power in small neuroscience studies inflates effect estimates and lowers the
+    chance that a significant result reflects a true effect. It applies to any small pilot, ASRP's own included.
+  status: stated
+  source: https://doi.org/10.1038/nrn3475
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
   external: caveat
-  say_en: Small studies tend to overstate effects (Button et al., 2013); ours are small, which is why we are asking for a
-    larger, blinded one.
-  say_ru: Малые исследования завышают эффекты (Button и др., 2013); наши малы, поэтому нужно большее и слепое.
+  say_en: Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a
+    larger blinded test.
+  say_ru: Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки.
   supersedes: null
-  origin: agent:2026-11-20
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

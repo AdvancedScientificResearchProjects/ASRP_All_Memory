@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Import the TOP LAYER of the knowledge corners into memory (ADR-0006 D1, D12; knowledge standard §11).
 
     python3 tools/import_corners.py <research-hub checkout with studies/ pinned to their corners> [--check]
@@ -257,7 +259,7 @@ CONTENT = {
                          ("Partnerships hub documents (partner engineering records; knowledge corner `partnerships-hub`)",
                           "Документы хаба партнёрств (инженерные записи по партнёрам; уголок знаний `partnerships-hub`)",
                           ["partnerships hub documents"], None),
-                         ("describes", "wirebee")),
+                         ("describes", "private:partnerships_parent")),  # client neuron id lives in private/ (ADR-0009)
 }
 STUDY_ENTITY = {"axionetic-art": "asrp-art"}   # research corner slug → neuron, where they differ (as ENTITY above)
 # Passing hub claims that touch commerce, money, IP or how named people are titled/credited: owner proposals, not facts
@@ -516,6 +518,10 @@ def content_main(args: list[str]) -> int:
             ids.add(ent)
         c = content_corner(slug, Path(path).resolve())
         corners.append(c)
+        if parent and parent[1].startswith("private:"):  # the target is a closed term: read it from private/, else skip
+            cfg = ROOT / "private/rules/import-corners.yaml"
+            tgt = (yaml.safe_load(cfg.read_text()) or {}).get(parent[1][8:]) if cfg.exists() else None
+            parent = (parent[0], tgt) if tgt else None
         if parent:
             rl = next((i for i, l in enumerate((c["root"] / "knowledge" / "README.md").read_text().splitlines(), 1)
                        if "It covers" in l), 1)

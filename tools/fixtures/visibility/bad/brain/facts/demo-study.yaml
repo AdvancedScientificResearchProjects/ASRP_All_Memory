@@ -1,0 +1,13 @@
+entity: demo-study
+visibility: public
+facts:
+- id: demo-study.deal
+  claim: Contract ASRP-CTR-2025-01 paid $15,000 to the account KZ12345678901234567890; BIN 240140000000; write to someone@gmail.com.
+  status: proven
+- id: demo-study.patron
+  claim: Ivan Testovich is the top donor.
+  status: stated
+- id: demo-study.inner
+  visibility: internal
+  claim: Internal note.
+  status: stated

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """
 bump-submodules.py — обновляет gitlink-указатели субмодулей в sources/ на свежий HEAD-SHA
 их default-веток, БЕЗ клонирования байт (соответствует политике `update = none` для приватных

@@ -1,0 +1,2 @@
+# ADR-0009 D7: the public tree holds only public material; the check blocks merges.
+enforce: true

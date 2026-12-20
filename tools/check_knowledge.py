@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Check a knowledge corner against the ASRP knowledge standard (rules/knowledge-standard.md, ADR-0006/0007/0008).
 
     python3 tools/check_knowledge.py <corner-repo>              # report, exit 1 on errors

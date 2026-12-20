@@ -1,4 +1,5 @@
 entity: astanahub-asrp-blog-posts
+visibility: public
 facts:
 - id: astanahub-asrp-blog-posts.what
   claim: 'Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов

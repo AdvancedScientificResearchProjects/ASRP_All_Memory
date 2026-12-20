@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Build rules/link-label-map.yaml — every link label used in imported study graphs → closed vocabulary.
 
     python3 tools/build_label_map.py           # rewrite the map

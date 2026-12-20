@@ -1,0 +1,10 @@
+entity: demo-study
+visibility: public
+facts:
+- id: demo-study.doi
+  claim: The study is published with DOI 10.5281/zenodo.1234567 on 2026-01-02; contact info@asrp.tech.
+  status: proven
+- id: demo-study.price
+  claim: The published plan costs $20 per month.
+  amount_public: true
+  status: proven

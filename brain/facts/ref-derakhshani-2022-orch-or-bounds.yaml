@@ -1,4 +1,5 @@
 entity: ref-derakhshani-2022-orch-or-bounds
+visibility: public
 facts:
 - id: ref-derakhshani-2022-orch-or-bounds.record
   claim: 'Crossref and PubMed (PMID 35617922): Physics of Life Reviews 42:8-14, Sept 2022; PubMed lists a published comment
@@ -31,15 +32,5 @@ facts:
     "highly implausible" (Derakhshani et al., 2022); other versions remain untested.
   say_ru: Экспериментальный поиск излучения коллапса признал простейшую версию модели Пенроуза-Хамероффа «крайне неправдоподобной»
     (Derakhshani и др., 2022); другие версии не проверены.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: ref-derakhshani-2022-orch-or-bounds.asrp-use
-  claim: Quoted accurately in the DAAT Penrose bridge document, including the restriction to the simplest Diósi-Penrose model.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:109
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
   supersedes: null
   origin: agent:2026-11-20
