@@ -1,4 +1,5 @@
 entity: ref-jain-mills-2010-biofield
+visibility: public
 facts:
 - id: ref-jain-mills-2010-biofield.record
   claim: 'Crossref and PubMed (PMID 19856109): International Journal of Behavioral Medicine 17(1):1-16, online 24 Oct 2009;
@@ -30,16 +31,16 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-jain-mills-2010-biofield.asrp-use
-  claim: The DAAT literature table summarises it as "effects mostly on pain/anxiety with weak designs". The abstract says
-    "medium quality" and "strong evidence" for pain intensity, so ASRP's summary is harsher than the source; the review is
-    about practitioner-delivered therapies and gives no evidence about crystals or devices. Do not cite it for a crystal claim
-    in either direction.
-  status: open
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
+- id: ref-jain-mills-2010-biofield.reading
+  claim: The review covers practitioner-delivered biofield therapies (Reiki, therapeutic touch, healing touch). It gives no
+    evidence about crystals or devices and should not be cited for a crystal claim in either direction.
+  status: stated
+  source: https://doi.org/10.1007/s12529-009-9062-4
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: The Jain and Mills review is about practitioner therapies, not crystals or devices.
+  say_ru: Обзор Jain, Mills — о практиках целителей, а не о кристаллах или устройствах.
   supersedes: null
-  origin: agent:2026-11-20
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

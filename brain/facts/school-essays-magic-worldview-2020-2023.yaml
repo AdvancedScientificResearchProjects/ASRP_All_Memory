@@ -1,12 +1,14 @@
 entity: school-essays-magic-worldview-2020-2023
+visibility: public
 facts:
 - id: school-essays-magic-worldview-2020-2023.what-it-is
-  claim: 'A collection neuron for the essays of the 2020-2023 school layer on the hub that are neither course lessons with their
-    own neuron nor the "way home" series: worldview essays, the caste series, service descriptions and memoir pieces, all signed
-    or attributable to Denis Banchenko by byline or first-person voice. The corpus digest files about 22 hub articles here (19
-    in its essay table, counting the two parts of "For the chosen ones" separately, plus "Totem", "Know your caste" and "You
-    have the right"); the writer''s count was 21. They were first posted on Facebook/Medium; hub dates run 2020-09-18 to 2023-06-30.'
-  status: proven
+  claim: 'A collection neuron for the essays of the 2020-2023 school layer on the hub that are neither course lessons with
+    their own neuron nor the "way home" series: worldview essays, the caste series, service descriptions and memoir pieces,
+    all signed or attributable to Denis Banchenko by byline or first-person voice. The corpus digest files about 22 hub articles
+    here (19 in its essay table, counting the two parts of "For the chosen ones" separately, plus "Totem", "Know your caste"
+    and "You have the right"); the writer''s count was 21. They were first posted on Facebook/Medium; hub dates run 2020-09-18
+    to 2023-06-30.'
+  status: stated
   source: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8
   also:
   - sources/knowledge/arcanum12th-documents/documents/hard-in-learning-easy-in-space/metadata.yaml:8
@@ -45,11 +47,10 @@ facts:
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021
   claim: '"Psychokinesis, psionics are myths and charlatan fabrications?" (2021-10-19) lists as "facts" the Kaznacheev-Mikhailova
-    book on ultra-weak emissions (1981), the two-volume "Electromagnetic fields in the biosphere" (1984), a 2019 article
-    in the Russian Defence Ministry''s "Army Collection" on "metacommunication", and a US Justice Department record on a
-    psychic consultant, and repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through
-    biological communication systems into a single network... this is the dream space", "used for training psychokinetic
-    skills".'
+    book on ultra-weak emissions (1981), the two-volume "Electromagnetic fields in the biosphere" (1984), a 2019 article in
+    the Russian Defence Ministry''s "Army Collection" on "metacommunication", and a US Justice Department record on a psychic
+    consultant, and repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological
+    communication systems into a single network... this is the dream space", "used for training psychokinetic skills".'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:150
   also:
@@ -67,11 +68,11 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
-  claim: '"Secret spell known to all USSR citizens" (2021-04-30) describes shifting the assembly point by a sequence of
-    yoga, music, reading and film, and says: "Castaneda kept a dream diary. By recording dreams in a special way, when read,
-    they shift a person''s assemblage point to a position corresponding to... that specific dream... by rereading dream
-    diaries, a person destabilizes the position of the assemblage point", which eases mastery of the art of dreaming. It
-    also says contact between worlds is made "through dreams, that is, through Sephirah Netzach".'
+  claim: '"Secret spell known to all USSR citizens" (2021-04-30) describes shifting the assembly point by a sequence of yoga,
+    music, reading and film, and says: "Castaneda kept a dream diary. By recording dreams in a special way, when read, they
+    shift a person''s assemblage point to a position corresponding to... that specific dream... by rereading dream diaries,
+    a person destabilizes the position of the assemblage point", which eases mastery of the art of dreaming. It also says
+    contact between worlds is made "through dreams, that is, through Sephirah Netzach".'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:249
   also:
@@ -88,9 +89,9 @@ facts:
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.totem-2021
   claim: '"Totem or magical animal of power" (2021-03-13, Artifacts course id) says everything "has an informational nature",
-    animals of one species share a super-consciousness called a totem, and "magical civilizations" made idols or animal
-    figurines "of a specific material" as an "access terminal" to it. It includes personal stories (a teacher with shamanic
-    roots, an owl the author raised, an earthquake in childhood).'
+    animals of one species share a super-consciousness called a totem, and "magical civilizations" made idols or animal figurines
+    "of a specific material" as an "access terminal" to it. It includes personal stories (a teacher with shamanic roots, an
+    owl the author raised, an earthquake in childhood).'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:110
   also:
@@ -110,9 +111,9 @@ facts:
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.evp-2020
   claim: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic
-    voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s "Spiricom", ending with Tesla and
-    Crookes; it is the first of a series on "magical technologies", continued in 2021 by "Magical technologies - part one",
-    which argues that TV towers were used to influence behaviour and cites I.V. Smirnov''s "psychoecology".'
+    voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s "Spiricom", ending with Tesla and Crookes;
+    it is the first of a series on "magical technologies", continued in 2021 by "Magical technologies - part one", which argues
+    that TV towers were used to influence behaviour and cites I.V. Smirnov''s "psychoecology".'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:20
   also:
@@ -163,17 +164,16 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument,
-    the reader does the work.
-  say_ru: 'По словам самой школы, карта таро - физический предмет, связанный с одним каналом: карта - инструмент, работу
-    делает читающий.'
+  say_en: In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the
+    reader does the work.
+  say_ru: 'По словам самой школы, карта таро - физический предмет, связанный с одним каналом: карта - инструмент, работу делает
+    читающий.'
   supersedes: null
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.covid-essay-2020
   claim: '"What Covid-19 taught me" (2020-10-09) is a first-person account of two illnesses in 2020; it says one "very powerful
-    crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that breathing
-    practices from the dreaming course made "the immune system react much faster". These are personal health claims of the
-    author.'
+    crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that breathing practices
+    from the dreaming course made "the immune system react much faster". These are personal health claims of the author.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:132
   also:
@@ -183,16 +183,16 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used
-    in the crystals campaign.
-  say_ru: Эссе о ковиде 2020 года содержит личные утверждения о здоровье, связанные с кристаллом-артефактом и дыханием;
-    в кампании кристаллов их использовать нельзя.
+  say_en: The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used in
+    the crystals campaign.
+  say_ru: Эссе о ковиде 2020 года содержит личные утверждения о здоровье, связанные с кристаллом-артефактом и дыханием; в
+    кампании кристаллов их использовать нельзя.
   supersedes: null
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
   claim: '"The seductive mummy" (2020-10-10) presents mummification as "consciousness preservation" and cites a withdrawn
-    Russian paper on reincarnation experiments; "I see you" (2020-12-03) explains "vision" as seeing the energetic side
-    of the world once the assembly point is fixed above Anahata, with origin stories of lost civilisations (Mu, Atlanteans).'
+    Russian paper on reincarnation experiments; "I see you" (2020-12-03) explains "vision" as seeing the energetic side of
+    the world once the assembly point is fixed above Anahata, with origin stories of lost civilisations (Mu, Atlanteans).'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
   also:
@@ -209,8 +209,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.memoir-pieces
-  claim: 'Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one night of reading a translation
-    of Castaneda''s "The Art of Dreaming" changed the author''s understanding and started group experiments; "Hard in learning,
+  claim: 'Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one night of reading a translation of
+    Castaneda''s "The Art of Dreaming" changed the author''s understanding and started group experiments; "Hard in learning,
     easy in space" (2023-06-30, RU, 3 long lines) is an unfinished memoir of moving to Baikonur; "The path to the spirit,
     or the warrior''s way" (2022-08-07) mentions work on a comic script from the author''s life; "Why am I so complicated"
     (2020-09-18) defends long, dense writing.'
@@ -231,9 +231,9 @@ facts:
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts
   claim: 'Three texts are service or payment pages: "Liberate yourself" (2021-01-22, a paid service for removing attachment
-    to another person), "Philosophy and the secret meaning - donation" (2021-01-08, with payment methods), and "You have
-    the right" (2020-11-03, about the copyright registration of the tarot book and course). Prices and payment details are
-    not recorded here.'
+    to another person), "Philosophy and the secret meaning - donation" (2021-01-08, with payment methods), and "You have the
+    right" (2020-11-03, about the copyright registration of the tarot book and course). Prices and payment details are not
+    recorded here.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md:7
   also:

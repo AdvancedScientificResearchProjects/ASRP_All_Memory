@@ -1,44 +1,20 @@
 entity: banchenko-tarot-copyright
+visibility: public
 facts:
 - id: banchenko-tarot-copyright.registration
-  claim: US Copyright TXu002122428 registers 'The short divination tarot couse for beginners' (official typo 'couse'), dated
-    2018-10-23, claimant Banchenko personally.
+  claim: US Copyright Office public record TXu002122428 registers 'The short divination tarot couse for beginners' (official
+    typo 'couse'), dated 2018-10-23.
   status: proven
-  source: sources/legal/corporate/README.md:91
-  as_of: '2018-10-23'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
+  source: sources/knowledge/arcanum12th-documents/documents/you-have-the-right/index.md:39
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
   external: caveat
-  say_en: TXu002122428 (2018-10-23) is a US copyright for a short tarot course, registered to the founder personally.
-  say_ru: TXu002122428 (2018-10-23) — US-копирайт на краткий курс таро, на основателя лично.
+  say_en: A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright,
+    not a patent.
+  say_ru: Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское
+    право, не патент.
   supersedes: null
   origin: v1:materials/identifiers.md:43
-- id: banchenko-tarot-copyright.us-copyright-2018-10-23
-  claim: US Copyright TXu002122428 'The short divination tarot course for beginners' registered 2018-10-23; tied to books;
-    not mentioned in the tarot course repo (maps/courses/tarot.md:43).
-  status: proven
-  source: sources/legal/corporate/metadata.yaml:68
   also:
-  - sources/legal/corporate/metadata.yaml:67
-  as_of: '2018-10-23'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: caveat
-  say_en: A beginners' tarot course was copyright-registered in the US in 2018 (TXu002122428) by an individual author.
-  say_ru: Курс таро для начинающих зарегистрирован в US Copyright Office в 2018 г. (TXu002122428) на физлицо.
-  supersedes: null
-  origin: v1:materials/chronology.md:28
-- id: banchenko-tarot-copyright.first-appearance
-  claim: The tarot line starts with a 2018 beginners book (ISBN 978-5-532-08114-7, Litres) cited in the 2023 market article,
-    and the copyright TXu002122428 dated 2018-10-23; the 2026 tarot course repo mentions neither.
-  status: proven
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
-  also:
-  - sources/legal/corporate/metadata.yaml:68
-  as_of: '2018-10-23'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Banchenko wrote a tarot beginners course in 2018.
-  say_ru: Банченко написал курс по Таро для начинающих в 2018 году.
-  supersedes: null
-  origin: sleep:B1
+  - https://publicrecords.copyright.gov/detailed-record/30533452
+  note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.

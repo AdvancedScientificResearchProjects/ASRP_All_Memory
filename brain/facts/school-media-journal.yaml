@@ -1,4 +1,5 @@
 entity: school-media-journal
+visibility: public
 facts:
 - id: school-media-journal.flows-evidence
   claim: Of the cross-links between media, school and journal, only the media-to-bot call-to-action is shown by article text;

@@ -1,4 +1,5 @@
 entity: ref-hameroff-penrose-2014-orch-or
+visibility: public
 facts:
 - id: ref-hameroff-penrose-2014-orch-or.doi
   claim: 'Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014 has DOI 10.1016/j.plrev.2013.08.002

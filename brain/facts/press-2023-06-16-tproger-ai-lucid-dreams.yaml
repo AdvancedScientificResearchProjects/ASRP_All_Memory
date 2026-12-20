@@ -1,52 +1,63 @@
 entity: press-2023-06-16-tproger-ai-lucid-dreams
+visibility: public
 facts:
 - id: press-2023-06-16-tproger-ai-lucid-dreams.what
-  claim: "Article \"How AI Helps to Study Lucid Dreaming\", tproger.ru, 2023-06-16, signed Mikhail Kapustin, CTO, representing ASRP; archive status live on 2026-07-10. An authored guest article, not independent coverage."
+  claim: Article "How AI Helps to Study Lucid Dreaming", tproger.ru, 2023-06-16, signed Mikhail Kapustin, CTO, representing
+    ASRP; archive status live on 2026-07-10. An authored guest article, not independent coverage.
   status: proven
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:11
   also:
   - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:93
-  as_of: "2026-07-10"
+  as_of: '2026-07-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports."
-  say_ru: "В июне 2023 года технический директор ASRP опубликовал на tproger.ru статью об ИИ-модели для поиска и сравнения описаний снов."
+  say_en: In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports.
+  say_ru: В июне 2023 года технический директор ASRP опубликовал на tproger.ru статью об ИИ-модели для поиска и сравнения
+    описаний снов.
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture
-  claim: "The article describes the dream-analysis stack: Elasticsearch for storage and indexing, Pinecone for vector search of similar dreams, an OpenAI GPT-3.5 language service for analysing dream texts, TypeScript microservices in Docker, exposed through an API."
+  claim: 'The article describes the dream-analysis stack: Elasticsearch for storage and indexing, Pinecone for vector search
+    of similar dreams, an OpenAI GPT-3.5 language service for analysing dream texts, TypeScript microservices in Docker, exposed
+    through an API.'
   status: stated
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:21-37
-  as_of: "2023-06-16"
+  as_of: '2023-06-16'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language model, built as TypeScript microservices."
-  say_ru: "Система сопоставления снов 2023 года публично описана как Elasticsearch + векторный поиск Pinecone + языковая модель OpenAI на микросервисах TypeScript."
+  say_en: The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language
+    model, built as TypeScript microservices.
+  say_ru: Система сопоставления снов 2023 года публично описана как Elasticsearch + векторный поиск Pinecone + языковая модель
+    OpenAI на микросервисах TypeScript.
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
-  claim: "The article says the model \"can be useful in therapy, helping people overcome fears and problems identified in their dreams\" and that dream analysis \"facilitates the healing process\"; it also calls the dream database \"extensive\" without a number."
+  claim: The article says the model "can be useful in therapy, helping people overcome fears and problems identified in their
+    dreams" and that dream analysis "facilitates the healing process"; it also calls the dream database "extensive" without
+    a number.
   status: stated
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:45-52
-  as_of: "2023-06-16"
+  as_of: '2023-06-16'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated."
-  say_ru: "Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов не указан."
+  say_en: Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
+  say_ru: Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов
+    не указан.
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain
-  claim: "The article presents the \"Banchenko Market\" preprint (osf.io/a26jp) as forecasting a blockchain-based lucid-dream market for exchanging research, data and creative ideas."
+  claim: The article presents the "Banchenko Market" preprint (osf.io/a26jp) as forecasting a blockchain-based lucid-dream
+    market for exchanging research, data and creative ideas.
   status: stated
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:65-79
-  as_of: "2023-06-16"
+  as_of: '2023-06-16'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market."
-  say_ru: "Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок."
+  say_en: The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market.
+  say_ru: Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок.
   supersedes: null
   origin: agent:2026-11-20

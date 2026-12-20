@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """fold — merge a duplicate neuron into its canonical id (facts, links, aliases, homes move; old id → alias).
 
     python3 tools/fold.py OLD:CANON [OLD:CANON ...]

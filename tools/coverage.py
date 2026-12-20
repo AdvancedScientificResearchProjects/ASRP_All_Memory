@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Coverage registry for asrp.memory v2 (ADR-0005 D5/D6, phase 1).
 
     python3 tools/coverage.py [--main /path/to/main/checkout] [--ext ~/.cache/asrp-memory-v2/ext]
@@ -21,7 +23,11 @@ from pathlib import Path
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
     import yaml as _y
-    items = _y.safe_load((Path(__file__).resolve().parent.parent / "rules/excluded.yaml").read_text()) or []
+    root = Path(__file__).resolve().parent.parent
+    items = []
+    for q in (root / "rules/excluded.yaml", root / "private/rules/excluded.yaml"):  # closed entries live in private/ (ADR-0009)
+        if q.exists():
+            items += _y.safe_load(q.read_text()) or []
     alts = [re.escape(i["prefix"]) for i in items]
     alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
     return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")
@@ -31,7 +37,7 @@ EXCLUDED = _excluded_re()
 
 
 HERE = Path(__file__).resolve().parent.parent
-OUT_OF_SCOPE = re.compile(r"(^|/)(data-dumps|partnerships/(wirebee|osnova)|\.git|ext/documents/backups)(/|$)|crowdfund|краудфанд", re.I)
+OUT_OF_SCOPE = re.compile(r"(^|/)(data-dumps|partnerships|\.git|ext/documents/backups)(/|$)|crowdfund|краудфанд", re.I)
 SENSITIVE = re.compile(
     r"eeg|\.h5$|\.edf$|\.bdf$|gsr|\bkgr\b|кгр|genet|генет|\bdna\b|dream[-_ ]?diar|дневник|сновиден.*(запис|дневн)|"
     r"student|ученик|participant|subject[-_]?\d|percipient[-_]?\d|медкарт|medical[-_ ]?(record|data|card|histor)|анализ[-_ ]?крови|"

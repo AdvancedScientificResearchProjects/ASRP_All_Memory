@@ -1,475 +1,55 @@
 entity: inspira-x
+visibility: public
 facts:
-- id: inspira-x.c18-daat-link
-  claim: DAAT Crystal, the ECG channel, AI analysis and '22 methodologies' are not mentioned in the article; the study repo
-    calls the DAAT link 'declarative - not a documented technical interface'.
-  status: proven
-  source: sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:72
-  also:
-  - sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:37
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: ok
-  say_en: Inspira-X's link to DAAT is declarative; no technical interface is documented.
-  say_ru: Связь Inspira-X с DAAT декларативна; технический интерфейс не задокументирован.
-  ledger: C18
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:60
-  verified_by: provenance-auditor
-- id: inspira-x.s-inx-1
-  claim: The repo is a secondary synthesis of one data pack (2026-07-10) and a product page; 0 code files, no raw signals,
-    measurement protocol or results. The device is declared as not a certified medical device.
-  status: proven
-  source: sources/research-hub/studies/inspira-x/product-and-hardware/raw/PROVENANCE.md:3
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: ok
-  say_en: The Inspira-X study repo is a secondary synthesis with no code, signals or results; the device is not a certified
-    medical device.
-  say_ru: Репо — вторичный синтез одного дата-пака (2026-07-10) и страницы продукта; 0 файлов кода, нет сырых сигналов, протокола
-    измерений и результатов - Устройство заявлено как не сертифицированное медицинское
-  ledger: S-INX-1
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:172
-  also:
-  - sources/research-hub/studies/inspira-x/guide/ETHICS.md:50
-  verified_by: provenance-auditor
-- id: inspira-x.s-inx-2
-  claim: '''22 breathing methodologies'' is a count only: the source says it does NOT enumerate them (breathing-methodologies.md:3-4);
-    the KZ 2025/0914.1 (main) and KZ 2025/1097.1 (complementary) numbers are recorded as ''pending, not granted'' (README:42).'
-  status: proven
-  source: sources/research-hub/studies/inspira-x/clinical-validation/analysis/breathing-methodologies.md:4
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: ok
-  say_en: The '22 methodologies' figure has no list behind it.
-  say_ru: За цифрой «22 методики» нет перечня.
-  ledger: S-INX-2
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:173
-  verified_by: provenance-auditor
-  also:
-  - sources/research-hub/studies/inspira-x/README.md:42
-- id: inspira-x.s-inx-3
-  claim: 'Claim: the article validates the device and the respiratory biosensor in the DAAT stack. The article text (abstract,
-    N, results) is not in the repo; the DAAT link is declarative; verified_against_source: true contradicts the missing text.'
-  status: stated
-  source: sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:58
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The claim that the article validates Inspira-X within the DAAT stack is unsupported by the repo.
-  say_ru: 'Текста статьи (аннотация, N, результаты) в репо нет; связь с DAAT — декларативная, протокол DAAT не сверен; `verified_against_source:
-    true` расходится с отсутствием текста'
-  ledger: S-INX-3
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:174
-  verified_by: provenance-auditor
-- id: inspira-x.s-inx-4
-  claim: 'Claim: application KZ 2025/0914.1 passed formal examination, substantive expected. Recorded as provisional; not
-    found in the authenticated cabinet; official materials pending.'
-  status: stated
-  source: sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:122
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: caveat
-  say_en: KZ 2025/0914.1 is not confirmed in the Kazpatent cabinet; its examination stage is unverified.
-  say_ru: Записано как provisional; в аутентифицированном кабинете не найдена, официальные материалы pending
-  ledger: S-INX-4
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:175
-  verified_by: provenance-auditor
-- id: inspira-x.s-inx-5
-  claim: 'Claim: Inspira-X is an ASRP.drift module; pre-order through ASRP LLC (Florida); B2B sports nutrition. Claimed from
-    drift''s side in another repo, with no data flow; a plan with no launch date.'
-  status: stated
-  source: sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:30
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Inspira-X as a drift module, the pre-order channel and B2B plans are claims with no documented data flow or launch
-    date.
-  say_ru: Заявлено со стороны drift в другом репо, потока данных нет; плана без даты запуска
-  ledger: S-INX-5
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:176
-  note: Source confirms drift-side "module of / respiratory module" relation (l.25-35); pre-order via ASRP LLC / B2B sports
-    nutrition not found in this file.
-  verified_by: provenance-auditor
-- id: inspira-x.s-inx-6
-  claim: 'Not done: code/demo/API; extraction of article results; list of 22 methodologies; dated roadmap; crowdfunding date;
-    reconciling KZ 2025/0914.1 with the cabinet. Open.'
-  status: open
-  source: sources/research-hub/studies/inspira-x/product-and-hardware/analysis/roadmap.md:33
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Inspira-X code, article extraction, methodology list, roadmap and patent reconciliation are all open.
-  say_ru: Код/демо/API; извлечение результатов статьи; перечень 22 методик; датированный roadmap; дата краудфандинга; сверка
-    KZ 2025/0914.1 с кабинетом - Открыто
-  ledger: S-INX-6
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:177
-  verified_by: provenance-auditor
-- id: inspira-x.oq-inx-1
-  claim: Content of article 10.66082/asrp-2026-001 (abstract, N, results - extract only from the DOI page); the list of 22
-    methodologies; roadmap dates; crowdfunding date; check of the DAAT protocol against Inspira-X channels; which signal Inspira-X
-    passes to drift - all unknown.
-  status: open
-  source: sources/research-hub/studies/inspira-x/clinical-validation/analysis/MASTER_clinical-validation.md:58
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Содержание статьи 10.66082/asrp-2026-001 (аннотация, N, результаты — извлечь только со страницы DOI); перечень 22
-    методик; даты roadmap; дата краудфандинга; проверка протокола DAAT на каналы Inspira-X; какой сигнал Inspira-X передаёт
-    в drift
-  ledger: INX-1
-  supersedes: null
-  origin: v1:materials/open-questions.md:192
-  verified_by: provenance-auditor
-- id: inspira-x.oq-inx-2
-  claim: KZ 2025/0914.1 is absent from the authenticated cabinet, official materials pending; the status of KZ 2025/1097.1
-    is 'formal to substantive' in metadata.yaml and 'corroborated by cabinet (substantive)' in the ecosystem analysis, neither
-    confirmed here; patents.md lists a 'Holder' with unnamed applicants.
-  status: open
-  source: sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:122
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: KZ 2025/0914.1 в аутентифицированном кабинете отсутствует, официальные материалы pending; статус KZ 2025/1097.1
-    — «formal → substantive» в `metadata.yaml`, «corroborated by cabinet (substantive)» в анализе экосистемы, ни то ни другое
-    не подтверждено здесь; в `patents.md` указан «Holder» при ненаименованных заявителях
-  ledger: INX-2
-  supersedes: null
-  origin: v1:materials/open-questions.md:193
-  verified_by: provenance-auditor
-- id: inspira-x.oq-inx-3
-  claim: 'metadata.yaml says the publication is verified_against_source: true although abstract/N/results are absent from
-    the repo; drift''s role is ''neuro-integration modules'' vs ''respiratory module''; patents.md cites section 9 of the
-    data pack which ends at section 7.'
-  status: open
-  source: sources/research-hub/studies/inspira-x/metadata.yaml:58
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: '`metadata.yaml`: публикация `verified_against_source: true`, при том что аннотация/N/результаты в репо отсутствуют;
-    роль drift — «neuro-integration modules» против «respiratory module»; `patents.md` ссылается на раздел 9 дата-пака, а
-    дата-пак заканчивается разделом 7'
-  ledger: INX-3
-  supersedes: null
-  origin: v1:materials/open-questions.md:194
-  verified_by: provenance-auditor
-- id: inspira-x.oq-inx-4
-  claim: SPEC.md says visibility public while metadata.yaml says private (fixed 2026-07-18); diagrams marked 'In progress'/'PNG
-    - TODO owner' although Mermaid and PNG exist.
-  status: open
-  source: sources/research-hub/studies/inspira-x/SPEC.md:247
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: '`SPEC.md` — visibility public, `metadata.yaml` — private (исправлено 2026-07-18); диаграммы «In progress»/«PNG
-    — TODO owner» при наличии Mermaid и PNG'
-  ledger: INX-4
-  supersedes: null
-  origin: v1:materials/open-questions.md:195
-  also:
-  - sources/research-hub/studies/inspira-x/metadata.yaml:19
-  verified_by: provenance-auditor
-- id: inspira-x.repo-inspira-x-study
-  claim: 'GitHub repository AdvancedScientificResearchProjects/Inspira-X_Study (private; role: Inspira-X; language Mermaid;
-    last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/inspira-x.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:154
-  also:
-  - v1:materials/repositories.json:2067
-  verified_by: provenance-auditor
-- id: inspira-x.cover-photo-two-modules
-  claim: The only photograph of the device found in the memory (journal cover image of article 001; a phone screenshot, 589x1280,
-    original filename dated 2026-05-17) shows two black fabric belts and two separate white modules, each with a small e-ink
-    screen reading 'Breath measurement / Abdominal sensor' and 'Breath measurement / Thoracic sensor'; no cable, no person
-    and no PC screen are in the frame.
-  status: proven
-  source: sources/research-hub/journal/documents/documents/inspira-x/images/cover/metadata.yaml:2
-  also:
-  - sources/research-hub/journal/documents/documents/inspira-x/images/cover/f31aWPmSRUMJSzC2I7qqx.jpg
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The one existing photo of Inspira-X shows two belts, each carrying its own small module with an e-ink screen.
-  say_ru: Единственное найденное фото Inspira-X показывает два пояса, на каждом свой модуль с экраном e-ink.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: inspira-x.more-photos-not-migrated
-  claim: The journal media record lists 8 further gallery images for article 001 (4 grayscale UI placeholders and 4 additional
-    photos) that were not migrated into the documents repository; they stay in the local raw media folder of the journal export.
-  status: stated
-  source: sources/research-hub/journal/documents/documents/inspira-x/images/cover/metadata.yaml:9
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: Four more photos attached to the Inspira-X article exist in the journal's raw media and have not been reviewed.
-  say_ru: К статье об Inspira-X в сырых медиа журнала есть ещё четыре фото; они не просмотрены.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: inspira-x.reva-pack-generated
-  claim: 'The ''RevA'' documentation pack of January 2026 (7 .docx files: user manual, service manual, technical description,
-    software and AI specification, compliance package, labelling, test and acceptance criteria; plus 6 figures and an HTML
-    compilation) names its technical writer as ''AI Documentation System'', creation date 7 January 2026; its own notes say
-    the illustrations are AI-generated placeholders, the certificate and report numbers in the compliance document are placeholders,
-    and the manufacturer name and address are still to be filled in.'
-  status: proven
-  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:150
-  also:
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:131
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:141
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/TECHNICAL_DOCUMENTATION_DATABASE.md:1
-  as_of: '2026-01-07'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The Inspira-X RevA documentation pack is a generated regulatory template with placeholders; it is not a record of
-    a built or tested device.
-  say_ru: Пакет документации Inspira-X RevA — сгенерированный регуляторный шаблон с заглушками, а не запись о собранном или
-    испытанном устройстве.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: inspira-x.reva-pack-spec
-  claim: 'The RevA pack describes a different configuration from the photo: one central electronic module, a thoracic belt,
-    an abdominal belt and a USB-C charging cable; Li-ion 3.7 V 900-1200 mAh, 24-48 h battery life, Bluetooth Low Energy 5.0,
-    USB-C for charging and service, single-lead ECG sampled at 250-500 Hz, respiration at 50-200 Hz, IP54, belt length 65-120
-    cm, a mobile app and an AI module. It calls the product a medical device (risk class 2a) intended for health monitoring,
-    sleep analysis, rehabilitation and stress assessment. No test report or measurement accompanies these values.'
-  status: stated
-  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:62
-  also:
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:67
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:103
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:85
-  as_of: '2026-01-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: The RevA documents specify a battery-powered Bluetooth unit with one central module, ECG and a mobile app; these
-    are design-document values with no test reports.
-  say_ru: Документы RevA описывают батарейный Bluetooth-блок с одним центральным модулем, ЭКГ и мобильным приложением; это
-    проектные значения без протоколов испытаний.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: inspira-x.reva-n250-claim
-  claim: 'Claim in the RevA pack README: ''Clinical validation: N=250 participants, sensitivity 94.2%''. No study with 250
-    participants or a sensitivity figure exists in the journal, the study repository or the documentation repository; the
-    only study on record is the uncontrolled 77-person pilot, and the pack''s own note asks to check the validation data against
-    a real ethics approval.'
-  status: stated
-  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:107
-  also:
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:136
-  as_of: '2026-01-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: The 'N=250, sensitivity 94.2%' line in the RevA pack has no study behind it and must not be used.
-  say_ru: Строка «N=250, чувствительность 94,2 %» в пакете RevA не подкреплена никаким исследованием; использовать нельзя.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: inspira-x.build-descriptions-conflict
-  claim: 'Four descriptions of the hardware disagree: (1) the photo: two modules with e-ink screens, one per belt; (2) the
-    product page as recorded in the data pack: signal-processing modules on a microcontroller, an ECG electrode, data transfer
-    to PC software; (3) the RevA pack: one central module, battery, Bluetooth, USB-C for charging and service only, mobile
-    app, AI module; (4) the crowdfunding page draft v3: one module, USB cable carrying data, ''no battery and no radio''.
-    Which build exists and works is not documented.'
-  status: open
-  source: sources/research-hub/studies/inspira-x/intake/inspira-x-data-pack.md:23
-  also:
-  - sources/research-hub/journal/documents/documents/inspira-x/images/cover/metadata.yaml:2
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/README.txt:67
-  - ext/ASRP_Crowdfunding_Research/campaigns/inspira-x/story-and-film/story-v3.md:53
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: It is not documented which Inspira-X build actually exists; four descriptions of the hardware disagree.
-  say_ru: Не задокументировано, какая сборка Inspira-X реально существует; четыре описания железа расходятся.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: inspira-x.no-firmware-schematics-signals
-  claim: Neither the study repository nor the public documentation repository contains firmware, PC software, schematics,
-    PCB files, a bill of materials, a recorded breathing signal, a calibration record or a test report for Inspira-X; the
-    documentation repository holds application documents, office correspondence, the RevA pack and copies of article 001.
-  status: proven
-  source: ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/docs/DOCUMENT_INDEX_EN_RU.md:89
-  also:
-  - sources/research-hub/studies/inspira-x/product-and-hardware/raw/PROVENANCE.md:3
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: No firmware, schematics, parts list or recorded signal of Inspira-X is in any repository read so far.
-  say_ru: Ни в одном прочитанном репозитории нет прошивки, схем, перечня деталей или записанного сигнала Inspira-X.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: inspira-x.live-repo-2026-11-20
-  claim: 'The live study repository head on 2026-11-20 is commit c5268c6 (merge of pull request 4, ''fix/accept-2026-11'');
-    against the memory snapshot c45d5cc it changes 17 files, wording only: ''pending'' became ''not granted'', and the paragraphs
-    naming a holder of the application were removed. No device data, code or photo was added.'
-  status: proven
-  source: ext/Inspira-X_Study/README.md:36
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository; the 20 Nov 2026 update is a wording correction only.
-  say_ru: Внутренний репозиторий; обновление 20 ноября 2026 г. — только правка формулировок.
-  supersedes: null
-  origin: agent:2026-11-20
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
-- id: inspira-x.k-thesis
-  claim: Inspira-X Study is a secondary synthesis hub about a respiratory-biofeedback device (two-belt pneumograph, ECG sync,
-    AI); it holds no primary evidence, the only paper said to validate the device is ASRP's own self-published pilot, which
-    does not show it, both patent items are applications, and no source supports any medical number about the device.
-  status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:4
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
-  external: 'no'
-  say_en: Inspira-X Study is a secondary synthesis hub about a respiratory-biofeedback device (two-belt pneumograph, ECG sync,
-    AI); it holds no primary evidence, the only paper said to validate the device is ASRP's own self-published pilot, which
-    does not show it, both patent items are applications, and no source supports any medical number about the device.
-  say_ru: Inspira-X Study — вторичный обзорный хаб об устройстве дыхательной биообратной связи (двухремневой пневмограф, синхронизация
-    ЭКГ, ИИ); первичных данных в нём нет, единственная статья, якобы валидирующая устройство, — собственный самоизданный пилот
-    ASRP, который этого не показывает; обе патентные позиции — заявки, и никакой источник не подтверждает медицинских чисел
-    об устройстве.
-  note: Thesis of knowledge corner inspira-x (asrp-knowledge/1.0), global id inspira-x:t-main.
-  supersedes: null
-  origin: corner:inspira-x:t-main
-- id: inspira-x.k-evidence
-  claim: 'Knowledge corner inspira-x: 207 findings (E0 46, E1 161, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
-    only on E0–E1; core 22 (3 on the source''s own text); 6 failed the strict check.'
-  status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/findings.yaml:1
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
-  external: 'no'
-  say_en: 'Knowledge corner inspira-x: 207 findings (E0 46, E1 161, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest
-    only on E0–E1; core 22 (3 on the source''s own text); 6 failed the strict check.'
-  say_ru: 'Уголок знаний inspira-x: 207 выводов (E0 46, E1 161, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся
-    только на E0–E1; ядро 22 (на тексте источника 3); строгую проверку не прошли 6.'
-  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
-  supersedes: null
-  origin: corner:inspira-x
-- id: inspira-x.k-1
-  claim: The hub holds no primary device material (no code, demo, API, raw signal data, protocol or results); every device
-    fact comes from one data pack and the product page.
-  status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:94
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
-  external: 'no'
-  say_en: Critical premise; strongest support E0 (3 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 0 выводов).
-  note: 'Global id inspira-x:p-1; supports: inspira-x:f-p2-product-no-code-demo-api, inspira-x:f-p2-product-no-raw-data, inspira-x:f-p2-product-data-pack-sole-provenance'
-  supersedes: null
-  origin: corner:inspira-x:p-1
 - id: inspira-x.k-2
   claim: The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001).
   status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:116
+  source: https://doi.org/10.66082/asrp-2026-001
+  also:
+  - sources/research-hub/metadata.yaml:478
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
   say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
   note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
-    inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat'
+    inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat Re-sourced 2026-12-19 to the public record (DOI / hub
+    registry); the study repository that held the copy is private (ADR-0009 D4, A14).'
   supersedes: null
   origin: corner:inspira-x:p-2
 - id: inspira-x.k-3
   claim: The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that
     the device works; the hub judges the validation claim overstated.
   status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:137
+  source: https://doi.org/10.66082/asrp-2026-001
+  also:
+  - sources/research-hub/metadata.yaml:478
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
   say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
   say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
   note: 'Global id inspira-x:p-3; supports: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding, inspira-x:f-p1-clinical-no-device-output-reported,
-    inspira-x:f-p1-clinical-no-statistical-test-yet-significance-claimed, inspira-x:f-p1-clinical-sample-77-age-groups, inspira-x:f-p4-overview-references-verdict-article-validates-device-overstated'
+    inspira-x:f-p1-clinical-no-statistical-test-yet-significance-claimed, inspira-x:f-p1-clinical-sample-77-age-groups, inspira-x:f-p4-overview-references-verdict-article-validates-device-overstated
+    Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
+    D4, A14).'
   supersedes: null
   origin: corner:inspira-x:p-3
-- id: inspira-x.k-4
-  claim: Both patent items are applications, not granted patents; the primary status is provisional and unchecked.
-  status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:169
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
-  external: 'no'
-  say_en: Critical premise; strongest support E0 (3 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 0 выводов).
-  note: 'Global id inspira-x:p-4; supports: inspira-x:f-p2-product-patents-not-granted, inspira-x:f-p2-product-patent-status-unverified,
-    inspira-x:f-p2-product-patent-complementary-application'
+- id: inspira-x.kz-2025-0914-1-filing-open
+  claim: 'The filing status of Inspira-X application KZ 2025/0914.1 is open: the research hub registry lists it as a filed
+    patent application of the Inspira-X study, while an earlier memory record (from a non-public study source) did not confirm
+    the filing. The memory does not decide between them.'
+  status: open
+  source: sources/research-hub/metadata.yaml:655
+  also:
+  - sources/research-hub/metadata.yaml:414
+  as_of: '2026-12-19'
+  checked: '2026-12-19'
+  external: caveat
+  say_en: Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (an application, not a granted patent); its stage is not
+    confirmed here.
+  say_ru: У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (заявка, а не выданный патент); её стадия здесь не подтверждена.
   supersedes: null
-  origin: corner:inspira-x:p-4
-- id: inspira-x.k-5
-  claim: No outside source and no ASRP file supports any medical number about the device itself; the literature on breathing
-    exercises in general does not fill that gap.
-  status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:193
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
-  external: 'no'
-  say_en: Critical premise; strongest support E1 (4 supporting, 2 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 4, подрывают 2 выводов).
-  note: 'Global id inspira-x:p-5; supports: inspira-x:f-p4-overview-references-no-source-supports-medical-number, inspira-x:f-p4-overview-references-device-no-airflow-literature-not-applicable,
-    inspira-x:f-p1-clinical-none-of-29-studies-belt-or-spirometry, inspira-x:f-p1-clinical-reference-list-identical-to-mitsea2024'
-  supersedes: null
-  origin: corner:inspira-x:p-5
-- id: inspira-x.k-sources
-  claim: 'Core of inspira-x rests on 11 sources, 8 of them ASRP''s own; appraised 11 (read: full-text 8, metadata 3; source
-    level: E0 7, E1 3, E2 1; citation fidelity: matches 8, not-checked 3); follow-up: not-tested 3, unknown 3.'
-  status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/sources.yaml:1
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
-  external: 'no'
-  say_en: 'Core of inspira-x rests on 11 sources, 8 of them ASRP''s own; appraised 11 (read: full-text 8, metadata 3; source
-    level: E0 7, E1 3, E2 1; citation fidelity: matches 8, not-checked 3); follow-up: not-tested 3, unknown 3.'
-  say_ru: 'Ядро inspira-x опирается на 11 источников, из них собственных ASRP 8; оценено 11 (прочитано: full-text 8, metadata
-    3; уровень источников: E0 7, E1 3, E2 1; верность цитирования: matches 8, not-checked 3); судьба источников: not-tested
-    3, unknown 3.'
-  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
-  supersedes: null
-  origin: corner:inspira-x
-- id: inspira-x.k-context
-  claim: 'No independent literature on Inspira-X itself exists: searches of Europe PMC and Crossref for the device name returned
-    only ASRP''s own DOI record. The literature for the thesis shows that breathing exercises, the only function the ASRP
-    pilot touched, have weak or mixed evidence even in Cochrane reviews, and that commercial respiratory claims need such
-    checks. The literature against it shows that belt sensing and belt biofeedback are valid and can have tested effects,
-    which makes the device idea plausible but does not turn it into evidence about this device.'
-  status: stated
-  source: sources/research-hub/studies/inspira-x/knowledge/argument.yaml:4
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
-  external: 'no'
-  say_en: 'No independent literature on Inspira-X itself exists: searches of Europe PMC and Crossref for the device name returned
-    only ASRP''s own DOI record. The literature for the thesis shows that breathing exercises, the only function the ASRP
-    pilot touched, have weak or mixed evidence even in Cochrane reviews, and that commercial respiratory claims need such
-    checks. The literature against it shows that belt sensing and belt biofeedback are valid and can have tested effects,
-    which makes the device idea plausible but does not turn it into evidence about this device.'
-  say_ru: 'Независимой литературы об Inspira-X нет: поиск по названию устройства в Europe PMC и Crossref вернул только запись
-    DOI самой ASRP. Литература «за» тезис показывает, что у дыхательных упражнений, единственной функции, которой коснулся
-    пилот ASRP, доказательства слабые или смешанные даже в обзорах Cochrane и что коммерческие дыхательные заявления требуют
-    такой проверки. Литература «против» показывает, что ремневое измерение и ремневая биообратная связь валидны и могут давать
-    проверенный эффект, что делает идею устройства правдоподобной, но не превращает её в доказательство об этом устройстве.'
-  note: 'Independent literature for the thesis: 6 for, 6 against (ADR-0007 D8; a sample, not a full review).'
-  supersedes: null
-  origin: corner:inspira-x:t-main
+  origin: agent:2026-12-19
+  note: Replaces the public reading of a closed fact [f:private] (red-team fix, ADR-0009); both sides cited, not decided.
+    The filing date on pages/company.md comes from a closed fact.

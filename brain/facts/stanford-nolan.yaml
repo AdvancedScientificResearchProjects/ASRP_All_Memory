@@ -1,4 +1,5 @@
 entity: stanford-nolan
+visibility: public
 facts:
 - id: stanford-nolan.c22-admin-handoff
   claim: 'Claim: Stanford/Nolan ''admin handoff''. Nolan appears only as an article author in the literature catalogue; no
@@ -14,15 +15,3 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:64
   verified_by: provenance-auditor
-- id: stanford-nolan.contact-2026-02-stated
-  claim: '2026-02: Stanford / Nolan Lab contact (LinkedIn DM, admin handoff) is [stated]; no trace in the UAP study repo (claims-ledger
-    C22).'
-  status: stated
-  source: v1:materials/chronology.md:78
-  as_of: 2026-02
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: 'Internal, unverified: contact with the Nolan Lab; do not state as fact.'
-  say_ru: 'Внутреннее, не подтверждено: контакт с Nolan Lab; не утверждать как факт.'
-  supersedes: null
-  origin: v1:materials/chronology.md:78

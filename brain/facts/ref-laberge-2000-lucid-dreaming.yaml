@@ -1,4 +1,5 @@
 entity: ref-laberge-2000-lucid-dreaming
+visibility: public
 facts:
 - id: ref-laberge-2000-lucid-dreaming.doi
   claim: 'LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000 has DOI 10.1017/S0140525X00574020

@@ -1,4 +1,5 @@
 entity: tesla-business-program
+visibility: public
 facts:
 - id: tesla-business-program.accreditation
   claim: ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla for Business' on the collaborations

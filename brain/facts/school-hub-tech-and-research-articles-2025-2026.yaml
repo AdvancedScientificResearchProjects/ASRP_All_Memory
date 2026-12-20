@@ -1,11 +1,12 @@
 entity: school-hub-tech-and-research-articles-2025-2026
+visibility: public
 facts:
 - id: school-hub-tech-and-research-articles-2025-2026.what-it-is
   claim: 'A collection neuron for 21 hub items of 2025-2026 outside the esoteric layer: five beginner electronics lessons
     in Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems
-    pieces (QNX profiling with Intel SEAPI; the Japanese TRON OS), nine AI-agent and LLM articles (Google ADK, Docling,
-    LM Studio, a resume matcher, an App Store review pipeline, agent infrastructure), four programmable-telephony articles
-    (Jambonz voice AI and the "Production telephony systems" series), and one review article on neurointerfaces.'
+    pieces (QNX profiling with Intel SEAPI; the Japanese TRON OS), nine AI-agent and LLM articles (Google ADK, Docling, LM
+    Studio, a resume matcher, an App Store review pipeline, agent infrastructure), four programmable-telephony articles (Jambonz
+    voice AI and the "Production telephony systems" series), and one review article on neurointerfaces.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml:8
   also:
@@ -83,9 +84,9 @@ facts:
   origin: agent:2026-11-20
 - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
   claim: '"Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids" (no publish date in
-    metadata, no author) is a literature review: implanted electrodes (Utah array, Neuropixels, Neuralink) provoke glial
-    scarring, the Utah array is said to record stably for 1-2 years with channels declining, and the article proposes biohybrid
-    interfaces based on autologous neural organoids as a future direction. It reports no ASRP experiment.'
+    metadata, no author) is a literature review: implanted electrodes (Utah array, Neuropixels, Neuralink) provoke glial scarring,
+    the Utah array is said to record stably for 1-2 years with channels declining, and the article proposes biohybrid interfaces
+    based on autologous neural organoids as a future direction. It reports no ASRP experiment.'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
   also:
@@ -98,17 +99,16 @@ facts:
   external: caveat
   say_en: A review on the school site argues that future brain interfaces should be grown from a person's own cells rather
     than implanted as metal.
-  say_ru: Обзор на сайте школы доказывает, что будущие интерфейсы мозга стоит выращивать из собственных клеток человека,
-    а не вживлять металл.
+  say_ru: Обзор на сайте школы доказывает, что будущие интерфейсы мозга стоит выращивать из собственных клеток человека, а
+    не вживлять металл.
   supersedes: null
   origin: agent:2026-11-20
 - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
   claim: '"Time as medicine: prospective ASRP research in biomedicine" (hub article, 76 lines, no publish date in metadata)
-    describes "temporal medicine": carriers such as cells or blood plasma processed in "hyperbolically modulated fields"
-    to change the local rate of biological processes; it names regeneration, oncology, transplantology and physiotherapy
-    as possible uses, says "our pilot tests are striking", and also says the concept is hypothetical, "early-stage research
-    requires verification in controlled trials", and that it draws on Kozyrev and on a "purely speculative" idea of Chernobrov.
-    No data are given.'
+    describes "temporal medicine": carriers such as cells or blood plasma processed in "hyperbolically modulated fields" to
+    change the local rate of biological processes; it names regeneration, oncology, transplantology and physiotherapy as possible
+    uses, says "our pilot tests are striking", and also says the concept is hypothetical, "early-stage research requires verification
+    in controlled trials", and that it draws on Kozyrev and on a "purely speculative" idea of Chernobrov. No data are given.'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
   also:
@@ -121,16 +121,15 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The "time as medicine" article is a statement of intent without data; its medical promises must not be used in
-    any campaign.
-  say_ru: Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать
-    ни в одной кампании.
+  say_en: The "time as medicine" article is a statement of intent without data; its medical promises must not be used in any
+    campaign.
+  say_ru: Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать ни
+    в одной кампании.
   supersedes: null
   origin: agent:2026-11-20
 - id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
-  claim: The five Russian electronics lessons (four dated 2025-08-10) are short beginner texts with numbered references,
-    each attached to a different course id (microelectronics, communication protocols, embedded systems); they carry no
-    author.
+  claim: The five Russian electronics lessons (four dated 2025-08-10) are short beginner texts with numbered references, each
+    attached to a different course id (microelectronics, communication protocols, embedded systems); they carry no author.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:1
   also:

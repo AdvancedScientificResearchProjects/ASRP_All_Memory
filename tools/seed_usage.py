@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """seed_usage — turn eval runs into brain/usage/log.jsonl lines (ADR-0005 D2: «засеять журнал прогонами eval»).
 
     python3 tools/seed_usage.py .eval/results/v2-w20-haiku.json [...more results] [--write]

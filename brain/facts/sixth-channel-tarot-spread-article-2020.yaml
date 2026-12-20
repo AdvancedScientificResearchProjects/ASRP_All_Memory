@@ -1,4 +1,5 @@
 entity: sixth-channel-tarot-spread-article-2020
+visibility: public
 facts:
 - id: sixth-channel-tarot-spread-article-2020.what-it-is
   claim: A lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN and RU, 293 lines, signed
@@ -18,9 +19,9 @@ facts:
   origin: agent:2026-11-20
 - id: sixth-channel-tarot-spread-article-2020.thesis
   claim: 'The article says that planetary gravity and emotional attraction between people "have the same nature": attraction
-    is "the action of gravitational forces between subtle bodies of individuals having mass", decreasing with the square
-    of distance and computable "using the same formulas" as gravity between planets. This is the author''s doctrine, stated
-    without measurement.'
+    is "the action of gravitational forces between subtle bodies of individuals having mass", decreasing with the square of
+    distance and computable "using the same formulas" as gravity between planets. This is the author''s doctrine, stated without
+    measurement.'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:176
   also:
@@ -47,8 +48,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed;
-    the 15th is for bonds already formed.
+  say_en: In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed; the
+    15th is for bonds already formed.
   say_ru: 'В методе школы расклад 6-го аркана - для начал: нового знакомства или ещё не подписанной сделки; 15-й - для уже
     сложившихся связей.'
   supersedes: null
@@ -123,8 +124,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim
-  claim: The article claims the periodic law was "deliberately and universally falsified by academic science" after 1907
-    by removing an element lighter than hydrogen ("Newtonium", ether) from Mendeleev's 1906 table, and cites V.A. Atsyukovsky
+  claim: The article claims the periodic law was "deliberately and universally falsified by academic science" after 1907 by
+    removing an element lighter than hydrogen ("Newtonium", ether) from Mendeleev's 1906 table, and cites V.A. Atsyukovsky
     for ether theory. Mendeleev did propose such elements in 1902-1906; the falsification story is a conspiracy claim.
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:192
@@ -155,8 +156,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: sixth-channel-tarot-spread-article-2020.service-price-line
-  claim: The article ends with a paid-reading line (one to two hours of a tarot reader's work, priced in gold units); it
-    shows the spread was offered as a service in 2020. The amount is not recorded here.
+  claim: The article ends with a paid-reading line (one to two hours of a tarot reader's work, priced in gold units); it shows
+    the spread was offered as a service in 2020. The amount is not recorded here.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:279
   as_of: '2020-09-23'

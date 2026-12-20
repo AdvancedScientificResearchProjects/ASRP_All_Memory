@@ -1,44 +1,6 @@
 entity: finsler-geometry
+visibility: public
 facts:
-- id: finsler-geometry.repo-card-2026-11-20
-  claim: 'Course repo finsler-geometry-course (private, CourseKit layout): RU title "Финслерова геометрия"; 5 modules and
-    10 lessons, all 10 with authored lesson text in Russian (English pages are marked translations); no homework (0 of 10
-    lessons, 0 of 5 modules); course.yaml status draft and remote_id empty, so nothing is uploaded from it; first commit 2026-06-28;
-    all 10 lessons were written in one pull request on 2026-06-29 (commit 5ab75dc); last change 2026-11-20 (passport README).
-    Audience, level, prerequisites and lesson authors are not stated. Computed readiness 2026-09-07 (teaching / export): 71.4
-    / 55.0.'
-  status: proven
-  source: ext/finsler-geometry-course/course.yaml:5
-  also:
-  - ext/finsler-geometry-course/README.md:29
-  - https://github.com/AdvancedScientificResearchProjects/finsler-geometry-course/commit/5ab75dc
-  - sources/courses-hub/docs/COURSE_READINESS.md:21
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
-  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
-- id: finsler-geometry.teaches
-  claim: 'The course teaches Finsler geometry from Minkowski norms and Finsler metrics to geodesics, the Chern connection,
-    flag curvature, Randers/Zermelo models and applications. Its own boundary: a mathematics course whose main risk is inaccurate
-    claims, not physical safety.'
-  status: proven
-  source: ext/finsler-geometry-course/README.md:29
-  also:
-  - ext/finsler-geometry-course/README.md:30
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The course covers Finsler geometry from Minkowski norms and Finsler metrics to geodesics.
-  say_ru: 'Курс о теме: финслерова геометрия: нормы Минковского, финслерова метрика, геодезические, связность Черна, флаговая
-    кривизна, модели Рандерса и Цермело.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
 - id: finsler-geometry.catalogue-card-2026-07-09
   claim: The public catalogue of arcanum12th.education showed a card "Основы финслеровой геометрии и ее приложения в физике
     (RU card only)" for this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.
@@ -55,16 +17,14 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
-    so the student number is not traction.
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
+    student number is not traction.
 - id: finsler-geometry.catalogue-card-pavlov-physics
   claim: The public catalogue card (RU only) is titled 'Fundamentals of Finsler geometry and its applications in physics'
     and says the course is 'based on the research of Dmitry Pavlov' with hypercomplex numbers and new symmetries 'beyond classical
     relativity'. The repo course text mentions neither Pavlov nor hypercomplex numbers; it is a standard mathematics course.
   status: proven
   source: sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:5
-  also:
-  - ext/finsler-geometry-course/README.md:29
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: caveat
@@ -73,4 +33,4 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl and ASRP document (course repo)
-  note: 'Grep of the whole finsler-geometry-course repo for Pavlov / Павлов / hypercomplex / гиперкомплекс: 0 hits (2026-11-21).'
+  note: 'Grep of the course materials for Pavlov / Павлов / hypercomplex / гиперкомплекс: 0 hits (2026-11-21).'

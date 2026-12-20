@@ -1,4 +1,5 @@
 entity: facebook-asrp-tech
+visibility: public
 facts:
 - id: facebook-asrp-tech.crosspost
   claim: Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.

@@ -1,4 +1,5 @@
 entity: mental-object
+visibility: public
 facts:
 - id: mental-object.definition
   claim: 'Mental Object: a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised on
@@ -44,16 +45,3 @@ facts:
   say_ru: Mental Object - понятие white paper 2025 года.
   supersedes: null
   origin: sleep:B1
-- id: mental-object.written-dream-class-open
-  claim: 'The design step leaves open (Q10) whether a written dream is a Mental Object or a second class of object: the whitepaper
-    defines a Mental Object from a neural pattern, while the only input that exists in code is free text.'
-  status: open
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:536
-  as_of: '2026-08-12'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: Whether a written dream counts as a Mental Object is an open design question.
-  say_ru: Считается ли записанный сон ментальным объектом — открытый проектный вопрос.
-  supersedes: null
-  origin: agent:2026-11-20

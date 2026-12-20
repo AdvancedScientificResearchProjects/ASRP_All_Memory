@@ -1,68 +1,86 @@
 entity: press-2022-12-21-mospravda-insomnia
+visibility: public
 facts:
 - id: press-2022-12-21-mospravda-insomnia.what
-  claim: "Interview in Moskovskaya Pravda (mospravda.ru), 2022-12-21, conducted by Alena Bodrienko, followed by a long explainer on insomnia; archive status live on 2026-07-10. A shorter self-hosted version of the explainer is dated 2023-02-28 with no outside original found."
+  claim: Interview in Moskovskaya Pravda (mospravda.ru), 2022-12-21, conducted by Alena Bodrienko, followed by a long explainer
+    on insomnia; archive status live on 2026-07-10. A shorter self-hosted version of the explainer is dated 2023-02-28 with
+    no outside original found.
   status: proven
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/meta.yaml:11
   also:
   - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:124
   - sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:11
-  as_of: "2026-07-10"
+  as_of: '2026-07-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia."
-  say_ru: "В декабре 2022 года «Московская правда» опубликовала интервью с Денисом Банченко о сне и бессоннице."
+  say_en: In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia.
+  say_ru: В декабре 2022 года «Московская правда» опубликовала интервью с Денисом Банченко о сне и бессоннице.
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2022-12-21-mospravda-insomnia.sber-figures
-  claim: "The newspaper's lead cites a Sber EAPTEKA / SberHealth study: in November sales of sleeping pills rose 43% and sedatives 50% against summer, and visits to sleep specialists rose 22%."
+  claim: 'The newspaper''s lead cites a Sber EAPTEKA / SberHealth study: in November sales of sleeping pills rose 43% and
+    sedatives 50% against summer, and visits to sleep specialists rose 22%.'
   status: stated
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:3
-  as_of: "2022-12-21"
+  as_of: '2022-12-21'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "A 2022 pharmacy-chain study quoted by the newspaper: sleeping-pill sales up 43% in November against summer (third-party figure)."
-  say_ru: "Исследование аптечной сети, приведённое газетой (2022): продажи снотворных в ноябре выросли на 43% к лету (сторонняя цифра)."
+  say_en: 'A 2022 pharmacy-chain study quoted by the newspaper: sleeping-pill sales up 43% in November against summer (third-party
+    figure).'
+  say_ru: 'Исследование аптечной сети, приведённое газетой (2022): продажи снотворных в ноябре выросли на 43% к лету (сторонняя
+    цифра).'
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2022-12-21-mospravda-insomnia.daylight-advice
-  claim: "Banchenko's advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time outside in daylight as possible in autumn and winter; \"the earlier a person falls asleep - the better\"; see a therapist first for chronic sleep problems."
+  claim: 'Banchenko''s advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time
+    outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a therapist
+    first for chronic sleep problems.'
   status: stated
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:13-55
-  as_of: "2022-12-21"
+  as_of: '2022-12-21'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic problems) is safe to repeat as general advice, not treatment."
-  say_ru: "Общие советы по гигиене сна из интервью 2022 года (дневной свет, ранний отход ко сну, при хронических проблемах — к врачу) можно повторять как общие, не как лечение."
+  say_en: General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic
+    problems) is safe to repeat as general advice, not treatment.
+  say_ru: Общие советы по гигиене сна из интервью 2022 года (дневной свет, ранний отход ко сну, при хронических проблемах
+    — к врачу) можно повторять как общие, не как лечение.
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
-  claim: "The interview says LED and mercury lamps \"cause serious damage in terms of melatonin synthesis\" and recommends red or incandescent lamps; a 2023 SeverPost item quotes: \"The use of pharmaceutical melatonin will reduce the synthesis of endogenous melatonin. And this is very dangerous because it can lead to cancer\"; a 2024 postnews item names pineal calcification as \"the main cause of sleep disturbance in relatively healthy elderly people\" and calls it a discovery of the research team."
+  claim: 'The interview says LED and mercury lamps "cause serious damage in terms of melatonin synthesis" and recommends red
+    or incandescent lamps; a 2023 SeverPost item quotes: "The use of pharmaceutical melatonin will reduce the synthesis of
+    endogenous melatonin. And this is very dangerous because it can lead to cancer"; a 2024 postnews item names pineal calcification
+    as "the main cause of sleep disturbance in relatively healthy elderly people" and calls it a discovery of the research
+    team.'
   status: stated
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:21
   also:
   - sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
   - sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:27
-  as_of: "2022-12-21"
+  as_of: '2022-12-21'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Health claims in 2022-2024 press (LED damage to melatonin, melatonin pills leading to cancer, pineal calcification as main cause of insomnia) are unsupported; never repeat."
-  say_ru: "Утверждения о здоровье в прессе 2022–2024 годов (вред LED для мелатонина, мелатонин в таблетках ведёт к раку, кальцификация эпифиза как главная причина бессонницы) не подтверждены; не повторять."
+  say_en: Health claims in 2022-2024 press (LED damage to melatonin, melatonin pills leading to cancer, pineal calcification
+    as main cause of insomnia) are unsupported; never repeat.
+  say_ru: Утверждения о здоровье в прессе 2022–2024 годов (вред LED для мелатонина, мелатонин в таблетках ведёт к раку, кальцификация
+    эпифиза как главная причина бессонницы) не подтверждены; не повторять.
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2022-12-21-mospravda-insomnia.spcn-2022
-  claim: "Banchenko says his team presented a report on body rhythms and early disease diagnosis at the international SPCN 2022 conference in St. Petersburg and that monitoring rhythms \"allows ... to predict the appearance of many diseases and even prevent them\"."
+  claim: Banchenko says his team presented a report on body rhythms and early disease diagnosis at the international SPCN
+    2022 conference in St. Petersburg and that monitoring rhythms "allows ... to predict the appearance of many diseases and
+    even prevent them".
   status: stated
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:31
-  as_of: "2022-12-21"
+  as_of: '2022-12-21'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use."
-  say_ru: "Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования."
+  say_en: A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
+  say_ru: Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования.
   supersedes: null
   origin: agent:2026-11-20

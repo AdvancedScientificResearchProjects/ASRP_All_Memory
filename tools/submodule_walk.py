@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """
 submodule_walk.py — парсит .gitmodules (path/url/update) + текущий gitlink SHA
 (если субмодуль зарегистрирован в индексе git, даже не инициализирован) для reuse

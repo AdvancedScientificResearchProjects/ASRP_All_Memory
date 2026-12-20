@@ -1,4 +1,5 @@
 entity: asrp-trademark-kz-94456
+visibility: public
 facts:
 - id: asrp-trademark-kz-94456.logo-mark
   claim: KZ trademark No. 94456 (RGP National Institute of Intellectual Property, Ministry of Justice of KZ, 2024-09-30) covers
@@ -8,7 +9,8 @@ facts:
   as_of: '2024-09-30'
   checked: 2026-11-20
   verified_by: provenance-auditor
-  note: "Primary: article reproduces certificate No. 94456 of 30.09.2024 (logo). The registry text index lists the holder as the individual Banchenko, not ASRP LLC."
+  note: 'Primary: article reproduces certificate No. 94456 of 30.09.2024 (logo). The registry text index lists the holder
+    as the individual Banchenko, not ASRP LLC.'
   external: ok
   say_en: Kazakhstan trademark 94456 protects the ASRP logo, not a product.
   say_ru: Товарный знак РК № 94456 защищает логотип ASRP, не продукт.

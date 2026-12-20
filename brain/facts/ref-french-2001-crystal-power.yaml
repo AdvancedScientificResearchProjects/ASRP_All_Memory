@@ -1,4 +1,5 @@
 entity: ref-french-2001-crystal-power
+visibility: public
 facts:
 - id: ref-french-2001-crystal-power.record
   claim: 'The work is a conference presentation, not a journal paper: the first author''s own 2021 account in The Skeptic
@@ -38,21 +39,5 @@ facts:
     a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper).
   say_ru: В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их
     предсказывали вера и внушаемость (French и др., 2001, доклад на конференции).
-  supersedes: null
-  origin: agent:2026-11-20
-- id: ref-french-2001-crystal-power.asrp-use
-  claim: 'The DAAT study cites it correctly as a conference paper and as the "key sham precedent" and marks it L2. ASRP texts
-    should not call it a published or peer-reviewed study, and should not quote percentages (such as "74 %") unless a primary
-    source for them is found: none is in the author''s account.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:177
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:65
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: Cite as a conference presentation, without percentages.
-  say_ru: Ссылаться как на доклад на конференции, без процентов.
   supersedes: null
   origin: agent:2026-11-20

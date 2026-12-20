@@ -1,0 +1,40 @@
+ASRP_All_Memory - third-party material and licence boundaries
+
+The original content of this repository is by Advanced Scientific Research Projects LLC
+(Florida, USA), the single rights holder named in LICENSE and LICENSE-CODE, and is licensed under
+CC BY 4.0 (see LICENSE); code in tools/, graph/viewer_template.html and the generated viewer code
+in docs/graph/memory-map.html is licensed under MIT (see LICENSE-CODE).
+
+The following is NOT covered by that grant and keeps its own copyright and licence terms:
+
+1. Git submodules under sources/ are separate works. Each is governed by the licence stated in its
+   own repository. This repository only points to them; it does not relicense them. Many are
+   private and are not cloned by default.
+2. Cited works, titles, abstracts, DOIs and bibliographic data recorded in brain/ and publications/
+   remain the property of their authors and publishers; they are cited for identification only.
+   Short quotations keep their owners' rights.
+3. The private/ submodule is restricted and is not part of the public grant.
+4. Names, logos and trademarks are not licensed.
+5. Third-party JavaScript libraries in graph/libs/ (offline link viewer), listed below. Full licence
+   texts: graph/libs/LICENSES/. Each file is kept byte for byte as obtained from the upstream release.
+
+   file                        | upstream                                   | SPDX                  | copyright
+   cytoscape.min.js (3.33.2)   | https://github.com/cytoscape/cytoscape.js  | MIT                   | 2016-2026 The Cytoscape Consortium (notice kept at the top of the file)
+   layout-base.js              | https://github.com/iVis-at-Bilkent/layout-base | MIT AND Apache-2.0 | i-Vis Research Group, Bilkent University; contains SVD code adapted from
+                               |                                            |                       | JamaJS (https://github.com/dragonfly-ai/JamaJS), Apache-2.0; the Apache
+                               |                                            |                       | licence text is kept inside the file (after the SVD notice)
+   cose-base.js                | https://github.com/iVis-at-Bilkent/cose-base | MIT                 | i-Vis Research Group, Bilkent University
+   cytoscape-cose-bilkent.js   | https://github.com/cytoscape/cytoscape.js-cose-bilkent | MIT       | i-Vis Research Group, Bilkent University
+   cytoscape-fcose.js          | https://github.com/iVis-at-Bilkent/cytoscape.js-fcose | MIT        | i-Vis Research Group, Bilkent University
+
+   The viewer loads only cytoscape.min.js; the four layout files are kept for a later layout option.
+   Versions of the four layout files are not recorded inside them; sha256 of each file:
+     f75bb1eb6f4175334a6af069a75f6a031510091b9bbcb08a73fc9ec475743c6d  cytoscape.min.js
+     ec15ab5df9af3f20708f4faab994accf91cda71848cd5bb10a23432cc50b6745  layout-base.js
+     7cae9509bd36235a63a85e71c8d9fa2cd0bc1d0c1ecc5b5a737976f39d040ddf  cose-base.js
+     9297c5b4245efd314941c622cb045fb96ffbfde3268985463745311699cae0b2  cytoscape-cose-bilkent.js
+     4b1cab218d74996aa59cd8473f9239cc6398b8c1774d84d7e59ad9a68959cb57  cytoscape-fcose.js
+6. tools/theme/asrp-dark.json is a byte copy of the ASRP family theme (same rights holder).
+   Fonts are not bundled: figures name the DejaVu / Liberation / system font stack.
+
+Where a file or folder carries its own licence statement, that statement prevails for that item.

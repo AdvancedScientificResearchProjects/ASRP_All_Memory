@@ -1,4 +1,5 @@
 entity: ref-voss-2009-lucid-dreaming
+visibility: public
 facts:
 - id: ref-voss-2009-lucid-dreaming.doi
   claim: 'Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 has DOI 10.1093/sleep/32.9.1191 (Crossref-verified

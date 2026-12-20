@@ -1,15 +1,15 @@
 entity: copyright-vau001586295
+visibility: public
 facts:
 - id: copyright-vau001586295.registration
-  claim: US Copyright VAu001586295 registers the painting 'Bearer of Souls' (project ASRP.art), registered 2026-01-04, claimant ASRP LLC.
-  status: proven
-  source: sources/legal/corporate/README.md:92
-  as_of: '2026-01-04'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: "Claimant, title, date confirmed (README:92, metadata.yaml:73-74); work-for-hire, decision date 2026-05-05 and Chisinau address clauses removed as not supported by the corporate files."
-  external: ok
-  say_en: ASRP LLC is the claimant of US copyright VAu001586295 (painting 'Bearer of Souls').
-  say_ru: ASRP LLC — заявитель US-копирайта VAu001586295 (картина «Bearer of Souls»).
+  claim: US Copyright Office public record VAu001586295 registers the painting 'Bearer of Souls', dated 2026-01-04.
+  status: stated
+  source: https://publicrecords.copyright.gov/detailed-record/VAu001586295
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.
+  external: caveat
+  say_en: The painting 'Bearer of Souls' is registered with the US Copyright Office (VAu001586295, 2026-01-04).
+  say_ru: Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04).
   supersedes: null
   origin: v1:materials/identifiers.md:44
