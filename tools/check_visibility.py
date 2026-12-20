@@ -176,7 +176,7 @@ def check(root, deny=None, key=None):
     for x in sorted(t.root.rglob("*")):
         parts = x.relative_to(t.root).parts
         if x.is_file() and parts[0] not in skip and parts[0] not in ("decisions", "rules", "docs", "graph") \
-                and not parts[0].startswith(".git") and x.suffix in (".md", ".yaml", ".yml", ".json", ".txt", ".cff") \
+                and not parts[0].startswith(".git") and x.suffix in (".md", ".yaml", ".yml", ".json", ".txt", ".cff", ".py", ".html", ".js", ".css", ".sh") \
                 and not str(x).startswith(str(t.root / "tools/fixtures/visibility")) and x not in extra:
             extra.append(x)
     for x in (t.root / ".gitmodules", t.root / ".github"):
@@ -244,7 +244,7 @@ def build_deny(key):
         if ws:
             grams.add(" ".join(ws))
             if len(ws) == 1:
-                grams.update(stems(ws))  # Russian case endings: Савельева -> stem of Савельев
+                grams.update(stems(ws))  # Russian case endings: a closed surname in any grammatical case
     out = sorted(hmac.new(key, g.encode(), hashlib.sha256).hexdigest() for g in grams)
     (ROOT / "rules/deny.hmac").write_text("# ADR-0009 V5: HMAC-SHA256 of closed terms; key = MEMORY_DENY_KEY. Rebuild: tools/check_visibility.py --build-deny\n" + "\n".join(out) + "\n")
     print(f"deny.hmac: {len(out)} terms"); return 0
