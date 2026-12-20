@@ -38,20 +38,20 @@
 
 **Все разделы**
 
-|   | Раздел |
-|:-:|---|
-| <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" alt=""> | **[Компания (EN)](pages/company.md)**<br>Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN) |
-| <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" alt=""> | **[Направления](pages/directions/README.ru.md)**<br>Направления, метки направлений, потоки между ними |
-| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Идеи](pages/ideas/README.ru.md)**<br>Идеи, понятия и методы, на которых стоит работа |
-| <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" alt=""> | **[Проекты](pages/projects/README.ru.md)**<br>Проекты, продукты, исследования и каналы с числом фактов |
-| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Публикации](publications/README.ru.md)**<br>Работы с DOI: собственный импринт ASRP, журналы, препринты; патентные заявки (не выданные патенты) |
-| <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" alt=""> | **[Люди в публичных ролях](pages/people/README.ru.md)**<br>Только имя и публичная роль |
-| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" alt=""> | **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
-| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Карта связей](docs/graph/README.ru.md)**<br>Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора) |
-| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Патентные заявки](publications/README.ru.md#патентные-заявки)**<br>Заявки, а не выданные патенты; заявители — физлица |
-| <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" alt=""> | **[Стандарт](#стандарт-памяти)**<br>Схема, видимость, правила речи и решения (ADR) |
-| <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" alt=""> | **[Машиночитаемо](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON-выгрузка и <code>brain/</code> |
-| <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" alt=""> | **[Журнал изменений](CHANGELOG.ru.md)**<br>Что менялось в каждом выпуске |
+| Раздел |
+|---|
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" align="left" alt=""> **[Компания (EN)](pages/company.md)**<br>Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN) |
+| <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" align="left" alt=""> **[Направления](pages/directions/README.ru.md)**<br>Направления, метки направлений, потоки между ними |
+| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" align="left" alt=""> **[Идеи](pages/ideas/README.ru.md)**<br>Идеи, понятия и методы, на которых стоит работа |
+| <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" align="left" alt=""> **[Проекты](pages/projects/README.ru.md)**<br>Проекты, продукты, исследования и каналы с числом фактов |
+| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" align="left" alt=""> **[Публикации](publications/README.ru.md)**<br>Работы с DOI: собственный импринт ASRP, журналы, препринты; патентные заявки (не выданные патенты) |
+| <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" align="left" alt=""> **[Люди в публичных ролях](pages/people/README.ru.md)**<br>Только имя и публичная роль |
+| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" align="left" alt=""> **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
+| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" align="left" alt=""> **[Карта связей](docs/graph/README.ru.md)**<br>Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора) |
+| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" align="left" alt=""> **[Патентные заявки](publications/README.ru.md#патентные-заявки)**<br>Заявки, а не выданные патенты; заявители — физлица |
+| <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" align="left" alt=""> **[Стандарт](#стандарт-памяти)**<br>Схема, видимость, правила речи и решения (ADR) |
+| <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" align="left" alt=""> **[Машиночитаемо](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON-выгрузка и <code>brain/</code> |
+| <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" align="left" alt=""> **[Журнал изменений](CHANGELOG.ru.md)**<br>Что менялось в каждом выпуске |
 
 **На этой странице:** [Обзор](#обзор) · [Направления](#направления) · [Проекты](#проекты) · [Публикации](#публикации) · [Люди](#люди-в-публичных-ролях) · [Статус факта](#статус-факта-задокументировано--верно) · [Стандарт](#стандарт-памяти) · [Экосистема](#экосистема-asrp) · [Контакты](#контакты)
 

@@ -554,9 +554,10 @@ def readme(D: dict, lang: str) -> str:
         ("changelog", T("Changelog", "Журнал изменений"), T("CHANGELOG.md", "CHANGELOG.ru.md"),
          T("What changed in each release", "Что менялось в каждом выпуске")),
     ]
-    out += ["", T("**All sections**", "**Все разделы**"), "", T("|   | Section |", "|   | Раздел |"), "|:-:|---|"]
+    out += ["", T("**All sections**", "**Все разделы**"), "", T("| Section |", "| Раздел |"), "|---|"]
     for icon, lab, to, line in rows:
-        out.append(f'| <img src="docs/assets/visuals/icons/{icon}.svg" width="44" height="44" alt=""> | **[{lab}]({to})**<br>{line} |')
+        # the icon sits inside the text cell: GitHub tables are max-content, so an icon-only column collapses on a phone
+        out.append(f'| <img src="docs/assets/visuals/icons/{icon}.svg" width="44" height="44" align="left" alt=""> **[{lab}]({to})**<br>{line} |')
     anchors = T(
         [("Overview", "overview"), ("Directions", "directions"), ("Projects", "projects"), ("Publications", "publications"),
          ("People", "people-in-public-roles"), ("Fact status", "fact-status-documented--true"), ("Standard", "the-memory-standard"),

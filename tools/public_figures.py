@@ -491,6 +491,9 @@ def overview(lang: str, D: dict) -> str:
     cv.text(RX, y, t["ov_to"], 14, weight=700, fill=C["muted"])
     y += 14
     ly, ry, lpos, rpos = y, y, {}, {}
+    # thin bands (< 15 units) carry a label at their target: each target block is at least as tall as its label stack
+    n_thin = Counter(b["id"] for a in cls for b in cls if M[a["id"]][b["id"]] and M[a["id"]][b["id"]] * sc < 15)
+    btop, bbot = {}, {}
     for c in cls:
         h = out[c["id"]] * sc if out[c["id"]] else minh
         lpos[c["id"]] = [ly, ly]
@@ -501,11 +504,13 @@ def overview(lang: str, D: dict) -> str:
         ly += h + gap
         h2 = inn[c["id"]] * sc if inn[c["id"]] else minh
         rpos[c["id"]] = [ry, ry]
+        btop[c["id"]] = ry
         cv.add(f'<rect x="{RX}" y="{ry:.1f}" width="{BW}" height="{h2:.1f}" rx="2" fill="{C["accent"]}" '
                f'fill-opacity="{".9" if inn[c["id"]] else ".25"}"/>')
         cv.text(RX + BW + 10, ry + min(h2, 40) / 2 + 5, f'{nm(c)} · {t["links_u"](inn[c["id"]])}', 14, weight=700,
                 maxw=DESKTOP_W - 28 - (RX + BW + 10))
-        ry += h2 + gap
+        bbot[c["id"]] = ry + max(h2, n_thin[c["id"]] * 16 + 8)
+        ry = bbot[c["id"]] + gap
     labels, ends = [], []
     for a in cls:
         for b in cls:
@@ -531,9 +536,12 @@ def overview(lang: str, D: dict) -> str:
     # stacked per destination block (all thin bands into one kind sit together), blocks in order, 8 units apart
     ends.sort(key=lambda e: (e[3], e[0]))
     prev, last_b = -1e9, None
-    for e in ends:
-        gap = 16 if e[3] == last_b else 24
-        e[0] = max(e[0], prev + gap)
+    for e in ends:  # clamped inside its target block: never next to another target's bar
+        cid = cls[e[3]]["id"]
+        if e[3] != last_b:  # first label of a block: as near its band as the block's stack allows
+            e[0] = max(btop[cid] + 12, min(e[0], bbot[cid] - (n_thin[cid] - 1) * 16 - 2))
+        else:
+            e[0] = prev + 16
         prev, last_b = e[0], e[3]
     for yy, s, yb, _ in ends:
         tw = text_w(s, 14, True)

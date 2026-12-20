@@ -38,20 +38,20 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 252 ne
 
 **All sections**
 
-|   | Section |
-|:-:|---|
-| <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" alt=""> | **[Company](pages/company.md)**<br>The whole picture: idea cores, entities, people, eras, directions (EN) |
-| <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" alt=""> | **[Directions](pages/directions/README.md)**<br>Research directions, direction tags, flows between them |
-| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Ideas](pages/ideas/README.md)**<br>Ideas, concepts and methods behind the work |
-| <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" alt=""> | **[Projects](pages/projects/README.md)**<br>Projects, products, studies and channels with their fact counts |
-| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Publications](publications/README.md)**<br>Works with a DOI: ASRP's own imprint, journals, preprints; patent applications (not grants) |
-| <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" alt=""> | **[People in public roles](pages/people/README.md)**<br>Name and public role only |
-| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" alt=""> | **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/media.md">briefs</a> |
-| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Link map](docs/graph/README.md)**<br>The public graph: static SVG and an offline viewer (keyboard and screen-reader path) |
-| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Patent applications](publications/README.md#patent-applications)**<br>Applications, not granted patents; applicants are individuals |
-| <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" alt=""> | **[Standard](#the-memory-standard)**<br>Schema, visibility, speech rules and the decisions (ADRs) |
-| <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" alt=""> | **[Machine-readable](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON export and <code>brain/</code> |
-| <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" alt=""> | **[Changelog](CHANGELOG.md)**<br>What changed in each release |
+| Section |
+|---|
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" align="left" alt=""> **[Company](pages/company.md)**<br>The whole picture: idea cores, entities, people, eras, directions (EN) |
+| <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" align="left" alt=""> **[Directions](pages/directions/README.md)**<br>Research directions, direction tags, flows between them |
+| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" align="left" alt=""> **[Ideas](pages/ideas/README.md)**<br>Ideas, concepts and methods behind the work |
+| <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" align="left" alt=""> **[Projects](pages/projects/README.md)**<br>Projects, products, studies and channels with their fact counts |
+| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" align="left" alt=""> **[Publications](publications/README.md)**<br>Works with a DOI: ASRP's own imprint, journals, preprints; patent applications (not grants) |
+| <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" align="left" alt=""> **[People in public roles](pages/people/README.md)**<br>Name and public role only |
+| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" align="left" alt=""> **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/media.md">briefs</a> |
+| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" align="left" alt=""> **[Link map](docs/graph/README.md)**<br>The public graph: static SVG and an offline viewer (keyboard and screen-reader path) |
+| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" align="left" alt=""> **[Patent applications](publications/README.md#patent-applications)**<br>Applications, not granted patents; applicants are individuals |
+| <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" align="left" alt=""> **[Standard](#the-memory-standard)**<br>Schema, visibility, speech rules and the decisions (ADRs) |
+| <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" align="left" alt=""> **[Machine-readable](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON export and <code>brain/</code> |
+| <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" align="left" alt=""> **[Changelog](CHANGELOG.md)**<br>What changed in each release |
 
 **On this page:** [Overview](#overview) · [Directions](#directions) · [Projects](#projects) · [Publications](#publications) · [People](#people-in-public-roles) · [Fact status](#fact-status-documented--true) · [Standard](#the-memory-standard) · [Ecosystem](#asrp-ecosystem) · [Contact](#contact)
 

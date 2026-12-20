@@ -39,7 +39,7 @@
   .st { display: inline-flex; gap: 4px; align-items: center; margin-right: 10px; }
   a { color: var(--accent); }
   .nb { cursor: pointer; color: var(--accent); }
-  @media (max-width: 760px) { main { grid-template-columns: 1fr; grid-template-rows: 60vh auto; } aside { border-left: 0; border-top: 1px solid var(--border); } }
+  @media (max-width: 760px) { html, body { height: auto; } main { grid-template-columns: 1fr; grid-template-rows: 60vh auto; } aside { border-left: 0; border-top: 1px solid var(--border); overflow: visible; } }
 </style>
 </head>
 <body>
@@ -121,16 +121,19 @@
   const cy = cytoscape({ container: document.getElementById('cy'), elements: els, layout: { name: 'preset', fit: true, padding: 30 },
     style: style, wheelSensitivity: 0.25, minZoom: 0.2, maxZoom: 4 });
   const deg = D.nodes.slice().sort((a, b) => b.degree - a.degree || (a.id < b.id ? -1 : 1));
-  const top = new Set(deg.slice(0, 14).map(n => n.id));
   // labels never pile up: best-linked first, a label is shown only if its box is free on screen; zooming in reveals more
+  const qtxt = n => (n.id + ' ' + n.name + ' ' + (n.name_ru || '') + ' ' + n.label_en + ' ' + n.label_ru).toLowerCase();
   function declutter() {
-    if (document.getElementById('q').value.trim()) return;
+    // candidates: the chosen neuron and its neighbours, else the search hits, else every neuron; never two labels on one spot
+    const q = document.getElementById('q').value.trim().toLowerCase();
+    const sel = cy.$('node.hl');
+    const pool = sel.length ? deg.filter(n => sel.has(cy.getElementById(n.id))) : q ? deg.filter(n => qtxt(n).includes(q)) : deg;
     const boxes = [];
     // labels keep 13 px on screen at any zoom (a phone's first fit no longer shrinks them to 4 px)
     cy.style().selector('node').style('font-size', Math.round(1300 / cy.zoom()) / 100)
       .selector('node:selected, .kbd').style('font-size', Math.round(1500 / cy.zoom()) / 100).update();
     cy.batch(() => cy.nodes().forEach(nd => nd.data('label', '')));
-    for (const n of deg) {
+    for (const n of pool) {
       if (boxes.length >= 40) break;
       const nd = cy.getElementById(n.id);
       if (nd.style('display') === 'none') continue;
@@ -138,7 +141,7 @@
       nd.data('label', full.length > 34 ? full.slice(0, 32).replace(/[\s,.;:–—-]+\S*$/, '') + '…' : full);
       const b = nd.renderedBoundingBox({ includeLabels: true, includeOverlays: false });
       const w = cy.width(), h = cy.height();
-      if (b.x1 < 0 || b.y1 < 0 || b.x2 > w || b.y2 > h || b.h > 60 ||
+      if (b.x1 < 0 || b.y1 < 0 || b.x2 > w || b.y2 > h || (b.h > 60 && !nd.selected()) ||
           boxes.some(o => b.x1 < o.x2 + 6 && o.x1 < b.x2 + 6 && b.y1 < o.y2 + 3 && o.y1 < b.y2 + 3)) nd.data('label', '');
       else boxes.push(b);
     }
@@ -188,10 +191,13 @@
   }
   function focus(id) {
     cy.elements().removeClass('dim hl');
-    if (!id) return show(null);
+    if (!id) { declutter(); return show(null); }
     const nd = cy.getElementById(id);
     cy.elements().addClass('dim'); nd.closedNeighborhood().removeClass('dim').addClass('hl');
     show(id);
+    // the camera goes to the chosen neuron and its neighbours; on a phone the panel itself is brought into view
+    if (!cyEl.hidden) { if (reduce) cy.fit(nd.closedNeighborhood(), 60); else cy.animate({ fit: { eles: nd.closedNeighborhood(), padding: 60 } }, { duration: 300 }); }
+    if (window.matchMedia('(max-width: 760px)').matches) document.getElementById('panel').scrollIntoView({ block: 'start' });
   }
   function relabel() {
     const t = S[lang];
@@ -225,10 +231,9 @@
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.getElementById('q').oninput = function () {
     const q = this.value.trim().toLowerCase();
-    cy.nodes().forEach(nd => { const n = nd.data('n'); const hit = q && (n.id + ' ' + n.name + ' ' + (n.name_ru || '')).toLowerCase().includes(q);
-      nd.data('label', hit || (!q && top.has(nd.id())) ? short(n) : ''); });
     if (!q) { declutter(); return; }
-    const hits = cy.nodes().filter(nd => q && nd.data('label'));
+    const hits = cy.nodes().filter(nd => qtxt(nd.data('n')).includes(q));
+    declutter();
     if (hits.length) { if (reduce) cy.fit(hits, 80); else cy.animate({ fit: { eles: hits, padding: 80 } }, { duration: 300 }); }
   };
   // keyboard path: arrows walk the neurons (largest first), Enter opens the panel, Escape clears
