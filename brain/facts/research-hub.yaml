@@ -11,7 +11,6 @@ facts:
   source: sources/research-hub/knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:155
   also:
   - sources/research-hub/studies/banchenko-dream-research/knowledge/files/asrp2023induction/paper.txt:155
-  - ext/ASRP_Research_Hub_Sensitive/knowledge/claims.yaml:2392
   as_of: '2026-12-12'
   checked: '2026-12-12'
   external: 'no'

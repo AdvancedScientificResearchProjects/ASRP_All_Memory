@@ -1,7 +1,7 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 250 neurons, 1111 facts
-> with source (path:line) and status, 440 curated links and 231 hypotheses. documented means a
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 252 neurons, 1111 facts
+> with source (path:line) and status, 439 curated links and 229 hypotheses. documented means a
 > document says so, not that the claim is true. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld.
 
 ## Read first
@@ -63,4 +63,4 @@
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
 - No claim here is clinically validated; nothing is medical advice.
 - License: CC BY 4.0 for texts and data, MIT for code in tools/ and the viewer; see LICENSE, LICENSE-CODE, NOTICE.
-- Last updated: 2026-12-19.
+- Last updated: 2026-12-20.

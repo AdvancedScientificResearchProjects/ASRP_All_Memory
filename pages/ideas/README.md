@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Research and ideas
 
-27 neurons of kind `idea`, `concept`, `method`. Counts are public facts by status.
+26 neurons of kind `idea`, `concept`, `method`. Counts are public facts by status.
 
 ## `idea` (14)
 
@@ -25,7 +25,7 @@ generated: tools/build_public.py
 | Arecibo reply claim | `unknown` | 5 | 0 | 5 | 0 | 0 |
 | Banchenko Algorithm | `unknown` | 1 | 1 | 0 | 0 | 0 |
 | Blokhin's Dreaming Cell Concept | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Channel-19 / Channel-21 taxonomy | `unknown` | 1 | 0 | 1 | 0 | 0 |
+| Channel-19 / Channel-21 taxonomy | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Grivtsova stress diagnosis and correction method | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Hyperbolic field (idea) | `unknown` | 2 | 1 | 1 | 0 | 0 |
 | Hypothesis "brain as an antenna of the H-field" | `active` | 0 | 0 | 0 | 0 | 0 |
@@ -37,7 +37,7 @@ generated: tools/build_public.py
 | Temporal-desynchronization hypothesis | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Three-Dimensional Time framework | `unknown` | 4 | 2 | 1 | 1 | 0 |
 
-## `concept` (9)
+## `concept` (8)
 
 | Neuron | Status | Facts | documented | stated | open | refuted |
 |---|---|--:|--:|--:|--:|--:|
@@ -45,7 +45,6 @@ generated: tools/build_public.py
 | ECP perception-session protocol | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | [Hypercomplex numbers and hyperbolic fields](hypercomplex-hyperbolic-math.md) | `active` | page only, facts pending | | | | |
 | Kapustin Dream Match Search AI Model | `unknown` | 2 | 0 | 2 | 0 | 0 |
-| Kazpatent incoming number | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Neurointerface (ASRP usage) | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Progressive aerospace transport | `unknown` | 4 | 0 | 4 | 0 | 0 |
 | study hub | `unknown` | 0 | 0 | 0 | 0 | 0 |
@@ -63,6 +62,6 @@ generated: tools/build_public.py
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-19**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-20**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

@@ -13,3 +13,6 @@ The agent token has no `workflow` scope, so workflow files are changed by the ow
   `permissions: contents: read` at the top of `lint.yml`; pin `actions/checkout` and `actions/setup-python` by commit SHA
   in every workflow; scope `SUBMODULE_PAT` to read-only on the submodule repositories. CI must `pip install rdflib`
   so that `build_public.py --check` parses the JSON-LD (without it the check is structural only).
+- `CODEOWNERS.proposed` — owner review for the gate files. Copy to `.github/CODEOWNERS` with the right team or user
+  name and turn on "Require review from Code Owners" in branch protection.
+- `regen.yml` pushes to main with `[skip ci]`: review whether generated pushes should skip the visibility gate.

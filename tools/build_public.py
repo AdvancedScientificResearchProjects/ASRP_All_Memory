@@ -948,7 +948,8 @@ def memory_jsonld(D: dict) -> dict:
         elif e["kind"] == "patent-application":
             node["@type"] = "CreativeWork"
             node["additionalType"] = "patent application"
-            node["identifier"] = [i, {"@type": "PropertyValue", "propertyID": "KZ patent application", "value": e["ids"]["kz_patent"]}]
+            kz = (e.get("ids") or {}).get("kz_patent")
+            node["identifier"] = [i, {"@type": "PropertyValue", "propertyID": "KZ patent application", "value": kz}] if kz else [i]
             node["description"] = f"Patent application, not a granted patent; stage not documented publicly; not confirmed after {D['as_of']}."
         elif e["kind"] in ("company",):
             node["sameAs"] = ROR

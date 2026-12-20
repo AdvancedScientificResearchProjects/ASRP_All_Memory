@@ -13,21 +13,6 @@ facts:
   say_ru: Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
   supersedes: null
   origin: v1:materials/glossary.md:71
-- id: kapusta-money.repo-asrp-kapusta-hybrid-quantum-resistant-cryptocurrency
-  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency (private;
-    role: Kapusta; language Python; last push 2026-10-05) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:122
-  also:
-  - v1:materials/repositories.json:1347
-  verified_by: provenance-auditor
 - id: kapusta-money.first-appearance
   claim: The earliest trace of "Kapusta" is a Postgres integer points balance in the asrp.tech API (migration file named 2021-06-23)
     used by a dream-journal bot stack; the currency "Kapusta" is first described in a publication on 2024-07-04 (forecasting
@@ -44,5 +29,5 @@ facts:
   say_ru: В коде Kapusta — счётчик баллов, добавленный в API в 2024 году; идея валюты опубликована в 2024.
   supersedes: null
   origin: sleep:B1
-  note: 'Refuted 2026-11-20 as a 2021 trace: the migration file entered asrp.tech-api on 2024-09-16 (first commit); the 2021
+  note: 'Refuted 2026-11-20 as a 2021 trace: the migration file entered the API code on 2024-09-16 (first commit); the 2021
     timestamp comes from the file name only. Owner: bot development began in 2023.'

@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Исследования и идеи
 
-Нейронов видов `idea`, `concept`, `method`: 27. Числа — публичные факты по статусам.
+Нейронов видов `idea`, `concept`, `method`: 26. Числа — публичные факты по статусам.
 
 ## `idea` (14)
 
@@ -25,7 +25,7 @@ generated: tools/build_public.py
 | Версия «ответа на Аресибо» | `unknown` | 5 | 0 | 5 | 0 | 0 |
 | Алгоритм Банченко | `unknown` | 1 | 1 | 0 | 0 | 0 |
 | Концепция «ячейки сновидений» Блохина | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Channel-19 / Channel-21 taxonomy | `unknown` | 1 | 0 | 1 | 0 | 0 |
+| Channel-19 / Channel-21 taxonomy | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Метод диагностики и коррекции стресса Гривцовой | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Теория гиперболического поля | `unknown` | 2 | 1 | 1 | 0 | 0 |
 | Гипотеза «мозг как антенна H-поля» | `active` | 0 | 0 | 0 | 0 | 0 |
@@ -37,7 +37,7 @@ generated: tools/build_public.py
 | Temporal-desynchronization hypothesis | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Three-Dimensional Time framework | `unknown` | 4 | 2 | 1 | 1 | 0 |
 
-## `concept` (9)
+## `concept` (8)
 
 | Нейрон | Статус | Фактов | задокументировано | заявлено | открыто | опровергнуто |
 |---|---|--:|--:|--:|--:|--:|
@@ -45,7 +45,6 @@ generated: tools/build_public.py
 | Протокол сессий восприятия ECP | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | [Гиперкомплексные числа и гиперболические поля](hypercomplex-hyperbolic-math.md) (EN) | `active` | только страница, фактов пока нет | | | | |
 | Kapustin Dream Match Search AI Model | `unknown` | 2 | 0 | 2 | 0 | 0 |
-| Входящий номер заявки Kazpatent | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Нейроинтерфейс (в терминологии ASRP) | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Прогрессивный аэрокосмический транспорт | `unknown` | 4 | 0 | 4 | 0 | 0 |
 | study hub | `unknown` | 0 | 0 | 0 | 0 | 0 |
@@ -63,6 +62,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-19**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-20**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

@@ -28,8 +28,8 @@ Kapusta) that is much larger than the code behind it.
 - **Lucid-dream induction.** The "Banchenko Algorithm": a 68-day routine with diet, breathing, light and exercise, tested on volunteers without EEG [f:pub-lucid-dreaming-induction.sample-and-dropout] [f:pub-lucid-dreaming-induction.no-eeg-self-report].
 - **Dream synchronisation and shared dreams.** A mnemonic method meant to make a group dream on a shared theme [f:mnemonic-dream-synchronization.definition], tested once in 2023 [f:banchenko-dream-research.dream-sync-experiment-2023].
 - **Dream diaries and the bot.** A Telegram dream journal with AI interpretation and matching of similar dreams [f:arcanum12th-bot.origin-2023-media] [f:kapustin-dream-match-search.definition].
-- **Dreams as forecasts.** The idea that dreams show decisions or events before they happen, first in media [f:gfs.idea-first-text-2024-10-06], then in a paper with a regression of no significance [f:pub-forecasting-banchenko-technology.regression-tables-values] and in the GFS design [f:private].
-- **Markets and money around dreams.** "Banchenko-Market" (a market for lucid dreams and transcendental states) [f:banchenko-market.definition], Kapusta points earned by posting dreams [f:private], Mental Object [f:mental-object.definition].
+- **Dreams as forecasts.** The idea that dreams show decisions or events before they happen, first in media [f:gfs.idea-first-text-2024-10-06], then in a paper with a regression of no significance [f:pub-forecasting-banchenko-technology.regression-tables-values] and in the GFS design [f:gfs.definition].
+- **Markets and money around dreams.** "Banchenko-Market" (a market for lucid dreams and transcendental states) [f:banchenko-market.definition], Kapusta points earned by posting dreams [f:kapusta-money.definition], Mental Object [f:mental-object.definition].
 - **Teaching.** Dream practice is taught since 2020 [f:denis-banchenko.school-author-2020].
 
 ## Timeline
@@ -48,32 +48,23 @@ Kapusta) that is much larger than the code behind it.
 | 2024-01-29 | Dream-synchronisation paper (Track 2) published | [f:pub-dream-synchronisation.submit-accept-publish-2024] |
 | 2024 | Forecasting paper ("Banchenko-Technology") | [f:pub-forecasting-banchenko-technology.published-2024] |
 | 2024-10-06 | "Predict decisions from dreams" first said in media | [f:gfs.idea-first-text-2024-10-06] |
-| 2024-11-27 | First GFS patent application (later withdrawn and refiled) | [f:private] |
 | 2025-01 | GMS/GFS whitepaper | [f:pub-gms-gfs-whitepaper.published-2025-01] |
-| 2025 | GFS code (text input) | [f:private] |
-| 2025-11-08 | GFS application refiled | [f:private] |
-| 2026-03-24 | ASRP.drift application (EEG neurofeedback, names dream sync as a layer) | [f:private] [f:private] |
 
 ## How it came to be
 - 2023: the dream-synchronisation experiment [f:banchenko-dream-research.dream-sync-experiment-2023] and the first
   wave of media articles [f:era-2023-dream-publications.media-chronology]. The Arcanum12th bot appears the same year
   as a dream journal "based on the research" [f:arcanum12th-bot.origin-2023-media].
 - The dream-journal bot is developed from 2023 [f:arcanum12th-bot.origin-2023-media]. A "2021" Kapusta trace in the API is only a migration file-name timestamp; the file was added in 2024 [f:kapusta-money.first-appearance].
-- 2023-2024 articles on lucid dreams and blockchain funding lead into ASRP.art [f:private].
-- 2024-10-06: the first public statement of "predict decisions from dreams" [f:gfs.idea-first-text-2024-10-06], 52 days
-  before the first GFS filing [f:private].
-- 2025: GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01]; both patent families are withdrawn and refiled
-  [f:private].
+- 2024-10-06: the first public statement of "predict decisions from dreams" [f:gfs.idea-first-text-2024-10-06], before any GFS filing.
+- 2025: GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01].
 
 ## Measured versus stated
 | Measured (a document shows it) | Stated only (someone says so) |
 |---|---|
-| 2023 pilot counts: dreams recorded 164 before and 202 after, lucid dreams 62 to 48, no control group [f:banchenko-dream-research.s-drm-1] [f:private] | that synchronisation causes shared dream content [f:pub-dream-synchronisation.mechanism-is-hypothesis-only] |
-| Reports featuring the group 21 to 55; only 4 of 8 kept journals regularly [f:banchenko-dream-research.sync-pilot-adherence] | "the bot data powers forecasts" [f:private] |
+| 2023 pilot counts: dreams recorded 164 before and 202 after, lucid dreams 62 to 48, no control group [f:banchenko-dream-research.s-drm-1] | that synchronisation causes shared dream content [f:pub-dream-synchronisation.mechanism-is-hypothesis-only] |
+| Reports featuring the group 21 to 55; only 4 of 8 kept journals regularly [f:banchenko-dream-research.sync-pilot-adherence] | "the bot data powers forecasts" (not documented) |
 | Induction study: 18 started, 7 completed, self-report only [f:pub-lucid-dreaming-induction.sample-and-dropout] | health effects of the induction routine [f:pub-lucid-dreaming-induction.health-claim-single-case] |
 | Forecasting regression: ten rows, no significant coefficient [f:pub-forecasting-banchenko-technology.regression-tables-values] | the paper's conclusion that dream-market correlation is demonstrated [f:pub-forecasting-banchenko-technology.conclusion-reads-coefficients-as-effects] |
-| GFS code takes text only; no forecast route [f:private] [f:private] | biosensor input and a working forecasting product (refuted) [f:private] |
-| No ASRP dream device found [f:private] | a dream-sync EEG platform (ASRP.drift is paper only) [f:private] |
 
 ## School courses and lessons
 | Item | What it teaches | Claims to watch | Fact |
@@ -81,9 +72,9 @@ Kapusta) that is much larger than the code behind it.
 | "The Art of Dreaming - The First Gates" (2020) | cocoon, assembly point, dimensions of consciousness, "adrenochrome", control of the autonomic nervous system; framed as Western magic | pineal/DMT and health claims, an adrenochrome passage | [f:era-2020-school.first-gates-course-2020] [f:art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims] [f:art-of-dreaming-first-gates-2020.adrenochrome-lecture] |
 
 ## Devices, bots and apps
-- **Bot.** 2023 original, a JavaScript bot, a grammY rewrite and a web app [f:arcanum12th-bot.repo-12tharcanumbot] [f:arcanum12th-bot.repo-arcanum12th-telegram-bot] [f:arcanum12th-bot.repo-arcanum12th-telegram-bot-grammy] [f:arcanum12th-bot.repo-arcanum12th-telegram-webapp].
-- **Matching.** Kapustin Dream Match Search lives in the bot; its reuse in GFS is not confirmed [f:private].
-- **Biosensors and EEG.** None in code: GFS has no biosensor input [f:private]; ASRP.drift is documents and an application [f:private].
+- **Bot.** A dream-journal Telegram bot, presented in media from 2023 [f:arcanum12th-bot.origin-2023-media].
+- **Matching.** Kapustin Dream Match Search is a dream-matching model [f:kapustin-dream-match-search.definition]; its use in GFS is not documented.
+- **Biosensors and EEG.** No working biosensor or EEG product is documented.
 - **Gadgets.** Only described: a 2023 article on masks, headbands and apps [f:asrp-media-2023-lucid-wave.composition]; the induction paper's market companion compares devices [f:pub-banchenko-market.device-comparison-table].
 
 ## Media
@@ -101,29 +92,29 @@ Companion to the all-lines table in [[hyperbolic-field]]. Only the first row hol
 
 | Line | Own data that exists | Design / specification only | Empty or absent |
 |---|---|---|---|
-| Dream research | Track 2: 8 participants, 366 dreams, 2023-05-05..07-30, 164 before and 202 after synchronisation [f:banchenko-dream-research.dream-sync-experiment-2023] [f:banchenko-dream-research.s-drm-1]; Track 1: 18 volunteers, 11 remained, 7 completed [f:banchenko-dream-research.s-drm-2] | | no control group; the algorithm's effect has no evaluation [f:private]; no Arcanum12th corpus, dataset or code in the study [f:private] |
-| Arcanum12th bot | code repositories exist [f:arcanum12th-bot.repo-12tharcanumbot] | | deployment and users not confirmed [f:private]; participant data is not stored in memory (PII rule) |
-| GFS | code exists; no forecast route is documented [f:private] | the forecast-requests module is specified, not built; GMS/GFS whitepaper | no biosensor input in code [f:private] |
-| GMS | none | paper design only [f:private] | no code, no dataset [f:private] |
-| Kapusta | a points balance [f:private] | — | no token sale, no mainnet [f:private]; no chain code found [f:private] |
-| ASRP.art | a demo and a reference base [f:private] | design-only: certified evaluators, passport schema, rights matrix [f:private] [f:private] | no human-subject studies, no ethics approval, no replication [f:private] [f:private] |
-| ASRP.drift | an application and a BCI review [f:private] | | no code, data or measurement; the PDF review is not in the repo (it is in the memory sources: a technology overview with no ASRP experiment [f:pub-bci-neural-review.no-own-experiment]) [f:private] |
+| Dream research | Track 2: 8 participants, 366 dreams, 2023-05-05..07-30, 164 before and 202 after synchronisation [f:banchenko-dream-research.dream-sync-experiment-2023] [f:banchenko-dream-research.s-drm-1]; Track 1: 18 volunteers, 11 remained, 7 completed [f:banchenko-dream-research.s-drm-2] | | no control group; the algorithm's effect has no evaluation |
+| Arcanum12th bot | presented in media [f:arcanum12th-bot.origin-2023-media] | | deployment and users not documented; participant data is not stored in memory (PII rule) |
+| GFS | none public | the GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01] | no working forecast product documented |
+| GMS | none | concept only [f:gms.definition] | no dataset |
+| Kapusta | an activity counter [f:kapusta-money.definition] | — | no token sale documented |
+| ASRP.art | a reference base [f:asrp-art.kaplan-2024-not-a-paper] | design only | no human-subject studies or replication documented |
+| ASRP.drift | a BCI review [f:pub-bci-neural-review.no-own-experiment] | | no data or measurement documented; the review is a technology overview with no ASRP experiment |
 
 ## Chain: dreams to bot to forecast
 | Link | Evidence |
 |---|---|
 | Experiment to publication | file: [f:pub-dream-synchronisation.doi] |
 | Publication to media to bot | file (articles link to the bot): [f:arcanum12th-bot.media-chain] |
-| Bot to GFS | claim only: code takes free text, not biosensor data [f:private]; reuse of the algorithm in GFS is not confirmed [f:private] |
-| GFS to forecast | not built: no analysis route in the live API [f:private] |
-| GMS to Kapusta | design only [f:private] |
+| Bot to GFS | claim only; not documented |
+| GFS to forecast | no working forecast documented |
+| GMS to Kapusta | design only [f:gms.definition] |
 
 ## Where the dreams -> journal -> patent -> money chain breaks
-- **Evidence strength.** The one experiment is small and the paper itself says synchronisation does not raise lucidity [f:banchenko-dream-research.s-drm-1]; claims of causation have no control group [f:private]. The experiment is reported in an outside journal (Opast) under a DOI [f:pub-dream-synchronisation.doi]; no independent replication is documented and no external review is documented.
+- **Evidence strength.** The one experiment is small and the paper itself says synchronisation does not raise lucidity [f:banchenko-dream-research.s-drm-1]; claims of causation have no control group. The experiment is reported in an outside journal (Opast) under a DOI [f:pub-dream-synchronisation.doi]; no independent replication is documented and no external review is documented.
 - **Journal.** The dream-synchronisation paper (2024) and the GMS/GFS whitepaper (January 2025) were published outside ASRP.science [f:pub-dream-synchronisation.published-2024] [f:pub-gms-gfs-whitepaper.published-2025-01]; the in-house ASRP.science article on this line is the reincarnation essay, which admits no empirical proof [f:asrp-science.s-jrn-5].
-- **Patent.** GFS: first application filed 2024-11-27, withdrawn 2025-04-01, refiled 2025-11-08 [f:private] [f:private]; applicants are individuals, the claim that a company holds it is refuted [f:private]. ASRP.art repeated the withdraw-refile pattern [f:private]; its PCT is deemed withdrawn [f:private]. No grant is documented [f:private].
-- **Money.** The GFS site lists plan prices, but the live API has no forecast route [f:private] [f:private]; no revenue is documented [f:private].
-- Break points in order: effect not established (small sample, no control); algorithm reuse in GFS not confirmed [f:private]; no forecast route; no payment.
+- **Patent.** Patent applications are filed by the inventors as individuals, not by a company [f:asrp-science.003-patent-holder-wording]; an application is not a granted patent.
+- **Money.** No working forecast product and no revenue are documented.
+- Break points in order: effect not established (small sample, no control); algorithm reuse in GFS not documented; no forecast product; no payment.
 
 ## Own work vs taken from outside
 | Layer | Owner |
@@ -131,12 +122,11 @@ Companion to the all-lines table in [[hyperbolic-field]]. Only the first row hol
 | Dream-synchronisation experiment, the Banchenko Algorithm, the bot, GFS/GMS designs, Kapusta | ASRP's own (individuals as authors/applicants) [f:pub-dream-synchronisation.doi] |
 | Theory anchors cited by the ASRP.art reference base: Tononi 2008 (integrated information, DOI 10.2307/25470707), Hameroff and Penrose 2014 (DOI 10.1016/j.plrev.2013.08.002), LaBerge 2000 (DOI 10.1017/S0140525X00574020), Voss 2009 (DOI 10.1093/sleep/32.9.1191) | external classics, Crossref-verified, not ASRP work [f:ref-tononi-2008-iit.doi] [f:ref-hameroff-penrose-2014-orch-or.doi] [f:ref-laberge-2000-lucid-dreaming.doi] [f:ref-voss-2009-lucid-dreaming.doi] |
 | Kaplan 2024 in the same reference base | a YouTube podcast, not a paper; no DOI [f:asrp-art.kaplan-2024-not-a-paper] |
-| Art-market figures (Art Basel and UBS) | external, not ASRP results [f:private] |
-| Brain as H-field antenna | ASRP hypothesis on external Pavlov-Kokarev theory; no code or data [f:private] |
+| Brain as H-field antenna | ASRP hypothesis on external Pavlov-Kokarev theory; no code or data |
 | Blokhin dreaming cell | an outside author's model, interviewed by ASRP.media [f:blokhin-dreaming-cell.definition] |
 
 ## Personal data
-Student and participant dream data exist but never enter memory (memory policy) [f:private]. Of the published material, the induction paper prints a participant table [f:pub-lucid-dreaming-induction.participant-table-names].
+Student and participant dream data never enter memory (memory policy). Of the published material, the induction paper prints a participant table [f:pub-lucid-dreaming-induction.participant-table-names].
 
 ## Built on
 - [[banchenko-dream-research]] (method and the only dataset), [[hyperbolic-field-theory]] (hypothesis, weak); [[kapusta-money]] (a points balance earned by posting dreams, added to the API in 2024 [f:kapusta-money.first-appearance]; hypothesis lineage to [[arcanum12th-bot]]).
@@ -149,10 +139,9 @@ Student and participant dream data exist but never enter memory (memory policy) 
 - (hypothesis) [[extrasensory]] to [[gfs]]: the school's "see the future in a dream" model and the GFS premise are the same idea; no document links them.
 
 ## Honest status
-- Proven: one small self-report experiment [f:banchenko-dream-research.s-drm-2]; GFS has no forecasting route [f:private];
-  GMS has no code [f:private].
-- Stated: the whole chain from dream data to rated forecast [f:private].
-- Open: whether the first-appearance order (media idea, then filing) reflects one design; weak link only (hypothesis). No dream device found, by search only [f:private].
+- Proven: one small self-report experiment [f:banchenko-dream-research.s-drm-2].
+- Stated: the whole chain from dream data to rated forecast [f:asrp-ecosystem-map.designed-data-flow].
+- Open: whether the first-appearance order (media idea, then filing) reflects one design; weak link only (hypothesis).
 
 ## Open questions
 - Induction paper year: 2023 (PDF) or 2022 (Crossref)? [f:pub-lucid-dreaming-induction.date-2023-vs-2022]
@@ -161,5 +150,5 @@ Student and participant dream data exist but never enter memory (memory policy) 
 
 ## How to say it outside
 - "Dream research began in 2023 with a small self-report experiment; later papers propose forecasting and rating
-  layers that are concepts, not working systems." Do not say the bot feeds a working forecast [f:private].
+  layers that are concepts, not working systems." Do not say the bot feeds a working forecast.
 - "Our pilot did not find more lucid dreams; it found more written-down dreams." [f:banchenko-dream-research.s-drm-1]

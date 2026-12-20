@@ -1,62 +1,6 @@
 entity: arcanum12th-bot
 visibility: public
 facts:
-- id: arcanum12th-bot.repo-12tharcanumbot
-  claim: 'GitHub repository AdvancedScientificResearchProjects/12thArcanumBot (private; role: Telegram-бот / webapp; language
-    TypeScript; last push 2023-10-23) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/12thArcanumBot
-  as_of: '2026-11-19'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: 'Verified live via gh: PRIVATE, pushedAt 2023-10-23.'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:55
-- id: arcanum12th-bot.repo-arcanum12th-telegram-bot
-  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-bot (private; role: Telegram-бот / webapp;
-    language JavaScript; last push 2026-10-25) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:71
-  also:
-  - v1:materials/repositories.json:227
-- id: arcanum12th-bot.repo-arcanum12th-telegram-bot-grammy
-  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy (private; role: Telegram-бот
-    / webapp; language TypeScript; last push 2026-11-08) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-bot-grammy
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:72
-  also:
-  - v1:materials/repositories.json:237
-- id: arcanum12th-bot.repo-arcanum12th-telegram-webapp
-  claim: 'GitHub repository AdvancedScientificResearchProjects/arcanum12th-telegram-webapp (private; role: Telegram-бот /
-    webapp; language TypeScript; last push 2026-11-16) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/arcanum12th-telegram-webapp
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:73
-  also:
-  - v1:materials/repositories.json:247
 - id: arcanum12th-bot.origin-2023-media
   claim: 'Media article states: in 2023 ASRP released the Arcanum12thBot Telegram bot, developed by Mikhail Kapustin "based
     on the research of Denis Banchenko"; it works as a dream journal, interprets dreams and finds similarities between users''
@@ -88,25 +32,6 @@ facts:
   supersedes: null
   origin: fill:G3
   verified_by: provenance-auditor
-- id: arcanum12th-bot.dream-journal-2021-hint
-  claim: 'The Kapusta balance migration of 2021-06-23 is described as belonging to a dream-journal Telegram bot stack, which
-    would put a dream-journal bot two years before the 2023 media statement that the bot was released in 2023; the study repo
-    does not date the bot itself. Open: which repo and which date.'
-  status: refuted
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
-  also:
-  - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
-  - https://github.com/AdvancedScientificResearchProjects/asrp.tech-api/commits/main/src/migrations/20210623075501-users.js
-  as_of: '2021-06-23'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The dream-journal bot dates from 2023; "2021" is only the timestamp in a migration file name added in 2024.
-  say_ru: Бот-дневник снов — с 2023 года; «2021» — лишь метка в имени файла миграции, добавленного в 2024.
-  note: 'Refuted 2026-11-20: owner says bot development began in 2023; the migration file 20210623075501-users.js entered
-    asrp.tech-api in its first commit "Init project" on 2024-09-16 (GitHub history), so the 2021 timestamp is inherited from
-    a template, not a date of use.'
-  supersedes: null
-  origin: sleep:B1
 - id: arcanum12th-bot.kapusta-balance-predates-bot-code
   claim: The Kapusta points balance (migration 2021-06-23) is two years older than the first dated commit of the original
     bot repository (2023-07-18) and of the 2023 media statement that the bot was released; whether a dream-journal bot ran
@@ -115,7 +40,6 @@ facts:
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
   also:
   - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53
-  - ext/12thArcanumBot/package.json:1
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21

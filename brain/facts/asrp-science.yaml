@@ -5,230 +5,21 @@ facts:
   claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; peer
     review is stated but no reviewers, dates or ISSN are in the journal repo - do NOT write 'peer-reviewed'.
   status: stated
-  source: v1:materials/glossary.md:73
+  source: https://doi.org/10.66082/asrp-2026-001
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: ok
   say_en: ASRP's journal is self-published; do not call it peer-reviewed.
   say_ru: Журнал ASRP — самиздат; не называть его рецензируемым.
   supersedes: null
   origin: v1:materials/glossary.md:73
   note: self-description
-- id: asrp-science.repo-asrp-science-api
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-api (private; role: ASRP.science; last push 2026-10-09)
-    belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-api
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:219
-  also:
-  - v1:materials/repositories.json:917
-- id: asrp-science.repo-asrp-science-api-graphql
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-api-graphql (private; role: ASRP.science; language
-    JavaScript; last push 2026-10-11) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-api-graphql
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:220
-  also:
-  - v1:materials/repositories.json:927
-- id: asrp-science.repo-asrp-science-api-nest
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-api-nest (private; role: ASRP.science; language
-    TypeScript; last push 2026-11-17) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-api-nest
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:221
-  also:
-  - v1:materials/repositories.json:937
-- id: asrp-science.repo-asrp-science-author-mcp
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-author-mcp (private; role: ASRP.science; language
-    TypeScript; last push 2026-11-16) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-author-mcp
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:222
-  also:
-  - v1:materials/repositories.json:947
-- id: asrp-science.repo-asrp-science-author-web
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-author-web (private; role: ASRP.science; language
-    Vue; last push 2026-11-17) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-author-web
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:223
-  also:
-  - v1:materials/repositories.json:957
-- id: asrp-science.repo-asrp-science-core
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-core (private; role: ASRP.science; language Shell;
-    last push 2026-11-11) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-core
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:224
-  also:
-  - v1:materials/repositories.json:967
-- id: asrp-science.repo-asrp-science-infrastructure
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-infrastructure (private; role: ASRP.science; language
-    Shell; last push 2026-11-17) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-infrastructure
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:225
-  also:
-  - v1:materials/repositories.json:987
-- id: asrp-science.repo-asrp-science-llm
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-llm (private; role: ASRP.science; language Python;
-    last push 2026-10-09) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-llm
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:226
-  also:
-  - v1:materials/repositories.json:997
-- id: asrp-science.repo-asrp-science-staff-website
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-staff-website (private; role: ASRP.science; language
-    TypeScript; last push 2026-11-16) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-staff-website
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:227
-  also:
-  - v1:materials/repositories.json:1007
-- id: asrp-science.repo-asrp-science-studio
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-studio (private; role: ASRP.science; language
-    TypeScript; last push 2026-10-11) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-studio
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:228
-  also:
-  - v1:materials/repositories.json:1017
-- id: asrp-science.repo-asrp-science-telegram-bot
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-telegram-bot (private; role: ASRP.science; language
-    JavaScript; last push 2026-01-28) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-telegram-bot
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:229
-  also:
-  - v1:materials/repositories.json:1027
-- id: asrp-science.repo-asrp-science-website
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.science-website (private; role: ASRP.science; language
-    Vue; last push 2026-11-18) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-website
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:230
-  also:
-  - v1:materials/repositories.json:1037
-- id: asrp-science.repo-crossref-service
-  claim: 'GitHub repository AdvancedScientificResearchProjects/crossref-service (private; role: ASRP.science; language JavaScript;
-    last push 2026-11-11) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/crossref-service
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:231
-  also:
-  - v1:materials/repositories.json:1727
-- id: asrp-science.repo-docling
-  claim: 'GitHub repository AdvancedScientificResearchProjects/docling (private; role: ASRP.science; language Python; last
-    push 2026-01-06) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/docling
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:232
-  also:
-  - v1:materials/repositories.json:1787
-- id: asrp-science.s-jrn-2
-  claim: 'Claim: the journal is ''peer-reviewed''; 3 DOIs under the ASRP prefix. No review records; DOIs checked by owners
-    against Crossref (self-report, answers not saved); ISSN not found.'
-  status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/archive/README_2026-11-19_pre-showcase.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: caveat
-  say_en: There are no peer-review records or ISSN; do not describe ASRP.science as peer-reviewed.
-  say_ru: Записей рецензирования нет; DOI проверены владельцами по Crossref (самоотчёт, ответы не сохранены); ISSN не найден
-  ledger: S-JRN-2
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:179
 - id: asrp-science.s-jrn-3
   claim: 'Claim: article 001 (Inspira-X): statistically significant positive effect; ''practically unattainable by other methods'';
     SpO2 94.2 to 98.0, N=77. No described comparison arm, statistical method, ethics or raw data; 5 of 12 percentages do not
     recompute from their own before/after.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/inspira-x/content.en.md
+  source: https://doi.org/10.66082/asrp-2026-001
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
@@ -244,7 +35,7 @@ facts:
     says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded;
     no ethics or donor consent records; the patent is an application not granted; OSF yeast unavailable (HTTP 401).'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/chrono-regulatory-hyperbolic-field/content.en.md
+  source: https://doi.org/10.66082/asrp-2026-003
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
@@ -260,7 +51,7 @@ facts:
   claim: 'Claim: article 002 (reincarnation): a scientific paradigm. The article admits ''absence of unambiguous empirical
     proof''; the fifth aspect is self-declared speculative; no experiment; no full English text.'
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/reincarnation-interdisciplinary-research/content.en.md
+  source: https://doi.org/10.66082/asrp-2026-002
   as_of: 2026-11-19
   checked: 2026-11-19
   external: caveat
@@ -276,7 +67,7 @@ facts:
     tables 1-2; comparison ''arms'' undescribed; no statistical method or ethics with a sample including children and elderly;
     date 13 September 2025 vs DOI year 2026 and DB date 2026-04-11.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/inspira-x/content.en.md
+  source: https://doi.org/10.66082/asrp-2026-001
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'
@@ -295,7 +86,7 @@ facts:
     1 - Article 2''; 002 (May) cites empirical correlates in plants/plasma while 003 (June) says plant photos carry no evidential
     force.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/chrono-regulatory-hyperbolic-field/content.en.md
+  source: https://doi.org/10.66082/asrp-2026-003
   as_of: 2026-11-19
   checked: 2026-11-19
   external: 'no'

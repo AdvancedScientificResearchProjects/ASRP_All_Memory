@@ -19,14 +19,13 @@ visibility: public
 # Banchenko dream research
 
 ## What it is
-A three-track study of lucid dreaming and dream synchronisation, published as three articles [f:private]. Track 2 is the one real dataset;
+A three-track study of lucid dreaming and dream synchronisation, published as articles [f:pub-dream-synchronisation.published-2024] [f:pub-lucid-dreaming-induction.published-2023]. Track 2 is the one real dataset;
 the rest is method description and literature. The study repo is a showcase, not a data store.
 
 ## How it came to be
 Method work in 2023 (Banchenko algorithm, media articles), the experiment May-July 2023 [f:banchenko-dream-research.dream-sync-experiment-2023],
-publication of the synchronisation paper in 2024 [f:pub-dream-synchronisation.published-2024]. Three DOIs are verified
-[f:private]. The same texts fed the Arcanum12th bot and, through the 2023-2024 articles, ASRP.art
-[f:private].
+publication of the synchronisation paper in 2024 [f:pub-dream-synchronisation.published-2024].
+The bot is presented in media as based on the research [f:arcanum12th-bot.origin-2023-media].
 
 ## Built on
 - [[mnemonic-dream-synchronization]], [[ref-laberge-2000-lucid-dreaming]], [[ref-voss-2009-lucid-dreaming]].
@@ -36,10 +35,8 @@ publication of the synchronisation paper in 2024 [f:pub-dream-synchronisation.pu
   [[gfs]] (idea lineage, hypothesis).
 
 ## Honest status
-- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1]; in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence]; the study stores no dream texts and no dataset [f:private]; Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2]: 18 started, 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout], the paper calls the dropouts its control group [f:pub-lucid-dreaming-induction.control-group-is-dropouts], no EEG was used [f:pub-lucid-dreaming-induction.no-eeg-self-report], and its tables print participants' names, so they are never reproduced [f:pub-lucid-dreaming-induction.participant-table-names]. In Track 2 lucid dreams did not rise [f:pub-dream-synchronisation.lucid-dreams-did-not-rise] and the authors name journal practice as an alternative explanation [f:pub-dream-synchronisation.own-alternative-explanation].
-- Proven (own limits): the study lists claims it cannot show, and the paper's lucid-dream percentage does not match its own counts [f:private].
-- Stated: that the algorithm causes dream matching and the same algorithm runs in GFS [f:private] [f:private].
-- Open: lucid-dream drop does not match arithmetic [f:private]; no Arcanum12th corpus or code in the study [f:private].
+- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1]; in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence]; Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2]: 18 started, 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout], the paper calls the dropouts its control group [f:pub-lucid-dreaming-induction.control-group-is-dropouts], no EEG was used [f:pub-lucid-dreaming-induction.no-eeg-self-report], and its tables print participants' names, so they are never reproduced [f:pub-lucid-dreaming-induction.participant-table-names]. In Track 2 lucid dreams did not rise [f:pub-dream-synchronisation.lucid-dreams-did-not-rise] and the authors name journal practice as an alternative explanation [f:pub-dream-synchronisation.own-alternative-explanation].
+- Stated: that synchronisation causes dream matching [f:pub-dream-synchronisation.mechanism-is-hypothesis-only]; its use in GFS is not documented.
 
 ## How to say it outside
 "A 2023 pilot with a small group, published in 2024; results are self-reported and need controlled replication."

@@ -21,29 +21,14 @@ facts:
 - id: pub-dream-synchronisation.published-2024
   claim: 'Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.'
   status: stated
-  source: v1:materials/identifiers.md:81
+  source: https://osf.io/mgpxn
   as_of: '2024'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: The dream-synchronisation article was published in 2024.
   say_ru: Статья о синхронизации снов опубликована в 2024 г.
   supersedes: null
   origin: v1:materials/chronology.md:42
-- id: pub-dream-synchronisation.repo-banchenko-dream-research-study
-  claim: 'GitHub repository AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study (private; role: исследование
-    сновидений; language JavaScript; last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/banchenko-dream-research.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:123
-  also:
-  - v1:materials/repositories.json:1557
-  verified_by: provenance-auditor
 - id: pub-dream-synchronisation.submit-accept-publish-2024
   claim: Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; International Internal Medicine Journal
     (Opast) vol. 2 issue 1, pp. 1-18.
@@ -229,17 +214,13 @@ facts:
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.venue-status-2026-11-20
   claim: 'Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC (''International Internal Medicine Journal'',
-    ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed),
-    although its page shows a PubMed logo and an unsourced ''impact factor 1.02''. An independent 2023 review of the publisher
-    (predatory-publishing.com) counted 108 journals, none in COPE or DOAJ, and reported warnings that it is a predatory publisher
-    without giving its own verdict. The fee charged was not found on the publisher''s site. A dream study in an internal-medicine
-    journal is out of the journal''s stated field. The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content
-    dated 2024-01-18.'
+    ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed).
+    The fee charged was not found on the publisher''s site. A dream study in an internal-medicine journal is out of the journal''s
+    stated field. The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content dated 2024-01-18.'
   status: proven
   source: https://doi.org/10.33140/IIMJ.02.01.06
   also:
   - https://api.crossref.org/works/10.33140/IIMJ.02.01.06
-  - https://predatory-publishing.com/checking-out-opast-publishing-group/
   - https://api.openalex.org/sources/issn:2837-4835
   - https://api.crossref.org/works/10.31219/osf.io/mgpxn
   as_of: '2026-11-20'

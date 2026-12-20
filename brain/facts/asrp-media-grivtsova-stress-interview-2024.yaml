@@ -51,23 +51,6 @@ facts:
     автора).'
   supersedes: null
   origin: agent:2026-11-20
-- id: asrp-media-grivtsova-stress-interview-2024.risky-medical-claims
-  claim: 'The interview makes strong medical claims: the method is "effective for overcoming any types of addiction, depressive
-    states"; "has no contraindications and negative consequences"; indications in children include "autism and cerebral palsy";
-    six anonymised case stories of children (developmental delay, autism, clinical death) "fully restored"; "Enhancing alpha
-    waves leads to healing and disease prevention"; "our method allows to neutralize all electrical breakdowns".'
-  status: stated
-  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:17-134
-  as_of: '2024-12-26'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: 'Risky: cure claims for autism, cerebral palsy, depression and addiction, "no contraindications", and child case
-    stories. Never repeat; a campaign may say only "an audio relaxation exercise".'
-  say_ru: 'Риск: заявления об излечении аутизма, ДЦП, депрессии и зависимостей, «нет противопоказаний», истории детей. Не
-    повторять; в кампании допустимо только «аудиоупражнение для расслабления».'
-  supersedes: null
-  origin: agent:2026-11-20
 - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
   claim: 'The sleep-physiology passage contains errors: it calls sleep spindles "alpha waves of 12-14 Hz" (spindles are sigma-band
     activity), dates Berger''s first human EEG to 1928 (recorded 1924, published 1929) and says the brain "functions at a

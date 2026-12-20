@@ -5,9 +5,9 @@ facts:
   claim: 'Grivtsova stress diagnostics: stress diagnosis and management method (publication #4, 10.58372/2835-6276.1206; centre
     ''Strategy'').'
   status: stated
-  source: v1:materials/glossary.md:84
+  source: https://doi.org/10.58372/2835-6276.1206
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: 'A stress diagnosis and management method by I. Grivtsova (publication #4).'
   say_ru: 'Методика диагностики и управления стрессом И. Гривцовой (публикация #4).'

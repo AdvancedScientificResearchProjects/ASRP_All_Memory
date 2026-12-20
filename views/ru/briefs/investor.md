@@ -5,6 +5,11 @@
 
 Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.
 
+## business-ip
+
+- **US-копирайты** — Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. ⚠️ `us-copyrights.four-registrations`
+- **US-копирайты** — TXu002116250 — US-копирайт на произведение, не патент. ⚠️ `us-copyrights.not-a-patent`
+
 ## commerce
 
 - **Patrons** — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
@@ -14,28 +19,29 @@
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (компания целиком)** — Денис Банченко - основатель и CEO ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). ⚠️ `asrp.ror-id`
 - **ASRP LLC (Florida)** — DOI с префиксом 10.66082 — самоиздание ASRP. ⚠️ `asrp-llc-florida.crossref-prefix`
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Tesla Business Program accreditation** — ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. ⚠️ `tesla-business-program.accredited-2025-08-22`
+- **US Copyright TXu002114560 - Global Foresight System** — «Global Foresight System» зарегистрирована в US Copyright Office (TXu002114560, 2018-08-27); это авторское право, не патент. ⚠️ `copyright-txu002114560.registration`
 - **US Copyright TXu002116250 - Body Food System** — У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент. ⚠️ `copyright-txu002116250.public-record`
+- **US Copyright VAu001586295 - Bearer of Souls (painting)** — Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04). ⚠️ `copyright-vau001586295.registration`
 - **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
 
 ## education
 
 - **Woolf University** — Woolf University указан как партнёр на сайте ASRP. ⚠️ `woolf-university.partner-collaborations-page`
+- **Авторское право US на курс/книгу по Таро (TXu 2-122-428)** — Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент. ⚠️ `banchenko-tarot-copyright.registration`
 
 ## rnd
 
 - **Rebis** — Rebis указан как партнёр на сайте ASRP. ⚠️ `rebis.partner-collaborations-page`
-- **Медицинский центр «Стратегия» (центр снятия стресса)** — Медицинский центр «Стратегия» указан как партнёр на сайте ASRP. ⚠️ `strategy-medical-center.partner-collaborations-page`
+- **Медицинский центр «Стратегия» (центр снятия стресса)** — Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено). ⚠️ `strategy-medical-center.partner-collaborations-page`
 
 ## school-media-journal
 
 - **Поток: один аккаунт для медиа, школы и журнала (заявление)** — Описывать как собственную схему связей ASRP. ⚠️ `media-to-school-to-journal.reinforce-claim`
-- **Поток: один аккаунт для медиа, школы и журнала (заявление)** — Регистрация идёт через asrp.tech, и один аккаунт ASRP работает во всех проектах. ⚠️ `media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20`
 - **Поток: публичные заявления ASRP (реестр)** — Только заявлено: статья считает общие элементы снов у 7 из 18 участников, без контрольной группы. ⚠️ `public-claims.seven-person-sync-2024`
 - **Поток: публичные заявления ASRP (реестр)** — Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. ⚠️ `public-claims.chrono-reproducible-signal-2026`
 - **Поток: публичные заявления ASRP (реестр)** — Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет. ⚠️ `public-claims.press-third-party-mentions`

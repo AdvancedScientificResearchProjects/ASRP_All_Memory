@@ -1,9 +1,6 @@
-# Neurons of the ASRP brain (schema: rules/schema.md §1). Public tree only (ADR-0009).
 - id: ai-agents
   name: 'AI agents: from theory to living systems (course repo ai-agents-course, draft)'
   name_ru: ИИ-агенты — от теории к живым системам
-  aliases:
-  - ai-agents-course
   kind: work
   direction: education
   status: active
@@ -83,8 +80,6 @@
 - id: artifacts
   name: 'Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)'
   name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование'
-  aliases:
-  - artifacts-course
   kind: work
   direction: education
   status: active
@@ -140,7 +135,6 @@
   aliases:
   - ASRP Drift
   - ASRP.drift
-  - ASRP_Drift_Study
   - PlayOne
   kind: project
   v1_type: project
@@ -531,7 +525,6 @@
   aliases:
   - Banchenko Dream Research
   - Banchenko Dream Research Study
-  - Banchenko_Dream_Research_Study
   kind: project
   v1_type: project
   direction: science
@@ -557,6 +550,22 @@
   status: active
   since: 2018
   origin: sleep:B1
+  visibility: public
+- id: banchenko-tarot-copyright
+  name: Banchenko tarot book/course copyright TXu 2-122-428
+  name_ru: Авторское право US на курс/книгу по Таро (TXu 2-122-428)
+  aliases:
+  - TXu 2-122-428
+  - TXu 2–122–428
+  - TXu002122428
+  kind: ip-record
+  v1_type: legal-disclosure
+  direction: education
+  status: unknown
+  ids:
+    us_copyright: TXu002122428
+  v1: maps/entities/banchenko-tarot-copyright.md
+  v1_status: draft
   visibility: public
 - id: blokhin-dreaming-cell
   name: Blokhin's Dreaming Cell Concept
@@ -595,7 +604,6 @@
     ''Bodybuilding for Women'')'
   name_ru: 'Бодибилдинг: биомеханика, техника и тренировочный процесс'
   aliases:
-  - body-building-course
   - Bodybuilding for Women
   kind: work
   direction: education
@@ -647,8 +655,6 @@
 - id: breathing-practices
   name: Breathing practices (course repo breathing-practices-course, draft)
   name_ru: Дыхательные практики
-  aliases:
-  - breathing-practices-course
   kind: work
   direction: education
   status: active
@@ -676,8 +682,6 @@
 - id: communication-protocols
   name: Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)
   name_ru: Протоколы связи и телеметрия
-  aliases:
-  - communication-protocols-telemetry-course
   kind: work
   direction: education
   status: active
@@ -698,15 +702,15 @@
   since: 2023
   home: pages/directions/consciousness-dreams.md
   visibility: public
-- id: content-to-platform
-  name: 'Flow: workspace content to the school platform (api_sync)'
-  name_ru: 'Поток: контент из рабочей папки на платформу школы'
-  kind: flow
-  direction: school-media-journal
-  status: unknown
-  since: 2026
-  home: pages/flows/content-to-platform.md
-  origin: fill:G4
+- id: copyright-txu002114560
+  name: US Copyright TXu002114560 - Global Foresight System
+  kind: ip-record
+  direction: null
+  status: active
+  ids:
+    us_copyright: TXu002114560
+  since: '2018-08-27'
+  origin: v1:materials/identifiers.md:41
   visibility: public
 - id: copyright-txu002116250
   name: US Copyright TXu002116250 - Body Food System
@@ -717,6 +721,16 @@
     us_copyright: TXu002116250
   since: '2018-09-08'
   origin: v1:materials/identifiers.md:42
+  visibility: public
+- id: copyright-vau001586295
+  name: US Copyright VAu001586295 - Bearer of Souls (painting)
+  kind: ip-record
+  direction: null
+  status: active
+  ids:
+    us_copyright: VAu001586295
+  since: '2026-01-04'
+  origin: v1:materials/identifiers.md:44
   visibility: public
 - id: creative-awakening-article-2024
   name: 'Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024)'
@@ -800,10 +814,8 @@
   v1_status: verified
   visibility: public
 - id: drift-patent
-  name: KZ 2026/0347.1 (вх. № KZ 413554) — ASRP.drift Neurointegration
+  name: ASRP.drift patent application (Kazakhstan)
   aliases:
-  - 2026/0347.1
-  - KZ 413554
   - Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
   - Patent dossier — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ
     (ПНИРдрифт)
@@ -812,8 +824,6 @@
   v1_type: patent
   direction: rnd
   status: unknown
-  ids:
-    kz_patent: KZ 2026/0347.1
   v1: maps/entities/drift-patent.md
   v1_status: verified
   folded:
@@ -842,8 +852,6 @@
 - id: embedded-systems
   name: Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)
   name_ru: Программирование встроенных систем
-  aliases:
-  - embedded-systems-programming-course
   kind: work
   direction: education
   status: active
@@ -921,7 +929,6 @@
     головного мозга'
   aliases:
   - extrasensory-course
-  - ASRP_Arcanum12th_Extrasensory_Course
   kind: work
   direction: education
   status: active
@@ -941,8 +948,6 @@
 - id: finsler-geometry
   name: Finsler geometry (course repo finsler-geometry-course, draft)
   name_ru: Финслерова геометрия
-  aliases:
-  - finsler-geometry-course
   kind: work
   direction: education
   status: active
@@ -980,7 +985,6 @@
   - GFS
   - Global Forecasting System
   - Global Foresight System
-  - Global_Forecasting_System_Study
   - Глобальная система прогнозирования
   - Глобальной системы прогнозирования
   kind: project
@@ -1034,7 +1038,6 @@
   aliases:
   - GMS
   - Global Mental System
-  - Global_Mental_System_Study
   - Глобальная ментальная система
   - Глобальной ментальной систем
   kind: project
@@ -1208,7 +1211,6 @@
   name: Hypercomplex numbers and hyperbolic fields (maths knowledge base)
   name_ru: Гиперкомплексные числа и гиперболические поля (математическая база знаний)
   aliases:
-  - ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields
   - Kokarev-Pavlov base
   kind: concept
   direction: hyperbolic-field
@@ -1254,7 +1256,6 @@
   aliases:
   - Inspira X
   - Inspira-X
-  - Inspira-X_Study
   - Инспира-Х
   - пневмограф
   kind: project
@@ -1346,14 +1347,6 @@
   status: unknown
   v1: maps/entities/kazpatent.md
   v1_status: verified
-  visibility: public
-- id: kazpatent-incoming-number
-  name: Kazpatent incoming number (vkh. no.)
-  name_ru: Входящий номер заявки Kazpatent
-  kind: concept
-  status: unknown
-  since: null
-  origin: v1:materials/glossary.md:59
   visibility: public
 - id: kokarev-pavlov-book
   name: Kokarev S.S., Pavlov D.G. - Geometry and Physics of Two-Dimensional Algebras (2022-2024)
@@ -1511,8 +1504,6 @@
 - id: microelectronics
   name: Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)
   name_ru: Основы микроэлектроники и цифровой логики
-  aliases:
-  - microelectronics-course
   kind: work
   direction: education
   status: active
@@ -2396,8 +2387,6 @@
 - id: robotics
   name: 'Robotics: systems design of robots (course repo robotics-course, draft)'
   name_ru: Робототехника
-  aliases:
-  - robotics-course
   kind: work
   direction: education
   status: active
@@ -2408,8 +2397,6 @@
 - id: rtos-embedded-os
   name: RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)
   name_ru: RTOS и встраиваемые операционные системы
-  aliases:
-  - rtos-embedded-os-course
   kind: work
   direction: education
   status: active
@@ -2465,7 +2452,6 @@
   name_ru: Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)
   aliases:
   - journal documents
-  - asrp.science-documents
   - science-documents
   kind: work
   direction: science
@@ -2489,8 +2475,6 @@
 - id: security-ssh-debugging
   name: Security, SSH and debugging (course repo security-ssh-debugging-course, draft)
   name_ru: Безопасность, SSH и отладка
-  aliases:
-  - security-ssh-debugging-course
   kind: work
   direction: education
   status: active
@@ -2595,8 +2579,8 @@
   name: TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)
   name_ru: TARO — справочник по картам Таро, приложение для Android
   aliases:
-  - TARO
   - tech.asrp.tarot
+  - TARO
   kind: product
   direction: education
   status: active
@@ -2606,8 +2590,6 @@
 - id: tarot
   name: Tarot course (12th Arcanum school; platform course and repo tarot-course)
   name_ru: Курс по технологии взаимодействия и синергии в системе Таро как области исследования
-  aliases:
-  - tarot-course
   kind: work
   direction: education
   status: active
@@ -2833,6 +2815,16 @@
   ids: {}
   since: null
   origin: v1:materials/channels.md:46
+  visibility: public
+- id: us-copyrights
+  name: US copyright registrations
+  name_ru: US-копирайты
+  aliases:
+  - US Copyright
+  kind: ip-record
+  direction: business-ip
+  status: active
+  since: 2018
   visibility: public
 - id: uspto-copyright-office
   name: USPTO / U.S. Copyright Office

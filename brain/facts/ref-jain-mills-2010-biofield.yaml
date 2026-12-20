@@ -31,3 +31,16 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20
+- id: ref-jain-mills-2010-biofield.reading
+  claim: The review covers practitioner-delivered biofield therapies (Reiki, therapeutic touch, healing touch). It gives no
+    evidence about crystals or devices and should not be cited for a crystal claim in either direction.
+  status: stated
+  source: https://doi.org/10.1007/s12529-009-9062-4
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: The Jain and Mills review is about practitioner therapies, not crystals or devices.
+  say_ru: Обзор Jain, Mills — о практиках целителей, а не о кристаллах или устройствах.
+  supersedes: null
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

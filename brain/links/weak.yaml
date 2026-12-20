@@ -95,7 +95,7 @@
   kind: lineage
   weight: 0.4
   confidence: medium
-  why: The vision-LLM provider layer was adapted from the asrp.science-llm app repo before it entered the plasma study.
+  why: The vision-LLM provider layer was adapted from an internal ASRP app before it entered the plasma study.
   evidence:
   - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:3
   found_by: fill:G2
@@ -694,17 +694,6 @@
   found_by: usage
   found_at: '2026-11-20'
   fired: 4
-  last_fired: '2026-11-20'
-- from: kazpatent
-  to: kazpatent-incoming-number
-  kind: usage
-  weight: 0.886
-  confidence: low
-  why: co-helpful in 6 agent tasks (brain/usage/log.jsonl)
-  evidence: []
-  found_by: usage
-  found_at: '2026-11-20'
-  fired: 12
   last_fired: '2026-11-20'
 - from: asrp
   to: gfs
@@ -2541,16 +2530,6 @@
     outlet, but no text links them.
   evidence:
   - sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:6
-  found_by: agent:courses-mining
-  found_at: '2026-11-21'
-- from: breathing-practices
-  to: extrasensory
-  kind: lineage
-  weight: 0.3
-  confidence: medium
-  why: A 2026-07-04 commit adds a breathing supplement taken from the extrasensory course's fixation 4.1 lesson.
-  evidence:
-  - https://github.com/AdvancedScientificResearchProjects/breathing-practices-course/commit/0b59ece
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: breathing-practices

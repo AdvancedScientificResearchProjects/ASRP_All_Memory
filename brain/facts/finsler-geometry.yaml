@@ -25,8 +25,6 @@ facts:
     relativity'. The repo course text mentions neither Pavlov nor hypercomplex numbers; it is a standard mathematics course.
   status: proven
   source: sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:5
-  also:
-  - ext/finsler-geometry-course/README.md:29
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: caveat
@@ -35,4 +33,4 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl and ASRP document (course repo)
-  note: 'Grep of the whole finsler-geometry-course repo for Pavlov / Павлов / hypercomplex / гиперкомплекс: 0 hits (2026-11-21).'
+  note: 'Grep of the course materials for Pavlov / Павлов / hypercomplex / гиперкомплекс: 0 hits (2026-11-21).'

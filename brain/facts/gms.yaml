@@ -13,44 +13,12 @@ facts:
   say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
   supersedes: null
   origin: v1:materials/glossary.md:30
-- id: gms.repo-asrp-gms-core
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gms-core (private; role: GMS; last push 2026-08-12) belongs
-    to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.gms-core
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:110
-  also:
-  - v1:materials/repositories.json:647
-- id: gms.repo-global-mental-system-study
-  claim: 'GitHub repository AdvancedScientificResearchProjects/Global_Mental_System_Study (private; role: GMS; language Mermaid;
-    last push 2026-10-09) belongs to this entity. Connected to memory at sources/research-hub/studies/gms.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:114
-  also:
-  - v1:materials/repositories.json:2037
 - id: gms.redefined-rights-registrar
   claim: 'The design step of 2026-08-12 redefines GMS as a rights registrar: it registers authorship of any object produced
     in the ecosystem (course, article, artwork, dream) and grants of rights to third parties; registry only, not custodial
-    (R2, R3); a forecast derived from a dream is registered as its own object with a derivation edge to its source (R12).
-    The asrp.gms-core README repeats it: GMS answers whose object this is and who may use it, GFS answers what the dream says
-    about the future, ASRP.exchange is the storefront.'
+    (R2, R3); a forecast derived from a dream is registered as its own object with a derivation edge to its source (R12).'
   status: proven
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:45
-  also:
-  - https://github.com/AdvancedScientificResearchProjects/asrp.gms-core
   as_of: '2026-08-12'
   checked: '2026-11-20'
   external: caveat

@@ -20,52 +20,51 @@ generated: tools/build_public.py
 
 | Direction | Tagged neurons | Facts |
 |---|--:|--:|
-| [Consciousness and dreams direction](consciousness-dreams.md) | 19 | 87 |
-| Hyperbolic field | 8 | 25 |
-| School, media and journal direction | 15 | 196 |
-| UAP direction | 1 | 13 |
+| [Consciousness and dreams direction](consciousness-dreams.md) | 19 | 86 |
+| Hyperbolic field | 8 | 24 |
+| School, media and journal direction | 14 | 194 |
+| UAP direction | 1 | 12 |
 
 ## Facts by direction tag
 
-<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="1000" height="1031" style="width:100%;height:auto" alt="Fact status by direction and tag: 1111 facts, as of 2026-12-19"></picture>
+<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="1000" height="1031" style="width:100%;height:auto" alt="Fact status by direction and tag: 1111 facts, as of 2026-12-20"></picture>
 
 <details><summary>Figure description</summary>
 
-1111 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 412 documented · 588 stated · 80 open · 31 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 71 stated · 0 open · 0 refuted; Hyperbolic field: 13 documented · 10 stated · 1 open · 1 refuted; School, media and journal direction: 14 documented · 138 stated · 35 open · 9 refuted; UAP direction: 8 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 2 documented · 36 stated · 0 open · 2 refuted; tag: commerce: 4 documented · 4 stated · 0 open · 1 refuted; tag: consciousness: 5 documented · 6 stated · 0 open · 0 refuted; tag: education: 76 documented · 30 stated · 0 open · 3 refuted; tag: media: 15 documented · 50 stated · 1 open · 0 refuted; tag: rnd: 104 documented · 115 stated · 27 open · 7 refuted; tag: science: 20 documented · 18 stated · 3 open · 1 refuted; no direction tag: 135 documented · 110 stated · 11 open · 4 refuted.
+1111 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 405 documented · 599 stated · 80 open · 27 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 70 stated · 0 open · 0 refuted; Hyperbolic field: 13 documented · 9 stated · 1 open · 1 refuted; School, media and journal direction: 14 documented · 137 stated · 35 open · 8 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 1 documented · 38 stated · 0 open · 1 refuted; tag: commerce: 4 documented · 4 stated · 0 open · 1 refuted; tag: consciousness: 5 documented · 6 stated · 0 open · 0 refuted; tag: education: 76 documented · 31 stated · 0 open · 2 refuted; tag: media: 15 documented · 47 stated · 1 open · 0 refuted; tag: rnd: 103 documented · 114 stated · 27 open · 7 refuted; tag: science: 20 documented · 17 stated · 3 open · 0 refuted; no direction tag: 131 documented · 126 stated · 11 open · 4 refuted.
 
 </details>
 
 | Tag | Neurons | documented | stated | open | refuted |
 |---|--:|--:|--:|--:|--:|
-| Consciousness and dreams direction | 19 | 16 | 71 | 0 | 0 |
-| Hyperbolic field | 8 | 13 | 10 | 1 | 1 |
-| School, media and journal direction | 15 | 14 | 138 | 35 | 9 |
-| UAP direction | 1 | 8 | 0 | 2 | 3 |
-| tag: business-ip | 1 | 2 | 36 | 0 | 2 |
+| Consciousness and dreams direction | 19 | 16 | 70 | 0 | 0 |
+| Hyperbolic field | 8 | 13 | 9 | 1 | 1 |
+| School, media and journal direction | 14 | 14 | 137 | 35 | 8 |
+| UAP direction | 1 | 7 | 0 | 2 | 3 |
+| tag: business-ip | 2 | 1 | 38 | 0 | 1 |
 | tag: commerce | 10 | 4 | 4 | 0 | 1 |
 | tag: consciousness | 10 | 5 | 6 | 0 | 0 |
-| tag: education | 30 | 76 | 30 | 0 | 3 |
-| tag: media | 28 | 15 | 50 | 1 | 0 |
-| tag: rnd | 33 | 104 | 115 | 27 | 7 |
-| tag: science | 16 | 20 | 18 | 3 | 1 |
-| no direction tag | 79 | 135 | 110 | 11 | 4 |
+| tag: education | 31 | 76 | 31 | 0 | 2 |
+| tag: media | 28 | 15 | 47 | 1 | 0 |
+| tag: rnd | 33 | 103 | 114 | 27 | 7 |
+| tag: science | 16 | 20 | 17 | 3 | 0 |
+| no direction tag | 80 | 131 | 126 | 11 | 4 |
 
 ## Flows between directions
 
-7 flows: how knowledge, people or content move from one direction to another.
+6 flows: how knowledge, people or content move from one direction to another.
 
 | Flow | Facts |
 |---|--:|
-| Flow: ASRP's public claims to outside audiences | 53 |
+| Flow: ASRP's public claims to outside audiences | 52 |
 | [Flow: media to journal](../flows/media-to-journal.md) | 0 |
-| [Flow: one account across media, school and journal](../flows/media-to-school-to-journal.md) | 2 |
+| [Flow: one account across media, school and journal](../flows/media-to-school-to-journal.md) | 1 |
 | Flow: school to research participants and data | 3 |
 | [Flow: studies to journal articles](../flows/research-to-journal.md) | 0 |
 | [Flow: UAP interviews to the UAP study](../flows/uap-media-to-study.md) | 0 |
-| [Flow: workspace content to the school platform](../flows/content-to-platform.md) | 0 |
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-19**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-20**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

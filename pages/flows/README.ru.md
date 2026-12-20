@@ -16,20 +16,19 @@ generated: tools/build_public.py
 
 # Потоки
 
-Потоков: 7 — как знания, люди или материалы переходят из одного направления в другое. Сами направления: [Направления](../directions/README.ru.md).
+Потоков: 6 — как знания, люди или материалы переходят из одного направления в другое. Сами направления: [Направления](../directions/README.ru.md).
 
 | Поток | Статус | Фактов | задокументировано | заявлено | открыто | опровергнуто |
 |---|---|--:|--:|--:|--:|--:|
-| Поток: публичные заявления ASRP | `active` | 53 | 3 | 11 | 30 | 9 |
+| Поток: публичные заявления ASRP | `active` | 52 | 3 | 11 | 30 | 8 |
 | [Поток: медиа — журнал](media-to-journal.md) (EN) | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| [Поток: один аккаунт для медиа, школы и журнала](media-to-school-to-journal.md) (EN) | `unknown` | 2 | 0 | 2 | 0 | 0 |
+| [Поток: один аккаунт для медиа, школы и журнала](media-to-school-to-journal.md) (EN) | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Поток: школа — участники исследований и данные | `unknown` | 3 | 0 | 2 | 1 | 0 |
 | [Поток: исследования — статьи журнала](research-to-journal.md) (EN) | `active` | 0 | 0 | 0 | 0 | 0 |
 | [Поток: интервью об НЛО — исследование UAP](uap-media-to-study.md) (EN) | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| [Поток: контент из рабочей папки на платформу школы](content-to-platform.md) (EN) | `unknown` | 0 | 0 | 0 | 0 | 0 |
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-19**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-20**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

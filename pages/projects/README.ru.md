@@ -22,7 +22,7 @@ generated: tools/build_public.py
 
 | Нейрон | Статус | Фактов | задокументировано | заявлено | открыто | опровергнуто |
 |---|---|--:|--:|--:|--:|--:|
-| Arcanum12th BOT — дневник снов | `unknown` | 4 | 1 | 1 | 0 | 2 |
+| Arcanum12th BOT — дневник снов | `unknown` | 3 | 1 | 1 | 0 | 1 |
 | Arcanum12th.education — образовательная платформа | `unknown` | 8 | 8 | 0 | 0 | 0 |
 | Портфолио проектов ASRP | `active` | 10 | 6 | 4 | 0 | 0 |
 | Хаб исследований ASRP | `active` | 17 | 1 | 16 | 0 | 0 |
@@ -31,20 +31,20 @@ generated: tools/build_public.py
 | ASRP.exchange / ASRP Market | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | ASRP.fashion — живые биосовместимые ткани | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | [ASRP.media — официальное СМИ](asrp-media.md) (EN) | `unknown` | 44 | 8 | 35 | 1 | 0 |
-| [ASRP.science — журнал (собственный импринт ASRP)](asrp-science-journal.md) (EN) | `unknown` | 15 | 5 | 7 | 3 | 0 |
-| asrp.tech — портфолио проектов и патентов | `unknown` | 10 | 6 | 4 | 0 | 0 |
+| [ASRP.science — журнал (собственный импринт ASRP)](asrp-science-journal.md) (EN) | `unknown` | 14 | 5 | 6 | 3 | 0 |
+| asrp.tech — портфолио проектов и патентов | `unknown` | 8 | 6 | 2 | 0 | 0 |
 | ASRPshop — B2C-витрина | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | [Banchenko Dream Research Study](banchenko-dream-research.md) (EN) | `unknown` | 10 | 7 | 3 | 0 | 0 |
 | Body Food System | `unknown` | 2 | 2 | 0 | 0 | 0 |
 | DAAT Crystal | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| GFS — Глобальная система прогнозирования | `unknown` | 10 | 7 | 2 | 0 | 1 |
+| GFS — Глобальная система прогнозирования | `unknown` | 9 | 6 | 2 | 0 | 1 |
 | Global Mental System | `unknown` | 3 | 1 | 2 | 0 | 0 |
 | Hyperbolic Field Agricultural Study — агро-полевые испытания | `unknown` | 33 | 15 | 13 | 4 | 1 |
 | Hyperbolic Field BloodPlasma Study — исследование плазмы крови | `unknown` | 39 | 17 | 15 | 6 | 1 |
-| Hyperbolic Field DAAT Crystal Study — исследование кристалла | `planned` | 4 | 1 | 2 | 1 | 0 |
+| Hyperbolic Field DAAT Crystal Study — исследование кристалла | `planned` | 3 | 1 | 1 | 1 | 0 |
 | Hyperbolic Field Fish Caviar Study | `unknown` | 2 | 2 | 0 | 0 | 0 |
 | Hyperbolic Field Plants Study | `unknown` | 2 | 1 | 1 | 0 | 0 |
-| Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи | `unknown` | 46 | 21 | 20 | 4 | 1 |
+| Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи | `unknown` | 45 | 21 | 19 | 4 | 1 |
 | Inspira-X — двухканальный пневмограф + ЭКГ | `unknown` | 3 | 0 | 2 | 1 | 0 |
 | Kapusta.money — субстрат рейтинговой системы | `unknown` | 2 | 0 | 1 | 0 | 1 |
 | QTDSA — массив датчиков отклонения времени | `unknown` | 24 | 6 | 13 | 4 | 1 |
@@ -74,7 +74,7 @@ generated: tools/build_public.py
 | LinkedIn group (собственный импринт ASRP) | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | LinkedIn — ASRP | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Medium (CTO engineering blog) | `active` | 1 | 0 | 1 | 0 | 0 |
+| Medium (CTO engineering blog) | `active` | 0 | 0 | 0 | 0 | 0 |
 | Medium (planned per-project) | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Medium @lorddenisbanchenko | `dormant` | 1 | 0 | 1 | 0 | 0 |
 | Pinterest boards | `unknown` | 1 | 0 | 1 | 0 | 0 |
@@ -99,6 +99,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-19**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-20**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

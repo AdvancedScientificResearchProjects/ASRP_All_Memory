@@ -22,7 +22,7 @@ generated: tools/build_public.py
 
 | Neuron | Status | Facts | documented | stated | open | refuted |
 |---|---|--:|--:|--:|--:|--:|
-| Arcanum12th BOT | `unknown` | 4 | 1 | 1 | 0 | 2 |
+| Arcanum12th BOT | `unknown` | 3 | 1 | 1 | 0 | 1 |
 | Arcanum12th.education | `unknown` | 8 | 8 | 0 | 0 | 0 |
 | ASRP project portfolio | `active` | 10 | 6 | 4 | 0 | 0 |
 | ASRP research hub | `active` | 17 | 1 | 16 | 0 | 0 |
@@ -31,20 +31,20 @@ generated: tools/build_public.py
 | ASRP.exchange / ASRP Market | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | ASRP.fashion | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | [ASRP.media](asrp-media.md) | `unknown` | 44 | 8 | 35 | 1 | 0 |
-| [ASRP.science (ASRP's own imprint)](asrp-science-journal.md) | `unknown` | 15 | 5 | 7 | 3 | 0 |
-| asrp.tech | `unknown` | 10 | 6 | 4 | 0 | 0 |
+| [ASRP.science (ASRP's own imprint)](asrp-science-journal.md) | `unknown` | 14 | 5 | 6 | 3 | 0 |
+| asrp.tech | `unknown` | 8 | 6 | 2 | 0 | 0 |
 | ASRPshop | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | [Banchenko Dream Research Study](banchenko-dream-research.md) | `unknown` | 10 | 7 | 3 | 0 | 0 |
 | Body Food System | `unknown` | 2 | 2 | 0 | 0 | 0 |
 | DAAT Crystal | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| GFS — Global Forecasting System (project) | `unknown` | 10 | 7 | 2 | 0 | 1 |
+| GFS — Global Forecasting System (project) | `unknown` | 9 | 6 | 2 | 0 | 1 |
 | Global Mental System | `unknown` | 3 | 1 | 2 | 0 | 0 |
 | Hyperbolic Field Agricultural Study | `unknown` | 33 | 15 | 13 | 4 | 1 |
 | Hyperbolic Field BloodPlasma Study | `unknown` | 39 | 17 | 15 | 6 | 1 |
-| Hyperbolic Field DAAT Crystal Study | `planned` | 4 | 1 | 2 | 1 | 0 |
+| Hyperbolic Field DAAT Crystal Study | `planned` | 3 | 1 | 1 | 1 | 0 |
 | Hyperbolic Field Fish Caviar Study | `unknown` | 2 | 2 | 0 | 0 | 0 |
 | Hyperbolic Field Plants Study | `unknown` | 2 | 1 | 1 | 0 | 0 |
-| Hyperbolic Field SaccharomycesCerevisiae Study | `unknown` | 46 | 21 | 20 | 4 | 1 |
+| Hyperbolic Field SaccharomycesCerevisiae Study | `unknown` | 45 | 21 | 19 | 4 | 1 |
 | Inspira-X | `unknown` | 3 | 0 | 2 | 1 | 0 |
 | Kapusta.money | `unknown` | 2 | 0 | 1 | 0 | 1 |
 | QTDSA — Quantum-Grade Time Deviation Sensor Array | `unknown` | 24 | 6 | 13 | 4 | 1 |
@@ -74,7 +74,7 @@ generated: tools/build_public.py
 | LinkedIn group (ASRP's own imprint) | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | LinkedIn — ASRP | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Medium (CTO engineering blog) | `active` | 1 | 0 | 1 | 0 | 0 |
+| Medium (CTO engineering blog) | `active` | 0 | 0 | 0 | 0 | 0 |
 | Medium (planned per-project) | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Medium @lorddenisbanchenko | `dormant` | 1 | 0 | 1 | 0 | 0 |
 | Pinterest boards | `unknown` | 1 | 0 | 1 | 0 | 0 |
@@ -99,6 +99,6 @@ generated: tools/build_public.py
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-19**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-20**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

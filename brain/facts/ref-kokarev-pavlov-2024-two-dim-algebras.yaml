@@ -1,26 +1,3 @@
 entity: ref-kokarev-pavlov-2024-two-dim-algebras
 visibility: public
-facts:
-- id: ref-kokarev-pavlov-2024-two-dim-algebras.authors-as-published
-  claim: 'Outside records for the school: arXiv holds D. G. Pavlov, "Hypercomplex Numbers, Associated Metric Spaces, and Extension
-    of Relativistic Hyperboloid" (gr-qc/0206004, 2002); G. I. Garas''ko & D. G. Pavlov, "The Notions of Distance and Velocity
-    Modulus in the Some Linear Finsler Spaces" (math-ph/0508033, 2005); D. G. Pavlov & S. S. Kokarev, "Metric bingles and
-    tringles in H_3" (arXiv:0910.3818, 2009, journal ref. Hypercomplex Numbers in Geometry and Physics 6(1), 2009). Independent
-    Romanian geometers (Atanasiu, Neagu, Balan) published on the same Berwald-Moor structures and attribute the multi-dimensional-time
-    reading to Pavlov and co-workers (e.g. arXiv:1002.4379). In the ASRP base, Pavlov appears as author on 116 cards, Kokarev
-    on 47, Garas''ko on 55 (two spellings). Most of the school''s output is in its own journal, "Hypercomplex Numbers in Geometry
-    and Physics" (2004-2019 on the mirrored site), and its FERT conferences.'
-  status: proven
-  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/data/authors.json:1
-  also:
-  - https://arxiv.org/abs/0910.3818
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: The Berwald-Moor geometry was developed from the 2000s by D. G. Pavlov, G. I. Garas'ko and S. S. Kokarev and taken
-    up by geometers in Romania; most of it appeared in the group's own journal.
-  say_ru: Геометрию Бервальда-Моора с 2000-х развивали Д. Г. Павлов, Г. И. Гарасько и С. С. Кокарев, её подхватили геометры
-    в Румынии; большая часть вышла в журнале самой группы.
-  supersedes: null
-  origin: agent:2026-11-20
+facts: []

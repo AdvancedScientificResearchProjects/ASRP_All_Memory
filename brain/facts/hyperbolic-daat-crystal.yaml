@@ -4,28 +4,14 @@ facts:
 - id: hyperbolic-daat-crystal.osf-m9h6g
   claim: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
   status: stated
-  source: v1:materials/identifiers.md:99
+  source: https://osf.io/m9h6g
   as_of: 2026-03
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g).
   say_ru: Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g).
   supersedes: null
   origin: v1:materials/identifiers.md:99
-- id: hyperbolic-daat-crystal.repo-asrp-hyperbolic-field-daat-crystal-study
-  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private; role: исследование;
-    language Python; last push 2026-11-18) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:141
-  also:
-  - v1:materials/repositories.json:1297
 - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras
   claim: 'The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29,
     the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name DAAT
@@ -42,21 +28,6 @@ facts:
   say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
   supersedes: null
   origin: sleep:B1
-- id: hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20
-  claim: 'Owner 2026-11-20: the 2026 DAAT crystal continues the same line as the 2020 artifact "Daat or Artificial Sephira"
-    (channels 17 and 15) from the school period.'
-  status: stated
-  source: owner:2026-11-20 (log.md)
-  also:
-  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The DAAT crystal continues an idea the founder first used in 2020, a "Daat" artifact tied to channels 17 and 15.
-  say_ru: DAAT-кристалл продолжает идею, впервые использованную основателем в 2020 году, — артефакт «Даат», связанный с каналами
-    17 и 15.
-  supersedes: null
-  origin: owner:2026-11-20
 - id: hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20
   claim: 'Live check of the public OSF API on 2026-11-20: the identifier m9h6g resolves to an OSF user account (type ''users'',
     created 2026-03-28), not to a registration or project; that account shows 0 public registrations and 2 public projects

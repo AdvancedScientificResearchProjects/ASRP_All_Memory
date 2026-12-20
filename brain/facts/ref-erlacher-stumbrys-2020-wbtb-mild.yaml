@@ -33,3 +33,16 @@ facts:
     около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020).
   supersedes: null
   origin: agent:2026-11-20
+- id: ref-erlacher-stumbrys-2020-wbtb-mild.reading
+  claim: The experiment used small groups, one laboratory night per participant and a student sample; a quoted induction rate
+    should carry these limits.
+  status: stated
+  source: https://doi.org/10.3389/fpsyg.2020.01383
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: 'Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat.'
+  say_ru: 'Erlacher, Stumbrys (2020): малые группы, одна ночь; цифры приводить с этой оговоркой.'
+  supersedes: null
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

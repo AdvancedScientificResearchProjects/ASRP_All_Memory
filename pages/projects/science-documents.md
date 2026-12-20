@@ -18,34 +18,20 @@ visibility: public
 
 # ASRP.science documents (knowledge corner `science-documents`)
 
-**What it is.** Articles of the ASRP.science journal kept in the `asrp.science-documents` repository. It has a machine-readable layer under the knowledge standard (content hub, ADR-0008).
-Memory holds only the top layer: counts, the hub claims that passed a second agent's check, and links.
-Everything here is `stated` and `external: no`.
+**What it is.** Articles of the ASRP.science journal, read as a knowledge corner. Each statement below cites the published article by its DOI.
 
-## The corpus in numbers
-- Document records, findings, record status, basis, sources and runs: [f:private].
-- Evidence levels: [f:private].
-- Record-level links to research: [f:private].
-- Hub claims passed and failed: [f:private].
+## The corpus
+- Three articles carry DOIs under ASRP's own Crossref prefix [f:asrp-science.three-doi-articles]; the journal is self-published [f:asrp-science.self-published-journal].
+- The Crossref records are typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset].
 
-## Statements about the corpus (passing hub claims only)
-- No review process stated [f:private].
-- Publication labels disagree [f:private].
-- Articles state own evidence limits [f:private].
-- Statistical reporting uneven [f:private].
-- Plasma ch19 result and its limits [f:private].
-- Yeast ch17 up ch21 down two of three cycles [f:private].
-- Reincarnation leans on asrp field programme [f:private].
-- Inspira superiority from uncontrolled pilot [f:private].
-- Reference lists wider than their use [f:private].
-- Closed emitter blocks independent reproduction [f:private].
-- Catalog records agree in sequence [f:private].
-- Documented and speculative layers kept apart [f:private].
+## Statements about the articles
+- Article 001 (Inspira-X) claims a significant effect without a described comparison arm or statistical method [f:asrp-science.s-jrn-3]; several of its percentages do not recompute [f:asrp-science.oq-jrn-1].
+- Article 002 (reincarnation) admits the absence of unambiguous empirical proof [f:asrp-science.s-jrn-5].
+- Article 003 (hyperbolic field) calls its own result preliminary; its only significant blind detector does not survive correction [f:asrp-science.s-jrn-4] [f:asrp-science.oq-jrn-3].
+- Article 003 reports no ethical approval or donor consent [f:pub-chrono-regulatory.caveat-no-ethics].
 
 ## Known limits
-- Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
-- Some topics are not in the public map.
-- The corner lives on an unmerged branch; memory's source pin does not contain it yet.
+- Agent-written and agent-verified; no human review yet.
 
 ## Built on
 - [[asrp-science]]

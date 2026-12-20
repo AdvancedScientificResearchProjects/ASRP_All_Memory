@@ -5,6 +5,11 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
+## business-ip
+
+- **US copyright registrations** — Four ASRP-related works have US copyright registrations; they are copyrights, not patents. ⚠️ `us-copyrights.four-registrations`
+- **US copyright registrations** — TXu002116250 is a US copyright of a work, not a patent. ⚠️ `us-copyrights.not-a-patent`
+
 ## commerce
 
 - **ASRP trademark KZ certificate No. 94456** — Kazakhstan trademark 94456 protects the ASRP logo, not a product. `asrp-trademark-kz-94456.logo-mark`
@@ -14,22 +19,24 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — Denis Banchenko is the founder and CEO of ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). ⚠️ `asrp.ror-id`
 - **ASRP LLC (Florida)** — DOIs under prefix 10.66082 are ASRP self-published. ⚠️ `asrp-llc-florida.crossref-prefix`
 - **NeuroSputnik** — NeuroSputnik is listed as a collaboration partner on the ASRP site. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Tesla Business Program accreditation** — ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP reports accreditation in the Tesla Business Program in August 2025. ⚠️ `tesla-business-program.accredited-2025-08-22`
+- **US Copyright TXu002114560 - Global Foresight System** — 'Global Foresight System' is registered with the US Copyright Office (TXu002114560, 2018-08-27); a copyright, not a patent. ⚠️ `copyright-txu002114560.registration`
 - **US Copyright TXu002116250 - Body Food System** — Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent. ⚠️ `copyright-txu002116250.public-record`
+- **US Copyright VAu001586295 - Bearer of Souls (painting)** — The painting 'Bearer of Souls' is registered with the US Copyright Office (VAu001586295, 2026-01-04). ⚠️ `copyright-vau001586295.registration`
 - **Waverox** — Waverox is listed as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
 
 ## education
 
+- **Banchenko tarot book/course copyright TXu 2-122-428** — A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent. ⚠️ `banchenko-tarot-copyright.registration`
 - **Woolf University** — Woolf University is listed as a collaboration partner on the ASRP site. ⚠️ `woolf-university.partner-collaborations-page`
 
 ## rnd
 
-- **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a collaboration partner on the ASRP site. ⚠️ `strategy-medical-center.partner-collaborations-page`
+- **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). ⚠️ `strategy-medical-center.partner-collaborations-page`
 - **Rebis** — Rebis is listed as a collaboration partner on the ASRP site. ⚠️ `rebis.partner-collaborations-page`
 
 ## school-media-journal
@@ -42,7 +49,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Flow: ASRP's public claims to outside audiences (register)** — Stated only: architecture described by its author; code not re-read for this register. ⚠️ `public-claims.dream-matching-stack-2023`
 - **Flow: ASRP's public claims to outside audiences (register)** — Supported: presentation, not a win. ⚠️ `public-claims.gfs-presented-hackathon-2025`
 - **Flow: one account across media, school and journal (claim)** — Describe these as ASRP's own picture of how the parts should connect. ⚠️ `media-to-school-to-journal.reinforce-claim`
-- **Flow: one account across media, school and journal (claim)** — Registration goes through asrp.tech, and one ASRP account is used across the projects. ⚠️ `media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20`
 - **Flow: school to research participants and data** — The only documented school-to-study flow is one small April 2026 yeast cohort. ⚠️ `school-to-research-participants.yeast-cohort-at-school`
 
 ## science

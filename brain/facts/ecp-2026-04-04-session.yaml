@@ -38,9 +38,9 @@ facts:
   claim: 'ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article
     10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).'
   status: stated
-  source: v1:materials/glossary.md:55
+  source: https://doi.org/10.66082/asrp-2026-003
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: 'no'
   say_en: 'Internal: the label is used inconsistently.'
   say_ru: 'Внутреннее: метка используется непоследовательно.'
