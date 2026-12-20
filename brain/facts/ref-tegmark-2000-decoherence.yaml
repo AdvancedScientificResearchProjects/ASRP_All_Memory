@@ -34,16 +34,3 @@ facts:
     нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают.
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-tegmark-2000-decoherence.asrp-use
-  claim: The DAAT Penrose bridge document cites it accurately as "L3 against" and also lists the published reply (Hagan, Hameroff
-    & Tuszynski 2002, Phys. Rev. E 65:061901), so the dispute is shown from both sides.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:103
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:364
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-11-20

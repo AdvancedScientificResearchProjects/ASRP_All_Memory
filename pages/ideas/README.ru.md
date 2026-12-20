@@ -25,13 +25,13 @@ generated: tools/build_public.py
 | Версия «ответа на Аресибо» | `unknown` | 5 | 0 | 5 | 0 | 0 |
 | Алгоритм Банченко | `unknown` | 1 | 1 | 0 | 0 | 0 |
 | Концепция «ячейки сновидений» Блохина | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Channel-19 | `unknown` | 3 | 2 | 1 | 0 | 0 |
+| Channel-19 | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Метод диагностики и коррекции стресса Гривцовой | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Теория гиперболического поля | `unknown` | 5 | 4 | 1 | 0 | 0 |
+| Теория гиперболического поля | `unknown` | 2 | 1 | 1 | 0 | 0 |
 | Гипотеза «мозг как антенна H-поля» | `active` | 0 | 0 | 0 | 0 | 0 |
-| Ментальный объект | `unknown` | 4 | 2 | 1 | 1 | 0 |
+| Ментальный объект | `unknown` | 3 | 2 | 1 | 0 | 0 |
 | [Метод мнемонической синхронизации сновидений](mnemonic-dream-synchronization.md) | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Quantum Resistant Ledger | `unknown` | 1 | 1 | 0 | 0 | 0 |
+| Quantum Resistant Ledger | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Sealed Log | `planned` | 0 | 0 | 0 | 0 | 0 |
 | SPR | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Temporal-desynchronization hypothesis | `unknown` | 1 | 0 | 1 | 0 | 0 |
@@ -43,8 +43,8 @@ generated: tools/build_public.py
 |---|---|--:|--:|--:|--:|--:|
 | Banchenko-Market | `unknown` | 2 | 1 | 1 | 0 | 0 |
 | Протокол сессий восприятия ECP | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| [Гиперкомплексные числа и гиперболические поля](hypercomplex-hyperbolic-math.md) | `active` | 4 | 1 | 3 | 0 | 0 |
-| Kapustin Dream Match Search AI Model | `unknown` | 4 | 1 | 3 | 0 | 0 |
+| [Гиперкомплексные числа и гиперболические поля](hypercomplex-hyperbolic-math.md) | `active` | 0 | 0 | 0 | 0 | 0 |
+| Kapustin Dream Match Search AI Model | `unknown` | 2 | 0 | 2 | 0 | 0 |
 | Входящий номер заявки Kazpatent | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Нейроинтерфейс | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Прогрессивный аэрокосмический транспорт | `unknown` | 4 | 0 | 4 | 0 | 0 |
@@ -57,7 +57,7 @@ generated: tools/build_public.py
 |---|---|--:|--:|--:|--:|--:|
 | DOHOO | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Pinterest hourly-automation | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Общий инструментарий исследований | `active` | 6 | 6 | 0 | 0 | 0 |
+| Общий инструментарий исследований | `active` | 4 | 4 | 0 | 0 | 0 |
 | Vidrush | `unknown` | 1 | 0 | 1 | 0 | 0 |
 
 

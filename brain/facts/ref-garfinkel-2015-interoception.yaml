@@ -16,19 +16,3 @@ facts:
   say_ru: 'Внешняя работа: Garfinkel и др., 2015, Biol. Psychol.'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-garfinkel-2015-interoception.asrp-use
-  claim: The DAAT study uses it to separate interoceptive accuracy, sensibility and awareness, because "feeling the crystal"
-    is an interoceptive report. Methods use; the abstract was not re-opened in this check.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:195
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:68
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: What a person feels and how accurately they sense their own body are measured separately, following Garfinkel et
-    al. (2015).
-  say_ru: То, что человек чувствует, и то, насколько точно он ощущает своё тело, измеряются отдельно (Garfinkel и др., 2015).
-  supersedes: null
-  origin: agent:2026-11-20

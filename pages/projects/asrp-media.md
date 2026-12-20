@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.media**
 
-> Neuron `asrp-media` · kind `project` · 63 public facts (28 proven, 34 stated, 1 open, 0 refuted) in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-media` · kind `project` · 64 public facts (28 proven, 35 stated, 1 open, 0 refuted) in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

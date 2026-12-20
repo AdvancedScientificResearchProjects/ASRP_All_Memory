@@ -12,19 +12,18 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.science journal (self-published)**
 
-> Neuron `asrp-science` · kind `project` · 38 public facts (26 proven, 7 stated, 4 open, 1 refuted) in [`brain/facts/asrp-science.yaml`](../../brain/facts/asrp-science.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-science` · kind `project` · 29 public facts (19 proven, 7 stated, 3 open, 0 refuted) in [`brain/facts/asrp-science.yaml`](../../brain/facts/asrp-science.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
 # ASRP.science journal
 
-**What it is.** ASRP's own journal: a database-backed site [f:asrp-science.no-content-repo-db-served] plus a
+**What it is.** ASRP's own journal: a database-backed site [f:private] plus a
 content mirror of three DOI articles under ASRP's own Crossref prefix [f:asrp-llc-florida.crossref-prefix]. It is
-self-published and its mirror does not verify claims [f:asrp-science.s-jrn-1]. Full dossier and corrections:
-`maps/stories/asrp-science-journal.md`.
+self-published and its mirror does not verify claims [f:private].
 
 ## How it came to be
-The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-04-11]. Its README describes it as a venue under ASRP's own prefix (self-description); the media archive was the structural model [f:asrp-science.no-content-repo-db-served].
+The first article appears in 2026 [f:private]. Its README describes it as a venue under ASRP's own prefix (self-description); the media archive was the structural model [f:private].
 
 ## Built on
 - Inspira-X study (article 001) [f:asrp-science.s-jrn-3]; hyperbolic plasma, yeast and plants (003)
@@ -36,13 +35,13 @@ The first article record is dated 2026-04-11 [f:asrp-science.first-record-2026-0
 - External validation: none documented [f:private].
 
 ## Honest status
-- **Proven:** self-published; thin DB with placeholders [f:asrp-science.s-jrn-1]; the July crawl found no editorial
+- **Proven:** self-published [f:private]; the July crawl found no editorial
   pages [f:asrp-science.site-no-editorial-pages].
-- **Stated:** "peer-reviewed" (refuted as stated [f:asrp-science.c26-peer-reviewed]), DOIs checked by owners [f:asrp-science.s-jrn-2].
+- **Stated:** "peer-reviewed" (refuted as stated [f:private]), DOIs checked by owners [f:asrp-science.s-jrn-2].
 - **Proven (Crossref, 2026-11-20):** the three DOIs are typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset]; the six ASRP papers in outside journals are in no DOAJ or NLM Catalog listing, only the Moscow Economic Journal has a national listing [f:asrp-science.external-venues-summary-2026-11-20].
 - **Open:** review records, ISSN, raw data [f:private]; table errors in 001 [f:asrp-science.oq-jrn-1];
-  003 holder wording [f:asrp-science.oq-jrn-2].
+  003 holder wording [f:private].
 
 ## How to say it outside
 "ASRP.science is ASRP's own self-published journal; articles carry DOIs under ASRP's prefix and have not been
-independently peer-reviewed" [f:asrp-science.publisher-naming-no-issn]. Say "preliminary", never "proven".
+independently peer-reviewed" [f:private]. Say "preliminary", never "proven".

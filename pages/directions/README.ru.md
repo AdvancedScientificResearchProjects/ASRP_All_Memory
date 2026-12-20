@@ -21,48 +21,47 @@ generated: tools/build_public.py
 | Направление | Нейронов с меткой | Фактов |
 |---|--:|--:|
 | [Направление «сознание и сновидения»](consciousness-dreams.md) | 19 | 87 |
-| Гиперболическое поле | 8 | 62 |
-| Направление | 16 | 201 |
+| Гиперболическое поле | 8 | 26 |
+| Направление | 15 | 196 |
 | Направление UAP | 1 | 13 |
 
 ## Факты по меткам направлений
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Уровни доказанности по меткам направлений: фактов 1527, данные на 2026-12-19"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Уровни доказанности по меткам направлений: фактов 1227, данные на 2026-12-19"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-1527 публичных фактов по статусам и меткам направлений. proven = так написано в документе (путь:строка); это не вердикт, что утверждение верно. stated = так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны. Все факты: 652 proven · 690 stated · 141 open · 44 refuted; Направление «сознание и сновидения»: 16 proven · 71 stated · 0 open · 0 refuted; Гиперболическое поле: 34 proven · 24 stated · 3 open · 1 refuted; Направление: школа, медиа, журнал: 14 proven · 140 stated · 36 open · 11 refuted; Направление UAP: 8 proven · 0 stated · 2 open · 3 refuted; метка: business-ip: 3 proven · 37 stated · 0 open · 2 refuted; метка: commerce: 11 proven · 5 stated · 0 open · 4 refuted; метка: consciousness: 50 proven · 45 stated · 22 open · 5 refuted; метка: education: 118 proven · 30 stated · 0 open · 3 refuted; метка: media: 35 proven · 49 stated · 1 open · 0 refuted; метка: rnd: 157 proven · 140 stated · 46 open · 9 refuted; метка: science: 46 proven · 25 stated · 9 open · 2 refuted; без метки направления: 160 proven · 124 stated · 22 open · 4 refuted.
+1227 публичных фактов по статусам и меткам направлений. proven = так написано в документе (путь:строка); это не вердикт, что утверждение верно. stated = так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны. Все факты: 527 proven · 587 stated · 80 open · 33 refuted; Направление «сознание и сновидения»: 16 proven · 71 stated · 0 open · 0 refuted; Гиперболическое поле: 14 proven · 10 stated · 1 open · 1 refuted; Направление: школа, медиа, журнал: 14 proven · 138 stated · 35 open · 9 refuted; Направление UAP: 8 proven · 0 stated · 2 open · 3 refuted; метка: business-ip: 2 proven · 36 stated · 0 open · 2 refuted; метка: commerce: 9 proven · 4 stated · 0 open · 1 refuted; метка: consciousness: 19 proven · 6 stated · 0 open · 2 refuted; метка: education: 117 proven · 30 stated · 0 open · 3 refuted; метка: media: 35 proven · 50 stated · 1 open · 0 refuted; метка: rnd: 121 proven · 115 stated · 27 open · 7 refuted; метка: science: 36 proven · 18 stated · 3 open · 1 refuted; без метки направления: 136 proven · 109 stated · 11 open · 4 refuted.
 
 </details>
 
 | Метка | Нейронов | proven | stated | open | refuted |
 |---|--:|--:|--:|--:|--:|
 | Направление «сознание и сновидения» | 19 | 16 | 71 | 0 | 0 |
-| Гиперболическое поле | 8 | 34 | 24 | 3 | 1 |
-| Направление: школа, медиа, журнал | 16 | 14 | 140 | 36 | 11 |
+| Гиперболическое поле | 8 | 14 | 10 | 1 | 1 |
+| Направление: школа, медиа, журнал | 15 | 14 | 138 | 35 | 9 |
 | Направление UAP | 1 | 8 | 0 | 2 | 3 |
-| метка: business-ip | 3 | 3 | 37 | 0 | 2 |
-| метка: commerce | 10 | 11 | 5 | 0 | 4 |
-| метка: consciousness | 10 | 50 | 45 | 22 | 5 |
-| метка: education | 31 | 118 | 30 | 0 | 3 |
-| метка: media | 28 | 35 | 49 | 1 | 0 |
-| метка: rnd | 37 | 157 | 140 | 46 | 9 |
-| метка: science | 16 | 46 | 25 | 9 | 2 |
-| без метки направления | 83 | 160 | 124 | 22 | 4 |
+| метка: business-ip | 1 | 2 | 36 | 0 | 2 |
+| метка: commerce | 10 | 9 | 4 | 0 | 1 |
+| метка: consciousness | 10 | 19 | 6 | 0 | 2 |
+| метка: education | 30 | 117 | 30 | 0 | 3 |
+| метка: media | 28 | 35 | 50 | 1 | 0 |
+| метка: rnd | 33 | 121 | 115 | 27 | 7 |
+| метка: science | 16 | 36 | 18 | 3 | 1 |
+| без метки направления | 79 | 136 | 109 | 11 | 4 |
 
 ## Потоки между направлениями
 
-Потоков: 8 — как знания, люди или материалы переходят из одного направления в другое.
+Потоков: 7 — как знания, люди или материалы переходят из одного направления в другое.
 
 | Поток | Фактов |
 |---|--:|
 | [Поток](../flows/content-to-platform.md) | 0 |
 | [Поток](../flows/media-to-journal.md) | 0 |
 | [Поток](../flows/media-to-school-to-journal.md) | 2 |
-| Поток | 55 |
+| Поток | 53 |
 | [Поток](../flows/research-to-journal.md) | 0 |
-| Поток | 2 |
-| Поток | 4 |
+| Поток | 3 |
 | [Поток](../flows/uap-media-to-study.md) | 0 |
 
 ---

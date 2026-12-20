@@ -17,16 +17,15 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **NeuroSputnik** — NeuroSputnik is listed as a collaboration partner on the ASRP site. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Tesla Business Program accreditation** — ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. ⚠️ `tesla-business-program.accreditation`
 - **Tesla Business Program accreditation** — ASRP reports accreditation in the Tesla Business Program in August 2025. ⚠️ `tesla-business-program.accredited-2025-08-22`
+- **US Copyright TXu002116250 - Body Food System** — Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent. ⚠️ `copyright-txu002116250.public-record`
 - **Waverox** — Waverox is listed as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
 
 ## education
 
-- **Banchenko tarot book/course copyright TXu 2-122-428** — Banchenko wrote a tarot beginners course in 2018. ⚠️ `banchenko-tarot-copyright.first-appearance`
 - **Woolf University** — Woolf University is listed as a collaboration partner on the ASRP site. ⚠️ `woolf-university.partner-collaborations-page`
 
 ## rnd
 
-- **GFS — Global Forecasting System (Kazpatent)** — The first GFS application was withdrawn in 2025-04 and refiled as KZ 2025/1096.1 in November 2025. `gfs-patent.c13-withdrawn`
 - **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a collaboration partner on the ASRP site. ⚠️ `strategy-medical-center.partner-collaborations-page`
 - **Rebis** — Rebis is listed as a collaboration partner on the ASRP site. ⚠️ `rebis.partner-collaborations-page`
 

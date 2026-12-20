@@ -44,7 +44,6 @@ facts:
   source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17
   also:
   - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:90
-  - sources/legal/corporate/entities/asrp-uk-entity/record.md:13
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
@@ -88,12 +87,10 @@ facts:
   verified_by: provenance-auditor
   amount_public: true
 - id: asrp-ecosystem-map.accreditation-framing
-  claim: The map lists DARPA BAA proposal-portal access (2025-09-16) under 'Accreditations & Credentials'; it is submission
-    access, and ASRP's three 2026 DARPA abstracts were rejected.
+  claim: The map lists DARPA BAA proposal-portal access (2025-09-16) under 'Accreditations & Credentials'; it is registration
+    in a submission portal, not an award.
   status: proven
   source: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:59
-  also:
-  - ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
@@ -152,7 +149,7 @@ facts:
   say_ru: Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный.
   supersedes: null
   origin: agent:2026-11-20
-  note: the study-side contradiction is in daat-crystal.c16-working-stack and hyperbolic-daat-crystal.c16-design
+  note: the study-side contradiction is in [f:private] and [f:private]
 - id: asrp-ecosystem-map.gms-meta-cluster
   claim: The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money
     into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.
@@ -570,27 +567,6 @@ facts:
     исследований и IP оценивают оба пункта как NOT VERIFIED и говорят, что пункт DARPA — доступ к порталу, а не награда; рыночные
     страницы не находят публичного источника для «уже активен».'
   note: Hub claim ecosystem-map:c-darpa-tesla-stated-and-graded (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
-    A statement about what the corpus says, not about whether it is true.
-  status: stated
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-12-09
-- id: asrp-ecosystem-map.kc-cortical-labs-talks-graded-differently
-  claim: The track record presents talks with Cortical Labs as ongoing negotiations after a LinkedIn post, and the media page
-    says the contact opened through LinkedIn; the README grades its external contacts NOT VERIFIED and says none is a partnership
-    or contract, and the claim check finds the negotiations unconfirmed.
-  source: sources/ecosystem-map/knowledge/claims.yaml:911
-  say_en: 'Statement about the ecosystem-map corpus (tension; written by one agent, passed by another): The track record presents
-    talks with Cortical Labs as ongoing negotiations after a LinkedIn post, and the media page says the contact opened through
-    LinkedIn; the README grades its external contacts NOT VERIFIED and says none is a partnership or contract, and the claim
-    check finds the negotiations unconfirmed.'
-  say_ru: 'Утверждение о корпусе ecosystem-map (напряжение; записал один агент, подтвердил другой): Страница достижений представляет
-    переговоры с Cortical Labs как продолжающиеся после публикации в LinkedIn, а страница медиа говорит, что контакт открылся
-    через LinkedIn; README оценивает свои внешние контакты как NOT VERIFIED и говорит, что ни один не является партнёрством
-    или договором, а проверка утверждений находит переговоры неподтверждёнными.'
-  note: Hub claim ecosystem-map:c-cortical-labs-talks-graded-differently (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   as_of: '2026-12-09'

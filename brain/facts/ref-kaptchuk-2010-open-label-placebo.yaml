@@ -34,17 +34,3 @@ facts:
     лечения (Kaptchuk и др., 2010).
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-kaptchuk-2010-open-label-placebo.asrp-use
-  claim: 'Cited accurately in the DAAT study as evidence that expectation alone changes symptoms. Limits to state when it
-    is used outside: one centre, subjective outcomes, a patient group; it is about symptoms in an illness, and must not be
-    turned into a health promise for a crystal.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:233
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:129
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-11-20

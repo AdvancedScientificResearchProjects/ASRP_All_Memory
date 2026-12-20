@@ -4,15 +4,15 @@ facts:
 - id: asrp-llc-florida.crossref-prefix
   claim: The Crossref DOI prefix 10.66082 is registered to Advanced Scientific Research Projects LLC (ASRP as its own publisher).
   status: proven
-  source: sources/research-hub/journal/documents/README.md:81
+  source: sources/research-hub/metadata.yaml:76
   also:
-  - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:2
-  - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:29
+  - https://api.crossref.org/prefixes/10.66082
   as_of: '2026-11-19'
   checked: 2026-11-20
   verified_by: provenance-auditor
   note: 'Re-pointed: metadata.yaml:6 did not contain the prefix; journal README:81 states prefix 10.66082 and registrant;
-    metadata:29 records crossref_verified.'
+    metadata:29 records crossref_verified. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository
+    that held the copy is private (ADR-0009 D4, A14).'
   external: caveat
   say_en: DOIs under prefix 10.66082 are ASRP self-published.
   say_ru: DOI с префиксом 10.66082 — самоиздание ASRP.

@@ -95,7 +95,7 @@ resolution (resolved, probable, unresolved) is in [f:arcanum12th-documents.k-cor
 - Personal data, funding, valuation and legal-entity content were removed from the corner in a privacy sweep.
 - The corner lives on an unmerged branch of its repository; the `sources/knowledge/arcanum12th-documents` pin does
   not contain it yet, so the fact sources resolve only after the pin is bumped.
-- A passing claim about paid offers and prices is with the owner, not here (`owner/proposals/content-corners-2026-12-09.md`).
+- Some topics are not in the public map.
 
 ## Built on
 - [[arcanum12th-education]] - the school whose texts these are (part_of).

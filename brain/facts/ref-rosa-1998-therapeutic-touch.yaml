@@ -33,15 +33,3 @@ facts:
     44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-rosa-1998-therapeutic-touch.asrp-use
-  claim: Cited accurately in the DAAT study as the template for a blinded detection check ("can a person tell a field-grown
-    crystal from a sham?"). PubMed lists twelve published comments on it; the criticisms usually reported (small sample, sceptic
-    authors) were not re-read in this check, and no retraction or correction is attached to the record.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:134
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-11-20

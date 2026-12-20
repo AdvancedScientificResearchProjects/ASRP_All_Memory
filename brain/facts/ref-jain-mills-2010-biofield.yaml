@@ -31,16 +31,3 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-jain-mills-2010-biofield.asrp-use
-  claim: The DAAT literature table summarises it as "effects mostly on pain/anxiety with weak designs". The abstract says
-    "medium quality" and "strong evidence" for pain intensity, so ASRP's summary is harsher than the source; the review is
-    about practitioner-delivered therapies and gives no evidence about crystals or devices. Do not cite it for a crystal claim
-    in either direction.
-  status: open
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-11-20

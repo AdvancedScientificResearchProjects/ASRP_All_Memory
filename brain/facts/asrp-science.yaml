@@ -1,25 +1,6 @@
 entity: asrp-science
 visibility: public
 facts:
-- id: asrp-science.c26-peer-reviewed
-  claim: 'Claim: ASRP.science is a peer-reviewed journal. The repo has no review information (reviewers, submission/acceptance
-    dates); no ISSN found; the DB has 3 DOI articles + 7 placeholder drafts; all three articles are by the ASRP team; the
-    hub is ''not ... an independent verification of its scientific claims''.'
-  status: refuted
-  source: sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:261
-  also:
-  - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:55
-  - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:62
-  - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:206
-  as_of: 2026-11-19
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: 'no'
-  say_en: ASRP.science is a self-published journal; there is no peer-review record and no ISSN.
-  say_ru: ASRP.science - самоиздаваемый журнал; записей рецензирования и ISSN нет.
-  ledger: C26
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:68
 - id: asrp-science.self-published-journal
   claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; peer
     review is stated but no reviewers, dates or ISSN are in the journal repo - do NOT write 'peer-reviewed'.
@@ -229,38 +210,6 @@ facts:
   origin: v1:materials/repositories.md:232
   also:
   - v1:materials/repositories.json:1787
-- id: asrp-science.publisher-naming-no-issn
-  claim: Article cards name the publisher 'ASRP Science'; the journal is 'ASRP Journal of Ontology & Complex Systems' (001/002)
-    or 'ASRP.science' (003); no ISSN found.
-  status: proven
-  source: sources/research-hub/journal/documents/README.md:81
-  also:
-  - sources/research-hub/journal/documents/README.md:88
-  - sources/research-hub/journal/documents/README.md:186
-  - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6
-  as_of: '2026-11-19'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: Line fixed 261->81 (file has 258 lines); ISSN absence at README:186 (missing records).
-  external: caveat
-  say_en: The journal has no ISSN.
-  say_ru: У журнала нет ISSN.
-  supersedes: null
-  origin: v1:materials/identifiers.md:32
-- id: asrp-science.s-jrn-1
-  claim: The journal is self-published and the repo is a mirror; its own Disclaimer says it does not verify scientific claims;
-    7 of 9 DB rows are placeholders/drafts (migration-skipped.md, documents README).
-  status: proven
-  source: sources/research-hub/journal/documents/README.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: ok
-  say_en: ASRP.science is self-published; it does not verify scientific claims and 7 of 9 database rows are placeholders.
-  say_ru: 'Журнал самоиздан, репо — зеркало; собственный Disclaimer: не проверяет научные утверждения; 7 из 9 строк БД — плейсхолдеры/черновики
-    - Так сказано в `migration-skipped.md` и README документов'
-  ledger: S-JRN-1
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:178
 - id: asrp-science.s-jrn-2
   claim: 'Claim: the journal is ''peer-reviewed''; 3 DOIs under the ASRP prefix. No review records; DOIs checked by owners
     against Crossref (self-report, answers not saved); ISSN not found.'
@@ -339,20 +288,6 @@ facts:
   ledger: JRN-1
   supersedes: null
   origin: v1:materials/open-questions.md:203
-- id: asrp-science.oq-jrn-2
-  claim: 'Article 003: s.2 says ''protected by patent KZ 2025/1095.1'', s.11 says application, patent not issued, ''rights
-    holder ASRP LLP'' (the only place the repo names a holder).'
-  status: open
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents/blob/main/documents/chrono-regulatory-hyperbolic-field/content.en.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Статья 003: §2 «protected by patent KZ 2025/1095.1», §11 — заявка, патент не выдан, «rights holder ASRP LLP» (единственное
-    место, где репо называет держателя)'
-  ledger: JRN-2
-  supersedes: null
-  origin: v1:materials/open-questions.md:204
 - id: asrp-science.oq-jrn-3
   claim: 'Article 003: ''confirmed'' (s.6) vs loss of significance after correction (s.3); ''preregistered prior to data collection''
     vs reference [1] a general framework registration and [2] (yeast) unavailable; Figure 1 shows a Groq detector at 33.3
@@ -373,35 +308,6 @@ facts:
   ledger: JRN-3
   supersedes: null
   origin: v1:materials/open-questions.md:205
-- id: asrp-science.first-record-2026-04-11
-  claim: 'Journal DB record of publication #1 (Inspira-X, 10.66082/asrp-2026-001) 2026-04-11; self-published journal under
-    Crossref prefix 10.66082.'
-  status: proven
-  source: sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:18
-  as_of: '2026-04-11'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: caveat
-  say_en: ASRP's own journal published its first article record in April 2026; it is self-published.
-  say_ru: Собственный журнал ASRP создал первую запись о статье в апреле 2026 г.; это самиздат.
-  supersedes: null
-  origin: v1:materials/chronology.md:89
-- id: asrp-science.no-content-repo-db-served
-  claim: 'The build spec says asrp.science has no content repository: articles live in a database served through asrp.science-api,
-    and asrp.science-documents is modelled on asrp.media-documents.'
-  status: proven
-  source: sources/research-hub/journal/documents/guide/BUILD-SPEC.md:15
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: ok
-  say_en: The journal's article mirror was modelled on the media archive structure; the journal itself is a database-backed
-    site.
-  say_ru: Зеркало статей журнала построено по образцу архива медиа; сам журнал — сайт на БД.
-  supersedes: null
-  origin: fill:G4
-  also:
-  - sources/research-hub/journal/documents/guide/BUILD-SPEC.md:17
-  verified_by: provenance-auditor
 - id: asrp-science.site-no-editorial-pages
   claim: The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial board, author instructions, issue
     archive or contacts page.
@@ -418,7 +324,9 @@ facts:
 - id: asrp-science.003-uses-school-cohort
   claim: Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12th.education, the April 2026 cohort'.
   status: stated
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-04-30'
   checked: '2026-11-20'
   external: caveat
@@ -427,11 +335,15 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: asrp-science.003-patent-holder-wording
   claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1 with
     ''rights holder ASRP LLP''; applicants are individuals, so the wording contradicts the registry documents.'
   status: stated
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
@@ -440,11 +352,15 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: asrp-science.header-date-2025-09-13
   claim: The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13),
     although the journal record is dated 2026-04-11.
   status: proven
-  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:5
+  source: https://doi.org/10.66082/asrp-2026-001
+  also:
+  - sources/research-hub/metadata.yaml:478
   as_of: '2025-09-13'
   checked: '2026-11-20'
   external: caveat
@@ -452,14 +368,16 @@ facts:
   say_ru: В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.
   supersedes: null
   origin: fill:pagefix
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: asrp-science.three-doi-articles
   claim: The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-001 (Inspira-X), -002 (reincarnation)
     and -003 (chrono-regulatory hyperbolic field).
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:2
+  source: sources/research-hub/metadata.yaml:478
   also:
-  - sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:2
-  - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:2
+  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -467,21 +385,8 @@ facts:
   say_ru: В журнале три статьи с DOI под собственным префиксом ASRP.
   supersedes: null
   origin: fill:pagefix
-- id: asrp-science.documents-modelled-on-media-documents
-  claim: 'The journal content repo asrp.science-documents is modelled on asrp.media-documents (same layout: Markdown body
-    plus provenance metadata per article, EN and RU only) and is attached to the research hub as a submodule under journal/documents/
-    since 2026-07-19.'
-  status: proven
-  source: sources/research-hub/journal/documents/guide/BUILD-SPEC.md:17
-  also:
-  - sources/research-hub/journal/documents/guide/BUILD-SPEC.md:108
-  as_of: '2026-07-19'
-  checked: '2026-11-20'
-  external: ok
-  say_en: The journal and the media archive share one document layout.
-  say_ru: У журнала и медиа-архива одна структура документов.
-  supersedes: null
-  origin: agent:whole-2026-11-20
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: asrp-science.crossref-records-typed-dataset
   claim: 'Web check 2026-11-20: Crossref prefix 10.66082 belongs to member ''Advanced Scientific Research Projects LLC'' (member
     id 55651). The three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title ''ASRP Science'',
@@ -523,38 +428,6 @@ facts:
     never 'peer-reviewed in a leading journal'.
   say_ru: Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано»,
     но не «рецензировано в ведущем журнале».
-  supersedes: null
-  origin: agent:2026-11-20
-- id: asrp-science.seven-draft-titles
-  claim: 'The journal database export of 2026-07-19 held seven draft rows with status ''todo'', no DOI, no body and one shared
-    seed timestamp (2023-09-15); their English working titles are: ''Scientific legitimization of biofields and enhanced cognitive
-    abilities'', ''FEG and artificial intelligence'', ''Biophysical interactions of crystals with the human nervous system'',
-    ''Interstellar network of hyperbolic fields'', ''Two types of gravity'', ''From theories and philosophical concepts to
-    scientific analysis, research, and verification'', ''Forgotten Civilizations''. None was ever written or published.'
-  status: proven
-  source: sources/research-hub/journal/documents/migration-skipped.md:25
-  also:
-  - sources/research-hub/journal/documents/migration-skipped.md:16
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: 'Not for outside use: seven journal article titles existed only as empty placeholders.'
-  say_ru: 'Не для внешнего использования: семь названий статей журнала существовали только как пустые заготовки.'
-  supersedes: null
-  origin: agent:2026-11-20
-- id: asrp-science.journal-intake-numbers
-  claim: 'Journal mirror snapshot: 9 rows in the database export, 3 published DOI-bearing articles (2 migrated, 1 inserted
-    directly on 2026-07-19), 7 skipped drafts; 2 articles with a full Markdown body (001 and 003, EN and RU), 1 abstract-only
-    (002); 5 original PDFs (24.8 MB) and 9 images (7 figures of article 003, 2 covers).'
-  status: proven
-  source: sources/research-hub/journal/documents/guide/JOURNAL.md:37
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: ASRP.science has published three texts so far.
-  say_ru: В ASRP.science на сегодня опубликовано три текста.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-science.site-counters-2026-11-21

@@ -203,7 +203,6 @@
   aliases:
   - ASRP LLC
   - Advanced Scientific Research Projects LLC
-  - L17000209665
   - АСРП ООО
   kind: legal-entity
   v1_type: legal-entity
@@ -511,18 +510,6 @@
   since: null
   origin: agent:2026-11-21
   visibility: public
-- id: astanahub-digital-bridge-2025
-  name: AstanaHub / Digital Bridge 2025 — Industry 4.0 Pitch Battle
-  aliases:
-  - AstanaHub
-  - Digital Bridge
-  kind: event
-  v1_type: event
-  direction: rnd
-  status: unknown
-  v1: maps/entities/astanahub-digital-bridge-2025.md
-  v1_status: verified
-  visibility: public
 - id: banchenko-algorithm
   name: Banchenko Algorithm
   name_ru: Алгоритм Банченко
@@ -570,22 +557,6 @@
   status: active
   since: 2018
   origin: sleep:B1
-  visibility: public
-- id: banchenko-tarot-copyright
-  name: Banchenko tarot book/course copyright TXu 2-122-428
-  name_ru: Авторское право US на курс/книгу по Таро (TXu 2-122-428)
-  aliases:
-  - TXu 2-122-428
-  - TXu 2–122–428
-  - TXu002122428
-  kind: ip-record
-  v1_type: legal-disclosure
-  direction: education
-  status: unknown
-  ids:
-    us_copyright: TXu002122428
-  v1: maps/entities/banchenko-tarot-copyright.md
-  v1_status: draft
   visibility: public
 - id: blokhin-dreaming-cell
   name: Blokhin's Dreaming Cell Concept
@@ -737,16 +708,6 @@
   home: pages/flows/content-to-platform.md
   origin: fill:G4
   visibility: public
-- id: copyright-txu002114560
-  name: US Copyright TXu002114560 - Global Foresight System
-  kind: ip-record
-  direction: null
-  status: active
-  ids:
-    us_copyright: TXu002114560
-  since: '2018-08-27'
-  origin: v1:materials/identifiers.md:41
-  visibility: public
 - id: copyright-txu002116250
   name: US Copyright TXu002116250 - Body Food System
   kind: ip-record
@@ -756,37 +717,6 @@
     us_copyright: TXu002116250
   since: '2018-09-08'
   origin: v1:materials/identifiers.md:42
-  visibility: public
-- id: copyright-vau001586295
-  name: US Copyright VAu001586295 - Bearer of Souls (painting)
-  kind: ip-record
-  direction: null
-  status: active
-  ids:
-    us_copyright: VAu001586295
-  since: '2026-01-04'
-  origin: v1:materials/identifiers.md:44
-  visibility: public
-- id: cortical-labs
-  name: Cortical Labs
-  aliases:
-  - Cortical Labs
-  - DishBrain
-  kind: organization
-  v1_type: institution
-  direction: rnd
-  status: unknown
-  v1: maps/entities/cortical-labs.md
-  v1_status: verified
-  visibility: public
-- id: cortical-labs-outreach
-  name: Cortical Labs — active negotiations (2026-Q2)
-  kind: event
-  v1_type: outreach
-  direction: rnd
-  status: unknown
-  v1: maps/entities/cortical-labs-outreach.md
-  v1_status: external-unverified
   visibility: public
 - id: creative-awakening-article-2024
   name: 'Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024)'
@@ -1116,16 +1046,6 @@
   v1_extra:
   - maps/studies/gms.md
   visibility: public
-- id: grants-and-programs
-  name: Grants, accelerators and investor screenings
-  name_ru: Гранты, акселераторы, инвесторские скрининги
-  aliases:
-  - funding applications
-  kind: project
-  direction: business-ip
-  status: active
-  since: 2025
-  visibility: public
 - id: grivtsova-method
   name: Grivtsova stress diagnosis and correction method
   name_ru: Метод диагностики и коррекции стресса Гривцовой
@@ -1355,14 +1275,6 @@
   status: unknown
   v1: maps/entities/instagram-asrp-media.md
   v1_status: verified
-  visibility: public
-- id: ions
-  name: Institute of Noetic Sciences (IONS)
-  aliases:
-  - IONS
-  kind: organization
-  status: unknown
-  since: null
   visibility: public
 - id: irina-grivtsova
   name: Irina V. Grivtsova
@@ -1637,15 +1549,6 @@
   v1: maps/entities/mykhailo-kapustin.md
   v1_status: verified
   home: pages/people/mykhailo-kapustin.md
-  visibility: public
-- id: nci-sbir-fy26
-  name: NCI SBIR FY26 — submission then systemic cancellation
-  kind: event
-  v1_type: outreach
-  direction: rnd
-  status: unknown
-  v1: maps/entities/nci-sbir-fy26.md
-  v1_status: verified
   visibility: public
 - id: neurointerface
   name: Neurointerface (ASRP usage)
@@ -2479,15 +2382,6 @@
   home: pages/flows/research-to-journal.md
   origin: fill:G4
   visibility: public
-- id: research-to-patents-to-grants
-  name: 'Flow: research to patent applications to grants'
-  name_ru: 'Поток: исследования — заявки — гранты'
-  kind: flow
-  direction: school-media-journal
-  status: unknown
-  since: null
-  origin: fill:G4
-  visibility: public
 - id: researchgate-lab
   name: ResearchGate Lab
   aliases:
@@ -2720,12 +2614,6 @@
   v1: maps/courses/tarot.md
   v1_status: draft
   visibility: public
-- id: techstars
-  name: Techstars
-  kind: organization
-  status: unknown
-  since: null
-  visibility: public
 - id: telegram-asrpmedia
   name: Telegram @asrpmedia
   kind: channel
@@ -2946,17 +2834,6 @@
   since: null
   origin: v1:materials/channels.md:46
   visibility: public
-- id: us-copyrights
-  name: US copyright registrations
-  name_ru: US-копирайты
-  aliases:
-  - US Copyright
-  kind: ip-record
-  direction: business-ip
-  status: active
-  since: 2018
-  home: pages/projects/us-copyrights.md
-  visibility: public
 - id: uspto-copyright-office
   name: USPTO / U.S. Copyright Office
   aliases:
@@ -3010,7 +2887,8 @@
   ids: {}
   since: null
   origin: v1:materials/partnerships-registry.md:32
-  note: Neuro-interface / cognitive analytics; co-mentioned with another neurointerface maker on the collaborations page; ingested 2026-07-14.
+  note: Neuro-interface / cognitive analytics; co-mentioned with another neurointerface maker on the collaborations page;
+    ingested 2026-07-14.
   visibility: public
 - id: way-home-series
   name: How I found my way home (article series)

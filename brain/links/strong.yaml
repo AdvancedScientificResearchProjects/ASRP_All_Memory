@@ -1,54 +1,3 @@
-- from: asrp-llc-florida
-  type: holds
-  to: copyright-vau001586295
-  source: sources/legal/corporate/README.md:92
-  status: proven
-  origin: v1:materials/identifiers.md:44
-- from: copyright-vau001586295
-  type: filed_by
-  to: asrp-llc-florida
-  source: sources/legal/corporate/README.md:92
-  status: proven
-  origin: v1:materials/identifiers.md:44
-- from: copyright-vau001586295
-  type: describes
-  to: asrp-art
-  source: sources/legal/corporate/README.md:92
-  status: stated
-  origin: v1:materials/identifiers.md:44
-  note: painting 'Bearer of Souls', project ASRP.art; registration of a work (text/title/image), not protection of the system
-- from: copyright-txu002114560
-  type: filed_by
-  to: denis-banchenko
-  source: sources/legal/corporate/README.md:89
-  status: proven
-  origin: v1:materials/identifiers.md:41
-- from: copyright-txu002114560
-  type: describes
-  to: gfs
-  source: sources/legal/corporate/README.md:89
-  status: stated
-  origin: v1:materials/identifiers.md:41
-  note: registration of a work (text/title/image), not protection of the system
-- from: copyright-txu002116250
-  type: filed_by
-  to: denis-banchenko
-  source: sources/legal/corporate/README.md:90
-  status: proven
-  origin: v1:materials/identifiers.md:42
-- from: copyright-txu002116250
-  type: describes
-  to: body-food-system
-  source: sources/legal/corporate/README.md:90
-  status: stated
-  origin: v1:materials/identifiers.md:42
-  note: registration of a work (text/title/image), not protection of the system
-- from: banchenko-tarot-copyright
-  type: filed_by
-  to: denis-banchenko
-  source: sources/legal/corporate/README.md:91
-  status: proven
-  origin: v1:materials/identifiers.md:43
 - from: drift-patent
   type: filed_by
   to: denis-banchenko
@@ -61,13 +10,6 @@
   source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:140
   status: proven
   origin: v1:materials/identifiers.md:64
-- from: kz-media-license
-  type: describes
-  to: asrp-media
-  source: sources/legal/corporate/README.md:106
-  status: proven
-  origin: v1:materials/identifiers.md:30
-  note: licence relates to asrp.media
 - from: asrp-science
   type: produces
   to: pub-inspira-x-validation
@@ -125,12 +67,6 @@
   status: stated
   origin: v1:materials/identifiers.md:97
   note: cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX
-- from: gfs.c9-working-product
-  type: contradicts
-  to: gfs.c9-no-routes
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
-  status: proven
-  origin: v1:materials/claims-ledger.md:51
 - from: hyperbolic-blood-plasma.c19-data
   type: contradicts
   to: ecp-2026-04-04-session.c28-dataset
@@ -197,14 +133,14 @@
 - from: denis-banchenko
   type: role
   to: asrp
-  source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  source: sources/ecosystem-map/docs/TEAM.md:31
   status: stated
   origin: fill:G1
   note: founder and CEO
 - from: mykhailo-kapustin
   type: role
   to: asrp
-  source: sources/legal/corporate/entities/asrp-llc-florida/record.md:16
+  source: sources/ecosystem-map/docs/TEAM.md:26
   status: stated
   origin: fill:G1
   note: co-founder and CTO
@@ -423,30 +359,6 @@
   source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:53
   status: stated
   note: 2020-21 esoteric content on the same platform; dates uncertain
-- from: copyright-txu002114560
-  type: part_of
-  to: us-copyrights
-  source: sources/legal/corporate/README.md:89
-  status: proven
-  origin: fill:G5
-- from: copyright-txu002116250
-  type: part_of
-  to: us-copyrights
-  source: sources/legal/corporate/README.md:90
-  status: proven
-  origin: fill:G5
-- from: banchenko-tarot-copyright
-  type: part_of
-  to: us-copyrights
-  source: sources/legal/corporate/README.md:91
-  status: proven
-  origin: fill:G5
-- from: copyright-vau001586295
-  type: part_of
-  to: us-copyrights
-  source: sources/legal/corporate/README.md:92
-  status: proven
-  origin: fill:G5
 - from: gfs-patent
   type: filed_by
   to: denis-banchenko
@@ -466,12 +378,6 @@
   status: proven
   origin: fill:G5
   note: director of the KZ LLP (nominal founder per the ecosystem map)
-- from: nci-sbir-fy26
-  type: part_of
-  to: grants-and-programs
-  source: ext/ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/PROGRAMME_REGISTRY.csv:2
-  status: proven
-  origin: fill:G5
 - from: banchenko-dream-research
   type: applies
   to: study-toolchain
@@ -979,12 +885,6 @@
   type: part_of
   to: school-media-journal
   source: pages/flows/research-to-journal.md
-  status: stated
-  origin: v2:orphan-link
-- from: research-to-patents-to-grants
-  type: part_of
-  to: school-media-journal
-  source: pages/flows/research-to-patents-to-grants.md
   status: stated
   origin: v2:orphan-link
 - from: school-media-journal
@@ -1875,13 +1775,6 @@
   status: proven
   note: 2023 guest article says synchronisation incl. lucid dreams confirmed; paper p.9 says lucid dreams did not rise (fact
     public-claims.dream-sync-confirmed-2023)
-  origin: agent:2026-11-21
-- from: sealed-log
-  type: part_of
-  to: consciousness-dreams
-  source: ext/ASRP_Crowdfunding_Research/campaigns/gfs/README.md:6
-  status: stated
-  note: placed with GFS in the dream direction by this dossier
   origin: agent:2026-11-21
 - from: hyperbolic-blood-plasma
   type: tests

@@ -25,13 +25,13 @@ generated: tools/build_public.py
 | Arecibo reply claim | `unknown` | 5 | 0 | 5 | 0 | 0 |
 | Banchenko Algorithm | `unknown` | 1 | 1 | 0 | 0 | 0 |
 | Blokhin's Dreaming Cell Concept | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Channel-19 | `unknown` | 3 | 2 | 1 | 0 | 0 |
+| Channel-19 | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Grivtsova stress diagnosis and correction method | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Hyperbolic field | `unknown` | 5 | 4 | 1 | 0 | 0 |
+| Hyperbolic field | `unknown` | 2 | 1 | 1 | 0 | 0 |
 | Hypothesis "brain as an antenna of the H-field" | `active` | 0 | 0 | 0 | 0 | 0 |
-| Mental Object | `unknown` | 4 | 2 | 1 | 1 | 0 |
+| Mental Object | `unknown` | 3 | 2 | 1 | 0 | 0 |
 | [Mnemonic Dream Synchronization Method](mnemonic-dream-synchronization.md) | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Quantum Resistant Ledger | `unknown` | 1 | 1 | 0 | 0 | 0 |
+| Quantum Resistant Ledger | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Sealed Log | `planned` | 0 | 0 | 0 | 0 | 0 |
 | SPR | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Temporal-desynchronization hypothesis | `unknown` | 1 | 0 | 1 | 0 | 0 |
@@ -43,8 +43,8 @@ generated: tools/build_public.py
 |---|---|--:|--:|--:|--:|--:|
 | Banchenko-Market | `unknown` | 2 | 1 | 1 | 0 | 0 |
 | ECP perception-session protocol | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| [Hypercomplex numbers and hyperbolic fields](hypercomplex-hyperbolic-math.md) | `active` | 4 | 1 | 3 | 0 | 0 |
-| Kapustin Dream Match Search AI Model | `unknown` | 4 | 1 | 3 | 0 | 0 |
+| [Hypercomplex numbers and hyperbolic fields](hypercomplex-hyperbolic-math.md) | `active` | 0 | 0 | 0 | 0 | 0 |
+| Kapustin Dream Match Search AI Model | `unknown` | 2 | 0 | 2 | 0 | 0 |
 | Kazpatent incoming number | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Neurointerface | `unknown` | 1 | 0 | 1 | 0 | 0 |
 | Progressive aerospace transport | `unknown` | 4 | 0 | 4 | 0 | 0 |
@@ -57,7 +57,7 @@ generated: tools/build_public.py
 |---|---|--:|--:|--:|--:|--:|
 | DOHOO | `unknown` | 0 | 0 | 0 | 0 | 0 |
 | Pinterest hourly-automation | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Shared study toolchain | `active` | 6 | 6 | 0 | 0 | 0 |
+| Shared study toolchain | `active` | 4 | 4 | 0 | 0 | 0 |
 | Vidrush | `unknown` | 1 | 0 | 1 | 0 | 0 |
 
 

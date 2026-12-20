@@ -557,13 +557,12 @@ facts:
   as_of: '2026-11-17'
   checked: '2026-11-20'
   external: caveat
-  say_en: Describe the block as third-party mentions archived in the press repo (29 entries 2021-2024), not as a count of
-    outlets.
-  say_ru: Описывать блок как архивные упоминания третьих сторон (29 записей 2021-2024), а не как число изданий.
+  say_en: Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
+  say_ru: Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
   supersedes: null
   origin: agent:whole-2026-11-20
 - id: asrp-media.asrpart-what
-  claim: 'Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", author Oksana Golovina, translation
+  claim: 'Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", an ASRP.media author, translation
     and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the project''s
     co-author; it says ASRP.art was first mentioned in the founder''s article "Awakening of Art: Creativity through Lucid
     Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.'
@@ -965,3 +964,17 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: agent count over ASRP archives and web search
+- id: asrp-media.press-archive-61-entries-2026-12-14
+  claim: 'The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications;
+    link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.'
+  status: stated
+  source: sources/press/README.md:10
+  as_of: '2026-12-14'
+  checked: '2026-12-19'
+  external: caveat
+  say_en: 'The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.'
+  say_ru: 'Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.'
+  supersedes: asrp-media.press-archive-24-live-5-not-found@2026-11-20
+  origin: agent:2026-12-19
+  note: Read from the press repository README as of 2026-12-19 (commit 874b695); the memory pin of sources/press may be older.
+    The earlier count (29 mentions to 2024-06-10) was right for its as_of.

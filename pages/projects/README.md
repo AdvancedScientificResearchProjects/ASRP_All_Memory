@@ -16,9 +16,9 @@ generated: tools/build_public.py
 
 # Projects
 
-59 neurons of kind `project`, `product`, `study`, `channel`. Counts are public facts by status.
+58 neurons of kind `project`, `product`, `study`, `channel`. Counts are public facts by status.
 
-## `project` (28)
+## `project` (27)
 
 | Neuron | Status | Facts | proven | stated | open | refuted |
 |---|---|--:|--:|--:|--:|--:|
@@ -26,30 +26,29 @@ generated: tools/build_public.py
 | Arcanum12th_BOT | `unknown` | 8 | 5 | 1 | 0 | 2 |
 | ASRP project portfolio | `active` | 10 | 6 | 4 | 0 | 0 |
 | ASRP research hub | `active` | 17 | 1 | 16 | 0 | 0 |
-| ASRP.art | `unknown` | 56 | 30 | 12 | 11 | 3 |
-| ASRP.drift | `unknown` | 25 | 6 | 14 | 4 | 1 |
-| ASRP.exchange | `unknown` | 5 | 4 | 0 | 0 | 1 |
+| ASRP.art | `unknown` | 14 | 11 | 1 | 0 | 2 |
+| ASRP.drift | `unknown` | 3 | 3 | 0 | 0 | 0 |
+| ASRP.exchange | `unknown` | 3 | 3 | 0 | 0 | 0 |
 | ASRP.fashion | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| [ASRP.media](asrp-media.md) | `unknown` | 63 | 28 | 34 | 1 | 0 |
-| [ASRP.science](asrp-science-journal.md) | `unknown` | 38 | 26 | 7 | 4 | 1 |
+| [ASRP.media](asrp-media.md) | `unknown` | 64 | 28 | 35 | 1 | 0 |
+| [ASRP.science](asrp-science-journal.md) | `unknown` | 29 | 19 | 7 | 3 | 0 |
 | asrp.tech | `unknown` | 10 | 6 | 4 | 0 | 0 |
 | ASRPshop | `unknown` | 1 | 1 | 0 | 0 | 0 |
-| [Banchenko Dream Research Study](banchenko-dream-research.md) | `unknown` | 25 | 10 | 10 | 5 | 0 |
+| [Banchenko Dream Research Study](banchenko-dream-research.md) | `unknown` | 10 | 7 | 3 | 0 | 0 |
 | Body Food System | `unknown` | 2 | 2 | 0 | 0 | 0 |
-| DAAT Crystal | `unknown` | 6 | 4 | 1 | 0 | 1 |
-| GFS | `unknown` | 37 | 29 | 4 | 1 | 3 |
-| Global Mental System | `unknown` | 24 | 6 | 13 | 5 | 0 |
-| Grants, accelerators and investor screenings | `active` | 1 | 1 | 0 | 0 | 0 |
-| Hyperbolic Field Fish Caviar Study | `unknown` | 3 | 3 | 0 | 0 | 0 |
-| Hyperbolic Field Plants Study | `unknown` | 3 | 2 | 1 | 0 | 0 |
-| Hyperbolic_Field_Agricultural_Study | `unknown` | 35 | 16 | 13 | 5 | 1 |
-| Hyperbolic_Field_BloodPlasma_Study | `unknown` | 46 | 22 | 15 | 8 | 1 |
-| Hyperbolic_Field_DAAT_Crystal_Study | `planned` | 35 | 19 | 13 | 3 | 0 |
-| Hyperbolic_Field_SaccharomycesCerevisiae_Study | `unknown` | 48 | 22 | 20 | 5 | 1 |
-| Inspira-X | `unknown` | 23 | 5 | 13 | 5 | 0 |
-| Kapusta.money | `unknown` | 7 | 2 | 2 | 0 | 3 |
+| DAAT Crystal | `unknown` | 1 | 0 | 1 | 0 | 0 |
+| GFS | `unknown` | 19 | 16 | 2 | 0 | 1 |
+| Global Mental System | `unknown` | 5 | 3 | 2 | 0 | 0 |
+| Hyperbolic Field Fish Caviar Study | `unknown` | 2 | 2 | 0 | 0 | 0 |
+| Hyperbolic Field Plants Study | `unknown` | 2 | 1 | 1 | 0 | 0 |
+| Hyperbolic_Field_Agricultural_Study | `unknown` | 34 | 16 | 13 | 4 | 1 |
+| Hyperbolic_Field_BloodPlasma_Study | `unknown` | 40 | 18 | 15 | 6 | 1 |
+| Hyperbolic_Field_DAAT_Crystal_Study | `planned` | 5 | 2 | 2 | 1 | 0 |
+| Hyperbolic_Field_SaccharomycesCerevisiae_Study | `unknown` | 47 | 22 | 20 | 4 | 1 |
+| Inspira-X | `unknown` | 4 | 1 | 2 | 1 | 0 |
+| Kapusta.money | `unknown` | 3 | 1 | 1 | 0 | 1 |
 | QTDSA | `unknown` | 25 | 7 | 13 | 4 | 1 |
-| UAP_Reverse_Engineering_Study | `unknown` | 36 | 16 | 13 | 7 | 0 |
+| UAP_Reverse_Engineering_Study | `unknown` | 34 | 16 | 13 | 5 | 0 |
 
 ## `product` (1)
 
@@ -61,8 +60,8 @@ generated: tools/build_public.py
 
 | Neuron | Status | Facts | proven | stated | open | refuted |
 |---|---|--:|--:|--:|--:|--:|
-| GLOBAL FORECASTING SYSTEM STUDY | `unknown` | 23 | 3 | 14 | 6 | 0 |
-| Hyperbolic Field Platform Study | `unknown` | 19 | 3 | 10 | 6 | 0 |
+| GLOBAL FORECASTING SYSTEM STUDY | `unknown` | 1 | 0 | 1 | 0 | 0 |
+| Hyperbolic Field Platform Study | `unknown` | 0 | 0 | 0 | 0 | 0 |
 
 ## `channel` (28)
 

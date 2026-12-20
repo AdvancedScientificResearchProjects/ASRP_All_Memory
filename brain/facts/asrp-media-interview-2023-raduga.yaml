@@ -3,7 +3,7 @@ visibility: public
 facts:
 - id: asrp-media-interview-2023-raduga.what
   claim: 'Short Q&A interview (6 questions) with phase-state researcher Michael Raduga, publication_date 2023-03-10, topic
-    tag "Technology and AI"; byline: author Marina Kutsina, translation and editing Mikhail Kapustin. The English text renders
+    tag "Technology and AI"; byline: an ASRP.media author, translation and editing Mikhail Kapustin. The English text renders
     the Russian abbreviation for lucid dreams (OS) as "operating system" / "OS" in several questions (machine-translation
     artefact).'
   status: proven

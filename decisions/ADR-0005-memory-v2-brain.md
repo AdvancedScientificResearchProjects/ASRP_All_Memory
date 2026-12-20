@@ -24,10 +24,10 @@ updated: 2026-11-19
   первоисточникам и досье по первоисточникам (глубокие вопросы 25% → 96%), а не от навигационных слоёв; слои
   добавлялись волнами и пересказывали друг друга (GFS — ~85 файлов). Тяжёлый write-path (skill `ingest`) не
   использовался и удалён 11-08. Вопросы «о целом» — слабое место (Haiku ~83%).
-- **Цена:** Haiku ≈ $0.012/вопрос, Sonnet ≈ $0.13; цена растёт от числа ходов (≈7 вызовов), а не файлов (≈2.3).
+- **Цена:** Haiku заметно дешевле Sonnet (порядок — центы за вопрос); цена растёт от числа ходов (≈7 вызовов), а не файлов (≈2.3).
 - **Картина деятельности** (6 обзорных агентов; `~/.cache/asrp-study-showcase/memory-v2/SURVEY-2026-11-19.md`):
   память видит 15 изолированных проектов «доказано/заявлено» и не видит, как компания работает — 3 идейных ядра,
-  эпохи 2017→2020 (школа магии)→2023→2026, потоки между направлениями, роли людей, деньги (патроны vs гранты $0),
+  эпохи 2017→2020 (школа магии)→2023→2026, потоки между направлениями, роли людей, деньги,
   цепочку гиперболического поля, ~15 неподключённых репо.
 - 147 сгенерированных entity-страниц — копия графа маркетингового хаба (`ASRP_ecosystem_marketing/graph/asrp_kumu.json`).
 
@@ -84,14 +84,13 @@ updated: 2026-11-19
 
 ### D5. Охват источников
 - **Входит:** knowledge-репо (study, хабы, documents, патенты, legal-реестр, press, курсы); исследования
-  Hypercomplex_Numbers, Hiperbolic_Emitter_Generator, Channel19, Neiry_BCI, KAPUSTA, UOS (WebAR, Ahmetov —
-  упоминания); бизнес: Legal_Entities registry, Investment_DD, investor-package, application-submissions,
-  kazpatent; arcanum12th.education, prp-happiness-formula-course, asrp-courses, DENIS_BANCHENKO_WORKSPACE,
+  Hypercomplex_Numbers, Hiperbolic_Emitter_Generator, Channel19, репо BCI-вендора, KAPUSTA, UOS (WebAR —
+  упоминания); бизнес-репозитории (реестр юрлиц, закрытые деловые репо), kazpatent; arcanum12th.education, prp-happiness-formula-course, asrp-courses, DENIS_BANCHENKO_WORKSPACE,
   documents; **патентные репо Банченко** (`denisbanchenko/Kazpatent_*`); продукты — карточка на продукт.
 - **Не входит:** клиентская работа (клиентские репозитории… — включая субмодули внутри partnerships-hub),
   форки/шаблоны, личные репо Капустина, проекты до 2020, другие «памяти» (arcanum12th-memory, Agents_Hierarchy,
   AION, Models_Vault), маркетинговые репо (кроме ecosystem-map как источника), asrp.portfolio, tender-agent,
-  patents-reverse-engineering, Funding_Correspondence_Processor, ~~**онкология**~~ (разрешена владельцем 2026-11-20, без данных пациентов), краудфандинг.
+  patents-reverse-engineering, закрытые финансовые репо, ~~**онкология**~~ (разрешена владельцем 2026-11-20, без данных пациентов), краудфандинг.
 - `ASRP_ecosystem_marketing` — внешний автопортрет: память его читает и сверяет (`check`), не копирует.
 - Данные учеников, медданные, чужие тексты (447 МБ корпус курса) — только метаданные.
 

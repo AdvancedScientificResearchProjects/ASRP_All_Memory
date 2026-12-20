@@ -33,7 +33,7 @@ Applications, not granted patents; the applicants are individuals, not an ASRP e
 
 | | Application | Number | Facts |
 |:-:|---|---|--:|
-| ▲ | GFS | `KZ 2025/1096.1` | 1 [f:gfs-patent.c13-withdrawn] |
+| ▲ | GFS | `KZ 2025/1096.1` | 0 |
 | ▲ | KZ 2026/0347.1 | `KZ 2026/0347.1` | 0 |
 
 ## Cited works with a DOI

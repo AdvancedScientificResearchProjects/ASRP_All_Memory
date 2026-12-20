@@ -28,17 +28,3 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-radin-2006-water-crystals.asrp-use
-  claim: The DAAT evidence base cites it accurately and rates the line L1 (single group, subjective outcome, the "replication"
-    is by the same group with Emoto as co-author). It must not be used as support for any water or crystal claim on a campaign
-    page.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:99
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:427
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  supersedes: null
-  origin: agent:2026-11-20

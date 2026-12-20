@@ -21,48 +21,47 @@ generated: tools/build_public.py
 | Direction | Tagged neurons | Facts |
 |---|--:|--:|
 | [Consciousness and dreams direction](consciousness-dreams.md) | 19 | 87 |
-| Hyperbolic field | 8 | 62 |
-| School, media and journal direction | 16 | 201 |
+| Hyperbolic field | 8 | 26 |
+| School, media and journal direction | 15 | 196 |
 | UAP direction | 1 | 13 |
 
 ## Facts by direction tag
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Evidence levels by direction tag: 1527 facts, as of 2026-12-19"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Evidence levels by direction tag: 1227 facts, as of 2026-12-19"></picture>
 
 <details><summary>Figure description</summary>
 
-1527 public facts by status, per direction tag. proven = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 652 proven · 690 stated · 141 open · 44 refuted; Consciousness and dreams direction: 16 proven · 71 stated · 0 open · 0 refuted; Hyperbolic field: 34 proven · 24 stated · 3 open · 1 refuted; School, media and journal direction: 14 proven · 140 stated · 36 open · 11 refuted; UAP direction: 8 proven · 0 stated · 2 open · 3 refuted; tag: business-ip: 3 proven · 37 stated · 0 open · 2 refuted; tag: commerce: 11 proven · 5 stated · 0 open · 4 refuted; tag: consciousness: 50 proven · 45 stated · 22 open · 5 refuted; tag: education: 118 proven · 30 stated · 0 open · 3 refuted; tag: media: 35 proven · 49 stated · 1 open · 0 refuted; tag: rnd: 157 proven · 140 stated · 46 open · 9 refuted; tag: science: 46 proven · 25 stated · 9 open · 2 refuted; no direction tag: 160 proven · 124 stated · 22 open · 4 refuted.
+1227 public facts by status, per direction tag. proven = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 527 proven · 587 stated · 80 open · 33 refuted; Consciousness and dreams direction: 16 proven · 71 stated · 0 open · 0 refuted; Hyperbolic field: 14 proven · 10 stated · 1 open · 1 refuted; School, media and journal direction: 14 proven · 138 stated · 35 open · 9 refuted; UAP direction: 8 proven · 0 stated · 2 open · 3 refuted; tag: business-ip: 2 proven · 36 stated · 0 open · 2 refuted; tag: commerce: 9 proven · 4 stated · 0 open · 1 refuted; tag: consciousness: 19 proven · 6 stated · 0 open · 2 refuted; tag: education: 117 proven · 30 stated · 0 open · 3 refuted; tag: media: 35 proven · 50 stated · 1 open · 0 refuted; tag: rnd: 121 proven · 115 stated · 27 open · 7 refuted; tag: science: 36 proven · 18 stated · 3 open · 1 refuted; no direction tag: 136 proven · 109 stated · 11 open · 4 refuted.
 
 </details>
 
 | Tag | Neurons | proven | stated | open | refuted |
 |---|--:|--:|--:|--:|--:|
 | Consciousness and dreams direction | 19 | 16 | 71 | 0 | 0 |
-| Hyperbolic field | 8 | 34 | 24 | 3 | 1 |
-| School, media and journal direction | 16 | 14 | 140 | 36 | 11 |
+| Hyperbolic field | 8 | 14 | 10 | 1 | 1 |
+| School, media and journal direction | 15 | 14 | 138 | 35 | 9 |
 | UAP direction | 1 | 8 | 0 | 2 | 3 |
-| tag: business-ip | 3 | 3 | 37 | 0 | 2 |
-| tag: commerce | 10 | 11 | 5 | 0 | 4 |
-| tag: consciousness | 10 | 50 | 45 | 22 | 5 |
-| tag: education | 31 | 118 | 30 | 0 | 3 |
-| tag: media | 28 | 35 | 49 | 1 | 0 |
-| tag: rnd | 37 | 157 | 140 | 46 | 9 |
-| tag: science | 16 | 46 | 25 | 9 | 2 |
-| no direction tag | 83 | 160 | 124 | 22 | 4 |
+| tag: business-ip | 1 | 2 | 36 | 0 | 2 |
+| tag: commerce | 10 | 9 | 4 | 0 | 1 |
+| tag: consciousness | 10 | 19 | 6 | 0 | 2 |
+| tag: education | 30 | 117 | 30 | 0 | 3 |
+| tag: media | 28 | 35 | 50 | 1 | 0 |
+| tag: rnd | 33 | 121 | 115 | 27 | 7 |
+| tag: science | 16 | 36 | 18 | 3 | 1 |
+| no direction tag | 79 | 136 | 109 | 11 | 4 |
 
 ## Flows between directions
 
-8 flows: how knowledge, people or content move from one direction to another.
+7 flows: how knowledge, people or content move from one direction to another.
 
 | Flow | Facts |
 |---|--:|
 | [Flow](../flows/content-to-platform.md) | 0 |
 | [Flow](../flows/media-to-journal.md) | 0 |
 | [Flow](../flows/media-to-school-to-journal.md) | 2 |
-| Flow | 55 |
+| Flow | 53 |
 | [Flow](../flows/research-to-journal.md) | 0 |
-| Flow | 2 |
-| Flow | 4 |
+| Flow | 3 |
 | [Flow](../flows/uap-media-to-study.md) | 0 |
 
 ---

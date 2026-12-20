@@ -8,7 +8,6 @@ facts:
   status: proven
   source: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21
   also:
-  - sources/legal/corporate/metadata.yaml:62
   - ext/lucid-dreams-course/course.yaml:5
   - ext/extrasensory-course/course.yaml:9
   as_of: '2021-10-07'

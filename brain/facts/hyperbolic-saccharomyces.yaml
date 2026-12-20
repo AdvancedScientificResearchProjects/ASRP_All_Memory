@@ -231,19 +231,6 @@ facts:
   ledger: SAC-3
   supersedes: null
   origin: v1:materials/open-questions.md:126
-- id: hyperbolic-saccharomyces.oq-sac-4
-  claim: 'Status of the Kazakh application KZ 2025/1095.1 and its applicants is not established: the repo knows the number
-    and ''Substantive Exam''.'
-  status: open
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Статус казахстанской заявки KZ 2025/1095.1 и её заявителей не установлен: репо знает номер и «Substantive Exam»'
-  ledger: SAC-4
-  supersedes: null
-  origin: v1:materials/open-questions.md:127
 - id: hyperbolic-saccharomyces.oq-sac-5
   claim: 'Access outside the repo is needed: the OSF page (what was registered 2026-04-04, DOI ''TBD - pending''), the handwritten
     lab journal (3 pages, only a transcription in repo), original HEIC files; the hardware lead''s statement on channels;

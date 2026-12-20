@@ -80,8 +80,7 @@ rests on ASRP's own reports. Source resolution: [f:media-documents.k-corpus].
 
 ## Known limits
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
-- Patent wording, money, commerce and which speaker an answer belongs to are with the owner
-  (`owner/proposals/content-corners-2026-12-09.md`), not here.
+- Some topics are not in the public map.
 - One source and the findings naming a private person were removed from the corner in a privacy sweep.
 - The corner lives on an unmerged branch; the `sources/knowledge/media-documents` pin does not contain it yet.
 

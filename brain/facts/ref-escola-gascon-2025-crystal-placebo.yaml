@@ -37,23 +37,6 @@ facts:
     с розовым кварцем и с плацебо-кристаллом (Escolà-Gascón и др., 2025).
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-escola-gascon-2025-crystal-placebo.asrp-use
-  claim: The DAAT study cites it accurately (RCT, n = 138, rose quartz vs matched placebo, 14 days, effects follow belief)
-    and uses it as the reason a matched sham crystal and baseline belief measures are required. It is the strongest outside
-    evidence AGAINST a crystal-specific effect.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:65
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:178
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:68
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: ASRP's crystal study protocol cites this trial as the reason it needs a matched sham crystal.
-  say_ru: Протокол исследования кристаллов ASRP ссылается на эту работу как на причину, по которой нужен кристалл-плацебо.
-  supersedes: null
-  origin: agent:2026-11-20
 - id: ref-escola-gascon-2025-crystal-placebo.status
   claim: 'Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20).
     The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question
@@ -74,9 +57,7 @@ facts:
     in believers, regardless of stone. ASRP texts should not call this trial blinded or double-blind; the word ''blinded''
     in ''no blinded test has found a crystal effect'' rests on French 2001.'
   status: proven
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/references/notes/escola2025.md:36
-  also:
-  - ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/references/notes/escola2025.md:21
+  source: https://doi.org/10.1017/S1092852925100515
   as_of: '2026-11-21'
   checked: '2026-11-21'
   external: caveat
@@ -87,3 +68,5 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: full text (Europe PMC open text, claim-bearing sections)
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).

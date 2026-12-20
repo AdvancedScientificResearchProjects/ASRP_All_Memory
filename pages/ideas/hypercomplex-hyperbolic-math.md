@@ -12,16 +12,16 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Research and ideas](README.md) › **Hypercomplex numbers and hyperbolic fields (maths base)**
 
-> Neuron `hypercomplex-hyperbolic-math` · kind `concept` · 4 public facts (1 proven, 3 stated, 0 open, 0 refuted) in [`brain/facts/hypercomplex-hyperbolic-math.yaml`](../../brain/facts/hypercomplex-hyperbolic-math.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hypercomplex-hyperbolic-math` · kind `concept` · 0 public facts (0 proven, 0 stated, 0 open, 0 refuted) in [`brain/facts/hypercomplex-hyperbolic-math.yaml`](../../brain/facts/hypercomplex-hyperbolic-math.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
 # Hypercomplex numbers and hyperbolic fields
 
-**What it is.** A bilingual knowledge base on hypercomplex numbers, Finsler geometry (chiefly the Berwald-Moor metric) and the hypothesised H-field, with a machine-readable layer that ASRP mathematics agents use to analyse emitter drawings and photos [f:hypercomplex-hyperbolic-math.what-it-is]. It is the first link of the [[hyperbolic-field]] chain.
+**What it is.** A bilingual knowledge base on hypercomplex numbers, Finsler geometry (chiefly the Berwald-Moor metric) and the hypothesised H-field; its repository is not public [f:private]. It is the first link of the [[hyperbolic-field]] chain.
 
 ## How it came to be
-Three borrowed sources: the Kokarev-Pavlov book, a mirror of the hypercomplex-numbers journal site (conferences 2004-2019), and independent articles [f:hypercomplex-hyperbolic-math.sources] [f:hypercomplex-hyperbolic-math.conferences-2004-2019]. ASRP's own work is the card layer on top: counts in the repo's self-report [f:hypercomplex-hyperbolic-math.size]. The repo is dated November 2026; the mathematics itself predates ASRP. Why this theory and not another is not documented.
+Three borrowed sources: the Kokarev-Pavlov book, a mirror of the hypercomplex-numbers journal site, and independent articles [f:private]. ASRP's own work is an AI-assisted card layer on top [f:private]; the mathematics itself predates ASRP. Why this theory and not another is not documented.
 
 ## Built on
 - [[kokarev-pavlov-book]] (strong); the journal mirror and articles (strong, same source line).
@@ -33,7 +33,6 @@ Three borrowed sources: the Kokarev-Pavlov book, a mirror of the hypercomplex-nu
 
 ## Honest status
 - **Proven:** the base exists; every card is an AI-agent analysis, not peer review [f:private].
-- **Stated:** the sizes in the repo's README (cards, formulas, sources) are self-reported.
 - **Open / limit:** the base itself says no reproducible experimental protocol for any emitter effect exists in its corpus, and the book's lens parameters are assumed, not measured [f:private]. It certifies no emitter effect.
 
 ## How to say it outside

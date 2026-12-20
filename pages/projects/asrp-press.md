@@ -68,8 +68,7 @@ Source resolution: [f:asrp-press.k-corpus].
 
 ## Known limits
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
-- How named people are titled and credited (including retellings of the synchronisation pilot by named roles), money, market, NFT, copyright and the announced institute agreement are
-  with the owner (`owner/proposals/content-corners-2026-12-09.md`), not here.
+- Some topics are not in the public map.
 - Money, legal and personal findings were removed from the corner in a privacy sweep.
 - The corner lives on an unmerged branch; the `sources/press` pin does not contain it yet.
 

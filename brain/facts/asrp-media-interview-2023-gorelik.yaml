@@ -3,8 +3,8 @@ visibility: public
 facts:
 - id: asrp-media-interview-2023-gorelik.what
   claim: 'Long interview (6 questions) with Samuil Gorelik on sleep physiology, biorhythms, mathematics in science, ageing
-    and prenosology ("donozology"), publication_date 2023-05-25, topic "Health and Sleep"; byline: author Marina Kutsina,
-    translation and editing Mykhailo Kapustin. The interviewer credits him with more than 600 scientific publications.'
+    and prenosology ("donozology"), publication_date 2023-05-25, topic "Health and Sleep"; byline: an ASRP.media author, translation
+    and editing Mykhailo Kapustin. The interviewer credits him with more than 600 scientific publications.'
   status: proven
   source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:105-109
   also:

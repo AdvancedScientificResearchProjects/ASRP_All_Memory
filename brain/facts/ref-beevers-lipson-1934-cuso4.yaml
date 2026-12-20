@@ -16,23 +16,3 @@ facts:
   say_ru: 'Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A.'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-beevers-lipson-1934-cuso4.asrp-use
-  claim: 'The DAAT study uses it (with Bacon & Titterton 1975 and Nye 1985) for a constraint against its own earlier wording:
-    if the crystals are CuSO4·5H2O the structure is triclinic and centrosymmetric, so the crystal cannot be piezoelectric
-    or pyroelectric, and a "piezo channel" can only mean ordinary touch. The study text makes this conditional on confirming
-    the composition.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:64
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:151
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:153
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: Copper sulfate crystals have a centrosymmetric structure known since 1934, so they cannot generate a piezoelectric
-    voltage; we do not claim one.
-  say_ru: Структура кристаллов медного купороса известна с 1934 года и центросимметрична, поэтому пьезоэлектрического напряжения
-    они дать не могут; мы этого и не утверждаем.
-  supersedes: null
-  origin: agent:2026-11-20

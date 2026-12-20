@@ -193,18 +193,6 @@ facts:
   ledger: AGR-3
   supersedes: null
   origin: v1:materials/open-questions.md:68
-- id: hyperbolic-agricultural.oq-agr-4
-  claim: 'Patent status: the old README says ''substantive examination'' with no independent confirmation and no named applicants.'
-  status: open
-  source: sources/research-hub/studies/hyperbolic-agricultural/README.md
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Статус патента: прежний README — «substantive examination», независимого подтверждения нет, заявители не названы'
-  ledger: AGR-4
-  supersedes: null
-  origin: v1:materials/open-questions.md:69
 - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16
   claim: '2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.'
   status: proven

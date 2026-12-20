@@ -17,8 +17,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded (arcanum12th-education.c3-metrics),
-    so the student number is not traction.
+  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
+    student number is not traction.
 - id: breathing-practices.catalogue-card-wellbeing
   claim: The public catalogue card says the course 'will enable you to learn deep control over breathing, which will help
     improve physical and emotional well-being'; it showed 1 lesson and 127 students. The repo course describes itself as 'without

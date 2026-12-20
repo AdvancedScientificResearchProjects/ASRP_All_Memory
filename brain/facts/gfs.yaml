@@ -1,99 +1,6 @@
 entity: gfs
 visibility: public
 facts:
-- id: gfs.c9-working-product
-  claim: 'Claim: GFS is a working product with a public API (site plans Free/Pro/Enterprise, /api/public/plans returns 200).'
-  status: refuted
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
-  as_of: 2026-08-11
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: 'no'
-  say_en: GFS currently has a billing/storefront plane but no reachable forecast or analysis API.
-  say_ru: У GFS сейчас есть биллинг/витрина, но нет доступного API прогнозов или анализа.
-  ledger: C9
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:51
-- id: gfs.c9-no-routes
-  claim: The live API publishes 24 paths / 33 operations on /api/docs-json with no analyze, forecast or predict route; the
-    forecast-requests module is specified but not built.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:73-74
-  as_of: 2026-08-11
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: ok
-  say_en: The live GFS API exposes only admin/billing routes (24 paths, 33 operations); no forecast route.
-  say_ru: Живой API GFS отдаёт только админ/биллинг-маршруты (24 пути, 33 операции); маршрута прогноза нет.
-  ledger: C9
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:51
-- id: gfs.c9-410
-  claim: The historical /gfs-api path returns 410 Gone, disabled 2026-08-06 as a security fix (unauthenticated proxy, about
-    77 routes, a private key in env).
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:76
-  also:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:48
-  as_of: 2026-08-06
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: Line fixed 73-74->76 (410 Gone, retired 2026-08-06 as security fix). The details "about 77 routes, private key in
-    env" were not checked.
-  external: caveat
-  say_en: The old GFS API path was switched off on 2026-08-06 for security reasons.
-  say_ru: Старый путь API GFS отключён 2026-08-06 из соображений безопасности.
-  ledger: C9
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:51
-- id: gfs.c9-active-label
-  claim: The site label 'Active' applies to billing/storefront, not to forecasts; the product plane has been unavailable since
-    2026-08-06.
-  status: stated
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:122
-  as_of: 2026-11-19
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: 'Downgraded: source shows a billing control plane without a product plane (call-graph:122); the site label "Active"
-    itself was not located in the memory-accessible sources (MONEY_FLOW:44 uses "active-dev" for GFS).'
-  external: caveat
-  say_en: The 'Active' label refers to billing and storefront, not to forecasting.
-  say_ru: Ярлык «Active» относится к биллингу и витрине, а не к прогнозированию.
-  ledger: C9
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:51
-- id: gfs.c9-graphql
-  claim: The second entry asrp.tech/public-graphql is 'probably dead' but 'still undetermined without server access'; not
-    checked.
-  status: open
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/README.md:203-207
-  as_of: 2026-11-19
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: caveat
-  say_en: A second GFS entry point (GraphQL on the corporate site) is probably dead; this is not verified.
-  say_ru: Второй вход GFS (GraphQL на корпоративном сайте), вероятно, не работает; не проверено.
-  ledger: C9
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:51
-- id: gfs.c10-biosensors
-  claim: 'Claim: GFS analyses biosensor data (EEG, GSR, ANS). Code accepts only free-text dream_text + date + language; repo-wide
-    grep for biosensor/eeg/gsr/galvanic/astrolog/natal gives 0 code hits.'
-  status: refuted
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:543
-  also:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:24
-  as_of: 2026-08-11
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: 'Re-pointed: gfs-website is not in ext cache; DECISIONS:543 states no biosensor ingestion path exists, MASTER_reconciliation:24
-    records the homepage claim. The 0-hits grep count was not re-run.'
-  external: 'no'
-  say_en: GFS does not analyse biosensor data; it processes free-text dream descriptions.
-  say_ru: GFS не анализирует данные биосенсоров; обрабатывается свободный текст описаний снов.
-  ledger: C10
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:52
 - id: gfs.mf59-title
   claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System'
     (identifiers.md).
@@ -112,9 +19,8 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:83
 - id: gfs.definition
-  claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Official US Copyright
-    title is ''Foresight'', not ''Forecasting'' (TXu002114560); Kazpatent application KZ 2025/1096.1; rating substrate Kapusta.money
-    is [design]; biosensor input and forecast API routes - C9/C10.'
+  claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Kazpatent application
+    KZ 2025/1096.1; rating substrate Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.'
   status: stated
   source: v1:materials/glossary.md:32
   also:
@@ -272,24 +178,6 @@ facts:
   supersedes: null
   origin: fill:G3
   verified_by: provenance-auditor
-- id: gfs.antenna-hypothesis
-  claim: GFS repo lists "The brain as an antenna of the H-field" as mechanism hypothesis 2 (hyperbolic fields of Pavlov/Kokarev,
-    Kazakov "Time Beacons"), calling it "the direct link" to the ASRP Hyperbolic Field studies. It is a stated hypothesis;
-    the repo gives no experiment for it.
-  status: stated
-  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:17
-  also:
-  - sources/research-hub/studies/global-forecasting-system/guide/ECOSYSTEM.md:50
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: caveat
-  say_en: One of four mechanism hypotheses in the GFS study posits that the brain receives a hyperbolic field; it is an untested
-    hypothesis.
-  say_ru: Одна из четырёх гипотез механизма в исследовании GFS предполагает, что мозг принимает гиперболическое поле; гипотеза
-    не проверена.
-  supersedes: null
-  origin: fill:G3
-  verified_by: provenance-auditor
 - id: gfs.media-precursor-2024-06-10
   claim: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states"
     and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match"
@@ -303,37 +191,6 @@ facts:
   say_ru: Интервью июня 2024 года уже связывало сны с мировыми рынками.
   supersedes: null
   origin: sleep:B1
-- id: gfs.build-versions-2025
-  claim: GFS built at Theta EuroCon Berlin 2025-09-07..11; v0.1.0 MVP 2025-09-12; v1.0.0 'Production' 2025-10-14; v2.0.0 only
-    planned (Q4 2025 - Q3 2026).
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/version-history.md:9
-  also:
-  - sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/version-history.md:25
-  - sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/hackathon-theta-eurocon.md:3
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: GFS v0.1.0 (MVP) dates from 12 September 2025; v1.0.0 is labelled 'Production' (14 October 2025); v2.0.0 is a plan.
-  say_ru: GFS v0.1.0 (MVP) датирован 12 сентября 2025; v1.0.0 помечена «Production» (14 октября 2025); v2.0.0 — план.
-  supersedes: null
-  origin: v1:maps/studies/global-forecasting-system.md:35-36
-- id: gfs.public-plans-prices-measured
-  claim: 'Measured: /gfs-api returned 410 Gone; /api/public/forecast-requests and /api/analyze returned 404; the public plans
-    endpoint returned 200 with Free $0 / Pro $29 / Enterprise $299.'
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:48
-  also:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/call-graph.md:52
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: The GFS public plans (Free $0 / Pro $29 / Enterprise $299) were measured as listed, while the analysis endpoints
-    did not respond.
-  say_ru: Публичные тарифы GFS (Free $0 / Pro $29 / Enterprise $299) измерены, а конечные точки анализа не отвечали.
-  supersedes: null
-  origin: v1:maps/studies/global-forecasting-system.md:75
-  amount_public: true
 - id: gfs.publication-chain-cites
   claim: The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation
     paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract
@@ -364,23 +221,6 @@ facts:
   external: caveat
   say_en: The GFS engine is a real code base of about 400 commits; its tests are not run automatically.
   say_ru: Движок GFS — реальная кодовая база примерно из 400 коммитов; тесты автоматически не запускаются.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.four-stage-core
-  claim: 'The engine takes free text plus a date and a language and runs a four-stage core: event extraction (semantic-role
-    labelling, up to 10 events by default, not the 3 the product page states), sphere classification, taxonomy mapping (NAICS,
-    CAMEO-ACLED, ICD-11), news verification across several providers. Stages 1-3 always run; stage 4 is on by default and
-    applies to economic-sphere events that resolve to companies. Causal reasoning, similar-dream search, granular fact-checking
-    and prediction-market execution are optional and off by default.'
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/guide/PRODUCT.md:50
-  as_of: '2026-08-11'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The GFS engine extracts event statements from dream text, classifies them, maps them to standard taxonomies and
-    checks them against news.
-  say_ru: Движок GFS извлекает из текста сна утверждения о событиях, классифицирует их, сопоставляет со стандартными классификаторами
-    и сверяет с новостями.
   supersedes: null
   origin: agent:2026-11-20
 - id: gfs.windows-origin-twelve-cases
@@ -458,116 +298,3 @@ facts:
   origin: agent:2026-11-20
   note: Search terms consent, ethic, Helsinki over pypdf text extraction, 2026-11-20; a statement inside an image would be
     missed.
-- id: gfs.two-mechanism-claims
-  claim: 'The published corpus asserts two different mechanisms for dream forecasting: the 2025 whitepaper argues quantum
-    intelligence and electromagnetic-field exchange during sleep, the 2024 paper a planetary superorganism (extended Gaia
-    hypothesis), plus simulation theory. Neither is referenced in the engine code or its engineering documentation.'
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:66
-  as_of: '2026-08-12'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The papers propose mechanisms for dream forecasting; they are untested hypotheses and the software does not depend
-    on them.
-  say_ru: Статьи предлагают механизмы прогноза по снам; это непроверенные гипотезы, и программа от них не зависит.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.engineering-admission-bar
-  claim: The engine's own design documents for an unbuilt climate-and-solar feature set an admission bar for any external
-    signal (|r| >= 0.30, p < 0.05, N >= 1000, FDR-corrected, lag 0-7 days, documented mechanism) and reject Schumann resonance
-    by name for lack of a validated biological mechanism. The dream-synchronisation paper (p. 17) proposes Schumann resonance
-    as a possible synchronisation stimulus. The bar has never been applied to the dream premise itself.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:867
-  also:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:873
-  - sources/research-hub/studies/banchenko-dream-research/dream-synchronization/raw/banchenko-dream-synchronization.pdf:p17
-  as_of: '2026-08-11'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: GFS engineering documents set a strict statistical bar for outside signals; that bar has not yet been applied to
-    the dream premise.
-  say_ru: Инженерные документы GFS задают строгую статистическую планку для внешних сигналов; к самой предпосылке о снах её
-    пока не применяли.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.falsifiability-gate-not-built
-  claim: A 'Pass 0' quality gate that would score each dream-derived statement for falsifiability (Popper) and reject untestable
-    ones before analysis was designed in the engine documentation and never implemented; the file is archived.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:848
-  as_of: '2026-08-11'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: A testability filter for statements was designed for GFS but not built.
-  say_ru: Фильтр проверяемости утверждений был спроектирован для GFS, но не построен.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.analyze-returns-no-id
-  claim: POST /analyze returns no identifier of any kind and nothing calls POST /prediction after it, so an analysis is not
-    automatically stored as a durable prediction record; a stored record needs a separate call with caller-supplied text and
-    date.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:325
-  as_of: '2026-08-11'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal engineering note.
-  say_ru: Внутренняя инженерная заметка.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.verdict-not-a-track-record
-  claim: 'The verifier returns a per-statement status (verified, partially_verified, awaiting, contested) and a separate LLM
-    verdict (confirmed, refuted, uncertain). The design step records as open: how verdicts aggregate into a track record,
-    when a statement is finally graded, and calibration: ''nothing has ever established that llm_verdict tracks reality''.'
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:339
-  also:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:345
-  as_of: '2026-08-12'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: GFS gives a verdict per statement; no scoring rule yet turns verdicts into a measured accuracy.
-  say_ru: GFS выносит вердикт по каждому утверждению; правила, превращающего вердикты в измеренную точность, пока нет.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.mcp-71-tools
-  claim: The gfs-mcp repository implements exactly 71 tools (17 public + 54 admin), matching the site's figure; it has a single
-    commit (2026-03-22), is published on neither npm nor PyPI, and its default endpoint is the retired path.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:26
-  as_of: '2026-08-11'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository detail.
-  say_ru: Деталь внутреннего репозитория.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.videos-added-2026-11-17
-  claim: 'Two GFS videos are stored in the study under product-and-build/media (Git LFS; pointer files in the memory snapshot):
-    a product presentation in collage style, 1280x720, 4 min 19 s, no audio track, about 60 MB; and a recording of the stage
-    pitch, 1280x720, 12 min 19 s, with audio, about 190 MB. Production date, author and the original video URL are marked
-    TO VERIFY. The pitch recording shows a speaker on stage.'
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/product-and-build/media/README.md:3
-  also:
-  - sources/research-hub/studies/global-forecasting-system/product-and-build/media/README.md:9
-  as_of: '2026-11-17'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: ASRP holds a 4-minute GFS presentation video and a 12-minute recording of the stage pitch.
-  say_ru: У ASRP есть 4-минутное презентационное видео GFS и 12-минутная запись выступления со сцены.
-  supersedes: null
-  origin: agent:2026-11-20
-- id: gfs.digital-bridge-2025-not-selected
-  claim: GFS was submitted to AstanaHub / Digital Bridge 2025 (Industry 4.0 Pitch Battle) and did not pass selection; the
-    study records this deliberately.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/guide/PRODUCT.md:81
-  as_of: '2025-12-31'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: GFS applied to a 2025 pitch competition and was not selected.
-  say_ru: GFS подавался на питч-конкурс 2025 года и не прошёл отбор.
-  supersedes: null
-  origin: agent:2026-11-20

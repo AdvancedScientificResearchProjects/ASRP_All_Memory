@@ -16,18 +16,3 @@ facts:
   say_ru: 'Внешняя работа: Task Force, 1996, Circulation, стандарт измерения вариабельности сердечного ритма.'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-task-force-1996-hrv.asrp-use
-  claim: 'The DAAT study names it as its primary HRV standard (time and frequency domain, 5-minute recordings). It is a methods
-    standard: it says how to measure, and gives no support to any crystal or field effect.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:185
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:67
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: Heart-rate recordings in the study follow the 1996 international measurement standard.
-  say_ru: Записи сердечного ритма в исследовании следуют международному стандарту 1996 года.
-  supersedes: null
-  origin: agent:2026-11-20

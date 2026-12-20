@@ -1,7 +1,7 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 262 neurons, 1527 facts
-> with source (path:line) and status, 458 curated links and 356 hypotheses. proven means a document
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 250 neurons, 1227 facts
+> with source (path:line) and status, 441 curated links and 231 hypotheses. proven means a document
 > says so, not that the claim is true. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld.
 
 ## Read first
