@@ -1,10 +1,13 @@
 entity: pub-grivtsova-stress
+visibility: public
 facts:
 - id: pub-grivtsova-stress.doi
   claim: Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD;
     ResearchGate 394039715.
   status: stated
-  source: sources/research-hub/studies/asrp-drift/metadata.yaml:63
+  source: https://doi.org/10.58372/2835-6276.1206
+  also:
+  - sources/research-hub/metadata.yaml:519
   as_of: '2026-07-14'
   checked: '2026-11-20'
   external: caveat
@@ -12,18 +15,17 @@ facts:
   say_ru: DOI журнала 10.58372/2835-6276.1206.
   supersedes: null
   origin: v1:materials/identifiers.md:79
-  also:
-  - sources/research-hub/studies/asrp-drift/metadata.yaml:66
   verified_by: provenance-auditor
   note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-    resolved
+    resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).
 - id: pub-grivtsova-stress.osf-trbq5-dead
   claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returns 404 on doi.org and DataCite, verified
     2026-07-14).'
   status: refuted
-  source: v1:materials/identifiers.md:79
+  source: https://doi.org/10.31219/osf.io/trbq5
   as_of: '2026-07-14'
-  checked: '2026-07-14'
+  checked: '2026-12-20'
   external: 'no'
   say_en: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
   say_ru: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
@@ -33,112 +35,82 @@ facts:
 - id: pub-grivtsova-stress.published-2024
   claim: 'Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.'
   status: stated
-  source: v1:materials/identifiers.md:79
+  source: https://doi.org/10.58372/2835-6276.1206
   as_of: '2024'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
   say_ru: Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
   supersedes: null
   origin: v1:materials/chronology.md:42
-- id: pub-grivtsova-stress.design-as-stated
-  claim: "Design as stated: 25 people, clients of the stress-relief centre 'Strategy', aged 7 to 60, with sleep and memory complaints after brain injury, COVID-19, dementia, burnout, high blood pressure or depression. An EEG is recorded, converted 'using a special algorithm' into a stereo audio file, the person listens to it daily for one month, and the EEG is repeated; three laboratory visits (start, one month, about two months). There is no control or sham-audio group."
-  status: proven
-  source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6"
-  also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p7", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"]
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: "A 2024 paper describes 25 clients of a stress-relief centre who listened for a month to audio tracks derived from their own EEG; there was no control group."
-  say_ru: "Статья 2024 года описывает 25 клиентов центра снятия стресса, которые месяц слушали аудиодорожки, полученные из собственной ЭЭГ; контрольной группы не было."
-  supersedes: null
-  origin: agent:2026-11-20
 - id: pub-grivtsova-stress.no-group-statistics
-  claim: "The paper prints no group statistics. Figure 7 shows alpha-range values for 'some participants', chosen 'due to the availability of clear data'; 'not all participants returned to the lab and provided reports ... in the final phase'; an average blood-pressure drop 'of 10 units' is given 'without displaying tables and graphs'. The conclusion nevertheless says 'The proposed hypotheses have been confirmed', adding that a larger group and 'rigorous laboratory studies' are needed."
+  claim: The paper prints no group statistics. Figure 7 shows alpha-range values for 'some participants', chosen 'due to the
+    availability of clear data'; 'not all participants returned to the lab and provided reports ... in the final phase'; an
+    average blood-pressure drop 'of 10 units' is given 'without displaying tables and graphs'. The conclusion nevertheless
+    says 'The proposed hypotheses have been confirmed', adding that a larger group and 'rigorous laboratory studies' are needed.
   status: proven
-  source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"
-  also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13"]
+  source: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10
+  also:
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The paper reports selected individual EEG readings and no statistics; it does not establish that the method works."
-  say_ru: "В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает."
-  supersedes: null
-  origin: agent:2026-11-20
-- id: pub-grivtsova-stress.health-claims-wording
-  claim: "Health wording in the paper: the method is presented 'as an alternative to medication and other therapeutic procedures' (p. 10), 'has no contraindications' (p. 11), individuals 'can avoid pharmacological interventions' (p. 1); three clients' headaches decreased, 'morning blood pressure stabilized, hair growth resumed' (p. 11). The sample includes a child of 7 and people with dementia. None of this is supported by controlled data."
-  status: proven
-  source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"
-  also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p11"]
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Never repeat the paper's wording about replacing medication, having no contraindications, blood pressure or hair growth."
-  say_ru: "Не повторять формулировки статьи о замене лекарств, отсутствии противопоказаний, давлении и росте волос."
+  external: 'no'
+  say_en: The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
+  say_ru: В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-grivtsova-stress.state-transfer-not-tested
-  claim: "The title and conclusions present EEG-derived audio as 'a means of transferring transcendental states of consciousness' from one person to another within the 'Banchenko-Technology Set' (Figure 2). The study itself plays each person their own EEG-derived track; no donor-to-recipient transfer is tested or measured. The paper also says stress correction prepares a person to take part 'as a biological element of the GFS (biological multifunctional sensor)'."
+  claim: The title and conclusions present EEG-derived audio as 'a means of transferring transcendental states of consciousness'
+    from one person to another within the 'Banchenko-Technology Set' (Figure 2). The study itself plays each person their
+    own EEG-derived track; no donor-to-recipient transfer is tested or measured. The paper also says stress correction prepares
+    a person to take part 'as a biological element of the GFS (biological multifunctional sensor)'.
   status: proven
-  source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12"
-  also: ["sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1", "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p5"]
+  source: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12
+  also:
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p5
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound."
-  say_ru: "Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук."
+  external: 'no'
+  say_en: The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
+  say_ru: Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-grivtsova-stress.dates-and-pages
-  claim: "American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9: received 15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024 (ten days from receipt to acceptance). The citation line gives pages 1-11; the PDF has 15 pages. Five authors."
+  claim: 'American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9: received
+    15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024 (ten days from receipt to acceptance). The citation line gives
+    pages 1-11; the PDF has 15 pages. Five authors.'
   status: proven
-  source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1"
+  source: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9."
-  say_ru: "Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9."
-  supersedes: null
-  origin: agent:2026-11-20
-- id: pub-grivtsova-stress.client-names-in-figures
-  claim: "Table 1 and the text around Figure 7 identify clients by first name, initial and age together with health complaints. This is health-related personal data published by the journal; campaign and memory materials must not reproduce these tables, names or cases."
-  status: proven
-  source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10"
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Do not reproduce the paper's client table or individual cases."
-  say_ru: "Не воспроизводить таблицу клиентов и отдельные случаи из статьи."
-  supersedes: null
-  origin: agent:2026-11-20
-- id: pub-grivtsova-stress.dream-content-observation
-  claim: "The paper notes an observation without numbers: clients with depressive complaints 'temporarily experienced more negative dreams, which then became neutral' after the first alpha-rhythm correction, and clients with neurotic complaints reported more positive dreams."
-  status: stated
-  source: "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p11"
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: "no"
-  say_en: "Not for outside use: an unquantified observation about clients' dreams."
-  say_ru: "Не для внешнего использования: наблюдение о снах клиентов без чисел."
+  say_en: Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
+  say_ru: Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-grivtsova-stress.venue-status-2026-11-20
-  claim: "Web check 2026-11-20: the DOI is registered in Crossref with the journal itself as publisher ('American Journal of Medical and Clinical Research & Reviews', ISSN 2835-6276, first volume October 2022), cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed); its site lists Google Scholar, Crossref and similar services and an unsourced 'impact factor 1.167', and names no publisher. The fee charged was not found."
+  claim: 'Web check 2026-11-20: the DOI is registered in Crossref with the journal itself as publisher (''American Journal
+    of Medical and Clinical Research & Reviews'', ISSN 2835-6276, first volume October 2022), cited-by 0. The journal is not
+    in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed); its site names no separate publisher. The fee charged
+    was not found.'
   status: proven
-  source: "https://doi.org/10.58372/2835-6276.1206"
-  also: ["https://api.crossref.org/works/10.58372/2835-6276.1206", "https://ajmcrr.com/", "https://portal.issn.org/resource/ISSN/2835-6276", "https://api.openalex.org/sources/issn:2835-6276"]
+  source: https://doi.org/10.58372/2835-6276.1206
+  also:
+  - https://api.crossref.org/works/10.58372/2835-6276.1206
+  - https://ajmcrr.com/
+  - https://portal.issn.org/resource/ISSN/2835-6276
+  - https://api.openalex.org/sources/issn:2835-6276
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ."
-  say_ru: "Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ."
+  say_en: Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not
+    indexed in PubMed or DOAJ.
+  say_ru: Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа,
+    не индексируемом в PubMed и DOAJ.
   supersedes: null
   origin: agent:2026-11-20

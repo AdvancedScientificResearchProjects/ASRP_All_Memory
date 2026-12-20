@@ -1,4 +1,5 @@
 entity: ref-beevers-lipson-1934-cuso4
+visibility: public
 facts:
 - id: ref-beevers-lipson-1934-cuso4.record
   claim: 'Crossref: Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1934; 86 citing works in Crossref
@@ -15,23 +16,17 @@ facts:
   say_ru: 'Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A.'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-beevers-lipson-1934-cuso4.asrp-use
-  claim: 'The DAAT study uses it (with Bacon & Titterton 1975 and Nye 1985) for a constraint against its own earlier wording:
-    if the crystals are CuSO4·5H2O the structure is triclinic and centrosymmetric, so the crystal cannot be piezoelectric
-    or pyroelectric, and a "piezo channel" can only mean ordinary touch. The study text makes this conditional on confirming
-    the composition.'
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:64
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:151
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:153
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+- id: ref-beevers-lipson-1934-cuso4.reading
+  claim: The paper gives the first X-ray structure of copper sulphate pentahydrate (CuSO4·5H2O). The structure is triclinic
+    and centrosymmetric, and a centrosymmetric crystal cannot be piezoelectric or pyroelectric; a 'piezo' effect of such crystals
+    has no physical basis.
+  status: stated
+  source: https://doi.org/10.1098/rspa.1934.0173
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
   external: caveat
-  say_en: Copper sulfate crystals have a centrosymmetric structure known since 1934, so they cannot generate a piezoelectric
-    voltage; we do not claim one.
-  say_ru: Структура кристаллов медного купороса известна с 1934 года и центросимметрична, поэтому пьезоэлектрического напряжения
-    они дать не могут; мы этого и не утверждаем.
+  say_en: Copper sulphate crystals are centrosymmetric (Beevers and Lipson, 1934), so they cannot be piezoelectric.
+  say_ru: Кристаллы медного купороса центросимметричны (Beevers, Lipson, 1934) и не могут быть пьезоэлектриками.
   supersedes: null
-  origin: agent:2026-11-20
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

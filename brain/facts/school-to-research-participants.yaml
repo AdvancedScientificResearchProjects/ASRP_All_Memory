@@ -1,4 +1,5 @@
 entity: school-to-research-participants
+visibility: public
 facts:
 - id: school-to-research-participants.biodata-claim-not-verified
   claim: Ecosystem map claims Arcanum12th courses collect raw biological data from students (genetics, EEG, skin response,
@@ -25,24 +26,13 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
-- id: school-to-research-participants.data-pipeline-claim
-  claim: The dream-research study's pipeline note calls Arcanum12th a source of raw bio-data feeding the sibling studies;
-    no corpus or code is in the memory.
-  status: stated
-  source: sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:36
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Study note; no data pipeline is documented.
-  say_ru: Заметка исследования; конвейер данных не задокументирован.
-  supersedes: null
-  origin: fill:G4
-  verified_by: provenance-auditor
 - id: school-to-research-participants.yeast-cohort-at-school
   claim: Article 003 and the platform synthesis describe the yeast lab study as hosted at arcanum12th.education (April 2026
     cohort).
   status: stated
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+  source: https://doi.org/10.66082/asrp-2026-003
+  also:
+  - sources/research-hub/metadata.yaml:603
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -50,6 +40,6 @@ facts:
   say_ru: 'Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026).'
   supersedes: null
   origin: fill:G4
-  also:
-  - sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43
   verified_by: provenance-auditor
+  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14).

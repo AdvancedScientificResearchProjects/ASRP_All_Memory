@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Merge migration/gap-fill staging dirs into the brain.
 
     python3 tools/merge_staging.py ~/.cache/asrp-memory-v2/migrate/M1 [...more dirs] [--write]

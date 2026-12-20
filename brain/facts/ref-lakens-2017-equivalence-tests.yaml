@@ -1,4 +1,5 @@
 entity: ref-lakens-2017-equivalence-tests
+visibility: public
 facts:
 - id: ref-lakens-2017-equivalence-tests.record
   claim: 'Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2 226 citing works in Crossref on
@@ -15,18 +16,16 @@ facts:
   say_ru: 'Внешняя работа: Lakens, 2017.'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-lakens-2017-equivalence-tests.asrp-use
-  claim: The DAAT study plans the TOST equivalence test from this paper so that "no meaningful difference between real and
-    sham crystals" can be stated as a finding rather than as a failed test.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:230
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:70
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+- id: ref-lakens-2017-equivalence-tests.reading
+  claim: The paper introduces two one-sided tests (TOST) for equivalence, which let a study state 'no meaningful difference'
+    as a tested finding rather than as a failure to find an effect.
+  status: stated
+  source: https://doi.org/10.1177/1948550617697177
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
   external: caveat
-  say_en: The plan includes an equivalence test, so "the crystal did no more than the sham" can be reported as a result.
-  say_ru: План включает тест эквивалентности, чтобы «кристалл не отличается от плацебо» можно было сообщить как результат.
+  say_en: Equivalence tests (Lakens, 2017) let a null result be stated as a finding.
+  say_ru: Тесты эквивалентности (Lakens, 2017) позволяют сформулировать нулевой результат как вывод.
   supersedes: null
-  origin: agent:2026-11-20
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

@@ -1,4 +1,5 @@
 entity: rebis
+visibility: public
 facts:
 - id: rebis.partner-collaborations-page
   claim: Rebis (rebis.site; neurointerface / consciousness research) is listed as a partner on the collaborations page; non-invasive

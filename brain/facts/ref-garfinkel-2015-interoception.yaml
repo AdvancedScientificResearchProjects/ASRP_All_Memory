@@ -1,4 +1,5 @@
 entity: ref-garfinkel-2015-interoception
+visibility: public
 facts:
 - id: ref-garfinkel-2015-interoception.record
   claim: 'Crossref: Biological Psychology 104:65-74, January 2015; authors Garfinkel, Seth, Barrett, Suzuki, Critchley; 1
@@ -15,19 +16,16 @@ facts:
   say_ru: 'Внешняя работа: Garfinkel и др., 2015, Biol. Psychol.'
   supersedes: null
   origin: agent:2026-11-20
-- id: ref-garfinkel-2015-interoception.asrp-use
-  claim: The DAAT study uses it to separate interoceptive accuracy, sensibility and awareness, because "feeling the crystal"
-    is an interoceptive report. Methods use; the abstract was not re-opened in this check.
-  status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:195
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:68
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+- id: ref-garfinkel-2015-interoception.reading
+  claim: The paper separates interoceptive accuracy (objective performance), sensibility (self-reported belief) and awareness
+    (metacognitive insight); a report of 'feeling' something is sensibility, not accuracy.
+  status: stated
+  source: https://doi.org/10.1016/j.biopsycho.2014.11.004
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
   external: caveat
-  say_en: What a person feels and how accurately they sense their own body are measured separately, following Garfinkel et
-    al. (2015).
-  say_ru: То, что человек чувствует, и то, насколько точно он ощущает своё тело, измеряются отдельно (Garfinkel и др., 2015).
+  say_en: A felt sensation is a self-report, which Garfinkel et al. (2015) distinguish from measured interoceptive accuracy.
+  say_ru: Ощущение — это самоотчёт; Garfinkel и др. (2015) отличают его от измеренной интероцептивной точности.
   supersedes: null
-  origin: agent:2026-11-20
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

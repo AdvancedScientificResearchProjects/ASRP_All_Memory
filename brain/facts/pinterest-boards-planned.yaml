@@ -1,4 +1,5 @@
 entity: pinterest-boards-planned
+visibility: public
 facts:
 - id: pinterest-boards-planned.planned
   claim: 'Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion, kapusta.money, body_food_system, inspira-x;

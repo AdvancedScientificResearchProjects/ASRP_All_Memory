@@ -1,4 +1,5 @@
 entity: x-asrptech
+visibility: public
 facts:
 - id: x-asrptech.announcements
   claim: X (Twitter) @ASRPtech is active; announcements.

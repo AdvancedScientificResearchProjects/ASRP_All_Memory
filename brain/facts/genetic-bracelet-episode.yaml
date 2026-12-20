@@ -1,4 +1,5 @@
 entity: genetic-bracelet-episode
+visibility: public
 facts:
 - id: genetic-bracelet-episode.origin-circumstances
   claim: The author says that during his 'scientific research' period at a closed educational institution called 'the Tradition',

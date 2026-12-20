@@ -1,0 +1,2 @@
+- {id: demo-study, name: Demo study, kind: study, visibility: public}
+- {id: demo-org, name: Demo org, kind: company, visibility: public}

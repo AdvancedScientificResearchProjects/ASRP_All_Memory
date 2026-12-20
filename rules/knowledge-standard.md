@@ -460,3 +460,13 @@ They are closed here; numbering follows the ADR.
   pattern, `strength` required for every other target, no note) and K19 (slug is another corner; `unknown` only here);
   selftest: `content-good`/`content-bad`. Corners that moved such links to `links_other_hubs` or to claim notes still
   pass; moving them back is optional.
+
+## 14. Version 1.3 — visibility (2026-12-19, ADR-0009)
+
+- Memory schema 2.1 adds `visibility: public | internal | closed` to neurons, facts and pages (`rules/schema.md` §9).
+  For a corner, `visibility` of a finding, source or document follows the corner's `hub_public` setting
+  (ADR-0007 D9, ADR-0008 D8): a corner that is not public is `internal` by default, and memory imports its top layer
+  into `private/`.
+- ADR-0008 A14 (link to a private study) is the corner-side case of ADR-0009 D4: the public side shows only the fact
+  that a link exists.
+- Nothing else in 1.2 changes; corners that pass 1.2 pass 1.3.

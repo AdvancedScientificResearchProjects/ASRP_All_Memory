@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """verify-freshness.py — M2-seed: read-only freshness verifier для канона asrp.memory.
 
 Реализует verifier-feasibility matrix (investigations/2026-07-14-research-backlog §10.2).

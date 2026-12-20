@@ -1,4 +1,5 @@
 entity: jambyl-childhood-encounter
+visibility: public
 facts:
 - id: jambyl-childhood-encounter.setting
   claim: The author says the event happened on one summer evening in the city of Jambul (now Taraz); the year is not stated.

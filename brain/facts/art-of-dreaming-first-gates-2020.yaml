@@ -1,11 +1,12 @@
 entity: art-of-dreaming-first-gates-2020
+visibility: public
 facts:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  claim: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group
-    classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures
-    are numbered by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon"
-    and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ
-    (1.00 and 2.00 XAU) and are not a memory fact.
+  claim: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes
+    on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered
+    by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly
+    point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00
+    XAU) and are not a memory fact.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
   also:
@@ -41,9 +42,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
-  claim: The lecture "What are dreams" opens with the author's claim that during REM sleep the active right hemispheres
-    and subcortex of all sleeping people "are joined by means of biological communication systems into a single network",
-    forming "a kind of biological mainframe". This is the author's thesis; the lecture offers no measurement of it in humans.
+  claim: The lecture "What are dreams" opens with the author's claim that during REM sleep the active right hemispheres and
+    subcortex of all sleeping people "are joined by means of biological communication systems into a single network", forming
+    "a kind of biological mainframe". This is the author's thesis; the lecture offers no measurement of it in humans.
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:9
   also:
@@ -59,12 +60,11 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
-  claim: 'The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967, published 1978 and 1984 in
-    "Electromagnetic fields in the biosphere", vol. 1): inductor and percipient rabbits 7 km apart, each trial split into
-    15 periods ordered by lot, 35 trials and 535 periods in the control series, one of six algorithms classifying more than
-    70% of periods correctly (chance stated as one in a billion), and a calculated signal power of about 10^-11 mW at 30
-    m wavelength for one bit per second. The numbers are as given by the lecture from secondary books; the primary publication
-    was not opened.'
+  claim: 'The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967, published 1978 and 1984 in "Electromagnetic
+    fields in the biosphere", vol. 1): inductor and percipient rabbits 7 km apart, each trial split into 15 periods ordered
+    by lot, 35 trials and 535 periods in the control series, one of six algorithms classifying more than 70% of periods correctly
+    (chance stated as one in a billion), and a calculated signal power of about 10^-11 mW at 30 m wavelength for one bit per
+    second. The numbers are as given by the lecture from secondary books; the primary publication was not opened.'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
   also:
@@ -78,8 +78,8 @@ facts:
   external: 'no'
   say_en: The 2020 lecture leans on Soviet animal experiments reported in popular books; they are history of the idea, not
     evidence ASRP can vouch for.
-  say_ru: Лекция 2020 года опирается на советские опыты на животных, известные по популярным книгам; это история идеи, а
-    не доказательство, за которое ASRP может поручиться.
+  say_ru: Лекция 2020 года опирается на советские опыты на животных, известные по популярным книгам; это история идеи, а не
+    доказательство, за которое ASRP может поручиться.
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources
@@ -120,18 +120,18 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'The school''s lecture explains the "assembly point" with a camera obscura: we see only the part of the world
-    our viewpoint lets through.'
-  say_ru: 'Лекция школы объясняет «точку сборки» через камеру-обскуру: мы видим только ту часть мира, которую пропускает
-    наша точка зрения.'
+  say_en: 'The school''s lecture explains the "assembly point" with a camera obscura: we see only the part of the world our
+    viewpoint lets through.'
+  say_ru: 'Лекция школы объясняет «точку сборки» через камеру-обскуру: мы видим только ту часть мира, которую пропускает наша
+    точка зрения.'
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.assembly-point-degrees
   claim: 'The lecture distinguishes degrees of shift: a slight shift changes opinions and is "easily achieved" through another
     person or even food; a stronger shift changes how the everyday world is seen and is linked to psychoactive substances;
-    a very strong "shift" is said to move a person into another world; madness is "random and uncontrolled" shift, magic
-    is "conscious and controlled management" of it. Three kinds of attention are listed after Castaneda, the second with
-    "up to 600 positions".'
+    a very strong "shift" is said to move a person into another world; madness is "random and uncontrolled" shift, magic is
+    "conscious and controlled management" of it. Three kinds of attention are listed after Castaneda, the second with "up
+    to 600 positions".'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:99
   also:
@@ -169,8 +169,8 @@ facts:
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.assembly-point-substances
   claim: 'The lecture names psychoactive substances as a way of shifting the assembly point: endogenous DMT said to be produced
-    during dreaming, and the Japanese military stimulant philopon (methamphetamine), which it says sharpened vision into
-    the near infrared ("cat eyes") and of which "over one billion tablets" were produced in 1939-1945. These are the lecture''s
+    during dreaming, and the Japanese military stimulant philopon (methamphetamine), which it says sharpened vision into the
+    near infrared ("cat eyes") and of which "over one billion tablets" were produced in 1939-1945. These are the lecture''s
     unreferenced claims.'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:107
@@ -188,8 +188,7 @@ facts:
 - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
   claim: About half of the lecture is a Wikipedia-linked tour of the camera obscura in history (Mozi, Ibn al-Haytham, Roger
     Bacon) and of extra dimensions (Kaluza 1919, Klein 1926, string theory, Calabi-Yau, branes), ending in the analogy "like
-    a gravitating mass curving space, the assembly point gathers the world threads onto itself". It is an analogy, not a
-    derivation.
+    a gravitating mass curving space, the assembly point gathers the world threads onto itself". It is an analogy, not a derivation.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:211
   also:
@@ -207,8 +206,8 @@ facts:
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.assembly-point-castaneda
   claim: The assembly-point and cocoon lectures quote Carlos Castaneda at length ("The Wheel of Time", "The Power of Silence",
-    "The Eagle's Gift") and take the terms assembly point, cocoon, first/second/third attention and nagual from him; the
-    quotations are third-party copyrighted text.
+    "The Eagle's Gift") and take the terms assembly point, cocoon, first/second/third attention and nagual from him; the quotations
+    are third-party copyrighted text.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:85
   also:
@@ -225,8 +224,8 @@ facts:
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.cocoon-thesis
   claim: The lecture "What is Cocoon" says every object has an egg-shaped energy structure woven of threads that fill the
-    universe; a living object's cocoon is mobile and has an assembly point, an inanimate object's cocoon is static; the
-    world "consists of unevenly distributed information in space" whose density gradient forms the threads.
+    universe; a living object's cocoon is mobile and has an assembly point, an inanimate object's cocoon is static; the world
+    "consists of unevenly distributed information in space" whose density gradient forms the threads.
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
   also:
@@ -235,17 +234,17 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an
-    object by having a movable point of perception.
+  say_en: In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object
+    by having a movable point of perception.
   say_ru: В картине школы 2020 года мир - неравномерно распределённая информация, а живое отличается от предмета подвижной
     точкой восприятия.
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
-  claim: The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six subtle plus the physical), the
-    bodies from Anahata to Sahasrara forming the "monad"; it refers to the author's tarot book and Udemy tarot course for
-    the detail and embeds a four-part YouTube seminar "Basics of extrasensory perception" and the lecture "Tarot as a science"
-    (Saint Petersburg).
+  claim: The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six subtle plus the physical), the bodies
+    from Anahata to Sahasrara forming the "monad"; it refers to the author's tarot book and Udemy tarot course for the detail
+    and embeds a four-part YouTube seminar "Basics of extrasensory perception" and the lecture "Tarot as a science" (Saint
+    Petersburg).
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
   also:
@@ -280,8 +279,8 @@ facts:
   claim: The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 2020-09-28, 560 lines) starts from
     the Blue Brain result in Frontiers in Computational Neuroscience (structures of up to 11 dimensions in a simulated cortical
     column) and itself explains that "dimension" there is a mathematical term for how many elements each element is connected
-    to; it then presents the pineal gland as "the organ of multidimensional perception" and DMT made in REM sleep as the
-    key to dreaming.
+    to; it then presents the pineal gland as "the organ of multidimensional perception" and DMT made in REM sleep as the key
+    to dreaming.
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
   also:
@@ -299,9 +298,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
-  claim: 'The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made
-    at night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak
-    secretion at puberty and decline with age. These parts are ordinary physiology retold without references.'
+  claim: 'The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at
+    night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak secretion
+    at puberty and decline with age. These parts are ordinary physiology retold without references.'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:375
   also:
@@ -313,18 +312,16 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom
-    dark.
-  say_ru: Лекция учит, что свет ночью прерывает выработку мелатонина - простая физиология, стоящая за требованием тёмной
-    спальни.
+  say_en: The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom dark.
+  say_ru: Лекция учит, что свет ночью прерывает выработку мелатонина - простая физиология, стоящая за требованием тёмной спальни.
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
-  claim: 'The lecture contains health claims that must not be repeated: fluoride in toothpaste and water "calcifies" the
-    pineal gland; dental amalgam should be removed; vaccines "generally contain mercury derivatives" and should be analysed
-    "especially for children"; mercury is removed "within two years" by daily chlorella, wheatgrass and spirulina; cilantro
-    removes mercury from brain tissue; a Chizhevsky ioniser is "necessary for decalcification of the pineal gland"; melatonin
-    drugs in cancer treatment.'
+  claim: 'The lecture contains health claims that must not be repeated: fluoride in toothpaste and water "calcifies" the pineal
+    gland; dental amalgam should be removed; vaccines "generally contain mercury derivatives" and should be analysed "especially
+    for children"; mercury is removed "within two years" by daily chlorella, wheatgrass and spirulina; cilantro removes mercury
+    from brain tissue; a Chizhevsky ioniser is "necessary for decalcification of the pineal gland"; melatonin drugs in cancer
+    treatment. Not supported by clinical evidence.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:133
   also:
@@ -338,10 +335,10 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The pineal "cleansing" section of the 2020 lecture is medical misinformation by today's standard and is excluded
-    from all campaigns.
-  say_ru: Раздел лекции 2020 года об «очищении» эпифиза по нынешним меркам является медицинской дезинформацией и исключён
-    из всех кампаний.
+  say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. The pineal "cleansing"
+    section of the 2020 lecture is medical misinformation by today's standard and is excluded from all campaigns.
+  say_ru: Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Раздел лекции 2020
+    года об «очищении» эпифиза по нынешним меркам является медицинской дезинформацией и исключён из всех кампаний.
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
@@ -385,9 +382,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage
-  claim: The adrenochrome lecture contains a passage alleging that a ruling elite obtains adrenochrome from the blood of
-    terrorised children. This is a known conspiracy narrative; the passage is a reputational hazard for any campaign that
-    links to the hub.
+  claim: The adrenochrome lecture contains a passage alleging that a ruling elite obtains adrenochrome from the blood of terrorised
+    children. This is a known conspiracy narrative; the passage is a reputational hazard for any campaign that links to the
+    hub.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
   as_of: '2020-09-25'

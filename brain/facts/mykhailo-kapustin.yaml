@@ -1,4 +1,5 @@
 entity: mykhailo-kapustin
+visibility: public
 facts:
 - id: mykhailo-kapustin.orcid
   claim: Kapustin (CTO)'s ORCID iD is 0009-0004-6680-7349. name-on-record 'Mykhailo Kapustin' verified at pub.orcid.org 2026-07-14;
@@ -18,8 +19,6 @@ facts:
     model of the dream-research study is attributed to him.
   status: stated
   source: sources/ecosystem-map/docs/TEAM.md:26
-  also:
-  - sources/legal/corporate/entities/asrp-llc-florida/record.md:16
   as_of: '2026-11-17'
   checked: '2026-11-20'
   external: caveat

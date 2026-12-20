@@ -1,13 +1,12 @@
 entity: ref-storm-2017-dream-esp-meta
+visibility: public
 facts:
 - id: ref-storm-2017-dream-esp-meta.pooled-effect
   claim: 'Storm et al. 2017 meta-analysis of laboratory dream-ESP studies 1966-2016 (International Journal of Dream Research
     10(2), DOI 10.11588/ijodr.2017.2.34888): a homogeneous set of 50 studies (14 from the Maimonides laboratory, 36 others)
     gives mean z 0.75 (effect size .20, SD 0.31).'
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/knowledge/files/storm2017/paper.txt:61
-  also:
-  - sources/research-hub/studies/global-forecasting-system/knowledge/files/storm2017/paper.txt:915
+  source: https://doi.org/10.11588/ijodr.2017.2.34888
   as_of: '2017'
   checked: '2026-12-12'
   external: 'no'
@@ -16,6 +15,7 @@ facts:
   say_ru: Метаанализ 2017 года лабораторных исследований «телепатии во сне» сообщает о небольшом суммарном эффекте; это обзор
     лабораторных опытов с мишенями, а не прогнозов по снам.
   note: Read from the copy stored in the GFS study corner at research-hub 6a51575. A reanalysis exists but was not opened;
-    do not cite its figure.
+    do not cite its figure. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held
+    the copy is private (ADR-0009 D4, A14).
   supersedes: null
   origin: agent:2026-12-12

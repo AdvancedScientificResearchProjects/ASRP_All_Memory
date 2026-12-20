@@ -1,4 +1,5 @@
 entity: press-2024-12-05-tproger-hr-neurointerfaces
+visibility: public
 facts:
 - id: press-2024-12-05-tproger-hr-neurointerfaces.what
   claim: 'tproger.ru article "Нейроинтерфейсы в HR: как технологии меняют подбор персонала", 2024-12-05, Russian, bylined

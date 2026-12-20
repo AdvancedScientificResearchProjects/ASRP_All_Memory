@@ -1,4 +1,5 @@
 entity: neurosputnik
+visibility: public
 facts:
 - id: neurosputnik.partner-collaborations-page
   claim: NeuroSputnik (neurotechnology lab) is listed in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture, adaptive

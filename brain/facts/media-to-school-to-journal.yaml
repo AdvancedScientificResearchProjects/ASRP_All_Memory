@@ -1,4 +1,5 @@
 entity: media-to-school-to-journal
+visibility: public
 facts:
 - id: media-to-school-to-journal.reinforce-claim
   claim: 'Ecosystem map claims all sub-products reinforce each other: the bot feeds the forecasting system, the journal links
@@ -13,17 +14,3 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
-- id: media-to-school-to-journal.one-account-via-asrp-tech-owner-2026-11-20
-  claim: 'Owner 2026-11-20: registration is central - "Register" on the school or media site sends the user to asrp.tech, and
-    the account created there works across all ASRP projects. Not checked in code (no auth repo in memory scope).'
-  status: stated
-  source: owner:2026-11-20 (log.md)
-  also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:19
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Registration goes through asrp.tech, and one ASRP account is used across the projects.
-  say_ru: Регистрация идёт через asrp.tech, и один аккаунт ASRP работает во всех проектах.
-  supersedes: media-to-school-to-journal.one-account-not-verified@2026-11-20
-  origin: owner:2026-11-20

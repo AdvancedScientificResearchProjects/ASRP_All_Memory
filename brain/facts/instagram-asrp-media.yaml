@@ -1,4 +1,5 @@
 entity: instagram-asrp-media
+visibility: public
 facts:
 - id: instagram-asrp-media.crosspost
   claim: Instagram @asrp.media is active (login-gated preview); cross-post.

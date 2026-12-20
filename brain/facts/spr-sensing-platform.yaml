@@ -1,4 +1,5 @@
 entity: spr-sensing-platform
+visibility: public
 facts:
 - id: spr-sensing-platform.definition
   claim: 'SPR - Sensing Platform of Reactions: wording of the website / ecosystem-map for the ASRP.art method; the axionetic-art

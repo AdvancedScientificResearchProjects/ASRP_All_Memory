@@ -1,29 +1,12 @@
 entity: body-food-system
+visibility: public
 facts:
-- id: body-food-system.us-copyright-2018-09-08
-  claim: US Copyright TXu002116250 'Body Food System' registered 2018-09-08 (claimant Banchenko personally).
-  status: proven
-  source: sources/legal/corporate/metadata.yaml:62
-  also:
-  - sources/legal/corporate/metadata.yaml:63
-  as_of: '2018-09-08'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  external: caveat
-  say_en: Body Food System was copyright-registered in the US in 2018 (TXu002116250) by an individual author.
-  say_ru: Body Food System зарегистрирована в US Copyright Office в 2018 г. (TXu002116250) на физлицо.
-  supersedes: null
-  origin: v1:materials/chronology.md:27
 - id: body-food-system.first-appearance
   claim: Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the
     press item "Nutrition Based on Genetic Code" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS
     and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).
   status: proven
   source: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21
-  also:
-  - sources/legal/corporate/metadata.yaml:62
-  - ext/lucid-dreams-course/course.yaml:5
-  - ext/extrasensory-course/course.yaml:9
   as_of: '2021-10-07'
   checked: '2026-11-20'
   external: caveat
@@ -46,91 +29,3 @@ facts:
   say_ru: Body Food System - концепция питания ASRP 2018 года, отдельная от GFS.
   supersedes: null
   origin: sleep:B1
-- id: body-food-system.filing-undocumented
-  claim: 'Documents do not confirm that a Kazpatent application for Body Food was ever filed: the repo holds only US Copyright
-    TXu002116250, no correspondence or receipts; absent from the cabinet and from the ~2026-06-06 summary letter; the inventors
-    in the README are ''[TBD]''. Owner ruling 2026-07-15: it exists in ''another patent place/account'', materials pending
-    (public documents neither confirm nor refute).'
-  status: open
-  source: ext/Kazpatent_Body_Food_System_Patent/README.md:29
-  also:
-  - sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:60
-  as_of: '2026-07-15'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: A Body Food patent application is not documented in our records.
-  say_ru: Заявка на Body Food в наших данных документально не подтверждена.
-  supersedes: null
-  origin: v1:materials/identifiers.md:65
-- id: body-food-system.readme-patent-numbers-unverified
-  claim: The Body Food repo README lists 'Kazakhstan patent' numbers 36553, 8277, 37070, 8502, 37321, 8609; whose protection
-    documents these are is not established; they are absent from the other six repos and the cabinet and are NOT ASRP identifiers
-    until checked in the Kazpatent register.
-  status: open
-  source: ext/Kazpatent_Body_Food_System_Patent/README.md:158
-  also:
-  - ext/Kazpatent_Body_Food_System_Patent/README.md:162
-  - ext/Kazpatent_Body_Food_System_Patent/README.md:163
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Do not cite the numbers listed in the Body Food README as ASRP patents.
-  say_ru: Не ссылаться на номера из README Body Food как на патенты ASRP.
-  supersedes: null
-  origin: v1:materials/identifiers.md:71
-- id: body-food-system.c27-application
-  claim: 'Claim: Body Food System is a Kazpatent application. The repo holds only a US Copyright TXu002116250; no application
-    number, applicant, correspondence or receipts; not in the cabinet nor the ~2026-06-06 covering letter. Owner ruling 2026-07-15:
-    exists elsewhere/another account, materials pending.'
-  status: open
-  source: ext/Kazpatent_Body_Food_System_Patent/README.md:29
-  also:
-  - ext/Kazpatent_Body_Food_System_Patent/README.md:34
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: A Body Food Kazpatent application is neither confirmed nor refuted; do not cite it as a filed patent.
-  say_ru: Заявка Body Food в Kazpatent не подтверждена и не опровергнута; как поданный патент не подавать.
-  ledger: C27
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:69
-- id: body-food-system.c27-numbers
-  claim: The six 'Kazakh patent' numbers in the repo README are unexplained.
-  status: open
-  source: ext/Kazpatent_Body_Food_System_Patent/README.md:34
-  as_of: 2026-11-19
-  checked: 2026-11-19
-  external: 'no'
-  say_en: Six patent numbers listed in the Body Food README are not explained; do not cite them.
-  say_ru: Шесть номеров «патентов» в README Body Food не объяснены; не цитировать.
-  ledger: C27
-  supersedes: null
-  origin: v1:materials/claims-ledger.md:69
-- id: body-food-system.no-filing-documented
-  claim: 'A Kazpatent application for Body Food is not confirmed by documents (claims-ledger C27); owner-decision #1 (2026-07-15)
-    says it sits in ''another patent account''; materials pending.'
-  status: open
-  source: v1:materials/identifiers.md:65
-  as_of: '2025-12-11'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Do not state that a Body Food patent application exists; it is not documented.
-  say_ru: 'Не утверждать, что заявка на Body Food подана: документов нет.'
-  supersedes: null
-  origin: v1:materials/chronology.md:71
-- id: body-food-system.public-record-30445851
-  claim: The Body Food repo README links public-registry record no. 30445851 (copyright.gov record); the network was not used
-    to check it; README updated 2026-04-03; Body Food is absent from the ~2026-06-06 summary letter (six applications).
-  status: proven
-  source: ext/Kazpatent_Body_Food_System_Patent/README.md:171
-  also:
-  - ext/Kazpatent_Body_Food_System_Patent/README.md:210
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/translations/2026-06-06_Outgoing_Multi_ForeignApplicantResponse_EN_RU.md:61
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: A public US copyright-office record number is referenced for Body Food (30445851); no Kazakh application is documented
-    for it.
-  say_ru: Для Body Food указан номер публичной записи копирайта (30445851); казахстанская заявка не подтверждена.
-  supersedes: null
-  origin: v1:maps/patents/body-food.md:37 ; v1:maps/patents/body-food.md:55-57

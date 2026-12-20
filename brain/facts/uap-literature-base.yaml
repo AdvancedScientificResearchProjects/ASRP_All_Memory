@@ -1,22 +1,6 @@
 entity: uap-literature-base
+visibility: public
 facts:
-- id: uap-literature-base.counts-2026-11-20
-  claim: 'The literature base of the UAP study (folder references/, built 20 Nov 2026) holds 63 source records, 59 of them
-    verified against Crossref, an official page or a fetched PDF, and 36 reading notes, 19 of which rest on a full text. It
-    sits uncommitted on branch agent/references-graph-2026-11-20 of the study repository; nothing is pushed, so the public
-    repository does not show it yet.'
-  status: proven
-  basis: ASRP document
-  source: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:18
-  also:
-  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/uap-reverse-engineering.md:3
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: The UAP study has a checked literature base of 63 sources; it is not yet published.
-  say_ru: У исследования UAP есть проверенная литературная база из 63 источников; она ещё не опубликована.
-  supersedes: null
-  origin: agent:2026-11-21
 - id: uap-literature-base.verdict-totals
   claim: 'Each outside source that an ASRP text cites was compared with that text. Totals in the base README: 15 matches,
     2 overstated, 8 misreported, 3 not checked, 8 context sources that no ASRP text cites. The record file sources.json carries
@@ -35,8 +19,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.moscovium-half-lives
-  claim: 'Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measured half-lives run from 20 ms (286Mc,
-    2022) to about 0.65 s (290Mc, ENSDF; 0.84 s in NUBASE2020). No stable isotope has been observed.'
+  claim: Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measured half-lives run from 20 ms (286Mc,
+    2022) to about 0.65 s (290Mc, ENSDF; 0.84 s in NUBASE2020). No stable isotope has been observed.
   status: proven
   basis: full text (NUBASE2020 evaluation table) and abstract (Phys. Rev. C 106, 064306)
   source: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:54
@@ -62,8 +46,8 @@ facts:
   checked: '2026-11-21'
   external: caveat
   say_en: No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
-  say_ru: Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут
-    несколько секунд.
+  say_ru: Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько
+    секунд.
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.iupac-credit-sentence
@@ -84,9 +68,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.gsi-cause-overstated
-  claim: 'The study text says IUPAC "accepted it following the August 2013 GSI Darmstadt / Lund University independent replication".
+  claim: The study text says IUPAC "accepted it following the August 2013 GSI Darmstadt / Lund University independent replication".
     The IUPAC report abstract and statement do not mention GSI or Lund; the order in time is right, the cause is not shown.
-    The body of the IUPAC report (Pure Appl. Chem. 88, 139) was not read because of a browser check.'
+    The body of the IUPAC report (Pure Appl. Chem. 88, 139) was not read because of a browser check.
   status: open
   basis: abstract and official statement
   source: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/karol2016.md:25
@@ -100,9 +84,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.non-trivial-prediction-sentence
-  claim: 'The study text calls the 1989 element-115 claim "a non-trivial 1989 prediction". An island of long-lived superheavy
+  claim: The study text calls the 1989 element-115 claim "a non-trivial 1989 prediction". An island of long-lived superheavy
     nuclei around Z = 114, N = 184 was in print from 1966 (Giuliani et al. 2019 review), so the novelty part is contradicted;
-    the new part of the 1989 claim, a stable isotope in weighable amounts, is contradicted by measurement.'
+    the new part of the 1989 claim, a stable isotope in weighable amounts, is contradicted by measurement.
   status: refuted
   basis: full text (Rev. Mod. Phys. 91, 011001, OSTI manuscript p. 4)
   source: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:55
@@ -117,10 +101,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.track9-card-errors
-  claim: 'Six source cards of the Track 9 publications catalogue carry wrong bibliographic data: the Szydagis et al. 2025 card
-    gives the DOI of another article in the same issue and wrong first names; the Lomas, Vallee, Grosvenor and Medina cards
-    give author first names not on the papers; the Powell et al. 2022 card files a Journal of Scientific Exploration article
-    as a grey-literature SCU/Zenodo report.'
+  claim: 'Six source cards of the Track 9 publications catalogue carry wrong bibliographic data: the Szydagis et al. 2025
+    card gives the DOI of another article in the same issue and wrong first names; the Lomas, Vallee, Grosvenor and Medina
+    cards give author first names not on the papers; the Powell et al. 2022 card files a Journal of Scientific Exploration
+    article as a grey-literature SCU/Zenodo report.'
   status: proven
   basis: full text and Crossref records
   source: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/szydagis2025.md:27
@@ -153,9 +137,9 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.odni-report-counts
-  claim: 'ODNI''s preliminary assessment (25 Jun 2021) covered 144 reports from US government sources, 80 with multiple sensors,
-    one identified as a deflating balloon; the 2022 annual report counted 510 reports as of 30 Aug 2022, of which 163 of
-    the 366 newly identified were characterised as balloon or balloon-like.'
+  claim: ODNI's preliminary assessment (25 Jun 2021) covered 144 reports from US government sources, 80 with multiple sensors,
+    one identified as a deflating balloon; the 2022 annual report counted 510 reports as of 30 Aug 2022, of which 163 of the
+    366 newly identified were characterised as balloon or balloon-like.
   status: proven
   basis: official count (full text)
   source: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/odni2021.md:15
@@ -171,10 +155,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.ubatuba-precedent
-  claim: 'The one published precedent of a laboratory test of an alleged UAP fragment that the base reads in full (Powell et
-    al. 2022, Journal of Scientific Exploration 36(1):39-48): two commercial laboratories in 2017-2018 found magnesium isotope
-    ratios "within terrestrial limits"; trace-element results were inconclusive; the authors say neither laboratory was expert
-    in the isotopes measured and the sample is not conclusively tied to a UFO event.'
+  claim: 'The one published precedent of a laboratory test of an alleged UAP fragment that the base reads in full (Powell
+    et al. 2022, Journal of Scientific Exploration 36(1):39-48): two commercial laboratories in 2017-2018 found magnesium
+    isotope ratios "within terrestrial limits"; trace-element results were inconclusive; the authors say neither laboratory
+    was expert in the isotopes measured and the sample is not conclusively tied to a UFO event.'
   status: proven
   basis: full text
   source: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:15
@@ -186,13 +170,13 @@ facts:
   external: caveat
   say_en: The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are
     needed.
-  say_ru: Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две
-    профильные лаборатории.
+  say_ru: Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две профильные
+    лаборатории.
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-literature-base.aaro-quote-unchecked
-  claim: 'The study prints a sentence in quotation marks from the AARO Historical Record Report Vol. I (March 2024) without
-    a page; it has not been compared with the report, because the report could not be fetched by script (HTTP 403 / no answer).'
+  claim: The study prints a sentence in quotation marks from the AARO Historical Record Report Vol. I (March 2024) without
+    a page; it has not been compared with the report, because the report could not be fetched by script (HTTP 403 / no answer).
   status: open
   basis: not fetched
   source: ext/ASRP_UAP_Reverse_Engineering_Study/uap-scientific-publications/analysis/government-reports-uap.md:61
@@ -209,8 +193,8 @@ facts:
   claim: 'A separate references layer for the study graph (graph/uap_references_kumu.json, built by graph/build_references_layer.py)
     adds 98 elements and 245 connections to the unchanged base graph of 499 elements and 896 connections: 63 sources, 20 claims
     with status and basis, 8 experiment events, 4 clusters and roles, 2 datasets and 1 campaign. Session participants appear
-    only as one role node. It is a separate file because the repository test gate forbids changing files that existed at
-    tag pre-showcase-2026-11.'
+    only as one role node. It is a separate file because the repository test gate forbids changing files that existed at tag
+    pre-showcase-2026-11.'
   status: proven
   basis: ASRP document
   source: ext/ASRP_UAP_Reverse_Engineering_Study/graph/REFERENCES-LAYER.md:31
@@ -221,24 +205,5 @@ facts:
   external: 'no'
   say_en: The UAP study graph has a new, unpublished layer linking claims to outside sources and experiments.
   say_ru: У графа исследования UAP есть новый неопубликованный слой, связывающий утверждения с внешними источниками и экспериментами.
-  supersedes: null
-  origin: agent:2026-11-21
-- id: uap-literature-base.lab-report-conditions
-  claim: 'An ASRP agent digest lists ten conditions an outside laboratory report on the fragment must meet to be believed,
-    each tied to a fetched guide: custody record from hand-over (UNODC 2009, IAEA NSS 2-G), a laboratory under a quality plan
-    (ISO/IEC 17025 named), validated named methods (Eurachem 2014), reference materials in the same run, every number with
-    uncertainty (JCGM 100:2008), "anomalous" defined in advance against published ranges, a second laboratory or blind split,
-    contamination control and blanks, raw data and instrument metadata, and a laboratory that does not know the story with
-    the result printed whatever it says.'
-  status: stated
-  basis: ASRP document (agent digest citing outside guides)
-  source: ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/uap-reverse-engineering.md:111
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: A believable lab report needs custody records, a quality-assured lab, reference materials, uncertainties and a pre-set
-    decision rule.
-  say_ru: Достоверный лабораторный отчёт требует цепочки хранения, лаборатории с системой качества, эталонов, погрешностей
-    и заранее заданного правила решения.
   supersedes: null
   origin: agent:2026-11-21
