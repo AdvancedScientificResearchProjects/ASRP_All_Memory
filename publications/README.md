@@ -8,14 +8,14 @@
 
 # Publications
 
-Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` marks a row whose DOI or year is also stated in a fact. 10 ASRP works with a DOI, 32 cited works with a DOI, 1 patent application. ◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.
+Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` marks a row whose DOI or year is also stated in a fact. 10 ASRP works with a DOI, 32 cited works with a DOI, 2 patent applications. ◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.
 
 ## ASRP works with a DOI
 
 | | Work |
 |:-:|---|
-| ○ | Banchenko Business Model<br>preprint (not peer-reviewed) ·  · [10.31219/<wbr>osf.io/3k7tn](https://doi.org/10.31219/osf.io/3k7tn) [f:pub-banchenko-business-model.osf-doi] |
-| ◆ | Inspira-X Clinical Validation — title of the work, not a clinical validation<br>ASRP's own imprint (asrp.science) ·  · [10.66082/<wbr>asrp-2026-001](https://doi.org/10.66082/asrp-2026-001) [f:pub-inspira-x-validation.doi] |
+| ○ | Banchenko Business Model<br>preprint (not peer-reviewed) · [10.31219/<wbr>osf.io/3k7tn](https://doi.org/10.31219/osf.io/3k7tn) [f:pub-banchenko-business-model.osf-doi] |
+| ◆ | Inspira-X Clinical Validation — title of the work, not a clinical validation<br>ASRP's own imprint (asrp.science) · [10.66082/<wbr>asrp-2026-001](https://doi.org/10.66082/asrp-2026-001) [f:pub-inspira-x-validation.doi] |
 | ◉ | Banchenko-Market — Funding for Fundamental Science via Blockchain<br>journal DOI · 2023 [f:pub-banchenko-market.published-2023-08] · [10.55186/<wbr>2413046X_2023_8_8_414](https://doi.org/10.55186/2413046X_2023_8_8_414) [f:pub-banchenko-market.doi] |
 | ◉ | Research on methods of inducing lucid dreaming<br>journal DOI · 2023 [f:pub-lucid-dreaming-induction.published-2023] · [10.15761/<wbr>JBN.1000134](https://doi.org/10.15761/JBN.1000134) [f:pub-lucid-dreaming-induction.doi] |
 | ◉ | Banchenko's Mnemonic Dream Synchronization Method<br>journal DOI · 2024 [f:pub-dream-synchronisation.published-2024] · [10.33140/<wbr>IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06) [f:pub-dream-synchronisation.doi] |
@@ -34,6 +34,7 @@ Applications, not granted patents; the applicants are individuals, not an ASRP e
 | | Application |
 |:-:|---|
 | ▲ | GFS — Global Forecasting System (patent-application) · `KZ 2025/1096.1`<br>application; stage not documented publicly; not confirmed after 2026-12-20 · 0 facts |
+| ▲ | ASRP.drift patent application · number not public<br>application; stage not documented publicly; not confirmed after 2026-12-20 · 0 facts |
 
 ## Cited works with a DOI
 
@@ -41,11 +42,11 @@ Works by others that ASRP texts or studies cite; listed so the citations can be 
 
 | Work |
 |---|
-| Hameroff & Penrose, "Consciousness in the universe"<br> · [10.1016/<wbr>j.plrev.2013.08.002](https://doi.org/10.1016/j.plrev.2013.08.002) [f:ref-hameroff-penrose-2014-orch-or.doi] |
-| LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000<br> · [10.1017/<wbr>S0140525X00574020](https://doi.org/10.1017/S0140525X00574020) [f:ref-laberge-2000-lucid-dreaming.doi] |
-| Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…<br> · [10.2307/<wbr>25470707](https://doi.org/10.2307/25470707) [f:ref-tononi-2008-iit.doi] |
-| Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009<br> · [10.1093/<wbr>sleep/32.9.1191](https://doi.org/10.1093/sleep/32.9.1191) [f:ref-voss-2009-lucid-dreaming.doi] |
-| Three-Dimensional Time framework<br> · [10.1142/<wbr>S2424942425500045](https://doi.org/10.1142/S2424942425500045) [f:three-dimensional-time.kletetschka-doi] |
+| Hameroff & Penrose, "Consciousness in the universe"<br>[10.1016/<wbr>j.plrev.2013.08.002](https://doi.org/10.1016/j.plrev.2013.08.002) [f:ref-hameroff-penrose-2014-orch-or.doi] |
+| LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000<br>[10.1017/<wbr>S0140525X00574020](https://doi.org/10.1017/S0140525X00574020) [f:ref-laberge-2000-lucid-dreaming.doi] |
+| Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…<br>[10.2307/<wbr>25470707](https://doi.org/10.2307/25470707) [f:ref-tononi-2008-iit.doi] |
+| Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009<br>[10.1093/<wbr>sleep/32.9.1191](https://doi.org/10.1093/sleep/32.9.1191) [f:ref-voss-2009-lucid-dreaming.doi] |
+| Three-Dimensional Time framework<br>[10.1142/<wbr>S2424942425500045](https://doi.org/10.1142/S2424942425500045) [f:three-dimensional-time.kletetschka-doi] |
 | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O…"<br>1934 · [10.1098/<wbr>rspa.1934.0173](https://doi.org/10.1098/rspa.1934.0173) |
 | LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication…"<br>1981 · [10.2466/<wbr>pms.1981.52.3.727](https://doi.org/10.2466/pms.1981.52.3.727) |
 | Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement…"<br>1996 · [10.1161/<wbr>01.CIR.93.5.1043](https://doi.org/10.1161/01.CIR.93.5.1043) |

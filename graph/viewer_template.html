@@ -29,6 +29,9 @@
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
   main { display: grid; grid-template-columns: 1fr 340px; min-height: 0; }
   #cy { min-height: 300px; }
+  #plist { list-style: none; margin: 0; padding: 8px 14px; overflow: auto; }
+  #plist li { padding: 2px 0; }
+  @media (max-width: 600px) { main { grid-template-rows: auto auto; } }
   aside { border-left: 1px solid var(--border); background: var(--panel); padding: 12px 14px; overflow: auto; }
   aside h2 { font-size: 16px; margin: 0 0 6px; }
   .legend { display: grid; grid-template-columns: 26px 1fr; gap: 4px 8px; align-items: center; color: var(--muted); font-size: 14px; margin-bottom: 12px; }
@@ -54,6 +57,7 @@
   </div>
 </header>
 <main>
+  <ul id="plist" hidden aria-label="Neurons, best-linked first"></ul>
   <div id="cy" tabindex="0" role="group" aria-label="ASRP memory map: graph of public neurons and links" aria-describedby="alt"></div>
   <aside>
     <p class="note" id="alt"><span id="alt1">Keyboard: Tab to the graph, then arrow keys move from neuron to neuron and Enter opens its panel; or search a neuron by name and press Enter. Tab then moves through its neighbours.</span> <span id="alt2">All data:</span>
@@ -165,14 +169,17 @@
     if (!id) { document.getElementById('panel').innerHTML = '<p class="note">' + t.none + '</p>'; return; }
     const node = cy.getElementById(id), n = node.data('n');
     const total = n.facts.proven + n.facts.stated + n.facts.open + n.facts.refuted;
-    let h = '<h2>' + esc(nm(n)) + '</h2><p class="note">' + t.kind + ' <code>' + esc(n.kind) + '</code> · <code>' + esc(n.id) + '</code></p>';
+    let h = '<h2>' + esc(nm(n).replace(/_/g, ' ')) + '</h2><p class="note">' + t.kind + ' <code>' + esc(n.kind) + '</code> · <code>' + esc(n.id) + '</code></p>';
     h += '<p>' + total + ' ' + t.facts + '</p><p>';
     ['proven', 'stated', 'open', 'refuted'].forEach(s => { h += '<span class="st">' + stGlyph(s) + n.facts[s] + ' ' + esc(t.st[s].split(' — ')[0]) + '</span>'; });
     h += '</p>';
     if (n.home) h += '<p><a href="../../' + esc(n.home) + '">' + t.page + '</a></p>';
     h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';
     if (n.doi) h += '<p>DOI <a href="https://doi.org/' + esc(n.doi) + '">' + esc(n.doi) + '</a></p>';
-    const nbs = node.connectedEdges().map(e => [e.data('weak'), e.source().id() === id ? e.target() : e.source()]);
+    const seen = new Map();  // one entry per neighbour; a curated link wins over a hypothesis to the same neuron
+    node.connectedEdges().forEach(e => { const o = e.source().id() === id ? e.target() : e.source();
+      if (!seen.has(o.id()) || !e.data('weak')) seen.set(o.id(), [e.data('weak'), o]); });
+    const nbs = [...seen.values()];
     h += '<p class="note">' + t.nb + ' (' + nbs.length + '):</p><ul>';
     nbs.forEach(([w, o]) => { h += '<li><button type="button" class="nb" data-id="' + esc(o.id()) + '">' + esc(short(o.data('n'))) + '</button>' + (w ? ' <span class="note">(' + esc(S[lang].legend[7][1]) + ')</span>' : '') + '</li>'; });
     h += '</ul>';
@@ -204,6 +211,7 @@
     declutter();
     const sel = cy.$('node:selected');
     show(sel.length ? sel[0].id() : null);
+    if (typeof plistReady !== 'undefined') plist();
   }
   cy.on('tap', 'node', e => focus(e.target.id()));
   cy.on('tap', e => { if (e.target === cy) focus(null); });
@@ -246,12 +254,38 @@
     else if (ev.key === 'Escape') { cy.nodes().removeClass('kbd'); ki = -1; focus(null); }
   });
   cyEl.addEventListener('blur', () => cy.nodes().removeClass('kbd'));
+  function bestHit(q) {  // exact name first, then the best-linked neuron whose name contains the query
+    q = q.trim().toLowerCase();
+    if (!q) return null;
+    const txt = n => (n.id + ' ' + n.name + ' ' + (n.name_ru || '') + ' ' + n.label_en + ' ' + n.label_ru).toLowerCase();
+    const ex = deg.find(n => [n.name, n.name_ru, n.label_en, n.label_ru].some(x => x && x.toLowerCase() === q));
+    const n = ex || deg.find(n => txt(n).includes(q));
+    return n ? cy.getElementById(n.id) : null;
+  }
+  // phone mode (<= 600 px): a list of neurons, best-linked first, filtered by the search; a tap opens the panel
+  const phone = window.matchMedia('(max-width: 600px)');
+  function plist() {
+    const ul = document.getElementById('plist');
+    if (!phone.matches) { ul.hidden = true; if (cyEl.hidden) { cyEl.hidden = false; cy.resize(); cy.fit(undefined, 30); } return; }
+    cyEl.hidden = true; ul.hidden = false;
+    const q = document.getElementById('q').value.trim().toLowerCase();
+    const rows = deg.filter(n => !q || (n.name + ' ' + (n.name_ru || '') + ' ' + n.label_en + ' ' + n.label_ru).toLowerCase().includes(q)).slice(0, 60);
+    ul.innerHTML = rows.map(n => '<li><button type="button" class="nb" data-id="' + esc(n.id) + '">' + esc(short(n)) + '</button> <span class="note">· ' +
+      (n.facts.proven + n.facts.stated + n.facts.open + n.facts.refuted) + ' ' + esc(S[lang].facts) + '</span></li>').join('');
+    ul.querySelectorAll('.nb').forEach(a => a.onclick = () => { cy.$(':selected').unselect(); const o = cy.getElementById(a.dataset.id); o.select(); focus(o.id());
+      document.getElementById('panel').focus(); document.getElementById('panel').scrollIntoView(); });
+  }
+  phone.addEventListener('change', plist);
+  document.getElementById('q').addEventListener('input', plist);
   document.getElementById('q').onkeydown = function (ev) {  // Enter selects the first hit and opens its panel
     if (ev.key !== 'Enter') return;
-    const hit = cy.nodes().filter(nd => this.value.trim() && nd.data('label'))[0];
-    if (hit) { cy.$(':selected').unselect(); hit.select(); focus(hit.id()); const b = document.querySelector('#panel .nb'); if (b) b.focus(); }
+    ev.preventDefault();  // the Enter must not reach the neighbour button that gets focus next
+    const hit = bestHit(this.value);
+    if (hit) { cy.$(':selected').unselect(); hit.select(); focus(hit.id()); document.getElementById('panel').focus(); }
   };
+  var plistReady = true;
   relabel();
+  plist();
 })();
 </script>
 </body>

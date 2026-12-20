@@ -319,8 +319,9 @@ def derive(D: dict) -> None:
         pubs.append({"id": i, "doi": doi, "glyph": e["_glyph"], "asrp": i.startswith("pub-"), "dfact": dfact,
                      "yfact": yfact, "year": year})
     D["pubs"] = sorted(pubs, key=lambda p: (not p["asrp"], p["year"] or "0", p["id"]))
+    # ONE source for the count of patent applications (hero chip, README, publications index, link map): the kind
     D["patents"] = sorted(({"id": i, "num": (e.get("ids") or {}).get("kz_patent"), "facts": D["by_e"].get(i, [])}
-                           for i, e in E.items() if (e.get("ids") or {}).get("kz_patent")), key=lambda p: p["num"])
+                           for i, e in E.items() if e["kind"] == "patent-application"), key=lambda p: (p["num"] or "~", p["id"]))
     D["fp"] = hashlib.sha256(json.dumps({"e": sorted(E), "f": [(x["id"], x["status"]) for x in facts],
                                          "s": D["strong_e"], "w": D["weak_e"], "a": D["as_of"]},
                                         ensure_ascii=False).encode()).hexdigest()[:12]
@@ -439,8 +440,8 @@ def alt_main(D: dict, lang: str, what: str | None = None) -> str:
     if lang == "en":
         return (f"{what or 'ASRP memory map'}: {n['neurons']} neurons; {n['facts']} facts ({n['proven']} documented, {n['stated']} stated, "
                 f"{n['open']} open, {n['refuted']} refuted); {n['strong']} links, {n['weak']} hypotheses; {D['as_of']}")
-    return (f"{what or 'Карта памяти ASRP'}: нейронов {n['neurons']}; фактов {n['facts']} ({n['proven']} задок., {n['stated']} заявл., "
-            f"{n['open']} откр., {n['refuted']} опроверг.); связей {n['strong']}, гипотез {n['weak']}; {D['as_of']}")
+    return (f"{what or 'Карта памяти ASRP'}: нейронов {n['neurons']}; фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, "
+            f"открыто {n['open']}, опровергнуто {n['refuted']}); связей {n['strong']}, гипотез {n['weak']}; {D['as_of']}")
 
 
 def fref(x) -> str:
@@ -636,9 +637,8 @@ def readme(D: dict, lang: str) -> str:
     out += ["", T("Names and roles only: no contact details, no portraits, no private persons (ADR-0009).",
                   "Только имена и роли: без контактов, без портретов, без частных лиц (ADR-0009)."), ""]
     # Evidence
-    out += [T("## Fact status (documented ≠ true)", "## Статус факта (задокументировано ≠ верно)"), "", picture(frm, "evidence-strip", lang, T(
-        f"Status of {n['facts']} facts by direction: {stc(D, 'en')}; {D['as_of']}",
-        f"Статус {n['facts']} фактов по направлениям: {stc(D, 'ru')}; {D['as_of']}"), D), ""]
+    # one figure here: evidence-chart panel B already shows status by direction (the strip is on the Directions page)
+    out += [T("## Fact status (documented ≠ true)", "## Статус факта (задокументировано ≠ верно)"), ""]
     out += [T("| Status · facts | Means |", "| Статус · фактов | Значит |"), "|---|---|"]
     gl = {"proven": "■", "stated": "□", "open": "┄", "refuted": "✕"}
     for s in STATUSES:
@@ -796,8 +796,13 @@ def index_page(D: dict, key: str, lang: str) -> str:
     head += [switch(p_en, p_ru, lang), "", GEN, "", nav(frm, lang, key), "",
              crumbs(frm, lang, [(title, None)]), "", f"# {title}", ""]
     out = []
-    row_counts = lambda i: " | ".join(str(D["cnt"][i][s]) for s in STATUSES)
-    hdr = "| " + " | ".join(SW(lang, s) for s in STATUSES) + " |"
+    # one cell for the four statuses (tables stay <= 3 columns on a phone); the key is under each section title
+    GL = {"proven": "■", "stated": "□", "open": "┄", "refuted": "✕"}
+    cnt4 = lambda c: " · ".join(f"{GL[s]} {c[s]}" for s in STATUSES)
+    row_counts = lambda i: cnt4(D["cnt"][i])
+    key4 = T("Statuses: " + " · ".join(f"{GL[s]} {SW(lang, s)}" for s in STATUSES) + ".",
+             "Статусы: " + " · ".join(f"{GL[s]} {SW(lang, s)}" for s in STATUSES) + ".")
+    hdr = T("| By status |", "| По статусам |")
     if key == "directions":
         dirs = sorted(i for i, e in E.items() if e["kind"] == "direction")
         out += [T(f"{len(dirs)} direction neurons. A neuron's `direction` tag in `brain/entities.yaml` says where it belongs.",
@@ -810,10 +815,10 @@ def index_page(D: dict, key: str, lang: str) -> str:
         out += ["", T("## Facts by direction tag", "## Факты по меткам направлений"), "",
                 picture(frm, "evidence-strip", lang, T(f"Status of {D['n']['facts']} facts by direction: {stc(D, 'en')}; {D['as_of']}",
                                                        f"Статус {D['n']['facts']} фактов по направлениям: {stc(D, 'ru')}; {D['as_of']}"), D), "",
-                T("| Tag | Neurons ", "| Метка | Нейронов ") + hdr, "|---|--:|--:|--:|--:|--:|"]
+                key4, "", T("| Tag | Neurons ", "| Метка | Нейронов ") + hdr, "|---|--:|---|"]
         for t, c in D["by_dir"]:
             ne = sum(1 for x in E.values() if x.get("direction") == t)
-            out.append(f"| {esc(D['dir_label'](t, lang))} | {ne} | " + " | ".join(str(c[s]) for s in STATUSES) + " |")
+            out.append(f"| {esc(D['dir_label'](t, lang))} | {ne} | {cnt4(c)} |")
         flows = sorted((e for e in E.values() if e["kind"] == "flow"), key=lambda e: short_name(e).lower())
         out += ["", T("## Flows between directions", "## Потоки между направлениями"), "",
                 T(f"{len(flows)} flows: how knowledge, people or content move from one direction to another.",
@@ -827,9 +832,9 @@ def index_page(D: dict, key: str, lang: str) -> str:
                   f"The directions themselves: [Directions]({rel(frm, SECTIONS['directions'][0])}).",
                   f"Потоков: {len(flows)} — как знания, люди или материалы переходят из одного направления в другое. "
                   f"Сами направления: [Направления]({rel(frm, SECTIONS['directions'][1])})."), "",
-                T("| Flow | Status | Facts ", "| Поток | Статус | Фактов ") + hdr, "|---|---|--:|--:|--:|--:|--:|"]
+                key4, "", T("| Flow | Facts ", "| Поток | Фактов ") + hdr, "|---|--:|---|"]
         for e in flows:
-            out.append(f"| {page_link(frm, e, lang, True)} | `{e.get('status')}` | {e['nf']} | {row_counts(e['id'])} |")
+            out.append(f"| {page_link(frm, e, lang, True)}<br>`{e.get('status')}` | {e['nf']} | {row_counts(e['id'])} |")
     elif key in ("projects", "ideas"):
         kinds = ["project", "product", "study", "channel"] if key == "projects" else ["idea", "concept", "method"]
         mem = sorted((e for e in E.values() if e["kind"] in kinds), key=lambda e: (kinds.index(e["kind"]), short_name(e).lower()))
@@ -837,12 +842,12 @@ def index_page(D: dict, key: str, lang: str) -> str:
                   f"Нейронов видов " + ", ".join(f"`{k}`" for k in kinds) + f": {len(mem)}. Числа — публичные факты по статусам."), ""]
         for k in kinds:
             sub = [e for e in mem if e["kind"] == k]
-            out += [f"## `{k}` ({len(sub)})", "", T("| Neuron | Status | Facts ", "| Нейрон | Статус | Фактов ") + hdr,
-                    "|---|---|--:|--:|--:|--:|--:|"]
+            out += [f"## `{k}` ({len(sub)})", "", key4, "", T("| Neuron | Facts ", "| Нейрон | Фактов ") + hdr,
+                    "|---|--:|---|"]
             for e in sub:
-                out.append(f"| {page_link(frm, e, lang)} | `{e.get('status')}` | {e['nf']} | {row_counts(e['id'])} |"
+                out.append(f"| {page_link(frm, e, lang)}<br>`{e.get('status')}` | {e['nf']} | {row_counts(e['id'])} |"
                            if e["nf"] or not e.get("home") else
-                           f"| {page_link(frm, e, lang)} | `{e.get('status')}` | " + T("page only, facts pending", "только страница, фактов пока нет") + " | | | | |")
+                           f"| {page_link(frm, e, lang)}<br>`{e.get('status')}` | 0 | " + T("page only, facts pending", "только страница, фактов пока нет") + " |")
             out.append("")
     elif key == "people":
         out += [T(f"{len(D['people'])} people appear in the public memory, by name and public role only (ADR-0009): "
@@ -870,8 +875,9 @@ def index_page(D: dict, key: str, lang: str) -> str:
             e = E[p["id"]]
             cav = T(" — title of the work, not a clinical validation", " — название работы, а не клиническая валидация") \
                 if re.search(r"clinical|validat|валидац", e["name"], re.I) else ""
-            out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{gw[p['glyph']]} · {p['year']}{fref(p['yfact'])} · "
-                       f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'])} |")
+            meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'])}" if p["year"] else "",
+                                          f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'])}") if x)
+            out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{meta} |")
         out += ["", T(f"asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; {JOURNAL_EN}.",
                       f"asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; {JOURNAL_RU}."), "",
                 T("## Patent applications", "## Патентные заявки"), "",
@@ -885,14 +891,16 @@ def index_page(D: dict, key: str, lang: str) -> str:
                      + T(f"not confirmed after {sf.get('checked')}", f"после {sf.get('checked')} не подтверждено") + f"){fref(sf)}"
                      if sf else T(f"application; stage not documented publicly; not confirmed after {D['as_of']}",
                                   f"заявка; стадия публично не задокументирована; после {D['as_of']} не подтверждено"))
-            out.append(f"| ▲ | {page_link(frm, e, lang)} · `{p['num']}`<br>{stage} · " + T(f"{e['nf']} facts", f"фактов: {e['nf']}") + " |")
+            num = f"`{p['num']}`" if p["num"] else T("number not public", "номер не публичен")
+            out.append(f"| ▲ | {page_link(frm, e, lang)} · {num}<br>{stage} · " + T(f"{e['nf']} facts", f"фактов: {e['nf']}") + " |")
         out += ["", T("## Cited works with a DOI", "## Цитируемые работы с DOI"), "",
                 T("Works by others that ASRP texts or studies cite; listed so the citations can be followed.",
                   "Работы других авторов, на которые ссылаются тексты и исследования ASRP; перечислены, чтобы по ссылкам можно было пройти."), "",
                 T("| Work |", "| Работа |"), "|---|"]
         for p in refs:
-            out.append(f"| {esc(short_name(E[p['id']], not en, 90))}<br>{p['year']}{fref(p['yfact'])} · "
-                       f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'])} |")
+            meta = " · ".join(x for x in (f"{p['year']}{fref(p['yfact'])}" if p["year"] else "",
+                                          f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'])}") if x)
+            out.append(f"| {esc(short_name(E[p['id']], not en, 90))}<br>{meta} |")
     elif key == "linkmap":
         n = D["n"]
         out += [picture(frm, "link-map", lang, T(
@@ -984,7 +992,7 @@ def memory_json(D: dict) -> dict:
                      "counts": D["n"], "note": "status `proven` is shown as 'documented': a document says so (path:line), not "
                                                "that the claim is true; hypotheses are weak links, never evidence; patents are "
                                                "applications; facts that only list a private repository are not exported."},
-            "clusters": [{k: c[k] for k in ("id", "kinds", "name_en", "name_ru")} for c in D["clusters"]],
+            "clusters": [{k: c[k] for k in ("id", "kinds", "short_en", "short_ru", "name_en", "name_ru")} for c in D["clusters"]],
             "neurons": neurons, "links": links, "hypotheses": hyps, "facts": facts}
 
 

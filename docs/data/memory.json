@@ -7,7 +7,9 @@
     "legal-entity"
    ],
    "name_en": "Company and legal entities",
-   "name_ru": "Компания и юрлица"
+   "name_ru": "Компания и юрлица",
+   "short_en": "Company",
+   "short_ru": "Компания"
   },
   {
    "id": "directions",
@@ -19,7 +21,9 @@
     "flow"
    ],
    "name_en": "Directions, ideas, concepts, methods and flows",
-   "name_ru": "Направления, идеи, понятия, методы и потоки"
+   "name_ru": "Направления, идеи, понятия, методы и потоки",
+   "short_en": "Directions & ideas",
+   "short_ru": "Направления и идеи"
   },
   {
    "id": "projects",
@@ -30,7 +34,9 @@
     "channel"
    ],
    "name_en": "Projects, products, studies and channels",
-   "name_ru": "Проекты, продукты, исследования и каналы"
+   "name_ru": "Проекты, продукты, исследования и каналы",
+   "short_en": "Projects",
+   "short_ru": "Проекты"
   },
   {
    "id": "works",
@@ -38,7 +44,9 @@
     "work"
    ],
    "name_en": "Works: articles, courses, books, talks, cited references",
-   "name_ru": "Работы: статьи, курсы, книги, выступления, цитируемые источники"
+   "name_ru": "Работы: статьи, курсы, книги, выступления, цитируемые источники",
+   "short_en": "Works",
+   "short_ru": "Работы"
   },
   {
    "id": "people",
@@ -46,7 +54,9 @@
     "person"
    ],
    "name_en": "People in public roles",
-   "name_ru": "Люди в публичных ролях"
+   "name_ru": "Люди в публичных ролях",
+   "short_en": "People (roles)",
+   "short_ru": "Люди (роли)"
   },
   {
    "id": "ip",
@@ -56,7 +66,9 @@
     "grant-application"
    ],
    "name_en": "Patent applications (not granted) and IP records",
-   "name_ru": "Патентные заявки (патенты не выданы) и записи ИС"
+   "name_ru": "Патентные заявки (патенты не выданы) и записи ИС",
+   "short_en": "Applications & IP",
+   "short_ru": "Заявки и ИС"
   },
   {
    "id": "context",
@@ -67,7 +79,9 @@
     "finding"
    ],
    "name_en": "Events, eras and organisations",
-   "name_ru": "События, эпохи и организации"
+   "name_ru": "События, эпохи и организации",
+   "short_en": "Context",
+   "short_ru": "Контекст"
   }
  ],
  "facts": [

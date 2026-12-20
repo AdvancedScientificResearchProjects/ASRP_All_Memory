@@ -237,10 +237,10 @@ def chips(cv: Canvas, lang: str, D: dict, x0: float, y: float, maxx: float, one_
              ("refuted", f'{n["refuted"]} {t["st"]["refuted"]}', C["blocked"]),
              ("strong", t["links"](n["strong"]), C["accent2"]),
              ("weak", t["hyp"](n["weak"]), C["planned"])]
-    na = sum(1 for e in D["E"].values() if e.get("_glyph") == "patent")
+    na = len(D["patents"])  # the one source (build_public: kind patent-application)
     if na:
-        items.append(("patent", (f"{na} patent application{'' if na == 1 else 's'}" if lang == "en"
-                                 else f"патентных заявок: {na}"), C["accent2"]))
+        items.append(("patent", (f"{na} application{'' if na == 1 else 's'}, not granted" if lang == "en"
+                                 else f"заявок: {na}, патенты не выданы"), C["accent2"]))
     x = x0
     for k, label, col in items:
         wc = est(label, 14, True) * 1.06 + 44
@@ -523,15 +523,19 @@ def overview(lang: str, D: dict) -> str:
             if h >= 15:
                 labels.append((x0 + 6, y0 + h / 2 + 4.5, str(v)))
             else:  # thin band: its count at the band's end, stacked so counts never overlap
-                ends.append([y1 + h / 2 + 4.5, f"{nm(a)} → {v}", y1 + h / 2])
+                ends.append([y1 + h / 2 + 4.5, f"{nm(a)} → {v}", y1 + h / 2, cls.index(b)])
     for x, yy, s in labels:
         cv.add(f'<rect x="{x - 2:.1f}" y="{yy - 12:.1f}" width="{text_w(s, 14, True) + 4:.1f}" height="16" rx="3" '
                f'fill="{C["bg"]}" fill-opacity=".8"/>')
         cv.text(x, yy, s, 14, weight=700, fill=C["text"])
-    ends.sort()
-    for i in range(1, len(ends)):
-        ends[i][0] = max(ends[i][0], ends[i - 1][0] + 16)
-    for yy, s, yb in ends:
+    # stacked per destination block (all thin bands into one kind sit together), blocks in order, 8 units apart
+    ends.sort(key=lambda e: (e[3], e[0]))
+    prev, last_b = -1e9, None
+    for e in ends:
+        gap = 16 if e[3] == last_b else 24
+        e[0] = max(e[0], prev + gap)
+        prev, last_b = e[0], e[3]
+    for yy, s, yb, _ in ends:
         tw = text_w(s, 14, True)
         xr = RX - 34
         if abs(yy - 4.5 - yb) > 2:

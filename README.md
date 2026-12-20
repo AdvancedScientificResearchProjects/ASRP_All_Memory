@@ -99,7 +99,7 @@ Full list: [Projects](pages/projects/README.md).
 
 ## Publications
 
-10 ASRP works with a DOI: 3 in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), 6 with an external journal DOI, 1 preprint; plus 32 cited works with a DOI and 1 patent application (applications, not granted patents). List: [Publications](publications/README.md).
+10 ASRP works with a DOI: 3 in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), 6 with an external journal DOI, 1 preprint; plus 32 cited works with a DOI and 2 patent applications (applications, not granted patents). List: [Publications](publications/README.md).
 
 ## People in public roles
 
@@ -116,14 +116,6 @@ Full list: [Projects](pages/projects/README.md).
 Names and roles only: no contact details, no portraits, no private persons (ADR-0009).
 
 ## Fact status (documented ≠ true)
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1111 facts by direction: 405 documented, 599 stated, 80 open, 27 refuted; 2026-12-20"></picture>
-
-<details><summary>Figure description</summary>
-
-1111 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 405 documented · 599 stated · 80 open · 27 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 70 stated · 0 open · 0 refuted; Hyperbolic field: 13 documented · 9 stated · 1 open · 1 refuted; School, media and journal direction: 14 documented · 137 stated · 35 open · 8 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 1 documented · 38 stated · 0 open · 1 refuted; tag: commerce: 4 documented · 4 stated · 0 open · 1 refuted; tag: consciousness: 5 documented · 6 stated · 0 open · 0 refuted; tag: education: 76 documented · 31 stated · 0 open · 2 refuted; tag: media: 15 documented · 47 stated · 1 open · 0 refuted; tag: rnd: 103 documented · 114 stated · 27 open · 7 refuted; tag: science: 20 documented · 17 stated · 3 open · 0 refuted; no direction tag: 131 documented · 126 stated · 11 open · 4 refuted.
-
-</details>
 
 | Status · facts | Means |
 |---|---|

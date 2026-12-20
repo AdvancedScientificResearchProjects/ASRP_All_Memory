@@ -245,7 +245,21 @@ def prepare(data: dict) -> dict:
         deg[a] += 1
         deg[b] += 1
     cl = {i: N[i]["cluster"] for i in N}
-    clusters = [c for c in data["clusters"] if any(cl[i] == c["id"] for i in nodes)]
+    # the link map keeps patent applications and IP records apart: a panel named "Patent applications" holds only them
+    all_c = []
+    for c in data["clusters"]:
+        if c["id"] == "ip":
+            all_c.append(dict(c, id="patents", short_en="Applications", short_ru="Заявки",
+                              name_en="Patent applications (not granted)", name_ru="Патентные заявки (патенты не выданы)"))
+            all_c.append(dict(c, id="ip", short_en="IP records", short_ru="Записи ИС",
+                              name_en="IP records (copyrights, trademarks, licences)",
+                              name_ru="Записи об интеллектуальной собственности"))
+        else:
+            all_c.append(c)
+    for i in N:
+        if N[i]["kind"] == "patent-application":
+            cl[i] = "patents"
+    clusters = [c for c in all_c if any(cl[i] == c["id"] for i in nodes)]
     glyph = {}
     for i in nodes:
         doi = str(N[i].get("doi") or "")
@@ -253,7 +267,7 @@ def prepare(data: dict) -> dict:
                     if doi and N[i]["kind"] == "work" else "patent" if N[i]["kind"] == "patent-application"
                     else "page" if N[i].get("home") else "nopage")
     return {"N": N, "nf": nf, "nodes": nodes, "edges": edges, "deg": deg, "cl": cl, "clusters": clusters,
-            "glyph": glyph, "meta": data["meta"], "all_clusters": data["clusters"],
+            "glyph": glyph, "meta": data["meta"], "all_clusters": all_c,
             "n_links": len(data["links"]), "n_hyp": len(data["hypotheses"])}
 
 
@@ -379,7 +393,7 @@ def _pairs(P):
     return pr
 
 
-MIN_W, AREA_PER, HUB_W, COL_W, NODE_MIN_W = 160.0, 360.0, 12, 196.0, 170.0
+MIN_W, AREA_PER, HUB_W, COL_W, NODE_MIN_W = 160.0, 550.0, 12, 196.0, 170.0
 
 
 def n_sides(hubs: int) -> int:
@@ -460,8 +474,8 @@ def place_rows(rows, wt, x0, y0, W, heights, bus_h, req):
 def head_lines(lang, c, w, cnt):
     t = T[lang]
     full = c["name_ru" if lang == "ru" else "name_en"]
-    if w < 230:  # narrow panel: the short name (the full name is in the figure description)
-        full = full.split(",")[0].split(":")[0].split(" (")[0]
+    if w < 230:  # narrow panel: the cluster's own short name (as the hero); the full name is in the figure description
+        full = c.get("short_ru" if lang == "ru" else "short_en") or full
     name = wrap(full, 15, w - 28, True)
     count = wrap(t["count"](*cnt), FS, w - 28)
     return name, count, 14 + 20 * len(name) + 19 * len(count)
@@ -987,9 +1001,9 @@ def link_map_mobile_svg(data: dict, lang: str = "en", W: int = 380) -> str:
         else:
             out[cl[a]][cl[b]] += 1
             out[cl[b]][cl[a]] += 1
-    short_c = {c["id"]: c["name_ru" if lang == "ru" else "name_en"].split(",")[0].split(":")[0].split(" (")[0]
+    short_c = {c["id"]: c.get("short_ru" if lang == "ru" else "short_en") or c["name_ru" if lang == "ru" else "name_en"]
                for c in P["all_clusters"]}
-    tot_c = Counter(n["cluster"] for n in data["neurons"])
+    tot_c = Counter("patents" if n["kind"] == "patent-application" else n["cluster"] for n in data["neurons"])
     used = set()
     iw = W - 2 * pad - 24
     for c in P["clusters"]:

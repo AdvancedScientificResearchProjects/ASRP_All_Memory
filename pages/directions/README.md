@@ -35,20 +35,22 @@ generated: tools/build_public.py
 
 </details>
 
-| Tag | Neurons | documented | stated | open | refuted |
-|---|--:|--:|--:|--:|--:|
-| Consciousness and dreams direction | 19 | 16 | 70 | 0 | 0 |
-| Hyperbolic field | 8 | 13 | 9 | 1 | 1 |
-| School, media and journal direction | 14 | 14 | 137 | 35 | 8 |
-| UAP direction | 1 | 7 | 0 | 2 | 3 |
-| tag: business-ip | 2 | 1 | 38 | 0 | 1 |
-| tag: commerce | 10 | 4 | 4 | 0 | 1 |
-| tag: consciousness | 10 | 5 | 6 | 0 | 0 |
-| tag: education | 31 | 76 | 31 | 0 | 2 |
-| tag: media | 28 | 15 | 47 | 1 | 0 |
-| tag: rnd | 33 | 103 | 114 | 27 | 7 |
-| tag: science | 16 | 20 | 17 | 3 | 0 |
-| no direction tag | 80 | 131 | 126 | 11 | 4 |
+Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
+
+| Tag | Neurons | By status |
+|---|--:|---|
+| Consciousness and dreams direction | 19 | ■ 16 · □ 70 · ┄ 0 · ✕ 0 |
+| Hyperbolic field | 8 | ■ 13 · □ 9 · ┄ 1 · ✕ 1 |
+| School, media and journal direction | 14 | ■ 14 · □ 137 · ┄ 35 · ✕ 8 |
+| UAP direction | 1 | ■ 7 · □ 0 · ┄ 2 · ✕ 3 |
+| tag: business-ip | 2 | ■ 1 · □ 38 · ┄ 0 · ✕ 1 |
+| tag: commerce | 10 | ■ 4 · □ 4 · ┄ 0 · ✕ 1 |
+| tag: consciousness | 10 | ■ 5 · □ 6 · ┄ 0 · ✕ 0 |
+| tag: education | 31 | ■ 76 · □ 31 · ┄ 0 · ✕ 2 |
+| tag: media | 28 | ■ 15 · □ 47 · ┄ 1 · ✕ 0 |
+| tag: rnd | 33 | ■ 103 · □ 114 · ┄ 27 · ✕ 7 |
+| tag: science | 16 | ■ 20 · □ 17 · ┄ 3 · ✕ 0 |
+| no direction tag | 80 | ■ 131 · □ 126 · ┄ 11 · ✕ 4 |
 
 ## Flows between directions
 

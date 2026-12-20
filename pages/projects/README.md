@@ -20,81 +20,89 @@ generated: tools/build_public.py
 
 ## `project` (27)
 
-| Neuron | Status | Facts | documented | stated | open | refuted |
-|---|---|--:|--:|--:|--:|--:|
-| Arcanum12th BOT | `unknown` | 3 | 1 | 1 | 0 | 1 |
-| Arcanum12th.education | `unknown` | 8 | 8 | 0 | 0 | 0 |
-| ASRP project portfolio | `active` | 10 | 6 | 4 | 0 | 0 |
-| ASRP research hub | `active` | 17 | 1 | 16 | 0 | 0 |
-| ASRP.art | `unknown` | 2 | 1 | 1 | 0 | 0 |
-| ASRP.drift (PlayOne) | `unknown` | 1 | 1 | 0 | 0 | 0 |
-| ASRP.exchange / ASRP Market | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| ASRP.fashion | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| [ASRP.media](asrp-media.md) | `unknown` | 44 | 8 | 35 | 1 | 0 |
-| [ASRP.science (ASRP's own imprint)](asrp-science-journal.md) | `unknown` | 14 | 5 | 6 | 3 | 0 |
-| asrp.tech | `unknown` | 8 | 6 | 2 | 0 | 0 |
-| ASRPshop | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| [Banchenko Dream Research Study](banchenko-dream-research.md) | `unknown` | 10 | 7 | 3 | 0 | 0 |
-| Body Food System | `unknown` | 2 | 2 | 0 | 0 | 0 |
-| DAAT Crystal | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| GFS — Global Forecasting System (project) | `unknown` | 9 | 6 | 2 | 0 | 1 |
-| Global Mental System | `unknown` | 3 | 1 | 2 | 0 | 0 |
-| Hyperbolic Field Agricultural Study | `unknown` | 33 | 15 | 13 | 4 | 1 |
-| Hyperbolic Field BloodPlasma Study | `unknown` | 39 | 17 | 15 | 6 | 1 |
-| Hyperbolic Field DAAT Crystal Study | `planned` | 3 | 1 | 1 | 1 | 0 |
-| Hyperbolic Field Fish Caviar Study | `unknown` | 2 | 2 | 0 | 0 | 0 |
-| Hyperbolic Field Plants Study | `unknown` | 2 | 1 | 1 | 0 | 0 |
-| Hyperbolic Field SaccharomycesCerevisiae Study | `unknown` | 45 | 21 | 19 | 4 | 1 |
-| Inspira-X | `unknown` | 3 | 0 | 2 | 1 | 0 |
-| Kapusta.money | `unknown` | 2 | 0 | 1 | 0 | 1 |
-| QTDSA — Quantum-Grade Time Deviation Sensor Array | `unknown` | 24 | 6 | 13 | 4 | 1 |
-| UAP Reverse Engineering Study | `unknown` | 31 | 13 | 13 | 5 | 0 |
+Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
+
+| Neuron | Facts | By status |
+|---|--:|---|
+| Arcanum12th BOT<br>`unknown` | 3 | ■ 1 · □ 1 · ┄ 0 · ✕ 1 |
+| Arcanum12th.education<br>`unknown` | 8 | ■ 8 · □ 0 · ┄ 0 · ✕ 0 |
+| ASRP project portfolio<br>`active` | 10 | ■ 6 · □ 4 · ┄ 0 · ✕ 0 |
+| ASRP research hub<br>`active` | 17 | ■ 1 · □ 16 · ┄ 0 · ✕ 0 |
+| ASRP.art<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| ASRP.drift (PlayOne)<br>`unknown` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| ASRP.exchange / ASRP Market<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| ASRP.fashion<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| [ASRP.media](asrp-media.md)<br>`unknown` | 44 | ■ 8 · □ 35 · ┄ 1 · ✕ 0 |
+| [ASRP.science (ASRP's own imprint)](asrp-science-journal.md)<br>`unknown` | 14 | ■ 5 · □ 6 · ┄ 3 · ✕ 0 |
+| asrp.tech<br>`unknown` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
+| ASRPshop<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| [Banchenko Dream Research Study](banchenko-dream-research.md)<br>`unknown` | 10 | ■ 7 · □ 3 · ┄ 0 · ✕ 0 |
+| Body Food System<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
+| DAAT Crystal<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| GFS — Global Forecasting System (project)<br>`unknown` | 9 | ■ 6 · □ 2 · ┄ 0 · ✕ 1 |
+| Global Mental System<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
+| Hyperbolic Field Agricultural Study<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
+| Hyperbolic Field BloodPlasma Study<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
+| Hyperbolic Field DAAT Crystal Study<br>`planned` | 3 | ■ 1 · □ 1 · ┄ 1 · ✕ 0 |
+| Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
+| Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Hyperbolic Field SaccharomycesCerevisiae Study<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
+| Inspira-X<br>`unknown` | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
+| Kapusta.money<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
+| QTDSA — Quantum-Grade Time Deviation Sensor Array<br>`unknown` | 24 | ■ 6 · □ 13 · ┄ 4 · ✕ 1 |
+| UAP Reverse Engineering Study<br>`unknown` | 31 | ■ 13 · □ 13 · ┄ 5 · ✕ 0 |
 
 ## `product` (1)
 
-| Neuron | Status | Facts | documented | stated | open | refuted |
-|---|---|--:|--:|--:|--:|--:|
-| TARO, tarot card reference app for Android | `active` | 0 | 0 | 0 | 0 | 0 |
+Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
+
+| Neuron | Facts | By status |
+|---|--:|---|
+| TARO, tarot card reference app for Android<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
 ## `study` (2)
 
-| Neuron | Status | Facts | documented | stated | open | refuted |
-|---|---|--:|--:|--:|--:|--:|
-| Global forecasting system study | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Hyperbolic Field Platform Study | `unknown` | 0 | 0 | 0 | 0 | 0 |
+Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
+
+| Neuron | Facts | By status |
+|---|--:|---|
+| Global forecasting system study<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Hyperbolic Field Platform Study<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
 ## `channel` (28)
 
-| Neuron | Status | Facts | documented | stated | open | refuted |
-|---|---|--:|--:|--:|--:|--:|
-| ASRPROMOS bot | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Facebook /asrp.tech/ | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Instagram @asrp.media | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| LinkedIn group | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| LinkedIn group (ASRP's own imprint) | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| LinkedIn — ASRP | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Medium (CTO engineering blog) | `active` | 0 | 0 | 0 | 0 | 0 |
-| Medium (planned per-project) | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Medium @lorddenisbanchenko | `dormant` | 1 | 0 | 1 | 0 | 0 |
-| Pinterest boards | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| ResearchGate Lab | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| Telegram @asrpmedia | `active` | 0 | 0 | 0 | 0 | 0 |
-| Telegram @ASRPtech | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| Telegram @electronics MD | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| TikTok @arcanum12th | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| TikTok @asrp.art | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| TikTok @asrp.media | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| TikTok @asrp.science (ASRP's own imprint) | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| TikTok @asrp.tech | `unknown` | 2 | 1 | 1 | 0 | 0 |
-| Udemy instructor profile denis-banchenko | `active` | 1 | 0 | 1 | 0 | 0 |
-| VK (planned) | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| X (Twitter) @ASRPtech | `unknown` | 1 | 0 | 1 | 0 | 0 |
-| YouTube @Arcanum12th | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| YouTube @ASRPart | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| YouTube @ASRPfashion | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| YouTube @ASRPmedia | `unknown` | 0 | 0 | 0 | 0 | 0 |
-| YouTube @ASRPtech | `unknown` | 1 | 0 | 1 | 0 | 0 |
+Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
+
+| Neuron | Facts | By status |
+|---|--:|---|
+| ASRPROMOS bot<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Facebook /asrp.tech/<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Instagram @asrp.media<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| LinkedIn group<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| LinkedIn group (ASRP's own imprint)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| LinkedIn — ASRP<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Medium (CTO engineering blog)<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Medium (planned per-project)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Medium @lorddenisbanchenko<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Pinterest boards<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| ResearchGate Lab<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Telegram @asrpmedia<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Telegram @ASRPtech<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Telegram @electronics MD<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| TikTok @arcanum12th<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.art<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.media<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.science (ASRP's own imprint)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.tech<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Udemy instructor profile denis-banchenko<br>`active` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| VK (planned)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| X (Twitter) @ASRPtech<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| YouTube @Arcanum12th<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPart<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPfashion<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPmedia<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPtech<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 
 
 ---
