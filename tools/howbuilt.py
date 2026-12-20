@@ -272,7 +272,7 @@ def words(lang: str, s: dict) -> dict:
             show_out=("Text for outside uses say_en / say_ru of facts with external ok or caveat; "
                       "tools/check.py <file> applies rules/speech.yaml."),
             pp_t="Public tree vs private/",
-            pub_h="Public tree (this repo)", pub_v="visibility: public only",
+            pub_h="Public tree", pub_v="visibility: public only",
             pub_c=[f"{s['n']} neurons", f"{s['f']} facts", f"{s['l']} links", f"{s['h']} hypotheses",
                    f"{s['pages']} pages"],
             prv_h="private/", prv_v="closed submodule",
@@ -354,7 +354,7 @@ def words(lang: str, s: dict) -> dict:
         show_out=("Текст наружу берёт say_en / say_ru фактов с external ok или caveat; "
                   "tools/check.py <файл> применяет rules/speech.yaml."),
         pp_t="Публичное дерево и private/",
-        pub_h="Публичное дерево (этот репо)", pub_v="visibility: только public",
+        pub_h="Публичное дерево", pub_v="visibility: только public",
         pub_c=[f"{s['n']} {plural_ru(s['n'], 'нейрон', 'нейрона', 'нейронов')}",
                f"{s['f']} {plural_ru(s['f'], 'факт', 'факта', 'фактов')}",
                f"{s['l']} {plural_ru(s['l'], 'связь', 'связи', 'связей')}",
@@ -670,7 +670,7 @@ def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict
         W = 1000
         M = dict(m=28, pad=20, gap=46, h=22, h2=19, badge=15, big=32, body=15, small=14, mono=14, lh=22)
         x0 = M["m"] + M["pad"]
-        M["cols"] = [(x0, 220), (x0 + 240, 380), (x0 + 640, W - M["m"] - M["pad"] - (x0 + 640))]
+        M["cols"] = [(x0, 200), (x0 + 216, 366), (x0 + 600, W - M["m"] - M["pad"] - (x0 + 600))]
         c = Canvas(W, theme, "desktop")
     m = M["m"]
     y = 44 if not mobile else 36
