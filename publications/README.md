@@ -12,18 +12,18 @@ Built from the neurons that carry a DOI or a patent application number (`ids` in
 
 ## ASRP works with a DOI
 
-| | Work | Kind | Year | DOI |
-|:-:|---|---|---|---|
-| ○ | Banchenko Business Model | preprint (not peer-reviewed) |  | [`10.31219/osf.io/3k7tn`](https://doi.org/10.31219/osf.io/3k7tn) [f:pub-banchenko-business-model.osf-doi] |
-| ◆ | Inspira-X Clinical Validation — title of the work, not a clinical validation | ASRP's own imprint (asrp.science) |  | [`10.66082/asrp-2026-001`](https://doi.org/10.66082/asrp-2026-001) [f:pub-inspira-x-validation.doi] |
-| ◉ | Banchenko-Market — Funding for Fundamental Science via Blockchain | journal DOI | 2023 [f:pub-banchenko-market.published-2023-08] | [`10.55186/2413046X_2023_8_8_414`](https://doi.org/10.55186/2413046X_2023_8_8_414) [f:pub-banchenko-market.doi] |
-| ◉ | Research on methods of inducing lucid dreaming | journal DOI | 2023 [f:pub-lucid-dreaming-induction.published-2023] | [`10.15761/JBN.1000134`](https://doi.org/10.15761/JBN.1000134) [f:pub-lucid-dreaming-induction.doi] |
-| ◉ | Banchenko's Mnemonic Dream Synchronization Method | journal DOI | 2024 [f:pub-dream-synchronisation.published-2024] | [`10.33140/IIMJ.02.01.06`](https://doi.org/10.33140/IIMJ.02.01.06) [f:pub-dream-synchronisation.doi] |
-| ◉ | Forecasting Social, Geopolitical and Economic Events | journal DOI | 2024 [f:pub-forecasting-banchenko-technology.published-2024] | [`10.33425/2690-8077.1119`](https://doi.org/10.33425/2690-8077.1119) [f:pub-forecasting-banchenko-technology.doi] |
-| ◉ | Grivtsova stress diagnostics & management | journal DOI | 2024 [f:pub-grivtsova-stress.published-2024] | [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206) [f:pub-grivtsova-stress.doi] |
-| ◉ | Technological Transformations | journal DOI | 2025 [f:pub-gms-gfs-whitepaper.published-2025-01] | [`10.33140/JIBF.03.01.03`](https://doi.org/10.33140/JIBF.03.01.03) [f:pub-gms-gfs-whitepaper.doi] |
-| ◆ | Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants | ASRP's own imprint (asrp.science) | 2026 [f:pub-chrono-regulatory.published-2026-07-19] | [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003) [f:pub-chrono-regulatory.doi-first-hyperbolic-pub] |
-| ◆ | Reincarnation as an Object of Interdisciplinary Research | ASRP's own imprint (asrp.science) | 2026 [f:pub-reincarnation.published-2026-05-17] | [`10.66082/asrp-2026-002`](https://doi.org/10.66082/asrp-2026-002) [f:pub-reincarnation.doi] |
+| | Work |
+|:-:|---|
+| ○ | Banchenko Business Model<br>preprint (not peer-reviewed) ·  · [10.31219/<wbr>osf.io/3k7tn](https://doi.org/10.31219/osf.io/3k7tn) [f:pub-banchenko-business-model.osf-doi] |
+| ◆ | Inspira-X Clinical Validation — title of the work, not a clinical validation<br>ASRP's own imprint (asrp.science) ·  · [10.66082/<wbr>asrp-2026-001](https://doi.org/10.66082/asrp-2026-001) [f:pub-inspira-x-validation.doi] |
+| ◉ | Banchenko-Market — Funding for Fundamental Science via Blockchain<br>journal DOI · 2023 [f:pub-banchenko-market.published-2023-08] · [10.55186/<wbr>2413046X_2023_8_8_414](https://doi.org/10.55186/2413046X_2023_8_8_414) [f:pub-banchenko-market.doi] |
+| ◉ | Research on methods of inducing lucid dreaming<br>journal DOI · 2023 [f:pub-lucid-dreaming-induction.published-2023] · [10.15761/<wbr>JBN.1000134](https://doi.org/10.15761/JBN.1000134) [f:pub-lucid-dreaming-induction.doi] |
+| ◉ | Banchenko's Mnemonic Dream Synchronization Method<br>journal DOI · 2024 [f:pub-dream-synchronisation.published-2024] · [10.33140/<wbr>IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06) [f:pub-dream-synchronisation.doi] |
+| ◉ | Forecasting Social, Geopolitical and Economic Events<br>journal DOI · 2024 [f:pub-forecasting-banchenko-technology.published-2024] · [10.33425/<wbr>2690-8077.1119](https://doi.org/10.33425/2690-8077.1119) [f:pub-forecasting-banchenko-technology.doi] |
+| ◉ | Grivtsova stress diagnostics & management<br>journal DOI · 2024 [f:pub-grivtsova-stress.published-2024] · [10.58372/<wbr>2835-6276.1206](https://doi.org/10.58372/2835-6276.1206) [f:pub-grivtsova-stress.doi] |
+| ◉ | Technological Transformations<br>journal DOI · 2025 [f:pub-gms-gfs-whitepaper.published-2025-01] · [10.33140/<wbr>JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) [f:pub-gms-gfs-whitepaper.doi] |
+| ◆ | Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants<br>ASRP's own imprint (asrp.science) · 2026 [f:pub-chrono-regulatory.published-2026-07-19] · [10.66082/<wbr>asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) [f:pub-chrono-regulatory.doi-first-hyperbolic-pub] |
+| ◆ | Reincarnation as an Object of Interdisciplinary Research<br>ASRP's own imprint (asrp.science) · 2026 [f:pub-reincarnation.published-2026-05-17] · [10.66082/<wbr>asrp-2026-002](https://doi.org/10.66082/asrp-2026-002) [f:pub-reincarnation.doi] |
 
 asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
 
@@ -31,48 +31,48 @@ asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; the journal states i
 
 Applications, not granted patents; the applicants are individuals, not an ASRP entity.
 
-| | Application | Number | Stage | Facts |
-|:-:|---|---|---|--:|
-| ▲ | GFS — Global Forecasting System (patent-application) | `KZ 2025/1096.1` | application; stage not documented publicly; not confirmed after 2026-12-20 | 0 |
+| | Application |
+|:-:|---|
+| ▲ | GFS — Global Forecasting System (patent-application) · `KZ 2025/1096.1`<br>application; stage not documented publicly; not confirmed after 2026-12-20 · 0 facts |
 
 ## Cited works with a DOI
 
 Works by others that ASRP texts or studies cite; listed so the citations can be followed.
 
-| Work | Year | DOI |
-|---|---|---|
-| Hameroff & Penrose, "Consciousness in the universe" |  | [`10.1016/j.plrev.2013.08.002`](https://doi.org/10.1016/j.plrev.2013.08.002) [f:ref-hameroff-penrose-2014-orch-or.doi] |
-| LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000 |  | [`10.1017/S0140525X00574020`](https://doi.org/10.1017/S0140525X00574020) [f:ref-laberge-2000-lucid-dreaming.doi] |
-| Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,… |  | [`10.2307/25470707`](https://doi.org/10.2307/25470707) [f:ref-tononi-2008-iit.doi] |
-| Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 |  | [`10.1093/sleep/32.9.1191`](https://doi.org/10.1093/sleep/32.9.1191) [f:ref-voss-2009-lucid-dreaming.doi] |
-| Three-Dimensional Time framework |  | [`10.1142/S2424942425500045`](https://doi.org/10.1142/S2424942425500045) [f:three-dimensional-time.kletetschka-doi] |
-| Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O…" | 1934 | [`10.1098/rspa.1934.0173`](https://doi.org/10.1098/rspa.1934.0173) |
-| LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication…" | 1981 | [`10.2466/pms.1981.52.3.727`](https://doi.org/10.2466/pms.1981.52.3.727) |
-| Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement…" | 1996 | [`10.1161/01.CIR.93.5.1043`](https://doi.org/10.1161/01.CIR.93.5.1043) |
-| Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA… | 1998 | [`10.1001/jama.279.13.1005`](https://doi.org/10.1001/jama.279.13.1005) |
-| Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E… | 2000 | [`10.1103/PhysRevE.61.4194`](https://doi.org/10.1103/PhysRevE.61.4194) |
-| Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol… | 2004 | [`10.1016/j.cub.2004.11.027`](https://doi.org/10.1016/j.cub.2004.11.027) |
-| Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on…" | 2006 | [`10.1016/j.explore.2006.06.004`](https://doi.org/10.1016/j.explore.2006.06.004) |
-| Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures…" | 2009 | [`10.1007/s12539-009-0036-7`](https://doi.org/10.1007/s12539-009-0036-7) |
-| Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis…" | 2010 | [`10.1007/s12529-009-9062-4`](https://doi.org/10.1007/s12529-009-9062-4) |
-| Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable…" | 2010 | [`10.1371/journal.pone.0015591`](https://doi.org/10.1371/journal.pone.0015591) |
-| Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy…" | 2012 | [`10.1109/ICSAI.2012.6223314`](https://doi.org/10.1109/ICSAI.2012.6223314) |
-| Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate…" | 2012 | [`10.1371/journal.pone.0033423`](https://doi.org/10.1371/journal.pone.0033423) [f:ref-ritchie-2012-failing-the-future.result] |
-| Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review…" | 2012 | [`10.1016/j.concog.2012.07.003`](https://doi.org/10.1016/j.concog.2012.07.003) |
-| Button et al., "Power failure: why small sample size undermines the reliability of…" | 2013 | [`10.1038/nrn3475`](https://doi.org/10.1038/nrn3475) |
-| Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from…" | 2015 | [`10.1016/j.biopsycho.2014.11.004`](https://doi.org/10.1016/j.biopsycho.2014.11.004) |
-| Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and…" | 2015 | [`10.1038/nrn3976`](https://doi.org/10.1038/nrn3976) |
-| Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis…" | 2016 | [`10.1016/j.concog.2016.06.002`](https://doi.org/10.1016/j.concog.2016.06.002) |
-| Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and…" | 2017 | [`10.1177/1948550617697177`](https://doi.org/10.1177/1948550617697177) |
-| Storm et al., "On the correspondence between dream content and target material under…" | 2017 | [`10.11588/ijodr.2017.2.34888`](https://doi.org/10.11588/ijodr.2017.2.34888) [f:ref-storm-2017-dream-esp-meta.pooled-effect] |
-| Aspy (record name | 2020 | [`10.3389/fpsyg.2020.01746`](https://doi.org/10.3389/fpsyg.2020.01746) |
-| Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep…" | 2020 | [`10.3389/fpsyg.2020.01383`](https://doi.org/10.3389/fpsyg.2020.01383) |
-| Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search…" | 2020 | [`10.22363/2224-7580-2020-4-115-125`](https://doi.org/10.22363/2224-7580-2020-4-115-125) |
-| Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM…" | 2021 | [`10.1016/j.cub.2021.01.026`](https://doi.org/10.1016/j.cub.2021.01.026) |
-| Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search…" | 2022 | [`10.1016/j.plrev.2022.05.004`](https://doi.org/10.1016/j.plrev.2022.05.004) |
-| Kekecs et al., "Raising the value of research studies in psychological science by…" | 2023 | [`10.1098/rsos.191375`](https://doi.org/10.1098/rsos.191375) [f:ref-kekecs-2023-transparent-psi.result] |
-| Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in…" | 2024 | [`10.1021/acs.jpcb.3c07936`](https://doi.org/10.1021/acs.jpcb.3c07936) |
-| Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety…" | 2025 | [`10.1017/S1092852925100515`](https://doi.org/10.1017/S1092852925100515) |
+| Work |
+|---|
+| Hameroff & Penrose, "Consciousness in the universe"<br> · [10.1016/<wbr>j.plrev.2013.08.002](https://doi.org/10.1016/j.plrev.2013.08.002) [f:ref-hameroff-penrose-2014-orch-or.doi] |
+| LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000<br> · [10.1017/<wbr>S0140525X00574020](https://doi.org/10.1017/S0140525X00574020) [f:ref-laberge-2000-lucid-dreaming.doi] |
+| Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…<br> · [10.2307/<wbr>25470707](https://doi.org/10.2307/25470707) [f:ref-tononi-2008-iit.doi] |
+| Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009<br> · [10.1093/<wbr>sleep/32.9.1191](https://doi.org/10.1093/sleep/32.9.1191) [f:ref-voss-2009-lucid-dreaming.doi] |
+| Three-Dimensional Time framework<br> · [10.1142/<wbr>S2424942425500045](https://doi.org/10.1142/S2424942425500045) [f:three-dimensional-time.kletetschka-doi] |
+| Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O…"<br>1934 · [10.1098/<wbr>rspa.1934.0173](https://doi.org/10.1098/rspa.1934.0173) |
+| LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication…"<br>1981 · [10.2466/<wbr>pms.1981.52.3.727](https://doi.org/10.2466/pms.1981.52.3.727) |
+| Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement…"<br>1996 · [10.1161/<wbr>01.CIR.93.5.1043](https://doi.org/10.1161/01.CIR.93.5.1043) |
+| Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA…<br>1998 · [10.1001/<wbr>jama.279.13.1005](https://doi.org/10.1001/jama.279.13.1005) |
+| Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E…<br>2000 · [10.1103/<wbr>PhysRevE.61.4194](https://doi.org/10.1103/PhysRevE.61.4194) |
+| Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol…<br>2004 · [10.1016/<wbr>j.cub.2004.11.027](https://doi.org/10.1016/j.cub.2004.11.027) |
+| Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on…"<br>2006 · [10.1016/<wbr>j.explore.2006.06.004](https://doi.org/10.1016/j.explore.2006.06.004) |
+| Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures…"<br>2009 · [10.1007/<wbr>s12539-009-0036-7](https://doi.org/10.1007/s12539-009-0036-7) |
+| Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis…"<br>2010 · [10.1007/<wbr>s12529-009-9062-4](https://doi.org/10.1007/s12529-009-9062-4) |
+| Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable…"<br>2010 · [10.1371/<wbr>journal.pone.0015591](https://doi.org/10.1371/journal.pone.0015591) |
+| Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy…"<br>2012 · [10.1109/<wbr>ICSAI.2012.6223314](https://doi.org/10.1109/ICSAI.2012.6223314) |
+| Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate…"<br>2012 · [10.1371/<wbr>journal.pone.0033423](https://doi.org/10.1371/journal.pone.0033423) [f:ref-ritchie-2012-failing-the-future.result] |
+| Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review…"<br>2012 · [10.1016/<wbr>j.concog.2012.07.003](https://doi.org/10.1016/j.concog.2012.07.003) |
+| Button et al., "Power failure: why small sample size undermines the reliability of…"<br>2013 · [10.1038/<wbr>nrn3475](https://doi.org/10.1038/nrn3475) |
+| Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from…"<br>2015 · [10.1016/<wbr>j.biopsycho.2014.11.004](https://doi.org/10.1016/j.biopsycho.2014.11.004) |
+| Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and…"<br>2015 · [10.1038/<wbr>nrn3976](https://doi.org/10.1038/nrn3976) |
+| Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis…"<br>2016 · [10.1016/<wbr>j.concog.2016.06.002](https://doi.org/10.1016/j.concog.2016.06.002) |
+| Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and…"<br>2017 · [10.1177/<wbr>1948550617697177](https://doi.org/10.1177/1948550617697177) |
+| Storm et al., "On the correspondence between dream content and target material under…"<br>2017 · [10.11588/<wbr>ijodr.2017.2.34888](https://doi.org/10.11588/ijodr.2017.2.34888) [f:ref-storm-2017-dream-esp-meta.pooled-effect] |
+| Aspy (record name<br>2020 · [10.3389/<wbr>fpsyg.2020.01746](https://doi.org/10.3389/fpsyg.2020.01746) |
+| Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep…"<br>2020 · [10.3389/<wbr>fpsyg.2020.01383](https://doi.org/10.3389/fpsyg.2020.01383) |
+| Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search…"<br>2020 · [10.22363/<wbr>2224-7580-2020-4-115-125](https://doi.org/10.22363/2224-7580-2020-4-115-125) |
+| Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM…"<br>2021 · [10.1016/<wbr>j.cub.2021.01.026](https://doi.org/10.1016/j.cub.2021.01.026) |
+| Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search…"<br>2022 · [10.1016/<wbr>j.plrev.2022.05.004](https://doi.org/10.1016/j.plrev.2022.05.004) |
+| Kekecs et al., "Raising the value of research studies in psychological science by…"<br>2023 · [10.1098/<wbr>rsos.191375](https://doi.org/10.1098/rsos.191375) [f:ref-kekecs-2023-transparent-psi.result] |
+| Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in…"<br>2024 · [10.1021/<wbr>acs.jpcb.3c07936](https://doi.org/10.1021/acs.jpcb.3c07936) |
+| Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety…"<br>2025 · [10.1017/<wbr>S1092852925100515](https://doi.org/10.1017/S1092852925100515) |
 
 ---
 

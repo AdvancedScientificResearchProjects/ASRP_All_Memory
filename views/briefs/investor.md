@@ -11,50 +11,145 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## business-ip
 
-- **US copyright registrations** — Four ASRP-related works have US copyright registrations; they are copyrights, not patents. ⚠️ `us-copyrights.four-registrations`
-- **US copyright registrations** — TXu002116250 is a US copyright of a work, not a patent. ⚠️ `us-copyrights.not-a-patent`
+<details><summary><b>US copyright registrations</b> (2)</summary>
+
+- Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>us-copyrights.four-registrations</sub>
+- TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>us-copyrights.not-a-patent</sub>
+
+</details>
+
 
 ## commerce
 
-- **ASRP trademark KZ certificate No. 94456** — Kazakhstan trademark 94456 protects the ASRP logo, not a product. `asrp-trademark-kz-94456.logo-mark`
-- **Patrons** — ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
-- **Patrons** — The patron figure is the sum of the public list on the company site. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
+<details><summary><b>ASRP trademark KZ certificate No. 94456</b> (1)</summary>
+
+- Kazakhstan trademark 94456 protects the ASRP logo, not a product. <sub>asrp-trademark-kz-94456.logo-mark</sub>
+
+</details>
+
+<details><summary><b>Patrons</b> (2)</summary>
+
+- ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
+- The patron figure is the sum of the public list on the company site. <sub>patrons.table-sums-164k</sub> <!-- vis:ok patrons.table-sums-164k -->
+
+</details>
+
 
 ## company
 
-- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). ⚠️ `asrp.ror-id`
-- **ASRP LLC (Florida)** — DOIs under prefix 10.66082 are ASRP self-published. ⚠️ `asrp-llc-florida.crossref-prefix`
-- **NeuroSputnik** — NeuroSputnik is listed as a collaboration partner on the ASRP site. ⚠️ `neurosputnik.partner-collaborations-page`
-- **Tesla Business Program accreditation** — ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. ⚠️ `tesla-business-program.accreditation`
-- **Tesla Business Program accreditation** — ASRP reports accreditation in the Tesla Business Program in August 2025. ⚠️ `tesla-business-program.accredited-2025-08-22`
-- **US Copyright TXu002114560 - Global Foresight System** — 'Global Foresight System' is registered with the US Copyright Office (TXu002114560, 2018-08-27); a copyright, not a patent. ⚠️ `copyright-txu002114560.registration`
-- **US Copyright TXu002116250 - Body Food System** — Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent. ⚠️ `copyright-txu002116250.public-record`
-- **US Copyright VAu001586295 - Bearer of Souls (painting)** — The painting 'Bearer of Souls' is registered with the US Copyright Office (VAu001586295, 2026-01-04). ⚠️ `copyright-vau001586295.registration`
-- **Waverox** — Waverox is listed as a collaboration partner on the ASRP site. ⚠️ `waverox.partner-collaborations-page`
+<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (2)</summary>
+
+- ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>asrp.ror-id</sub>
+- ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>asrp.three-cores</sub>
+
+</details>
+
+<details><summary><b>ASRP LLC (Florida)</b> (1)</summary>
+
+- DOIs under prefix 10.66082 are ASRP self-published. (caveat) <sub>asrp-llc-florida.crossref-prefix</sub>
+
+</details>
+
+<details><summary><b>NeuroSputnik</b> (1)</summary>
+
+- NeuroSputnik is listed as a collaboration partner on the ASRP site. (caveat) <sub>neurosputnik.partner-collaborations-page</sub>
+
+</details>
+
+<details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
+
+- ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. (caveat) <sub>tesla-business-program.accreditation</sub>
+- ASRP reports accreditation in the Tesla Business Program in August 2025. (caveat) <sub>tesla-business-program.accredited-2025-08-22</sub>
+
+</details>
+
+<details><summary><b>US Copyright TXu002114560 - Global Foresight System</b> (1)</summary>
+
+- 'Global Foresight System' is registered with the US Copyright Office (TXu002114560, 2018-08-27); a copyright, not a patent. (caveat) <sub>copyright-txu002114560.registration</sub>
+
+</details>
+
+<details><summary><b>US Copyright TXu002116250 - Body Food System</b> (1)</summary>
+
+- Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent. (caveat) <sub>copyright-txu002116250.public-record</sub>
+
+</details>
+
+<details><summary><b>US Copyright VAu001586295 - Bearer of Souls (painting)</b> (1)</summary>
+
+- The painting 'Bearer of Souls' is registered with the US Copyright Office (VAu001586295, 2026-01-04). (caveat) <sub>copyright-vau001586295.registration</sub>
+
+</details>
+
+<details><summary><b>Waverox</b> (1)</summary>
+
+- Waverox is listed as a collaboration partner on the ASRP site. (caveat) <sub>waverox.partner-collaborations-page</sub>
+
+</details>
+
 
 ## education
 
-- **Banchenko tarot book/course copyright TXu 2-122-428** — A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent. ⚠️ `banchenko-tarot-copyright.registration`
-- **Woolf University** — Woolf University is listed as a collaboration partner on the ASRP site. ⚠️ `woolf-university.partner-collaborations-page`
+<details><summary><b>Banchenko tarot book/course copyright TXu 2-122-428</b> (1)</summary>
+
+- A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent. (caveat) <sub>banchenko-tarot-copyright.registration</sub>
+
+</details>
+
+<details><summary><b>Woolf University</b> (1)</summary>
+
+- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>woolf-university.partner-collaborations-page</sub>
+
+</details>
+
 
 ## rnd
 
-- **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). ⚠️ `strategy-medical-center.partner-collaborations-page`
-- **Rebis** — Rebis is listed as a collaboration partner on the ASRP site. ⚠️ `rebis.partner-collaborations-page`
+<details><summary><b>Medical Center / Stress Relief Center «Strategy»</b> (1)</summary>
+
+- Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). (caveat) <sub>strategy-medical-center.partner-collaborations-page</sub>
+
+</details>
+
+<details><summary><b>Rebis</b> (1)</summary>
+
+- Rebis is listed as a collaboration partner on the ASRP site. (caveat) <sub>rebis.partner-collaborations-page</sub>
+
+</details>
+
 
 ## school-media-journal
 
-- **Flow: ASRP's public claims to outside audiences (register)** — Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation. ⚠️ `public-claims.seven-person-sync-2024`
-- **Flow: ASRP's public claims to outside audiences (register)** — Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run). ⚠️ `public-claims.chrono-reproducible-signal-2026`
-- **Flow: ASRP's public claims to outside audiences (register)** — Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". ⚠️ `public-claims.press-third-party-mentions`
-- **Flow: ASRP's public claims to outside audiences (register)** — Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. ⚠️ `public-claims.first-media-interviews-2023`
-- **Flow: ASRP's public claims to outside audiences (register)** — Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. ⚠️ `public-claims.induction-paper-doi`
-- **Flow: ASRP's public claims to outside audiences (register)** — Stated only: architecture described by its author; code not re-read for this register. ⚠️ `public-claims.dream-matching-stack-2023`
-- **Flow: ASRP's public claims to outside audiences (register)** — Supported: presentation, not a win. ⚠️ `public-claims.gfs-presented-hackathon-2025`
-- **Flow: one account across media, school and journal (claim)** — Describe these as ASRP's own picture of how the parts should connect. ⚠️ `media-to-school-to-journal.reinforce-claim`
-- **Flow: school to research participants and data** — The only documented school-to-study flow is one small April 2026 yeast cohort. ⚠️ `school-to-research-participants.yeast-cohort-at-school`
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (7)</summary>
+
+- Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run). (caveat) <sub>public-claims.chrono-reproducible-signal-2026</sub>
+- Stated only: architecture described by its author; code not re-read for this register. (caveat) <sub>public-claims.dream-matching-stack-2023</sub>
+- Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. (caveat) <sub>public-claims.first-media-interviews-2023</sub>
+- Supported: presentation, not a win. (caveat) <sub>public-claims.gfs-presented-hackathon-2025</sub>
+- Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. (caveat) <sub>public-claims.induction-paper-doi</sub>
+- Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". (caveat) <sub>public-claims.press-third-party-mentions</sub>
+- Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation. (caveat) <sub>public-claims.seven-person-sync-2024</sub>
+
+</details>
+
+<details><summary><b>Flow: one account across media, school and journal (claim)</b> (1)</summary>
+
+- Describe these as ASRP's own picture of how the parts should connect. (caveat) <sub>media-to-school-to-journal.reinforce-claim</sub>
+
+</details>
+
+<details><summary><b>Flow: school to research participants and data</b> (1)</summary>
+
+- The only documented school-to-study flow is one small April 2026 yeast cohort. (caveat) <sub>school-to-research-participants.yeast-cohort-at-school</sub>
+
+</details>
+
 
 ## science
 
-- **Open Science Framework (OSF)** — osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. ⚠️ `osf.prereg-jgt3h-2026-04-22`
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. (caveat) <sub>osf.prereg-jgt3h-2026-04-22</sub>
+
+</details>
+

@@ -8,7 +8,7 @@
 
 # Link map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.en.svg"><img src="../assets/visuals/link-map.en.svg" width="100%" alt="Link map: 181 neurons with public facts and 471 links between them, as of 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.en.svg"><img src="../assets/visuals/link-map.en.svg" width="100%" alt="Link map: 183 neurons, 330 curated links and 150 hypotheses, as of 2026-12-20"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -16,7 +16,9 @@
 
 </details>
 
-**Interactive viewer:** [`docs/graph/memory-map.html`](memory-map.html) — open it from a clone (double-click); it needs no network and no CDN (Cytoscape from `graph/libs/`). It shows the same 181 neurons and 471 links, the same legend and the same dashing for hypotheses. It works with the keyboard (Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.
+**What is drawn** (the same in the map and the viewer): the 183 neurons that have at least one public fact, plus the patent applications; the 330 curated links and 150 hypotheses whose two ends are drawn. The other links touch neurons without public facts.
+
+**Interactive viewer:** [`docs/graph/memory-map.html`](memory-map.html) — open it from a clone (double-click); it needs no network and no CDN (Cytoscape from `graph/libs/`). It shows the same 183 neurons and 480 links, the same legend and the same dashing for hypotheses. It works with the keyboard (Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.
 
 **Data:** [`docs/data/memory.json`](../data/memory.json) (all 252 neurons, 1111 facts, 439 curated links, 229 hypotheses) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org).
 

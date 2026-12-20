@@ -254,6 +254,11 @@ def icons() -> dict[str, str]:
                           f'<circle cx="41" cy="44" r="6" fill="{im}"/>', a2),
         "changelog": _icon(f'<circle cx="22" cy="24" r="9" stroke="{im}" {sw}/><path d="M22 19 V24 L26 27" stroke="{im}" {sw}/>'
                            f'<path d="M35 22 H50 M35 32 H50 M17 42 H50 M17 50 H40" stroke="{mu}" stroke-width="2.4" stroke-linecap="round"/>', im),
+        "views": _icon(f'<rect x="14" y="14" width="36" height="10" rx="3" stroke="{a}" {sw}/>'
+                       f'<rect x="14" y="28" width="36" height="10" rx="3" stroke="{a2}" {sw}/>'
+                       f'<rect x="14" y="42" width="36" height="10" rx="3" stroke="{mu}" {sw}/>'
+                       f'<circle cx="20" cy="19" r="2.2" fill="{a}"/><circle cx="20" cy="33" r="2.2" fill="{a2}"/>'
+                       f'<circle cx="20" cy="47" r="2.2" fill="{mu}"/>', a),
         "data": _icon(f'<path d="M25 15 Q18 15 18 22 V28 Q18 32 13 32 Q18 32 18 36 V42 Q18 49 25 49 '
                       f'M39 15 Q46 15 46 22 V28 Q46 32 51 32 Q46 32 46 36 V42 Q46 49 39 49" stroke="{a}" {sw}/>'
                       f'<circle cx="32" cy="32" r="3" fill="{tx}"/>', a),

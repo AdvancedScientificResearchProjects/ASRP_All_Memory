@@ -149,7 +149,7 @@ STYLE = f"""<style>
 .ac{{fill:{C['accent']}}} .ac2{{fill:{C['accent2']}}} .dk{{fill:{C['bg']}}}
 .track{{fill:{C['panel_hi']}}} .hl{{stroke:{C['bg']}}} .ln{{stroke:{C['accent2']}}}
 .e0{{fill:url(#pe0)}} .e1{{fill:url(#pe1)}} .e2{{fill:{C['accent2']}}} .e3{{fill:url(#pe3)}} .e4{{fill:url(#pe4)}}
-.s-proven{{fill:{C['accent']}}} .s-stated{{fill:{C['panel_hi']};stroke:{C['text']};stroke-width:1.5}} .s-open{{fill:url(#pop)}} .s-refuted{{fill:url(#pre)}}
+.s-proven{{fill:{C['accent']}}} .s-stated{{fill:{C['panel_hi']};stroke:{C['text']};stroke-width:1.5}} .s-open{{fill:url(#pop);stroke:{C['slate']};stroke-width:1.4;stroke-dasharray:3 2}} .s-refuted{{fill:url(#pre)}}
 </style>"""
 
 DEFS = f"""<defs>
@@ -157,10 +157,11 @@ DEFS = f"""<defs>
 <pattern id="pe1" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="{C['accent2']}" fill-opacity=".28"/><line x1="1.2" y1="0" x2="1.2" y2="5" stroke="{C['accent2']}" stroke-width="2"/></pattern>
 <pattern id="pe3" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="{C['accent2']}"/><circle cx="3" cy="3" r="1.3" fill="{C['bg']}"/></pattern>
 <pattern id="pe4" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="{C['accent2']}"/><path d="M0 3H6M3 0V6" stroke="{C['bg']}" stroke-width="1.2"/></pattern>
-<pattern id="pop" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="{C['slate']}" fill-opacity=".35"/><line x1="0" y1="4" x2="5" y2="4" stroke="{C['slate']}" stroke-width="2.4"/></pattern>
-<pattern id="pre" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="{C['red']}"/><path d="M0 3.5H7M3.5 0V7" stroke="{C['bg']}" stroke-width="1.1" stroke-opacity=".75"/></pattern>
+<pattern id="pop" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="{C['panel']}"/><line x1="0" y1="0" x2="0" y2="6" stroke="{C['border']}" stroke-width="2"/></pattern>
+<pattern id="pre" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="{C['red']}"/><line x1="0" y1="0" x2="0" y2="6" stroke="{C['bg']}" stroke-width="1.6" stroke-opacity=".7"/></pattern>
 </defs>"""
 
+# open / refuted: the same patterns as the evidence strip (public_figures.evidence)
 # in-segment label colour: dark text on solid fills; theme text on the light, patterned E0/E1/open fills
 INK = {"e0": "tx", "e1": "tx", "e2": "dk", "e3": "dk", "e4": "dk",
        "s-proven": "dk", "s-stated": "tx", "s-open": "tx", "s-refuted": "dk"}

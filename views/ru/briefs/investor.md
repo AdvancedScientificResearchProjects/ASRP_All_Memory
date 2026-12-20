@@ -11,50 +11,145 @@
 
 ## business-ip
 
-- **US-копирайты** — Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. ⚠️ `us-copyrights.four-registrations`
-- **US-копирайты** — TXu002116250 — US-копирайт на произведение, не патент. ⚠️ `us-copyrights.not-a-patent`
+<details><summary><b>US-копирайты</b> (2)</summary>
+
+- Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>us-copyrights.four-registrations</sub>
+- TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>us-copyrights.not-a-patent</sub>
+
+</details>
+
 
 ## commerce
 
-- **Patrons** — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
-- **Patrons** — Цифра по патронам - сумма публичного списка. `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
-- **Товарный знак ASRP, свидетельство РК № 94456** — Товарный знак РК № 94456 защищает логотип ASRP, не продукт. `asrp-trademark-kz-94456.logo-mark`
+<details><summary><b>Patrons</b> (2)</summary>
+
+- Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
+- Цифра по патронам - сумма публичного списка. <sub>patrons.table-sums-164k</sub> <!-- vis:ok patrons.table-sums-164k -->
+
+</details>
+
+<details><summary><b>Товарный знак ASRP, свидетельство РК № 94456</b> (1)</summary>
+
+- Товарный знак РК № 94456 защищает логотип ASRP, не продукт. <sub>asrp-trademark-kz-94456.logo-mark</sub>
+
+</details>
+
 
 ## company
 
-- **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (компания целиком)** — Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). ⚠️ `asrp.ror-id`
-- **ASRP LLC (Florida)** — DOI с префиксом 10.66082 — самоиздание ASRP. ⚠️ `asrp-llc-florida.crossref-prefix`
-- **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
-- **Tesla Business Program accreditation** — ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. ⚠️ `tesla-business-program.accreditation`
-- **Tesla Business Program accreditation** — ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. ⚠️ `tesla-business-program.accredited-2025-08-22`
-- **US Copyright TXu002114560 - Global Foresight System** — «Global Foresight System» зарегистрирована в US Copyright Office (TXu002114560, 2018-08-27); это авторское право, не патент. ⚠️ `copyright-txu002114560.registration`
-- **US Copyright TXu002116250 - Body Food System** — У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент. ⚠️ `copyright-txu002116250.public-record`
-- **US Copyright VAu001586295 - Bearer of Souls (painting)** — Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04). ⚠️ `copyright-vau001586295.registration`
-- **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
+<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (2)</summary>
+
+- Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). (с оговоркой) <sub>asrp.ror-id</sub>
+- ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. (с оговоркой) <sub>asrp.three-cores</sub>
+
+</details>
+
+<details><summary><b>ASRP LLC (Florida)</b> (1)</summary>
+
+- DOI с префиксом 10.66082 — самоиздание ASRP. (с оговоркой) <sub>asrp-llc-florida.crossref-prefix</sub>
+
+</details>
+
+<details><summary><b>NeuroSputnik</b> (1)</summary>
+
+- NeuroSputnik указан как партнёр на сайте ASRP. (с оговоркой) <sub>neurosputnik.partner-collaborations-page</sub>
+
+</details>
+
+<details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
+
+- ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. (с оговоркой) <sub>tesla-business-program.accreditation</sub>
+- ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. (с оговоркой) <sub>tesla-business-program.accredited-2025-08-22</sub>
+
+</details>
+
+<details><summary><b>US Copyright TXu002114560 - Global Foresight System</b> (1)</summary>
+
+- «Global Foresight System» зарегистрирована в US Copyright Office (TXu002114560, 2018-08-27); это авторское право, не патент. (с оговоркой) <sub>copyright-txu002114560.registration</sub>
+
+</details>
+
+<details><summary><b>US Copyright TXu002116250 - Body Food System</b> (1)</summary>
+
+- У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент. (с оговоркой) <sub>copyright-txu002116250.public-record</sub>
+
+</details>
+
+<details><summary><b>US Copyright VAu001586295 - Bearer of Souls (painting)</b> (1)</summary>
+
+- Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04). (с оговоркой) <sub>copyright-vau001586295.registration</sub>
+
+</details>
+
+<details><summary><b>Waverox</b> (1)</summary>
+
+- Waverox указан как партнёр на сайте ASRP. (с оговоркой) <sub>waverox.partner-collaborations-page</sub>
+
+</details>
+
 
 ## education
 
-- **Woolf University** — Woolf University указан как партнёр на сайте ASRP. ⚠️ `woolf-university.partner-collaborations-page`
-- **Авторское право US на курс/книгу по Таро (TXu 2-122-428)** — Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент. ⚠️ `banchenko-tarot-copyright.registration`
+<details><summary><b>Woolf University</b> (1)</summary>
+
+- Woolf University указан как партнёр на сайте ASRP. (с оговоркой) <sub>woolf-university.partner-collaborations-page</sub>
+
+</details>
+
+<details><summary><b>Авторское право US на курс/книгу по Таро (TXu 2-122-428)</b> (1)</summary>
+
+- Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент. (с оговоркой) <sub>banchenko-tarot-copyright.registration</sub>
+
+</details>
+
 
 ## rnd
 
-- **Rebis** — Rebis указан как партнёр на сайте ASRP. ⚠️ `rebis.partner-collaborations-page`
-- **Медицинский центр «Стратегия» (центр снятия стресса)** — Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено). ⚠️ `strategy-medical-center.partner-collaborations-page`
+<details><summary><b>Rebis</b> (1)</summary>
+
+- Rebis указан как партнёр на сайте ASRP. (с оговоркой) <sub>rebis.partner-collaborations-page</sub>
+
+</details>
+
+<details><summary><b>Медицинский центр «Стратегия» (центр снятия стресса)</b> (1)</summary>
+
+- Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено). (с оговоркой) <sub>strategy-medical-center.partner-collaborations-page</sub>
+
+</details>
+
 
 ## school-media-journal
 
-- **Поток: один аккаунт для медиа, школы и журнала (заявление)** — Описывать как собственную схему связей ASRP. ⚠️ `media-to-school-to-journal.reinforce-claim`
-- **Поток: публичные заявления ASRP (реестр)** — Только заявлено: статья считает общие элементы снов у 7 из 18 участников, без контрольной группы. ⚠️ `public-claims.seven-person-sync-2024`
-- **Поток: публичные заявления ASRP (реестр)** — Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. ⚠️ `public-claims.chrono-reproducible-signal-2026`
-- **Поток: публичные заявления ASRP (реестр)** — Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет. ⚠️ `public-claims.press-third-party-mentions`
-- **Поток: публичные заявления ASRP (реестр)** — Подтверждено: интервью опубликованы; это не одобрение методов ASRP. ⚠️ `public-claims.first-media-interviews-2023`
-- **Поток: публичные заявления ASRP (реестр)** — Подтверждено как факт публикации; год открыт. ⚠️ `public-claims.induction-paper-doi`
-- **Поток: публичные заявления ASRP (реестр)** — Только заявлено автором; код не перечитывался. ⚠️ `public-claims.dream-matching-stack-2023`
-- **Поток: публичные заявления ASRP (реестр)** — Подтверждено: выступление, не победа. ⚠️ `public-claims.gfs-presented-hackathon-2025`
-- **Поток: школа — участники исследований и данные** — Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026). ⚠️ `school-to-research-participants.yeast-cohort-at-school`
+<details><summary><b>Поток: один аккаунт для медиа, школы и журнала (заявление)</b> (1)</summary>
+
+- Описывать как собственную схему связей ASRP. (с оговоркой) <sub>media-to-school-to-journal.reinforce-claim</sub>
+
+</details>
+
+<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (7)</summary>
+
+- Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. (с оговоркой) <sub>public-claims.chrono-reproducible-signal-2026</sub>
+- Только заявлено автором; код не перечитывался. (с оговоркой) <sub>public-claims.dream-matching-stack-2023</sub>
+- Подтверждено: интервью опубликованы; это не одобрение методов ASRP. (с оговоркой) <sub>public-claims.first-media-interviews-2023</sub>
+- Подтверждено: выступление, не победа. (с оговоркой) <sub>public-claims.gfs-presented-hackathon-2025</sub>
+- Подтверждено как факт публикации; год открыт. (с оговоркой) <sub>public-claims.induction-paper-doi</sub>
+- Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет. (с оговоркой) <sub>public-claims.press-third-party-mentions</sub>
+- Только заявлено: статья считает общие элементы снов у 7 из 18 участников, без контрольной группы. (с оговоркой) <sub>public-claims.seven-person-sync-2024</sub>
+
+</details>
+
+<details><summary><b>Поток: школа — участники исследований и данные</b> (1)</summary>
+
+- Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026). (с оговоркой) <sub>school-to-research-participants.yeast-cohort-at-school</sub>
+
+</details>
+
 
 ## science
 
-- **Open Science Framework (OSF)** — osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. ⚠️ `osf.prereg-jgt3h-2026-04-22`
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. (с оговоркой) <sub>osf.prereg-jgt3h-2026-04-22</sub>
+
+</details>
+

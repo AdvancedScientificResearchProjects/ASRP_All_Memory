@@ -58,7 +58,7 @@ T = {
         "ov_s_m": ("Number = curated links from the row kind to the column kind (brain/links/strong.yaml); lighter = "
                    "more. Hypotheses are not counted here."),
         "ov_from": "FROM", "ov_to": "TO", "ov_rc": "row from · col. to", "ov_hyp": lambda n: f"{n} hypotheses (weak links) are drawn on the link map, not here.",
-        "ov_thin": "Thin bands carry their count at the end where they arrive.",
+        "ov_thin": "A thin band carries its count at the end where it arrives, named by where it comes from (\"Company → 3\").",
         "lm_k": "LINK MAP",
         "lm_t": lambda n, s, w: f"{n} neurons with public facts · {s} curated links · {w} hypotheses among them",
         "lm_s": ("Seeded force layout of the public graph: neurons with at least one public fact. Violet = curated "
@@ -115,7 +115,7 @@ T = {
                    "больше. Гипотезы здесь не считаются."),
         "ov_from": "ОТКУДА", "ov_to": "КУДА", "ov_rc": "строка откуда",
         "ov_hyp": lambda n: f"Гипотезы (слабые связи, {n}) нарисованы на карте связей, а не здесь.",
-        "ov_thin": "У тонких лент число стоит у конца, куда они приходят.",
+        "ov_thin": "У тонкой ленты число стоит у конца, куда она приходит, с именем вида, откуда она идёт («Компания → 3»).",
         "lm_k": "КАРТА СВЯЗЕЙ",
         "lm_t": lambda n, s, w: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с публичными фактами · курируемых связей: {s} · гипотез: {w}",
         "lm_s": ("Силовая раскладка публичного графа с фиксированным зерном: нейроны, у которых есть хотя бы один "
@@ -523,7 +523,7 @@ def overview(lang: str, D: dict) -> str:
             if h >= 15:
                 labels.append((x0 + 6, y0 + h / 2 + 4.5, str(v)))
             else:  # thin band: its count at the band's end, stacked so counts never overlap
-                ends.append([y1 + h / 2 + 4.5, str(v), y1 + h / 2])
+                ends.append([y1 + h / 2 + 4.5, f"{nm(a)} → {v}", y1 + h / 2])
     for x, yy, s in labels:
         cv.add(f'<rect x="{x - 2:.1f}" y="{yy - 12:.1f}" width="{text_w(s, 14, True) + 4:.1f}" height="16" rx="3" '
                f'fill="{C["bg"]}" fill-opacity=".8"/>')

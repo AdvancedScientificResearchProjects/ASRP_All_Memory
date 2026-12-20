@@ -27,7 +27,7 @@ generated: tools/build_public.py
 
 ## Facts by direction tag
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Fact status by direction and tag: 1111 facts, as of 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1111 facts by direction: 405 documented, 599 stated, 80 open, 27 refuted; 2026-12-20"></picture>
 
 <details><summary>Figure description</summary>
 

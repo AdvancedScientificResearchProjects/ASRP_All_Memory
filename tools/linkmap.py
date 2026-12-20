@@ -459,7 +459,10 @@ def place_rows(rows, wt, x0, y0, W, heights, bus_h, req):
 
 def head_lines(lang, c, w, cnt):
     t = T[lang]
-    name = wrap(c["name_ru" if lang == "ru" else "name_en"], 15, w - 28, True)
+    full = c["name_ru" if lang == "ru" else "name_en"]
+    if w < 230:  # narrow panel: the short name (the full name is in the figure description)
+        full = full.split(",")[0].split(":")[0].split(" (")[0]
+    name = wrap(full, 15, w - 28, True)
     count = wrap(t["count"](*cnt), FS, w - 28)
     return name, count, 14 + 20 * len(name) + 19 * len(count)
 

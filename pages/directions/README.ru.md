@@ -27,7 +27,7 @@ generated: tools/build_public.py
 
 ## Факты по меткам направлений
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус фактов по направлениям и меткам: фактов 1111, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1111 фактов по направлениям: 405 задокументировано, 599 заявлено, 80 открыто, 27 опровергнуто; 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 

@@ -28,25 +28,25 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 252 ne
 
 <a id="navigation"></a>
 
-| Who you are | Start with | What you find | Then |
-|---|---|---|---|
-| **Journalist** | [Media brief](views/briefs/media.md) | only externally cleared facts, approved wording, caveats | [Press corpus](pages/projects/asrp-press.md) |
-| **Researcher** | [Publications](publications/README.md) | works with a DOI: own imprint vs external journals, preprints; patent applications | [Directions](pages/directions/README.md) · [Claims](views/claims.md) |
-| **AI agent** | [`START.md`](START.md) | how to answer in 3–4 reads; then the contract [`AGENTS.md`](AGENTS.md) | [`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld) |
-| **Newcomer** | [Company](pages/company.md) | the whole picture: idea cores, entities, people, eras | [Newcomer brief](views/briefs/newcomer.md) |
-| **Partner** | [Partner brief](views/briefs/partner.md) | cleared facts on products and commerce | [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Contact](#contact) |
+| Who you are | Start with |
+|---|---|
+| **Journalist** | [Media brief](views/briefs/media.md): only externally cleared facts, approved wording, caveats<br>→ [Press corpus](pages/projects/asrp-press.md) |
+| **Researcher** | [Publications](publications/README.md): works with a DOI: own imprint vs external journals, preprints; patent applications<br>→ [Directions](pages/directions/README.md) · [Claims](views/claims.md) |
+| **AI agent** | [`START.md`](START.md): how to answer in 3–4 reads; then the contract [`AGENTS.md`](AGENTS.md)<br>→ [`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld) |
+| **Newcomer** | [Company](pages/company.md): the whole picture: idea cores, entities, people, eras<br>→ [Newcomer brief](views/briefs/newcomer.md) |
+| **Partner** | [Partner brief](views/briefs/partner.md): cleared facts on products and commerce<br>→ [ASRP ecosystem hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Contact](#contact) |
 
 **All sections**
 
 |   | Section |
 |:-:|---|
-| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Company](pages/company.md)**<br>The whole picture: idea cores, entities, people, eras, directions (EN) |
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" alt=""> | **[Company](pages/company.md)**<br>The whole picture: idea cores, entities, people, eras, directions (EN) |
 | <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" alt=""> | **[Directions](pages/directions/README.md)**<br>Research directions, direction tags, flows between them |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Ideas](pages/ideas/README.md)**<br>Ideas, concepts and methods behind the work |
+| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Ideas](pages/ideas/README.md)**<br>Ideas, concepts and methods behind the work |
 | <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" alt=""> | **[Projects](pages/projects/README.md)**<br>Projects, products, studies and channels with their fact counts |
 | <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Publications](publications/README.md)**<br>Works with a DOI: ASRP's own imprint, journals, preprints; patent applications (not grants) |
 | <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" alt=""> | **[People in public roles](pages/people/README.md)**<br>Name and public role only |
-| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/media.md">briefs</a> |
+| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" alt=""> | **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/media.md">briefs</a> |
 | <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Link map](docs/graph/README.md)**<br>The public graph: static SVG and an offline viewer (keyboard and screen-reader path) |
 | <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Patent applications](publications/README.md#patent-applications)**<br>Applications, not granted patents; applicants are individuals |
 | <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" alt=""> | **[Standard](#the-memory-standard)**<br>Schema, visibility, speech rules and the decisions (ADRs) |
@@ -55,7 +55,7 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 252 ne
 
 **On this page:** [Overview](#overview) · [Directions](#directions) · [Projects](#projects) · [Publications](#publications) · [People](#people-in-public-roles) · [Fact status](#fact-status-documented--true) · [Standard](#the-memory-standard) · [Ecosystem](#asrp-ecosystem) · [Contact](#contact)
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/memory-overview-mobile.en.svg"><img src="docs/assets/visuals/memory-overview.en.svg" width="100%" alt="Curated links between 7 kinds of neuron (company, directions, projects, works, people, IP, context), as of 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/memory-overview-mobile.en.svg"><img src="docs/assets/visuals/memory-overview.en.svg" width="100%" alt="439 curated links between 7 kinds of neuron (company, directions, projects, works, people, IP, context), as of 2026-12-20"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -117,7 +117,7 @@ Names and roles only: no contact details, no portraits, no private persons (ADR-
 
 ## Fact status (documented ≠ true)
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Fact status of 1111 public facts, by direction and tag, as of 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1111 facts by direction: 405 documented, 599 stated, 80 open, 27 refuted; 2026-12-20"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -125,18 +125,18 @@ Names and roles only: no contact details, no portraits, no private persons (ADR-
 
 </details>
 
-| Status | Stored as | Glyph | Means | Facts |
-|---|---|:-:|---|--:|
-| documented | `proven` | ■ | a document says so (path:line) | 405 |
-| stated | `stated` | □ | someone says so | 599 |
-| open | `open` | ┄ | not settled | 80 |
-| refuted | `refuted` | ✕ | a document contradicts it | 27 |
+| Status · facts | Means |
+|---|---|
+| ■ **405**<br>documented (`proven`) | a document says so (path:line) |
+| □ **599**<br>stated (`stated`) | someone says so |
+| ┄ **80**<br>open (`open`) | not settled |
+| ✕ **27**<br>refuted (`refuted`) | a document contradicts it |
 
 This is the status of the record against its source (axis 1 of the knowledge standard), not the strength of the claim: evidence levels E0–E4 (axis 2) live in the hub's study findings. [`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4).
 
 The two axes side by side: evidence level E0–E4 of each knowledge corner's findings (A) and the status of the memory facts (B). They are different scales; never add them up.
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-chart-mobile.en.svg"><img src="docs/assets/visuals/evidence-chart.en.svg" width="100%" alt="Evidence level by knowledge corner and fact status by direction, as of 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-chart-mobile.en.svg"><img src="docs/assets/visuals/evidence-chart.en.svg" width="100%" alt="Evidence level of 10 knowledge corners (none at E3–E4) and status of 1111 facts: 405 documented, 599 stated, 80 open, 27 refuted"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -192,7 +192,7 @@ ASRP_All_Memory/
 
 ## How it is built
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-mobile.en.svg"><img src="docs/assets/visuals/howbuilt.en.svg" width="100%" alt="How the memory is built: neurons, facts, links, pages and sources, as of 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-mobile.en.svg"><img src="docs/assets/visuals/howbuilt.en.svg" width="100%" alt="How the memory is built: 252 neurons, 1111 facts, 439 links, 229 hypotheses, 17 pages"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -200,7 +200,7 @@ Five layers, from the thing to its proof. Each number lives in one fact, each fa
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-rules-mobile.en.svg"><img src="docs/assets/visuals/howbuilt-rules.en.svg" width="100%" alt="What may be shown and what may be said: visibility, external, public tree vs private/, as of 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-rules-mobile.en.svg"><img src="docs/assets/visuals/howbuilt-rules.en.svg" width="100%" alt="What may be shown and said: of 1111 public facts, external ok 69, caveat 545, no 497"></picture>
 
 <details><summary>Figure description</summary>
 

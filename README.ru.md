@@ -28,25 +28,25 @@
 
 <a id="navigation"></a>
 
-| Кто вы | Начните с | Что найдёте | Дальше |
-|---|---|---|---|
-| **Журналист** | [Справка для прессы](views/ru/briefs/media.md) | только факты, допущенные наружу, утверждённая формулировка, оговорки | [Корпус прессы (EN)](pages/projects/asrp-press.md) |
-| **Исследователь** | [Публикации](publications/README.ru.md) | работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки | [Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md) |
-| **ИИ-агент** | [`START.md`](START.md) | как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md) | [`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld) |
-| **Новичок** | [Справка для новичка](views/ru/briefs/newcomer.md) | вводная справка по-русски | [Компания (EN)](pages/company.md) |
-| **Партнёр** | [Справка для партнёра](views/ru/briefs/partner.md) | допущенные факты о продуктах и коммерции | [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Контакты](#контакты) |
+| Кто вы | Начните с |
+|---|---|
+| **Журналист** | [Справка для прессы](views/ru/briefs/media.md): только факты, допущенные наружу, утверждённая формулировка, оговорки<br>→ [Корпус прессы (EN)](pages/projects/asrp-press.md) |
+| **Исследователь** | [Публикации](publications/README.ru.md): работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки<br>→ [Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md) |
+| **ИИ-агент** | [`START.md`](START.md): как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md)<br>→ [`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld) |
+| **Новичок** | [Справка для новичка](views/ru/briefs/newcomer.md): вводная справка по-русски<br>→ [Компания (EN)](pages/company.md) |
+| **Партнёр** | [Справка для партнёра](views/ru/briefs/partner.md): допущенные факты о продуктах и коммерции<br>→ [хаб экосистемы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Контакты](#контакты) |
 
 **Все разделы**
 
 |   | Раздел |
 |:-:|---|
-| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Компания (EN)](pages/company.md)**<br>Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN) |
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="44" height="44" alt=""> | **[Компания (EN)](pages/company.md)**<br>Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN) |
 | <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" alt=""> | **[Направления](pages/directions/README.ru.md)**<br>Направления, метки направлений, потоки между ними |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Идеи](pages/ideas/README.ru.md)**<br>Идеи, понятия и методы, на которых стоит работа |
+| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Идеи](pages/ideas/README.ru.md)**<br>Идеи, понятия и методы, на которых стоит работа |
 | <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" alt=""> | **[Проекты](pages/projects/README.ru.md)**<br>Проекты, продукты, исследования и каналы с числом фактов |
 | <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Публикации](publications/README.ru.md)**<br>Работы с DOI: собственный импринт ASRP, журналы, препринты; патентные заявки (не выданные патенты) |
 | <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" alt=""> | **[Люди в публичных ролях](pages/people/README.ru.md)**<br>Только имя и публичная роль |
-| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
+| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" alt=""> | **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
 | <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Карта связей](docs/graph/README.ru.md)**<br>Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора) |
 | <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Патентные заявки](publications/README.ru.md#патентные-заявки)**<br>Заявки, а не выданные патенты; заявители — физлица |
 | <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" alt=""> | **[Стандарт](#стандарт-памяти)**<br>Схема, видимость, правила речи и решения (ADR) |
@@ -55,7 +55,7 @@
 
 **На этой странице:** [Обзор](#обзор) · [Направления](#направления) · [Проекты](#проекты) · [Публикации](#публикации) · [Люди](#люди-в-публичных-ролях) · [Статус факта](#статус-факта-задокументировано--верно) · [Стандарт](#стандарт-памяти) · [Экосистема](#экосистема-asrp) · [Контакты](#контакты)
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/memory-overview-mobile.ru.svg"><img src="docs/assets/visuals/memory-overview.ru.svg" width="100%" alt="Курируемые связи между 7 видами нейронов (компания, направления, проекты, работы, люди, ИС, контекст), на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/memory-overview-mobile.ru.svg"><img src="docs/assets/visuals/memory-overview.ru.svg" width="100%" alt="439 курируемых связей между 7 видами нейронов (компания, направления, проекты, работы, люди, ИС, контекст), на 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -117,7 +117,7 @@
 
 ## Статус факта (задокументировано ≠ верно)
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1111 публичных фактов по направлениям и меткам, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1111 фактов по направлениям: 405 задокументировано, 599 заявлено, 80 открыто, 27 опровергнуто; 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -125,18 +125,18 @@
 
 </details>
 
-| Статус | В данных | Знак | Значит | Фактов |
-|---|---|:-:|---|--:|
-| задокументировано | `proven` | ■ | так написано в документе (путь:строка) | 405 |
-| заявлено | `stated` | □ | так кто-то говорит | 599 |
-| открыто | `open` | ┄ | не решено | 80 |
-| опровергнуто | `refuted` | ✕ | документ противоречит | 27 |
+| Статус · фактов | Значит |
+|---|---|
+| ■ **405**<br>задокументировано (`proven`) | так написано в документе (путь:строка) |
+| □ **599**<br>заявлено (`stated`) | так кто-то говорит |
+| ┄ **80**<br>открыто (`open`) | не решено |
+| ✕ **27**<br>опровергнуто (`refuted`) | документ противоречит |
 
 Это статус записи относительно её источника (ось 1 стандарта знаний), а не сила утверждения: уровни доказательности E0–E4 (ось 2) ведутся в выводах исследований хаба. [`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4).
 
 Обе оси рядом: уровень опоры E0–E4 выводов каждого уголка знаний (A) и статус фактов памяти (B). Это разные шкалы; их нельзя складывать.
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-chart-mobile.ru.svg"><img src="docs/assets/visuals/evidence-chart.ru.svg" width="100%" alt="Уровень опоры по уголкам знаний и статус фактов по направлениям, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-chart-mobile.ru.svg"><img src="docs/assets/visuals/evidence-chart.ru.svg" width="100%" alt="Уровень опоры 10 уголков знаний (E3–E4 нет) и статус 1111 фактов: 405 задокументировано, 599 заявлено, 80 открыто, 27 опровергнуто"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -192,7 +192,7 @@ ASRP_All_Memory/
 
 ## Как это собрано
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt.ru.svg" width="100%" alt="Как устроена память: нейроны, факты, связи, страницы и источники, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt.ru.svg" width="100%" alt="Как устроена память: нейронов 252, фактов 1111, связей 439, гипотез 229, страниц 17"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -200,7 +200,7 @@ ASRP_All_Memory/
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-rules-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt-rules.ru.svg" width="100%" alt="Что можно показывать и говорить: visibility, external, публичное дерево и private/, на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-rules-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt-rules.ru.svg" width="100%" alt="Что можно показывать и говорить: из 1111 публичных фактов external ok 69, caveat 545, no 497"></picture>
 
 <details><summary>Описание рисунка</summary>
 

@@ -8,7 +8,7 @@
 
 # Карта связей
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.ru.svg"><img src="../assets/visuals/link-map.ru.svg" width="100%" alt="Карта связей: нейронов с публичными фактами 181, связей между ними 471, данные на 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.ru.svg"><img src="../assets/visuals/link-map.ru.svg" width="100%" alt="Карта связей: нейронов 183, курируемых связей 330, гипотез 150, на 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -16,7 +16,9 @@
 
 </details>
 
-**Интерактивный просмотрщик:** [`docs/graph/memory-map.html`](memory-map.html) — откройте его из клона (двойной щелчок); сеть и CDN не нужны (Cytoscape из `graph/libs/`). В нём те же 181 нейронов и 471 связей, та же легенда и тот же пунктир для гипотез. GitHub не запускает HTML, поэтому главная карта — SVG выше.
+**Что нарисовано** (одинаково на карте и в просмотрщике): 183 нейронов, у которых есть хотя бы один публичный факт, и патентные заявки; 330 курируемых связей и 150 гипотез, оба конца которых нарисованы. Остальные связи касаются нейронов без публичных фактов.
+
+**Интерактивный просмотрщик:** [`docs/graph/memory-map.html`](memory-map.html) — откройте его из клона (двойной щелчок); сеть и CDN не нужны (Cytoscape из `graph/libs/`). В нём те же 183 нейронов и 480 связей, та же легенда и тот же пунктир для гипотез. GitHub не запускает HTML, поэтому главная карта — SVG выше.
 
 **Данные:** [`docs/data/memory.json`](../data/memory.json) (все нейроны: 252, факты: 1111, курируемые связи: 439, гипотезы: 229) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org).
 

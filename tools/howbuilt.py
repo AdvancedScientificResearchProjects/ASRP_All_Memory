@@ -92,7 +92,7 @@ def _style(C: dict) -> str:
         f".on{{fill:{C['bg']}}}"
         f".pan{{fill:{C['panel']};stroke:{C['border']}}}.panhi{{fill:{C['panel_hi']};stroke:{C['border']}}}"
         f".f-ac{{fill:{C['accent']}}}.f-pl{{fill:{C['planned']}}}.f-bl{{fill:{C['blocked']}}}.f-ac2{{fill:{C['accent2']}}}"
-        f".f-st{{fill:{C['panel_hi']};stroke:{C['text']}}}.f-n{{fill:{C['text']}}}.f-n2{{fill:{C['text']};fill-opacity:.45}}"
+        f".f-src{{fill:{C['accent']};fill-opacity:.55}}.f-st{{fill:{C['panel_hi']};stroke:{C['text']}}}.f-n{{fill:{C['text']}}}.f-n2{{fill:{C['text']};fill-opacity:.45}}"
         f".ring{{fill:none;stroke:{C['accent']}}}"
         f".s-ac2{{stroke:{C['accent2']}}}.s-pl{{stroke:{C['planned']}}}.s-mut{{stroke:{C['muted']}}}"
         f".s-ink{{stroke:{C['text']}}}.s-ac{{stroke:{C['accent']}}}.s-bl{{stroke:{C['blocked']}}}"
@@ -517,7 +517,7 @@ def _viz_sources(c, x, y, w, s, T, M):
             c.text(x, y, lbl, M["body"], maxw=lab_w)
             bx = x + lab_w
         bw = max(2, (x + w - bx - num_w) * n / mx)
-        c.add(f'<rect x="{bx:.1f}" y="{y - 13}" width="{bw:.1f}" height="14" rx="3" class="f-n2"/>')
+        c.add(f'<rect x="{bx:.1f}" y="{y - 13}" width="{bw:.1f}" height="14" rx="3" class="f-src"/>')
         c.text(bx + bw + 8, y, str(n), M["body"], weight=700)
         y += M["lh"] + 4
     return y - M["lh"] - 4

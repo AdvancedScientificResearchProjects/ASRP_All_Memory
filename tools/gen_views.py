@@ -153,10 +153,19 @@ def render():
                 groups[e.get("direction") or "company"].append((e, x, say))
             lines = [f"# {T(en, r)}\n", T("Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.",
                                        "Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.")]
+            cav = T(" (caveat)", " (с оговоркой)")
             for g in sorted(groups):
                 lines.append(f"\n## {g}\n")
-                for e, x, say in sorted(groups[g], key=lambda t: nm(t[0], ru)):
-                    lines.append(f"- **{nm(e, ru)}** — {esc(say)}{' ⚠️' if x.get('external') == 'caveat' else ''} `{x['id']}`{vis(x)}")
+                by_n = defaultdict(list)
+                for e, x, say in groups[g]:
+                    by_n[e["id"]].append((e, x, say))
+                for _, rows in sorted(by_n.items(), key=lambda kv: nm(kv[1][0][0], ru).lower()):
+                    # one folded block per neuron: short pages on a phone; names wrap (no raw ids in bold)
+                    name = nm(rows[0][0], ru).replace("_", " ")
+                    lines.append(f"<details><summary><b>{esc(name)}</b> ({len(rows)})</summary>\n")
+                    for e, x, say in sorted(rows, key=lambda t: t[1]["id"]):
+                        lines.append(f"- {esc(say)}{cav if x.get('external') == 'caveat' else ''} <sub>{x['id']}</sub>{vis(x)}")
+                    lines.append("\n</details>\n")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
     # identifiers (EN only; input of tools/verify-freshness.py)
     lines = ["# External identifiers (for tools/verify-freshness.py)\n", "| neuron | key | value |", "|---|---|---|"]
