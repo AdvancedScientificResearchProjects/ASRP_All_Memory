@@ -8,7 +8,7 @@
 
 # Publications
 
-Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` marks a row whose DOI or year is also stated in a fact. 10 ASRP works with a DOI, 32 cited works with a DOI, 2 patent applications. ◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.
+Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` marks a row whose DOI or year is also stated in a fact. 10 ASRP works with a DOI, 32 cited works with a DOI, 1 patent applications. ◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.
 
 ## ASRP works with a DOI
 
@@ -33,8 +33,7 @@ Applications, not granted patents; the applicants are individuals, not an ASRP e
 
 | | Application | Number | Stage | Facts |
 |:-:|---|---|---|--:|
-| ▲ | GFS — Global Forecasting System (patent-application) | `KZ 2025/1096.1` | application; stage not documented publicly; not confirmed after 2026-12-19 | 0 |
-| ▲ | KZ 2026/0347.1 | `KZ 2026/0347.1` | application; stage not documented publicly; not confirmed after 2026-12-19 | 0 |
+| ▲ | GFS — Global Forecasting System (patent-application) | `KZ 2025/1096.1` | application; stage not documented publicly; not confirmed after 2026-12-20 | 0 |
 
 ## Cited works with a DOI
 
@@ -77,6 +76,6 @@ Works by others that ASRP texts or studies cite; listed so the citations can be 
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-19**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-20**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
