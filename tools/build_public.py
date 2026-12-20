@@ -24,6 +24,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 from collections import Counter, defaultdict
@@ -73,6 +74,35 @@ CLUSTERS = [  # kind vocabulary (rules/schema.md §1) -> the map's islands
     ("context", ["event", "era", "organization", "finding"], "Context", "Контекст", "Events, eras and organisations",
      "События, эпохи и организации"),
 ]
+_HUB = "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"
+AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first link, what they find, second click
+    "en": [
+        ("Journalist", "[Media brief](views/briefs/media.md)", "only externally cleared facts, approved wording, caveats",
+         "[Press corpus](pages/projects/asrp-press.md)"),
+        ("Researcher", "[Publications](publications/README.md)",
+         "works with a DOI: own imprint vs external journals, preprints; patent applications",
+         "[Directions](pages/directions/README.md) · [Claims](views/claims.md)"),
+        ("AI agent", "[`START.md`](START.md)", "how to answer in 3–4 reads; then the contract [`AGENTS.md`](AGENTS.md)",
+         "[`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld)"),
+        ("Newcomer", "[Company](pages/company.md)", "the whole picture: idea cores, entities, people, eras",
+         "[Newcomer brief](views/briefs/newcomer.md)"),
+        ("Partner", "[Partner brief](views/briefs/partner.md)", "cleared facts on products and commerce",
+         f"[ASRP_Ecosystem_Marketing]({_HUB}) · [Contact](#contact)"),
+    ],
+    "ru": [
+        ("Журналист", "[Справка для прессы](views/ru/briefs/media.md)",
+         "только факты, допущенные наружу, утверждённая формулировка, оговорки", "[Корпус прессы (EN)](pages/projects/asrp-press.md)"),
+        ("Исследователь", "[Публикации](publications/README.ru.md)",
+         "работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки",
+         "[Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md)"),
+        ("ИИ-агент", "[`START.md`](START.md)", "как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md)",
+         "[`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld)"),
+        ("Новичок", "[Справка для новичка](views/ru/briefs/newcomer.md)", "вводная справка по-русски",
+         "[Компания (EN)](pages/company.md)"),
+        ("Партнёр", "[Справка для партнёра](views/ru/briefs/partner.md)", "допущенные факты о продуктах и коммерции",
+         f"[ASRP_Ecosystem_Marketing]({_HUB}) · [Контакты](#контакты)"),
+    ],
+}
 ECOSYSTEM = [  # order and wording of the hub's llms.txt, Research Hub first
     ("ASRP_Research_Hub", "registry of ASRP studies, publications, reports and patent applications",
      "реестр исследований, публикаций, отчётов и патентных заявок ASRP"),
@@ -298,10 +328,12 @@ def derive(D: dict) -> None:
 L = {
     "en": {"map": "ASRP memory map", "switch": "**English | [Русский]({ru})**", "fig": "Figure description",
            "directions": "Directions", "projects": "Projects", "publications": "Publications", "people": "People",
-           "linkmap": "Link map", "standard": "Standard", "ideas": "Research and ideas", "flows": "Flows"},
+           "linkmap": "Link map", "standard": "Standard", "ideas": "Ideas", "flows": "Flows",
+           "company": "Company", "views": "Views"},
     "ru": {"map": "Карта памяти ASRP", "switch": "**[English]({en}) | Русский**", "fig": "Описание рисунка",
            "directions": "Направления", "projects": "Проекты", "publications": "Публикации", "people": "Люди",
-           "linkmap": "Карта связей", "standard": "Стандарт", "ideas": "Исследования и идеи", "flows": "Потоки"},
+           "linkmap": "Карта связей", "standard": "Стандарт", "ideas": "Идеи", "flows": "Потоки",
+           "company": "Компания (EN)", "views": "Представления"},
 }
 SECTIONS = {  # nav key -> (EN path, RU path), from the repository root
     "directions": ("pages/directions/README.md", "pages/directions/README.ru.md"),
@@ -312,7 +344,10 @@ SECTIONS = {  # nav key -> (EN path, RU path), from the repository root
     "standard": ("README.md#the-memory-standard", "README.ru.md#стандарт-памяти"),
     "ideas": ("pages/ideas/README.md", "pages/ideas/README.ru.md"),
     "flows": ("pages/flows/README.md", "pages/flows/README.ru.md"),
+    "company": ("pages/company.md", "pages/company.md"),
+    "views": ("views/catalog.md", "views/ru/catalog.md"),
 }
+NAV_KEYS = ("company", "directions", "ideas", "projects", "publications", "people", "views", "linkmap")
 
 
 def rel(frm: str, to: str) -> str:
@@ -329,7 +364,7 @@ def rel(frm: str, to: str) -> str:
 
 def nav(frm: str, lang: str, here: str | None) -> str:
     out = []
-    for k in ("directions", "flows", "projects", "publications", "people", "linkmap", "standard"):
+    for k in NAV_KEYS:
         lab = L[lang][k]
         out.append(f"**{lab}**" if k == here else f"[{lab}]({rel(frm, SECTIONS[k][lang == 'ru'])})")
     return " · ".join(out)
@@ -361,12 +396,12 @@ def counts(cnt: Counter, lang: str) -> str:
     return ", ".join(f"{cnt[s]} {SW(lang, s)}" for s in STATUSES)
 
 
-def picture(frm: str, name: str, lang: str, alt: str, D: dict) -> str:
+def picture(frm: str, name: str, lang: str, alt: str, D: dict, extra: str = "") -> str:
     base = rel(frm, f"docs/assets/visuals/{name}")
     h = re.search(r'height="(\d+)"', D["_svg"][f"{name}.{lang}.svg"]).group(1)
     return (f'<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="{base}-mobile.{lang}.svg">'
             f'<img src="{base}.{lang}.svg" width="1000" height="{h}" style="width:100%;height:auto" alt="{alt}"></picture>\n\n'
-            f'<details><summary>{L[lang]["fig"]}</summary>\n\n{esc(PF.desc(name, lang, D))}\n\n</details>')
+            f'<details><summary>{L[lang]["fig"]}</summary>\n\n{esc(PF.desc(name, lang, D) + extra)}\n\n</details>')
 
 
 def alt_main(D: dict, lang: str, what: str | None = None) -> str:
@@ -450,62 +485,54 @@ def readme(D: dict, lang: str) -> str:
         f"[`docs/data/memory.jsonld`](docs/data/memory.jsonld) · [`docs/data/memory.json`](docs/data/memory.json) · [`llms.txt`](llms.txt)",
         f"> **Паспорт:** `{REPO}` · статус `active` · видимость `public` · машиночитаемо: "
         f"[`docs/data/memory.jsonld`](docs/data/memory.jsonld) · [`docs/data/memory.json`](docs/data/memory.json) · [`llms.txt`](llms.txt)"))
-    out += ["", T("## Start here", "## С чего начать"), "", '<a id="navigation"></a>', "", T("|   | Section |", "|   | Раздел |"), "|:-:|---|"]
+    out += ["", nav(frm, lang, None)]
+    out += ["", T("## Start here", "## С чего начать"), "", '<a id="navigation"></a>', "",
+            T("| Who you are | Start with | What you find | Then |", "| Кто вы | Начните с | Что найдёте | Дальше |"),
+            "|---|---|---|---|"]
+    for who, first, what, then in AUDIENCES[lang]:
+        out.append(f"| **{who}** | {first} | {what} | {then} |")
     S = lambda k: SECTIONS[k][0 if en else 1]
     rows = [
-        ("standard", T("For agents", "Для агентов"), "START.md",
-         T("Read <code>START.md</code> first (how to answer in 3–4 reads), then <code>AGENTS.md</code> (the contract)",
-           "Сначала <code>START.md</code> (как ответить за 3–4 чтения), затем <code>AGENTS.md</code> (контракт)")),
-        ("overview", T("Company", "Компания"), "pages/company.md",
+        ("overview", L[lang]["company"], "pages/company.md",
          T("The whole picture: idea cores, entities, people, eras, directions (EN)", "Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN)")),
         ("direction", L[lang]["directions"], S("directions"),
          T("Research directions, direction tags, flows between them", "Направления, метки направлений, потоки между ними")),
-        ("project", L[lang]["projects"], S("projects"),
-         T("Projects, products, studies and channels with their fact counts", "Проекты, продукты, исследования и каналы с числом фактов")),
         ("knowledge", L[lang]["ideas"], S("ideas"),
          T("Ideas, concepts and methods behind the work", "Идеи, понятия и методы, на которых стоит работа")),
+        ("project", L[lang]["projects"], S("projects"),
+         T("Projects, products, studies and channels with their fact counts", "Проекты, продукты, исследования и каналы с числом фактов")),
         ("publications", L[lang]["publications"], S("publications"),
-         T("Works with a DOI: ASRP's own imprint, journals, preprints, cited references", "Работы с DOI: собственный импринт ASRP, журналы, препринты, цитируемые источники")),
+         T("Works with a DOI: ASRP's own imprint, journals, preprints; patent applications (not grants)",
+           "Работы с DOI: собственный импринт ASRP, журналы, препринты; патентные заявки (не выданные патенты)")),
         ("team", T("People in public roles", "Люди в публичных ролях"), S("people"),
          T("Name and public role only", "Только имя и публичная роль")),
-        ("patent", T("Patent applications", "Патентные заявки"), S("publications") .split("#")[0] + T("#patent-applications", "#патентные-заявки"),
-         T("Applications, not granted patents; applicants are individuals", "Заявки, а не выданные патенты; заявители — физлица")),
-        ("neuron", T("Views", "Представления"), T("views/catalog.md", "views/ru/catalog.md"),
+        ("neuron", L[lang]["views"], S("views"),
          T("Generated views: <a href=\"views/catalog.md\">catalog</a>, <a href=\"views/claims.md\">claims</a>, "
-           "<a href=\"views/open-questions.md\">open questions</a>, <a href=\"views/timeline.md\">timeline</a>, <a href=\"views/briefs/\">briefs</a>",
+           "<a href=\"views/open-questions.md\">open questions</a>, <a href=\"views/timeline.md\">timeline</a>, <a href=\"views/briefs/media.md\">briefs</a>",
            "Генерируемые представления: <a href=\"views/ru/catalog.md\">каталог</a>, <a href=\"views/ru/claims.md\">утверждения</a>, "
-           "<a href=\"views/ru/open-questions.md\">открытые вопросы</a>, <a href=\"views/ru/timeline.md\">хронология</a>")),
+           "<a href=\"views/ru/open-questions.md\">открытые вопросы</a>, <a href=\"views/ru/timeline.md\">хронология</a>, <a href=\"views/ru/briefs/media.md\">справки</a>")),
         ("graph", L[lang]["linkmap"], S("linkmap"),
-         T("The public graph: static SVG and an offline viewer", "Публичный граф: статичный SVG и офлайн-просмотрщик")),
-        ("knowledge", T("Memory standard", "Стандарт памяти"), "rules/schema.md",
-         T("Schema, visibility, speech rules and the decisions (ADRs)", "Схема, видимость, правила речи и решения (ADR)")),
-        ("data", T("Machine-readable", "Машиночитаемо"), "llms.txt",
-         T("<code>llms.txt</code>, JSON-LD, JSON export and <code>brain/</code>", "<code>llms.txt</code>, JSON-LD, JSON-выгрузка и <code>brain/</code>")),
-        ("changelog", T("Changelog", "Журнал изменений"), T("CHANGELOG.md", "CHANGELOG.ru.md"),
-         T("What changed in each release", "Что менялось в каждом выпуске")),
+         T("The public graph: static SVG and an offline viewer (keyboard and screen-reader path)",
+           "Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора)")),
     ]
+    out += ["", f"<details><summary>{T('All sections', 'Все разделы')}</summary>", "", T("|   | Section |", "|   | Раздел |"), "|:-:|---|"]
     for icon, lab, to, line in rows:
         out.append(f'| <img src="docs/assets/visuals/icons/{icon}.svg" width="44" height="44" alt=""> | **[{lab}]({to})**<br>{line} |')
+    out += ["", "</details>"]
     anchors = T(
         [("Overview", "overview"), ("Directions", "directions"), ("Projects", "projects"), ("Publications", "publications"),
          ("People", "people-in-public-roles"), ("Fact status", "fact-status-documented--true"), ("Standard", "the-memory-standard"),
-         ("Structure", "structure"), ("How it is built", "how-it-is-built"), ("Security", "security"),
-         ("Ecosystem", "asrp-ecosystem"), ("License", "license"), ("How to cite", "how-to-cite"), ("Contact", "contact"),
-         ("Disclaimer", "disclaimer")],
+         ("Ecosystem", "asrp-ecosystem"), ("Contact", "contact")],
         [("Обзор", "обзор"), ("Направления", "направления"), ("Проекты", "проекты"), ("Публикации", "публикации"),
          ("Люди", "люди-в-публичных-ролях"), ("Статус факта", "статус-факта-задокументировано--верно"), ("Стандарт", "стандарт-памяти"),
-         ("Структура", "структура"), ("Как это собрано", "как-это-собрано"), ("Безопасность", "безопасность"),
-         ("Экосистема", "экосистема-asrp"), ("Лицензия", "лицензия"), ("Как цитировать", "как-цитировать"),
-         ("Контакты", "контакты"), ("Отказ от ответственности", "отказ-от-ответственности")])
+         ("Экосистема", "экосистема-asrp"), ("Контакты", "контакты")])
     out += ["", T("**On this page:** ", "**На этой странице:** ") + " · ".join(f"[{a}](#{b})" for a, b in anchors), ""]
-    out.append(T(f"{n['neurons']} neurons · {n['facts']} facts · {n['strong']} curated links · {n['weak']} hypotheses · {n['pages']} story pages",
-                 f"нейронов: {n['neurons']} · фактов: {n['facts']} · курируемых связей: {n['strong']} · гипотез: {n['weak']} · страниц-рассказов: {n['pages']}"))
     ff = D["n_fact_links"]
-    out += ["", T(f"{ff} of the {n['strong']} curated links join a fact to a fact; the figures count them for the facts' neurons.",
-                  f"{ff} из {n['strong']} курируемых связей соединяют факт с фактом; на рисунках они засчитаны нейронам этих фактов.")]
-    out += ["", picture(frm, "memory-overview", lang, T(
+    ffs = T(f" {ff} of the {n['strong']} curated links join a fact to a fact; the figures count them for the facts' neurons.",
+            f" {ff} из {n['strong']} курируемых связей соединяют факт с фактом; на рисунках они засчитаны нейронам этих фактов.")
+    out += [picture(frm, "memory-overview", lang, T(
         f"Curated links between 7 kinds of neuron (company, directions, projects, works, people, IP, context), as of {D['as_of']}",
-        f"Курируемые связи между 7 видами нейронов (компания, направления, проекты, работы, люди, ИС, контекст), на {D['as_of']}"), D), ""]
+        f"Курируемые связи между 7 видами нейронов (компания, направления, проекты, работы, люди, ИС, контекст), на {D['as_of']}"), D, ffs), ""]
     # Overview
     nf_with = sum(1 for e in E.values() if e["nf"])
     out += [T("## Overview", "## Обзор"), "", T(
@@ -585,8 +612,16 @@ def readme(D: dict, lang: str) -> str:
                   "Это статус записи относительно её источника (ось 1 стандарта знаний), а не сила утверждения: уровни "
                   "доказательности E0–E4 (ось 2) ведутся в выводах исследований хаба. "
                   "[`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4)."), ""]
+    if "evidence-chart" in PF.PLUGGED:
+        out += [T("The two axes side by side: evidence level E0–E4 of each knowledge corner's findings (A) and the status of the "
+                  "memory facts (B). They are different scales; never add them up.",
+                  "Обе оси рядом: уровень опоры E0–E4 выводов каждого уголка знаний (A) и статус фактов памяти (B). "
+                  "Это разные шкалы; их нельзя складывать."), "",
+                picture(frm, "evidence-chart", lang, T(f"Evidence level by knowledge corner and fact status by direction, as of {D['as_of']}",
+                                                       f"Уровень опоры по уголкам знаний и статус фактов по направлениям, на {D['as_of']}"), D), ""]
     # Standard
-    out += [T("## The memory standard", "## Стандарт памяти"), "", T(
+    out += [T("## The memory standard", "## Стандарт памяти"), "",
+            f"<details><summary>{T('Rules and the decisions (ADRs)', 'Правила и решения (ADR)')}</summary>", "", T(
         "The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, links, pages, visibility) · "
         "[`rules/memory-policy.md`](rules/memory-policy.md) (no personal data, no secrets) · [`rules/speech.yaml`](rules/speech.yaml) "
         "(what must not be said outside) · [`rules/knowledge-standard.md`](rules/knowledge-standard.md) (knowledge corners) · "
@@ -598,9 +633,9 @@ def readme(D: dict, lang: str) -> str:
         T("| ADR | Decision | Status |", "| ADR | Решение | Статус |"), "|---|---|---|"]
     for a in D["adrs"]:
         out.append(f"| [ADR-{a['num']}]({a['path']}) | {esc(a['title'] if en else a['title_ru'])} | `{a['status']}`{(' ' + a['date']) if a['date'] else ''} |")
-    out += ["", T("ADRs are written in Russian; `proposed` waits for the owner.", "ADR написаны по-русски; `proposed` ждёт решения владельца."), ""]
+    out += ["", T("ADRs are written in Russian; `proposed` waits for the owner.", "ADR написаны по-русски; `proposed` ждёт решения владельца."), "", "</details>", ""]
     # Structure
-    out += [T("## Structure", "## Структура"), "", "```", f"{REPO}/",
+    out += [T("## Structure", "## Структура"), "", f"<details><summary>{T('Folder tree', 'Дерево папок')}</summary>", "", "```", f"{REPO}/",
             T("├── README.md, README.ru.md   this page (generated)", "├── README.md, README.ru.md   эта страница (генерируется)"),
             T("├── START.md, AGENTS.md       entry for agents; the contract", "├── START.md, AGENTS.md       вход для агентов; контракт"),
             T("├── brain/                    neurons, facts, links, usage log (source of truth)", "├── brain/                    нейроны, факты, связи, журнал использования (источник истины)"),
@@ -613,9 +648,13 @@ def readme(D: dict, lang: str) -> str:
             T("├── tools/                    generators and checks", "├── tools/                    генераторы и проверки"),
             T("├── sources/                  primary documents as submodules (mostly private)", "├── sources/                  первоисточники как сабмодули (в основном закрытые)"),
             T("└── private/                  closed module (submodule, never published; ADR-0009)", "└── private/                  закрытый модуль (сабмодуль, не публикуется; ADR-0009)"),
-            "```", ""]
+            "```", "", "</details>", ""]
     # Build
-    out += [T("## How it is built", "## Как это собрано"), "", T(
+    out += [T("## How it is built", "## Как это собрано"), ""]
+    if "howbuilt" in PF.PLUGGED:
+        out += [picture(frm, "howbuilt", lang, T(f"How the memory is built: neurons, facts, links, pages and sources, as of {D['as_of']}",
+                                                 f"Как устроена память: нейроны, факты, связи, страницы и источники, на {D['as_of']}"), D), ""]
+    out += [f"<details><summary>{T('The generator and its checks', 'Генератор и его проверки')}</summary>", "", T(
         "Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` is generated by "
         "[`tools/build_public.py`](tools/build_public.py) from the public tree only (it wraps `tools/gen_views.py`). "
         "`python3 tools/build_public.py --check` fails on any stale or extra file, checks that two runs are byte-identical "
@@ -627,7 +666,7 @@ def readme(D: dict, lang: str) -> str:
         "`python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска "
         "дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` на движке хаба "
         "(`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней "
-        "границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (proposed)."), ""]
+        "границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (proposed)."), "", "</details>", ""]
     # Security
     out += [T("## Security", "## Безопасность"), "", T(
         "The public tree holds only `public` records (ADR-0009). Internal and closed material lives in `private/`, a "
@@ -656,8 +695,8 @@ def readme(D: dict, lang: str) -> str:
         "Apache-2.0): [`NOTICE`](NOTICE)."), ""]
     # Cite
     out += [T("## How to cite", "## Как цитировать"), "", T(
-        "Citation metadata: [`CITATION.cff`](CITATION.cff). BibTeX:", "Метаданные для цитирования: [`CITATION.cff`](CITATION.cff). BibTeX:"),
-        "", "```bibtex", bibtex(D), "```", ""]
+        "Citation metadata: [`CITATION.cff`](CITATION.cff).", "Метаданные для цитирования: [`CITATION.cff`](CITATION.cff)."),
+        "", "<details><summary>BibTeX</summary>", "", "```bibtex", bibtex(D), "```", "", "</details>", ""]
     # Contact
     out += [T("## Contact", "## Контакты"), "", T(
         f"Advanced Scientific Research Projects (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52){fref(D['F'].get('asrp.ror-id'))}",
@@ -714,7 +753,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
     head = []
     if frm.startswith("pages/"):
         head.append(index_front(title, lang))
-    head += [switch(p_en, p_ru, lang), "", GEN, "", nav(frm, lang, key if key != "ideas" else None), "",
+    head += [switch(p_en, p_ru, lang), "", GEN, "", nav(frm, lang, key), "",
              crumbs(frm, lang, [(title, None)]), "", f"# {title}", ""]
     out = []
     row_counts = lambda i: " | ".join(str(D["cnt"][i][s]) for s in STATUSES)
@@ -841,7 +880,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
 def page_section(path: str) -> tuple[str | None, str | None]:
     d = Path(path).parent.name
     return {"directions": ("directions", "directions"), "projects": ("projects", "projects"), "people": ("people", "people"),
-            "ideas": (None, "ideas"), "flows": (None, "flows")}.get(d, (None, None))
+            "ideas": ("ideas", "ideas"), "flows": (None, "flows")}.get(d, ("company", None) if path == "pages/company.md" else (None, None))
 
 
 def nav_region(D: dict, path: str, fm: dict) -> str:
@@ -1153,6 +1192,7 @@ def render() -> dict[Path, str]:
     _E_REF.update(D["E"])
     out: dict[Path, str] = {}
     vis = ROOT / "docs/assets/visuals"
+    D["_mj"] = memory_json(D)  # plugged figures (tools/evidence_chart.py, tools/howbuilt.py, tools/linkmap.py) read the export
     D["_svg"] = PF.build(D)
     for name, svg in D["_svg"].items():
         out[vis / name] = svg
@@ -1185,6 +1225,21 @@ OWNED = [("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"
 
 def validate(files: dict[Path, str]) -> list[str]:
     errs = []
+    # every relative link in a generated Markdown file points to a tracked or generated path
+    import subprocess
+    known = set(subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.split("\n"))
+    known |= {str(p.relative_to(ROOT)) for p in files}
+    dirs = {str(a) for k in known for a in Path(k).parents}
+    for p, text in files.items():
+        if p.suffix != ".md":
+            continue
+        for to in re.findall(r'\]\(([^)\s]+)\)|href="([^"]+)"', text):
+            to = (to[0] or to[1]).split("#")[0]
+            if not to or re.match(r"[a-z]+:", to):
+                continue
+            t = os.path.normpath(os.path.join(str(p.parent.relative_to(ROOT)), to)).rstrip("/")
+            if t not in known and t not in dirs:
+                errs.append(f"broken link in {p.relative_to(ROOT)}: {to}")
     ld_text = files[ROOT / "docs/data/memory.jsonld"]
     try:
         import rdflib  # noqa: F401

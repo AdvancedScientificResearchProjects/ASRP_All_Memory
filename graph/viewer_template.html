@@ -14,20 +14,23 @@
   header { padding: 12px 16px 10px; border-bottom: 1px solid var(--border); background: linear-gradient(135deg, var(--bg), var(--bg2)); }
   .kicker { color: var(--accent2); font-weight: 700; letter-spacing: 1.5px; font-size: 13px; }
   h1 { font-size: 22px; margin: 2px 0 4px; }
-  .note { color: var(--muted); font-size: 13px; margin: 2px 0; }
+  .note { color: var(--muted); font-size: 14px; margin: 2px 0; }
   .asof { color: var(--implemented); font-weight: 700; }
   .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 6px; }
-  input, button { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 4px 10px; }
+  input, button { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--planned); border-radius: 8px; padding: 4px 10px; min-height: 32px; }
   button.on, button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .nb { background: none; border: 0; padding: 0; text-align: left; }
+  .nb { background: none; border: 0; padding: 4px 0; min-height: 24px; text-align: left; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--panel); padding: 6px 10px; border: 1px solid var(--accent); border-radius: 8px; z-index: 9; }
+  .skip:focus { left: 8px; }
+  #cy:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
   main { display: grid; grid-template-columns: 1fr 340px; min-height: 0; }
   #cy { min-height: 300px; }
   aside { border-left: 1px solid var(--border); background: var(--panel); padding: 12px 14px; overflow: auto; }
   aside h2 { font-size: 16px; margin: 0 0 6px; }
-  .legend { display: grid; grid-template-columns: 26px 1fr; gap: 4px 8px; align-items: center; color: var(--muted); font-size: 13px; margin-bottom: 12px; }
+  .legend { display: grid; grid-template-columns: 26px 1fr; gap: 4px 8px; align-items: center; color: var(--muted); font-size: 14px; margin-bottom: 12px; }
   .legend svg { width: 22px; height: 14px; }
   .st { display: inline-flex; gap: 4px; align-items: center; margin-right: 10px; }
   a { color: var(--accent); }
@@ -36,6 +39,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#panel" id="skip">Skip to the neuron panel</a>
 <header>
   <div class="kicker" id="kicker">ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP</div>
   <h1 id="title">ASRP memory map</h1>
@@ -49,12 +53,12 @@
   </div>
 </header>
 <main>
-  <div id="cy" role="group" aria-label="ASRP memory map: graph of public neurons and links" aria-describedby="alt"></div>
+  <div id="cy" tabindex="0" role="group" aria-label="ASRP memory map: graph of public neurons and links" aria-describedby="alt"></div>
   <aside>
-    <p class="note" id="alt">Text alternative: search a neuron by name, then use Tab to move through its neighbours. All data:
-      <a href="../data/memory.json">docs/data/memory.json</a> · the static map and its description: <a href="README.md">docs/graph/README.md</a>.</p>
+    <p class="note" id="alt"><span id="alt1">Keyboard: Tab to the graph, then arrow keys move from neuron to neuron and Enter opens its panel; or search a neuron by name and press Enter. Tab then moves through its neighbours.</span> <span id="alt2">All data:</span>
+      <a href="../data/memory.json">docs/data/memory.json</a> · <span id="alt3">the static map and its description:</span> <a href="README.md">docs/graph/README.md</a>.</p>
     <div class="legend" id="legend"></div>
-    <div id="panel" aria-live="polite"></div>
+    <div id="panel" aria-live="polite" tabindex="-1"></div>
   </aside>
 </main>
 <script type="application/json" id="graph-data">__DATA_JSON__</script>
@@ -68,7 +72,8 @@
           lead: (n, e) => n + ' neurons with public facts and ' + e + ' links between them. Click a neuron (or search and press Enter) for its facts and neighbours.',
           honest: 'documented = a document says so (path:line), not that the claim is true (stored as proven). Dashed grey = hypothesis, never evidence. Patent entries are applications, not grants.',
           asof: 'As of ', q: 'Search neurons', weak: 'Hypotheses', on: 'on', off: 'off', lang: 'Русский', facts: 'public facts', kind: 'kind', page: 'story page',
-          file: 'facts file', nb: 'linked to', none: 'Click a neuron.',
+          file: 'facts file', nb: 'linked to', none: 'Click a neuron.', skip: 'Skip to the neuron panel', all: 'All data:', static: 'the static map and its description:',
+          alt: 'Keyboard: Tab to the graph, then arrow keys move from neuron to neuron and Enter opens its panel; or search a neuron by name and press Enter. Tab then moves through its neighbours.',
           legend: [['page', 'neuron with a story page'], ['nopage', 'neuron without a page'], ['own', "ASRP's own imprint"],
                    ['doi', 'journal DOI'], ['preprint', 'preprint (not peer-reviewed)'], ['patent', 'application — not granted'],
                    ['strong', 'curated link'], ['weak', 'hypothesis']],
@@ -77,7 +82,8 @@
           lead: (n, e) => 'Нейронов с публичными фактами: ' + n + ', связей между ними: ' + e + '. Нажмите на нейрон (или найдите его и нажмите Enter), чтобы увидеть его факты и соседей.',
           honest: 'задокументировано = так написано в документе (путь:строка), а не «это правда» (в данных — proven). Серый пунктир — гипотеза, не доказательство. Патентные записи — заявки, патенты не выданы.',
           asof: 'Данные на ', q: 'Поиск нейронов', weak: 'Гипотезы', on: 'вкл.', off: 'выкл.', lang: 'English', facts: 'публичных фактов', kind: 'вид', page: 'страница',
-          file: 'файл фактов', nb: 'связан с', none: 'Нажмите на нейрон.',
+          file: 'файл фактов', nb: 'связан с', none: 'Нажмите на нейрон.', skip: 'К панели нейрона', all: 'Все данные:', static: 'статичная карта и её описание:',
+          alt: 'Клавиатура: Tab — на граф, стрелки переходят от нейрона к нейрону, Enter открывает его панель; или найдите нейрон по имени и нажмите Enter. Дальше Tab идёт по его соседям.',
           legend: [['page', 'нейрон со страницей'], ['nopage', 'нейрон без страницы'], ['own', 'собственный импринт ASRP'],
                    ['doi', 'DOI журнала'], ['preprint', 'препринт (без рецензирования)'], ['patent', 'заявка — патент не выдан'],
                    ['strong', 'курируемая связь'], ['weak', 'гипотеза']],
@@ -93,13 +99,14 @@
   D.edges.forEach((e, i) => els.push({ group: 'edges', data: { id: 'e' + i, source: e.from, target: e.to, weak: e.weak ? 1 : 0 } }));
   const style = [
     { selector: 'node', style: { width: 'data(size)', height: 'data(size)', 'border-width': 1.5, label: 'data(label)',
-      color: v('text'), 'font-size': 12, 'text-valign': 'bottom', 'text-margin-y': 3, 'font-family': v('sans'),
+      color: v('text'), 'font-size': 13, 'text-valign': 'bottom', 'text-margin-y': 3, 'font-family': v('sans'),
       'text-outline-color': v('bg'), 'text-outline-width': 2 } },
-    { selector: 'edge', style: { width: 1.2, 'line-color': v('accent2'), opacity: 0.8, 'curve-style': 'straight' } },
-    { selector: 'edge[weak = 1]', style: { 'line-style': 'dashed', 'line-color': v('planned'), opacity: 0.75 } },
+    { selector: 'edge', style: { width: 1.6, 'line-color': v('accent2'), opacity: 0.85, 'curve-style': 'straight' } },
+    { selector: 'edge[weak = 1]', style: { 'line-style': 'dashed', 'line-dash-pattern': [4, 3], width: 1.2, 'line-color': v('planned'), opacity: 0.8 } },
     { selector: '.hl', style: { opacity: 1, width: 2 } },
     { selector: 'node:selected', style: { 'border-width': 4, 'border-color': v('implemented'), 'font-size': 15, 'font-weight': 'bold' } },
-    { selector: '.dim', style: { opacity: 0.15 } }
+    { selector: '.dim', style: { opacity: 0.15 } },
+    { selector: '.kbd', style: { 'overlay-color': v('accent'), 'overlay-opacity': 0.35, 'overlay-padding': 6, label: 'data(full)', 'font-size': 15 } }
   ];
   Object.keys(G).forEach(g => style.push({ selector: 'node[glyph = "' + g + '"]', style: { shape: G[g][0],
     'background-color': v(G[g][1]), 'border-color': v(G[g][2]) } }));
@@ -161,6 +168,10 @@
     const wk = document.getElementById('weak');
     wk.textContent = t.weak + ': ' + (wk.getAttribute('aria-pressed') === 'true' ? t.on : t.off);
     document.getElementById('lang').textContent = t.lang;
+    document.getElementById('skip').textContent = t.skip;
+    document.getElementById('alt1').textContent = t.alt;
+    document.getElementById('alt2').textContent = t.all;
+    document.getElementById('alt3').textContent = t.static;
     document.getElementById('legend').innerHTML = t.legend.map(([k, w]) => glyphSvg(k) + '<span>' + esc(w) + '</span>').join('');
     cy.nodes().forEach(nd => nd.data('label', top.has(nd.id()) ? short(nd.data('n')) : ''));
     const sel = cy.$('node:selected');
@@ -183,6 +194,28 @@
     const hits = cy.nodes().filter(nd => q && nd.data('label'));
     if (hits.length) { if (reduce) cy.fit(hits, 80); else cy.animate({ fit: { eles: hits, padding: 80 } }, { duration: 300 }); }
   };
+  // keyboard path: arrows walk the neurons (largest first), Enter opens the panel, Escape clears
+  const order = cy.nodes().sort((a, b) => (b.data('size') - a.data('size')) || (a.id() < b.id() ? -1 : 1));
+  let ki = -1;
+  const cyEl = document.getElementById('cy');
+  function kmove(d) {
+    const vis = order.filter(nd => nd.style('display') !== 'none');
+    if (!vis.length) return;
+    ki = (ki + d + vis.length) % vis.length;
+    cy.nodes().removeClass('kbd');
+    const nd = vis[ki]; nd.data('full', short(nd.data('n'))); nd.addClass('kbd');
+    const f = nd.data('n').facts;
+    cyEl.setAttribute('aria-label', short(nd.data('n')) + ': ' + (f.proven + f.stated + f.open + f.refuted) + ' ' + S[lang].facts + ' (' + (ki + 1) + '/' + vis.length + ')');
+    if (!reduce) cy.animate({ center: { eles: nd } }, { duration: 150 }); else cy.center(nd);
+  }
+  cyEl.addEventListener('keydown', ev => {
+    if (['ArrowRight', 'ArrowDown'].includes(ev.key)) { ev.preventDefault(); kmove(1); }
+    else if (['ArrowLeft', 'ArrowUp'].includes(ev.key)) { ev.preventDefault(); kmove(-1); }
+    else if (ev.key === 'Enter' && ki >= 0) { ev.preventDefault(); const nd = order.filter(n => n.style('display') !== 'none')[ki];
+      cy.$(':selected').unselect(); nd.select(); focus(nd.id()); document.getElementById('panel').focus(); }
+    else if (ev.key === 'Escape') { cy.nodes().removeClass('kbd'); ki = -1; focus(null); }
+  });
+  cyEl.addEventListener('blur', () => cy.nodes().removeClass('kbd'));
   document.getElementById('q').onkeydown = function (ev) {  // Enter selects the first hit and opens its panel
     if (ev.key !== 'Enter') return;
     const hit = cy.nodes().filter(nd => this.value.trim() && nd.data('label'))[0];

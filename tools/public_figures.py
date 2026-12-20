@@ -16,6 +16,8 @@ or a word that would have to break. Glyphs (brief §3): status is always a shape
 from __future__ import annotations
 
 import math
+import re
+from pathlib import Path
 from collections import Counter
 
 from svg_engine import (C, DESKTOP_W, PHONE_W, Canvas, LayoutError, THEME, est, footer, header, plural_ru, text_w,
@@ -186,7 +188,7 @@ def pub_glyph(cv: Canvas, kind: str, x: float, y: float, r: float = 5.0) -> None
 def link_glyph(cv: Canvas, weak: bool, x: float, y: float, w: float = 18) -> None:
     if weak:
         cv.add(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{x + w:.1f}" y2="{y:.1f}" stroke="{C["planned"]}" stroke-width="2" '
-               f'stroke-dasharray="3 2.5"/>')
+               f'stroke-dasharray="4 3"/>')
     else:
         cv.add(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{x + w:.1f}" y2="{y:.1f}" stroke="{C["accent2"]}" stroke-width="2.4"/>')
 
@@ -304,10 +306,10 @@ def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, co
                 (ax, ay, _), (bx, by, _) = pos[a], pos[b]
                 if weak:
                     cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["planned"]}" '
-                           f'stroke-opacity=".28" stroke-width=".7" stroke-dasharray="2 2"/>')
+                           f'stroke-opacity=".6" stroke-width=".7" stroke-dasharray="4 3"/>')
                 else:
                     cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["accent2"]}" '
-                           f'stroke-opacity=".3" stroke-width=".8"/>')
+                           f'stroke-opacity=".65" stroke-width=".9"/>')
     for pnl in panels:
         cv.add(pnl)
     for nid, (x, y_, r) in pos.items():
@@ -474,7 +476,7 @@ def overview(lang: str, D: dict) -> str:
             x0, x1, mx = LX + BW, RX, (LX + BW + RX) / 2
             cv.add(f'<path d="M{x0} {y0:.1f}C{mx} {y0:.1f} {mx} {y1:.1f} {x1} {y1:.1f}L{x1} {y1 + h:.1f}'
                    f'C{mx} {y1 + h:.1f} {mx} {y0 + h:.1f} {x0} {y0 + h:.1f}Z" fill="{C["accent2"]}" fill-opacity=".38" '
-                   f'stroke="{C["accent2"]}" stroke-opacity=".55" stroke-width=".6"/>')
+                   f'stroke="{C["accent2"]}" stroke-opacity=".62" stroke-width=".8"/>')
             if h >= 15:
                 labels.append((x0 + 6, y0 + h / 2 + 4.5, str(v)))
             else:  # thin band: its count at the band's end, stacked so counts never overlap
@@ -647,10 +649,10 @@ def link_map(lang: str, D: dict) -> str:
             (ax, ay), (bx, by) = pos[a], pos[b]
             if weak:
                 cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["planned"]}" '
-                       f'stroke-opacity=".72" stroke-width=".9" stroke-dasharray="3 2.5"/>')
+                       f'stroke-opacity=".72" stroke-width=".9" stroke-dasharray="4 3"/>')
             else:
                 cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["accent2"]}" '
-                       f'stroke-opacity=".78" stroke-width="1"/>')
+                       f'stroke-opacity=".78" stroke-width="1.3"/>')
     used = set()
     for n, (x, y_) in pos.items():
         e = D["E"][n]
@@ -875,6 +877,36 @@ def evidence(lang: str, D: dict, w: int) -> str:
 
 
 # ------------------------------------------------------------------------------------------ driver
+def _plug(mod: str):
+    """A figure module in tools/ (integrated from a prototype); None while it has not arrived."""
+    if not (Path(__file__).with_name(f"{mod}.py")).exists():
+        return None
+    import importlib
+    return importlib.import_module(mod)
+
+
+PLUGGED: set[str] = set()  # figures drawn by a plugged module: their description is the SVG's own <desc>
+
+
+def plugged(D: dict, out: dict) -> None:
+    """Figures from separate modules, fed with the exported memory.json dict (D["_mj"]).
+    evidence_chart -> evidence-chart (new) · howbuilt -> howbuilt (new) · linkmap -> replaces link-map when it arrives."""
+    mj = D.get("_mj")
+    if mj is None:
+        return
+    for mod, name, fn in (("evidence_chart", "evidence-chart", lambda m, l, mob: m.render(mj, l, mob)),
+                          ("howbuilt", "howbuilt", lambda m, l, mob: m.howbuilt_svg(mj, l, mob)),
+                          ("linkmap", "link-map", lambda m, l, mob: (m.link_map_mobile_svg if mob else m.link_map_svg)(mj, l))):
+        m = _plug(mod)
+        if m is None:
+            continue
+        PLUGGED.add(name)
+        for lang in ("en", "ru"):
+            for mob in (False, True):
+                svg = fn(m, lang, mob)
+                out[f"{name}{'-mobile' if mob else ''}.{lang}.svg"] = svg if svg.endswith("\n") else svg + "\n"
+
+
 def build(D: dict) -> dict[str, str]:
     """{file name: svg} for docs/assets/visuals/."""
     out = {}
@@ -887,6 +919,7 @@ def build(D: dict) -> dict[str, str]:
         out[f"link-map-mobile.{lang}.svg"] = link_map_mobile(lang, D)
         out[f"evidence-strip.{lang}.svg"] = evidence(lang, D, DESKTOP_W)
         out[f"evidence-strip-mobile.{lang}.svg"] = evidence(lang, D, PHONE_W)
+    plugged(D, out)
     return out
 
 
@@ -895,6 +928,10 @@ DESCS = {"hero-banner": hero_desc, "memory-overview": _ov_desc, "link-map": _lm_
 
 def desc(name: str, lang: str, D: dict) -> str:
     """The figure's <desc>, repeated under it on the page as "Figure description"."""
+    if name in PLUGGED:
+        import html
+        m = re.search(r"<desc[^>]*>(.*?)</desc>", D["_svg"][f"{name}.{lang}.svg"], re.S)
+        return html.unescape(m.group(1))
     if name == "evidence-strip":
         t = T[lang]
         return (f'{t["ev_t"](D["n"]["facts"])}. {t["ev_s"]} ' +

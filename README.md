@@ -22,37 +22,42 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 252 ne
 <!-- asrp.memory:passport -->
 > **Passport:** `ASRP_All_Memory` · status `active` · visibility `public` · machine-readable: [`docs/data/memory.jsonld`](docs/data/memory.jsonld) · [`docs/data/memory.json`](docs/data/memory.json) · [`llms.txt`](llms.txt)
 
+[Company](pages/company.md) · [Directions](pages/directions/README.md) · [Ideas](pages/ideas/README.md) · [Projects](pages/projects/README.md) · [Publications](publications/README.md) · [People](pages/people/README.md) · [Views](views/catalog.md) · [Link map](docs/graph/README.md)
+
 ## Start here
 
 <a id="navigation"></a>
 
+| Who you are | Start with | What you find | Then |
+|---|---|---|---|
+| **Journalist** | [Media brief](views/briefs/media.md) | only externally cleared facts, approved wording, caveats | [Press corpus](pages/projects/asrp-press.md) |
+| **Researcher** | [Publications](publications/README.md) | works with a DOI: own imprint vs external journals, preprints; patent applications | [Directions](pages/directions/README.md) · [Claims](views/claims.md) |
+| **AI agent** | [`START.md`](START.md) | how to answer in 3–4 reads; then the contract [`AGENTS.md`](AGENTS.md) | [`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld) |
+| **Newcomer** | [Company](pages/company.md) | the whole picture: idea cores, entities, people, eras | [Newcomer brief](views/briefs/newcomer.md) |
+| **Partner** | [Partner brief](views/briefs/partner.md) | cleared facts on products and commerce | [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Contact](#contact) |
+
+<details><summary>All sections</summary>
+
 |   | Section |
 |:-:|---|
-| <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" alt=""> | **[For agents](START.md)**<br>Read <code>START.md</code> first (how to answer in 3–4 reads), then <code>AGENTS.md</code> (the contract) |
 | <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Company](pages/company.md)**<br>The whole picture: idea cores, entities, people, eras, directions (EN) |
 | <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" alt=""> | **[Directions](pages/directions/README.md)**<br>Research directions, direction tags, flows between them |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Ideas](pages/ideas/README.md)**<br>Ideas, concepts and methods behind the work |
 | <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" alt=""> | **[Projects](pages/projects/README.md)**<br>Projects, products, studies and channels with their fact counts |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Research and ideas](pages/ideas/README.md)**<br>Ideas, concepts and methods behind the work |
-| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Publications](publications/README.md)**<br>Works with a DOI: ASRP's own imprint, journals, preprints, cited references |
+| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Publications](publications/README.md)**<br>Works with a DOI: ASRP's own imprint, journals, preprints; patent applications (not grants) |
 | <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" alt=""> | **[People in public roles](pages/people/README.md)**<br>Name and public role only |
-| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Patent applications](publications/README.md#patent-applications)**<br>Applications, not granted patents; applicants are individuals |
-| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/">briefs</a> |
-| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Link map](docs/graph/README.md)**<br>The public graph: static SVG and an offline viewer |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Memory standard](rules/schema.md)**<br>Schema, visibility, speech rules and the decisions (ADRs) |
-| <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" alt=""> | **[Machine-readable](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON export and <code>brain/</code> |
-| <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" alt=""> | **[Changelog](CHANGELOG.md)**<br>What changed in each release |
+| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/media.md">briefs</a> |
+| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Link map](docs/graph/README.md)**<br>The public graph: static SVG and an offline viewer (keyboard and screen-reader path) |
 
-**On this page:** [Overview](#overview) · [Directions](#directions) · [Projects](#projects) · [Publications](#publications) · [People](#people-in-public-roles) · [Fact status](#fact-status-documented--true) · [Standard](#the-memory-standard) · [Structure](#structure) · [How it is built](#how-it-is-built) · [Security](#security) · [Ecosystem](#asrp-ecosystem) · [License](#license) · [How to cite](#how-to-cite) · [Contact](#contact) · [Disclaimer](#disclaimer)
+</details>
 
-252 neurons · 1111 facts · 439 curated links · 229 hypotheses · 17 story pages
-
-3 of the 439 curated links join a fact to a fact; the figures count them for the facts' neurons.
+**On this page:** [Overview](#overview) · [Directions](#directions) · [Projects](#projects) · [Publications](#publications) · [People](#people-in-public-roles) · [Fact status](#fact-status-documented--true) · [Standard](#the-memory-standard) · [Ecosystem](#asrp-ecosystem) · [Contact](#contact)
 
 <picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/memory-overview-mobile.en.svg"><img src="docs/assets/visuals/memory-overview.en.svg" width="1000" height="885" style="width:100%;height:auto" alt="Curated links between 7 kinds of neuron (company, directions, projects, works, people, IP, context), as of 2026-12-20"></picture>
 
 <details><summary>Figure description</summary>
 
-439 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 152, Works 60, People (roles) 2, Applications & IP 1, Context 3; Works → Company 1, Directions & ideas 15, Projects 39, Works 67, People (roles) 8, Context 14; People (roles) → Company 3, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. 229 hypotheses (weak links) are drawn on the link map, not here.
+439 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 152, Works 60, People (roles) 2, Applications & IP 1, Context 3; Works → Company 1, Directions & ideas 15, Projects 39, Works 67, People (roles) 8, Context 14; People (roles) → Company 3, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. 229 hypotheses (weak links) are drawn on the link map, not here. 3 of the 439 curated links join a fact to a fact; the figures count them for the facts' neurons.
 
 </details>
 
@@ -127,7 +132,19 @@ Names and roles only: no contact details, no portraits, no private persons (ADR-
 
 This is the status of the record against its source (axis 1 of the knowledge standard), not the strength of the claim: evidence levels E0–E4 (axis 2) live in the hub's study findings. [`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4).
 
+The two axes side by side: evidence level E0–E4 of each knowledge corner's findings (A) and the status of the memory facts (B). They are different scales; never add them up.
+
+<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/evidence-chart-mobile.en.svg"><img src="docs/assets/visuals/evidence-chart.en.svg" width="1000" height="1153" style="width:100%;height:auto" alt="Evidence level by knowledge corner and fact status by direction, as of 2026-12-20"></picture>
+
+<details><summary>Figure description</summary>
+
+Evidence level and fact status, by corner and direction. Two different scales, not one. E0–E4 grades what a corner's findings show; a fact status says whether a source document says it. Bars are 100 % of each row; every count is printed. A · Evidence level of knowledge-corner findings (E0–E4): Arcanum12th school texts: E0 1336, E1 1177, E2 not listed, E3 not listed, E4 not listed; ASRP.media documents: E0 1000, E1 280, E2 not listed, E3 not listed, E4 not listed; Press corpus: E0 684, E1 191, E2 not listed, E3 not listed, E4 not listed; UAP reverse engineering: E0 216, E1 312, E2 6, E3 0, E4 0; Hyperbolic · blood plasma: E0 87, E1 204, E2 0, E3 0, E4 0; Hyperbolic · yeast: E0 61, E1 167, E2 4, E3 0, E4 0; Hyperbolic · agricultural: E0 22, E1 183, E2 8, E3 0, E4 0; QTDSA sensor array: E0 17, E1 32, E2 0, E3 0, E4 0; Ecosystem map: E0 107, E1 137, E2 not listed, E3 not listed, E4 not listed; Research hub (reports): E0 179, E1 165, E2 0, E3 0, E4 0. No corner reports a finding at E3 or E4. B · Status of 1111 public memory facts, by direction: All public facts: 405 documented, 599 stated, 80 open, 27 refuted; Consciousness and dreams: 16 documented, 70 stated, 0 open, 0 refuted; Hyperbolic field: 13 documented, 9 stated, 1 open, 1 refuted; School, media and journal: 14 documented, 137 stated, 35 open, 8 refuted; UAP: 7 documented, 0 stated, 2 open, 3 refuted; Other direction tags (7): 224 documented, 257 stated, 31 open, 11 refuted; No direction tag: 131 documented, 126 stated, 11 open, 4 refuted. documented = a document says so (path:line); it is not a verdict that the claim is true. Data: docs/data/memory.json · as of 2026-12-20 · panel A from facts *.k-evidence (latest per corner).
+
+</details>
+
 ## The memory standard
+
+<details><summary>Rules and the decisions (ADRs)</summary>
 
 The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, links, pages, visibility) · [`rules/memory-policy.md`](rules/memory-policy.md) (no personal data, no secrets) · [`rules/speech.yaml`](rules/speech.yaml) (what must not be said outside) · [`rules/knowledge-standard.md`](rules/knowledge-standard.md) (knowledge corners) · [`AGENTS.md`](AGENTS.md) (the contract for any AI tool). Decisions:
 
@@ -147,7 +164,11 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 
 ADRs are written in Russian; `proposed` waits for the owner.
 
+</details>
+
 ## Structure
+
+<details><summary>Folder tree</summary>
 
 ```
 ASRP_All_Memory/
@@ -165,9 +186,23 @@ ASRP_All_Memory/
 └── private/                  closed module (submodule, never published; ADR-0009)
 ```
 
+</details>
+
 ## How it is built
 
+<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/howbuilt-mobile.en.svg"><img src="docs/assets/visuals/howbuilt.en.svg" width="1000" height="2366" style="width:100%;height:auto" alt="How the memory is built: neurons, facts, links, pages and sources, as of 2026-12-20"></picture>
+
+<details><summary>Figure description</summary>
+
+Five layers, from the thing to its proof. Each number lives in one fact, each fact names its source as path:line, and pages only cite facts. 1. Neurons (brain/entities.yaml): One row per thing: a project, a work, an idea, a person in a public role. id: kebab-case, stable, never reused; it also names the fact file. kind comes from a closed list (rules/schema.md §1). each fact has one home neuron: brain/facts/<neuron-id>.yaml. 2. Facts (brain/facts/<id>.yaml): One home per fact: claim, status, source path:line, as_of, checked, external, say_en / say_ru. proven means a document says so, not that the claim is true. A change is a new version with supersedes; history is kept. a link joins two neurons; a curated link carries its own source and status. 3. Links (brain/links/strong.yaml · weak.yaml): Curated links use a closed list of types (schema §3); each has a source and a status. A hypothesis has a weight, a why and evidence; only tools/learn.py changes weights. A hypothesis says where to look. It is never evidence. a page tells one neuron's story along its links and cites facts as [f:<id>]. 4. Pages (pages/company.md · directions/ · ideas/ · projects/ · flows/ · people/): The EN story of one neuron: what it is, Built on, Leads to, honest status. Every number, date, status or ID cites a fact: [f:<fact-id>]. Unknown means "not documented" plus an open fact. No placeholders. the fact behind each [f:<id>] points to a line in a document. 5. Sources (sources/<x> (submodules) · ext/<repo>): Memory is not canonical: if a source disagrees, the source wins and the fact gets a new version. Trust: live source > document > owner decision > memory > archive. ext/<repo> is a GitHub repo of the organisation, not a folder here. has a story page 17; no page 235; 18 kinds in use: work 106 · channel 28 · project 27 · idea 14 · event 13 · other 64. documented 405 (stored as proven) — a document says so; stated 599 — someone says so; open 80 — not settled; refuted 27 — a document contradicts it. 439 curated links (types: supports 86 · part_of 71 · cites 67 · describes 41 · contradicts 40 · 17 more types; status: proven 190 · stated 247 · open 2); 229 hypotheses (kinds: co-mention 119 · semantic 35 · lineage 31 · shared-term 16 · shared-person 16 · usage 10 · shared-date 2). company.md 1, directions 1, ideas 2, projects 7, flows 4, people 2. Where the source of each public fact points. sources/ (submodules) 851; web address 218; v1 snapshot in git history 18; ext/<repo> on GitHub 24. Show ≠ say: two separate questions. visibility: may it be shown? (public · internal · closed). This tree holds public only. external: may ASRP say it? (ok · caveat · no). external of the 1111 public facts: ok 69, caveat 545, no 497. Example: 22 refuted facts are shown here with external: no. The verdict is visible; the false claim is never said. Text for outside uses say_en / say_ru of facts with external ok or caveat; tools/check.py <file> applies rules/speech.yaml. Public tree vs private/. Public tree (this repo): visibility: public only; 252 neurons, 1111 facts, 439 links, 229 hypotheses, 17 pages. private/ closed submodule: internal + closed, facts, neurons, pages, owner/ questions, absent for most readers. A public page points to a closed fact only as [f:private]: no id, no text, no number. A link to a closed neuron is not shipped. views/, graph/, llms.txt and docs/data/ are built from the public tree only. tools/check_visibility.py checks it (V1–V5). Counts: docs/data/memory.json · tools/build_public.py · fingerprint a9cd3ec9f35b. As of 2026-12-20.
+
+</details>
+
+<details><summary>The generator and its checks</summary>
+
 Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` is generated by [`tools/build_public.py`](tools/build_public.py) from the public tree only (it wraps `tools/gen_views.py`). `python3 tools/build_public.py --check` fails on any stale or extra file, checks that two runs are byte-identical and parses the JSON-LD. Figures are drawn by `tools/public_figures.py` on the hub's engine (`tools/svg_engine.py`, theme `tools/theme/`); the build aborts on text overflow or text below the size floor. CI steps: `tools/ci/`. Decision: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (proposed).
+
+</details>
 
 ## Security
 
@@ -191,7 +226,9 @@ Other public ASRP repositories:
 
 ## How to cite
 
-Citation metadata: [`CITATION.cff`](CITATION.cff). BibTeX:
+Citation metadata: [`CITATION.cff`](CITATION.cff).
+
+<details><summary>BibTeX</summary>
 
 ```bibtex
 @misc{asrp_memory_map_2026,
@@ -203,6 +240,8 @@ Citation metadata: [`CITATION.cff`](CITATION.cff). BibTeX:
   note         = {Dataset, CC BY 4.0, as of 2026-12-20}
 }
 ```
+
+</details>
 
 ## Contact
 

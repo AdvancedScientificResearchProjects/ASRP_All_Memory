@@ -15,7 +15,7 @@
 ## Topic pages
 - [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md): research directions, direction tags, flows
 - [Projects](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/README.md): projects, products, studies, channels
-- [Research and ideas](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/ideas/README.md): ideas, concepts, methods
+- [Ideas](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/ideas/README.md): ideas, concepts, methods
 - [People in public roles](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/people/README.md): people in public roles (name and role only)
 - [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/publications/README.md): works with a DOI, patent applications (not granted), cited works
 - [Link map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/graph/README.md): the public graph as SVG and an offline viewer

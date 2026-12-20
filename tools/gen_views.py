@@ -67,8 +67,14 @@ def write(path, text):
     rel = Path(path).resolve().relative_to(ROOT)
     up = "../" * (len(rel.parts) - 1)
     ru = rel.parts[:2] == ("views", "ru")
-    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › Представления" if ru else
-             f"[ASRP memory map]({up}README.md) › Views")
+    cat = f"{up}views/ru/catalog.md" if ru else f"{up}views/catalog.md"
+    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › [Представления]({cat})" if ru else
+             f"[ASRP memory map]({up}README.md) › [Views]({cat})")
+    h1 = next((ln[2:].strip() for ln in text.splitlines() if ln.startswith("# ")), "")
+    if rel.name == "catalog.md" or not h1:  # the section index stops at the section
+        crumb = crumb.rsplit(" › ", 1)[0] + (" › **Представления**" if ru else " › **Views**")
+    else:
+        crumb += f" › **{h1}**"
     OUT[path] = HEAD + crumb + "\n\n" + text
 
 

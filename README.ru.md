@@ -22,37 +22,42 @@
 <!-- asrp.memory:passport -->
 > **Паспорт:** `ASRP_All_Memory` · статус `active` · видимость `public` · машиночитаемо: [`docs/data/memory.jsonld`](docs/data/memory.jsonld) · [`docs/data/memory.json`](docs/data/memory.json) · [`llms.txt`](llms.txt)
 
+[Компания (EN)](pages/company.md) · [Направления](pages/directions/README.ru.md) · [Идеи](pages/ideas/README.ru.md) · [Проекты](pages/projects/README.ru.md) · [Публикации](publications/README.ru.md) · [Люди](pages/people/README.ru.md) · [Представления](views/ru/catalog.md) · [Карта связей](docs/graph/README.ru.md)
+
 ## С чего начать
 
 <a id="navigation"></a>
 
+| Кто вы | Начните с | Что найдёте | Дальше |
+|---|---|---|---|
+| **Журналист** | [Справка для прессы](views/ru/briefs/media.md) | только факты, допущенные наружу, утверждённая формулировка, оговорки | [Корпус прессы (EN)](pages/projects/asrp-press.md) |
+| **Исследователь** | [Публикации](publications/README.ru.md) | работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки | [Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md) |
+| **ИИ-агент** | [`START.md`](START.md) | как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md) | [`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld) |
+| **Новичок** | [Справка для новичка](views/ru/briefs/newcomer.md) | вводная справка по-русски | [Компания (EN)](pages/company.md) |
+| **Партнёр** | [Справка для партнёра](views/ru/briefs/partner.md) | допущенные факты о продуктах и коммерции | [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Контакты](#контакты) |
+
+<details><summary>Все разделы</summary>
+
 |   | Раздел |
 |:-:|---|
-| <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" alt=""> | **[Для агентов](START.md)**<br>Сначала <code>START.md</code> (как ответить за 3–4 чтения), затем <code>AGENTS.md</code> (контракт) |
-| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Компания](pages/company.md)**<br>Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN) |
+| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Компания (EN)](pages/company.md)**<br>Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN) |
 | <img src="docs/assets/visuals/icons/direction.svg" width="44" height="44" alt=""> | **[Направления](pages/directions/README.ru.md)**<br>Направления, метки направлений, потоки между ними |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Идеи](pages/ideas/README.ru.md)**<br>Идеи, понятия и методы, на которых стоит работа |
 | <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" alt=""> | **[Проекты](pages/projects/README.ru.md)**<br>Проекты, продукты, исследования и каналы с числом фактов |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Исследования и идеи](pages/ideas/README.ru.md)**<br>Идеи, понятия и методы, на которых стоит работа |
-| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Публикации](publications/README.ru.md)**<br>Работы с DOI: собственный импринт ASRP, журналы, препринты, цитируемые источники |
+| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Публикации](publications/README.ru.md)**<br>Работы с DOI: собственный импринт ASRP, журналы, препринты; патентные заявки (не выданные патенты) |
 | <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" alt=""> | **[Люди в публичных ролях](pages/people/README.ru.md)**<br>Только имя и публичная роль |
-| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Патентные заявки](publications/README.ru.md#патентные-заявки)**<br>Заявки, а не выданные патенты; заявители — физлица |
-| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a> |
-| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Карта связей](docs/graph/README.ru.md)**<br>Публичный граф: статичный SVG и офлайн-просмотрщик |
-| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Стандарт памяти](rules/schema.md)**<br>Схема, видимость, правила речи и решения (ADR) |
-| <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" alt=""> | **[Машиночитаемо](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON-выгрузка и <code>brain/</code> |
-| <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" alt=""> | **[Журнал изменений](CHANGELOG.ru.md)**<br>Что менялось в каждом выпуске |
+| <img src="docs/assets/visuals/icons/neuron.svg" width="44" height="44" alt=""> | **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
+| <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" alt=""> | **[Карта связей](docs/graph/README.ru.md)**<br>Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора) |
 
-**На этой странице:** [Обзор](#обзор) · [Направления](#направления) · [Проекты](#проекты) · [Публикации](#публикации) · [Люди](#люди-в-публичных-ролях) · [Статус факта](#статус-факта-задокументировано--верно) · [Стандарт](#стандарт-памяти) · [Структура](#структура) · [Как это собрано](#как-это-собрано) · [Безопасность](#безопасность) · [Экосистема](#экосистема-asrp) · [Лицензия](#лицензия) · [Как цитировать](#как-цитировать) · [Контакты](#контакты) · [Отказ от ответственности](#отказ-от-ответственности)
+</details>
 
-нейронов: 252 · фактов: 1111 · курируемых связей: 439 · гипотез: 229 · страниц-рассказов: 17
-
-3 из 439 курируемых связей соединяют факт с фактом; на рисунках они засчитаны нейронам этих фактов.
+**На этой странице:** [Обзор](#обзор) · [Направления](#направления) · [Проекты](#проекты) · [Публикации](#публикации) · [Люди](#люди-в-публичных-ролях) · [Статус факта](#статус-факта-задокументировано--верно) · [Стандарт](#стандарт-памяти) · [Экосистема](#экосистема-asrp) · [Контакты](#контакты)
 
 <picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/memory-overview-mobile.ru.svg"><img src="docs/assets/visuals/memory-overview.ru.svg" width="1000" height="905" style="width:100%;height:auto" alt="Курируемые связи между 7 видами нейронов (компания, направления, проекты, работы, люди, ИС, контекст), на 2026-12-20"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-439 курируемых связей между 7 видами нейронов. Компания → Компания 2, Контекст 1; Направления и идеи → Компания 3, Направления и идеи 9, Проекты 3, Работы 3, Контекст 1; Проекты → Компания 2, Направления и идеи 30, Проекты 152, Работы 60, Люди (роли) 2, Заявки и ИС 1, Контекст 3; Работы → Компания 1, Направления и идеи 15, Проекты 39, Работы 67, Люди (роли) 8, Контекст 14; Люди (роли) → Компания 3, Контекст 1; Заявки и ИС → Проекты 2, Люди (роли) 4; Контекст → Компания 6, Направления и идеи 1, Проекты 1, Контекст 5. Гипотезы (слабые связи, 229) нарисованы на карте связей, а не здесь.
+439 курируемых связей между 7 видами нейронов. Компания → Компания 2, Контекст 1; Направления и идеи → Компания 3, Направления и идеи 9, Проекты 3, Работы 3, Контекст 1; Проекты → Компания 2, Направления и идеи 30, Проекты 152, Работы 60, Люди (роли) 2, Заявки и ИС 1, Контекст 3; Работы → Компания 1, Направления и идеи 15, Проекты 39, Работы 67, Люди (роли) 8, Контекст 14; Люди (роли) → Компания 3, Контекст 1; Заявки и ИС → Проекты 2, Люди (роли) 4; Контекст → Компания 6, Направления и идеи 1, Проекты 1, Контекст 5. Гипотезы (слабые связи, 229) нарисованы на карте связей, а не здесь. 3 из 439 курируемых связей соединяют факт с фактом; на рисунках они засчитаны нейронам этих фактов.
 
 </details>
 
@@ -127,7 +132,19 @@
 
 Это статус записи относительно её источника (ось 1 стандарта знаний), а не сила утверждения: уровни доказательности E0–E4 (ось 2) ведутся в выводах исследований хаба. [`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4).
 
+Обе оси рядом: уровень опоры E0–E4 выводов каждого уголка знаний (A) и статус фактов памяти (B). Это разные шкалы; их нельзя складывать.
+
+<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/evidence-chart-mobile.ru.svg"><img src="docs/assets/visuals/evidence-chart.ru.svg" width="1000" height="1207" style="width:100%;height:auto" alt="Уровень опоры по уголкам знаний и статус фактов по направлениям, на 2026-12-20"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Уровень опоры и статус фактов по уголкам и направлениям. Две разные шкалы, не одна. E0–E4 оценивает, что показывают выводы уголка; статус факта — говорит ли это документ-источник. Полоса = 100 % строки; каждое число напечатано. A · Уровень опоры выводов уголков знаний (E0–E4): Тексты школы Arcanum12th: E0 1336, E1 1177, E2 не указано, E3 не указано, E4 не указано; Документы ASRP.media: E0 1000, E1 280, E2 не указано, E3 не указано, E4 не указано; Корпус прессы: E0 684, E1 191, E2 не указано, E3 не указано, E4 не указано; UAP: обратная разработка: E0 216, E1 312, E2 6, E3 0, E4 0; Гиперб. поле · плазма крови: E0 87, E1 204, E2 0, E3 0, E4 0; Гиперб. поле · дрожжи: E0 61, E1 167, E2 4, E3 0, E4 0; Гиперб. поле · агро: E0 22, E1 183, E2 8, E3 0, E4 0; QTDSA, массив датчиков: E0 17, E1 32, E2 0, E3 0, E4 0; Карта экосистемы: E0 107, E1 137, E2 не указано, E3 не указано, E4 не указано; Хаб исследований (отчёты): E0 179, E1 165, E2 0, E3 0, E4 0. Ни один уголок не сообщает выводов уровня E3 или E4. B · Статус 1111 публичных фактов памяти по направлениям: Все публичные факты: 405 задокументировано, 599 заявлено, 80 открыто, 27 опровергнуто; Сознание и сновидения: 16 задокументировано, 70 заявлено, 0 открыто, 0 опровергнуто; Гиперболическое поле: 13 задокументировано, 9 заявлено, 1 открыто, 1 опровергнуто; Школа, медиа и журнал: 14 задокументировано, 137 заявлено, 35 открыто, 8 опровергнуто; UAP: 7 задокументировано, 0 заявлено, 2 открыто, 3 опровергнуто; Прочие теги направлений (7): 224 задокументировано, 257 заявлено, 31 открыто, 11 опровергнуто; Без тега направления: 131 задокументировано, 126 заявлено, 11 открыто, 4 опровергнуто. задокументировано = так написано в документе (путь:строка); это не вердикт, что утверждение верно. Данные: docs/data/memory.json · на 2026-12-20 · панель A — факты *.k-evidence (последний по уголку).
+
+</details>
+
 ## Стандарт памяти
+
+<details><summary>Правила и решения (ADR)</summary>
 
 Формат всего: [`rules/schema.md`](rules/schema.md) (нейроны, факты, связи, страницы, видимость) · [`rules/memory-policy.md`](rules/memory-policy.md) (без персональных данных и секретов) · [`rules/speech.yaml`](rules/speech.yaml) (что нельзя говорить наружу) · [`rules/knowledge-standard.md`](rules/knowledge-standard.md) (уголки знаний) · [`AGENTS.md`](AGENTS.md) (контракт для любого ИИ-инструмента). Решения:
 
@@ -147,7 +164,11 @@
 
 ADR написаны по-русски; `proposed` ждёт решения владельца.
 
+</details>
+
 ## Структура
+
+<details><summary>Дерево папок</summary>
 
 ```
 ASRP_All_Memory/
@@ -165,9 +186,23 @@ ASRP_All_Memory/
 └── private/                  закрытый модуль (сабмодуль, не публикуется; ADR-0009)
 ```
 
+</details>
+
 ## Как это собрано
 
+<picture><source media="(max-width: 760px)" type="image/svg+xml" srcset="docs/assets/visuals/howbuilt-mobile.ru.svg"><img src="docs/assets/visuals/howbuilt.ru.svg" width="1000" height="2562" style="width:100%;height:auto" alt="Как устроена память: нейроны, факты, связи, страницы и источники, на 2026-12-20"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Пять слоёв: от вещи к её доказательству. Каждое число живёт в одном факте, каждый факт называет источник как путь:строка, а страницы только ссылаются на факты. 1. Нейроны (brain/entities.yaml): Одна строка на вещь: проект, работа, идея, человек в публичной роли. id: kebab-case, стабильный, не переиспользуется; это и имя файла фактов. kind — из закрытого списка (rules/schema.md §1). у каждого факта один дом-нейрон: brain/facts/<neuron-id>.yaml. 2. Факты (brain/facts/<id>.yaml): У факта один дом: claim, status, источник путь:строка, as_of, checked, external, say_en / say_ru. proven значит «так написано в документе», а не «это правда». Изменение — новая версия с supersedes; история сохраняется. связь соединяет два нейрона; у курированной связи свой источник и статус. 3. Связи (brain/links/strong.yaml · weak.yaml): Курированные связи — из закрытого списка типов (схема §3), у каждой источник и статус. У гипотезы есть вес, «почему» и улики; вес меняет только tools/learn.py. Гипотеза подсказывает, где искать. Доказательством она не бывает. страница рассказывает о нейроне по его связям и ссылается на факты [f:<id>]. 4. Страницы (pages/company.md · directions/ · ideas/ · projects/ · flows/ · people/): EN-рассказ об одном нейроне: что это, на чём построено, к чему ведёт, честный статус. Каждое число, дата, статус или ID ссылается на факт: [f:<fact-id>]. Неизвестно — пишем «не задокументировано» и заводим open-факт. Заглушек нет. факт за каждой ссылкой [f:<id>] указывает на строку документа. 5. Источники (sources/<x> (сабмодули) · ext/<repo>): Память не канонична: если источник расходится с ней, прав источник, а факт получает новую версию. Доверие: живой источник > документ > решение владельца > память > архив. ext/<repo> — GitHub-репозиторий организации, а не папка здесь. есть страница 17; без страницы 235; 18 видов в деле: work 106 · channel 28 · project 27 · idea 14 · event 13 · прочие 64. задокументировано 405 (в данных proven) — так написано в документе; заявлено 599 — так кто-то говорит; открыто 80 — не решено; опровергнуто 27 — документ это опровергает. 439 курированных связей (типы: supports 86 · part_of 71 · cites 67 · describes 41 · contradicts 40 · ещё 17 типов; статус: proven 190 · stated 247 · open 2); 229 гипотез (виды: co-mention 119 · semantic 35 · lineage 31 · shared-term 16 · shared-person 16 · usage 10 · shared-date 2). company.md 1, directions 1, ideas 2, projects 7, flows 4, people 2. Куда указывает источник каждого публичного факта. sources/ (сабмодули) 851; веб-адрес 218; снимок v1 в истории git 18; ext/<repo> на GitHub 24. Показать ≠ сказать: два разных вопроса. visibility: можно ли показывать? (public · internal · closed). Здесь лежит только public. external: можно ли сказать от ASRP? (ok · caveat · no). external у 1111 публичных фактов: ok 69, caveat 545, no 497. Пример: 22 refuted-факта показаны здесь с external: no. Вердикт виден, а ложное утверждение не произносится. Текст наружу берёт say_en / say_ru фактов с external ok или caveat; tools/check.py <файл> применяет rules/speech.yaml. Публичное дерево и private/. Публичное дерево (этот репо): visibility: только public; 252 нейрона, 1111 фактов, 439 связей, 229 гипотез, 17 страниц. private/ закрытый сабмодуль: internal + closed, факты, нейроны, страницы, owner/: вопросы, у большинства читателей нет. Публичная страница ссылается на закрытый факт только как [f:private]: без id, текста и числа. Связь с закрытым нейроном в публичное дерево не попадает. views/, graph/, llms.txt и docs/data/ строятся только из публичного дерева. Проверяет tools/check_visibility.py (V1–V5). Счёт: docs/data/memory.json · tools/build_public.py · отпечаток a9cd3ec9f35b. На 2026-12-20.
+
+</details>
+
+<details><summary>Генератор и его проверки</summary>
+
 Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/`, генерирует [`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). `python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` на движке хаба (`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (proposed).
+
+</details>
 
 ## Безопасность
 
@@ -191,7 +226,9 @@ ASRP_All_Memory/
 
 ## Как цитировать
 
-Метаданные для цитирования: [`CITATION.cff`](CITATION.cff). BibTeX:
+Метаданные для цитирования: [`CITATION.cff`](CITATION.cff).
+
+<details><summary>BibTeX</summary>
 
 ```bibtex
 @misc{asrp_memory_map_2026,
@@ -203,6 +240,8 @@ ASRP_All_Memory/
   note         = {Dataset, CC BY 4.0, as of 2026-12-20}
 }
 ```
+
+</details>
 
 ## Контакты
 
