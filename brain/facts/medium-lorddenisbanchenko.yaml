@@ -4,7 +4,7 @@ facts:
 - id: medium-lorddenisbanchenko.profile
   claim: Medium @lorddenisbanchenko is dormant since 05.2023, 27 followers, mirrors of interviews; canon is asrp.media.
   status: stated
-  source: v1:materials/channels.md:45
+  source: https://medium.com/@lorddenisbanchenko
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'

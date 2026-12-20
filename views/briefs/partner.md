@@ -14,7 +14,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (the company as a whole)** — ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (the company as a whole)** — Denis Banchenko is the founder and CEO of ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
 - **ASRP LLC (Florida)** — DOIs under prefix 10.66082 are ASRP self-published. ⚠️ `asrp-llc-florida.crossref-prefix`
 - **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The asrp.tech projects page lists 18 projects. `portfolio.site-lists-18-projects`
 - **ASRP project portfolio (the 18 projects on asrp.tech/projects)** — The site lists 13 products or platforms first and then five research studies. `portfolio.site-order-products-then-studies`
@@ -55,7 +54,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 - **Hyperbolic_Field_DAAT_Crystal_Study** — A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
 - **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
-- **Hyperbolic_Field_DAAT_Crystal_Study** — The DAAT crystal continues an idea the founder first used in 2020, a "Daat" artifact tied to channels 17 and 15. ⚠️ `hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20`
 
 ## media
 
@@ -96,7 +94,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **ASRP.media** — ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. ⚠️ `asrp-media.tone-2026-11-21`
 - **ASRP.media** — The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications. ⚠️ `asrp-media.press-archive-61-entries-2026-12-14`
 - **asrp.tech** — ASRP lists nine public partners on its collaborations page. `asrp-tech.public-partner-count`
-- **asrp.tech** — Investors and partners can reach ASRP at info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
 - **asrp.tech** — GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. `asrp-tech.events-page-gfs-hackathon-demonstration`
 - **asrp.tech** — ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. ⚠️ `asrp-tech.site-about-scope`
 - **asrp.tech** — ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025. ⚠️ `asrp-tech.site-events-2025-2026`
@@ -107,7 +104,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **GFS — Global Forecasting System** — GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. ⚠️ `gfs.definition`
 - **GFS — Global Forecasting System** — The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent filing; this is a statement of the idea, not a validated result. ⚠️ `gfs.idea-first-text-2024-10-06`
 - **GFS — Global Forecasting System** — Each later ASRP paper in the forecasting line cites the earlier ones. `gfs.publication-chain-cites`
-- **GFS — Global Forecasting System** — The GFS engine is a real code base of about 400 commits; its tests are not run automatically. ⚠️ `gfs.engine-code-size`
 - **GFS — Global Forecasting System** — The time windows used by GFS come from twelve observed cases reported in a 2024 paper; they are a starting assumption, not a validated result. ⚠️ `gfs.windows-origin-twelve-cases`
 - **GFS — Global Forecasting System** — The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. ⚠️ `gfs.paper-2024-dream-count-breakdown`
 - **GFS — Global Forecasting System** — The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. ⚠️ `gfs.paper-2024-self-critique`
@@ -184,10 +180,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3. ⚠️ `hyperbolic-saccharomyces.cycle1-occupancy-recomputed`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes during exposure. ⚠️ `hyperbolic-saccharomyces.asset-inventory-2026-11-20`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast study repository is public on GitHub. ⚠️ `hyperbolic-saccharomyces.live-repo-2026-11-20`
-- **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — In the yeast pilot the channel-17 excess appears only in the neutral medium (279 against 124 cells per field, four dishes against four); in the nutrient medium channel 17 is level with control (102 against 92). Two independent recounts of the public files agree; the cause is unknown and the evidence is two cycles. ⚠️ `hyperbolic-saccharomyces.medium-split-verified`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result. ⚠️ `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study** — The yeast pilot cited almost no literature; a literature base was built afterwards. ⚠️ `hyperbolic-saccharomyces.literature-base-40`
-- **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a collaboration partner on the ASRP site. ⚠️ `strategy-medical-center.partner-collaborations-page`
+- **Medical Center / Stress Relief Center «Strategy»** — Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). ⚠️ `strategy-medical-center.partner-collaborations-page`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA exists only as a specification; it is not tied to any ASRP patent filing. `qtdsa.c24-readme-only`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA is a concept document only: no hardware, firmware, data or patent application. ⚠️ `qtdsa.s-qtd-1`
 - **QTDSA — Quantum-Grade Time Deviation Sensor Array** — QTDSA specifications are design targets with no hardware or measurements. ⚠️ `qtdsa.s-qtd-2`
@@ -220,7 +215,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 ## science
 
 - **ASRP.science** — ASRP's journal is self-published; do not call it peer-reviewed. `asrp-science.self-published-journal`
-- **ASRP.science** — There are no peer-review records or ISSN; do not describe ASRP.science as peer-reviewed. ⚠️ `asrp-science.s-jrn-2`
 - **ASRP.science** — Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. ⚠️ `asrp-science.s-jrn-3`
 - **ASRP.science** — Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application. ⚠️ `asrp-science.s-jrn-4`
 - **ASRP.science** — Article 002 on reincarnation admits there is no unambiguous empirical proof and is speculative. ⚠️ `asrp-science.s-jrn-5`

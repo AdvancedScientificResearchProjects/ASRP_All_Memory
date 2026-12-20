@@ -19,8 +19,8 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:83
 - id: gfs.definition
-  claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Kazpatent application
-    KZ 2025/1096.1; rating substrate Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.'
+  claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Rating substrate
+    Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.'
   status: stated
   source: v1:materials/glossary.md:32
   also:
@@ -33,132 +33,6 @@ facts:
   say_ru: GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны.
   supersedes: null
   origin: v1:materials/glossary.md:32
-- id: gfs.repo-asrp-gfs-core
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gfs-core (private; role: GFS; language Shell; last push
-    2026-11-07) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-core
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:120
-  also:
-  - v1:materials/repositories.json:627
-- id: gfs.repo-asrp-gfs-staff-website
-  claim: 'GitHub repository AdvancedScientificResearchProjects/asrp.gfs-staff-website (private; role: GFS; last push 2026-09-29)
-    belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/asrp.gfs-staff-website
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:121
-  also:
-  - v1:materials/repositories.json:637
-- id: gfs.repo-gfs-api
-  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-api (private; role: GFS; language TypeScript; last push
-    2026-11-08) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-api
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:124
-  also:
-  - v1:materials/repositories.json:1957
-- id: gfs.repo-gfs-infrastructure
-  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-infrastructure (private; role: GFS; language Shell; last
-    push 2026-11-08) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-infrastructure
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:125
-  also:
-  - v1:materials/repositories.json:1967
-- id: gfs.repo-gfs-mcp
-  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-mcp (private; role: GFS; language TypeScript; last push
-    2026-03-22) belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-mcp
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:126
-  also:
-  - v1:materials/repositories.json:1977
-- id: gfs.repo-gfs-model
-  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-model (private; role: GFS; language Python; last push 2026-10-09)
-    belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-model
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:127
-  also:
-  - v1:materials/repositories.json:1987
-- id: gfs.repo-gfs-telegram-bot
-  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-telegram-bot (private; role: GFS; last push 2026-01-09)
-    belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-telegram-bot
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:128
-  also:
-  - v1:materials/repositories.json:1997
-- id: gfs.repo-gfs-website
-  claim: 'GitHub repository AdvancedScientificResearchProjects/gfs-website (private; role: GFS; language Vue; last push 2026-11-08)
-    belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/gfs-website
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:129
-  also:
-  - v1:materials/repositories.json:2007
-- id: gfs.repo-global-forecasting-system-study
-  claim: 'GitHub repository AdvancedScientificResearchProjects/Global_Forecasting_System_Study (private; role: GFS; language
-    HTML; last push 2026-11-17) belongs to this entity. Connected to memory at sources/research-hub/studies/global-forecasting-system.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:130
-  also:
-  - v1:materials/repositories.json:2027
 - id: gfs.idea-first-text-2024-10-06
   claim: 'The earliest GFS-precursor text in ASRP media is the interview "You have - match!" (publication_date 2024-10-06):
     Banchenko says that when processing employees'' dreams "before a person consciously makes a decision ... their subconscious
@@ -208,21 +82,6 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   note: page numbers are PDF pages; verified by text extraction 2026-11-20
-- id: gfs.engine-code-size
-  claim: The GFS engine repository gfs-model (Python/FastAPI) has 407 commits and 14 routers (analyze, backtest, betting,
-    causal, clusters, events, finance, groups, health, llm_metrics, prediction, predictions, scanner, similar); the study
-    counted 217 test files, none run in CI. Commit count and router list re-read from the live repository on 2026-11-20.
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:22
-  also:
-  - https://github.com/AdvancedScientificResearchProjects/gfs-model
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: The GFS engine is a real code base of about 400 commits; its tests are not run automatically.
-  say_ru: Движок GFS — реальная кодовая база примерно из 400 коммитов; тесты автоматически не запускаются.
-  supersedes: null
-  origin: agent:2026-11-20
 - id: gfs.windows-origin-twelve-cases
   claim: 'The verification windows trace to the 2024 forecasting paper: p. 9 counts 12 cases (day 1: 3, day 3: 5, day 7: 1,
     day 21: 3) and p. 8 gives the interval sequence ''1, 3, 7, 21, 35 days'', called ''very close (but not identical)'' to

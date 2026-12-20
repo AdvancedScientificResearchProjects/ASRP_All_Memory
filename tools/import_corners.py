@@ -257,7 +257,7 @@ CONTENT = {
                          ("Partnerships hub documents (partner engineering records; knowledge corner `partnerships-hub`)",
                           "Документы хаба партнёрств (инженерные записи по партнёрам; уголок знаний `partnerships-hub`)",
                           ["partnerships hub documents"], None),
-                         ("describes", "wirebee")),
+                         ("describes", "client-a")),
 }
 STUDY_ENTITY = {"axionetic-art": "asrp-art"}   # research corner slug → neuron, where they differ (as ENTITY above)
 # Passing hub claims that touch commerce, money, IP or how named people are titled/credited: owner proposals, not facts

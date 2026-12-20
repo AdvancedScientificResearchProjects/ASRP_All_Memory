@@ -86,16 +86,17 @@ facts:
 - id: asrp-media-you-have-match-interview-2024.risky-health
   claim: The piece discusses "porting the state of love" to help mothers with postpartum depression and a claim that the outside
     project can induce new synapses or neurons ("directed neuroplasticity"), with a tooltip saying the method can "halt or
-    reverse neurodegeneration".
+    reverse neurodegeneration". Not supported by clinical evidence.
   status: stated
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
   as_of: '2024-10-06'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: Risky health wording about depression and neurodegeneration belongs to the outside company and the conversation;
-    never repeat.
-  say_ru: Рискованные формулировки о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять.
+  say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Risky health wording
+    about depression and neurodegeneration belongs to the outside company and the conversation; never repeat.
+  say_ru: Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Рискованные формулировки
+    о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять.
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-you-have-match-interview-2024.rng-ions

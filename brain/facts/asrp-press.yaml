@@ -240,14 +240,12 @@ facts:
     light and drive serotonin and then melatonin synthesis; a 2023 news item shortens it to ''near-infrared light starts melatonin
     synthesis''. No piece names a source.'
   source: sources/press/knowledge/claims.yaml:49
-  say_en: 'Statement about the press corpus (recurring-idea; written by one agent, passed by another): The corpus repeats
-    one light-to-melatonin mechanism: special retinal areas react to near-infrared and near-ultraviolet light and drive serotonin
-    and then melatonin synthesis; a 2023 news item shortens it to ''near-infrared light starts melatonin synthesis''. No piece
-    names a source.'
-  say_ru: 'Утверждение о корпусе press (повторяющаяся идея; записал один агент, подтвердил другой): Корпус повторяет один
-    механизм «свет — мелатонин»: особые зоны сетчатки реагируют на ближний инфракрасный и ультрафиолет и запускают синтез
-    серотонина, а затем мелатонина; новость 2023 года сокращает его до «ближний инфракрасный свет запускает синтез мелатонина».
-    Источник не назван ни в одном материале.'
+  say_en: 'The corpus repeats one light-to-melatonin mechanism: special retinal areas react to near-infrared and near-ultraviolet
+    light and drive serotonin and then melatonin synthesis; a 2023 news item shortens it to ''near-infrared light starts melatonin
+    synthesis''. No piece names a source.'
+  say_ru: 'Корпус повторяет один механизм «свет — мелатонин»: особые зоны сетчатки реагируют на ближний инфракрасный и ультрафиолет
+    и запускают синтез серотонина, а затем мелатонина; новость 2023 года сокращает его до «ближний инфракрасный свет запускает
+    синтез мелатонина». Источник не назван ни в одном материале.'
   note: Hub claim press:c-retina-light-melatonin-chain (4 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -261,14 +259,12 @@ facts:
     stand in when daylight is short; the speaker''s own team is said to use them, and one piece limits them (useless without
     enough daylight). No piece names a study or data.'
   source: sources/press/knowledge/claims.yaml:93
-  say_en: 'Statement about the press corpus (recurring-idea; written by one agent, passed by another): Red lamps are the corpus''s
-    recurring practical sleep advice: they imitate sunset, help one sleep and recover, and stand in when daylight is short;
-    the speaker''s own team is said to use them, and one piece limits them (useless without enough daylight). No piece names
-    a study or data.'
-  say_ru: 'Утверждение о корпусе press (повторяющаяся идея; записал один агент, подтвердил другой): Красные лампы — повторяющийся
-    практический совет корпуса о сне: они имитируют закат, помогают спать и восстанавливаться и заменяют недостающий дневной
-    свет; сказано, что ими пользуется команда спикера, и в одном материале их действие ограничено (бесполезны без достаточного
-    дневного света). Исследование или данные не названы ни разу.'
+  say_en: 'Red lamps are the corpus''s recurring practical sleep advice: they imitate sunset, help one sleep and recover,
+    and stand in when daylight is short; the speaker''s own team is said to use them, and one piece limits them (useless without
+    enough daylight). No piece names a study or data.'
+  say_ru: 'Красные лампы — повторяющийся практический совет корпуса о сне: они имитируют закат, помогают спать и восстанавливаться
+    и заменяют недостающий дневной свет; сказано, что ими пользуется команда спикера, и в одном материале их действие ограничено
+    (бесполезны без достаточного дневного света). Исследование или данные не названы ни разу.'
   note: Hub claim press:c-red-lamps-for-sleep (4 member findings; verified by agent:sonnet:run-press-0702). A statement about
     what the corpus says, not about whether it is true.
   status: stated
@@ -282,12 +278,12 @@ facts:
     appears in 2022 as general knowledge and in 2024 as a result of studies by Banchenko and colleagues; the studies are not
     named in either.
   source: sources/press/knowledge/claims.yaml:135
-  say_en: 'Statement about the press corpus (basis-drift; written by one agent, passed by another): The statement that the
-    tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum appears in 2022 as general
-    knowledge and in 2024 as a result of studies by Banchenko and colleagues; the studies are not named in either.'
-  say_ru: 'Утверждение о корпусе press (дрейф основы; записал один агент, подтвердил другой): Утверждение, что лампа накаливания
-    с вольфрамовой нитью — единственный искусственный свет с ровным, близким к солнечному спектром, в 2022 году подано как
-    общее знание, а в 2024 — как результат исследований Банченко и коллег; исследования не названы ни там, ни там.'
+  say_en: The statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum
+    appears in 2022 as general knowledge and in 2024 as a result of studies by Banchenko and colleagues; the studies are not
+    named in either.
+  say_ru: Утверждение, что лампа накаливания с вольфрамовой нитью — единственный искусственный свет с ровным, близким к солнечному
+    спектром, в 2022 году подано как общее знание, а в 2024 — как результат исследований Банченко и коллег; исследования не
+    названы ни там, ни там.
   note: Hub claim press:c-incandescent-lamp-basis-shifts (2 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -300,12 +296,11 @@ facts:
   claim: 'Sleep is presented as a lever of general health and thinking: deficit impairs memory, attention and immunity and
     raises disease risk, good sleep improves cognition and creativity, and tracking body rhythms is said to predict disease.'
   source: sources/press/knowledge/claims.yaml:306
-  say_en: 'Statement about the press corpus (recurring-idea; written by one agent, passed by another): Sleep is presented
-    as a lever of general health and thinking: deficit impairs memory, attention and immunity and raises disease risk, good
-    sleep improves cognition and creativity, and tracking body rhythms is said to predict disease.'
-  say_ru: 'Утверждение о корпусе press (повторяющаяся идея; записал один агент, подтвердил другой): Сон подаётся как рычаг
-    общего здоровья и мышления: недосып ухудшает память, внимание и иммунитет и повышает риск болезней, хороший сон улучшает
-    познание и творчество, а отслеживание ритмов тела, как сказано, позволяет предсказывать болезни.'
+  say_en: 'Sleep is presented as a lever of general health and thinking: deficit impairs memory, attention and immunity and
+    raises disease risk, good sleep improves cognition and creativity, and tracking body rhythms is said to predict disease.'
+  say_ru: 'Сон подаётся как рычаг общего здоровья и мышления: недосып ухудшает память, внимание и иммунитет и повышает риск
+    болезней, хороший сон улучшает познание и творчество, а отслеживание ритмов тела, как сказано, позволяет предсказывать
+    болезни.'
   note: Hub claim press:c-sleep-as-health-lever (5 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -319,13 +314,12 @@ facts:
     recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data
     and a forthcoming joint study with Grivtsova.'
   source: sources/press/knowledge/claims.yaml:348
-  say_en: 'Statement about the press corpus (gap; written by one agent, passed by another): When Banchenko supports a sleep
-    or dream statement with his team''s work, the work is not identifiable: an unnamed recent team study, unnamed lamp studies,
-    an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data and a forthcoming joint study with Grivtsova.'
-  say_ru: 'Утверждение о корпусе press (пробел; записал один агент, подтвердил другой): Когда Банченко подкрепляет утверждение
-    о сне или снах работой своей команды, эту работу нельзя идентифицировать: неназванное недавнее исследование команды, неназванные
-    исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая» гипотеза о какао без данных и готовящаяся совместная
-    работа с Гривцовой.'
+  say_en: 'When Banchenko supports a sleep or dream statement with his team''s work, the work is not identifiable: an unnamed
+    recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data
+    and a forthcoming joint study with Grivtsova.'
+  say_ru: 'Когда Банченко подкрепляет утверждение о сне или снах работой своей команды, эту работу нельзя идентифицировать:
+    неназванное недавнее исследование команды, неназванные исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая»
+    гипотеза о какао без данных и готовящаяся совместная работа с Гривцовой.'
   note: Hub claim press:c-own-team-studies-unnamed (5 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -339,14 +333,12 @@ facts:
     and waking after about 4.5 hours (an RAS laboratory employee); Banchenko''s ''several effective methods'' are said to
     stand beside MILD and WILD. No piece shows a success rate.'
   source: sources/press/knowledge/claims.yaml:393
-  say_en: 'Statement about the press corpus (recurring-idea; written by one agent, passed by another): Lucid dreaming is taught
-    as a learnable skill with techniques: dream diary, reality checks, a dream plan, self-suggestion and waking after about
-    4.5 hours (an RAS laboratory employee); Banchenko''s ''several effective methods'' are said to stand beside MILD and WILD.
-    No piece shows a success rate.'
-  say_ru: 'Утверждение о корпусе press (повторяющаяся идея; записал один агент, подтвердил другой): Осознанные сновидения
-    преподносятся как навык, которому можно научиться техниками: дневник снов, проверки реальности, план сна, самовнушение
-    и пробуждение примерно через 4,5 часа (сотрудница лаборатории РАН); «несколько эффективных методик» Банченко названы рядом
-    с MILD и WILD. Доли успеха не приводит ни один материал.'
+  say_en: 'Lucid dreaming is taught as a learnable skill with techniques: dream diary, reality checks, a dream plan, self-suggestion
+    and waking after about 4.5 hours (an RAS laboratory employee); Banchenko''s ''several effective methods'' are said to
+    stand beside MILD and WILD. No piece shows a success rate.'
+  say_ru: 'Осознанные сновидения преподносятся как навык, которому можно научиться техниками: дневник снов, проверки реальности,
+    план сна, самовнушение и пробуждение примерно через 4,5 часа (сотрудница лаборатории РАН); «несколько эффективных методик»
+    Банченко названы рядом с MILD и WILD. Доли успеха не приводит ни один материал.'
   note: Hub claim press:c-lucid-dreaming-learnable-skill (7 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -361,14 +353,14 @@ facts:
     of awareness and control (2022), and as knowing one sleeps, steering the plot and remembering oneself, registered by polysomnography
     (2024).'
   source: sources/press/knowledge/claims.yaml:439
-  say_en: 'Statement about the press corpus (recurring-idea; written by one agent, passed by another): The corpus defines
-    a lucid dream in different registers that do not conflict: as personal consciousness waking during subconscious activity
-    with all but motor areas available (2022), as the prefrontal cortex waking (editor, 2022), as levels of awareness and
-    control (2022), and as knowing one sleeps, steering the plot and remembering oneself, registered by polysomnography (2024).'
-  say_ru: 'Утверждение о корпусе press (повторяющаяся идея; записал один агент, подтвердил другой): Корпус определяет осознанный
-    сон в разных регистрах, которые не противоречат друг другу: как пробуждение личного сознания при активной работе подсознания,
-    когда доступны все зоны, кроме моторных (2022); как пробуждение префронтальной коры (редакция, 2022); как уровни осознания
-    и контроля (2022); и как знание, что спишь, управление сюжетом и память о себе, регистрируемые полисомнографией (2024).'
+  say_en: 'The corpus defines a lucid dream in different registers that do not conflict: as personal consciousness waking
+    during subconscious activity with all but motor areas available (2022), as the prefrontal cortex waking (editor, 2022),
+    as levels of awareness and control (2022), and as knowing one sleeps, steering the plot and remembering oneself, registered
+    by polysomnography (2024).'
+  say_ru: 'Корпус определяет осознанный сон в разных регистрах, которые не противоречат друг другу: как пробуждение личного
+    сознания при активной работе подсознания, когда доступны все зоны, кроме моторных (2022); как пробуждение префронтальной
+    коры (редакция, 2022); как уровни осознания и контроля (2022); и как знание, что спишь, управление сюжетом и память о
+    себе, регистрируемые полисомнографией (2024).'
   note: Hub claim press:c-lucid-dream-definitions-drift (5 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -382,14 +374,12 @@ facts:
     rejuvenation, restored memory, learning languages and martial arts — and his 2024 interview expects treatment without
     drugs through sleep correction and lucid dreams; none of this names a source.
   source: sources/press/knowledge/claims.yaml:478
-  say_en: 'Statement about the press corpus (gap; written by one agent, passed by another): Banchenko''s 2021 interview gives
-    lucid dreams powers over body and health — a control interface to autonomic processes, rejuvenation, restored memory,
-    learning languages and martial arts — and his 2024 interview expects treatment without drugs through sleep correction
-    and lucid dreams; none of this names a source.'
-  say_ru: 'Утверждение о корпусе press (пробел; записал один агент, подтвердил другой): Интервью Банченко 2021 года приписывает
-    осознанным снам власть над телом и здоровьем — интерфейс управления вегетативными процессами, омоложение, восстановление
-    памяти, обучение языкам и единоборствам, — а интервью 2024 года ожидает лечения без лекарств через коррекцию сна и осознанные
-    сны; источник не назван нигде.'
+  say_en: Banchenko's 2021 interview gives lucid dreams powers over body and health — a control interface to autonomic processes,
+    rejuvenation, restored memory, learning languages and martial arts — and his 2024 interview expects treatment without
+    drugs through sleep correction and lucid dreams; none of this names a source.
+  say_ru: Интервью Банченко 2021 года приписывает осознанным снам власть над телом и здоровьем — интерфейс управления вегетативными
+    процессами, омоложение, восстановление памяти, обучение языкам и единоборствам, — а интервью 2024 года ожидает лечения
+    без лекарств через коррекцию сна и осознанные сны; источник не назван нигде.
   note: Hub claim press:c-lucid-dream-body-health-claims (6 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -404,14 +394,14 @@ facts:
     a threshold, a laboratory employee limits the waking technique, and a market digest warns against self-experiment with
     drugs and herbs.'
   source: sources/press/knowledge/claims.yaml:520
-  say_en: 'Statement about the press corpus (tension; written by one agent, passed by another): On the safety of lucid-dream
-    practice the corpus holds different stances, not a contradiction: one piece prints two experts who disagree (no harm vs
-    possible mental disorders), Banchenko calls the field serious and dangerous beyond a threshold, a laboratory employee
-    limits the waking technique, and a market digest warns against self-experiment with drugs and herbs.'
-  say_ru: 'Утверждение о корпусе press (напряжение; записал один агент, подтвердил другой): О безопасности практики осознанных
-    снов в корпусе разные позиции, а не противоречие: один материал печатает двух экспертов, которые расходятся (вреда нет
-    — возможны психические расстройства), Банченко называет область серьёзной и опасной за определённым порогом, сотрудница
-    лаборатории ограничивает технику пробуждения, а обзор рынка предостерегает от самоэкспериментов с препаратами и травами.'
+  say_en: 'On the safety of lucid-dream practice the corpus holds different stances, not a contradiction: one piece prints
+    two experts who disagree (no harm vs possible mental disorders), Banchenko calls the field serious and dangerous beyond
+    a threshold, a laboratory employee limits the waking technique, and a market digest warns against self-experiment with
+    drugs and herbs.'
+  say_ru: 'О безопасности практики осознанных снов в корпусе разные позиции, а не противоречие: один материал печатает двух
+    экспертов, которые расходятся (вреда нет — возможны психические расстройства), Банченко называет область серьёзной и опасной
+    за определённым порогом, сотрудница лаборатории ограничивает технику пробуждения, а обзор рынка предостерегает от самоэкспериментов
+    с препаратами и травами.'
   note: Hub claim press:c-lucid-dream-risk-stances (5 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -426,14 +416,13 @@ facts:
     of highly accurate dream books will come from the group''s work (2024). The 2021 statement predates the ASRP forecasting
     papers.'
   source: sources/press/knowledge/claims.yaml:565
-  say_en: 'Statement about the press corpus (recurring-idea; written by one agent, passed by another): A recurring idea is
-    that dreams carry information that can be decoded: all dreams are prophetic and only decoding algorithms are lacking (2021),
-    an AI model trained on a dream database reveals hidden patterns (2023), and a new generation of highly accurate dream
-    books will come from the group''s work (2024). The 2021 statement predates the ASRP forecasting papers.'
-  say_ru: 'Утверждение о корпусе press (повторяющаяся идея; записал один агент, подтвердил другой): Повторяющаяся идея: сны
-    несут информацию, которую можно расшифровать: все сны вещие, не хватает лишь алгоритмов расшифровки (2021); модель ИИ,
-    обученная на базе снов, выявляет скрытые закономерности (2023); из работы группы появится новое поколение сонников с очень
-    высокой точностью (2024). Утверждение 2021 года предшествует статьям ASRP о прогнозировании.'
+  say_en: 'A recurring idea is that dreams carry information that can be decoded: all dreams are prophetic and only decoding
+    algorithms are lacking (2021), an AI model trained on a dream database reveals hidden patterns (2023), and a new generation
+    of highly accurate dream books will come from the group''s work (2024). The 2021 statement predates the ASRP forecasting
+    papers.'
+  say_ru: 'Повторяющаяся идея: сны несут информацию, которую можно расшифровать: все сны вещие, не хватает лишь алгоритмов
+    расшифровки (2021); модель ИИ, обученная на базе снов, выявляет скрытые закономерности (2023); из работы группы появится
+    новое поколение сонников с очень высокой точностью (2024). Утверждение 2021 года предшествует статьям ASRP о прогнозировании.'
   note: Hub claim press:c-dreams-carry-hidden-information (4 member findings; verified by agent:sonnet:run-press-0702). A
     statement about what the corpus says, not about whether it is true.
   status: stated
@@ -448,14 +437,14 @@ facts:
     USA, with others catching up; but in wireless neurointerfaces and biological communication he says Russia holds primacy
     (2021).'
   source: sources/press/knowledge/claims.yaml:683
-  say_en: 'Statement about the press corpus (tension; written by one agent, passed by another): Where the field is led differs
-    by topic, without contradiction: Banchenko says Russia has no large official dream research unlike the USA (2021) and
-    that Japan, the USA and Europe lead (2021); in 2024 French researchers led, then the USA, with others catching up; but
-    in wireless neurointerfaces and biological communication he says Russia holds primacy (2021).'
-  say_ru: 'Утверждение о корпусе press (напряжение; записал один агент, подтвердил другой): Кто лидирует, зависит от темы,
-    и противоречия здесь нет: Банченко говорит, что в России нет крупных официальных исследований снов в отличие от США (2021)
-    и что лидируют Япония, США и Европа (2021); в 2024 году — что лидировали французы, затем США, а другие догоняют; но в
-    беспроводных нейроинтерфейсах и биологической связи, по его словам, первенство у России (2021).'
+  say_en: 'Where the field is led differs by topic, without contradiction: Banchenko says Russia has no large official dream
+    research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in 2024 French researchers led, then the
+    USA, with others catching up; but in wireless neurointerfaces and biological communication he says Russia holds primacy
+    (2021).'
+  say_ru: 'Кто лидирует, зависит от темы, и противоречия здесь нет: Банченко говорит, что в России нет крупных официальных
+    исследований снов в отличие от США (2021) и что лидируют Япония, США и Европа (2021); в 2024 году — что лидировали французы,
+    затем США, а другие догоняют; но в беспроводных нейроинтерфейсах и биологической связи, по его словам, первенство у России
+    (2021).'
   note: Hub claim press:c-who-leads-the-field (4 member findings; verified by agent:sonnet:run-press-0702). A statement about
     what the corpus says, not about whether it is true.
   status: stated
@@ -469,14 +458,13 @@ facts:
     for example Finland'' linking food quality to chronic disease, the other retells a Finnish regional diet intervention
     that raised life expectancy; two separate source records, no study named.'
   source: sources/press/knowledge/claims.yaml:967
-  say_en: 'Statement about the press corpus (gap; written by one agent, passed by another): Finland is the corpus''s recurring
-    diet evidence and is never referenced: one piece cites studies ''in many countries, for example Finland'' linking food
-    quality to chronic disease, the other retells a Finnish regional diet intervention that raised life expectancy; two separate
-    source records, no study named.'
-  say_ru: 'Утверждение о корпусе press (пробел; записал один агент, подтвердил другой): Финляндия — повторяющийся довод корпуса
-    о питании, и ссылки на неё нет: один материал ссылается на исследования «во многих странах, например в Финляндии», связывающие
-    качество еды с хроническими болезнями, другой пересказывает финскую региональную диетическую программу, увеличившую продолжительность
-    жизни; две отдельные записи источника, исследование не названо.'
+  say_en: 'Finland is the corpus''s recurring diet evidence and is never referenced: one piece cites studies ''in many countries,
+    for example Finland'' linking food quality to chronic disease, the other retells a Finnish regional diet intervention
+    that raised life expectancy; two separate source records, no study named.'
+  say_ru: 'Финляндия — повторяющийся довод корпуса о питании, и ссылки на неё нет: один материал ссылается на исследования
+    «во многих странах, например в Финляндии», связывающие качество еды с хроническими болезнями, другой пересказывает финскую
+    региональную диетическую программу, увеличившую продолжительность жизни; две отдельные записи источника, исследование
+    не названо.'
   note: Hub claim press:c-finland-diet-story-unreferenced (2 member findings; verified by agent:sonnet:run-press-0702). A
     statement about what the corpus says, not about whether it is true.
   status: stated
@@ -490,14 +478,12 @@ facts:
     the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements
     can both hold, so this is a divergence of emphasis, not a contradiction.'
   source: sources/press/knowledge/claims.yaml:1051
-  say_en: 'Statement about the press corpus (tension; written by one agent, passed by another): On lucid dreams the retellings
-    diverge: the 2023 column says dreams synchronised ''including lucid dreams'', while the 2024 news item says the number
-    of lucid dreams did not increase, as the study reports (62 to 48). The two statements can both hold, so this is a divergence
-    of emphasis, not a contradiction.'
-  say_ru: 'Утверждение о корпусе press (напряжение; записал один агент, подтвердил другой): Об осознанных снах пересказы расходятся:
-    колонка 2023 года говорит, что сны синхронизировались «включая осознанные», а новость 2024 года — что число осознанных
-    снов не выросло, как и сообщает исследование (62 → 48). Оба утверждения могут быть верны одновременно, поэтому это расхождение
-    акцентов, а не противоречие.'
+  say_en: 'On lucid dreams the retellings diverge: the 2023 column says dreams synchronised ''including lucid dreams'', while
+    the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements
+    can both hold, so this is a divergence of emphasis, not a contradiction.'
+  say_ru: 'Об осознанных снах пересказы расходятся: колонка 2023 года говорит, что сны синхронизировались «включая осознанные»,
+    а новость 2024 года — что число осознанных снов не выросло, как и сообщает исследование (62 → 48). Оба утверждения могут
+    быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.'
   note: Hub claim press:c-dream-sync-lucid-result-diverges (4 member findings; verified by agent:sonnet:run-press-0702). A
     statement about what the corpus says, not about whether it is true.
   status: stated
@@ -512,14 +498,10 @@ facts:
     identified common elements in the whole group''s dreams (2024-06). The research corners record its code, data and hold-out
     check as unpublished.'
   source: sources/press/knowledge/claims.yaml:1115
-  say_en: 'Statement about the press corpus (chain-stronger-than-study; written by one agent, passed by another): ASRP''s
-    AI dream-matching model is presented as accurate without any figure: ''unique'' and ''indispensable'' (2023-06), ''statistically
-    significant increase in accuracy'' and ''recognises matches with high accuracy'' (2023-09), and as having identified common
-    elements in the whole group''s dreams (2024-06). The research corners record its code, data and hold-out check as unpublished.'
-  say_ru: 'Утверждение о корпусе press (цепочка сильнее исследования; записал один агент, подтвердил другой): Модель ИИ ASRP
-    для сопоставления снов преподносится как точная без единой цифры: «уникальная» и «незаменимая» (2023-06), «статистически
-    значимый рост точности» и «распознаёт совпадения с высокой точностью» (2023-09), выявила общие элементы снов всей группы
-    (2024-06). Исследовательские уголки фиксируют, что её код, данные и проверка на отложенной выборке не опубликованы.'
+  say_en: ASRP press texts call the AI dream-matching model accurate (2023-2024) but give no figure; its code, data and hold-out
+    check are not published.
+  say_ru: Пресс-тексты ASRP называют модель ИИ для сопоставления снов точной (2023-2024), но не дают цифр; её код, данные
+    и проверка на отложенной выборке не опубликованы.
   note: Hub claim press:c-dream-ai-model-accuracy-claimed (8 member findings; verified by agent:sonnet:run-press-0702). A
     statement about what the corpus says, not about whether it is true.
   status: stated
@@ -534,17 +516,15 @@ facts:
     of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people
     (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.'
   source: sources/press/knowledge/claims.yaml:1245
-  say_en: 'Statement about the press corpus (chain-stronger-than-study; written by one agent, passed by another): One ASRP
-    paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for different results:
-    programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis of the AI dream ecosystem
-    (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people (2024-01). The research
-    hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.'
-  say_ru: 'Утверждение о корпусе press (цепочка сильнее исследования; записал один агент, подтвердил другой): Одна статья
-    ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на неё ссылаются ради разных
-    результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие сны (2023-09); она — основа
-    ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений сна у относительно здоровых
-    пожилых (2024-01). Хаб исследований фиксирует статью как исследование индукции на 18 добровольцах, 11 из которых выбыли,
-    с самоотчётом.'
+  say_en: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
+    different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
+    of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people
+    (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.'
+  say_ru: 'Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на неё
+    ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие сны
+    (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений
+    сна у относительно здоровых пожилых (2024-01). Хаб исследований фиксирует статью как исследование индукции на 18 добровольцах,
+    11 из которых выбыли, с самоотчётом.'
   note: Hub claim press:c-banchenko-algorithm-paper-cited-for-different-things (8 member findings; verified by agent:sonnet:run-press-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
@@ -559,14 +539,14 @@ facts:
     as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of ''metacontact'' with
     no details.'
   source: sources/press/knowledge/claims.yaml:1744
-  say_en: 'Statement about the press corpus (basis; written by one agent, passed by another): Banchenko''s psi and neurointerface
-    statements rest on a Soviet and Russian tradition of named but unopened works: rabbit ''telepathy'' experiments (1965-1967,
-    published 1978 and 1984), a 1981 book on ultra-weak emissions registered as a discovery, and Ministry of Defence journal
-    articles of 2019; he also claims personal use of ''metacontact'' with no details.'
-  say_ru: 'Утверждение о корпусе press (основа; записал один агент, подтвердил другой): Утверждения Банченко о пси и нейроинтерфейсах
-    опираются на советскую и российскую традицию названных, но не открытых работ: опыты по «телепатии» с кроликами (1965–1967,
-    опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях, зарегистрированная как открытие, и статьи журналов
-    Министерства обороны 2019 года; он также заявляет о личном применении «метаконтакта» без подробностей.'
+  say_en: 'Banchenko''s psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works:
+    rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered
+    as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of ''metacontact'' with
+    no details.'
+  say_ru: 'Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых
+    работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях,
+    зарегистрированная как открытие, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении
+    «метаконтакта» без подробностей.'
   note: Hub claim press:c-soviet-psi-tradition-as-basis (6 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated
@@ -580,12 +560,12 @@ facts:
     rest only on implicit sources (unnamed ''latest scientific data'', ''research shows'', ''American scientists''), 22 of
     them core.'
   source: sources/press/knowledge/claims.yaml:1897
-  say_en: 'Statement about the press corpus (gap; written by one agent, passed by another): ''Scientists say'' is the corpus''s
-    most common basis beyond the texts'' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed
-    ''latest scientific data'', ''research shows'', ''American scientists''), 22 of them core.'
-  say_ru: 'Утверждение о корпусе press (пробел; записал один агент, подтвердил другой): «Учёные говорят» — самое частое основание
-    корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов опираются только на неявные источники (неназванные
-    «последние научные данные», «исследования показывают», «американские учёные»), 22 из них — core.'
+  say_en: '''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice: 75 findings in 18 of 23 documents
+    rest only on implicit sources (unnamed ''latest scientific data'', ''research shows'', ''American scientists''), 22 of
+    them core.'
+  say_ru: '«Учёные говорят» — самое частое основание корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов
+    опираются только на неявные источники (неназванные «последние научные данные», «исследования показывают», «американские
+    учёные»), 22 из них — core.'
   note: Hub claim press:c-implicit-science-catch-all (8 member findings; verified by agent:sonnet:run-press-0702). A statement
     about what the corpus says, not about whether it is true.
   status: stated

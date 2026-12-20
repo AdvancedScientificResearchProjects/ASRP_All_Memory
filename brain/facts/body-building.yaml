@@ -25,8 +25,6 @@ facts:
     and that the science it cites does not support universal result promises; no repo lesson teaches hormone balance.'
   status: proven
   source: sources/website-content/arcanum12th/catalog/body-building/card.en.md:3
-  also:
-  - ext/body-building-course/README.md:27
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'

@@ -26,9 +26,6 @@ facts:
     trend as roughly doubling of components per chip every ~1-2 years (Moore's observation).
   status: proven
   source: sources/website-content/arcanum12th/catalog/microelectronics/card.en.md:3
-  also:
-  - ext/microelectronics-course/README.md:24
-  - ext/microelectronics-course/modules/01-vvedenie-i-instrumenty/lessons/01-chto-takoe-mikroelektronika/content.md:29
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: caveat

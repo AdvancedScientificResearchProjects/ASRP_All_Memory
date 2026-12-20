@@ -321,7 +321,7 @@ facts:
     gland; dental amalgam should be removed; vaccines "generally contain mercury derivatives" and should be analysed "especially
     for children"; mercury is removed "within two years" by daily chlorella, wheatgrass and spirulina; cilantro removes mercury
     from brain tissue; a Chizhevsky ioniser is "necessary for decalcification of the pineal gland"; melatonin drugs in cancer
-    treatment.'
+    treatment. Not supported by clinical evidence.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:133
   also:
@@ -335,10 +335,10 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The pineal "cleansing" section of the 2020 lecture is medical misinformation by today's standard and is excluded
-    from all campaigns.
-  say_ru: Раздел лекции 2020 года об «очищении» эпифиза по нынешним меркам является медицинской дезинформацией и исключён
-    из всех кампаний.
+  say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. The pineal "cleansing"
+    section of the 2020 lecture is medical misinformation by today's standard and is excluded from all campaigns.
+  say_ru: Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Раздел лекции 2020
+    года об «очищении» эпифиза по нынешним меркам является медицинской дезинформацией и исключён из всех кампаний.
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt

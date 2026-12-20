@@ -16,3 +16,16 @@ facts:
   say_ru: 'Внешняя работа: Task Force, 1996, Circulation, стандарт измерения вариабельности сердечного ритма.'
   supersedes: null
   origin: agent:2026-11-20
+- id: ref-task-force-1996-hrv.reading
+  claim: The Task Force paper is a methods standard for heart-rate-variability measurement (time and frequency domain, short
+    5-minute recordings); it says how to measure and supports no crystal or field effect.
+  status: stated
+  source: https://doi.org/10.1161/01.CIR.93.5.1043
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: The 1996 Task Force paper is an HRV measurement standard, not evidence for any effect.
+  say_ru: Стандарт Task Force 1996 — методика измерения ВСР, а не доказательство эффекта.
+  supersedes: null
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

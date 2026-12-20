@@ -37,3 +37,16 @@ facts:
     названы предварительными, механизм открыт, в Crossref нет цитирующих её работ.
   supersedes: null
   origin: agent:2026-11-20
+- id: ref-pavlov-2020-vacuum-diode.reading
+  claim: The article reports exploratory accelerator experiments motivated by the hyperbolic-geometry idea in a small university
+    journal; it is not experimental confirmation of a hyperbolic field, and no replication is recorded.
+  status: stated
+  source: https://doi.org/10.22363/2224-7580-2020-4-115-125
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field.
+  say_ru: Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля.
+  supersedes: null
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

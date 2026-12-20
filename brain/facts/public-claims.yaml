@@ -3,15 +3,16 @@ visibility: public
 facts:
 - id: public-claims.lucid-rejuvenation-2021
   claim: 'Public claim (AiF Samara interview, 2021-11-17, ASRP founder): in a lucid dream a person "can influence their health,
-    even to the point of rejuvenating their body or recovering lost memory".'
+    even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence.'
   status: open
   source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:13
   as_of: '2021-11-17'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: no ASRP study measured rejuvenation or memory recovery; the two independent experts in the same article
-    are cautious. Never repeat.'
-  say_ru: 'НЕ НАЙДЕНО: ни одно исследование ASRP не измеряло омоложение или восстановление памяти. Не повторять.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP
+    study measured rejuvenation or memory recovery; the two independent experts in the same article are cautious. Never repeat.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: ни одно
+    исследование ASRP не измеряло омоложение или восстановление памяти. Не повторять.'
   supersedes: null
   origin: agent:2026-11-21
   basis: press
@@ -38,14 +39,16 @@ facts:
   - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
 - id: public-claims.led-lamps-melatonin-2022
   claim: 'Public claim (Moskovskaya Pravda interview, 2022-12-21, ASRP founder): LED and mercury lamps "cause serious damage
-    in terms of melatonin synthesis"; red or incandescent lamps recommended.'
+    in terms of melatonin synthesis"; red or incandescent lamps recommended. Not supported by clinical evidence.'
   status: open
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:21
   as_of: '2022-12-21'
   checked: '2026-11-21'
   external: 'no'
-  say_en: NOT FOUND in ASRP evidence; ASRP ran no light study. Do not repeat.
-  say_ru: НЕ НАЙДЕНО в материалах ASRP; исследований света ASRP не проводила.
+  say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND in ASRP
+    evidence; ASRP ran no light study. Do not repeat.
+  say_ru: Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО в материалах
+    ASRP; исследований света ASRP не проводила.
   supersedes: null
   origin: agent:2026-11-21
   basis: press
@@ -55,14 +58,17 @@ facts:
   - press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
 - id: public-claims.melatonin-pills-cancer-2023
   claim: 'Public claim (SeverPost news quote, 2023-04-27, ASRP founder): "The use of pharmaceutical melatonin will reduce
-    the synthesis of endogenous melatonin. And this is very dangerous because it can lead to cancer".'
+    the synthesis of endogenous melatonin. And this is very dangerous because it can lead to cancer". Not supported by clinical
+    evidence.'
   status: open
   source: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
   as_of: '2023-04-27'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: no source given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.'
-  say_ru: 'НЕ НАЙДЕНО: источника нет, исследования ASRP нет; утверждение о риске рака от лекарства. Не повторять.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no source
+    given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: источника
+    нет, исследования ASRP нет; утверждение о риске рака от лекарства. Не повторять.'
   supersedes: null
   origin: agent:2026-11-21
   basis: press
@@ -73,7 +79,7 @@ facts:
 - id: public-claims.pineal-calcification-insomnia-2024
   claim: 'Public claim (postnews.ru expert comment, archive date 2024-01-10, ASRP founder): pineal calcification is "the main
     cause of sleep disturbance in relatively healthy elderly people", presented as a discovery of the research team; sleep-deprivation
-    findings attributed to "a study conducted recently by our team".'
+    findings attributed to "a study conducted recently by our team". Not supported by clinical evidence.'
   status: open
   source: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:27
   also:
@@ -81,9 +87,10 @@ facts:
   as_of: '2024-01-10'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory; the 153-volunteer cold study quoted is a
-    third-party study.'
-  say_ru: 'НЕ НАЙДЕНО: исследований ASRP о недосыпе или шишковидной железе в памяти нет.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP
+    sleep-deprivation or pineal study exists in memory; the 153-volunteer cold study quoted is a third-party study.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований
+    ASRP о недосыпе или шишковидной железе в памяти нет.'
   supersedes: null
   origin: agent:2026-11-21
   basis: press
@@ -93,7 +100,8 @@ facts:
   - press-mentions-archive-2021-2024.2024-01-10-postnews-sleep
 - id: public-claims.ai-model-therapy-2023
   claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-06-16): the dream model "can be useful in therapy, helping
-    people overcome fears and problems identified in their dreams"; dream analysis "facilitates the healing process".'
+    people overcome fears and problems identified in their dreams"; dream analysis "facilitates the healing process". Not
+    supported by clinical evidence.'
   status: open
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:45-52
   also:
@@ -101,8 +109,10 @@ facts:
   as_of: '2023-06-16'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: no therapeutic test of the model exists. Page still live 2026-11-21.'
-  say_ru: 'НЕ НАЙДЕНО: терапевтической проверки модели нет.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no therapeutic
+    test of the model exists. Page still live 2026-11-21.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: терапевтической
+    проверки модели нет.'
   supersedes: null
   origin: agent:2026-11-21
   basis: press
@@ -112,7 +122,7 @@ facts:
   - press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
 - id: public-claims.algorithm-health-title-2023
   claim: 'Public claim (ASRP.media explainer title, 2023-09-15, live on asrp.media 2026-11-21): "The Banchenko Algorithm:
-    A method for stimulating lucid dreaming that has a positive impact on health".'
+    A method for stimulating lucid dreaming that has a positive impact on health". Not supported by clinical evidence.'
   status: stated
   source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1
   also:
@@ -121,9 +131,10 @@ facts:
   as_of: '2023-09-15'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Stated only: ASRP''s own paper infers health benefit from one participant''s two blood tests, with dropouts as
-    the ''control group''. Retitle.'
-  say_ru: 'Только заявлено: собственная статья ASRP выводит пользу для здоровья из двух анализов одного участника.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Stated only: ASRP''s
+    own paper infers health benefit from one participant''s two blood tests, with dropouts as the ''control group''. Retitle.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Только заявлено:
+    собственная статья ASRP выводит пользу для здоровья из двух анализов одного участника.'
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document
@@ -133,30 +144,6 @@ facts:
   - asrp-media-2023-lucid-wave.algorithm-explainer
   - pub-lucid-dreaming-induction.health-claim-single-case
   - pub-lucid-dreaming-induction.control-group-is-dropouts
-- id: public-claims.stress-method-cures-2024
-  claim: 'Public claim (ASRP.media interview, 2024-12-26, outside centre head, published by ASRP): the binaural-rhythm method
-    is "effective for overcoming any types of addiction, depressive states", "has no contraindications", with autism and cerebral
-    palsy among indications and six child cases "fully restored".'
-  status: open
-  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:17-134
-  also:
-  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10
-  as_of: '2024-12-26'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'NOT FOUND: the related paper prints no group statistics; cure claims for children. Highest-risk item in ASRP media;
-    editorial note or removal recommended.'
-  say_ru: 'НЕ НАЙДЕНО: в связанной статье нет групповой статистики; заявления об излечении детей. Рекомендуется редакционная
-    пометка или снятие.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP media (interview)
-  support: NOT FOUND
-  area: medical
-  refs:
-  - asrp-media-grivtsova-stress-interview-2024.risky-medical-claims
-  - pub-grivtsova-stress.no-group-statistics
-  - pub-grivtsova-stress.health-claims-wording
 - id: public-claims.stress-dream-restructuring-2024
   claim: 'Public claim (AiF Samara interview, 2024-06-10, ASRP founder): joint work with a Tomsk neuropsychologist showed
     "a complete restructuring of dream content when working with stress".'
@@ -181,14 +168,16 @@ facts:
   - pub-grivtsova-stress.dream-content-observation
 - id: public-claims.drug-free-treatment-2024
   claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): forecasts "new treatment methods ... for diseases without medication
-    through sleep correction" and dream books "with very high accuracy".'
+    through sleep correction" and dream books "with very high accuracy". Not supported by clinical evidence.'
   status: open
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
   as_of: '2024-06-10'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: forecast with no study behind it.'
-  say_ru: 'НЕ НАЙДЕНО: прогноз без исследования.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: forecast
+    with no study behind it.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: прогноз
+    без исследования.'
   supersedes: null
   origin: agent:2026-11-21
   basis: press
@@ -198,14 +187,16 @@ facts:
   - press-2024-06-10-economy-of-dreams.prophetic-dreambooks
 - id: public-claims.rhythms-predict-disease-2022
   claim: 'Public claim (Moskovskaya Pravda, 2022-12-21, ASRP founder): the team reported at SPCN 2022 that monitoring body
-    rhythms "allows ... to predict the appearance of many diseases and even prevent them".'
+    rhythms "allows ... to predict the appearance of many diseases and even prevent them". Not supported by clinical evidence.'
   status: open
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:31
   as_of: '2022-12-21'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: neither the conference report nor any disease-prediction data is in memory.'
-  say_ru: 'НЕ НАЙДЕНО: ни доклада, ни данных о прогнозе болезней в памяти нет.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: neither
+    the conference report nor any disease-prediction data is in memory.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: ни доклада,
+    ни данных о прогнозе болезней в памяти нет.'
   supersedes: null
   origin: agent:2026-11-21
   basis: press
@@ -215,14 +206,17 @@ facts:
   - press-2022-12-21-mospravda-insomnia.spcn-2022
 - id: public-claims.psionic-medicine-2025
   claim: 'Public claim (ASRP.media founder interview, 2025-08-10): recognition of "cognitive-psionic abilities" and a "bioinformational
-    model of health" will revise the competence criteria of clinical and evidence-based medicine.'
+    model of health" will revise the competence criteria of clinical and evidence-based medicine. Not supported by clinical
+    evidence.'
   status: open
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:129-136
   as_of: '2025-08-10'
   checked: '2026-11-21'
   external: 'no'
-  say_en: NOT FOUND. Keep out of every outside text.
-  say_ru: НЕ НАЙДЕНО. Не использовать вовне.
+  say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND. Keep out
+    of every outside text.
+  say_ru: Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО. Не использовать
+    вовне.
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP media (interview)
@@ -232,14 +226,16 @@ facts:
   - asrp-media-banchenko-uap-interview-2025.medicine-psionic
 - id: public-claims.love-state-postpartum-2024
   claim: 'Public claim (ASRP.media conversation, 2024-10-06): "porting the state of love" could help mothers with postpartum
-    depression; a tooltip says the outside method can "halt or reverse neurodegeneration".'
+    depression; a tooltip says the outside method can "halt or reverse neurodegeneration". Not supported by clinical evidence.'
   status: open
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
   as_of: '2024-10-06'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: no study of state transfer exists; the related paper says state transfer was not tested.'
-  say_ru: 'НЕ НАЙДЕНО: перенос состояний не исследовался.'
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no study
+    of state transfer exists; the related paper says state transfer was not tested.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: перенос
+    состояний не исследовался.'
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP media (interview)
@@ -442,15 +438,17 @@ facts:
 - id: public-claims.gfs-beats-aladdin-2025
   claim: 'Public claim (Habr report by ASRP''s CTO, 2025-09-17, headline "the first competitor of BlackRock''s Aladdin"):
     "According to our research, such a system can surpass Aladdin in forecasting power".'
-  status: refuted
+  status: open
   source: https://habr.com/ru/articles/947040/
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   as_of: '2025-09-17'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Contradicted by ASRP''s own 2024 paper: ten rows, no significant coefficient. Never compare GFS with Aladdin.'
-  say_ru: 'Опровергнуто собственной статьёй 2024 года: десять строк данных, ни один коэффициент не значим.'
+  say_en: 'Unsupported: ASRP''s own 2024 paper (ten rows) shows no significant coefficient, so the comparison has no evidence.
+    Never compare GFS with Aladdin.'
+  say_ru: 'Не подтверждено: собственная статья 2024 года (десять строк данных) не показывает ни одного значимого коэффициента;
+    сравнение не имеет доказательств.'
   supersedes: null
   origin: agent:2026-11-21
   basis: press (author's own) vs ASRP paper (full text)
@@ -991,8 +989,8 @@ facts:
   refs:
   - press-2023-06-16-tproger-ai-lucid-dreams.architecture
 - id: public-claims.gfs-presented-hackathon-2025
-  claim: 'Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta EuroCon hackathon
-    in Berlin, 7-11 September 2025.'
+  claim: 'Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta Network hackathon
+    in Berlin on 11 September 2025.'
   status: proven
   source: sources/website-content/tech/pages/events/content.en.md:13-16
   also:

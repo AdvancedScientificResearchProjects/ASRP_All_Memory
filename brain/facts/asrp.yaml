@@ -36,22 +36,6 @@ facts:
   supersedes: null
   origin: fill:G1
   verified_by: provenance-auditor
-- id: asrp.banchenko-title-owner-2026-11-20
-  claim: 'Owner ruling 2026-11-20: Denis Banchenko is the CEO of ASRP. Earlier conflict: team table "CEO, Founder" and Florida
-    registry "CEO" vs "Program Director, Author of Research Methodology & Technology" in the hyperbolic-platform study metadata;
-    the study metadata title is outdated.'
-  status: stated
-  source: owner:2026-11-20 (log.md)
-  also:
-  - sources/ecosystem-map/docs/TEAM.md:31
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: Denis Banchenko is the founder and CEO of ASRP.
-  say_ru: Денис Банченко - основатель и CEO ASRP.
-  supersedes: asrp.banchenko-title-conflict@2026-11-19
-  origin: owner:2026-11-20
-  note: The hyperbolic-platform metadata.yaml:116 title should be corrected in that repo (not done here).
 - id: asrp.whitepaper-seven-coauthors
   claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per
     preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'

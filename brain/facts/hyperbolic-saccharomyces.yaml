@@ -250,9 +250,9 @@ facts:
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
   claim: Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
   status: stated
-  source: v1:materials/chronology.md:86
+  source: https://osf.io/vxkum
   as_of: '2026-04-04'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection.
   say_ru: Для исследования дрожжей есть регистрация OSF от 4 апреля 2026 г., но она сделана после сбора данных.
@@ -518,33 +518,6 @@ facts:
   say_en: The yeast study repository is public on GitHub.
   say_ru: Репозиторий исследования дрожжей открыт на GitHub.
   supersedes: null
-  origin: agent:2026-11-20
-- id: hyperbolic-saccharomyces.medium-split-verified
-  claim: 'Second, independent recomputation (2026-11-20, separate script, standard library only) of the 100x counts split
-    by medium confirms the first: all 398 rows of white_counts.csv map to a dish through journal-mapping.csv (0 unmapped,
-    0 overlaps); per-field means in neutral medium CH0 124.3 (51 fields, 4 dishes), CH17 279.3 (65, 4), CH19 136.6 (45, 4),
-    CH21 113.7 (50, 4); in nutrient medium CH0 92.1 (31, 3 dishes: 2-0-P1 spilled), CH17 102.2 (47, 4), CH19 105.1 (65, 4),
-    CH21 59.6 (44, 4). 31 dishes carry 100x counts. CH17 dish means: neutral 286, 350, 237, 269; nutrient 104, 119, 121, 71.
-    CH0 neutral dish means 66, 107, 182, 146. CH17/CH0 ratio of dish means in neutral medium: 3.76 in cycle 2, 1.55 in cycle
-    3; in nutrient medium 1.07 and 1.06. Within-cell SD of log dish mean 0.31 (15 dish pairs). Mean focus_var in neutral medium:
-    CH0 96, CH17 138. Exact permutation on dish means CH17 vs CH0: neutral p = 0.029 (4 vs 4), nutrient p = 0.514; descriptive
-    only (two cycles). Not in any study document.'
-  status: stated
-  source: ext/ASRP_Crowdfunding_Research/campaigns/yeast-replication-study/research/medium_split_recompute.py:1
-  also:
-  - sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
-  - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: In the yeast pilot the channel-17 excess appears only in the neutral medium (279 against 124 cells per field, four
-    dishes against four); in the nutrient medium channel 17 is level with control (102 against 92). Two independent recounts
-    of the public files agree; the cause is unknown and the evidence is two cycles.
-  say_ru: В пилоте с дрожжами превышение у канала 17 есть только в нейтральной среде (279 против 124 клеток в поле зрения,
-    четыре чашки против четырёх); в питательной среде канал 17 на уровне контроля (102 против 92). Два независимых пересчёта
-    открытых файлов совпадают; причина неизвестна, данных — два цикла.
-  supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20
   origin: agent:2026-11-20
 - id: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
   claim: The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)'

@@ -22,7 +22,7 @@ facts:
 - id: pub-inspira-x-validation.rg-id
   claim: ResearchGate publication id is 404163473.
   status: stated
-  source: v1:materials/identifiers.md:76
+  source: https://www.researchgate.net/publication/404163473
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
@@ -172,3 +172,16 @@ facts:
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
   supersedes: null
   origin: agent:2026-12-12
+- id: pub-inspira-x-validation.journal-record-2026-04-11
+  claim: The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 10.66082/asrp-2026-001 carries the
+    year 2026.
+  status: stated
+  source: https://doi.org/10.66082/asrp-2026-001
+  as_of: '2026-04-11'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026.
+  say_ru: Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026.
+  supersedes: null
+  origin: v1:materials/chronology.md:89
+  verified_by: provenance-auditor

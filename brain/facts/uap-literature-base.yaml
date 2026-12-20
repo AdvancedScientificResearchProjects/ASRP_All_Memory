@@ -1,23 +1,6 @@
 entity: uap-literature-base
 visibility: public
 facts:
-- id: uap-literature-base.counts-2026-11-20
-  claim: The literature base of the UAP study (folder references/, built 20 Nov 2026) holds 63 source records, 59 of them
-    verified against Crossref, an official page or a fetched PDF, and 36 reading notes, 19 of which rest on a full text. It
-    sits uncommitted on branch agent/references-graph-2026-11-20 of the study repository; nothing is pushed, so the public
-    repository does not show it yet.
-  status: proven
-  basis: ASRP document
-  source: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:18
-  also:
-  - ext/ASRP_Crowdfunding_Research/campaigns/_shared/sources-and-graphs-2026-11-20/uap-reverse-engineering.md:3
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: The UAP study has a checked literature base of 63 sources; it is not yet published.
-  say_ru: У исследования UAP есть проверенная литературная база из 63 источников; она ещё не опубликована.
-  supersedes: null
-  origin: agent:2026-11-21
 - id: uap-literature-base.verdict-totals
   claim: 'Each outside source that an ASRP text cites was compared with that text. Totals in the base README: 15 matches,
     2 overstated, 8 misreported, 3 not checked, 8 context sources that no ASRP text cites. The record file sources.json carries

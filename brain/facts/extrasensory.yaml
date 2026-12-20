@@ -10,7 +10,6 @@ facts:
   source: sources/website-content/arcanum12th/catalog/extrasensory/card.en.md:3
   also:
   - sources/website-content/arcanum12th/catalog/extrasensory/metadata.yaml:12
-  - ext/extrasensory-course/knowledge/claims/claims.tsv:10
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'

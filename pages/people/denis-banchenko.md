@@ -9,13 +9,12 @@ visibility: public
 
 # Denis Banchenko
 
-Founder and CEO of ASRP [f:denis-banchenko.role-founder-ceo]; title confirmed by the owner; one study file still carries an older title [f:asrp.banchenko-title-owner-2026-11-20]. Professional role, plus his own public account of his life from the 2021 series below.
+Founder and CEO of ASRP [f:denis-banchenko.role-founder-ceo]; ORCID record [f:denis-banchenko.orcid]. This page holds only facts from public sources: his professional role, plus his own public account of his life from the 2021 series below.
 
 ## What he is behind
 - The dreaming method (the "Banchenko Algorithm", paper dated 2023-03-24) and the 2023 dream-synchronisation pilot [f:pub-lucid-dreaming-induction.published-2023] [f:banchenko-dream-research.dream-sync-experiment-2023].
 - The school: in 2020 he ran personal online courses on dreaming and artifacts, before the ASRP platform [f:denis-banchenko.school-author-2020] [f:era-2020-school.first-gates-course-2020].
 - The media and journal voice: a media interview calls him the creator of the journal ASRP.science, which is self-published [f:asrp-science.self-published-journal].
-- One of the applicants on the main patent applications [f:private].
 
 ## His own account (2021 series)
 In June 2021 he published "How I found my way home", eleven parts left unfinished [f:way-home-series.publication] [f:way-home-series.unfinished] [f:denis-banchenko.wrote-way-home-series]. Everything in it is his account, not checked fact:
@@ -32,9 +31,8 @@ The series never mentions ASRP, the school, dreaming or DAAT; its link to the la
 - Weak link (hypothesis, weight 0.5): the 2020 dreaming course is the practice behind the 2023 algorithm paper.
 
 ## Honest status
-- Proven: registry role and applicant status.
+- Proven: ORCID record [f:denis-banchenko.orcid].
 - Stated: title "CEO, founder" from the team page [f:asrp.team-roles-stated].
-- Open: canonical title.
 
 ## How to say it outside
 "Denis Banchenko is the founder and CEO of ASRP and the author of its dreaming method." Do not describe him as patent holder of a company asset; applications are in individuals' names.

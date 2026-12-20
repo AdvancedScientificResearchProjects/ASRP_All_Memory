@@ -1,34 +1,6 @@
 entity: asrp-drift
 visibility: public
 facts:
-- id: asrp-drift.repo-asrp-synchromodel
-  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP.synchromodel (private; role: ASRP.drift; last push 2023-10-06)
-    belongs to this entity.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP.synchromodel
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:111
-  also:
-  - v1:materials/repositories.json:1067
-- id: asrp-drift.repo-asrp-drift-study
-  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Drift_Study (private; role: ASRP.drift; language JavaScript;
-    last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/asrp-drift.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:113
-  also:
-  - v1:materials/repositories.json:1237
 - id: asrp-drift.bci-review-pdf-in-memory
   claim: 'The BCI technical review is present in the memory sources as a PDF of 184 pages (8,943,327 bytes; page count read
     from the file on 2026-11-20). Its metadata record: title ''A Technological Review of BCI Systems and Neural Interfaces'',

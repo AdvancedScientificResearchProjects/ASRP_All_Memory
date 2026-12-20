@@ -14,7 +14,6 @@
 ## company
 
 - **ASRP - Advanced Scientific Research Projects (компания целиком)** — ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. ⚠️ `asrp.three-cores`
-- **ASRP - Advanced Scientific Research Projects (компания целиком)** — Денис Банченко - основатель и CEO ASRP. ⚠️ `asrp.banchenko-title-owner-2026-11-20`
 - **ASRP LLC (Florida)** — DOI с префиксом 10.66082 — самоиздание ASRP. ⚠️ `asrp-llc-florida.crossref-prefix`
 - **NeuroSputnik** — NeuroSputnik указан как партнёр на сайте ASRP. ⚠️ `neurosputnik.partner-collaborations-page`
 - **Waverox** — Waverox указан как партнёр на сайте ASRP. ⚠️ `waverox.partner-collaborations-page`
@@ -55,7 +54,6 @@
 
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g). ⚠️ `hyperbolic-daat-crystal.osf-m9h6g`
 - **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года. ⚠️ `hyperbolic-daat-crystal.first-appearance-crystal-chakras`
-- **Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла** — DAAT-кристалл продолжает идею, впервые использованную основателем в 2020 году, — артефакт «Даат», связанный с каналами 17 и 15. ⚠️ `hyperbolic-daat-crystal.lineage-2020-owner-2026-11-20`
 
 ## media
 
@@ -96,7 +94,6 @@
 - **ASRP.media — официальное СМИ** — Голос ASRP в медиа со временем стал категоричнее, а цитируемые внешние эксперты остаются осторожными. ⚠️ `asrp-media.tone-2026-11-21`
 - **ASRP.media — официальное СМИ** — Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. ⚠️ `asrp-media.press-archive-61-entries-2026-12-14`
 - **asrp.tech — портфолио проектов и патентов** — ASRP указывает девять публичных партнёров на странице сотрудничества. `asrp-tech.public-partner-count`
-- **asrp.tech — портфолио проектов и патентов** — Инвесторы и партнёры могут связаться с ASRP по адресу info@asrp.tech. `asrp-tech.investor-contact-owner-2026-11-20`
 - **asrp.tech — портфолио проектов и патентов** — GFS показывали на хакатоне в Берлине; награда не указана. `asrp-tech.events-page-gfs-hackathon-demonstration`
 - **asrp.tech — портфолио проектов и патентов** — На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике. ⚠️ `asrp-tech.site-about-scope`
 - **asrp.tech — портфолио проектов и патентов** — ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года. ⚠️ `asrp-tech.site-events-2025-2026`
@@ -107,7 +104,6 @@
 - **GFS — Глобальная система прогнозирования** — GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны. ⚠️ `gfs.definition`
 - **GFS — Глобальная система прогнозирования** — Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, до первой патентной заявки; это высказывание идеи, а не проверенный результат. ⚠️ `gfs.idea-first-text-2024-10-06`
 - **GFS — Глобальная система прогнозирования** — Каждая следующая статья линии прогнозирования цитирует предыдущие. `gfs.publication-chain-cites`
-- **GFS — Глобальная система прогнозирования** — Движок GFS — реальная кодовая база примерно из 400 коммитов; тесты автоматически не запускаются. ⚠️ `gfs.engine-code-size`
 - **GFS — Глобальная система прогнозирования** — Временные окна GFS взяты из двенадцати наблюдений, описанных в статье 2024 года; это исходное допущение, а не проверенный результат. ⚠️ `gfs.windows-origin-twelve-cases`
 - **GFS — Глобальная система прогнозирования** — В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему. ⚠️ `gfs.paper-2024-dream-count-breakdown`
 - **GFS — Глобальная система прогнозирования** — Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её собственная регрессия на десяти строках значимого эффекта не показывает. ⚠️ `gfs.paper-2024-self-critique`
@@ -184,7 +180,6 @@
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3. ⚠️ `hyperbolic-saccharomyces.cycle1-occupancy-recomputed`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — В репозитории 972 снимка под микроскопом и пять графиков; фото излучателя или чашек во время облучения нет. ⚠️ `hyperbolic-saccharomyces.asset-inventory-2026-11-20`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Репозиторий исследования дрожжей открыт на GitHub. ⚠️ `hyperbolic-saccharomyces.live-repo-2026-11-20`
-- **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — В пилоте с дрожжами превышение у канала 17 есть только в нейтральной среде (279 против 124 клеток в поле зрения, четыре чашки против четырёх); в питательной среде канал 17 на уровне контроля (102 против 92). Два независимых пересчёта открытых файлов совпадают; причина неизвестна, данных — два цикла. ⚠️ `hyperbolic-saccharomyces.medium-split-verified`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата. ⚠️ `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e`
 - **Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи** — Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. ⚠️ `hyperbolic-saccharomyces.literature-base-40`
 - **QTDSA — массив датчиков отклонения времени** — QTDSA существует только как спецификация и не связан с патентными заявками ASRP. `qtdsa.c24-readme-only`
@@ -215,12 +210,11 @@
 - **UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом** — Исследование UAP — хаб из 11 треков; один — собственный небольшой эксперимент ASRP, десять собирают и разбирают публичные материалы. ⚠️ `uap-reverse-engineering.tracks-eleven`
 - **UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом** — Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано. ⚠️ `uap-reverse-engineering.patrons-and-course-loop`
 - **UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом** — Сайт ASRP показывает исследование UAP как активную исследовательскую программу. ⚠️ `uap-reverse-engineering.site-listing`
-- **Медицинский центр «Стратегия» (центр снятия стресса)** — Медицинский центр «Стратегия» указан как партнёр на сайте ASRP. ⚠️ `strategy-medical-center.partner-collaborations-page`
+- **Медицинский центр «Стратегия» (центр снятия стресса)** — Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено). ⚠️ `strategy-medical-center.partner-collaborations-page`
 
 ## science
 
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Журнал ASRP — самиздат; не называть его рецензируемым. `asrp-science.self-published-journal`
-- **ASRP.science — журнал (self-published; peer review не задокументирован)** — Записей рецензирования нет; DOI проверены владельцами по Crossref (самоотчёт, ответы не сохранены); ISSN не найден ⚠️ `asrp-science.s-jrn-2`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются из собственных до/после ⚠️ `asrp-science.s-jrn-3`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; записей этики/согласия доноров нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401) ⚠️ `asrp-science.s-jrn-4`
 - **ASRP.science — журнал (self-published; peer review не задокументирован)** — Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста ⚠️ `asrp-science.s-jrn-5`

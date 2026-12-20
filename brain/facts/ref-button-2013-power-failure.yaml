@@ -15,3 +15,17 @@ facts:
   say_ru: 'Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci.'
   supersedes: null
   origin: agent:2026-11-20
+- id: ref-button-2013-power-failure.reading
+  claim: The review shows that low statistical power in small neuroscience studies inflates effect estimates and lowers the
+    chance that a significant result reflects a true effect. It applies to any small pilot, ASRP's own included.
+  status: stated
+  source: https://doi.org/10.1038/nrn3475
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a
+    larger blinded test.
+  say_ru: Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки.
+  supersedes: null
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.

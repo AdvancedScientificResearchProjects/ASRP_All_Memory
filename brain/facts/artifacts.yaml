@@ -296,28 +296,6 @@ facts:
     фон.
   supersedes: null
   origin: agent:2026-11-20
-- id: artifacts.repo-card-2026-11-20
-  claim: 'Course repo artifacts-course (private, CourseKit layout): RU title "Артефакты как высокотехнологичные устройства:
-    амулеты, талисманы, магические машины - производство и использование"; 5 modules and 10 lessons, all 10 with authored
-    lesson text in Russian (English pages are marked translations); no homework (0 of 10 lessons, 0 of 5 modules); course.yaml
-    status draft and remote_id empty, so nothing is uploaded from it; first commit 2026-06-28; all 10 lessons were written
-    in one pull request on 2026-06-28 (commit de2b3c7); last change 2026-11-20 (passport README). Audience, level, prerequisites
-    and lesson authors are not stated. Computed readiness 2026-09-07 (teaching / export): 61.4 / 55.0.'
-  status: proven
-  source: ext/artifacts-course/course.yaml:5
-  also:
-  - ext/artifacts-course/README.md:26
-  - https://github.com/AdvancedScientificResearchProjects/artifacts-course/commit/de2b3c7
-  - sources/courses-hub/docs/COURSE_READINESS.md:21
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: A ten-lesson Russian-language draft course in the school's course repositories; not yet on the platform.
-  say_ru: Черновик курса из десяти уроков на русском языке в репозиториях школы; на платформу пока не выгружен.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)
-  note: Lesson counts and dates read from a full clone at HEAD on 2026-11-21.
 - id: artifacts.catalogue-card-2026-07-09
   claim: 'The public catalogue of arcanum12th.education showed a card "Artifacts as High-Tech Devices: Amulets, Talismans,
     Magical Machines - Production and Use" for this course on 2026-07-09 with 1 lessons and 15 students visible through the
@@ -337,22 +315,3 @@ facts:
   basis: site crawl
   note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
     student number is not traction.
-- id: artifacts.repo-2026-reverses-2020-framing
-  claim: 'The 2026 repo lesson 1.1 says the course is ''an operator model of design and research, not proven physics: we do
-    not claim that the object emits a field'', and the course safety note forbids promising supernatural effects, treatment
-    or physical protection. The 2020 school lecture defined an artifact as a device able to exert ''a registrable influence''
-    on consciousness, physiology or the noosphere (artifacts.artifact-definition-2020).'
-  status: proven
-  source: ext/artifacts-course/modules/01-artifact-as-system/lessons/01-obekt-polzovatel-kontekst-i-protocol-of-use/content.md:21
-  also:
-  - ext/artifacts-course/knowledge/safety/artifacts-course-safety.md:3
-  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The 2026 Artifacts course treats artifacts as designed cultural objects and claims no field or healing effect.
-  say_ru: Курс «Артефакты» 2026 года рассматривает артефакты как спроектированные культурные объекты и не заявляет ни поля,
-    ни лечебного эффекта.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: ASRP document (course repo)

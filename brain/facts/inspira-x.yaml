@@ -1,21 +1,6 @@
 entity: inspira-x
 visibility: public
 facts:
-- id: inspira-x.repo-inspira-x-study
-  claim: 'GitHub repository AdvancedScientificResearchProjects/Inspira-X_Study (private; role: Inspira-X; language Mermaid;
-    last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/inspira-x.'
-  status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Internal repository; not public.
-  say_ru: Внутренний репозиторий; не публичный.
-  supersedes: null
-  origin: v1:materials/repositories.md:154
-  also:
-  - v1:materials/repositories.json:2067
-  verified_by: provenance-auditor
 - id: inspira-x.k-2
   claim: The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001).
   status: stated

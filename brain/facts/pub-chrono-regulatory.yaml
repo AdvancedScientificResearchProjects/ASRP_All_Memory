@@ -91,9 +91,9 @@ facts:
   claim: 'Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-07-19 - first publication on the
     hyperbolic field; Crossref deposit carries 2026-07-18.'
   status: stated
-  source: v1:materials/identifiers.md:86
+  source: https://doi.org/10.66082/asrp-2026-003
   as_of: '2026-07-19'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: ASRP's first publication on the hyperbolic field appeared on asrp.science on 19 July 2026 in its own self-published
     journal.
@@ -281,3 +281,15 @@ facts:
   origin: agent:2026-11-20
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
+- id: pub-chrono-regulatory.caveat-no-ethics
+  claim: The published article 003 reports no ethical approval and no informed consent of donors.
+  status: stated
+  source: https://doi.org/10.66082/asrp-2026-003
+  as_of: '2026-11-19'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: No ethical approval or donor consent is documented.
+  say_ru: Этическое одобрение и согласие доноров не задокументированы.
+  supersedes: null
+  origin: v1:materials/identifiers.md:88
+  verified_by: provenance-auditor

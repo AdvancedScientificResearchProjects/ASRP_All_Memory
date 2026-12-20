@@ -4,7 +4,7 @@ facts:
 - id: pub-bci-neural-review.no-doi
   claim: The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGate id 396126506.
   status: stated
-  source: v1:materials/identifiers.md:77
+  source: https://www.researchgate.net/publication/396126506
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat

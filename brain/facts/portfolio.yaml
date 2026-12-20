@@ -123,13 +123,11 @@ facts:
   note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
     for asrp.fashion (platform family docs and the map only)
 - id: portfolio.exchange-private-repos-only
-  claim: For ASRP.exchange the sources hold only listings of three private repositories (core, market API, market website);
-    no study or document shows a working exchange, and the reconciliation study, which surveyed 220 repositories of the organisation,
-    found no code implementing the Mental-Object/QRL/Kapusta-token design.
+  claim: For ASRP.exchange no study or document shows a working exchange; the reconciliation study, which surveyed the organisation's
+    repositories, found no code implementing the Mental-Object/QRL/Kapusta-token design.
   status: stated
   source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49
   also:
-  - https://github.com/AdvancedScientificResearchProjects/asrp.exchange-core
   - sources/research-hub/studies/global-forecasting-system/metadata.yaml:108
   as_of: '2026-11-20'
   checked: '2026-11-21'

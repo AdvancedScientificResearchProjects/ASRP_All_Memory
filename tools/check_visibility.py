@@ -47,10 +47,31 @@ def norm(s):
     return re.findall(r"[\w]+", s)
 
 
-def ngrams(words, nmax=4):
+def ngrams(words, nmax=6):
     for n in range(1, nmax + 1):
         for i in range(len(words) - n + 1):
             yield " ".join(words[i:i + n])
+
+
+def stems(words):
+    for w in words:
+        if len(w) >= 7:
+            yield "stem:" + w[:6]
+
+
+def walk_strings(o):
+    if isinstance(o, dict):
+        for v in o.values():
+            yield from walk_strings(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from walk_strings(v)
+    elif o is not None and not isinstance(o, bool):
+        yield str(o)
+
+
+def mask(s):
+    return f"{s[:2]}…({len(s)} chars)"
 
 
 def leaks_in(text, allowed_amount=False):
@@ -62,7 +83,7 @@ def leaks_in(text, allowed_amount=False):
                 continue
             if name == "phone" and PHONE_OK.search(s):
                 continue
-            if name == "card" and re.search(r"orcid", text, re.I) and re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]", s):
+            if name == "card" and re.fullmatch(r"000\d-\d{4}-\d{4}-\d{3}[\dX]", s):  # ORCID iD (0000-000x-…), not a card
                 continue
             if name == "amount" and allowed_amount:
                 continue
@@ -139,21 +160,39 @@ def check(root, deny=None, key=None):
     # V4 text leaks
     texts = []
     for fid, (x, fv, f) in t.facts.items():
-        texts.append((f"{rel(f)}:{fid}", " ".join(str(x.get(k, "")) for k in TEXT_FIELDS), bool(x.get("amount_public"))))
+        texts.append((f"{rel(f)}:{fid}", " ".join(walk_strings({k: v for k, v in x.items() if k not in ("source", "also")})), bool(x.get("amount_public"))))
+        sup = str(x.get("supersedes") or "").split("@")[0]
+        if sup and sup not in t.facts:
+            err.append(f"V3 {rel(f)}:{fid}: supersedes a fact that is not public")
     for i, e in t.ents.items():
-        texts.append((f"entities:{i}", " ".join(str(e.get(k, "")) for k in ("name", "name_ru")) + " " + " ".join(map(str, e.get("aliases") or [])), False))
+        texts.append((f"entities:{i}", " ".join(walk_strings(e)), False))
     extra = [t.root / n for n in ("README.md", "README.ru.md", "START.md", "AGENTS.md", "CLAUDE.md", "llms.txt", "log.md", "CITATION.cff", "CHANGELOG.md")]
+    skip = ("sources", "private", ".git", "brain", "pages", "views")
+    for x in sorted(t.root.iterdir()):
+        if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".cff", ".txt", ".json") and x not in extra:
+            extra.append(x)
+    for x in sorted(t.root.rglob("*")):
+        parts = x.relative_to(t.root).parts
+        if x.is_file() and parts[0] not in skip and parts[0] not in ("decisions", "rules", "docs", "graph") \
+                and not parts[0].startswith(".git") and x.suffix in (".md", ".yaml", ".yml", ".json", ".txt", ".cff") \
+                and not str(x).startswith(str(t.root / "tools/fixtures/visibility")) and x not in extra:
+            extra.append(x)
+    for x in (t.root / ".gitmodules", t.root / ".github"):
+        if x.is_file():
+            extra.append(x)
+        elif x.is_dir():
+            extra += sorted(y for y in x.rglob("*") if y.is_file())
     for d in ("decisions", "rules", "docs"):
         q = t.root / d
         if q.exists():
             extra += sorted(x for x in q.rglob("*") if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".json", ".jsonld", ".txt", ".svg", ".html")
-                            and x.name not in ("deny.hmac",) and "knowledge" not in x.relative_to(t.root).parts[1:2])
+                            and x.name not in ("deny.hmac",))
     extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
         for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
             ok = VIS_OK.search(line)
             texts.append((f"{rel(p)}:{n}", line, bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
-    CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps)|sources/(commerce|partnerships)-hub|private/)")
+    CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
     for name in ("strong", "weak"):
         for n, l in enumerate(ld(t.root / "brain/links" / f"{name}.yaml") or [], 1):
             blob = " ".join(map(str, [l.get("source", "")] + list(l.get("evidence") or []) + [l.get("why", "")]))
@@ -167,11 +206,14 @@ def check(root, deny=None, key=None):
         texts.append((f"entities:{i}:aliases", " ".join(str(v) for k, v in (e.get("ids") or {}).items() if k != "orcid"), False))
     for where, s, amount_ok in texts:
         for kind, hit in leaks_in(s, amount_ok):
-            err.append(f"V4 {where}: {kind} {hit[:40]!r}")
+            err.append(f"V4 {where}: {kind} {mask(hit)}")
     # V5 deny-list (HMAC of closed names/terms)
-    if deny is not None and key:
+    if key and not deny:
+        err.append("V5 rules/deny.hmac is missing or empty: build it with --build-deny (needs private/)")
+    if deny and key:
         for where, s, _ in texts:
-            for g in ngrams(norm(s)):
+            ws = norm(s)
+            for g in list(ngrams(ws)) + list(stems(ws)):
                 if hmac.new(key, g.encode(), hashlib.sha256).hexdigest() in deny:
                     err.append(f"V5 {where}: closed term ({len(g.split())}-gram)")
                     break
@@ -192,7 +234,14 @@ def build_deny(key):
     if not src.exists():
         print("private/rules/deny-terms.yaml missing (check out private/)"); return 1
     terms = ld(src) or []
-    out = sorted({hmac.new(key, " ".join(norm(str(x))).encode(), hashlib.sha256).hexdigest() for x in terms if norm(str(x))})
+    grams = set()
+    for x in terms:
+        ws = norm(str(x))
+        if ws:
+            grams.add(" ".join(ws))
+            if len(ws) == 1:
+                grams.update(stems(ws))  # Russian case endings: Савельева -> stem of Савельев
+    out = sorted(hmac.new(key, g.encode(), hashlib.sha256).hexdigest() for g in grams)
     (ROOT / "rules/deny.hmac").write_text("# ADR-0009 V5: HMAC-SHA256 of closed terms; key = MEMORY_DENY_KEY. Rebuild: tools/check_visibility.py --build-deny\n" + "\n".join(out) + "\n")
     print(f"deny.hmac: {len(out)} terms"); return 0
 
@@ -218,13 +267,16 @@ def main(a):
     if a == ["--selftest"]:
         return selftest()
     key = os.environ.get("MEMORY_DENY_KEY", "").encode() or None
+    a = [x for x in a] 
     if a == ["--build-deny"]:
         if not key:
             print("MEMORY_DENY_KEY not set"); return 1
         return build_deny(key)
     cfg = ld(ROOT / "rules/visibility.yaml") or {}
+    if os.environ.get("VIS_REQUIRE_KEY") == "1" and not key:
+        print("visibility: MEMORY_DENY_KEY is required here (VIS_REQUIRE_KEY=1)"); return 1
     err, warn = check(ROOT, load_deny(), key)
-    enforce = bool(cfg.get("enforce"))
+    enforce = bool(cfg.get("enforce")) or "--enforce" in a  # CI passes --enforce: a PR cannot switch the gate off
     by = {}
     for e in err:
         by[e.split()[0]] = by.get(e.split()[0], 0) + 1

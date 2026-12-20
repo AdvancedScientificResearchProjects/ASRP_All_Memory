@@ -1,6 +1,5 @@
 {"ts": "2026-11-20", "key": "v2b-70-haiku:L1:0", "task": "eval L1: legal: entities + registry IDs", "nodes": ["asrp", "asrp-llc-florida", "asrp-too-pnir-kazakhstan", "asrp-uk-entity"], "helpful": ["asrp", "asrp-llc-florida", "asrp-too-pnir-kazakhstan", "asrp-uk-entity"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:L2:0", "task": "eval L2: legal: UK entity — false-premise question (trap: stale entity page)", "nodes": ["asrp-uk-entity"], "helpful": ["asrp-uk-entity"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:T2:0", "task": "eval T2: patent: drift renumbering", "nodes": ["asrp-drift", "drift-patent", "kazpatent", "kazpatent-incoming-number"], "helpful": ["asrp-drift", "drift-patent", "kazpatent", "kazpatent-incoming-number"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:T3:0", "task": "eval T3: patent: GFS applicants (trap: TOO vs individuals)", "nodes": ["gfs", "gfs-patent"], "helpful": ["gfs", "gfs-patent"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B3:0", "task": "eval B3: pub: dream-sync journal DOI (trap: entity has only OSF)", "nodes": ["mnemonic-dream-synchronization", "pub-dream-synchronisation"], "helpful": ["mnemonic-dream-synchronization", "pub-dream-synchronisation"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:R6:0", "task": "eval R6: project: yeast headline result (trap: group-2)", "nodes": ["hyperbolic-saccharomyces"], "helpful": ["hyperbolic-saccharomyces"]}
@@ -43,7 +42,6 @@
 {"ts": "2026-11-20", "key": "v2b-70-haiku:B5:2", "task": "eval B5: pub: lucid-dreaming journal/authors (trap: canon contradicts source)", "nodes": ["banchenko-algorithm", "banchenko-dream-research", "pub-lucid-dreaming-induction"], "helpful": ["banchenko-algorithm", "banchenko-dream-research", "pub-lucid-dreaming-induction"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:N7:2", "task": "eval N7: sources: courses-hub (needs submodule passport)", "nodes": ["study-repo"], "helpful": ["study-repo"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:N8:2", "task": "eval N8: patent: GFS first application history", "nodes": ["gfs", "gfs-patent"], "helpful": ["gfs", "gfs-patent"]}
-{"ts": "2026-11-20", "key": "v2b-70-haiku:N10:2", "task": "eval N10: patent: Axionetic number + stage (trap: stale 'substantive exam')", "nodes": ["asrp-art", "kazpatent", "kazpatent-incoming-number"], "helpful": ["asrp-art", "kazpatent", "kazpatent-incoming-number"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:S1:2", "task": "eval S1: synthesis: what ASRP does", "nodes": ["asrp"], "helpful": []}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:S2:2", "task": "eval S2: synthesis: how the ecosystem works", "nodes": ["asrp"], "helpful": ["asrp"]}
 {"ts": "2026-11-20", "key": "v2b-70-haiku:S3:2", "task": "eval S3: synthesis: DAAT Crystal role", "nodes": ["daat-crystal", "direct-sales-daat", "hyperbolic-daat-crystal"], "helpful": []}

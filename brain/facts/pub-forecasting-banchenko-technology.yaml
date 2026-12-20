@@ -39,9 +39,9 @@ facts:
 - id: pub-forecasting-banchenko-technology.published-2024
   claim: 'Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.'
   status: stated
-  source: v1:materials/identifiers.md:80
+  source: https://doi.org/10.33425/2690-8077.1119
   as_of: '2024'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119).
   say_ru: Статья Forecasting / Banchenko-Technology опубликована в 2024 г. (DOI 10.33425/2690-8077.1119).

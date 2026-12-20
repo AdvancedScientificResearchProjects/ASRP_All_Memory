@@ -78,7 +78,8 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: way-home-series.title-meaning-open
-  claim: The text of the 11 parts never explains what 'my way home' means; the title is not elaborated.
+  claim: No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title
+    is not elaborated.
   status: open
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:1
   as_of: '2021-06-09'

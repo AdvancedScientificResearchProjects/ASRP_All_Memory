@@ -7,9 +7,6 @@ facts:
     and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).
   status: proven
   source: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21
-  also:
-  - ext/lucid-dreams-course/course.yaml:5
-  - ext/extrasensory-course/course.yaml:9
   as_of: '2021-10-07'
   checked: '2026-11-20'
   external: caveat

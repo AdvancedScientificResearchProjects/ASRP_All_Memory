@@ -704,12 +704,6 @@
   status: stated
   origin: agent:2026-11-21
   note: author voice derived from his documents; lessons call the system his model; course.yaml names no authors
-- from: artifacts.repo-2026-reverses-2020-framing
-  type: contradicts
-  to: artifacts.artifact-definition-2020
-  source: ext/artifacts-course/modules/01-artifact-as-system/lessons/01-obekt-polzovatel-kontekst-i-protocol-of-use/content.md:21
-  status: proven
-  origin: agent:2026-11-21
 - from: crystals-chakras-article-2025
   type: cites
   to: pavlov-hyperbolic-fields-interview-2025
@@ -813,12 +807,6 @@
   type: part_of
   to: asrp
   source: pages/directions/consciousness-dreams.md
-  status: stated
-  origin: v2:orphan-link
-- from: content-to-platform
-  type: part_of
-  to: school-media-journal
-  source: pages/flows/content-to-platform.md
   status: stated
   origin: v2:orphan-link
 - from: era-2017-founding
@@ -2955,7 +2943,7 @@
   source: ext/asrp.media-api-nest/package.json:50
   status: proven
   origin: agent:2026-12-09
-  note: sign-in by Tech OIDC (asrp-tech-client) and author accreditation from Tech; verified by run-code-media-science-0201
+  note: sign-in and author accreditation run through asrp.tech
 - from: arcanum12th-education
   type: built_on
   to: asrp-tech

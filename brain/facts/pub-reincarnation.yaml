@@ -21,9 +21,9 @@ facts:
 - id: pub-reincarnation.published-2026-05-17
   claim: 'Publication #9 ''Reincarnation...'' DOI 10.66082/asrp-2026-002, 2026-05-17; self-published, theoretical.'
   status: stated
-  source: v1:materials/identifiers.md:84
+  source: https://doi.org/10.66082/asrp-2026-002
   as_of: '2026-05-17'
-  checked: '2026-11-19'
+  checked: '2026-12-20'
   external: caveat
   say_en: A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, not independently
     peer-reviewed).

@@ -1,0 +1,34 @@
+entity: us-copyrights
+visibility: public
+facts:
+- id: us-copyrights.four-registrations
+  claim: 'Four US Copyright Office public records relate to ASRP works: TXu002114560 (Global Foresight System, 2018-08-27),
+    TXu002116250 (Body Food System, 2018-09-08), TXu002122428 (short tarot course for beginners, 2018-10-23) and VAu001586295
+    (painting Bearer of Souls, 2026-01-04).'
+  status: stated
+  source: https://publicrecords.copyright.gov/detailed-record/30414706
+  also:
+  - https://publicrecords.copyright.gov/detailed-record/30445851
+  - https://publicrecords.copyright.gov/detailed-record/30533452
+  - https://publicrecords.copyright.gov/detailed-record/VAu001586295
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: Four ASRP-related works have US copyright registrations; they are copyrights, not patents.
+  say_ru: Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты.
+  supersedes: null
+  origin: fill:G5
+  note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.
+- id: us-copyrights.not-a-patent
+  claim: A US copyright registration records a work (text, painting, course), not an invention; TXu002116250 (Body Food System)
+    is a copyright record, not a patent.
+  status: stated
+  source: https://publicrecords.copyright.gov/detailed-record/30445851
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: TXu002116250 is a US copyright of a work, not a patent.
+  say_ru: TXu002116250 — US-копирайт на произведение, не патент.
+  supersedes: null
+  origin: fill:G5
+  note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.

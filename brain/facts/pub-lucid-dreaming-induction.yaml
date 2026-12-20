@@ -256,9 +256,8 @@ facts:
 - id: pub-lucid-dreaming-induction.venue-status-2026-11-20
   claim: 'Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt Ltd (journal ''Brain and Nerves'',
     ISSN 2515-012X), issued year 2022, 0 deposited references, cited-by 0. The publisher''s page states a publication charge
-    of USD 500 payable on acceptance and shows an unsourced ''impact factor 1.569''. The journal is not in DOAJ (OpenAlex
-    is_in_doaj false) and has no NLM Catalog record, so it is not indexed in PubMed/MEDLINE. Receipt to acceptance took 11
-    days (10 to 21 March 2023).'
+    of USD 500 payable on acceptance. The journal is not in DOAJ (OpenAlex is_in_doaj false) and has no NLM Catalog record,
+    so it is not indexed in PubMed/MEDLINE. Receipt to acceptance took 11 days (10 to 21 March 2023).'
   status: proven
   source: https://doi.org/10.15761/JBN.1000134
   also:

@@ -31,3 +31,16 @@ facts:
     (Saunders и др., 2016, метаанализ опросов за 50 лет).
   supersedes: null
   origin: agent:2026-11-20
+- id: ref-saunders-2016-incidence.reading
+  claim: Many surveyed samples in the meta-analysis were students, so the estimate should be written as 'about half of those
+    surveyed', not 'half of people'.
+  status: stated
+  source: https://doi.org/10.1016/j.concog.2016.06.002
+  as_of: '2026-12-20'
+  checked: '2026-12-20'
+  external: caveat
+  say_en: About half of those surveyed report at least one lucid dream (Saunders et al., 2016).
+  say_ru: Около половины опрошенных сообщают хотя бы об одном осознанном сне (Saunders и др., 2016).
+  supersedes: null
+  origin: agent:2026-12-20
+  note: Critical-reading note on a published work; ASRP study internals stay in private/.
