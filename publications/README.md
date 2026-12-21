@@ -34,7 +34,7 @@ Applications, not granted patents; the applicants are individuals, not an ASRP e
 | | Application |
 |:-:|---|
 | ▲ | GFS — Global Forecasting System (patent-application) · `KZ 2025/1096.1`<br>application; stage not documented publicly; not confirmed after 2026-12-21 · 0 facts |
-| ▲ | ASRP.drift patent application · number not public<br>application; stage not documented publicly; not confirmed after 2026-12-21 · 0 facts |
+| ▲ | ASRP.drift patent application · `KZ 2026/0347.1`<br>application; stage not documented publicly; not confirmed after 2026-12-21 · 0 facts |
 
 This table lists only the applications that have a neuron of their own in this memory (2). The count and stages of all applications listed in the Patents Hub registry are in one fact: [[f:kazpatent.hub-7-applications-6-families]](../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families).
 

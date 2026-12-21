@@ -11496,7 +11496,12 @@
    ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-drift-patent",
    "identifier": [
-    "drift-patent"
+    "drift-patent",
+    {
+     "@type": "PropertyValue",
+     "propertyID": "KZ patent application",
+     "value": "KZ 2026/0347.1"
+    }
    ],
    "name": "ASRP.drift patent application (Kazakhstan)",
    "additionalType": "patent application",

@@ -16,6 +16,7 @@
 | `copyright-txu002116250` | us_copyright | TXu002116250 |
 | `copyright-vau001586295` | us_copyright | VAu001586295 |
 | `denis-banchenko` | orcid | 0000-0002-1286-2981 |
+| `drift-patent` | kz_patent | KZ 2026/0347.1 |
 | `gfs-patent` | kz_patent | KZ 2025/1096.1 |
 | `mykhailo-kapustin` | orcid | 0009-0004-6680-7349 |
 | `pub-banchenko-business-model` | doi | 10.31219/osf.io/3k7tn |
