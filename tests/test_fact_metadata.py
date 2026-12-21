@@ -77,7 +77,7 @@ class FactMetadataTests(unittest.TestCase):
 class ExportTests(unittest.TestCase):
     def test_synthetic_generation(self):
         fact = {"id": "demo.stage", "claim": "The example is in review.", "status": "stated",
-                "as_of": "2025-01-01", "last_verified_at": "2025-01-01", "external": "caveat",
+                "as_of": "2024-11", "last_verified_at": "2025-01-01", "external": "caveat",
                 "source": "https://example.org/review", "supersedes": "demo.old",
                 "provenance": {"author": "Example Organization", "publisher": "Example Press", "archive": "Example Archive"}}
         documents = {
@@ -125,6 +125,8 @@ class ExportTests(unittest.TestCase):
         self.assertTrue(claim["url"].endswith("/brain/facts/demo.yaml"))
         review = {p["propertyID"]: p["value"] for p in graph["@graph"][1]["additionalProperty"]}
         self.assertEqual(review["review_status"], "due")
-        self.assertIn("| demo.stage | 2025-01-01 | 2025-06-30 | due |", exported[2])
+        self.assertIn("| demo.stage | 2024-11 | 2025-01-01 | 2025-06-30 | due |", exported[2])
+        self.assertIn("**as of** 2024-11 · checked 2025-01-01", exported[3])
+        self.assertIn("Cite **as of**", exported[3])
         self.assertIn('<a id="f-demo.old"></a>', exported[3])
         self.assertIn('<a id="f-demo.stage"></a>', exported[3])

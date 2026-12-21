@@ -60,8 +60,7 @@ The speakers' own voice and practice, implicit "research shows" sources, and ASR
 Source resolution: [f:asrp-press.k-corpus](../../docs/facts/asrp-press.md#asrp-press.k-corpus).
 
 ## Bridges to research
-- Record-level links to research corners: [f:asrp-press.k-bridges](../../docs/facts/asrp-press.md#asrp-press.k-bridges); newest count (2026-12-19; the corner main
-  now holds none) [f:asrp-press.k-bridges-2026-12-19](../../docs/facts/asrp-press.md#asrp-press.k-bridges-2026-12-19), earlier [f:asrp-press.k-bridges-2026-12-13](../../docs/facts/asrp-press.md#asrp-press.k-bridges-2026-12-13).
+- Record-level links to research corners: [f:asrp-press.k-bridges](../../docs/facts/asrp-press.md#asrp-press.k-bridges); count at 7bfc845 (2026-12-19: none; later that day, at 1aa6154, research links again) [f:asrp-press.k-bridges-2026-12-19](../../docs/facts/asrp-press.md#asrp-press.k-bridges-2026-12-19), earlier [f:asrp-press.k-bridges-2026-12-13](../../docs/facts/asrp-press.md#asrp-press.k-bridges-2026-12-13).
 - Checks of attributions against the cited sources, by result: [f:asrp-press.k-checks-2026-12-19](../../docs/facts/asrp-press.md#asrp-press.k-checks-2026-12-19) (earlier [f:asrp-press.k-checks-2026-12-13](../../docs/facts/asrp-press.md#asrp-press.k-checks-2026-12-13)).
 - Strong links from passing claims: the research hub qualifies or undermines statements of this corpus. Where a press claim lists a study result as "the same", memory keeps only a weak link: a retelling is
   not support (ADR-0008 D5).

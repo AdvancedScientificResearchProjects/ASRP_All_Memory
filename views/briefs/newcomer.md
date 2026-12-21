@@ -281,7 +281,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Grivtsova stress diagnostics & management</b> (4)</summary>
 
 - Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9. (caveat) <sub>[pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages)</sub>
-- Journal DOI 10.58372/2835-6276.1206. (caveat) <sub>[pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
+- Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD. (caveat) <sub>[pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
 - The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). (caveat) <sub>[pub-grivtsova-stress.published-2024](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.published-2024)</sub>
 - Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ. (caveat) <sub>[pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)</sub>
 
@@ -492,7 +492,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (3)</summary>
 
-- Journal DOI 10.33140/JIBF.03.01.03. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
+- GMS/GFS journal DOI 10.33140/JIBF.03.01.03. OSF preprint DOI 10.31219/osf.io/yq5wt. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
 - The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. (caveat) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 

@@ -25,13 +25,27 @@ def checked(fact):
         raise ValueError('Missing reproduction result for ' + fact['id'])
     fields = lines[int(number) - 1].split('\t')
     header = lines[0].split('\t')
-    metric = fields[1] if fields[0] == 'qtdsa' else (
-        fields[0] + '/' + fields[1] if path.parent.name == 'yeast' else fields[0])
+    def row_metric(row):
+        if row[0] == 'qtdsa':
+            return row[1]
+        if path.parent.name == 'yeast':
+            return '/'.join(row[:2])
+        return row[0]
+
+    metric = row_metric(fields)
     if metric != rec['metric'] or ('verdict' in header and
                                    fields[header.index('verdict')] != rec['verdict']):
         raise ValueError('Wrong result row for ' + fact['id'])
     labels = LABELS[rec['verdict']]
-    return labels, code, str(path) + '#L' + number
+    anchor = '#L' + number
+    if 'comparison_metric' in rec:
+        matches = [i for i, line in enumerate(lines[1:], 2)
+                   if row_metric(line.split('\t')) == rec['comparison_metric']]
+        if len(matches) != 1 or matches[0] == int(number):
+            raise ValueError('Missing or ambiguous comparison for ' + fact['id'])
+        start, end = sorted((matches[0], int(number)))
+        anchor = f'#L{start}-L{end}'
+    return labels, code, str(path) + anchor
 
 
 def brief(facts, ru):
