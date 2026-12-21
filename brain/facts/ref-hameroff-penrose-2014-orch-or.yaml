@@ -15,7 +15,7 @@ facts:
   say_ru: 'Внешняя работа: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014,
     DOI 10.1016/j.plrev.2013.08.002.'
   supersedes: null
-  origin: v1:materials/identifiers.md:108
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: ref-hameroff-penrose-2014-orch-or.criticism
   claim: 'Crossref rechecked on 2026-11-20 (Phys. Life Rev. 11(1):39-78; 862 citing works). The theory is contested in the

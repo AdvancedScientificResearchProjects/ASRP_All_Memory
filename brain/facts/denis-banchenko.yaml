@@ -11,7 +11,7 @@ facts:
   say_en: 'ORCID iD: 0000-0002-1286-2981.'
   say_ru: 'ORCID: 0000-0002-1286-2981.'
   supersedes: null
-  origin: v1:materials/identifiers.md:34
+  origin: closed ASRP materials
 - id: denis-banchenko.role-founder-ceo
   claim: Banchenko is founder and CEO of ASRP per the team table and the Florida registry listing; his title differs in one
     study metadata file (see asrp.banchenko-title-conflict).

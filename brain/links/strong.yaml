@@ -3,127 +3,127 @@
   to: denis-banchenko
   source: closed ASRP materials
   status: proven
-  origin: v1:materials/identifiers.md:64
+  origin: closed ASRP materials
 - from: drift-patent
   type: filed_by
   to: mykhailo-kapustin
   source: closed ASRP materials
   status: proven
-  origin: v1:materials/identifiers.md:64
+  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-inspira-x-validation
   source: closed ASRP materials
   status: proven
-  origin: v1:materials/identifiers.md:32
+  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-reincarnation
-  source: v1:materials/identifiers.md:84
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/identifiers.md:84
+  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-chrono-regulatory
   source: closed ASRP materials
   status: proven
-  origin: v1:materials/identifiers.md:86
+  origin: closed ASRP materials
 - from: pub-banchenko-business-model
   type: published_in
   to: osf
-  source: v1:materials/identifiers.md:85
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/identifiers.md:85
+  origin: closed ASRP materials
 - from: pub-grivtsova-stress
   type: authored_by
   to: irina-grivtsova
-  source: v1:materials/partnerships-registry.md:26
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/partnerships-registry.md:26
+  origin: closed ASRP materials
 - from: pub-grivtsova-stress
   type: describes
   to: strategy-medical-center
-  source: v1:materials/partnerships-registry.md:26
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/partnerships-registry.md:26
+  origin: closed ASRP materials
   note: 'registry: stitched to the Strategy partnership'
 - from: irina-grivtsova
   type: role
   to: strategy-medical-center
-  source: v1:materials/partnerships-registry.md:26
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/partnerships-registry.md:26
+  origin: closed ASRP materials
   note: partner contact; also team member and co-author
 - from: pub-lucid-dreaming-induction
   type: describes
   to: banchenko-algorithm
-  source: v1:materials/identifiers.md:83
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/identifiers.md:83
+  origin: closed ASRP materials
 - from: pub-forecasting-banchenko-technology
   type: cites
   to: pub-dream-synchronisation
-  source: v1:materials/relations-ledger.md:1321
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/identifiers.md:97
+  origin: closed ASRP materials
   note: cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX
 - from: asrp-journal-first-record-2026-04
   type: during
   to: era-2026-studies
-  source: v1:materials/chronology.md:89
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/chronology.md:89
+  origin: closed ASRP materials
 - from: theta-hackathon-berlin
   type: during
   to: era-2025-patents
-  source: v1:materials/chronology.md:59
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/chronology.md:59
+  origin: closed ASRP materials
 - from: ecp-2026-04-04-session
   type: during
   to: era-2026-studies
-  source: v1:materials/chronology.md:85
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/chronology.md:85
+  origin: closed ASRP materials
 - from: global-forecasting-system
   type: part_of
   to: gfs
-  source: v1:materials/chronology.md:109
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/chronology.md:109
+  origin: closed ASRP materials
   note: study repo of the GFS project
 - from: banchenko-dream-research
   type: produces
   to: pub-dream-synchronisation
-  source: v1:materials/chronology.md:36
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/chronology.md:36
+  origin: closed ASRP materials
 - from: pub-banchenko-market
   type: describes
   to: banchenko-market
-  source: v1:materials/glossary.md:25
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/glossary.md:25
+  origin: closed ASRP materials
 - from: kapusta-money
   type: built_on
   to: quantum-resistant-ledger
-  source: v1:materials/glossary.md:49
+  source: closed ASRP materials
   status: open
-  origin: v1:materials/glossary.md:49
+  origin: closed ASRP materials
   note: design only; no source states Kapusta.money runs on QRL (C25)
 - from: asrp-exchange
   type: built_on
   to: mental-object
-  source: v1:materials/glossary.md:27
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/glossary.md:27
+  origin: closed ASRP materials
   note: design only, not implemented (C14)
 - from: gfs-patent
   type: protects
   to: gfs
-  source: v1:materials/glossary.md:32
+  source: closed ASRP materials
   status: stated
-  origin: v1:materials/glossary.md:32
+  origin: closed ASRP materials
 - from: denis-banchenko
   type: role
   to: asrp
@@ -273,31 +273,31 @@
 - from: gms
   type: part_of
   to: consciousness-dreams
-  source: v1:materials/glossary.md:30
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
 - from: gfs
   type: part_of
   to: consciousness-dreams
-  source: v1:materials/glossary.md:32
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
 - from: asrp-drift
   type: part_of
   to: consciousness-dreams
-  source: v1:materials/glossary.md
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
 - from: gms
   type: built_on
   to: mental-object
-  source: v1:materials/glossary.md:27
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
 - from: mnemonic-dream-synchronization
   type: part_of
   to: banchenko-dream-research
-  source: v1:materials/glossary.md:76
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
 - from: brain-h-field-antenna
@@ -309,7 +309,7 @@
 - from: global-forecasting-system
   type: same_as
   to: gfs
-  source: v1:materials/chronology.md:109
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
   note: study vs project neuron
@@ -890,133 +890,133 @@
 - from: facebook-asrp-tech
   type: promotes
   to: asrp-tech
-  source: v1:maps/entities/facebook-asrp-tech.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: instagram-asrp-media
   type: promotes
   to: asrp-media
-  source: v1:maps/entities/instagram-asrp-media.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: linkedin-asrp-llc
   type: promotes
   to: asrp-llc-florida
-  source: v1:maps/entities/linkedin-asrp-llc.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: linkedin-group-asrp-art
   type: promotes
   to: asrp-art
-  source: v1:maps/entities/linkedin-group-asrp-art.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: linkedin-group-asrp-science
   type: promotes
   to: asrp-science
-  source: v1:maps/entities/linkedin-group-asrp-science.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: medium-lorddenisbanchenko
   type: part_of
   to: denis-banchenko
-  source: v1:materials/channels.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: telegram-asrpmedia
   type: promotes
   to: asrp-media
-  source: v1:materials/channels.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: telegram-asrptech
   type: promotes
   to: asrp-tech
-  source: v1:maps/entities/telegram-asrptech.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-arcanum12th
   type: promotes
   to: arcanum12th-education
-  source: v1:maps/entities/tiktok-arcanum12th.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-art
   type: promotes
   to: asrp-art
-  source: v1:maps/entities/tiktok-asrp-art.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-media
   type: promotes
   to: asrp-media
-  source: v1:maps/entities/tiktok-asrp-media.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-science
   type: promotes
   to: asrp-science
-  source: v1:maps/entities/tiktok-asrp-science.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: tiktok-asrp-tech
   type: promotes
   to: asrp-tech
-  source: v1:maps/entities/tiktok-asrp-tech.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: udemy-denis-banchenko
   type: part_of
   to: denis-banchenko
-  source: v1:materials/channels.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: x-asrptech
   type: promotes
   to: asrp-tech
-  source: v1:maps/entities/x-asrptech.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-arcanum12th
   type: promotes
   to: arcanum12th-education
-  source: v1:maps/entities/youtube-arcanum12th.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-asrpart
   type: promotes
   to: asrp-art
-  source: v1:maps/entities/youtube-asrpart.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-asrpmedia
   type: promotes
   to: asrp-media
-  source: v1:maps/entities/youtube-asrpmedia.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
 - from: youtube-asrptech
   type: promotes
   to: asrp-tech
-  source: v1:maps/entities/youtube-asrptech.md
+  source: closed ASRP materials
   status: stated
   origin: v2:orphan-link
   note: channel of
@@ -1035,7 +1035,7 @@
 - from: asrp
   type: funded_by
   to: direct-sales-daat
-  source: v1:maps/entities/direct-sales-daat.md
+  source: closed ASRP materials
   status: stated
   origin: v2:review-R2
   note: stated income stream; amounts not documented
@@ -1049,14 +1049,14 @@
 - from: channel-19-21-taxonomy
   type: grew_out_of
   to: era-2020-school
-  source: owner:2026-11-20 (log.md)
+  source: owner:2026-11-20
   status: stated
   origin: owner:2026-11-20
   note: channel N = Major Arcanum N; one numbering scheme (owner)
 - from: hyperbolic-daat-crystal
   type: grew_out_of
   to: era-2020-school
-  source: owner:2026-11-20 (log.md)
+  source: owner:2026-11-20
   status: stated
   origin: owner:2026-11-20
   note: the 2020 "Daat or Artificial Sephira" artifact and the 2026 crystal are one line (owner)
@@ -1065,19 +1065,19 @@
   to: asrp-drift
   source: closed ASRP materials
   status: proven
-  origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
+  origin: owner:2026-11-20 (promoted from weak)
 - from: pub-inspira-x-validation
   type: describes
   to: inspira-x
   source: closed ASRP materials
   status: proven
-  origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
+  origin: owner:2026-11-20 (promoted from weak)
 - from: pub-gms-gfs-whitepaper
   type: describes
   to: global-forecasting-system
   source: closed ASRP materials
   status: proven
-  origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
+  origin: owner:2026-11-20 (promoted from weak)
 - from: way-home-series
   type: authored_by
   to: denis-banchenko

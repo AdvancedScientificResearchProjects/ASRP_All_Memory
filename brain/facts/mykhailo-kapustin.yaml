@@ -12,7 +12,7 @@ facts:
   say_en: 'ORCID iD: 0009-0004-6680-7349.'
   say_ru: 'ORCID: 0009-0004-6680-7349.'
   supersedes: null
-  origin: v1:materials/identifiers.md:35
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: mykhailo-kapustin.role-cto
   claim: Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI
@@ -31,11 +31,11 @@ facts:
   claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); some PRIME item dates differ between index.json
     and metadata.
   status: stated
-  source: v1:materials/relations-ledger.md:1362
+  source: closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
   say_en: Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
   say_ru: Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
   supersedes: null
-  origin: v1:materials/relations-ledger.md:1362
+  origin: closed ASRP materials

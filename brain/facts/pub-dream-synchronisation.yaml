@@ -14,7 +14,7 @@ facts:
   say_en: DOI 10.33140/IIMJ.02.01.06.
   say_ru: DOI 10.33140/IIMJ.02.01.06.
   supersedes: null
-  origin: v1:materials/identifiers.md:81
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -28,7 +28,7 @@ facts:
   say_en: The dream-synchronisation article was published in 2024.
   say_ru: Статья о синхронизации снов опубликована в 2024 г.
   supersedes: null
-  origin: v1:materials/chronology.md:42
+  origin: closed ASRP materials
 - id: pub-dream-synchronisation.submit-accept-publish-2024
   claim: Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; International Internal Medicine Journal
     (Opast) vol. 2 issue 1, pp. 1-18.
@@ -42,7 +42,7 @@ facts:
   say_en: The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024.
   say_ru: Статья о синхронизации снов подана 20 декабря 2023 и опубликована 29 января 2024.
   supersedes: null
-  origin: v1:maps/studies/banchenko-dream-research.md:32-34
+  origin: closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: pub-dream-synchronisation.tag-meme-table

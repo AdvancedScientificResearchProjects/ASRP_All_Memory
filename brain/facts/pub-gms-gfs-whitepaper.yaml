@@ -13,7 +13,7 @@ facts:
   say_en: Journal DOI 10.33140/JIBF.03.01.03.
   say_ru: DOI журнала 10.33140/JIBF.03.01.03.
   supersedes: null
-  origin: v1:materials/identifiers.md:78
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
@@ -25,14 +25,13 @@ facts:
   source: closed ASRP materials
   also:
   - closed ASRP materials
-  - v1:materials/identifiers.md:151
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: 'no'
   say_en: The article DOI is 10.33140/JIBF.03.01.03.
   say_ru: DOI статьи — 10.33140/JIBF.03.01.03.
   supersedes: null
-  origin: v1:materials/identifiers.md:90
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.'
@@ -44,7 +43,7 @@ facts:
   say_en: The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03).
   say_ru: Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
   supersedes: null
-  origin: v1:materials/chronology.md:51
+  origin: closed ASRP materials
 - id: pub-gms-gfs-whitepaper.submit-accept-2024-12
   claim: Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
   status: stated
@@ -57,6 +56,6 @@ facts:
   say_en: The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
   say_ru: Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
   supersedes: null
-  origin: v1:maps/studies/global-forecasting-system.md:34
+  origin: closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).

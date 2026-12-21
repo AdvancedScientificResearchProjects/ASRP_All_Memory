@@ -33,8 +33,8 @@ Applications, not granted patents; the applicants are individuals, not an ASRP e
 
 | | Application |
 |:-:|---|
-| ▲ | GFS — Global Forecasting System (patent-application) · `KZ 2025/1096.1`<br>application; stage not documented publicly; not confirmed after 2026-12-20 · 0 facts |
-| ▲ | ASRP.drift patent application · number not public<br>application; stage not documented publicly; not confirmed after 2026-12-20 · 0 facts |
+| ▲ | GFS — Global Forecasting System (patent-application) · `KZ 2025/1096.1`<br>application; stage not documented publicly; not confirmed after 2026-12-21 · 0 facts |
+| ▲ | ASRP.drift patent application · number not public<br>application; stage not documented publicly; not confirmed after 2026-12-21 · 0 facts |
 
 ## Cited works with a DOI
 
@@ -77,6 +77,6 @@ Works by others that ASRP texts or studies cite; listed so the citations can be 
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-20**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-21**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

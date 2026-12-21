@@ -12,4 +12,4 @@ facts:
   say_en: 'A stress diagnosis and management method by I. Grivtsova (publication #4).'
   say_ru: 'Методика диагностики и управления стрессом И. Гривцовой (публикация #4).'
   supersedes: null
-  origin: v1:materials/glossary.md:84
+  origin: closed ASRP materials

@@ -5,14 +5,14 @@ facts:
   claim: 'GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness
     economy (inputs: dreams plus biosensors from arcanum12th).'
   status: stated
-  source: v1:materials/glossary.md:30
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
   say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
   say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
   supersedes: null
-  origin: v1:materials/glossary.md:30
+  origin: closed ASRP materials
 - id: gms.k-3-whitepaper-mechanism
   claim: The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale
     or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal

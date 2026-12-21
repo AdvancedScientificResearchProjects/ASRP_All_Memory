@@ -6,14 +6,14 @@ facts:
     a quantum-resistant ledger (QRL); substrate of ASRP.exchange / stock.asrp. [design] - not implemented in code (claims-ledger
     C14).'
   status: stated
-  source: v1:materials/glossary.md:27
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
   say_en: Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.
   say_ru: Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
   supersedes: null
-  origin: v1:materials/glossary.md:27
+  origin: closed ASRP materials
 - id: mental-object.first-appearance
   claim: 'Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-18, describing a mental object attached
     to a physical carrier (a mandala, a canvas); the same interview cites the GMS/GFS whitepaper (dated 2025-01 elsewhere),

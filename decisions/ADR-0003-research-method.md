@@ -27,7 +27,7 @@ GLM swapped-descriptions — всё поймано).
 Движок делает MAP (harvest, cite-everything: file:line + цитата <15 слов). **Второй агент/я делаю VERIFY** —
 опровергаю. Нагрузочные claim'ы (всё, что меняет канон) я **воспроизвожу лично** (curl/WebFetch/grep/повтор
 SPA). Само-верификации нет никогда. Правило приёмки: без file:line-цитаты находка отбрасывается.
-_Доказательства ценности 07-14:_ dead DOI `trbq5` (воспроизвёл 404 лично) · Cortical over-claim · сайт↔кабинет
+_Доказательства ценности 07-14:_ dead DOI `trbq5` (воспроизвёл 404 лично) · partner over-claim · сайт↔кабинет
 patent-divergence (два агента, два источника) · **DataCite false-dead** (инструмент врал на OSF-preprint —
 перепроверил doi.org) · **GLM перепутал описания патентов** + выдумал провенанс (worked-example).
 

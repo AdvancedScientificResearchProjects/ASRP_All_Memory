@@ -2,7 +2,7 @@
 # coverage.py and weave.py never walk them, check.py fails on any fact/link that cites them.
 # A path matches when it equals a prefix or starts with "<prefix>/" or "<prefix>:".
 - prefix: ext/documents/backups
-  why: platform DB dump with token/profile tables (secrets)
+  why: platform database backup, not memory material
   owner: '2026-11-20'
 - prefix: ext/Atlant_Patents
   why: owner ruling - not in memory (two STL models, no patent text)

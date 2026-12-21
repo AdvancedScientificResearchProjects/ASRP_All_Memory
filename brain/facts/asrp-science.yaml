@@ -12,7 +12,7 @@ facts:
   say_en: ASRP's journal is self-published; do not call it peer-reviewed.
   say_ru: Журнал ASRP — самиздат; не называть его рецензируемым.
   supersedes: null
-  origin: v1:materials/glossary.md:73
+  origin: closed ASRP materials
   note: self-description
 - id: asrp-science.s-jrn-3
   claim: 'Claim: article 001 (Inspira-X): statistically significant positive effect; ''practically unattainable by other methods'';
@@ -29,7 +29,7 @@ facts:
     из собственных до/после
   ledger: S-JRN-3
   supersedes: null
-  origin: v1:materials/claims-ledger.md:180
+  origin: closed ASRP materials
 - id: asrp-science.s-jrn-4
   claim: 'Claim: article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent. The text itself
     says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded;
@@ -46,7 +46,7 @@ facts:
     401)'
   ledger: S-JRN-4
   supersedes: null
-  origin: v1:materials/claims-ledger.md:181
+  origin: closed ASRP materials
 - id: asrp-science.s-jrn-5
   claim: 'Claim: article 002 (reincarnation): a scientific paradigm. The article admits ''absence of unambiguous empirical
     proof''; the fifth aspect is self-declared speculative; no experiment; no full English text.'
@@ -60,7 +60,7 @@ facts:
     нет; нет английского полного текста
   ledger: S-JRN-5
   supersedes: null
-  origin: v1:materials/claims-ledger.md:182
+  origin: closed ASRP materials
 - id: asrp-science.oq-jrn-1
   claim: 'Article 001: 5 of 12 percentages do not recompute from their own before/after (RR 32.00 % vs 27.6 %; QoL table 2
     19.11 % vs 27.6 %; QoL table 3 28.48 % vs 33.2 % etc.); text ''>25 %'' vs -24.70 %; Inspira-X row of table 4 differs from
@@ -78,7 +78,7 @@ facts:
     2025 против года DOI 2026 и даты БД 2026-04-11'
   ledger: JRN-1
   supersedes: null
-  origin: v1:materials/open-questions.md:203
+  origin: closed ASRP materials
 - id: asrp-science.oq-jrn-3
   claim: 'Article 003: ''confirmed'' (s.6) vs loss of significance after correction (s.3); ''preregistered prior to data collection''
     vs reference [1] a general framework registration and [2] (yeast) unavailable; Figure 1 shows a Groq detector at 33.3
@@ -98,7 +98,7 @@ facts:
     доказательной силы'
   ledger: JRN-3
   supersedes: null
-  origin: v1:materials/open-questions.md:205
+  origin: closed ASRP materials
 - id: asrp-science.site-no-editorial-pages
   claim: The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial board, author instructions, issue
     archive or contacts page.

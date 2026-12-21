@@ -13,5 +13,5 @@ facts:
   say_ru: Контакт со Stanford/Nolan не задокументирован, есть лишь литературная ссылка.
   ledger: C22
   supersedes: null
-  origin: v1:materials/claims-ledger.md:64
+  origin: closed ASRP materials
   verified_by: provenance-auditor

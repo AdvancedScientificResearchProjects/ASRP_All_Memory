@@ -5,14 +5,14 @@ facts:
   claim: 'Hyperbolic field (H-field): a non-ionising field whose action ASRP''s small experiments study (plasma, yeast, plants);
     the effect is not proven nor independently reproduced; field parameters are not disclosed.'
   status: stated
-  source: v1:materials/glossary.md:65
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
   say_en: The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated.
   say_ru: «Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён.
   supersedes: null
-  origin: v1:materials/glossary.md:65
+  origin: closed ASRP materials
 - id: hyperbolic-field-theory.first-appearance-asrp-text
   claim: The earliest ASRP publication that discusses Pavlov and Kokarev hyperbolic (H) fields is the forecasting paper published
     2024-07-04 (hypothesis 2 "brain as H-field antenna", p12; ref 48, p15); the next ASRP texts are the media interview of

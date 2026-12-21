@@ -14,7 +14,7 @@ facts:
   say_en: DOI 10.15761/JBN.1000134.
   say_ru: DOI 10.15761/JBN.1000134.
   supersedes: null
-  origin: v1:materials/identifiers.md:83
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -30,7 +30,7 @@ facts:
   say_en: Publication year 2022 or 2023 is unresolved.
   say_ru: Год публикации (2022 или 2023) не сведён.
   supersedes: null
-  origin: v1:materials/identifiers.md:83
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -48,7 +48,7 @@ facts:
     between sources (2022 vs 2023).
   say_ru: Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023).
   supersedes: null
-  origin: v1:materials/chronology.md:35
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -64,7 +64,7 @@ facts:
   say_en: The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023.
   say_ru: Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023.
   supersedes: null
-  origin: v1:maps/studies/banchenko-dream-research.md:31-34
+  origin: closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: pub-lucid-dreaming-induction.sample-and-dropout

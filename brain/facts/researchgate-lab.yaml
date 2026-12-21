@@ -12,5 +12,5 @@ facts:
   say_en: ASRP has a ResearchGate lab profile.
   say_ru: У ASRP есть профиль лаборатории на ResearchGate.
   supersedes: null
-  origin: v1:materials/channels.md:47
+  origin: closed ASRP materials
   verified_by: provenance-auditor

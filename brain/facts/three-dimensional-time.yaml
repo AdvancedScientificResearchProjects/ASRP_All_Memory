@@ -12,7 +12,7 @@ facts:
   say_en: 'External reference: Kletetschka 2025, DOI 10.1142/S2424942425500045.'
   say_ru: 'Внешняя работа: Kletetschka 2025, DOI 10.1142/S2424942425500045.'
   supersedes: null
-  origin: v1:materials/identifiers.md:110
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: three-dimensional-time.definition
   claim: '3DT - Three-Dimensional Time: T+/T0/T- formalism, temporal backbone of the platform. An EXTERNAL publication (Kletetschka,
@@ -25,7 +25,7 @@ facts:
   say_en: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
   say_ru: Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
   supersedes: null
-  origin: v1:materials/glossary.md:42
+  origin: closed ASRP materials
 - id: three-dimensional-time.kletetschka-record-2026-11-20
   claim: 'Crossref on 2026-11-20: G. Kletetschka, "Three-Dimensional Time: A Mathematical Framework for Fundamental Physics",
     Reports in Advances of Physical Sciences vol. 9, article 2550004 (World Scientific), 2025; 14 citing works; no retraction,
