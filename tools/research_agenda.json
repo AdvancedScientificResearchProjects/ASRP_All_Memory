@@ -1,0 +1,467 @@
+{
+  "field": {
+    "section": 0,
+    "level": "U",
+    "en": {
+      "title": "Hyperbolic field · replication",
+      "prediction": "At least 2 domains have independent positive replications.",
+      "test": "Count domains with a qualifying external table.",
+      "record": "ASRP calls the observations preliminary. The cited record reports no independent replication.",
+      "method": "One vote each for yeast density, plasma choice and plant classification. Require an independent source and dataset, the same primary contrast against control and an adjusted interval wholly above the null. Fewer than 2 qualifying domains fails the documentation criterion. Reanalysis of shared tables cannot establish a physical cause."
+    },
+    "ru": {
+      "title": "Гиперболическое поле · повторяемость",
+      "prediction": "Независимые повторы с тем же знаком есть хотя бы в 2 областях.",
+      "test": "Подсчитать области с подходящей внешней таблицей.",
+      "record": "ASRP называет наблюдения предварительными. По записи в памяти независимых повторов нет.",
+      "method": "По одному голосу для плотности дрожжей, выбора по плазме и классификации растений. Нужны независимый источник и массив, тот же первичный контраст с контролем и скорректированный интервал целиком выше нулевого эффекта. Менее 2 областей опровергают тезис о документированных повторах. Повторный анализ общих таблиц не устанавливает физическую причину."
+    }
+  },
+  "density": {
+    "section": 0,
+    "level": "D",
+    "en": {
+      "title": "Yeast · density",
+      "prediction": "The pooled contrast rounds to +83%.",
+      "test": "Compare the printed means and cycle weights.",
+      "record": "205 vs 112 in cycles 2–3 gives +83.04%. Cycle 1 has a different ranking and lacks the comparable count. The file postdates data.",
+      "method": "Primary = 100 × (reported group mean / control mean − 1). Values outside [82.5%, 83.5%) fail the printed-number check. Using rounded cycle means 226/95 and 191/128 gives +87.00% for the ratio of sums and +93.56% for the mean of relative changes. Request original weights and precision. Do not impute cycle 1 or combine different metrics.",
+      "check": "The agreement of two count columns in 398/398 matched entries does not double the sample. This check concerns duplicate counts only. It does not independently validate the pooled contrast."
+    },
+    "ru": {
+      "title": "Дрожжи · плотность",
+      "prediction": "Сводный контраст округляется до +83%.",
+      "test": "Сопоставить сводные средние и веса циклов.",
+      "record": "205 против 112 в циклах 2–3 дают +83,04%. В цикле 1 порядок иной, сопоставимого подсчёта нет. Файл предрегистрации появился после данных.",
+      "method": "Первичная метрика = 100 × (среднее группы / среднее контроля − 1). Вне интервала от 82,5% включительно до 83,5% исключительно число не воспроизводится по печатным средним. По округлённым средним 226/95 и 191/128 отношение сумм даёт +87,00%, среднее относительных изменений +93,56%. Нужны исходные веса и точность. Не восстанавливать цикл 1 и не смешивать метрики.",
+      "check": "Два столбца счёта совпали в 398/398 сопоставленных записях. Это не удваивает выборку. Проверка касается только дублирования счётчиков и не подтверждает независимо сводный контраст."
+    },
+    "source": "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study · results/cv_analysis/white_counts.csv:2–399, results/cv_analysis/white_counts_morpho.csv:2–399 @ ed9d059569a8ead0122d44e25c430f5781bfa598"
+  },
+  "composition": {
+    "section": 0,
+    "level": "F",
+    "en": {
+      "title": "Yeast · composition of the pooled table",
+      "prediction": "The sign of the median contrast survives common weighting.",
+      "test": "Compare pooled and standardized aggregate medians.",
+      "record": "The published medians 290 and 310 give −6.45%. The sign reverses under common class weights in an exploratory recalculation.",
+      "method": "Use 100 × (group median / reference median − 1) for both summaries. Opposite signs reject sign stability. The common-weight summary is a sensitivity analysis. Neither estimate isolates a biological effect. The summaries use overlapping observations.",
+      "check": "Recalculation of the printed ratio reproduces −6% at whole-percent precision. With the pooled class proportions imposed on each group, the sensitivity summary gives 300 vs 250 (+20%). The published table supplies the original medians only. The arithmetic annex checks both ratios, without reconstructing the weighted medians. The four rounded correlations agree with the reported values, but shared inputs limit independence. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py)."
+    },
+    "ru": {
+      "title": "Дрожжи · состав сводной таблицы",
+      "prediction": "Знак разности медиан сохраняется при общих весах.",
+      "test": "Сопоставить исходные и стандартизованные сводные медианы.",
+      "record": "Опубликованные медианы 290 и 310 дают −6,45%. В разведочном пересчёте с общими весами классов знак меняется.",
+      "method": "Для обеих сводок использовать 100 × (медиана группы / медиана контроля − 1). Противоположные знаки исключают устойчивость знака. Общие веса — анализ чувствительности. Ни одна оценка не выделяет биологический эффект. Наблюдения в сводках пересекаются.",
+      "check": "Отношение печатных медиан воспроизводит −6% при округлении до целого процента. При общих для групп долях классов из объединённой сводки получено 300 против 250 (+20%). В опубликованной таблице есть только исходные медианы. Приложение проверяет оба отношения без восстановления взвешенных медиан. Четыре округлённые корреляции совпали с отчётом, но оценки получены на общих данных. Локальная проверка арифметики использует готовые значения из отдельного расчёта. [Сводка](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Код пересчёта](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py)."
+    },
+    "source": "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study · reports/2026-06-09_density-analysis/report_en.md:123–126,138–141 @ ed9d059569a8ead0122d44e25c430f5781bfa598"
+  },
+  "morphology": {
+    "section": 0,
+    "level": "D",
+    "en": {
+      "title": "Yeast · specificity",
+      "prediction": "The group singled out for a shape change has the largest area decrease.",
+      "test": "Rank all published changes vs control.",
+      "record": "The shape prediction was unsupported. Area fell in all groups (−12.7%, −7.6%, −6.1%).",
+      "method": "Area proxy only. Subtract the smaller of the other two changes from −7.6%. A difference ≥0 pp rejects unique leadership. Observed +5.1 pp. Area cannot substitute for elongation. A direct audit needs the final shape contrast and uncertainty."
+    },
+    "ru": {
+      "title": "Дрожжи · специфичность",
+      "prediction": "Наибольшее уменьшение площади приходится на группу с прогнозом изменения формы.",
+      "test": "Сравнить все изменения относительно контроля.",
+      "record": "Прогноз формы не подтвердился. Площадь снизилась во всех группах (−12,7%, −7,6%, −6,1%).",
+      "method": "Проверка только по площади. Из −7,6% вычесть меньшее из двух остальных изменений. Разность ≥0 п. п. исключает единоличное первое место. Получено +5,1 п. п. Площадь не измеряет удлинение. Для прямой проверки нужен итоговый контраст формы с оценкой неопределённости."
+    }
+  },
+  "plasma": {
+    "section": 0,
+    "level": "D",
+    "en": {
+      "title": "Plasma · model choice",
+      "prediction": "An exact tail reproduces the reported p = 0.027.",
+      "test": "Check the aggregate 11/19 under a 1/3 reference.",
+      "record": "The upper tail is 0.024072. Label order was fixed. The report says the result fails multiplicity correction.",
+      "method": "Sum Bin(19,1/3) from 11 through 19. Outside [0.0265,0.0275) contradicts this reconstruction only. The original method is unspecified. Position bias and dependence defeat a biological interpretation. A separate image analysis reported p = 0.1462. Request the complete final comparison family and adjustment rule."
+    },
+    "ru": {
+      "title": "Плазма · выбор модели",
+      "prediction": "Точный хвост даёт опубликованное p = 0,027.",
+      "test": "Проверить итог 11/19 при ориентире 1/3.",
+      "record": "Верхний хвост равен 0,024072. Порядок меток фиксирован. По отчёту результат не выдерживает поправки на множественность.",
+      "method": "Сумма вероятностей Bin(19,1/3) от 11 до 19. Выход за интервал от 0,0265 включительно до 0,0275 исключительно исключает только эту реконструкцию. Исходный метод не указан. Эффект позиции и зависимость мешают биологической интерпретации. Отдельный анализ изображений дал p = 0,1462. Нужны полная итоговая таблица сравнений и правило поправки."
+    }
+  },
+  "detector": {
+    "section": 0,
+    "level": "D",
+    "en": {
+      "title": "Plasma · measurement error",
+      "prediction": "False positives ≤5% on the reported negative controls.",
+      "test": "Check the published error bound.",
+      "record": "Reported false positives exceed 95%. The −37% and −42% estimates are unreliable.",
+      "method": "Primary = FP/(FP+TN). A lower bound above 5% fails the screen if the denominator includes all reference-negative cases. Request the final confusion table. A fraction among flagged results would be a different quantity."
+    },
+    "ru": {
+      "title": "Плазма · ошибки измерения",
+      "prediction": "Доля ложных срабатываний на отрицательном контроле ≤5%.",
+      "test": "Проверить опубликованную границу ошибки.",
+      "record": "Указано свыше 95% ложных срабатываний. Оценки −37% и −42% ненадёжны.",
+      "method": "Метрика = FP/(FP+TN). Нижняя граница выше 5% исключает предложенный критерий, если знаменатель включает все действительно отрицательные случаи. Нужна итоговая матрица ошибок. Доля среди срабатываний измеряет другую величину."
+    }
+  },
+  "priming": {
+    "section": 0,
+    "level": "D",
+    "en": {
+      "title": "Plasma · label sensitivity",
+      "prediction": "Choice rates differ by ≤5 pp with labels disclosed.",
+      "test": "Compare matched summary rows.",
+      "record": "The paper reports 53% vs 0% on identical material.",
+      "method": "Absolute difference for the same reported category and model under masked and disclosed labels. Above 5 pp fails invariance. Demand matched denominators and identical batches. Without them the gap is descriptive. No independent sample is created by rescoring."
+    },
+    "ru": {
+      "title": "Плазма · чувствительность к меткам",
+      "prediction": "Изменение частоты выбора при раскрытии меток ≤5 п. п. по модулю.",
+      "test": "Сопоставить парные строки сводки.",
+      "record": "Статья сообщает 53% против 0% на одном материале.",
+      "method": "Модуль разности долей для той же категории и модели при скрытых и открытых метках. Более 5 п. п. исключает устойчивость. Нужны совпадающие знаменатели и серии. Без них расхождение описательное. Повторная оценка не создаёт независимой выборки."
+    }
+  },
+  "radish": {
+    "section": 0,
+    "level": "F",
+    "en": {
+      "title": "Radish · agreement",
+      "prediction": "Both methods report a positive contrast against the control side.",
+      "test": "Compare the panel and pixel summaries.",
+      "record": "The vote total checks out (10/10 on one frame). The report describes no pixel confirmation. Paired totals are missing.",
+      "method": "Count methods reporting a positive contrast with the control side in the final summary. Fewer than 2 of 2 fails documented agreement. The frame is the unit. Request the signed pixel summary and its precision. Never treat repeated votes as frames.",
+      "check": "The two reported subtotals are 5/5 and 5/5. Repeated votes are dependent. No paired numerical pixel contrast was available for verification."
+    },
+    "ru": {
+      "title": "Редис · согласие оценок",
+      "prediction": "Оба метода показывают положительную разность относительно контрольной стороны.",
+      "test": "Сравнить итоги панели и пиксельной оценки.",
+      "record": "Сумма голосов сходится (10/10 на одном кадре). По отчёту пиксельного подтверждения нет. Парные итоги отсутствуют.",
+      "method": "Число методов с положительным контрастом относительно контрольной стороны в итоговой сводке. Менее 2 из 2 исключает документированное согласие. Единица — кадр. Нужна знаковая разность пиксельной метрики с точностью. Голоса не заменяют кадры.",
+      "check": "Две сводки голосов дают 5/5 и 5/5. Повторные голоса зависимы. Для проверки пиксельного контраста нет парных численных итогов."
+    },
+    "source": "ASRP_Hyperbolic_Field_Agricultural_Study · reports/2026-06-16_llm-blind-photo/report_en.md:78–104 @ 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08"
+  },
+  "frames": {
+    "section": 0,
+    "level": "U",
+    "en": {
+      "title": "Plants · classification",
+      "prediction": "Balanced accuracy ≥0.90 holds on independent groups.",
+      "test": "Check the final validation split and class totals.",
+      "record": "Reported balanced accuracy 0.921 across 52 frames with leakage. Neither this score nor the reported 51% panel result can be recomputed from the totals.",
+      "method": "Primary = mean of class recalls on a documented disjoint test set. Below 0.90 fails the finite-table criterion. The 34 and 18 frames do not establish independence. Require final group-separated counts, reconciled labels and both recalls. The panel score uses another metric.",
+      "check": "Separate exploratory frame statistics (LEVEL_F). The coherence comparison reports p = 0.003. The aggregate audit gives 0.002372952, which rounds to 0.002. For area fraction, adjustment over three tests yields 0.027639 with Holm and 0.082916 with Bonferroni. The conclusion at 0.05 depends on adjustment. These p-values are unrelated to classification accuracy. Neither the fold totals nor an independent sample count are available. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/sensitivity.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/reproduce.py)."
+    },
+    "ru": {
+      "title": "Растения · классификация",
+      "prediction": "Сбалансированная точность ≥0,90 сохраняется на независимых группах.",
+      "test": "Проверить разделение групп и итоги по классам.",
+      "record": "Заявлена сбалансированная точность 0,921 по 52 кадрам с утечкой данных. Ни её, ни заявленные 51% панели по сводкам не пересчитать.",
+      "method": "Метрика — среднее двух полнот по классам в документированно непересекающейся проверочной выборке. Значение ниже 0,90 исключает критерий для таблицы. 34 и 18 кадров не доказывают независимость. Нужны итоговые числа по раздельным группам, согласованные метки и обе полноты. У панели другая метрика.",
+      "check": "Отдельная разведочная статистика кадров (LEVEL_F). Для когерентности в отчёте p = 0,003. Итог пересчёта 0,002372952 округляется до 0,002. Для доли площади поправка на три теста даёт 0,027639 по Холму и 0,082916 по Бонферрони. При 0,05 вывод зависит от поправки. Эти p относятся к другим метрикам и не проверяют точность классификации. Нет итогов по разбиениям и числа независимых образцов. Локальная проверка арифметики использует готовые значения из отдельного расчёта. [Сводка](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/sensitivity.tsv#L2-L4) · [Код пересчёта](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/reproduce.py)."
+    },
+    "source": "ASRP_Hyperbolic_Field_Agricultural_Study · reports/2026-07-03_pattern-embedding-analysis/report_en.md:40–49,55–65,67–68 @ 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08"
+  },
+  "plants": {
+    "section": 0,
+    "level": "U",
+    "en": {
+      "title": "Plants · planned comparison",
+      "prediction": "All 13 table cells contain results.",
+      "test": "Count reported outcomes against the plan.",
+      "record": "The cited paper records 13 empty cells.",
+      "method": "Count numeric outcomes with denominators. Any missing cell fails completeness. Request the published final table only. Pilot classifications cannot fill missing cells or establish an effect."
+    },
+    "ru": {
+      "title": "Растения · плановое сравнение",
+      "prediction": "Результаты заполнены во всех 13 ячейках.",
+      "test": "Сверить заполнение с планом.",
+      "record": "По записи о статье пусты все 13 ячеек.",
+      "method": "Подсчитать численные итоги со знаменателями. Пропуск исключает полноту. Допустима только опубликованная итоговая таблица. Пилотные классификации не заполняют пропуски и не доказывают эффект."
+    }
+  },
+  "fish": {
+    "section": 0,
+    "level": "U",
+    "en": {
+      "title": "Fish eggs · evidence availability",
+      "prediction": "At least 1 comparative final table is cited.",
+      "test": "Count eligible published contrasts.",
+      "record": "The hub entry mentions a plan. Outcome unknown.",
+      "method": "Require a designated endpoint and both group totals including control in the same published table. Zero qualifying tables fails the record check. No biological endpoint is inferred from a registration."
+    },
+    "ru": {
+      "title": "Икра · доступность итогов",
+      "prediction": "Есть ссылка хотя бы на 1 сравнительную итоговую таблицу.",
+      "test": "Подсчитать опубликованные сопоставимые контрасты.",
+      "record": "Запись хаба упоминает план. Исход неизвестен.",
+      "method": "Нужны обозначенный первичный показатель и итоги обеих групп, включая контроль, в одной опубликованной таблице. Ноль таблиц исключает документальную обеспеченность. По регистрации нельзя вывести биологический результат."
+    }
+  },
+  "daat": {
+    "section": 1,
+    "level": "U",
+    "en": {
+      "title": "DAAT · recognition",
+      "prediction": "Correct choices exceed 55% in a block.",
+      "test": "Compare archived masked choices to chance.",
+      "record": "The cited article is theoretical. No direct outcome in the cited record.",
+      "method": "One independent aggregate cohort per block. Require published correct/total for balanced two-option recognition against a matched imitation with masked identities and position balance. Chance is 50%. Expectation and visible differences can explain recognition. No health outcome."
+    },
+    "ru": {
+      "title": "ДААТ · распознавание",
+      "prediction": "Более 55% верных выборов в блоке.",
+      "test": "Сравнить архивные выборы при скрытых метках со случайным уровнем.",
+      "record": "Статья теоретическая. Прямого результата в цитируемой записи нет.",
+      "method": "Блок — независимая групповая сводка. Нужны опубликованные числа верных и всех выборов между объектом и сопоставимой имитацией со скрытыми метками и балансом позиций. Случайный уровень 50%. Возможны ожидания и видимые различия. Исходы здоровья не оцениваются."
+    }
+  },
+  "motifs": {
+    "section": 1,
+    "level": "C",
+    "en": {
+      "title": "Dream reports · motifs",
+      "prediction": "Relative count ratio ≥2 for doors vs cars.",
+      "test": "Compare after/before ratios for the same corpus.",
+      "record": "Doors 5→10 and cars 8→4 give a ratio of 4. No diary-only comparison.",
+      "method": "Primary = (10/5)/(4/8). Below 2 fails this selected descriptive contrast. These tags were chosen after inspection. Require matching reporting windows and fixed coding. Unequal recall and tag error remain possible. This ratio has no information on simultaneous events."
+    },
+    "ru": {
+      "title": "Отчёты о снах · мотивы",
+      "prediction": "Отношение изменений числа упоминаний дверей и машин ≥2.",
+      "test": "Сопоставить отношения после/до по одному корпусу.",
+      "record": "Двери 5→10 и машины 8→4 дают отношение 4. Нет группы только с дневником.",
+      "method": "Метрика = (10/5)/(4/8). Ниже 2 исключает выбранный описательный контраст. Теги выбраны после знакомства с итогами. Нужны общие окна отчётности и единая разметка. Возможны разная полнота воспоминаний и ошибки тегов. Отношение не показывает одновременность."
+    }
+  },
+  "synchrony": {
+    "section": 1,
+    "level": "U",
+    "en": {
+      "title": "Dreams · synchrony",
+      "prediction": "Excess same-night overlap ≥5 pp beyond control.",
+      "test": "Compare published overlap against a time shift.",
+      "record": "Topic counts alone lack joint timing. Diary practice is a competing explanation.",
+      "method": "Per independent cohort pair, use the published share of eligible report pairs sharing a door tag. Win if (same night − one-night shift) for shared viewing minus that difference for diary alone reaches the margin. Require all four denominators, equal windows and blind coding. Shared stimuli can still explain overlap."
+    },
+    "ru": {
+      "title": "Сны · синхронизация",
+      "prediction": "Избыток совпадений в одну ночь сверх контроля ≥5 п. п.",
+      "test": "Сравнить итоговые доли совпадений со сдвигом на ночь.",
+      "record": "Частоты тем не дают совместного распределения по ночам. Альтернатива — навык ведения дневника.",
+      "method": "Для независимой пары когорт взять опубликованные доли пар отчётов с общим тегом двери. Из разности «одна ночь минус сдвиг на ночь» для совместного просмотра вычесть ту же разность для группы только с дневником. Нужны четыре знаменателя, равные окна и слепая разметка. Совпадения могут объясняться общим стимулом."
+    }
+  },
+  "lucidity": {
+    "section": 1,
+    "level": "C",
+    "en": {
+      "title": "Shared viewing · lucidity",
+      "prediction": "Reported share increases by >0 pp.",
+      "test": "Subtract the before share from the after share.",
+      "record": "62→48 reports and 37.8%→23.8% give −14 pp.",
+      "method": "Primary = change in the published share of lucid reports. A nonpositive result contradicts a descriptive increase. The abstract uses stability language. Request comparable totals by period. Counts alone and repeated reports cannot establish equivalence."
+    },
+    "ru": {
+      "title": "Совместный просмотр · осознанность",
+      "prediction": "Изменение доли по отчётам >0 п. п.",
+      "test": "Вычесть долю до просмотра из доли после.",
+      "record": "62→48 отчётов и 37,8%→23,8% дают −14 п. п.",
+      "method": "Метрика — изменение опубликованной доли отчётов об осознанных снах. Неположительный итог противоречит росту. Резюме говорит о стабильности. Нужны сопоставимые знаменатели по периодам. Счётчики и повторные отчёты не устанавливают эквивалентность."
+    }
+  },
+  "induction": {
+    "section": 1,
+    "level": "C",
+    "en": {
+      "title": "Lucid dreaming · induction",
+      "prediction": "Excess reporting ≥5 pp over diary alone.",
+      "test": "Compare complete aggregate cohorts.",
+      "record": "7/18 completed (38.89%). The 19 self-reports among completers lack a valid control.",
+      "method": "One archived cohort pair per block. Compare proportions reporting any lucid dream over the same 68-day window among all starters with known outcomes. Require complete coverage in both groups and masked classification. Dropouts are ineligible as controls. Self-report does not establish physiology."
+    },
+    "ru": {
+      "title": "Осознанные сны · индукция",
+      "prediction": "Превышение над группой только с дневником ≥5 п. п.",
+      "test": "Сравнить сводки по полным когортам.",
+      "record": "Завершили 7/18 (38,89%). Для 19 самоотчётов завершивших нет валидного контроля.",
+      "method": "Блок — архивная пара когорт. Сравнить доли сообщивших хотя бы об одном осознанном сне за общие 68 дней среди всех начавших. Нужны полные итоги обеих групп и слепая классификация. Выбывшие не подходят для контроля. Самоотчёт не устанавливает физиологию."
+    }
+  },
+  "percentages": {
+    "section": 1,
+    "level": "C",
+    "en": {
+      "title": "Inspira-X · arithmetic",
+      "prediction": "All 12 percentages reconcile.",
+      "test": "Check each row against its own baseline.",
+      "record": "The record flags 5/12 discrepancies. The RR example gives 32.00% vs 27.6%.",
+      "method": "Count incompatible rows. Apply 100 × (after/before − 1) using the published direction, absolute magnitude only for unsigned reductions. Allow half a last printed unit on each input and output. One disjoint interval fails. A zero baseline is unevaluable. Request all unrounded totals. The printed gap is 4.4 pp."
+    },
+    "ru": {
+      "title": "Inspira-X · арифметика",
+      "prediction": "Все 12 процентов согласуются.",
+      "test": "Сверить каждую строку с исходным уровнем.",
+      "record": "В памяти отмечено 5/12 расхождений. Пример RR — 32,00% против 27,6%.",
+      "method": "Число несовместимых строк. Формула 100 × (после/до − 1) с указанным в статье знаком, модуль только для беззнаковых снижений. Допуск — половина единицы последнего разряда каждого входа и результата. Одного непересечения интервалов достаточно для отказа. При нулевой базе оценка невозможна. Нужны неокруглённые итоги. Разрыв примера 4,4 п. п."
+    }
+  },
+  "inspira": {
+    "section": 1,
+    "level": "C",
+    "en": {
+      "title": "Inspira-X · comparative change",
+      "prediction": "Relative RR decrease exceeds control by ≥5 pp.",
+      "test": "Compare published group changes over equal periods.",
+      "record": "Uncontrolled before/after pilot, N = 77. No direct recording reported in the article.",
+      "method": "Per independent cohort pair, subtract the control percentage decrease from the index decrease, each 100 × (1 − after/before) for mean respiratory rate over 4 weeks. Require positive baselines, common definitions, concurrent control and complete totals. Time trends remain possible. No clinical interpretation."
+    },
+    "ru": {
+      "title": "Inspira-X · сравнительное изменение",
+      "prediction": "Относительное снижение RR превышает контроль на ≥5 п. п.",
+      "test": "Сравнить опубликованные изменения групп за равные периоды.",
+      "record": "Пилот до/после без контроля, N = 77. Прямой записи в статье нет.",
+      "method": "Для независимой пары когорт из процентного снижения средней частоты дыхания вычесть снижение в параллельном контроле. Для каждой группы 100 × (1 − после/до) за 4 недели. Нужны положительные базы, единые определения и полные итоги. Возможны временные тренды. Клиническая интерпретация исключена."
+    }
+  },
+  "gfs": {
+    "section": 2,
+    "level": "C",
+    "en": {
+      "title": "GFS · prediction",
+      "prediction": "Brier loss improves by ≥0.02.",
+      "test": "Compare archived forecasts with a base rate.",
+      "record": "The paper notes selective recall. Regression on 10 rows found no significant link.",
+      "method": "One independent, nonoverlapping forecast archive per block. Use published mean squared probability error for the predeclared binary event at a one-day horizon. Subtract model loss from loss using the training-period event rate. Require dated pre-outcome forecasts, full coverage including misses and a held-out period. Retrospective tagging cannot qualify."
+    },
+    "ru": {
+      "title": "GFS · прогноз",
+      "prediction": "Снижение ошибки Брайера ≥0,02.",
+      "test": "Сравнить архивные прогнозы с базовой частотой.",
+      "record": "Статья отмечает избирательную память. Регрессия на 10 строках не выявила значимой связи.",
+      "method": "Блок — независимый непересекающийся архив прогнозов. Взять опубликованную среднюю квадратичную ошибку вероятности заранее указанного бинарного события на сутки. Из ошибки прогноза по частоте обучающего периода вычесть ошибку модели. Нужны датировка до исхода, полный учёт промахов и отдельный проверочный период. Ретроспективная разметка исходов не подходит."
+    }
+  },
+  "gms": {
+    "section": 2,
+    "level": "U",
+    "en": {
+      "title": "GMS · reproducible categories",
+      "prediction": "Agreement advantage ≥0.10 in κ.",
+      "test": "Compare aligned and shuffled aggregate labels.",
+      "record": "Mental Object is a whitepaper concept. The citation gives no validation score.",
+      "method": "One independent corpus per block. Use published unweighted Cohen κ across two masked classifications of the same fixed categories minus mean κ under frequency-preserving label permutation. Require class margins, nondegenerate κ and an unseen corpus. Shared vocabulary can explain agreement."
+    },
+    "ru": {
+      "title": "GMS · воспроизводимость категорий",
+      "prediction": "Преимущество по κ ≥0,10.",
+      "test": "Сравнить согласие при исходных и перемешанных метках.",
+      "record": "«Ментальный объект» — понятие концептуальной статьи. В ссылке нет оценки валидности.",
+      "method": "Блок — независимый корпус. Из опубликованной невзвешенной κ Коэна для двух слепых классификаций по общим фиксированным категориям вычесть среднюю κ при перестановках с сохранением частот. Нужны частоты классов, определённая κ и отложенный корпус. Согласие может объясняться общим словарём."
+    }
+  },
+  "art": {
+    "section": 2,
+    "level": "U",
+    "en": {
+      "title": "Art · recognizability",
+      "prediction": "Balanced accuracy ≥0.60 on unseen works.",
+      "test": "Compare masked binary attribution with chance.",
+      "record": "The cited record locates the idea in ASRP.art. It supplies no accuracy table.",
+      "method": "One independent archived collection per block. Mean recall for two preassigned motif classes against a 0.50 baseline. Require both class counts, hidden titles and exclusion of near-duplicates across splits. Style cues can explain recognition. No inference about consciousness."
+    },
+    "ru": {
+      "title": "Искусство · узнаваемость",
+      "prediction": "Сбалансированная точность ≥0,60 на новых работах.",
+      "test": "Сравнить слепую бинарную атрибуцию со случайной.",
+      "record": "В записи прослеживается связь идеи с ASRP.art. Таблицы точности нет.",
+      "method": "Блок — независимая архивная коллекция. Средняя полнота по двум заранее размеченным классам мотивов при ориентире 0,50. Нужны итоги обоих классов, скрытые названия и отсутствие почти одинаковых работ между выборками. Возможна подсказка стилем. Выводы о сознании исключены."
+    }
+  },
+  "neuro": {
+    "section": 2,
+    "level": "U",
+    "en": {
+      "title": "Neurointegration · transfer",
+      "prediction": "Accuracy gain ≥5 pp over baseline.",
+      "test": "Compare published scores across disjoint groups.",
+      "record": "The registry lists a family. The cited survey covers other work. Neither supplies this comparison.",
+      "method": "One independent published aggregate benchmark per block. Compare balanced accuracy on the same held-out group against the prespecified baseline for the same classification task. Require masked outcome scoring, class counts and documented group separation. Leakage or tuning on the test set invalidates the block."
+    },
+    "ru": {
+      "title": "Нейроинтеграция · переносимость",
+      "prediction": "Выигрыш точности над базовой моделью ≥5 п. п.",
+      "test": "Сравнить опубликованные оценки на раздельных группах.",
+      "record": "В реестре есть направление. Обзор посвящён сторонним работам. В этих ссылках нет такого сравнения.",
+      "method": "Блок — независимая сводная публикация. Сравнить сбалансированную точность на одной отложенной группе с заранее заданной базовой моделью в той же задаче. Нужны слепая оценка, численности классов и подтверждение разделения групп. Утечка или настройка на тесте исключает блок."
+    }
+  },
+  "ecp": {
+    "section": 3,
+    "level": "U",
+    "en": {
+      "title": "UAP · ECP agreement",
+      "prediction": "Exact matches exceed decoys by ≥10 pp.",
+      "test": "Compare masked aggregate target and decoy scores.",
+      "record": "7 exact, 2 partial and 1 miss across 10 attributes. Masking failed.",
+      "method": "One independent archived comparison per block. Subtract the mean decoy exact-match rate from the target rate on a fixed attribute list. Partial matches count as misses. Require masked evaluation and documented independence. Attributes within one comparison are dependent."
+    },
+    "ru": {
+      "title": "UAP · согласие ECP",
+      "prediction": "Преимущество цели над ложными целями по доле точных совпадений ≥10 п. п.",
+      "test": "Сравнить сводные слепые оценки цели и ложных целей.",
+      "record": "7 точных, 2 частичных совпадения и 1 промах по 10 признакам. Ослепление нарушено.",
+      "method": "Блок — независимое архивное сравнение. Из доли точных совпадений цели по фиксированному списку вычесть среднюю долю по ложным целям. Частичные совпадения считать промахами. Нужны слепая оценка и подтверждение независимости. Признаки внутри сравнения зависимы."
+    }
+  },
+  "artifact": {
+    "section": 3,
+    "level": "U",
+    "en": {
+      "title": "UAP · visual separation",
+      "prediction": "The score exceeds every reference score.",
+      "test": "Subtract the published reference maximum.",
+      "record": "0.8912 lies inside 0.4441–0.9870. The classifier also failed on a look-alike.",
+      "method": "One reported score against 5 reference scores. A gap ≤0 rejects strict upper separation. Gap −0.0958. A missing source image limits reproducibility. Request only a matched score table. Scores cannot determine origin."
+    },
+    "ru": {
+      "title": "UAP · визуальная различимость",
+      "prediction": "Оценка выше всех оценок сравнения.",
+      "test": "Вычесть опубликованный максимум сравнения.",
+      "record": "0,8912 лежит внутри 0,4441–0,9870. Классификатор не отделил визуальный аналог.",
+      "method": "Одна опубликованная оценка против 5 контрольных. Разность ≤0 исключает строгое превышение. Получено −0,0958. Отсутствие исходного изображения ограничивает воспроизводимость. Допустима только сопоставимая таблица оценок. По баллам нельзя установить происхождение."
+    }
+  },
+  "qtdsa": {
+    "section": 3,
+    "level": "U",
+    "en": {
+      "title": "QTDSA · instability",
+      "prediction": "Balanced accuracy ≥0.75.",
+      "test": "Compare archived classifications to independent labels.",
+      "record": "The reviewed snapshot describes a concept. Its targets are not measurements. No measurement series is available for recalculation.",
+      "method": "One independent benchmark summary per block. Mean recall for stable and unstable windows against independent masked reference labels, with equal weight for each class. Require both denominators, a fixed decision rule and no overlap with training. Shared drift can mimic agreement. No inference about the nature of time.",
+      "check": "The checked documents end at project objectives. Measurement evidence remains LEVEL_U. An absent result is neither a zero nor a failed threshold test. The proposed accuracy criterion is hypothetical."
+    },
+    "ru": {
+      "title": "QTDSA · нестабильность",
+      "prediction": "Сбалансированная точность ≥0,75.",
+      "test": "Сверить архивную классификацию с независимой разметкой.",
+      "record": "В проверенном снимке описана концепция. Числа обозначают цели проекта. Измерительных итогов для пересчёта нет.",
+      "method": "Блок — независимая проверочная сводка. Средняя полнота по стабильным и нестабильным окнам с равным весом классов при независимой слепой разметке. Нужны оба знаменателя, фиксированное правило и отсутствие пересечений с обучением. Общий дрейф может создавать сходство. Выводы о природе времени исключены.",
+      "check": "Проверенная цепочка документов заканчивается целями проекта. Измерительные свидетельства остаются LEVEL_U. Отсутствие результата не означает нулевого значения или провала проверки. Критерий точности предложен как гипотеза."
+    },
+    "source": "ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA · README.ru.md:24,72–73 @ df2be4b88955a92d80228e1badf597e897c7d40c"
+  }
+}

@@ -326,6 +326,9 @@ def schema():
             err.extend(check_constraints.check(*check_constraints.load()))
         except (KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
             err.append(f"constraint input: {exc}")
+    agenda_tests = ROOT / "tests/test_research_agenda.py"
+    if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
+        err.append("research agenda checks failed")
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)

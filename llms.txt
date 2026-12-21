@@ -20,6 +20,7 @@
 - Investor / patron: [Investor brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/investor.md)
 - Grant maker / institute: [Grant brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/grant.md)
 - Sceptical scientist: [Evidence brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/evidence.md)
+- Research reviewer: [Research agenda](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/research-agenda.md)
 - Fact-checker: [Fact-check brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/factcheck.md)
 - Student / course buyer: [Student brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/student.md)
 - Patent specialist: [Patent brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/patents.md)
