@@ -11,7 +11,7 @@ AiF Samara, 2021-09-21, "Is the Moon Not Ours? Yenisei Rocket Development Paused
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml#L11
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Quoted as an expert by AiF Samara on the lunar programme (September 2021).
 - **Говорить (RU):** Процитирован как эксперт «АиФ-Самара» о лунной программе (сентябрь 2021).
 
@@ -24,7 +24,7 @@ digital-report.ru, 2021-10-02, "'Havana Syndrome' or the Dark Side of Technology
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml#L11
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Authored a piece on "Havana syndrome" for digital-report.ru (October 2021).
 - **Говорить (RU):** Автор материала о «гаванском синдроме» на digital-report.ru (октябрь 2021).
 
@@ -37,7 +37,7 @@ Not for outside use (status: documented): Not for citing: a crime-report sidebar
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml#L11
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: врезка в криминальной заметке, где он назван «мистиком, психокинетиком».
 
@@ -50,7 +50,7 @@ Not for outside use (status: documented): Not for citing: a one-paragraph commen
 
 - **Status:** proven · **as of** 2021-10-27 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md#L19
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): Not for citing: a one-paragraph comment in a medical-topic article outside his field.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: один абзац комментария в медицинской статье вне его области.
 
@@ -66,7 +66,7 @@ Item "How to Learn Lucid Dreaming", dated 2022-01-24, self-hosted only (no outsi
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-to-learn-lucid-dreaming/article.en.md#L15-L44
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** A 2022 interview text (original not found online) gives standard beginner advice from a RAS-laboratory specialist: dream journal, reality checks, a dream plan, and sleep interruption only rarely.
 - **Говорить (RU):** Текст интервью 2022 года (оригинал в сети не найден) даёт стандартные советы специалиста лаборатории РАН: дневник снов, проверки реальности, план сна, прерывание сна — лишь изредка.
 
@@ -79,7 +79,7 @@ RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Swit
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml#L11
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Quoted as a technology expert by RZD-Partner on biometric payment (March 2022).
 - **Говорить (RU):** Процитирован как технологический эксперт «РЖД-Партнёр» о биометрической оплате (март 2022).
 
@@ -95,7 +95,7 @@ Not for outside use (status: stated): Not for citing: crypto commentary, includi
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md#L3-L43
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Not for citing: crypto commentary, including a remark on tax visibility.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: комментарий о криптовалютах, включая реплику о налоговой видимости.
 
@@ -108,7 +108,7 @@ AiF Samara, 2023-02-08, "The Word of God on a Smartphone": Denis Banchenko quote
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml#L11
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Quoted by AiF Samara as an AI researcher (February 2023).
 - **Говорить (RU):** Процитирован «АиФ-Самара» как исследователь ИИ (февраль 2023).
 
@@ -121,7 +121,7 @@ Not for outside use (status: open): Do not cite the 2023 insomnia piece; its out
 
 - **Status:** open · **as of** 2026-07-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml#L6
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): Do not cite the 2023 insomnia piece; its outlet is not found.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не ссылаться на материал 2023 года о бессоннице: издание не найдено.
 
@@ -137,7 +137,7 @@ SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md#L3-L7
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** SeverPost quoted him in April 2023 on sleeping during the polar day (red evening light).
 - **Говорить (RU):** «СеверПост» процитировал его в апреле 2023 года о сне в полярный день (красный вечерний свет).
 
@@ -153,7 +153,7 @@ Not for outside use (status: stated): Not for citing: popular IQ-decline figures
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md#L21-L27
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Not for citing: popular IQ-decline figures without sources.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: популярные цифры о падении IQ без источников.
 
@@ -169,7 +169,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-18 (archive date 2023-08-18), explainer
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md#L67-L99
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Quoted by the PRIME business agency in July 2023 as head of the ASRP research group in a general explainer on exchanges.
 - **Говорить (RU):** Процитирован агентством «Прайм» в июле 2023 года как руководитель исследовательской группы ASRP в общем материале о биржах.
 
@@ -185,7 +185,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.en.md#L97-L183
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Quoted by the PRIME business agency in July 2023 in a general explainer on investing ("no guarantee of profit").
 - **Говорить (RU):** Процитирован агентством «Прайм» в июле 2023 года в общем материале об инвестициях («гарантии прибыли нет»).
 
@@ -201,7 +201,7 @@ Not for outside use (status: stated): The market-overview digest lists drugs, he
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L9-L13
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity and carries its own medical disclaimer; never present them as advice.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Дайджест обзора рынка перечисляет лекарства, травы, эфирные масла и продукты питания, которые якобы помогают осознанности, и сам содержит медицинскую оговорку; не подавать как совет.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market@2026-11-21`
@@ -218,7 +218,7 @@ Not for outside use (status: stated): A 2023 guest article says programmers led 
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): A 2023 guest article says programmers led the lucid-dream induction study by profession; unverified against the paper.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года говорит, что программисты лидировали в исследовании индукции осознанных снов; по статье не проверено.
 
@@ -234,7 +234,7 @@ Not for outside use (status: stated): Not for citing: the induction paper is not
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md#L5-L29
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Not for citing: the induction paper is not proof of neuroplasticity, and "a British journal" overstates the venue.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: статья об индукции — не доказательство нейропластичности, а «британский журнал» преувеличивает статус площадки.
 
@@ -250,7 +250,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года подаёт гипотезы синхронизации как подтверждённые; более поздний дайджест отмечает, что осознанных снов больше не стало и рецензирования не было. Использовать осторожную формулировку.
 
@@ -266,7 +266,7 @@ Not for outside use (status: stated): A 2023 guest article openly tells two fail
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L19
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги и слова о третьих лицах — внутреннее.
 
@@ -282,7 +282,7 @@ Not for outside use (status: stated): The 153-volunteer cold study is Cohen et a
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L11-L13
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article blurs this.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование 153 добровольцев о простуде — это Cohen et al. 2009 (стороннее), а не исследование ASRP; статья это смешивает.
 
@@ -298,7 +298,7 @@ Digest "Will synchronizing brain biorhythms allow for entering a shared dream?" 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md#L3-L13
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** An outside digest of the shared-dream preprint: daytime topics showed up in dreams and dreams featuring group members rose 2.5 times; lucid dreams did not increase; not peer reviewed.
 - **Говорить (RU):** Сторонний дайджест препринта о совместных снах: дневные темы появлялись во снах, снов с участниками группы стало в 2,5 раза больше; осознанных снов больше не стало; рецензирования не было.
 
@@ -314,7 +314,7 @@ Of the 28 opened items: 23 have an outside URL marked live on 2026-07-10 (two of
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/README.md#L5
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page.
 - **Говорить (RU):** Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново.
 
@@ -327,6 +327,6 @@ Reading all 28 opened items of the press archive (the 29th was not opened): eigh
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/README.md#L5
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published in" or "quoted by", not "covered by".
 - **Говорить (RU):** Пресс-архив ASRP — в основном гостевые статьи и комментарии эксперта в русскоязычных изданиях; говорить «опубликовано в» или «процитирован», а не «о нас писали».

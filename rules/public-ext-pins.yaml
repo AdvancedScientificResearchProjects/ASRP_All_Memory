@@ -2,8 +2,8 @@
 # Derived by tools/refresh_source_lines.py (newest commit dated <= the latest `checked` day of the citing facts) unless `basis`
 # says manual. Move one with `python3 tools/refresh_source_lines.py --repin <repo|all>` (prints the facts it affects).
 basis:
-  ASRP_Courses_Catalog: 'manual: facts were checked against catalog 1.1.1 (b7cfa3f);
-    1.1.2 (c8c4bd8) came the same day'
+  ASRP_Courses_Catalog: 'manual: repinned 2026-12-21 to d08cf18 (catalog main after
+    legal wording merge); previously 1.1.1 (b7cfa3f)'
   ASRP_Hyperbolic_Field_Agricultural_Study: 'rule: newest commit <= end of 2026-11-21
     (latest `checked` of the 1 facts citing it)'
   ASRP_Hyperbolic_Field_BloodPlasma_Study: 'rule: newest commit <= end of 2026-11-21
@@ -15,7 +15,7 @@ basis:
   ASRP_UAP_Reverse_Engineering_Study: 'rule: newest commit <= end of 2026-11-21 (latest
     `checked` of the 17 facts citing it)'
 pins:
-  ASRP_Courses_Catalog: b7cfa3f5f03e03a25151ca4517703d8473f6e718
+  ASRP_Courses_Catalog: d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84
   ASRP_Hyperbolic_Field_Agricultural_Study: 12be42c3b5a4eb26778757d0af58c2113c9732fc
   ASRP_Hyperbolic_Field_BloodPlasma_Study: 6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
   ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study: 85a99ae2971a5040c9efd394d12e5ebb974fde5f

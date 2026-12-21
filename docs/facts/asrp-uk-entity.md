@@ -11,6 +11,6 @@ Refuted: The UK entity was dissolved in 2019; it is not being reinstated.
 
 - **Status:** refuted · **as of** 2026-07-14 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/graph/MONEY_FLOW.md#L23
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Refuted: The UK entity was dissolved in 2019; it is not being reinstated.
 - **Говорить (RU):** Опровергнуто: Британская компания ликвидирована в 2019 году; восстановление не идёт.

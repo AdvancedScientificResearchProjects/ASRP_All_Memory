@@ -30,7 +30,7 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published in Ja
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/README.md#L475
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
 

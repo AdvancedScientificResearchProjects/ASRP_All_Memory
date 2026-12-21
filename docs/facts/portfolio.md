@@ -11,7 +11,7 @@ The projects list has no separate row for the DAAT Crystal product (only the DAA
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/ECOSYSTEM.md#L115
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** On the site DAAT Crystal appears only as a study.
 - **Говорить (RU):** На сайте DAAT Crystal представлен только исследованием.
 
@@ -27,7 +27,7 @@ ASRP.dance is described by the ecosystem map as a research-project stage with no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/PATHS_TO_MONEY_PRODUCTS.md#L108
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP.dance is a concept with no published study.
 - **Говорить (RU):** ASRP.dance — концепция без опубликованного исследования.
 
@@ -43,7 +43,7 @@ ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grow
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/ECOSYSTEM.md#L114
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP.fashion is a product idea; no prototype is documented.
 - **Говорить (RU):** ASRP.fashion — продуктовая идея; прототип не задокументирован.
 

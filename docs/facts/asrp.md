@@ -43,7 +43,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L25
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
 - **Говорить (RU):** Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
 - **Replaces:** `asrp.team-cbe-cofounder@2026-11-17`
@@ -60,7 +60,7 @@ Not for outside use (status: stated): The public team page names founders and fi
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L25
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Публичная страница команды называет основателей и пятерых ведущих специалистов.
 
@@ -92,6 +92,6 @@ Not for outside use (status: stated): The flagship whitepaper has seven credited
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L21
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): У флагманского whitepaper семь указанных авторов, не только основатели.

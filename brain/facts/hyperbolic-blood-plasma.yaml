@@ -92,7 +92,7 @@ facts:
   independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/metadata.yaml:603
+  - sources/research-hub/metadata.yaml:615
   as_of: 2026-11-19
   checked: 2026-11-20
   verified_by: provenance-auditor
@@ -102,8 +102,8 @@ facts:
   ledger: C19
   supersedes: null
   origin: closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: hyperbolic-blood-plasma.s-blp-1
   claim: 'The dataset exists as described: 7 patients, 101 photos; photos match logs.'
   status: proven

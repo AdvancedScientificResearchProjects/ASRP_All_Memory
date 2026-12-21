@@ -1,7 +1,7 @@
 # Closed snapshots, not permanent limits. Reconcile new pins explicitly.
 # ASRP_Courses_Catalog data/courses/<slug>.yaml: program.items, program_note_en,
 # format.lessons.value, group. Count omitted items separately from visible items.
-catalog_pin: b7cfa3f5f03e03a25151ca4517703d8473f6e718
+catalog_pin: d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84
 catalog_date: '2026-12-21'
 groups:
   engineering-stack: engineering stack
@@ -27,7 +27,7 @@ courses:
   security-ssh-debugging: [4, 0, 0, engineering-stack]
   tarot: [6, 0, 25, consciousness-practice]
 
-# ASRP_Research_Hub 733df40490679eda9849b0576432205f160f2330 metadata.yaml:180,472,626
+# ASRP_Research_Hub 353b63eb93662feea057a93006ae67681517605e metadata.yaml:192,484,638
 # ASRP_Patents_Hub e22f82573bbdcb16fa4f37515974261408a302fc README.md:58-64
 studies_by_family: [6, 1, 1, 1, 2, 1, 1, 1]
 private_studies: 9
