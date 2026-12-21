@@ -11,7 +11,7 @@ The paper's 'control group' is the participants who dropped out: 'those who comp
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The study had no real control group; the paper calls the people who dropped out its control group.
 - **Говорить (RU):** Настоящей контрольной группы не было: «контрольной» в статье названы выбывшие участники.
 
@@ -50,7 +50,7 @@ Not for outside use (status: documented): The paper makes no supported health cl
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper makes no supported health claim; never present the routine as improving blood values or health.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье.
 
@@ -63,7 +63,7 @@ The article is published open access under the Creative Commons Attribution Lice
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper is open access under a Creative Commons Attribution licence.
 - **Говорить (RU):** Статья 2023 года опубликована в открытом доступе по лицензии Creative Commons Attribution.
 
@@ -76,7 +76,7 @@ Table 2 lists the seven completers with their lucid-dream counts over the 68 day
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended.
 - **Говорить (RU):** Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них случились сразу после курса.
 
@@ -89,7 +89,7 @@ Not for outside use (status: open): Do not quote the 90 %/10 % figures: the pape
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: open): Do not quote the 90 %/10 % figures: the paper gives no base for them.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Цифры 90 %/10 % не цитировать: в статье нет базы расчёта.
 
@@ -102,7 +102,7 @@ No EEG or other sleep recording was used. Lucidity was judged by self-report aga
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective.
 - **Говорить (RU):** Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы называют результаты субъективными.
 
@@ -115,7 +115,7 @@ Not for outside use (status: documented): Do not reproduce Tables 1-3 of the pap
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): Do not reproduce Tables 1-3 of the paper: they contain participants' names.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Таблицы 1-3 статьи не воспроизводить: в них имена участников.
 
@@ -142,7 +142,7 @@ Not for outside use (status: documented): The paper reports no statistical test;
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper reports no statistical test; do not say its results were statistically significant.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статистических тестов в статье нет; не говорить о статистической значимости её результатов.
 
@@ -155,7 +155,7 @@ Not for outside use (status: documented): The induction paper has a counting sli
 
 - **Status:** proven · **as of** 2023-03-24 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).
 
@@ -168,7 +168,7 @@ The routine as the paper lists it: breathing practices (hyperventilation followe
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks.
 - **Говорить (RU):** Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, рукописный дневник снов и ежечасные проверки реальности.
 
@@ -181,7 +181,7 @@ The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, livi
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it.
 - **Говорить (RU):** Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца.
 
@@ -210,7 +210,7 @@ Not for outside use (status: documented): The paper lists twelve hypotheses abou
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
 

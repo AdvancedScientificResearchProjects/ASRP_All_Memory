@@ -11,7 +11,7 @@ American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 20
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
 - **Говорить (RU):** Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
 
@@ -40,7 +40,7 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
 
@@ -83,7 +83,7 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
 

@@ -14,6 +14,6 @@ Ecosystem map claims all sub-products reinforce each other: the bot feeds the fo
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/ECOSYSTEM.md#L21
 - **Say (EN):** Describe these as ASRP's own picture of how the parts should connect.
 - **Говорить (RU):** Описывать как собственную схему связей ASRP.

@@ -14,6 +14,6 @@ Not for outside use (status: stated): Social posts are mostly automated derivati
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/MEDIA_AND_CHANNELS.md#L51
 - **Say (EN):** Not for outside use (status: stated): Social posts are mostly automated derivatives of a few primary sources.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Соцпосты — в основном автоматические производные от нескольких первичных источников.

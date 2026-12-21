@@ -27,6 +27,6 @@ The earliest ASRP publication that discusses Pavlov and Kokarev hyperbolic (H) f
 
 - **Status:** proven · **as of** 2024-07-04 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper.
 - **Говорить (RU):** ASRP впервые написал о гиперболических полях в июле 2024 года, в статье о прогнозировании.
