@@ -20,7 +20,7 @@ Reported balanced accuracy 0.921 across 52 frames with leakage. Neither this sco
 
 ### Aggregate cross-check
 
-Separate exploratory frame statistics (LEVEL_F). The coherence comparison reports p = 0.003. The aggregate audit gives 0.002372952, which rounds to 0.002. For area fraction, adjustment over three tests yields 0.027639 with Holm and 0.082916 with Bonferroni. The conclusion at 0.05 depends on adjustment. These p-values are unrelated to classification accuracy. Neither the fold totals nor an independent sample count are available.
+Separate exploratory frame statistics (LEVEL_F). The coherence comparison reports p = 0.003. The aggregate audit gives 0.002372952, which rounds to 0.002. For area fraction, adjustment over three tests yields 0.027639 with Holm and 0.082916 with Bonferroni. The conclusion at 0.05 depends on adjustment. These p-values are unrelated to classification accuracy. Neither the fold totals nor an independent sample count are available. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/sensitivity.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/reproduce.py).
 
 `ASRP_Hyperbolic_Field_Agricultural_Study · reports/2026-07-03_pattern-embedding-analysis/report_en.md:40–49,55–65,67–68 @ 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08`
 

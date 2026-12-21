@@ -47,7 +47,7 @@
       "test": "Compare pooled and standardized aggregate medians.",
       "record": "The published medians 290 and 310 give −6.45%. The sign reverses under common class weights in an exploratory recalculation.",
       "method": "Use 100 × (group median / reference median − 1) for both summaries. Opposite signs reject sign stability. The common-weight summary is a sensitivity analysis. Neither estimate isolates a biological effect. The summaries use overlapping observations.",
-      "check": "Recalculation of the printed ratio reproduces −6% at whole-percent precision. With the pooled class proportions imposed on each group, the sensitivity summary gives 300 vs 250 (+20%). The published table supplies the original medians only. The arithmetic annex checks both ratios, without reconstructing the weighted medians. The four rounded correlations agree with the reported values, but shared inputs limit independence."
+      "check": "Recalculation of the printed ratio reproduces −6% at whole-percent precision. With the pooled class proportions imposed on each group, the sensitivity summary gives 300 vs 250 (+20%). The published table supplies the original medians only. The arithmetic annex checks both ratios, without reconstructing the weighted medians. The four rounded correlations agree with the reported values, but shared inputs limit independence. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py)."
     },
     "ru": {
       "title": "Дрожжи · состав сводной таблицы",
@@ -55,7 +55,7 @@
       "test": "Сопоставить исходные и стандартизованные сводные медианы.",
       "record": "Опубликованные медианы 290 и 310 дают −6,45%. В разведочном пересчёте с общими весами классов знак меняется.",
       "method": "Для обеих сводок использовать 100 × (медиана группы / медиана контроля − 1). Противоположные знаки исключают устойчивость знака. Общие веса — анализ чувствительности. Ни одна оценка не выделяет биологический эффект. Наблюдения в сводках пересекаются.",
-      "check": "Отношение печатных медиан воспроизводит −6% при округлении до целого процента. При общих для групп долях классов из объединённой сводки получено 300 против 250 (+20%). В опубликованной таблице есть только исходные медианы. Приложение проверяет оба отношения без восстановления взвешенных медиан. Четыре округлённые корреляции совпали с отчётом, но оценки получены на общих данных."
+      "check": "Отношение печатных медиан воспроизводит −6% при округлении до целого процента. При общих для групп долях классов из объединённой сводки получено 300 против 250 (+20%). В опубликованной таблице есть только исходные медианы. Приложение проверяет оба отношения без восстановления взвешенных медиан. Четыре округлённые корреляции совпали с отчётом, но оценки получены на общих данных. Локальная проверка арифметики использует готовые значения из отдельного расчёта. [Сводка](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Код пересчёта](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py)."
     },
     "source": "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study · reports/2026-06-09_density-analysis/report_en.md:123–126,138–141 @ ed9d059569a8ead0122d44e25c430f5781bfa598"
   },
@@ -136,7 +136,7 @@
     "level": "F",
     "en": {
       "title": "Radish · agreement",
-      "prediction": "Both reported methods favor the same side.",
+      "prediction": "Both methods report a positive contrast against the control side.",
       "test": "Compare the panel and pixel summaries.",
       "record": "The vote total checks out (10/10 on one frame). The report describes no pixel confirmation. Paired totals are missing.",
       "method": "Count methods reporting a positive contrast with the control side in the final summary. Fewer than 2 of 2 fails documented agreement. The frame is the unit. Request the signed pixel summary and its precision. Never treat repeated votes as frames.",
@@ -144,7 +144,7 @@
     },
     "ru": {
       "title": "Редис · согласие оценок",
-      "prediction": "Оба метода выделяют одну и ту же сторону.",
+      "prediction": "Оба метода показывают положительную разность относительно контрольной стороны.",
       "test": "Сравнить итоги панели и пиксельной оценки.",
       "record": "Сумма голосов сходится (10/10 на одном кадре). По отчёту пиксельного подтверждения нет. Парные итоги отсутствуют.",
       "method": "Число методов с положительным контрастом относительно контрольной стороны в итоговой сводке. Менее 2 из 2 исключает документированное согласие. Единица — кадр. Нужна знаковая разность пиксельной метрики с точностью. Голоса не заменяют кадры.",
@@ -161,7 +161,7 @@
       "test": "Check the final validation split and class totals.",
       "record": "Reported balanced accuracy 0.921 across 52 frames with leakage. Neither this score nor the reported 51% panel result can be recomputed from the totals.",
       "method": "Primary = mean of class recalls on a documented disjoint test set. Below 0.90 fails the finite-table criterion. The 34 and 18 frames do not establish independence. Require final group-separated counts, reconciled labels and both recalls. The panel score uses another metric.",
-      "check": "Separate exploratory frame statistics (LEVEL_F). The coherence comparison reports p = 0.003. The aggregate audit gives 0.002372952, which rounds to 0.002. For area fraction, adjustment over three tests yields 0.027639 with Holm and 0.082916 with Bonferroni. The conclusion at 0.05 depends on adjustment. These p-values are unrelated to classification accuracy. Neither the fold totals nor an independent sample count are available."
+      "check": "Separate exploratory frame statistics (LEVEL_F). The coherence comparison reports p = 0.003. The aggregate audit gives 0.002372952, which rounds to 0.002. For area fraction, adjustment over three tests yields 0.027639 with Holm and 0.082916 with Bonferroni. The conclusion at 0.05 depends on adjustment. These p-values are unrelated to classification accuracy. Neither the fold totals nor an independent sample count are available. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/sensitivity.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/reproduce.py)."
     },
     "ru": {
       "title": "Растения · классификация",
@@ -169,7 +169,7 @@
       "test": "Проверить разделение групп и итоги по классам.",
       "record": "Заявлена сбалансированная точность 0,921 по 52 кадрам с утечкой данных. Ни её, ни заявленные 51% панели по сводкам не пересчитать.",
       "method": "Метрика — среднее двух полнот по классам в документированно непересекающейся проверочной выборке. Значение ниже 0,90 исключает критерий для таблицы. 34 и 18 кадров не доказывают независимость. Нужны итоговые числа по раздельным группам, согласованные метки и обе полноты. У панели другая метрика.",
-      "check": "Отдельная разведочная статистика кадров (LEVEL_F). Для когерентности в отчёте p = 0,003. Итог пересчёта 0,002372952 округляется до 0,002. Для доли площади поправка на три теста даёт 0,027639 по Холму и 0,082916 по Бонферрони. При 0,05 вывод зависит от поправки. Эти p относятся к другим метрикам и не проверяют точность классификации. Нет итогов по разбиениям и числа независимых образцов."
+      "check": "Отдельная разведочная статистика кадров (LEVEL_F). Для когерентности в отчёте p = 0,003. Итог пересчёта 0,002372952 округляется до 0,002. Для доли площади поправка на три теста даёт 0,027639 по Холму и 0,082916 по Бонферрони. При 0,05 вывод зависит от поправки. Эти p относятся к другим метрикам и не проверяют точность классификации. Нет итогов по разбиениям и числа независимых образцов. Локальная проверка арифметики использует готовые значения из отдельного расчёта. [Сводка](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/sensitivity.tsv#L2-L4) · [Код пересчёта](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/reproduce.py)."
     },
     "source": "ASRP_Hyperbolic_Field_Agricultural_Study · reports/2026-07-03_pattern-embedding-analysis/report_en.md:40–49,55–65,67–68 @ 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08"
   },

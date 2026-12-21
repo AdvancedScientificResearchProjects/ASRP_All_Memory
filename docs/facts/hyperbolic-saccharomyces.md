@@ -151,10 +151,11 @@ Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).
 
 The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L193
-- **Say (EN):** Critical premise; strongest support E2 (6 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E2 (поддерживают 6, подрывают 0 выводов).
+- **Say (EN):** The yeast study record reports that this set of endpoint images did not support the hypothesis of faster division and thinner, more elongated cells.
+- **Говорить (RU):** По записи исследования дрожжей, этот набор снимков в конечной точке не подтвердил гипотезу об ускоренном делении и о том, что клетки становятся тоньше и более вытянутыми.
+- **Replaces:** `hyperbolic-saccharomyces.k-ch19-division-not-supported@2026-12-07`
 
 <a id="hyperbolic-saccharomyces.k-context"></a>
 
@@ -173,10 +174,11 @@ No independent work on the ASRP hyperbolic field emitter or on its channels was 
 
 In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L92
-- **Say (EN):** Critical premise; strongest support E2 (7 supporting, 3 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E2 (поддерживают 7, подрывают 3 выводов).
+- **Say (EN):** The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than the control and the other had fewer. The ordering was the same across the analysis methods used.
+- **Говорить (RU):** По записи исследования дрожжей, по двум циклам с подсчётом клеток в одной группе воздействия клеток было больше, чем в контроле, а в другой меньше. Порядок групп совпадал при всех использованных методах анализа.
+- **Replaces:** `hyperbolic-saccharomyces.k-density-order@2026-12-07`
 
 <a id="hyperbolic-saccharomyces.k-evidence"></a>
 
@@ -195,10 +197,11 @@ Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3
 
 The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session or analysis artefact.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L145
-- **Say (EN):** Critical premise; strongest support E1 (2 supporting, 9 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 2, подрывают 9 выводов).
+- **Say (EN):** The yeast study record treats exposure as the proposed cause of the density differences between groups. Ruling out effects of the observation cycle, dish, imaging session or analysis depends on assumptions in the record.
+- **Говорить (RU):** Запись исследования дрожжей рассматривает воздействие как предполагаемую причину различий в плотности клеток между группами. Исключение влияния цикла наблюдения, чашки, сеанса съёмки или анализа зависит от допущений, указанных в записи.
+- **Replaces:** `hyperbolic-saccharomyces.k-order-reflects-channel@2026-12-07`
 
 <a id="hyperbolic-saccharomyces.k-sources"></a>
 
@@ -217,10 +220,11 @@ Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP's own; appra
 
 The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are untested, and the registered programme has not yet produced data.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L233
-- **Say (EN):** Critical premise; strongest support E1 (8 supporting, 2 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 8, подрывают 2 выводов).
+- **Say (EN):** The yeast study record reports a preliminary pattern whose reproducibility has yet to be established. Fermentation kinetics and viability remain untested, and the registered programme has yet to yield data.
+- **Говорить (RU):** В записи исследования дрожжей описана предварительная закономерность, воспроизводимость которой пока не установлена. Кинетика ферментации и жизнеспособность не проверялись, а зарегистрированная программа пока не дала данных.
+- **Replaces:** `hyperbolic-saccharomyces.k-status-preliminary@2026-12-07`
 
 <a id="hyperbolic-saccharomyces.k-thesis"></a>
 

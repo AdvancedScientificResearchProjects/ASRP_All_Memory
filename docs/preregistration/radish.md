@@ -10,7 +10,7 @@
 
 ## Study information and hypothesis
 
-Compare the panel and pixel summaries. Both reported methods favor the same side.
+Compare the panel and pixel summaries. Both methods report a positive contrast against the control side.
 
 The prediction and decision rule are proposed here after seeing the cited summaries. Numbers described as reported below belong to those sources. No prospective claim.
 

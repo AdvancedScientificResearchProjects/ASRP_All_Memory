@@ -166,9 +166,3 @@
 
 </details>
 
-<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
-
-- osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
-
-</details>
-

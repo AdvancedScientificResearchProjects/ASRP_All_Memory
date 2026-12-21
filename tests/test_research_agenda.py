@@ -95,6 +95,9 @@ class Agenda(unittest.TestCase):
                 for label, href in links:
                     rel, _, anchor = href.partition("#")
                     target = (path.parent / rel).resolve()
+                    if href.startswith("https://"):
+                        self.assertRegex(href, r"^https://github\.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/(yeast|agro)/(reproduce\.py|(mix|sensitivity)\.tsv#L2-L4)$")
+                        continue
                     if label.startswith("f:"):
                         fid = label[2:]
                         self.assertEqual(anchor, fid)

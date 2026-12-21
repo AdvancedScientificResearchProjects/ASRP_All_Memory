@@ -501,15 +501,17 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:46
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (6 supporting, 2 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 6, подрывают 2 выводов).
+  say_en: The plasma study record says coagulation was assessed solely from photographs. It reports no direct coagulation measurements.
+  say_ru: Согласно записи исследования плазмы, свёртывание оценивали только по фотографиям. Прямых измерений свёртывания в записи
+    нет.
   note: 'Global id hyperbolic-blood-plasma:p-direct-measurement-absent; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-coagulation-measurement,
     hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-fibrinogen-r072-no-data,
     hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-visual-only-no-biochem, hyperbolic-blood-plasma:f-donor-sessions-i3-coagulation-assays-planned,
-    hyperbolic-blood-plasma:f-early-reports-and-planned-work-no-biochemical-data-in-early-report'
-  supersedes: null
+    hyperbolic-blood-plasma:f-early-reports-and-planned-work-no-biochemical-data-in-early-report. New version 2026-12-21 (round
+    3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-blood-plasma.k-direct-measurement-absent@2026-12-07
   origin: corner:hyperbolic-blood-plasma:p-direct-measurement-absent
 - id: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured
   claim: The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were
@@ -517,15 +519,18 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:76
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (6 supporting, 1 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 6, подрывают 1 выводов).
+  say_en: According to the plasma study record, registration followed the first donor session and the registered primary outcomes
+    were never measured. The study did not verify the live registry entry against its local copy.
+  say_ru: Согласно записи исследования плазмы, регистрация состоялась после первой сессии с донором, а зарегистрированные первичные
+    исходы не измерялись. Авторы исследования не сверяли действующую запись реестра с её локальной копией.
   note: 'Global id hyperbolic-blood-plasma:p-prereg-outcomes-unmeasured; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-primary-outcomes-clot-time-degradation,
     hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-date-2026-01-25, hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured,
     hyperbolic-blood-plasma:f-design-protocol-prereg-refuted-prereg-before-data-collection, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-prereg-after-first-session,
-    hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-statistical-criteria'
-  supersedes: null
+    hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-statistical-criteria. New version 2026-12-21 (round 3 verify): say_en/say_ru
+    state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured@2026-12-07
   origin: corner:hyperbolic-blood-plasma:p-prereg-outcomes-unmeasured
 - id: hyperbolic-blood-plasma.k-best-llm-run-confounded
   claim: 'The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show
@@ -534,16 +539,20 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:108
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (9 supporting, 5 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 5 выводов).
+  say_en: The plasma study record describes its strongest image-rating result as a single run that pooled model variants. A
+    fixed answer order could have favoured one position, so the result does not establish an effect on plasma.
+  say_ru: В записи исследования плазмы самый сильный результат оценки изображений получен в одном запуске, объединившем варианты
+    модели. Фиксированный порядок ответов мог дать преимущество одной позиции, поэтому результат не устанавливает эффект воздействия
+    на плазму.
   note: 'Global id hyperbolic-blood-plasma:p-best-llm-run-confounded; supports: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position,
     hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024, hyperbolic-blood-plasma:f-design-protocol-prereg-obs-blind-map-fixed-letter-b-is-ch19,
     hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blind-mapping-fixed,
     hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-blinding-labels-fixed-order, hyperbolic-blood-plasma:f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024,
-    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-model-split, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-per-run-spread'
-  supersedes: null
+    hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-model-split, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-per-run-spread.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-blood-plasma.k-best-llm-run-confounded@2026-12-07
   origin: corner:hyperbolic-blood-plasma:p-best-llm-run-confounded
 - id: hyperbolic-blood-plasma.k-other-models-at-chance
   claim: 'The other blinded LLM providers and every CV/ML model are at or below chance (best CV result: DINOv2 probe 9 of
@@ -552,18 +561,22 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:152
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (14 supporting, 11 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 14, подрывают 11 выводов).
+  say_en: The plasma study record places the other blinded language-model results and all computer-vision and machine-learning
+    results at or below chance. It describes the strongest computer-vision result as suggestive but inconclusive.
+  say_ru: В записи исследования плазмы результаты остальных языковых моделей при слепой оценке и всех моделей компьютерного
+    зрения и машинного обучения находятся на случайном уровне или ниже. Лучший результат компьютерного зрения охарактеризован
+    как указание на возможную закономерность без убедительного подтверждения.
   note: 'Global id hyperbolic-blood-plasma:p-other-models-at-chance; supports: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4,
     hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias,
     hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-multitube-others-near-chance, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-not-significant,
     hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-zero-shot-models-at-chance, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-multichain-sam2-degrades,
     hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-cv-p05-anomaly, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant,
     hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context, hyperbolic-blood-plasma:f-design-protocol-prereg-review-best-cv-result-inconclusive,
-    hyperbolic-blood-plasma:f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant …'
-  supersedes: null
+    hyperbolic-blood-plasma:f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant …. New version 2026-12-21
+    (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-blood-plasma.k-other-models-at-chance@2026-12-07
   origin: corner:hyperbolic-blood-plasma:p-other-models-at-chance
 - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test
   claim: 'The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one photograph) are not a test of an
@@ -572,18 +585,23 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:224
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (16 supporting, 12 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 16, подрывают 12 выводов).
+  say_en: The plasma study record treats the image differences as descriptive. Donors are the independent units, and the record
+    reports no significance test or validation of image segmentation, inconsistent photo angles and unblinded ratings. The comparisons
+    do not establish a treatment effect.
+  say_ru: Запись исследования плазмы характеризует различия на изображениях как описательные. Независимыми единицами являются
+    доноры. В записи указано, что проверки статистической значимости и валидации сегментации не было, ракурсы различались, а
+    оценку проводили без ослепления. Сравнения не устанавливают эффект воздействия.
   note: 'Global id hyperbolic-blood-plasma:p-image-metrics-not-a-test; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-obs-independent-unit-is-donor,
     hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-small-sample-significance, hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-photo-angles-noise,
     hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-cv-clot-detector-rejected, hyperbolic-blood-plasma:f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive,
     hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-not-blinded-context-given, hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-single-model-no-interrater,
     hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-small-sample-no-significance-test, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-one-lysis-photo-n1,
     hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-dataset-is-101-stills, hyperbolic-blood-plasma:f-design-protocol-prereg-review-issue8-significance-unsupported,
-    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test …'
-  supersedes: null
+    hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test …. New version 2026-12-21 (round
+    3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-blood-plasma.k-image-metrics-not-a-test@2026-12-07
   origin: corner:hyperbolic-blood-plasma:p-image-metrics-not-a-test
 - id: hyperbolic-blood-plasma.k-sources
   claim: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text

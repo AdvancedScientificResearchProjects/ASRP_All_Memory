@@ -20,7 +20,7 @@ The published medians 290 and 310 give −6.45%. The sign reverses under common 
 
 ### Aggregate cross-check
 
-Recalculation of the printed ratio reproduces −6% at whole-percent precision. With the pooled class proportions imposed on each group, the sensitivity summary gives 300 vs 250 (+20%). The published table supplies the original medians only. The arithmetic annex checks both ratios, without reconstructing the weighted medians. The four rounded correlations agree with the reported values, but shared inputs limit independence.
+Recalculation of the printed ratio reproduces −6% at whole-percent precision. With the pooled class proportions imposed on each group, the sensitivity summary gives 300 vs 250 (+20%). The published table supplies the original medians only. The arithmetic annex checks both ratios, without reconstructing the weighted medians. The four rounded correlations agree with the reported values, but shared inputs limit independence. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py).
 
 `ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study · reports/2026-06-09_density-analysis/report_en.md:123–126,138–141 @ ed9d059569a8ead0122d44e25c430f5781bfa598`
 
