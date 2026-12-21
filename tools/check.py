@@ -354,6 +354,8 @@ def schema():
             err.extend(check_constraints.check(*check_constraints.load()))
         except (KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
             err.append(f"constraint input: {exc}")
+    import check_properties  # ADR-0017: typed properties of applications, courses, studies
+    err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
     if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
         err.append("research agenda checks failed")

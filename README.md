@@ -188,6 +188,7 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 | [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Owner hub of a property: dates and stages come from the profile hub | `accepted` 2026-12-21 |
 | [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Reversible fact projection v-next | `unknown` |
 | [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Evidence provenance in the public map | `proposed` |
+| [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Properties by entity type: applications, courses, studies | `proposed` |
 
 ADRs are written in Russian; `proposed` waits for the owner.
 
