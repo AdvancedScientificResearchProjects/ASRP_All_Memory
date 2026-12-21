@@ -1,0 +1,48 @@
+# Closed snapshots, not permanent limits. Reconcile new pins explicitly.
+# ASRP_Courses_Catalog data/courses/<slug>.yaml: program.items, program_note_en,
+# format.lessons.value, group. Count omitted items separately from visible items.
+catalog_pin: b7cfa3f5f03e03a25151ca4517703d8473f6e718
+catalog_date: '2026-12-21'
+groups:
+  engineering-stack: engineering stack
+  ai: artificial intelligence
+  body-health: body and health practice
+  consciousness-practice: consciousness and practice
+  mathematics-physics: mathematics and physics
+  uap: UAP studies
+development: {uap-reverse-engineering: uap}
+courses:
+  ai-agents: [7, 0, 26, ai]
+  artifacts: [1, 0, 1, consciousness-practice]
+  body-building: [6, 0, 0, body-health]
+  breathing-practices: [1, 0, 1, body-health]
+  communication-protocols: [4, 0, 0, engineering-stack]
+  embedded-systems: [15, 0, 52, engineering-stack]
+  extrasensory: [8, 1, 40, consciousness-practice]
+  finsler-geometry: [3, 0, 0, mathematics-physics]
+  lucid-dreams: [8, 2, 56, consciousness-practice]
+  microelectronics: [4, 0, 0, engineering-stack]
+  robotics: [4, 0, 0, engineering-stack]
+  rtos-embedded-os: [4, 0, 0, engineering-stack]
+  security-ssh-debugging: [4, 0, 0, engineering-stack]
+  tarot: [6, 0, 25, consciousness-practice]
+
+# ASRP_Research_Hub 733df40490679eda9849b0576432205f160f2330 metadata.yaml:180,472,626
+# ASRP_Patents_Hub e22f82573bbdcb16fa4f37515974261408a302fc README.md:58-64
+studies_by_family: [6, 1, 1, 1, 2, 1, 1, 1]
+private_studies: 9
+works_without_doi: 1
+national: ['2026/0347.1', '2025/1096.1', '2025/0592.1', '2025/0914.1', '2025/1095.1', '2025/1097.1']
+pct: PCT/KZ2026/000010
+events:
+  kazpatent.pct-deemed-withdrawn-2026-05-12:
+    - 'filed (\d{4}-\d{2}-\d{2})'
+    - 'deemed withdrawn since (\d{4}-\d{2}-\d{2})'
+  inspira-x.kz-2025-0914-1-filing-open:
+    - 'filed (\d{4}-\d{2}-\d{2})'
+    - 'passed formal examination (\d{4}-\d{2}-\d{2})'
+
+# The July crawl has two additional entries covered by the summary records.
+july_cards: [ai-agents, artifacts, body-building, breathing-practices, communication-protocols,
+             embedded-systems, finsler-geometry, microelectronics, robotics,
+             rtos-embedded-os, security-ssh-debugging, tarot]

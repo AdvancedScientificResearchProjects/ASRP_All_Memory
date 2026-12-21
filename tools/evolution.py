@@ -1,0 +1,262 @@
+"""Replay dated evidence events. Inputs are observations, never a stored rank."""
+from datetime import date
+import json
+import hashlib
+from pathlib import Path
+import re
+
+EVENTS = {
+    "claimed": "заявление", "documented": "документ", "data_published": "публикация данных",
+    "preregistered": "предрегистрация", "reproduced_by_memory": "пересчёт совпал",
+    "reproduction_failed": "пересчёт не совпал", "peer_reviewed": "рецензирование",
+    "independent_replication": "независимый повтор", "replication_failed": "неудачный повтор",
+    "disputed": "спор", "refuted": "опровержение", "corrected": "исправление",
+    "retracted": "отзыв источника", "withdrawn": "отзыв утверждения",
+    "reviewed": "сверка", "superseded": "замена", "revised": "новая редакция",
+}
+NA = {"unknown", "not_applicable"}
+KINDS = {"fact", "measurement", "plan", "hypothesis", "opinion", "marketing", "prediction", "definition"}
+ACCESS = {"ok", "caveat", "no", "embargo", "legal_review"} | NA
+SUPPORT = {"supports", "partial", "not_supported"} | NA
+LIFE = {"current", "historical", "superseded", "expired", "future"} | NA
+FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision",
+          "support", "availability", "inferred", "external", "kinds", "target", "until",
+          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"}
+
+
+def require(test, reason):
+    if not test:
+        raise ValueError(reason)
+
+
+def day(value):
+    result = date.fromisoformat(value)
+    require(result.isoformat() == value, "expected YYYY-MM-DD")
+    return result
+
+
+def validate(events):
+    seen = {}
+    revisions = {}
+    starts = {}
+    previous = date.min
+    for e in events:
+        require(set(e) <= FIELDS, "unknown event field or stored axis")
+        for key in ("id", "claim", "event", "by", "source", "link", "revision"):
+            require(isinstance(e.get(key), str) and e[key].strip(), "missing " + key)
+        require(e["id"] not in seen and e["event"] in EVENTS, "event identity")
+        require(day(e["date"]) <= day(e["recorded"]) and previous <= day(e["recorded"]), "event dates")
+        previous = day(e["recorded"])
+        require(e["link"].startswith("https://") and not re.search(r"[\s()<>]", e["link"]), "source link")
+        require(e.get("support", "unknown") in SUPPORT, "support")
+        require(e.get("availability", "unknown") in {"available", "unavailable", "pointer_off"} | NA, "availability")
+        require(e.get("external", "unknown") in ACCESS, "external")
+        kinds = e.get("kinds", ["unknown"])
+        require(isinstance(kinds, list) and kinds and len(kinds) == len(set(kinds)) and
+                (set(kinds) <= KINDS or (len(kinds) == 1 and kinds[0] in NA)), "kind")
+        for flag in ("inferred", "preferred", "registered_before_data", "historical", "analysis_reproducible"):
+            if flag in e:
+                require(type(e[flag]) is bool, flag)
+        for field in ("until", "valid_from", "review_due"):
+            if field in e:
+                day(e[field])
+        if "until" in e and "valid_from" in e:
+            require(e["valid_from"] <= e["until"], "validity interval")
+        if e["event"] in {"corrected", "retracted", "superseded", "revised"}:
+            old = seen.get(e.get("target"))
+            require(old and old["claim"] == e["claim"] and old["date"] <= e["date"], "invalid target")
+            if e["event"] == "revised":
+                require(e["revision"] != old["revision"], "revision unchanged")
+            else:
+                require(e["revision"] == old["revision"], "wrong revision")
+        if e["event"] == "preregistered":
+            require(e.get("registered_before_data") is True, "prospective registration evidence missing")
+        if e["event"] in {"retracted", "corrected"}:
+            require(not any(a.get("target") == e["target"] for a in seen.values()), "inactive target")
+        key, rev = e["claim"], e["revision"]
+        if e["event"] == "revised":
+            require(revisions.get(key) == old["revision"] and (key, rev) not in starts,
+                    "revision must replace current version")
+            revisions[key] = rev
+            starts[key, rev] = e["date"]
+        else:
+            require(revisions.setdefault(key, rev) == rev, "missing revision event")
+            require(starts.setdefault((key, rev), "0001-01-01") <= e["date"], "event before revision")
+        seen[e["id"]] = e
+
+
+def journal(path, base=b""):
+    raw = Path(path).read_bytes()
+    require(raw.startswith(base) and raw.endswith(b"\n"), "journal must be append-only")
+    events = [json.loads(line) for line in raw.splitlines()]
+    validate(events)
+    return events
+
+
+def replay(events, at, disclosure="unknown"):
+    """One assertion. As-known-on cut uses recording time, then effective date."""
+    day(at)
+    validate(events)
+    require(len({e["claim"] for e in events}) <= 1, "mixed assertions")
+    require(disclosure in ACCESS, "disclosure")
+    history = sorted((e for e in events if e["recorded"] <= at), key=lambda e: e["date"])
+    unknown = dict.fromkeys(("support", "evidence", "kind", "life", "freshness", "external"), "unknown")
+    if not history:
+        return dict(unknown, rank=None, edges=[], events=[], kinds=[])
+    version = history[0]["revision"]
+    for e in history:
+        if e["event"] == "revised":
+            version = e["revision"]
+    rows = [e for e in history if e["revision"] == version]
+    removed = {e["target"] for e in rows if e["event"] in {"corrected", "retracted"}}
+    active = [e for e in rows if e["id"] not in removed]
+    # A later review of one locator invalidates its previous editorial decision.
+    latest_edges = {}
+    for e in active:
+        if "support" in e or "availability" in e or e["event"] == "reviewed":
+            latest_edges[e["source"]] = e
+    edges = list(latest_edges.values())
+    def latest(field, default="unknown"):
+        return next((e[field] for e in reversed(active) if field in e), default)
+    types = {e["event"] for e in active}
+    kinds = latest("kinds", ["unknown"])
+    access = latest("external")
+    blocked = next((e.get("external", "unknown") for e in history
+                    if e.get("external") not in {"ok", "caveat"}), None)
+    if blocked:
+        access = blocked
+    elif disclosure not in {"ok", "caveat"}:
+        access = disclosure
+    elif disclosure == "caveat" or any(e.get("external") == "caveat" for e in history):
+        access = "caveat"
+    # A broken locator is not counterevidence. Never infer verification from access.
+    values = {e.get("support", "unknown") if e.get("availability") == "available"
+              else "unknown" for e in edges}
+    support = "unknown"
+    if values == {"not_applicable"}:
+        support = "not_applicable"
+    elif values == {"supports"}:
+        support = "supports"
+    elif values == {"not_supported"}:
+        support = "not_supported"
+    elif values & {"partial", "supports"}:
+        support = "partial"
+    if "disputed" in types:
+        support = "disputed"
+    if "refuted" in types:
+        support = "refuted"
+    life = "unknown"
+    if "superseded" in types:
+        life = "superseded"
+    elif latest("until", at) < at:
+        life = "expired"
+    elif latest("valid_from", at) > at:
+        life = "future"
+    elif latest("historical", False):
+        life = "historical"
+    elif latest("valid_from", None):
+        life = "current"
+    due = latest("review_due", None)
+    fresh = ("fresh" if at < due else "due" if at == due else "overdue") if due else (
+        "not_applicable" if life == "historical" else "unknown" if "reviewed" in types else "never_checked")
+    # Process events are not interchangeable. A negative result is not a lower grade.
+    level = "E0" if "claimed" in types else "unknown"
+    if "documented" in types:
+        level = "E1"
+    if "reproduced_by_memory" in types:
+        level = "E2r"
+    if "reproduction_failed" in types:
+        level = "E2f"
+    if ("preregistered" in types and "data_published" in types and "reproduced_by_memory" in types
+            and min(e["date"] for e in active if e["event"] == "preregistered")
+            < min(e["date"] for e in rows if e["event"] in {
+                "data_published", "reproduced_by_memory", "reproduction_failed",
+                "replication_failed", "independent_replication"})
+            and min(e["date"] for e in active if e["event"] == "data_published")
+            <= min(e["date"] for e in active if e["event"] == "reproduced_by_memory")
+            and "reproduction_failed" not in types):
+        level = "E3"
+    if "independent_replication" in types and not types & {"replication_failed", "reproduction_failed"}:
+        level = "E4"
+    if not (types & {"independent_replication", "reproduced_by_memory", "reproduction_failed"}) and (
+            "data_published" in types and support == "supports"):
+        level = "E2" if any(e["event"] == "data_published" and e.get("analysis_reproducible")
+                            for e in active) else level
+    rank = None
+    if access in {"ok", "caveat"}:
+        rank = "normal"
+        if types & {"refuted", "withdrawn", "retracted"} or life in {"superseded", "expired"}:
+            rank = "deprecated"
+        elif (support == "supports" and life == "current" and fresh == "fresh"
+              and not types & {"replication_failed", "reproduction_failed", "disputed"}
+              and any(e.get("preferred") and e["event"] == "reviewed" and e.get("support") == "supports"
+                      and e.get("availability") == "available" for e in edges)):
+            rank = "preferred"
+    if "refuted" in types or "withdrawn" in types or "retracted" in types:
+        level = "unknown"
+    return dict(support=support, evidence=level, life=life, freshness=fresh, external=access,
+                rank=rank, kind="mixed" if len(kinds) > 1 else kinds[0], kinds=kinds,
+                revision=version, edges=edges, events=sorted(types))
+
+
+def render(root, facts, public, out, write, tr):
+    """Expose only permitted card IDs. No free-form source text is interpolated."""
+    path = root / "brain/evidence-events.jsonl"
+    rows = journal(path)
+    verify_prefix(path)
+    items = {f["id"]: f for f in facts if (f["_e"], f["id"]) in public}
+    as_at = max(e["recorded"] for e in rows)
+    title = tr("Evidence history", "История свидетельств")
+    index = [f"# {title}", "", tr(
+        "Dates mark the scope of the record and its check. A source check does not establish the effect.",
+        "Даты обозначают срез записи и её проверку. Сверка с источником не доказывает эффект."), ""]
+    for key in sorted({e["claim"] for e in rows}):
+        f = items.get(key)
+        if not f or f["external"] not in ("ok", "caveat"):
+            continue
+        group = [e for e in rows if e["claim"] == key]
+        state = replay(group, as_at, f["external"])
+        if state["rank"] is None or any(e.get("external") not in ("ok", "caveat") for e in group):
+            continue
+        require(re.fullmatch(r"[a-z0-9.-]+", key), "bad page id")
+        index.append(f"- [`{key}`](evolution/{key}.md) · {state['evidence']} · {state['support']}")
+        lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
+                 tr(f["say_en"], f["say_ru"]), "",
+                 tr("Recorded through", "Учтено по") + f" {as_at} · {state['evidence']} · "
+                 f"{state['support']} · {state['external']} · {state['rank']}", "",
+                 tr("Documentary support concerns the recorded statement. Replication requires its own event.",
+                    "Опора относится к формулировке записи. Для независимого повтора нужно отдельное событие."), "",
+                 tr("| Date | Event | Source |", "| Дата | Событие | Источник |"), "|---|---|---|"]
+        for e in sorted(group, key=lambda e: e["date"]):
+            require(re.fullmatch(r"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/[a-f0-9]{40}/brain/facts/[a-z0-9.-]+\.yaml#L[0-9]+", e["link"]), "unapproved public source")
+            action = tr(e["event"].replace("_", " "), EVENTS[e["event"]])
+            lines.append(f"| {e['date']} | {action} | [`{key}`]({e['link']}) |")
+        write(out / "evolution" / (key + ".md"), "\n".join(lines) + "\n")
+    write(out / "evolution.md", "\n".join(index) + "\n")
+
+# Append a checkpoint for each accepted batch. Older prefixes must still match.
+CHECKPOINTS = [
+    (8976, "4c56c3eb5883b1a6241d8bf647fef2395e8533928f523e12eaa4b1b159e81800"),
+]
+
+
+def verify_prefix(path):
+    raw = Path(path).read_bytes()
+    for length, expected in CHECKPOINTS:
+        require(hashlib.sha256(raw[:length]).hexdigest() == expected, "accepted event history changed")
+    require(len(raw) == CHECKPOINTS[-1][0], "append a checkpoint for the new batch")
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--base", type=Path, help="previous accepted JSONL")
+    parser.add_argument("--at", help="as known on YYYY-MM-DD")
+    args = parser.parse_args()
+    path = Path(__file__).resolve().parents[1] / "brain/evidence-events.jsonl"
+    rows = journal(path, args.base.read_bytes() if args.base else b"")
+    verify_prefix(path)
+    cutoff = args.at or max(e["recorded"] for e in rows)
+    for key in sorted({e["claim"] for e in rows}):
+        group = [e for e in rows if e["claim"] == key]
+        print(json.dumps({"claim": key, **replay(group, cutoff)}, ensure_ascii=False))

@@ -21,9 +21,9 @@ generated: tools/build_public.py
 | Direction | Tagged neurons | Facts |
 |---|--:|--:|
 | [Consciousness and dreams direction](consciousness-dreams.md) | 19 | 86 |
-| Hyperbolic field | 8 | 21 |
-| School, media and journal direction | 14 | 192 |
-| UAP direction | 1 | 12 |
+| [Hyperbolic field](hyperbolic-field.md) | 8 | 21 |
+| [School, media and journal direction](school-media-journal.md) | 14 | 192 |
+| [UAP direction](uap.md) | 1 | 12 |
 
 ## Facts by direction tag
 
@@ -45,11 +45,11 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | UAP direction | 1 | ■ 7 · □ 0 · ┄ 2 · ✕ 3 |
 | tag: business-ip | 2 | ■ 2 · □ 49 · ┄ 0 · ✕ 1 |
 | tag: commerce | 10 | ■ 4 · □ 5 · ┄ 0 · ✕ 0 |
-| tag: consciousness | 10 | ■ 2 · □ 6 · ┄ 0 · ✕ 0 |
+| tag: consciousness | 9 | ■ 2 · □ 6 · ┄ 0 · ✕ 0 |
 | tag: education | 31 | ■ 93 · □ 31 · ┄ 0 · ✕ 1 |
-| tag: media | 28 | ■ 15 · □ 47 · ┄ 1 · ✕ 0 |
+| tag: media | 25 | ■ 15 · □ 47 · ┄ 1 · ✕ 0 |
 | tag: rnd | 33 | ■ 101 · □ 114 · ┄ 25 · ✕ 9 |
-| tag: science | 16 | ■ 23 · □ 17 · ┄ 3 · ✕ 1 |
+| tag: science | 15 | ■ 23 · □ 17 · ┄ 3 · ✕ 1 |
 | no direction tag | 81 | ■ 133 · □ 127 · ┄ 8 · ✕ 4 |
 
 ## Flows between directions

@@ -908,20 +908,6 @@
   status: stated
   origin: v2:orphan-link
   note: channel of
-- from: linkedin-group-asrp-art
-  type: promotes
-  to: asrp-art
-  source: closed ASRP materials
-  status: stated
-  origin: v2:orphan-link
-  note: channel of
-- from: linkedin-group-asrp-science
-  type: promotes
-  to: asrp-science
-  source: closed ASRP materials
-  status: stated
-  origin: v2:orphan-link
-  note: channel of
 - from: medium-lorddenisbanchenko
   type: part_of
   to: denis-banchenko

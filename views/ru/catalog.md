@@ -5,20 +5,17 @@
 
 [Карта памяти ASRP](../../README.ru.md) › **Представления**
 
-# Каталог нейронов (253)
+# Каталог нейронов (248)
 
+[История свидетельств](evolution.md)
 
-## channel (28)
+## channel (24)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `asrppromos-bot` | ASRPROMOS bot | 0 | unknown |
 | `facebook-asrp-tech` | Facebook /asrp.tech/ | 1 | unknown |
 | `instagram-asrp-media` | Instagram @asrp.media | 1 | unknown |
-| `linkedin-group-asrp-art` | LinkedIn group — ASRP.art | 0 | unknown |
-| `linkedin-group-asrp-science` | LinkedIn group — ASRP.science | 0 | unknown |
 | `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 1 | unknown |
-| `linkedin-asrp-second-company` | LinkedIn — ASRP (second company) | 0 | unknown |
 | `medium-cto-blog` | Medium (CTO engineering blog) | 0 | active |
 | `medium-planned` | Medium (planned per-project) | 0 | unknown |
 | `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 1 | dormant |
@@ -64,10 +61,10 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `hyperbolic-field` | Гиперболическое поле (направление исследований) | 4 | active |
-| `uap` | Направление UAP (неопознанные аномальные явления) | 0 | active |
+| `hyperbolic-field` | [Гиперболическое поле (направление исследований)](../../pages/directions/hyperbolic-field.md) | 4 | active |
+| `uap` | [Направление UAP (неопознанные аномальные явления)](../../pages/directions/uap.md) | 0 | active |
 | `consciousness-dreams` | [Направление «сознание и сновидения»](../../pages/directions/consciousness-dreams.md) | 0 | active |
-| `school-media-journal` | Направление: школа, медиа, журнал | 1 | active |
+| `school-media-journal` | [Направление: школа, медиа, журнал](../../pages/directions/school-media-journal.md) | 1 | active |
 
 ## era (6)
 
@@ -80,7 +77,7 @@
 | `era-2025-patents` | Эра 2025: патентные подачи, аккредитации, восстановление LLC | 0 | unknown |
 | `era-2026-studies` | Эра 2026: исследования гиперболического поля, собственный журнал | 0 | unknown |
 
-## event (13)
+## event (12)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
@@ -95,7 +92,6 @@
 | `taraz-sighting-1998` | Наблюдение над Таразом, апрель 1998 (рассказ автора) | 5 | closed |
 | `asrp-journal-first-record-2026-04` | Первая запись о статье в собственном журнале ASRP | 0 | unknown |
 | `uap-proof-of-concept-berlin-2026` | Сессия UAP Proof of Concept (21 мая 2026, Берлин) | 1 | unknown |
-| `asrpart-exp-001` | Эксперимент ASRPART-EXP-001 | 0 | unknown |
 | `genetic-bracelet-episode` | Эпизод с «генетическим браслетом» (рассказ автора) | 7 | closed |
 
 ## flow (6)
@@ -207,8 +203,8 @@
 |---|---|---|---|
 | `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 16 | unknown |
 | `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 2 | unknown |
-| `asrp-art` | ASRP.art — нейрофизиологическая оценка искусства | 1 | unknown |
-| `asrp-drift` | ASRP.drift (PlayOne) — нейроинтеграция | 0 | unknown |
+| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.md) | 1 | unknown |
+| `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 0 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 0 | unknown |
 | `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 0 | unknown |
 | `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 44 | unknown |
@@ -219,17 +215,17 @@
 | `body-food-system` | Body Food System — персональное питание по генетике | 2 | unknown |
 | `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 1 | unknown |
 | `gfs` | GFS — Глобальная система прогнозирования | 7 | unknown |
-| `gms` | Global Mental System (GMS) — мета-кластер | 2 | unknown |
-| `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study — икра рыбы (OSF) | 2 | unknown |
-| `hyperbolic-plants` | Hyperbolic Field Plants Study — растения (OSF) | 2 | unknown |
-| `hyperbolic-agricultural` | Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) | 33 | unknown |
-| `hyperbolic-blood-plasma` | Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле) | 39 | unknown |
-| `hyperbolic-daat-crystal` | Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла | 2 | planned |
-| `hyperbolic-saccharomyces` | Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи | 45 | unknown |
-| `inspira-x` | Inspira-X — двухканальный пневмограф + ЭКГ | 3 | unknown |
+| `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 2 | unknown |
+| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)](../../pages/projects/hyperbolic-fish-caviar.md) | 2 | unknown |
+| `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения (OSF)](../../pages/projects/hyperbolic-plants.md) | 2 | unknown |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 33 | unknown |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 39 | unknown |
+| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../pages/projects/hyperbolic-daat-crystal.md) | 2 | planned |
+| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 45 | unknown |
+| `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../pages/projects/inspira-x.md) | 3 | unknown |
 | `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 1 | unknown |
-| `qtdsa` | QTDSA — массив датчиков отклонения времени | 24 | unknown |
-| `uap-reverse-engineering` | UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом | 32 | unknown |
+| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 24 | unknown |
+| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 32 | unknown |
 | `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 8 | active |
 | `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 20 | active |
 
@@ -237,8 +233,8 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `global-forecasting-system` | GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ | 1 | unknown |
-| `hyperbolic-platform` | Hyperbolic Field Platform Study / Исследование платформы гиперболических полей | 0 | unknown |
+| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../../pages/projects/global-forecasting-system.md) | 1 | unknown |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 0 | unknown |
 
 ## work (106)
 
@@ -254,7 +250,7 @@
 | `ref-babcock-2024-superradiance` | Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024 | 3 | active |
 | `banchenko-tarot-book-2018` | Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN… | 0 | active |
 | `press-2022-01-25-fund-lucid-dream-research` | Banchenko, "What motivates the wealthy and influential to fund research on lucid… | 5 | active |
-| `pub-banchenko-market` | Banchenko-Market — финансирование фундаментальной науки на блокчейне | 13 | unknown |
+| `pub-banchenko-market` | [Banchenko-Market — финансирование фундаментальной науки на блокчейне](../../pages/projects/pub-banchenko-market.md) | 13 | unknown |
 | `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | active |
 | `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | active |
 | `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
@@ -308,7 +304,7 @@
 | `pub-banchenko-business-model` | Бизнес-модель Банченко (NFT-финансирование) | 3 | unknown |
 | `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 2 | active |
 | `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | active |
-| `pub-grivtsova-stress` | Гривцова — диагностика и управление стрессом | 7 | unknown |
+| `pub-grivtsova-stress` | [Гривцова — диагностика и управление стрессом](../../pages/projects/pub-grivtsova-stress.md) | 7 | unknown |
 | `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 33 | active |
 | `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 0 | active |
 | `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 36 | active |
@@ -343,10 +339,10 @@
 | `pub-forecasting-banchenko-technology` | Прогнозирование социально-геополитических событий — Banchenko-Technology | 15 | unknown |
 | `embedded-systems` | Программирование встроенных систем | 2 | active |
 | `communication-protocols` | Протоколы связи и телеметрия | 2 | active |
-| `pub-reincarnation` | Реинкарнация как объект междисциплинарного исследования | 8 | unknown |
+| `pub-reincarnation` | [Реинкарнация как объект междисциплинарного исследования](../../pages/projects/pub-reincarnation.md) | 8 | unknown |
 | `robotics` | Робототехника | 2 | active |
 | `asrp-media-dubna-interview-2025` | Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09) | 6 | active |
 | `school-hub-tech-and-research-articles-2025-2026` | Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи) | 10 | active |
 | `pub-bci-neural-review` | Технический обзор BCI и нейроинтерфейсов (отчёт ASRP) | 4 | unknown |
 | `finsler-geometry` | Финслерова геометрия | 2 | active |
-| `pub-chrono-regulatory` | Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях | 16 | unknown |
+| `pub-chrono-regulatory` | [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](../../pages/projects/pub-chrono-regulatory.md) | 16 | unknown |

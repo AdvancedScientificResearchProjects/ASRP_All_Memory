@@ -1,0 +1,52 @@
+# Retired neuron ids (ADR-0010 D3): an id is never reused; a folded id resolves to the neuron in `folded_into`.
+# The parent neuron lists the id in `folded` (brain/entities.yaml). Checked by tools/check.py.
+- id: linkedin-group-asrp-art
+  folded_into: asrp-art
+  name: LinkedIn group — ASRP.art
+  kind: channel
+  direction: consciousness
+  v1: maps/entities/linkedin-group-asrp-art.md
+  v1_status: verified
+  facts: 0
+  reason: empty node without demand; owner decision, round 4
+  as_of: '2026-12-21'
+- id: linkedin-group-asrp-science
+  folded_into: asrp-science
+  name: LinkedIn group — ASRP.science
+  kind: channel
+  direction: science
+  v1: maps/entities/linkedin-group-asrp-science.md
+  v1_status: verified
+  facts: 0
+  reason: empty node without demand; owner decision, round 4
+  as_of: '2026-12-21'
+- id: linkedin-asrp-second-company
+  folded_into: linkedin-asrp-llc
+  name: LinkedIn — ASRP (second company)
+  kind: channel
+  direction: media
+  v1: maps/entities/linkedin-asrp-second-company.md
+  v1_status: verified
+  facts: 0
+  reason: 'empty node without demand; owner decision, round 4; parent: its only public mention is fact linkedin-asrp-llc.company-page'
+  as_of: '2026-12-21'
+- id: asrpart-exp-001
+  folded_into: asrp-art
+  name: ASRPART-EXP-001
+  name_ru: Эксперимент ASRPART-EXP-001
+  kind: event
+  direction: media
+  v1: maps/entities/asrpart-exp-001.md
+  v1_status: draft
+  facts: 0
+  reason: empty node without demand; owner decision, round 4
+  as_of: '2026-12-21'
+- id: asrppromos-bot
+  folded_into: asrp-media
+  name: ASRPROMOS bot
+  kind: channel
+  direction: media
+  origin: closed ASRP materials
+  facts: 0
+  reason: empty node without demand; owner decision, round 4
+  as_of: '2026-12-21'

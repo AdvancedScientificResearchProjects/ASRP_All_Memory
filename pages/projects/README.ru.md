@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Проекты
 
-Нейронов видов `project`, `product`, `study`, `channel`: 58. Числа — публичные факты по статусам.
+Нейронов видов `project`, `product`, `study`, `channel`: 54. Числа — публичные факты по статусам.
 
 ## `project` (27)
 
@@ -28,8 +28,8 @@ generated: tools/build_public.py
 | Arcanum12th.education — образовательная платформа<br>`unknown` | 16 | ■ 16 · □ 0 · ┄ 0 · ✕ 0 |
 | Портфолио проектов ASRP<br>`active` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
 | Хаб исследований ASRP<br>`active` | 20 | ■ 4 · □ 16 · ┄ 0 · ✕ 0 |
-| ASRP.art — нейрофизиологическая оценка искусства<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| ASRP.drift (PlayOne)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.md) (EN)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [ASRP.drift (PlayOne)](asrp-drift.md) (EN)<br>`unknown` | 0 | только страница, фактов пока нет |
 | ASRP.exchange / ASRP Market<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.fashion — живые биосовместимые ткани<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | [ASRP.media — официальное СМИ](asrp-media.md) (EN)<br>`unknown` | 44 | ■ 8 · □ 35 · ┄ 1 · ✕ 0 |
@@ -40,17 +40,17 @@ generated: tools/build_public.py
 | Body Food System<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | DAAT Crystal<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | GFS — Глобальная система прогнозирования<br>`unknown` | 7 | ■ 4 · □ 2 · ┄ 0 · ✕ 1 |
-| Global Mental System<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| Hyperbolic Field Agricultural Study — агро-полевые испытания<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
-| Hyperbolic Field BloodPlasma Study — исследование плазмы крови<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
-| Hyperbolic Field DAAT Crystal Study — исследование кристалла<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
-| Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
-| Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
-| Inspira-X — двухканальный пневмограф + ЭКГ<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
+| [Global Mental System](gms.md) (EN)<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| [Hyperbolic Field Agricultural Study — агро-полевые испытания](hyperbolic-agricultural.md) (EN)<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
+| [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](hyperbolic-blood-plasma.md) (EN)<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
+| [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.md) (EN)<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md) (EN)<br>`unknown` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
+| [Hyperbolic Field Plants Study](hyperbolic-plants.md) (EN)<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
+| [Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи](hyperbolic-saccharomyces.md) (EN)<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
+| [Inspira-X — двухканальный пневмограф + ЭКГ](inspira-x.md) (EN)<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money — субстрат рейтинговой системы<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| QTDSA — массив датчиков отклонения времени<br>`unknown` | 24 | ■ 6 · □ 13 · ┄ 4 · ✕ 1 |
-| UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом<br>`unknown` | 32 | ■ 14 · □ 13 · ┄ 5 · ✕ 0 |
+| [QTDSA — массив датчиков отклонения времени](qtdsa.md) (EN)<br>`unknown` | 24 | ■ 6 · □ 13 · ┄ 4 · ✕ 1 |
+| [UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом](uap-reverse-engineering.md) (EN)<br>`unknown` | 32 | ■ 14 · □ 13 · ┄ 5 · ✕ 0 |
 
 ## `product` (1)
 
@@ -66,22 +66,18 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| Global forecasting system study<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Hyperbolic Field Platform Study<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| [Global forecasting system study](global-forecasting-system.md) (EN)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [Hyperbolic Field Platform Study](hyperbolic-platform.md) (EN)<br>`unknown` | 0 | только страница, фактов пока нет |
 
-## `channel` (28)
+## `channel` (24)
 
 Статусы: ■ задокументировано · □ заявлено · ┄ открыто · ✕ опровергнуто.
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| ASRPROMOS bot<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Facebook /asrp.tech/<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Instagram @asrp.media<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| LinkedIn group<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| LinkedIn group (собственный импринт ASRP)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| LinkedIn — ASRP<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium (CTO engineering blog)<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium (planned per-project)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium @lorddenisbanchenko<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
