@@ -1049,6 +1049,24 @@ def page_section(path: str) -> tuple[str | None, str | None]:
             "ideas": ("ideas", "ideas"), "flows": (None, "flows")}.get(d, ("company", None) if path == "pages/company.md" else (None, None))
 
 
+def fact_dates(D: dict, path: str, fm: dict) -> str:
+    """Show selected public fact dates at their original precision, independently of page edits."""
+    selected = fm.get("fact_dates") or {}
+    if not selected:
+        return ""
+    ru = path.endswith(".ru.md")
+    heading = ("Даты фактов (`as_of`). Поле `updated` относится к странице."
+               if ru else "Fact dates (`as_of`). The `updated` field dates the page.")
+    entries = []
+    for fid, label in selected.items():
+        fact = D["F"].get(fid)
+        if not fact or not fact.get("as_of"):
+            raise ValueError(f"{path}: no dated public fact for {fid}")
+        target = rel(path, f"docs/facts/{fact['_e']}.md#{fid}")
+        entries.append(f"[{esc(label)}]({target}) {fact['as_of']}")
+    return f"> {heading} " + " · ".join(entries)
+
+
 def nav_region(D: dict, path: str, fm: dict) -> str:
     here, crumb = page_section(path)
     i = fm.get("id")
@@ -1063,6 +1081,9 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public facts ({counts(c, 'en')}) {where} · Russian views: "
                      f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
         lines.append("")
+    dates = fact_dates(D, path, fm)
+    if dates:
+        lines.extend([dates, ""])
     lines.append(NAV_B)
     return "\n".join(lines) + "\n"
 
