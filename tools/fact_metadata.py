@@ -41,6 +41,8 @@ def fact_aliases(rows, facts):
             errors.append(f"retired fact ID reused: {old}")
         elif target not in facts:
             errors.append(f"fact alias {old} needs a live target")
+        elif facts[target].get("supersedes") != old:
+            errors.append(f"fact alias {old} needs matching supersedes on target")
         else:
             aliases[old] = target
     for id_, fact in facts.items():
@@ -48,3 +50,14 @@ def fact_aliases(rows, facts):
         if isinstance(old, str) and FACT_ID.fullmatch(old) and aliases.get(old) != id_:
             errors.append(f"{id_}: supersedes {old} requires a matching fact alias")
     return aliases, errors
+
+def provenance_coverage(facts):
+    """Count disclosed source metadata separately from unknown labels."""
+    rows = [x.get("provenance") or {} for x in facts if x["status"] == "stated"]
+    result = {"stated": len(rows)}
+    for key in PROVENANCE_KEYS:
+        values = [str(row.get(key) or "").strip().casefold() for row in rows]
+        missing = values.count("")
+        unknown = sum(v in {"unknown", "source held in a closed asrp repository"} for v in values)
+        result[key] = {"missing": missing, "unknown": unknown, "reported": len(rows) - missing - unknown}
+    return result

@@ -17,7 +17,7 @@ def verified_at(fact):
 
 
 REVIEW_DAYS = {"status": 180, "publication": 365, "historical": None}
-STATUS_KEY = re.compile(r"(?:^|[-.])(?:status|stage)(?:$|[-.])")
+STATUS_KEY = re.compile(r"(?:^|[-.])(?:status|stage|milestone|phase|progress|readiness)(?:$|[-.])")
 
 
 def review_metadata(fact, entity, as_of):
@@ -27,7 +27,11 @@ def review_metadata(fact, entity, as_of):
     if policy is None:
         if entity.get("kind") in {"event", "era"}:
             policy = "historical"
-        elif STATUS_KEY.search(fact["id"].partition(".")[2]):
+        elif STATUS_KEY.search(fact["id"].partition(".")[2]) or (
+            entity.get("kind") in {"project", "patent-application"} and
+            re.search(r"\b(currently|current (?:status|stage|phase)|at (?:the )?\w+ stage|pending|withdrawn|granted)\b",
+                      str(fact.get("claim", "")), re.I)
+        ):
             policy = "status"
         elif entity.get("kind") == "work" and (entity.get("ids") or {}).get("doi"):
             policy = "publication"

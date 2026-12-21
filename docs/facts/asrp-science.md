@@ -123,7 +123,7 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; 'prac
 Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded; no ethics or donor consent records; the patent is an application not granted; OSF yeast unavailable (HTTP 401).
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-18
 - **Author:** unknown
 - **Publisher:** ASRP.science
 - **Archive:** unknown

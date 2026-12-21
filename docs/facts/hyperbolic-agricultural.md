@@ -23,7 +23,7 @@ Claim: live field trials, Day-4+ measurements, double-blind; the agricultural st
 Repo: 'no quantitative results exist yet'; status 'Protocol Complete, Equipment Setup Pending'; the terms 'field trial', 'Day 4', 'double-blind' do not occur; HFAS is not mentioned and the study 'asserts no separate IP claim'.
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-19
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60
 - **Say (EN):** The agricultural study has no quantitative results and makes no separate IP claim.
 - **Говорить (RU):** В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет.
@@ -261,7 +261,7 @@ The protocol v8.3 text is absent from the repo; the 15,600-seed goals and design
 README status header lags the work: July 2026 README says 'Protocol Complete, Equipment Setup Pending' though exp29, microscopy and the radish panel are in the repo; plan schedule (issues #4-#8, June 2026 start) vs recorded absence of the main experiment; hot-linked diagrams from the old repo name.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-18
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Шапка статуса отстаёт от работ: README июля 2026 «Protocol Complete, Equipment Setup Pending», при том что exp29, микроскопия и редис-панель уже в репо; график планов (issues #4–#8, старт в июне 2026) против записанного отсутствия основного эксперимента; hot-linked диаграммы старого имени репо

@@ -318,7 +318,7 @@ Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP's own; appr
 An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel 19 and channel 21) asks whether the field changes plasma coagulation. The study's own reports do not show it: the best blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel 19), the other LLM providers and every CV/ML model are at or below chance (best CV result "suggestive but inconclusive", p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-06-05
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study

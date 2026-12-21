@@ -87,7 +87,7 @@ Founder's line in the interview: "Have you noticed that dreams are forgotten aft
 Plan as described: record the artist's polysomnography, then EEG through a portable neurointerface while painting, film everything, hang the painting in a gallery and record visitors' EEG while they look; "This concept is currently in the implementation stage" and "we are preparing for a large-scale study". No viewer data are reported in the interview.
 
 - **Status:** stated · **as of** 2024-12-18 · checked 2026-11-21 · external: caveat
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-20
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

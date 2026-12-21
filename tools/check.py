@@ -341,6 +341,10 @@ def schema():
         if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
                            "-p", "test_fact_metadata.py"], cwd=ROOT).returncode:
             err.append("ADR-0010 fact metadata checks failed")
+        run = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
+                              "-p", "test_migrate_vnext_corpus.py"], cwd=ROOT)
+        if run.returncode:
+            err.append("ADR-0014 corpus round trip failed")
         import check_constraints
         try:
             err.extend(check_constraints.check(*check_constraints.load()))

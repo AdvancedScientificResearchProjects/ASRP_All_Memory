@@ -194,7 +194,7 @@ The machine-vision result does not separate the object from ordinary echinoid fo
 The live study repository head on 2026-11-20 is commit fa7c3f4 (merge of pull request 9, 'fix/accept-2026-11'); against the memory snapshot dbb3d69 it changes wording only: 'the course is not live' became 'the repository does not claim the course is live (in development, pending course-page confirmation)'. No record, experiment or measurement was added.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: no
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-19
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L48
 - **Say (EN):** The 20 Nov 2026 update of the UAP study repository is a wording correction only.
 - **Говорить (RU):** Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
@@ -259,7 +259,7 @@ Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan)
 The front page carries a patrons banner (asrp.tech/en/patrons, "7 patron tiers"; investment link "pending") and states a commercialisation loop: research, repository, a UAP reverse-engineering course on the Arcanum-12 platform (in development, pending course-page confirmation), an engineering-education licence, then patron and investment income. The page itself calls the loop a stated model, not a result.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-20
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study

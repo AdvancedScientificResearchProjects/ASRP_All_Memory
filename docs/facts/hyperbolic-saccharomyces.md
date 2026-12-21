@@ -65,7 +65,7 @@ Cycle 1 flips the order (CH21 densest, +74 %): '2 of 3 cycles support... 1 of 3 
 OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (2026-04-19..04-22) and the 06-09 report, and contains the obtained result; registration DOI 'TBD - pending'; README 'reproducible' vs the report's 'not yet a reproducible effect'; the CH17+CH19 group is absent from data.
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-18
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md
 - **Say (EN):** The yeast preregistration file was committed after the data, so it is not a prospective preregistration.
 - **Говорить (RU):** Файл пререгистрации по дрожжам закоммичен после данных, это не проспективная пререгистрация.
@@ -433,7 +433,7 @@ The CH17+CH19 group is in README/hypotheses H9-H11 but not in OSF conditions, jo
 Access outside the repo is needed: the OSF page (what was registered 2026-04-04, DOI 'TBD - pending'), the handwritten lab journal (3 pages, only a transcription in repo), original HEIC files; the hardware lead's statement on channels; the staining recipe; the randomization log; the 'blue whales' citation.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-18
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Нужен доступ вне репо: страница OSF (что зарегистрировано 2026-04-04, DOI «TBD - pending»), рукописный лабораторный журнал (3 страницы, в репо только транскрипция), оригиналы HEIC; заявление аппаратного руководителя о каналах; рецепт окраски; лог рандомизации; цитата «синие киты»
@@ -662,7 +662,7 @@ Claim: 'reproducible directional effect'; CH19 accelerates division; 'CH17 in bl
 Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=25-50, five groups. OSF_PREREGISTRATION.md was first committed 2026-06-10 after the data (2026-04-19..22) and report of 06-09 and contains the result; registration DOI 'TBD - pending'; blinding only at assessment; the CH17+CH19 group is absent from data.
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-18
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study

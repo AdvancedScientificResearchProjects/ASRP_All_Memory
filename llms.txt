@@ -28,7 +28,7 @@
 - ASRP contributor: [Publishing rules](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/agents/PUBLISHING.md)
 
 ## Optional
-- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.4 MB, raw file)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.5 MB, raw file)
 - [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.3 MB, raw file)
 
 ## Topic pages
@@ -280,7 +280,7 @@ Review snapshot: 2026-12-21.
 | asrp-media-dubna-interview-2025.what | 2026-11-21 | — | unverifiable |
 | asrp-media-grivtsova-stress-interview-2024.link-to-induction | 2026-11-21 | — | unverifiable |
 | asrp-media-grivtsova-stress-interview-2024.method-described | 2026-11-21 | — | unverifiable |
-| asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors | 2026-12-21 | — | unverifiable |
+| asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors | 2026-12-21 | 2027-06-19 | current |
 | asrp-media-grivtsova-stress-interview-2024.what | 2026-11-21 | — | unverifiable |
 | asrp-media-interview-2023-blokhin.afterimage-experiment | 2026-11-21 | — | unverifiable |
 | asrp-media-interview-2023-blokhin.no-em-telepathy | 2026-11-21 | — | unverifiable |
@@ -338,7 +338,7 @@ Review snapshot: 2026-12-21.
 | asrp-media.articles-2023-cluster | 2026-11-20 | — | unverifiable |
 | asrp-media.asrpart-2024-12-18 | 2026-11-20 | — | unverifiable |
 | asrp-media.asrpart-forgetting-quote | 2026-11-21 | — | unverifiable |
-| asrp-media.asrpart-method-plan | 2026-11-21 | — | unverifiable |
+| asrp-media.asrpart-method-plan | 2026-11-21 | 2027-05-20 | current |
 | asrp-media.asrpart-outside-artists | 2026-11-21 | — | unverifiable |
 | asrp-media.asrpart-partner-logo-line | 2026-11-21 | — | unverifiable |
 | asrp-media.asrpart-risky-claims | 2026-11-21 | — | unverifiable |
@@ -415,7 +415,7 @@ Review snapshot: 2026-12-21.
 | asrp-science.oq-jrn-1 | 2026-11-19 | — | unverifiable |
 | asrp-science.oq-jrn-3 | 2026-11-19 | — | unverifiable |
 | asrp-science.s-jrn-3 | 2026-11-19 | — | unverifiable |
-| asrp-science.s-jrn-4 | 2026-11-19 | — | unverifiable |
+| asrp-science.s-jrn-4 | 2026-11-19 | 2027-05-18 | current |
 | asrp-science.s-jrn-5 | 2026-11-19 | — | unverifiable |
 | asrp-science.self-published-journal | 2026-12-20 | — | unverifiable |
 | asrp-science.site-counters-2026-11-21 | 2026-11-21 | — | unverifiable |
@@ -540,7 +540,7 @@ Review snapshot: 2026-12-21.
 | gms.k-3-whitepaper-mechanism | 2026-12-21 | — | unverifiable |
 | grivtsova-method.definition | 2026-12-20 | — | unverifiable |
 | hyperbolic-agricultural.c21-claim | 2026-11-20 | — | unverifiable |
-| hyperbolic-agricultural.c21-no-results | 2026-11-20 | — | unverifiable |
+| hyperbolic-agricultural.c21-no-results | 2026-11-20 | 2027-05-19 | current |
 | hyperbolic-agricultural.c21-pilot | 2026-11-20 | — | unverifiable |
 | hyperbolic-agricultural.exp29-design | 2026-11-20 | — | unverifiable |
 | hyperbolic-agricultural.incoming-batch-2026-07-08 | 2026-11-20 | — | unverifiable |
@@ -556,7 +556,7 @@ Review snapshot: 2026-12-21.
 | hyperbolic-agricultural.microscopy-07-03-details | 2026-11-20 | — | unverifiable |
 | hyperbolic-agricultural.no-backer-object | 2026-11-21 | — | unverifiable |
 | hyperbolic-agricultural.oq-agr-1 | 2026-11-19 | — | unverifiable |
-| hyperbolic-agricultural.oq-agr-2 | 2026-11-19 | — | unverifiable |
+| hyperbolic-agricultural.oq-agr-2 | 2026-11-19 | 2027-05-18 | current |
 | hyperbolic-agricultural.oq-agr-3 | 2026-11-19 | — | unverifiable |
 | hyperbolic-agricultural.own-article-read-as-not-circular | 2026-12-12 | — | unverifiable |
 | hyperbolic-agricultural.pattern-embedding-2026-07-03 | 2026-11-20 | — | unverifiable |
@@ -598,7 +598,7 @@ Review snapshot: 2026-12-21.
 | hyperbolic-blood-plasma.k-other-models-at-chance | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.k-sources | 2026-12-07 | — | unverifiable |
-| hyperbolic-blood-plasma.k-thesis | 2026-12-07 | — | unverifiable |
+| hyperbolic-blood-plasma.k-thesis | 2026-12-07 | 2027-06-05 | current |
 | hyperbolic-blood-plasma.live-repo-2026-11-20 | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.llm-report-2026-02-26 | 2026-11-20 | — | unverifiable |
 | hyperbolic-blood-plasma.oq-blp-1 | 2026-11-19 | — | unverifiable |
@@ -634,7 +634,7 @@ Review snapshot: 2026-12-21.
 | hyperbolic-saccharomyces.c20-claim | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.c20-flip | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.c20-n2 | 2026-11-20 | — | unverifiable |
-| hyperbolic-saccharomyces.c20-prereg | 2026-11-19 | — | unverifiable |
+| hyperbolic-saccharomyces.c20-prereg | 2026-11-19 | 2027-05-18 | current |
 | hyperbolic-saccharomyces.counts-per-cycle | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.cycle1-occupancy-recomputed | 2026-11-21 | — | unverifiable |
 | hyperbolic-saccharomyces.density-analysis-2026-06-09 | 2026-11-20 | — | unverifiable |
@@ -659,7 +659,7 @@ Review snapshot: 2026-12-21.
 | hyperbolic-saccharomyces.oq-sac-1 | 2026-11-19 | — | unverifiable |
 | hyperbolic-saccharomyces.oq-sac-2 | 2026-11-19 | — | unverifiable |
 | hyperbolic-saccharomyces.oq-sac-3 | 2026-11-19 | — | unverifiable |
-| hyperbolic-saccharomyces.oq-sac-5 | 2026-11-19 | — | unverifiable |
+| hyperbolic-saccharomyces.oq-sac-5 | 2026-11-19 | 2027-05-18 | current |
 | hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10 | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.osf-registration-2026-04-04 | 2026-12-20 | — | unverifiable |
 | hyperbolic-saccharomyces.osf-vxkum | 2026-11-20 | — | unverifiable |
@@ -675,12 +675,12 @@ Review snapshot: 2026-12-21.
 | hyperbolic-saccharomyces.s-sac-2 | 2026-11-19 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-3 | 2026-11-19 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-4 | 2026-11-19 | — | unverifiable |
-| hyperbolic-saccharomyces.s-sac-5 | 2026-11-19 | — | unverifiable |
+| hyperbolic-saccharomyces.s-sac-5 | 2026-11-19 | 2027-05-18 | current |
 | hyperbolic-saccharomyces.s-sac-6 | 2026-11-19 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-7 | 2026-11-19 | — | unverifiable |
 | inspira-x.k-2 | 2026-12-07 | — | unverifiable |
 | inspira-x.k-3 | 2026-12-21 | — | unverifiable |
-| inspira-x.kz-2025-0914-1-filing-open | 2026-12-21 | — | unverifiable |
+| inspira-x.kz-2025-0914-1-filing-open | 2026-12-21 | 2027-06-19 | current |
 | instagram-asrp-media.crosspost | 2026-12-21 | — | unverifiable |
 | jambyl-childhood-encounter.aftermath | 2026-11-20 | — | current |
 | jambyl-childhood-encounter.classification-p1 | 2026-11-20 | — | current |
@@ -1000,7 +1000,7 @@ Review snapshot: 2026-12-21.
 | qtdsa.k-sources | 2026-12-07 | — | unverifiable |
 | qtdsa.k-thesis | 2026-12-07 | — | unverifiable |
 | qtdsa.oq-qtd-1 | 2026-11-20 | — | unverifiable |
-| qtdsa.oq-qtd-2 | 2026-11-20 | — | unverifiable |
+| qtdsa.oq-qtd-2 | 2026-11-20 | 2027-05-19 | current |
 | qtdsa.oq-qtd-3 | 2026-11-20 | — | unverifiable |
 | qtdsa.reanalysis-readout | 2026-12-21 | — | unverifiable |
 | qtdsa.s-qtd-1 | 2026-11-20 | — | unverifiable |
@@ -1008,7 +1008,7 @@ Review snapshot: 2026-12-21.
 | qtdsa.s-qtd-3 | 2026-11-20 | — | unverifiable |
 | qtdsa.s-qtd-4 | 2026-12-21 | — | unverifiable |
 | qtdsa.self-stated-limits | 2026-11-20 | — | unverifiable |
-| qtdsa.seven-inconsistencies-self-listed | 2026-12-13 | — | unverifiable |
+| qtdsa.seven-inconsistencies-self-listed | 2026-12-13 | 2027-06-11 | current |
 | qtdsa.showcase-files-2026-11 | 2026-11-20 | — | unverifiable |
 | rebis.partner-collaborations-page | 2026-11-20 | — | unverifiable |
 | ref-aspy-2020-ildis.asrp-use | 2026-11-21 | 2027-11-21 | current |
@@ -1194,12 +1194,12 @@ Review snapshot: 2026-12-21.
 | uap-reverse-engineering.k-sources | 2026-12-07 | — | unverifiable |
 | uap-reverse-engineering.k-thesis | 2026-12-07 | — | unverifiable |
 | uap-reverse-engineering.k-vision-no-discrimination | 2026-12-21 | — | unverifiable |
-| uap-reverse-engineering.live-repo-2026-11-20 | 2026-11-20 | — | unverifiable |
+| uap-reverse-engineering.live-repo-2026-11-20 | 2026-11-20 | 2027-05-19 | current |
 | uap-reverse-engineering.oq-uap-1 | 2026-11-20 | — | unverifiable |
 | uap-reverse-engineering.oq-uap-2 | 2026-11-20 | — | unverifiable |
 | uap-reverse-engineering.oq-uap-4 | 2026-11-20 | — | unverifiable |
 | uap-reverse-engineering.own-experiment-inventory | 2026-12-21 | — | unverifiable |
-| uap-reverse-engineering.patrons-and-course-loop | 2026-11-21 | — | unverifiable |
+| uap-reverse-engineering.patrons-and-course-loop | 2026-11-21 | 2027-05-20 | current |
 | uap-reverse-engineering.pursue-disk-counts | 2026-11-20 | — | unverifiable |
 | uap-reverse-engineering.pursue-r01-163-files-161-records | 2026-11-20 | — | unverifiable |
 | uap-reverse-engineering.pursue-r02-composition | 2026-11-20 | — | unverifiable |

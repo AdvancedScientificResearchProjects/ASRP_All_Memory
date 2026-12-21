@@ -240,7 +240,7 @@ Minimum channels: spec says 8, Phase 1 says 4-8, issue template says at least 8 
 Security level for the public repo (four levels defined, none assigned); who fills in the team composition ('TBD') and when; investment contact ('pending', no URL).
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: no
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-05-19
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L314
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Уровень безопасности для публичного репо (четыре уровня заданы, ни одному не присвоен); кто и когда заполняет состав команды («TBD»); контакт для инвестиций («pending», без URL)
@@ -357,7 +357,7 @@ The specification states its own limits: 'Quartz is not absolute time. MCU is no
 The study guide lists seven inconsistencies inside its own repository (minimum channel count 8 vs 4-8; resolution "10-50 ps" vs "50 ps"; an atomic-clock phase vs the listed references; no security level assigned; planned files absent; team roster TBD; investment contact pending) and says they are recorded and not fixed in the source.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-12-13 · external: no
-- **Review (2026-12-21):** unverifiable · next —
+- **Review (2026-12-21):** current · next 2027-06-11
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L48
 - **Say (EN):** The QTDSA specification publishes its own seven inconsistencies instead of hiding them.
 - **Говорить (RU):** Спецификация QTDSA сама публикует свои семь несоответствий.

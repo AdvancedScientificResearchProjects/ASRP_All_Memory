@@ -78,12 +78,12 @@ personal data — never (rules/memory-policy.md).
   `provenance: {author, publisher, archive}` with documented, non-empty labels. Use a public role label where
   appropriate and keep closed references and personal data out of the public file.
   Use `unknown` where the cited record does not establish an attribution. A repository URL
-  identifies the archive only. A DOI resolver is not a publisher. Neither field implies authorship.
+  identifies the archive only. The export field `meta.provenance_coverage` separates missing, unknown and reported values. A reported label alone does not verify attribution. A DOI resolver is not a publisher. Neither field implies authorship.
 - `last_verified_at` is an ISO calendar date. During compatibility, `checked` is also accepted; when both
   are present they must agree. `next_review_at` and `review_status` are generated against the export
   snapshot date (override with `tools/build_public.py --review-as-of YYYY-MM-DD`).
 - `review_policy` may specify `status` (180 days), `publication` (365 days), or `historical` (no date).
-  Defaults are historical for event/era neurons, status for a `status` or `stage` token in the fact key,
+  Defaults are historical for event/era neurons, status for status, stage, phase, milestone, progress and readiness keys or explicit current stage wording on projects and applications,
   and publication for a work with a DOI. Records with no applicable policy, missing verification or
   verification after the snapshot are `unverifiable`. On the deadline a fact is `due`, after it
   `overdue`, and otherwise `current` when verifiable.

@@ -37,7 +37,7 @@ import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
 import source_links  # noqa: E402
-from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors  # noqa: E402
+from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors, provenance_coverage  # noqa: E402
 from verify_freshness import iso_day, review_metadata, verified_at  # noqa: E402
 from svg_engine import C, FONTS, icons  # noqa: E402
 
@@ -1021,7 +1021,7 @@ def memory_json(D: dict) -> dict:
     for i in sorted(E):
         e = E[i]
         xy = D["lm_layout"].get(i)
-        neurons.append({"id": i, "name": e["name"], "name_ru": e.get("name_ru"), "kind": e["kind"], "cluster": e["_cl"],
+        neurons.append({"id": i, "short_id": f"asrp:entity/{i}", "canonical_id": f"{GH}#n-{i}", "name": e["name"], "name_ru": e.get("name_ru"), "kind": e["kind"], "cluster": e["_cl"],
                         "direction": e.get("direction"), "status": e.get("status"), "home": e.get("home"),
                         "doi": e["_doi"], "facts": {s: D["cnt"][i][s] for s in STATUSES}, "degree": D["degree"][i],
                         "x": xy[0] if xy else None, "y": xy[1] if xy else None})
@@ -1046,7 +1046,7 @@ def memory_json(D: dict) -> dict:
         if "derived_from" in original and original.get("external") in gen_views.CLEARED:
             fact.update({k: original[k] for k in gen_views.evidence_map.FIELDS})
     return {"meta": {"name": "ASRP memory map", "as_of": D["as_of"], "version": version(D), "generator": "tools/build_public.py",
-                     "schema_version": SCHEMA_VERSION, "review_as_of": D["review_as_of"],
+                     "schema_version": SCHEMA_VERSION, "provenance_coverage": provenance_coverage(facts), "review_as_of": D["review_as_of"],
                      "licence": "CC-BY-4.0", "url": GH, "visibility": "public", "fingerprint": D["fp"],
                      "counts": D["n"], "note": "status `proven` is shown as 'documented': a document says so (path:line), not "
                                                "that the claim is true; hypotheses are weak links, never evidence; patents are "
@@ -1158,7 +1158,7 @@ def memory_jsonld(D: dict) -> dict:
                                 {"@type": "DataDownload", "encodingFormat": "application/ld+json", "contentUrl": f"{BLOB}docs/data/memory.jsonld"}]}]
     for i in sorted(E):
         e = E[i]
-        node = {"@type": "Thing", "@id": nid(i), "identifier": i, "name": e["name"], "additionalType": e["kind"]}
+        node = {"@type": "Thing", "alternateName": f"asrp:entity/{i}", "@id": nid(i), "identifier": i, "name": e["name"], "additionalType": e["kind"]}
         if e.get("name_ru"):
             node["alternateName"] = e["name_ru"]
         if e.get("home"):
