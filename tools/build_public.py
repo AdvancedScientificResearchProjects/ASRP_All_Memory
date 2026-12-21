@@ -265,6 +265,7 @@ def load(review_as_of=None) -> dict:
     ents = [e for e in ld(ROOT / "brain/entities.yaml") or [] if e.get("visibility") == "public"]
     E = {e["id"]: dict(e) for e in ents}
     facts = []
+    omitted_ids = set()
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         for x in d.get("facts") or []:
@@ -273,6 +274,8 @@ def load(review_as_of=None) -> dict:
                 if errors:
                     raise ValueError(f"{f.name}:{x['id']}: {'; '.join(errors)}")
                 facts.append(dict(x, _e=d.get("entity", f.stem), _fact_file=f.name))
+            else:
+                omitted_ids.add(x.get("id"))
     F = {x["id"]: x for x in facts}
     by_e = defaultdict(list)
     for x in facts:
@@ -320,8 +323,14 @@ def load(review_as_of=None) -> dict:
     review_as_of = review_as_of or iso_day(as_of)
     for x in facts:
         x.update(review_metadata(x, E[x["_e"]], review_as_of))
-    alias_rows = ld(ROOT / "rules/id-aliases.yaml") or []
-    aliases, _ = fact_aliases([row for row in alias_rows if row.get("kind") == "fact"], F)
+    registry = ROOT / "rules/id-aliases.yaml"
+    alias_rows = ld(registry) if registry.exists() else []
+    if not isinstance(alias_rows, list) or not all(isinstance(row, dict) for row in alias_rows):
+        raise ValueError("Invalid fact aliases. Expected a list of records in rules/id-aliases.yaml.")
+    aliases, alias_errors = fact_aliases(
+        [row for row in alias_rows if row.get("kind") == "fact"], F, omitted_ids=omitted_ids)
+    if alias_errors:
+        raise ValueError("Invalid fact aliases. Check rules/id-aliases.yaml and supersedes before export.")
     aliases_by_fact = defaultdict(list)
     for old, target in sorted(aliases.items()):
         aliases_by_fact[target].append(old)

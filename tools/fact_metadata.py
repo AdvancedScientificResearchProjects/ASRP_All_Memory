@@ -50,14 +50,14 @@ def fact_errors(fact, *, public, strict):
     return errors
 
 
-def fact_aliases(rows, facts):
+def fact_aliases(rows, facts, *, omitted_ids=()):
     """Validate direct rename edges and resolve every historic ID to its live target."""
     aliases, errors = {}, []
     for row in rows:
         old, target = row.get("id"), row.get("superseded_by")
         if not all(isinstance(i, str) and FACT_ID.fullmatch(i) for i in (old, target)):
             errors.append("fact alias needs qualified id and superseded_by")
-        elif old in facts or old in aliases:
+        elif old in facts or old in omitted_ids or old in aliases:
             errors.append(f"retired fact ID reused: {old}")
         else:
             aliases[old] = target
@@ -67,6 +67,9 @@ def fact_aliases(rows, facts):
         while target in aliases and target not in seen:
             seen.add(target)
             target = aliases[target]
+        # A known record without a public card has no exportable aliases.
+        if target in omitted_ids:
+            continue
         if target not in facts:
             errors.append(f"alias {old} is cyclic or has no live target")
         elif aliases[old] == target and facts[target].get("supersedes") != old:
