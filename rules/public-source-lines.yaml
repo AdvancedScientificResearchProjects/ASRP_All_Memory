@@ -1,0 +1,712 @@
+# Line count of every public file a public fact cites, at the commit the link points to (null = file missing there).
+# Built by tools/refresh_source_lines.py (network); read by tools/source_links.py. A repo@sha not listed here has no links.
+files:
+  ASRP_ASRP.media_Documents@ee81dcdcb8396d389f593b320fb163722cd3647a:
+    documents/: null
+    ? documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38
+      n: 39
+    ? documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md
+    : blank: 2,4,6,8,10,12,26,28,30,32,34,38,40,42,44,47,49
+      n: 50
+    documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:
+      blank: 2,4,6,8,10,12,14,38,40,42,44,46,48,50,52,66,68,70,72,114,116,118,120,124,126,128,130,136,138,152,154,156
+      n: 157
+    documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml: 71
+    ? documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60
+      n: 61
+    ? documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md
+    : blank: 2,4,6,8,10,12,14,17,19,21,23,25,27,29,31,33,35,37,39,41,43,45,47,49,51
+      n: 52
+    ? documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md
+    : blank: 2,4,6,8,12,14,16,18,20,31,33,35,37,39,56,58,60,62,64,73,75,77,79,81,93,95,97,99,101,104,106,108
+      n: 109
+    ? documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md
+    : blank: 2,5,7,9,11,13,15,17,20,22,24,26
+      n: 27
+    documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:
+      blank: 2,4,6,8,13,15,17,19,21,23,25,27,29,31,33
+      n: 34
+    ? documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,127,129,131,133,135,137,139,141,143,145,147,149,153,155,157,159,161,163
+      n: 164
+    ? documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml
+    : 52
+    ? documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30
+      n: 31
+    documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72
+      n: 73
+    documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:
+      blank: 2,4,6,8,10,12,14,18,20,22,24,34,36,38,40,54,56,58,60,68,70,72,74,82,84,86,88,92,94,96,98,104,106,108,110,114,116,118,120,128,130,132,134,140,142,144,146,154,156,158,160,162,164,166,168,170,172,174,176,182,184,186,188
+      n: 193
+    documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml: 53
+    documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:
+      blank: 2,5,7,10,12,14,16,18,20,22,25,27
+      n: 28
+    ? documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,25,27,29,31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,91
+      n: 92
+    documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26
+      n: 27
+    documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml: 61
+    documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26
+      n: 27
+    ? documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md
+    : blank: 2,4,6,8,10,12,14,18,20,22,24,27,29,31,33
+      n: 34
+    documents/lucid-dreams-neurophysiological-research-methods/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28
+      n: 29
+    documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,38,41,43,45,47,49,51,53,61,68,75,77,79,81,85,88,90,92,94,118,121,123,125,127,132,137,140,143,145,147,153,160,165,168,175,182,185,187,189,195,198,200,202,208,211,213,215,227,230,232,234,236,239,241,243,251,253,255,257,273,275,277,279,291,294,296,298,308,310,312,314
+      n: 331
+    documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:
+      blank: 34-35,37-38,41-42,44-45
+      n: 67
+    documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:
+      blank: 2,4,8,10,12,14,16,21,23,25,27
+      n: 28
+    documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:
+      blank: 2,6,8,10,12,70,72,74,76,105,107,109,111,137,139,141,143,151,153,155,157,165,167,169,171,175,177,179,181,183,185,187,189,191,193,195,197,217,219,221,223,285,287,289,291,295,297,299,301,307,309,311
+      n: 312
+    ? documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md
+    : blank: 2,10,12,14,16,18,20
+      n: 21
+    ? documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml
+    : 63
+    ? documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,27,29,31,33,35
+      n: 36
+    ? documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml
+    : 63
+    ? documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md
+    : blank: 2,4,6,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90
+      n: 91
+    ? documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138
+      n: 139
+    documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28
+      n: 29
+    documents/you-have-match/content.en.md:
+      blank: 2,4,12,14,16,18,22,24,26,28,30,32,34,36,38,40,42,44,46,48,56,58,60,62,70,72,74,76,78,82,84,86,88,90,92,94,96,100,102,104,106,108,110,112,114,118,120,122,124,126,128,130,132,134,136,138,140,142,146,148,150,152,156
+      n: 157
+    documents/you-have-match/metadata.yaml: 63
+    knowledge/README.md:
+      blank: 2,4,6,15,18,20,25,27,29,31
+      n: 36
+    knowledge/claims.yaml: 1897
+    ? knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml
+    : 92
+    knowledge/manifest.yaml: 23
+  ASRP_ASRP.press_Documents@1aa61544d2181ec407008081e7dbb4c769d4b545:
+    README.md:
+      blank: 2,4,6,8,10,12,14,17,19,21,24,27,29,31,42,44,46,48,50,52,54,56,61,63,65,67,69,71,73,87,89,91,93,95,97,99,101,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,146,148,151,153,155,157,159,161,168,170,172,176,178,180,186,188,190,192,202,204,206,208,210,212
+      n: 213
+    knowledge/README.md:
+      blank: 2,4,6,8,10,19,22,24,29,31,33,35
+      n: 41
+    knowledge/claims.yaml: 2011
+    knowledge/documents/4-future-technologies-that-will-change-the-world.yaml: 62
+    knowledge/manifest.yaml: 48
+    press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42
+      n: 43
+    press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml: 19
+    press-mentions/README.md:
+      blank: 2,4,6,8,10,12,14,16,18,37,39,73,75,81,83,89,91,155,157,159,161,163-164,166
+      n: 167
+    press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml: 19
+    press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml: 17
+    press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,55,57,59,66,68,70,72,78,80,82,84,86,88,90,92,94,96,98,100,102,107,109,111,113,115,117,119,123,125,128,130,132,134,136,138,140,142,144,152,154,156,163,165
+      n: 166
+    press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56
+      n: 57
+    press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,108,110,112,114,116,120,122,124,128,130,132,137,139,141,143,145,147,149,151,153,155,161,163,165,167,169,171,173,175,177,179,181,183,188,190
+      n: 191
+    press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24
+      n: 25
+    press-mentions/alimentation-based-on-genetic-code/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48
+      n: 49
+    press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,27,29,31,33,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135
+      n: 136
+    press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/meta.yaml: 18
+    press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml: 19
+    press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128
+      n: 129
+    press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml: 18
+    press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52
+      n: 53
+    press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,21,23,25,27,29,31,33,35,37,39,41,43,45,47,49,51,53
+      n: 54
+    press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml: 19
+    press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,28,30,32,34,36,38,40,42,44,46,48,50,52,54,58,60,62,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100
+      n: 101
+    press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml: 19
+    press-mentions/how-does-sleep-quality-affect-health/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,42,44,46,48
+      n: 49
+    press-mentions/how-to-learn-lucid-dreaming/article.en.md:
+      blank: 2,4,6,8,10,12,16,18,20,22,24,26,28,31,33,35,45,47,49,51,53
+      n: 54
+    press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml: 19
+    press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,48,50,52,54,56,60,62,64,66
+      n: 67
+    press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/meta.yaml: 19
+    press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20
+      n: 21
+    press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,39,41,43,45,47,49,51,53
+      n: 54
+    press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56
+      n: 57
+    press-mentions/study-of-clear-dreams-in-russia/article.en.md:
+      blank: 2,4,6,8,10,12,14,16
+      n: 17
+    press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml: 18
+    press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml: 19
+    press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36
+      n: 37
+    press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml: 19
+    press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,100,102
+      n: 103
+    press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/meta.yaml: 19
+    press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44
+      n: 45
+    press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20
+      n: 21
+  ASRP_Arcanum12th_Documents@8c9d2df19e2e84f397ba4410f35be7c88e0eb692:
+    ? documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200
+      n: 201
+    documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,220,222,224,226,228,230,232,234,236,238,240,242
+      n: 243
+    documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml: 47
+    documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,60,64,68,72,76,80
+      n: 83
+    documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml: 51
+    ? documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106
+      n: 107
+    ? documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140
+      n: 141
+    ? documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138
+      n: 139
+    ? documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml
+    : 73
+    documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,35,43,45,50,52,54,56,58,60,62,64,66,78,80,99,101,103,105,107,109,111,113,123,125,130,136,138,140,146,148,150,152,154,156,158,160,162,164,166,168,170,172,178,180,182,184,186,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,220,222,224,226,228,230,232,234,236,238,240,242,244,246
+      n: 247
+    documents/does-magic-exist/content.en.md:
+      blank: 2,4,6,8,10,12,14,19,21,23,25,27,29,31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,199,201,203,205,207,210,212,214,216,218,221,223,225,227,230,232,234,236,238,241,243,245,247,249,252,254,256,258,260,262,264,266,268,270
+      n: 271
+    ? documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,220,222,224,226,228,230,232,234,236,238,240,242,244,246,248,250,252,254,256,258,260,262,264,266,268,270,272,274,276,278,280,282,284,286,288,290,292,294,296,298,300,302,304,306,308,310,312,314,316,318,320,322,324,326,328,330,332,334,336,338,340,342,344,346,348,350,352,354,356,358,360,362,364,366,368,370,372,374,376,378,380,382,384,386,388,390,392,394,396,398,400,402,404,406,408,410,413,415,417,421,423,425,427,429,431,433,435,437,440,442,444,446,448,450,452,454,456,463,465,467,469,471,473,475,477,479,481,483,485,487,489,491,493,495,497,499,501,503,505,507,509,511,513,515,517,519,521,523,525,527,529,531,533,535,537,539,541,543,545,547,549,551,553,555,557,559
+      n: 560
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,68,70,73,75,77,79
+      n: 80
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,51,53
+      n: 58
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,61,63,65,67,69,71,73,75,77,79,81,83,85,87,91,93
+      n: 99
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,55,57,59,61,63,65
+      n: 66
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88
+      n: 97
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml: 50
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,57,59,61,63,65,67,69,76,78
+      n: 81
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,96,98
+      n: 102
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:
+      blank: 2,4,7,9,11,14,16,18,20,22,24,26,28,31,33,35,37,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70
+      n: 71
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,62,64
+      n: 65
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,39,41
+      n: 48
+    documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,67,69,71,73
+      n: 74
+    documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,220,222,224,226,228,230,232,234,236,238,240,242,244,246
+      n: 247
+    documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155,157,159,161,163,165,167,169,171,173,175,177,179,181,183,185,187,189,191,193,195,197,199,201,203,205,207,209,211,213,215,217,219,221,223,225,227,229,231,233,235,237,239,241,243,245,247,249,251,253,255,257,259,261,263,265,267,269,271,273,275,277,279,281,283,285,287,289,291,293,295,297,299,301,303,305,307,309,311,313,315,317,319,321,323,325,327,329,331,333,335,337,339,341,343,345,347,350,352,354,356,358,360,362,364,366,368,370,372,374,376,378,380,382,384,386,388,390,392,394,396,398,400,402,404,406,408,410,412,414,416,418,420,422,424,426
+      n: 427
+    documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:
+      blank: 3,5,7,9,11,13,15,17,31,33,35,37,39,41,43,45,47,49,51,56,58,60,62,64,67,69,71,75,77,84,86,88,90,96,98,100,102,104,108,110,112,114,121,123,131,133,135,137,139,141,143,145,147,152,154,158,160,163,165,167,169,176,178,183,185,192,194,196,198,200,202,205,207,217,219,224,226,228,234,236,238,240,242,246,249,251,268,286,289,291,300,327,329,331,341,343,388,391,394,396,398,400,404,407
+      n: 409
+    documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:
+      blank: 2,4,9,11,13,15,17,19,21,23,25,27,29,31,33,35,44,46,48,76,78,80,82,84,86,88,90,92,97,101,103,105,107,121,123,125,129,131,133,135,140,142,144,152,154,156,158,160,162,164,166,168,170,172,174,178,181,185,187,189,193,196,198,200,202,204,208,211,214,217,221,223,225,228,234,244,249,251,254,256,258,263,266,268,270,274,278,284,286,288,290,292,294,300,302,309,311,317,319,324,326,328,335,340,345,350,352,354,356,358,360,362,364,366,374,376,378,380,383,385,387,389,391,393,395,401,403,405,410,412,414,419,421,423,425,427,431,436,438,440,442,444,446,455,457,459
+      n: 460
+    documents/know-your-caste/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,75,77,79,81,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,113,115,117,119
+      n: 120
+    documents/liberate-yourself/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70
+      n: 71
+    documents/market-of-magical-forms-objects-and-technologies/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,27,29,31,33,35,37,39,41,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,220,222,224,226,228,230,232,234,236,238,240,242,244,246,248,250,252,254,256,258,260,262,264,266,268,270,272,274,276,278,280,282,284,286,288
+      n: 289
+    documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90
+      n: 91
+    documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155
+      n: 156
+    documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62
+      n: 63
+    documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,161,163,165,167,169,171,173,175,177,179,181,183,185,187,189,191,193,195,197,199,201,203,205,207,209,211,213,215,217,219,221,223,225,227,229,231,233,235,237,240,242,244,246,248,250,252,254,256,258,260,262,264,266,268,270,272,274,276,278,280,282,284,286,289,291,293,295,297,299,301,303,305,307,309,311,313,315,317,319,321,323,325
+      n: 326
+    ? documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,220,222,224,226,228,230,232,234,236,238,240,243,245,247,249,251,253,255,257,259,261,263,265,267,269,271,273,275,277,279,281,283,285,287,289
+      n: 290
+    ? documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml
+    : 53
+    documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,91,93,95,97,99,101
+      n: 102
+    documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48
+      n: 49
+    documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,89,91,93,95,97,99,101,103,105,107,109,111,113,115
+      n: 116
+    documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:
+      blank: 2,4,7,9,11,13,15,17,20,22,24,26,28,30,32,35,37,39,41,43,45,47,49,51,54,56,58,61,63,69,71,73,75
+      n: 76
+    documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml: 57
+    ? documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,220,222,224,226,228,230,232,234,236,238
+      n: 239
+    documents/totem-or-magical-animal-of-power/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140
+      n: 141
+    documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:
+      blank: 2,4,6,8,10,13,16,18,20,22,24,26,28,31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,92,95,97,99,101,103,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155,157,159,161,163,165,173,176,178,180,191,193,195,197,205,210,212,214,216
+      n: 218
+    ? documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,29,31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,113,115,117,119,121,123,125,127,129,131,134,136,138,140,142
+      n: 143
+    ? documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml
+    : 49
+    ? documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md
+    : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172
+      n: 173
+    ? documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml
+    : 52
+    documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152
+      n: 153
+    documents/when-everything-fell-into-place/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192
+      n: 193
+    documents/why-am-i-so-complicated/metadata.yaml: 48
+    documents/you-have-the-right/index.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162
+      n: 163
+    knowledge/README.md:
+      blank: 2,4,6,15,18,20,25,27,30,32
+      n: 39
+    knowledge/claims.yaml:
+      blank: 32,36,38,40,42,46,50,52,54,56,98,101,103,105,107,111,114,116,118,120,165,169,172,174,176,180,184,187,189,191,231,234,237,239,241,244,247,249,251,253,293,296,298,300,303,306,308,310,349,352,354,356,359,362,364,366,398,400,402,405,408,410,412,415,447,450,452,454,457,460,462,464,500,503,505,507,509,512,515,517,519,521,554,556,558,560,563,565,567,569,607,610,613,615,618,621,624,626,659,662,664,666,669,672,674,676,711,714,716,718,721,724,726,728,765,767,769,771,773,776,778,780,782,784,820,823,825,827,830,833,835,837,873,875,877,879,881,884,886,888,890,892,935,937,939,941,944,946,948,950,986,989,991,993,996,999,1001,1003,1030,1032,1034,1036,1039,1041,1043,1045,1091,1096,1098,1100,1102,1106,1111,1113,1115,1117,1149,1151,1153,1155,1158,1160,1162,1164,1202,1205,1207,1209,1212,1215,1217,1219,1259,1262,1264,1266,1269,1272,1274,1276,1320,1324,1326,1329,1332,1336,1338,1341,1370,1372,1374,1376,1379,1381,1383,1385,1423,1426,1428,1430,1433,1436,1438,1440,1479,1483,1485,1487,1489,1495,1499,1501,1503,1505,1548,1552,1554,1556,1559,1563,1565,1567,1602,1605,1607,1609,1612,1615,1617,1619,1659,1662,1664,1667,1670,1673,1675,1678,1717,1720,1722,1725,1729,1732,1734,1737,1772,1774,1776,1779,1782,1784,1786,1789,1825,1827,1829,1831,1834,1836,1838,1840,1882,1885,1887,1889,1892,1895,1897,1899,1942,1945,1947,1949,1951,1955,1958,1960,1962,1964,2001,2003,2005,2008,2012,2014,2016,2019,2058,2062,2065,2067,2069,2072,2076,2079,2081,2083,2121,2124,2126,2128,2131,2134,2136,2138,2168,2170,2172,2174,2177,2179,2181,2183,2221,2224,2226,2228,2231,2234,2236,2238,2267,2270,2272,2274,2277,2280,2282,2284,2321,2324,2326,2328,2331,2334,2336,2338,2370,2372,2374,2376,2379,2381,2383,2385,2416,2419,2421,2423,2426,2429,2431,2433,2468,2471,2473,2475,2478,2481,2483,2485,2524,2526,2528,2530,2533,2535,2537,2539,2576,2579,2581,2583,2586,2589,2591,2593,2618,2620,2622,2624,2627,2629,2631,2633
+      n: 2647
+    ? knowledge/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml
+    : 140
+    knowledge/manifest.yaml: 119
+    metadata.yaml:
+      blank: 11,18,23,29,40,61,63,77,82,88
+      n: 98
+    topics/README.md:
+      blank: 2,4
+      n: 13
+  ASRP_Courses_Catalog@b7cfa3f5f03e03a25151ca4517703d8473f6e718:
+    AGENTS.md:
+      blank: 2,4,7,9,13,15,23,29,31
+      n: 39
+    CHANGELOG.md:
+      blank: 2,4,6,8,10,12,14,18,20,28,32,34,38
+      n: 43
+    NOTICE:
+      blank: 2,4,7,11,14,16,25,27
+      n: 28
+    data/courses/ai-agents.yaml: 178
+    data/courses/artifacts.yaml: 169
+    data/courses/body-building.yaml: 159
+    data/courses/breathing-practices.yaml: 150
+    data/courses/communication-protocols.yaml: 179
+    data/courses/embedded-systems.yaml: 254
+    data/courses/extrasensory.yaml: 245
+    data/courses/finsler-geometry.yaml: 144
+    data/courses/lucid-dreams.yaml: 267
+    data/courses/microelectronics.yaml: 154
+    data/courses/robotics.yaml: 152
+    data/courses/rtos-embedded-os.yaml: 162
+    data/courses/security-ssh-debugging.yaml: 157
+    data/courses/tarot.yaml: 157
+    data/courses/uap-reverse-engineering.yaml: 136
+    metadata.yaml: 179
+  ASRP_Ecosystem_Marketing@6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef:
+    README.md:
+      blank: 2,5,7,9,11,13,15,17,20,22,24,31,33,36,45,47,53,55,57,77,79,81,83,85,87,113,116,118,120,123,129,131,134,137,139,145,147,149,154,161,163,168,170,175,177,181,183,185,188,190,192,194,198,208,213,216,218,221,223,225,228,230,232,234,236,238,240,242,244,246,248,256,258,260,263,266,268,270,273,280,282,285,290,292,294,296,309,311,313,317,319,321,327,329,331,339,341,344,346,349,351,354,356,358,360,362,364,366,368,370,372,374,376,378,380,382,384,386,388,391,393,395,397,400,402,404,407,410,414,417,419,421,424,426,428,431,441,443,446,448,451,453,456,466,468,470,472,474,476,479,481,483,486,496,499,501,504,507,509,512,514,516,518,520,522,524,526,528,530,532,534,536,538,540,542,544,546,553,555,557,560,562,564,566,568,571,573,575,577,579,581,583,585,587,590,592,594,596,598,600,610,612,615,619,621,624,626,634,636,638,640,646,648,653,655,657,659,661,663,666,668,670,672,674,676,679,682,684,696,698,701,703,705,708,710,712,714,716,718,721,723,731,733,736,739,741,744,746,748,750,752,759,762,764,766,768,770,772,775,777,779,782,784,786,799,811,822,834,848,851,853,856,858,860,872,874,876,878,880,882,895,897,899,902,904,906,913,924,926,929,931,933,936,938,940,942,944,946,961,963,974,976,979,981,983,985,987,989,991,993,995,997,1002,1004,1006,1008,1010,1012-1013,1015,1017,1019,1021,1094,1097,1099,1101,1115,1117,1119,1122,1124,1127,1138,1141,1143,1151,1154,1156,1158
+      n: 1159
+    docs/ECOSYSTEM.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,91,93,98,100,102,104,117,119,121,125,127,129,135,137,139,147,149,151,153,155,157,177
+      n: 181
+    docs/FUNDING.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,28,30,32,34,40,42,47,49,51,53,55,57,59,61,63,65,72,74,76,78,80,82,84,86,88,90,92,106
+      n: 110
+    docs/LEGAL_ENTITIES.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,43,45,56,58,60,62,64,66,68,70,75,77,79,81,83,85,87
+      n: 99
+    docs/MEDIA_AND_CHANNELS.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,32,34,36,38,40,42,44,46,48,50,52,77,131,133,135,139,141,149,151,153,155,157,159,161,163,165,167,186,188,190,192,194,204,206,208,210,212
+      n: 224
+    docs/PATHS_TO_MONEY_PRODUCTS.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,27,29,35,41,47,49,51,53,58,60,62,66,68,70,74,76,78,80,82,84,86,95,97,99,101,103,105,110,112,114,116,122,124,126,128,137,139,141,143,145,147,149,151,153,155,157,159,161,163,165,167,169,174,176,178,180
+      n: 200
+    docs/PATHS_TO_MONEY_RESEARCH.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,40,42,44,46,48,50,52,57,59,61,63,65,71,73,75,77,79,81,83,85,87,89,95,97,99,101,103,105,107,109,115,117,119,121
+      n: 141
+    docs/RESEARCH_AND_IP.md:
+      blank: 2,4,6,8,10,12,14,16,18,21,25,28,30,32,35,37,47,49,51,53,55,57,67,69,71,73,75,77,79,81,83,85,104
+      n: 108
+    docs/ROADMAP.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,35,47,58,70,84,86,88,90,92
+      n: 97
+    docs/TEAM.md:
+      blank: 2,4,6,8,10,12,14,16,22,32,34,36,38,48
+      n: 52
+    docs/VALUATION.md:
+      blank: 2,4,6,8,10,12,19,21,26,39,41,47,49,51,54,61,69,71,73,75,77,88,90,92,100,102,105,112,115,117,129,131,133,150,154,156,165,189,191,214,220,222,231,239,242,249,254,256,258,264,267,269,272,284,286,288,294,308,313,315,317,323,325,331,333,342,349,354,360,364,366,368,370,376,381,383,385,396,398,400,403,409,412,414,416,423,429,431,435,442,446,448,450,452,455,466,468,471,483,485,498,500,511,513,515,524,528,530,540
+      n: 542
+    graph/MONEY_FLOW.md:
+      blank: 2,4,6,8,10,12,15,17,19,25,27,38,40,57,59,61,73,75,77,79,89,91
+      n: 95
+    knowledge/README.md:
+      blank: 2,4,6,15,18,20,25,27,29,31
+      n: 38
+    knowledge/claims.yaml:
+      blank: 32-33,36-37,39-40,42-43,45-46,48-49,52-53,56-57,59-60,62-63,65-66,68-69,104-105,107-108,110-111,113-114,116-117,119-120,123-124,126-127,129-130,132-133,135-136,138-139,174-175,177-178,180-181,183-184,186-187,189-190,193-194,196-197,199-200,202-203,205-206,208-209,242-243,245-246,248-249,251-252,254-255,258-259,261-262,264-265,267-268,270-271,306-307,309-310,312-313,315-316,318-319,321-322,325-326,328-329,331-332,334-335,337-338,340-341,385-386,388-389,391-392,394-395,399-400,403-404,407-408,410-411,413-414,416-417,421-422,425-426,482-483,485-486,488-489,491-492,497-498,502-503,505-506,508-509,511-512,517-518,552-553,555-556,558-559,562-563,566-567,570-571,575-576,578-579,581-582,585-586,589-590,593-594,639-640,642-643,645-646,648-649,654-655,657-658,661-662,664-665,667-668,670-671,676-677,679-680,714-715,717-718,720-721,723-724,728-729,731-732,736-737,739-740,742-743,745-746,750-751,753-754,792-793,795-796,798-799,801-802,804-805,807-808,811-812,814-815,817-818,820-821,823-824,826-827,862-863,866-867,869-870,872-873,875-876,878-879,882-883,886-887,889-890,892-893,895-896,898-899,928-929,931-932,934-935,937-938,940-941,943-944,947-948,950-951,953-954,956-957,959-960,962-963,996-997,999-1000,1002-1003,1005-1006,1008-1009,1011-1012,1016-1017,1019-1020,1022-1023,1025-1026,1028-1029,1031-1032,1077-1078,1081-1082,1084-1085,1087-1088,1090-1091,1093-1094,1097-1098,1101-1102,1104-1105,1107-1108,1110-1111,1113-1114,1150-1151,1153-1154,1156-1157,1159-1160,1162-1163,1166-1167,1169-1170,1172-1173,1175-1176,1178-1179,1218-1219,1221-1222,1224-1225,1227-1228,1231-1232,1234-1235,1238-1239,1241-1242,1244-1245,1247-1248,1251-1252,1254-1255,1299-1300,1302-1303,1305-1306,1308-1309,1313-1314,1317-1318,1320-1321,1323-1324,1326-1327,1331-1332,1367-1368,1370-1371,1373-1374,1376-1377,1379-1380,1382-1383,1387-1388,1390-1391,1393-1394,1396-1397,1399-1400,1402-1403,1437-1438,1440-1441,1443-1444,1446-1447,1449-1450,1452-1453,1457-1458,1460-1461,1463-1464,1466-1467,1469-1470,1472-1473,1516-1517,1519-1520,1522-1523,1525-1526,1529-1530,1532-1533,1536-1537,1539-1540,1542-1543,1545-1546,1548-1549,1551-1552,1589-1590,1592-1593,1595-1596,1598-1599,1601-1602,1604-1605,1609-1610,1612-1613,1615-1616,1618-1619,1621-1622,1624-1625,1669-1670,1672-1673,1675-1676,1678-1679,1682-1683,1686-1687,1689-1690,1692-1693,1696-1697,1700-1701,1730-1731,1733-1734,1736-1737,1739-1740,1742-1743,1745-1746,1749-1750,1752-1753,1755-1756,1758-1759,1761-1762,1764-1765,1800-1801,1803-1804,1806-1807,1809-1810,1812-1813,1815-1816,1819-1820,1822-1823,1825-1826,1828-1829,1831-1832,1834-1835,1871-1872,1874-1875,1877-1878,1880-1881,1883-1884,1886-1887,1890-1891,1893-1894,1896-1897,1899-1900,1902-1903,1905-1906,1937-1938,1940-1941,1943-1944,1946-1947,1949-1950,1953-1954,1956-1957,1959-1960,1962-1963,1965-1966,1996-1997,1999-2000,2002-2003,2006-2007,2009-2010,2013-2014,2016-2017,2019-2020,2023-2024,2026-2027
+      n: 2038
+    knowledge/documents/claim-checks-and-scenarios.yaml: 106
+    knowledge/manifest.yaml: 42
+  ASRP_Hyperbolic_Field_Agricultural_Study@12be42c3b5a4eb26778757d0af58c2113c9732fc:
+    guide/STUDY.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,39,41,43,53,55,60
+      n: 61
+  ASRP_Hyperbolic_Field_Agricultural_Study@739c269cbdd5aeaa1014d0cd55db9d33f5e16b08:
+    README.md:
+      blank: 2,5,7,9,11,13,15,23,25,30,32,34,37,44,47,59,61,63,65,68,71,73,76,78,80,83,86,100,103,114,116,118,121,126,129,131,133,136,141,144,147,151,154,156,158,160,165,168,170,172,174,176,179,184,186,188,192,194,197,199,201,204,206,235,237,239,241,243,246,254,257,259,261,264,272,275,277,280,282,284,286,288,290,293
+      n: 294
+    archive/README_2026-11-19_pre-showcase.md:
+      blank: 2,4,6,8,12,14,16,18,20,22,24,30,32,34,36,51,53,55,57,59,61,63,65,67,69,71,73,75,77,81,83,85,87,91,93,95,108,110,112,122,124,126,128,130,132,134,136,138,140,151,153,164,166,168,170,172,174,179,181,183,232,234,236,238,240,242,246,248,250,252,254,256,258,268,270,272,274,284,286,288,298,300,302,304,311,313,315,317,319,321,330,332,334,336,343,345,347,355,357,359,361,363,365,367,369,372,374,376
+      n: 377
+    data/README.md:
+      blank: 2,4,6,8,15,17,19,21,23,26,28,30,32,35,37,39,41,53,55,57,59,61,63,65,72,74,76,88,90,92
+      n: 102
+    data/incoming/2026-07-08_earlier-samples/MANIFEST.md:
+      blank: 2,7,9,16,20,32,43
+      n: 49
+    guide/DESIGN.md:
+      blank: 2,4,6,8,10,12,16,18,20,22,24,26,28,30,32,43,45,56,58,60,62,64
+      n: 65
+    guide/PILOT.md:
+      blank: 2,4,6,8,10,12,14,18,20,22,24,28,30,32,34,36,38,40,45,47,49,51,53
+      n: 54
+    guide/STUDY.md: 61
+    knowledge/argument.yaml: 404
+    knowledge/findings.yaml: 12209
+    knowledge/sources.yaml: 1302
+    protocols/2026-06-29_exp29-irradiated-germination.md:
+      blank: 2,7,9,11,18,20,22,27,29,31,33,36,38
+      n: 39
+    reports/2026-06-16_llm-blind-photo/report_en.md:
+      blank: 2,4,12,14,16,18,20,22,24,26,28,36,38,40,45,47,49,55,57,59,65,67,69,71,73,75,77,83,85,87,89,91,93,98,106,108,110,112,118,120,122,124,126,128,130,137,139,141,146,148,150,152,154,166,168
+      n: 169
+    reports/2026-07-02_microscopy-cell-structure/blind_key.tsv: 10
+    reports/2026-07-03_pattern-embedding-analysis/report_en.md:
+      blank: 2,4,12,14,16,18,20,22,25,32,35,37,39,46,48,50,52,60,62,64,66,69,72,75,77,83,90,92,99,104,107,109,111,118,120,122,124,136,138
+      n: 139
+    reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:
+      blank: 2,6,12,14,18,24,26,28,30,35,45,51,53,62
+      n: 69
+    scripts/llm_analysis/run_blind_panel.py:
+      blank: 4,16,20,28,32,41-42,49-50,62-63
+      n: 70
+  ASRP_Hyperbolic_Field_BloodPlasma_Study@6f4f4b695fd7a26796eb9503bc2f215ab5f899f2:
+    guide/EVIDENCE.md:
+      blank: 2,4,6,8,10,12,16,18,20,33,35,51,53,62,64
+      n: 67
+  ASRP_Hyperbolic_Field_BloodPlasma_Study@ded36517f8a183cbd6ae678f7f79256fb402de7b:
+    OSF_PREREGISTRATION.md:
+      blank: 2,5,7,21,23,25,27,36,38,46
+      n: 47
+    README.md:
+      blank: 2,4,6,8,10,14,16,25,27,32,34,36,39,47,49,63,65,67,69,72,75,77,79,83,86,88,90,93,98,100,106,108,110,113,115,117,120,123,127,129,139,141,143,145,152,155,157,159,162,165,169,171,182,184,186,189,191,194,203,206,208,210,213,218,220,227,229,237,239,241,243,248,251,253,255,258,261,264,267,271,274,276,279,289,291,294,296,298,301,304,312,314,318,320,323,325,328,341,344,346,349,352,354,362,364,366,370,373,375,377,380,383,394,396,398,424,426,428,430,440,442,444,447,450,452,459,462,464,466,469,472,479,481,490,493,495,498,500,502,504,506,510,512,514,516,518
+      n: 519
+    guide/ETHICS.md:
+      blank: 2,4,6,8,10,12,14,16,23,25,27,29,31,33,35,37,39,46,48,57,59,61
+      n: 62
+    guide/EVIDENCE.md: 67
+    guide/OPEN.md:
+      blank: 2,4,6,8,10,12,14,16,20,22,25,27,32,34,38,40,43,45,51,53
+      n: 54
+    knowledge/argument.yaml: 469
+    knowledge/findings.yaml: 14941
+    knowledge/sources.yaml: 1553
+    original_research/data/README.md:
+      blank: 2,4,6,8,12,14,16,18,26,28,30,32,34,40,42,44,50,52,54,60,62,64,70,72,74,80,82,84,86,88,90,92,94,96,106,108,110,112,114,116,125,127,132,134,136,143,145,147,153,155,157
+      n: 158
+    original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:
+      blank: 2,7,9,11,13,15,19,21,23,29,31,33,38,40,42,44,46,48,50,58,60,68,70,72,76,78,80,82,84,86,96,98,108,110,112,114,116,118,120,122,130,132,134,136,138,140,145,147,149,151,156,158,165,167,169,171,173,177,179,184,186,188,195,197,203,205,214,216,218,220,222,224,231,233,235,237,239,241,249,251,253,255,257,259,261,263,265,267,269,271,287,289,306,308,324,326,328,330,348,350,352,354,356,371,373,375,381,383,385
+      n: 387
+    original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:
+      blank: 2,8,10,12,14,16,18,20,24,26,28,30,32,34,42,44,48,50,56,58,60,62,70,72,83,85,87,89,91,93,95,97,99,101,107,109,111,120,122,124,126,128,135,137,139,141,149,152,154,162,165,167,169,179,181,183,185,187,189,191,193,202,204,210,212,214,219,221,223,225,227,231,235,237,239,241,243,252,255,257,259,261,263,265,269,271,273,280,282,284,286,291,295,297,299,303,305,307,309,317,319,321,323,330,332,334,336,338,340,342,344,346,348,359,361,363,372,374,376,378,380,382,384,386,388,390,392,394,414,416,430,441
+      n: 444
+    original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:
+      blank: 2,7,9,11,13,15,17,19,21,23,30,32,34,36,38,46,48,50,52,54,56,58,60,74,76,78,80,88,90,92,94,96,98,100,102,104,106,128,130,132,134,156,162,164,166,176,178,180,182,184,186,188,190,198,200,202,209,211,213,215,217,219,221,223,230,232,234,236,238,240,246,252,254,256,258,260,262,264,269,271,273,280,282,284,286,288,292,294,296,302,304,306,308,310,312,314,316,318,320,327,329,336,338,341,343
+      n: 345
+    original_research/reports/experiment_protocol_en.md:
+      blank: 2,12,17,23,28,34
+      n: 36
+    original_research/scripts/llm_analysis/data.py:
+      blank: 2,7,9,13,15,20-21,32-33,40-41,48-49,51-52,55,73-74,83-84,91-92,97,103,110,113,120,124,135,139-140,147-148,151,160,166,171,181,185-186,189,206-207,227-228,234,240,248,254,257,269,276
+      n: 279
+    original_research/scripts/llm_analysis/providers.py:
+      blank: 2,6,14,17,19,23-24,34-35,50-51,79,139-140,148-149,154,160,162,169,172,198,202,204-205,220,228,235,238,243
+      n: 248
+  ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study@85a99ae2971a5040c9efd394d12e5ebb974fde5f:
+    references/notes/asrp2026chrono_osf.md: null
+    references/sources.json: 1443
+    tools/waivers.json: 1140
+  ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study@ed9d059569a8ead0122d44e25c430f5781bfa598:
+    OSF_PREREGISTRATION.md:
+      blank: 2,5,7,21,23,25,32,42,49,51,53,66,68,70,78,80,82,84,90,92,94,101,103,105,120,122,129,131,133,135,143
+      n: 144
+    README.md:
+      blank: 2,4,6,8,10,14,16,27,29,34,36,38,41,48,52,54,57,71,73,75,77,80,83,85,87,89,91,93,98,100,102,105,110,112,118,120,122,125,144,146,148,151,154,166,168,172,175,177,179,182,185,189,191,199,201,203,209,212,214,216,218,223,226,228,230,233,236,240,242,251,254,256,258,261,274,277,279,281,284,287,291,293,299,301,303,306,317,320,322,325,328,330,332,335,338,355,357,359,361,376,378,380,383,386,393,395,397,399,403,405,408,410,412,415,418,420,425,427,429,436,439,441,443,446,449,461,463,465,468,471,474,476,478,482,484,487,489,491,493,495,498,500,503
+      n: 504
+    archive/README_2026-11-19_pre-showcase.md:
+      blank: 2,4,6,8,14,16,18,20,22,24,26,32,34,36,38,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,193,195,197,199,206,208,215,217,227,229,236,238,240,242,244,251,253,259,261,263,265,267,269,280,282,284,286,301,303,305,307,309,313,321,323,328,330,334,336,338,348,350,352,354,365,367,369,371,373,375,383,385,391,393,395,397,399,401,403,410,412,414,416,418,420,422,426,428,430,432,438,440,442,444,446,448,460,462,464,466,470,472,474,476,487,489,491,493,500,502,504,506,508,510,512,551,553,555,557,559,561,563,572,574,576,578,587,589,591,599,601,603,605,607,627,629,649,651,657,659,676,678,686,688,690,692,694,696,698,700,702,704,706,708,710,712,714
+      n: 715
+    data/photos/journal-mapping.csv: 82
+    guide/EVIDENCE.md:
+      blank: 2,4,6,8,10,12,16,18,20,39,41,45,47,49,51
+      n: 52
+    knowledge/argument.yaml: 408
+    knowledge/findings.yaml: 12553
+    knowledge/sources.yaml: 2107
+    references/notes/asrp2026chrono_osf.md: null
+    references/sources.json: 1443
+    reports/2026-06-09_density-analysis/report_en.md:
+      blank: 2,4,12,14,16,18,20,22,24,26,28,35,37,39,41,43,47,49,51,59,61,63,69,71,73,75,82,84,86,88,90,97,99,101,103,108,110,112,114,116,118,120,127,129,131,133,135,142,144,146,148,156,164,166,168,170,177,179,181,183,192,194,196,198,200,202,204,206,208,210,218,220,222,228,230,232,234,236,238,280,282
+      n: 283
+    reports/experiment_protocol_en.md:
+      blank: 2,4,6,21,23,30,32,34,40,42,44,54,56,60,65,67,69,71,80,82,84,94,96,103,105,107,109,111
+      n: 113
+    results/cv_analysis/occupancy_full.csv: 973
+    results/cv_analysis/white_counts.csv: 399
+    tools/waivers.json: 1140
+  ASRP_Patents_Hub@e22f82573bbdcb16fa4f37515974261408a302fc:
+    README.md:
+      blank: 2,4,6,8,10,12,14,16,19,21,27,29,31,33,41,43,45,47,49,51,53,55,65,67,69,71,75,77,79,81,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,120,122,124,126,128,138,140,142,144,146,152,154,156,158,160,167,169,171,173,175
+      n: 176
+    docs/applications/kz-2025-0914-1.md:
+      blank: 2,4,6,8,10,12,14,16,18,22,24,37,39,49-50,52,54
+      n: 55
+    docs/applications/pct-kz2026-000010.md:
+      blank: 2,4,6,8,10,12,14,16,18,22,24,37,39,41,43,53-54,56,58
+      n: 59
+    docs/copyrights/README.md:
+      blank: 2,4,6,8,10,12,14,16,26,28,30,42,44,46,57-58,60,62
+      n: 63
+  ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA@791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf:
+    guide/EVIDENCE.md:
+      blank: 2,4,6,11,13,15,23,25,35,37,45,47,49,63,65
+      n: 67
+  ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA@df2be4b88955a92d80228e1badf597e897c7d40c:
+    archive/README_2026-11-19_pre-showcase.md:
+      blank: 2,4,6,8,12,14,16,18,20,22,24,30,32,34,36,49,51,53,55,61,67,70,72,74,80,86,89,91,93,95,97,100,103,105,111,113,115,120,123,125,129,131,136,138,142,144,146,150,152,157,159,163,165,167,172,174,178,180,185,187,191,193,197,199,204,206,211,213,215,222,225,227,229,233,238,263,265,267,269,273,279,285,287,290,296,302,304,306,311,315,317,319,321,328,330,332,337,343,345,347,349,351,353,362,364,366,368,373,380,382,384,391,393,395,397,402,404,406,408
+      n: 409
+    guide/DESIGN.md:
+      blank: 2,4,6,10,12,14,17,19,25,27,29,34,36,38,42,44,49,51,55,57,59,63,66,68,72,74,76,78,80,82,84,86,88,92,94,99,101,103,105,112,114,116,119,139,141,143,146,148,153,155,160
+      n: 161
+    guide/EVIDENCE.md:
+      blank: 2,4,6,11,13,15,23,25,35,37,45,47,49,63,65
+      n: 67
+    knowledge/argument.yaml: 221
+    knowledge/findings.yaml: 2576
+    knowledge/sources.yaml: 128
+  ASRP_Research_Hub@733df40490679eda9849b0576432205f160f2330:
+    README.md:
+      blank: 2,4,6,11,14,17,19,21,24,27,29,31,42,44,46,48,50,52,54,56,58,62,64,66,68,70,72,74,83,85,87,90,92,95,101,103,105,108,110,112,114,116,122,124,126,133,135,137,139,154,157,159,161,163,165,167,170,172,177,179,181,184,186,188,195,197,201,203
+      n: 204
+    docs/families/hyperbolic-field.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,31,33,35,37,39,41,44,46,48,50
+      n: 51
+    knowledge/argument.yaml: 384
+    knowledge/claims.yaml: 224
+    knowledge/files/banchenko-lucid-dreaming-induction/paper.txt: 3
+    knowledge/findings.yaml: 18845
+    knowledge/sources.yaml: 7051
+    metadata.yaml:
+      blank: 8,53,78-79,172,462,621,680
+      n: 694
+    reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:
+      blank: 181-185,187-189,191-193,1407,1446,1552,2077,3550,4027,4126,4392-4396,4449,4472,4741,4757-4761
+      n: 5256
+    reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:
+      blank: 79,361,400,2593,2741,5530,5629,5657,5673
+      n: 6083
+    reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:
+      blank: 97,720,1652,2045,3502,3947,4567,4662,5556,7428,8170,8962,10447,11891,13215,14546,17227,18631,19375,20232,20703,21466,22213,26452,28459,33138,34156,36937,36943-36944,37085-37086,37105-37106,37115-37116,37121,37142,37145,37158-37159,37167,37173-37174,37181-37182,37195-37196,37218,37224,37240-37241,37263,37266-37267,37624,37810,41326,42469,45828,46640,47157,47573,48919,53408,62344,65303,65489,65561,65885,67520,70625,73115,77549,78301-78302,78304,78338,78354-78355,78597,78604,78650,78778,78827,79225,80449,83298,86394,86750,87205,87664,88684,90026,91159,92095,93700,95111,98286,99665,100953,102212,104618,106914,108822,108988,108993-108994,109000-109001,110613,112028,112238,112241,112243,112257,112455,112769,112883,112890,113656,113783-113784,113847-113866
+      n: 153085
+    reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:
+      blank: 85,301,404-405,499,521,828,877,1034,1037-1039,1162,1644,2294-2296,2407,3696-3698,3771,3774,3864-3866,3971,3998-4000,4047,4093,4121-4123,5454-5456,5607-5679,5682-5688,5695-5697,5735,5775,5779,8276-8278,8325,8329,8416-8418,8442,8488,8492-8494,8552,8573-8575,9377-9379,9464,10159-10162,10309,10337,10473-10475,10822,11028,11310,11432,11477,11638,11685,11883,12759-12762,12770-12773,12798-12803,12806-12811,12815-12818,12822,12931,12947,12963,12983,13141,13144,13150,13248,13263,13308,13546,13609,13672,13691,13693,13786,14015,14089,14242
+      n: 17513
+    reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:
+      blank: 162-166,168-170,172-174,757-761,833-837,888,991-995,997-999,1001-1003,1128-1132,1134-1136,1138-1140,1243-1247,1483,1503-1507,1509-1511,1513-1515,1528,2068,2256,4076,4219,4330
+      n: 5258
+    reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:
+      blank: 337,491,547,1214,1614,1770,1911,1946,2016,2181,2480,3236,4447,4942,5634,6190,6231,6515,6594,6631,6688,6717,6928,7637,7797,7945,8134,8462,8466,8587,9245,9300,9449,9590,9623,9814-9815,10707,11602
+      n: 12216
+  ASRP_UAP_Reverse_Engineering_Study@14a742395cf05788f942ffc6d973f85edfda8610:
+    README.md:
+      blank: 2,4,6,8,10,14,16,18,29,31,36,38,40,43,50,52,64,66,68,70,73,76,78,80,82,84,87,89,91,94,99,113,116,118,120,123,126,139,143,145,154,156,159,161,163,166,169,171,178,180,182,186,189,191,193,195,200,202,205,207,209,212,217,219,221,223,228,231,233,235,238,241,250,252,254,257,259,261,264,267,313,315,317,329,331,333,335,338,347,349,351,354,362,365,367,369,372,375,383,390,392,394,397,400,404,406,409
+      n: 410
+    analysis/ecp_validation_report.md:
+      blank: 3,5,7,13,15,17,19,21,23,25,27,29,31,33,39,42,44,46,48,50,62,64,66,68,81,83,92,95,97,103,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155,157,164,166,171,173,175,177,179,181,183,185,187,189
+      n: 193
+    archive/README_2026-11-19_pre-showcase.md:
+      blank: 3,6,8,10,14,16,19,24,26,28,30,32,38,40,42,44,67,69,71,73,75,77,79,81,83,85,87,89,91,105,107,109,111,113,115,117,119,121,123,142,144,157,159,161,163,165,167,176,178,188,190,192,194,196,198,200,202,204,206,208,210,212,214,216,218,225,227,229,231,233,235,237,239,244,246,248,250,252,254,258,260,262,264,266,268,270,274,276,278,280,282,284,289,291,293,295,297,299,301,308,310,312,314,316,318,320,322,324,326,328,330,332,334,336,338,340,342,346,348,350,352,354,356,358,360,362,364,366,369,371,373,375,377,379,381,383,385,387,389,391,393,395,397,399,405,411,413,415,424,426,428,430,436,438,440,517,519,521,523,530,532,534,540,542,544,549,551,553,555,558,562,564,567,569,571,573,575,577,585,587,589,591,598,600,602,604,606,608,610,612,620,626,628,630,632,634,636,638,640,642,644,648,650,652,654,656,658,660
+      n: 661
+    bob-lazar-archive/analysis/MASTER_technical_claims.md: 1494
+    chernobrov-archive/README.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,34,36,38,92,94,96,98,100,103,106,109,112,114,116,127,129,131,133,135,147,149,151,153,155,157,176,178,191,193,201,203,205,220,235,237,239,241,243,245,248,251,254,257,259,262,265,267,270,273,276,279,282,284,286,288,295,302,304,309,314,316,320,324,326,328,331,333,335,337,339,341,343,345,347,349,353,355,357,359,367,369,371,373,375,377-378,380
+      n: 381
+    data/raw/percipient-sketches/INVENTORY.md:
+      blank: 2,4,6,8,10,14,16,18,20
+      n: 21
+    dubna-element-115-analysis/analysis/MASTER_claims.md: 150
+    dubna-element-115-analysis/analysis/lazar-dubna-connection.md: 148
+    dubna-element-115-analysis/analysis/superheavy-factory-2020.md: 144
+    graph/README.md:
+      blank: 2,4,6,8,10,17,19,23,27,29,31,50,52,54,67,69,87,89,91,93,95,97,99,101,115,117,119,129,131,133,135,137,139,141,143
+      n: 148
+    graph/REFERENCES-LAYER.md: 58
+    knowledge/argument.yaml: 586
+    knowledge/findings.yaml: 27661
+    knowledge/sources.yaml: 7973
+    pipeline/README.md:
+      blank: 2,4,6,8,10,23,25,27,31,34,36,39,41
+      n: 43
+    references/README.md: 86
+    references/notes/karol2016.md: 27
+    references/notes/nasa2023.md: 27
+    references/notes/odni2021.md: 27
+    references/notes/powell2022.md: 30
+    references/notes/szydagis2025.md: 29
+    reports/ai_reports/AI-2026-04-09-control-test.md:
+      blank: 2,4,13,15,17,19,21,23,25,27,29,31,34,43,45,47,55,57,62,64,66,68,85,87,89,101,103,112,114,116,122,124,131,133,135,137,139,142,145,148,155,158,160,163,166,169,172,175,177,179,192,194,196,198,200,202,204,206,208,210,216,218,220,227,229,231,233,235,240,242,244,246,251,253,255,257,259,262,279,281,284,286,289,291,295,297
+      n: 298
+    uap-scientific-publications/analysis/government-reports-uap.md: 113
+    war-gov-pursue-archive/README.md:
+      blank: 2,7,9,14,16,18,20,22,24,26,28,30,32,45,47,49,123,125,127,129,131,133,135,137,139,141,143,145,162,164,173,175,177,179,187,195,197,199,201,204,206,209,211,213,215,217,224,231,233,239,245,247,253,259,261,263,265,268,270,275,277,279,281,283,285,287,289,291,293,297,299,301,303,305,307,309
+      n: 310
+    war-gov-pursue-archive/manifest.json: 1260
+    war-gov-pursue-archive/manifest_r02.json: 931
+  ASRP_UAP_Reverse_Engineering_Study@2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3:
+    README.md:
+      blank: 2,4,6,8,10,14,16,18,29,31,36,38,40,43,50,52,64,66,68,70,73,76,78,80,82,84,87,89,91,94,99,113,116,118,120,123,126,139,143,145,154,156,159,161,163,166,169,171,178,180,182,186,189,191,193,195,200,202,205,207,209,212,217,219,221,223,228,231,233,235,238,241,250,252,254,257,259,261,264,267,313,315,317,329,331,333,335,338,347,349,351,354,362,365,367,369,372,375,383,390,392,394,397,400,404,406,409
+      n: 410
+    bob-lazar-archive/analysis/MASTER_technical_claims.md:
+      blank: 2,5,7,23,25,32,40,50,57,67,72,75,77,79,81,83,85,87,89,91,94,97,134,137,139,141,143,160,163,165,171,173,184,186,188,190,205,207,216,218,232,235,237,246,248,250,252,254,256,275,278,280,296,298,304,306,311,313,325,327,342,344,347,349,351,353,366,368,373,375,380,382,384,386,411,413,421,423,428,430,433,435,437,439,441,443,457,459,475,480,482,493,495,502,504,506,508,511,513,516,518,522,524,529,531,533,535,537,539,541,543,548,550,565,568,570,601,603,622,624,631,633,640,642,644,646,648,650,653,655,664,666,669,671,682,684,691,693,696,698,703,705,711,713,718,720,725,727,732,734,737,739,742,744,747,749,751,753,770,772,792,794,808,810,821,823,827,829,831,833,844,846,860,863,865,872,875,877,884,886,893,895,902,904,911,913,920,922,929,931,944,946,965,967,970,972,975,977,982,984,989,991,994,996,998,1000,1006,1008,1019,1022,1024,1029,1031,1034,1036,1043,1045,1050,1052,1057,1059,1064,1066,1069,1071,1082,1084,1087,1089,1093,1095,1098,1100,1102,1104,1106,1108,1111,1113,1126,1128,1131,1133,1144,1146,1155,1157,1166,1168,1171,1173,1176,1178,1181,1183,1186,1188,1191,1193,1196,1198,1201,1203,1206,1208,1213,1215,1222,1224,1227,1229,1232,1234,1239,1241,1248,1250,1255,1257,1262,1264,1270,1272,1277,1279,1288,1290,1292,1294,1311,1313,1319,1321,1324,1326,1329,1331,1334,1336,1339,1341,1344,1346,1351,1353,1356,1358,1367,1369,1376,1378,1380,1382,1384,1386,1395,1397,1406,1408,1410,1422,1424,1436,1438,1440,1442-1443,1445,1453,1455,1461,1463,1465,1473,1475,1481,1483,1485,1487,1489,1491,1493
+      n: 1494
+    dubna-element-115-analysis/analysis/MASTER_claims.md:
+      blank: 2,4,6,8,10,12,18,20,22,24,37,39,41,43,48,50,55,57,62,64,69,71,76,78,83,85,90,92,97,99,104,106,111,113,115,117,119,128,130,133,135,138,140,143,145,147,149
+      n: 150
+    dubna-element-115-analysis/analysis/lazar-dubna-connection.md:
+      blank: 2,4,6,8,10,12,14,16,28,30,32,34,36,38,40,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,85,87,98,100,104,106,111,113,117,119,121,132,134,136,145,147
+      n: 148
+    dubna-element-115-analysis/analysis/superheavy-factory-2020.md:
+      blank: 2,4,6,8,10,12,14,16,23,30,32,34,40,46,48,50,56,62,64,66,72,78,80,82,87,92,94,96,98,102,104,108,110,112,114,116,118,120,131,133,135
+      n: 144
+    graph/REFERENCES-LAYER.md:
+      blank: 2,4,6,8,10,12,19,24,26,28,33,35,37,41,43,45,47,49,51,53,55,57
+      n: 58
+    references/README.md:
+      blank: 2,4,6,8,15,17,19,29,31,37,39,41,43,45,53,55,57,64,66,72,74,76,83,85
+      n: 86
+    references/notes/karol2016.md:
+      blank: 2,4,7,9,11,13,17,19,22,24,26
+      n: 27
+    references/notes/nasa2023.md:
+      blank: 2,4,7,9,11,13,17,19,22,24,26
+      n: 27
+    references/notes/odni2021.md:
+      blank: 2,4,7,9,11,13,18,20,22,24,26
+      n: 27
+    references/notes/powell2022.md:
+      blank: 2,4,7,9,11,13,19,21,25,27,29
+      n: 30
+    references/notes/szydagis2025.md:
+      blank: 2,4,7,9,11,13,18,20,24,26,28
+      n: 29
+    uap-scientific-publications/analysis/government-reports-uap.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,63,65,67,70,72,74,76,78,80,82,84,92,94,96,103,110,112
+      n: 113
+modules:
+  sources/research-hub/studies/hyperbolic-agricultural:
+    repo: ASRP_Hyperbolic_Field_Agricultural_Study
+    sha: 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08
+  sources/research-hub/studies/hyperbolic-blood-plasma:
+    repo: ASRP_Hyperbolic_Field_BloodPlasma_Study
+    sha: ded36517f8a183cbd6ae678f7f79256fb402de7b
+  sources/research-hub/studies/hyperbolic-saccharomyces:
+    repo: ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
+    sha: ed9d059569a8ead0122d44e25c430f5781bfa598
+  sources/research-hub/studies/qtdsa:
+    repo: ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+    sha: df2be4b88955a92d80228e1badf597e897c7d40c
+  sources/research-hub/studies/uap-reverse-engineering:
+    repo: ASRP_UAP_Reverse_Engineering_Study
+    sha: 14a742395cf05788f942ffc6d973f85edfda8610

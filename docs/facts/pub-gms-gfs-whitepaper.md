@@ -20,7 +20,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF 10.31219/o
 The marketing hub's credentials timeline dates the GMS/GFS whitepaper "Oct 2024"; the Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11, acceptance 2025-01-13. The memory follows the Research Hub and the DOI record.
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/README.md#L475
 - **Say (EN):** The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
 - **Говорить (RU):** Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
 

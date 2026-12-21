@@ -31,7 +31,7 @@ The article is a 77-person before/after pilot with no control group and no devic
 Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20 and passed formal examination 2025-12-11; the start of substantive examination is not documented (per office documents as of 2025-12-17; not confirmed after). It is an application, not a granted patent.
 
 - **Status:** proven · **as of** 2025-12-17 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-0914-1.md#L34
 - **Say (EN):** Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed.
 - **Говорить (RU):** У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены.
 - **Replaces:** `inspira-x.kz-2025-0914-1-filing-open@2026-12-19`

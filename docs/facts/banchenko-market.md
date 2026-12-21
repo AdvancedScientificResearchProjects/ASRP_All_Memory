@@ -20,6 +20,6 @@ Banchenko-Market: a global market for lucid dreaming and transcendental states o
 The earliest dated text in the archive on the funding-of-lucid-dream-research theme is the Digital Report article by Banchenko of 2022-01-25; the NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article "Banchenko-Market" 2023-08; the whitepaper of 2025-01-23 calls itself its continuation.
 
 - **Status:** proven · **as of** 2022-01-25 · checked 2026-11-20 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5
 - **Say (EN):** The market idea has a printed trail from January 2022.
 - **Говорить (RU):** У идеи рынка есть печатный след с января 2022 года.
