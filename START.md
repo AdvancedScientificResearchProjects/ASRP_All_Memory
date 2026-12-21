@@ -13,7 +13,11 @@ This repo is the memory of **ASRP (Advanced Scientific Research Projects)**: res
 media, journal, patents and business, as **neurons** (things), **facts** (checkable statements with sources) and
 **synapses** (links), from 2017 (the LLC filing, see `pages/company.md`) to 2026. Read this page, then answer in ≤ 3–4 reads.
 
+<a id="route"></a>
 ## How to answer a question (do this)
+**Date an answer by the fact's `as_of`** (the date or period the statement describes), not by `checked` / the review date on
+the card and not by the date of this repository's build.
+
 One route: **question → page → fact**. Open the page for the kind of question, follow the fact link next to the
 number or statement (`[f:<id>]` on pages, the linked fact id in generated views), and quote the fact (its status, source and `say_en`/`say_ru`), not the page.
 
@@ -35,8 +39,7 @@ itself is `brain/facts/<neuron>.yaml`. If no page covers the question, use the t
    pages and facts to read and shows the link path between them.
 2. **A specific number, date, ID, status** → `brain/facts/<neuron-id>.yaml` (find the id in `brain/entities.yaml` by name/alias,
    or `grep -ril "<term>" brain/facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
-   **The date of an answer is the fact's `as_of`** (the date or period the statement describes), not `checked` / `last_verified_at` (when the
-   source was last opened) and not the "as of" date of this repository's build.
+   `as_of` dates the answer (see the top of this section); `last_verified_at` is when the source was last opened.
 3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
    `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
    the patent registry is public: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub),
