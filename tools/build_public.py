@@ -747,10 +747,10 @@ def readme(D: dict, lang: str) -> str:
     out += [T("## Publications", "## Публикации"), "", T(
         f"{len(own) + len(jr) + len(pp)} ASRP works with a DOI: {len(own)} in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), "
         f"{len(jr)} with an external journal DOI, {len(pp)} preprint; plus {len(refs)} cited works with a DOI and "
-        f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} with a neuron in this map (applications, not granted patents; filed by researchers as individuals; the Patents Hub registry lists more, see the note under the table). List: [Publications]({S('publications')}); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
+        f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} with a neuron in this map (applications, not granted patents; filed by researchers as individuals; the Patents Hub registry lists more, see the note under the patent table in Publications). List: [Publications]({S('publications')}); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
         f"Работ ASRP с DOI: {len(own) + len(jr) + len(pp)}: в asrp.science (собственный импринт ASRP, DOI-префикс `10.66082`) — {len(own)}, "
         f"с внешним DOI журнала — {len(jr)}, препринтов — {len(pp)}; а также цитируемых работ с DOI — {len(refs)} и патентных "
-        f"заявок с нейроном в этой карте — {len(D['patents'])} (заявки, патенты не выданы; подавали исследователи как физлица; в реестре Patents Hub заявок больше, см. примечание под таблицей). Список: [Публикации]({S('publications')}); полный реестр патентов: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."), ""]
+        f"заявок с нейроном в этой карте — {len(D['patents'])} (заявки, патенты не выданы; подавали исследователи как физлица; в реестре Patents Hub заявок больше, см. примечание под таблицей заявок в «Публикациях»). Список: [Публикации]({S('publications')}); полный реестр патентов: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."), ""]
     # People
     out += [T("## People in public roles", "## Люди в публичных ролях"), "", T("| Name | Public role |", "| Имя | Публичная роль |"), "|---|---|"]
     for p in D["people"]:

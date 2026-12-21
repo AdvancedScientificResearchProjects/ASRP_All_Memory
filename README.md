@@ -143,7 +143,7 @@ Full list: [Projects](pages/projects/README.md).
 
 ## Publications
 
-10 ASRP works with a DOI: 3 in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), 6 with an external journal DOI, 1 preprint; plus 32 cited works with a DOI and 2 patent applications with a neuron in this map (applications, not granted patents; filed by researchers as individuals; the Patents Hub registry lists more, see the note under the table). List: [Publications](publications/README.md); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
+10 ASRP works with a DOI: 3 in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), 6 with an external journal DOI, 1 preprint; plus 32 cited works with a DOI and 2 patent applications with a neuron in this map (applications, not granted patents; filed by researchers as individuals; the Patents Hub registry lists more, see the note under the patent table in Publications). List: [Publications](publications/README.md); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 ## People in public roles
 
