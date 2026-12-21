@@ -25,7 +25,7 @@ Blokhin proposes a home observation: look at a light source inside a dream, wake
 
 Blokhin says cell-to-cell electromagnetic signalling could exist only in the far visible and ultraviolet range, is very weak and does not leave the body: "there is no need to talk about any kind of 'telepathic' processes, at least not with the help of electromagnetic processes".
 
-- **Status:** stated · **as of** 2023-04-26 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **as of** 2023-04-26 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** unknown

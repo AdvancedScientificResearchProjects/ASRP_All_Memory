@@ -51,12 +51,14 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
   as_of: '2021-06-22'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: The author relays a second-hand account that he links to Lazar's.
   say_ru: Автор передаёт чужой рассказ, который связывает с рассказом Лазара.
   supersedes: null
   origin: agent:bio-2026-11-20
+  note: 'rechecked 2026-12-21 (round 4): line 33 at 8c9d2df holds the relayed second-hand account, the comparison with Lazar''s
+    description and the author''s own conclusion about the Kazakh SSR; wording unchanged.'
 - id: taraz-sighting-1998.soviet-discs-claim
   claim: Citing a 2005 Komsomolskaya Pravda article and a translator's recollections, part eight asserts that the USSR built
     disc-shaped aircraft with factories concentrated in the Kazakh SSR and help from a captured German engineer.

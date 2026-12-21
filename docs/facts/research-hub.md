@@ -109,12 +109,12 @@ The reports are ASRP's own publications: the study states that they are produced
 
 Core of research-hub rests on 10 sources, 6 of them ASRP's own; appraised 10 (read: abstract 2, full-text 7, metadata 1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3, unknown 2.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/sources.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/sources.yaml#L4-L3553
 - **Say (EN):** Core of research-hub rests on 10 sources, 6 of them ASRP's own; appraised 10 (read: abstract 2, full-text 7, metadata 1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3, unknown 2.
 - **Говорить (RU):** Ядро research-hub опирается на 10 источников, из них собственных ASRP 6; оценено 10 (прочитано: abstract 2, full-text 7, metadata 1; уровень источников: E0 3, E1 6, E2 1; верность цитирования: matches 7, misreported 2, not-checked 1); судьба источников: contested 3, unknown 2.
 

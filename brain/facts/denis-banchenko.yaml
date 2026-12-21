@@ -126,25 +126,30 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
   as_of: '1996'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: In 1996 he studied in an experimental programme on non-traditional and renewable energy in Kazakhstan.
-  say_ru: В 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым источникам энергии в
-    Казахстане.
-  supersedes: null
+  say_en: According to the author, in 1996 he studied in an experimental programme on non-traditional and renewable energy
+    in Kazakhstan.
+  say_ru: По словам автора, в 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым источникам
+    энергии в Казахстане.
+  supersedes: denis-banchenko.1996-energy-program@2026-11-20
   origin: agent:bio-2026-11-20
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): say now carries the attribution ''according to the author'';
+    the full line 29 at 8c9d2df confirms the 1996 specialty.'
 - id: denis-banchenko.kozyrev-introduction
   claim: The author says an acquaintance introduced him to Nikolai Kozyrev's works on the nature of time.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
   as_of: '2021-06-22'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: He first met Kozyrev's ideas on time through an acquaintance.
-  say_ru: С идеями Козырева о природе времени он познакомился через знакомого.
-  supersedes: null
+  say_en: According to the author, he learned of Kozyrev's work on the nature of time from an acquaintance.
+  say_ru: По словам автора, о работах Козырева о природе времени он узнал от знакомого.
+  supersedes: denis-banchenko.kozyrev-introduction@2026-11-20
   origin: agent:bio-2026-11-20
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): say now carries the attribution ''according to the author'';
+    the episode is in the full line 29 at 8c9d2df, beyond the earlier excerpt.'
 - id: denis-banchenko.podcast-higher-civilizations
   claim: The series embeds, in parts six and seven, a two-part podcast ('Podcast Lord Denis Banchenko') interview with a psychologist
     about higher and extraterrestrial civilizations.

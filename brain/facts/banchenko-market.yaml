@@ -2,20 +2,23 @@ entity: banchenko-market
 visibility: public
 facts:
 - id: banchenko-market.definition
-  claim: 'Banchenko-Market: a global market for lucid dreaming and transcendental states of consciousness; see publication
-    #7.'
+  claim: 'Banchenko-Market: a concept of a market for lucid dreaming and other transcendental states of consciousness, proposed
+    in the article (Moscow Economic Journal, 2023).'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.55186/2413046X_2023_8_8_414
   as_of: '2026-11-19'
-  checked: '2026-12-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: Banchenko-Market is ASRP's concept of a global market for lucid dreams and altered states of consciousness (concept,
-    not an operating market).
-  say_ru: Banchenko-Market — концепция ASRP глобального рынка осознанных сновидений и изменённых состояний сознания (концепция,
+  say_en: Banchenko-Market is ASRP's concept of a market for lucid dreams and other transcendental states of consciousness
+    (concept, not an operating market).
+  say_ru: Banchenko-Market — концепция ASRP рынка осознанных сновидений и других трансцендентных состояний сознания (концепция,
     не работающий рынок).
-  supersedes: null
+  supersedes: banchenko-market.definition@2026-12-20
   origin: closed ASRP materials
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): removed the word ''global'' and the internal publication
+    number (#7); the article proposes a concept of a market for lucid dreaming and other transcendental states of consciousness
+    (astra: definition on p. 3 of the PDF, not re-read here).'
 - id: banchenko-market.first-appearance
   claim: The earliest dated text in the archive on the funding-of-lucid-dream-research theme is the Digital Report article
     by Banchenko of 2022-01-25; the NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article "Banchenko-Market"

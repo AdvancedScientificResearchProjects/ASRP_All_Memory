@@ -92,7 +92,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
   as_of: '2023-04-26'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Blokhin told ASRP.media that electromagnetic signalling between cells is too weak to leave the body, so it cannot
@@ -103,6 +103,8 @@ facts:
     а не поддержка проекта.
   supersedes: null
   origin: agent:2026-11-20
+  note: 'rechecked 2026-12-21 (round 4): the full line 43 at ee81dcd holds the quoted sentence (the earlier excerpt was cut
+    at the end of the line); the interviewee''s own opinion, wording unchanged.'
 - id: asrp-media-interview-2023-blokhin.afterimage-experiment
   claim: 'Blokhin proposes a home observation: look at a light source inside a dream, wake up, and note the afterimage that
     lasts seconds to a minute although the eyes were closed; he retells, after LaBerge, Augustine''s letter of 415 AD about

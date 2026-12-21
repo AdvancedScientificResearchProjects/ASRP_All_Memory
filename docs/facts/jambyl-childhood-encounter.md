@@ -89,7 +89,7 @@ He describes a silent silvery object from a few stepped discs, about four metres
 
 The author says that while writing he tried to find the most rational earthly origin of the object, promising the result in the next part.
 
-- **Status:** stated · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **as of** 2021-06-18 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** current · next —
 - **Author:** unknown
 - **Publisher:** unknown

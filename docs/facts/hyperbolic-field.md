@@ -46,9 +46,9 @@ Wording differs: yeast README says it depends on the plasma study for the meanin
 
 ### `hyperbolic-field.zafar-doi-not-asrp`
 
-DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection', Biosensors 13(6), 2023) is NOT an ASRP work; Crossref-checked 2026-07-14.
+DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection', Biosensors 13(6), 2023) is NOT an ASRP work; Crossref 2026-12-21: title and authors match, both authors are affiliated with Adam Mickiewicz University, Poznan.
 
-- **Status:** stated · **as of** 2026-07-14 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** unknown
@@ -56,3 +56,4 @@ DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion 
 - **Source:** https://doi.org/10.3390/bios13060595
 - **Say (EN):** The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication.
 - **Говорить (RU):** Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP.
+- **Replaces:** `hyperbolic-field.zafar-doi-not-asrp@2026-12-20`

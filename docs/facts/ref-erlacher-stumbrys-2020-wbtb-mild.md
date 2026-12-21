@@ -20,16 +20,17 @@ The abstract reports a sleep-laboratory experiment: participants were woken afte
 
 ### `ref-erlacher-stumbrys-2020-wbtb-mild.reading`
 
-The experiment used small groups, one laboratory night per participant and a student sample; a quoted induction rate should carry these limits.
+The sample was mainly students. The three MILD groups (11, 15 and 14 participants) spent one laboratory night each; the control group (11 participants) spent two non-consecutive nights; a quoted induction rate should carry these limits.
 
-- **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
-- **Review (2026-12-21):** current · next 2027-12-20
+- **Status:** stated · **as of** 2026-12-20 · checked 2026-12-21 · external: caveat
+- **Review (2026-12-21):** current · next 2027-12-21
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01383
-- **Say (EN):** Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat.
-- **Говорить (RU):** Erlacher, Stumbrys (2020): малые группы, одна ночь; цифры приводить с этой оговоркой.
+- **Say (EN):** Erlacher and Stumbrys (2020): mainly students; the MILD groups (11, 15 and 14 participants) had one night each, the control group (11) two nights with a break; quote rates with that caveat.
+- **Говорить (RU):** Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой.
+- **Replaces:** `ref-erlacher-stumbrys-2020-wbtb-mild.reading@2026-12-20`
 
 <a id="f-ref-erlacher-stumbrys-2020-wbtb-mild.record"></a>
 <a id="ref-erlacher-stumbrys-2020-wbtb-mild.record"></a>

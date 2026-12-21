@@ -57,12 +57,12 @@ The school text on adrenochrome (a fragment of the course 'The Art of Dreaming, 
 
 Document records of arcanum12th-documents hold 47 links to research from 23 documents (relation same_topic 40, qualifies 5, undermines 2; strength thematic 42, direct 5; target corners research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12, global-forecasting-system 3, hyperbolic-blood-plasma 1); document records verified: pass 35, pending 21, none 12.
 
-- **Status:** stated · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **as of** 2026-12-09 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/de1618cec6e19305422cb91c6f409819d1aed429/knowledge/documents
 - **Say (EN):** Document records of arcanum12th-documents hold 47 links to research from 23 documents (relation same_topic 40, qualifies 5, undermines 2; strength thematic 42, direct 5; target corners research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12, global-forecasting-system 3, hyperbolic-blood-plasma 1); document records verified: pass 35, pending 21, none 12.
 - **Говорить (RU):** Записи документов arcanum12th-documents содержат связей с исследованиями 47 из 23 документов (отношение same_topic 40, qualifies 5, undermines 2; сила thematic 42, direct 5; уголки-цели research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12, global-forecasting-system 3, hyperbolic-blood-plasma 1); проверка записей документов: pass 35, pending 21, none 12.
 

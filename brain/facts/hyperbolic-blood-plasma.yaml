@@ -17,9 +17,9 @@ facts:
   claim: 'Claim: the hyperbolic field changes blood-plasma coagulation (p=0.027; -37 %/-42 %; ''Hypothesis Supported''; effect
     ''reproduced'').'
   status: refuted
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-12-21'
   verified_by: provenance-auditor
   external: 'no'
   say_en: The plasma result is suggestive but inconclusive; it is not a demonstrated or reproduced effect.
@@ -27,6 +27,14 @@ facts:
   ledger: C19
   supersedes: null
   origin: closed ASRP materials
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:38-46
+  note: 'pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253
+    -> sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
+    [also sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253,
+    sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:38-46]. p = 0.027 is a model''s image-recognition
+    result (line 233); no test stands behind -37 % and -42 % (EVIDENCE.md:38-46).'
 - id: hyperbolic-blood-plasma.c19-data
   claim: The data README lists 7 patients, 101 images, 33 samples, experiment period Jan 24 - Feb 7, 2026.
   status: proven
@@ -513,17 +521,21 @@ facts:
     of them rest only on E0–E1; core 74 (67 on the source''s own text); 23 failed the strict check.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:1
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises,
     5 of them rest only on E0–E1; core 74 (67 on the source''s own text); 23 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-blood-plasma: 291 выводов (E0 87, E1 204, E2 0, E3 0, E4 0); критичных посылок 5, из них
     5 держатся только на E0–E1; ядро 74 (на тексте источника 67); строгую проверку не прошли 23.'
-  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  note: 'All semantic checks are agent-made; human spot check pending (ADR-0006 D8). pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:1
+    -> sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3 [also sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:45].
+    Recount 2026-12-21 matches; argument.yaml:45 is the premises list.'
   supersedes: null
   origin: corner:hyperbolic-blood-plasma
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:45
 - id: hyperbolic-blood-plasma.k-direct-measurement-absent
   claim: No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect
     is judged only from photographs.
@@ -642,18 +654,24 @@ facts:
     19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:1
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text
     19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
   say_ru: 'Ядро hyperbolic-blood-plasma опирается на 20 источников, из них собственных ASRP 20; оценено 20 (прочитано: abstract
     1, full-text 19; уровень источников: E0 19, E1 1; верность цитирования: matches 19, not-checked 1); судьба источников:
     unknown 1.'
-  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  note: 'ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet. pointer fixed 2026-12-21 (round
+    4): sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:1 -> sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3
+    [also sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:3, tools/import_corners.py:114-121].
+    Counts only the sources used by the core findings (tools/import_corners.py:114-121); all 20 are ASRP-linked and appraised.'
   supersedes: null
   origin: corner:hyperbolic-blood-plasma
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:3
+  - tools/import_corners.py:114-121
 - id: hyperbolic-blood-plasma.k-context
   claim: 'No independent literature exists on hyperbolic-field emitters, "time acceleration" or their effect on plasma; the
     OSF registration and the patent application are by the same group. The supporting works are general: LLM option-order

@@ -57,7 +57,7 @@ He describes a bubble-shaped object at about two kilometres altitude that crosse
 
 The author relays a second-hand account from an acquaintance of an encounter during Soviet army service in Kazakhstan with a craft the acquaintance entered; the author finds it identical to Lazar's description and concludes ancient craft were being studied in the Kazakh SSR.
 
-- **Status:** stated · **as of** 2021-06-22 · checked 2026-11-20 · external: no
+- **Status:** stated · **as of** 2021-06-22 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next —
 - **Author:** unknown
 - **Publisher:** unknown
