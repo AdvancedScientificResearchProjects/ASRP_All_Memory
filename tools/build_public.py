@@ -1370,6 +1370,15 @@ def llms(D: dict, sizes: dict) -> str:
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
+           "", "## Before quoting a claim",
+           "- Match JSON-LD `Claim.identifier` to `facts[].id` in `docs/data/memory.json` from the same revision. Without an exact match, withhold the quote.",
+           "- Check `external` first. Stop if it is `no` or unknown. This also prohibits publishing a correction for a refuted claim.",
+           "- For `caveat`, keep every qualification. "
+           "For `ok`, external quotation is allowed.",
+           "- Use `say_en` or `say_ru` for the requested language. If the record or wording is missing, withhold the quote. "
+           "Never substitute the raw `text` or `claim`.",
+           "- Cite the source, `status` and `as_of`. For `refuted` with `ok` or `caveat`, quote only the correction with its verdict.",
+           "- Before publishing, run `python3 tools/check.py <file>` on the draft.",
            "", "## By audience"] + [
         f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({BLOB}{m.group(2)})", first)
         for who, first, _what, _then in AUDIENCES["en"]] + [
