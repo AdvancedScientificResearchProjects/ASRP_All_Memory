@@ -1012,6 +1012,7 @@ def memory_json(D: dict) -> dict:
               "say_en": open_text(x.get("say_en")), "say_ru": open_text(x.get("say_ru")),
               "url": fact_url(x), "source_url": source_label(x.get("source")),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
+              **({"reproduction": x["reproduction"]} if x.get("reproduction") else {}),
               "supersedes": x.get("supersedes")} for x in sorted(D["facts"], key=lambda x: x["id"])]
     return {"meta": {"name": "ASRP memory map", "as_of": D["as_of"], "version": version(D), "generator": "tools/build_public.py",
                      "licence": "CC-BY-4.0", "url": GH, "visibility": "public", "fingerprint": D["fp"],
@@ -1064,6 +1065,10 @@ def fact_pages(D: dict) -> dict:
                   f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x.get('checked')} · external: {x.get('external')}"]
             if x.get("value") is not None:
                 L.append(f"- **Value:** {x.get('value')} {x.get('unit') or ''}".rstrip())
+            if x.get("reproduction"):
+                import reproduction_links
+                labels, code, result = reproduction_links.checked(x)
+                L.append(f"- **Calculation reproduced?** {labels[0]} · [code](../../{code}) · [result](../../{result})")
             L.append(f"- **Source:** {source_label(x.get('source'))}")
             if x.get("say_en"):
                 L.append(f"- **Say (EN):** {open_text(x.get('say_en'))}")

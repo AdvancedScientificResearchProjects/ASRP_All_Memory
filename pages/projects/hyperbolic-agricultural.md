@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field agricultural study**
 
-> Neuron `hyperbolic-agricultural` · kind `project` · 33 public facts (15 documented, 13 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-agricultural.yaml`](../../brain/facts/hyperbolic-agricultural.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-agricultural` · kind `project` · 38 public facts (15 documented, 18 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-agricultural.yaml`](../../brain/facts/hyperbolic-agricultural.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -20,6 +20,16 @@ visibility: public
 
 ## What it is
 The agricultural study is ASRP's plant-material study of the hyperbolic field. The document says it has no quantitative results and makes no separate IP claim [f:hyperbolic-agricultural.c21-no-results](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results). What exists is a planned randomised trial that is a design only, plus a small pilot layer of tray photos, one radish frame, microscope frames and one set-up germination experiment [f:hyperbolic-agricultural.s-agr-4](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-4) [f:hyperbolic-agricultural.exp29-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.exp29-design). The pilot reports are not proof of a treatment effect [f:hyperbolic-agricultural.c21-pilot](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot).
+
+## Recalculation of published numbers
+
+Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
+
+- **No.** The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials. [f:hyperbolic-agricultural.reanalysis-coherence](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence) · [code](../../tools/reproductions/agro/reproduce.py)
+- **Depends on the analysis.** The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. [f:hyperbolic-agricultural.reanalysis-area](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area) · [code](../../tools/reproductions/agro/reproduce.py)
+- **Yes.** The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect. [f:hyperbolic-agricultural.reanalysis-density](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density) · [code](../../tools/reproductions/agro/reproduce.py)
+- **Yes.** The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs. [f:hyperbolic-agricultural.reanalysis-panel](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel) · [code](../../tools/reproductions/agro/reproduce.py)
+- **Insufficient data.** The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone. [f:hyperbolic-agricultural.reanalysis-classifier](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier) · [code](../../tools/reproductions/agro/reproduce.py)
 
 ## Study card
 | Field | Value |

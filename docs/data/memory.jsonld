@@ -11731,6 +11731,106 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.reanalysis-area",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area",
+   "identifier": "hyperbolic-agricultural.reanalysis-area",
+   "text": "The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.reanalysis-classifier",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier",
+   "identifier": "hyperbolic-agricultural.reanalysis-classifier",
+   "text": "The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.reanalysis-coherence",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence",
+   "identifier": "hyperbolic-agricultural.reanalysis-coherence",
+   "text": "The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.reanalysis-density",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density",
+   "identifier": "hyperbolic-agricultural.reanalysis-density",
+   "text": "The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.reanalysis-panel",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel",
+   "identifier": "hyperbolic-agricultural.reanalysis-panel",
+   "text": "The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L80",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.report-own-limits-and-fix",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.report-own-limits-and-fix",
    "identifier": "hyperbolic-agricultural.report-own-limits-and-fix",
@@ -12527,6 +12627,46 @@
    "keywords": [
     "status: documented",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-blood-plasma.reanalysis-selection",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection",
+   "identifier": "hyperbolic-blood-plasma.reanalysis-selection",
+   "text": "For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-blood-plasma.reanalysis-tail",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail",
+   "identifier": "hyperbolic-blood-plasma.reanalysis-tail",
+   "text": "The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
    ]
   },
   {
@@ -13686,6 +13826,66 @@
    },
    "keywords": [
     "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.reanalysis-correlation",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation",
+   "identifier": "hyperbolic-saccharomyces.reanalysis-correlation",
+   "text": "The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.reanalysis-count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count",
+   "identifier": "hyperbolic-saccharomyces.reanalysis-count",
+   "text": "The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L78",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.reanalysis-mix",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix",
+   "identifier": "hyperbolic-saccharomyces.reanalysis-mix",
+   "text": "The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
     "external use: caveat"
    ]
   },
@@ -20311,6 +20511,26 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.reanalysis-readout",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.reanalysis-readout",
+   "identifier": "qtdsa.reanalysis-readout",
+   "text": "The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.s-qtd-1",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.s-qtd-1",
    "identifier": "qtdsa.s-qtd-1",
@@ -24326,6 +24546,46 @@
    },
    "keywords": [
     "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.reanalysis-score",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score",
+   "identifier": "uap-reverse-engineering.reanalysis-score",
+   "text": "The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.reanalysis-sd",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd",
+   "identifier": "uap-reverse-engineering.reanalysis-sd",
+   "text": "The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
     "external use: caveat"
    ]
   },

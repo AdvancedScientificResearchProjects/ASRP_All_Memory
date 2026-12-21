@@ -8529,6 +8529,121 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.",
+   "external": "caveat",
+   "id": "hyperbolic-agricultural.reanalysis-area",
+   "neuron": "hyperbolic-agricultural",
+   "reproduction": {
+    "code": "tools/reproductions/agro/reproduce.py",
+    "result": "sensitivity.tsv:2",
+    "verdict": "depends_on_choice"
+   },
+   "say_en": "The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.",
+   "say_ru": "Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.",
+   "external": "caveat",
+   "id": "hyperbolic-agricultural.reanalysis-classifier",
+   "neuron": "hyperbolic-agricultural",
+   "reproduction": {
+    "code": "tools/reproductions/agro/reproduce.py",
+    "result": "results.tsv:41",
+    "verdict": "no_data"
+   },
+   "say_en": "The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.",
+   "say_ru": "Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.",
+   "external": "caveat",
+   "id": "hyperbolic-agricultural.reanalysis-coherence",
+   "neuron": "hyperbolic-agricultural",
+   "reproduction": {
+    "code": "tools/reproductions/agro/reproduce.py",
+    "result": "results.tsv:38",
+    "verdict": "does_not"
+   },
+   "say_en": "The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.",
+   "say_ru": "Опубликованное p = 0,003 для когерентности не совпало при округлении до трёх знаков. Двусторонний асимптотический тест Манна — Уитни для 34 и 18 кадров даёт 0,002373. Кадры не являются независимыми опытами.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.",
+   "external": "caveat",
+   "id": "hyperbolic-agricultural.reanalysis-density",
+   "neuron": "hyperbolic-agricultural",
+   "reproduction": {
+    "code": "tools/reproductions/agro/reproduce.py",
+    "result": "sensitivity.tsv:3",
+    "verdict": "reproduces"
+   },
+   "say_en": "The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.",
+   "say_ru": "Для плотности на кадрах p = 0,001662 совпадает с опубликованным 0,002 после округления. Сравнение кадров не доказывает эффект на уровне растений.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.",
+   "external": "caveat",
+   "id": "hyperbolic-agricultural.reanalysis-panel",
+   "neuron": "hyperbolic-agricultural",
+   "reproduction": {
+    "code": "tools/reproductions/agro/reproduce.py",
+    "result": "results.tsv:4",
+    "verdict": "reproduces"
+   },
+   "say_en": "The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.",
+   "say_ru": "Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L80",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L80",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-07-03",
    "checked": "2026-12-13",
    "claim": "The 2026-07-03 pattern-embedding report prints the blind model panel's forced classification at 51 % (chance) beside its classifier, names pseudoreplication (frame instead of leaf or plant as the unit) as the \"First-order limitation\", and lists the fix: label frames by leaf or plant for leave-one-leaf-out testing, and standardise capture of control and treated in one session.",
@@ -9249,6 +9364,52 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.",
+   "external": "caveat",
+   "id": "hyperbolic-blood-plasma.reanalysis-selection",
+   "neuron": "hyperbolic-blood-plasma",
+   "reproduction": {
+    "code": "tools/reproductions/aggregate/reproduce.py",
+    "result": "diagnostics.tsv:2",
+    "verdict": "depends_on_choice"
+   },
+   "say_en": "For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.",
+   "say_ru": "Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.",
+   "external": "caveat",
+   "id": "hyperbolic-blood-plasma.reanalysis-tail",
+   "neuron": "hyperbolic-blood-plasma",
+   "reproduction": {
+    "code": "tools/reproductions/aggregate/reproduce.py",
+    "result": "results.tsv:8",
+    "verdict": "does_not"
+   },
+   "say_en": "The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.",
+   "say_ru": "Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-11-19",
    "checked": "2026-11-19",
    "claim": "The dataset exists as described: 7 patients, 101 photos; photos match logs.",
@@ -9669,8 +9830,8 @@
    "external": "ok",
    "id": "hyperbolic-saccharomyces.c20-n2",
    "neuron": "hyperbolic-saccharomyces",
-   "say_en": "The yeast +83% rests on two cycles only.",
-   "say_ru": "+83% по дрожжам основано всего на двух циклах.",
+   "say_en": "The reported +83% is a two-cycle image count contrast sensitive to label matching.",
+   "say_ru": "Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток.",
    "source": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L111",
    "status": "proven",
@@ -9813,8 +9974,8 @@
    "external": "caveat",
    "id": "hyperbolic-saccharomyces.group2-correction",
    "neuron": "hyperbolic-saccharomyces",
-   "say_en": "The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3.",
-   "say_ru": "Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3.",
+   "say_en": "The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching.",
+   "say_ru": "Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток.",
    "source": "sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:106",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L106",
    "status": "proven",
@@ -10289,6 +10450,75 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-schedule-vs-data",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation.",
+   "external": "caveat",
+   "id": "hyperbolic-saccharomyces.reanalysis-correlation",
+   "neuron": "hyperbolic-saccharomyces",
+   "reproduction": {
+    "code": "tools/reproductions/yeast/reproduce.py",
+    "result": "dependence.tsv:3",
+    "verdict": "reproduces"
+   },
+   "say_en": "The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation.",
+   "say_ru": "Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.",
+   "external": "caveat",
+   "id": "hyperbolic-saccharomyces.reanalysis-count",
+   "neuron": "hyperbolic-saccharomyces",
+   "reproduction": {
+    "code": "tools/reproductions/yeast/reproduce.py",
+    "result": "results.tsv:19",
+    "verdict": "depends_on_choice"
+   },
+   "say_en": "The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.",
+   "say_ru": "Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L78",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L78",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.",
+   "external": "caveat",
+   "id": "hyperbolic-saccharomyces.reanalysis-mix",
+   "neuron": "hyperbolic-saccharomyces",
+   "reproduction": {
+    "code": "tools/reproductions/yeast/reproduce.py",
+    "result": "mix.tsv:4",
+    "verdict": "depends_on_choice"
+   },
+   "say_en": "The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.",
+   "say_ru": "Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix",
    "value": null
   },
   {
@@ -16251,6 +16481,29 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings.",
+   "external": "caveat",
+   "id": "qtdsa.reanalysis-readout",
+   "neuron": "qtdsa",
+   "reproduction": {
+    "code": "tools/reproductions/qtdsa/reproduce.py",
+    "result": "results.tsv:20",
+    "verdict": "no_data"
+   },
+   "say_en": "The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings.",
+   "say_ru": "В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.reanalysis-readout",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself says hardware is not built, firmware not written, data not collected.",
@@ -19865,6 +20118,52 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-seven-agencies",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.",
+   "external": "caveat",
+   "id": "uap-reverse-engineering.reanalysis-score",
+   "neuron": "uap-reverse-engineering",
+   "reproduction": {
+    "code": "tools/reproductions/aggregate/reproduce.py",
+    "result": "results.tsv:34",
+    "verdict": "reproduces"
+   },
+   "say_en": "The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.",
+   "say_ru": "По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.",
+   "external": "caveat",
+   "id": "uap-reverse-engineering.reanalysis-sd",
+   "neuron": "uap-reverse-engineering",
+   "reproduction": {
+    "code": "tools/reproductions/aggregate/reproduce.py",
+    "result": "results.tsv:39",
+    "verdict": "depends_on_choice"
+   },
+   "say_en": "The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.",
+   "say_ru": "Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd",
    "value": null
   },
   {
@@ -25847,13 +26146,13 @@
  "meta": {
   "as_of": "2026-12-21",
   "counts": {
-   "facts": 1133,
+   "facts": 1146,
    "neurons": 248,
    "open": 73,
    "pages": 39,
    "proven": 423,
    "refuted": 25,
-   "stated": 612,
+   "stated": 625,
    "strong": 441,
    "weak": 229
   },
@@ -25876,7 +26175,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "c6b1b5c05a01",
+  "fingerprint": "de08a361f8e7",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -27595,7 +27894,7 @@
     "open": 4,
     "proven": 15,
     "refuted": 1,
-    "stated": 13
+    "stated": 18
    },
    "home": "pages/projects/hyperbolic-agricultural.md",
    "id": "hyperbolic-agricultural",
@@ -27615,7 +27914,7 @@
     "open": 6,
     "proven": 17,
     "refuted": 1,
-    "stated": 15
+    "stated": 17
    },
    "home": "pages/projects/hyperbolic-blood-plasma.md",
    "id": "hyperbolic-blood-plasma",
@@ -27755,7 +28054,7 @@
     "open": 4,
     "proven": 21,
     "refuted": 1,
-    "stated": 19
+    "stated": 22
    },
    "home": "pages/projects/hyperbolic-saccharomyces.md",
    "id": "hyperbolic-saccharomyces",
@@ -28995,7 +29294,7 @@
     "open": 4,
     "proven": 6,
     "refuted": 1,
-    "stated": 13
+    "stated": 14
    },
    "home": "pages/projects/qtdsa.md",
    "id": "qtdsa",
@@ -30515,7 +30814,7 @@
     "open": 5,
     "proven": 14,
     "refuted": 0,
-    "stated": 13
+    "stated": 15
    },
    "home": "pages/projects/uap-reverse-engineering.md",
    "id": "uap-reverse-engineering",

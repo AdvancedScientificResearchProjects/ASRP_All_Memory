@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **UAP Reverse Engineering Study**
 
-> Neuron `uap-reverse-engineering` · kind `project` · 32 public facts (14 documented, 13 stated, 5 open, 0 refuted) in [`brain/facts/uap-reverse-engineering.yaml`](../../brain/facts/uap-reverse-engineering.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `uap-reverse-engineering` · kind `project` · 34 public facts (14 documented, 15 stated, 5 open, 0 refuted) in [`brain/facts/uap-reverse-engineering.yaml`](../../brain/facts/uap-reverse-engineering.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -20,6 +20,13 @@ visibility: public
 
 ## What it is
 The UAP Reverse Engineering Study is a hub of 11 tracks; one is ASRP's own small experiment and ten collect and analyse public material [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven). ASRP's own experiment is one group session, one image-classifier control test and no laboratory measurement [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory). The asrp.tech site lists the study as an active research framework [f:uap-reverse-engineering.site-listing](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.site-listing).
+
+## Recalculation of published numbers
+
+Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
+
+- **Yes.** The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin. [f:uap-reverse-engineering.reanalysis-score](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [code](../../tools/reproductions/aggregate/reproduce.py)
+- **Depends on the analysis.** The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention. [f:uap-reverse-engineering.reanalysis-sd](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd) · [code](../../tools/reproductions/aggregate/reproduce.py)
 
 ## Study card
 | Field | Value |

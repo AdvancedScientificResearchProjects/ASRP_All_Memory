@@ -397,3 +397,21 @@ facts:
   note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:qtdsa:t-main
+- id: qtdsa.reanalysis-readout
+  claim: The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be
+    checked against readings.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be
+    checked against readings.
+  say_ru: В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по
+    показаниям невозможно.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: no_data
+    code: tools/reproductions/qtdsa/reproduce.py
+    result: results.tsv:20

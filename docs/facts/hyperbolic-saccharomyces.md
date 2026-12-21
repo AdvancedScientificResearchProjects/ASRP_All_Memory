@@ -43,8 +43,8 @@ Cycle 1 flips the order (CH21 densest, +74 %): '2 of 3 cycles support... 1 of 3 
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L111
-- **Say (EN):** The yeast +83% rests on two cycles only.
-- **Говорить (RU):** +83% по дрожжам основано всего на двух циклах.
+- **Say (EN):** The reported +83% is a two-cycle image count contrast sensitive to label matching.
+- **Говорить (RU):** Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток.
 
 <a id="hyperbolic-saccharomyces.c20-prereg"></a>
 
@@ -131,8 +131,8 @@ Regen-protection: 'stat. group-2 superiority' was replaced by 'CH17 +83% cell co
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L106
-- **Say (EN):** The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3.
-- **Говорить (RU):** Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3.
+- **Say (EN):** The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching.
+- **Говорить (RU):** Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток.
 
 <a id="hyperbolic-saccharomyces.imaging-2026-04-19"></a>
 
@@ -419,6 +419,42 @@ The protocol's observation schedule has seven time points (before, right after a
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L47
 - **Say (EN):** Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time point.
 - **Говорить (RU):** Планировалось семь моментов наблюдения; проанализированные снимки — одиночные конечные кадры без записанного момента времени.
+
+<a id="hyperbolic-saccharomyces.reanalysis-correlation"></a>
+
+### `hyperbolic-saccharomyces.reanalysis-correlation`
+
+The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/dependence.tsv#L3)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
+- **Say (EN):** The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation.
+- **Говорить (RU):** Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения.
+
+<a id="hyperbolic-saccharomyces.reanalysis-count"></a>
+
+### `hyperbolic-saccharomyces.reanalysis-count`
+
+The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/results.tsv#L19)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L78
+- **Say (EN):** The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.
+- **Говорить (RU):** Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась.
+
+<a id="hyperbolic-saccharomyces.reanalysis-mix"></a>
+
+### `hyperbolic-saccharomyces.reanalysis-mix`
+
+The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/mix.tsv#L4)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
+- **Say (EN):** The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.
+- **Говорить (RU):** Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава.
 
 <a id="hyperbolic-saccharomyces.s-sac-1"></a>
 

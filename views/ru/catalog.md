@@ -218,14 +218,14 @@
 | `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 2 | unknown |
 | `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)](../../pages/projects/hyperbolic-fish-caviar.md) | 2 | unknown |
 | `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения (OSF)](../../pages/projects/hyperbolic-plants.md) | 2 | unknown |
-| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 33 | unknown |
-| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 39 | unknown |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 38 | unknown |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 41 | unknown |
 | `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../pages/projects/hyperbolic-daat-crystal.md) | 2 | planned |
-| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 45 | unknown |
+| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 48 | unknown |
 | `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../pages/projects/inspira-x.md) | 3 | unknown |
 | `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 1 | unknown |
-| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 24 | unknown |
-| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 32 | unknown |
+| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 25 | unknown |
+| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 34 | unknown |
 | `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 8 | active |
 | `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 20 | active |
 

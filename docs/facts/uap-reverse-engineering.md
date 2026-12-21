@@ -244,6 +244,30 @@ The figure of 7 contributing agencies is: Department of War, FBI, NASA and State
 - **Say (EN):** The archive draws on records of seven US agencies across two releases (225 records).
 - **Говорить (RU):** Архив опирается на записи семи ведомств США в двух выпусках (225 записей).
 
+<a id="uap-reverse-engineering.reanalysis-score"></a>
+
+### `uap-reverse-engineering.reanalysis-score`
+
+The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L34)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326
+- **Say (EN):** The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.
+- **Говорить (RU):** По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение.
+
+<a id="uap-reverse-engineering.reanalysis-sd"></a>
+
+### `uap-reverse-engineering.reanalysis-sd`
+
+The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L39)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327
+- **Say (EN):** The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.
+- **Говорить (RU):** Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
+
 <a id="uap-reverse-engineering.s-uap-1"></a>
 
 ### `uap-reverse-engineering.s-uap-1`

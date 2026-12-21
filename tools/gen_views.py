@@ -357,6 +357,8 @@ def extra_views(ents, facts):
         _fact_block(lines, outside, ru, T, out)
         lines.append(T(f"\nNeurons without a direction: {nodir} facts, not rated.", f"\nНейроны без направления: фактов {nodir}, не оцениваются."))
         stats["evidence"] += len(outside)
+        import reproduction_links
+        lines.extend(["", reproduction_links.brief(facts, ru)])
         write(out / "briefs" / "evidence.md", "\n".join(lines) + "\n")
         CUR[0] = "factcheck"
         # ---- factcheck: refuted and open claims
