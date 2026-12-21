@@ -7,11 +7,16 @@ source_sha: a68bb91fd70083051438c4302cca1ed0b17a4e1b
 legacy_sha: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
 second_review:
   reviewed: 805
-  counts:
+  source_counts:
     documented_disagreements: 115
     open_questions: 172
     legacy_matches: 3
     excluded: 1
+  carried:
+    documented_disagreements: 86
+    open_questions: 107
+    legacy: 91
+    total: 284
 entries:
 - id: P1
   legacy_id: P1
@@ -24,6 +29,7 @@ entries:
     хаба.
   resolution_basis: round-2 register, row 12; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/gfs.yaml#L39-L40;
     https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-1096-1.md#L27-L33
+    (reconstructed)
   deciding_role: Редактор патентной хронологии
   evidence_needed: Привязать дату подачи к карточке KZ 2025/1096.1 и исправить производные интервалы. Для тезиса о первой
     подаче найти датированную запись ведомства за 2024 год и полную историю заявок GFS.
@@ -56,8 +62,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/metadata.yaml#L11
       source_pin: ee81dcdcb8396d389f593b320fb163722cd3647a
   - label: B
-    register_text: '`sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:33` «Filing date | 2025‑11‑08»; в хабе
-      нет подач раньше 2025-06-20'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-1096-1.md#L33
+      «Filing date | 2025‑11‑08»; в хабе нет подач раньше 2025-06-20
     snapshot: 2025-11-08 подача KZ 2025/1096.1, 2025-11-07 отдельная дата кабинета
     sources:
     - source_kind: legacy-source
@@ -80,8 +86,8 @@ entries:
   - label: A
     withheld: true
   - label: B
-    register_text: '`sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:28` название заявки «ГЛОБАЛЬНАЯ СИСТЕМА
-      ПРОГНОЗИРОВАНИЯ (GFS)»'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-1096-1.md#L28
+      название заявки «ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)»
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -97,6 +103,7 @@ entries:
     Patents Hub. Обе цифры применимы в своих областях.
   resolution_basis: round-2 register, row 14; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/README.md#L102;
     https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/kazpatent.yaml#L4-L5
+    (reconstructed)
   deciding_role: Редактор карты публикаций
   evidence_needed: При правке сводки указать фильтр по идентификаторам и отдельно сверить полный список семейств с индексом
     хаба.
@@ -138,7 +145,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/publications/README.md#L36
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:34` «Substantive examination … as of 2026‑07‑14»'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-1096-1.md#L34
+      «Substantive examination … as of 2026‑07‑14»
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -157,6 +165,7 @@ entries:
     и выдача требуют самостоятельных свидетельств.
   resolution_basis: round-2 register, row 16; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/publications/README.md#L37;
     https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/kazpatent.yaml#L5
+    (reconstructed)
   deciding_role: Редактор карточки ASRP.drift
   evidence_needed: Связать нейрон с публичным номером KZ 2026/0347.1. Для утверждений о стадии запросить отдельную датированную
     запись ведомства.
@@ -173,7 +182,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/entities.yaml#L814-L827
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`brain/facts/kazpatent.yaml:5` перечисляет «2026/0347.1»; `sources/legal/patents-hub/docs/applications/kz-2026-0347-1.md:29,32`'
+    register_text: '`brain/facts/kazpatent.yaml:5` перечисляет «2026/0347.1»; https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2026-0347-1.md#L29,
+      https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2026-0347-1.md#L32'
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     facts:
     - kazpatent.hub-7-applications-6-families
@@ -210,7 +220,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/us-copyrights.yaml#L4-L17
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`sources/legal/patents-hub/docs/copyrights/README.md:11` — три регистрации'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L11
+      — три регистрации
     snapshot: Раздел авторских регистраций на gitlink Patents Hub
     sources:
     - source_kind: legacy-source
@@ -266,7 +277,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/kazpatent.yaml#L43-L49
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:36` «No official public record linked yet»'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-0914-1.md#L36
+      «No official public record linked yet»
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -371,7 +383,9 @@ entries:
   status: resolved:A
   resolution: В публичном gitlink пресс-хаба строка 25 ведёт на запись Body Food System 30445851. Строка 21 является заголовком.
     Указатель памяти на 25 подтверждён для этого снимка.
-  resolution_basis: Сверка закреплённых публичных файлов A и B
+  resolution_basis: round-2 register, row 23; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/copyright-txu002116250.yaml#L9-L12;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alimentation-based-on-genetic-code/article.en.md#L25
+    (reconstructed)
   deciding_role: Редактор ссылок пресс-архива
   evidence_needed: Сохранить строку 25 для закреплённого пресс-хаба. При смене версии повторно сверить якорь и номер TXu002116250
     в целевой карточке US Copyright Office.
@@ -418,6 +432,7 @@ entries:
     snapshot: Повторное открытие каталога 2026-12-20 по записи памяти
     facts:
     - us-copyrights.four-registrations
+    - us-copyrights.not-a-patent
     sources:
     - source_kind: legacy-source
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/us-copyrights.yaml#L4-L21
@@ -440,7 +455,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/entities.yaml#L892
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`sources/legal/patents-hub/README.md:58-60` самая ранняя подача 2025-06-20'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L61
+      самая ранняя подача 2025-06-20
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -474,7 +490,10 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/kazpatent.yaml#L43-L56
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`sources/legal/patents-hub/README.md:7,22,23` — текст самого хаба; стадии — из закрытого кабинета'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7,
+      https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L22,
+      https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L23
+      — текст самого хаба; стадии — из закрытого кабинета
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -507,7 +526,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/RESEARCH_AND_IP.md#L93
       source_pin: 957c07f7fee2cbe750a99801e912f70eda151651
   - label: B
-    register_text: '`sources/legal/patents-hub/docs/applications/pct-kz2026-000010.md:34` «Deemed withdrawn»'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/pct-kz2026-000010.md#L34
+      «Deemed withdrawn»
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -523,6 +543,7 @@ entries:
     дата. Сопоставимой истории изменений карточек нет.
   resolution_basis: round-2 register, row 33; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L4-L15;
     https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L196-L214
+    (reconstructed)
   deciding_role: Редактор школьного каталога
   evidence_needed: Добавить дату и область в готовые фразы и сводки. Для сравнения выдачи с каталогом получить июльский список
     карточек и декабрьскую разбивку по статусу.
@@ -559,6 +580,7 @@ entries:
     изменения чисел отсутствуют.
   resolution_basis: round-2 register, row 34; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L83-L100;
     https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/lucid-dreams.yaml#L4-L24
+    (reconstructed)
   deciding_role: Редактор карточек курсов
   evidence_needed: Подписать июльский и декабрьский срезы у чисел уроков. Для объяснения изменения найти датированные первичные
     карточки одних и тех же курсов.
@@ -605,9 +627,9 @@ entries:
   register_row: round-2 register, row 35
   type: F-VER
   importance: M
-  status: resolved:A+B
+  status: open
   resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 35
+  resolution_basis: round-2 register, row 35 (reconstructed)
   deciding_role: Редактор метрик школьного каталога
   sides:
   - label: A
@@ -705,9 +727,9 @@ entries:
   register_row: round-2 register, row 39
   type: F-F
   importance: L
-  status: resolved:A+B
+  status: open
   resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 39
+  resolution_basis: round-2 register, row 39 (reconstructed)
   deciding_role: Куратор переводов хаба документов
   sides:
   - label: A
@@ -810,6 +832,7 @@ entries:
   resolution: В 1.1.2 актуальная рамка research. В 1.1.1 была esoteric. Статус in-development сохранился.
   resolution_basis: round-2 register, row 45; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/uap-reverse-engineering.yaml#L581-L599;
     https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/uap-reverse-engineering.yaml#L8
+    (reconstructed)
   deciding_role: Куратор классификации курсов
   evidence_needed: Указать research при ссылке на 1.1.2 и оставить esoteric в срезе 1.1.1. Привязать определение рамки к метаданным
     версии.
@@ -844,6 +867,7 @@ entries:
     с календарной датой.
   resolution_basis: round-2 register, row 46; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L132-L155;
     https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L12
+    (reconstructed)
   deciding_role: Куратор релизов каталога
   evidence_needed: Записать оба коммита и обновить ссылки на журнал в 14 записях по соответствующей версии.
   sides:
@@ -925,9 +949,9 @@ entries:
   register_row: round-2 register, row 69
   type: F-F, ST-W
   importance: H
-  status: resolved:B
+  status: open
   resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 69
+  resolution_basis: round-2 register, row 69 (reconstructed)
   deciding_role: Куратор регистраций OSF
   sides:
   - label: A
@@ -946,9 +970,9 @@ entries:
   register_row: round-2 register, row 70
   type: F-F, ST-W
   importance: H
-  status: resolved:B
+  status: open
   resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 70
+  resolution_basis: round-2 register, row 70 (reconstructed)
   deciding_role: Куратор регистраций OSF
   sides:
   - label: A
@@ -970,7 +994,7 @@ entries:
   status: open
   resolution: Фраза «после сбора» выходит за пределы claim. Соседняя запись фиксирует один этап 19–22.04.2026. Полный порядок
     событий остаётся открытым из-за ограничения доступа к метаданным и неполных сведений о сборе.
-  resolution_basis: round-2 register, row 35
+  resolution_basis: round-2 register, row 35 (reconstructed)
   deciding_role: Куратор хронологии регистрации исследования
   register_context: '`brain/facts/hyperbolic-saccharomyces.yaml:250-258`'
   evidence_needed: Уточнить готовые ответы по содержанию claim. Для порядка событий нужны датированная метаинформация регистрации
@@ -1127,11 +1151,12 @@ entries:
   status: resolved:A
   resolution: Факт со статусом stated сохраняет атрибуцию хабу. Обе краткие фразы должны вернуть атрибуцию. Само утверждение
     о заявителях и передаче прав требует отдельного подтверждения.
-  resolution_basis: 'round-2 register, row 77; '
+  resolution_basis: round-2 register, row 77 (reconstructed)
   deciding_role: Редактор патентных формулировок
   register_context: '`kazpatent.filed-by-individuals-no-assignment` (stated)'
-  evidence_needed: Вернуть атрибуцию Patents Hub и дату в оба ответа. Отдельно сверить заявителей и передачу прав по публичной
-    записи ведомства.
+  evidence_needed: 'Вернуть атрибуцию Patents Hub и дату 2026-06-06 в оба ответа. Заявителей сверить по записи ведомства.
+    Любую уступку прав сверить по документам цепочки прав. Отсутствие записи не доказывает отсутствия уступки. Окончательное
+    решение не принято (final_decision: null).'
   sides:
   - label: A
     register_text: утверждение без атрибуции хабу
@@ -1160,7 +1185,7 @@ entries:
   status: resolved:A+B
   resolution: Для результата по уведомлению применима A. При вопросе о разных источниках нужна B с обеими датами и меткой
     Registration. Итоговый юридический статус за пределами этих сведений требует даты и источника.
-  resolution_basis: 'round-2 register, row 78; '
+  resolution_basis: round-2 register, row 78 (reconstructed)
   deciding_role: Редактор патентных формулировок
   register_context: '`kazpatent.pct-deemed-withdrawn-2026-05-12`'
   evidence_needed: Для ответа о статусе привести дату и основание уведомления. При сравнении источников также указать более
@@ -1197,7 +1222,7 @@ entries:
   importance: M
   status: resolved:B
   resolution: B даёт точное число 8 из 14 (57,1%). В готовых фразах обоих языков сохранить числитель, знаменатель и дату.
-  resolution_basis: 'round-2 register, row 79; '
+  resolution_basis: round-2 register, row 79 (reconstructed)
   deciding_role: Редактор статистики курсов
   register_context: '`arcanum12th-education.lessons-zero-8-of-14`'
   evidence_needed: В обоих языках заменить округлённую фразу на 8 из 14 с датой наблюдения и проверить, какие карточки входят
@@ -1283,7 +1308,7 @@ entries:
   importance: M
   status: open
   deciding_role: Библиограф научных обзоров
-  register_context: '`pub-forecasting-…-technology.psi-meta-analyses-cited`'
+  register_context: '`pub-forecasting-banchenko-technology.psi-meta-analyses-cited`'
   evidence_needed: Указать точный абзац и DOI обзора, к которому относится g = 0,09, и сверить область числа в обеих кратких
     фразах.
   sides:
@@ -1640,9 +1665,9 @@ entries:
   register_row: round-2 register, row 108
   type: F-F
   importance: H
-  status: resolved:B
+  status: open
   resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 108
+  resolution_basis: round-2 register, row 108 (reconstructed)
   deciding_role: Куратор регистраций OSF
   sides:
   - label: A
@@ -1901,6 +1926,7 @@ entries:
     этого хаба.
   resolution_basis: round-2 register, row 152; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/START.md#L24;
     https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/rules/public-repos.yaml#L15
+    (reconstructed)
   deciding_role: Редактор входной документации памяти
   evidence_needed: Исправить START по публичному списку репозиториев, README и индексу заявок закреплённого хаба.
   sides:
@@ -1962,14 +1988,16 @@ entries:
     - source_kind: register-only
       source_address: round-2 register, row 153
       evidence_missing: Хаб даёт даты как заявления. Первичные публичные выписки для обоих событий в строке отсутствуют.
+    facts:
+    - asrp-llc-florida.crossref-prefix
 - id: U3
   legacy_id: U3
   register_row: round-2 register, row 154
   type: SRC, P-F
   importance: H
-  status: resolved:A+B
+  status: open
   resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 154
+  resolution_basis: round-2 register, row 154 (reconstructed)
   deciding_role: Куратор корпоративных источников
   sides:
   - label: A
@@ -2030,7 +2058,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L69
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`sources/legal/patents-hub/README.md:94` самая ранняя подача 2025-06-20'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L94
+      самая ранняя подача 2025-06-20
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -2266,9 +2295,9 @@ entries:
   type: M-H, ECHO
   importance: M
   status: open
-  resolution: Сверка r2-J различает техобзор 2025 года и заявленную рецензируемую статью 2024 года. Связь найденной статьи
+  resolution: Сверка round-2 различает техобзор 2025 года и заявленную рецензируемую статью 2024 года. Связь найденной статьи
     о снах с ASRP.drift и её рецензирование остаются без прямого указателя.
-  resolution_basis: round-2 register, row 25
+  resolution_basis: round-2 register, row 25 (reconstructed)
   deciding_role: Библиограф ASRP.drift
   evidence_needed: Найти DOI или страницу журнала для заявления 2024 года. Сравнить название, предмет и проектную атрибуцию,
     отдельно от техобзора 2025 года.
@@ -2319,7 +2348,8 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468
       source_pin: 957c07f7fee2cbe750a99801e912f70eda151651
   - label: B
-    register_text: '`sources/legal/patents-hub/README.md:106` — 2018-09-08'
+    register_text: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L106
+      — 2018-09-08
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -10850,6 +10880,50 @@ entries:
       field: source
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L106
       source_pin: 14a742395cf05788f942ffc6d973f85edfda8610
+- id: R3-F1105
+  type: SRC
+  importance: M
+  status: open
+  finding: open_question
+  second_key: F1105
+  review_axis: claim_vs_source
+  review_verdict: partial
+  review_flags:
+    en: lost
+    ru: lost
+    status: 'yes'
+  sides:
+  - label: A
+    register_text: Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+    snapshot: Память раунда 3 и снимки источников по указанным SHA.
+    sources:
+    - source_kind: crosscheck
+      field: claim
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L355-L360
+      source_pin: a68bb91fd70083051438c4302cca1ed0b17a4e1b
+    evidence_missing:
+    - Нужна безопасная публичная формулировка этой стороны.
+    facts:
+    - uap-reverse-engineering.repo-build-history
+  - label: B
+    register_text: Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+    snapshot: Память раунда 3 и снимки источников по указанным SHA.
+    sources:
+    - source_kind: question-origin
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L354
+      source_pin: a68bb91fd70083051438c4302cca1ed0b17a4e1b
+      scope: Запись памяти, породившая вопрос. Первичное свидетельство для этой стороны отсутствует.
+    evidence_missing:
+    - Нет подтверждённого публичного якоря для всей формулировки B.
+    - Нужен фрагмент с явным утверждением о том же свойстве и в той же области.
+    - Ревью оставило область или интерпретацию неопределённой.
+    - Часть проверенных указателей не удалось привязать к стороне и диапазону.
+    facts:
+    - uap-reverse-engineering.repo-build-history
+  deciding_role: Редактор ссылок и атрибуции
+  evidence_needed: Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Сопоставить датированные
+    версии и отдельно подписать дату события, публикации и сверки. Нет подтверждённого публичного якоря для всей формулировки
+    B.
 - id: R3-F1106
   second_key: F1106
   type: SRC

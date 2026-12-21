@@ -11,22 +11,22 @@
 | `version` | Версия данных реестра (сейчас 3). |
 | `source_register` | Название исходного регистра раунда 2: `round-2 register`. Адресуется строкой: `round-2 register, row N`. |
 | `source_sha`, `legacy_sha` | Полные 40-символьные SHA снимков памяти: текущего и раунда 2. |
-| `second_review` | Объём и счётчики принятой второй проверки. Только числа. |
+| `second_review` | Объём второй проверки. `source_counts` — счётчики исходного регистра, `carried` — счётчики записей, перенесённых в этот файл. Только числа. |
 | `entries` | Список записей. |
 
 ## Запись
 
 | Поле | Правило |
 |---|---|
-| `id` | Уникальный идентификатор. Legacy: `P1`, `S3`, `W9`, `B2`, `R1`, `U3`. Новые: `R3-F0001`. |
+| `id` | Уникальный идентификатор. Legacy: `P1`, `S3`, `W9`, `B2`, `R1`, `U3`. Новые: `R3-F0001`. Формат `[PSWBRU]\d+` или `R3-F\d{4}`. |
 | `legacy_id`, `register_row` | Для legacy-записи: исходный ID и адрес `round-2 register, row N`. |
 | `second_key` | Ключ записи при второй проверке (новые записи). |
-| `type`, `importance` | Исходные значения. Важность H, M, L или диапазон L–M. |
+| `type`, `importance` | Исходные значения. Важность H, M, L или диапазон L–M (других значений нет). |
 | `finding` | `documented_disagreement` (доступные и привязанные формулировки различаются) или `open_question` (недоступен источник, нет сопоставимой пары, нет свидетельства). Отсутствует у legacy-записей. |
 | `review_axis`, `review_verdict`, `review_flags` | Тип сравнения и вывод второй проверки. |
 | `status` | `open`, `resolved:A`, `resolved:B` или `resolved:A+B`. |
 | `resolution`, `resolution_basis` | Обязательны при `resolved:*`. Фиксируют конкретное свойство и его границы, основание — `round-2 register, row N` и закреплённые ссылки. Допустимы при `open` для частичного вывода. |
-| `deciding_role` | Роль, отвечающая за решение. |
+| `deciding_role` | Роль, отвечающая за решение. Обязательна. |
 | `evidence_needed` | Следующий проверяемый шаг. |
 | `register_context`, `recorded_status`, `verification_note`, `review_sources` | Необязательные уточнения. |
 | `sides` | Ровно две стороны с метками `A` и `B` в этом порядке. |
@@ -45,7 +45,7 @@
 | `sources` | Список указателей. Может быть пустым при явном `evidence_missing`. |
 | `evidence_missing` | Чего не хватает для проверки стороны. |
 
-Элемент `sources`: `source_kind` (`legacy-source`, `crosscheck`, `question-origin`, `git-tree`, `register-only`), `source_address`, `source_pin`.
+Элемент `sources`: `source_kind` (`legacy-source`, `crosscheck`, `question-origin`, `git-tree`, `register-only`), `source_address`, `source_pin`; необязательные `field` (поле факта или документа, к которому относится указатель) и `scope` (область, к которой указатель относится: например, запись памяти, породившая вопрос).
 
 - Ссылка на GitHub (`blob` или `tree`) обязана содержать полный SHA из 40 шестнадцатеричных символов. Если задан `source_pin`, он равен этому SHA. Для конкретного утверждения указывается якорь строки.
 - `register-only`: адрес имеет вид `round-2 register, row N`, `evidence_missing` описывает отсутствующий указатель. `source_pin` не задаётся.
@@ -61,4 +61,10 @@
 - Каждая ссылка GitHub blob/tree содержит 40-символьный SHA и совпадает с `source_pin`, если он задан.
 - Каждый `facts[]` существует в `brain/facts/`.
 - Пути рабочих папок (локальные каталоги проверяющих, домашние каталоги, закрытый подмодуль) не встречаются: список подстрок — `LOCAL_PATHS` в `tools/check.py`.
+- `id` по формату, `importance` и `source_kind` из перечней, `deciding_role` задан; `resolution_basis` — части `round-2 register, row N` или закреплённая ссылка.
+- Репозиторий закреплённой ссылки входит в `public` файла `rules/public-repos.yaml`.
+- Публичная сторона не ссылается (в `facts[]`, в `sources` и `review_sources` по закреплённой ссылке на `brain/facts`) на факт с `external` вне `ok|caveat` или из непубличного файла; коммит из ссылки берётся из истории git или докачивается `git fetch --depth=1 origin <sha>`.
+- Не все стороны скрыты; `resolved:*` не опирается на скрытую сторону.
+- Шаблоны V4 (почта, телефон, сумма, ИНН/БИН, номер договора) применяются ко всем строкам файла, показанным в представлениях или нет.
+- Битый ввод (не словарь, `id` не строка, элемент `facts` не строка, элемент `sources` не словарь) даёт сообщение, а не падение.
 - `finding`, если задан, — `documented_disagreement` или `open_question`.

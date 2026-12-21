@@ -180,38 +180,122 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
 
 CONFLICT_STATUS = {"open", "resolved:A", "resolved:B", "resolved:A+B"}
 CONFLICT_FINDING = {"documented_disagreement", "open_question"}
+CONFLICT_IMPORTANCE = {"H", "M", "L", "L\u2013M"}
+CONFLICT_SOURCE_KIND = {"legacy-source", "crosscheck", "question-origin", "git-tree", "register-only"}
+CONFLICT_ID = re.compile(r"[PSWBRU]\d+|R3-F\d{4}")
 # local folders of a working machine: never in public data (ADR-0016 D3); written in parts so that this file itself holds none
-LOCAL_PATHS = ("memory-" + "quality/", "/Us" + "ers/", "GE" + "O/", "priv" + "ate/")
-GH_PIN = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/[^/]+/(?:blob|tree)/([^/#?]+)/")
+LOCAL_PATHS = ("memory-" + "quality/", "/Us" + "ers/", "GE" + "O/", "priv" + "ate/", "sources/" + "legal", "_Sens" + "itive", "/t" + "mp/", "scratch" + "pad")
+GH_PIN = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/([^/]+)/(?:blob|tree)/([^/#?]+)/")
+GH_FACTS = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/([0-9a-f]{40})/(brain/facts/[\w.\-]+\.yaml)(?:#L(\d+)(?:-L(\d+))?)?$")
 REGISTER_ROW = re.compile(r"^round-2 register, row \d+$")
+# one `;`-part of resolution_basis: a register row or a pinned GitHub link; `(reconstructed)` marks a basis rebuilt after the source register
+BASIS_PART = re.compile(r"^(round-2 register, row \d+|https://github\.com/AdvancedScientificResearchProjects/[^/\s]+/(?:blob|tree)/[0-9a-f]{40}/\S+)( \(reconstructed\))?$")
+_PIN_CACHE = {}
 
 
-def conflicts(fids):
+def _pinned_facts(sha, path):
+    """(file visibility, [(first line, last line, fact id, external)]) of brain/facts/<file> at commit `sha`; None if the commit is not in the local history."""
+    k = (sha, path)
+    if k not in _PIN_CACHE:
+        r = subprocess.run(["git", "show", f"{sha}:{path}"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:  # shallow CI checkout: fetch just this commit (reachable from the public repository)
+            subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", sha], cwd=ROOT, capture_output=True, text=True)
+            r = subprocess.run(["git", "show", f"{sha}:{path}"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            _PIN_CACHE[k] = None
+        else:
+            lines = r.stdout.splitlines()
+            try:
+                d = yaml.safe_load(r.stdout) or {}
+            except yaml.YAMLError:
+                d = {}
+            ext = {x.get("id"): x.get("external") for x in (d.get("facts") or []) if isinstance(x, dict)} if isinstance(d, dict) else {}
+            starts = [(n, re.match(r"- id: (\S+)", l).group(1)) for n, l in enumerate(lines, 1) if re.match(r"- id: \S+", l)]
+            rng = [(n, (starts[j + 1][0] - 1 if j + 1 < len(starts) else len(lines)), i, ext.get(i)) for j, (n, i) in enumerate(starts)]
+            _PIN_CACHE[k] = (d.get("visibility") if isinstance(d, dict) else None, rng)
+    return _PIN_CACHE[k]
+
+
+def conflicts(fids, fext=None, fvis=None):
     """brain/conflicts.yaml (ADR-0016): the registry of contradictions and open questions."""
     p = ROOT / "brain/conflicts.yaml"
     if not p.exists():
         return [], 0
+    fext, fvis = fext or {}, fvis or {}
     err = []
-    doc = ld(p) or {}
+    doc = ld(p)
+    if not isinstance(doc, dict):
+        return ["conflicts: top level must be a mapping"], 0
     entries = doc.get("entries")
     if not isinstance(entries, list):
         return ["conflicts: `entries` must be a list"], 0
     for sha in ("source_sha", "legacy_sha"):
         if not re.fullmatch(r"[0-9a-f]{40}", str(doc.get(sha, ""))):
             err.append(f"conflicts: {sha} must be a full 40-hex SHA")
+    cfg = ld(ROOT / "rules/public-repos.yaml") or {}
+    public_repos = set(cfg.get("public") or []) if isinstance(cfg, dict) else set()
+    import check_visibility  # V4 patterns (e-mail, phone, amount, ...) apply to every string of the registry, rendered or not
     seen = set()
 
     def text_ok(where, t):
         for bad in LOCAL_PATHS:
             if bad in t:
                 err.append(f"conflicts:{where}: local path {bad!r} in public data")
+        for kind, hit in check_visibility.leaks_in(t):
+            err.append(f"conflicts:{where}: V4 {kind} {check_visibility.mask(hit)}")
+
+    def check_fact_ref(where, f, why):
+        if fext.get(f) not in ("ok", "caveat"):
+            err.append(f"conflicts:{where}: {why} {f} has external {fext.get(f)!r} (only ok|caveat may be public)")
+        if fvis.get(f) not in (None, "public"):
+            err.append(f"conflicts:{where}: {why} {f} is in a file with visibility {fvis.get(f)!r}")
+
+    def check_source(where, x, public):
+        if not isinstance(x, dict):
+            err.append(f"conflicts:{where}: a source must be a mapping")
+            return
+        sk = x.get("source_kind")
+        if sk not in CONFLICT_SOURCE_KIND:
+            err.append(f"conflicts:{where}: source_kind {sk!r} not in {sorted(CONFLICT_SOURCE_KIND)}")
+        a = str(x.get("source_address", ""))
+        m = GH_PIN.match(a)
+        if a.startswith("https://github.com/"):
+            if not m or not re.fullmatch(r"[0-9a-f]{40}", m.group(2)):
+                err.append(f"conflicts:{where}: GitHub address without a full 40-hex SHA: {a}")
+            else:
+                if m.group(1) not in public_repos:
+                    err.append(f"conflicts:{where}: repository {m.group(1)} is not in rules/public-repos.yaml: {a}")
+                if x.get("source_pin") and x["source_pin"] != m.group(2):
+                    err.append(f"conflicts:{where}: source_pin differs from the SHA in {a}")
+                g = GH_FACTS.match(a)
+                if g and public:
+                    pin = _pinned_facts(g.group(1), g.group(2))
+                    if pin is None:
+                        err.append(f"conflicts:{where}: commit {g.group(1)[:12]} not in local git history (use a full clone): cannot resolve {a}")
+                    else:
+                        vis, rng = pin
+                        if vis not in (None, "public"):
+                            err.append(f"conflicts:{where}: {g.group(2)} had visibility {vis!r} at {g.group(1)[:12]}")
+                        lo = int(g.group(3) or 1)
+                        hi = int(g.group(4) or g.group(3) or 10**9)
+                        for n1, n2, fid, ext in rng:
+                            if n1 <= hi and n2 >= lo:
+                                if ext not in ("ok", "caveat"):
+                                    err.append(f"conflicts:{where}: permalink lines {lo}-{hi} cover fact {fid} (external {ext!r} at the pin)")
+                                if fid in fext:
+                                    check_fact_ref(where, fid, "permalink resolves to fact")
+        elif sk == "register-only":
+            if not REGISTER_ROW.match(a):
+                err.append(f"conflicts:{where}: register-only address must be 'round-2 register, row N'")
 
     for n, e in enumerate(entries, 1):
         i = e.get("id") if isinstance(e, dict) else None
-        w = i or f"#{n}"
-        if not isinstance(e, dict) or not i:
-            err.append(f"conflicts: entry {n} has no id")
+        if not isinstance(e, dict) or not isinstance(i, str) or not i:
+            err.append(f"conflicts: entry {n} has no string id")
             continue
+        w = i
+        if not CONFLICT_ID.fullmatch(i):
+            err.append(f"conflicts:{w}: id must match [PSWBRU]\\d+ or R3-F\\d{{4}}")
         if i in seen:
             err.append(f"conflicts: duplicate id {i}")
         seen.add(i)
@@ -220,33 +304,54 @@ def conflicts(fids):
             err.append(f"conflicts:{w}: status {st!r} not in {sorted(CONFLICT_STATUS)}")
         if str(st).startswith("resolved:") and not (e.get("resolution") and e.get("resolution_basis")):
             err.append(f"conflicts:{w}: {st} needs `resolution` and `resolution_basis`")
+        if e.get("importance") not in CONFLICT_IMPORTANCE:
+            err.append(f"conflicts:{w}: importance {e.get('importance')!r} not in {sorted(CONFLICT_IMPORTANCE)}")
+        if not (isinstance(e.get("deciding_role"), str) and e["deciding_role"].strip()):
+            err.append(f"conflicts:{w}: deciding_role is missing")
         if e.get("finding") is not None and e["finding"] not in CONFLICT_FINDING:
             err.append(f"conflicts:{w}: finding {e['finding']!r} not in {sorted(CONFLICT_FINDING)}")
         if e.get("register_row") is not None and not REGISTER_ROW.match(str(e["register_row"])):
             err.append(f"conflicts:{w}: register_row must be 'round-2 register, row N'")
+        if e.get("resolution_basis") is not None:
+            for part in str(e["resolution_basis"]).split(";"):
+                if not BASIS_PART.match(part.strip()):
+                    err.append(f"conflicts:{w}: resolution_basis part {part.strip()[:60]!r} is neither 'round-2 register, row N' nor a pinned GitHub link")
         sides = e.get("sides")
         if not isinstance(sides, list) or [s.get("label") if isinstance(s, dict) else None for s in sides] != ["A", "B"]:
             err.append(f"conflicts:{w}: sides must be labelled A then B")
-            sides = [s for s in sides or [] if isinstance(s, dict)]
-        srcs = [(f"{w}/{s.get('label')}", x) for s in sides for x in s.get("sources") or []]
-        srcs += [(f"{w}/review", x) for x in e.get("review_sources") or []]
+            sides = [s for s in sides if isinstance(s, dict)] if isinstance(sides, list) else []
+        if sides and all(s.get("withheld") for s in sides):
+            err.append(f"conflicts:{w}: both sides are withheld (a record without a public side is not published)")
+        if str(st).startswith("resolved:") and any(s.get("withheld") for s in sides):
+            err.append(f"conflicts:{w}: {st} rests on a withheld side (set status: open)")
         for s in sides:
+            lab = f"{w}/{s.get('label')}"
+            pub = not s.get("withheld")
             if s.get("withheld") and set(s) != {"label", "withheld"}:
-                err.append(f"conflicts:{w}/{s.get('label')}: a withheld side keeps only label and withheld")
-            for f in s.get("facts") or []:
-                if f not in fids:
-                    err.append(f"conflicts:{w}/{s.get('label')}: fact {f} does not exist")
-        for where, x in srcs:
-            a = str(x.get("source_address", ""))
-            m = GH_PIN.match(a)
-            if a.startswith("https://github.com/"):
-                if not m or not re.fullmatch(r"[0-9a-f]{40}", m.group(1)):
-                    err.append(f"conflicts:{where}: GitHub address without a full 40-hex SHA: {a}")
-                elif x.get("source_pin") and x["source_pin"] != m.group(1):
-                    err.append(f"conflicts:{where}: source_pin differs from the SHA in {a}")
-            elif x.get("source_kind") == "register-only":
-                if not REGISTER_ROW.match(a):
-                    err.append(f"conflicts:{where}: register-only address must be 'round-2 register, row N'")
+                err.append(f"conflicts:{lab}: a withheld side keeps only label and withheld")
+            fl = s.get("facts") or []
+            if not isinstance(fl, list):
+                err.append(f"conflicts:{lab}: facts must be a list")
+                fl = []
+            for f in fl:
+                if not isinstance(f, str):
+                    err.append(f"conflicts:{lab}: facts item must be a string id")
+                elif f not in fids:
+                    err.append(f"conflicts:{lab}: fact {f} does not exist")
+                elif pub:
+                    check_fact_ref(lab, f, "fact")
+            ss = s.get("sources") or []
+            if not isinstance(ss, list):
+                err.append(f"conflicts:{lab}: sources must be a list")
+                ss = []
+            for x in ss:
+                check_source(lab, x, pub)
+        rs = e.get("review_sources") or []
+        if not isinstance(rs, list):
+            err.append(f"conflicts:{w}: review_sources must be a list")
+            rs = []
+        for x in rs:
+            check_source(f"{w}/review", x, True)
         text_ok(w, yaml.safe_dump(e, allow_unicode=True))
     text_ok("file", yaml.safe_dump({k: v for k, v in doc.items() if k != "entries"}, allow_unicode=True))
     return err, len(entries)
@@ -289,6 +394,7 @@ def schema():
             err.append(f"rules/id-aliases.yaml: {old} is not in `folded` of {canon}")
     fids = set()
     fent = {}  # fact id -> entity (file `entity:` or stem); used to check linked page refs
+    fvis = {}  # fact id -> visibility of its file (None = public)
     fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
@@ -302,6 +408,7 @@ def schema():
             fids.add(fid)
             fent[fid] = eid
             fext[fid] = x.get("external")
+            fvis[fid] = d.get("visibility")
             if x.get("status") not in STATUS:
                 err.append(f"{f.name}:{fid}: status {x.get('status')!r}")
             if x.get("external") not in EXTERNAL:
@@ -390,7 +497,7 @@ def schema():
                 for sec in ("## Built on", "## Leads to"):
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
-    cerr, ncon = conflicts(fids)
+    cerr, ncon = conflicts(fids, fext, fvis)
     err.extend(cerr)
     if not err:
         run = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",

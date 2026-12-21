@@ -119,8 +119,14 @@ def conflicts_view(ru, out, T, facts):
     if not doc:
         return
     ent_of = {x["id"]: x["_e"] for x in facts}
-    entries = doc.get("entries") or []
+    # a malformed record is reported by tools/check.py --schema; the view skips it instead of raising
+    entries = [e for e in (doc.get("entries") or []) if isinstance(e, dict) and isinstance(e.get("id"), str)
+               and isinstance(e.get("status"), str) and isinstance(e.get("sides"), list) and all(isinstance(x, dict) for x in e["sides"])]
     tag = "" if ru else " (RU)"
+
+    def rt(x):  # Cyrillic text in the EN view is marked (RU)
+        x = esc(x)
+        return x + " (RU)" if not ru and re.search("[а-яёА-ЯЁ]", x) else x
 
     def src(x):
         a = str(x.get("source_address", ""))
@@ -138,46 +144,46 @@ def conflicts_view(ru, out, T, facts):
                "Места, где память или её источники расходятся, и вопросы, на которые пока нет свидетельства. Показаны только публичные стороны; сторона, которая опирается на непубличные материалы, помечена как скрытая. Открытая запись не говорит, какая сторона права. Схема: [`rules/conflicts-schema.md`](../../rules/conflicts-schema.md), решение: [ADR-0016](../../decisions/ADR-0016-conflicts-registry.md).")]
     n_st = {}
     for e in entries:
-        k = "open" if e["status"] == "open" else "resolved"
+        k = "open" if e.get("status") == "open" else "resolved"
         n_st[k] = n_st.get(k, 0) + 1
     lines.append(f"\n{T('Entries', 'Записей')}: {len(entries)} · {T('open', 'открытых')}: {n_st.get('open', 0)} · {T('resolved', 'решённых')}: {n_st.get('resolved', 0)}\n")
     lines.append(f"| id | {T('type', 'тип')} | {T('importance', 'важность')} | {T('status', 'статус')} | {T('finding', 'вывод проверки')} |\n|---|---|---|---|---|")
     for e in entries:
-        lines.append(f"| [`{e['id']}`](#{e['id'].lower()}) | {esc(e.get('type'))} | {e.get('importance')} | {e['status']} | {e.get('finding', '')} |")
+        lines.append(f"| [`{e['id']}`](#{e['id'].lower()}) | {rt(e.get('type'))} | {e.get('importance')} | {e.get('status')} | {e.get('finding', '')} |")
     for grp, title in (("resolved", T("Resolved", "Решённые")), ("open", T("Open", "Открытые"))):
-        sel = [e for e in entries if (e["status"] == "open") == (grp == "open")]
+        sel = [e for e in entries if (e.get("status") == "open") == (grp == "open")]
         lines.append(f"\n## {title} ({len(sel)})")
         for e in sel:
             lines.append(f"\n### {e['id']}\n")
-            lines.append(f"{T('type', 'тип')} `{esc(e.get('type'))}` · {T('importance', 'важность')} {e.get('importance')} · {T('status', 'статус')} `{e['status']}`" + (f" · `{e['finding']}`" if e.get("finding") else ""))
+            lines.append(f"{T('type', 'тип')} `{rt(e.get('type'))}` · {T('importance', 'важность')} {e.get('importance')} · {T('status', 'статус')} `{e.get('status')}`" + (f" · `{e['finding']}`" if e.get("finding") else ""))
             if e.get("register_row"):
                 lines.append(f"\n{T('Origin', 'Происхождение')}: {e['register_row']}")
-            snaps = [sd.get("snapshot") for sd in e["sides"] if not sd.get("withheld")]
+            snaps = [sd.get("snapshot") for sd in e.get("sides") or [] if not sd.get("withheld")]
             same_snap = len(snaps) == 2 and snaps[0] == snaps[1]
             if same_snap:
                 lines.append(f"\n{T('Snapshot', 'Снимок')}{tag}: {esc(snaps[0])}")
-            for sd in e["sides"]:
+            for sd in e.get("sides") or []:
                 if sd.get("withheld"):
-                    lines.append(f"\n- **{sd['label']}**: {T('withheld (rests on non-public material)', 'скрыта (опирается на непубличные материалы)')}")
+                    lines.append(f"\n- **{sd.get('label')}**: {T('withheld (rests on non-public material)', 'скрыта (опирается на непубличные материалы)')}")
                     continue
-                lines.append(f"\n- **{sd['label']}**{tag}: {esc(sd.get('register_text'))}")
+                lines.append(f"\n- **{sd.get('label')}**{tag}: {esc(sd.get('register_text'))}")
                 if sd.get("snapshot") and not same_snap:
                     lines.append(f"  - {T('snapshot', 'снимок')}{tag}: {esc(sd['snapshot'])}")
                 if sd.get("facts"):
-                    lines.append(f"  - {T('facts', 'факты')}: " + ", ".join(fact(f) for f in sd["facts"]))
+                    lines.append(f"  - {T('facts', 'факты')}: " + ", ".join(fact(f) for f in sd["facts"] if isinstance(f, str)))
                 by_kind = {}
-                for x in sd.get("sources") or []:
+                for x in [y for y in sd.get("sources") or [] if isinstance(y, dict)]:
                     if x.get("evidence_missing"):
-                        lines.append(f"  - {x['source_kind']}: {src(x)} — {esc(x['evidence_missing'])}{tag}")
+                        lines.append(f"  - {x.get('source_kind')}: {src(x)} — {esc(x['evidence_missing'])}{tag}")
                     else:
-                        by_kind.setdefault(x["source_kind"], []).append(src(x))
+                        by_kind.setdefault(str(x.get("source_kind")), []).append(src(x))
                 for k, v in by_kind.items():
                     lines.append(f"  - {k}: " + " · ".join(v))
                 if sd.get("evidence_missing"):
                     lines.append(f"  - {T('missing', 'не хватает')}{tag}: {esc(sd['evidence_missing'])}")
             if e.get("resolution"):
                 lines.append(f"\n{T('Resolution', 'Решение')}{tag}: {esc(e['resolution'])}")
-                lines.append(f"\n{T('Basis', 'Основание')}: {esc(e.get('resolution_basis'))}")
+                lines.append(f"\n{T('Basis', 'Основание')}: {rt(e.get('resolution_basis'))}")
             if e.get("evidence_needed"):
                 lines.append(f"\n{T('Evidence needed', 'Что нужно')}{tag}: {esc(e['evidence_needed'])}")
             if e.get("deciding_role"):
