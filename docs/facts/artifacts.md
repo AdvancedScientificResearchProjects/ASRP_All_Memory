@@ -119,13 +119,13 @@ The market lecture says the author bought crystals in a shop in Mount Shasta, Ca
 
 ### `artifacts.gaia-argument`
 
-Refuted: The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
+Original claim refuted. Correction — The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
 
 - **Status:** refuted · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L91
-- **Say (EN):** Refuted: The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
-- **Говорить (RU):** Опровергнуто: Работы о Гее, на которые ссылается лекция, реальны, но они о саморегуляции планеты, а не о разумной Земле.
+- **Say (EN):** Original claim refuted. Correction — The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Работы о Гее, на которые ссылается лекция, реальны, но они о саморегуляции планеты, а не о разумной Земле.
 
 <a id="f-artifacts.hub-lessons"></a>
 <a id="artifacts.hub-lessons"></a>

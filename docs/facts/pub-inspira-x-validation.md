@@ -33,13 +33,13 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 ### `pub-inspira-x-validation.c18-validated`
 
-Refuted: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
+Original claim refuted. Correction — The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
 
 - **Status:** refuted · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Refuted: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
-- **Говорить (RU):** Опровергнуто: Реестр научного хаба прямо оговаривает, что статья не является клинической валидацией в регуляторном смысле.
+- **Say (EN):** Original claim refuted. Correction — The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Реестр научного хаба прямо оговаривает, что статья не является клинической валидацией в регуляторном смысле.
 - **Replaces:** `pub-inspira-x-validation.c18-validated@2026-11-20`
 
 <a id="f-pub-inspira-x-validation.doi"></a>
