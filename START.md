@@ -81,7 +81,8 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 - Before writing text for outside (site, article, deck, grant): `python3 tools/check.py <file>`; use `say_en/say_ru`
   of facts with `external: ok|caveat` only. A fact card or export line that starts with **"Not for outside use"** is a fact
   with `external: no`: read it to understand, do not quote it or its numbers outside. A card that starts with
-  **"Original claim refuted"** shows the false wording first; the sentence to use is the correction after it (`say_en/say_ru`).
+  **"Original claim refuted"** shows the false wording first; the sentence to use is the correction after it (`say_en/say_ru`),
+  and outside only if that fact is `external: ok|caveat`.
 - Never store or repeat personal data (students, participants, biodata, counterparties' details). See `rules/memory-policy.md`.
 
 ## After your task (this is how the brain learns)
