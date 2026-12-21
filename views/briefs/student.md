@@ -11,7 +11,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 10 facts with health wording are left out.
 
-## Courses and status (62)
+## Courses and status (facts: 62)
 
 <details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
 

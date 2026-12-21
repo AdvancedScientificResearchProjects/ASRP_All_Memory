@@ -36,6 +36,9 @@ One list, one row per thing you can think about. `id` is stable, kebab-case, nev
 `<corner>:<local-id>`, `home` = the corner's `knowledge/findings.yaml`; memory never edits it — ADR-0006 D1, D3,
 [knowledge standard](knowledge-standard.md) §11). A source stays kind `work`.
 
+`v1` / `v1_extra`: paths of the neuron in the retired v1 map (`maps/…`, old `pages/…`). They record where the neuron came
+from; those files are not in this tree — do not look for them.
+
 Retired ids: a neuron folded into another keeps its id in the parent's `folded` list and in `rules/id-aliases.yaml`
 (`id`, `folded_into`, `name`, `kind`); the id is never reused (ADR-0010 D3; `tools/check.py` verifies).
 
