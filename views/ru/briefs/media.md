@@ -147,7 +147,7 @@
 
 <details><summary><b>Inspira-X — клиническая валидация (статья)</b> (7)</summary>
 
-- Статья об Inspira-X - неконтролируемый пилот до/после на 77 людях без описанного статистического теста. <sub>[pub-inspira-x-validation.c18-design](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
+- Статья об Inspira-X (опубликована ASRP самостоятельно, DOI 10.66082/asrp-2026-001) — четырёхнедельный неконтролируемый пилот до/после на 77 людях без описанного статистического теста. <sub>[pub-inspira-x-validation.c18-design](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
 - Часть процентов в статье об Inspira-X не сходится с её собственными таблицами. (с оговоркой) <sub>[pub-inspira-x-validation.c18-percent](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
 - Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация. (с оговоркой) <sub>[pub-inspira-x-validation.doi](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)</sub>
 - Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026. (с оговоркой) <sub>[pub-inspira-x-validation.journal-record-2026-04-11](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11)</sub>

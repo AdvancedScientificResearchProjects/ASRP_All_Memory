@@ -317,7 +317,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (7)</summary>
 
-- The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. <sub>[pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
+- The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) is a 4-week, 77-person uncontrolled before/after pilot with no statistical test described. <sub>[pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
 - Several percentages in the Inspira-X article do not match its own tables. (caveat) <sub>[pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
 - Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. (caveat) <sub>[pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)</sub>
 - The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026. (caveat) <sub>[pub-inspira-x-validation.journal-record-2026-04-11](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11)</sub>
