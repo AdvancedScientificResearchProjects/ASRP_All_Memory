@@ -175,12 +175,12 @@ facts:
     grades that tick STATED and notes that whitepaper/README.md lists no plasma-study journal article or preprint. The same
     list grades ''Agricultural field trials Day-4+: ongoing'' NOT VERIFIED, with no evidence on the page.'
   status: stated
-  source: sources/ecosystem-map/docs/ROADMAP.md:91
+  source: sources/ecosystem-map/docs/ROADMAP.md:63
   also:
-  - sources/ecosystem-map/docs/ROADMAP.md:24
-  - sources/ecosystem-map/docs/ROADMAP.md:93
+  - sources/ecosystem-map/docs/ROADMAP.md:21
+  - sources/ecosystem-map/docs/ROADMAP.md:65
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-21'
   external: 'no'
   say_en: The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.
   say_ru: Отметка «опубликовано» у исследования плазмы в дорожной карте не подкреплена указанной статьёй или препринтом.
