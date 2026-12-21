@@ -24,56 +24,56 @@ and how it links to other texts and to ASRP research. Memory holds only the top 
 passed a second agent's check, and links. Everything here is `stated` and `external: no`.
 
 ## The corpus in numbers
-- Document records, findings, record status, basis, sources and runs: [f:media-documents.k-corpus]. Own voice
+- Document records, findings, record status, basis, sources and runs: [f:media-documents.k-corpus](../../docs/facts/media-documents.md#media-documents.k-corpus). Own voice
   dominates: most findings are the text speaking for itself, the rest retell a source.
-- Evidence levels: [f:media-documents.k-evidence] - nothing above E1.
-- Newer counts (2026-12-12, after the corner grew): [f:media-documents.k-corpus-2026-12-12], evidence levels
-  [f:media-documents.k-evidence-2026-12-12]; the corner's own hub text still shows the older total.
-- Hub claims passed, failed and routed to the owner: [f:media-documents.k-claims].
+- Evidence levels: [f:media-documents.k-evidence](../../docs/facts/media-documents.md#media-documents.k-evidence) - nothing above E1.
+- Newer counts (2026-12-12, after the corner grew): [f:media-documents.k-corpus-2026-12-12](../../docs/facts/media-documents.md#media-documents.k-corpus-2026-12-12), evidence levels
+  [f:media-documents.k-evidence-2026-12-12](../../docs/facts/media-documents.md#media-documents.k-evidence-2026-12-12); the corner's own hub text still shows the older total.
+- Hub claims passed, failed and routed to the owner: [f:media-documents.k-claims](../../docs/facts/media-documents.md#media-documents.k-claims).
 
 ## Main themes (passing hub claims only)
 **Lucid dreaming: practice and evidence.** MILD is taught the same way without its source
-[f:media-documents.kc-mild-taught-the-same-way-without-source]; ASRP practice texts say induction is open to anyone
-while the researchers interviewed say it is hard and rare [f:media-documents.kc-accessible-to-anyone-vs-hard-and-rare];
+[f:media-documents.kc-mild-taught-the-same-way-without-source](../../docs/facts/media-documents.md#media-documents.kc-mild-taught-the-same-way-without-source); ASRP practice texts say induction is open to anyone
+while the researchers interviewed say it is hard and rare [f:media-documents.kc-accessible-to-anyone-vs-hard-and-rare](../../docs/facts/media-documents.md#media-documents.kc-accessible-to-anyone-vs-hard-and-rare);
 induction devices are promised while an interviewed researcher says none is reliable
-[f:media-documents.kc-induction-devices-promised-vs-not-reliable]; "studies show" brain imaging confirms lucidity,
-with no study named [f:media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies]; clinical use for
-nightmares and PTSD is named, with one paper cited [f:media-documents.kc-clinical-use-nightmares-and-ptsd];
+[f:media-documents.kc-induction-devices-promised-vs-not-reliable](../../docs/facts/media-documents.md#media-documents.kc-induction-devices-promised-vs-not-reliable); "studies show" brain imaging confirms lucidity,
+with no study named [f:media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies](../../docs/facts/media-documents.md#media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies); clinical use for
+nightmares and PTSD is named, with one paper cited [f:media-documents.kc-clinical-use-nightmares-and-ptsd](../../docs/facts/media-documents.md#media-documents.kc-clinical-use-nightmares-and-ptsd);
 rehearsal in lucid dreams improves simple skills, within stated limits
-[f:media-documents.kc-lucid-rehearsal-improves-skills].
+[f:media-documents.kc-lucid-rehearsal-improves-skills](../../docs/facts/media-documents.md#media-documents.kc-lucid-rehearsal-improves-skills).
 
 **ASRP's programme retold.** The Banchenko algorithm is presented as a working method with no measure
-[f:media-documents.kc-banchenko-algorithm-presented-as-working-method], more strongly than the study behind it
-[f:media-documents.kc-algorithm-articles-stronger-than-study], and what it is drifts across documents
-[f:media-documents.kc-algorithm-content-drifts-across-documents]. Arcanum12th is presented as a research product with
-no evaluation [f:media-documents.kc-arcanum12th-presented-as-research-product]. Dream synchronisation appears as an aim,
-not a result [f:media-documents.kc-dream-sync-retold-as-aim-not-result], and as brain-rhythm synchronisation the pilot
-did not measure [f:media-documents.kc-sync-brain-rhythms-stronger-than-pilot]. Predictive dreams recur with no hit
-rate [f:media-documents.kc-predictive-dreams-recur-without-accuracy]; GFS/GMS data flows are asserted from ASRP's side
-only [f:media-documents.kc-gfs-gms-dataflow-asserted]; the EEG-matched alpha method is retold without its limits
-[f:media-documents.kc-grivtsova-method-retold-without-limits].
+[f:media-documents.kc-banchenko-algorithm-presented-as-working-method](../../docs/facts/media-documents.md#media-documents.kc-banchenko-algorithm-presented-as-working-method), more strongly than the study behind it
+[f:media-documents.kc-algorithm-articles-stronger-than-study](../../docs/facts/media-documents.md#media-documents.kc-algorithm-articles-stronger-than-study), and what it is drifts across documents
+[f:media-documents.kc-algorithm-content-drifts-across-documents](../../docs/facts/media-documents.md#media-documents.kc-algorithm-content-drifts-across-documents). Arcanum12th is presented as a research product with
+no evaluation [f:media-documents.kc-arcanum12th-presented-as-research-product](../../docs/facts/media-documents.md#media-documents.kc-arcanum12th-presented-as-research-product). Dream synchronisation appears as an aim,
+not a result [f:media-documents.kc-dream-sync-retold-as-aim-not-result](../../docs/facts/media-documents.md#media-documents.kc-dream-sync-retold-as-aim-not-result), and as brain-rhythm synchronisation the pilot
+did not measure [f:media-documents.kc-sync-brain-rhythms-stronger-than-pilot](../../docs/facts/media-documents.md#media-documents.kc-sync-brain-rhythms-stronger-than-pilot). Predictive dreams recur with no hit
+rate [f:media-documents.kc-predictive-dreams-recur-without-accuracy](../../docs/facts/media-documents.md#media-documents.kc-predictive-dreams-recur-without-accuracy); GFS/GMS data flows are asserted from ASRP's side
+only [f:media-documents.kc-gfs-gms-dataflow-asserted](../../docs/facts/media-documents.md#media-documents.kc-gfs-gms-dataflow-asserted); the EEG-matched alpha method is retold without its limits
+[f:media-documents.kc-grivtsova-method-retold-without-limits](../../docs/facts/media-documents.md#media-documents.kc-grivtsova-method-retold-without-limits).
 
 **Hidden knowledge and the nature of dreams.** Lazar's element-115 story frames two pieces
-[f:media-documents.kc-lazar-element-115-shared-frame]; shared dreams are reported but not accepted by the
-researchers asked [f:media-documents.kc-shared-dreams-reported-but-not-accepted]; what a dream is differs by speaker
-[f:media-documents.kc-what-a-dream-is-differs]; Castaneda supplies vocabulary, not evidence
-[f:media-documents.kc-castaneda-as-vocabulary].
+[f:media-documents.kc-lazar-element-115-shared-frame](../../docs/facts/media-documents.md#media-documents.kc-lazar-element-115-shared-frame); shared dreams are reported but not accepted by the
+researchers asked [f:media-documents.kc-shared-dreams-reported-but-not-accepted](../../docs/facts/media-documents.md#media-documents.kc-shared-dreams-reported-but-not-accepted); what a dream is differs by speaker
+[f:media-documents.kc-what-a-dream-is-differs](../../docs/facts/media-documents.md#media-documents.kc-what-a-dream-is-differs); Castaneda supplies vocabulary, not evidence
+[f:media-documents.kc-castaneda-as-vocabulary](../../docs/facts/media-documents.md#media-documents.kc-castaneda-as-vocabulary).
 
 **How the corpus speaks.** Guests decline the premises of the editor's questions
-[f:media-documents.kc-guests-decline-the-questions-premises]; the explainer cluster cites itself
-[f:media-documents.kc-explainer-cluster-cites-itself]; history pieces name figures but quote no passage
-[f:media-documents.kc-history-pieces-name-figures-not-passages]; several texts contradict themselves
-[f:media-documents.kc-texts-contradict-themselves]; health benefits are claimed with no measure
-[f:media-documents.kc-health-claims-without-evidence].
+[f:media-documents.kc-guests-decline-the-questions-premises](../../docs/facts/media-documents.md#media-documents.kc-guests-decline-the-questions-premises); the explainer cluster cites itself
+[f:media-documents.kc-explainer-cluster-cites-itself](../../docs/facts/media-documents.md#media-documents.kc-explainer-cluster-cites-itself); history pieces name figures but quote no passage
+[f:media-documents.kc-history-pieces-name-figures-not-passages](../../docs/facts/media-documents.md#media-documents.kc-history-pieces-name-figures-not-passages); several texts contradict themselves
+[f:media-documents.kc-texts-contradict-themselves](../../docs/facts/media-documents.md#media-documents.kc-texts-contradict-themselves); health benefits are claimed with no measure
+[f:media-documents.kc-health-claims-without-evidence](../../docs/facts/media-documents.md#media-documents.kc-health-claims-without-evidence).
 
 ## What the corpus rests on
 Interviews rest on the speakers' own words; explainers rest on unnamed "studies" and on each other; ASRP's programme
-rests on ASRP's own reports. Source resolution: [f:media-documents.k-corpus].
+rests on ASRP's own reports. Source resolution: [f:media-documents.k-corpus](../../docs/facts/media-documents.md#media-documents.k-corpus).
 
 ## Bridges to research
-- Record-level links to research corners, by relation and target: [f:media-documents.k-bridges]; newer count
-  (2026-12-13) [f:media-documents.k-bridges-2026-12-13].
-- Checks of attributions against the cited sources, by result: [f:media-documents.k-checks-2026-12-13].
+- Record-level links to research corners, by relation and target: [f:media-documents.k-bridges](../../docs/facts/media-documents.md#media-documents.k-bridges); newer count
+  (2026-12-13) [f:media-documents.k-bridges-2026-12-13](../../docs/facts/media-documents.md#media-documents.k-bridges-2026-12-13).
+- Checks of attributions against the cited sources, by result: [f:media-documents.k-checks-2026-12-13](../../docs/facts/media-documents.md#media-documents.k-checks-2026-12-13).
 - Strong links from passing claims: the research hub, the dream-research study and the UAP study qualify or
   undermine statements of this corpus; two retellings are recorded as `describes` (corpus to research hub) - a
   retelling of a study is not support (ADR-0008 D5).

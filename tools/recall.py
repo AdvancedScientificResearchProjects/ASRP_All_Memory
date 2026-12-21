@@ -95,7 +95,7 @@ def seeds(q, ents, facts):
             for i, fs in facts.items()}
     for i, e in ents.items():   # story pages carry the meaning — index them too (weighted x2 via repetition)
         if e.get("home") and (ROOT / e["home"]).exists():
-            pt = toks((ROOT / e["home"]).read_text(errors="ignore"))
+            pt = toks(re.sub(r"(\[f:[^\]]+\])\([^)]*\)", r"\1", (ROOT / e["home"]).read_text(errors="ignore")))  # drop (path#id) after [f:id]
             docs[i] = docs.get(i, []) + pt
     df = defaultdict(int)
     for t in docs.values():
@@ -166,7 +166,7 @@ def passages():
         p = ROOT / d
         files = [p] if p.is_file() else sorted(p.glob("*.md")) if p.exists() else []
         for f in files:
-            lines = f.read_text(errors="ignore").splitlines()
+            lines = re.sub(r"(\[f:[^\]]+\])\([^)]*\)", r"\1", f.read_text(errors="ignore")).splitlines()  # drop (path#id) after [f:id]
             if lines and lines[0] == "---":   # skip frontmatter
                 end = next((k for k in range(1, len(lines)) if lines[k] == "---"), 0)
             else:

@@ -19,25 +19,25 @@ visibility: public
 # Banchenko dream research
 
 ## What it is
-A three-track study of lucid dreaming and dream synchronisation, published as articles [f:pub-dream-synchronisation.published-2024] [f:pub-lucid-dreaming-induction.published-2023]. Track 2 is the one real dataset;
+A three-track study of lucid dreaming and dream synchronisation, published as articles [f:pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.published-2024) [f:pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023). Track 2 is the one real dataset;
 the rest is method description and literature. The study repo is a showcase, not a data store.
 
 ## How it came to be
-Method work in 2023 (Banchenko algorithm, media articles), the experiment May-July 2023 [f:banchenko-dream-research.dream-sync-experiment-2023],
-publication of the synchronisation paper in 2024 [f:pub-dream-synchronisation.published-2024].
-The bot is presented in media as based on the research [f:arcanum12th-bot.origin-2023-media].
+Method work in 2023 (Banchenko algorithm, media articles), the experiment May-July 2023 [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023),
+publication of the synchronisation paper in 2024 [f:pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.published-2024).
+The bot is presented in media as based on the research [f:arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media).
 
 ## Built on
 - [[mnemonic-dream-synchronization]], [[ref-laberge-2000-lucid-dreaming]], [[ref-voss-2009-lucid-dreaming]].
 
 ## Leads to
-- [[arcanum12th-bot]] (stated) [f:arcanum12th-bot.origin-2023-media]; [[asrp-art]] (publication chain);
+- [[arcanum12th-bot]] (stated) [f:arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media); [[asrp-art]] (publication chain);
   [[gfs]] (idea lineage, hypothesis).
 
 ## Honest status
-- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1]; in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence]; Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2]: 18 started, 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout], the paper calls the dropouts its control group [f:pub-lucid-dreaming-induction.control-group-is-dropouts], no EEG was used [f:pub-lucid-dreaming-induction.no-eeg-self-report], and its tables print participants' names, so they are never reproduced [f:pub-lucid-dreaming-induction.participant-table-names]. In Track 2 lucid dreams did not rise [f:pub-dream-synchronisation.lucid-dreams-did-not-rise] and the authors name journal practice as an alternative explanation [f:pub-dream-synchronisation.own-alternative-explanation].
-- Stated: that synchronisation causes dream matching [f:pub-dream-synchronisation.mechanism-is-hypothesis-only]; its use in GFS is not documented.
+- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1); in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence); Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2): 18 started, 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout), the paper calls the dropouts its control group [f:pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts), no EEG was used [f:pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report), and its tables print participants' names, so they are never reproduced [f:pub-lucid-dreaming-induction.participant-table-names](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.participant-table-names). In Track 2 lucid dreams did not rise [f:pub-dream-synchronisation.lucid-dreams-did-not-rise](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) and the authors name journal practice as an alternative explanation [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation).
+- Stated: that synchronisation causes dream matching [f:pub-dream-synchronisation.mechanism-is-hypothesis-only](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.mechanism-is-hypothesis-only); its use in GFS is not documented.
 
 ## How to say it outside
 "A 2023 pilot with a small group, published in 2024; results are self-reported and need controlled replication."
-Never quote the paper's lucid-dream percentage; quote the counts [f:banchenko-dream-research.s-drm-1].
+Never quote the paper's lucid-dream percentage; quote the counts [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1).
