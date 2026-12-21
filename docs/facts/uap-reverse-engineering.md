@@ -52,10 +52,11 @@ The only picture of fragment UAP-FRAG-001 in the repository (data/raw/control-im
 
 The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate) record claims without validating them: central testimony is unfalsifiable with public evidence, independent replication of its mechanisms is absent, and the released documents give no sensor data or hardware.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L176
-- **Say (EN):** Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+- **Say (EN):** The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released materials.
+- **Говорить (RU):** Архив UAP фиксирует свидетельства и утверждения. В обзоре указано, что основные свидетельства нельзя проверить по открытым данным, предложенные механизмы не получили независимого воспроизведения, а опубликованные материалы не содержат данных датчиков или оборудования.
+- **Replaces:** `uap-reverse-engineering.k-archives-record-not-validate@2026-12-07`
 
 <a id="uap-reverse-engineering.k-context"></a>
 
@@ -74,10 +75,11 @@ Independent literature on the study's narrow, self-limiting thesis is thin: the 
 
 The single ECP session shows 7 of 10 reference parameters matching exactly, but this count is descriptive only: the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised for two of three percipients.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L86
-- **Say (EN):** Critical premise; strongest support E1 (1 supporting, 3 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 1, подрывают 3 выводов).
+- **Say (EN):** The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+- **Говорить (RU):** Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
+- **Replaces:** `uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07`
 
 <a id="uap-reverse-engineering.k-evidence"></a>
 
@@ -96,10 +98,11 @@ Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3
 
 The study results are descriptive, not validation: no preregistration, no patent filing, no laboratory analysis, and the study itself limits ECP to hypothesis generation.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L150
-- **Say (EN):** Critical premise; strongest support E1 (4 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 4, подрывают 0 выводов).
+- **Say (EN):** The UAP study limits its descriptive ECP results to hypothesis generation. The record reports no preregistration, patent filing or laboratory analysis for this study and provides no validation.
+- **Говорить (RU):** Исследование UAP ограничивает применение описательных результатов КП (ECP) выдвижением гипотез. Для этого исследования в записи не указаны предрегистрация, патентная заявка или лабораторный анализ, а валидация не представлена.
+- **Replaces:** `uap-reverse-engineering.k-no-validation@2026-12-07`
 
 <a id="uap-reverse-engineering.k-sources"></a>
 
@@ -129,10 +132,11 @@ The study is an exploratory multi-track hub (11 tracks) asking whether the objec
 
 The machine-vision result does not separate the object from ordinary echinoid fossils: the headline SigLIP2 score of 0.98 is a crop score, the full photograph scores 0.89, inside the range of real fossils, and the control test neither confirms nor excludes anomalous origin.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L120
-- **Say (EN):** Critical premise; strongest support E1 (3 supporting, 1 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 1 выводов).
+- **Say (EN):** In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within the range for ordinary echinoid fossils, leaving the object's origin unresolved.
+- **Говорить (RU):** В сравнении методом машинного зрения из архива UAP основной приведённый балл относился к обрезанному фрагменту. Балл полного снимка попал в диапазон для обычных ископаемых морских ежей, поэтому происхождение объекта осталось неустановленным.
+- **Replaces:** `uap-reverse-engineering.k-vision-no-discrimination@2026-12-07`
 
 <a id="uap-reverse-engineering.live-repo-2026-11-20"></a>
 

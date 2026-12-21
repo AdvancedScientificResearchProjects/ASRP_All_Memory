@@ -20,9 +20,9 @@
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
 | hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 65 | 88 | 5 | 0 | 5 | 1 |
+| rnd | 65 | 86 | 5 | 0 | 5 | 3 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
-| science | 14 | 17 | 4 | 0 | 0 | 0 |
+| science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
 
@@ -275,9 +275,9 @@
 </details>
 
 
-### задокументировано (88)
+### задокументировано (86)
 
-Фактов: 88; строки — на страницах нейронов и в справках по ролям.
+Фактов: 86; строки — на страницах нейронов и в справках по ролям.
 
 
 ### заявлено (65)
@@ -318,11 +318,23 @@
 </details>
 
 
-### Опровергнутые утверждения - дана поправка (1)
+### Опровергнутые утверждения - дана поправка (3)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
@@ -400,12 +412,11 @@
 Ни один факт не документирует независимое повторение.
 
 
-### измерено (4)
+### измерено (3)
 
-<details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (3)</summary>
+<details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (2)</summary>
 
 - В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
-- Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека 1 <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55. (с оговоркой) <sub>[banchenko-dream-research.sync-pilot-adherence](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 
 </details>
@@ -417,20 +428,26 @@
 </details>
 
 
-### задокументировано (17)
+### задокументировано (18)
 
-Фактов: 17; строки — на страницах нейронов и в справках по ролям.
+Фактов: 18; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (14)
+### заявлено (13)
 
-Фактов: 14; строки — на страницах нейронов и в справках по ролям.
+Фактов: 13; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (0)
 
 
-### Опровергнутые утверждения - дана поправка (0)
+### Опровергнутые утверждения - дана поправка (1)
+
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+
+</details>
 
 
 ### Сырые данные: что говорят факты

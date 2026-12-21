@@ -44,8 +44,8 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | [Hyperbolic Field Agricultural Study](hyperbolic-agricultural.md)<br>`unknown` | 38 | ■ 15 · □ 18 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study](hyperbolic-blood-plasma.md)<br>`unknown` | 41 | ■ 17 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study](hyperbolic-daat-crystal.md)<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md)<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Plants Study](hyperbolic-plants.md)<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md)<br>`unknown` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
+| [Hyperbolic Field Plants Study](hyperbolic-plants.md)<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
 | [Hyperbolic Field SaccharomycesCerevisiae Study](hyperbolic-saccharomyces.md)<br>`unknown` | 48 | ■ 21 · □ 22 · ┄ 4 · ✕ 1 |
 | [Inspira-X](inspira-x.md)<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
