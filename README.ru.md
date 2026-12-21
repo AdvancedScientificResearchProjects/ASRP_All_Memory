@@ -106,13 +106,13 @@
 | Имя | Публичная роль |
 |---|---|
 | Bob Lazar | внешняя публичная фигура; роли в ASRP нет |
-| [Denis Y. Banchenko](pages/people/denis-banchenko.md) (EN) | Денис Банченко — основатель и генеральный директор (CEO) ASRP (заявлено) [f:denis-banchenko.role-founder-ceo] |
+| [Denis Y. Banchenko](pages/people/denis-banchenko.md) (EN) | Денис Банченко — основатель и генеральный директор (CEO) ASRP (заявлено) [[f:denis-banchenko.role-founder-ceo]](docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) |
 | Dr. Garry Nolan | внешняя публичная фигура; роли в ASRP нет |
 | Ilya S. Blokhin | внешняя публичная фигура; роли в ASRP нет |
 | Irina V. Grivtsova | член команды и соавтор (по связи; факта о роли пока нет) |
-| [Mykhailo M. Kapustin](pages/people/mykhailo-kapustin.md) (EN) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [f:mykhailo-kapustin.role-cto] |
+| [Mykhailo M. Kapustin](pages/people/mykhailo-kapustin.md) (EN) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [[f:mykhailo-kapustin.role-cto]](docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) |
 | Vadim Chernobrov | внешняя публичная фигура; роли в ASRP нет |
-| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) (EN) | Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE) (заявлено) [f:valeria-ovseannicova.role-founder-cbe] |
+| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) (EN) | Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE) (заявлено) [[f:valeria-ovseannicova.role-founder-cbe]](docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe) |
 
 Только имена и роли: без контактов, без портретов, без частных лиц (ADR-0009).
 
@@ -250,7 +250,7 @@ ASRP_All_Memory/
 
 ## Контакты
 
-ПНИР — Перспективные научно-исследовательские разработки (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52) [f:asrp.ror-id]
+ПНИР — Перспективные научно-исследовательские разработки (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52) [[f:asrp.ror-id]](docs/facts/asrp.md#asrp.ror-id)
 
 ## Отказ от ответственности
 

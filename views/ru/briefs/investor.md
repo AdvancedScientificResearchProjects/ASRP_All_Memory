@@ -13,9 +13,9 @@
 
 <details><summary><b>US-копирайты</b> (3)</summary>
 
-- Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>us-copyrights.four-registrations</sub>
-- 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты. (с оговоркой) <sub>us-copyrights.hub-three-related</sub>
-- TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>us-copyrights.not-a-patent</sub>
+- Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>[us-copyrights.four-registrations](../../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
+- 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты. (с оговоркой) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>[us-copyrights.not-a-patent](../../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>
 
@@ -24,20 +24,20 @@
 
 <details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
 
-- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (с оговоркой) <sub>direct-sales-daat.stated-10-units-prepaid</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (с оговоркой) <sub>[direct-sales-daat.stated-10-units-prepaid](../../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
 
 </details>
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
-- Цифра по патронам - сумма публичного списка. <sub>patrons.table-sums-164k</sub> <!-- vis:ok patrons.table-sums-164k -->
+- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- Цифра по патронам - сумма публичного списка. <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>
 
 <details><summary><b>Товарный знак ASRP, свидетельство РК № 94456</b> (1)</summary>
 
-- Товарный знак РК № 94456 защищает логотип ASRP, не продукт. <sub>asrp-trademark-kz-94456.logo-mark</sub>
+- Товарный знак РК № 94456 защищает логотип ASRP, не продукт. <sub>[asrp-trademark-kz-94456.logo-mark](../../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
 
 </details>
 
@@ -46,52 +46,52 @@
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (3)</summary>
 
-- Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). (с оговоркой) <sub>asrp.ror-id</sub>
-- Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта). (с оговоркой) <sub>asrp.team-cbe-cofounder</sub>
-- ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. (с оговоркой) <sub>asrp.three-cores</sub>
+- Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). (с оговоркой) <sub>[asrp.ror-id](../../../docs/facts/asrp.md#asrp.ror-id)</sub>
+- Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта). (с оговоркой) <sub>[asrp.team-cbe-cofounder](../../../docs/facts/asrp.md#asrp.team-cbe-cofounder)</sub>
+- ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. (с оговоркой) <sub>[asrp.three-cores](../../../docs/facts/asrp.md#asrp.three-cores)</sub>
 
 </details>
 
 <details><summary><b>ASRP LLC (Florida)</b> (1)</summary>
 
-- DOI с префиксом 10.66082 — самоиздание ASRP. (с оговоркой) <sub>asrp-llc-florida.crossref-prefix</sub>
+- DOI с префиксом 10.66082 — самоиздание ASRP. (с оговоркой) <sub>[asrp-llc-florida.crossref-prefix](../../../docs/facts/asrp-llc-florida.md#asrp-llc-florida.crossref-prefix)</sub>
 
 </details>
 
 <details><summary><b>NeuroSputnik</b> (1)</summary>
 
-- NeuroSputnik указан как партнёр на сайте ASRP. (с оговоркой) <sub>neurosputnik.partner-collaborations-page</sub>
+- NeuroSputnik указан как партнёр на сайте ASRP. (с оговоркой) <sub>[neurosputnik.partner-collaborations-page](../../../docs/facts/neurosputnik.md#neurosputnik.partner-collaborations-page)</sub>
 
 </details>
 
 <details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
 
-- ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. (с оговоркой) <sub>tesla-business-program.accreditation</sub>
-- ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. (с оговоркой) <sub>tesla-business-program.accredited-2025-08-22</sub>
+- ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. (с оговоркой) <sub>[tesla-business-program.accreditation](../../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
+- ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. (с оговоркой) <sub>[tesla-business-program.accredited-2025-08-22](../../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
 
 </details>
 
 <details><summary><b>US Copyright TXu002114560 - Global Foresight System</b> (1)</summary>
 
-- «Global Foresight System» зарегистрирована в US Copyright Office (TXu002114560, 2018-08-27); это авторское право, не патент. (с оговоркой) <sub>copyright-txu002114560.registration</sub>
+- «Global Foresight System» зарегистрирована в US Copyright Office (TXu002114560, 2018-08-27); это авторское право, не патент. (с оговоркой) <sub>[copyright-txu002114560.registration](../../../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration)</sub>
 
 </details>
 
 <details><summary><b>US Copyright TXu002116250 - Body Food System</b> (1)</summary>
 
-- У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент. (с оговоркой) <sub>copyright-txu002116250.public-record</sub>
+- У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент. (с оговоркой) <sub>[copyright-txu002116250.public-record](../../../docs/facts/copyright-txu002116250.md#copyright-txu002116250.public-record)</sub>
 
 </details>
 
 <details><summary><b>US Copyright VAu001586295 - Bearer of Souls (painting)</b> (1)</summary>
 
-- Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04). (с оговоркой) <sub>copyright-vau001586295.registration</sub>
+- Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04). (с оговоркой) <sub>[copyright-vau001586295.registration](../../../docs/facts/copyright-vau001586295.md#copyright-vau001586295.registration)</sub>
 
 </details>
 
 <details><summary><b>Waverox</b> (1)</summary>
 
-- Waverox указан как партнёр на сайте ASRP. (с оговоркой) <sub>waverox.partner-collaborations-page</sub>
+- Waverox указан как партнёр на сайте ASRP. (с оговоркой) <sub>[waverox.partner-collaborations-page](../../../docs/facts/waverox.md#waverox.partner-collaborations-page)</sub>
 
 </details>
 
@@ -100,13 +100,13 @@
 
 <details><summary><b>Woolf University</b> (1)</summary>
 
-- Woolf University указан как партнёр на сайте ASRP. (с оговоркой) <sub>woolf-university.partner-collaborations-page</sub>
+- Woolf University указан как партнёр на сайте ASRP. (с оговоркой) <sub>[woolf-university.partner-collaborations-page](../../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
 
 </details>
 
 <details><summary><b>Авторское право US на курс/книгу по Таро (TXu 2-122-428)</b> (1)</summary>
 
-- Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент. (с оговоркой) <sub>banchenko-tarot-copyright.registration</sub>
+- Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент. (с оговоркой) <sub>[banchenko-tarot-copyright.registration](../../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)</sub>
 
 </details>
 
@@ -115,13 +115,13 @@
 
 <details><summary><b>Rebis</b> (1)</summary>
 
-- Rebis указан как партнёр на сайте ASRP. (с оговоркой) <sub>rebis.partner-collaborations-page</sub>
+- Rebis указан как партнёр на сайте ASRP. (с оговоркой) <sub>[rebis.partner-collaborations-page](../../../docs/facts/rebis.md#rebis.partner-collaborations-page)</sub>
 
 </details>
 
 <details><summary><b>Медицинский центр «Стратегия» (центр снятия стресса)</b> (1)</summary>
 
-- Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено). (с оговоркой) <sub>strategy-medical-center.partner-collaborations-page</sub>
+- Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено). (с оговоркой) <sub>[strategy-medical-center.partner-collaborations-page](../../../docs/facts/strategy-medical-center.md#strategy-medical-center.partner-collaborations-page)</sub>
 
 </details>
 
@@ -130,25 +130,25 @@
 
 <details><summary><b>Поток: один аккаунт для медиа, школы и журнала (заявление)</b> (1)</summary>
 
-- Описывать как собственную схему связей ASRP. (с оговоркой) <sub>media-to-school-to-journal.reinforce-claim</sub>
+- Описывать как собственную схему связей ASRP. (с оговоркой) <sub>[media-to-school-to-journal.reinforce-claim](../../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)</sub>
 
 </details>
 
 <details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (7)</summary>
 
-- Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. (с оговоркой) <sub>public-claims.chrono-reproducible-signal-2026</sub>
-- Только заявлено автором; код не перечитывался. (с оговоркой) <sub>public-claims.dream-matching-stack-2023</sub>
-- Подтверждено: интервью опубликованы; это не одобрение методов ASRP. (с оговоркой) <sub>public-claims.first-media-interviews-2023</sub>
-- Подтверждено: выступление, не победа. (с оговоркой) <sub>public-claims.gfs-presented-hackathon-2025</sub>
-- Подтверждено как факт публикации; год открыт. (с оговоркой) <sub>public-claims.induction-paper-doi</sub>
-- Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет. (с оговоркой) <sub>public-claims.press-third-party-mentions</sub>
-- Только заявлено: статья считает общие элементы снов у 7 из 18 участников, без контрольной группы. (с оговоркой) <sub>public-claims.seven-person-sync-2024</sub>
+- Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. (с оговоркой) <sub>[public-claims.chrono-reproducible-signal-2026](../../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
+- Только заявлено автором; код не перечитывался. (с оговоркой) <sub>[public-claims.dream-matching-stack-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
+- Подтверждено: интервью опубликованы; это не одобрение методов ASRP. (с оговоркой) <sub>[public-claims.first-media-interviews-2023](../../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
+- Подтверждено: выступление, не победа. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
+- Подтверждено как факт публикации; год открыт. (с оговоркой) <sub>[public-claims.induction-paper-doi](../../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
+- Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет. (с оговоркой) <sub>[public-claims.press-third-party-mentions](../../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
+- Только заявлено: статья считает общие элементы снов у 7 из 18 участников, без контрольной группы. (с оговоркой) <sub>[public-claims.seven-person-sync-2024](../../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
 
 <details><summary><b>Поток: школа — участники исследований и данные</b> (1)</summary>
 
-- Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026). (с оговоркой) <sub>school-to-research-participants.yeast-cohort-at-school</sub>
+- Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026). (с оговоркой) <sub>[school-to-research-participants.yeast-cohort-at-school](../../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
 
 </details>
 
@@ -157,16 +157,16 @@
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (с оговоркой) <sub>kazpatent.filed-by-individuals-no-assignment</sub>
-- 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (с оговоркой) <sub>kazpatent.hub-7-applications-6-families</sub>
-- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>kazpatent.no-grant-documented</sub>
-- Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (с оговоркой) <sub>kazpatent.pct-deemed-withdrawn-2026-05-12</sub>
+- Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (с оговоркой) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (с оговоркой) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (с оговоркой) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
 
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
-- osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. (с оговоркой) <sub>osf.prereg-jgt3h-2026-04-22</sub>
+- osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 
