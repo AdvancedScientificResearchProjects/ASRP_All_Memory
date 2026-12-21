@@ -3359,6 +3359,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-drift-patent.application-number"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ecp-2026-04-04-session.definition"
      },
      "value": "current"
@@ -7057,7 +7065,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-gms-gfs-whitepaper.published-2025-01"
      },
-     "value": "2027-12-20"
+     "value": "2027-12-21"
     },
     {
      "@type": "PropertyValue",
@@ -7105,7 +7113,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-grivtsova-stress.doi"
      },
-     "value": "2027-11-20"
+     "value": "2027-12-21"
     },
     {
      "@type": "PropertyValue",
@@ -7153,7 +7161,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-grivtsova-stress.published-2024"
      },
-     "value": "2027-12-20"
+     "value": "2027-12-21"
     },
     {
      "@type": "PropertyValue",
@@ -11492,15 +11500,20 @@
    "@type": "CreativeWork",
    "alternateName": [
     "asrp:entity/drift-patent",
-    "Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…"
+    "Патентная заявка ASRP.drift (Казахстан)"
    ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-drift-patent",
    "identifier": [
-    "drift-patent"
+    "drift-patent",
+    {
+     "@type": "PropertyValue",
+     "propertyID": "KZ patent application",
+     "value": "KZ 2026/0347.1"
+    }
    ],
    "name": "ASRP.drift patent application (Kazakhstan)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not documented publicly; not confirmed after 2026-12-21."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-21."
   },
   {
    "@type": "Thing",
@@ -11673,7 +11686,7 @@
    ],
    "name": "GFS — Global Forecasting System (Kazpatent)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not documented publicly; not confirmed after 2026-12-21."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-21."
   },
   {
    "@type": "Thing",
@@ -12438,6 +12451,10 @@
    ],
    "name": "Technological Transformations — GMS / GFS architectural whitepaper",
    "additionalType": "work",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "Journal of Investment, Banking and Finance"
+   },
    "sameAs": "https://doi.org/10.33140/JIBF.03.01.03"
   },
   {
@@ -24250,6 +24267,32 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-drift-patent.application-number",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/drift-patent.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/drift-patent.md#drift-patent.application-number"
+   },
+   "identifier": "drift-patent.application-number",
+   "text": "The ASRP Patents Hub lists ASRP.drift under Kazakhstan patent application number KZ 2026/0347.1.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-drift-patent"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2026-0347-1.md#L9",
+   "dateCreated": "2026-07-14",
+   "dateModified": "2026-12-21",
+   "alternateName": "asrp:fact/drift-patent.application-number",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ecp-2026-04-04-session.definition",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/ecp-2026-04-04-session.yaml",
    "subjectOf": {
@@ -34345,13 +34388,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01"
    },
    "identifier": "pub-gms-gfs-whitepaper.published-2025-01",
-   "text": "Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.",
+   "text": "The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, DOI 10.33140/JIBF.03.01.03, January 2025.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
    },
    "citation": "https://doi.org/10.33140/JIBF.03.01.03",
    "dateCreated": "2025-01",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/pub-gms-gfs-whitepaper.published-2025-01",
    "sameAs": [],
    "isPartOf": {
@@ -34429,7 +34472,7 @@
    },
    "citation": "https://doi.org/10.58372/2835-6276.1206",
    "dateCreated": "2026-07-14",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/pub-grivtsova-stress.doi",
    "sameAs": [],
    "isPartOf": {
@@ -34507,7 +34550,7 @@
    },
    "citation": "https://doi.org/10.58372/2835-6276.1206",
    "dateCreated": "2024",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/pub-grivtsova-stress.published-2024",
    "sameAs": [],
    "isPartOf": {
@@ -36035,20 +36078,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025"
    },
    "identifier": "public-claims.gfs-presented-hackathon-2025",
-   "text": "Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta Network hackathon in Berlin on 11 September 2025.",
+   "text": "ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://habr.com/ru/articles/947040/",
    "dateCreated": "2025-09-11",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/public-claims.gfs-presented-hackathon-2025",
    "sameAs": [],
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: documented",
+    "status: stated",
     "external use: caveat"
    ]
   },
@@ -41443,13 +41486,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11"
    },
    "identifier": "theta-hackathon-berlin.gfs-presented-2025-09-11",
-   "text": "GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; the CTO Medium blog).",
+   "text": "ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-theta-hackathon-berlin"
    },
    "citation": "https://habr.com/ru/articles/947040/",
    "dateCreated": "2025-09-11",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/theta-hackathon-berlin.gfs-presented-2025-09-11",
    "sameAs": [],
    "isPartOf": {

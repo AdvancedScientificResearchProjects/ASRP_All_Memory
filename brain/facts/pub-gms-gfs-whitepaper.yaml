@@ -40,18 +40,22 @@ facts:
   say_ru: 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
   supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19
 - id: pub-gms-gfs-whitepaper.published-2025-01
-  claim: 'Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.'
+  claim: 'The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, DOI 10.33140/JIBF.03.01.03, January 2025.'
   status: stated
   provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   derived_from: [pub-gms-gfs-whitepaper.doi]
   independent_sources: 0
   source: https://doi.org/10.33140/JIBF.03.01.03
+  venue: Journal of Investment, Banking and Finance
+  also:
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
   as_of: 2025-01
-  checked: '2026-12-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03).
-  say_ru: Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
-  supersedes: null
+  say_en: The GMS/GFS paper titled “Technological Transformations…” appeared in Journal of Investment, Banking and Finance in January 2025 (DOI 10.33140/JIBF.03.01.03).
+  say_ru: Статья GMS/GFS «Technological Transformations…» опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
+  supersedes: pub-gms-gfs-whitepaper.published-2025-01@2025-01
+  origin: agent:2026-12-21
 - id: pub-gms-gfs-whitepaper.submit-accept-2024-12
   claim: Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
   status: stated

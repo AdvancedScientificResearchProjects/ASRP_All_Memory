@@ -38,8 +38,8 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
 | hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 65 | 86 | 5 | 0 | 5 | 3 |
-| school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
+| rnd | 65 | 87 | 5 | 0 | 5 | 3 |
+| school-media-journal | 18 | 9 | 0 | 0 | 2 | 0 |
 | science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
@@ -299,9 +299,9 @@ No fact documents independent replication.
 </details>
 
 
-### documented (86)
+### documented (87)
 
-86 facts; see the neuron pages and the role briefs for the lines.
+87 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (65)
@@ -395,14 +395,14 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (10)
+### documented (9)
 
-10 facts; see the neuron pages and the role briefs for the lines.
+9 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (17)
+### claimed (stated) (18)
 
-17 facts; see the neuron pages and the role briefs for the lines.
+18 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (2)
