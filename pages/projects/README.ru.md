@@ -44,8 +44,8 @@ generated: tools/build_public.py
 | Hyperbolic Field Agricultural Study — агро-полевые испытания<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
 | Hyperbolic Field BloodPlasma Study — исследование плазмы крови<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
 | Hyperbolic Field DAAT Crystal Study — исследование кристалла<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
+| Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
 | Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
 | Inspira-X — двухканальный пневмограф + ЭКГ<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money — субстрат рейтинговой системы<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |

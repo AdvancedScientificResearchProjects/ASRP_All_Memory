@@ -44,8 +44,8 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Hyperbolic Field Agricultural Study<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
 | Hyperbolic Field BloodPlasma Study<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
 | Hyperbolic Field DAAT Crystal Study<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
+| Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
 | Hyperbolic Field SaccharomycesCerevisiae Study<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
 | Inspira-X<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |

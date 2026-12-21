@@ -37,7 +37,7 @@ only wiring that text shows.
 
 ## Leads to
 - The school-to-research flow, if the biodata claim were true [f:school-to-research-participants.biodata-claim-not-verified](../../docs/facts/school-to-research-participants.md#school-to-research-participants.biodata-claim-not-verified).
-- The journal as a long-form channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel) (no article link found [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links)).
+- The journal as a long-form channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel) (linked once in one interview, no journal DOI cited [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links)).
 
 ## Honest status
 Proven: the cross-promotion. Open: the one-account claim [f:asrp-ecosystem-map.one-account-claim](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.one-account-claim).
