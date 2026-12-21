@@ -220,6 +220,18 @@ def conflicts(fids, fext=None, fvis=None):
     except yaml.YAMLError:
         idx = {}
     links = idx.get("links") if isinstance(idx, dict) and isinstance(idx.get("links"), dict) else {}
+    if ip.exists() and not links:
+        err.append("conflicts: rules/conflicts-fact-lines.yaml has no `links` mapping")
+    for k in sorted(set(links) - ci.memory_keys(doc)):
+        err.append(f"conflicts: rules/conflicts-fact-lines.yaml has an entry no registry link uses: {k[:90]} (run tools/conflicts_index.py)")
+    for k, ent in links.items():
+        m_ = re.fullmatch(r"([0-9a-f]{40}):([^#]+)(?:#(L\d+(?:-L\d+)?))?", str(k))
+        if not m_ or any(sg in ("", ".", "..") for sg in m_.group(2).split("/")) or "%" in k or not str(k).isascii():
+            err.append(f"conflicts: rules/conflicts-fact-lines.yaml: entry key {str(k)[:90]!r} is not <40hex>:<canonical path>[#Ln[-Lm]]")
+        elif m_.group(1) not in (str(doc.get("source_sha")), str(doc.get("legacy_sha"))):
+            err.append(f"conflicts: rules/conflicts-fact-lines.yaml: entry {str(k)[:90]} is at a commit that is neither source_sha nor legacy_sha")
+        if not isinstance(ent, dict) or not isinstance(ent.get("facts"), dict) or not all(isinstance(f_, str) and isinstance(v_, str) for f_, v_ in ent["facts"].items()):
+            err.append(f"conflicts: rules/conflicts-fact-lines.yaml: entry {str(k)[:90]} must hold `facts` as a mapping id -> external")
     seen = set()
 
     def text_ok(where, t):
@@ -261,14 +273,14 @@ def conflicts(fids, fext=None, fvis=None):
                     continue
                 if c[0] not in public_repos:
                     err.append(f"conflicts:{where}: repository {c[0]} is not in rules/public-repos.yaml: {u[:120]}")
-                if c[0] == "ASRP_All_Memory" and ci.MEM_FACTS.match(c[3]):
+                if c[0] == "ASRP_All_Memory":
                     ent = links.get(ci.key(c[2], c[3], c[4]))
-                    if ent is None:
+                    if not isinstance(ent, dict):
                         err.append(f"conflicts:{where}: permalink has no entry in rules/conflicts-fact-lines.yaml (run tools/conflicts_index.py): {u[:120]}")
                         continue
                     if ent.get("file_visibility") not in (None, "public"):
                         err.append(f"conflicts:{where}: {c[3]} had visibility {ent.get('file_visibility')!r} at the pin")
-                    for fid, ext_pin in (ent.get("facts") or {}).items():
+                    for fid, ext_pin in (ent.get("facts") if isinstance(ent.get("facts"), dict) else {}).items():
                         if ext_pin not in ("ok", "caveat"):
                             err.append(f"conflicts:{where}: permalink covers fact {fid} with external {ext_pin!r} at the pin")
                         if fid not in fext:

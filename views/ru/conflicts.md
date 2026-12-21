@@ -9,7 +9,7 @@
 
 Места, где память или её источники расходятся, и вопросы, на которые пока нет свидетельства. Показаны только публичные стороны; сторона, которая опирается на непубличные материалы, помечена как скрытая. Открытая запись не говорит, какая сторона права. Схема: [`rules/conflicts-schema.md`](../../rules/conflicts-schema.md), решение: [ADR-0016](../../decisions/ADR-0016-conflicts-registry.md).
 
-Записей: 284 · открытых: 272 · решённых: 12
+Записей: 283 · открытых: 271 · решённых: 12
 
 | id | тип | важность | статус | вывод проверки |
 |---|---|---|---|---|
@@ -88,7 +88,6 @@
 | [`U3`](#u3) | SRC, P-F | H | open |  |
 | [`U4`](#u4) | P-F | M | open |  |
 | [`U5`](#u5) | P-F | H | open |  |
-| [`U6`](#u6) | P-F, ST-W | M | open |  |
 | [`U7`](#u7) | F-F | M | open |  |
 | [`U8`](#u8) | F-VER | M | open |  |
 | [`U9`](#u9) | SRC | H | open |  |
@@ -594,7 +593,7 @@
 
 Отвечает: Редактор входной документации памяти
 
-## Открытые (272)
+## Открытые (271)
 
 ### P2
 
@@ -920,15 +919,11 @@
 
 Происхождение: round-2 register, row 41
 
-- **A**: `pages/projects/arcanum12th-documents.md:32` «Newer counts (2026-12-12, after the corner grew)»
-  - снимок: Интерпретация среза 2026-12-12 на странице
-  - legacy-source: [All_Memory:arcanum12th-documents.md#L32](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/projects/arcanum12th-documents.md#L32)
+- **A**: скрыта (опирается на непубличные материалы)
 
 - **B**: значения 12-12 меньше базовых
   - снимок: Значения 2026-12-12 в сопоставлении с базой
   - register-only: round-2 register, row 41 — Отдельный публичный указатель в строке реестра отсутствует.
-
-Что нужно: Сопоставить счётчики 12.12 с подписанной базовой версией и исправить описание тенденции по разности сопоставимых показателей.
 
 Отвечает: Редактор страницы хаба документов
 
@@ -1639,18 +1634,13 @@
 
 Происхождение: round-2 register, row 153
 
-Снимок: Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A**: `pages/company.md:52`, `START.md` — год основания и регистрация в Казахстане только в прозе, без ссылки на факт
-  - register-only: round-2 register, row 153 — Для упоминания START отсутствует точный указатель.
-  - legacy-source: [All_Memory:company.md#L52-L55](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L52-L55)
+- **A**: скрыта (опирается на непубличные материалы)
 
 - **B**: факта с датой нет (`brain/facts/asrp-llc-florida.yaml` — только префикс Crossref); в хабе: `sources/ecosystem-map/docs/LEGAL_ENTITIES.md:34`, `:50` (помечено STATED / NOT VERIFIED)
+  - снимок: Публичные версии раунда 2 по SHA в источниках стороны
   - факты: [`asrp-llc-florida.crossref-prefix`](../../docs/facts/asrp-llc-florida.md#asrp-llc-florida.crossref-prefix)
   - register-only: round-2 register, row 153 — Хаб даёт даты как заявления. Первичные публичные выписки для обоих событий в строке отсутствуют.
   - legacy-source: [All_Memory:asrp-llc-florida.yaml](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-llc-florida.yaml) · [Ecosystem_Marketing:LEGAL_ENTITIES.md#L34](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/LEGAL_ENTITIES.md#L34) · [Ecosystem_Marketing:LEGAL_ENTITIES.md#L50](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/LEGAL_ENTITIES.md#L50)
-
-Что нужно: Привязать год основания и дату регистрации Казахстана к публичным выпискам по идентификаторам юридических лиц.
 
 Отвечает: Куратор корпоративных источников
 
@@ -1707,20 +1697,6 @@
 Что нужно: Указать, что самая ранняя подача в индексе датирована 20.06.2025. Для заявления о подачах в 2024 году найти ведомственный номер и дату.
 
 Отвечает: Редактор корпоративной хронологии
-
-### U6
-
-тип `P-F, ST-W` · важность M · статус `open`
-
-Происхождение: round-2 register, row 157
-
-- **A**: `pages/company.md:40` «Holder wording … is refuted»
-  - снимок: Публичные версии раунда 2 по SHA в источниках стороны
-  - legacy-source: [All_Memory:company.md#L40](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L40)
-
-- **B**: скрыта (опирается на непубличные материалы)
-
-Отвечает: Редактор корпоративной страницы
 
 ### U7
 
@@ -1978,15 +1954,11 @@
 
 Происхождение: round-2 register, row 173
 
-- **A**: `views/timeline.md` строит хронологию по `as_of`, а не по дате события (событие 2019 года стоит под 2026-07-14); `views/identifiers.md` — нет ROR и префикса Crossref
-  - снимок: Публичные версии раунда 2 по SHA в источниках стороны
-  - legacy-source: [All_Memory:timeline.md#L528](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/views/timeline.md#L528) · [All_Memory:identifiers.md](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/views/identifiers.md)
+- **A**: скрыта (опирается на непубличные материалы)
 
 - **B**: Сторона в реестре отсутствует.
   - снимок: Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
   - register-only: round-2 register, row 173 — Сторона B отсутствует в legacy-регистре.
-
-Что нужно: Проверить генерацию шкалы по полю даты события на примере 2019 года и сверить присутствие ROR и префикса Crossref по публичным фактам.
 
 Отвечает: Редактор производных представлений памяти
 

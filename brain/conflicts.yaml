@@ -15,8 +15,8 @@ second_review:
   carried:
     documented_disagreements: 86
     open_questions: 107
-    legacy: 91
-    total: 284
+    legacy: 90
+    total: 283
 entries:
 - id: P1
   legacy_id: P1
@@ -757,16 +757,9 @@ entries:
   importance: M
   status: open
   deciding_role: Редактор страницы хаба документов
-  evidence_needed: Сопоставить счётчики 12.12 с подписанной базовой версией и исправить описание тенденции по разности сопоставимых
-    показателей.
   sides:
   - label: A
-    register_text: '`pages/projects/arcanum12th-documents.md:32` «Newer counts (2026-12-12, after the corner grew)»'
-    snapshot: Интерпретация среза 2026-12-12 на странице
-    sources:
-    - source_kind: legacy-source
-      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/projects/arcanum12th-documents.md#L32
-      source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
+    withheld: true
   - label: B
     register_text: значения 12-12 меньше базовых
     snapshot: Значения 2026-12-12 в сопоставлении с базой
@@ -1957,20 +1950,9 @@ entries:
   importance: M
   status: open
   deciding_role: Куратор корпоративных источников
-  evidence_needed: Привязать год основания и дату регистрации Казахстана к публичным выпискам по идентификаторам юридических
-    лиц.
   sides:
   - label: A
-    register_text: '`pages/company.md:52`, `START.md` — год основания и регистрация в Казахстане только в прозе, без ссылки
-      на факт'
-    snapshot: Публичные версии раунда 2 по SHA в источниках стороны
-    sources:
-    - source_kind: legacy-source
-      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L52-L55
-      source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
-    - source_kind: register-only
-      source_address: round-2 register, row 153
-      evidence_missing: Для упоминания START отсутствует точный указатель.
+    withheld: true
   - label: B
     register_text: 'факта с датой нет (`brain/facts/asrp-llc-florida.yaml` — только префикс Crossref); в хабе: `sources/ecosystem-map/docs/LEGAL_ENTITIES.md:34`,
       `:50` (помечено STATED / NOT VERIFIED)'
@@ -2065,23 +2047,6 @@ entries:
     - source_kind: legacy-source
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L94
       source_pin: e22f82573bbdcb16fa4f37515974261408a302fc
-- id: U6
-  legacy_id: U6
-  register_row: round-2 register, row 157
-  type: P-F, ST-W
-  importance: M
-  status: open
-  deciding_role: Редактор корпоративной страницы
-  sides:
-  - label: A
-    register_text: '`pages/company.md:40` «Holder wording … is refuted»'
-    snapshot: Публичные версии раунда 2 по SHA в источниках стороны
-    sources:
-    - source_kind: legacy-source
-      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L40
-      source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
-  - label: B
-    withheld: true
 - id: U7
   legacy_id: U7
   register_row: round-2 register, row 158
@@ -2444,20 +2409,9 @@ entries:
   importance: L
   status: open
   deciding_role: Редактор производных представлений памяти
-  evidence_needed: Проверить генерацию шкалы по полю даты события на примере 2019 года и сверить присутствие ROR и префикса
-    Crossref по публичным фактам.
   sides:
   - label: A
-    register_text: '`views/timeline.md` строит хронологию по `as_of`, а не по дате события (событие 2019 года стоит под 2026-07-14);
-      `views/identifiers.md` — нет ROR и префикса Crossref'
-    snapshot: Публичные версии раунда 2 по SHA в источниках стороны
-    sources:
-    - source_kind: legacy-source
-      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/views/timeline.md#L528
-      source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
-    - source_kind: legacy-source
-      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/views/identifiers.md
-      source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
+    withheld: true
   - label: B
     register_text: Сторона в реестре отсутствует.
     snapshot: Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.

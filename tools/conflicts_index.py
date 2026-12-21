@@ -6,12 +6,14 @@
     python3 tools/conflicts_index.py          # rewrite rules/conflicts-fact-lines.yaml from brain/conflicts.yaml
     python3 tools/conflicts_index.py --check  # exit 1 if the committed index differs from a fresh build
 
-A permalink into `brain/facts/<file>.yaml` of ASRP_All_Memory at a commit says nothing by itself about the facts on those lines.
-The generator reads the file at that commit with `git show` (local history only, no network) and records the fact ids on the
-lines and the `external` value each had at the pin. tools/check.py reads only the committed index (no git).
+A permalink into ASRP_All_Memory (a fact file, a page, a view, a card, any path) at a commit says nothing by itself about the facts on
+those lines. The generator reads the file at that commit with `git show` (local history only, no network) and records the fact ids
+on the cited lines (the fact entries of brain/facts files; `[f:id]`, `[[f:id]]`, `docs/facts/<entity>.md#id` and bare fact ids elsewhere)
+and the `external` value each had at the pin (`nonpublic:<class>` if its file was not public). tools/check.py reads only the committed index (no git).
 Only the registry's `source_sha` / `legacy_sha` and commits that are ancestors of HEAD are accepted. Output is deterministic.
 """
-import re, subprocess, sys
+import re, subprocess, sys, unicodedata
+from urllib.parse import unquote
 from pathlib import Path
 import yaml
 
@@ -37,14 +39,18 @@ def walk(o):
 
 
 def urls(s):
-    """Every link-like token of a string, trailing sentence punctuation removed."""
-    return [u.rstrip(".:!?") for u in URL_ANY.findall(s)]
+    """Every link-like token of a string (as written, NFKC-normalised, and percent-decoded), trailing sentence punctuation removed."""
+    n = unicodedata.normalize("NFKC", s)
+    out = []
+    for t in (n, unquote(n)):
+        out += [u.rstrip(".:!?") for u in URL_ANY.findall(t)]
+    return sorted(set(out), key=out.index)
 
 
 def canonical(u):
     """(repo, kind, sha, path, anchor) of a canonical pinned link, else None. Dot segments, queries and column anchors are not canonical."""
     m = CANON.match(u)
-    if not m or any(seg in ("", ".", "..") for seg in m.group(4).split("/")):
+    if not m or "%" in u or not u.isascii() or any(seg in ("", ".", "..") for seg in m.group(4).split("/")):
         return None
     return m.groups()
 
@@ -54,12 +60,12 @@ def key(sha, path, anchor):
 
 
 def memory_keys(doc):
-    """Index keys of all permalinks into ASRP_All_Memory brain/facts anywhere in the registry."""
+    """Index keys of all permalinks into ASRP_All_Memory (any path) anywhere in the registry."""
     out = set()
     for s in walk(doc):
         for u in urls(s):
             c = canonical(u)
-            if c and c[0] == "ASRP_All_Memory" and MEM_FACTS.match(c[3]):
+            if c and c[0] == "ASRP_All_Memory":
                 out.add(key(c[2], c[3], c[4]))
     return out
 
@@ -68,25 +74,50 @@ def _git(*a):
     return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
 
 
-def _facts_at(sha, path, anchor, cache):
-    if (sha, path) not in cache:
-        r = _git("show", f"{sha}:{path}")
+FACT_REF = re.compile(r"(?<![\w.\-])([a-z0-9][a-z0-9\-]*\.[a-z0-9][a-z0-9\-.]*[a-z0-9])(?![\w\-])")
+
+
+def _tree(sha, cache):
+    """Fact id -> external at `sha` ({id: ext}) and the facts files' visibility."""
+    if sha not in cache:
+        r = _git("ls-tree", "-r", "--name-only", sha, "brain/facts/")
         if r.returncode:
-            sys.exit(f"conflicts_index: {sha}:{path} is not in local git history")
-        lines = r.stdout.splitlines()
-        d = yaml.safe_load(r.stdout) or {}
-        ext = {x.get("id"): x.get("external") for x in d.get("facts") or [] if isinstance(x, dict)}
-        starts = [(n, re.match(r"- id: (\S+)", l).group(1)) for n, l in enumerate(lines, 1) if re.match(r"- id: \S+", l)]
-        rng = [(n, (starts[j + 1][0] - 1 if j + 1 < len(starts) else len(lines)), i) for j, (n, i) in enumerate(starts)]
-        cache[(sha, path)] = (d.get("visibility"), ext, rng)
-    vis, ext, rng = cache[(sha, path)]
+            sys.exit(f"conflicts_index: {sha} is not in local git history")
+        ext = {}
+        for f in sorted(r.stdout.split()):
+            if not f.endswith(".yaml"):
+                continue
+            d = yaml.safe_load(_git("show", f"{sha}:{f}").stdout) or {}
+            vis = d.get("visibility") or "public"
+            for x in d.get("facts") or []:
+                if isinstance(x, dict) and x.get("id"):
+                    ext[x["id"]] = str(x.get("external")) if vis == "public" else f"nonpublic:{vis}"
+        cache[sha] = ext
+    return cache[sha]
+
+
+def _facts_at(sha, path, anchor, kind, cache):
+    ext = _tree(sha, cache)
+    r = _git("show", f"{sha}:{path}")
+    if r.returncode:
+        sys.exit(f"conflicts_index: {sha}:{path} is not in local git history")
+    lines = r.stdout.splitlines()
     if anchor:
         lo, _, hi = anchor[1:].partition("-L")
         lo, hi = int(lo), int(hi or lo)
     else:
         lo, hi = 1, 10 ** 9
-    ids = sorted(i for a, b, i in rng if a <= hi and b >= lo)
-    return {"file_visibility": vis or "public", "facts": {i: str(ext.get(i)) for i in ids}}
+    vis = "public"
+    if MEM_FACTS.match(path) and kind == "blob":
+        d = yaml.safe_load(r.stdout) or {}
+        vis = d.get("visibility") or "public"
+        starts = [(n, re.match(r"- id: (\S+)", l).group(1)) for n, l in enumerate(lines, 1) if re.match(r"- id: \S+", l)]
+        ids = {i for j, (n, i) in enumerate(starts) if n <= hi and (starts[j + 1][0] - 1 if j + 1 < len(starts) else len(lines)) >= lo}
+        if not ids:
+            sys.exit(f"conflicts_index: {sha}:{path}#{anchor} covers no fact")
+    else:
+        ids = {m for l in lines[lo - 1:hi] for m in FACT_REF.findall(l) if m in ext}
+    return {"file_visibility": vis, "facts": {i: ext.get(i, "None") for i in sorted(ids)}}
 
 
 def build(doc):
@@ -97,7 +128,8 @@ def build(doc):
         path, _, anchor = rest.partition("#")
         if sha not in ok and _git("merge-base", "--is-ancestor", sha, "HEAD").returncode:
             sys.exit(f"conflicts_index: {sha} is neither source_sha/legacy_sha nor an ancestor of HEAD")
-        out[k] = _facts_at(sha, path, anchor, cache)
+        kind = "tree" if _git("cat-file", "-t", f"{sha}:{path}").stdout.strip() == "tree" else "blob"
+        out[k] = _facts_at(sha, path, anchor, kind, cache)
     return out
 
 
