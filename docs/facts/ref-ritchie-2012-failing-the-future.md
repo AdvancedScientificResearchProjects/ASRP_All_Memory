@@ -12,7 +12,7 @@ Not for outside use (status: stated): Three preregistered 2012 replications of a
 - **Status:** stated · **as of** 2012 · checked 2026-12-12 · external: no
 - **Review (2026-12-21):** current · next 2027-12-12
 - **Author:** Stuart J. Ritchie; Richard Wiseman; Christopher C. French
-- **Publisher:** unknown
+- **Publisher:** Public Library of Science (PLoS)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1371/journal.pone.0033423
 - **Say (EN):** Not for outside use (status: stated): Three preregistered 2012 replications of a precognition experiment found no effect.

@@ -52,7 +52,7 @@ DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** Syed Muhammad Sohaib Zafar; Igor Iatsunskyi
-- **Publisher:** unknown
+- **Publisher:** MDPI AG
 - **Archive:** unknown
 - **Source:** https://doi.org/10.3390/bios13060595
 - **Say (EN):** The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication.

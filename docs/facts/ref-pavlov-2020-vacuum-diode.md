@@ -25,7 +25,7 @@ The article reports exploratory accelerator experiments motivated by the hyperbo
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** D. G Pavlov; S. S Kokarev; Yu. V Gorlova; A. V Lapshin; M. S Panchelyuga; V. A Panchelyuga
-- **Publisher:** unknown
+- **Publisher:** Peoples' Friendship University of Russia
 - **Archive:** unknown
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
 - **Say (EN):** Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field.

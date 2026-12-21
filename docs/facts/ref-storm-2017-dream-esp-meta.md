@@ -12,7 +12,7 @@ Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-t
 - **Status:** stated · **as of** 2017 · checked 2026-12-12 · external: no
 - **Review (2026-12-21):** current · next 2027-12-12
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** International Journal of Dream Research
 - **Archive:** unknown
 - **Source:** https://doi.org/10.11588/ijodr.2017.2.34888
 - **Say (EN):** Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-telepathy studies reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting from dreams.

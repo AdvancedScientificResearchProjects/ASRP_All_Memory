@@ -23,7 +23,7 @@ The review covers practitioner-delivered biofield therapies (Reiki, therapeutic 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** Shamini Jain; Paul J. Mills
-- **Publisher:** unknown
+- **Publisher:** Springer Science and Business Media LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
 - **Say (EN):** The Jain and Mills review is about practitioner therapies, not crystals or devices.

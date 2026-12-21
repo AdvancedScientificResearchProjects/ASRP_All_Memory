@@ -25,7 +25,7 @@ The sample was mainly students. The three MILD groups (11, 15 and 14 participant
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Author:** Daniel Erlacher; Tadas Stumbrys
-- **Publisher:** unknown
+- **Publisher:** Frontiers Media SA
 - **Archive:** unknown
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01383
 - **Say (EN):** Erlacher and Stumbrys (2020): mainly students; the MILD groups (11, 15 and 14 participants) had one night each, the control group (11) two nights with a break; quote rates with that caveat.

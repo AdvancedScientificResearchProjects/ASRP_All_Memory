@@ -166,7 +166,7 @@ def render(root: Path) -> dict[Path, str]:
             L('Concepts without a measurable consequence remain outside the test set. The metaphysical account is explicitly speculative. Its symbolic discussion makes no predictive claim.',
             'Концепции без измеримого следствия оставлены за пределами проверок. Метафизическая модель названа спекулятивной. Символическая трактовка не содержит прогноза.')+' '+cite(['speculative-disclaimer','tarot-section-no-predictive-claim'],'../'),
             '## Leads to'+L('',' · Дальнейшая проверка'),L(f'[{reg}](../docs/preregistration/README{ext}) · [Aggregate calculations](../docs/preregistration/arithmetic.tsv). Selected aggregate checks cover yeast, plants and QTDSA. Their scope and source revisions are recorded in the drafts. No independent replication is claimed.',
-            f'[{reg}](../docs/preregistration/README{ext}) · [Арифметика по сводкам](../docs/preregistration/arithmetic.tsv). Включены отдельные сверки сводок по дрожжам, агро и QTDSA. Границы проверки и версии источников указаны в карточках. Независимая репликация не заявляется.')])
+            f'[{reg}](../docs/preregistration/README{ext}) · [Арифметика по сводкам](../docs/preregistration/arithmetic.tsv). Включены отдельные сверки сводок по дрожжам, растениям и QTDSA. Границы проверки и версии источников указаны в карточках. Независимая репликация не заявляется.')])
         out(root/'pages'/home,page)
         out(docs/('README'+ext),index)
     return files

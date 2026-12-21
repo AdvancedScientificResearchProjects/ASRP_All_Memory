@@ -12,7 +12,7 @@ The paper introduces two one-sided tests (TOST) for equivalence, which let a stu
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** Daniël Lakens
-- **Publisher:** unknown
+- **Publisher:** SAGE Publications
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1177/1948550617697177
 - **Say (EN):** Equivalence tests (Lakens, 2017) let a null result be stated as a finding.

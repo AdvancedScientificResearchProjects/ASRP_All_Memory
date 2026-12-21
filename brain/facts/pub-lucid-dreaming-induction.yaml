@@ -61,7 +61,7 @@ facts:
 - id: pub-lucid-dreaming-induction.submit-accept-publish-2023
   claim: Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
   status: stated
-  provenance: {"author": "Banchenko D Y; Burilova T V; Saveliev L V; Shishkin L K", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Banchenko D Y; Burilova T V; Saveliev L V; Shishkin L K", "publisher": "Open Access Text Pvt, Ltd.", "archive": "unknown"}
   source: https://doi.org/10.15761/JBN.1000134
   also:
   - sources/research-hub/metadata.yaml:589

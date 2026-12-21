@@ -2,19 +2,24 @@ entity: pub-dream-synchronisation
 visibility: public
 facts:
 - id: pub-dream-synchronisation.doi
-  claim: Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn;
-    ResearchGate 378492219.
+  claim: Dream synchronisation journal article 10.33140/IIMJ.02.01.06 and OSF preprint 10.31219/osf.io/mgpxn
+    are listed under the same topic. Crossref links the preprint to 10.17605/OSF.IO/BKFHX via is-preprint-of.
+    This relation does not identify the journal article as the published version. ResearchGate 378492219.
   status: proven
   derived_from: [doi:10.33140/iimj.02.01.06]
   independent_sources: 0
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
+  - https://api.osf.io/v2/preprints/mgpxn/
+  - https://api.crossref.org/works/10.31219/osf.io/mgpxn
   - sources/research-hub/metadata.yaml:565
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: ok
-  say_en: DOI 10.33140/IIMJ.02.01.06.
-  say_ru: DOI 10.33140/IIMJ.02.01.06.
+  say_en: Dream synchronisation journal DOI 10.33140/IIMJ.02.01.06. Crossref links the OSF preprint
+    10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX. A version link to the journal article remains unverified.
+  say_ru: Синхронизация сновидений. DOI журнальной статьи — 10.33140/IIMJ.02.01.06. В Crossref препринт OSF
+    10.31219/osf.io/mgpxn связан с 10.17605/OSF.IO/BKFHX. Что он является версией журнальной статьи, не подтверждено.
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
@@ -38,7 +43,7 @@ facts:
   claim: Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; International Internal Medicine Journal
     (Opast) vol. 2 issue 1, pp. 1-18.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:565

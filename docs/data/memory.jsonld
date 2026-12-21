@@ -33513,7 +33513,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi"
    },
    "identifier": "pub-dream-synchronisation.doi",
-   "text": "Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn; ResearchGate 378492219.",
+   "text": "Dream synchronisation journal article 10.33140/IIMJ.02.01.06 and OSF preprint 10.31219/osf.io/mgpxn are listed under the same topic. Crossref links the preprint to 10.17605/OSF.IO/BKFHX via is-preprint-of. This relation does not identify the journal article as the published version. ResearchGate 378492219.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-dream-synchronisation"
    },
@@ -34267,7 +34267,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi"
    },
    "identifier": "pub-gms-gfs-whitepaper.doi",
-   "text": "GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF preprint 10.31219/osf.io/yq5wt; ResearchGate 388438082.",
+   "text": "GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 388438082. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of. A version link to the journal article remains unverified.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
    },

@@ -20,7 +20,7 @@ facts:
   claim: The paper separates interoceptive accuracy (objective performance), sensibility (self-reported belief) and awareness
     (metacognitive insight); a report of 'feeling' something is sensibility, not accuracy.
   status: stated
-  provenance: {"author": "Sarah N. Garfinkel; Anil K. Seth; Adam B. Barrett; Keisuke Suzuki; Hugo D. Critchley", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Sarah N. Garfinkel; Anil K. Seth; Adam B. Barrett; Keisuke Suzuki; Hugo D. Critchley", "publisher": "Elsevier BV", "archive": "unknown"}
   source: https://doi.org/10.1016/j.biopsycho.2014.11.004
   as_of: '2026-12-20'
   checked: '2026-12-20'
