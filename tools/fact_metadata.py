@@ -31,7 +31,7 @@ def fact_errors(fact, *, public, strict):
 
 
 def fact_aliases(rows, facts):
-    """Check direct aliases against all live facts, including non-public targets."""
+    """Validate direct rename edges and resolve every historic ID to its live target."""
     aliases, errors = {}, []
     for row in rows:
         old, target = row.get("id"), row.get("superseded_by")
@@ -39,17 +39,25 @@ def fact_aliases(rows, facts):
             errors.append("fact alias needs qualified id and superseded_by")
         elif old in facts or old in aliases:
             errors.append(f"retired fact ID reused: {old}")
-        elif target not in facts:
-            errors.append(f"fact alias {old} needs a live target")
-        elif facts[target].get("supersedes") != old:
-            errors.append(f"fact alias {old} needs matching supersedes on target")
         else:
             aliases[old] = target
+    resolved = {}
+    for old, target in aliases.items():
+        seen = {old}
+        while target in aliases and target not in seen:
+            seen.add(target)
+            target = aliases[target]
+        if target not in facts:
+            errors.append(f"alias {old} is cyclic or has no live target")
+        elif aliases[old] == target and facts[target].get("supersedes") != old:
+            errors.append(f"fact alias {old} needs matching supersedes on target")
+        else:
+            resolved[old] = target
     for id_, fact in facts.items():
         old = fact.get("supersedes")
         if isinstance(old, str) and FACT_ID.fullmatch(old) and aliases.get(old) != id_:
             errors.append(f"{id_}: supersedes {old} requires a matching fact alias")
-    return aliases, errors
+    return resolved, errors
 
 def provenance_coverage(facts):
     """Count disclosed source metadata separately from unknown labels."""

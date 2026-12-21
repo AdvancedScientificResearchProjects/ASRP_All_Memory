@@ -29,7 +29,7 @@ def review_metadata(fact, entity, as_of):
             policy = "historical"
         elif STATUS_KEY.search(fact["id"].partition(".")[2]) or (
             entity.get("kind") in {"project", "patent-application"} and
-            re.search(r"\b(currently|current (?:status|stage|phase)|at (?:the )?\w+ stage|pending|withdrawn|granted)\b",
+            re.search(r"\b((?:is|remains) (?:currently )?(?:in |at )?(?:the )?(?:pilot|prototype|development|testing|concept|planning|production|preparation)|current (?:status|stage|phase)|at (?:the )?\w+ stage|pending|withdrawn|granted)\b",
                       str(fact.get("claim", "")), re.I)
         ):
             policy = "status"

@@ -37,7 +37,7 @@ import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
 import source_links  # noqa: E402
-from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors, provenance_coverage  # noqa: E402
+from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors, provenance_coverage, fact_aliases  # noqa: E402
 from verify_freshness import iso_day, review_metadata, verified_at  # noqa: E402
 from svg_engine import C, FONTS, icons  # noqa: E402
 
@@ -280,8 +280,7 @@ def load(review_as_of=None) -> dict:
     for x in facts:
         x.update(review_metadata(x, E[x["_e"]], review_as_of))
     alias_rows = ld(ROOT / "rules/id-aliases.yaml") or []
-    aliases = {row["id"]: row["superseded_by"] for row in alias_rows
-               if row.get("kind") == "fact" and row.get("superseded_by") in F}
+    aliases, _ = fact_aliases([row for row in alias_rows if row.get("kind") == "fact"], F)
     aliases_by_fact = defaultdict(list)
     for old, target in sorted(aliases.items()):
         aliases_by_fact[target].append(old)
@@ -1160,7 +1159,7 @@ def memory_jsonld(D: dict) -> dict:
         e = E[i]
         node = {"@type": "Thing", "alternateName": f"asrp:entity/{i}", "@id": nid(i), "identifier": i, "name": e["name"], "additionalType": e["kind"]}
         if e.get("name_ru"):
-            node["alternateName"] = e["name_ru"]
+            node["alternateName"] = [node["alternateName"], e["name_ru"]]
         if e.get("home"):
             node["url"] = BLOB + e["home"]
         if e["kind"] == "person":
@@ -1338,7 +1337,7 @@ authors:
 identifiers:
   - type: url
     value: "{ROR}"
-    description: "ROR of the rights holder, Advanced Scientific Research Projects LLC (Florida, USA)"
+    description: "ROR record of ASRP; ROR lists the organisation in Kazakhstan (Baikonur)"
 repository-code: "{GH}"
 url: "{GH}"
 license:

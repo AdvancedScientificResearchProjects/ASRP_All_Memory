@@ -6593,13 +6593,13 @@
    "id": "asrp-media.asrpart-method-plan",
    "last_verified_at": "2026-11-21",
    "neuron": "asrp-media",
-   "next_review_at": "2027-05-20",
+   "next_review_at": null,
    "provenance": {
     "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents",
     "author": "unknown",
     "publisher": "unknown"
    },
-   "review_status": "current",
+   "review_status": "unverifiable",
    "say_en": "The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview.",
    "say_ru": "Дизайн исследования ASRP.art (объявлен в декабре 2024): записать сон художника и активность мозга во время работы, затем — активность мозга зрителей перед холстом. Результатов в интервью нет.",
    "short_id": "asrp:fact/asrp-media.asrpart-method-plan",
@@ -9069,30 +9069,53 @@
   },
   {
    "amount_public": false,
-   "as_of": "2026-12-19",
+   "as_of": "2026-12-21",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.ror-id",
-   "checked": "2026-12-19",
-   "claim": "The Research Organization Registry (ROR) lists Advanced Scientific Research Projects under the identifier https://ror.org/03v7hjb52; the ASRP Research Hub uses the same id as its Organization @id.",
+   "checked": "2026-12-21",
+   "claim": "ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Research Projects in Baikonur, Kazakhstan, with 2024 as the establishment year. The ASRP Research Hub uses this identifier as its Organization @id.",
    "external": "caveat",
    "id": "asrp.ror-id",
-   "last_verified_at": "2026-12-19",
+   "last_verified_at": "2026-12-21",
    "neuron": "asrp",
    "next_review_at": null,
    "provenance": {
     "archive": "unknown",
     "author": "unknown",
-    "publisher": "unknown"
+    "publisher": "ROR"
    },
    "review_status": "unverifiable",
-   "say_en": "ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52).",
-   "say_ru": "Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52).",
+   "say_en": "ROR record 03v7hjb52, created on 15 December 2025, lists ASRP in Baikonur, Kazakhstan. This entry does not establish legal identity.",
+   "say_ru": "Запись ROR 03v7hjb52 создана 15 декабря 2025 года. В ней для ASRP указан Байконур, Казахстан. Запись не устанавливает тождество юридических лиц.",
    "short_id": "asrp:fact/asrp.ror-id",
-   "source": "https://ror.org/03v7hjb52",
-   "source_url": "https://ror.org/03v7hjb52",
+   "source": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "source_url": "https://api.ror.org/v2/organizations/03v7hjb52",
    "status": "stated",
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.ror-id",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.ror-location-review",
+   "checked": "2026-12-21",
+   "claim": "ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record?",
+   "external": "caveat",
+   "id": "asrp.ror-location-review",
+   "last_verified_at": "2026-12-21",
+   "neuron": "asrp",
+   "next_review_at": null,
+   "review_status": "unverifiable",
+   "say_en": "ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner decides whether to request a ROR update.",
+   "say_ru": "В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец.",
+   "short_id": "asrp:fact/asrp.ror-location-review",
+   "source": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "source_url": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "status": "open",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.ror-location-review",
    "value": null
   },
   {
@@ -35234,9 +35257,9 @@
  "meta": {
   "as_of": "2026-12-21",
   "counts": {
-   "facts": 1146,
+   "facts": 1147,
    "neurons": 248,
-   "open": 73,
+   "open": 74,
    "pages": 39,
    "proven": 421,
    "refuted": 28,
@@ -35271,7 +35294,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "b375a2b17572",
+  "fingerprint": "97a03f9ccbe2",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -35289,8 +35312,8 @@
    },
    "publisher": {
     "missing": 0,
-    "reported": 41,
-    "unknown": 583
+    "reported": 42,
+    "unknown": 582
    },
    "stated": 624
   },
@@ -35484,7 +35507,7 @@
    "direction": null,
    "doi": null,
    "facts": {
-    "open": 0,
+    "open": 1,
     "proven": 0,
     "refuted": 0,
     "stated": 5

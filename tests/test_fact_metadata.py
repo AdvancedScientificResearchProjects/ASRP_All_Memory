@@ -20,6 +20,9 @@ class FactMetadataTests(unittest.TestCase):
     def test_status_deadline(self):
         fact = {"id": "demo.stage", "checked": date(2025, 1, 1)}
         self.assertEqual(review_metadata(dict(fact, id="demo.milestone"), {"kind":"project"}, date(2025, 7, 1))["review_status"], "overdue")
+        for label, state in (("The project is in pilot.", "overdue"), ("Currently cited twice.", "unverifiable")):
+            self.assertEqual(review_metadata(dict(fact, id="demo.rollout", claim=label),
+                             {"kind": "project"}, date(2025, 7, 1))["review_status"], state)
         for day, expected in [(29, "current"), (30, "due")]:
             got = review_metadata(fact, {}, date(2025, 6, day))
             self.assertEqual(got["review_status"], expected)
@@ -61,6 +64,11 @@ class FactMetadataTests(unittest.TestCase):
         alias = {"kind": "fact", "id": "demo.old", "superseded_by": "demo.stage"}
         self.assertEqual(fact_aliases([alias], facts), ({"demo.old": "demo.stage"}, []))
         self.assertTrue(fact_aliases([alias], {"demo.stage": {}})[1])
+        older = dict(alias, id="demo.earlier", superseded_by="demo.old")
+        links, errors = fact_aliases([older, alias], facts)
+        self.assertFalse(errors)
+        self.assertEqual(links["demo.earlier"], "demo.stage")
+        self.assertTrue(fact_aliases([older, dict(alias, superseded_by="demo.earlier")], {})[1])
         for rows in ([], [alias, alias], [dict(alias, id="demo.stage")],
                      [dict(alias, superseded_by="demo.missing")]):
             self.assertTrue(fact_aliases(rows, facts)[1])
@@ -73,7 +81,7 @@ class ExportTests(unittest.TestCase):
                 "source": "https://example.org/review", "supersedes": "demo.old",
                 "provenance": {"author": "Example Organization", "publisher": "Example Press", "archive": "Example Archive"}}
         documents = {
-            "brain/entities.yaml": [{"id": "demo", "name": "Example", "kind": "project", "visibility": "public"}],
+            "brain/entities.yaml": [{"id": "demo", "name": "Example", "name_ru": "Пример", "kind": "project", "visibility": "public"}],
             "brain/facts/demo.yaml": {"schema_version": "2.1", "entity": "demo", "facts": [
                 fact, dict(fact, id="demo.hidden", visibility="internal")]},
             "rules/id-aliases.yaml": [
@@ -102,6 +110,9 @@ class ExportTests(unittest.TestCase):
         memory, graph = map(json.loads, exported[:2])
         self.assertEqual(memory["neurons"][0]["short_id"], "asrp:entity/demo")
         self.assertEqual(memory["meta"]["provenance_coverage"]["stated"], 1)
+        node = next(n for n in graph["@graph"] if n.get("identifier") == "demo")
+        self.assertIn("asrp:entity/demo", node["alternateName"])
+        self.assertIn("Пример", node["alternateName"])
         self.assertEqual(memory["meta"]["schema_version"], "2.1")
         self.assertEqual(memory["fact_aliases"], {"demo.old": "demo.stage"})
         self.assertEqual(len(memory["facts"]), 1)

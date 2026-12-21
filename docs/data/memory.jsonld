@@ -2041,15 +2041,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.asrpart-method-plan"
      },
-     "value": "current"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "next_review_at",
-     "valueReference": {
-      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.asrpart-method-plan"
-     },
-     "value": "2027-05-20"
+     "value": "unverifiable"
     },
     {
      "@type": "PropertyValue",
@@ -2800,6 +2792,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.ror-id"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.ror-location-review"
      },
      "value": "unverifiable"
     },
@@ -10823,7 +10823,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ИИ-агенты — от теории к живым системам",
+   "alternateName": [
+    "asrp:entity/ai-agents",
+    "ИИ-агенты — от теории к живым системам"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ai-agents",
    "identifier": "ai-agents",
    "name": "AI agents: from theory to living systems (course repo ai-agents-course, draft)",
@@ -10831,7 +10834,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Arcanum12th_BOT — дневник снов",
+   "alternateName": [
+    "asrp:entity/arcanum12th-bot",
+    "Arcanum12th_BOT — дневник снов"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-bot",
    "identifier": "arcanum12th-bot",
    "name": "Arcanum12th_BOT",
@@ -10839,7 +10845,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Документы школы Arcanum12th (тексты школы; уголок знаний)",
+   "alternateName": [
+    "asrp:entity/arcanum12th-documents",
+    "Документы школы Arcanum12th (тексты школы; уголок знаний)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents",
    "identifier": "arcanum12th-documents",
    "name": "Arcanum12th school documents (texts of the school; knowledge corner)",
@@ -10848,7 +10857,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Arcanum12th.education — образовательная платформа",
+   "alternateName": [
+    "asrp:entity/arcanum12th-education",
+    "Arcanum12th.education — образовательная платформа"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education",
    "identifier": "arcanum12th-education",
    "name": "Arcanum12th.education",
@@ -10856,7 +10868,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Версия «ответа на Аресибо» (Чилболтон 2001, как в серии)",
+   "alternateName": [
+    "asrp:entity/arecibo-response-claim",
+    "Версия «ответа на Аресибо» (Чилболтон 2001, как в серии)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arecibo-response-claim",
    "identifier": "arecibo-response-claim",
    "name": "Arecibo reply claim (Chilbolton 2001, as presented in the series)",
@@ -10872,7 +10887,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование",
+   "alternateName": [
+    "asrp:entity/artifacts",
+    "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts",
    "identifier": "artifacts",
    "name": "Artifacts as high-tech devices",
@@ -10888,7 +10906,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRP - Advanced Scientific Research Projects (компания целиком)",
+   "alternateName": [
+    "asrp:entity/asrp",
+    "ASRP - Advanced Scientific Research Projects (компания целиком)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp",
    "identifier": "asrp",
    "name": "ASRP - Advanced Scientific Research Projects (the company as a whole)",
@@ -10898,7 +10919,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRP.art — нейрофизиологическая оценка искусства",
+   "alternateName": [
+    "asrp:entity/asrp-art",
+    "ASRP.art — нейрофизиологическая оценка искусства"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-art",
    "identifier": "asrp-art",
    "name": "ASRP.art",
@@ -10907,7 +10931,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRP.drift (PlayOne) — нейроинтеграция",
+   "alternateName": [
+    "asrp:entity/asrp-drift",
+    "ASRP.drift (PlayOne) — нейроинтеграция"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-drift",
    "identifier": "asrp-drift",
    "name": "ASRP.drift (PlayOne)",
@@ -10916,7 +10943,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Карта экосистемы ASRP",
+   "alternateName": [
+    "asrp:entity/asrp-ecosystem-map",
+    "Карта экосистемы ASRP"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map",
    "identifier": "asrp-ecosystem-map",
    "name": "ASRP Ecosystem map (self-portrait repository)",
@@ -10924,7 +10954,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRP.exchange / ASRP Market — биржа состояний сознания",
+   "alternateName": [
+    "asrp:entity/asrp-exchange",
+    "ASRP.exchange / ASRP Market — биржа состояний сознания"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-exchange",
    "identifier": "asrp-exchange",
    "name": "ASRP.exchange / ASRP Market",
@@ -10932,7 +10965,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRP.fashion — живые биосовместимые ткани",
+   "alternateName": [
+    "asrp:entity/asrp-fashion",
+    "ASRP.fashion — живые биосовместимые ткани"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-fashion",
    "identifier": "asrp-fashion",
    "name": "ASRP.fashion",
@@ -10940,7 +10976,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Первая запись о статье в собственном журнале ASRP",
+   "alternateName": [
+    "asrp:entity/asrp-journal-first-record-2026-04",
+    "Первая запись о статье в собственном журнале ASRP"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-journal-first-record-2026-04",
    "identifier": "asrp-journal-first-record-2026-04",
    "name": "First article record in the ASRP self-published journal",
@@ -10956,7 +10995,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRP.media — официальное СМИ",
+   "alternateName": [
+    "asrp:entity/asrp-media",
+    "ASRP.media — официальное СМИ"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media",
    "identifier": "asrp-media",
    "name": "ASRP.media",
@@ -10973,7 +11015,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10)",
+   "alternateName": [
+    "asrp:entity/asrp-media-banchenko-uap-interview-2025",
+    "Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-banchenko-uap-interview-2025",
    "identifier": "asrp-media-banchenko-uap-interview-2025",
    "name": "ASRP.media interview with Denis Banchenko, \"From the dark side of the Force to the light of knowledge of a new time\"",
@@ -10981,7 +11026,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07)",
+   "alternateName": [
+    "asrp:entity/asrp-media-blockjam-interviews-2025",
+    "Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-blockjam-interviews-2025",
    "identifier": "asrp-media-blockjam-interviews-2025",
    "name": "ASRP.media \"Innovating at BlockJam 2025\" interviews with two THETA EuroCon organisers",
@@ -10989,7 +11037,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09)",
+   "alternateName": [
+    "asrp:entity/asrp-media-dubna-interview-2025",
+    "Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-dubna-interview-2025",
    "identifier": "asrp-media-dubna-interview-2025",
    "name": "ASRP.media article \"Dubna against or together with Area S4...\"",
@@ -10997,7 +11048,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с Ириной Гривцовой «Стресс убивает: как вернуть мозг к нормальной жизни» (2024-12-26)",
+   "alternateName": [
+    "asrp:entity/asrp-media-grivtsova-stress-interview-2024",
+    "Интервью ASRP.media с Ириной Гривцовой «Стресс убивает: как вернуть мозг к нормальной жизни» (2024-12-26)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-grivtsova-stress-interview-2024",
    "identifier": "asrp-media-grivtsova-stress-interview-2024",
    "name": "ASRP.media interview with Irina Grivtsova, \"Stress kills: how to bring the brain back to normal life\"",
@@ -11005,7 +11059,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26)",
+   "alternateName": [
+    "asrp:entity/asrp-media-interview-2023-blokhin",
+    "Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-blokhin",
    "identifier": "asrp-media-interview-2023-blokhin",
    "name": "ASRP.media interview with Ilya Blokhin, \"This is augmented reality\" (2023-04-26)",
@@ -11013,7 +11070,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18)",
+   "alternateName": [
+    "asrp:entity/asrp-media-interview-2023-dorokhov",
+    "Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-dorokhov",
    "identifier": "asrp-media-interview-2023-dorokhov",
    "name": "ASRP.media interview with Prof. Vladimir Dorokhov, \"A chance shared dream led to a unique study of lucid dreaming\"",
@@ -11021,7 +11081,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06)",
+   "alternateName": [
+    "asrp:entity/asrp-media-interview-2023-erlacher",
+    "Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-erlacher",
    "identifier": "asrp-media-interview-2023-erlacher",
    "name": "ASRP.media interview with Prof. Dr. Daniel Erlacher, \"Training athletes in their sleep\"",
@@ -11029,7 +11092,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25)",
+   "alternateName": [
+    "asrp:entity/asrp-media-interview-2023-gorelik",
+    "Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-gorelik",
    "identifier": "asrp-media-interview-2023-gorelik",
    "name": "ASRP.media interview with Prof. Samuil Gorelik, \"Cybernetics, space and microflora\"",
@@ -11037,7 +11103,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27)",
+   "alternateName": [
+    "asrp:entity/asrp-media-interview-2023-karkotis",
+    "Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-karkotis",
    "identifier": "asrp-media-interview-2023-karkotis",
    "name": "ASRP.media interview with anthropologist Alexis Karkotis, \"Anthropology of Dreams\"",
@@ -11045,7 +11114,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10)",
+   "alternateName": [
+    "asrp:entity/asrp-media-interview-2023-raduga",
+    "Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-raduga",
    "identifier": "asrp-media-interview-2023-raduga",
    "name": "ASRP.media interview with Michael Raduga, \"Connect the world of dreams and reality\"",
@@ -11053,7 +11125,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10)",
+   "alternateName": [
+    "asrp:entity/asrp-media-interview-2023-schredl",
+    "Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-schredl",
    "identifier": "asrp-media-interview-2023-schredl",
    "name": "ASRP.media interview with Prof. Michael Schredl, \"This is a real experience\" (2023-03-10)",
@@ -11061,7 +11136,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)",
+   "alternateName": [
+    "asrp:entity/asrp-media-you-have-match-interview-2024",
+    "Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-you-have-match-interview-2024",
    "identifier": "asrp-media-you-have-match-interview-2024",
    "name": "ASRP.media conversation \"You have match\"",
@@ -11069,7 +11147,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)",
+   "alternateName": [
+    "asrp:entity/asrp-press",
+    "Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press",
    "identifier": "asrp-press",
    "name": "Press corpus about ASRP",
@@ -11078,7 +11159,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRP.science — журнал (self-published; peer review не задокументирован)",
+   "alternateName": [
+    "asrp:entity/asrp-science",
+    "ASRP.science — журнал (self-published; peer review не задокументирован)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science",
    "identifier": "asrp-science",
    "name": "ASRP.science",
@@ -11087,7 +11171,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "ASRPshop — B2C-витрина",
+   "alternateName": [
+    "asrp:entity/asrp-shop",
+    "ASRPshop — B2C-витрина"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-shop",
    "identifier": "asrp-shop",
    "name": "ASRPshop",
@@ -11095,7 +11182,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "asrp.tech — портфолио проектов и патентов",
+   "alternateName": [
+    "asrp:entity/asrp-tech",
+    "asrp.tech — портфолио проектов и патентов"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-tech",
    "identifier": "asrp-tech",
    "name": "asrp.tech",
@@ -11111,7 +11201,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Товарный знак ASRP, свидетельство РК № 94456",
+   "alternateName": [
+    "asrp:entity/asrp-trademark-kz-94456",
+    "Товарный знак ASRP, свидетельство РК № 94456"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-trademark-kz-94456",
    "identifier": "asrp-trademark-kz-94456",
    "name": "ASRP trademark KZ certificate No. 94456",
@@ -11127,7 +11220,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Интервью ASRPART, 2024-12-18",
+   "alternateName": [
+    "asrp:entity/asrpart-interview-2024-12",
+    "Интервью ASRPART, 2024-12-18"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrpart-interview-2024-12",
    "identifier": "asrpart-interview-2024-12",
    "name": "ASRPART interview, 2024-12-18 (earliest located \"mental object\")",
@@ -11135,7 +11231,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07)",
+   "alternateName": [
+    "asrp:entity/assembly-point-lecture-2020",
+    "Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-assembly-point-lecture-2020",
    "identifier": "assembly-point-lecture-2020",
    "name": "Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming…",
@@ -11143,7 +11242,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)",
+   "alternateName": [
+    "asrp:entity/astanahub-asrp-blog-posts",
+    "Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-astanahub-asrp-blog-posts",
    "identifier": "astanahub-asrp-blog-posts",
    "name": "Astana Hub blog posts by ASRP (BCI overview; \"From pet project to scientific research\")",
@@ -11151,7 +11253,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Алгоритм Банченко",
+   "alternateName": [
+    "asrp:entity/banchenko-algorithm",
+    "Алгоритм Банченко"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-algorithm",
    "identifier": "banchenko-algorithm",
    "name": "Banchenko Algorithm",
@@ -11159,7 +11264,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Banchenko Dream Research Study — исследование сновидений",
+   "alternateName": [
+    "asrp:entity/banchenko-dream-research",
+    "Banchenko Dream Research Study — исследование сновидений"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research",
    "identifier": "banchenko-dream-research",
    "name": "Banchenko Dream Research Study",
@@ -11168,7 +11276,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Banchenko-Market (концепция)",
+   "alternateName": [
+    "asrp:entity/banchenko-market",
+    "Banchenko-Market (концепция)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-market",
    "identifier": "banchenko-market",
    "name": "Banchenko-Market (concept)",
@@ -11184,7 +11295,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Авторское право US на курс/книгу по Таро (TXu 2-122-428)",
+   "alternateName": [
+    "asrp:entity/banchenko-tarot-copyright",
+    "Авторское право US на курс/книгу по Таро (TXu 2-122-428)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-tarot-copyright",
    "identifier": "banchenko-tarot-copyright",
    "name": "Banchenko tarot book/course copyright TXu 2-122-428",
@@ -11192,7 +11306,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Концепция «ячейки сновидений» Блохина",
+   "alternateName": [
+    "asrp:entity/blokhin-dreaming-cell",
+    "Концепция «ячейки сновидений» Блохина"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-blokhin-dreaming-cell",
    "identifier": "blokhin-dreaming-cell",
    "name": "Blokhin's Dreaming Cell Concept",
@@ -11209,7 +11326,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Бодибилдинг: биомеханика, техника и тренировочный процесс",
+   "alternateName": [
+    "asrp:entity/body-building",
+    "Бодибилдинг: биомеханика, техника и тренировочный процесс"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-body-building",
    "identifier": "body-building",
    "name": "Body Building",
@@ -11217,7 +11337,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Body Food System — персональное питание по генетике",
+   "alternateName": [
+    "asrp:entity/body-food-system",
+    "Body Food System — персональное питание по генетике"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-body-food-system",
    "identifier": "body-food-system",
    "name": "Body Food System",
@@ -11225,7 +11348,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Гипотеза «мозг как антенна H-поля»",
+   "alternateName": [
+    "asrp:entity/brain-h-field-antenna",
+    "Гипотеза «мозг как антенна H-поля»"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-brain-h-field-antenna",
    "identifier": "brain-h-field-antenna",
    "name": "Hypothesis \"brain as an antenna of the H-field\"",
@@ -11233,7 +11359,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Дыхательные практики",
+   "alternateName": [
+    "asrp:entity/breathing-practices",
+    "Дыхательные практики"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-breathing-practices",
    "identifier": "breathing-practices",
    "name": "Breathing practices (course repo breathing-practices-course, draft)",
@@ -11249,7 +11378,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Протоколы связи и телеметрия",
+   "alternateName": [
+    "asrp:entity/communication-protocols",
+    "Протоколы связи и телеметрия"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-communication-protocols",
    "identifier": "communication-protocols",
    "name": "Communication protocols and telemetry",
@@ -11257,7 +11389,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Направление «сознание и сновидения»",
+   "alternateName": [
+    "asrp:entity/consciousness-dreams",
+    "Направление «сознание и сновидения»"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-consciousness-dreams",
    "identifier": "consciousness-dreams",
    "name": "Consciousness and dreams direction",
@@ -11290,7 +11425,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Пробуждение искусства: творчество через осознанные сны и новые технологии (Русская галерея XXI век, 6/2024)",
+   "alternateName": [
+    "asrp:entity/creative-awakening-article-2024",
+    "Пробуждение искусства: творчество через осознанные сны и новые технологии (Русская галерея XXI век, 6/2024)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-creative-awakening-article-2024",
    "identifier": "creative-awakening-article-2024",
    "name": "Creative Awakening",
@@ -11306,7 +11444,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "DAAT Crystal — кристалл (название продукта)",
+   "alternateName": [
+    "asrp:entity/daat-crystal",
+    "DAAT Crystal — кристалл (название продукта)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-daat-crystal",
    "identifier": "daat-crystal",
    "name": "DAAT Crystal",
@@ -11349,7 +11490,10 @@
   },
   {
    "@type": "CreativeWork",
-   "alternateName": "Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…",
+   "alternateName": [
+    "asrp:entity/drift-patent",
+    "Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-drift-patent",
    "identifier": [
     "drift-patent"
@@ -11368,7 +11512,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Протокол сессий восприятия ECP",
+   "alternateName": [
+    "asrp:entity/ecp-protocol",
+    "Протокол сессий восприятия ECP"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ecp-protocol",
    "identifier": "ecp-protocol",
    "name": "ECP perception-session protocol",
@@ -11376,7 +11523,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Программирование встроенных систем",
+   "alternateName": [
+    "asrp:entity/embedded-systems",
+    "Программирование встроенных систем"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-embedded-systems",
    "identifier": "embedded-systems",
    "name": "Embedded systems programming",
@@ -11384,7 +11534,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Эра 2017-2019: основание и первые копирайты",
+   "alternateName": [
+    "asrp:entity/era-2017-founding",
+    "Эра 2017-2019: основание и первые копирайты"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2017-founding",
    "identifier": "era-2017-founding",
    "name": "Era 2017-2019: founding and first copyrights",
@@ -11392,7 +11545,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе",
+   "alternateName": [
+    "asrp:entity/era-2020-school",
+    "Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school",
    "identifier": "era-2020-school",
    "name": "Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns",
@@ -11400,7 +11556,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Эра 2023: исследования снов и первые публикации",
+   "alternateName": [
+    "asrp:entity/era-2023-dream-publications",
+    "Эра 2023: исследования снов и первые публикации"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2023-dream-publications",
    "identifier": "era-2023-dream-publications",
    "name": "Era 2023: dream research and first publications",
@@ -11408,7 +11567,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Эра 2024: казахстанское юрлицо, медиа-лицензия",
+   "alternateName": [
+    "asrp:entity/era-2024-kz",
+    "Эра 2024: казахстанское юрлицо, медиа-лицензия"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2024-kz",
    "identifier": "era-2024-kz",
    "name": "Era 2024: Kazakhstan entity, media licence",
@@ -11416,7 +11578,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Эра 2025: патентные подачи, аккредитации, восстановление LLC",
+   "alternateName": [
+    "asrp:entity/era-2025-patents",
+    "Эра 2025: патентные подачи, аккредитации, восстановление LLC"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2025-patents",
    "identifier": "era-2025-patents",
    "name": "Era 2025: patent filings, accreditations, LLC reinstatement",
@@ -11424,7 +11589,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Эра 2026: исследования гиперболического поля, собственный журнал",
+   "alternateName": [
+    "asrp:entity/era-2026-studies",
+    "Эра 2026: исследования гиперболического поля, собственный журнал"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2026-studies",
    "identifier": "era-2026-studies",
    "name": "Era 2026: hyperbolic-field studies, self-published journal",
@@ -11432,7 +11600,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга",
+   "alternateName": [
+    "asrp:entity/extrasensory",
+    "Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-extrasensory",
    "identifier": "extrasensory",
    "name": "Neuroengineering: metaphysical activation of extrasensory perception",
@@ -11448,7 +11619,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Финслерова геометрия",
+   "alternateName": [
+    "asrp:entity/finsler-geometry",
+    "Финслерова геометрия"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-finsler-geometry",
    "identifier": "finsler-geometry",
    "name": "Finsler geometry (course repo finsler-geometry-course, draft)",
@@ -11465,7 +11639,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Эпизод с «генетическим браслетом» (рассказ автора)",
+   "alternateName": [
+    "asrp:entity/genetic-bracelet-episode",
+    "Эпизод с «генетическим браслетом» (рассказ автора)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-genetic-bracelet-episode",
    "identifier": "genetic-bracelet-episode",
    "name": "Genetic bracelet episode (author's account)",
@@ -11473,7 +11650,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "GFS — Глобальная система прогнозирования",
+   "alternateName": [
+    "asrp:entity/gfs",
+    "GFS — Глобальная система прогнозирования"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs",
    "identifier": "gfs",
    "name": "GFS — Global Forecasting System",
@@ -11497,7 +11677,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы)",
+   "alternateName": [
+    "asrp:entity/gitex-ai-central-asia-2026",
+    "GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gitex-ai-central-asia-2026",
    "identifier": "gitex-ai-central-asia-2026",
    "name": "GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty)",
@@ -11505,7 +11688,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
+   "alternateName": [
+    "asrp:entity/global-forecasting-system",
+    "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-global-forecasting-system",
    "identifier": "global-forecasting-system",
    "name": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
@@ -11514,7 +11700,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Global Mental System (GMS) — мета-кластер",
+   "alternateName": [
+    "asrp:entity/gms",
+    "Global Mental System (GMS) — мета-кластер"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms",
    "identifier": "gms",
    "name": "Global Mental System (GMS)",
@@ -11523,7 +11712,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Метод диагностики и коррекции стресса Гривцовой",
+   "alternateName": [
+    "asrp:entity/grivtsova-method",
+    "Метод диагностики и коррекции стресса Гривцовой"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-grivtsova-method",
    "identifier": "grivtsova-method",
    "name": "Grivtsova stress diagnosis and correction method",
@@ -11531,7 +11723,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
+   "alternateName": [
+    "asrp:entity/hyperbolic-agricultural",
+    "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural",
    "identifier": "hyperbolic-agricultural",
    "name": "Hyperbolic_Field_Agricultural_Study",
@@ -11540,7 +11735,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
+   "alternateName": [
+    "asrp:entity/hyperbolic-blood-plasma",
+    "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma",
    "identifier": "hyperbolic-blood-plasma",
    "name": "Hyperbolic_Field_BloodPlasma_Study",
@@ -11549,7 +11747,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
+   "alternateName": [
+    "asrp:entity/hyperbolic-daat-crystal",
+    "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-daat-crystal",
    "identifier": "hyperbolic-daat-crystal",
    "name": "Hyperbolic_Field_DAAT_Crystal_Study",
@@ -11558,7 +11759,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Гиперболическое поле (направление исследований)",
+   "alternateName": [
+    "asrp:entity/hyperbolic-field",
+    "Гиперболическое поле (направление исследований)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field",
    "identifier": "hyperbolic-field",
    "name": "Hyperbolic field (research direction)",
@@ -11567,7 +11771,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Теория гиперболического поля (H-поле)",
+   "alternateName": [
+    "asrp:entity/hyperbolic-field-theory",
+    "Теория гиперболического поля (H-поле)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field-theory",
    "identifier": "hyperbolic-field-theory",
    "name": "Hyperbolic field (H-field) theory",
@@ -11575,7 +11782,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)",
+   "alternateName": [
+    "asrp:entity/hyperbolic-fish-caviar",
+    "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-fish-caviar",
    "identifier": "hyperbolic-fish-caviar",
    "name": "Hyperbolic Field Fish Caviar Study",
@@ -11584,7 +11794,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Hyperbolic Field Plants Study — растения (OSF)",
+   "alternateName": [
+    "asrp:entity/hyperbolic-plants",
+    "Hyperbolic Field Plants Study — растения (OSF)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-plants",
    "identifier": "hyperbolic-plants",
    "name": "Hyperbolic Field Plants Study",
@@ -11593,7 +11806,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
+   "alternateName": [
+    "asrp:entity/hyperbolic-platform",
+    "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-platform",
    "identifier": "hyperbolic-platform",
    "name": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
@@ -11602,7 +11818,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
+   "alternateName": [
+    "asrp:entity/hyperbolic-saccharomyces",
+    "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces",
    "identifier": "hyperbolic-saccharomyces",
    "name": "Hyperbolic_Field_SaccharomycesCerevisiae_Study",
@@ -11611,7 +11830,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Гиперкомплексные числа и гиперболические поля (математическая база знаний)",
+   "alternateName": [
+    "asrp:entity/hypercomplex-hyperbolic-math",
+    "Гиперкомплексные числа и гиперболические поля (математическая база знаний)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hypercomplex-hyperbolic-math",
    "identifier": "hypercomplex-hyperbolic-math",
    "name": "Hypercomplex numbers and hyperbolic fields (maths knowledge base)",
@@ -11620,7 +11842,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Институт высшей нервной деятельности и нейрофизиологии РАН (ИВНД РАН)",
+   "alternateName": [
+    "asrp:entity/ihna-ras",
+    "Институт высшей нервной деятельности и нейрофизиологии РАН (ИВНД РАН)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ihna-ras",
    "identifier": "ihna-ras",
    "name": "Institute of Higher Nervous Activity and Neurophysiology RAS (IHNA RAS)",
@@ -11628,7 +11853,10 @@
   },
   {
    "@type": "Person",
-   "alternateName": "Илья С. Блохин",
+   "alternateName": [
+    "asrp:entity/ilya-blokhin",
+    "Илья С. Блохин"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ilya-blokhin",
    "identifier": "ilya-blokhin",
    "name": "Ilya S. Blokhin",
@@ -11637,7 +11865,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Inspira-X — двухканальный пневмограф + ЭКГ",
+   "alternateName": [
+    "asrp:entity/inspira-x",
+    "Inspira-X — двухканальный пневмограф + ЭКГ"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x",
    "identifier": "inspira-x",
    "name": "Inspira-X",
@@ -11663,7 +11894,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Детская встреча автора с НЛО в Джамбуле",
+   "alternateName": [
+    "asrp:entity/jambyl-childhood-encounter",
+    "Детская встреча автора с НЛО в Джамбуле"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-jambyl-childhood-encounter",
    "identifier": "jambyl-childhood-encounter",
    "name": "Author's childhood UAP encounter in Jambul",
@@ -11679,7 +11913,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Kapusta.money — субстрат рейтинговой системы",
+   "alternateName": [
+    "asrp:entity/kapusta-money",
+    "Kapusta.money — субстрат рейтинговой системы"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kapusta-money",
    "identifier": "kapusta-money",
    "name": "Kapusta.money",
@@ -11687,7 +11924,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Kapustin Dream Match Search AI Model",
+   "alternateName": [
+    "asrp:entity/kapustin-dream-match-search",
+    "Kapustin Dream Match Search AI Model"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kapustin-dream-match-search",
    "identifier": "kapustin-dream-match-search",
    "name": "Kapustin Dream Match Search AI Model",
@@ -11703,7 +11943,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр",
+   "alternateName": [
+    "asrp:entity/kokarev-pavlov-book",
+    "Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kokarev-pavlov-book",
    "identifier": "kokarev-pavlov-book",
    "name": "Kokarev S.S., Pavlov D.G. - Geometry and Physics of Two-Dimensional Algebras (2022-2024)",
@@ -11711,7 +11954,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Медиа-лицензия РК KZ20VPY00087939",
+   "alternateName": [
+    "asrp:entity/kz-media-license",
+    "Медиа-лицензия РК KZ20VPY00087939"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kz-media-license",
    "identifier": "kz-media-license",
    "name": "KZ media license KZ20VPY00087939 (2024-02-21)",
@@ -11727,7 +11973,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…",
+   "alternateName": [
+    "asrp:entity/lucid-dreams",
+    "Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-lucid-dreams",
    "identifier": "lucid-dreams",
    "name": "Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…",
@@ -11743,7 +11992,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Документы ASRP.media (статьи и интервью; уголок знаний)",
+   "alternateName": [
+    "asrp:entity/media-documents",
+    "Документы ASRP.media (статьи и интервью; уголок знаний)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents",
    "identifier": "media-documents",
    "name": "ASRP.media documents (articles and interviews; knowledge corner)",
@@ -11752,7 +12004,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Поток: медиа — журнал",
+   "alternateName": [
+    "asrp:entity/media-to-journal",
+    "Поток: медиа — журнал"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-to-journal",
    "identifier": "media-to-journal",
    "name": "Flow: media to journal",
@@ -11761,7 +12016,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Поток: один аккаунт для медиа, школы и журнала (заявление)",
+   "alternateName": [
+    "asrp:entity/media-to-school-to-journal",
+    "Поток: один аккаунт для медиа, школы и журнала (заявление)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-to-school-to-journal",
    "identifier": "media-to-school-to-journal",
    "name": "Flow: one account across media, school and journal (claim)",
@@ -11794,7 +12052,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Ментальный объект (Mental Object)",
+   "alternateName": [
+    "asrp:entity/mental-object",
+    "Ментальный объект (Mental Object)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-mental-object",
    "identifier": "mental-object",
    "name": "Mental Object",
@@ -11802,7 +12063,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Основы микроэлектроники и цифровой логики",
+   "alternateName": [
+    "asrp:entity/microelectronics",
+    "Основы микроэлектроники и цифровой логики"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-microelectronics",
    "identifier": "microelectronics",
    "name": "Fundamentals of microelectronics and digital logic",
@@ -11810,7 +12074,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Метод мнемонической синхронизации сновидений (Банченко)",
+   "alternateName": [
+    "asrp:entity/mnemonic-dream-synchronization",
+    "Метод мнемонической синхронизации сновидений (Банченко)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-mnemonic-dream-synchronization",
    "identifier": "mnemonic-dream-synchronization",
    "name": "Mnemonic Dream Synchronization Method (Banchenko)",
@@ -11830,7 +12097,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Нейроинтерфейс (в терминологии ASRP)",
+   "alternateName": [
+    "asrp:entity/neurointerface",
+    "Нейроинтерфейс (в терминологии ASRP)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-neurointerface",
    "identifier": "neurointerface",
    "name": "Neurointerface (ASRP usage)",
@@ -11902,7 +12172,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Портфолио проектов ASRP (18 проектов на asrp.tech/projects)",
+   "alternateName": [
+    "asrp:entity/portfolio",
+    "Портфолио проектов ASRP (18 проектов на asrp.tech/projects)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-portfolio",
    "identifier": "portfolio",
    "name": "ASRP project portfolio (the 18 projects on asrp.tech/projects)",
@@ -11910,7 +12183,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10",
+   "alternateName": [
+    "asrp:entity/press-2021-08-10-aif-neurorevolution",
+    "Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2021-08-10-aif-neurorevolution",
    "identifier": "press-2021-08-10-aif-neurorevolution",
    "name": "Kutsina, \"Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis\", AiF Samara, 2021–08–10",
@@ -11926,7 +12202,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17",
+   "alternateName": [
+    "asrp:entity/press-2021-11-17-aif-keys-to-subconscious",
+    "Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2021-11-17-aif-keys-to-subconscious",
    "identifier": "press-2021-11-17-aif-keys-to-subconscious",
    "name": "Kutsina, \"Keys to the Subconscious. What are Lucid Dreams and What Are They For?\", AiF Samara, 2021–11–17",
@@ -11950,7 +12229,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21",
+   "alternateName": [
+    "asrp:entity/press-2022-12-21-mospravda-insomnia",
+    "Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2022-12-21-mospravda-insomnia",
    "identifier": "press-2022-12-21-mospravda-insomnia",
    "name": "Bodrienko, \"Sleep in a Winter Night, or How to Beat Insomnia\"",
@@ -11974,7 +12256,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "«Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05",
+   "alternateName": [
+    "asrp:entity/press-2024-12-05-tproger-hr-neurointerfaces",
+    "«Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2024-12-05-tproger-hr-neurointerfaces",
    "identifier": "press-2024-12-05-tproger-hr-neurointerfaces",
    "name": "\"Neurointerfaces in HR: how technology changes recruitment\", tproger.ru, 2024–12–05",
@@ -11982,7 +12267,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "«Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09",
+   "alternateName": [
+    "asrp:entity/press-2024-12-09-tproger-vr-lucid-athletes",
+    "«Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2024-12-09-tproger-vr-lucid-athletes",
    "identifier": "press-2024-12-09-tproger-vr-lucid-athletes",
    "name": "\"Lucid dreams and VR: training the Swiss Olympic team in their sleep\", tproger.ru, 2024–12–09",
@@ -11990,7 +12278,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17",
+   "alternateName": [
+    "asrp:entity/press-2025-09-17-habr-gfs-hackathon",
+    "«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2025-09-17-habr-gfs-hackathon",
    "identifier": "press-2025-09-17-habr-gfs-hackathon",
    "name": "\"My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin\", Habr, 2025–09–17",
@@ -11998,7 +12289,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала)",
+   "alternateName": [
+    "asrp:entity/press-mentions-archive-2021-2024",
+    "Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024",
    "identifier": "press-mentions-archive-2021-2024",
    "name": "Press-mentions archive, minor items 2021–2024",
@@ -12006,7 +12300,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Прогрессивный аэрокосмический транспорт (ПАТ)",
+   "alternateName": [
+    "asrp:entity/progressive-aerospace-transport",
+    "Прогрессивный аэрокосмический транспорт (ПАТ)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-progressive-aerospace-transport",
    "identifier": "progressive-aerospace-transport",
    "name": "Progressive aerospace transport (PAT)",
@@ -12014,7 +12311,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Бизнес-модель Банченко (NFT-финансирование)",
+   "alternateName": [
+    "asrp:entity/pub-banchenko-business-model",
+    "Бизнес-модель Банченко (NFT-финансирование)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-banchenko-business-model",
    "identifier": [
     "pub-banchenko-business-model",
@@ -12030,7 +12330,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Banchenko-Market — финансирование фундаментальной науки на блокчейне",
+   "alternateName": [
+    "asrp:entity/pub-banchenko-market",
+    "Banchenko-Market — финансирование фундаментальной науки на блокчейне"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-banchenko-market",
    "identifier": [
     "pub-banchenko-market",
@@ -12047,7 +12350,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)",
+   "alternateName": [
+    "asrp:entity/pub-bci-neural-review",
+    "Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-bci-neural-review",
    "identifier": "pub-bci-neural-review",
    "name": "BCI Systems and Neural Interfaces — ASRP Research Group Technical Review",
@@ -12055,7 +12361,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
+   "alternateName": [
+    "asrp:entity/pub-chrono-regulatory",
+    "Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-chrono-regulatory",
    "identifier": [
     "pub-chrono-regulatory",
@@ -12076,7 +12385,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Метод мнемонической синхронизации сновидений Банченко",
+   "alternateName": [
+    "asrp:entity/pub-dream-synchronisation",
+    "Метод мнемонической синхронизации сновидений Банченко"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-dream-synchronisation",
    "identifier": [
     "pub-dream-synchronisation",
@@ -12092,7 +12404,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Прогнозирование социально-геополитических событий — Banchenko-Technology",
+   "alternateName": [
+    "asrp:entity/pub-forecasting-banchenko-technology",
+    "Прогнозирование социально-геополитических событий — Banchenko-Technology"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-forecasting-banchenko-technology",
    "identifier": [
     "pub-forecasting-banchenko-technology",
@@ -12108,7 +12423,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Архитектурная статья GMS / GFS",
+   "alternateName": [
+    "asrp:entity/pub-gms-gfs-whitepaper",
+    "Архитектурная статья GMS / GFS"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper",
    "identifier": [
     "pub-gms-gfs-whitepaper",
@@ -12124,7 +12442,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Гривцова — диагностика и управление стрессом",
+   "alternateName": [
+    "asrp:entity/pub-grivtsova-stress",
+    "Гривцова — диагностика и управление стрессом"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress",
    "identifier": [
     "pub-grivtsova-stress",
@@ -12141,7 +12462,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Inspira-X — клиническая валидация (статья)",
+   "alternateName": [
+    "asrp:entity/pub-inspira-x-validation",
+    "Inspira-X — клиническая валидация (статья)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-inspira-x-validation",
    "identifier": [
     "pub-inspira-x-validation",
@@ -12161,7 +12485,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Методы инициации осознанных сновидений (алгоритм Банченко)",
+   "alternateName": [
+    "asrp:entity/pub-lucid-dreaming-induction",
+    "Методы инициации осознанных сновидений (алгоритм Банченко)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-lucid-dreaming-induction",
    "identifier": [
     "pub-lucid-dreaming-induction",
@@ -12177,7 +12504,10 @@
   },
   {
    "@type": "ScholarlyArticle",
-   "alternateName": "Реинкарнация как объект междисциплинарного исследования",
+   "alternateName": [
+    "asrp:entity/pub-reincarnation",
+    "Реинкарнация как объект междисциплинарного исследования"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-reincarnation",
    "identifier": [
     "pub-reincarnation",
@@ -12198,7 +12528,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Поток: публичные заявления ASRP (реестр)",
+   "alternateName": [
+    "asrp:entity/public-claims",
+    "Поток: публичные заявления ASRP (реестр)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims",
    "identifier": "public-claims",
    "name": "Flow: ASRP's public claims to outside audiences (register)",
@@ -12206,7 +12539,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "QTDSA — массив датчиков отклонения времени",
+   "alternateName": [
+    "asrp:entity/qtdsa",
+    "QTDSA — массив датчиков отклонения времени"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa",
    "identifier": "qtdsa",
    "name": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
@@ -12223,7 +12559,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Rebis",
+   "alternateName": [
+    "asrp:entity/rebis",
+    "Rebis"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-rebis",
    "identifier": "rebis",
    "name": "Rebis",
@@ -12743,7 +13082,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Хаб исследований ASRP (исследования + отчёты)",
+   "alternateName": [
+    "asrp:entity/research-hub",
+    "Хаб исследований ASRP (исследования + отчёты)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub",
    "identifier": "research-hub",
    "name": "ASRP research hub (studies + reports)",
@@ -12751,7 +13093,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Поток: исследования — статьи журнала",
+   "alternateName": [
+    "asrp:entity/research-to-journal",
+    "Поток: исследования — статьи журнала"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-to-journal",
    "identifier": "research-to-journal",
    "name": "Flow: studies to journal articles",
@@ -12768,7 +13113,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Робототехника",
+   "alternateName": [
+    "asrp:entity/robotics",
+    "Робототехника"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-robotics",
    "identifier": "robotics",
    "name": "Robotics: systems design of robots (course repo robotics-course, draft)",
@@ -12776,7 +13124,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "RTOS и встраиваемые операционные системы",
+   "alternateName": [
+    "asrp:entity/rtos-embedded-os",
+    "RTOS и встраиваемые операционные системы"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-rtos-embedded-os",
    "identifier": "rtos-embedded-os",
    "name": "RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)",
@@ -12784,7 +13135,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)",
+   "alternateName": [
+    "asrp:entity/school-essays-magic-worldview-2020-2023",
+    "Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-essays-magic-worldview-2020-2023",
    "identifier": "school-essays-magic-worldview-2020-2023",
    "name": "Banchenko D., essays on magic, castes and personal history on the school hub",
@@ -12792,7 +13146,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)",
+   "alternateName": [
+    "asrp:entity/school-hub-tech-and-research-articles-2025-2026",
+    "Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-hub-tech-and-research-articles-2025-2026",
    "identifier": "school-hub-tech-and-research-articles-2025-2026",
    "name": "Technical and research articles on the school hub",
@@ -12800,7 +13157,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Направление: школа, медиа, журнал",
+   "alternateName": [
+    "asrp:entity/school-media-journal",
+    "Направление: школа, медиа, журнал"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-media-journal",
    "identifier": "school-media-journal",
    "name": "School, media and journal direction",
@@ -12809,7 +13169,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Поток: школа — участники исследований и данные",
+   "alternateName": [
+    "asrp:entity/school-to-research-participants",
+    "Поток: школа — участники исследований и данные"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-to-research-participants",
    "identifier": "school-to-research-participants",
    "name": "Flow: school to research participants and data",
@@ -12817,7 +13180,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)",
+   "alternateName": [
+    "asrp:entity/science-documents",
+    "Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents",
    "identifier": "science-documents",
    "name": "ASRP.science documents (journal articles; knowledge corner `science-documents`)",
@@ -12826,7 +13192,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Sealed Log (запечатанный тест прогнозов с заранее заданным правилом счёта)",
+   "alternateName": [
+    "asrp:entity/sealed-log",
+    "Sealed Log (запечатанный тест прогнозов с заранее заданным правилом счёта)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-sealed-log",
    "identifier": "sealed-log",
    "name": "Sealed Log (sealed, pre-scored forecast test)",
@@ -12834,7 +13203,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Безопасность, SSH и отладка",
+   "alternateName": [
+    "asrp:entity/security-ssh-debugging",
+    "Безопасность, SSH и отладка"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-security-ssh-debugging",
    "identifier": "security-ssh-debugging",
    "name": "Security, SSH and debugging (course repo security-ssh-debugging-course, draft)",
@@ -12842,7 +13214,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Банченко Д., «Сила притяжения или 6-й системный канал \"Гения планеты Земля\" и расклад в \"Системе Таро\", отражающий его работу» (урок школы, 2020-09-23)",
+   "alternateName": [
+    "asrp:entity/sixth-channel-tarot-spread-article-2020",
+    "Банченко Д., «Сила притяжения или 6-й системный канал \"Гения планеты Земля\" и расклад в \"Системе Таро\", отражающий его работу» (урок школы, 2020-09-23)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-sixth-channel-tarot-spread-article-2020",
    "identifier": "sixth-channel-tarot-spread-article-2020",
    "name": "Banchenko D., \"The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work\"",
@@ -12850,7 +13225,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "SPR — платформа считывания реакций",
+   "alternateName": [
+    "asrp:entity/spr-sensing-platform",
+    "SPR — платформа считывания реакций"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-spr-sensing-platform",
    "identifier": "spr-sensing-platform",
    "name": "SPR — Sensing Platform of Reactions",
@@ -12866,7 +13244,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Медицинский центр «Стратегия» (центр снятия стресса)",
+   "alternateName": [
+    "asrp:entity/strategy-medical-center",
+    "Медицинский центр «Стратегия» (центр снятия стресса)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-strategy-medical-center",
    "identifier": "strategy-medical-center",
    "name": "Medical Center / Stress Relief Center «Strategy»",
@@ -12874,7 +13255,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "study hub (термин памяти)",
+   "alternateName": [
+    "asrp:entity/study-hub",
+    "study hub (термин памяти)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-study-hub",
    "identifier": "study-hub",
    "name": "study hub (memory term)",
@@ -12882,7 +13266,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "study-репо (термин памяти)",
+   "alternateName": [
+    "asrp:entity/study-repo",
+    "study-репо (термин памяти)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-study-repo",
    "identifier": "study-repo",
    "name": "study repo (memory term)",
@@ -12890,7 +13277,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…",
+   "alternateName": [
+    "asrp:entity/study-toolchain",
+    "Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-study-toolchain",
    "identifier": "study-toolchain",
    "name": "Shared study toolchain (providers, figure kit, blind protocol, agent roster)",
@@ -12898,7 +13288,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Наблюдение над Таразом, апрель 1998 (рассказ автора)",
+   "alternateName": [
+    "asrp:entity/taraz-sighting-1998",
+    "Наблюдение над Таразом, апрель 1998 (рассказ автора)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-taraz-sighting-1998",
    "identifier": "taraz-sighting-1998",
    "name": "Taraz sighting, April 1998 (author account)",
@@ -12906,7 +13299,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "TARO — справочник по картам Таро, приложение для Android",
+   "alternateName": [
+    "asrp:entity/taro-app",
+    "TARO — справочник по картам Таро, приложение для Android"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-taro-app",
    "identifier": "taro-app",
    "name": "TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)",
@@ -12914,7 +13310,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Курс по технологии взаимодействия и синергии в системе Таро как области исследования",
+   "alternateName": [
+    "asrp:entity/tarot",
+    "Курс по технологии взаимодействия и синергии в системе Таро как области исследования"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tarot",
    "identifier": "tarot",
    "name": "Tarot course (12th Arcanum school; platform course and repo tarot-course)",
@@ -13034,7 +13433,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Traktor CAMP 6 (5–7 июня 2026, Молдова)",
+   "alternateName": [
+    "asrp:entity/traktor-camp-6",
+    "Traktor CAMP 6 (5–7 июня 2026, Молдова)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-traktor-camp-6",
    "identifier": "traktor-camp-6",
    "name": "Traktor CAMP 6 (5–7 June 2026, Moldova)",
@@ -13042,7 +13444,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Направление UAP (неопознанные аномальные явления)",
+   "alternateName": [
+    "asrp:entity/uap",
+    "Направление UAP (неопознанные аномальные явления)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap",
    "identifier": "uap",
    "name": "UAP direction (unidentified aerial phenomena)",
@@ -13051,7 +13456,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)",
+   "alternateName": [
+    "asrp:entity/uap-literature-base",
+    "Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-literature-base",
    "identifier": "uap-literature-base",
    "name": "UAP study literature base and references graph layer (references/, 20 Nov 2026)",
@@ -13059,7 +13467,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Поток: интервью об НЛО — исследование UAP",
+   "alternateName": [
+    "asrp:entity/uap-media-to-study",
+    "Поток: интервью об НЛО — исследование UAP"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-media-to-study",
    "identifier": "uap-media-to-study",
    "name": "Flow: UAP interviews to the UAP study",
@@ -13068,7 +13479,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Сессия UAP Proof of Concept (21 мая 2026, Берлин)",
+   "alternateName": [
+    "asrp:entity/uap-proof-of-concept-berlin-2026",
+    "Сессия UAP Proof of Concept (21 мая 2026, Берлин)"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-proof-of-concept-berlin-2026",
    "identifier": "uap-proof-of-concept-berlin-2026",
    "name": "UAP Proof of Concept session (21 May 2026, Berlin)",
@@ -13076,7 +13490,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
+   "alternateName": [
+    "asrp:entity/uap-reverse-engineering",
+    "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering",
    "identifier": "uap-reverse-engineering",
    "name": "UAP_Reverse_Engineering_Study",
@@ -13093,7 +13510,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "US-копирайты",
+   "alternateName": [
+    "asrp:entity/us-copyrights",
+    "US-копирайты"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-us-copyrights",
    "identifier": "us-copyrights",
    "name": "US copyright registrations",
@@ -13152,7 +13572,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Как я нашёл дорогу домой",
+   "alternateName": [
+    "asrp:entity/way-home-series",
+    "Как я нашёл дорогу домой"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-way-home-series",
    "identifier": "way-home-series",
    "name": "How I found my way home (article series)",
@@ -13160,7 +13583,10 @@
   },
   {
    "@type": "Thing",
-   "alternateName": "Woolf University",
+   "alternateName": [
+    "asrp:entity/woolf-university",
+    "Woolf University"
+   ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-woolf-university",
    "identifier": "woolf-university",
    "name": "Woolf University",
@@ -21985,13 +22411,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.ror-id"
    },
    "identifier": "asrp.ror-id",
-   "text": "The Research Organization Registry (ROR) lists Advanced Scientific Research Projects under the identifier https://ror.org/03v7hjb52; the ASRP Research Hub uses the same id as its Organization @id.",
+   "text": "ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Research Projects in Baikonur, Kazakhstan, with 2024 as the establishment year. The ASRP Research Hub uses this identifier as its Organization @id.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp"
    },
-   "citation": "https://ror.org/03v7hjb52",
-   "dateCreated": "2026-12-19",
-   "dateModified": "2026-12-19",
+   "citation": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/asrp.ror-id",
    "sameAs": [],
    "isPartOf": {
@@ -21999,6 +22425,32 @@
    },
    "keywords": [
     "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.ror-location-review",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.ror-location-review"
+   },
+   "identifier": "asrp.ror-location-review",
+   "text": "ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record?",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp"
+   },
+   "citation": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "alternateName": "asrp:fact/asrp.ror-location-review",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: open",
     "external use: caveat"
    ]
   },
