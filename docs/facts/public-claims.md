@@ -156,7 +156,7 @@ Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid d
 
 - **Status:** refuted · **as of** 2023-09-05 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
 - **Say (EN):** Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.
 

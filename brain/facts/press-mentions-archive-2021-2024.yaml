@@ -280,7 +280,7 @@ facts:
     significant increase in accuracy"; links the preprint at osf.io/bkfhx.'
   status: stated
   provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:4-37
+  source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:1-41
   also:
   - sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:7
   as_of: '2023-09-05'
