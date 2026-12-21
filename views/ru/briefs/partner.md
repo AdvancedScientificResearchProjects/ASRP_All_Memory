@@ -59,11 +59,10 @@
 
 </details>
 
-<details><summary><b>Портфолио проектов ASRP (18 проектов на asrp.tech/projects)</b> (9)</summary>
+<details><summary><b>Портфолио проектов ASRP (18 проектов на asrp.tech/projects)</b> (8)</summary>
 
 - На сайте DAAT Crystal представлен только исследованием. (с оговоркой) <sub>portfolio.daat-product-not-a-row</sub>
 - ASRP.dance — концепция без опубликованного исследования. (с оговоркой) <sub>portfolio.dance-no-study</sub>
-- ASRP.exchange — проект-замысел; работающая биржа не задокументирована. (с оговоркой) <sub>portfolio.exchange-private-repos-only</sub>
 - ASRP.fashion — продуктовая идея; прототип не задокументирован. (с оговоркой) <sub>portfolio.fashion-listing-only</sub>
 - Описание GFS на сайте отличается от того, что документируют репозитории. (с оговоркой) <sub>portfolio.site-gfs-described-as-energy-flows</sub>
 - На странице проектов asrp.tech перечислено 18 проектов. <sub>portfolio.site-lists-18-projects</sub>
@@ -76,16 +75,9 @@
 
 ## consciousness
 
-<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (2)</summary>
+<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (1)</summary>
 
-- Ссылка Kaplan 2024 — подкаст, а не журнальная статья. <sub>asrp-art.kaplan-2024-not-a-paper</sub>
 - Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69. (с оговоркой) <sub>asrp-art.printed-mention-2024</sub>
-
-</details>
-
-<details><summary><b>ASRP.drift (PlayOne) — нейроинтеграция</b> (1)</summary>
-
-- В 2025 году ASRP подготовила 184-страничный технический обзор нейроинтерфейсов; это отчёт без DOI. (с оговоркой) <sub>asrp-drift.bci-review-pdf-in-memory</sub>
 
 </details>
 
@@ -95,10 +87,9 @@
 
 </details>
 
-<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (2)</summary>
+<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (1)</summary>
 
 - GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми. (с оговоркой) <sub>gms.definition</sub>
-- В текущем проекте GMS — реестр авторства и прав использования для объектов экосистемы ASRP; это проект, а не работающая система. (с оговоркой) <sub>gms.redefined-rights-registrar</sub>
 
 </details>
 
@@ -197,14 +188,13 @@
 
 ## rnd
 
-<details><summary><b>GFS — Глобальная система прогнозирования</b> (6)</summary>
+<details><summary><b>GFS — Глобальная система прогнозирования</b> (5)</summary>
 
 - GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны. (с оговоркой) <sub>gfs.definition</sub>
 - Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, до первой патентной заявки; это высказывание идеи, а не проверенный результат. (с оговоркой) <sub>gfs.idea-first-text-2024-10-06</sub>
 - В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему. (с оговоркой) <sub>gfs.paper-2024-dream-count-breakdown</sub>
 - Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её собственная регрессия на десяти строках значимого эффекта не показывает. (с оговоркой) <sub>gfs.paper-2024-self-critique</sub>
 - Каждая следующая статья линии прогнозирования цитирует предыдущие. <sub>gfs.publication-chain-cites</sub>
-- Временные окна GFS взяты из двенадцати наблюдений, описанных в статье 2024 года; это исходное допущение, а не проверенный результат. (с оговоркой) <sub>gfs.windows-origin-twelve-cases</sub>
 
 </details>
 

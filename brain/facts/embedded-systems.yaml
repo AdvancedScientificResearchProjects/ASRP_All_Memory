@@ -5,9 +5,9 @@ facts:
   claim: The public catalogue card 'Programming of Embedded Systems' (C/C++ for Arduino, ESP32 and STM32) showed 0 lessons
     and 0 students on 2026-07-09.
   status: proven
-  source: sources/website-content/arcanum12th/catalog/embedded-systems-programming/metadata.yaml:12
+  source: closed ASRP materials
   also:
-  - sources/website-content/arcanum12th/catalog/embedded-systems-programming/card.en.md:3
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'

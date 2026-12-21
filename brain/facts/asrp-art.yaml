@@ -13,20 +13,3 @@ facts:
   say_ru: Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
   supersedes: null
   origin: v1:materials/chronology.md:47
-- id: asrp-art.kaplan-2024-not-a-paper
-  claim: Kaplan 2024 in the axionetic-art reference DB is not a scientific paper but the YouTube podcast 'Flow' (2024), 'Kaplan,
-    A. — What game are we playing?'; it has no DOI and none should be assigned (earlier 'not found' note withdrawn; candidate
-    10.1016/j.neubiorev.2024.105621 about birds' social play is unrelated).
-  status: proven
-  source: sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:206
-  also:
-  - v1:materials/identifiers.md:114
-  as_of: '2026-11-19'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: Path re-pointed (file moved under docs/scientific-references/).
-  external: ok
-  say_en: The Kaplan 2024 reference is a podcast episode, not a journal article.
-  say_ru: Ссылка Kaplan 2024 — подкаст, а не журнальная статья.
-  supersedes: null
-  origin: v1:materials/identifiers.md:113

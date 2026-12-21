@@ -59,18 +59,3 @@ facts:
   say_ru: Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
   supersedes: null
   origin: agent:2026-11-20
-- id: pub-bci-neural-review.duplicate-copy-art-study
-  claim: The same PDF (byte-identical extracted text, 184 pages) is also stored in the axionetic-art study's docs folder under
-    a 2026-dated file name, while the report metadata dates it October 2025.
-  status: proven
-  source: sources/research-hub/studies/axionetic-art/docs/2026-ASRP_Technological-Review-BCI-Neural-Interfaces_Report-EN_RU.pdf:p1
-  also:
-  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/README.md:1
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: The BCI review is dated October 2025.
-  say_ru: Обзор BCI датирован октябрём 2025 года.
-  supersedes: null
-  origin: agent:2026-11-20

@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.1109/ICSAI.2012.6223314
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:176
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21

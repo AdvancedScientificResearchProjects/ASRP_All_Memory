@@ -18,22 +18,6 @@ facts:
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
-- id: pub-lucid-dreaming-induction.rg-370913525-disputed
-  claim: 'ResearchGate id 370913525 is DISPUTED: flagged fabricated on 2026-07-11 (0 occurrences in sources/ then), but present
-    in sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml while the study repo says ''removed:
-    fabricated — 0 occurrences''; live RG check impossible (403); owner decision. Registry key is the DOI.'
-  status: open
-  source: sources/research-hub/studies/banchenko-dream-research/metadata.yaml:31
-  also:
-  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Cite the DOI; do not cite the ResearchGate id.
-  say_ru: Ссылаться на DOI; id ResearchGate не указывать.
-  supersedes: null
-  origin: v1:materials/identifiers.md:83
-  verified_by: provenance-auditor
 - id: pub-lucid-dreaming-induction.date-2023-vs-2022
   claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled.
   status: open
@@ -298,9 +282,9 @@ facts:
     8: 1-8'', ''Brain Nerves, 2023'', received 2023-03-10, accepted 2023-03-21, published 2023-03-24; the Crossref record
     (re-queried 2026-12-12) gives volume 6, issue 2, year 2022 (issued and online). Which record is right is not settled.'
   status: proven
-  source: sources/research-hub/studies/banchenko-dream-research/knowledge/files/asrp2023induction/paper.txt:3
+  source: closed ASRP materials
   also:
-  - sources/research-hub/studies/banchenko-dream-research/knowledge/files/asrp2023induction/paper.txt:18
+  - closed ASRP materials
   - https://api.crossref.org/works/10.15761/JBN.1000134
   as_of: '2026-12-12'
   checked: '2026-12-12'

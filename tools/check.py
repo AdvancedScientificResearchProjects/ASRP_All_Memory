@@ -49,7 +49,9 @@ WEAK_KINDS = {"lineage", "shared-person", "shared-term", "shared-date", "co-ment
 PII = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]{2,}|\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d|\bИИН\b\s*:?\s*\d|\bIIN\b\s*:?\s*\d{6}")
 PII_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
 ORG_EMAIL = re.compile(r"^info@asrp\.tech\.?$")  # organisation contact (owner 2026-11-20), not personal data
-SRC = re.compile(r"^(sources/|ext/|https?://|v1:|decisions/|archive/|owner:)")
+SRC = re.compile(r"^(sources/|ext/|https?://|v1:|decisions/|archive/|owner:|closed ASRP materials$)")
+MASK = "closed ASRP materials"   # ADR-0009 D9: exact path in private/brain/closed-sources.yaml
+CLOSED_MAP = ROOT / "private/brain/closed-sources.yaml"
 
 
 def ld(p):
@@ -73,11 +75,19 @@ def resolve(src):
 
 
 def cites():
-    """--cites: every sources/ext path:line in facts exists and the line is inside the file (where checkable)."""
+    """--cites: every sources/ext path:line in facts exists and the line is inside the file (where checkable).
+    A `closed ASRP materials` source is checked through private/brain/closed-sources.yaml when the module is present."""
     bad = ok = unk = 0
-    for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
+    cmap = ((ld(CLOSED_MAP) or {}).get("facts") or {})
+    for f in sorted((ROOT / "brain/facts").glob("*.yaml")) + sorted((ROOT / "private/brain/facts").glob("*.yaml")):
         for x in (yaml.safe_load(f.read_text()) or {}).get("facts") or []:
-            for src in [x.get("source")] + list(x.get("also") or []):
+            srcs = [x.get("source")] + list(x.get("also") or [])
+            if MASK in map(str, srcs):
+                if x.get("id") not in cmap and CLOSED_MAP.parent.exists():
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: masked source not in private/brain/closed-sources.yaml"); continue
+                o = cmap.get(x.get("id")) or {}
+                srcs = [s for s in srcs if s != MASK] + [o.get("source")] + list(o.get("also") or [])
+            for src in srcs:
                 c, line = resolve(str(src or ""))
                 if c is None:
                     continue
@@ -132,7 +142,7 @@ def schema():
             st = x.get("status")
             if st == "proven" and src.startswith("v1:"):
                 err.append(f"{f.name}:{fid}: proven with v1: source (use origin:)")
-            elif st == "proven" and SRC.match(src) and not re.match(r"(sources|ext)/", src) and ".repo-" not in fid \
+            elif st == "proven" and SRC.match(src) and not re.match(r"(sources|ext)/", src) and src != MASK and ".repo-" not in fid \
                     and not re.match(r"https://(doi\.org|pub\.orcid\.org|orcid\.org|osf\.io)", src):
                 err.append(f"{f.name}:{fid}: proven needs a sources/ or ext/ path:line, got {src[:50]!r}")
             if st == "stated" and x.get("external") == "ok" and "self-description" not in str(x.get("note", "")):
@@ -156,7 +166,7 @@ def schema():
                     err.append(f"brain/links/{name}: unknown {k} {l.get(k)!r}")
             if l.get(key) not in types:
                 err.append(f"brain/links/{name}: {key} {l.get(key)!r} not in schema ({l.get('from')}→{l.get('to')})")
-            if name == "strong" and l.get("status") == "proven" and not re.match(r"(sources|ext)/", str(l.get("source", ""))):
+            if name == "strong" and l.get("status") == "proven" and not re.match(r"(sources|ext)/", str(l.get("source", ""))) and l.get("source") != MASK:
                 err.append(f"brain/links/strong: proven {l.get('from')}-{l.get('type')}->{l.get('to')} needs a sources/ or ext/ source, got {str(l.get('source'))[:40]!r}")
             if any(EXCLUDED.search(str(s)) for s in [l.get("source", "")] + list(l.get("evidence") or [])):
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")

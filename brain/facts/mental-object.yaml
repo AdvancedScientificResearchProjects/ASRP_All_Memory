@@ -37,7 +37,7 @@ facts:
   status: proven
   source: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p2
   also:
-  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/paper-jibf-whitepaper.md:13
+  - closed ASRP materials
   as_of: '2025-01-23'
   checked: '2026-11-20'
   external: caveat

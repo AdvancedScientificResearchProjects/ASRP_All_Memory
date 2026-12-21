@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.1021/acs.jpcb.3c07936
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:369
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -46,4 +46,4 @@ facts:
   say_ru: Babcock и др., 2024 — о коллективной оптике сетей триптофана, а не о сознании.
   supersedes: null
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in private/.
+  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials

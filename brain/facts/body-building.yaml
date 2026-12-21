@@ -5,10 +5,9 @@ facts:
   claim: 'The public catalogue of arcanum12th.education showed a card "Bodybuilding for Women: A Comprehensive Approach" for
     this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.'
   status: proven
-  source: sources/website-content/arcanum12th/catalog/body-building/metadata.yaml:12
+  source: closed ASRP materials
   also:
-  - sources/website-content/arcanum12th/catalog/body-building/metadata.yaml:13
-  - sources/website-content/arcanum12th/catalog/body-building/card.en.md:1
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'
@@ -17,21 +16,4 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
-    student number is not traction.
-- id: body-building.catalogue-card-health-hormones
-  claim: 'The public catalogue card ''Bodybuilding for Women: A Comprehensive Approach'' promises to ''enhance overall health''
-    and focuses on ''hormone balance''; the repo course says it is not a medical, physiotherapy or rehabilitation service
-    and that the science it cites does not support universal result promises; no repo lesson teaches hormone balance.'
-  status: proven
-  source: sources/website-content/arcanum12th/catalog/body-building/card.en.md:3
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Internal: the catalogue card makes health and hormone promises the course does not make.'
-  say_ru: 'Внутреннее: карточка каталога обещает здоровье и гормональный баланс, чего курс не обещает.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: site crawl
-  note: '"No repo lesson teaches hormone balance": lesson titles and a grep of the 10 lesson texts; hormones appear only in
-    the bulk-myth sentence.'
+  note: Student counters are platform-reported and unverified, so the student number is not traction.

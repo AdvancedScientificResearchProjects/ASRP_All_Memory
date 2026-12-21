@@ -54,7 +54,7 @@ facts:
     memory sources as a PDF in the axionetic-art study's docs folder; the reports folder holds only a README and two figures
     for it.
   status: proven
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p1
+  source: closed ASRP materials
   also:
   - sources/research-hub/reports/banchenko-market-nft-funding/README.md:1
   as_of: '2026-11-20'
@@ -228,7 +228,7 @@ facts:
     into one Australian funding round. The article writes ''among 285 biomedical researchers'', which is the survey''s respondent
     count, and omits that the 550 years refer to 3,727 proposals.'
   status: proven
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p5
+  source: closed ASRP materials
   also:
   - https://bmjopen.bmj.com/content/3/5/e002800
   as_of: '2026-11-20'

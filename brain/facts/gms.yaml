@@ -13,21 +13,6 @@ facts:
   say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
   supersedes: null
   origin: v1:materials/glossary.md:30
-- id: gms.redefined-rights-registrar
-  claim: 'The design step of 2026-08-12 redefines GMS as a rights registrar: it registers authorship of any object produced
-    in the ecosystem (course, article, artwork, dream) and grants of rights to third parties; registry only, not custodial
-    (R2, R3); a forecast derived from a dream is registered as its own object with a derivation edge to its source (R12).'
-  status: proven
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:45
-  as_of: '2026-08-12'
-  checked: '2026-11-20'
-  external: caveat
-  say_en: In the current design GMS is a registry of authorship and usage rights for things made in the ASRP ecosystem; it
-    is a design, not a running system.
-  say_ru: В текущем проекте GMS — реестр авторства и прав использования для объектов экосистемы ASRP; это проект, а не работающая
-    система.
-  supersedes: null
-  origin: agent:2026-11-20
 - id: gms.k-3-whitepaper-mechanism
   claim: The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale
     or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal

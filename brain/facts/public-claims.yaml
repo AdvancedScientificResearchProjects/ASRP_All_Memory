@@ -247,10 +247,9 @@ facts:
   claim: 'Public claim (ASRP.science article title and abstract, record 2026-04-11, live 2026-11-21): "Clinical Validation
     of the Inspira-X System"; the abstract reports "high effectiveness of the device''s corrective impact".'
   status: refuted
-  source: sources/research-hub/journal/documents/documents/inspira-x/content.en.md:27
+  source: closed ASRP materials
   also:
-  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:9
-  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:49
+  - closed ASRP materials
   - https://asrp.science/
   as_of: '2026-04-11'
   checked: '2026-11-21'
@@ -493,28 +492,10 @@ facts:
   area: product
   refs:
   - press-2024-12-05-tproger-hr-neurointerfaces.what
-- id: public-claims.gfs-inputs-defcon-2025
-  claim: 'Public claim (Habr report, 2025-09-17): GFS matches dream content with news flows, stock quotes, abnormal animal
-    behaviour and the DEFCON level.'
-  status: open
-  source: https://habr.com/ru/articles/947040/
-  also:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:543
-  as_of: '2025-09-17'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'NOT FOUND for animal behaviour and DEFCON: the engine takes free-text dream, date and language; news is used only
-    as verification evidence.'
-  say_ru: 'НЕ НАЙДЕНО для поведения животных и DEFCON: модель принимает текст сна, дату и язык; новости — только для проверки.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: press (author's own) vs code reading
-  support: NOT FOUND
-  area: product
 - id: public-claims.gfs-hackathon-win
   claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
   status: refuted
-  source: sources/website-content/tech/pages/events/content.en.md:13-16
+  source: closed ASRP materials
   also:
   - https://habr.com/ru/articles/947040/
   as_of: 2025-09
@@ -578,9 +559,9 @@ facts:
   claim: 'Public claim (asrp.tech projects page, crawl 2026-07-09): "ASRP.science — Peer-reviewed scientific journal and research
     platform".'
   status: refuted
-  source: sources/website-content/tech/pages/projects/content.en.md:17
+  source: closed ASRP materials
   also:
-  - sources/research-hub/journal/documents/archive/README_2026-11-19_pre-showcase.md:261
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'
@@ -598,7 +579,7 @@ facts:
   claim: 'Public claim (asrp.media landing title and hero, crawl 2026-07-09 and again live 2026-11-21): "Scientific Articles
     on the Latest Medical Brain Research" / "Medical Scientific Articles on Brain Research".'
   status: refuted
-  source: sources/website-content/media/pages/landing/content.en.md:9-18
+  source: closed ASRP materials
   also:
   - https://asrp.media/
   as_of: '2026-11-21'
@@ -617,7 +598,7 @@ facts:
 - id: public-claims.media-13-languages-100-articles
   claim: 'Public claim (school landing cross-promotion block): ASRP.media has "13 languages, 100+ articles, 23+ authors".'
   status: refuted
-  source: sources/website-content/arcanum12th/migration-skipped.md:55-64
+  source: closed ASRP materials
   also:
   - https://asrp.media/
   as_of: '2026-11-21'
@@ -740,7 +721,7 @@ facts:
 - id: public-claims.darpa-tesla-accreditations
   claim: 'Public claim (asrp.tech collaborations page): DARPA and Tesla listed as accreditations/collaborations.'
   status: stated
-  source: sources/website-content/tech/pages/collaborations/content.en.md:13-46
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'
@@ -772,25 +753,6 @@ facts:
   refs:
   - press-2022-01-25-fund-lucid-dream-research.nft-investor-wording
   - pub-forecasting-banchenko-technology.money-and-dominance-wording
-- id: public-claims.investor-return-1-5-2x
-  claim: 'Public claim (asrp.tech investors page, crawl 2026-07-09): "Investor Benefits: 1.5–2x return plus priority access
-    to all products".'
-  status: stated
-  source: sources/website-content/tech/pages/investors/content.en.md:14
-  also:
-  - sources/website-content/tech/pages/investors/content.en.md:18
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: 'Stated only: an offer, not a result; no revenue record supports it. Money wording for the owner.'
-  say_ru: 'Только заявлено: предложение, не результат.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: web page
-  support: stated only
-  area: money
-  refs:
-  - asrp-tech.investor-contact-owner-2026-11-20
 - id: public-claims.et-civilisations-fact-2025
   claim: 'Public claim (ASRP.media founder interview, 2025-08-10): the existence of highly developed extraterrestrial civilisations
     is "an established fact", with hidden bases, implants and a market for extraterrestrial artefacts.'
@@ -992,7 +954,7 @@ facts:
   claim: 'Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta Network hackathon
     in Berlin on 11 September 2025.'
   status: proven
-  source: sources/website-content/tech/pages/events/content.en.md:13-16
+  source: closed ASRP materials
   also:
   - https://habr.com/ru/articles/947040/
   as_of: '2025-09-11'

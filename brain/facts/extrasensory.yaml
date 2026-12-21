@@ -1,20 +1,3 @@
 entity: extrasensory
 visibility: public
-facts:
-- id: extrasensory.catalogue-card-predict-events
-  claim: The public catalogue card (crawl 2026-07-09) says the course 'will open up amazing possibilities for expanding your
-    consciousness and intuition. You will learn to perceive the subtlest energetic vibrations, read auras, and predict events';
-    it showed 1 lesson and 5 students. The course's own register forbids 'foresight of the future is proven' (CLAIM-009) and
-    lesson 1.1 says practical ESP is not proven.
-  status: proven
-  source: sources/website-content/arcanum12th/catalog/extrasensory/card.en.md:3
-  also:
-  - sources/website-content/arcanum12th/catalog/extrasensory/metadata.yaml:12
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: The live catalogue card promises aura reading and predicting events; the course itself does not support that wording.
-  say_ru: Карточка в каталоге обещает чтение ауры и предсказание событий; сам курс такую формулировку не поддерживает.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: site crawl and ASRP document (course repo)
+facts: []

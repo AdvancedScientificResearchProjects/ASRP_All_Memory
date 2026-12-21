@@ -8,3 +8,7 @@ facts:
   claim: The published plan costs $20 per month.
   amount_public: true
   status: proven
+  source: sources/open-hub/studies/open-study/README.md:3
+  also:
+  - closed ASRP materials
+  - https://github.com/AdvancedScientificResearchProjects/Open_Repo/blob/main/README.md

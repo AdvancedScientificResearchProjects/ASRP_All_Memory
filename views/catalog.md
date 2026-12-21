@@ -65,7 +65,7 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `consciousness-dreams` | [Consciousness and dreams direction](../pages/directions/consciousness-dreams.md) | 0 | active |
-| `hyperbolic-field` | Hyperbolic field (research direction) | 6 | active |
+| `hyperbolic-field` | Hyperbolic field (research direction) | 4 | active |
 | `school-media-journal` | School, media and journal direction | 1 | active |
 | `uap` | UAP direction (unidentified aerial phenomena) | 0 | active |
 
@@ -87,7 +87,7 @@
 | `asrpart-exp-001` | ASRPART-EXP-001 | 0 | unknown |
 | `jambyl-childhood-encounter` | Author's childhood UAP encounter in Jambul | 7 | closed |
 | `doe-los-alamos` | DoE / Los Alamos — first-reader event | 1 | unknown |
-| `ecp-2026-04-04-session` | ECP-2026-04-04 session | 3 | unknown |
+| `ecp-2026-04-04-session` | ECP-2026-04-04 session | 2 | unknown |
 | `asrp-journal-first-record-2026-04` | First article record in the ASRP self-published journal | 0 | unknown |
 | `genetic-bracelet-episode` | Genetic bracelet episode (author's account) | 7 | closed |
 | `gitex-ai-central-asia-2026` | GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty) | 0 | unknown |
@@ -102,7 +102,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `public-claims` | Flow: ASRP's public claims to outside audiences (register) | 52 | active |
+| `public-claims` | Flow: ASRP's public claims to outside audiences (register) | 50 | active |
 | `media-to-journal` | [Flow: media to journal](../pages/flows/media-to-journal.md) | 0 | unknown |
 | `media-to-school-to-journal` | [Flow: one account across media, school and journal (claim)](../pages/flows/media-to-school-to-journal.md) | 1 | unknown |
 | `school-to-research-participants` | Flow: school to research participants and data | 3 | unknown |
@@ -155,7 +155,7 @@
 |---|---|---|---|
 | `dohoo` | DOHOO — multi-platform publisher class | 0 | unknown |
 | `pinterest-hourly-automation` | Pinterest hourly-automation — SEO discovery class | 0 | unknown |
-| `study-toolchain` | Shared study toolchain (providers, figure kit, blind protocol, agent roster) | 4 | active |
+| `study-toolchain` | Shared study toolchain (providers, figure kit, blind protocol, agent roster) | 2 | active |
 | `vidrush` | Vidrush — AI production class | 1 | unknown |
 
 ## organization (12)
@@ -205,11 +205,11 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `arcanum12th-education` | Arcanum12th.education | 8 | unknown |
-| `arcanum12th-bot` | Arcanum12th_BOT | 3 | unknown |
-| `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 10 | active |
-| `research-hub` | ASRP research hub (studies + reports) | 17 | active |
-| `asrp-art` | ASRP.art | 2 | unknown |
-| `asrp-drift` | ASRP.drift (PlayOne) | 1 | unknown |
+| `arcanum12th-bot` | Arcanum12th_BOT | 2 | unknown |
+| `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 8 | active |
+| `research-hub` | ASRP research hub (studies + reports) | 16 | active |
+| `asrp-art` | ASRP.art | 1 | unknown |
+| `asrp-drift` | ASRP.drift (PlayOne) | 0 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 0 | unknown |
 | `asrp-fashion` | ASRP.fashion | 0 | unknown |
 | `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 44 | unknown |
@@ -219,16 +219,16 @@
 | `banchenko-dream-research` | [Banchenko Dream Research Study](../pages/projects/banchenko-dream-research.md) | 10 | unknown |
 | `body-food-system` | Body Food System | 2 | unknown |
 | `daat-crystal` | DAAT Crystal | 1 | unknown |
-| `gfs` | GFS — Global Forecasting System | 9 | unknown |
-| `gms` | Global Mental System (GMS) | 3 | unknown |
+| `gfs` | GFS — Global Forecasting System | 7 | unknown |
+| `gms` | Global Mental System (GMS) | 2 | unknown |
 | `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study | 2 | unknown |
 | `hyperbolic-plants` | Hyperbolic Field Plants Study | 2 | unknown |
 | `hyperbolic-agricultural` | Hyperbolic_Field_Agricultural_Study | 33 | unknown |
 | `hyperbolic-blood-plasma` | Hyperbolic_Field_BloodPlasma_Study | 39 | unknown |
-| `hyperbolic-daat-crystal` | Hyperbolic_Field_DAAT_Crystal_Study | 3 | planned |
+| `hyperbolic-daat-crystal` | Hyperbolic_Field_DAAT_Crystal_Study | 2 | planned |
 | `hyperbolic-saccharomyces` | Hyperbolic_Field_SaccharomycesCerevisiae_Study | 45 | unknown |
 | `inspira-x` | Inspira-X | 3 | unknown |
-| `kapusta-money` | Kapusta.money | 2 | unknown |
+| `kapusta-money` | Kapusta.money | 1 | unknown |
 | `qtdsa` | QTDSA — Quantum-Grade Time Deviation Sensor Array | 24 | unknown |
 | `uap-reverse-engineering` | UAP_Reverse_Engineering_Study | 31 | unknown |
 
@@ -282,11 +282,11 @@
 | `pub-dream-synchronisation` | Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) | 14 | unknown |
 | `press-2022-01-25-fund-lucid-dream-research` | Banchenko, "What motivates the wealthy and influential to fund research on lucid… | 5 | active |
 | `pub-banchenko-market` | Banchenko-Market — Funding for Fundamental Science via Blockchain | 13 | unknown |
-| `pub-bci-neural-review` | BCI Systems and Neural Interfaces — ASRP Research Group Technical Review | 5 | unknown |
+| `pub-bci-neural-review` | BCI Systems and Neural Interfaces — ASRP Research Group Technical Review | 4 | unknown |
 | `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | active |
 | `press-2022-12-21-mospravda-insomnia` | Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21 | 5 | active |
-| `body-building` | Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women') | 2 | active |
-| `breathing-practices` | Breathing practices (course repo breathing-practices-course, draft) | 2 | active |
+| `body-building` | Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women') | 1 | active |
+| `breathing-practices` | Breathing practices (course repo breathing-practices-course, draft) | 1 | active |
 | `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | active |
 | `pub-chrono-regulatory` | Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants | 16 | unknown |
 | `communication-protocols` | Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft) | 1 | active |
@@ -296,10 +296,10 @@
 | `embedded-systems` | Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft) | 1 | active |
 | `ref-erlacher-stumbrys-2020-wbtb-mild` | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 | 3 | active |
 | `ref-escola-gascon-2025-crystal-placebo` | Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 | 4 | active |
-| `finsler-geometry` | Finsler geometry (course repo finsler-geometry-course, draft) | 2 | active |
+| `finsler-geometry` | Finsler geometry (course repo finsler-geometry-course, draft) | 1 | active |
 | `pub-forecasting-banchenko-technology` | Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology | 15 | unknown |
 | `ref-french-2001-crystal-power` | French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001 | 2 | active |
-| `microelectronics` | Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft) | 2 | active |
+| `microelectronics` | Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft) | 1 | active |
 | `ref-garfinkel-2015-interoception` | Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015 | 2 | active |
 | `pub-grivtsova-stress` | Grivtsova stress diagnostics & management | 7 | unknown |
 | `ref-hameroff-penrose-2014-orch-or` | Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.… | 2 | active |
@@ -321,7 +321,7 @@
 | `ref-lai-2012-crystal-eeg` | Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147 | 1 | active |
 | `ref-lakens-2017-equivalence-tests` | Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017 | 2 | active |
 | `ref-montagnier-2009-dna-em` | Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009 | 1 | active |
-| `extrasensory` | Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course) | 1 | active |
+| `extrasensory` | Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course) | 0 | active |
 | `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | unknown |
 | `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | active |
 | `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 30 | active |
@@ -329,7 +329,7 @@
 | `press-mentions-archive-2021-2024` | Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item) | 22 | active |
 | `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |
 | `pub-reincarnation` | Reincarnation as an Object of Interdisciplinary Research | 8 | unknown |
-| `pub-lucid-dreaming-induction` | Research on methods of inducing lucid dreaming (Banchenko Algorithm) | 19 | unknown |
+| `pub-lucid-dreaming-induction` | Research on methods of inducing lucid dreaming (Banchenko Algorithm) | 18 | unknown |
 | `ref-ritchie-2012-failing-the-future` | Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect", PLoS ONE 7(3): e33423, 2012 | 1 | active |
 | `robotics` | Robotics: systems design of robots (course repo robotics-course, draft) | 1 | active |
 | `ref-rosa-1998-therapeutic-touch` | Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998 | 3 | active |

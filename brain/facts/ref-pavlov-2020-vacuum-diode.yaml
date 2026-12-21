@@ -8,7 +8,7 @@ facts:
   status: proven
   source: https://doi.org/10.22363/2224-7580-2020-4-115-125
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:101
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -49,4 +49,4 @@ facts:
   say_ru: Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля.
   supersedes: null
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in private/.
+  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials

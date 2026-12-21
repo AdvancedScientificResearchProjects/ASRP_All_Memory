@@ -32,21 +32,3 @@ facts:
   supersedes: null
   origin: fill:G3
   verified_by: provenance-auditor
-- id: arcanum12th-bot.kapusta-balance-predates-bot-code
-  claim: The Kapusta points balance (migration 2021-06-23) is two years older than the first dated commit of the original
-    bot repository (2023-07-18) and of the 2023 media statement that the bot was released; whether a dream-journal bot ran
-    in 2021 is not documented (the study repo ties the balance to a dream-journal bot stack).
-  status: refuted
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
-  also:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:53
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: The points balance is not older than the bot; its migration file was added to the API in 2024.
-  say_ru: 'Баланс баллов не старше бота: файл миграции добавлен в API в 2024 году.'
-  note: 'Refuted 2026-11-20: see arcanum12th-bot.dream-journal-2021-hint (migration file added 2024-09-16; owner: bot from
-    2023).'
-  supersedes: null
-  origin: agent:2026-11-20

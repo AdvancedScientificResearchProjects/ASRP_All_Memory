@@ -11,3 +11,9 @@ facts:
   visibility: internal
   claim: Internal note.
   status: stated
+- id: demo-study.closed-path
+  claim: The card lists three lessons.
+  status: proven
+  source: sources/open-hub/studies/closed-study/docs/notes.md:12
+  also:
+  - ext/Closed_Repo/README.md:4

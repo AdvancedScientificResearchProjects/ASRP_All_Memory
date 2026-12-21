@@ -1,19 +1,19 @@
 - from: drift-patent
   type: filed_by
   to: denis-banchenko
-  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:139
+  source: closed ASRP materials
   status: proven
   origin: v1:materials/identifiers.md:64
 - from: drift-patent
   type: filed_by
   to: mykhailo-kapustin
-  source: ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/README.md:140
+  source: closed ASRP materials
   status: proven
   origin: v1:materials/identifiers.md:64
 - from: asrp-science
   type: produces
   to: pub-inspira-x-validation
-  source: sources/research-hub/journal/documents/documents/inspira-x/metadata.yaml:6
+  source: closed ASRP materials
   status: proven
   origin: v1:materials/identifiers.md:32
 - from: asrp-science
@@ -25,7 +25,7 @@
 - from: asrp-science
   type: produces
   to: pub-chrono-regulatory
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:6
+  source: closed ASRP materials
   status: proven
   origin: v1:materials/identifiers.md:86
 - from: pub-banchenko-business-model
@@ -67,12 +67,6 @@
   status: stated
   origin: v1:materials/identifiers.md:97
   note: cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX
-- from: hyperbolic-blood-plasma.c19-data
-  type: contradicts
-  to: ecp-2026-04-04-session.c28-dataset
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
-  status: open
-  origin: v1:materials/claims-ledger.md:70
 - from: asrp-journal-first-record-2026-04
   type: during
   to: era-2026-studies
@@ -171,32 +165,32 @@
 - from: hypercomplex-hyperbolic-math
   type: built_on
   to: kokarev-pavlov-book
-  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:19
+  source: closed ASRP materials
   status: proven
 - from: hypercomplex-hyperbolic-math
   type: part_of
   to: hyperbolic-field
-  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
+  source: closed ASRP materials
   status: proven
 - from: hyperbolic-blood-plasma
   type: part_of
   to: hyperbolic-field
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:24
+  source: closed ASRP materials
   status: proven
 - from: hyperbolic-saccharomyces
   type: part_of
   to: hyperbolic-field
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:25
+  source: closed ASRP materials
   status: proven
 - from: hyperbolic-agricultural
   type: part_of
   to: hyperbolic-field
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:23
+  source: closed ASRP materials
   status: proven
 - from: hyperbolic-daat-crystal
   type: part_of
   to: hyperbolic-field
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:26
+  source: closed ASRP materials
   status: proven
 - from: hyperbolic-saccharomyces
   type: grew_out_of
@@ -222,33 +216,33 @@
 - from: hyperbolic-daat-crystal
   type: applies
   to: study-toolchain
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/reports/evidence/meridians.json:3
+  source: closed ASRP materials
   status: proven
 - from: hyperbolic-daat-crystal
   type: built_on
   to: assembly-point-lecture-2020
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/ASSEMBLY_POINT.md:71
+  source: closed ASRP materials
   status: proven
 - from: arcanum12th-education
   type: produces
   to: assembly-point-lecture-2020
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/references/sources.json:110
+  source: closed ASRP materials
   status: proven
 - from: assembly-point-lecture-2020
   type: authored_by
   to: denis-banchenko
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/references/sources.json:107
+  source: closed ASRP materials
   status: proven
 - from: hyperbolic-field-theory
   type: built_on
   to: kokarev-pavlov-book
-  source: ext/ASRP_Hiperbolic_Emitter_Generator/README.md:120
+  source: closed ASRP materials
   status: stated
 - from: hyperbolic-field
   type: flows_to
   to: school-media-journal
   via: article 003 (DOI 10.66082/asrp-2026-003)
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:6
+  source: closed ASRP materials
   status: proven
   note: lands in the journal via article 003 (asrp-science)
 - from: arcanum12th-bot
@@ -260,14 +254,14 @@
 - from: asrp-art
   type: grew_out_of
   to: banchenko-dream-research
-  source: sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:22
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
   note: publication chain 2023 dream/blockchain articles to 2024 art-through-lucid-dreams
 - from: banchenko-dream-research
   type: part_of
   to: consciousness-dreams
-  source: sources/research-hub/studies/banchenko-dream-research/README.md
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
 - from: arcanum12th-bot
@@ -309,7 +303,7 @@
 - from: brain-h-field-antenna
   type: part_of
   to: gfs
-  source: sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:17
+  source: closed ASRP materials
   status: stated
   origin: fill:G3
 - from: global-forecasting-system
@@ -327,7 +321,7 @@
 - from: arcanum12th-education
   type: promotes
   to: asrp-media
-  source: sources/website-content/arcanum12th/pages/landing/content.en.md:99
+  source: closed ASRP materials
   status: proven
 - from: asrp-media
   type: promotes
@@ -338,37 +332,37 @@
 - from: asrp-science
   type: describes
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+  source: closed ASRP materials
   status: stated
   note: article 003 reports the yeast cohort
 - from: hyperbolic-saccharomyces
   type: part_of
   to: arcanum12th-education
-  source: sources/research-hub/studies/hyperbolic-platform/analysis/MASTER_platform-synthesis.md:43
+  source: closed ASRP materials
   status: stated
   note: lab study by the school per the platform synthesis
 - from: uap-reverse-engineering
   type: part_of
   to: arcanum12th-education
-  source: ext/uap-reverse-engineering-course/README.md:19-21
+  source: closed ASRP materials
   status: stated
   note: course_id still pending-platform-course-id
 - from: arcanum12th-education
   type: grew_out_of
   to: era-2020-school
-  source: ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:53
+  source: closed ASRP materials
   status: stated
   note: 2020-21 esoteric content on the same platform; dates uncertain
 - from: gfs-patent
   type: filed_by
   to: denis-banchenko
-  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37
+  source: closed ASRP materials
   status: proven
   origin: fill:G5
 - from: gfs-patent
   type: filed_by
   to: mykhailo-kapustin
-  source: ext/Kazpatent_Global_Forecasting_System_Patent/README.md:37
+  source: closed ASRP materials
   status: proven
   origin: fill:G5
 - from: denis-banchenko
@@ -381,28 +375,28 @@
 - from: banchenko-dream-research
   type: applies
   to: study-toolchain
-  source: sources/research-hub/studies/banchenko-dream-research/tools/build_visuals.py:18
+  source: closed ASRP materials
   status: proven
   note: svgkit.py md5 ea283f8b, same as the hyperbolic studies
   origin: sleep:B2
 - from: asrp-drift
   type: applies
   to: study-toolchain
-  source: sources/research-hub/studies/asrp-drift/tools/build_visuals.py:14
+  source: closed ASRP materials
   status: proven
   note: svgkit.py md5 ea283f8b
   origin: sleep:B2
 - from: global-forecasting-system
   type: applies
   to: study-toolchain
-  source: sources/research-hub/studies/global-forecasting-system/tools/build_visuals.py:19
+  source: closed ASRP materials
   status: proven
   note: svgkit.py md5 ea283f8b
   origin: sleep:B2
 - from: inspira-x
   type: applies
   to: study-toolchain
-  source: sources/research-hub/studies/inspira-x/tools/build_visuals.py:18
+  source: closed ASRP materials
   status: proven
   note: svgkit.py md5 ea283f8b
   origin: sleep:B2
@@ -416,21 +410,21 @@
 - from: asrp-science
   type: applies
   to: study-toolchain
-  source: sources/research-hub/journal/documents/tools/build_visuals.py:16
+  source: closed ASRP materials
   status: proven
   note: journal repo svgkit.py md5 ea283f8b
   origin: sleep:B2
 - from: asrp-art
   type: built_on
   to: drift-patent
-  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:5
+  source: closed ASRP materials
   status: stated
   note: planned integration; family rights assumption undocumented
   origin: sleep:B2
 - from: asrp-art
   type: built_on
   to: kapusta-money
-  source: sources/research-hub/studies/axionetic-art/data/registries/ECOSYSTEM_DEPENDENCIES.csv:7
+  source: closed ASRP materials
   status: stated
   note: planned settlement/rating layer; Kapusta itself has no sale and no mainnet
   origin: sleep:B2
@@ -523,31 +517,31 @@
 - from: pub-banchenko-market
   type: cites
   to: pub-lucid-dreaming-induction
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  source: closed ASRP materials
   status: proven
   note: Ref 18; the text (p7) reports the Banchenko Algorithm result 7 of 18.
 - from: pub-banchenko-market
   type: cites
   to: banchenko-tarot-book-2018
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  source: closed ASRP materials
   status: proven
   note: Ref 17.
 - from: pub-banchenko-market
   type: cites
   to: press-2022-01-25-fund-lucid-dream-research
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p26
+  source: closed ASRP materials
   status: proven
   note: Ref 45.
 - from: pub-banchenko-market
   type: cites
   to: press-2022-02-22-future-belongs-to-dreams
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  source: closed ASRP materials
   status: proven
   note: Ref 15.
 - from: pub-banchenko-market
   type: cites
   to: asrp-media-2023-lucid-wave
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  source: closed ASRP materials
   status: proven
   note: Ref 16 = the Schredl interview, ASRP.media 2023-03-10 (first article of the wave).
 - from: pub-forecasting-banchenko-technology
@@ -571,13 +565,13 @@
 - from: pub-chrono-regulatory
   type: describes
   to: hyperbolic-field-theory
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:157
+  source: closed ASRP materials
   status: stated
   note: Ref [3] of the article is the FBHFS application; the article is about the hyperbolic-field idea
 - from: hyperbolic-daat-crystal
   type: built_on
   to: crystals-chakras-article-2025
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:701
+  source: closed ASRP materials
   status: proven
   note: README lists it under "ASRP articles on crystals and centres".
 - from: crystals-chakras-article-2025
@@ -585,7 +579,7 @@
   to: artifacts
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
   status: proven
-  note: course_id c5273db3-e078-4485-8e0d-6795bf8dab1f = the Artifacts course (ext/artifacts-course/course.yaml:2).
+  note: course_id c5273db3-e078-4485-8e0d-6795bf8dab1f = the Artifacts course (closed ASRP materials).
 - from: market-of-magic-lecture-2020
   type: part_of
   to: artifacts
@@ -595,112 +589,112 @@
 - from: ai-agents
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:16
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: artifacts
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:17
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: body-building
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:18
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: breathing-practices
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:19
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: communication-protocols
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:20
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: embedded-systems
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:21
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: extrasensory
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:22
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: finsler-geometry
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:23
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: lucid-dreams
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:24
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: microelectronics
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:25
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: robotics
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:26
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: rtos-embedded-os
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:27
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: security-ssh-debugging
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:28
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: tarot
   type: part_of
   to: arcanum12th-education
-  source: sources/courses-hub/README.md:29
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: taro-app
   type: part_of
   to: arcanum12th-education
-  source: ext/TARO/README.md:2
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-11-21
   note: school tarot product line; package tech.asrp.tarot (commit 7096bec); no platform link documented
 - from: extrasensory
   type: authored_by
   to: denis-banchenko
-  source: ext/extrasensory-course/knowledge/author-voice/README.md:3
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-11-21
   note: author voice derived from his documents; lessons call the system his model; course.yaml names no authors
@@ -713,39 +707,39 @@
 - from: asrp-art
   type: grew_out_of
   to: artifacts-lecture-2020-03-22
-  source: sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:16
+  source: closed ASRP materials
   status: proven
   note: 'Phase 1 "Concept period": earliest located record, artworks as artifacts with thought-forms.'
 - from: lucid-dreams
   type: built_on
   to: art-of-dreaming-first-gates-2020
-  source: ext/lucid-dreams-course/knowledge/source-materials/school.md:4
+  source: closed ASRP materials
   status: proven
   note: 'Course map: school materials of "The Art of Dreaming" used as author model; course title carries "First Transcendental
     Gates".'
 - from: lucid-dreams
   type: built_on
   to: assembly-point-lecture-2020
-  source: ext/lucid-dreams-course/knowledge/source-materials/school.md:12
+  source: closed ASRP materials
   status: proven
   note: SCHOOL-002 "Assembly Point".
 - from: lucid-dreams
   type: built_on
   to: asrp-media-2023-lucid-wave
-  source: ext/lucid-dreams-course/knowledge/source-materials/asrp-media.md:3
+  source: closed ASRP materials
   status: proven
   note: Twelve media items (MEDIA-001..012) mapped to modules; MEDIA-011 is the Banchenko Algorithm article, flagged "use
     carefully".
 - from: lucid-dreams
   type: built_on
   to: body-food-system
-  source: ext/lucid-dreams-course/course.yaml:5
+  source: closed ASRP materials
   status: proven
   note: 'Course title: "...within the Body Food System based on genetic and microbiome analysis".'
 - from: extrasensory
   type: built_on
   to: body-food-system
-  source: ext/extrasensory-course/course.yaml:9
+  source: closed ASRP materials
   status: proven
   note: Course title (RU) ends "...in the framework of the Body Food System".
 - from: press-2021-10-07-genetic-nutrition
@@ -768,7 +762,7 @@
 - from: press-2023-06-16-tproger-ai-lucid-dreams
   type: describes
   to: kapustin-dream-match-search
-  source: sources/research-hub/studies/global-forecasting-system/product-and-build/analysis/MASTER_product.md:97
+  source: closed ASRP materials
   status: stated
   note: Study repo calls the article a precursor of the Similar Dreams Search subsystem; no forecasting content.
 - from: asrp-media-2023-lucid-wave
@@ -1048,7 +1042,7 @@
 - from: portfolio
   type: part_of
   to: asrp
-  source: sources/website-content/tech/pages/projects/content.en.md:7
+  source: closed ASRP materials
   status: proven
   note: the 18-project list shown on the company site
   origin: agent:2026-11-20
@@ -1069,19 +1063,19 @@
 - from: drift-patent
   type: protects
   to: asrp-drift
-  source: sources/research-hub/studies/asrp-drift/README.md:41
+  source: closed ASRP materials
   status: proven
   origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
 - from: pub-inspira-x-validation
   type: describes
   to: inspira-x
-  source: sources/research-hub/studies/inspira-x/README.md:117
+  source: closed ASRP materials
   status: proven
   origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
 - from: pub-gms-gfs-whitepaper
   type: describes
   to: global-forecasting-system
-  source: sources/research-hub/studies/global-forecasting-system/README.md:149
+  source: closed ASRP materials
   status: proven
   origin: owner:2026-11-20 (promoted from weak, owner/proposals/promote-links.yaml)
 - from: way-home-series
@@ -1129,28 +1123,29 @@
 - from: hyperbolic-daat-crystal
   type: tests
   to: hyperbolic-field-theory
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:75
+  source: closed ASRP materials
   status: proven
   note: Stage A hypothesis H8 and the time-block design exist to test generator hypothesis G1; designed, not run
   origin: agent:2026-11-20
 - from: hyperbolic-platform
   type: describes
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:26
+  source: closed ASRP materials
   status: proven
   note: platform family table lists the DAAT study as a sub-study
   origin: agent:2026-11-20
 - from: gfs
   type: built_on
   to: pub-forecasting-banchenko-technology
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/SOURCE-NOTE-banchenko-technology-2024.md:35
+  source: closed ASRP materials
   status: proven
-  note: 'the verification windows in the engine code are taken from the twelve cases of this paper (code docstring: ext/gfs-model/app/services/evidence/time_window.py:5)'
+  note: 'the verification windows in the engine code are taken from the twelve cases of this paper (code docstring: closed
+    ASRP materials)'
   origin: agent:2026-11-20
 - from: asrp-drift
   type: cites
   to: pub-dream-synchronisation
-  source: sources/research-hub/studies/asrp-drift/guide/STUDY.md:19
+  source: closed ASRP materials
   status: proven
   note: the drift product page cites the dream-synchronisation paper as its publication; it is not a drift study
   origin: agent:2026-11-20
@@ -1392,19 +1387,19 @@
 - from: creative-awakening-article-2024
   type: authored_by
   to: denis-banchenko
-  source: sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p1
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: creative-awakening-article-2024
   type: cites
   to: pub-banchenko-market
-  source: sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p2
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: creative-awakening-article-2024
   type: cites
   to: pub-gms-gfs-whitepaper
-  source: sources/research-hub/studies/axionetic-art/docs/2024-Russian-Gallery-XXI-Century_Art-Market-Today_Creative-Awakening-Art-Through-Lucid-Dreams-EN_RU.pdf:p4
+  source: closed ASRP materials
   status: proven
   note: cites the OSF preprint "Technological Transformations, the Formation of the Global Mental System (GMS) and the Global
     Forecasting System (GFS)"
@@ -1419,182 +1414,182 @@
 - from: pub-banchenko-market
   type: promotes
   to: arcanum12th-education
-  source: sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  source: closed ASRP materials
   status: proven
   note: the authors' own school listed first among market players, no conflict-of-interest note
   origin: verify:2026-11-21
 - from: pub-reincarnation
   type: cites
   to: pub-lucid-dreaming-induction
-  source: sources/research-hub/journal/documents/guide/STUDIES.md:21
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: pub-reincarnation
   type: cites
   to: pub-dream-synchronisation
-  source: sources/research-hub/journal/documents/guide/STUDIES.md:21
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: pub-reincarnation
   type: cites
   to: pub-forecasting-banchenko-technology
-  source: sources/research-hub/journal/documents/guide/STUDIES.md:21
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: pub-chrono-regulatory
   type: contradicts
   to: pub-reincarnation
-  source: sources/research-hub/journal/documents/guide/OPEN.md:30
+  source: closed ASRP materials
   status: proven
   note: 002 cites empirical correlates in germination and plasma; 003 says the plant photographs carry no evidential weight
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-babcock-2024-superradiance
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:111
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-beevers-lipson-1934-cuso4
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:64
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-button-2013-power-failure
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:226
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-derakhshani-2022-orch-or-bounds
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:109
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-escola-gascon-2025-crystal-placebo
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:65
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-french-2001-crystal-power
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:177
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-garfinkel-2015-interoception
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:195
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-jain-mills-2010-biofield
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:133
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-kaptchuk-2010-open-label-placebo
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:233
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-lai-2012-crystal-eeg
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:317
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-lakens-2017-equivalence-tests
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:230
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-montagnier-2009-dna-em
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:93
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-pavlov-2020-vacuum-diode
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:101
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-radin-2006-water-crystals
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_BIOFIELD_WATER.md:99
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-rosa-1998-therapeutic-touch
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:134
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-task-force-1996-hrv
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:185
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-tegmark-2000-decoherence
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:103
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-wager-atlas-2015-placebo
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:234
+  source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
 - from: lucid-dreams
   type: cites
   to: ref-aspy-2020-ildis
-  source: ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:10
+  source: closed ASRP materials
   status: proven
   note: course source catalogue row (checked via gh 2026-11-21)
   origin: verify:2026-11-21
 - from: lucid-dreams
   type: cites
   to: ref-stumbrys-2012-induction-review
-  source: ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:8
+  source: closed ASRP materials
   status: proven
   note: course source catalogue row (checked via gh 2026-11-21)
   origin: verify:2026-11-21
 - from: lucid-dreams
   type: cites
   to: ref-erlacher-stumbrys-2020-wbtb-mild
-  source: ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:12
+  source: closed ASRP materials
   status: proven
   note: course source catalogue row (checked via gh 2026-11-21)
   origin: verify:2026-11-21
 - from: lucid-dreams
   type: cites
   to: ref-saunders-2016-incidence
-  source: ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:16
+  source: closed ASRP materials
   status: proven
   note: course source catalogue row (checked via gh 2026-11-21)
   origin: verify:2026-11-21
 - from: lucid-dreams
   type: cites
   to: ref-laberge-1981-volitional-communication
-  source: ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:2
+  source: closed ASRP materials
   status: proven
   note: course source catalogue row (checked via gh 2026-11-21)
   origin: verify:2026-11-21
 - from: lucid-dreams
   type: cites
   to: ref-konkoly-2021-dream-dialogue
-  source: ext/lucid-dreams-course/knowledge/research/catalog/sources.tsv:28
+  source: closed ASRP materials
   status: proven
   note: course source catalogue row (checked via gh 2026-11-21)
   origin: verify:2026-11-21
@@ -1607,21 +1602,21 @@
 - from: ref-tegmark-2000-decoherence
   type: contradicts
   to: ref-hameroff-penrose-2014-orch-or
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:103
+  source: closed ASRP materials
   status: proven
   note: the bridge also lists the published reply (Hagan, Hameroff & Tuszynski 2002)
   origin: verify:2026-11-21
 - from: ref-derakhshani-2022-orch-or-bounds
   type: contradicts
   to: ref-hameroff-penrose-2014-orch-or
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:109
+  source: closed ASRP materials
   status: proven
   note: only the simplest Diosi-Penrose version is excluded
   origin: verify:2026-11-21
 - from: ref-kokarev-pavlov-2024-two-dim-algebras
   type: same_as
   to: kokarev-pavlov-book
-  source: ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:45
+  source: closed ASRP materials
   status: proven
   note: two neurons for the same 1038-page book; merge candidate
   origin: verify:2026-11-21
@@ -1677,7 +1672,7 @@
 - from: uap-proof-of-concept-berlin-2026
   type: part_of
   to: uap
-  source: sources/website-content/tech/pages/events/content.en.md:31
+  source: closed ASRP materials
   status: stated
   note: listed on asrp.tech events page
   origin: agent:2026-11-21
@@ -1709,7 +1704,7 @@
 - from: public-claims
   type: built_on
   to: asrp-media
-  source: sources/website-content/media/pages/landing/content.en.md:9-18
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-11-21
 - from: press-2024-12-05-tproger-hr-neurointerfaces
@@ -1808,44 +1803,44 @@
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-escola-gascon-2025-crystal-placebo
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:178
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-lai-2012-crystal-eeg
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:176
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
   note: cited as "18/20" without direction (overstated)
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-pavlov-2020-vacuum-diode
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:101
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-jain-mills-2010-biofield
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:133
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-radin-2006-water-crystals
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/EVIDENCE_BIOFIELD_WATER.md:322
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-montagnier-2009-dna-em
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/EVIDENCE_BIOFIELD_WATER.md:275
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-french-2001-crystal-power
-  source: ext/ASRP_Hyperbolic_Field_DAAT_Crystal_Study/docs/LITERATURE.md:177
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
 - from: asrp-drift
@@ -2759,7 +2754,7 @@
 - from: science-documents
   type: part_of
   to: asrp-science
-  source: ext/asrp.science-documents/knowledge/README.md:3
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-12-09
   note: the corner covers the texts of this channel
@@ -2794,7 +2789,7 @@
 - from: hyperbolic-blood-plasma
   type: undermines
   to: science-documents
-  source: ext/asrp.science-documents/knowledge/claims.yaml:253
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-plasma-ch19-result-and-its-limits'
@@ -2815,14 +2810,14 @@
 - from: inspira-x
   type: qualifies
   to: science-documents
-  source: ext/asrp.science-documents/knowledge/claims.yaml:527
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-reference-lists-wider-than-their-use'
 - from: inspira-x
   type: undermines
   to: science-documents
-  source: ext/asrp.science-documents/knowledge/claims.yaml:475
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot'
@@ -2868,14 +2863,14 @@
 - from: research-hub
   type: qualifies
   to: science-documents
-  source: ext/asrp.science-documents/knowledge/claims.yaml:68
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-publication-labels-disagree, c-reincarnation-leans-on-asrp-field-programme, c-yeast-ch17-up-ch21-down-two-of-three-cycles'
 - from: research-hub
   type: supports
   to: science-documents
-  source: ext/asrp.science-documents/knowledge/claims.yaml:9
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-articles-state-own-evidence-limits, c-closed-emitter-blocks-independent-reproduction,
@@ -2905,7 +2900,7 @@
 - from: research-hub
   type: undermines
   to: science-documents
-  source: ext/asrp.science-documents/knowledge/claims.yaml:253
+  source: closed ASRP materials
   status: stated
   origin: agent:2026-12-09
   note: 'from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot, c-plasma-ch19-result-and-its-limits'
@@ -2933,28 +2928,28 @@
 - from: asrp-science
   type: built_on
   to: asrp-tech
-  source: ext/asrp.science-api-nest/src/modules/accreditation-status/scientific-publication.gate.ts:104
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-12-09
   note: sign-in by Tech OIDC, author accreditation and paid-access entitlements come from Tech; verified by run-code-media-science-0201
 - from: asrp-media
   type: built_on
   to: asrp-tech
-  source: ext/asrp.media-api-nest/package.json:50
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-12-09
   note: sign-in and author accreditation run through asrp.tech
 - from: arcanum12th-education
   type: built_on
   to: asrp-tech
-  source: ext/arcanum12th-api-nest/src/applications/public/payment.controller.ts:143
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-12-09
   note: sign-in, payments and accreditation are Tech services; a signed Tech callback grants course access; verified by run-code-school-0201
 - from: asrp-art
   type: built_on
   to: asrp-tech
-  source: ext/asrp.art-api-nest/src/modules/auth/auth.service.ts:183
+  source: closed ASRP materials
   status: proven
   origin: agent:2026-12-11
   note: ASRP.art signs in through Tech OIDC (PKCE S256); payment through Tech is coded but off by default; verified by code-verify-art-tech-core
