@@ -14,6 +14,22 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
 **synapses** (links), from 2017 (the LLC filing, see `pages/company.md`) to 2026. Read this page, then answer in ≤ 3–4 reads.
 
 ## How to answer a question (do this)
+One route: **question → page → fact**. Open the page for the kind of question, follow the `[f:<id>]` link next to the
+number or statement, and quote the fact (its status, source and `say_en`/`say_ru`), not the page.
+
+| Question | Open | Then |
+|---|---|---|
+| What is this thing or term? | [`pages/definitions.md`](pages/definitions.md) ([RU](pages/definitions.ru.md)) · [`pages/glossary.md`](pages/glossary.md) | the `[f:<id>]` after the sentence |
+| What does a direction state, and how far up the evidence ladder is it? | [`pages/directions/`](pages/directions/README.md) (section "Evidence ladder") · [`views/evidence-map.md`](views/evidence-map.md) | the fact in the ladder row |
+| How was one study done: design, sample, registration, raw data, repeats? | [`pages/projects/`](pages/projects/README.md) (section "Study card") | the fact in the card row |
+| What does published research outside ASRP report on the topic? | [`pages/context/`](pages/context/README.md) ([RU](pages/context/README.ru.md)) | the DOI in the row; the ASRP side has its `[f:<id>]` |
+| When did it happen, and how did a statement change? | [`pages/chronology.md`](pages/chronology.md) · [`views/evolution.md`](views/evolution.md) | the fact in the event row |
+| What is planned, and what result would count? | [`pages/research-agenda.md`](pages/research-agenda.md) ([RU](pages/research-agenda.ru.md)) | the registration draft it links |
+| What is open, contested or refuted? | [`views/open-questions.md`](views/open-questions.md) · [`views/claims.md`](views/claims.md) | the fact with status `open` or `refuted` |
+
+A fact link opens `docs/facts/<neuron>.md#<id>` (generated card: status, source, date, wording allowed outside); the record
+itself is `brain/facts/<neuron>.yaml`. If no page covers the question, use the three steps below.
+
 1. **Whole-company / "how does X relate to Y" / "what is built on what"** → read [`pages/company.md`](pages/company.md), then the
    direction page it points to (`pages/directions/`). Or run `python3 tools/recall.py "<question>"` — it ranks the neurons,
    pages and facts to read and shows the link path between them.
@@ -41,6 +57,9 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 | `pages/company.md` | the whole picture: 3 idea cores, entities, people, eras 2017→2026, money, directions |
 | `pages/directions/` | direction pages + generated index (`README.md`) |
 | [Research agenda](pages/research-agenda.md) · [RU](pages/research-agenda.ru.md) | Proposed thresholds, aggregate checks and [registration drafts](docs/preregistration/README.md) |
+| [`pages/context/`](pages/context/README.md) | research context per topic: what ASRP states, what published research with a DOI reports, the gap (EN + RU) |
+| [`pages/definitions.md`](pages/definitions.md) · [`pages/glossary.md`](pages/glossary.md) · [`pages/chronology.md`](pages/chronology.md) | reference pages: entities, terms, dated events — each line with its fact |
+| [`views/evidence-map.md`](views/evidence-map.md) · [`views/evolution.md`](views/evolution.md) | generated: which facts rest on which evidence; how statements changed |
 | `pages/ideas/` `pages/projects/` `pages/flows/` `pages/people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
 | `brain/entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
 | `brain/facts/<id>.yaml` | all checkable facts, one home each |
