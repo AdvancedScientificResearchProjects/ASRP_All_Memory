@@ -20,6 +20,6 @@ Hyperbolic field (H-field): a non-ionising field whose action ASRP's small exper
 The earliest ASRP publication that discusses Pavlov and Kokarev hyperbolic (H) fields is the forecasting paper published 2024-07-04 (hypothesis 2 "brain as H-field antenna", p12; ref 48, p15); the next ASRP texts are the media interview of 2025-03-12 and the FBHFS filing of 2025-11-08.
 
 - **Status:** proven · **as of** 2024-07-04 · checked 2026-11-20 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper.
 - **Говорить (RU):** ASRP впервые написал о гиперболических полях в июле 2024 года, в статье о прогнозировании.

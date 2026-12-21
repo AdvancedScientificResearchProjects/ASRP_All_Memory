@@ -21,7 +21,7 @@ The ASRP Patents Hub lists 3 US Copyright Office registrations related to the ap
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 3 count
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L11
 - **Say (EN):** 3 related US copyright registrations - records of works, not patents.
 - **Говорить (RU):** 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.
 
